@@ -1,0 +1,72 @@
+# Rejected from the windows-command Inbox
+
+Lines inbox-triage.py judged not answers (Sonnet, then Opus on what Sonnet was unsure of). Move one back to the bank's Inbox to rescue it.
+
+## 2026-12-25
+
+- unlock (suggested: heisenbug) — Only a manage-bde parameter, not a standalone command.
+- AccessChk (suggested: race) — Sysinternals utility, excluded by scope.
+- AddInUtil (suggested: heisenbug) — .NET Framework add-in cache tool; development tool, out of scope.
+- Applaunch (suggested: race) — ClickOnce launch helper started by the system, not a prompt command.
+- aspnet_compiler (suggested: race) — ASP.NET build tool; development tools are out.
+- Atbroker (suggested: heisenbug) — Accessibility helper process, not a command-line command.
+- Bash (suggested: npe) — Unix/WSL shell, explicitly out.
+- cmdl32 (suggested: heisenbug) — Connection Manager GUI download helper, not a prompt command.
+- ConfigSecurityPolicy (suggested: race) — Internal Defender helper binary, not a documented command.
+- conhost (suggested: leak) — Console host process started by the system, not a command.
+- control (suggested: npe) — Launches Control Panel, a GUI program.
+- Coreinfo (suggested: race) — Sysinternals utility, counted as third-party.
+- csc (suggested: leak) — C# compiler, a development tool.
+- cscript (suggested: leak) — Scripting host, explicitly out.
+- CustomShellHost (suggested: race) — Shell host component, not a command-line command.
+- du (suggested: leak) — Disk Usage is a Sysinternals utility.
+- DataSvcUtil (suggested: heisenbug) — .NET code generation development tool.
+- desktopimgdownldr (suggested: heisenbug) — Internal lock screen image helper, not a documented command.
+- DeviceCredentialDeployment (suggested: heisenbug) — Internal credential deployment helper, not a documented command.
+- Diskedit (suggested: race) — Known as Norton's third-party or GUI resource kit disk editor.
+- Extexport (suggested: heisenbug) — Internet Explorer internal helper, not a prompt command.
+- Gpscript (suggested: heisenbug) — Group Policy script runner invoked by the system, not users.
+- IExpress (suggested: race) — Primarily a GUI wizard for building self-extracting packages.
+- IMEWDBLD (suggested: heisenbug) — Internal IME dictionary helper, not a documented command.
+- ieexec (suggested: race) — .NET Framework application launcher, not a Windows command prompt command.
+- ilasm (suggested: race) — IL assembler is a development tool, which is out of scope.
+- InstallUtil (suggested: race) — .NET developer installer tool; development tools are out of scope.
+- jsc (suggested: race) — JScript.NET compiler, a development tool.
+- Microsoft.Workflow.Compiler (suggested: heisenbug) — .NET workflow compiler, a development tool.
+- MSBuild (suggested: npe) — Build tool, explicitly out of scope.
+- MSHTA (suggested: leak) — HTML Application scripting host; scripting hosts are out.
+- NGen (suggested: leak) — .NET Framework development tool; build and development tools are out of scope.
+- ngentask (suggested: heisenbug) — Internal .NET Framework native image task helper, not a prompt command.
+- OfflineScannerShell (suggested: heisenbug) — Internal Defender Offline component, not on PATH or a prompt command.
+- Pcalua (suggested: heisenbug) — Program Compatibility Assistant component, a GUI-subsystem program, not a command.
+- Pcwrun (suggested: heisenbug) — Launches the Program Compatibility Troubleshooter GUI, not a command-line program.
+- ProcDump (suggested: race) — Sysinternals tool, excluded as third-party.
+- Provlaunch (suggested: heisenbug) — Internal provisioning launcher run by scheduled tasks, not a prompt command.
+- PsExec (suggested: leak) — Sysinternals tool, excluded.
+- PsFile (suggested: heisenbug) — Sysinternals tool, excluded.
+- PsGetSid (suggested: heisenbug) — Sysinternals tool, excluded.
+- PsInfo (suggested: race) — Sysinternals tool, excluded.
+- PsKill (suggested: race) — Sysinternals tool, excluded.
+- PsList (suggested: race) — Sysinternals tool, excluded.
+- PsLogList (suggested: heisenbug) — Sysinternals tool, excluded.
+- PsLoggedOn (suggested: heisenbug) — Sysinternals tool, excluded.
+- PsPasswd (suggested: heisenbug) — Sysinternals tool, excluded.
+- PsPing (suggested: race) — Sysinternals tool, excluded.
+- PsService (suggested: race) — Sysinternals tool, excluded.
+- PsShutdown (suggested: race) — Sysinternals tool, excluded.
+- PsSuspend (suggested: heisenbug) — Sysinternals tool, excluded.
+- Regasm (suggested: leak) — .NET development tool, excluded.
+- Regsvcs (suggested: leak) — .NET development tool, excluded.
+- Runexehelper (suggested: heisenbug) — Internal helper binary launched by Windows, not a documented prompt command.
+- Runonce (suggested: leak) — Internal RunOnce registry key processor invoked by Windows, not a prompt command.
+- Runscripthelper (suggested: heisenbug) — Internal helper for running diagnostic scripts, not a prompt command.
+- Set2 (suggested: heisenbug) — Documentation link artifact for a second 'set' page.
+- SetObjectSecurity (suggested: heisenbug) — Separate Security Compliance Toolkit download; not shipped with Windows or a resource kit.
+- SettingSyncHost (suggested: race) — Background host process, not a command.
+- ShellRunAs (suggested: heisenbug) — Sysinternals tool, excluded.
+- VBC (suggested: race) — Visual Basic compiler, a development tool excluded by scope.
+- wt (suggested: race) — Launches Windows Terminal, a GUI application.
+- WorkFolders (suggested: race) — Work Folders client program, not a command prompt command.
+- wscript (suggested: leak) — Scripting host, explicitly excluded by scope.
+- Xwizard (suggested: heisenbug) — Extensible Wizards Host Process; a GUI wizard host, not a console command.
+- msedge_proxy (suggested: heisenbug) — Edge browser launcher proxy, part of a GUI program.

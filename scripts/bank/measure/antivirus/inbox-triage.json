@@ -1,0 +1,558 @@
+{
+ "360 Security": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Qihoo 360's mobile antivirus app."
+  }
+ ],
+ "AIDSTEST": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Lozinsky's Soviet-era DOS antivirus."
+  }
+ ],
+ "ALYac": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "ESTsecurity's Korean antivirus."
+  }
+ ],
+ "AVP (Kaspersky Anti-Virus)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-25 07:37 UTC",
+   "why": ""
+  }
+ ],
+ "Agax": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Classic Mac antivirus, listed by a source."
+  }
+ ],
+ "AhnLab V3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "AhnLab's long-running Korean antivirus."
+  }
+ ],
+ "AntiViral Toolkit Pro": [
+  {
+   "of": "Kaspersky",
+   "outcome": "aliased to Kaspersky Anti-Virus",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Original name of Kaspersky Anti-Virus."
+  }
+ ],
+ "Arcabit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Polish antivirus product."
+  }
+ ],
+ "Armadito": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Open-source antivirus from Teclib."
+  }
+ ],
+ "Avira Antivirus Security": [
+  {
+   "of": "Avira",
+   "outcome": "aliased to Avira",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Avira's mobile edition."
+  }
+ ],
+ "Bitdefender Mobile Security": [
+  {
+   "of": "Bitdefender",
+   "outcome": "aliased to Bitdefender",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Bitdefender's mobile edition."
+  }
+ ],
+ "Bkav": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Vietnamese antivirus product."
+  }
+ ],
+ "ComboFix": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "On-demand malware removal tool."
+  }
+ ],
+ "Command AntiVirus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Command Software's antivirus."
+  }
+ ],
+ "ESET Mobile Security": [
+  {
+   "of": "ESET NOD32",
+   "outcome": "aliased to ESET NOD32",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "ESET's mobile edition."
+  }
+ ],
+ "ESET Online Scanner": [
+  {
+   "of": "ESET NOD32",
+   "outcome": "aliased to ESET NOD32",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "ESET's on-demand variant."
+  }
+ ],
+ "FluShot Plus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Ross Greenberg's early DOS antivirus."
+  }
+ ],
+ "Forefront Client Security": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Microsoft's enterprise anti-malware product, predating EDR."
+  }
+ ],
+ "Gatekeeper": [
+  {
+   "first_why": "Classic Mac antivirus shares name with macOS Gatekeeper, a different thing.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Chris Johnson's classic Mac anti-virus extension, paired with Gatekeeper Aid; historical Mac tools are in."
+  }
+ ],
+ "Google Play Protect": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Android's bundled malware scanner."
+  }
+ ],
+ "Heimdal": [
+  {
+   "first_why": "Security vendor with mostly enterprise and non-antivirus products.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Heimdal Security sells Heimdal Thor antivirus; vendor name serves for the product."
+  }
+ ],
+ "Huorong": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Chinese antivirus product."
+  }
+ ],
+ "Hypatia": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Open-source Android malware scanner."
+  }
+ ],
+ "IKARUS anti.virus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Austrian antivirus product."
+  }
+ ],
+ "ImunifyAV": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Linux server antivirus."
+  }
+ ],
+ "InVircible": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Israeli DOS-era antivirus."
+  }
+ ],
+ "Integrity Master": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Stiller Research's DOS-era antivirus and integrity checker."
+  }
+ ],
+ "Jiangmin Antivirus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Chinese antivirus product."
+  }
+ ],
+ "K7 Antivirus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "K7 Computing's antivirus."
+  }
+ ],
+ "K7 Total Security": [
+  {
+   "of": "K7 Antivirus",
+   "outcome": "aliased to K7 Antivirus",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Suite edition of K7's antivirus."
+  }
+ ],
+ "Kaspersky Rescue Disk": [
+  {
+   "of": "Kaspersky",
+   "outcome": "aliased to Kaspersky Anti-Virus",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Bootable variant of Kaspersky's scanner."
+  }
+ ],
+ "Kingsoft Antivirus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Kingsoft's antivirus, also called Duba."
+  }
+ ],
+ "NQ Mobile Security": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "NetQin's mobile antivirus."
+  }
+ ],
+ "NetQin Mobile Antivirus": [
+  {
+   "of": "NQ Mobile Security",
+   "outcome": "aliased to NQ Mobile Security",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Earlier name of the same product."
+  }
+ ],
+ "OpenAntiVirus": [
+  {
+   "first_why": "Open-source project, unclear whether it counts as a product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Real open-source project with Java scanner; its signatures seeded ClamAV. Open-source scanners are in."
+  }
+ ],
+ "PC Matic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Commercial antivirus product."
+  }
+ ],
+ "Rising Antivirus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Chinese antivirus product."
+  }
+ ],
+ "Rival": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Classic Mac antivirus, listed by a source."
+  }
+ ],
+ "RogueKiller": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Adlice's anti-malware remover."
+  }
+ ],
+ "Smadav": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Indonesian antivirus."
+  }
+ ],
+ "Symantec AntiVirus for Macintosh": [
+  {
+   "of": "Norton",
+   "outcome": "aliased to Norton AntiVirus",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "SAM is Symantec's Mac antivirus, renamed Norton AntiVirus for Macintosh."
+  }
+ ],
+ "Symantec Endpoint Protection": [
+  {
+   "first_why": "Enterprise antivirus suite; borderline with the excluded enterprise endpoint platforms.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Real antivirus suite, successor to Symantec AntiVirus Corporate; endpoint protection, not an EDR platform."
+  }
+ ],
+ "Tencent PC Manager": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Tencent's consumer security suite with antivirus scanning."
+  }
+ ],
+ "Total Defense": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Consumer antivirus product and vendor, descended from CA's security line."
+  }
+ ],
+ "TotalAV": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Commercial consumer antivirus product."
+  }
+ ],
+ "TrustPort Antivirus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Czech vendor's antivirus product."
+  }
+ ],
+ "Ultimate Virus Killer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Atari ST virus killer by Richard Karsmakers."
+  }
+ ],
+ "Untouchable": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Fifth Generation Systems' DOS-era antivirus."
+  }
+ ],
+ "VIRx": [
+  {
+   "of": "Virex",
+   "outcome": "aliased to Virex",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Free variant of Virex-PC, the DOS edition of Virex."
+  }
+ ],
+ "VT-Schutz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Heiner Schneegold's Amiga virus killer."
+  }
+ ],
+ "Vi-Spy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "RG Software's DOS antivirus scanner."
+  }
+ ],
+ "ViRobot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Hauri's antivirus product."
+  }
+ ],
+ "Virus Detective": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Classic Mac shareware virus scanner."
+  }
+ ],
+ "Virus Rx": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Apple's early Macintosh virus detection utility."
+  }
+ ],
+ "VirusExecutor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Amiga virus killer."
+  }
+ ],
+ "VirusX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Steve Tibbett's Amiga virus checker."
+  }
+ ],
+ "Xtruder": [
+  {
+   "first_why": "Cannot confirm it is an antivirus product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Xtruder was an Amiga virus scanner; Amiga scanners are explicitly in scope."
+  }
+ ],
+ "Zillya!": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Ukrainian antivirus product."
+  }
+ ],
+ "Zoner AntiVirus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Zoner's antivirus product, notably for Android."
+  }
+ ]
+}

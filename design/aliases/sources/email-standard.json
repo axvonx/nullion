@@ -1,0 +1,451 @@
+{
+ "articles": {
+  "Address munging": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>Address munging</b> is the practice of disguising\nan e-mail address to prevent it from being automatically collected by  unsolicited bulk e-mail providers. \nAddress munging is intended to disguise an e-mail address in a way that prevents computer software from seeing the real address, or even any address at all, but still allows a human reader to reconstruct the original and contact the author: an email address such as, \"no-one@example.com\", becomes \"no-one at example dot com\", for instance.",
+   "missing": false,
+   "qid": "Q4681382",
+   "redirects": {
+    "Email Address Obfuscation": [],
+    "Email Hiding": [],
+    "Email Obfuscation": [],
+    "Email address munging": [
+     "Redirects from alternative names"
+    ],
+    "Email address obfuscation": [],
+    "Email munging": [
+     "Redirects from alternative names"
+    ],
+    "Nospam": []
+   },
+   "title": "Address munging",
+   "wikidata": []
+  },
+  "CRAM-MD5": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "In cryptography, <b>CRAM-MD5</b> is a challenge–response authentication mechanism (CRAM) based on the HMAC-MD5 algorithm. As one of the mechanisms supported by the Simple Authentication and Security Layer (SASL), it is often used in email software as part of SMTP Authentication and for the authentication of POP and IMAP users, as well as in applications implementing LDAP, XMPP, BEEP, and other protocols.",
+   "missing": false,
+   "qid": "Q444574",
+   "redirects": {
+    "RFC 2195": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from RFCs"
+    ]
+   },
+   "title": "CRAM-MD5",
+   "wikidata": []
+  },
+  "Hashcash": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>Hashcash</b> is a proof-of-work system used to limit email spam and denial-of-service attacks. Hashcash was proposed in 1997 by Adam Back and described more formally in Back's 2002 paper \"Hashcash – A Denial of Service Counter-Measure\". In Hashcash the client has to concatenate a random number with a string several times and hash this new string. It then has to do so over and over until a hash beginning with a certain number of zeros is found.",
+   "missing": false,
+   "qid": "Q357569",
+   "redirects": {
+    "Hash cash": [
+     "Redirects from misspellings"
+    ],
+    "HashCash": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Hashcash",
+   "wikidata": []
+  },
+  "Mail-11": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>Mail-11</b> was the native email transport protocol used by Digital Equipment Corporation's VMS operating system, and supported by several other DEC operating systems such as Ultrix.",
+   "missing": false,
+   "qid": "Q17141857",
+   "redirects": {},
+   "title": "Mail-11",
+   "wikidata": []
+  },
+  "Push-IMAP": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>Push-IMAP</b>, which is otherwise known as <b>P-IMAP</b> or <i>Push extensions for Internet Message Access Protocol</i>, is an email protocol designed as a faster way to synchronise a mobile device like a PDA or smartphone to an email server.",
+   "missing": false,
+   "qid": "Q2501212",
+   "redirects": {
+    "P-IMAP": [],
+    "Push IMAP": []
+   },
+   "title": "Push-IMAP",
+   "wikidata": []
+  },
+  "SMTPS": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>SMTPS (Simple Mail Transfer Protocol Secure)</b> is a method for securing the SMTP using transport layer security.  It is intended to provide authentication of the communication partners, as well as data integrity and confidentiality.",
+   "missing": false,
+   "qid": "Q949493",
+   "redirects": {
+    "Simple Mail Transfer Protocol Secure": [
+     "Redirects from long names"
+    ],
+    "Smtps": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "SMTPS",
+   "wikidata": [
+    "SMTPS"
+   ]
+  },
+  "Tarpit (networking)": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "A <b>tarpit</b> is a service on a computer system (usually a server) that purposely delays incoming connections. The technique was developed as a defense against spam and computer worms. The idea is that network abuses such as spamming or broad scanning are less effective, and therefore less attractive, if they take too long. The concept is analogous with a physical tar pit, in which animals can get bogged down and slowly sink under the surface.",
+   "missing": false,
+   "qid": "Q1656447",
+   "redirects": {
+    "AI tarpit": [
+     "Redirects to sections"
+    ],
+    "AI tarpits": [
+     "Redirects from plurals",
+     "Redirects to sections"
+    ],
+    "Anti-AI tarpit": [
+     "Redirects to sections"
+    ],
+    "Anti-AI tarpits": [
+     "Redirects from plurals",
+     "Redirects to sections"
+    ],
+    "LLM tarpit": [],
+    "Tarpitting": [],
+    "Teergrub": [],
+    "Teergrubbing": [],
+    "Teergrube": [],
+    "Teergrubing": []
+   },
+   "title": "Tarpit (networking)",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "BDAT": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "BSMTP": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "DNS whitelist": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Email Hiding": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Address munging"
+  },
+  "Email Obfuscation": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Address munging"
+  },
+  "Email address munging": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Address munging"
+  },
+  "Email address obfuscation": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Address munging"
+  },
+  "Email munging": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Address munging"
+  },
+  "Enhanced Mail System Status Codes": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "FidoNet Technical Standard 0001": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Nospam": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Address munging"
+  },
+  "Outlook Personal Storage": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "P-IMAP": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Push-IMAP"
+  },
+  "Personal Storage Table": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": "Personal Storage Table"
+  },
+  "Quick Mail Queuing Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges",
+    "Redirects from subtopics"
+   ],
+   "redirect": true,
+   "to": "Qmail"
+  },
+  "Quick Mail Transfer Protocol": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges",
+    "Redirects from subtopics"
+   ],
+   "redirect": true,
+   "to": "Qmail"
+  },
+  "RFC 1870": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RFC 1985": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RFC 2047": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RFC 2195": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from RFCs"
+   ],
+   "redirect": true,
+   "to": "CRAM-MD5"
+  },
+  "RFC 2342": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RFC 2442": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RFC 2852": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RFC 3030": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RFC 3463": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RFC 3676": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RFC 4315": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RFC 4468": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RFC 5464": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RFC 5465": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RFC 6152": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RFC 6531": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RFC 6851": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RFC 7929": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RFC 8058": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RFC 8162": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RFC 8689": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RFC 937": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SMTP SIZE extension": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SMTP over SSL": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Simple Mail Transfer Protocol Secure": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "SMTPS"
+  },
+  "URI blocklist": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "UUCP": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": "UUCP"
+  }
+ }
+}

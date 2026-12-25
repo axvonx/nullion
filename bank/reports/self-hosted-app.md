@@ -402,3 +402,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/self-hosted-app.md: 0.
 - Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 12:24 UTC (Sonnet; its 8 unsure to Opus, which answered 8; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (84): Element, Orthanc, OpenDesk, AList, Agent DVR, Airsonic, Beszel, Blue Iris, BookLore, Channels DVR, Checkmk, ComfyUI, Coppermine Photo Gallery, Cozy Cloud, Discuz!, Dockge, EC-CUBE, ESPHome, ExpressionEngine, Firefish, Geeklog, Glitch-soc, Gnuboard, Halo, Iceshrimp, Invision Community, InvokeAI, Jackett, Jellystat, Kbin, Khoj, KodBox, KodExplorer, Kometa, LibreNMS, Libresonic, LobeChat, Lsky Pro, Madsonic, Maintainerr, Mambo, Mbin, Movable Type, Nagios, NextChat, PHP-Nuke, Papra, Perplexica, Pinchflat, Pocket ID, Portainer, PostNuke, Postiz, Qinglong, Readarr, Reader, Roon Server, Ryot, SABnzbd, Sandstorm, Scrypted, Searx, Sharkey, Shinobi, SiYuan, SillyTavern, Slash, SquirrelMail, Stable Diffusion web UI, Statamic, Subsonic, Tdarr, Tududi, Typecho, WHMCS, Webmin, Whisparr, XenForo, YaBB, Z-BlogPHP, ZoneMinder, b2evolution, motionEye, vBulletin.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/self-hosted-app.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

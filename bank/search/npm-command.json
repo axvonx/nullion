@@ -29,6 +29,7 @@
  "patch": "npm version patch command",
  "prune": "npm prune command",
  "rebuild": "npm rebuild command",
+ "tag": "npm tag command dist-tag",
  "docs": "npm docs command",
  "logout": "npm logout command",
  "repo": "npm repo command",
@@ -70,5 +71,7 @@
  "set-script": "npm set-script command package.json scripts",
  "bin": "npm bin command local binaries folder",
  "hook": "npm hook command registry webhooks",
+ "birthday": "npm birthday easter egg command",
+ "bundle": "npm bundle command deprecated pack",
  "unpublish": "npm unpublish command"
 }

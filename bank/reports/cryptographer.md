@@ -449,3 +449,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/cryptographer.md: 0.
 - Left for you in the Inbox: 8 (8 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 07:48 UTC (Sonnet; its 5 unsure to Opus, which answered 5; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (58): Helen Nibouar, John Somers, Jérôme Pasquier, Leonard Hooper, Melvin Currie, Michael Wood, Danny Dolev, Adam Langley, Andreas Hülsing, Angeline Nanni, Antoine Rossignol, Antoni Palluth, Ariel Gabizon, Benedikt Bünz, Chris Peikert, Christian Rechberger, Christoph Dobraunig, Daira-Emma Hopwood, Damien Stehlé, David Rees, Ernst Fetterlein, Filippo Valsorda, Florian Mendel, Gene Grabeel, Guido Bertoni, Ibn Dunainir, Jacques Patarin, Jason Donenfeld, Jeffrey Hoffstein, Jerry Roberts, Jill Pipher, John Herivel, Joppe Bos, Keith Batey, Luca De Feo, Léo Ducas, Madars Virza, Margaret Rock, Maria Eichlseder, Martin Hell, Martin Schläffer, Mary Maller, Michaël Peeters, Mike Hamburg, Peter Hilton, Peter Schwabe, Reino Hallamaa, Rolf Noskwith, Samuel Neves, Sean Bowe, Thomas Dyer, Thomas Pornin, Thomas Prest, Vadim Lyubashevsky, Wilma Davis, Wouter Castryck, Yves Gyldén, Zac Williamson.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/cryptographer.md: 1.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

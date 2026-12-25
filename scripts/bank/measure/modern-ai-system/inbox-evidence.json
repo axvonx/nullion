@@ -1,5 +1,39 @@
 {
- "BlenderBot": [
+ "AIVA": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Music_and_artificial_intelligence",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:AIVA",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Artificial Intelligence Virtual Artist",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Apple Intelligence": [
+  {
+   "source": "wiki:Apple Intelligence",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "BERT": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
@@ -13,32 +47,144 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Cerebras-GPT": [
+  },
   {
-   "source": "batch-01.txt line 95",
-   "text": "Cerebras-GPT",
-   "under": "Wikipedia page: List of large language models (list entries)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Chameleon": [
+   "source": "url:https://en.wikipedia.org/wiki/Convolutional_neural_network",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
   {
-   "source": "batch-01.txt line 125",
-   "text": "Chameleon",
-   "under": "Wikipedia page: List of large language models (list entries)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Craiyon": [
+   "source": "url:https://en.wikipedia.org/wiki/Facial_recognition_system",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
   {
    "source": "model memory",
-   "under": "memory.json (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "under": "named by claude-opus-5-6-r1; also called Contrastive Language-Image Pre-training, OpenAI CLIP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Cepheus": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Computer_poker_player",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Game artificial intelligence",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cepheus poker bot",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ChatGPT Atlas": [
+  {
+   "source": "wiki:ChatGPT Atlas",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Claude Code": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/AI-assisted_software_development",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/AI_agent",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Cursor": [
+  {
+   "source": "github:e2b-dev/awesome-ai-agents README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/AI-assisted_software_development",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/AI_agent",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Cursor (company)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cursor AI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DeepFace": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Facial_recognition_system",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:DeepFace",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Facebook DeepFace",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DeepStack": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Computer_poker_player",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "DuerOS": [
@@ -47,6 +193,46 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "EfficientNet": [
+  {
+   "source": "github:pytorch/vision torchvision/models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:EfficientNet",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "FaceApp": [
+  {
+   "source": "wiki:Category:Deepfakes",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:FaceApp",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "GPT-5.3-Codex": [
@@ -72,22 +258,6 @@
    "when": "2026-12-06"
   }
  ],
- "GoogLeNet": [
-  {
-   "source": "model memory",
-   "under": "memory.json (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Google Duplex": [
-  {
-   "source": "model memory",
-   "under": "memory.json (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Huawei PanGu": [
   {
    "source": "batch-01.txt line 98",
@@ -97,7 +267,33 @@
    "when": "2026-12-06"
   }
  ],
- "Meena": [
+ "Inception": [
+  {
+   "source": "github:pytorch/vision torchvision/models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Facial_recognition_system",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/ImageNet",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called GoogLeNet, Inception v3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "LaMDA": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
@@ -105,12 +301,32 @@
    "when": "2026-12-06"
   }
  ],
- "MuseNet": [
+ "MobileNet": [
+  {
+   "source": "github:pytorch/vision torchvision/models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:MobileNet",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
   {
    "source": "model memory",
-   "under": "memory.json (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "under": "named by claude-opus-5-6-r1; also called MobileNetV2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Nano Banana": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Gemini 2.5 Flash Image",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Pluribus": [
@@ -119,14 +335,78 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "RoBERTa": [
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Computer_poker_player",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Game artificial intelligence",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
   {
    "source": "model memory",
-   "under": "memory.json (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Pluribus poker bot",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Prisma": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Prisma app",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Seedance": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Text-to-video_model",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Text-to-video generation",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Seedance",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ByteDance Seedance, Seedance 2.0",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Tabnine": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/AI-assisted_software_development",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Tabnine",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Watson Assistant": [
@@ -153,12 +433,46 @@
    "when": "2026-12-06"
   }
  ],
+ "Xiaoice": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "YOLO": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Facial_recognition_system",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called YOLOv3, You Only Look Once",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Zao": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Deepfake",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Zao app",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ]
 }

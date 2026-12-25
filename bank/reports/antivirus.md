@@ -176,3 +176,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/antivirus.md: 0.
 - Left for you in the Inbox: 4 (3 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 07:37 UTC (Sonnet; its 5 unsure to Opus, which answered 5; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (48): Symantec Endpoint Protection, Forefront Client Security, Integrity Master, 360 Security, ALYac, Agax, AhnLab V3, AIDSTEST, Arcabit, Armadito, Bkav, ComboFix, Command AntiVirus, FluShot Plus, Gatekeeper, Google Play Protect, Heimdal, Huorong, Hypatia, IKARUS anti.virus, ImunifyAV, InVircible, Jiangmin Antivirus, K7 Antivirus, Kingsoft Antivirus, NQ Mobile Security, OpenAntiVirus, PC Matic, Rising Antivirus, Rival, RogueKiller, Smadav, Tencent PC Manager, Total Defense, TotalAV, TrustPort Antivirus, Ultimate Virus Killer, Untouchable, VT-Schutz, Vi-Spy, ViRobot, Virus Detective, Virus Rx, VirusExecutor, VirusX, Xtruder, Zillya!, Zoner AntiVirus.
+- Folded into an existing answer as an alias (10): AntiViral Toolkit Pro -> Kaspersky Anti-Virus, Avira Antivirus Security -> Avira, Bitdefender Mobile Security -> Bitdefender, ESET Mobile Security -> ESET NOD32, ESET Online Scanner -> ESET NOD32, Kaspersky Rescue Disk -> Kaspersky Anti-Virus, Symantec AntiVirus for Macintosh -> Norton AntiVirus, VIRx -> Virex, K7 Total Security -> K7 Antivirus, NetQin Mobile Antivirus -> NQ Mobile Security.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/antivirus.md: 0.
+- Left for you in the Inbox: 1 (0 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

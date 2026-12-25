@@ -1,10 +1,64 @@
 {
+ "AF": [
+  {
+   "source": "url:https://en.wiktionary.org/wiki/Category:English_internet_slang",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.netlingo.com/acronyms.php",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called as fuck",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AFAICT": [
+  {
+   "source": "url:https://en.wiktionary.org/wiki/Appendix:English_internet_slang",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.netlingo.com/acronyms.php",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called afaict, as far as I can tell",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "AFAIK": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "AITA": [
+  {
+   "source": "url:https://en.wiktionary.org/wiki/Category:English_internet_slang",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called aita, am I the asshole",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "AMA": [
@@ -15,6 +69,62 @@
    "when": "2026-12-06"
   }
  ],
+ "ATP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called atp",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AU": [
+  {
+   "source": "url:https://en.wiktionary.org/wiki/Category:English_fandom_slang",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://fanlore.org/wiki/Category:Glossary",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called alternate universe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "BBL": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wiktionary.org/wiki/Appendix:English_internet_slang",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called be back later",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CMV": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called change my view, cmv",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "DAE": [
   {
    "source": "model memory",
@@ -23,12 +133,78 @@
    "when": "2026-12-06"
   }
  ],
+ "DILLIGAF": [
+  {
+   "source": "url:https://www.netlingo.com/acronyms.php",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called do I look like I give a fuck",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DNI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called do not interact",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DTF": [
+  {
+   "source": "url:https://www.netlingo.com/acronyms.php",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called down to fuck",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "ELI5": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ESH": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called esh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ETA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called eta",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "FFS": [
+  {
+   "source": "url:https://www.netlingo.com/acronyms.php",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called for fuck's sake",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "FOMO": [
@@ -63,6 +239,20 @@
    "when": "2026-12-06"
   }
  ],
+ "FWB": [
+  {
+   "source": "url:https://www.netlingo.com/acronyms.php",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called friends with benefits",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "FWIW": [
   {
    "source": "model memory",
@@ -79,12 +269,28 @@
    "when": "2026-12-06"
   }
  ],
+ "FYP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called for you page, fyp",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "GGWP": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "GJ": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called good job",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "GLHF": [
@@ -103,12 +309,42 @@
    "when": "2026-12-06"
   }
  ],
+ "GRWM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called get ready with me, grwm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "GTFO": [
+  {
+   "source": "url:https://www.netlingo.com/acronyms.php",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called get the fuck out",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "GTG": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "HDGDL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called hdgdl",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "HMU": [
@@ -119,12 +355,82 @@
    "when": "2026-12-06"
   }
  ],
+ "HYD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called how you doing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IAMA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called I am a",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ICBW": [
+  {
+   "source": "url:https://www.netlingo.com/acronyms.php",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called icbw",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "ICYMI": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "IDC": [
+  {
+   "source": "github:rishabhverma17/sms_slang_translator slang.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/SMS_language",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.netlingo.com/acronyms.php",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called I don't care, idc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IDGAF": [
+  {
+   "source": "url:https://www.netlingo.com/acronyms.php",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called I don't give a fuck",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "IIRC": [
@@ -135,6 +441,22 @@
    "when": "2026-12-06"
   }
  ],
+ "IIUC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called iiuc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IJBOL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ijbol",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "IKR": [
   {
    "source": "model memory",
@@ -143,12 +465,56 @@
    "when": "2026-12-06"
   }
  ],
+ "ILY": [
+  {
+   "source": "github:rishabhverma17/sms_slang_translator slang.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/SMS_language",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.netlingo.com/acronyms.php",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called I love you, ily",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "IMHO": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.netlingo.com/acronyms.php",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called imnsho",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "ISTG": [
@@ -159,12 +525,108 @@
    "when": "2026-12-06"
   }
  ],
+ "ISTR": [
+  {
+   "source": "url:https://www.netlingo.com/acronyms.php",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called istr",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ITT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called in this thread",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "JK": [
+  {
+   "source": "github:rishabhverma17/sms_slang_translator slang.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/SMS_language",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wiktionary.org/wiki/Category:English_internet_slang",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.netlingo.com/acronyms.php",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called J/K, jk, just kidding",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "JPP": [
+  {
+   "source": "url:https://fr.wikipedia.org/wiki/Langage_SMS",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called jpp",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "KYS": [
+  {
+   "source": "url:https://www.netlingo.com/acronyms.php",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called kill yourself",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "LART": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "LDR": [
+  {
+   "source": "url:https://www.netlingo.com/acronyms.php",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called long-distance relationship",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "LFG": [
@@ -175,12 +637,48 @@
    "when": "2026-12-06"
   }
  ],
+ "LMAO": [
+  {
+   "source": "url:https://www.netlingo.com/acronyms.php",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called laughing my fucking ass off",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "LMK": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "LPT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called life pro tip",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "MDR": [
+  {
+   "source": "url:https://fr.wikipedia.org/wiki/Langage_SMS",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called mdr",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "MFW": [
@@ -191,6 +689,34 @@
    "when": "2026-12-06"
   }
  ],
+ "MRW": [
+  {
+   "source": "url:https://en.wiktionary.org/wiki/Appendix:English_internet_slang",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called mrw, my reaction when",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NBD": [
+  {
+   "source": "url:https://www.netlingo.com/acronyms.php",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called nbd",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "NGL": [
   {
    "source": "model memory",
@@ -199,12 +725,176 @@
    "when": "2026-12-06"
   }
  ],
+ "NOTP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NP": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/SMS_language",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wiktionary.org/wiki/Category:English_internet_slang",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.netlingo.com/acronyms.php",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called np",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NSA": [
+  {
+   "source": "url:https://www.netlingo.com/acronyms.php",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called no strings attached",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NSFL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called not safe for life",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NT": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called nice try",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NTA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called nta",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "NVM": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "OC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called original character, original content",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "OMG": [
+  {
+   "source": "url:https://www.netlingo.com/acronyms.php",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called oh my fucking god",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "OMW": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/SMS_language",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.netlingo.com/acronyms.php",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called omw, on my way",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ONG": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called on god, ong",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "OOC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called out of character",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "OOMF": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Glossary_of_2020s_slang",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wiktionary.org/wiki/Category:English_internet_slang",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called one of my followers, one of my friends, oomf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "OOTD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ootd, outfit of the day",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "OP": [
@@ -223,12 +913,92 @@
    "when": "2026-12-06"
   }
  ],
+ "OTP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called one true pairing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "PFP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called pfp",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "PICNIC": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called picnic",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "PTDR": [
+  {
+   "source": "url:https://fr.wikipedia.org/wiki/Langage_SMS",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ptdr",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "PWP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called plot what plot, porn without plot",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "RTFS": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called RTFSC, rtfs",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "STFU": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SYBAU": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Glossary_of_2020s_slang",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called shut your bitch ass up",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "TBT": [
@@ -239,12 +1009,46 @@
    "when": "2026-12-06"
   }
  ],
+ "TFTI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called thanks for the invite",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "TFW": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "TIA": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wiktionary.org/wiki/Appendix:English_internet_slang",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.netlingo.com/acronyms.php",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called thanks in advance, tia",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "TIFU": [
@@ -263,6 +1067,28 @@
    "when": "2026-12-06"
   }
  ],
+ "TLA": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called tla",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "TPTB": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called the powers that be",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "TTYL": [
   {
    "source": "model memory",
@@ -271,12 +1097,172 @@
    "when": "2026-12-06"
   }
  ],
+ "TYSM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called tysm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "UTSL": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called utsl",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "WP": [
+  {
+   "source": "url:https://en.wiktionary.org/wiki/Category:English_internet_slang",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called well played, wp",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "WRT": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wiktionary.org/wiki/Appendix:English_internet_slang",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called with regard to, with respect to",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "WTAF": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called what the actual fuck",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "WTB": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called wtb",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "WTS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called wts",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "WTT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called wtt",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "WTW": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called what's the move, what's the word",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "WYD": [
+  {
+   "source": "github:rishabhverma17/sms_slang_translator slang.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.netlingo.com/acronyms.php",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called what are you doing, what you doing, wyd",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "YHBT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called yhbt",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "YMMV": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "YSK": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called you should know",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "YTA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called yta",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "YW": [
+  {
+   "source": "url:https://en.wiktionary.org/wiki/Category:English_internet_slang",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.netlingo.com/acronyms.php",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called yw",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ]
 }

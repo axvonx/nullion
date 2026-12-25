@@ -233,3 +233,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Apple Newton MessagePad 2100 -> Apple Newton.
 - Rejected to design/inbox-rejected/pda.md: 0.
 - Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 12:18 UTC (Sonnet; its 8 unsure to Opus, which answered 8; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (53): RIM-900, Sharp ExpertPad, Casio B.O.S.S., Ericsson MC218, Unitech PA series, Beepy, Casio FX-702P, Casio FX-850P, Casio PB-100, Casio PB-700, ClockworkPi DevTerm, Dopod 900, DragonBox Pyra, Ericsson MC 16, GPD MicroPC, Geofox One, HP OmniGo 100, Hitachi Persona, Intermec CN3, Intermec CN50, Juniper Systems Archer, Microwriter Agenda, Motorola MC55, Motorola MC75, NEC MobileGear, NTT DoCoMo Sigmarion, Orange SPV M5000, Palm Tungsten T3, Palm m505, Panasonic HHC, PocketCHIP, Psion HC, Royal daVinci, Sharp Mobilon, Sharp PC-1211, Sharp PC-1251, Sharp PC-1403, Sharp PC-E500, Simputer, Sony PalmTop PTC-500, Symbol MC70, Symbol PPT 8800, T-Mobile MDA, Toshiba Genio, Trimble Recon, VTech Helio, Zebra TC51, Microwriter, Sharp PC-1350, Sharp PC-1401, Sharp PC-1600, Sharp PC 3000, Sharp PC-E220.
+- Folded into an existing answer as an alias (11): Casio Z-7000 -> Motorola Zoomer, Compaq iPAQ H3600 -> iPAQ, Dell Axim X51v -> Dell Axim, HTC Himalaya -> O2 Xda, Intermec CK3 -> Intermec CK series, Sharp Zaurus PI-3000 -> Sharp Zaurus, Sony Clié PEG-UX50 -> Sony Clié, Symbol PDT 3100 -> Symbol PDT, Tandy Z-PDA -> Motorola Zoomer, Tandy Zoomer -> Motorola Zoomer, Sharp PC-E500S -> Sharp PC-E500.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/pda.md: 1.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

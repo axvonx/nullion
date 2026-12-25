@@ -23,6 +23,56 @@
    "under": "Wikipedia Category:Windows components (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Windows_95",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called My Briefcase, Windows Briefcase",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DISM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Deployment Image Servicing and Management, dism.exe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Dial-Up Networking": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Windows_95",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called DUN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Drive Converter (FAT32)": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FAT32 Converter, cvt1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Files and Settings Transfer Wizard": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called migwiz",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Food & Drink": [
@@ -31,6 +81,46 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "FrontPage Express": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Windows_98",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FrontPad",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Get Help": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_Microsoft_Windows_components",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Windows_10",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Get Help",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Contact Support",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "HTML Help": [
@@ -54,6 +144,40 @@
    "under": "Wikipedia Category:Internet Explorer (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Hold 'Em": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_games_included_with_Windows",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Hold Em, Texas Hold 'Em, Windows Hold Em",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IExpress": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Features_new_to_Windows_Vista",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_Microsoft_Windows_components",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called iexpress.exe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Imaging": [
@@ -96,12 +220,86 @@
    "when": "2026-12-06"
   }
  ],
+ "Live Captions": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Lose Your Marbles": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Microsoft_Plus!",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Lose Your Marbles",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "MS-DOS Executive": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Windows_1.0",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Windows_3.0",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Windows_3.1",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MSDOS.EXE, msdos.exe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "MSN Explorer": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Maintenance Wizard": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Windows_98",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Windows Maintenance Wizard",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Math Input Panel": [
@@ -118,6 +316,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Microsoft Fax": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called At Work Fax",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Microsoft To Do": [
@@ -137,12 +343,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Net Watcher": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called netwatch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Object Packager": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PIF Editor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called pifedit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Paint": [
@@ -159,6 +381,32 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Windows_98",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Microsoft Personal Web Server, PWS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Print Manager": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Windows_3.1",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called printman",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Private Character Editor": [
@@ -177,12 +425,66 @@
    "when": "2026-12-06"
   }
  ],
- "Scan": [
+ "Recorder": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_Microsoft_Windows_components",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Windows_3.0",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Windows_3.1",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
   {
    "source": "model memory",
-   "under": "memory.json (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Macro Recorder",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Registry Checker": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Windows_98",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ScanReg, ScanRegW",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Resource Meter": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called rsrcmtr",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Russian Square": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Microsoft_Plus!",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Settings": [
@@ -202,12 +504,94 @@
    "when": "2026-12-06"
   }
  ],
+ "Steps Recorder": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Features_new_to_Windows_7",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Features_new_to_Windows_Vista",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_Microsoft_Windows_components",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Problem Steps Recorder, psr",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "System Monitor": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Tablet PC Input Panel": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Features_new_to_Windows_7",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Features_new_to_Windows_Vista",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Input Panel, TabTip",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Terminal": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_Microsoft_Windows_components",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Windows Terminal 3.1, terminal.exe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Tinker": [
+  {
+   "source": "wiki:Tinker (software)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Voice Access": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Voice Recorder": [
@@ -218,6 +602,28 @@
    "when": "2026-12-06"
   }
  ],
+ "WebTV for Windows": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Windows_98",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Web TV for Windows",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Windows Chat": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Chat, winchat.exe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Windows Sidebar": [
   {
    "source": "model memory",
@@ -226,12 +632,66 @@
    "when": "2026-12-06"
   }
  ],
+ "XPS Viewer": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Features_new_to_Windows_7",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_Microsoft_Windows_components",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Xbox Game Bar": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "bcdedit": [
+  {
+   "source": "github:MicrosoftDocs/windowsserverdocs WindowsServerDocs/administration/windows-commands",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/windows-commands",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called bcdedit.exe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "bitsadmin": [
+  {
+   "source": "github:MicrosoftDocs/windowsserverdocs WindowsServerDocs/administration/windows-commands",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called bitsadmin.exe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "ftype": [
@@ -248,6 +708,74 @@
    "under": "Wikipedia Category:Windows commands (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "icacls": [
+  {
+   "source": "github:MicrosoftDocs/windowsserverdocs WindowsServerDocs/administration/windows-commands",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/windows-commands",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called icacls.exe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "powercfg": [
+  {
+   "source": "local:refs/git/tldr/pages/windows",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called powercfg.exe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "tzutil": [
+  {
+   "source": "github:MicrosoftDocs/windowsserverdocs WindowsServerDocs/administration/windows-commands",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "local:refs/git/tldr/pages/windows",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called tzutil.exe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "wevtutil": [
+  {
+   "source": "github:MicrosoftDocs/windowsserverdocs WindowsServerDocs/administration/windows-commands",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called wevtutil.exe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ]
 }

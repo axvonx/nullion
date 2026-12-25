@@ -7,6 +7,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Adam Langley": [
+  {
+   "source": "url:https://rwc.iacr.org/LevchinPrize/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called agl",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Alec Naylor Dakin": [
   {
    "source": "unknown",
@@ -14,11 +28,107 @@
    "when": "2026-12-06"
   }
  ],
+ "Andreas Hülsing": [
+  {
+   "source": "url:https://sphincs.org/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Andreas Huelsing, Andreas Hulsing, Hülsing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Angeline Nanni": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Angie Nanni",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Antoine Rossignol": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/History_of_cryptography",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Rossignol",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Antoni Palluth": [
+  {
+   "source": "wiki:Antoni Palluth",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Palluth",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Ariel Gabizon": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Gabizon",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Benedikt Bünz": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Benedikt Buenz, Benedikt Bunz",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Betty Webb": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Chris Peikert": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Peikert",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Christian Rechberger": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Rechberger",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Christoph Dobraunig": [
+  {
+   "source": "url:https://ascon.isec.tugraz.at/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Dobraunig",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Consuelo Milner": [
@@ -36,6 +146,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Daira-Emma Hopwood": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Daira Hopwood",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Damien Stehlé": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Damien Stehle, Stehlé",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Danny Dolev": [
   {
    "source": "batch-00.txt line 330",
@@ -43,6 +169,26 @@
    "under": "Wikipedia Category:Modern cryptographers (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "David Rees": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_people_associated_with_Bletchley_Park",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Bletchley Park people",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "David Shulman": [
@@ -61,6 +207,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Ernst Fetterlein": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Ernst Constantin Fetterlein, Fetterlein",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Filippo Valsorda": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FiloSottile, Valsorda",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Florian Mendel": [
+  {
+   "source": "url:https://ascon.isec.tugraz.at/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Mendel",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Frank W. Lewis": [
   {
    "source": "unknown",
@@ -68,14 +244,33 @@
    "when": "2026-12-06"
   }
  ],
- "Georg Aumann": [
+ "Gene Grabeel": [
   {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "source": "wiki:Category:American cryptographers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Signals Intelligence Service cryptographers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Gene Grabeel",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Grabeel",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
- "Giovanni Fontana": [
+ "Georg Aumann": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
@@ -89,6 +284,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Guido Bertoni": [
+  {
+   "source": "url:https://keccak.team/team.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Bertoni",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Helen Nibouar": [
   {
    "source": "batch-00.txt line 112",
@@ -96,6 +305,36 @@
    "under": "Wikipedia Category:Cryptographers (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Ibn Dunainir": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Jacques Patarin": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Jason Donenfeld": [
+  {
+   "source": "url:https://noiseprotocol.org/noise.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Jason A. Donenfeld, zx2c4",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Jean-Philippe Aumasson": [
@@ -106,6 +345,104 @@
    "when": "2026-12-06"
   }
  ],
+ "Jeffrey Hoffstein": [
+  {
+   "source": "local:refs/wikipedia-lists/Post-quantum_cryptography.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "local:refs/wikipedia-lists/Post-quantum_cryptography.links.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Jeffrey Hoffstein",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Jerry Roberts": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_people_associated_with_Bletchley_Park",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Bletchley Park people",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:British cryptographers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Jerry Roberts",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Captain Jerry Roberts, Raymond Roberts",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Jill Pipher": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "John Herivel": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_people_associated_with_Bletchley_Park",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Bletchley Park people",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:British cryptographers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:John Herivel",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Herivel",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "John Somers": [
   {
    "source": "batch-00.txt line 143",
@@ -113,6 +450,20 @@
    "under": "Wikipedia Category:Cryptographers (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Joppe Bos": [
+  {
+   "source": "url:https://pq-crystals.org/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Joppe W. Bos",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Jérôme Pasquier": [
@@ -129,6 +480,32 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Keith Batey": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_people_associated_with_Bletchley_Park",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Bletchley Park people",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Keith Batey",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Leonard Hooper": [
@@ -148,6 +525,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Luca De Feo": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called De Feo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Léo Ducas": [
+  {
+   "source": "url:https://pq-crystals.org/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Ducas, Leo Ducas",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Madars Virza": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Virza",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Margaret Crosby": [
   {
    "source": "batch-00.txt line 177",
@@ -155,6 +562,76 @@
    "under": "Wikipedia Category:Cryptographers (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Margaret Rock": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_people_associated_with_Bletchley_Park",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Bletchley Park people",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:British cryptographers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Margaret Rock",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Maria Eichlseder": [
+  {
+   "source": "url:https://ascon.isec.tugraz.at/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Eichlseder",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Martin Hell": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Martin Schläffer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Martin Schlaeffer, Martin Schlaffer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Mary Maller": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Maller",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Mavis Batey": [
@@ -183,12 +660,94 @@
    "when": "2026-12-06"
   }
  ],
+ "Michaël Peeters": [
+  {
+   "source": "url:https://keccak.team/team.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Michael Peeters, Peeters",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Mike Hamburg": [
+  {
+   "source": "url:https://noiseprotocol.org/noise.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hamburg",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Nicolas van Saberhagen": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Peter Hilton": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_people_associated_with_Bletchley_Park",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Bletchley Park people",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Peter Hilton",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Peter J. Hilton",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Peter Schwabe": [
+  {
+   "source": "url:https://pq-crystals.org/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://sphincs.org/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Schwabe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Reino Hallamaa": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Hallamaa",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Richard Leibler": [
@@ -207,12 +766,110 @@
    "when": "2026-12-06"
   }
  ],
+ "Rolf Noskwith": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_people_associated_with_Bletchley_Park",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Bletchley Park people",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Rolf Noskwith",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Noskwith",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Samuel Neves": [
+  {
+   "source": "url:https://www.blake2.net/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Neves",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Sean Bowe": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Bowe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Thomas Dyer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Thomas H. Dyer, Tommy Dyer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Thomas Pornin": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Pornin",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Thomas Prest": [
+  {
+   "source": "url:https://falcon-sign.info/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Prest",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Trevor Perrin": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Vadim Lyubashevsky": [
+  {
+   "source": "url:https://falcon-sign.info/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://pq-crystals.org/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Lyubashevsky",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Wei Dai": [
@@ -223,11 +880,43 @@
    "when": "2026-12-06"
   }
  ],
+ "Wilma Davis": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Wilma Z. Davis",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Wolfgang Franz": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Wouter Castryck": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Castryck",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Yves Gyldén": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Gyldén, Yves Gylden",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Zac Williamson": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Zac Williamson, Zachary J. Williamson",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ]
 }

@@ -183,3 +183,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): GS1 DataBar Stacked -> GS1 DataBar.
 - Rejected to design/inbox-rejected/barcode-symbology.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 07:42 UTC (Sonnet; its 19 unsure to Opus, which answered 18; precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.))
+
+- Accepted into their suggested tiers as (auto), no source names them (32): Intacta Code, ARTag, AprilTag, ArUco, ArrayTag, BeeTagg, Bokode, Bull's-eye barcode, COOP 2 of 5, CP Code, Chameleon Code, Chinese 2 of 5, ColorCode, Compact Matrix Code, CrontoSign, DataStrip Code, Delta Distance A, EZcode, Flattermarken, HCC2D, Korean 3 of 5, NEC 2 of 5, PM-code, PaperByte, Philips Dot Code, PosiCode, RUNE-Tag, STag, Snowflake Code, TopoTag, VOICEYE, mCode.
+- Folded into an existing answer as an alias (6): FrameQR -> QR Code, SQRC -> QR Code, Trioptic Code 39 -> Code 39, iQR Code -> QR Code, tQR -> QR Code, Bull's-eye code -> Bull's-eye barcode.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/barcode-symbology.md: 7.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

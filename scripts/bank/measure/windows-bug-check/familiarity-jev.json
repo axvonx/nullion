@@ -1670,5 +1670,53 @@
  "THREAD_TERMINATE_HELD_MUTEX": {
   "score": 0.89,
   "confidence": 0.54
+ },
+ "CLUSTER_CSV_STATE_TRANSITION_INTERVAL_LIVEDUMP": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "WVR_LIVEDUMP_APP_IO_TIMEOUT": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "WVR_LIVEDUMP_CRITICAL_ERROR": {
+  "score": 0.81,
+  "confidence": 0.62
+ },
+ "WVR_LIVEDUMP_RECOVERY_IOCONTEXT_TIMEOUT": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "WVR_LIVEDUMP_REPLICATION_IOCONTEXT_TIMEOUT": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "WVR_LIVEDUMP_STATE_FAILURE": {
+  "score": 0.62,
+  "confidence": 0.71
+ },
+ "WVR_LIVEDUMP_STATE_TRANSITION_TIMEOUT": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "XBOX_CORRUPTED_IMAGE_BASE": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "XBOX_INVERTED_FUNCTION_TABLE_OVERFLOW": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "XBOX_SHUTDOWN_WATCHDOG_TIMEOUT": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "XBOX_VMCTRL_CS_TIMEOUT": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "XBOX_XDS_WATCHDOG_TIMEOUT": {
+  "score": 0.69,
+  "confidence": 0.68
  }
 }

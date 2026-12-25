@@ -33,6 +33,7 @@ id: nodejs-core-module · domain: languages-tools · status: approved
 - dns | node:dns | dns/promises (auto)
 - tls | node:tls (auto)
 - cluster | node:cluster (auto)
+- _stream_transform (auto)
 
 ## Memory leak
 - worker_threads | node:worker_threads (auto)
@@ -44,6 +45,7 @@ id: nodejs-core-module · domain: languages-tools · status: approved
 - constants | node:constants (auto)
 - _http_client (auto)
 - _http_server (auto)
+- quic | node:quic (auto)
 
 ## Race condition
 - vm | node:vm (auto)
@@ -67,14 +69,14 @@ id: nodejs-core-module · domain: languages-tools · status: approved
 - _stream_readable (auto)
 - _stream_writable (auto)
 - _stream_duplex (auto)
-- _stream_transform (auto)
 - _stream_passthrough (auto)
 - _stream_wrap (auto)
+- _tls_common (auto)
+- _tls_wrap (auto)
+- smalloc (auto)
+- _linklist (auto)
+- freelist (auto)
 
 ## Bit Flip
 - test | node:test | test/reporters
   note: Added in Node.js 18 as the first core module that loads only with the node: prefix, because plain require('test') already belonged to an npm package.
-
-## Inbox
-- _tls_common (suggested: heisenbug)
-- _tls_wrap (suggested: heisenbug)

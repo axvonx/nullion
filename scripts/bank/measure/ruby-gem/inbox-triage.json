@@ -1,0 +1,1227 @@
+{
+ "CFPropertyList": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Plist gem used by CocoaPods and fastlane; very high downloads."
+  }
+ ],
+ "CanCan": [
+  {
+   "first_why": "Abandoned predecessor of cancancan, a separate gem likely below cap.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "the precision check: Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added."
+  }
+ ],
+ "abbrev": [
+  {
+   "first_why": "Published bundled gem, but download rank is uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Bundled gem published on RubyGems; scope's In list covers these."
+  }
+ ],
+ "afm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Dependency of pdf-reader; high downloads."
+  }
+ ],
+ "amq-protocol": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Dependency of the Bunny RabbitMQ client; high downloads."
+  }
+ ],
+ "ascii85": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Ascii85 gem, a pdf-reader dependency with high downloads."
+  }
+ ],
+ "authlogic": [
+  {
+   "first_why": "Real auth gem; likely below the cap.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Real auth gem, but most likely below the download cap."
+  }
+ ],
+ "aws-sdk-dynamodb": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Published AWS sub-gem with very high downloads."
+  }
+ ],
+ "aws-sdk-ec2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Published AWS sub-gem with very high downloads."
+  }
+ ],
+ "aws-sdk-kms": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Published AWS sub-gem with very high downloads."
+  }
+ ],
+ "aws-sdk-lambda": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Published AWS sub-gem with very high downloads."
+  }
+ ],
+ "aws-sdk-sns": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Published AWS sub-gem with very high downloads."
+  }
+ ],
+ "aws-sdk-sqs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Published AWS sub-gem with very high downloads."
+  }
+ ],
+ "axiom-types": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Virtus dependency with high downloads."
+  }
+ ],
+ "berkshelf": [
+  {
+   "first_why": "Real Chef cookbook manager; probably below cap.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Real Chef cookbook manager, but most likely below the download cap."
+  }
+ ],
+ "bootstrap-sass": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Popular Bootstrap Sass gem with high downloads."
+  }
+ ],
+ "bugsnag": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Popular error-reporting gem with high downloads."
+  }
+ ],
+ "bundler-audit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Popular dependency auditing gem with high downloads."
+  }
+ ],
+ "chef-config": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Chef component gem with high downloads."
+  }
+ ],
+ "chef-zero": [
+  {
+   "first_why": "Real Chef test server gem; cap rank uncertain.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Chef dependency gem with tens of millions of downloads."
+  }
+ ],
+ "chromedriver-helper": [
+  {
+   "first_why": "Deprecated gem; cap rank uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Deprecated, but hugely used in Rails CI; high total downloads."
+  }
+ ],
+ "cocoapods-downloader": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "CocoaPods component gem with high downloads."
+  }
+ ],
+ "cocoapods-trunk": [
+  {
+   "first_why": "Real CocoaPods plugin gem; cap rank uncertain.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "CocoaPods dependency installed with every CocoaPods copy; very high downloads."
+  }
+ ],
+ "coercible": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Virtus dependency with high downloads."
+  }
+ ],
+ "colored2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Real gem, a CocoaPods dependency with high downloads."
+  }
+ ],
+ "columnize": [
+  {
+   "first_why": "Real gem; top-600 download rank uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Former byebug and debugger dependency; very high cumulative downloads."
+  }
+ ],
+ "commander": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "CLI library that fastlane depends on; high downloads."
+  }
+ ],
+ "cri": [
+  {
+   "first_why": "Real CLI library used by nanoc; rank uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Dependency of nanoc and r10k; notable downloads, probably near cap."
+  }
+ ],
+ "cssbundling-rails": [
+  {
+   "first_why": "Real Rails gem; likely near or below cap.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Official Rails gem with notable downloads."
+  }
+ ],
+ "ddtrace": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Datadog tracing gem with high downloads."
+  }
+ ],
+ "descendants_tracker": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Virtus dependency with high downloads."
+  }
+ ],
+ "docker-api": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Popular Docker client gem with high downloads."
+  }
+ ],
+ "dogstatsd-ruby": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Datadog StatsD client with high downloads."
+  }
+ ],
+ "draper": [
+  {
+   "first_why": "Well-known decorator gem; cap rank uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Well-known decorator gem with tens of millions of downloads."
+  }
+ ],
+ "equalizer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Virtus-family dependency with high downloads."
+  }
+ ],
+ "erb_lint": [
+  {
+   "first_why": "Real linter gem; cap rank uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Shopify ERB linter gem with notable downloads."
+  }
+ ],
+ "factory_girl_rails": [
+  {
+   "first_why": "Former name of factory_bot_rails; cap and merge target uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "factory_bot_rails",
+   "outcome": "aliased to factory_bot_rails",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Former name of factory_bot_rails."
+  }
+ ],
+ "falcon": [
+  {
+   "first_why": "Real web server gem, but likely below the download cap.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Real web server gem, but downloads well below the cap."
+  }
+ ],
+ "flexmock": [
+  {
+   "first_why": "Real mocking gem, likely below the download cap.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Real mocking gem, but most likely well below the download cap."
+  }
+ ],
+ "font-awesome-rails": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Popular Font Awesome asset gem."
+  }
+ ],
+ "getoptlong": [
+  {
+   "first_why": "Published bundled gem, but download rank is uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Bundled gem published on RubyGems; scope's In list covers bundled gems."
+  }
+ ],
+ "github-pages": [
+  {
+   "first_why": "Real gem; likely below the download cap.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Real gem, but downloads well below the cap."
+  }
+ ],
+ "good_job": [
+  {
+   "first_why": "Real job backend gem, but likely below the download cap.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Real Active Job backend, but downloads below the cap."
+  }
+ ],
+ "google-apis-core": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Core dependency of Google API clients; very high downloads."
+  }
+ ],
+ "google-cloud-bigquery": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Official BigQuery client gem with high downloads."
+  }
+ ],
+ "google-cloud-core": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Very widely downloaded Google Cloud dependency gem."
+  }
+ ],
+ "google-cloud-env": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Very widely downloaded dependency of Google auth libraries."
+  }
+ ],
+ "google-cloud-pubsub": [
+  {
+   "first_why": "Real gem; top-600 download rank uncertain.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Official Google Cloud client gem with notable downloads."
+  }
+ ],
+ "google-cloud-storage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Heavily downloaded Google Cloud Storage client gem."
+  }
+ ],
+ "googleauth": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Google auth library with very high downloads."
+  }
+ ],
+ "hashery": [
+  {
+   "first_why": "Real gem, but whether it is within the cap is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Runtime dependency of pdf-reader, so heavily downloaded; likely within cap."
+  }
+ ],
+ "hiera": [
+  {
+   "first_why": "Real Puppet data gem; cap rank uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Puppet dependency gem with very high downloads; plausibly within cap."
+  }
+ ],
+ "honeybadger": [
+  {
+   "first_why": "Real error-reporting gem; download rank near or below cap.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Established error-reporting gem with tens of millions of downloads."
+  }
+ ],
+ "i18n-tasks": [
+  {
+   "first_why": "Real gem; download rank may miss the cap.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Very common Rails translation tool; notable downloads, probably near cap."
+  }
+ ],
+ "ice_nine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Deep-freezing gem, a Virtus dependency with high downloads."
+  }
+ ],
+ "jquery-ui-rails": [
+  {
+   "first_why": "Real gem; download rank near the cap.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Widely used Rails asset gem with tens of millions of downloads."
+  }
+ ],
+ "jsbundling-rails": [
+  {
+   "first_why": "Real Rails gem; download rank uncertain.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Official Rails 7 bundling gem with tens of millions of downloads."
+  }
+ ],
+ "libv8": [
+  {
+   "first_why": "Real V8 binary gem; rank within cap uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "V8 binary gem behind therubyracer and mini_racer; high downloads."
+  }
+ ],
+ "libxml-ruby": [
+  {
+   "first_why": "Real gem; download rank may miss the cap.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Long-standing libxml2 binding with notable downloads; exact rank not confirmed."
+  }
+ ],
+ "linecache": [
+  {
+   "first_why": "Real old debugging gem; likely below the cap.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Abandoned Ruby 1.8-era debugging gem; most likely below the cap."
+  }
+ ],
+ "little-plugger": [
+  {
+   "first_why": "Real logging dependency; cap rank uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Dependency of the logging gem; very high downloads."
+  }
+ ],
+ "memoizable": [
+  {
+   "first_why": "Real gem; download rank near the cap is uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Dependency of the twitter gem; high cumulative downloads."
+  }
+ ],
+ "minitar": [
+  {
+   "first_why": "Real archive gem; cap rank uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Archive library used by Chef-ecosystem and other tools; high downloads."
+  }
+ ],
+ "mixlib-cli": [
+  {
+   "first_why": "Real Chef library gem; rank near the cap.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Chef and Ohai dependency; very high downloads."
+  }
+ ],
+ "mixlib-log": [
+  {
+   "first_why": "Real Chef library gem; rank near the cap.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Chef and Ohai dependency; very high downloads."
+  }
+ ],
+ "newrelic_rpm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "New Relic agent gem, very high downloads."
+  }
+ ],
+ "nkf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Published bundled gem; CFPropertyList dependency drives high downloads."
+  }
+ ],
+ "pagy": [
+  {
+   "first_why": "Real pagination gem; cap rank uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Popular pagination gem with tens of millions of downloads."
+  }
+ ],
+ "paperclip": [
+  {
+   "first_why": "Famous attachment gem, deprecated; rank near the cap.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Famous thoughtbot attachment gem with tens of millions of downloads."
+  }
+ ],
+ "poltergeist": [
+  {
+   "first_why": "PhantomJS Capybara driver, abandoned; rank near the cap.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Famous PhantomJS Capybara driver with tens of millions of downloads."
+  }
+ ],
+ "prettier_print": [
+  {
+   "first_why": "Real gem; download rank uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Runtime dependency of syntax_tree; notable downloads through it."
+  }
+ ],
+ "propshaft": [
+  {
+   "first_why": "Rails asset pipeline gem; download rank uncertain.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Default Rails 8 asset pipeline gem; widely downloaded."
+  }
+ ],
+ "protected_attributes": [
+  {
+   "first_why": "Real legacy Rails gem; likely below cap.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Official Rails 4 extraction gem; tens of millions of downloads historically."
+  }
+ ],
+ "protobuf": [
+  {
+   "first_why": "Separate protobuf gem from google-protobuf; rank uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Distinct published gem, separate from google-protobuf; notable downloads."
+  }
+ ],
+ "pstore": [
+  {
+   "first_why": "Published bundled gem, but download rank is uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Default/bundled gem published on RubyGems; scope's In list covers these."
+  }
+ ],
+ "quiet_assets": [
+  {
+   "first_why": "Real legacy gem; likely below cap.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Real, once near-ubiquitous Rails development gem with notable downloads."
+  }
+ ],
+ "rack-proxy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Heavily downloaded, notably as a Webpacker dependency."
+  }
+ ],
+ "rbnacl": [
+  {
+   "first_why": "Real libsodium binding; download rank uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "the precision check: Real per Repology, but from judgement its downloads fall below the ~top-600 cap."
+  }
+ ],
+ "reek": [
+  {
+   "first_why": "Well-known code smell detector; rank near or below cap.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Well-known code smell detector, used by rubycritic; notable downloads."
+  }
+ ],
+ "rollbar": [
+  {
+   "first_why": "Real error-tracking gem; download rank near the cap.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Official Rollbar error-tracking gem; very high total downloads."
+  }
+ ],
+ "rqrcode_core": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Core dependency of rqrcode; heavily downloaded."
+  }
+ ],
+ "rr": [
+  {
+   "first_why": "Real mocking gem; likely below the cap.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Real mocking gem, but most likely well below the download cap."
+  }
+ ],
+ "rubocop-capybara": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "High downloads as a RuboCop extension dependency."
+  }
+ ],
+ "rubocop-factory_bot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "High downloads as a RuboCop extension dependency."
+  }
+ ],
+ "rubocop-rake": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Popular RuboCop extension with high downloads."
+  }
+ ],
+ "rubocop-rspec": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Very popular RuboCop extension."
+  }
+ ],
+ "ruby-vips": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "libvips binding pulled in by image_processing; heavily downloaded."
+  }
+ ],
+ "ruby2ruby": [
+  {
+   "first_why": "Real gem; download rank may miss the cap.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "the precision check: Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap."
+  }
+ ],
+ "sanitize": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Widely used HTML sanitizer gem."
+  }
+ ],
+ "scout_apm": [
+  {
+   "first_why": "Real APM gem; likely near or below cap.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "the precision check: From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap."
+  }
+ ],
+ "sentry-rails": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Popular Sentry Rails integration, high downloads."
+  }
+ ],
+ "sentry-raven": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Legacy Sentry client, separate gem with high downloads."
+  }
+ ],
+ "sentry-ruby": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Official Sentry SDK gem, very high downloads."
+  }
+ ],
+ "sigdump": [
+  {
+   "first_why": "Real Fluentd dependency; cap rank uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Fluentd and ServerEngine dependency; high downloads."
+  }
+ ],
+ "skylight": [
+  {
+   "first_why": "Real profiler gem; likely near or below cap.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Official Skylight Rails profiler gem; tens of millions of downloads."
+  }
+ ],
+ "snaky_hash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Widely downloaded as an oauth2 dependency."
+  }
+ ],
+ "solid_cache": [
+  {
+   "first_why": "Recent Rails gem; download rank uncertain.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Default Rails 8 cache store gem; notable downloads."
+  }
+ ],
+ "solid_queue": [
+  {
+   "first_why": "Recent Rails gem; download rank uncertain.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Default Rails 8 Active Job backend gem; notable downloads."
+  }
+ ],
+ "stimulus-rails": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Default Rails Hotwire gem with high downloads."
+  }
+ ],
+ "stripe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Official Stripe Ruby library, very high downloads."
+  }
+ ],
+ "syntax_tree": [
+  {
+   "first_why": "Real gem; download rank uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Known Ruby parser/formatter, formerly a ruby-lsp dependency; notable downloads."
+  }
+ ],
+ "syslog": [
+  {
+   "first_why": "Published bundled gem, but download rank is uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Bundled gem published on RubyGems; scope's In list covers these."
+  }
+ ],
+ "tailwindcss-rails": [
+  {
+   "first_why": "Real gem; download rank uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Official Rails Tailwind integration gem; widely downloaded."
+  }
+ ],
+ "terminal-notifier": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Notification gem that fastlane depends on; high downloads."
+  }
+ ],
+ "test-kitchen": [
+  {
+   "first_why": "Real Chef testing gem; cap rank uncertain.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Standard Chef testing tool shipped as a gem; notable downloads."
+  }
+ ],
+ "therubyracer": [
+  {
+   "first_why": "Legacy V8 embedding gem; rank near the cap.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Famous legacy V8 embedding gem; once in default Rails Gemfile comments."
+  }
+ ],
+ "tomlrb": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "TOML parser used by Chef tooling; high downloads."
+  }
+ ],
+ "tty-command": [
+  {
+   "first_why": "Real TTY toolkit gem; download rank may miss the cap.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Widely used TTY toolkit gem; notable downloads, probably near the cap."
+  }
+ ],
+ "turbo-rails": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Default Rails Hotwire gem with high downloads."
+  }
+ ],
+ "twilio-ruby": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Official Twilio library with high downloads."
+  }
+ ],
+ "typeprof": [
+  {
+   "first_why": "Published bundled gem, but download rank is uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Bundled gem published on RubyGems; scope's In list covers these."
+  }
+ ],
+ "unicode-emoji": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Dependency of unicode-display_width, used by RuboCop; heavily downloaded."
+  }
+ ],
+ "useragent": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Real gem, an Action Pack dependency with very high downloads."
+  }
+ ],
+ "version_gem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Widely downloaded as an oauth2 dependency chain gem."
+  }
+ ],
+ "winrm": [
+  {
+   "first_why": "Real WinRM client gem; cap rank uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "WinRM client gem pulled in by Chef, Vagrant and Test Kitchen; high downloads."
+  }
+ ],
+ "xcpretty": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (rejected): rbnacl (Real per Repology, but from judgement its downloads fall below the ~top-600 cap.); ruby2ruby (Real per Repology, but from judgement it is a niche gem outside the ~top-600 cap.); CanCan (Real gem known from memory, but abandoned, superseded by cancancan and outside the download cap; not hand-added.); scout_apm (From memory: a real APM agent gem, but its downloads likely fall outside the scope's top ~600 cap.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:23 UTC",
+   "why": "Xcodebuild formatter gem, high downloads via fastlane."
+  }
+ ]
+}

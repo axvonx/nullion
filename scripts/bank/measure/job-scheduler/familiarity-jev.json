@@ -118,5 +118,385 @@
  "IBM Spectrum Symphony": {
   "score": 0.75,
   "confidence": 0.72
+ },
+ "Apache Aurora": {
+  "score": 1.28,
+  "confidence": 0.72
+ },
+ "Dkron": {
+  "score": 2.21,
+  "confidence": 0.53
+ },
+ "Automic Automation": {
+  "score": 1.7,
+  "confidence": 0.58
+ },
+ "ActiveBatch": {
+  "score": 1.29,
+  "confidence": 0.74
+ },
+ "Dollar Universe": {
+  "score": 1.24,
+  "confidence": 0.68
+ },
+ "JS7 JobScheduler": {
+  "score": 1.06,
+  "confidence": 0.75
+ },
+ "Cronicle": {
+  "score": 1.18,
+  "confidence": 0.42
+ },
+ "Kestra": {
+  "score": 1.36,
+  "confidence": 0.76
+ },
+ "Azkaban": {
+  "score": 0.86,
+  "confidence": 0.54
+ },
+ "Apache DolphinScheduler": {
+  "score": 1.47,
+  "confidence": 0.7
+ },
+ "APScheduler": {
+  "score": 1.92,
+  "confidence": 0.66
+ },
+ "Hangfire": {
+  "score": 1.52,
+  "confidence": 0.7
+ },
+ "rufus-scheduler": {
+  "score": 1.44,
+  "confidence": 0.68
+ },
+ "node-cron": {
+  "score": 1.5,
+  "confidence": 0.64
+ },
+ "AWS Batch": {
+  "score": 2.36,
+  "confidence": 0.68
+ },
+ "Google Cloud Batch": {
+  "score": 1.52,
+  "confidence": 0.7
+ },
+ "Supervisor Monitoring Scheduler": {
+  "score": 1.3,
+  "confidence": 0.35
+ },
+ "PTC Scheduler": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "Flux": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "Amazon MWAA": {
+  "score": 1.54,
+  "confidence": 0.68
+ },
+ "Cloud Composer": {
+  "score": 1.54,
+  "confidence": 0.7
+ },
+ "Agenda": {
+  "score": 1.01,
+  "confidence": 0.52
+ },
+ "Bree": {
+  "score": 1.09,
+  "confidence": 0.46
+ },
+ "Cobalt": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "Cylc": {
+  "score": 1.54,
+  "confidence": 0.64
+ },
+ "Celery beat": {
+  "score": 1.84,
+  "confidence": 0.52
+ },
+ "Amazon EventBridge Scheduler": {
+  "score": 1.45,
+  "confidence": 0.68
+ },
+ "Apache YuniKorn": {
+  "score": 1.32,
+  "confidence": 0.7
+ },
+ "Armada": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "CA 7": {
+  "score": 1.72,
+  "confidence": 0.54
+ },
+ "Flyte": {
+  "score": 1.25,
+  "confidence": 0.74
+ },
+ "Kubeflow Pipelines": {
+  "score": 1.52,
+  "confidence": 0.68
+ },
+ "Kueue": {
+  "score": 1.03,
+  "confidence": 0.7
+ },
+ "Mage AI": {
+  "score": 0.82,
+  "confidence": 0.72
+ },
+ "Ofelia": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "OpCon": {
+  "score": 1.25,
+  "confidence": 0.64
+ },
+ "RunMyJobs": {
+  "score": 0.99,
+  "confidence": 0.71
+ },
+ "Saturn": {
+  "score": 1.16,
+  "confidence": 0.42
+ },
+ "Stonebranch Universal Automation Center": {
+  "score": 1.01,
+  "confidence": 0.71
+ },
+ "Supercronic": {
+  "score": 0.95,
+  "confidence": 0.74
+ },
+ "Tidal Workload Automation": {
+  "score": 1.64,
+  "confidence": 0.61
+ },
+ "Volcano": {
+  "score": 0.83,
+  "confidence": 0.57
+ },
+ "Windmill": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "XXL-JOB": {
+  "score": 1.54,
+  "confidence": 0.67
+ },
+ "db-scheduler": {
+  "score": 1.12,
+  "confidence": 0.76
+ },
+ "gocron": {
+  "score": 1.59,
+  "confidence": 0.64
+ },
+ "Moab": {
+  "score": 1.65,
+  "confidence": 0.6
+ },
+ "IBM LoadLeveler": {
+  "score": 1.36,
+  "confidence": 0.68
+ },
+ "OAR": {
+  "score": 1.26,
+  "confidence": 0.7
+ },
+ "Chronos": {
+  "score": 1.41,
+  "confidence": 0.66
+ },
+ "Digdag": {
+  "score": 1.37,
+  "confidence": 0.72
+ },
+ "Disjob": {
+  "score": 0.69,
+  "confidence": 0.64
+ },
+ "ESP Workload Automation": {
+  "score": 1.18,
+  "confidence": 0.68
+ },
+ "ElasticJob": {
+  "score": 0.98,
+  "confidence": 0.8
+ },
+ "HyperQueue": {
+  "score": 1.27,
+  "confidence": 0.74
+ },
+ "JAMS": {
+  "score": 0.89,
+  "confidence": 0.66
+ },
+ "JobRunr": {
+  "score": 1.17,
+  "confidence": 0.76
+ },
+ "KAI Scheduler": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "Koordinator": {
+  "score": 1.09,
+  "confidence": 0.48
+ },
+ "NQS": {
+  "score": 1.04,
+  "confidence": 0.7
+ },
+ "NQSV": {
+  "score": 1.03,
+  "confidence": 0.48
+ },
+ "Pinball": {
+  "score": 0.9,
+  "confidence": 0.53
+ },
+ "PowerJob": {
+  "score": 1.22,
+  "confidence": 0.76
+ },
+ "Run:ai": {
+  "score": 1.08,
+  "confidence": 0.76
+ },
+ "SchedulerX": {
+  "score": 0.83,
+  "confidence": 0.78
+ },
+ "bcron": {
+  "score": 3.55,
+  "confidence": 0.07
+ },
+ "kube-batch": {
+  "score": 1.4,
+  "confidence": 0.7
+ },
+ "pg_timetable": {
+  "score": 0.58,
+  "confidence": 0.71
+ },
+ "sidekiq-cron": {
+  "score": 1.34,
+  "confidence": 0.74
+ },
+ "systemd-cron": {
+  "score": 1.58,
+  "confidence": 0.57
+ },
+ "Nomad": {
+  "score": 2.41,
+  "confidence": 0.65
+ },
+ "Luigi": {
+  "score": 1.51,
+  "confidence": 0.25
+ },
+ "Dagster": {
+  "score": 1.87,
+  "confidence": 0.7
+ },
+ "Google Cloud Scheduler": {
+  "score": 1.91,
+  "confidence": 0.66
+ },
+ "Azure Batch": {
+  "score": 1.8,
+  "confidence": 0.69
+ },
+ "Azure Automation": {
+  "score": 1.47,
+  "confidence": 0.7
+ },
+ "Azure Data Factory": {
+  "score": 1.85,
+  "confidence": 0.55
+ },
+ "Azure Logic Apps": {
+  "score": 1.16,
+  "confidence": 0.76
+ },
+ "Cloudflare Cron Triggers": {
+  "score": 1.11,
+  "confidence": 0.76
+ },
+ "MySQL Event Scheduler": {
+  "score": 1.08,
+  "confidence": 0.75
+ },
+ "Oracle Scheduler": {
+  "score": 1.45,
+  "confidence": 0.66
+ },
+ "SQL Server Agent": {
+  "score": 1.88,
+  "confidence": 0.66
+ },
+ "Snowflake Tasks": {
+  "score": 1.72,
+  "confidence": 0.59
+ },
+ "Temporal": {
+  "score": 1.24,
+  "confidence": 0.4
+ },
+ "mcron": {
+  "score": 1.81,
+  "confidence": 0.12
+ },
+ "pgAgent": {
+  "score": 0.83,
+  "confidence": 0.78
+ },
+ "pg_cron": {
+  "score": 1.21,
+  "confidence": 0.74
+ },
+ "Apache Mesos": {
+  "score": 2.61,
+  "confidence": 0.7
+ },
+ "Hadoop YARN": {
+  "score": 2.99,
+  "confidence": 0.72
+ },
+ "AutoSys": {
+  "score": 2.19,
+  "confidence": 0.56
+ },
+ "IBM Tivoli Workload Scheduler": {
+  "score": 1.48,
+  "confidence": 0.66
+ },
+ "Rundeck": {
+  "score": 1.95,
+  "confidence": 0.7
+ },
+ "Prefect": {
+  "score": 2.1,
+  "confidence": 0.7
+ },
+ "Apache Oozie": {
+  "score": 1.92,
+  "confidence": 0.66
+ },
+ "Argo Workflows": {
+  "score": 2.1,
+  "confidence": 0.7
  }
 }

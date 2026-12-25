@@ -1,0 +1,1432 @@
+{
+ "AWS Abuse Signal API": [
+  {
+   "first_why": "Narrow API; unclear whether it counts as a service.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Narrow API for abuse reports, not a product or service."
+  }
+ ],
+ "AWS Account Management": [
+  {
+   "first_why": "Account settings API, arguably a console feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Account settings and API, a console feature rather than a service."
+  }
+ ],
+ "AWS App Monetization": [
+  {
+   "first_why": "Unclear whether this is a service or documentation grouping.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Listed in AWS docs, but nature of offering unknown."
+  }
+ ],
+ "AWS App Studio": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS low-code application builder."
+  }
+ ],
+ "AWS App2Container": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS-branded containerization tool product."
+  }
+ ],
+ "AWS Application Composer": [
+  {
+   "of": "AWS Infrastructure Composer",
+   "outcome": "aliased to AWS Infrastructure Composer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Former name of Infrastructure Composer."
+  }
+ ],
+ "AWS Assurance": [
+  {
+   "first_why": "Unclear whether a service or a compliance program.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Listed in AWS docs; could be service or compliance program."
+  }
+ ],
+ "AWS Billing and Cost Management": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS billing service with its own console."
+  }
+ ],
+ "AWS Blockchain Templates": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Retired AWS blockchain deployment product."
+  }
+ ],
+ "AWS CDK": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Scope explicitly excludes AWS CDK."
+  }
+ ],
+ "AWS Client VPN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Managed VPN service with its own AWS branding."
+  }
+ ],
+ "AWS Cloud Control API": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS resource management API service."
+  }
+ ],
+ "AWS Cloud Digital Interface": [
+  {
+   "first_why": "Transport technology distributed mainly as an SDK.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Transport technology published as an open-source SDK; SDKs are out."
+  }
+ ],
+ "AWS Cloud WAN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Managed wide area networking service."
+  }
+ ],
+ "AWS CloudTrail or Amazon CloudWatch?": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Comparison page title, not a service."
+  }
+ ],
+ "AWS Coding Plugin for SAP ABAP": [
+  {
+   "first_why": "Editor plugin; product status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Eclipse editor plugin, not a service."
+  }
+ ],
+ "AWS Command Line Interface": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Scope explicitly excludes the AWS CLI."
+  }
+ ],
+ "AWS Console Mobile Application": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS-branded mobile app product, listed by AWS."
+  }
+ ],
+ "AWS Continuum": [
+  {
+   "first_why": "Recent name; not certain what kind of offering.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Listed in AWS docs, but nature of offering unknown."
+  }
+ ],
+ "AWS Crypto Tools": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Documentation grouping of cryptography libraries and SDKs."
+  }
+ ],
+ "AWS Data Transfer Terminal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS physical data upload locations service."
+  }
+ ],
+ "AWS Deep Learning AMIs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS-branded machine image product."
+  }
+ ],
+ "AWS Deep Learning Containers": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS-branded container image product."
+  }
+ ],
+ "AWS DeepComposer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Retired AWS machine learning music product."
+  }
+ ],
+ "AWS DevOps Agent": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS agent product listed in docs."
+  }
+ ],
+ "AWS Diagnostic Tools": [
+  {
+   "first_why": "Looks like a documentation grouping.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Generic grouping of diagnostic utilities, not a named service."
+  }
+ ],
+ "AWS Elemental Conductor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS Elemental video product."
+  }
+ ],
+ "AWS Elemental Delta": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS Elemental video delivery product."
+  }
+ ],
+ "AWS Elemental Inference": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS Elemental media AI service."
+  }
+ ],
+ "AWS Elemental Link": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS Elemental hardware video device."
+  }
+ ],
+ "AWS Elemental Live": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS Elemental live encoding product."
+  }
+ ],
+ "AWS Elemental On-Premises": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Grouping of on-premises Elemental products, not one service."
+  }
+ ],
+ "AWS Elemental Server": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS Elemental file transcoding product."
+  }
+ ],
+ "AWS Greenlight": [
+  {
+   "first_why": "Unfamiliar name; nature of offering unknown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Listed in AWS docs, but nature of offering unknown."
+  }
+ ],
+ "AWS Health": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS service health and events service."
+  }
+ ],
+ "AWS HealthScribe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS clinical documentation service."
+  }
+ ],
+ "AWS IQ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Retired AWS expert marketplace service."
+  }
+ ],
+ "AWS Incident Detection and Response": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Named AWS paid incident monitoring service."
+  }
+ ],
+ "AWS Infrastructure Composer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Current AWS visual application design service."
+  }
+ ],
+ "AWS Interconnect": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS multicloud and last-mile connectivity service."
+  }
+ ],
+ "AWS IoT 1-Click": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Retired AWS IoT service."
+  }
+ ],
+ "AWS IoT Device Defender": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Separate AWS IoT security service."
+  }
+ ],
+ "AWS IoT Device Management": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Separate AWS IoT fleet management service."
+  }
+ ],
+ "AWS IoT ExpressLink": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS-branded IoT connectivity offering."
+  }
+ ],
+ "AWS IoT Wireless": [
+  {
+   "first_why": "Listed in docs, but largely a capability of IoT Core.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS-documented service with its own API namespace and docs entry."
+  }
+ ],
+ "AWS Local Zones": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS-branded infrastructure offering, listed as a product."
+  }
+ ],
+ "AWS MCP Server": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Managed remote server AWS offers under its own brand."
+  }
+ ],
+ "AWS Managed Services": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS operations management service."
+  }
+ ],
+ "AWS Management Console": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS-branded web interface product."
+  }
+ ],
+ "AWS Marketplace": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS's own catalog service; only third-party listings are excluded."
+  }
+ ],
+ "AWS Microservice Extractor for .NET": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS-branded modernization tool offered as a product."
+  }
+ ],
+ "AWS Mobile Hub": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Retired AWS mobile development service."
+  }
+ ],
+ "AWS Mobile SDK for Unity": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "SDKs are excluded by scope."
+  }
+ ],
+ "AWS Network Security Manager": [
+  {
+   "first_why": "Cannot confirm whether this is standalone or a feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Listed in docs; may be standalone or a renamed or component feature."
+  }
+ ],
+ "AWS OpsWorks Stacks": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Separately offered OpsWorks service, now retired."
+  }
+ ],
+ "AWS OpsWorks for Chef Automate": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Separately offered OpsWorks service, now retired."
+  }
+ ],
+ "AWS OpsWorks for Puppet Enterprise": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Separately offered OpsWorks service, now retired."
+  }
+ ],
+ "AWS ParallelCluster": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Open-source cluster tool AWS publishes, not a run service."
+  }
+ ],
+ "AWS Partner Central": [
+  {
+   "first_why": "Partner program portal; programs are excluded.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Portal for the AWS Partner Network; partner programs are out."
+  }
+ ],
+ "AWS Payments Manager": [
+  {
+   "first_why": "Unclear whether standalone service or a component.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Listed in AWS docs; standalone service or component unclear."
+  }
+ ],
+ "AWS Personal Health Dashboard": [
+  {
+   "of": "AWS Health",
+   "outcome": "aliased to AWS Health",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Dashboard view of AWS Health."
+  }
+ ],
+ "AWS Pricing Calculator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS-branded cost estimation tool service."
+  }
+ ],
+ "AWS Private 5G": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Retired AWS managed private cellular network service."
+  }
+ ],
+ "AWS Private Certificate Authority": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Standalone managed certificate authority service."
+  }
+ ],
+ "AWS PrivateLink": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Listed AWS networking service."
+  }
+ ],
+ "AWS RTB Fabric": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS service for real-time bidding networking."
+  }
+ ],
+ "AWS Resource Groups": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS service for organizing resources."
+  }
+ ],
+ "AWS SDK for Rust": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "SDKs are explicitly out of scope."
+  }
+ ],
+ "AWS SDK for SAP ABAP": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "SDKs are explicitly out of scope."
+  }
+ ],
+ "AWS SDK for Swift": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "SDKs are explicitly out of scope."
+  }
+ ],
+ "AWS Schema Conversion Tool": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS-branded database migration product."
+  }
+ ],
+ "AWS Security Agent": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS agent product listed in docs."
+  }
+ ],
+ "AWS Security Incident Response": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Managed AWS security incident service."
+  }
+ ],
+ "AWS Service Management Connector": [
+  {
+   "first_why": "Connector plugin for third-party ITSM tools.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Connector add-on for ServiceNow and Jira, not a service itself."
+  }
+ ],
+ "AWS Service Quotas": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Real AWS service for managing quotas."
+  }
+ ],
+ "AWS Sign-In": [
+  {
+   "first_why": "Sign-in experience, arguably a feature rather than service.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Console sign-in mechanism, a feature rather than a service."
+  }
+ ],
+ "AWS Site-to-Site VPN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Named AWS VPN product, separate from Client VPN."
+  }
+ ],
+ "AWS Snow Family": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS-named family of hardware-backed data transfer offerings."
+  }
+ ],
+ "AWS Snowball Edge": [
+  {
+   "of": "AWS Snowball",
+   "outcome": "aliased to Snowball",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Snowball device variant."
+  }
+ ],
+ "AWS Support": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS-branded support service."
+  }
+ ],
+ "AWS Telco Network Builder": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Managed telecom network automation service."
+  }
+ ],
+ "AWS Thinkbox Deadline": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS render management product."
+  }
+ ],
+ "AWS Toolkit for .NET Refactoring": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "IDE extension, client tooling like SDKs and CLI."
+  }
+ ],
+ "AWS Toolkit for JetBrains": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "IDE plugin, developer tooling like SDKs."
+  }
+ ],
+ "AWS Toolkit for Microsoft Azure DevOps": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Extension for a third-party tool, not a service."
+  }
+ ],
+ "AWS Toolkit for Visual Studio": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "IDE plugin, client tooling like SDKs and CLI."
+  }
+ ],
+ "AWS Toolkit for Visual Studio Code": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "IDE plugin, developer tooling like SDKs."
+  }
+ ],
+ "AWS Tools for PowerShell": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Command-line tooling, excluded like the CLI."
+  }
+ ],
+ "AWS Trainium": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "A chip, not a service."
+  }
+ ],
+ "AWS Transform": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS modernization service."
+  }
+ ],
+ "AWS Transform MGN": [
+  {
+   "of": "AWS Application Migration Service",
+   "outcome": "aliased to Application Migration Service",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Renamed Application Migration Service (MGN)."
+  }
+ ],
+ "AWS Transit Gateway": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Listed AWS networking service."
+  }
+ ],
+ "AWS User Notifications": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS notification service with its own documentation."
+  }
+ ],
+ "AWS Verified Access": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS zero-trust access service."
+  }
+ ],
+ "AWS re:Post Private": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS private knowledge service."
+  }
+ ],
+ "Agent Toolkit for AWS": [
+  {
+   "first_why": "Bundle of agent tooling; service status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Bundle of tooling for coding agents, not a run service."
+  }
+ ],
+ "Alexa Top Sites": [
+  {
+   "first_why": "Sold via AWS, but under Alexa Internet branding.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Real retired web service sold through AWS as an AWS offering."
+  }
+ ],
+ "Alexa Web Information Service": [
+  {
+   "first_why": "Sold via AWS, but under Alexa Internet branding.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Real retired service (AWIS), among the earliest offered under Amazon Web Services."
+  }
+ ],
+ "Amazon Application Recovery Controller": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS recovery service, formerly under Route 53."
+  }
+ ],
+ "Amazon Augmented AI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Real AWS human-review service."
+  }
+ ],
+ "Amazon Chime SDK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Separately offered communications service despite SDK name."
+  }
+ ],
+ "Amazon Connect Customer": [
+  {
+   "of": "Amazon Connect",
+   "outcome": "aliased to Connect",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Newer name for the Amazon Connect contact center."
+  }
+ ],
+ "Amazon Connect Decisions": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Separate product in the Connect family."
+  }
+ ],
+ "Amazon Connect Health": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Separate product in the Connect family."
+  }
+ ],
+ "Amazon Connect Talent": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Separate product in the Connect family."
+  }
+ ],
+ "Amazon DCV": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS remote display product, formerly NICE DCV."
+  }
+ ],
+ "Amazon Data Lifecycle Manager": [
+  {
+   "first_why": "Often treated as an EBS feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Separately named AWS offering with its own API and docs entry."
+  }
+ ],
+ "Amazon DevPay": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Retired Amazon Web Services billing service."
+  }
+ ],
+ "Amazon EC2 Image Builder": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Standalone AWS image-building service."
+  }
+ ],
+ "Amazon EKS Anywhere": [
+  {
+   "first_why": "Could be an EKS variant or separate offering.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Separately named AWS offering, listed among compute services in AWS overview."
+  }
+ ],
+ "Amazon EMR Serverless": [
+  {
+   "of": "Amazon EMR",
+   "outcome": "aliased to EMR",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Serverless deployment option of EMR."
+  }
+ ],
+ "Amazon Elastic Block Store": [
+  {
+   "of": "Amazon EBS",
+   "outcome": "aliased to EBS",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Full name of EBS."
+  }
+ ],
+ "Amazon Elastic VMware Service": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS service for running VMware environments."
+  }
+ ],
+ "Amazon Flexible Payments Service": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Retired AWS payments service, Amazon FPS."
+  }
+ ],
+ "Amazon Fulfillment Web Service": [
+  {
+   "first_why": "Early fulfillment API; AWS branding versus Amazon retail unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Real retired Amazon FWS, launched 2008 and offered through Amazon Web Services."
+  }
+ ],
+ "Amazon GameLift Servers": [
+  {
+   "of": "Amazon GameLift",
+   "outcome": "aliased to GameLift",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Renamed original GameLift hosting service."
+  }
+ ],
+ "Amazon GameLift Streams": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Separately launched game streaming service."
+  }
+ ],
+ "Amazon Linux": [
+  {
+   "first_why": "AWS-branded operating system, not clearly a service.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS-branded product with its own product page and docs; scope includes products."
+  }
+ ],
+ "Amazon Linux 2023": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Linux distribution, not a run service; comparable to excluded Bottlerocket."
+  }
+ ],
+ "Amazon Managed Service for Apache Flink": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Real managed AWS service for Apache Flink."
+  }
+ ],
+ "Amazon Mobile Analytics": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Retired AWS app analytics service."
+  }
+ ],
+ "Amazon Monitron": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS equipment monitoring service."
+  }
+ ],
+ "Amazon Nova": [
+  {
+   "first_why": "Foundation model family offered through Bedrock; product status debatable.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS-branded foundation model product with its own documentation and product page."
+  }
+ ],
+ "Amazon OpenSearch Serverless": [
+  {
+   "of": "Amazon OpenSearch Service",
+   "outcome": "aliased to OpenSearch Service",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Serverless variant of OpenSearch Service."
+  }
+ ],
+ "Amazon PartyRock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Standalone Amazon-branded generative AI app builder offered by AWS."
+  }
+ ],
+ "Amazon Q Developer in chat applications": [
+  {
+   "of": "AWS Chatbot",
+   "outcome": "aliased to AWS Chatbot",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "New name for AWS Chatbot."
+  }
+ ],
+ "Amazon Quick Suite": [
+  {
+   "of": "QuickSight",
+   "outcome": "aliased to QuickSight",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Quick Suite is the renamed, expanded QuickSight."
+  }
+ ],
+ "Amazon Redshift Serverless": [
+  {
+   "of": "Amazon Redshift",
+   "outcome": "aliased to Redshift",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Serverless variant of Redshift."
+  }
+ ],
+ "Amazon SageMaker AI": [
+  {
+   "of": "Amazon SageMaker",
+   "outcome": "aliased to SageMaker",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Renamed SageMaker."
+  }
+ ],
+ "Amazon SageMaker Studio Lab": [
+  {
+   "first_why": "Standalone free offering, or a SageMaker feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Standalone free AWS offering with separate accounts, not needing an AWS account."
+  }
+ ],
+ "Amazon Simple Workflow Service": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Real AWS workflow service, SWF."
+  }
+ ],
+ "Amazon Transcribe Medical": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Medical feature inside Amazon Transcribe."
+  }
+ ],
+ "Amazon WorkSpaces Applications": [
+  {
+   "of": "Amazon AppStream 2.0",
+   "outcome": "aliased to AppStream",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "New name for AppStream 2.0."
+  }
+ ],
+ "Amazon WorkSpaces Core": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Separately offered AWS virtual desktop infrastructure service."
+  }
+ ],
+ "Amazon WorkSpaces Secure Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Real AWS service, formerly WorkSpaces Web."
+  }
+ ],
+ "Application Insights": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Feature inside CloudWatch."
+  }
+ ],
+ "Application Signals": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Feature inside CloudWatch."
+  }
+ ],
+ "Classic Load Balancer": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Load balancer type within Elastic Load Balancing."
+  }
+ ],
+ "Claude Platform on AWS": [
+  {
+   "first_why": "Anthropic-operated platform offered via AWS; ownership unclear under scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Listed in AWS docs, but Anthropic-operated; whether it counts as AWS-branded is a policy call."
+  }
+ ],
+ "FreeRTOS": [
+  {
+   "first_why": "AWS-stewarded open-source OS, yet listed among AWS products.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Open-source RTOS kernel AWS stewards, not a run service; scope excludes such projects."
+  }
+ ],
+ "Kiro": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS agentic development environment."
+  }
+ ],
+ "Oracle Database@AWS": [
+  {
+   "first_why": "Co-branded Oracle offering on AWS; scope unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Named offering sold by AWS with its own console, docs and product page."
+  }
+ ],
+ "PartyRock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "AWS generative AI app playground, separately branded."
+  }
+ ],
+ "Porting Assistant for .NET": [
+  {
+   "first_why": "Downloadable porting tool rather than clearly a service.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Downloadable open-source porting tool, not a service AWS runs."
+  }
+ ],
+ "Red Hat OpenShift Service on AWS": [
+  {
+   "first_why": "AWS-offered managed service, but under Red Hat's brand.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "ROSA is a managed service AWS sells and lists in its console."
+  }
+ ],
+ "Research and Engineering Studio on AWS": [
+  {
+   "first_why": "Open-source AWS solution customers deploy themselves.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Open-source solution customers deploy themselves, not a service AWS runs."
+  }
+ ],
+ "VMware Cloud on AWS": [
+  {
+   "first_why": "VMware-branded offering on AWS; brand ownership questionable.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Listed by AWS among its own compute services; jointly offered and sold."
+  }
+ ]
+}

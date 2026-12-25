@@ -1,0 +1,529 @@
+{
+ "123pan": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Chinese consumer cloud drive."
+  }
+ ],
+ "ASUS WebStorage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "ASUS cloud storage and sync service."
+  }
+ ],
+ "ASUSTOR EZ Sync": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "ASUSTOR's NAS file sync software."
+  }
+ ],
+ "AT&T Locker": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "AT&T's consumer cloud storage service."
+  }
+ ],
+ "CERNBox": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "CERN's sync and share service."
+  }
+ ],
+ "CTERA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Enterprise file sync platform, commonly known by this name."
+  }
+ ],
+ "CloudStor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "AARNet's research cloud storage and sync service."
+  }
+ ],
+ "Cloudreve": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Self-hosted cloud storage software."
+  }
+ ],
+ "Datto Workplace": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Business file sync and share product, formerly Soonr."
+  }
+ ],
+ "Degoo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Consumer cloud storage service."
+  }
+ ],
+ "Elkjøp Cloud": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Retailer Elkjøp's consumer cloud storage service."
+  }
+ ],
+ "File Browser": [
+  {
+   "first_why": "Self-hosted web file manager; no real sync or storage service.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Web file manager for a server directory; no sync or cloud storage service."
+  }
+ ],
+ "FileCloud": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Self-hosted and hosted file sync and share."
+  }
+ ],
+ "Filestash": [
+  {
+   "first_why": "Web file client over other storage backends.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Web client over other storage backends; stores and syncs nothing itself."
+  }
+ ],
+ "FolderShare": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Defunct file sync service acquired by Microsoft."
+  }
+ ],
+ "GMX Cloud": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "GMX's consumer cloud storage."
+  }
+ ],
+ "Hightail": [
+  {
+   "first_why": "Formerly YouSendIt; mainly file transfer, with some storage and sync.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Formerly YouSendIt; primarily a file transfer service like WeTransfer, which is out."
+  }
+ ],
+ "Immich": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Self-hosted photo and video sync, comparable to Google Photos."
+  }
+ ],
+ "Kiteworks": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Enterprise file sharing and sync, formerly Accellion."
+  }
+ ],
+ "Kodbox": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Self-hosted web file manager and private cloud drive."
+  }
+ ],
+ "Kuaipan": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Kingsoft's defunct cloud drive."
+  }
+ ],
+ "LRZ Sync+Share": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Leibniz Supercomputing Centre's sync and share service."
+  }
+ ],
+ "Le Cloud d'Orange": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Orange's consumer cloud storage."
+  }
+ ],
+ "LibrePhotos": [
+  {
+   "first_why": "Self-hosted photo gallery; file sync is not its main job.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Self-hosted photo gallery that indexes existing files; not storage or sync."
+  }
+ ],
+ "MEO Cloud": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Portuguese operator MEO's cloud storage."
+  }
+ ],
+ "MediaFire": [
+  {
+   "first_why": "Account storage with former sync client, but also a sharing host; owner's call.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Account-based cloud storage with folders, mobile apps and a former desktop sync client."
+  }
+ ],
+ "Memopal": [
+  {
+   "first_why": "Italian service mainly sold as online backup, which is out.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Italian online storage service with cross-device file access and sync, not backup alone."
+  }
+ ],
+ "Micro Focus Filr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Enterprise file access and sync product."
+  }
+ ],
+ "Minus": [
+  {
+   "first_why": "Defunct Minus was more a sharing host than a drive.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Defunct Minus (min.us) offered account storage with desktop and mobile apps."
+  }
+ ],
+ "Naver MYBOX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Naver's consumer cloud storage."
+  }
+ ],
+ "Nutstore": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Chinese file sync service, Jianguoyun."
+  }
+ ],
+ "OmniDrive": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Defunct online storage service."
+  }
+ ],
+ "Onlime": [
+  {
+   "first_why": "Swiss hosting provider; unclear that this names a storage product.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Danish Onlime was a consumer cloud storage product with sync, not just hosting."
+  }
+ ],
+ "Orange Cloud": [
+  {
+   "of": "Le Cloud d'Orange",
+   "outcome": "aliased to Le Cloud d'Orange",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Same Orange service."
+  }
+ ],
+ "PhotoPrism": [
+  {
+   "first_why": "Self-hosted photo manager; file sync is secondary.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Photo organiser and gallery; syncing is left to other tools."
+  }
+ ],
+ "QNAP Qsync": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "QNAP's NAS file sync tool."
+  }
+ ],
+ "Qsync": [
+  {
+   "of": "QNAP Qsync",
+   "outcome": "aliased to QNAP Qsync",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Same product without vendor name."
+  }
+ ],
+ "Quark Drive": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Alibaba's Quark cloud drive."
+  }
+ ],
+ "SURFdrive": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "SURF's cloud storage for Dutch education and research."
+  }
+ ],
+ "SWITCHdrive": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "SWITCH's academic sync and share service."
+  }
+ ],
+ "Skiff Drive": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Defunct encrypted drive from Skiff."
+  }
+ ],
+ "Streamload": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Defunct hosted online storage service, later MediaMax."
+  }
+ ],
+ "Sunet Drive": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Swedish university network's Nextcloud-based file sync service."
+  }
+ ],
+ "Swisscom myCloud": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Swisscom's consumer cloud storage service."
+  }
+ ],
+ "Telia Cloud": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Telia's consumer cloud storage, formerly Telia Sky."
+  }
+ ],
+ "TeraBox": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Consumer cloud drive, formerly Dubox; distinct product from Baidu Netdisk."
+  }
+ ],
+ "Tianyi Cloud": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "China Telecom's consumer cloud drive."
+  }
+ ],
+ "Twake Drive": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Linagora's open-source drive, successor to Cozy Drive."
+  }
+ ],
+ "Verizon Cloud": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Verizon's consumer storage and sync service."
+  }
+ ],
+ "WD My Cloud": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Western Digital's self-hosted personal cloud storage product."
+  }
+ ],
+ "WEB.DE Online-Speicher": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "WEB.DE's hosted online file storage."
+  }
+ ],
+ "bwSync&Share": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Baden-Württemberg universities' file sync and share service."
+  }
+ ],
+ "myQNAPcloud": [
+  {
+   "first_why": "Mainly QNAP NAS remote access portal, not clearly storage itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "QNAP remote access and DDNS portal, not a storage or sync product."
+  }
+ ],
+ "sciebo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "North Rhine-Westphalia universities' sync and share service."
+  }
+ ],
+ "vivo Cloud": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:47 UTC",
+   "why": "Vivo's phone-bundled cloud storage and sync."
+  }
+ ]
+}

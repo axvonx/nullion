@@ -100,5 +100,17 @@
  },
  "includes": {
   "score": 1.0
+ },
+ "std::getline": {
+  "score": 5.0
+ },
+ "std::setprecision": {
+  "score": 3.0
+ },
+ "std::stoi": {
+  "score": 2.0
+ },
+ "reduce": {
+  "score": 1.0
  }
 }

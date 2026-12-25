@@ -1,0 +1,425 @@
+{
+ "Accept-Additions": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "IANA-registered field from HTCPCP, RFC 2324."
+  }
+ ],
+ "Accept-Features": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Transparent content negotiation header, RFC 2295."
+  }
+ ],
+ "Alternates": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Response header from RFC 2295, IANA-registered."
+  }
+ ],
+ "Authentication-Control": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Defined in RFC 8053."
+  }
+ ],
+ "CDN-Loop": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Defined in RFC 8586."
+  }
+ ],
+ "Cache-Group-Invalidation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "HTTP Cache Groups field, RFC 9875."
+  }
+ ],
+ "Cache-Groups": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "HTTP Cache Groups field, RFC 9875."
+  }
+ ],
+ "Capsule-Protocol": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Defined in RFC 9297."
+  }
+ ],
+ "Client-Cert": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Defined in RFC 9440."
+  }
+ ],
+ "Client-Cert-Chain": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Defined in RFC 9440, distinct from Client-Cert."
+  }
+ ],
+ "Content-Base": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "RFC 2068 header, listed in IANA registry."
+  }
+ ],
+ "Content-Version": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "RFC 2068 header, listed in IANA registry."
+  }
+ ],
+ "DPoP-Nonce": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Defined in RFC 9449."
+  }
+ ],
+ "Deprecation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Response header defined in RFC 9745."
+  }
+ ],
+ "Derived-From": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "RFC 2068 header, listed in IANA registry."
+  }
+ ],
+ "EDIINT-Features": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "IANA-registered field from RFC 6017."
+  }
+ ],
+ "Hobareg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "HOBA registration header, RFC 7486."
+  }
+ ],
+ "If": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "WebDAV conditional header, RFC 4918."
+  }
+ ],
+ "If-Schedule-Tag-Match": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "CalDAV scheduling header, RFC 6638."
+  }
+ ],
+ "Large-Allocation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Non-standard Firefox header documented by MDN."
+  }
+ ],
+ "Link-Template": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Defined in RFC 9652."
+  }
+ ],
+ "Lock-Token": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "WebDAV header, RFC 4918."
+  }
+ ],
+ "Memento-Datetime": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Memento protocol header, RFC 7089."
+  }
+ ],
+ "Meter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Hit-metering header, RFC 2227."
+  }
+ ],
+ "OData-EntityId": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "IANA-registered OData header."
+  }
+ ],
+ "OData-Isolation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "IANA-registered OData header."
+  }
+ ],
+ "OData-MaxVersion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "IANA-registered OData header."
+  }
+ ],
+ "OData-Version": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "IANA-registered OData header."
+  }
+ ],
+ "OSCORE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "HTTP header field defined in RFC 8613."
+  }
+ ],
+ "OSLC-Core-Version": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "IANA-registered OSLC header."
+  }
+ ],
+ "Optional-WWW-Authenticate": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Defined in RFC 8053."
+  }
+ ],
+ "Ordering-Type": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "WebDAV ordered collections header, RFC 3648."
+  }
+ ],
+ "PICS-Label": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "IANA-registered content rating label header."
+  }
+ ],
+ "Public": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "RFC 2068 response header, listed in IANA registry."
+  }
+ ],
+ "Public-Key-Pins-Report-Only": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "MDN-documented header, distinct from Public-Key-Pins."
+  }
+ ],
+ "Replay-Nonce": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "ACME header, RFC 8555."
+  }
+ ],
+ "SOAPAction": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "SOAP over HTTP header, IANA-registered."
+  }
+ ],
+ "Schedule-Tag": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "CalDAV header, RFC 6638."
+  }
+ ],
+ "Sec-Token-Binding": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Token Binding header, RFC 8473."
+  }
+ ],
+ "Signature": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "HTTP Message Signatures field, RFC 9421."
+  }
+ ],
+ "Signature-Input": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Registered HTTP field from RFC 9421, HTTP Message Signatures."
+  }
+ ],
+ "Slug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "IANA-registered header defined by AtomPub, RFC 5023."
+  }
+ ],
+ "Sunset": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "IANA-registered response header from RFC 8594."
+  }
+ ],
+ "TCN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "IANA-registered transparent content negotiation header, RFC 2295."
+  }
+ ],
+ "Timeout": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "IANA-registered WebDAV request header, RFC 4918."
+  }
+ ],
+ "Topic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "IANA-registered Web Push header, RFC 8030."
+  }
+ ],
+ "Variant-Vary": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "IANA-registered transparent content negotiation header, RFC 2295."
+  }
+ ]
+}

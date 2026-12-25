@@ -1,0 +1,824 @@
+{
+ "3F": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Tigervision's Atari 2600 bankswitching scheme."
+  }
+ ],
+ "ASCII16": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Real MSX cartridge mapper with 16K banks."
+  }
+ ],
+ "ASCII8": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Real MSX cartridge mapper with 8K banks."
+  }
+ ],
+ "Action 53": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Real NES homebrew multicart mapper."
+  }
+ ],
+ "Atari 7800 SuperGame": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Atari 7800 cartridge bankswitching scheme."
+  }
+ ],
+ "Ayu": [
+  {
+   "first_why": "Cannot confirm what Ayu denotes as a mapper.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "mdBook theme name scraped from the Pandocs page menu, not a mapper."
+  }
+ ],
+ "Bandai EPROM": [
+  {
+   "first_why": "Ambiguous label for a Bandai board's save-memory variant.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Descriptive label for a Bandai board's save memory, not a chip name."
+  }
+ ],
+ "CBS RAM Plus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "CBS's Atari 2600 bankswitching with added RAM."
+  }
+ ],
+ "CDFJ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Atari 2600 ARM-assisted cartridge scheme for Harmony/Melody."
+  }
+ ],
+ "Camerica BF9097": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Real Camerica/Codemasters NES mapper chip."
+  }
+ ],
+ "Codemasters mapper": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Codemasters' own cartridge mapper, notably on Master System."
+  }
+ ],
+ "ColecoVision MegaCart": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ColecoVision bankswitching cartridge scheme."
+  }
+ ],
+ "Color Dreams": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Real unlicensed NES mapper listed on NESdev."
+  }
+ ],
+ "Cross Blaim mapper": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Real MSX game-specific mapper."
+  }
+ ],
+ "DPC+": [
+  {
+   "of": "DPC",
+   "outcome": "aliased to DPC",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Enhanced ARM-based version of DPC."
+  }
+ ],
+ "DxROM": [
+  {
+   "of": "Namco 108",
+   "outcome": "aliased to Namco 108",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Nintendo board family built on the Namco 108 design."
+  }
+ ],
+ "E0": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Parker Brothers Atari 2600 bankswitching scheme."
+  }
+ ],
+ "E7": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "M-Network Atari 2600 bankswitching scheme."
+  }
+ ],
+ "ExHiROM": [
+  {
+   "first_why": "SNES memory map layout rather than a chip or circuit.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "SNES memory map mode, not a named chip or circuit."
+  }
+ ],
+ "ExLoROM": [
+  {
+   "first_why": "SNES memory map layout rather than a chip or circuit.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "SNES memory map layout, not a named chip or circuit."
+  }
+ ],
+ "ExROM": [
+  {
+   "of": "MMC5",
+   "outcome": "left: proposed as an alias of MMC5 (a confirmed line: the owner applies)",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Board family name for MMC5 cartridges."
+  }
+ ],
+ "F4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard Atari 32K bankswitching scheme."
+  }
+ ],
+ "F6": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard Atari 16K bankswitching scheme."
+  }
+ ],
+ "F8": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard Atari 8K bankswitching scheme."
+  }
+ ],
+ "FA": [
+  {
+   "of": "CBS RAM Plus",
+   "outcome": "aliased to CBS RAM Plus",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "FA is the scheme name for CBS RAM Plus."
+  }
+ ],
+ "FE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Activision Atari 2600 bankswitching scheme."
+  }
+ ],
+ "FK23C": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Real unlicensed NES multicart mapper."
+  }
+ ],
+ "FxROM": [
+  {
+   "of": "MMC4",
+   "outcome": "aliased to MMC4",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Board family name for MMC4 cartridges."
+  }
+ ],
+ "Game Master 2": [
+  {
+   "first_why": "Primarily an MSX utility cartridge, though emulators list its mapper.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Konami MSX utility cartridge, a product rather than a chip or mapper."
+  }
+ ],
+ "HES NTD-8": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Real HES unlicensed mapper board."
+  }
+ ],
+ "Hitek": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Real unlicensed cartridge mapper."
+  }
+ ],
+ "J.Y. Company ASIC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Real unlicensed NES mapper ASIC."
+  }
+ ],
+ "Jaleco JF-13": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Real Jaleco mapper board."
+  }
+ ],
+ "Jaleco SS88006": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Real Jaleco NES mapper chip."
+  }
+ ],
+ "Janggun mapper": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Real Korean unlicensed Mega Drive mapper."
+  }
+ ],
+ "Kaiser KS202": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Real Kaiser NES mapper chip."
+  }
+ ],
+ "M161": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Real Game Boy multicart mapper."
+  }
+ ],
+ "MAC-GBD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Game Boy Camera's memory bank controller."
+  }
+ ],
+ "MAD-1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "SNES in-cartridge address decoder that maps ROM and RAM."
+  }
+ ],
+ "MSU-1": [
+  {
+   "first_why": "Modern homebrew enhancement, implemented in emulators and flash carts.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Real named SNES enhancement chip by Near, implemented in sd2snes/FXPak and emulators."
+  }
+ ],
+ "MX15001": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Mapper chip in Nintendo Power flash cartridges."
+  }
+ ],
+ "MxROM": [
+  {
+   "of": "GxROM",
+   "outcome": "aliased to GxROM",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "MHROM-type naming for the GxROM board family."
+  }
+ ],
+ "NEO-CMC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Neo Geo cartridge chip handling banking and encryption."
+  }
+ ],
+ "NEO-PVC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Neo Geo cartridge enhancement and protection chip."
+  }
+ ],
+ "NEO-SMA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Neo Geo cartridge chip with bankswitching and protection."
+  }
+ ],
+ "NEO-ZMC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Neo Geo cartridge Z80 memory controller."
+  }
+ ],
+ "NEO-ZMC2": [
+  {
+   "of": "NEO-ZMC",
+   "outcome": "aliased to NEO-ZMC",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Second-generation variant of NEO-ZMC."
+  }
+ ],
+ "NES-EVENT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Nintendo World Championships board with its own mapper circuit."
+  }
+ ],
+ "NINA-001": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Real AVE bank-switching board used by Impossible Mission II."
+  }
+ ],
+ "NINA-003": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Real AVE discrete mapper board."
+  }
+ ],
+ "NINA-03/NINA-06": [
+  {
+   "of": "NINA-003",
+   "outcome": "aliased to NINA-003",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Same AVE board, combined NINA-03/06 designation."
+  }
+ ],
+ "Namco 108": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Real Namco bank-switching ASIC."
+  }
+ ],
+ "Namco 118": [
+  {
+   "of": "Namco 108",
+   "outcome": "aliased to Namco 108",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Namco 118 is a Namco 108 variant."
+  }
+ ],
+ "Namco 175": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Real Namco mapper chip."
+  }
+ ],
+ "Namco 175 and 340": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Phrase naming two separate chips."
+  }
+ ],
+ "Namco 340": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Real Namco mapper chip."
+  }
+ ],
+ "PRO-CT0": [
+  {
+   "first_why": "Neo Geo cartridge chip, largely protection or graphics serialisation.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Real named Neo Geo in-cartridge chip that serialises graphics data; not merely a lockout."
+  }
+ ],
+ "PxROM": [
+  {
+   "of": "MMC2",
+   "outcome": "aliased to MMC2",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Board family name for MMC2 cartridges."
+  }
+ ],
+ "RAMBO-1": [
+  {
+   "of": "Tengen RAMBO-1",
+   "outcome": "aliased to Tengen RAMBO-1",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Same chip without maker prefix."
+  }
+ ],
+ "Rainbow": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Broke Studio's Rainbow is a real homebrew NES mapper."
+  }
+ ],
+ "Realtec mapper": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Real unlicensed Mega Drive mapper."
+  }
+ ],
+ "SSF2 mapper": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Named Sega bank-switching mapper, explicitly in scope."
+  }
+ ],
+ "Sachen 8259": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Real Sachen mapper ASIC."
+  }
+ ],
+ "Sachen MMC1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Sachen's own Game Boy mapper, distinct from Nintendo MMC1."
+  }
+ ],
+ "Sachen MMC2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Sachen's own Game Boy mapper, distinct from Nintendo MMC2."
+  }
+ ],
+ "Sega 315-5208": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Real Sega Master System cartridge mapper chip."
+  }
+ ],
+ "Sega 315-5235": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Sega's standard Master System cartridge mapper."
+  }
+ ],
+ "Sega 315-5709": [
+  {
+   "of": "SSF2 mapper",
+   "outcome": "aliased to SSF2 mapper",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Part number for the Super Street Fighter II mapper."
+  }
+ ],
+ "Sega mapper": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Scope names the Sega mapper used by Super Street Fighter II."
+  }
+ ],
+ "Street Fighter II mapper": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Real PC Engine HuCard bank-switching mapper."
+  }
+ ],
+ "Sunsoft 5A": [
+  {
+   "of": "Sunsoft FME-7",
+   "outcome": "aliased to Sunsoft FME-7",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "5A is an FME-7 family revision."
+  }
+ ],
+ "Superchip": [
+  {
+   "first_why": "Atari cartridge enhancement, but essentially extra RAM.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Named Atari 2600 in-cartridge enhancement chip (SARA), widely known by this name."
+  }
+ ],
+ "TQROM": [
+  {
+   "of": "MMC3",
+   "outcome": "aliased to MMC3",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "MMC3 board variant."
+  }
+ ],
+ "Taito X1-017": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Real Taito mapper chip."
+  }
+ ],
+ "Tengen RAMBO-1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Real Tengen mapper ASIC."
+  }
+ ],
+ "UNROM 512": [
+  {
+   "of": "UxROM",
+   "outcome": "aliased to UxROM",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Expanded homebrew variant of the UNROM board."
+  }
+ ],
+ "VRC2a": [
+  {
+   "of": "VRC2",
+   "outcome": "aliased to VRC2",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Pinout variant of Konami VRC2."
+  }
+ ],
+ "VRC2b": [
+  {
+   "of": "VRC2",
+   "outcome": "aliased to VRC2",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Pinout variant of Konami VRC2."
+  }
+ ],
+ "VRC4a": [
+  {
+   "of": "VRC4",
+   "outcome": "aliased to VRC4",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Pinout variant of Konami VRC4."
+  }
+ ],
+ "VRC4b": [
+  {
+   "of": "VRC4",
+   "outcome": "aliased to VRC4",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Wiring variant of Konami VRC4; variants count under base name."
+  }
+ ],
+ "VRC4c": [
+  {
+   "of": "VRC4",
+   "outcome": "aliased to VRC4",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Wiring variant of Konami VRC4; variants count under base name."
+  }
+ ],
+ "VRC4d": [
+  {
+   "of": "VRC4",
+   "outcome": "aliased to VRC4",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Wiring variant of Konami VRC4; variants count under base name."
+  }
+ ],
+ "VRC4e": [
+  {
+   "of": "VRC4",
+   "outcome": "aliased to VRC4",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Wiring variant of Konami VRC4; variants count under base name."
+  }
+ ],
+ "VRC6a": [
+  {
+   "of": "VRC6",
+   "outcome": "aliased to VRC6",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Board variant of Konami VRC6; variants count under base name."
+  }
+ ],
+ "VRC6b": [
+  {
+   "of": "VRC6",
+   "outcome": "aliased to VRC6",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Board variant of Konami VRC6 with swapped address lines."
+  }
+ ],
+ "Wisdom Tree mapper": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Real unlicensed publisher's bank-switching mapper."
+  }
+ ]
+}

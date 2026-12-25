@@ -1,0 +1,451 @@
+{
+ "5G RedCap": [
+  {
+   "first_why": "Reduced-capability 5G mainly for IoT devices; could be a 5G alias.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "5G",
+   "outcome": "aliased to 5G",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "alias",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "Reduced-capability variant of 5G NR, not a separate access technology."
+  }
+ ],
+ "6G": [
+  {
+   "first_why": "Real next generation, but not yet deployed; scope says current or historical.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "Not deployed; scope covers only current or historical access technologies."
+  }
+ ],
+ "APON": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "ATM-based passive optical network, a fibre access variant."
+  }
+ ],
+ "ATM": [
+  {
+   "first_why": "Mostly a transport protocol underneath DSL and WANs, sometimes sold as access.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "Transport/switching protocol beneath DSL and WANs, not the access technology itself."
+  }
+ ],
+ "Active Ethernet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "Point-to-point fibre Ethernet architecture used for FTTH access."
+  }
+ ],
+ "DVB-RCS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "Standard for two-way satellite broadband access."
+  }
+ ],
+ "DataTAC": [
+  {
+   "first_why": "Early wireless data network; general internet access role is doubtful.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "Real historical wireless data network technology, comparable to CDPD and Ricochet."
+  }
+ ],
+ "E1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "Leased digital line used for business internet access."
+  }
+ ],
+ "E3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "Higher-capacity leased line used for business internet access."
+  }
+ ],
+ "EC-GSM-IoT": [
+  {
+   "first_why": "Cellular IoT standard, not really home or business internet access.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "Cellular IoT device standard, not home or business internet access."
+  }
+ ],
+ "Ethernet over coax": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "Delivers Ethernet access over coaxial cabling in buildings and last mile."
+  }
+ ],
+ "Facebook Aquila": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "Solar drone project for delivering internet, comparable to Project Loon."
+  }
+ ],
+ "Flash-OFDM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "Mobile broadband technology commercially deployed for internet access."
+  }
+ ],
+ "Fractional T1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "Partial T1 line, sold for business internet access."
+  }
+ ],
+ "Frame Relay": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "Packet-switched WAN service businesses used to reach the internet."
+  }
+ ],
+ "Free-space optical communication": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "Wireless optical links used for last-mile access."
+  }
+ ],
+ "HSCSD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "GSM circuit-switched mobile data service used to get online."
+  }
+ ],
+ "High-altitude platform station": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "Stratospheric platforms are a recognised wireless access technology."
+  }
+ ],
+ "Iridium Certus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "Iridium's satellite broadband service."
+  }
+ ],
+ "K56flex": [
+  {
+   "first_why": "56k modem protocol; may only be a dial-up variant.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "Named historical 56k dial-up access technology; family variants are in scope."
+  }
+ ],
+ "LTE-M": [
+  {
+   "first_why": "LTE variant for IoT devices, not typical premises access.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "Machine-type LTE for IoT devices, not home or business internet access."
+  }
+ ],
+ "Li-Fi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "Light-based wireless networking, an access method like Wi-Fi."
+  }
+ ],
+ "MoCA Access": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "Coax-based broadband last-mile access standard."
+  }
+ ],
+ "Mobitex": [
+  {
+   "first_why": "Narrowband wireless data network; internet access role is doubtful.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "Real historical packet wireless data network used for mobile access, comparable to CDPD."
+  }
+ ],
+ "Motorola Canopy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "Fixed wireless broadband access system."
+  }
+ ],
+ "NB-IoT": [
+  {
+   "first_why": "Narrowband IoT radio, not home or business internet access.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "Low-power IoT sensor radio, not home or business internet access."
+  }
+ ],
+ "O3b": [
+  {
+   "first_why": "Satellite network, but largely wholesale backhaul and also a company brand.",
+   "found_n": 5,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "the precision check: Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink."
+  }
+ ],
+ "OneWeb": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "LEO satellite internet constellation, comparable to Starlink."
+  }
+ ],
+ "PHS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "Japanese mobile system widely used for wireless internet access."
+  }
+ ],
+ "Project Taara": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "Optical wireless internet link project, comparable to Project Loon."
+  }
+ ],
+ "SMDS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "Historical switched data service used for business network access."
+  }
+ ],
+ "Sigfox": [
+  {
+   "first_why": "Low-power IoT network, not home or business internet access.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "Low-power IoT messaging network and company, not internet access for users."
+  }
+ ],
+ "T1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "Classic leased line for business internet access."
+  }
+ ],
+ "T3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "High-capacity leased line for business internet access."
+  }
+ ],
+ "TD-SCDMA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "Chinese 3G cellular standard."
+  }
+ ],
+ "V.22bis": [
+  {
+   "first_why": "Modem modulation standard; may only be a dial-up variant.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "Named 2400 bit/s dial-up modem standard; family variants are in scope."
+  }
+ ],
+ "V.32": [
+  {
+   "first_why": "Modem modulation standard; may only be a dial-up variant.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "Named 9600 bit/s dial-up modem standard; family variants are in scope."
+  }
+ ],
+ "V.32bis": [
+  {
+   "first_why": "Modem modulation standard; may only be a dial-up variant.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "Named 14.4k dial-up modem standard; family variants are in scope."
+  }
+ ],
+ "V.34": [
+  {
+   "first_why": "Modem modulation standard; may only be a dial-up variant.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "Named 28.8k/33.6k dial-up modem standard; family variants are in scope."
+  }
+ ],
+ "V.90": [
+  {
+   "first_why": "Modem modulation standard; may only be a dial-up variant.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "Named 56k dial-up modem standard; family variants are in scope."
+  }
+ ],
+ "WDM-PON": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "Wavelength-division PON is a real fibre access variant."
+  }
+ ],
+ "X.25": [
+  {
+   "first_why": "Packet-switched WAN protocol; its status as internet access technology is debatable.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "Packet-switched WAN protocol suite; scope excludes protocols."
+  }
+ ],
+ "X2": [
+  {
+   "of": "dial-up",
+   "outcome": "aliased to dial-up",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "alias",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "US Robotics X2 was a proprietary 56k dial-up modem technology."
+  }
+ ],
+ "iBurst": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:48 UTC",
+   "why": "iBurst (HC-SDMA) was a real wireless broadband access technology."
+  }
+ ]
+}

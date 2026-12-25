@@ -1238,5 +1238,325 @@
  "getYear": {
   "score": 1.32,
   "confidence": 0.64
+ },
+ "Intl.Locale.prototype.minimize": {
+  "score": 0.15,
+  "confidence": 0.93
+ },
+ "Intl.PluralRules.prototype.selectRange": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ "SharedArrayBuffer.prototype.grow": {
+  "score": 0.16,
+  "confidence": 0.94
+ },
+ "Uint8Array.fromBase64": {
+  "score": 0.5,
+  "confidence": 0.75
+ },
+ "Uint8Array.fromHex": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "Date.now": {
+  "score": 4.02,
+  "confidence": 0.28
+ },
+ "Function.prototype.call": {
+  "score": 3.39,
+  "confidence": 0.12
+ },
+ "Promise.prototype.then": {
+  "score": 3.01,
+  "confidence": 0.22
+ },
+ "Function.prototype.bind": {
+  "score": 2.75,
+  "confidence": 0.38
+ },
+ "Map.prototype.forEach": {
+  "score": 1.9,
+  "confidence": 0.46
+ },
+ "Number.MAX_SAFE_INTEGER": {
+  "score": 1.96,
+  "confidence": 0.47
+ },
+ "Number.prototype.toFixed": {
+  "score": 3.1,
+  "confidence": 0.22
+ },
+ "Object.prototype.hasOwnProperty": {
+  "score": 3.36,
+  "confidence": 0.05
+ },
+ "Promise.prototype.finally": {
+  "score": 3.1,
+  "confidence": 0.3
+ },
+ "RegExp.prototype.exec": {
+  "score": 2.34,
+  "confidence": 0.34
+ },
+ "String.fromCharCode": {
+  "score": 2.82,
+  "confidence": 0.42
+ },
+ "Uint8ClampedArray": {
+  "score": 1.37,
+  "confidence": 0.7
+ },
+ "Float64Array": {
+  "score": 1.79,
+  "confidence": 0.55
+ },
+ "Number.isInteger": {
+  "score": 3.34,
+  "confidence": 0.23
+ },
+ "String.raw": {
+  "score": 0.99,
+  "confidence": 0.77
+ },
+ "__proto__": {
+  "score": 1.98,
+  "confidence": 0.42
+ },
+ "Array.of": {
+  "score": 3.33,
+  "confidence": 0.2
+ },
+ "ArrayBuffer.isView": {
+  "score": 0.86,
+  "confidence": 0.76
+ },
+ "BigInt64Array": {
+  "score": 0.93,
+  "confidence": 0.72
+ },
+ "Float32Array": {
+  "score": 1.75,
+  "confidence": 0.57
+ },
+ "Int8Array": {
+  "score": 1.76,
+  "confidence": 0.58
+ },
+ "JSON.rawJSON": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "Map.groupBy": {
+  "score": 1.44,
+  "confidence": 0.5
+ },
+ "Number.EPSILON": {
+  "score": 1.5,
+  "confidence": 0.68
+ },
+ "Number.isSafeInteger": {
+  "score": 1.94,
+  "confidence": 0.6
+ },
+ "Number.prototype.toPrecision": {
+  "score": 1.32,
+  "confidence": 0.71
+ },
+ "Object.prototype.isPrototypeOf": {
+  "score": 1.15,
+  "confidence": 0.7
+ },
+ "RegExp.escape": {
+  "score": 1.35,
+  "confidence": 0.7
+ },
+ "Symbol.for": {
+  "score": 1.57,
+  "confidence": 0.66
+ },
+ "Symbol.hasInstance": {
+  "score": 0.86,
+  "confidence": 0.74
+ },
+ "Object.prototype.propertyIsEnumerable": {
+  "score": 1.32,
+  "confidence": 0.66
+ },
+ "Array.fromAsync": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "Symbol.asyncIterator": {
+  "score": 0.9,
+  "confidence": 0.74
+ },
+ "ArrayBuffer.prototype.resize": {
+  "score": 0.42,
+  "confidence": 0.81
+ },
+ "ArrayBuffer.prototype.transfer": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "DataView.prototype.getInt8": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "DataView.prototype.getUint8": {
+  "score": 0.82,
+  "confidence": 0.72
+ },
+ "Generator.prototype.next": {
+  "score": 1.22,
+  "confidence": 0.71
+ },
+ "Generator.prototype.return": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "Generator.prototype.throw": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "Intl.DateTimeFormat.prototype.resolvedOptions": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "Intl.Segmenter.prototype.segment": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "Intl.getCanonicalLocales": {
+  "score": 0.64,
+  "confidence": 0.73
+ },
+ "Intl.supportedValuesOf": {
+  "score": 0.74,
+  "confidence": 0.76
+ },
+ "Iterator.from": {
+  "score": 1.6,
+  "confidence": 0.63
+ },
+ "Iterator.prototype.drop": {
+  "score": 0.38,
+  "confidence": 0.78
+ },
+ "Iterator.prototype.flatMap": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Iterator.prototype.forEach": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "Iterator.prototype.reduce": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "Iterator.prototype.take": {
+  "score": 0.37,
+  "confidence": 0.81
+ },
+ "Iterator.prototype.toArray": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Object.prototype.__defineSetter__": {
+  "score": 0.68,
+  "confidence": 0.74
+ },
+ "Object.prototype.__lookupSetter__": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "RegExp.prototype.compile": {
+  "score": 1.24,
+  "confidence": 0.68
+ },
+ "Symbol.isConcatSpreadable": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "Symbol.keyFor": {
+  "score": 0.74,
+  "confidence": 0.76
+ },
+ "FinalizationRegistry.prototype.register": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "Intl.Collator.supportedLocalesOf": {
+  "score": 0.74,
+  "confidence": 0.76
+ },
+ "Uint8Array.prototype.toBase64": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ "FinalizationRegistry.prototype.unregister": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "Symbol.dispose": {
+  "score": 0.74,
+  "confidence": 0.74
+ },
+ "Date.prototype.toGMTString": {
+  "score": 1.12,
+  "confidence": 0.74
+ },
+ "Object.prototype.__defineGetter__": {
+  "score": 0.7,
+  "confidence": 0.76
+ },
+ "Object.prototype.__lookupGetter__": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Date.prototype.setYear": {
+  "score": 1.36,
+  "confidence": 0.67
+ },
+ "DataView.prototype.getBigInt64": {
+  "score": 0.37,
+  "confidence": 0.81
+ },
+ "DataView.prototype.getFloat32": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "DataView.prototype.setFloat64": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "DataView.prototype.setUint16": {
+  "score": 0.85,
+  "confidence": 0.72
+ },
+ "Error.isError": {
+  "score": 1.49,
+  "confidence": 0.62
+ },
+ "Intl.DateTimeFormat.prototype.formatRange": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "Intl.DateTimeFormat.prototype.formatRangeToParts": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "Intl.DateTimeFormat.prototype.formatToParts": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Intl.DateTimeFormat.supportedLocalesOf": {
+  "score": 0.8,
+  "confidence": 0.77
+ },
+ "Intl.Locale.prototype.maximize": {
+  "score": 0.14,
+  "confidence": 0.94
  }
 }

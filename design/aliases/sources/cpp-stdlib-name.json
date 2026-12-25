@@ -1,0 +1,167 @@
+{
+ "articles": {
+  "Auto ptr": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "In the C++ programming language, <b><span>auto_ptr</span></b> (for <b>automatic pointer</b>) is an obsolete smart pointer class template that was available in previous versions of the C++ standard library (declared in the <code>&lt;memory></code> header file), which provides some basic RAII features for C++ raw pointers. It has been replaced by the <code>unique_ptr</code> class.",
+   "missing": false,
+   "qid": "Q4826145",
+   "redirects": {
+    "Auto pointer": [],
+    "Autopointer": [],
+    "Autoptr": [],
+    "Std::auto ptr": []
+   },
+   "title": "Auto ptr",
+   "wikidata": [
+    "std::auto_ptr"
+   ]
+  },
+  "Iterator": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "In computer programming, an <b>iterator</b> is an object that progressively provides access to each item of a collection, in order.",
+   "missing": false,
+   "qid": "Q1326388",
+   "redirects": {
+    "Comparison of programming languages (iterators)": [
+     "Redirects to sections"
+    ],
+    "External iterator": [],
+    "IEnumerable": [],
+    "Internal iterators": [],
+    "IteratorAggregate": [],
+    "Iterators": []
+   },
+   "title": "Iterator",
+   "wikidata": []
+  },
+  "Multimap": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "In computer science, a <b>multimap</b> (sometimes also <b>multihash</b>, <b>multidict</b> or <b>multidictionary</b>) is a generalization of a map or associative array abstract data type in which more than one value may be associated with and returned for a given key. Both map and multimap are particular cases of containers. Often the multimap is implemented as a map with lists or sets as the map values.",
+   "missing": false,
+   "qid": "Q6934758",
+   "redirects": {
+    "Multidict": [],
+    "Multidictionary": [],
+    "Multihash": [],
+    "Multimap (data structure)": []
+   },
+   "title": "Multimap",
+   "wikidata": [
+    "multihash",
+    "multidict"
+   ]
+  },
+  "Semaphore (programming)": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "In computer science, a <b>semaphore</b> is a synchronization device used to control access to a common resource by multiple threads or processes in a concurrent system, such as a multitasking operating system. It allows simultaneous access to a critical section by some predetermined number of processes.",
+   "missing": false,
+   "qid": "Q221682",
+   "redirects": {
+    "Binary Semaphore": [
+     "Redirects with possibilities"
+    ],
+    "Binary semaphore": [
+     "Redirects with possibilities"
+    ],
+    "Counting Semaphore": [
+     "Redirects with possibilities"
+    ],
+    "Counting semaphore": [
+     "Redirects with possibilities"
+    ],
+    "Semaphore (computer science)": [],
+    "Semaphore (computing)": [],
+    "Semaphore (concurrency)": [
+     "Redirects from other disambiguation"
+    ],
+    "Semaphore programming": [],
+    "Wait and signal": []
+   },
+   "title": "Semaphore (programming)",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "Auto pointer": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Auto ptr"
+  },
+  "External iterator": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Iterator"
+  },
+  "IEnumerable": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Iterator"
+  },
+  "Internal iterators": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Iterator"
+  },
+  "IteratorAggregate": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Iterator"
+  },
+  "automatic pointer": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "fs::path": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "multidict": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Multimap"
+  },
+  "multidictionary": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Multimap"
+  },
+  "multihash": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Multimap"
+  },
+  "std::auto_ptr": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Auto ptr"
+  }
+ }
+}

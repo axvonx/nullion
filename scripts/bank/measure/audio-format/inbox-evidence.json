@@ -1,4 +1,40 @@
 {
+ "669": [
+  {
+   "source": "github:OpenMPT/openmpt soundlib",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called 669 module, Composer 669",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AY": [
+  {
+   "source": "url:http://fileformats.archiveteam.org/wiki/Audio_and_Music",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called AY-3-8910 file, ZX Spectrum AY, ZXAYEMUL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Apple Loops": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Apple Loop",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Audible AA": [
   {
    "source": "unknown",
@@ -13,6 +49,62 @@
    "when": "2026-12-06"
   }
  ],
+ "Audio Vivid": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Auro-3D": [
+  {
+   "source": "wiki:Category:Surround sound",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Auro 3D",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "BCSTM": [
+  {
+   "source": "github:vgmstream/vgmstream doc/FORMATS.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:vgmstream/vgmstream src/meta",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called 3DS BCSTM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "BFSTM": [
+  {
+   "source": "github:vgmstream/vgmstream src/meta",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "BMV audio": [
   {
    "source": "batch-00.txt line 262",
@@ -20,6 +112,26 @@
    "under": "FFmpeg/FFmpeg/libavcodec (file names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "DBM": [
+  {
+   "source": "github:OpenMPT/openmpt soundlib",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:DBM (computing)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DigiBooster Pro, DigiBooster Pro module",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "DFF (DSDIFF)": [
@@ -44,6 +156,14 @@
    "under": "FFmpeg/FFmpeg/libavcodec (file names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "DTS:X": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DTS X, DTSX",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "DV Audio": [
@@ -78,6 +198,60 @@
    "when": "2026-12-06"
   }
  ],
+ "Descript Audio Codec": [
+  {
+   "source": "github:ga642381/speech-trident README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DAC, Descript DAC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Dolby Atmos": [
+  {
+   "source": "wiki:Category:Dolby Laboratories",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Surround sound",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Dolby Atmos",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Atmos",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "FAR": [
+  {
+   "source": "github:OpenMPT/openmpt soundlib",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Farandole Composer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "FastAudio": [
   {
    "source": "batch-00.txt line 485",
@@ -87,11 +261,157 @@
    "when": "2026-12-06"
   }
  ],
+ "GUS patch": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GUS PAT, Gravis Ultrasound patch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "GYM": [
+  {
+   "source": "url:http://fileformats.archiveteam.org/wiki/Audio_and_Music",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Genecyst GYM, Genesis YM2612",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "GigaStudio GIG": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called GIG, Gigasampler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "HES": [
+  {
+   "source": "url:http://fileformats.archiveteam.org/wiki/Audio_and_Music",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Hudson Entertainment System, PC Engine HES",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "HiFi-Codec": [
+  {
+   "source": "github:ga642381/speech-trident README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HiFiCodec",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IMBE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Improved Multi-Band Excitation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IVAS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Immersive Voice and Audio Services",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "KSS": [
+  {
+   "source": "url:http://fileformats.archiveteam.org/wiki/Audio_and_Music",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MSX KSS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "LC3plus": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "LLAC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called LHDC LL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "LPC-10": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called FS-1015, LPC-10e",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LPC-10, LPC-10e, LPC10",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "LPCNet": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MED": [
+  {
+   "source": "github:OpenMPT/openmpt soundlib",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:libxmp/libxmp src/loaders",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MMD, OctaMED, OctaMED module",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "MP4": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called iPhone ringtone",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "MPEG Multichannel": [
@@ -110,6 +430,48 @@
    "when": "2026-12-06"
   }
  ],
+ "MPTM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OpenMPT format, OpenMPT module",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "MTM": [
+  {
+   "source": "github:OpenMPT/openmpt soundlib",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MultiTracker, MultiTracker Module, MultiTracker module",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Mimi": [
+  {
+   "source": "github:ga642381/speech-trident README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:huggingface/transformers src/transformers/models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Kyutai Mimi, Mimi codec",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "MusicDNA": [
   {
    "source": "batch-02.txt line 1239",
@@ -117,6 +479,300 @@
    "under": "Wikipedia Category:Audio codecs (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "OKT": [
+  {
+   "source": "github:OpenMPT/openmpt soundlib",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Oktalyzer, Oktalyzer module",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "PTM": [
+  {
+   "source": "github:OpenMPT/openmpt soundlib",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PolyTracker, PolyTracker module",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "RMID": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RIFF MIDI, RMI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "RTTTL": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Ringtone",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Nokring, Ring Tone Text Transfer Language",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RTTTL Extended",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SNDH": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SP-MIDI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Scalable Polyphony MIDI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "STM": [
+  {
+   "source": "github:OpenMPT/openmpt soundlib",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Scream Tracker 2, Scream Tracker 2 module, Scream Tracker Module",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Samsung Scalable Codec": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SSC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Sony 360 Reality Audio": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 360 Reality Audio, 360RA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SoundFont": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called compressed SoundFont",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SoundStream": [
+  {
+   "source": "github:ga642381/speech-trident README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Google SoundStream",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SpeechTokenizer": [
+  {
+   "source": "github:ga642381/speech-trident README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Speech Tokenizer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "TETRA ACELP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ACELP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ULT": [
+  {
+   "source": "github:OpenMPT/openmpt soundlib",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Ultra Tracker, UltraTracker, UltraTracker module",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "WAV": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ACID WAV, ACID loop",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "WEM": [
+  {
+   "source": "github:vgmstream/vgmstream doc/FORMATS.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Wwise Encoded Media, Wwise WEM, Wwise audio",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "WavTokenizer": [
+  {
+   "source": "github:ga642381/speech-trident README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:huggingface/transformers src/transformers/models",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Wav Tokenizer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "XMA": [
+  {
+   "source": "github:vgmstream/vgmstream doc/FORMATS.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:vgmstream/vgmstream src/meta",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called XMA2, Xbox Media Audio",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "XWB": [
+  {
+   "source": "github:vgmstream/vgmstream doc/FORMATS.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:vgmstream/vgmstream src/meta",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called XACT Wave Bank, Xbox Wave Bank",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "YM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called YM file",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "aptX Adaptive": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "aptX Lossless": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "iMelody": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Ringtone",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:IMelody",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IMY",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "mSBC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called modified SBC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ]
 }

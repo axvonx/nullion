@@ -7,6 +7,38 @@
    "when": "2026-12-06"
   }
  ],
+ "123pan": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called 123 Cloud Drive, 123云盘",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ASUS WebStorage": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called WebStorage",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ASUSTOR EZ Sync": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called EZ Sync",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AT&T Locker": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ATT Locker",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Aliyun Drive": [
   {
    "source": "model memory",
@@ -23,12 +55,56 @@
    "when": "2026-12-06"
   }
  ],
+ "CERNBox": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CERN Box",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CTERA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CTERA Drive",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Cloud Mail.ru": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "CloudStor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AARNet CloudStor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Cloudreve": [
+  {
+   "source": "github:awesome-selfhosted/awesome-selfhosted README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:awesome-selfhosted/awesome-selfhosted-data software",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Cozy Cloud": [
@@ -47,12 +123,26 @@
    "when": "2026-12-06"
   }
  ],
+ "Datto Workplace": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Autotask Workplace, Soonr, Soonr Workplace",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Degoo": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Digi Storage": [
@@ -71,6 +161,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Elkjøp Cloud": [
+  {
+   "source": "github:rclone/rclone docs/content/jottacloud.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Elgiganten Cloud, Elkjop Cloud",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Everbox": [
   {
    "source": "model memory",
@@ -79,12 +183,36 @@
    "when": "2026-12-06"
   }
  ],
+ "FileCloud": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CodeLathe FileCloud, Tonido FileCloud",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "FileRun": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "FolderShare": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Windows Live FolderShare, Windows Live Sync",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "GMX Cloud": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called GMX MediaCenter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Gladinet": [
@@ -118,28 +246,92 @@
    "when": "2026-12-06"
   }
  ],
- "Hightail": [
-  {
-   "source": "batch-00.txt line 357",
-   "text": "Hightail",
-   "under": "Wikipedia Category:File sharing services (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 517",
-   "text": "Hightail",
-   "under": "Wikipedia Category:File hosting (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Huawei Mobile Cloud": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Immich": [
+  {
+   "source": "github:awesome-selfhosted/awesome-selfhosted README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Immich",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Kiteworks": [
+  {
+   "source": "wiki:Kiteworks",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Accellion, Accellion kiteworks",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Kodbox": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called KodCloud, KodExplorer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Kuaipan": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Kingsoft Kuaipan, 金山快盘",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "LRZ Sync+Share": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LRZ Sync and Share",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Le Cloud d'Orange": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Orange Cloud",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Le Cloud d'Orange",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "MEO Cloud": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MEOCloud",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "MagentaCLOUD": [
@@ -181,12 +373,64 @@
    "when": "2026-12-06"
   }
  ],
+ "Micro Focus Filr": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Filr, Novell Filr, OpenText Filr",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Minus": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Naver MYBOX": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MYBOX, N Drive, NDrive, Naver Cloud, Naver N Drive",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Nutstore": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Jianguoyun, 坚果云",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "OmniDrive": [
+  {
+   "source": "url:https://techcrunch.com/2006/01/31/the-online-storage-gang/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Onlime": [
+  {
+   "source": "github:rclone/rclone docs/content/jottacloud.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Onlime Cloud Storage",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "OpenDrive": [
@@ -203,6 +447,52 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "QNAP Qsync": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Qsync",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called QNAP Qsync",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Quark Drive": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Quark Cloud Drive, Quark Netdisk, 夸克网盘",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SURFdrive": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SURF drive",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SWITCHdrive": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SWITCH drive",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Skiff Drive": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Skiff",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Stingle Photos": [
@@ -222,12 +512,92 @@
    "when": "2026-12-06"
   }
  ],
+ "Streamload": [
+  {
+   "source": "url:https://techcrunch.com/2006/01/31/the-online-storage-gang/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MediaMax",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Sunet Drive": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SUNET Drive",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Swisscom myCloud": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called myCloud",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Syncany": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Telia Cloud": [
+  {
+   "source": "github:rclone/rclone docs/content/jottacloud.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Telia Sky",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "TeraBox": [
+  {
+   "source": "github:AlistGo/alist drivers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:OpenListTeam/OpenList drivers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Dubox",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Tianyi Cloud": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 189 Cloud, Tianyi Cloud Drive, 天翼云盘",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Twake Drive": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cozy Drive",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Unison": [
@@ -246,6 +616,30 @@
    "when": "2026-12-06"
   }
  ],
+ "Verizon Cloud": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "WD My Cloud": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called My Cloud, My Cloud Home, Western Digital My Cloud",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "WEB.DE Online-Speicher": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called WEB.DE Cloud",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Xiaomi Cloud": [
   {
    "source": "model memory",
@@ -262,12 +656,42 @@
    "when": "2026-12-06"
   }
  ],
+ "bwSync&Share": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called bwSync and Share, bwSyncAndShare",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "hubiC": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "sciebo": [
+  {
+   "source": "url:https://de.wikipedia.org/wiki/Sciebo",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Campuscloud sciebo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "vivo Cloud": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ]
 }

@@ -994,9 +994,69 @@ Bit Flip:
 
 20/20 sampled answers are members (100%); 18/20 also have an acceptable tier. Not members: none.
 
+## emoji
+_Name an emoji_
+
+Works on my machine:
+- [ ] hamsa
+- [ ] oncoming fist
+- [ ] moai
+- [ ] melting face
+- [ ] nazar amulet
+- [ ] other: 
+
+Bit Flip:
+- [ ] head shaking horizontally
+- [ ] mx claus
+- [ ] japanese acceptable button
+- [ ] hair pick
+- [ ] empty nest
+- [ ] face with spiral eyes
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 11 |
+| harvest | done | 0 |
+| filter | done | 130 |
+| compare | done | 0 |
+| escalate | done | 56 |
+| merge | done | 72 |
+| aliases | done | 152 |
+| recall | done | 35 |
+| links | done | 1 |
+| precision | done | 9 |
+| search | done | 5 |
+| report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 14:56 UTC (Sonnet; precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): splatter 🫟 (🫟 splatter is Unicode 16 (2024) emoji; I recall it, but with no source evidence I can't be certain, so rejected.); orca 🫍 (🫍 orca is Unicode 17 (2025) emoji; I recall it as real, but with no source evidence I'm unsure, and 🫍 glyph attribution is unverified.))
+
+- Accepted into their suggested tiers as (auto), no source names them (40): one o'clock, pleading face 🥺, saluting face 🫡, shaking face 🫨, face with bags under eyes 🫩, technologist 🧑‍💻, fingerprint 🫆, rightwards pushing hand 🫸, leafless tree 🪾, root vegetable 🫜, video game 🎮, ringed planet 🪐, world map 🗺️, playground slide 🛝, wheel 🛞, shovel 🪏, harp 🪉, trombone 🪊, radioactive ☢️, yin yang ☯️, wavy dash 〰️, transgender symbol ⚧️, pirate flag 🏴‍☠️, rainbow flag 🏳️‍🌈, flag: European Union, flag: United Nations, flag: Scotland, flag: Wales, flag: Antarctica, transgender flag, flag: Sark, flag: Åland Islands, flag: Bouvet Island, flag: Clipperton Island, flag: Diego Garcia, flag: Ascension Island, flag: Tristan da Cunha, flag: Ceuta & Melilla, flag: Canary Islands, flag: Svalbard & Jan Mayen.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/emoji.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 07:59 UTC (Sonnet; its 11 unsure to Opus, which answered 11; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (713): orca 🫍, splatter 🫟, bald, curly hair, dark skin tone, flag: Brazil, flag: Canada, flag: England, flag: Greenland, flag: India, flag: Nepal, flag: Puerto Rico, flag: South Korea, light skin tone, medium skin tone, medium-dark skin tone, medium-light skin tone, phoenix, red hair, volcano, watermelon, white hair, wine glass, wolf, wrapped gift, yawning face, yo-yo, zebra, zombie, Pisces, SOON arrow, SOS button, Sagittarius, Santa Claus, Scorpio, Statue of Liberty, T-Rex, TOP arrow, Taurus, Tokyo tower, UP! button, VS button, Virgo, zzz, couple with heart, distorted face, enraged face, face with crossed-out eyes, family, fight cloud, flag: Afghanistan, flag: Albania, flag: Algeria, flag: American Samoa, flag: Andorra, flag: Angola, flag: Anguilla, flag: Antigua & Barbuda, flag: Argentina, flag: Armenia, flag: Aruba, flag: Australia, flag: Austria, flag: Azerbaijan, flag: Bahamas, flag: Bahrain, flag: Bangladesh, flag: Barbados, flag: Belarus, flag: Belgium, flag: Belize, flag: Benin, flag: Bermuda, flag: Bhutan, flag: Bolivia, flag: Bosnia & Herzegovina, flag: Botswana, flag: British Indian Ocean Territory, flag: British Virgin Islands, flag: Brunei, flag: Bulgaria, flag: Burkina Faso, flag: Burundi, flag: Cambodia, flag: Cameroon, flag: Cape Verde, flag: Caribbean Netherlands, flag: Cayman Islands, flag: Central African Republic, flag: Chad, flag: Chile, flag: China, flag: Christmas Island, flag: Cocos (Keeling) Islands, flag: Colombia, flag: Comoros, flag: Congo - Brazzaville, flag: Congo - Kinshasa, flag: Cook Islands, flag: Costa Rica, flag: Croatia, Cuba, Curaçao, Cyprus, Czechia, Côte d’Ivoire, Denmark, Djibouti, Dominica, Dominican Republic, Ecuador, Egypt, El Salvador, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Falkland Islands, Faroe Islands, Fiji, Finland, French Guiana, French Polynesia, French Southern Territories, Gabon, flag: Gambia, flag: Georgia, flag: Ghana, flag: Gibraltar, flag: Greece, flag: Grenada, flag: Guadeloupe, flag: Guam, flag: Guatemala, flag: Guernsey, flag: Guinea, flag: Guinea-Bissau, flag: Guyana, flag: Haiti, flag: Heard & McDonald Islands, flag: Honduras, flag: Hong Kong SAR China, flag: Hungary, flag: Iceland, flag: Indonesia, flag: Iran, flag: Iraq, flag: Ireland, flag: Isle of Man, flag: Israel, flag: Italy, flag: Jamaica, flag: Jersey, flag: Jordan, flag: Kazakhstan, flag: Kenya, flag: Kiribati, flag: Kosovo, flag: Kuwait, flag: Kyrgyzstan, flag: Laos, flag: Latvia, flag: Lebanon, flag: Lesotho, flag: Liberia, flag: Libya, flag: Liechtenstein, flag: Lithuania, flag: Luxembourg, flag: Macao SAR China, flag: Madagascar, flag: Malawi, flag: Malaysia, flag: Maldives, flag: Mali, flag: Malta, flag: Marshall Islands, flag: Martinique, flag: Mauritania, flag: Mauritius, flag: Mayotte, flag: Mexico, flag: Micronesia, flag: Moldova, flag: Monaco, flag: Mongolia, flag: Montenegro, flag: Montserrat, flag: Morocco, flag: Mozambique, flag: Namibia, flag: Nauru, flag: Netherlands, flag: New Zealand, flag: Nicaragua, flag: Niger, flag: Nigeria, flag: Niue, flag: Norfolk Island, flag: North Korea, flag: North Macedonia, flag: Northern Mariana Islands, flag: Norway, flag: Oman, flag: Pakistan, flag: Palau, flag: Palestinian Territories, flag: Panama, flag: Papua New Guinea, flag: Paraguay, flag: Peru, flag: Philippines, flag: Pitcairn Islands, flag: Poland, flag: Portugal, flag: Qatar, flag: Romania, flag: Russia, flag: Rwanda, flag: Réunion, flag: Samoa, flag: San Marino, flag: Saudi Arabia, flag: Senegal, flag: Serbia, flag: Seychelles, flag: Sierra Leone, flag: Singapore, flag: Sint Maarten, flag: Slovakia, flag: Slovenia, flag: Solomon Islands, flag: Somalia, flag: South Africa, flag: South Georgia & South Sandwich Islands, flag: South Sudan, flag: Spain, flag: Sri Lanka, flag: St. Barthélemy, flag: St. Helena, flag: St. Kitts & Nevis, flag: St. Lucia, flag: St. Martin, flag: St. Pierre & Miquelon, flag: St. Vincent & Grenadines, flag: Sudan, flag: Suriname, flag: Sweden, flag: Switzerland, flag: Syria, flag: São Tomé & Príncipe, flag: Taiwan, flag: Tajikistan, flag: Tanzania, flag: Thailand, flag: Timor-Leste, flag: Togo, flag: Tokelau, flag: Tonga, flag: Trinidad & Tobago, flag: Tunisia, flag: Turkmenistan, flag: Turks & Caicos Islands, flag: Tuvalu, flag: Türkiye, flag: U.S. Outlying Islands, flag: U.S. Virgin Islands, flag: Uganda, flag: Ukraine, flag: United Arab Emirates, flag: Uruguay, flag: Uzbekistan, flag: Vanuatu, flag: Vatican City, flag: Venezuela, flag: Vietnam, flag: Wallis & Futuna, flag: Western Sahara, flag: Yemen, flag: Zambia, flag: Zimbabwe, genie, mage, man dancing, supervillain, person surfing, person swimming, teacher, person tipping hand, vampire, person walking, person walking facing right, person wearing turban, person: white hair, person with veil, person with white cane, person with white cane facing right, people with bunny ears, people wrestling, merperson, people holding hands, adult, person frowning, person gesturing no, person gesturing ok, person getting haircut, person getting massage, person golfing, person in bed, person in lotus position, person in manual wheelchair, person in motorized wheelchair, person in steamy room, person in tuxedo, person juggling, person kneeling, person lifting weights, person mountain biking, person playing handball, person playing water polo, person pouting, person raising hand, person rowing boat, person running, person shrugging, person standing, person taking bath, person with crown, person with skullcap, petri dish, pick, pickup truck, pie, pig, pig face, pig nose, pill, pilot, pinched fingers, pinching hand, pine decoration, ping pong, piñata, placard, place of worship, play button, play or pause button, plunger, plus, polar bear, police car, police car light, police officer, poodle, pool 8 ball, popcorn, postal horn, postbox, pot of food, potable water, potato, potted plant, poultry leg, pound banknote, pouring liquid, pouting cat, prayer beads, pregnant person, pretzel, princess, printer, prohibited, purple circle, purple heart, purple square, purse, pushpin, puzzle piece, rabbit, rabbit face, raccoon, racing car, radio, radio button, railway car, railway track, raised back of hand, raised fist, raised hand, raising hands, ram, rat, razor, receipt, record button, red apple, red circle, red envelope, red exclamation mark, red paper lantern, red question mark, red square, red triangle pointed down, red triangle pointed up, registered, relieved face, reminder ribbon, repeat button, repeat single button, rescue worker's helmet, restroom, reverse button, revolving hearts, rhinoceros, ribbon, rice ball, rice cracker, right anger bubble, right arrow, right arrow curving down, right arrow curving left, right arrow curving up, right-facing fist, rightwards hand, ring, ring buoy, roasted sweet potato, rock, roll of paper, rolled-up newspaper, roller coaster, roller skate, rolling on the floor laughing, rooster, rose, rosette, round pushpin, rugby football, running shirt, running shoe, sad but relieved face, safety pin, safety vest, sailboat, sake, salt, sandwich, sari, satellite, satellite antenna, sauropod, saxophone, scarf, school, scientist, scissors, scorpion, screwdriver, scroll, seal, seat, seedling, selfie, service dog, clock face seven o’clock, clock face seven-thirty, sewing needle, shallow pan of food, shamrock, shark, shaved ice, sheaf of rice, shield, shinto shrine, ship, shooting star, shopping bags, shopping cart, shortcake, shorts, shower, shrimp, shuffle tracks button, shushing face, sign of the horns, singer, six o’clock, six-thirty, skateboard, skier, skis, skull and crossbones, skunk, sled, sleeping face, sleepy face, slightly frowning face, slightly smiling face, slot machine, sloth, small airplane, small blue diamond, small orange diamond, smiling cat with heart-eyes, smiling face, smiling face with halo, smiling face with hearts, smiling face with horns, smiling face with smiling eyes, smiling face with tear, smirking face, snail, sneezing face, snow-capped mountain, snowboarder, snowflake, snowman, snowman without snow, soap, socks, soft ice cream, softball, spade suit, spaghetti, sparkle, sparkler, sparkling heart, speak-no-evil monkey, speaker high volume, speaker low volume, speaker medium volume, speaking head, speech balloon, speedboat, spider, spider web, spiral calendar, spiral notepad, spiral shell, sponge, spoon, sport utility vehicle, sports medal, spouting whale, squid, squinting face with tongue, stadium, star, star and crescent, star of David, star-struck, station, steaming bowl, stethoscope, stop button, stop sign, stopwatch, straight ruler, strawberry, student, studio microphone, stuffed flatbread, sun, sun behind cloud, sun behind large cloud, sun behind rain cloud, sun behind small cloud, sun with face, sunflower, sunrise, sunrise over mountains, sunset, superhero, sushi, suspension railway, swan, sweat droplets, synagogue, syringe, t-shirt, takeout box, tamale, tanabata tree, tangerine, taxi, teacup without handle, teapot, tear-off calendar, teddy bear, telephone, telephone receiver, telescope, television, ten o’clock, ten-thirty, tennis, tent, test tube, thermometer, thong sandal, thought balloon, thread, three o’clock, three-thirty, thumbs down, ticket, tiger, tiger face, timer clock, tired face, toilet, tomato, tongue, toolbox, tooth, toothbrush, top hat, tornado, trackball, tractor, trade mark, train, tram, tram car, triangular flag, triangular ruler, troll, trolleybus, tropical drink, tropical fish, trumpet, tulip, tumbler glass, turkey, turtle, twelve o’clock, twelve-thirty, two hearts, two o’clock, two-hump camel, two-thirty, umbrella, umbrella on ground, umbrella with rain drops, unamused face, unlocked, up arrow, up-down arrow, up-left arrow, up-right arrow, upside-down face, upwards button, vertical traffic light, vibration mode, victory hand, video camera, videocassette, violin, volleyball, vulcan salute, waffle, waning crescent moon, waning gibbous moon, wastebasket, watch, water buffalo, water closet, water wave, waxing crescent moon, waxing gibbous moon, weary cat, weary face, wedding, whale, wheel of dharma, wheelchair symbol, white cane, white circle, white exclamation mark, white flag, white flower, white heart, white large square, white medium square, white medium-small square, white question mark ornament, white small square, white square button, wind chime, wind face, window, winking face with tongue, woman dancing, woman’s boot, woman’s clothes, woman’s hat, woman’s sandal, women's room, wood, woozy face, worm, worried face, wrench, writing hand, x-ray, yarn, yellow circle, yellow heart, yellow square, yen banknote, zany face, zipper-mouth face.
+- Folded into an existing answer as an alias (137): man artist -> artist, man astronaut -> astronaut, man: bald -> person bald, man: beard -> person beard, man biking -> person biking, man: blond hair -> person blonde hair, man bouncing ball -> person bouncing ball, man bowing -> person bowing, man cartwheeling -> person cartwheeling, man climbing -> person climbing, man construction worker -> construction worker, man cook -> cook, man: curly hair -> person curly hair, man detective -> detective, man elf -> person elf, man facepalming -> person facepalming, man factory worker -> factory worker, man fairy -> person fairy, man farmer -> farmer, man feeding baby -> person feeding baby, man firefighter -> firefighter, man guard -> guard, man health worker -> health worker, man mechanic -> mechanic, man office worker -> office worker, woman construction worker -> construction worker, woman cook -> cook, woman: curly hair -> person curly hair, woman detective -> detective, woman elf -> person elf, woman facepalming -> person facepalming, woman factory worker -> factory worker, woman fairy -> person fairy, woman farmer -> farmer, woman feeding baby -> person feeding baby, woman firefighter -> firefighter, woman guard -> guard, woman health worker -> health worker, woman judge -> judge, woman mechanic -> mechanic, woman office worker -> office worker, woman technologist -> technologist 🧑‍💻, man frowning -> person frowning, man genie -> genie, man gesturing no -> person gesturing no, man gesturing OK -> person gesturing ok, man getting haircut -> person getting haircut, man getting massage -> person getting massage, man golfing -> person golfing, man in lotus position -> person in lotus position, man in manual wheelchair -> person in manual wheelchair, man in manual wheelchair facing right -> person in manual wheelchair, man in motorized wheelchair -> person in motorized wheelchair, man in motorized wheelchair facing right -> person in motorized wheelchair, man in steamy room -> person in steamy room, man in tuxedo -> person in tuxedo, man juggling -> person juggling, man kneeling -> person kneeling, man lifting weights -> person lifting weights, man mage -> mage, man mountain biking -> person mountain biking, man pilot -> pilot, man playing handball -> person playing handball, man playing water polo -> person playing water polo, man police officer -> police officer, man pouting -> person pouting, man raising hand -> person raising hand, man rowing boat -> person rowing boat, man running -> person running, man scientist -> scientist, man shrugging -> person shrugging, man singer -> singer, man standing -> person standing, man student -> student, man superhero -> superhero, men holding hands -> people holding hands, person in manual wheelchair facing right -> person in manual wheelchair, person in motorized wheelchair facing right -> person in motorized wheelchair, person kneeling facing right -> person kneeling, person: red hair -> adult, person running facing right -> person running, pregnant man -> pregnant person, pregnant woman -> pregnant person, prince -> person with crown, woman -> adult, woman and man holding hands -> people holding hands, woman frowning -> person frowning, woman genie -> genie, woman gesturing NO -> person gesturing no, woman gesturing OK -> person gesturing ok, woman getting haircut -> person getting haircut, woman getting massage -> person getting massage, woman golfing -> person golfing, woman in lotus position -> person in lotus position, woman in manual wheelchair -> person in manual wheelchair, woman in manual wheelchair facing right -> person in manual wheelchair, woman in motorized wheelchair -> person in motorized wheelchair, woman in motorized wheelchair facing right -> person in motorized wheelchair, woman in steamy room -> person in steamy room, woman in tuxedo -> person in tuxedo, woman juggling -> person juggling, woman kneeling -> person kneeling, woman kneeling facing right -> person kneeling, woman lifting weights -> person lifting weights, woman mage -> mage, woman mountain biking -> person mountain biking, woman pilot -> pilot, woman playing handball -> person playing handball, woman playing water polo -> person playing water polo, woman police officer -> police officer, woman pouting -> person pouting, woman raising hand -> person raising hand, woman rowing boat -> person rowing boat, woman running -> person running, woman scientist -> scientist, woman shrugging -> person shrugging, woman singer -> singer, woman standing -> person standing, woman student -> student, woman superhero -> superhero, woman supervillain -> supervillain, woman surfing -> person surfing, woman swimming -> person swimming, woman teacher -> teacher, woman tipping hand -> person tipping hand, woman vampire -> vampire, woman walking -> person walking, woman walking facing right -> person walking facing right, woman wearing turban -> person wearing turban, woman: white hair -> person: white hair, woman with veil -> person with veil, woman with white cane -> person with white cane, woman with white cane facing right -> person with white cane facing right, woman zombie -> zombie, women holding hands -> people holding hands, women with bunny ears -> people with bunny ears, women wrestling -> people wrestling.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/emoji.md: 0.
+- Left for you in the Inbox: 6 (5 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Pipeline report
 
-Generated 2026-12-06 19:20 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
+Generated 2026-12-25 10:30 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `approved`: approval is the owner's call.
+
+**INCOMPLETE RUN: stage aliases failed: /opt/homebrew/opt/python@3.15/bin/python3.15 timed out after 3600s**
 
 Needs a human look:
 - scripts/bank/plans/emoji.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -1011,25 +1071,26 @@ Needs a human look:
 | filter kept | PASS | pass A kept 910, pass B kept 926 of 1061 harvested lines |
 | obvious coverage | PASS | 53/53 obvious answers accepted; skipped: grinning face (its names match 2 different answers); loudly crying face (its names match 2 different answers); dog face (its names match 2 different answers); cat face (its names match 2 different answers); check mark button (its names match 2 different answers) |
 | head recall | PASS | head 15/17 well-known probe answers playable (88%, bar 80% for claude-sonnet-5-5); all depths 118/159 (74%); 0 Inbox-only, 41 added to the Inbox; misses: pleading face, saluting face, shaking face, face with bags under eyes, technologist, fingerprint, rightwards pushing hand, leafless tree, orca, root vegetable, video game, ringed planet ... (design/recall/emoji-probe.md) |
-| link coverage | WARN | 5/953 answers have an article (5 found now) (1%); score.py looks up the rest itself |
+| link coverage | WARN | 5/993 answers have an article (0 found now) (1%); score.py looks up the rest itself |
 | precision | PASS | 20/20 sampled answers are members (100%), 18/20 with acceptable tier |
-| answer count | PASS | 953 tiered answers (roadmap admission test: at least 40) |
-| overlap with existing categories | PASS | common-password: 217/953 (23%) already score there, e.g. fire, rocket, pizza, pile of poo, dagger |
+| answer count | PASS | 1706 tiered answers (roadmap admission test: at least 40) |
+| overlap with existing categories | PASS | common-password: 306/1706 (18%) already score there, e.g. fire, rocket, pizza, pile of poo, alien |
 | picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
+| source kinds the card promises | PASS | every promised kind has a source, or the card promises none |
 
 ### Tiers
 
 | tier | answers | unconfirmed (auto) |
 |---|---|---|
-| Off-by-one | 8 | 8 |
+| Off-by-one | 40 | 40 |
 | Works on my machine | 0 | 0 |
-| Null pointer exception | 193 | 193 |
-| Memory leak | 380 | 380 |
-| Race condition | 331 | 331 |
-| Heisenbug | 40 | 40 |
+| Null pointer exception | 515 | 515 |
+| Memory leak | 254 | 254 |
+| Race condition | 232 | 232 |
+| Heisenbug | 664 | 664 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 42.
+Inbox (never accepted in play): 6.
 
 Source gaps (report only, adopting a source is the owner's call): 41 listed answers the bank lacks; 19 proposed sources exist (design/source-audit/emoji.md).
 
@@ -1080,20 +1141,9 @@ Bit Flip:
 | compare | done | 0 |
 | escalate | done | 56 |
 | merge | done | 72 |
-| aliases | done | 152 |
+| aliases | failed | 9038 |
 | recall | done | 35 |
-| links | done | 1 |
+| links | pending |  |
 | precision | done | 9 |
-| search | done | 5 |
-| report | running |  |
-
-## Inbox triage
-
-scripts/bank/inbox-triage.py, newest last.
-
-### 2026-12-07 14:56 UTC (Sonnet; precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): splatter 🫟 (🫟 splatter is Unicode 16 (2024) emoji; I recall it, but with no source evidence I can't be certain, so rejected.); orca 🫍 (🫍 orca is Unicode 17 (2025) emoji; I recall it as real, but with no source evidence I'm unsure, and 🫍 glyph attribution is unverified.))
-
-- Accepted into their suggested tiers as (auto), no source names them (40): one o'clock, pleading face 🥺, saluting face 🫡, shaking face 🫨, face with bags under eyes 🫩, technologist 🧑‍💻, fingerprint 🫆, rightwards pushing hand 🫸, leafless tree 🪾, root vegetable 🫜, video game 🎮, ringed planet 🪐, world map 🗺️, playground slide 🛝, wheel 🛞, shovel 🪏, harp 🪉, trombone 🪊, radioactive ☢️, yin yang ☯️, wavy dash 〰️, transgender symbol ⚧️, pirate flag 🏴‍☠️, rainbow flag 🏳️‍🌈, flag: European Union, flag: United Nations, flag: Scotland, flag: Wales, flag: Antarctica, transgender flag, flag: Sark, flag: Åland Islands, flag: Bouvet Island, flag: Clipperton Island, flag: Diego Garcia, flag: Ascension Island, flag: Tristan da Cunha, flag: Ceuta & Melilla, flag: Canary Islands, flag: Svalbard & Jan Mayen.
-- Folded into an existing answer as an alias (0): none.
-- Rejected to design/inbox-rejected/emoji.md: 0.
-- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+| search | pending |  |
+| report | done | 0 |

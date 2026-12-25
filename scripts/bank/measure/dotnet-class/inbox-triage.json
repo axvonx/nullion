@@ -1,0 +1,965 @@
+{
+ "Activity": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Diagnostics.Activity, public BCL class."
+  }
+ ],
+ "ActivitySource": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Diagnostics.ActivitySource, public BCL class."
+  }
+ ],
+ "Aes": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Security.Cryptography.Aes, public abstract class."
+  }
+ ],
+ "AesGcm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Security.Cryptography.AesGcm, public BCL class."
+  }
+ ],
+ "ArrayList": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Collections.ArrayList, public BCL class."
+  }
+ ],
+ "Assembly": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Reflection.Assembly is a public abstract class."
+  }
+ ],
+ "AsyncTaskMethodBuilder": [
+  {
+   "first_why": "Real BCL type, but a compiler-support struct; scope admits well-known structs.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Real public BCL struct in System.Runtime.CompilerServices; obscurity is no reason to reject."
+  }
+ ],
+ "BigInteger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Numerics.BigInteger, well-known BCL struct."
+  }
+ ],
+ "BinaryExpression": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Linq.Expressions.BinaryExpression, public BCL class."
+  }
+ ],
+ "BitArray": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Collections.BitArray, public BCL class."
+  }
+ ],
+ "BlockingCollection": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Collections.Concurrent.BlockingCollection, public BCL class."
+  }
+ ],
+ "BrotliStream": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.IO.Compression.BrotliStream, public BCL class."
+  }
+ ],
+ "CallerMemberNameAttribute": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "BCL attribute class; attributes are in scope."
+  }
+ ],
+ "Channel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Threading.Channels.Channel, public BCL class."
+  }
+ ],
+ "Complex": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Numerics.Complex, known BCL struct."
+  }
+ ],
+ "ConcurrentBag": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Collections.Concurrent.ConcurrentBag, public BCL class."
+  }
+ ],
+ "ConcurrentQueue": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Collections.Concurrent.ConcurrentQueue, public BCL class."
+  }
+ ],
+ "ConcurrentStack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Collections.Concurrent.ConcurrentStack, public BCL class."
+  }
+ ],
+ "ConfiguredTaskAwaitable": [
+  {
+   "first_why": "Real but obscure awaiter struct; scope admits well-known structs.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Real public BCL struct returned by Task.ConfigureAwait; familiar to async developers."
+  }
+ ],
+ "ConstructorInfo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Reflection.ConstructorInfo, public abstract class."
+  }
+ ],
+ "CookieContainer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Net.CookieContainer, public BCL class."
+  }
+ ],
+ "CryptoStream": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Security.Cryptography.CryptoStream, public BCL class."
+  }
+ ],
+ "DataSet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Data.DataSet, public BCL class."
+  }
+ ],
+ "DataTable": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Data.DataTable, public BCL class."
+  }
+ ],
+ "DbConnection": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Data.Common.DbConnection, public abstract BCL class."
+  }
+ ],
+ "Debug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Diagnostics.Debug, public static class."
+  }
+ ],
+ "Debugger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Diagnostics.Debugger, public BCL class."
+  }
+ ],
+ "DefaultInterpolatedStringHandler": [
+  {
+   "first_why": "Real BCL ref struct, compiler-support; not clearly well-known.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Real public BCL ref struct behind C# 10 string interpolation; ref structs count."
+  }
+ ],
+ "DeflateStream": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.IO.Compression.DeflateStream, public BCL class."
+  }
+ ],
+ "Dns": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Net.Dns, public static class."
+  }
+ ],
+ "DynamicMethod": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Reflection.Emit.DynamicMethod, public BCL class."
+  }
+ ],
+ "ECDsa": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Security.Cryptography.ECDsa, public abstract class."
+  }
+ ],
+ "Enumerable": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Linq.Enumerable, public static class."
+  }
+ ],
+ "EventSource": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Diagnostics.Tracing.EventSource, public BCL class."
+  }
+ ],
+ "Expression": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Linq.Expressions.Expression, public abstract class."
+  }
+ ],
+ "ExpressionVisitor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Linq.Expressions.ExpressionVisitor, public abstract class."
+  }
+ ],
+ "FieldInfo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Reflection.FieldInfo, public abstract class."
+  }
+ ],
+ "FileSystemWatcher": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.IO.FileSystemWatcher, public BCL class."
+  }
+ ],
+ "GZipStream": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.IO.Compression.GZipStream, public BCL class."
+  }
+ ],
+ "HMACSHA256": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Security.Cryptography.HMACSHA256 is a public BCL class."
+  }
+ ],
+ "Hashtable": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Collections.Hashtable is a public BCL collection class."
+  }
+ ],
+ "HttpListener": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Net.HttpListener is a public BCL class."
+  }
+ ],
+ "ILGenerator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Reflection.Emit.ILGenerator is a public BCL class."
+  }
+ ],
+ "IPAddress": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Net.IPAddress is a public BCL class."
+  }
+ ],
+ "IPEndPoint": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Net.IPEndPoint is a public BCL class."
+  }
+ ],
+ "InternalsVisibleToAttribute": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "InternalsVisibleToAttribute is a BCL attribute class; attributes count."
+  }
+ ],
+ "JsonArray": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Text.Json.Nodes.JsonArray ships in the runtime."
+  }
+ ],
+ "JsonDocument": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Text.Json.JsonDocument is a public BCL class."
+  }
+ ],
+ "JsonElement": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Text.Json.JsonElement is a well-known BCL struct."
+  }
+ ],
+ "JsonNode": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Text.Json.Nodes.JsonNode is a public BCL class."
+  }
+ ],
+ "JsonObject": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Text.Json.Nodes.JsonObject is a public BCL class."
+  }
+ ],
+ "JsonPropertyNameAttribute": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "JsonPropertyNameAttribute is a BCL attribute class in System.Text.Json."
+  }
+ ],
+ "JsonSerializer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Text.Json.JsonSerializer is a public static BCL class."
+  }
+ ],
+ "JsonSerializerOptions": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Text.Json.JsonSerializerOptions is a public BCL class."
+  }
+ ],
+ "KeyedCollection": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Collections.ObjectModel.KeyedCollection is a public abstract BCL class."
+  }
+ ],
+ "LambdaExpression": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Linq.Expressions.LambdaExpression is a public BCL class."
+  }
+ ],
+ "MD5": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Security.Cryptography.MD5 is a public abstract BCL class."
+  }
+ ],
+ "Matrix4x4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Numerics.Matrix4x4 is a known BCL struct."
+  }
+ ],
+ "MemberInfo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Reflection.MemberInfo is a public abstract BCL class."
+  }
+ ],
+ "MethodCallExpression": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Linq.Expressions.MethodCallExpression is a public BCL class."
+  }
+ ],
+ "MethodImplAttribute": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "MethodImplAttribute is a BCL attribute class."
+  }
+ ],
+ "MethodInfo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Reflection.MethodInfo is a public BCL class."
+  }
+ ],
+ "NameValueCollection": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Collections.Specialized.NameValueCollection is a public BCL class."
+  }
+ ],
+ "NamedPipeClientStream": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.IO.Pipes.NamedPipeClientStream is a public BCL class."
+  }
+ ],
+ "NamedPipeServerStream": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.IO.Pipes.NamedPipeServerStream is a public BCL class."
+  }
+ ],
+ "NetworkCredential": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Net.NetworkCredential is a public BCL class."
+  }
+ ],
+ "ObservableCollection": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Collections.ObjectModel.ObservableCollection is BCL, not WPF-only."
+  }
+ ],
+ "ParallelEnumerable": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Linq.ParallelEnumerable is a public static BCL class."
+  }
+ ],
+ "ParameterExpression": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Linq.Expressions.ParameterExpression is a public BCL class."
+  }
+ ],
+ "ParameterInfo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Reflection.ParameterInfo is a public BCL class."
+  }
+ ],
+ "Partitioner": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Collections.Concurrent.Partitioner is a public BCL class."
+  }
+ ],
+ "Ping": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Net.NetworkInformation.Ping is a public BCL class."
+  }
+ ],
+ "PipeReader": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.IO.Pipelines.PipeReader, public abstract class in dotnet/runtime libraries."
+  }
+ ],
+ "Process": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Diagnostics.Process is a public BCL class."
+  }
+ ],
+ "ProcessStartInfo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Diagnostics.ProcessStartInfo is a public BCL class."
+  }
+ ],
+ "PropertyInfo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Reflection.PropertyInfo is a public BCL class."
+  }
+ ],
+ "Quaternion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Numerics.Quaternion is a known BCL struct."
+  }
+ ],
+ "Queryable": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Linq.Queryable is a public static BCL class."
+  }
+ ],
+ "RSA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Security.Cryptography.RSA is a public abstract BCL class."
+  }
+ ],
+ "RandomNumberGenerator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "System.Security.Cryptography.RandomNumberGenerator is a public BCL class."
+  }
+ ],
+ "ReadOnlyCollection": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Public class in System.Collections.ObjectModel."
+  }
+ ],
+ "Rfc2898DeriveBytes": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Public class in System.Security.Cryptography."
+  }
+ ],
+ "SHA256": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Public abstract class in System.Security.Cryptography."
+  }
+ ],
+ "SmtpClient": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Public class in System.Net.Mail."
+  }
+ ],
+ "SslStream": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Public class in System.Net.Security."
+  }
+ ],
+ "StackFrame": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Public class in System.Diagnostics."
+  }
+ ],
+ "StackTrace": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Public class in System.Diagnostics."
+  }
+ ],
+ "TaskAwaiter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Public BCL struct in System.Runtime.CompilerServices."
+  }
+ ],
+ "TypeBuilder": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Public class in System.Reflection.Emit."
+  }
+ ],
+ "Utf8JsonWriter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Public class in System.Text.Json, ships with runtime."
+  }
+ ],
+ "Vector2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Public struct in System.Numerics."
+  }
+ ],
+ "Vector3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Public struct in System.Numerics."
+  }
+ ],
+ "WebClient": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Public class in System.Net."
+  }
+ ],
+ "X509Certificate2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Distinct public class in System.Security.Cryptography.X509Certificates."
+  }
+ ],
+ "XAttribute": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Public class in System.Xml.Linq."
+  }
+ ],
+ "XDocument": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Public class in System.Xml.Linq."
+  }
+ ],
+ "XElement": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Public class in System.Xml.Linq."
+  }
+ ],
+ "XPathNavigator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Public abstract class in System.Xml.XPath."
+  }
+ ],
+ "XmlDocument": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Public class in System.Xml."
+  }
+ ],
+ "XmlNode": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Public abstract class in System.Xml."
+  }
+ ],
+ "XmlReader": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Public abstract class in System.Xml."
+  }
+ ],
+ "XmlSerializer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Public class in System.Xml.Serialization."
+  }
+ ],
+ "XmlWriter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Public abstract class in System.Xml."
+  }
+ ],
+ "XslCompiledTransform": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Public class in System.Xml.Xsl."
+  }
+ ],
+ "ZipArchive": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Public class in System.IO.Compression."
+  }
+ ],
+ "ZipFile": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Public static class in System.IO.Compression."
+  }
+ ]
+}

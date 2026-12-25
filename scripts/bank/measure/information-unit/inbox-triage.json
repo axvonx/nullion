@@ -1,0 +1,395 @@
+{
+ "XMMWORD": [
+  {
+   "first_why": "Assembler operand type; unit versus data type unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Real MASM 128-bit size keyword, same family as dword and qword."
+  }
+ ],
+ "YMMWORD": [
+  {
+   "first_why": "Assembler operand type; unit versus data type unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Real MASM 256-bit size keyword, same family as dword and qword."
+  }
+ ],
+ "ZMMWORD": [
+  {
+   "first_why": "Assembler 512-bit size keyword; scope unclear between architecture unit and data type.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Real MASM 512-bit size keyword, same family as dword and qword."
+  }
+ ],
+ "binit": [
+  {
+   "of": "bit",
+   "outcome": "aliased to bit",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Historical name for binary digit."
+  }
+ ],
+ "cbit": [
+  {
+   "of": "bit",
+   "outcome": "aliased to bit",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Classical bit is just the bit."
+  }
+ ],
+ "centiban": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Prefixed ban, a real information unit."
+  }
+ ],
+ "chawmp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Jargon unit of 16 or 18 bits."
+  }
+ ],
+ "cobit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Coherent bit, a quantum information theory unit."
+  }
+ ],
+ "crumb": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Established name for two bits."
+  }
+ ],
+ "decle": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Ten-bit unit on CP1600 systems."
+  }
+ ],
+ "double quadword": [
+  {
+   "of": "octaword",
+   "outcome": "aliased to octaword",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Another name for the 128-bit unit."
+  }
+ ],
+ "doublet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Named data unit, notably 16 bits in IEEE 1754."
+  }
+ ],
+ "dynner": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Jargon unit of 32 bits."
+  }
+ ],
+ "exaoctet": [
+  {
+   "of": "exabyte",
+   "outcome": "aliased to exabyte",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Octet-based name for exabyte."
+  }
+ ],
+ "gibioctet": [
+  {
+   "of": "gibibyte",
+   "outcome": "aliased to gibibyte",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Octet-based name for gibibyte."
+  }
+ ],
+ "gigaoctet": [
+  {
+   "of": "gigabyte",
+   "outcome": "aliased to gigabyte",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Octet-based name for gigabyte."
+  }
+ ],
+ "hexaword": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "DEC 256-bit architecture unit."
+  }
+ ],
+ "kibioctet": [
+  {
+   "of": "kibibyte",
+   "outcome": "aliased to kibibyte",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Octet-based name for kibibyte."
+  }
+ ],
+ "kilooctet": [
+  {
+   "of": "kilobyte",
+   "outcome": "aliased to kilobyte",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Octet-based name for kilobyte."
+  }
+ ],
+ "kiloword": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Prefixed word, used for memory sizes."
+  }
+ ],
+ "megaword": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Prefixed word, used for memory sizes."
+  }
+ ],
+ "millishannon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Prefixed shannon, counted separately."
+  }
+ ],
+ "mébioctet": [
+  {
+   "of": "mebibyte",
+   "outcome": "aliased to mebibyte",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "French octet name for mebibyte."
+  }
+ ],
+ "mégaoctet": [
+  {
+   "of": "megabyte",
+   "outcome": "aliased to megabyte",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "French octet name for megabyte."
+  }
+ ],
+ "nickel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Jargon unit of five bits."
+  }
+ ],
+ "octaword": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "128-bit architecture unit."
+  }
+ ],
+ "octlet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "IEEE term for a 64-bit unit."
+  }
+ ],
+ "oword": [
+  {
+   "of": "octaword",
+   "outcome": "aliased to octaword",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Short form of octaword, 128 bits."
+  }
+ ],
+ "paragraph": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "x86 unit of 16 bytes."
+  }
+ ],
+ "petaoctet": [
+  {
+   "of": "petabyte",
+   "outcome": "aliased to petabyte",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Octet-based name for petabyte."
+  }
+ ],
+ "quadlet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "IEEE term for a 32-bit unit."
+  }
+ ],
+ "ququart": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Four-level quantum information unit, like the qutrit."
+  }
+ ],
+ "rebit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Real-amplitude bit unit in quantum information theory."
+  }
+ ],
+ "septet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Seven-bit unit."
+  }
+ ],
+ "sextet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Six-bit unit."
+  }
+ ],
+ "tetrabyte": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Knuth's MMIX name for 32 bits."
+  }
+ ],
+ "tryte": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Ternary counterpart of the byte."
+  }
+ ],
+ "tydbit": [
+  {
+   "of": "crumb",
+   "outcome": "aliased to crumb",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Jargon synonym for two bits."
+  }
+ ],
+ "tébioctet": [
+  {
+   "of": "tebibyte",
+   "outcome": "aliased to tebibyte",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "French octet name for tebibyte."
+  }
+ ],
+ "téraoctet": [
+  {
+   "of": "terabyte",
+   "outcome": "aliased to terabyte",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "French octet name for terabyte."
+  }
+ ],
+ "wyde": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Knuth's MMIX name for 16 bits."
+  }
+ ]
+}

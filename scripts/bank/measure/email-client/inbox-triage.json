@@ -1,0 +1,545 @@
+{
+ "AL-Mail": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "AL-Mail is a Japanese Windows email client."
+  }
+ ],
+ "AT&T Mail": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "AT&T Mail was and is an email service."
+  }
+ ],
+ "AfterLogic WebMail": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Installable webmail software."
+  }
+ ],
+ "All-in-One": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "DEC's office suite, widely used for its email."
+  }
+ ],
+ "BT Email": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "BT's consumer email service."
+  }
+ ],
+ "BigPond": [
+  {
+   "first_why": "ISP brand; its email service is only one part.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Telstra's BigPond gave consumers bigpond.com mailboxes and webmail; widely named as an email provider."
+  }
+ ],
+ "Bigfoot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Bigfoot was a well-known lifetime email service."
+  }
+ ],
+ "CTemplar": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Encrypted email service, now closed."
+  }
+ ],
+ "CompuServe Mail": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "CompuServe's email service."
+  }
+ ],
+ "CounterMail": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Encrypted webmail service."
+  }
+ ],
+ "Cypht": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Open-source webmail client."
+  }
+ ],
+ "DaVinci eMail": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "DaVinci eMail was a LAN email client."
+  }
+ ],
+ "Datula": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Datula is a Japanese Windows mail client."
+  }
+ ],
+ "Daum Mail": [
+  {
+   "of": "Hanmail",
+   "outcome": "aliased to Hanmail",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "alias",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Daum Mail is the same service as Hanmail."
+  }
+ ],
+ "Dispatch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Dispatch was an iOS email client."
+  }
+ ],
+ "EarthLink": [
+  {
+   "first_why": "ISP brand; its email service is only one part.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "EarthLink offers consumer email and webmail at earthlink.net; commonly named as an email service."
+  }
+ ],
+ "Edmax": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Edmax is a Japanese email client."
+  }
+ ],
+ "Excite Mail": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Excite's consumer webmail service."
+  }
+ ],
+ "GEnie": [
+  {
+   "first_why": "General online service; mail was only one feature.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "reject",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "General online service known for forums and games; not named as an email service."
+  }
+ ],
+ "Hanmail": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Korean webmail service run by Daum."
+  }
+ ],
+ "Heirloom mailx": [
+  {
+   "of": "mailx",
+   "outcome": "aliased to mailx",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "alias",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Heirloom mailx is one implementation of mailx."
+  }
+ ],
+ "Laposte.net": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "La Poste's consumer webmail service."
+  }
+ ],
+ "Laurel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Xerox PARC mail client for the Alto."
+  }
+ ],
+ "Libero Mail": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Italian consumer email service."
+  }
+ ],
+ "MCI Mail": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Pioneering commercial email service."
+  }
+ ],
+ "MUSH": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "reject",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "the precision check: Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though."
+  }
+ ],
+ "Migadu": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Hosted email service."
+  }
+ ],
+ "Missive": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Collaborative email client."
+  }
+ ],
+ "Naver Mail": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Naver's webmail service."
+  }
+ ],
+ "NetAddress": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "USA.net's early webmail service."
+  }
+ ],
+ "NetEase Mail": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "NetEase's 163 and 126 webmail."
+  }
+ ],
+ "Nextcloud Mail": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Webmail client app for Nextcloud."
+  }
+ ],
+ "Notion Mail": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Notion's email client."
+  }
+ ],
+ "Notmuch (Emacs)": [
+  {
+   "of": "notmuch",
+   "outcome": "aliased to notmuch",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "alias",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Bracket names notmuch's own Emacs interface, shipped by the same project."
+  }
+ ],
+ "Onet Poczta": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Polish webmail service."
+  }
+ ],
+ "Open-Xchange": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Open-Xchange is groupware with a webmail client."
+  }
+ ],
+ "Orange Mail": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Orange's consumer webmail service."
+  }
+ ],
+ "PROFS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "IBM's office system, known for its email."
+  }
+ ],
+ "QQ Mail": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Tencent's webmail service."
+  }
+ ],
+ "QuickMail": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "CE Software's Mac email client."
+  }
+ ],
+ "Riseup": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Riseup provides hosted email and webmail to activists."
+  }
+ ],
+ "Runbox": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Norwegian hosted email service."
+  }
+ ],
+ "SNDMSG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Early TENEX mail-sending program, used for the first network email."
+  }
+ ],
+ "SOGo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Groupware with a browser mail client users install."
+  }
+ ],
+ "Seznam Email": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Seznam.cz's consumer webmail service, Email.cz."
+  }
+ ],
+ "Shortwave": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Email client built by former Google Inbox team members."
+  }
+ ],
+ "Shuriken": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "JustSystems' Japanese desktop email client."
+  }
+ ],
+ "Skiff Mail": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Encrypted email service, discontinued after Notion acquired Skiff."
+  }
+ ],
+ "StartMail": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Private hosted email service from the Startpage founders."
+  }
+ ],
+ "T-Online": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Deutsche Telekom brand with a widely used consumer email service."
+  }
+ ],
+ "Triage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Triage was an iPhone email client for sorting inboxes."
+  }
+ ],
+ "TypeApp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "TypeApp is a mobile and desktop email client."
+  }
+ ],
+ "UOL Mail": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Email service from Brazilian portal UOL."
+  }
+ ],
+ "VMSmail": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "The built-in mail utility of VMS, used to read and send."
+  }
+ ],
+ "Virgin Media Mail": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Virgin Media's consumer email service for broadband customers."
+  }
+ ],
+ "Web.de": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Major German consumer webmail service."
+  }
+ ],
+ "Xfinity Email": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Comcast's consumer email service with webmail."
+  }
+ ],
+ "iName": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "1990s consumer email service offering vanity domain addresses."
+  }
+ ],
+ "mailbox.org": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "German hosted email service."
+  }
+ ]
+}

@@ -135,3 +135,15 @@ Bit Flip:
 | precision | done | 7 |
 | search | done | 1 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-25 07:36 UTC (Sonnet; its 0 unsure to Opus, which answered 0; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (25): Android 2.3.7 -> Gingerbread, Android 4.0.4 -> Ice Cream Sandwich, Android 4.1.2 -> Jelly Bean, Android 4.2.2 -> Jelly Bean, Android 4.4.2 -> KitKat, Android 4.4.4 -> KitKat, Android 4.4W -> KitKat, Android 5.0.2 -> Lollipop, Android 5.1.1 -> Lollipop, Android 6.0.1 -> Marshmallow, Android 7.1.2 -> Nougat, Android L -> Lollipop, Android M -> Marshmallow, Android N -> Nougat, Android O -> Oreo, Android Q -> Quince Tart, Android R -> Red Velvet Cake, Android T -> Tiramisu, Gingerbread MR1 -> Gingerbread, Ice Cream Sandwich MR1 -> Ice Cream Sandwich, Key Lime Pie -> KitKat, KitKat Watch -> KitKat, Lemon Meringue Pie -> Lollipop, Macadamia Nut Cookie -> Marshmallow, New York Cheesecake -> Nougat.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/android-version.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

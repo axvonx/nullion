@@ -1,10 +1,1202 @@
 {
+ "Antifuse": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Antifuse",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "BNC connector": [
+  {
+   "source": "wiki:Category:RF connectors",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:BNC connector",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called BNC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Ballistic collection transistor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Ballistic collection transistor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Ballistic deflection transistor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Ballistic deflection transistor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Bifacial solar cell": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Bifacial solar cells",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "BioFET": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "BioFET",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Charactron": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Charactron",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Chua's diode": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Chua's diode",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Computron tube": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Computron tube",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Crystal filter": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Crystal_oscillator",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Crystal filter",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called quartz filter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DNA field-effect transistor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "DNA field-effect transistor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Dielectric resonator": [
+  {
+   "source": "wiki:Category:Radio electronics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Dielectric resonator",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Directional coupler": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Dye-sensitized solar cell": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Dye-sensitized solar cell",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "EOSFET": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "EOSFET",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Electret microphone": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Microphone",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called electret condenser microphone, electret mic",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Fast-recovery diode": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Fast diode",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "FeFET": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Fe FET",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Four-terminal resistor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "4-terminal resistors",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Fourteen-segment display": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 14-segment display, starburst display",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Gas discharge tube": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Surge_protector",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called GDT, gas discharge arrester, gas tube arrester",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Gas-filled tubes",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "Geiger-Müller tube": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Heterojunction solar cell": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Heterojunction solar cell",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Heterostructure barrier varactor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Heterostructure barrier varactor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Heterostructure-emitter bipolar transistor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Heterostructure-emitter bipolar transistor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Hole accumulation diode": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Hole accumulation diode",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "IC socket": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DIP socket, chip socket",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ITFET": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "ITFET",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Iconoscope": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Iconoscope",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Incandescent lamp": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called light bulb, pilot lamp",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Infrared LED": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called IR LED",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Interband cascade laser": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Interband cascade laser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Iron-hydrogen resistor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Iron-hydrogen resistor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Isolator": [
+  {
+   "source": "wiki:Category:Microwave technology",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called RF isolator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Josephson diode": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Josephson diode",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Junctionless nanowire transistor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Junctionless nanowire transistor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "LED bar graph": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LED bargraph, bar graph display",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Light-emitting capacitor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Light emitting capacitor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Light-emitting transistor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Light-emitting transistor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Lr-diode": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Lr-diode",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "MEMS microphone": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Microphone",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MEMS mic, silicon microphone",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "MEMS oscillator": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called microelectromechanical oscillator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "MOS composite static induction thyristor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "MOS composite static induction thyristor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "MOSFET": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "MOS transistors",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Memtransistor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Memtransistor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Metal film resistor": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Resistor",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called metal film",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Metal-oxide varistor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Metal-oxide varistor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Metal–insulator–metal diode": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Metal–insulator–metal diode",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Micropup": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Micropup",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Multi-gate field-effect transistor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Multi-gate field-effect transistor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Multi-junction solar cell": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Multi-junction solar cell",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "NMOS transistor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Depletion-load NMOS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "NMOS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "NOMFET": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "NOMFET",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Nanoscale vacuum-channel transistor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Nanoscale vacuum-channel transistor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Native transistor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Native transistor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Neutron tube": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Neutron tube",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "OCXO": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Crystal_oscillator",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called oven-controlled crystal oscillator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Organic FET": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Organic FET",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Organic electrochemical transistor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Organic electrochemical transistor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Oxide thin-film transistor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Oxide thin-film transistor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "PMOS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "PMOS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Paper capacitor": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Capacitor_types",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PIO capacitor, paper-in-oil capacitor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Phosphorescent organic light-emitting diode": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Phosphorescent organic light-emitting diode",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Photodarlington": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called photo-Darlington, photodarlington transistor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Photoelectrochemical cell": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Photoelectrochemical cell",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Photointerrupter": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called optical interrupter, opto interrupter, photo interrupter, slotted optical switch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Piezoelectric speaker": [
+  {
+   "source": "wiki:Category:Loudspeakers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called piezo speaker",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Piezoelectric transducer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called piezo transducer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Pin header": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Electrical_connector",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Electrical connectors",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Pin header",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called header, header pins, male header",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Planar Hall sensor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Planar Hall sensor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Plasmonic solar cell": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Plasmonic solar cell",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Polypropylene capacitor": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Capacitor_types",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PP capacitor, polypropylene film capacitor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Power divider": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Wilkinson power divider, splitter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Pulse transformer": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Transformer_types",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called gate drive transformer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "QFET": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "QFET",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Quantum cascade detector": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Quantum cascade detector",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Quantum dot laser": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Quantum dot laser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Quantum dot solar cell": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Quantum dot solar cell",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Quantum well infrared photodetector": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Quantum well infrared photodetector",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Quantum-cascade laser": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Quantum-cascade laser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Resistor network": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Resistor",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SIP resistor, resistor array",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Resonant-cavity-enhanced photodetector": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Resonant-cavity-enhanced photo detector",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "SAW filter": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Surface_acoustic_wave",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called surface acoustic wave filter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SMA connector": [
+  {
+   "source": "wiki:SMA connector",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SMA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SQUID": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "SQUID",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Schottky junction solar cell": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Schottky junction solar cell",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Seven-segment display": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called 7 segment display, 7-segment display",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Silicon-controlled switch": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Silicon-controlled switch",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Sixteen-segment display": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 16-segment display",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Slow-blow fuse": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Fuse_(electrical)",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called slo-blo fuse, time-delay fuse",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Spin transistor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Spin transistor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Spin valve": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Spin valve",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Storage tube": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Storage tube",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Surge arrester": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Surge_protector",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called lightning arrester",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Sutton tube": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Sutton tube",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Synaptic transistor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Synaptic transistor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "TCXO": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Crystal_oscillator",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called temperature-compensated crystal oscillator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Terminal block": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Electrical_connector",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called screw terminal, terminal strip",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Thick film resistor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called thick-film resistor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Thin-film diode": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Thin-film diode",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Toroidal inductor": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Inductor",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called toroid, toroidal coil",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Trochotron": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Trochotron",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Tunnel field-effect transistor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Tunnel field-effect transistor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "UMOSFET": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "UMOS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "VCXO": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Crystal_oscillator",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called voltage-controlled crystal oscillator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Vacuum fluorescent display": [
+  {
+   "source": "wiki:Category:Display technology",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Vacuum fluorescent display",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called VFD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Variometer": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Inductor",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Transformer_types",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Variometer",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called variable inductor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Vertical-cavity surface-emitting laser (VCSEL)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Vertical-cavity surface-emitting laser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Video camera tube": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Video camera tube",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Vircator": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Vircator",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Water resistor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Water resistor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Wirewound resistor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called wire wound resistor, wire-wound resistor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "X-ray tube": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "X-ray tube",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "YIG filter": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called YIG sphere",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ZIF socket": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called zero insertion force socket",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Zero-ohm resistor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "zero-ohm links",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "attenuator": [
+  {
+   "source": "wiki:Category:Microwave technology",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called RF attenuator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "banana connector": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Electrical_connector",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Electrical connectors",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Banana connector",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called banana jack, banana plug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "barrel jack": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Electrical_connector",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DC barrel connector, coaxial power connector",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "blade fuse": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ATO fuse, automotive fuse",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "bleeder resistor": [
@@ -21,6 +1213,84 @@
    "under": "Wikipedia Category:Electrical components (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "carbon composition resistor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called carbon comp resistor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "carbon film resistor": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Resistor",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called carbon film",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ceramic filter": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called piezoelectric ceramic filter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "circulator": [
+  {
+   "source": "wiki:Category:Microwave technology",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Circulator",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called RF circulator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "common-mode choke": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Transformer_types",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CMC, common mode choke",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "condenser microphone": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Microphone",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called capacitor microphone, condenser mic",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "crossatron": [
@@ -71,6 +1341,22 @@
    "when": "2026-12-06"
   }
  ],
+ "digital potentiometer": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Potentiometer digital",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "ggNMOS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "ggNMOS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "neutristor": [
   {
    "source": "batch-00.txt line 555",
@@ -96,6 +1382,12 @@
    "under": "Wikipedia Category:Transistor types (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Pentode transistor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "piezoelectric accelerometer": [
@@ -144,6 +1436,36 @@
    "under": "Wikipedia Category:Electrical components (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "Pull-up resistor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "p–n diode": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "p–n diode",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "resistor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "An array of axial-lead resistors",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "shunt resistor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "ammeter shunt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "stretch sensor": [

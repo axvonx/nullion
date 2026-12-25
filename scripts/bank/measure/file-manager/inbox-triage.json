@@ -1,0 +1,398 @@
+{
+ "1dir": [
+  {
+   "first_why": "Cannot confirm a file manager by this name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "Real DOS shell and file manager by Bourbaki, also sold as 1DIR+."
+  }
+ ],
+ "3DShell": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "Homebrew file manager for Nintendo 3DS."
+  }
+ ],
+ "CRAX Commander": [
+  {
+   "first_why": "Cannot confirm this program.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "Real dual-pane file manager for macOS."
+  }
+ ],
+ "Cloud Commander": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "Web-based dual-pane file manager."
+  }
+ ],
+ "Directory Opus Magellan": [
+  {
+   "of": "Directory Opus",
+   "outcome": "aliased to Directory Opus",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "Version of Directory Opus."
+  }
+ ],
+ "Documents by Readdle": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "Mobile file manager app by Readdle."
+  }
+ ],
+ "FE File Explorer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "Mobile file manager app."
+  }
+ ],
+ "File Browser": [
+  {
+   "first_why": "Real web project, but the name is a generic phrase.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "Scope names \"file browser\" as a generic phrase; players would type it generically."
+  }
+ ],
+ "File Commander": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "MobiSystems file manager."
+  }
+ ],
+ "FileGator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "Web-based file manager."
+  }
+ ],
+ "FilePilot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "Windows file manager."
+  }
+ ],
+ "Filer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "Name of the RISC OS and AmigaOS file managers."
+  }
+ ],
+ "Filestash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "Web-based file manager."
+  }
+ ],
+ "Filza": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "iOS file manager."
+  }
+ ],
+ "GEM Desktop": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "GEM's desktop shell manages files and folders."
+  }
+ ],
+ "GNOME Midnight Commander": [
+  {
+   "of": "Midnight Commander",
+   "outcome": "aliased to Midnight Commander",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "GNOME graphical variant of Midnight Commander."
+  }
+ ],
+ "GodMode9": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "Nintendo 3DS file browser."
+  }
+ ],
+ "KFM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "KDE's original file manager."
+  }
+ ],
+ "KodExplorer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "Web-based file manager."
+  }
+ ],
+ "Multi Commander": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "Windows dual-pane file manager."
+  }
+ ],
+ "NX-Shell": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "Nintendo Switch file manager."
+  }
+ ],
+ "Norton Navigator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "Symantec's Windows 95 file management program."
+  }
+ ],
+ "QSpace": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "macOS multi-pane file manager."
+  }
+ ],
+ "RISC OS Filer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "RISC OS's built-in file manager."
+  }
+ ],
+ "SID": [
+  {
+   "first_why": "Ambiguous name; cannot confirm the file manager.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "Real Amiga directory utility by Timm Martin, used for managing files."
+  }
+ ],
+ "Tablacus Explorer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "Windows tabbed file manager."
+  }
+ ],
+ "Tiny File Manager": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "Single-file PHP web file manager."
+  }
+ ],
+ "Tracker": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "BeOS and Haiku file manager."
+  }
+ ],
+ "VitaShell": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "PS Vita file manager."
+  }
+ ],
+ "WiiXplorer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "Wii homebrew file manager."
+  }
+ ],
+ "Workbench": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "Amiga's graphical desktop file manager."
+  }
+ ],
+ "dtfile": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "CDE's file manager."
+  }
+ ],
+ "eXtplorer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "Web-based PHP file manager."
+  }
+ ],
+ "elFinder": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "Web-based file manager."
+  }
+ ],
+ "far2l": [
+  {
+   "of": "Far Manager",
+   "outcome": "aliased to Far Manager",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "Linux and macOS port of Far Manager."
+  }
+ ],
+ "felix": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "Rust terminal file manager."
+  }
+ ],
+ "fman": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "Cross-platform dual-pane file manager."
+  }
+ ],
+ "hunter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "Rust terminal file manager."
+  }
+ ],
+ "multiMAN": [
+  {
+   "first_why": "PS3 backup manager with file management; main job unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "PS3 game backup manager and launcher; file management is a secondary feature."
+  }
+ ],
+ "superfile": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "Terminal file manager."
+  }
+ ],
+ "uLaunchELF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "PlayStation 2 homebrew file manager and ELF launcher with full file operations."
+  }
+ ],
+ "walk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "antonmedv's terminal file manager, formerly named llama."
+  }
+ ]
+}

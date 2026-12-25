@@ -1,0 +1,639 @@
+{
+ "Adidas miCoach": [
+  {
+   "first_why": "Mainly a training platform, though it branded some wearables.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Adidas miCoach branded wearables, including the miCoach Smart Run watch and Fit Smart band."
+  }
+ ],
+ "Amazfit Helio": [
+  {
+   "of": "Amazfit",
+   "outcome": "aliased to Amazfit",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Helio is an Amazfit sub-line."
+  }
+ ],
+ "Amiigo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Amiigo fitness-tracking wristband."
+  }
+ ],
+ "Angel Watch": [
+  {
+   "first_why": "Cannot confirm this wearable.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Possibly a children's or senior's GPS watch; no source confirms it."
+  }
+ ],
+ "Atlas Wristband": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Atlas Wearables' exercise-tracking wristband."
+  }
+ ],
+ "Bellabeat Leaf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Bellabeat's wearable tracker line."
+  }
+ ],
+ "Breitling Exospace": [
+  {
+   "first_why": "Possibly a single connected model (B55) rather than a line.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Breitling's connected watch line, launched with the Exospace B55."
+  }
+ ],
+ "Bryton": [
+  {
+   "first_why": "Primarily bike computers; its watch line is marginal.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Bryton sold Cardio and Amis GPS sports watches; brand doubles as line."
+  }
+ ],
+ "Bushnell iON": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Bushnell's golf GPS watch line."
+  }
+ ],
+ "COSMO JrTrack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "COSMO's children's smartwatch line."
+  }
+ ],
+ "Casio Pro Trek": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Casio outdoor sensor watch line, including Pro Trek Smart smartwatches."
+  }
+ ],
+ "Cressi Leonardo": [
+  {
+   "first_why": "Wrist dive computer, but arguably a single model.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Real Cressi wrist dive computer; wrist computers are in scope."
+  }
+ ],
+ "DSTIKE Deauther Watch": [
+  {
+   "first_why": "Single hobbyist hacking gadget; line status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Real open-hardware ESP8266 hacking watch sold in several versions; hobbyist watches count."
+  }
+ ],
+ "Diesel On": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Diesel's smartwatch line."
+  }
+ ],
+ "Epson RC-20": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Historical Seiko Epson wrist computer."
+  }
+ ],
+ "Fastrack Reflex": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Fastrack's fitness band and smartwatch line."
+  }
+ ],
+ "Fire-Boltt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Indian smartwatch brand."
+  }
+ ],
+ "Fitbug Orb": [
+  {
+   "first_why": "Orb is one Fitbug model; brand may be the answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Real wearable fitness tracker from Fitbug, named product."
+  }
+ ],
+ "Frédérique Constant Horological Smartwatch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Frederique Constant's hybrid smartwatch line."
+  }
+ ],
+ "Gabb Watch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Gabb's children's smartwatch line."
+  }
+ ],
+ "GizmoWatch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Verizon's children's smartwatch line."
+  }
+ ],
+ "GolfBuddy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Golf brand with GPS watches."
+  }
+ ],
+ "GoodWatch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Travis Goodspeed's open-hardware watch."
+  }
+ ],
+ "HP-01": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Historical HP calculator wrist computer."
+  }
+ ],
+ "Healbe GoBe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Healbe's GoBe wearable tracker line."
+  }
+ ],
+ "Heinrichs Weikamp OSTC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Heinrichs Weikamp wrist dive computer line."
+  }
+ ],
+ "Hexiwear": [
+  {
+   "first_why": "Wearable development kit; unclear whether it counts as a watch line.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Real open-hardware wrist-worn smartwatch-style device by MikroElektronika; hobbyist watches are in scope."
+  }
+ ],
+ "Honor Band": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Honor's fitness band line."
+  }
+ ],
+ "Hublot Big Bang e": [
+  {
+   "first_why": "A connected model within Hublot's Big Bang watches.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Hublot's Wear OS smartwatch line, with several generations and editions."
+  }
+ ],
+ "Izzo Swami": [
+  {
+   "first_why": "Golf GPS mostly clip-on or handheld, not worn.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Izzo Swami is a handheld golf GPS line, not worn."
+  }
+ ],
+ "KOSPET": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Smartwatch brand."
+  }
+ ],
+ "Kieslect": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Smartwatch brand."
+  }
+ ],
+ "LEMFO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Smartwatch brand."
+  }
+ ],
+ "Louis Vuitton Tambour Horizon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Louis Vuitton's connected watch line."
+  }
+ ],
+ "Magellan Echo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Magellan's Echo sports smartwatch line."
+  }
+ ],
+ "Mares Puck": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Mares Puck wrist dive computer series."
+  }
+ ],
+ "Mibro": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Smartwatch brand."
+  }
+ ],
+ "Michael Kors Access": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Michael Kors smartwatch line."
+  }
+ ],
+ "Mio": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Mio Global heart-rate watches and activity bands."
+  }
+ ],
+ "Movado Connect": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Movado's named smartwatch line."
+  }
+ ],
+ "Noise ColorFit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Noise's established smartwatch line."
+  }
+ ],
+ "Oceanic Geo": [
+  {
+   "first_why": "Wrist dive computer; unclear whether dive computers or this model family count.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Oceanic wrist dive computer line with several generations."
+  }
+ ],
+ "Ratio iX3M": [
+  {
+   "first_why": "Ratio dive computer line; dive computers not settled by scope.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Ratio wrist dive computer line with multiple models."
+  }
+ ],
+ "Redmi Watch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Xiaomi's Redmi-branded smartwatch line."
+  }
+ ],
+ "Scubapro Galileo": [
+  {
+   "first_why": "Scubapro dive computer family; dive computers not settled by scope.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Scubapro/Uwatec wrist dive computer family with several models."
+  }
+ ],
+ "Seiko MessageWatch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Seiko's wrist pager watch line, a historical wrist computer."
+  }
+ ],
+ "Seiko RC-1000": [
+  {
+   "first_why": "Historical wrist terminal, but looks like a single model.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Seiko's historical Wrist Terminal, a genuine 1980s wrist computer."
+  }
+ ],
+ "Sensor Watch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Oddly Specific Objects' open-hardware smart board and watch."
+  }
+ ],
+ "Shearwater Perdix": [
+  {
+   "first_why": "Shearwater dive computer model; may count as individual model.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Shearwater wrist dive computer line, including Perdix AI and Perdix 2."
+  }
+ ],
+ "Shearwater Teric": [
+  {
+   "first_why": "Shearwater dive watch model; may count as individual model.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Shearwater's watch-style wrist dive computer, a distinct named product line."
+  }
+ ],
+ "Shot Scope": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Brand of golf GPS watches and trackers."
+  }
+ ],
+ "Sony Ericsson LiveView": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Sony Ericsson's wearable companion watch display."
+  }
+ ],
+ "Spacetalk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Australian kids' smartwatch line."
+  }
+ ],
+ "TickTalk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Kids' smartwatch line."
+  }
+ ],
+ "Tissot T-Touch Connect": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Tissot's connected smartwatch line."
+  }
+ ],
+ "Titan Smart": [
+  {
+   "first_why": "Titan sells smartwatches, but this line name is uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Titan's own smartwatch line, sold as Titan Smart and Smart Pro."
+  }
+ ],
+ "Tobi Robot Smartwatch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Little Tikes' kids smartwatch line."
+  }
+ ],
+ "VTech KidiZoom Smartwatch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "VTech's kids smartwatch line."
+  }
+ ],
+ "Voice Caddie": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Golf GPS watch brand."
+  }
+ ],
+ "Xplora": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Norwegian kids' smartwatch brand."
+  }
+ ],
+ "ZSWatch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Open-hardware Zephyr-based smartwatch."
+  }
+ ],
+ "Zeblaze": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "Smartwatch brand."
+  }
+ ],
+ "boAt Storm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "boAt's named smartwatch line."
+  }
+ ],
+ "boAt Wave": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "boAt's named smartwatch line."
+  }
+ ],
+ "imoo Watch Phone": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:30 UTC",
+   "why": "imoo's children's smartwatch line."
+  }
+ ]
+}

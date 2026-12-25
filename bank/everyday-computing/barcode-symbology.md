@@ -4,18 +4,20 @@ id: barcode-symbology · domain: everyday-computing · status: approved
 
 ## Off-by-one
 - UPC | Universal Product Code | UPC-A | UPC-E | upcean (auto)
-- QR Code | Micro QR | MicroQrCode | rMQR | Rectangular Micro QR Code | SPARQCode | rMQR Code | QR | Quick Response code | QR Model 2 | QR Model 1 (auto)
+- QR Code | Micro QR | MicroQrCode | rMQR | Rectangular Micro QR Code | SPARQCode | rMQR Code | QR | Quick Response code | QR Model 2 | QR Model 1 | FrameQR | SQRC | iQR Code | tQR (auto)
 
 ## Null pointer exception
 - Data Matrix | dmatrix | Semacode | ECC200 | Data Matrix code (auto)
 - EAN-13 | EAN | International Article Number | EAN-8 | EAN-2 | EAN-5 | JAN | EAN13Reader | European Article Number | Bookland | ISBN barcode (auto)
 - Code 128 | GS1-128 | Code 128A | Code 128B | Code 128C (auto)
-- Code 39 | Code 3 of 9 | Code 39 Extended | LOGMARS | Code39Reader | Code3Of9Extended | Extended Code 39 (auto)
+- Code 39 | Code 3 of 9 | Code 39 Extended | LOGMARS | Code39Reader | Code3Of9Extended | Extended Code 39 | Trioptic Code 39 (auto)
+- ARTag (auto)
 
 ## Memory leak
 - PDF417 | MicroPDF417 | Portable Data File 417 | Compact PDF417 (auto)
 - Aztec Code | Aztec | Aztec Rune | Aztec barcode | Aztec Runes (auto)
 - Code 49 (auto)
+- ArUco (auto)
 
 ## Race condition
 - High Capacity Color Barcode | HCCB | Microsoft Tag (auto)
@@ -32,7 +34,7 @@ id: barcode-symbology · domain: everyday-computing · status: approved
 - Channel Code | channel (auto)
 - DX film edge barcode | dxfilmedge | DX edge code (auto)
 - Cauzin Softstrip | Softstrip (auto)
-- ShotCode (auto)
+- ShotCode | SpotCode (auto)
 - CyberCode (auto)
 - PostBar | PostBar Canada Post (auto)
 - IATA 2 of 5 | IATA Code (auto)
@@ -70,13 +72,42 @@ id: barcode-symbology · domain: everyday-computing · status: approved
 - Trioptic Code (auto)
 - SuperCode (auto)
 - VeriCode | Veritec VeriCode (auto)
-- Deutsche Post Leitcode (auto)
-- Deutsche Post Identcode (auto)
+- Deutsche Post Leitcode | Leitcode (auto)
+- Deutsche Post Identcode | Identcode (auto)
 - CPC Binary (auto)
+- Intacta Code (auto)
+- Bokode (auto)
+- CP Code (auto)
+- Chinese 2 of 5 (auto)
+- Compact Matrix Code (auto)
+- CrontoSign (auto)
+- DataStrip Code | DataStrip (auto)
+- Delta Distance A (auto)
+- Flattermarken (auto)
+- HCC2D (auto)
+- Philips Dot Code (auto)
+- RUNE-Tag (auto)
+- STag (auto)
+- Snowflake Code (auto)
+- TopoTag (auto)
+- VOICEYE (auto)
+- AprilTag (auto)
+- ArrayTag (auto)
+- BeeTagg (auto)
+- Bull's-eye barcode | Bull's-eye code (auto)
+- Chameleon Code (auto)
+- ColorCode (auto)
+- EZcode (auto)
+- Korean 3 of 5 (auto)
+- NEC 2 of 5 | COOP 2 of 5 (auto)
+- PM-code (auto)
+- PaperByte (auto)
+- PosiCode (auto)
+- mCode (auto)
 
 ## Bit Flip
 - KarTrak ACI
   note: US railroads put its coloured stripes on railcars from 1967, then abandoned the system in the late 1970s, defeated largely by dirt.
 
 ## Inbox
-- Intacta Code (suggested: heisenbug)
+- Nixdorf Code (suggested: race)

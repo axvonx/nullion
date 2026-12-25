@@ -122,10 +122,12 @@ id: go-stdlib-package · domain: languages-tools · status: approved
 - debug/macho | macho (auto)
 - hash/adler32 | adler32 (auto)
 - index/suffixarray | suffixarray (auto)
+- net/http/cookiejar | cookiejar (auto)
 
 ## Race condition
 - encoding/ascii85 | ascii85 (auto)
 - crypto/hkdf | hkdf (auto)
+- net/http/httptrace | httptrace (auto)
 
 ## Heisenbug
 - go/build/constraint | constraint (auto)
@@ -177,6 +179,14 @@ id: go-stdlib-package · domain: languages-tools · status: approved
 - text/tabwriter | tabwriter (auto)
 - image/color/palette (auto)
 - time/tzdata (auto)
+- crypto/mlkem/mlkemtest (auto)
+- debug/plan9obj (auto)
+- mime/quotedprintable (auto)
+- testing/cryptotest (auto)
+- debug/buildinfo | buildinfo (auto)
+- go/doc/comment (auto)
+- math/bits (auto)
+- syscall/js (auto)
 
 ## Bit Flip
 - compress/lzw | lzw

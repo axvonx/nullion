@@ -1,0 +1,604 @@
+{
+ "Acoustics@home": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "BOINC project for acoustics research."
+  }
+ ],
+ "Africa Rainfall Project": [
+  {
+   "first_why": "World Community Grid subproject; scope excludes individual apps.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Named World Community Grid research project run on donated compute, not merely an app."
+  }
+ ],
+ "AndrOINC": [
+  {
+   "of": "BOINC",
+   "outcome": "aliased to BOINC",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Unofficial Android port of the BOINC client."
+  }
+ ],
+ "AstroPulse": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Individual SETI@home application, which scope excludes."
+  }
+ ],
+ "BBC Climate Change Experiment": [
+  {
+   "of": "Climateprediction.net",
+   "outcome": "aliased to Climateprediction.net",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "BBC-branded run of Climateprediction.net."
+  }
+ ],
+ "BOID": [
+  {
+   "first_why": "Token-reward platform layered on BOINC; unclear whether it counts separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Token-reward layer over BOINC; scope allows only Gridcoin as a linked entry."
+  }
+ ],
+ "BOINC Central": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "BOINC project run by the BOINC team for scientists."
+  }
+ ],
+ "BitBOINC": [
+  {
+   "first_why": "Listed on Wikipedia, but I can't confirm what it was.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Listed on Wikipedia, but may be a BOINC reward scheme rather than a project."
+  }
+ ],
+ "ChessBrain": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Distributed chess computing project using volunteers' machines."
+  }
+ ],
+ "Cleanmobility.now": [
+  {
+   "first_why": "Cannot confirm it used donated volunteer compute.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "BOINC project, listed among Wikipedia's distributed computing projects."
+  }
+ ],
+ "Conjectures 'R Us": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Volunteer prime search proving Sierpiński and Riesel conjectures."
+  }
+ ],
+ "Constellation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "BOINC project for aerospace simulations."
+  }
+ ],
+ "D2OL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standalone volunteer drug-design computing project."
+  }
+ ],
+ "DESCHALL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Volunteer effort that brute-forced a DES challenge key."
+  }
+ ],
+ "Décrypthon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "French grid project that used volunteers' spare computing power."
+  }
+ ],
+ "ECMNET": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Volunteer network for elliptic curve factorization."
+  }
+ ],
+ "ElevenSmooth": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Volunteer project factoring a large Mersenne number."
+  }
+ ],
+ "Entropia": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Early volunteer computing network that hosted FightAIDS@Home."
+  }
+ ],
+ "Fox01": [
+  {
+   "first_why": "Cannot confirm what Fox01 is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Appears to be FOXO1, a protein target, not a project."
+  }
+ ],
+ "GPU to 72": [
+  {
+   "first_why": "GPU factoring coordinator for GIMPS; separate status debatable.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Named project coordinating volunteers' GPU trial factoring for Mersenne candidates."
+  }
+ ],
+ "Generalized Fermat Prime Search": [
+  {
+   "first_why": "May be a search within PrimeGrid or a standalone project.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Named volunteer prime search, originally run by Yves Gallot, later through PrimeGrid."
+  }
+ ],
+ "Goldbach's Conjecture": [
+  {
+   "first_why": "Possibly a BOINC project, but name may just mean the conjecture.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "BOINC project testing the conjecture; listed among distributed computing projects."
+  }
+ ],
+ "Golem@home": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Volunteer computing project for spin-glass physics calculations."
+  }
+ ],
+ "HTC Power To Give": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Android app donating phone processing power to research."
+  }
+ ],
+ "Help Fight Childhood Cancer": [
+  {
+   "first_why": "World Community Grid research subproject; may count as an individual app.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Named World Community Grid research project run on donated compute."
+  }
+ ],
+ "Influenza Antiviral Drug Search": [
+  {
+   "first_why": "World Community Grid research subproject; may count as an individual app.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Named World Community Grid research project with its own Wikipedia article."
+  }
+ ],
+ "Intel Philanthropic Peer-to-Peer Program": [
+  {
+   "first_why": "Corporate sponsorship program promoting projects, not clearly a project.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Program where volunteers donated idle PC time to medical research, including cancer."
+  }
+ ],
+ "KataGo distributed training": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Scope excludes AI volunteer-compute efforts."
+  }
+ ],
+ "Kryptos@Home": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "BOINC project attacking the Kryptos cipher."
+  }
+ ],
+ "LODA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "BOINC project mining programs for integer sequences."
+  }
+ ],
+ "Leela Zero": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Scope excludes AI volunteer-compute efforts."
+  }
+ ],
+ "Life with PlayStation": [
+  {
+   "first_why": "PS3 application bundling Folding@home, not itself a project.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "PS3 virtual globe application that included Folding@home; not itself a project."
+  }
+ ],
+ "Majestic-12": [
+  {
+   "first_why": "Distributed web crawler; donates mainly bandwidth rather than processing power.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Volunteers ran its distributed crawler on home PCs; listed as distributed computing project."
+  }
+ ],
+ "Mapping Cancer Markers": [
+  {
+   "first_why": "World Community Grid subproject; scope excludes individual apps.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Named World Community Grid research project run on donated compute."
+  }
+ ],
+ "No Prime Left Behind": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Volunteer prime search project."
+  }
+ ],
+ "Nutritious Rice for the World": [
+  {
+   "first_why": "World Community Grid research subproject; may count as an individual app.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Named World Community Grid research project with its own Wikipedia article."
+  }
+ ],
+ "ODLK1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "BOINC project searching for orthogonal diagonal Latin squares."
+  }
+ ],
+ "OpenPandemics": [
+  {
+   "first_why": "World Community Grid subproject; scope excludes individual apps.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Named World Community Grid COVID-19 research project run on donated compute."
+  }
+ ],
+ "OpenZika": [
+  {
+   "first_why": "World Community Grid subproject; scope excludes individual apps.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Named World Community Grid Zika research project run on donated compute."
+  }
+ ],
+ "Operation Billion Digits": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Volunteer search for a billion-digit Mersenne prime."
+  }
+ ],
+ "Outsmart Ebola Together": [
+  {
+   "first_why": "World Community Grid subproject; scope excludes individual apps.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Named World Community Grid Ebola research project run on donated compute."
+  }
+ ],
+ "PRIVATE GFN SERVER": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "BOINC project searching for generalized Fermat primes."
+  }
+ ],
+ "Pi Segment": [
+  {
+   "first_why": "Cannot confirm this project.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "BOINC project computing segments of pi; listed among distributed computing projects."
+  }
+ ],
+ "Popular Power": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Early volunteer computing platform, now defunct."
+  }
+ ],
+ "Prime Sierpinski Problem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Real distributed prime search for Sierpinski candidates on volunteers' computers."
+  }
+ ],
+ "Ramanujan machine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "BOINC project searching for formulas for mathematical constants."
+  }
+ ],
+ "Second Computing": [
+  {
+   "first_why": "Cannot confirm this project.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "BOINC project, listed among Wikipedia's distributed computing projects."
+  }
+ ],
+ "Smash Childhood Cancer": [
+  {
+   "first_why": "World Community Grid research subproject; may count as an individual app.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Named World Community Grid research project run on donated compute."
+  }
+ ],
+ "Storage@home": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Volunteers donated disk storage, not processing power."
+  }
+ ],
+ "Surveill@Home": [
+  {
+   "first_why": "Research proposal or project; volunteer status unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "BOINC project monitoring website behaviour from volunteers' machines; listed on Wikipedia."
+  }
+ ],
+ "The Puzzle": [
+  {
+   "first_why": "Name too generic to identify the project confidently.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Listed by name among Wikipedia's distributed computing projects."
+  }
+ ],
+ "VGTU@Home": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "BOINC project run by Vilnius Gediminas Technical University."
+  }
+ ],
+ "XtremLab": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "BOINC project studying desktop grids on volunteers' machines."
+  }
+ ],
+ "ZetaGrid": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Ended volunteer computing project verifying zeros of the Riemann zeta function."
+  }
+ ],
+ "iThena": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "BOINC-based volunteer computing project."
+  }
+ ],
+ "malaria": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Bare disease name, a fragment rather than a project name."
+  }
+ ],
+ "rice": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Generic word fragment, not a project name."
+  }
+ ],
+ "solar cells": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Generic topic phrase, not a project name."
+  }
+ ],
+ "solar energy": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Generic topic phrase, not a project name."
+  }
+ ]
+}

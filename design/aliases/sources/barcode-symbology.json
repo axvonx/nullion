@@ -1,0 +1,174 @@
+{
+ "articles": {
+  "Barcode": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "A <b>barcode</b> or <b>bar code</b> is a method of representing data in a visual, machine-readable symbolic form. Initially, barcodes represented data by varying the width, spacing and size of parallel lines and are still widely used, referred to as linear or one-dimensional (1D) barcodes. Later, two-dimensional (2D) variants were developed, using rectangles, dots, hexagons and other patterns, called <i>matrix codes</i> or <i>2D barcodes</i>. Despite being often included as barcodes, these do not use bars as linear barcodes do.",
+   "missing": false,
+   "qid": "Q856",
+   "redirects": {
+    "2D barcode": [
+     "Redirects to sections"
+    ],
+    "ArrayTag": [],
+    "Bar Code": [],
+    "Bar code": [
+     "Redirects from alternative spacings"
+    ],
+    "Bar codes": [
+     "Redirects from alternative spacings",
+     "Redirects from plurals"
+    ],
+    "Bar coding": [],
+    "Bar-code": [
+     "Redirects from alternative hyphenations"
+    ],
+    "Barcode symbology": [
+     "Redirects to sections"
+    ],
+    "Barcode system": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ],
+    "Barcode systems": [
+     "Redirects from moves"
+    ],
+    "Barcode wedge": [
+     "Redirects from related words"
+    ],
+    "Barcodes": [
+     "Redirects from plurals"
+    ],
+    "Code 49": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Latent image barcode": [],
+    "Linear Bar Code": [],
+    "Linear barcode": [],
+    "Matrix barcode": [
+     "Redirects to sections"
+    ],
+    "MiniCode": [],
+    "QuickMark": [],
+    "Two-dimensional barcode": [],
+    "Two-dimensional code": [
+     "Redirects to sections"
+    ],
+    "UGPIC": [
+     "Redirects from initialisms"
+    ]
+   },
+   "title": "Barcode",
+   "wikidata": [
+    "bar codes",
+    "barcodes",
+    "bar code"
+   ]
+  },
+  "Code 16K": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>Code 16K</b> is a multi-row barcode format developed by Ted Williams at the American company Laserlight Systems in 1989. In the US and France, the code is used in the electronics industry for tagging chips and printed circuit boards. In the US, it has also been utilized in various medical settings.",
+   "missing": false,
+   "qid": "Q1105570",
+   "redirects": {},
+   "title": "Code 16K",
+   "wikidata": []
+  },
+  "CyberCode": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>CyberCode</b> is a visual tagging system based on a 2D barcode technology. Designed to be read by low-cost CMOS or CCD cameras common in mobile devices, it can also be used to determine the 3D position of the tagged object as well as its ID number.",
+   "missing": false,
+   "qid": "Q5197677",
+   "redirects": {},
+   "title": "CyberCode",
+   "wikidata": []
+  },
+  "DotCode": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>DotCode</b>  is a two-dimensional (2D) matrix barcode invented in 2008 by Hand Held Products as a replacement for the outdated Code 128. At this time, it is issued by Association for Automatic Identification and Mobility (AIM) as “ISS DotCode Symbology Specification 4.0”. DotCode consists of sparse black round dots and white spaces on white background. In case of a black background the dots can be white. DotCode was developed to be used with high-speed industrial printers where printing accuracy can be low. Because DotCode by the standard does not require complicated elements like continuous lines or special shapes it can be applied with laser engraving  or industrial drills.",
+   "missing": false,
+   "qid": "Q1251164",
+   "redirects": {},
+   "title": "DotCode",
+   "wikidata": []
+  },
+  "Patch Code": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>Patch Code</b> is a barcode developed by Kodak for use in automated scanning.",
+   "missing": false,
+   "qid": "Q17143658",
+   "redirects": {},
+   "title": "Patch Code",
+   "wikidata": []
+  },
+  "ShotCode": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>ShotCode</b> is a circular barcode created by High Energy Magic of Cambridge University. It uses a dartboard-like circle, with a bullseye in the centre and <i>datacircles</i> surrounding it. The technology reads databits from the datacircles by measuring the angle and distance from the bullseye for each point.",
+   "missing": false,
+   "qid": "Q2280073",
+   "redirects": {
+    "SpotCode": [],
+    "Spotcode": []
+   },
+   "title": "ShotCode",
+   "wikidata": []
+  },
+  "Telepen": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>Telepen</b> is a name of the barcode symbology designed to encode all 128 ASCII characters without using shift characters for code switching, and only using two different widths for both bars and spaces. (Unlike Code 128, which uses shifts and four different element widths). The symbology was devised by George Sims of SB Electronic Systems Ltd. Telepen was originally designed in the UK in 1972.",
+   "missing": false,
+   "qid": "Q7696447",
+   "redirects": {},
+   "title": "Telepen",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "DataStrip": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Identcode": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Interleaved 2 of 5"
+  },
+  "KarTrak": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": "KarTrak"
+  },
+  "Leitcode": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Interleaved 2 of 5"
+  },
+  "SpotCode": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "ShotCode"
+  }
+ }
+}

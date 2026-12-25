@@ -317,3 +317,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Paintbrush -> Paint.
 - Rejected to design/inbox-rejected/windows-accessory.md: 1.
 - Left for you in the Inbox: 7 (7 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 12:33 UTC (Sonnet; its 4 unsure to Opus, which answered 4; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (40): HTML Help, Briefcase, MSN Explorer, Personal Web Server, QBasic, Skype, DISM, Dial-Up Networking, Drive Converter (FAT32), Files and Settings Transfer Wizard, FrontPage Express, Get Help, Hold 'Em, IExpress, Live Captions, Lose Your Marbles, MS-DOS Executive, Maintenance Wizard, Microsoft Fax, Net Watcher, PIF Editor, Print Manager, Recorder, Registry Checker, Resource Meter, Russian Square, Steps Recorder, Tablet PC Input Panel, Terminal, Tinker, Voice Access, WebTV for Windows, WinChat, XPS Viewer, bcdedit, bitsadmin, icacls, powercfg, tzutil, wevtutil.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/windows-accessory.md: 2.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

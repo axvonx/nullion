@@ -1,0 +1,113 @@
+{
+ "_debug_agent": [
+  {
+   "first_why": "Old underscore module, since removed; arguably a private debugger helper.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/6",
+   "verdict": "reject",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Private, undocumented debugger helper; never a public core module."
+  }
+ ],
+ "_debugger": [
+  {
+   "first_why": "Old debugger implementation, since removed; arguably private, not a public module.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/6",
+   "verdict": "reject",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Private implementation of the old CLI debugger; undocumented as a module."
+  }
+ ],
+ "_linklist": [
+  {
+   "first_why": "Once requirable, since internalized; public versus private status is debatable.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/6",
+   "verdict": "accept",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Requirable built-in, formally deprecated with a runtime warning; legacy modules count."
+  }
+ ],
+ "_tls_common": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/6",
+   "verdict": "accept",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Loadable built-in, deprecated as DEP0192; legacy modules count."
+  }
+ ],
+ "_tls_legacy": [
+  {
+   "first_why": "Old legacy TLS module, since removed; scope unclear on private ones.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/6",
+   "verdict": "reject",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Private implementation file behind tls; undocumented, not a public module."
+  }
+ ],
+ "_tls_wrap": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/6",
+   "verdict": "accept",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Loadable built-in, deprecated as DEP0192; legacy modules count."
+  }
+ ],
+ "freelist": [
+  {
+   "first_why": "Once requirable and deprecated, then internalized; arguably a private helper.",
+   "found_n": 5,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/6",
+   "verdict": "accept",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Requirable built-in without underscore, formally deprecated before removal; legacy modules count."
+  }
+ ],
+ "quic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/6",
+   "verdict": "accept",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Experimental node:quic module, documented in the API docs."
+  }
+ ],
+ "smalloc": [
+  {
+   "first_why": "Formerly documented core module, but removed; scope doesn't address removed modules.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/6",
+   "verdict": "accept",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Documented core module in Node 0.12 and io.js; legacy modules count."
+  }
+ ],
+ "tty_posix": [
+  {
+   "first_why": "Very old platform-specific tty helper; likely internal and long removed.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/6",
+   "verdict": "reject",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Internal platform-specific implementation behind tty; never documented."
+  }
+ ]
+}

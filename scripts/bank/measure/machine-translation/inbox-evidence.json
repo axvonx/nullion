@@ -1,4 +1,102 @@
 {
+ "ALMA": [
+  {
+   "source": "github:fe1ixxu/ALMA README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ALMA-R, Advanced Language Model-based Translator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ALPS": [
+  {
+   "source": "url:https://www.hutchinsweb.me.uk/Compendium.htm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ALPS translation system",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ATLAS": [
+  {
+   "source": "url:https://www.hutchinsweb.me.uk/Compendium.htm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Fujitsu ATLAS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ATLAS, ATLAS translation software",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Al-Wafi": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Al Wafi Translator, Golden Al-Wafi",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Alibaba Translate": [
+  {
+   "source": "url:https://machinetranslate.org/apis",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Alibaba Cloud Machine Translation, Alibaba Machine Translation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AnglaBharati": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Angla Bharati, AnglaBharti",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AppTek": [
+  {
+   "source": "url:https://machinetranslate.org/apis",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://machinetranslate.org/customisation",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AppTek Machine Translation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Argos Translate": [
   {
    "source": "model memory",
@@ -23,6 +121,84 @@
    "when": "2026-12-06"
   }
  ],
+ "Bhashini": [
+  {
+   "source": "url:https://machinetranslate.org/apis",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Anuvadini Bhashini, BHASHINI Translate",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CANDIDE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IBM Candide",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CTranslate2": [
+  {
+   "source": "url:https://github.com/topics/machine-translation",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CTranslate",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Caiyun Xiaoyi": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Caiyun Translate, LingoCloud",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Caiyun, Caiyun Translate, Caiyun Xiaoyi",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ENGSPAN": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PAHO ENGSPAN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Elia": [
+  {
+   "source": "github:wikimedia/mediawiki-services-cxserver lib/mt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://machinetranslate.org/apis",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Elhuyar Elia, Elia.eus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Fairseq": [
   {
    "source": "model memory",
@@ -31,12 +207,98 @@
    "when": "2026-12-06"
   }
  ],
+ "Globalese": [
+  {
+   "source": "url:https://machinetranslate.org/apis",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://machinetranslate.org/customisation",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Globalese MT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Google Cloud Translation": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cloud AutoML Translation, Google AutoML Translation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Honyaku Pikaichi": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Pikaichi",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Hunyuan-MT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Hunyuan MT, Hunyuan-MT-7B, Tencent Hunyuan-MT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IndicTrans2": [
+  {
+   "source": "url:https://huggingface.co/models?pipeline_tag=translation&sort=downloads",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IndicTrans, IndicTrans 2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IraqComm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SRI IraqComm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Itzuli": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Jane": [
+  {
+   "source": "wiki:Jane (software)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called RWTH Jane",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Jibbigo": [
@@ -47,6 +309,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Joey NMT": [
+  {
+   "source": "github:jonsafari/nmt-list README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called JoeyNMT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Joshua": [
   {
    "source": "model memory",
@@ -55,12 +331,50 @@
    "when": "2026-12-06"
   }
  ],
+ "KANT": [
+  {
+   "source": "wiki:KANT (software)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called KANT system",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Kakao i Translate": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Kakao Translate, Kakao Translator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "KantanMT": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "LEC Translate": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Language Engineering Company Translate, Translate DotNet",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Langogo": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Langogo Genesis",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Language Weaver": [
@@ -87,6 +401,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Lingvanex": [
+  {
+   "source": "github:UlionTse/translators README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Lingvanex Translator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Lucy KWS": [
   {
    "source": "model memory",
@@ -101,6 +429,70 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MADLAD-400": [
+  {
+   "source": "github:huggingface/transformers docs/source/en/_toctree.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MADLAD, MADLAD-400 MT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "MT@EC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MT at EC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Matxin": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Microsoft Translator": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Custom Translator, Microsoft Translator Hub",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Mirai Translator": [
+  {
+   "source": "url:https://machinetranslate.org/apis",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Mirai, Mirai Translate",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:UlionTse/translators README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Mirai Translator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "ModernMT": [
@@ -127,6 +519,84 @@
    "when": "2026-12-06"
   }
  ],
+ "Omniscien": [
+  {
+   "source": "url:https://machinetranslate.org/apis",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://machinetranslate.org/customisation",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Asia Online, Language Studio, Omniscien Technologies",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Opus-MT": [
+  {
+   "source": "github:Helsinki-NLP/Opus-MT README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://huggingface.co/models?pipeline_tag=translation&sort=downloads",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Helsinki-NLP Opus-MT, OPUS-MT, Opus MT, OpusMT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "PC-Translator": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PC Translator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "PIVOT": [
+  {
+   "source": "url:https://www.hutchinsweb.me.uk/Compendium.htm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called NEC PIVOT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Pangloss": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Personal Translator": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Linguatec Personal Translator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Pharaoh": [
   {
    "source": "model memory",
@@ -151,6 +621,60 @@
    "when": "2026-12-06"
   }
  ],
+ "Power Translator": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Globalink Power Translator, LEC Power Translator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "RTranslator": [
+  {
+   "source": "url:https://github.com/topics/translator",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Rosetta (Philips)": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Philips Rosetta, Rosetta MT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SDL BeGlobal": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BeGlobal",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SPANAM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PAHO SPANAM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SUSY": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SUSY MT, Saarbrücken Translation System, Saarbrücker Übersetzungssystem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "SayHi": [
   {
    "source": "model memory",
@@ -165,6 +689,28 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SeamlessStreaming": [
+  {
+   "source": "github:facebookresearch/seamless_communication README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Seed-X": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ByteDance Seed-X",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Sockeye": [
@@ -199,6 +745,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Tencent Translate": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Fanyijun, QQ Fanyi, Tencent Machine Translation, Tencent Translator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Tensor2Tensor": [
   {
    "source": "model memory",
@@ -207,12 +761,112 @@
    "when": "2026-12-06"
   }
  ],
+ "Thot": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Tilde MT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Tilde, Tilde Machine Translation, Tilde Translator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Timekettle": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Timekettle M3, Timekettle WT2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Tower": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called TowerInstruct, TowerLLM, Unbabel Tower",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Transcend": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Intergraph Transcend, Transparent Language Transcend",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Translate Locally": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Translate Locally",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "TranslateGemma": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Translate Gemma",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Travis Translator": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Travis Touch, Travis the Translator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Travis",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Vasco Translator": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Vasco, Vasco Electronics Translator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "VoiceTra": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called NICT VoiceTra, Voice Tra",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Volcengine Translate": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ByteDance Volcengine Translate, Huoshan Translate, VolcTrans, Volcano Translate, Volctrans",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Waverly Labs Pilot": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Ambassador, Pilot earpiece",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "WorldLingo": [
@@ -221,6 +875,20 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "XNMT": [
+  {
+   "source": "github:jonsafari/nmt-list README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Youdao Translate": [
@@ -237,6 +905,34 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "eTranslation": [
+  {
+   "source": "url:https://machinetranslate.org/apis",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CEF eTranslation, European Commission eTranslation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ili": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Mobile_translation",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Logbar ili, ili translator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ]
 }

@@ -1,0 +1,735 @@
+{
+ "AVKit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Public Apple media playback UI framework."
+  }
+ ],
+ "AccessorySetupKit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Public framework for accessory pairing."
+  }
+ ],
+ "Accounts": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Public, now largely deprecated, Accounts framework."
+  }
+ ],
+ "Address Book": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Public contacts framework, deprecated."
+  }
+ ],
+ "App Intents": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Public framework for Siri and Shortcuts integration."
+  }
+ ],
+ "App Store Connect API": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Documented public Apple REST API."
+  }
+ ],
+ "App Store Server API": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Documented public Apple server API."
+  }
+ ],
+ "Apple Event Manager": [
+  {
+   "of": "Apple Events",
+   "outcome": "aliased to Apple Events",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "The Manager is the API for Apple Events."
+  }
+ ],
+ "Apple Events": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Documented Apple inter-application messaging technology."
+  }
+ ],
+ "Apple Music API": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Documented public Apple web API."
+  }
+ ],
+ "Apple Pay on the Web": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Documented JavaScript payment API."
+  }
+ ],
+ "Assets Library": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Deprecated public photo library framework."
+  }
+ ],
+ "AudioToolbox": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Public audio framework."
+  }
+ ],
+ "Calendar Store": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Historic public macOS calendar framework."
+  }
+ ],
+ "ClassKit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Public education framework."
+  }
+ ],
+ "CloudKit JS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Separately documented JavaScript library for CloudKit."
+  }
+ ],
+ "Contacts": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Public Contacts framework."
+  }
+ ],
+ "Core Haptics": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Public haptics framework."
+  }
+ ],
+ "Core Media": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Public media pipeline framework."
+  }
+ ],
+ "Core NFC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Public NFC framework."
+  }
+ ],
+ "Core Spotlight": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Public search indexing framework."
+  }
+ ],
+ "CoreTelephony": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Public cellular information framework."
+  }
+ ],
+ "CoreWLAN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Public macOS Wi-Fi framework."
+  }
+ ],
+ "Disk Arbitration": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Public macOS disk framework."
+  }
+ ],
+ "DriverKit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Public driver development framework."
+  }
+ ],
+ "Endpoint Security": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Public macOS security monitoring framework."
+  }
+ ],
+ "EventKit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Public calendar and reminders framework."
+  }
+ ],
+ "External Accessory": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Public hardware accessory framework."
+  }
+ ],
+ "FamilyControls": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Public Screen Time framework."
+  }
+ ],
+ "GLKit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Deprecated public OpenGL helper framework."
+  }
+ ],
+ "Game Controller": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Public game controller framework."
+  }
+ ],
+ "Game Sprockets": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Historic Apple game programming APIs."
+  }
+ ],
+ "GameKit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Public Game Center framework."
+  }
+ ],
+ "GameplayKit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Public game logic framework."
+  }
+ ],
+ "GroupActivities": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Public SharePlay framework."
+  }
+ ],
+ "Hypervisor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Public macOS virtualization framework."
+  }
+ ],
+ "Image I/O": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Public image reading and writing framework."
+  }
+ ],
+ "MacTCP": [
+  {
+   "first_why": "Classic TCP/IP stack with API; product or technology is debatable.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Historic Apple TCP/IP networking API for classic Mac OS, with documented public programming interface."
+  }
+ ],
+ "Macintosh Toolbox": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Historic classic Mac OS API set."
+  }
+ ],
+ "MapKit JS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Separately documented JavaScript mapping library."
+  }
+ ],
+ "MessageUI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "MessageUI is a public Apple framework for composing mail and messages."
+  }
+ ],
+ "MetalKit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "MetalKit is a public Apple framework."
+  }
+ ],
+ "Navigation Services": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Navigation Services was a public Mac OS Toolbox/Carbon file dialog API."
+  }
+ ],
+ "Nearby Interaction": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Nearby Interaction is a public Apple framework."
+  }
+ ],
+ "Newsstand Kit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Newsstand Kit was a public, now deprecated, iOS framework."
+  }
+ ],
+ "Observation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Observation is a documented Apple framework."
+  }
+ ],
+ "Open Transport": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Open Transport was Apple's classic Mac OS networking API."
+  }
+ ],
+ "OpenCL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "OpenCL is an Apple-originated, documented, deprecated framework on macOS."
+  }
+ ],
+ "PDFKit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "PDFKit is a public Apple framework."
+  }
+ ],
+ "PassKit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "PassKit is the public Wallet and Apple Pay framework."
+  }
+ ],
+ "PencilKit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "PencilKit is a public Apple framework."
+  }
+ ],
+ "PhotoKit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "PhotoKit is Apple's documented photo library API technology."
+  }
+ ],
+ "QTKit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "QTKit was a public, deprecated Cocoa QuickTime framework."
+  }
+ ],
+ "Quartz Composer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Quartz Composer is a documented framework and technology, though also an app."
+  }
+ ],
+ "QuickDraw 3D": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "QuickDraw 3D was a distinct public Apple 3D graphics API."
+  }
+ ],
+ "QuickDraw GX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "QuickDraw GX was a distinct public Apple graphics architecture and API."
+  }
+ ],
+ "ReplayKit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "ReplayKit is a public Apple framework."
+  }
+ ],
+ "Resource Manager": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Resource Manager is a documented classic Mac Toolbox API."
+  }
+ ],
+ "RoomPlan": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "RoomPlan is a public Apple framework."
+  }
+ ],
+ "SafariServices": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "SafariServices is a public Apple framework."
+  }
+ ],
+ "ScreenCaptureKit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "ScreenCaptureKit is a public Apple framework."
+  }
+ ],
+ "SensorKit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "SensorKit is a public Apple framework."
+  }
+ ],
+ "ServiceManagement": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Service Management is a public Apple framework."
+  }
+ ],
+ "ShazamKit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "ShazamKit is a public Apple framework."
+  }
+ ],
+ "Social": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Social is a public, largely deprecated Apple framework."
+  }
+ ],
+ "Sound Manager": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Sound Manager was a documented classic Mac OS audio API."
+  }
+ ],
+ "Speech Manager": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Speech Manager was a documented Apple speech synthesis API."
+  }
+ ],
+ "Swift Charts": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Swift Charts is a public Apple framework."
+  }
+ ],
+ "Sync Services": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Sync Services was a public, deprecated macOS framework."
+  }
+ ],
+ "SystemConfiguration": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "SystemConfiguration is a public Apple framework."
+  }
+ ],
+ "SystemExtensions": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "System Extensions is a public Apple framework."
+  }
+ ],
+ "TVML": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "TVML is Apple's documented tvOS markup technology."
+  }
+ ],
+ "TVMLKit JS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "TVMLKit JS is a documented Apple API framework."
+  }
+ ],
+ "TipKit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "TipKit is a public Apple framework."
+  }
+ ],
+ "Translation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Translation is a documented Apple framework."
+  }
+ ],
+ "UserNotifications": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "UserNotifications is a public Apple framework."
+  }
+ ],
+ "VideoToolbox": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "VideoToolbox is a public Apple framework."
+  }
+ ],
+ "Virtualization": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "Virtualization is a public Apple framework."
+  }
+ ],
+ "VisionKit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "VisionKit is a public Apple framework."
+  }
+ ],
+ "WatchConnectivity": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "WatchConnectivity is a public Apple framework."
+  }
+ ],
+ "XPC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:38 UTC",
+   "why": "XPC is a public, documented Apple interprocess communication framework."
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "since": "4382b320f",
+ "new": 231,
+ "flags": [
+  {
+   "name": "LEFT SEMI JOIN",
+   "v": "same",
+   "why": "LEFT is optional; LEFT SEMI JOIN and SEMI JOIN are the same join",
+   "of": "SEMI JOIN"
+  },
+  {
+   "name": "MOD",
+   "v": "out",
+   "why": "Function name (modulo); scope excludes functions even when reserved"
+  }
+ ],
+ "applied": true
+}

@@ -77,15 +77,38 @@ function deletes(s: string, d: number): Set<string> {
   return all;
 }
 
+/** Delete-strings held before matching: far enough below the 2^24 limit that one more whole category still fits. */
+const INDEX_MAX = 6_000_000;
+
 async function generate(): Promise<Record<string, string[]>> {
   const ids = BANK_QUESTIONS.map((q) => q.id);
   const terms = await loadBankTerms(ids);
   // Without the current refusals, or the names they refuse would drop out of the new list.
   const qs = withBankStrip(BANK_QUESTIONS).map((q) => ({ ...q, refuse: undefined }));
   const set = buildAnswerSet('bank', 'bank', terms, qs);
-  // Delete index over every category's correction keys: delete-string -> the categories whose keys reach it.
-  // A category is its position in qs; a delete-string shared by several categories holds an array.
+  const names = [...new Set([...bankNames(), ...wikiNames()])].filter((n) => n.length >= 4);
+  const out: Record<string, string[]> = Object.fromEntries(ids.map((id) => [id, []]));
+  // Delete index over the categories' correction keys: delete-string -> the categories whose keys reach it.
+  // A category is its position in qs; a delete-string shared by several categories holds an array. One index over the
+  // whole bank passed the engine's Map limit (2^24 entries, 2026-12-25), so it is matched and emptied every INDEX_MAX.
   const index = new Map<string, number | number[]>();
+  const match = () => {
+    for (const n of names) {
+      const cats = new Set<number>();
+      for (const w of deletes(n, typoBudget(n.length) >= 2 ? 2 : 1)) {
+        const at = index.get(w);
+        if (at === undefined) continue;
+        if (typeof at === 'number') cats.add(at);
+        else for (const c of at) cats.add(c);
+      }
+      for (const ci of cats) {
+        const id = qs[ci]!.id;
+        const r = set.check(id, n);
+        if (r.kind === 'accepted' && r.corrected) out[id]!.push(n);
+      }
+    }
+    index.clear();
+  };
   qs.forEach((q, ci) => {
     const keys = new CategoryIndex(set.entries(q.id), q.prompt, q.strip).correctionKeys();
     for (const k of keys) {
@@ -97,23 +120,9 @@ async function generate(): Promise<Record<string, string[]>> {
         else if (!at.includes(ci)) at.push(ci);
       }
     }
+    if (index.size >= INDEX_MAX) match(); // between categories: a category is matched whole
   });
-  const out: Record<string, string[]> = {};
-  for (const n of new Set([...bankNames(), ...wikiNames()])) {
-    if (n.length < 4) continue;
-    const cats = new Set<number>();
-    for (const w of deletes(n, typoBudget(n.length) >= 2 ? 2 : 1)) {
-      const at = index.get(w);
-      if (at === undefined) continue;
-      if (typeof at === 'number') cats.add(at);
-      else for (const c of at) cats.add(c);
-    }
-    for (const ci of cats) {
-      const id = qs[ci]!.id;
-      const r = set.check(id, n);
-      if (r.kind === 'accepted' && r.corrected) (out[id] ??= []).push(n);
-    }
-  }
+  match();
   for (const id of Object.keys(out)) out[id]!.sort();
   return Object.fromEntries(Object.entries(out).sort(([a], [b]) => a.localeCompare(b)));
 }

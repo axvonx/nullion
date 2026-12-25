@@ -178,3 +178,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/wearable.md: 0.
 - Left for you in the Inbox: 7 (7 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 12:30 UTC (Sonnet; its 17 unsure to Opus, which answered 16; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (62): Casio Pro Trek, Mio, Magellan Echo, Adidas miCoach, Bryton, Hexiwear, Sensor Watch, Amiigo, Atlas Wristband, Bellabeat Leaf, Breitling Exospace, Bushnell iON, COSMO JrTrack, Cressi Leonardo, DSTIKE Deauther Watch, Diesel On, Epson RC-20, Fastrack Reflex, Fire-Boltt, Fitbug Orb, Frédérique Constant Horological Smartwatch, Gabb Watch, GizmoWatch, GolfBuddy, GoodWatch, HP-01, Healbe GoBe, Heinrichs Weikamp OSTC, Honor Band, Hublot Big Bang e, KOSPET, Kieslect, LEMFO, Louis Vuitton Tambour Horizon, Mares Puck, Mibro, Michael Kors Access, Movado Connect, Noise ColorFit, Oceanic Geo, Ratio iX3M, Redmi Watch, Scubapro Galileo, Seiko MessageWatch, Seiko RC-1000, Shearwater Perdix, Shearwater Teric, Shot Scope, Sony Ericsson LiveView, Spacetalk, TickTalk, Tissot T-Touch Connect, Titan Smart, Tobi Robot Smartwatch, VTech KidiZoom Smartwatch, Voice Caddie, Xplora, ZSWatch, Zeblaze, boAt Storm, boAt Wave, imoo Watch Phone.
+- Folded into an existing answer as an alias (1): Amazfit Helio -> Amazfit.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/wearable.md: 1.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

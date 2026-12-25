@@ -259,3 +259,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/semiconductor-company.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 12:25 UTC (Sonnet; its 0 unsure to Opus, which answered 0; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (58): Padauk Technology, CEVA, Ambiq, Anlogic, Artery Technology, Asahi Kasei Microdevices, Axelera AI, Bosch Sensortec, Bouffalo Lab, Cambricon, Canaan, Cologne Chip, Credo, ELAN Microelectronics, ESS Technology, Efinix, Etched, FTDI, Frontgrade Gaisler, Fuji Electric, GalaxyCore, Geehy Semiconductor, Genesys Logic, Goodix, Gowin Semiconductor, GreenArrays, HDSC, Hailo, InvenSense, Littelfuse, Loongson, MACOM, MEMSIC, MindMotion, Mitsubishi Electric, Moore Threads, NanoXplore, Nations Technologies, Navitas Semiconductor, Nisshinbo Micro Devices, Parallax, PixArt Imaging, Power Integrations, Prolific, Puya Semiconductor, QuickLogic, Richtek, SambaNova, Sensirion, Silergy, SpacemiT, StarFive, T-Head, Telink, VIA Labs, WCH, Western Design Center, d-Matrix.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/semiconductor-company.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

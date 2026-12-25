@@ -197,3 +197,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/mac-bundled-app.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 12:04 UTC (Sonnet; its 0 unsure to Opus, which answered 0; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (25): Graphing Calculator, Apple System Profiler, Apple Video Player, At Ease, Control Panel, Drive Setup, Feedback Assistant, Find File, Folder Actions Setup, Font/DA Mover, Installer, Internet Connect, Jigsaw Puzzle, Launcher, Network Browser, Network Utility, ODBC Administrator, PictureViewer, Printer Setup Utility, Screen Sharing, Stocks, Ticket Viewer, Voice Memos, Wireless Diagnostics, iPhone Mirroring.
+- Folded into an existing answer as an alias (2): MoviePlayer -> QuickTime Player, Print Center -> Printer Setup Utility.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/mac-bundled-app.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

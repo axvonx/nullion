@@ -1,0 +1,51 @@
+{
+ "articles": {
+  "Offsetof": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<br/>\nC's <b><code class=\"mw-highlight mw-highlight-lang-c mw-content-ltr\" style=\"\" dir=\"ltr\"><span>offsetof</span><span>()</span></code></b> macro is an ANSI C library feature found in <span>stddef.h</span>. It evaluates to the offset (in bytes) of a given member within a struct or union type, an expression of type <span>size_t</span>.  The <code class=\"mw-highlight mw-highlight-lang-c mw-content-ltr\" style=\"\" dir=\"ltr\"><span>offsetof</span><span>()</span></code> macro takes two parameters, the first being a structure or union name, and the second being the name of a subobject of the structure/union that is not a bit field.  It cannot be described as a C prototype.",
+   "missing": false,
+   "qid": "Q7079667",
+   "redirects": {},
+   "title": "Offsetof",
+   "wikidata": []
+  },
+  "Scanf": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b><span>scanf</span></b>, short for scan formatted, is a C standard library function that reads and parses text from standard input.",
+   "missing": false,
+   "qid": "Q837994",
+   "redirects": {
+    "%s (scanf)": [],
+    "Scanf format string": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from long names"
+    ],
+    "Scanf()": [],
+    "Std::scanf": []
+   },
+   "title": "Scanf",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "Scanf format string": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "Scanf"
+  },
+  "Std::scanf": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Scanf"
+  }
+ }
+}

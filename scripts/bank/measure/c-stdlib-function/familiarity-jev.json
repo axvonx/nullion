@@ -998,5 +998,1325 @@
  "memalignment": {
   "score": 0.45,
   "confidence": 0.76
+ },
+ "csqrt": {
+  "score": 1.09,
+  "confidence": 0.64
+ },
+ "atomic_compare_exchange_strong": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "atomic_compare_exchange_weak": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "atomic_exchange": {
+  "score": 0.94,
+  "confidence": 0.66
+ },
+ "atomic_fetch_add": {
+  "score": 0.84,
+  "confidence": 0.6
+ },
+ "atomic_flag_test_and_set": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "atomic_init": {
+  "score": 0.89,
+  "confidence": 0.72
+ },
+ "atomic_store": {
+  "score": 1.09,
+  "confidence": 0.67
+ },
+ "atomic_thread_fence": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "fegetround": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "fesetround": {
+  "score": 0.94,
+  "confidence": 0.72
+ },
+ "fputws": {
+  "score": 1.18,
+  "confidence": 0.75
+ },
+ "imaxabs": {
+  "score": 0.69,
+  "confidence": 0.74
+ },
+ "imaxdiv": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "isnormal": {
+  "score": 1.06,
+  "confidence": 0.73
+ },
+ "iswalpha": {
+  "score": 2.1,
+  "confidence": 0.62
+ },
+ "localeconv": {
+  "score": 1.04,
+  "confidence": 0.75
+ },
+ "mbrtowc": {
+  "score": 0.87,
+  "confidence": 0.74
+ },
+ "signbit": {
+  "score": 1.47,
+  "confidence": 0.68
+ },
+ "wcscmp": {
+  "score": 1.36,
+  "confidence": 0.74
+ },
+ "wmemcpy": {
+  "score": 1.43,
+  "confidence": 0.7
+ },
+ "atomic_flag_clear_explicit": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "atomic_flag_test_and_set_explicit": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "atomic_load_explicit": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "atomic_store_explicit": {
+  "score": 0.68,
+  "confidence": 0.67
+ },
+ "btowc": {
+  "score": 0.82,
+  "confidence": 0.73
+ },
+ "cacos": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "cacosh": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "casin": {
+  "score": 1.2,
+  "confidence": 0.39
+ },
+ "casinh": {
+  "score": 1.26,
+  "confidence": 0.59
+ },
+ "catan": {
+  "score": 1.7,
+  "confidence": 0.19
+ },
+ "catanh": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "ccos": {
+  "score": 1.03,
+  "confidence": 0.64
+ },
+ "ccosh": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ "csin": {
+  "score": 2.01,
+  "confidence": 0.25
+ },
+ "erfc": {
+  "score": 0.82,
+  "confidence": 0.76
+ },
+ "erfcl": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "erfl": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "expl": {
+  "score": 1.76,
+  "confidence": 0.54
+ },
+ "fgetws": {
+  "score": 1.12,
+  "confidence": 0.76
+ },
+ "fopen_s": {
+  "score": 1.16,
+  "confidence": 0.76
+ },
+ "fprintf_s": {
+  "score": 1.43,
+  "confidence": 0.65
+ },
+ "fwide": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "fwprintf_s": {
+  "score": 0.97,
+  "confidence": 0.76
+ },
+ "fwscanf": {
+  "score": 1.03,
+  "confidence": 0.76
+ },
+ "getenv_s": {
+  "score": 0.86,
+  "confidence": 0.77
+ },
+ "getwc": {
+  "score": 1.48,
+  "confidence": 0.66
+ },
+ "getwchar": {
+  "score": 1.71,
+  "confidence": 0.62
+ },
+ "hypotl": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "isgreaterequal": {
+  "score": 0.88,
+  "confidence": 0.54
+ },
+ "signal": {
+  "score": 3.04,
+  "confidence": 0.57
+ },
+ "setjmp": {
+  "score": 1.42,
+  "confidence": 0.66
+ },
+ "longjmp": {
+  "score": 1.6,
+  "confidence": 0.62
+ },
+ "cosl": {
+  "score": 1.22,
+  "confidence": 0.55
+ },
+ "gets": {
+  "score": 2.74,
+  "confidence": 0.34
+ },
+ "va_start": {
+  "score": 2.01,
+  "confidence": 0.56
+ },
+ "va_arg": {
+  "score": 2.3,
+  "confidence": 0.54
+ },
+ "va_end": {
+  "score": 1.86,
+  "confidence": 0.49
+ },
+ "wcslen": {
+  "score": 1.97,
+  "confidence": 0.66
+ },
+ "fpclassify": {
+  "score": 0.83,
+  "confidence": 0.76
+ },
+ "isfinite": {
+  "score": 1.8,
+  "confidence": 0.55
+ },
+ "isinf": {
+  "score": 1.66,
+  "confidence": 0.63
+ },
+ "raise": {
+  "score": 2.29,
+  "confidence": 0.21
+ },
+ "setlocale": {
+  "score": 1.9,
+  "confidence": 0.66
+ },
+ "wprintf": {
+  "score": 2.05,
+  "confidence": 0.61
+ },
+ "coshl": {
+  "score": 0.82,
+  "confidence": 0.74
+ },
+ "fputwc": {
+  "score": 1.16,
+  "confidence": 0.76
+ },
+ "freopen_s": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "fscanf_s": {
+  "score": 1.19,
+  "confidence": 0.77
+ },
+ "fwprintf": {
+  "score": 1.34,
+  "confidence": 0.74
+ },
+ "gets_s": {
+  "score": 1.02,
+  "confidence": 0.72
+ },
+ "gmtime_s": {
+  "score": 0.96,
+  "confidence": 0.75
+ },
+ "iswalnum": {
+  "score": 2.42,
+  "confidence": 0.5
+ },
+ "iswdigit": {
+  "score": 1.81,
+  "confidence": 0.58
+ },
+ "iswlower": {
+  "score": 1.69,
+  "confidence": 0.62
+ },
+ "iswspace": {
+  "score": 2.13,
+  "confidence": 0.61
+ },
+ "iswupper": {
+  "score": 1.52,
+  "confidence": 0.68
+ },
+ "powl": {
+  "score": 1.69,
+  "confidence": 0.59
+ },
+ "strdup": {
+  "score": 2.69,
+  "confidence": 0.4
+ },
+ "swscanf": {
+  "score": 1.1,
+  "confidence": 0.76
+ },
+ "vfprintf_s": {
+  "score": 0.78,
+  "confidence": 0.76
+ },
+ "vprintf_s": {
+  "score": 0.88,
+  "confidence": 0.76
+ },
+ "vsnprintf_s": {
+  "score": 0.87,
+  "confidence": 0.72
+ },
+ "vsprintf_s": {
+  "score": 1.07,
+  "confidence": 0.74
+ },
+ "wcscat": {
+  "score": 1.02,
+  "confidence": 0.74
+ },
+ "wcschr": {
+  "score": 1.69,
+  "confidence": 0.6
+ },
+ "wcsstr": {
+  "score": 1.2,
+  "confidence": 0.74
+ },
+ "wcstok": {
+  "score": 0.78,
+  "confidence": 0.74
+ },
+ "wcstoul": {
+  "score": 0.92,
+  "confidence": 0.74
+ },
+ "wctype": {
+  "score": 1.1,
+  "confidence": 0.74
+ },
+ "wmemchr": {
+  "score": 0.9,
+  "confidence": 0.78
+ },
+ "wmemcmp": {
+  "score": 1.38,
+  "confidence": 0.68
+ },
+ "wmemmove": {
+  "score": 0.9,
+  "confidence": 0.72
+ },
+ "wmemset": {
+  "score": 1.68,
+  "confidence": 0.59
+ },
+ "wscanf": {
+  "score": 1.05,
+  "confidence": 0.77
+ },
+ "va_copy": {
+  "score": 1.15,
+  "confidence": 0.71
+ },
+ "wcscpy": {
+  "score": 1.54,
+  "confidence": 0.68
+ },
+ "towupper": {
+  "score": 1.52,
+  "confidence": 0.6
+ },
+ "fgetwc": {
+  "score": 1.03,
+  "confidence": 0.75
+ },
+ "atomic_load": {
+  "score": 1.11,
+  "confidence": 0.62
+ },
+ "islessequal": {
+  "score": 1.0,
+  "confidence": 0.75
+ },
+ "lgammal": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "log10l": {
+  "score": 0.84,
+  "confidence": 0.74
+ },
+ "logl": {
+  "score": 0.94,
+  "confidence": 0.72
+ },
+ "mbrlen": {
+  "score": 1.11,
+  "confidence": 0.73
+ },
+ "mbsinit": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "mbsrtowcs": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "memset_s": {
+  "score": 1.06,
+  "confidence": 0.72
+ },
+ "printf_s": {
+  "score": 1.53,
+  "confidence": 0.64
+ },
+ "putwc": {
+  "score": 1.69,
+  "confidence": 0.6
+ },
+ "putwchar": {
+  "score": 1.68,
+  "confidence": 0.6
+ },
+ "qsort_s": {
+  "score": 0.75,
+  "confidence": 0.74
+ },
+ "scanf_s": {
+  "score": 1.49,
+  "confidence": 0.64
+ },
+ "snprintf_s": {
+  "score": 1.25,
+  "confidence": 0.7
+ },
+ "sprintf_s": {
+  "score": 1.93,
+  "confidence": 0.5
+ },
+ "sscanf_s": {
+  "score": 1.14,
+  "confidence": 0.74
+ },
+ "strcat_s": {
+  "score": 1.34,
+  "confidence": 0.68
+ },
+ "strcpy_s": {
+  "score": 1.5,
+  "confidence": 0.66
+ },
+ "strerror_s": {
+  "score": 0.95,
+  "confidence": 0.74
+ },
+ "strncat_s": {
+  "score": 1.03,
+  "confidence": 0.72
+ },
+ "strncpy_s": {
+  "score": 0.98,
+  "confidence": 0.74
+ },
+ "strtok_s": {
+  "score": 1.4,
+  "confidence": 0.7
+ },
+ "strtoumax": {
+  "score": 1.05,
+  "confidence": 0.74
+ },
+ "swprintf_s": {
+  "score": 0.92,
+  "confidence": 0.77
+ },
+ "swscanf_s": {
+  "score": 0.69,
+  "confidence": 0.74
+ },
+ "free_sized": {
+  "score": 0.73,
+  "confidence": 0.62
+ },
+ "atomic_is_lock_free": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "atomic_signal_fence": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "c16rtomb": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "cabs": {
+  "score": 1.6,
+  "confidence": 0.19
+ },
+ "carg": {
+  "score": 0.53,
+  "confidence": 0.72
+ },
+ "cexp": {
+  "score": 0.7,
+  "confidence": 0.71
+ },
+ "cimag": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "ckd_add": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "ckd_mul": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "ckd_sub": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "clog": {
+  "score": 1.0,
+  "confidence": 0.5
+ },
+ "conj": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "cpow": {
+  "score": 0.99,
+  "confidence": 0.75
+ },
+ "cproj": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "creal": {
+  "score": 0.72,
+  "confidence": 0.72
+ },
+ "feclearexcept": {
+  "score": 0.73,
+  "confidence": 0.72
+ },
+ "fegetenv": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "feholdexcept": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "feraiseexcept": {
+  "score": 0.82,
+  "confidence": 0.59
+ },
+ "fetestexcept": {
+  "score": 0.49,
+  "confidence": 0.75
+ },
+ "feupdateenv": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "isgreater": {
+  "score": 0.62,
+  "confidence": 0.71
+ },
+ "isless": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "islessgreater": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "isunordered": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "kill_dependency": {
+  "score": 0.53,
+  "confidence": 0.72
+ },
+ "mbrtoc16": {
+  "score": 0.37,
+  "confidence": 0.81
+ },
+ "mbrtoc8": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "set_constraint_handler_s": {
+  "score": 0.3,
+  "confidence": 0.84
+ },
+ "stdc_bit_ceil": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "stdc_bit_floor": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "stdc_bit_width": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "stdc_count_ones": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "stdc_has_single_bit": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "stdc_leading_zeros": {
+  "score": 0.71,
+  "confidence": 0.65
+ },
+ "stdc_trailing_zeros": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "strtoimax": {
+  "score": 0.99,
+  "confidence": 0.76
+ },
+ "swprintf": {
+  "score": 1.42,
+  "confidence": 0.69
+ },
+ "wcrtomb": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "wcstol": {
+  "score": 1.13,
+  "confidence": 0.73
+ },
+ "abort_handler_s": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "acoshl": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "asctime_s": {
+  "score": 0.83,
+  "confidence": 0.76
+ },
+ "asinhl": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "asinl": {
+  "score": 0.83,
+  "confidence": 0.72
+ },
+ "atan2pi": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "atanhl": {
+  "score": 0.74,
+  "confidence": 0.71
+ },
+ "atanl": {
+  "score": 1.08,
+  "confidence": 0.75
+ },
+ "atomic_compare_exchange_strong_explicit": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "atomic_compare_exchange_weak_explicit": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "atomic_exchange_explicit": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "atomic_fetch_add_explicit": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "atomic_fetch_and": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "atomic_fetch_and_explicit": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "atomic_fetch_or": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "atomic_fetch_or_explicit": {
+  "score": 0.54,
+  "confidence": 0.75
+ },
+ "atomic_fetch_sub": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "atomic_fetch_sub_explicit": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "atomic_fetch_xor": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "atomic_fetch_xor_explicit": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "atomic_flag_clear": {
+  "score": 0.69,
+  "confidence": 0.74
+ },
+ "bsearch_s": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "c32rtomb": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "cabsf": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "cabsl": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "cacosf": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "cacoshf": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "cacoshl": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "cacosl": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "cargf": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "cargl": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "casinf": {
+  "score": 0.89,
+  "confidence": 0.68
+ },
+ "casinhf": {
+  "score": 0.99,
+  "confidence": 0.53
+ },
+ "casinhl": {
+  "score": 1.27,
+  "confidence": 0.36
+ },
+ "csinh": {
+  "score": 0.68,
+  "confidence": 0.67
+ },
+ "csinhf": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "csinhl": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "csinl": {
+  "score": 0.35,
+  "confidence": 0.85
+ },
+ "csqrtf": {
+  "score": 0.91,
+  "confidence": 0.68
+ },
+ "csqrtl": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "ctan": {
+  "score": 2.42,
+  "confidence": 0.21
+ },
+ "ctanf": {
+  "score": 1.65,
+  "confidence": 0.45
+ },
+ "ctanh": {
+  "score": 0.79,
+  "confidence": 0.74
+ },
+ "ctanhf": {
+  "score": 0.71,
+  "confidence": 0.74
+ },
+ "ctanhl": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "ctanl": {
+  "score": 1.38,
+  "confidence": 0.58
+ },
+ "ctime_s": {
+  "score": 0.95,
+  "confidence": 0.73
+ },
+ "erfcf": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "exp2l": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "expm1l": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "fegetexceptflag": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "fesetenv": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "fesetexceptflag": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "fmal": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "fwscanf_s": {
+  "score": 0.64,
+  "confidence": 0.74
+ },
+ "ignore_handler_s": {
+  "score": 0.38,
+  "confidence": 0.85
+ },
+ "iseqsig": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "issubnormal": {
+  "score": 0.46,
+  "confidence": 0.79
+ },
+ "iswblank": {
+  "score": 1.34,
+  "confidence": 0.73
+ },
+ "casinl": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "catanf": {
+  "score": 0.66,
+  "confidence": 0.69
+ },
+ "catanhf": {
+  "score": 0.3,
+  "confidence": 0.87
+ },
+ "catanhl": {
+  "score": 1.06,
+  "confidence": 0.46
+ },
+ "catanl": {
+  "score": 1.33,
+  "confidence": 0.47
+ },
+ "cbrtl": {
+  "score": 0.89,
+  "confidence": 0.76
+ },
+ "ccosf": {
+  "score": 0.91,
+  "confidence": 0.69
+ },
+ "ccoshf": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "ccoshl": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "ccosl": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ "cexpf": {
+  "score": 0.58,
+  "confidence": 0.73
+ },
+ "cexpl": {
+  "score": 0.57,
+  "confidence": 0.7
+ },
+ "cimagf": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "cimagl": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "clogf": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "clogl": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "conjf": {
+  "score": 0.42,
+  "confidence": 0.81
+ },
+ "conjl": {
+  "score": 0.79,
+  "confidence": 0.6
+ },
+ "cpowf": {
+  "score": 0.71,
+  "confidence": 0.72
+ },
+ "cpowl": {
+  "score": 0.42,
+  "confidence": 0.79
+ },
+ "cprojf": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "cprojl": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "crealf": {
+  "score": 0.95,
+  "confidence": 0.68
+ },
+ "creall": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "csinf": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "towlower": {
+  "score": 3.11,
+  "confidence": 0.36
+ },
+ "ungetwc": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "wcscat_s": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "wcscoll": {
+  "score": 0.78,
+  "confidence": 0.74
+ },
+ "wcscpy_s": {
+  "score": 0.74,
+  "confidence": 0.72
+ },
+ "wcscspn": {
+  "score": 0.74,
+  "confidence": 0.76
+ },
+ "wcsftime": {
+  "score": 1.0,
+  "confidence": 0.73
+ },
+ "wcsncat": {
+  "score": 1.14,
+  "confidence": 0.75
+ },
+ "wcsncat_s": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "wcsncmp": {
+  "score": 1.73,
+  "confidence": 0.57
+ },
+ "wcsncpy": {
+  "score": 1.72,
+  "confidence": 0.57
+ },
+ "wcsncpy_s": {
+  "score": 0.75,
+  "confidence": 0.72
+ },
+ "wcspbrk": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "wcsrchr": {
+  "score": 1.3,
+  "confidence": 0.7
+ },
+ "wcsrtombs": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "wcsspn": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "wcstod": {
+  "score": 0.91,
+  "confidence": 0.74
+ },
+ "wcstof": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "wcstok_s": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "wcstold": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ "wcstoll": {
+  "score": 1.0,
+  "confidence": 0.74
+ },
+ "wcstombs_s": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "wcstoull": {
+  "score": 0.99,
+  "confidence": 0.74
+ },
+ "wcsxfrm": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "wctob": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "iswcntrl": {
+  "score": 1.58,
+  "confidence": 0.63
+ },
+ "iswctype": {
+  "score": 1.47,
+  "confidence": 0.66
+ },
+ "iswgraph": {
+  "score": 0.84,
+  "confidence": 0.74
+ },
+ "iswprint": {
+  "score": 1.11,
+  "confidence": 0.74
+ },
+ "iswpunct": {
+  "score": 1.45,
+  "confidence": 0.7
+ },
+ "iswxdigit": {
+  "score": 1.44,
+  "confidence": 0.69
+ },
+ "iszero": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "localtime_s": {
+  "score": 0.97,
+  "confidence": 0.74
+ },
+ "log1pl": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "log2l": {
+  "score": 0.93,
+  "confidence": 0.74
+ },
+ "mbrtoc32": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "mbsrtowcs_s": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "mbstowcs_s": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "memcpy_s": {
+  "score": 1.32,
+  "confidence": 0.68
+ },
+ "memmove_s": {
+  "score": 0.86,
+  "confidence": 0.7
+ },
+ "pown": {
+  "score": 2.82,
+  "confidence": 0.31
+ },
+ "powr": {
+  "score": 2.71,
+  "confidence": 0.04
+ },
+ "sinhl": {
+  "score": 1.01,
+  "confidence": 0.72
+ },
+ "sinl": {
+  "score": 0.95,
+  "confidence": 0.68
+ },
+ "snwprintf_s": {
+  "score": 1.02,
+  "confidence": 0.69
+ },
+ "strerrorlen_s": {
+  "score": 0.66,
+  "confidence": 0.67
+ },
+ "tanhl": {
+  "score": 0.96,
+  "confidence": 0.72
+ },
+ "tanl": {
+  "score": 0.86,
+  "confidence": 0.7
+ },
+ "tgammal": {
+  "score": 0.78,
+  "confidence": 0.72
+ },
+ "timespec_getres": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "wctrans": {
+  "score": 0.7,
+  "confidence": 0.76
+ },
+ "wmemcpy_s": {
+  "score": 0.74,
+  "confidence": 0.72
+ },
+ "wmemmove_s": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "wprintf_s": {
+  "score": 1.26,
+  "confidence": 0.71
+ },
+ "wscanf_s": {
+  "score": 0.66,
+  "confidence": 0.74
+ },
+ "tmpfile_s": {
+  "score": 0.65,
+  "confidence": 0.74
+ },
+ "tmpnam_s": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "towctrans": {
+  "score": 0.8,
+  "confidence": 0.76
+ },
+ "vfscanf_s": {
+  "score": 0.66,
+  "confidence": 0.74
+ },
+ "vfwprintf": {
+  "score": 0.81,
+  "confidence": 0.74
+ },
+ "vfwprintf_s": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "vfwscanf": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "vfwscanf_s": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "vscanf_s": {
+  "score": 0.67,
+  "confidence": 0.73
+ },
+ "vsnwprintf_s": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "vsscanf_s": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "vswprintf": {
+  "score": 0.88,
+  "confidence": 0.72
+ },
+ "vswprintf_s": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "vswscanf": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "vswscanf_s": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "vwprintf": {
+  "score": 0.96,
+  "confidence": 0.74
+ },
+ "vwprintf_s": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "vwscanf": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "vwscanf_s": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "wcrtomb_s": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "wcsnlen_s": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "wcsrtombs_s": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "wcstoimax": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "wcstoumax": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "wctomb_s": {
+  "score": 0.44,
+  "confidence": 0.78
  }
 }

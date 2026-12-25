@@ -1,0 +1,744 @@
+{
+ "AF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"As fuck\", very common texting and social media initialism."
+  }
+ ],
+ "AFAICT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"As far as I can tell\", a Usenet and forum classic."
+  }
+ ],
+ "AITA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"Am I the asshole\", widely known Reddit initialism."
+  }
+ ],
+ "ATP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"At this point\", common texting and social media initialism."
+  }
+ ],
+ "AU": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"Alternate universe\", popularised in online fandom."
+  }
+ ],
+ "BBL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"Be back later\", classic chat initialism."
+  }
+ ],
+ "CMV": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"Change my view\", well-known Reddit and forum initialism."
+  }
+ ],
+ "DILLIGAF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "Joke initialism used as slang in chat and forums."
+  }
+ ],
+ "DNI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"Do not interact\", common on social media profiles."
+  }
+ ],
+ "DTF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"Down to fuck\", common in texting and online chat."
+  }
+ ],
+ "ESH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"Everyone sucks here\", popularised by Reddit's AITA."
+  }
+ ],
+ "ETA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"Edited to add\", a forum initialism."
+  }
+ ],
+ "FFS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"For fuck's sake\", very common online."
+  }
+ ],
+ "FWB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"Friends with benefits\", widely used in texting and online."
+  }
+ ],
+ "FYP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"For You page\", widely used TikTok initialism."
+  }
+ ],
+ "GG EZ": [
+  {
+   "first_why": "Phrase combining GG with a respelling of \"easy\".",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "Phrase of GG plus respelling \"easy\"; EZ is non-acronym shorthand, GG already covered."
+  }
+ ],
+ "GJ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"Good job\", common gaming and chat initialism."
+  }
+ ],
+ "GRWM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"Get ready with me\", widely used social media initialism."
+  }
+ ],
+ "GTFO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"Get the fuck out\", common chat initialism."
+  }
+ ],
+ "HDGDL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "German chat and SMS initialism, \"hab dich ganz doll lieb\"."
+  }
+ ],
+ "HYD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"How you doing\", common texting initialism."
+  }
+ ],
+ "IAMA": [
+  {
+   "first_why": "Reddit \"I am a\" prefix, closely tied to AMA.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "Reddit initialism \"I am a\", widely known, distinct from AMA (ask me anything)."
+  }
+ ],
+ "ICBW": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"I could be wrong\", old Usenet initialism."
+  }
+ ],
+ "IDC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"I don't care\", common texting initialism."
+  }
+ ],
+ "IDGAF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"I don't give a fuck\", common online."
+  }
+ ],
+ "IIUC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"If I understand correctly\", used in forums and tech chat."
+  }
+ ],
+ "IJBOL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"I just burst out laughing\", recognised social media slang."
+  }
+ ],
+ "ILY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"I love you\", common texting initialism."
+  }
+ ],
+ "IMNSHO": [
+  {
+   "of": "IMHO",
+   "outcome": "aliased to IMHO",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "Joke variant of IMHO, \"not so humble\"."
+  }
+ ],
+ "ISTR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"I seem to recall\", Usenet classic."
+  }
+ ],
+ "ITT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"In this thread\", forum shorthand."
+  }
+ ],
+ "JK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"Just kidding\", classic chat initialism."
+  }
+ ],
+ "JPP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "French chat initialism, \"j'en peux plus\"."
+  }
+ ],
+ "KEKW": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "Twitch emote name, not an acronym."
+  }
+ ],
+ "KYS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"Kill yourself\", real though abusive online initialism."
+  }
+ ],
+ "LDR": [
+  {
+   "first_why": "Relationship abbreviation; online origin or slang status is doubtful.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "Long-distance relationship; common initialism in forums, texting and social media."
+  }
+ ],
+ "LMFAO": [
+  {
+   "of": "LMAO",
+   "outcome": "aliased to LMAO",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "Intensified variant of LMAO."
+  }
+ ],
+ "LPT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"Life pro tip\", well-known Reddit initialism."
+  }
+ ],
+ "MDR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "French \"mort de rire\", widely used chat initialism."
+  }
+ ],
+ "MRW": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"My reaction when\", forum and Reddit shorthand."
+  }
+ ],
+ "NBD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"No big deal\", common chat initialism."
+  }
+ ],
+ "NOTP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "Fandom initialism for a disliked pairing, used across platforms."
+  }
+ ],
+ "NP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"No problem\", a chat staple."
+  }
+ ],
+ "NSA": [
+  {
+   "first_why": "\"No strings attached\" spread through personal ads; online origin debatable.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "No strings attached; widely used initialism in online personals and dating apps."
+  }
+ ],
+ "NSFL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"Not safe for life\", well-known forum tag."
+  }
+ ],
+ "NT": [
+  {
+   "first_why": "\"Nice try\" is mostly gaming chat; general use doubtful.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "Nice try; very common chat initialism in gaming and general chat, like GG."
+  }
+ ],
+ "NTA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"Not the asshole\", widely recognised Reddit verdict."
+  }
+ ],
+ "NTP": [
+  {
+   "first_why": "No clearly established slang expansion; mainly a protocol.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "Network Time Protocol, a technical acronym; no established slang use."
+  }
+ ],
+ "OC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"Original content\" or \"original character\", common online."
+  }
+ ],
+ "OMFG": [
+  {
+   "of": "OMG",
+   "outcome": "aliased to OMG",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "Profane intensified variant of OMG."
+  }
+ ],
+ "OMW": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"On my way\", common texting initialism."
+  }
+ ],
+ "ONG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"On God\", widespread social media slang."
+  }
+ ],
+ "OOC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"Out of character\", long used in online roleplay and forums."
+  }
+ ],
+ "OOMF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"One of my followers\", established Twitter slang."
+  }
+ ],
+ "OOTD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"Outfit of the day\", popular social media initialism."
+  }
+ ],
+ "OTP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"One true pairing\", established fandom initialism."
+  }
+ ],
+ "PFP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "Profile picture initialism, popularised online."
+  }
+ ],
+ "PICNIC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"Problem in chair, not in computer\", tech joke acronym."
+  }
+ ],
+ "PTDR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "French \"pété de rire\", common chat acronym."
+  }
+ ],
+ "PWP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"Porn without plot\", established fanfiction initialism."
+  }
+ ],
+ "RTFS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"Read the source\", hacker slang distinct from RTFM."
+  }
+ ],
+ "SYBAU": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "Widely recognised 2025 social media initialism."
+  }
+ ],
+ "TFTI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"Thanks for the invite\", common texting initialism."
+  }
+ ],
+ "TIA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"Thanks in advance\", forum and email staple."
+  }
+ ],
+ "TLA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"Three-letter acronym\", hacker culture joke term."
+  }
+ ],
+ "TPTB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"The powers that be\", Usenet and forum initialism."
+  }
+ ],
+ "TYSM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"Thank you so much\", common chat initialism."
+  }
+ ],
+ "UTSL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"Use the source, Luke\", Jargon File classic."
+  }
+ ],
+ "WP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"Well played\", gaming-origin, used in general chat."
+  }
+ ],
+ "WRT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"With respect to\", Usenet and forum initialism."
+  }
+ ],
+ "WTAF": [
+  {
+   "of": "WTF",
+   "outcome": "left: alias of 'WTF', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "Intensified variant of WTF."
+  }
+ ],
+ "WTB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"Want to buy\", used on marketplace forums beyond games."
+  }
+ ],
+ "WTS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"Want to sell\", used on marketplace forums beyond games."
+  }
+ ],
+ "WTT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"Want to trade\", used on trading forums beyond games."
+  }
+ ],
+ "WTW": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"What's the word/move\", common texting initialism."
+  }
+ ],
+ "WYD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"What you doing\", very common texting initialism."
+  }
+ ],
+ "YHBT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"You have been trolled\", Usenet classic."
+  }
+ ],
+ "YSK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"You should know\", well-known Reddit initialism."
+  }
+ ],
+ "YTA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"You're the asshole\", widely recognised Reddit verdict."
+  }
+ ],
+ "YW": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:49 UTC",
+   "why": "\"You're welcome\", common chat initialism."
+  }
+ ]
+}

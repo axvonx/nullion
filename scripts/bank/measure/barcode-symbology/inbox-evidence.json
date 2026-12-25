@@ -1,4 +1,100 @@
 {
+ "ARTag": [
+  {
+   "source": "wiki:ARTag",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called AR Tag",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AprilTag": [
+  {
+   "source": "github:AprilRobotics/apriltag",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:opencv/opencv modules/objdetect/include/opencv2/objdetect/aruco_dictionary.hpp",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Fiducial_marker",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called April Tag, tag36h11",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ArUco": [
+  {
+   "source": "github:opencv/opencv modules/objdetect/include/opencv2/objdetect/aruco_dictionary.hpp",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Fiducial_marker",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ArUco marker",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ArrayTag": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Array Tag",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "BeeTagg": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called BeeTagg code",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Bokode": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Barcode",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Bokode",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Boxing barcode": [
   {
    "source": "batch-00.txt line 149",
@@ -22,12 +118,98 @@
    "when": "2026-12-06"
   }
  ],
+ "Bull's-eye barcode": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Woodland-Silver code, bullseye code",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Bullseye barcode, RCA bull's-eye code",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CP Code": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CPCode",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "CPC Binary": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Chameleon Code": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Kameleon Code, カメレオンコード",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Chinese 2 of 5": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called China Post 2 of 5, Hong Kong 2 of 5",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Code 39": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Trioptic",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ColorCode": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Color Code, ColorZip",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Compact Matrix Code": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CM Code",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CrontoSign": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cronto, Cronto visual cryptogram, photoTAN code",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DataStrip Code": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called 2D-Superscript, Data Strip, Datastrip",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Delta Distance A": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Delta A, IBM Delta Distance",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Deutsche Post Identcode": [
@@ -46,6 +228,34 @@
    "when": "2026-12-06"
   }
  ],
+ "EZcode": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called EZ Code, EZ code, ScanLife EZcode, Scanbuy EZcode",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Flattermarken": [
+  {
+   "source": "github:bwipp/postscriptbarcode src",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:zint/zint backend/zint.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Flattermarke",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "GS1 DataBar": [
   {
    "source": "model memory",
@@ -54,12 +264,48 @@
    "when": "2026-12-06"
   }
  ],
+ "HCC2D": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called High Capacity Colored 2D code",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Intacta Code": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Korean 3 of 5": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Korean Postal 3 of 5",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NEC 2 of 5": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called NEC 2/5",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:bwipp/postscriptbarcode src",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Code 2 of 5 COOP, Coop 2 of 5",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Nintendo e-Reader dot code": [
@@ -71,12 +317,134 @@
    "when": "2026-12-06"
   }
  ],
+ "Nixdorf Code": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Nixdorf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "PM-code": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PM Code, Paper Memory code",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "PaperByte": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Barcode#History",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Paperbyte",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Philips Dot Code": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Dot Code A",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "PosiCode": [
+  {
+   "source": "github:bwipp/postscriptbarcode src",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Posi Code",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "QR Code": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/QR_code",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.qrcode.com/en/codes/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Frame QR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Secure QR Code, Security QR Code",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called iQR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called tQR code",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "RUNE-Tag": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called RUNETag",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "STag": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Snowflake Code": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Snowflake",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "SuperCode": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "TopoTag": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Trioptic Code": [
@@ -87,12 +455,28 @@
    "when": "2026-12-06"
   }
  ],
+ "VOICEYE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Voiceye code",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "VeriCode": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "mCode": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called m-Code",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ]
 }

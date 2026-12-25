@@ -3,11 +3,11 @@ id: internet-access-technology · domain: everyday-computing · status: approved
 > A way of connecting homes or businesses to the internet (dial-up, DSL, cable, fibre, ISDN, satellite, Starlink), wireless and cellular access included, but not individual internet service providers, or application protocols.
 
 ## Off-by-one
-- dial-up | dial-up internet access | 56k modem | dial-up internet (auto)
+- dial-up | dial-up internet access | 56k modem | dial-up internet | X2 (auto)
 - DSL | digital subscriber line | xDSL (auto)
 - fibre | fiber | fiber internet | fibre internet | fibre-optic internet | fiber optic internet | fibre optic | fiber optic (auto)
 - satellite | satellite internet | satellite internet access | satellite broadband | sat internet | Geostationary satellite internet | geostationary satellite | LEO satellite internet | LEO satellite (auto)
-- 5G | 5G NR | new radio | 5G New Radio | fifth generation (auto)
+- 5G | 5G NR | new radio | 5G New Radio | fifth generation | 5G RedCap (auto)
 - cable | cable internet | cable internet access | cable broadband | cable modem internet (auto)
 - Wi-Fi | WLAN | wireless LAN | Wi-Fi 6 | Wi-Fi 7 (auto)
 - 4G | LTE | long term evolution | LTE (telecommunication) | E-UTRA | IMT Advanced | 4G LTE | fourth generation | LTE-Advanced (auto)
@@ -28,10 +28,13 @@ id: internet-access-technology · domain: everyday-computing · status: approved
 - Leased line | dedicated line | dedicated internet access | DIA (auto)
 - HFC | hybrid fiber-coaxial | hybrid fibre-coaxial | hybrid fibre coax (auto)
 - SDSL | symmetric digital subscriber line (auto)
+- T1 | DS1 (auto)
+- long-range Wi-Fi (auto)
 
 ## Memory leak
 - WiMAX | IEEE 802.16 | worldwide interoperability for microwave access | 802.16 | Mobile WiMAX (auto)
 - Amazon Leo | Project Kuiper | Kuiper (auto)
+- OneWeb | WorldVu (auto)
 
 ## Race condition
 - HSPA | High Speed Packet Access | HSDPA | HSPA+ (auto)
@@ -40,10 +43,7 @@ id: internet-access-technology · domain: everyday-computing · status: approved
 - 10G-PON | XG-PON | XGS-PON | Higher Speed PON | G.987 (auto)
 - Guowang | China SatNet (auto)
 - Qianfan | Thousand Sails | Spacesail (auto)
-- DOCSIS 3.1 | D3.1 (auto)
-- DOCSIS 3.0 | D3.0 (auto)
-- DOCSIS 4.0 | D4.0 (auto)
-- HSUPA | High Speed Uplink Packet Access | Enhanced Uplink | EUL (auto)
+- Free-space optical communication | FSO | free space optics (auto)
 
 ## Heisenbug
 - HDSL | high-bit-rate digital subscriber line | HDSL2 | high-bit-rate digital subscriber line 2 (auto)
@@ -85,17 +85,46 @@ id: internet-access-technology · domain: everyday-computing · status: approved
 - VSAT | very-small-aperture terminal (auto)
 - Ethernet in the first mile | EFM (auto)
 - Wireless local loop | WLL (auto)
-- long-range Wi-Fi (auto)
 - V.92 | ITU-T V.92 (auto)
 - LMDS | Local Multipoint Distribution Service (auto)
 - MMDS | Multichannel Multipoint Distribution Service (auto)
 - CDMA2000 1xRTT | 1xRTT (auto)
+- DVB-RCS | Digital Video Broadcasting Return Channel via Satellite (auto)
+- DataTAC (auto)
+- E3 (auto)
+- Facebook Aquila | Project Aquila (auto)
+- Flash-OFDM (auto)
+- HSCSD | High-Speed Circuit-Switched Data (auto)
+- Iridium Certus | Certus (auto)
+- MoCA Access (auto)
+- Mobitex (auto)
+- Project Taara | Taara (auto)
+- SMDS | Switched Multimegabit Data Service (auto)
+- WDM-PON (auto)
+- iBurst (auto)
+- Frame Relay (auto)
+- T3 | DS3 (auto)
+- V.34 (auto)
+- V.90 (auto)
+- DOCSIS 3.1 | D3.1 (auto)
+- DOCSIS 3.0 | D3.0 (auto)
+- DOCSIS 4.0 | D4.0 (auto)
+- HSUPA | High Speed Uplink Packet Access | Enhanced Uplink | EUL (auto)
+- PHS | Personal Handy-phone System (auto)
+- APON | ATM PON (auto)
+- Active Ethernet (auto)
+- E1 (auto)
+- Ethernet over coax | EoC (auto)
+- Fractional T1 | FT1 (auto)
+- High-altitude platform station | HAPS (auto)
+- K56flex (auto)
+- Li-Fi (auto)
+- Motorola Canopy | Canopy (auto)
+- TD-SCDMA (auto)
+- V.22bis (auto)
+- V.32 (auto)
+- V.32bis (auto)
 
 ## Bit Flip
 - CorDECT
   note: IIT Madras's TeNeT group stretched the DECT cordless-phone standard into a wireless local loop, bringing voice and 35/70 kbit/s internet to rural India.
-
-## Inbox
-- 6G (suggested: npe)
-- O3b | O3b Networks | O3b mPOWER (suggested: heisenbug)
-- PHS | Personal Handy-phone System (suggested: race)

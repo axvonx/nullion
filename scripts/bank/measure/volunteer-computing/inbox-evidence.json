@@ -1,26 +1,43 @@
 {
- "AndrOINC": [
+ "Acoustics@home": [
   {
-   "source": "batch-00.txt line 427",
-   "text": "AndrOINC",
-   "under": "Wikipedia page: List of distributed computing projects (list entries)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Acoustics at home, Acoustics@Home",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
- "BOID": [
+ "Africa Rainfall Project": [
   {
-   "source": "batch-00.txt line 375",
-   "text": "BOID",
-   "under": "Wikipedia page: List of distributed computing projects (list entries)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "source": "url:https://en.wikipedia.org/wiki/World_Community_Grid",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.worldcommunitygrid.org/research/viewAllProjects.do",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ARP, African Rainfall Project",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "BOINC": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 427",
+   "text": "AndrOINC",
+   "under": "Wikipedia page: List of distributed computing projects (list entries)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -32,6 +49,12 @@
    "under": "Wikipedia page: List of distributed computing projects (list entries)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "BitBOINC": [
@@ -41,6 +64,14 @@
    "under": "Wikipedia page: List of distributed computing projects (list entries)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ChessBrain": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Chess Brain",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Cleanmobility.now": [
@@ -60,6 +91,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Climateprediction.net": [
+  {
+   "source": "https://en.wikipedia.org/wiki/World_Community_Grid",
+   "text": "BBC Climate Change Experiment",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Conjectures 'R Us": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CRUS, Conjectures R Us",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Constellation": [
   {
    "source": "batch-00.txt line 443",
@@ -67,6 +114,22 @@
    "under": "Wikipedia page: List of distributed computing projects (list entries)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "D2OL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Drug Design and Optimization Lab",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DESCHALL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DESCHALL Project",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Distributed Folding": [
@@ -77,12 +140,58 @@
    "when": "2026-12-06"
   }
  ],
+ "Décrypthon": [
+  {
+   "source": "https://en.wikipedia.org/wiki/World_Community_Grid",
+   "text": "Décrypthon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "ECMNET": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ECM Net",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ElevenSmooth": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Entropia": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Entropia network",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "GPU to 72": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GPU72, GPUto72",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Generalized Fermat Prime Search": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called GFN search",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Goldbach's Conjecture": [
@@ -101,6 +210,78 @@
    "under": "Wikipedia page: List of distributed computing projects (list entries)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Golem at home",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "HTC Power To Give": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Power To Give",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Help Fight Childhood Cancer": [
+  {
+   "source": "https://en.wikipedia.org/wiki/World_Community_Grid",
+   "text": "Help Fight Childhood Cancer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Influenza Antiviral Drug Search": [
+  {
+   "source": "https://en.wikipedia.org/wiki/World_Community_Grid",
+   "text": "Influenza Antiviral Drug Search",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Intel Philanthropic Peer-to-Peer Program": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Intel Philanthropic",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Kryptos@Home": [
+  {
+   "source": "https://en.wikipedia.org/wiki/World_Community_Grid",
+   "text": "Kryptos@Home",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "LODA": [
+  {
+   "source": "github:BOINC/boinc win_build/installerv2/redist/all_projects_list.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://boinc.berkeley.edu/projects.php",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called LODA BOINC, LODA miner",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/World_Community_Grid",
+   "text": "LODA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "Majestic-12": [
@@ -110,6 +291,12 @@
    "under": "Wikipedia page: List of distributed computing projects (list entries)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called MJ12, Majestic 12",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "MalariaControl.net": [
@@ -120,12 +307,106 @@
    "when": "2026-12-06"
   }
  ],
+ "Mapping Cancer Markers": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/World_Community_Grid",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.worldcommunitygrid.org/research/viewAllProjects.do",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MCM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Mersenne.ru": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "No Prime Left Behind": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called NPLB",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Nutritious Rice for the World": [
+  {
+   "source": "https://en.wikipedia.org/wiki/World_Community_Grid",
+   "text": "Nutritious Rice for the World",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "ODLK1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/World_Community_Grid",
+   "text": "ODLK1",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "OpenPandemics": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/World_Community_Grid",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Open Pandemics, OpenPandemics - COVID-19",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "OpenZika": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/World_Community_Grid",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Open Zika",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Operation Billion Digits": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called OBD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Outsmart Ebola Together": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/World_Community_Grid",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Outsmart Ebola",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "POGS": [
@@ -143,6 +424,12 @@
    "under": "Wikipedia page: List of distributed computing projects (list entries)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PrivateGFNServer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Pi Segment": [
@@ -152,6 +439,22 @@
    "under": "Wikipedia page: List of distributed computing projects (list entries)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Popular Power": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PopularPower",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Prime Sierpinski Problem": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PSP, Prime Sierpinski Project",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Progress Thru Processors": [
@@ -169,6 +472,24 @@
    "under": "Wikipedia page: List of distributed computing projects (list entries)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "url:https://boinc.berkeley.edu/projects.php",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Ramanujan Machine@home",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/World_Community_Grid",
+   "text": "Ramanujan Machine",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "Science United": [
@@ -204,13 +525,12 @@
    "when": "2026-12-06"
   }
  ],
- "Storage@home": [
+ "Smash Childhood Cancer": [
   {
-   "source": "batch-00.txt line 337",
-   "text": "Storage@home",
-   "under": "Wikipedia Category:Distributed computing projects (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "source": "https://en.wikipedia.org/wiki/World_Community_Grid",
+   "text": "Smash Childhood Cancer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "SubsetSum@home": [
@@ -239,6 +559,14 @@
    "when": "2026-12-06"
   }
  ],
+ "VTU@home": [
+  {
+   "source": "https://en.wikipedia.org/wiki/World_Community_Grid",
+   "text": "VGTU@Home",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "XPulsar@home": [
   {
    "source": "model memory",
@@ -247,12 +575,42 @@
    "when": "2026-12-06"
   }
  ],
+ "XtremLab": [
+  {
+   "source": "https://en.wikipedia.org/wiki/World_Community_Grid",
+   "text": "XtremLab",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "ZetaGrid": [
+  {
+   "source": "wiki:ZetaGrid",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "distributed.net": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "iThena.Measurements": [
+  {
+   "source": "https://en.wikipedia.org/wiki/World_Community_Grid",
+   "text": "iThena",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "yoyo@home": [

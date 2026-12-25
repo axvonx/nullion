@@ -250,3 +250,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Collections #2-5 -> Collection #1.
 - Rejected to design/inbox-rejected/data-breach.md: 1.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 07:48 UTC (Sonnet; its 0 unsure to Opus, which answered 0; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (53): Turkish citizenship database leak, Advocate Health Care, Apollo, Bahamas Leaks, Banner Health, BigBasket, Bitly, BlueKai, Bulgarian National Revenue Agency, CareFirst, Chegg, Chipotle, CircleCI, Cleo, Coinbase, Compilation of Many Breaches, Coupang, Dailymotion, Deep Root Analytics, Disqus, Edmodo, FinCEN Files, GoAnywhere, HCA Healthcare, Hyatt, Internet Archive, Kaiser Permanente, Kickstarter, Last.fm, Luanda Leaks, LuxLeaks, MCNA Dental, Microsoft Power Apps, MyFitnessPal, Neopets, Novaestrat, Offshore Leaks, Onliner Spambot, P.F. Chang's, People Data Labs, PharMerica, PowerSchool, Qantas, RockYou2024, SK Telecom, Salesloft Drift, Sally Beauty, Shanghai police database, Tea app, Tokopedia, UCLA Health, Wawa, Welltok.
+- Folded into an existing answer as an alias (1): Luxembourg Leaks -> LuxLeaks.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/data-breach.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

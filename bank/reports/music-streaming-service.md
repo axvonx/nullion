@@ -213,3 +213,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/music-streaming-service.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 12:11 UTC (Sonnet; its 14 unsure to Opus, which answered 13; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (48): AWA, Beatport Streaming, Beatsource, BlackBerry Music, Blip.fm, Brain.fm, Cdigix, Classical Archives, Cloud Cover Music, DatPiff, Endel, FLO, Fizy, Focus@Will, Free Music Archive, Freegal Music, Huawei Music, Hype Machine, Mdundo, Mi Music, Migu Music, Mirlo, Muud, Mziiki, Nina Protocol, Playlist.com, Pressplay, PureVolume, Radio Javan, Rakuten Music, Resonate, ReverbNation, Rockbot, Soda Music, Songa, Sound.xyz, Soundtrack Your Brand, Spinlet, Spinrilla, Stationhead, Telmore Musik, This Is My Jam, Urge, V CAST Music, Virgin Digital, We7, YouSee Musik, uduX.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/music-streaming-service.md: 5.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

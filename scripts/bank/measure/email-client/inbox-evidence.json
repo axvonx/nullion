@@ -1,4 +1,54 @@
 {
+ "AL-Mail": [
+  {
+   "source": "url:https://ja.wikipedia.org/wiki/電子メールクライアント",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AT&T Mail": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ATT Mail, SBCGlobal, att.net",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AfterLogic WebMail": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AfterLogic, WebMail Lite",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "All-in-One": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/History_of_email",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ALL-IN-1, All-in-One, DEC ALL-IN-1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Aqua Mail": [
   {
    "source": "model memory",
@@ -7,12 +57,48 @@
    "when": "2026-12-06"
   }
  ],
+ "BT Email": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BT Mail, BTinternet",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "BeyondMail": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "BigPond": [
+  {
+   "source": "url:https://autoconfig.thunderbird.net/v1.1/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BigPond Mail, Telstra Mail",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Bigfoot": [
+  {
+   "source": "github:Kikobeats/free-email-domains domains.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Bigfoot for Life, Bigfoot.com",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "BlueMail": [
@@ -31,12 +117,72 @@
    "when": "2026-12-06"
   }
  ],
+ "CTemplar": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CompuServe Mail": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called CompuServe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Cone": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "CounterMail": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Counter Mail",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Cypht": [
+  {
+   "source": "github:awesome-selfhosted/awesome-selfhosted README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DaVinci eMail": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/History_of_email",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Da Vinci Mail, Da Vinci eMail, DaVinci Mail",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Datula": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Dispatch": [
@@ -55,6 +201,20 @@
    "when": "2026-12-06"
   }
  ],
+ "EarthLink": [
+  {
+   "source": "url:https://autoconfig.thunderbird.net/v1.1/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called EarthLink Mail, EarthLink WebMail",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Edison Mail": [
   {
    "source": "model memory",
@@ -63,20 +223,52 @@
    "when": "2026-12-06"
   }
  ],
+ "Edmax": [
+  {
+   "source": "url:https://ja.wikipedia.org/wiki/電子メールクライアント",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Excite Mail": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Heirloom mailx": [
+  },
   {
    "source": "model memory",
-   "under": "memory.json (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Excite, Excite Email",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Hanmail": [
+  {
+   "source": "github:Kikobeats/free-email-domains domains.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Daum Mail, Hanmail.net",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Hanmail",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Himalaya": [
@@ -112,6 +304,48 @@
    "when": "2026-12-06"
   }
  ],
+ "Laposte.net": [
+  {
+   "source": "github:Kikobeats/free-email-domains domains.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_webmail_providers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called La Poste mail",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Laurel": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/History_of_email",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Xerox Laurel",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Libero Mail": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Libero, Libero.it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Lycos Mail": [
   {
    "source": "model memory",
@@ -120,15 +354,39 @@
    "when": "2026-12-06"
   }
  ],
- "MH-E": [
+ "MCI Mail": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/History_of_email",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Pre–World Wide Web online services",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:MCI Mail",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
   {
    "source": "model memory",
-   "under": "memory.json (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MCIMail",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
- "MUSH": [
+ "MH-E": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
@@ -152,12 +410,58 @@
    "when": "2026-12-06"
   }
  ],
+ "Migadu": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Mimestream": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Missive": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Missive app",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Naver Mail": [
+  {
+   "source": "github:Kikobeats/free-email-domains domains.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Naver",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NetAddress": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Net@ddress, USA.net",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NetEase Mail": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called 126 Mail, 163 Mail, 163.com",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Newton Mail": [
@@ -168,12 +472,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Nextcloud Mail": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Nextcloud",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Nine": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Notion Mail": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Onet Poczta": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Onet Mail, Poczta Onet",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Open-Xchange": [
@@ -201,6 +529,56 @@
    "when": "2026-12-06"
   }
  ],
+ "Orange Mail": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Mail Orange, Wanadoo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "PROFS": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/History_of_email",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called IBM PROFS, OfficeVision, Professional Office System",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "QQ Mail": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Foxmail webmail, QQ Mailbox, QQMail, QQ邮箱, Tencent Mail",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "QuickMail": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CE QuickMail, CE Software QuickMail",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "RainLoop": [
   {
    "source": "model memory",
@@ -217,12 +595,118 @@
    "when": "2026-12-06"
   }
  ],
+ "Riseup": [
+  {
+   "source": "wiki:Riseup",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Riseup Mail, Riseup.net",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Runbox": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SNDMSG": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/History_of_email",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:SNDMSG",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Send Message",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SOGo": [
+  {
+   "source": "github:awesome-selfhosted/awesome-selfhosted README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:SOGo",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SOGo webmail",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Samsung Email": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Seznam Email": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Email.cz, Seznam.cz",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Shortwave": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Shortwave Email",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Shuriken": [
+  {
+   "source": "url:https://ja.wikipedia.org/wiki/電子メールクライアント",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Shuriken Pro",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Skiff Mail": [
+  {
+   "source": "github:jaywcjlove/awesome-mac README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Skiff",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "SnappyMail": [
@@ -233,12 +717,46 @@
    "when": "2026-12-06"
   }
  ],
+ "StartMail": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_webmail_providers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Start Mail",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Sup": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "T-Online": [
+  {
+   "source": "url:https://autoconfig.thunderbird.net/v1.1/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:T-Online",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called T-Online E-Mail, Telekom Mail",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Thunderbird": [
@@ -249,12 +767,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Triage": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Triage email",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "TypeApp": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "UOL Mail": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called UOL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "VM": [
@@ -265,12 +799,50 @@
    "when": "2026-12-06"
   }
  ],
+ "VMSmail": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OpenVMS Mail, VMS Mail",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Virgin Media Mail": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Virgin Media email, ntlworld",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Wanderlust": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Web.de": [
+  {
+   "source": "github:Kikobeats/free-email-domains domains.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called WEB.DE FreeMail, Web.de FreeMail, Web.de Mail",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Xfinity Email": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Comcast Email, Comcast.net, Xfinity Mail",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Z-Mail": [
@@ -282,6 +854,60 @@
   }
  ],
  "cc:Mail": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "iName": [
+  {
+   "source": "github:Kikobeats/free-email-domains domains.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called iName.com",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "mailbox.org": [
+  {
+   "source": "github:pluja/awesome-privacy README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:privacyguides/privacyguides.org docs/email.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_webmail_providers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.privacyguides.org/en/email/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Mailbox org, Mailbox.org",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "mailx": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
@@ -303,6 +929,12 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called notmuch.el",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "rmail": [

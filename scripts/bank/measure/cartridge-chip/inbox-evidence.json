@@ -1,4 +1,56 @@
 {
+ "3F": [
+  {
+   "source": "url:https://problemkaputt.de/2k6specs.htm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called 3F bankswitching, Tigervision 3F",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ASCII16": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ASCII 16K mapper",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ASCII8": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ASCII 8K mapper",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Action 53": [
+  {
+   "source": "github:SourMesen/Mesen2 Core/NES/Mappers/Homebrew",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Action 53 mapper",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Atari 7800 SuperGame": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SuperGame bankswitching",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "BNROM": [
   {
    "source": "model memory",
@@ -15,6 +67,28 @@
    "when": "2026-12-06"
   }
  ],
+ "CBS RAM Plus": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FA, FA bankswitching, RAM Plus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called CBS RAM Plus, RAM Plus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CDFJ": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CDF, CDFJ+",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Camerica BF9093": [
   {
    "source": "model memory",
@@ -23,12 +97,194 @@
    "when": "2026-12-06"
   }
  ],
+ "Camerica BF9097": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BF9097, Codemasters BF9097",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Codemasters mapper": [
+  {
+   "source": "url:https://www.smspower.org/Development/Mappers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Codemasters SMS mapper, Codemasters Sega mapper",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ColecoVision MegaCart": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called MegaCart",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Color Dreams": [
+  {
+   "source": "url:https://www.nesdev.org/wiki/List_of_mappers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Color Dreams mapper",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://www.nesdev.org/wiki/List_of_mappers",
+   "text": "Color Dreams",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Cross Blaim mapper": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Cross Blaim",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "DPC": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DPC Plus, DPCplus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "E0": [
+  {
+   "source": "url:https://problemkaputt.de/2k6specs.htm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called E0 bankswitching, Parker Bros E0, Parker Bros bankswitching, Parker Brothers E0",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "E7": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called E7 bankswitching, M-Network E7",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ExROM": [
+  {
+   "source": "https://www.nesdev.org/wiki/List_of_mappers",
+   "text": "ExROM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "F4": [
+  {
+   "source": "url:https://problemkaputt.de/2k6specs.htm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Atari F4, F4 bankswitching",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "F6": [
+  {
+   "source": "url:https://problemkaputt.de/2k6specs.htm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Atari F6, F6 bankswitching",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "F8": [
+  {
+   "source": "url:https://problemkaputt.de/2k6specs.htm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Atari F8, F8 bankswitching",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "FE": [
+  {
+   "source": "url:https://problemkaputt.de/2k6specs.htm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Activision FE, FE bankswitching",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "FK23C": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BMC-FK23C",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "GxROM": [
+  {
+   "source": "https://www.nesdev.org/wiki/List_of_mappers",
+   "text": "MxROM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "HES NTD-8": [
+  {
+   "source": "https://www.nesdev.org/wiki/List_of_mappers",
+   "text": "HES NTD-8",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Hitek": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hitek mapper",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "HuC-1": [
@@ -61,6 +317,88 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "J.Y. Company ASIC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called J.Y. ASIC, JY ASIC, JY Company",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Jaleco JF-13": [
+  {
+   "source": "https://www.nesdev.org/wiki/List_of_mappers",
+   "text": "JALECO-JF-13",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Jaleco SS88006": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SS 88006, SS88006",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Janggun mapper": [
+  {
+   "source": "url:https://www.smspower.org/Development/Mappers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Janggun-ui Adeul mapper",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Kaiser KS202": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called KS 202, KS202",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "M161": [
+  {
+   "source": "https://gbdev.io/pandocs/MBCs.html",
+   "text": "M161",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "MAC-GBD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Game Boy Camera mapper, Pocket Camera mapper",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "MAD-1": [
+  {
+   "source": "url:https://problemkaputt.de/fullsnes.htm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:MAD-1",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MAD1, Memory Address Decoder",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "MBC2": [
@@ -103,6 +441,30 @@
    "when": "2026-12-06"
   }
  ],
+ "MMC2": [
+  {
+   "source": "https://www.nesdev.org/wiki/List_of_mappers",
+   "text": "PxROM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "MMC3": [
+  {
+   "source": "https://www.nesdev.org/wiki/List_of_mappers",
+   "text": "TQROM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "MMC4": [
+  {
+   "source": "https://www.nesdev.org/wiki/List_of_mappers",
+   "text": "FxROM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "MMM01": [
   {
    "source": "model memory",
@@ -111,12 +473,228 @@
    "when": "2026-12-06"
   }
  ],
+ "MSU-1": [
+  {
+   "source": "github:ares-emulator/ares ares/sfc/coprocessor",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MSU 1, MSU1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "MX15001": [
+  {
+   "source": "url:https://problemkaputt.de/fullsnes.htm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MX15001TFC, Nintendo Power mapper",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NEO-CMC": [
+  {
+   "source": "url:https://wiki.neogeodev.org/index.php?title=Category:Chips",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CMC, CMC42, CMC50, NEO-CMC 042, NEO-CMC 050",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NEO-PVC": [
+  {
+   "source": "url:https://wiki.neogeodev.org/index.php?title=Category:Chips",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PVC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NEO-SMA": [
+  {
+   "source": "url:https://wiki.neogeodev.org/index.php?title=Category:Chips",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SMA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NEO-ZMC": [
+  {
+   "source": "url:https://wiki.neogeodev.org/index.php?title=Category:Chips",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ZMC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ZMC2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NES-EVENT": [
+  {
+   "source": "https://www.nesdev.org/wiki/List_of_mappers",
+   "text": "NES-EVENT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "NINA-001": [
+  {
+   "source": "url:https://www.nesdev.org/wiki/List_of_mappers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AVE NINA-001, NINA-01",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://www.nesdev.org/wiki/List_of_mappers",
+   "text": "NINA-001",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "NINA-003": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AVE NINA-003, NINA-003-006, NINA-006",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://www.nesdev.org/wiki/List_of_mappers",
+   "text": "NINA-03/NINA-06",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Namco 108": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DxROM, N108, Namco 118, Namcot 108, Namcot 118",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://www.nesdev.org/wiki/List_of_mappers",
+   "text": "DxROM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://www.nesdev.org/wiki/List_of_mappers",
+   "text": "Namco 118 / MIMIC-1",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Namco 175": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Namcot 175",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Namco 340": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Namcot 340",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "PRO-CT0": [
+  {
+   "source": "url:https://wiki.neogeodev.org/index.php?title=Category:Chips",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ALPHA-8921, CT0",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Rainbow": [
+  {
+   "source": "github:SourMesen/Mesen2 Core/NES/Mappers/Homebrew",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Rainbow NES mapper, Rainbow mapper",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Realtec mapper": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Realtec",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SSF2 mapper": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Sega SSF2 mapper, Super Street Fighter II mapper",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 315-5709, SSF2 mapper, Super Street Fighter II mapper",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "SVP": [
@@ -127,12 +705,76 @@
    "when": "2026-12-06"
   }
  ],
+ "Sachen 8259": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SA8259A, Sachen 8259A",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Sachen MMC1": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Sachen Game Boy MMC1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Sachen MMC2": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Sachen Game Boy MMC2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Sega 315-5208": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called 315-5208",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Sega 315-5235": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called 315-5235, Master System mapper, Sega mapper",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Sega mapper": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Street Fighter II mapper": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called PC Engine SF2 mapper, SF2 mapper",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Sunsoft FME-7": [
+  {
+   "source": "https://www.nesdev.org/wiki/List_of_mappers",
+   "text": "Sunsoft 5A",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Superchip": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Atari SARA, Atari Superchip, SARA, SC, Super Chip",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "TAMA5": [
@@ -157,6 +799,128 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Taito X1-017": [
+  {
+   "source": "url:https://www.nesdev.org/wiki/List_of_mappers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called X1-017",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://www.nesdev.org/wiki/List_of_mappers",
+   "text": "Taito X1-017",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Tengen RAMBO-1": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called RAMBO 1, RAMBO-1, Tengen 800032",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://www.nesdev.org/wiki/List_of_mappers",
+   "text": "RAMBO-1",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "UxROM": [
+  {
+   "source": "github:SourMesen/Mesen2 Core/NES/Mappers/Homebrew",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called UNROM-512, UNROM512",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "VRC2": [
+  {
+   "source": "https://www.nesdev.org/wiki/List_of_mappers",
+   "text": "VRC2a",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://www.nesdev.org/wiki/List_of_mappers",
+   "text": "VRC2b",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "VRC4": [
+  {
+   "source": "https://www.nesdev.org/wiki/List_of_mappers",
+   "text": "VRC4a",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://www.nesdev.org/wiki/List_of_mappers",
+   "text": "VRC4b",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://www.nesdev.org/wiki/List_of_mappers",
+   "text": "VRC4c",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://www.nesdev.org/wiki/List_of_mappers",
+   "text": "VRC4d",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://www.nesdev.org/wiki/List_of_mappers",
+   "text": "VRC4e",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "VRC6": [
+  {
+   "source": "https://www.nesdev.org/wiki/List_of_mappers",
+   "text": "VRC6a",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://www.nesdev.org/wiki/List_of_mappers",
+   "text": "VRC6b",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Wisdom Tree mapper": [
+  {
+   "source": "url:https://gbdev.io/pandocs/MBCs.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Wisdom Tree",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ]
 }

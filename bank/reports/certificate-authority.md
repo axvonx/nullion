@@ -145,3 +145,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): PositiveSSL -> Sectigo.
 - Rejected to design/inbox-rejected/certificate-authority.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 07:44 UTC (Sonnet; its 1 unsure to Opus, which answered 1; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (42): India CCA, ANSSI, AOL, AffirmTrust, Atos, BJCA, CFCA, Certainly, Certicámara, Certigna, Certplus, ComSign, Consorci AOC, Cybertrust Japan, Disig, E-Güven, Firmaprofesional, GDCA, GLOBALTRUST, GTE CyberTrust, Izenpe, Krajowa Izba Rozliczeniowa, NAVER Cloud Trust Services, OISTE, PROCERT, SECOM Trust Systems, SHECA, Swisscom, TC TrustCenter, TWCA, TunTrust, ValiCert, XRamp, beTRUSTed, certSIGN, iTrusChina, Cybertrust Japan / JCSI, Deutsche Telekom Security, Government of Hong Kong, Government of Turkey, Krajowa Izba Rozliczeniowa S.A. (KIR), Telia Company.
+- Folded into an existing answer as an alias (5): AlphaSSL -> GlobalSign, Entrust.net -> Entrust, EssentialSSL -> Sectigo, InstantSSL -> Sectigo, OISTE WISeKey -> OISTE.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/certificate-authority.md: 0.
+- Left for you in the Inbox: 6 (0 unsure, 0 proposed aliases, 6 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

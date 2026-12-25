@@ -1,0 +1,2472 @@
+{
+ "ACCORDING": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard non-reserved keyword."
+  }
+ ],
+ "ADA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard non-reserved keyword."
+  }
+ ],
+ "ALLOCATE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard reserved keyword."
+  }
+ ],
+ "ALTER SYSTEM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Multi-word statement in PostgreSQL and Oracle."
+  }
+ ],
+ "ANTI JOIN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Join clause in DuckDB and Spark SQL."
+  }
+ ],
+ "ARE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard reserved keyword."
+  }
+ ],
+ "ASOF": [
+  {
+   "of": "ASOF JOIN",
+   "outcome": "aliased to ASOF JOIN",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Short form of the ASOF JOIN clause."
+  }
+ ],
+ "ASOF JOIN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Join clause in Snowflake, DuckDB and ClickHouse."
+  }
+ ],
+ "BEGIN_FRAME": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard reserved keyword for window frames."
+  }
+ ],
+ "BEGIN_PARTITION": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard reserved keyword."
+  }
+ ],
+ "BERNOULLI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard keyword used in TABLESAMPLE."
+  }
+ ],
+ "BINARY": [
+  {
+   "first_why": "Listed keyword, but also a data type name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "PostgreSQL keyword for binary cursors and COPY; MySQL operator; not only a type."
+  }
+ ],
+ "BY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Listed keyword in SQLite and PostgreSQL."
+  }
+ ],
+ "CASCADED": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard keyword, used in WITH CASCADED CHECK OPTION."
+  }
+ ],
+ "CATALOG_NAME": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Non-reserved standard keyword, a diagnostics item."
+  }
+ ],
+ "CHARACTERS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard keyword for character length units."
+  }
+ ],
+ "CHARACTER_SET_CATALOG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Non-reserved standard keyword."
+  }
+ ],
+ "CHARACTER_SET_NAME": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Non-reserved standard keyword."
+  }
+ ],
+ "CHARACTER_SET_SCHEMA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Non-reserved standard keyword."
+  }
+ ],
+ "CLASS_ORIGIN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Non-reserved standard keyword, a diagnostics item."
+  }
+ ],
+ "CLUSTER BY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Clause in Hive, Spark SQL and Snowflake."
+  }
+ ],
+ "CLUSTERED": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQL Server reserved keyword."
+  }
+ ],
+ "COLLATION_CATALOG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Non-reserved standard keyword."
+  }
+ ],
+ "COLLATION_NAME": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Non-reserved standard keyword."
+  }
+ ],
+ "COLLATION_SCHEMA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Non-reserved standard keyword."
+  }
+ ],
+ "COLUMN_NAME": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Non-reserved standard keyword, a diagnostics item."
+  }
+ ],
+ "COMMAND_FUNCTION": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Non-reserved standard keyword, a diagnostics item."
+  }
+ ],
+ "COMMAND_FUNCTION_CODE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Non-reserved standard keyword, a diagnostics item."
+  }
+ ],
+ "CONDITION": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard keyword, used in DECLARE CONDITION and diagnostics."
+  }
+ ],
+ "CONDITION_NUMBER": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Non-reserved standard keyword used in GET DIAGNOSTICS."
+  }
+ ],
+ "CONNECT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Reserved standard keyword and statement."
+  }
+ ],
+ "CONNECTION_NAME": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Non-reserved standard keyword, a diagnostics item."
+  }
+ ],
+ "CONSTRAINT_CATALOG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Non-reserved standard keyword."
+  }
+ ],
+ "CONSTRAINT_NAME": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Non-reserved standard keyword, a diagnostics item."
+  }
+ ],
+ "CONSTRAINT_SCHEMA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Non-reserved standard keyword."
+  }
+ ],
+ "CONSTRUCTOR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard keyword used in type method definitions."
+  }
+ ],
+ "CONTAINS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard keyword, used as a period predicate."
+  }
+ ],
+ "CONTROL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Non-reserved standard keyword."
+  }
+ ],
+ "COPARTITION": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "PostgreSQL keyword for partitioned table function arguments."
+  }
+ ],
+ "CORRESPONDING": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard SQL reserved word for set operations."
+  }
+ ],
+ "CURRENT_CATALOG": [
+  {
+   "first_why": "Reserved word, but acts as a value function, which scope excludes.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard reserved word with its own parenthesis-free syntax, not an ordinary function name."
+  }
+ ],
+ "CURRENT_DATE": [
+  {
+   "first_why": "Reserved keyword, but also a niladic function; owner should rule.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Reserved word; SQLite lists it as a keyword and parses it as a literal."
+  }
+ ],
+ "CURRENT_DEFAULT_TRANSFORM_GROUP": [
+  {
+   "first_why": "Reserved word, but acts as a value function.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard reserved word with its own parenthesis-free syntax."
+  }
+ ],
+ "CURRENT_PATH": [
+  {
+   "first_why": "Reserved word, but acts as a value function.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard reserved word with its own parenthesis-free syntax."
+  }
+ ],
+ "CURRENT_ROLE": [
+  {
+   "first_why": "Reserved word, but acts as a value function.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Reserved word, also used as a role specifier in GRANT and OWNER TO."
+  }
+ ],
+ "CURRENT_SCHEMA": [
+  {
+   "first_why": "Reserved word, but acts as a value function.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard reserved word with its own parenthesis-free syntax."
+  }
+ ],
+ "CURRENT_TIME": [
+  {
+   "first_why": "Reserved keyword, but also a niladic function.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Reserved word; SQLite lists it as a keyword and parses it as a literal."
+  }
+ ],
+ "CURRENT_TIMESTAMP": [
+  {
+   "first_why": "Reserved keyword, but also a niladic function.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Reserved word; SQLite lists it as a keyword, common in DEFAULT clauses."
+  }
+ ],
+ "CURRENT_TRANSFORM_GROUP_FOR_TYPE": [
+  {
+   "first_why": "Reserved word, but acts as a value function.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard reserved word with its own special syntax, taking a type name."
+  }
+ ],
+ "CURRENT_USER": [
+  {
+   "first_why": "Reserved keyword, but also a niladic function.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "the precision check: Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved."
+  }
+ ],
+ "CURSOR_NAME": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Non-reserved standard keyword, a diagnostics item."
+  }
+ ],
+ "DATETIME_INTERVAL_CODE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Non-reserved standard keyword, a descriptor field."
+  }
+ ],
+ "DATETIME_INTERVAL_PRECISION": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Non-reserved standard keyword, a descriptor field."
+  }
+ ],
+ "DEFINE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard keyword used in row pattern recognition."
+  }
+ ],
+ "DEGREE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Non-reserved standard keyword."
+  }
+ ],
+ "DELAYED": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "MySQL INSERT DELAYED keyword."
+  }
+ ],
+ "DEREF": [
+  {
+   "first_why": "Reserved word, but names the dereference function.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Names the dereference function; scope excludes function names even when reserved."
+  }
+ ],
+ "DESCRIBE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Keyword in the standard and MySQL."
+  }
+ ],
+ "DESCRIPTOR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard keyword used in dynamic SQL."
+  }
+ ],
+ "DETERMINISTIC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard routine characteristic keyword."
+  }
+ ],
+ "DIAGNOSTICS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard keyword, as in GET DIAGNOSTICS."
+  }
+ ],
+ "DISCONNECT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard connection statement keyword."
+  }
+ ],
+ "DISTINCTROW": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "MySQL and Access keyword."
+  }
+ ],
+ "DISTRIBUTE BY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Clause in Hive and Spark SQL."
+  }
+ ],
+ "DO NOTHING": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "PostgreSQL and SQLite ON CONFLICT action clause."
+  }
+ ],
+ "DYNAMIC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard SQL keyword."
+  }
+ ],
+ "DYNAMIC_FUNCTION": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard non-reserved diagnostics keyword."
+  }
+ ],
+ "DYNAMIC_FUNCTION_CODE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard non-reserved diagnostics keyword."
+  }
+ ],
+ "ELEMENT": [
+  {
+   "first_why": "Reserved, but chiefly names the multiset ELEMENT function.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Names the multiset ELEMENT function; scope excludes reserved function names."
+  }
+ ],
+ "ELSEIF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Procedural keyword in MySQL and the standard."
+  }
+ ],
+ "ELSIF": [
+  {
+   "of": "ELSEIF",
+   "outcome": "aliased to ELSEIF",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "PL/SQL and PL/pgSQL spelling of ELSEIF."
+  }
+ ],
+ "END-EXEC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Embedded SQL terminator, reserved in the standard."
+  }
+ ],
+ "END_FRAME": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard reserved word for row pattern and window frames."
+  }
+ ],
+ "END_PARTITION": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard reserved word for window partitions."
+  }
+ ],
+ "EQUALS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard period predicate keyword."
+  }
+ ],
+ "EVERY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Keyword in MySQL event schedules, also standard reserved."
+  }
+ ],
+ "EXCEPTION": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Keyword in procedural exception blocks and diagnostics."
+  }
+ ],
+ "EXIT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Procedural loop keyword listed by major engines."
+  }
+ ],
+ "EXTRACT": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Function name, excluded by scope."
+  }
+ ],
+ "FAIL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Listed in SQLite keywords."
+  }
+ ],
+ "FILE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Reserved word in Oracle, standard non-reserved."
+  }
+ ],
+ "FINAL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard keyword for types and data change tables."
+  }
+ ],
+ "FLAG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard non-reserved keyword."
+  }
+ ],
+ "FOREACH": [
+  {
+   "first_why": "PL/pgSQL loop word; unclear if listed as SQL keyword.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "PL/pgSQL-only loop word; not in PostgreSQL's SQL keyword list."
+  }
+ ],
+ "FORTRAN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard non-reserved keyword for routine language clauses."
+  }
+ ],
+ "FOUND": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Used in WHENEVER NOT FOUND."
+  }
+ ],
+ "FRAME_ROW": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard reserved word in window frame patterns."
+  }
+ ],
+ "FREE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Used in FREE LOCATOR statement."
+  }
+ ],
+ "FULLTEXT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "MySQL reserved keyword."
+  }
+ ],
+ "GENERAL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard non-reserved keyword."
+  }
+ ],
+ "GET": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Used in GET DIAGNOSTICS."
+  }
+ ],
+ "GOTO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Keyword in embedded and procedural SQL."
+  }
+ ],
+ "GRANTED": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Used in GRANTED BY clause."
+  }
+ ],
+ "GROUP": [
+  {
+   "of": "GROUP BY",
+   "outcome": "aliased to GROUP BY",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Head word of the GROUP BY clause."
+  }
+ ],
+ "HIERARCHY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard non-reserved keyword."
+  }
+ ],
+ "HIGH_PRIORITY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "MySQL reserved keyword."
+  }
+ ],
+ "HOLDLOCK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQL Server reserved keyword."
+  }
+ ],
+ "IDENTIFIED": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Oracle and MySQL keyword, as in IDENTIFIED BY."
+  }
+ ],
+ "IDENTITY_INSERT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQL Server reserved keyword."
+  }
+ ],
+ "IMPLEMENTATION": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard non-reserved keyword."
+  }
+ ],
+ "INDEXED": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Listed in SQLite keywords."
+  }
+ ],
+ "INDICATOR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard SQL reserved word."
+  }
+ ],
+ "INITIAL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard row pattern recognition keyword."
+  }
+ ],
+ "INSERT OR REPLACE": [
+  {
+   "of": "REPLACE",
+   "outcome": "aliased to REPLACE",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQLite's REPLACE is shorthand for INSERT OR REPLACE."
+  }
+ ],
+ "INSTANCE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard non-reserved keyword."
+  }
+ ],
+ "INSTANTIABLE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard user-defined type clause keyword."
+  }
+ ],
+ "INTERVAL": [
+  {
+   "first_why": "Keyword, but also a data type name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Keyword introducing interval literals and MySQL date arithmetic, where it is no type."
+  }
+ ],
+ "ITERATE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard and MySQL procedural keyword."
+  }
+ ],
+ "JSON_TABLE_PRIMITIVE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard reserved keyword."
+  }
+ ],
+ "LATERAL VIEW": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Clause in Hive and Spark SQL."
+  }
+ ],
+ "LEAVE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard and MySQL procedural keyword."
+  }
+ ],
+ "LEFT ANTI JOIN": [
+  {
+   "of": "ANTI JOIN",
+   "outcome": "aliased to ANTI JOIN",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Same join, with the default left side spelled out."
+  }
+ ],
+ "LEFT SEMI JOIN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Join clause in Hive and Spark SQL."
+  }
+ ],
+ "LIBRARY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Keyword, as in CREATE LIBRARY."
+  }
+ ],
+ "LIKE_REGEX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard regular expression predicate."
+  }
+ ],
+ "LINK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard datalink keyword."
+  }
+ ],
+ "LOCALTIME": [
+  {
+   "first_why": "Reserved word, but acts as a datetime function.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard reserved word with its own parenthesis-free syntax."
+  }
+ ],
+ "LOCALTIMESTAMP": [
+  {
+   "first_why": "Reserved word, but acts as a datetime function.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard reserved word with its own parenthesis-free syntax."
+  }
+ ],
+ "LOCATOR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Used in locator declarations and FREE LOCATOR."
+  }
+ ],
+ "LSN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Listed in PostgreSQL's keyword appendix and kwlist.h."
+  }
+ ],
+ "MAP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Used in user-defined type ordering clauses."
+  }
+ ],
+ "MATCH_RECOGNIZE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard row pattern clause, in Oracle and Snowflake."
+  }
+ ],
+ "MATERIALIZED VIEW": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Multi-word object clause in PostgreSQL and Oracle DDL."
+  }
+ ],
+ "MEASURES": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard keyword within MATCH_RECOGNIZE."
+  }
+ ],
+ "MEMBER": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Used in MEMBER OF predicate."
+  }
+ ],
+ "MESSAGE_LENGTH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard non-reserved diagnostics keyword."
+  }
+ ],
+ "MESSAGE_OCTET_LENGTH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard diagnostics keyword listed in PostgreSQL appendix."
+  }
+ ],
+ "MESSAGE_TEXT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard diagnostics keyword, used in GET DIAGNOSTICS."
+  }
+ ],
+ "MOD": [
+  {
+   "first_why": "Mainly a function; MySQL also uses MOD as an operator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "MySQL reserved word used as an infix operator, not only a function."
+  }
+ ],
+ "MODIFIES": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Keyword in MODIFIES SQL DATA."
+  }
+ ],
+ "MODULE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard SQL keyword."
+  }
+ ],
+ "MULTISET": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard keyword for multiset constructors and operators, also a type."
+  }
+ ],
+ "NAMESPACE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Listed keyword, used in XMLNAMESPACES and related syntax."
+  }
+ ],
+ "NESTING": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard non-reserved keyword."
+  }
+ ],
+ "NO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Keyword in NO ACTION and similar clauses."
+  }
+ ],
+ "NOAUDIT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Oracle reserved word."
+  }
+ ],
+ "NOCOMPRESS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Oracle reserved word."
+  }
+ ],
+ "NOCYCLE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Oracle CONNECT BY keyword."
+  }
+ ],
+ "NOLOCK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQL Server table hint keyword."
+  }
+ ],
+ "NONCLUSTERED": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Reserved keyword in SQL Server."
+  }
+ ],
+ "NORMALIZE": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "NORMALIZE is a function name."
+  }
+ ],
+ "NORMALIZED": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Keyword in the IS NORMALIZED predicate."
+  }
+ ],
+ "OCCURRENCE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Listed standard keyword."
+  }
+ ],
+ "OCTETS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Keyword specifying length units."
+  }
+ ],
+ "OF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Keyword in FOR UPDATE OF and similar."
+  }
+ ],
+ "ON NULL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Real clause in JSON constructor syntax."
+  }
+ ],
+ "ONE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Listed keyword, as in ONE ROW PER MATCH."
+  }
+ ],
+ "OPEN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Cursor statement keyword."
+  }
+ ],
+ "ORDER": [
+  {
+   "of": "ORDER BY",
+   "outcome": "aliased to ORDER BY",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Bare word of the ORDER BY clause."
+  }
+ ],
+ "ORDERING": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Keyword in CREATE TYPE ordering syntax."
+  }
+ ],
+ "OVERFLOW": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Keyword in ON OVERFLOW clause."
+  }
+ ],
+ "PAD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Keyword in PAD SPACE collation syntax."
+  }
+ ],
+ "PASCAL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard keyword in LANGUAGE clause."
+  }
+ ],
+ "PASS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Listed standard keyword."
+  }
+ ],
+ "PASSTHROUGH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Listed standard keyword."
+  }
+ ],
+ "PAST": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Listed standard keyword."
+  }
+ ],
+ "PATTERN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard keyword, listed in PostgreSQL appendix."
+  }
+ ],
+ "PCTFREE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Oracle reserved word for storage clauses."
+  }
+ ],
+ "PERCENT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Keyword, as in TOP PERCENT or FETCH PERCENT."
+  }
+ ],
+ "PERFORM": [
+  {
+   "first_why": "PL/pgSQL statement; unclear if listed as an SQL keyword.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "PL/pgSQL-only statement; not in PostgreSQL's SQL keyword list."
+  }
+ ],
+ "PERMUTE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard keyword in row pattern matching."
+  }
+ ],
+ "PIPE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Listed keyword in PostgreSQL appendix."
+  }
+ ],
+ "PLI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard keyword for PL/I in LANGUAGE clause."
+  }
+ ],
+ "PORTION": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Keyword in FOR PORTION OF."
+  }
+ ],
+ "POSITIONAL JOIN": [
+  {
+   "first_why": "DuckDB-specific join; engine's major status is debatable.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Real DuckDB join clause; POSITIONAL is a DuckDB keyword."
+  }
+ ],
+ "PRECEDES": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Temporal period predicate keyword."
+  }
+ ],
+ "PUBLIC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Keyword used in GRANT TO PUBLIC."
+  }
+ ],
+ "QUERY PLAN": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Fragment of SQLite's EXPLAIN QUERY PLAN, not its own clause."
+  }
+ ],
+ "RAISE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQLite keyword, also used in procedural SQL."
+  }
+ ],
+ "RAISERROR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Reserved keyword in SQL Server."
+  }
+ ],
+ "RANK": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "RANK is a window function name."
+  }
+ ],
+ "RECOVERY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Listed keyword in PostgreSQL appendix."
+  }
+ ],
+ "RESIGNAL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard and MySQL keyword for condition handling."
+  }
+ ],
+ "RESTORE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Listed keyword, also a SQL Server statement."
+  }
+ ],
+ "RESULT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard keyword in routine definitions."
+  }
+ ],
+ "RETURNED_CARDINALITY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard diagnostics keyword."
+  }
+ ],
+ "RETURNED_LENGTH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard diagnostics keyword."
+  }
+ ],
+ "RETURNED_OCTET_LENGTH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard diagnostics keyword."
+  }
+ ],
+ "RETURNED_SQLSTATE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard diagnostics keyword."
+  }
+ ],
+ "ROUTINE_CATALOG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard diagnostics keyword listed by PostgreSQL."
+  }
+ ],
+ "ROUTINE_NAME": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Listed SQL standard keyword used in diagnostics."
+  }
+ ],
+ "ROUTINE_SCHEMA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Listed SQL standard non-reserved keyword."
+  }
+ ],
+ "ROWGUIDCOL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Reserved keyword in SQL Server."
+  }
+ ],
+ "ROWID": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Oracle reserved word; also SQLite's WITHOUT ROWID."
+  }
+ ],
+ "ROW_COUNT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQL standard diagnostics item keyword."
+  }
+ ],
+ "RUNNING": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQL standard keyword used in row pattern matching."
+  }
+ ],
+ "SAMPLE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Sampling clause keyword in Oracle and Teradata."
+  }
+ ],
+ "SCALE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQL standard non-reserved descriptor keyword."
+  }
+ ],
+ "SCHEMA_NAME": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQL standard diagnostics item keyword."
+  }
+ ],
+ "SCOPE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQL standard keyword for reference types."
+  }
+ ],
+ "SCOPE_CATALOG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQL standard non-reserved descriptor keyword."
+  }
+ ],
+ "SCOPE_NAME": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQL standard non-reserved descriptor keyword."
+  }
+ ],
+ "SCOPE_SCHEMA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQL standard non-reserved descriptor keyword."
+  }
+ ],
+ "SECTION": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQL standard non-reserved keyword."
+  }
+ ],
+ "SEEK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQL standard row pattern matching keyword."
+  }
+ ],
+ "SELECTIVE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Listed SQL standard non-reserved keyword."
+  }
+ ],
+ "SELF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Listed SQL standard non-reserved keyword."
+  }
+ ],
+ "SEMANTICS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Listed SQL standard non-reserved keyword."
+  }
+ ],
+ "SEMI JOIN": [
+  {
+   "first_why": "Usually LEFT SEMI JOIN in Hive or Spark; bare form niche.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Real join clause in Spark SQL and DuckDB."
+  }
+ ],
+ "SENSITIVE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQL standard cursor sensitivity keyword."
+  }
+ ],
+ "SERVER_NAME": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQL standard diagnostics item keyword."
+  }
+ ],
+ "SIGNAL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard and MySQL keyword."
+  }
+ ],
+ "SIZE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Listed SQL standard keyword."
+  }
+ ],
+ "SORT BY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Clause in Hive and Spark SQL."
+  }
+ ],
+ "SORT_DIRECTION": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Listed standard keyword, though obscure."
+  }
+ ],
+ "SPACE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Listed SQL standard non-reserved keyword."
+  }
+ ],
+ "SPECIFIC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQL standard reserved keyword."
+  }
+ ],
+ "SPECIFICTYPE": [
+  {
+   "first_why": "Reserved word, but it names a built-in function.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Names a built-in type-inspection method; scope excludes reserved function names."
+  }
+ ],
+ "SPECIFIC_NAME": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQL standard non-reserved descriptor keyword."
+  }
+ ],
+ "SQLCODE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Listed keyword, used in embedded SQL."
+  }
+ ],
+ "SQLERROR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Listed keyword, used in embedded SQL WHENEVER."
+  }
+ ],
+ "SQLEXCEPTION": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Keyword in the standard and MySQL."
+  }
+ ],
+ "SQLSTATE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Keyword in the standard and MySQL."
+  }
+ ],
+ "SQLWARNING": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Keyword in the standard and MySQL."
+  }
+ ],
+ "SQL_CALC_FOUND_ROWS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "MySQL SELECT modifier keyword."
+  }
+ ],
+ "STATE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Listed SQL keyword."
+  }
+ ],
+ "STATIC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQL standard reserved keyword."
+  }
+ ],
+ "STRUCTURE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Listed SQL standard non-reserved keyword."
+  }
+ ],
+ "STYLE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Listed SQL standard non-reserved keyword."
+  }
+ ],
+ "SUBCLASS_ORIGIN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQL standard diagnostics item keyword."
+  }
+ ],
+ "SUBMULTISET": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQL standard multiset predicate keyword."
+  }
+ ],
+ "SUBSET": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard keyword, listed in PostgreSQL appendix."
+  }
+ ],
+ "SUCCEEDS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQL standard period predicate keyword."
+  }
+ ],
+ "SUMMARIZE": [
+  {
+   "first_why": "DuckDB statement; keyword status and engine standing uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Real DuckDB statement and listed keyword."
+  }
+ ],
+ "SYNONYM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Keyword in Oracle and SQL Server CREATE SYNONYM."
+  }
+ ],
+ "SYSTEM_TIME": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard keyword for temporal tables."
+  }
+ ],
+ "TIMEZONE_HOUR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQL standard datetime field keyword."
+  }
+ ],
+ "TIMEZONE_MINUTE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQL standard datetime field keyword."
+  }
+ ],
+ "TRAN": [
+  {
+   "of": "TRANSACTION",
+   "outcome": "aliased to TRANSACTION",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "T-SQL abbreviation of TRANSACTION."
+  }
+ ],
+ "TRANSLATION": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQL standard keyword, as in CREATE TRANSLATION."
+  }
+ ],
+ "UNDER": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQL standard keyword for typed subtables."
+  }
+ ],
+ "UNDROP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Snowflake SQL command restoring dropped objects."
+  }
+ ],
+ "UNLINK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQL standard datalink keyword."
+  }
+ ],
+ "UNMATCHED": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Listed SQL standard keyword for row pattern matching."
+  }
+ ],
+ "UNNEST": [
+  {
+   "first_why": "Reserved FROM-clause operator, but also treated as a function.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard reserved word forming a FROM-clause table construct, beyond a plain function."
+  }
+ ],
+ "USAGE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Keyword used in GRANT USAGE."
+  }
+ ],
+ "VERSIONING": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard keyword used in system versioning clauses; not a function or type."
+  }
+ ],
+ "WAITFOR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Reserved keyword in SQL Server."
+  }
+ ],
+ "WHENEVER": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard embedded SQL keyword."
+  }
+ ],
+ "WHILE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Procedural keyword listed as reserved by major engines."
+  }
+ ],
+ "XML": [
+  {
+   "first_why": "Keyword in clauses like FOR XML, but also a data type name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Bare XML is a data type name; the clause would be FOR XML."
+  }
+ ],
+ "XMLAGG": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Aggregate function name; scope excludes functions even when reserved."
+  }
+ ],
+ "XMLATTRIBUTES": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Clause keyword within XMLELEMENT syntax, not a standalone function."
+  }
+ ],
+ "XMLBINARY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard keyword for the XML binary encoding option."
+  }
+ ],
+ "XMLCAST": [
+  {
+   "first_why": "CAST-like expression keyword; could be classed as a function.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Reserved word; standard defines it as a cast specification like CAST, not a function"
+  }
+ ],
+ "XMLCOMMENT": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQL/XML function name."
+  }
+ ],
+ "XMLCONCAT": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQL/XML function name."
+  }
+ ],
+ "XMLDECLARATION": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Option keyword, as in INCLUDING or EXCLUDING XMLDECLARATION."
+  }
+ ],
+ "XMLDOCUMENT": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQL/XML function name."
+  }
+ ],
+ "XMLELEMENT": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQL/XML function name."
+  }
+ ],
+ "XMLEXISTS": [
+  {
+   "first_why": "Predicate like EXISTS, but also implemented and documented as a function.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Standard defines it as a predicate like EXISTS; keyword in PostgreSQL and DB2"
+  }
+ ],
+ "XMLFOREST": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQL/XML function name."
+  }
+ ],
+ "XMLITERATE": [
+  {
+   "first_why": "Obscure reserved word; function versus keyword status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Names an XML function that iterates a sequence; function names are out even if reserved"
+  }
+ ],
+ "XMLNAMESPACES": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Clause keyword used within XMLTABLE and other SQL/XML syntax."
+  }
+ ],
+ "XMLPARSE": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQL/XML function name."
+  }
+ ],
+ "XMLPI": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQL/XML function name."
+  }
+ ],
+ "XMLQUERY": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQL/XML function name."
+  }
+ ],
+ "XMLROOT": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQL/XML function name."
+  }
+ ],
+ "XMLSCHEMA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Keyword in clauses such as ACCORDING TO XMLSCHEMA."
+  }
+ ],
+ "XMLSERIALIZE": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQL/XML function name."
+  }
+ ],
+ "XMLTABLE": [
+  {
+   "first_why": "Table function, but also used as a FROM clause construct.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Documented by engines as a table function; function names are out even if reserved"
+  }
+ ],
+ "XMLTEXT": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQL/XML function name."
+  }
+ ],
+ "XMLVALIDATE": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "SQL/XML function name."
+  }
+ ],
+ "ZEROFILL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): CURRENT_USER (Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "MySQL column attribute keyword."
+  }
+ ]
+}

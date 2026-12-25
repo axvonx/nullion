@@ -1,0 +1,779 @@
+{
+ "articles": {
+  "AVFoundation": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>AVFoundation</b> is a multimedia framework with APIs in Objective-C and Swift, which provides high-level services for working with time-based audiovisual media on Apple Darwin-based operating systems: iOS, macOS, tvOS, and watchOS.  It was first introduced in iOS 4 and has seen significant changes in iOS 5 and iOS 6. Starting with Mac OS X Lion, it is now the default media framework for the macOS platform.",
+   "missing": false,
+   "qid": "Q19599380",
+   "redirects": {
+    "AVKit": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ]
+   },
+   "title": "AVFoundation",
+   "wikidata": [
+    "AV Foundation"
+   ]
+  },
+  "Apple Home": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>Apple Home</b> is a smart home platform developed by Apple that lets users configure, communicate with and control smart appliances using Apple devices. Apple Home communicates with devices using the HomeKit software framework developed by Apple and the open Matter standard. By designing rooms, items and actions in Apple Home, users can enable home automations through a voice command to Siri or through Apple's Home app or third-party apps. With Apple Home, developers are able to create complex applications in order to manage accessories at a high level.",
+   "missing": false,
+   "qid": "Q45319394",
+   "redirects": {
+    "Apple Home Collection": [
+     "Redirects with possibilities"
+    ],
+    "Apple Home Kit": [
+     "Redirects from alternative spacings"
+    ],
+    "Apple Home kit": [
+     "Redirects from alternative spacings",
+     "Redirects from other capitalisations"
+    ],
+    "Apple HomeKit": [
+     "Redirects from moves"
+    ],
+    "Apple Homekit": [
+     "Redirects from alternative spellings"
+    ],
+    "Apple home kit": [
+     "Redirects from alternative spacings",
+     "Redirects from other capitalisations"
+    ],
+    "Apple homekit": [
+     "Redirects from alternative spellings"
+    ],
+    "Home (Apple)": [
+     "Redirects from alternative names"
+    ],
+    "Home Kit": [
+     "Redirects from alternative spacings"
+    ],
+    "Home kit": [
+     "Redirects from alternative spacings",
+     "Redirects from other capitalisations"
+    ],
+    "HomeKit": [
+     "Redirects from moves"
+    ],
+    "Homekit": [
+     "Redirects from alternative spellings"
+    ]
+   },
+   "title": "Apple Home",
+   "wikidata": []
+  },
+  "CloudKit": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>CloudKit</b> is an integrated macOS, iOS, iPadOS, watchOS, and tvOS API that functions as a backend as a service (BaaS).  CloudKit is the framework that powers iCloud on those operating systems and on the web.",
+   "missing": false,
+   "qid": "Q23016717",
+   "redirects": {},
+   "title": "CloudKit",
+   "wikidata": []
+  },
+  "ColorSync": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>ColorSync</b> is Apple's color management API for the Classic Mac OS and Mac OS X operating systems.",
+   "missing": false,
+   "qid": "Q1111151",
+   "redirects": {
+    "ColorSync Utility": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Colorsync": [
+     "Redirects from other capitalisations"
+    ],
+    "Colorsync utility": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "ColorSync",
+   "wikidata": []
+  },
+  "Core Audio": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>Core Audio</b> is a low-level API for dealing with sound in Apple's macOS and iOS operating systems. It includes an implementation of the cross-platform OpenAL.",
+   "missing": false,
+   "qid": "Q1132463",
+   "redirects": {
+    "CoreAudio": []
+   },
+   "title": "Core Audio",
+   "wikidata": []
+  },
+  "Core Data": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>Core Data</b> is an object graph and persistence framework provided by Apple in the macOS and iOS operating systems. It was introduced in Mac OS X 10.4 Tiger and iOS with iPhone SDK 3.0. It allows data organized by the relational entity–attribute model to be serialized into XML, binary, or SQLite stores. The data can be manipulated using higher level objects representing entities and their relationships. Core Data manages the serialized version, providing object lifecycle and object graph management, including persistence. Core Data interfaces directly with SQLite, insulating the developer from the underlying SQL.",
+   "missing": false,
+   "qid": "Q2146830",
+   "redirects": {
+    "CoreData": []
+   },
+   "title": "Core Data",
+   "wikidata": []
+  },
+  "Core Foundation": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>Core Foundation</b> (also called <b>CF</b>) is a C application programming interface (API) written by Apple Inc. for its operating systems, and is a mix of low-level routines and wrapper functions. Most Core Foundation routines follow a certain naming convention that deal with opaque objects, for example CFDictionaryRef for functions whose names begin with CFDictionary, and these objects are often reference counted (manually) through <code>CFRetain</code> and <code>CFRelease</code>. Internally, Core Foundation forms the base of the types in the Objective-C standard library and the Carbon API.",
+   "missing": false,
+   "qid": "Q3693449",
+   "redirects": {
+    "CoreFoundation": []
+   },
+   "title": "Core Foundation",
+   "wikidata": []
+  },
+  "Core Image": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>Core Image</b> is a pixel-accurate, near-realtime, non-destructive image processing technology in Mac OS X. Implemented as part of the QuartzCore framework of Mac OS X 10.4 and later, Core Image provides a plugin-based architecture for applying filters and effects within the Quartz graphics rendering layer. The framework was later added to iOS in iOS 5.",
+   "missing": false,
+   "qid": "Q370467",
+   "redirects": {
+    "Apple Core Image": [],
+    "Core image": [
+     "Redirects from other capitalisations"
+    ],
+    "CoreImage": [],
+    "Image Units": []
+   },
+   "title": "Core Image",
+   "wikidata": []
+  },
+  "Core Text": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>Core Text</b> is a Core Foundation style API in macOS, first introduced in Mac OS X 10.4 Tiger, made public in Mac OS X 10.5 Leopard, and introduced for the iPad with iPhone SDK 3.2. Exposing a C API, it replaces the text rendering abilities of the now-deprecated QuickDraw and ATSUI frameworks in previous versions of Mac OS X. According to Apple, Core Text is \"designed for high performance and ease of use\" and its layout API is \"simple, consistent, and tightly integrated with Core Foundation, Core Graphics, and Cocoa.\"",
+   "missing": false,
+   "qid": "Q5170185",
+   "redirects": {
+    "Apple Core Text": [],
+    "Apple CoreText": [],
+    "Core text": [
+     "Redirects from other capitalisations"
+    ],
+    "CoreText": []
+   },
+   "title": "Core Text",
+   "wikidata": []
+  },
+  "Core Video": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>Core Video</b> is the video processing model employed by macOS. It links the process of decompressing frames from a video source to the rest of the  Quartz technologies for image rendering and composition. Both QuickTime X and  QuickTime 7 depend on Core Video.",
+   "missing": false,
+   "qid": "Q2997220",
+   "redirects": {},
+   "title": "Core Video",
+   "wikidata": []
+  },
+  "Health (Apple)": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>Health</b> is a health informatics mobile app, announced by Apple on June 2, 2014, at its Worldwide Developers Conference (WWDC). The app is available on iPhone and iPod Touch devices running iOS 8 or later, and on iPads running iPadOS 17 or later. The application collects health data such as blood pressure measurement and glucose levels, but also collects physical tracking data such as step counts. It can pull data from fitness trackers, smartwatches, smart scales, and other devices.",
+   "missing": false,
+   "qid": "Q19863865",
+   "redirects": {
+    "Apple Health": [
+     "Redirects from trademarks",
+     "Redirects mentioned in hatnotes"
+    ],
+    "Apple HealthKit": [
+     "Redirects to sections"
+    ],
+    "Apple iHealth": [],
+    "HealthKit": [],
+    "IHealth": [],
+    "ResearchKit": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "Health (Apple)",
+   "wikidata": [
+    "Health",
+    "com.apple.Health"
+   ]
+  },
+  "IOS 11": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>iOS 11</b> is the eleventh major release of the iOS mobile operating system developed by Apple, being the successor to iOS 10. It was announced at the company's Worldwide Developers Conference on June 5, 2017, and was released on September 19, 2017. It was succeeded by iOS 12 on September 17, 2018.",
+   "missing": false,
+   "qid": "Q30136207",
+   "redirects": {
+    "Core ML": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "IOS 11.0": [],
+    "IOS 11.0.1": [
+     "Redirects to sections"
+    ],
+    "IOS 11.0.2": [],
+    "IOS 11.0.3": [],
+    "IOS 11.1": [],
+    "IOS 11.1.1": [],
+    "IOS 11.1.2": [],
+    "IOS 11.2": [],
+    "IOS 11.2.1": [],
+    "IOS 11.2.2": [],
+    "IOS 11.2.5": [],
+    "IOS 11.2.6": [],
+    "IOS 11.3": [],
+    "IOS 11.3.1": [],
+    "IOS 11.4": [],
+    "IOS 11.4.1": [],
+    "IOS Eleven": [],
+    "IOS eleven": [],
+    "IPadOS 11": [],
+    "IPhone OS 11": [
+     "Redirects from incorrect names"
+    ],
+    "Ios 11 calculator bug": [
+     "Redirects from alternative names",
+     "Redirects to sections"
+    ],
+    "Ios 11 issues": [
+     "Redirects from related words",
+     "Redirects to sections"
+    ],
+    "Ios 11 problems": [
+     "Redirects from related words",
+     "Redirects to sections"
+    ],
+    "Ios 11 supported devices": [
+     "Redirects from related words",
+     "Redirects to sections"
+    ],
+    "Ios11": [
+     "Redirects from miscapitalisations",
+     "Redirects from misspellings"
+    ]
+   },
+   "title": "IOS 11",
+   "wikidata": []
+  },
+  "IOS SDK": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "The <b>iOS SDK</b> (<b>iOS Software Development Kit</b>), formerly the <b>iPhone SDK</b>, is a software development kit (SDK) developed by Apple Inc. The kit allows for the development of mobile apps on Apple's iOS and iPadOS operating systems.",
+   "missing": false,
+   "qid": "Q27446",
+   "redirects": {
+    "Core Location": [
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "CoreLocation": [],
+    "IOS Software Development Kit": [],
+    "IPad SDK": [],
+    "IPhone OS SDK": [],
+    "IPhone OS Software Development Kit": [],
+    "IPhone SDK": [],
+    "IPhone Simulator": [],
+    "IPhone Software Development Kit": [],
+    "IPod Touch SDK": [],
+    "IPod touch SDK": []
+   },
+   "title": "IOS SDK",
+   "wikidata": [
+    "iPhone SDK | iOS Software Development Kit"
+   ]
+  },
+  "MapKit": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>MapKit</b> is Apple’s framework for integrating maps and location-based features into apps. Introduced in iOS 3.0, it enables developers to display Apple Maps within their applications and overlay custom content like pins, shapes, routes, or search results. It is used across nearly all Apple operating systems — iOS, macOS, watchOS, tvOS, iPadOS, and visionOS—providing a consistent mapping experience throughout the Apple ecosystem.",
+   "missing": false,
+   "qid": "Q134890066",
+   "redirects": {
+    "Apple MapKit": []
+   },
+   "title": "MapKit",
+   "wikidata": []
+  },
+  "Quick Look": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>Quick Look</b> is a quick preview feature developed by Apple Inc. which was introduced in its operating system Mac OS X 10.5 Leopard. The feature was announced at the Worldwide Developers Conference on June 11, 2007.",
+   "missing": false,
+   "qid": "Q1326420",
+   "redirects": {
+    "Apple Quick Look": [],
+    "Apple quicklook": [],
+    "Quick Look (software)": [],
+    "QuickLook": [
+     "Redirects from misspellings"
+    ]
+   },
+   "title": "Quick Look",
+   "wikidata": []
+  },
+  "QuickTime": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>QuickTime</b> (or QuickTime Player, referred to officially as QuickTime X in Mac OS X Snow Leopard) is an extensible multimedia architecture created by Apple, which supports playing, streaming, encoding, and transcoding a variety of digital media formats. The term <i>QuickTime</i> also refers to the <b>QuickTime Player</b> front-end media player application, which is built into macOS, and was formerly available for Windows.",
+   "missing": false,
+   "qid": "Q1243769",
+   "redirects": {
+    "Apple PictureViewer": [],
+    "Apple QuickTime": [],
+    "Apple Quicktime": [],
+    "MoviePlayer": [],
+    "PictureViewer": [],
+    "Pictureviewer": [
+     "Redirects from other capitalisations"
+    ],
+    "QTKit": [],
+    "QTW": [],
+    "QTX": [],
+    "Quick Time": [],
+    "QuickTime 6": [],
+    "QuickTime 6.1": [],
+    "QuickTime 6.4": [],
+    "QuickTime 6.5": [],
+    "QuickTime 6.5.1": [],
+    "QuickTime 6.5.2": [],
+    "QuickTime 7": [],
+    "QuickTime 7.0": [],
+    "QuickTime 7.0.1": [],
+    "QuickTime 7.0.2": [],
+    "QuickTime 7.0.3": [],
+    "QuickTime 7.0.4": [
+     "Redirects from file metadata links"
+    ],
+    "QuickTime 7.1": [],
+    "QuickTime 7.1.2": [],
+    "QuickTime 7.1.3": [],
+    "QuickTime 7.1.5": [
+     "Redirects from file metadata links"
+    ],
+    "QuickTime 7.2": [],
+    "QuickTime 7.4.1": [],
+    "QuickTime 7.4.5": [],
+    "QuickTime 7.5": [
+     "Redirects from file metadata links"
+    ],
+    "QuickTime 7.5.5": [
+     "Redirects from file metadata links"
+    ],
+    "QuickTime 7.6": [
+     "Redirects from file metadata links",
+     "Redirects to sections"
+    ],
+    "QuickTime 7.6.2": [],
+    "QuickTime 7.6.3": [
+     "Redirects from file metadata links",
+     "Redirects to sections"
+    ],
+    "QuickTime 7.6.4": [
+     "Redirects from file metadata links",
+     "Redirects to sections"
+    ],
+    "QuickTime 7.6.6": [
+     "Redirects from file metadata links"
+    ],
+    "QuickTime 7.6.9": [
+     "Redirects from file metadata links"
+    ],
+    "QuickTime 7.7.1": [],
+    "QuickTime PictureViewer": [],
+    "QuickTime Player": [],
+    "QuickTime Pro": [],
+    "QuickTime X": [],
+    "QuickTime version history": [
+     "Redirects to sections"
+    ],
+    "Quicktime": [
+     "Redirects from miscapitalisations"
+    ],
+    "Quicktime 7": [],
+    "Quicktime Player": [],
+    "Quicktime X": [],
+    "Quicktime player": [],
+    "Quicktime player by apple": [],
+    "Quicktime pro": [],
+    "Quicktime.exe": [],
+    "Qviktaym": []
+   },
+   "title": "QuickTime",
+   "wikidata": []
+  },
+  "SwiftUI": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>SwiftUI</b> is a declarative framework for building user interfaces for iOS, iPadOS, watchOS, tvOS, visionOS and macOS, developed by Apple Inc. for the Swift programming language.",
+   "missing": false,
+   "qid": "Q97455771",
+   "redirects": {
+    "Swift UI": [
+     "Redirects from alternative spacings"
+    ]
+   },
+   "title": "SwiftUI",
+   "wikidata": []
+  },
+  "UIKit": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>UIKit</b> is an application development environment and graphical user interface toolkit from Apple Inc. used to build apps for the iOS, iPadOS, watchOS, tvOS, and visionOS operating systems.",
+   "missing": false,
+   "qid": "Q117480832",
+   "redirects": {
+    "Cocoa Touch": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "UIKit",
+   "wikidata": []
+  },
+  "WatchKit": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>WatchKit</b> is a framework provided by Apple to develop applications for the Apple Watch. The WatchKit framework is designed for the Swift programming language and also the Objective-C programming language and must be compiled in Xcode, similar to iOS applications.",
+   "missing": false,
+   "qid": "Q25100034",
+   "redirects": {},
+   "title": "WatchKit",
+   "wikidata": []
+  },
+  "Weather (Apple)": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>Weather</b> is a weather forecast app developed by Apple Inc., available on iOS since the release of the iPhone and iPhone OS 1 in 2007.",
+   "missing": false,
+   "qid": "Q29207021",
+   "redirects": {
+    "Apple Weather": [
+     "Redirects from alternative names"
+    ],
+    "Weather (application)": [],
+    "Weather (iOS)": [],
+    "Weather (software)": [
+     "Redirects from moves"
+    ],
+    "WeatherKit": []
+   },
+   "title": "Weather (Apple)",
+   "wikidata": [
+    "com.apple.weather",
+    "Weather (software)"
+   ]
+  },
+  "WebKit": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>WebKit</b> is a browser engine primarily used in Apple's Safari web browser, as well as all web browsers on iOS and iPadOS. WebKit is also used by the PlayStation consoles starting with the PS3, the Tizen mobile operating systems, the Amazon Kindle e-book reader, Nintendo consoles starting with the 3DS Internet Browser, GNOME Web, and the discontinued BlackBerry Browser.",
+   "missing": false,
+   "qid": "Q654034",
+   "redirects": {
+    "Apple WebKit": [
+     "Redirects from long names"
+    ],
+    "AppleWebKit": [],
+    "Drosera (software)": [
+     "Redirects from merges"
+    ],
+    "JavaScriptCore": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Javascript core": [],
+    "JavascriptCore": [],
+    "Javascriptcore": [
+     "Redirects from other capitalisations"
+    ],
+    "Nitro (engine)": [],
+    "QtWebKit": [
+     "Redirects from subtopics",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Safari Nitro": [],
+    "SquirrelFish": [],
+    "SquirrelFish (JavaScript engine)": [],
+    "SquirrelFish Extreme": [],
+    "Sunspider JavaScript Benchmark": [],
+    "Web Kit": [
+     "Redirects from alternative spacings"
+    ],
+    "Web Platform for Embedded": [],
+    "Web core": [
+     "Redirects to sections"
+    ],
+    "Web kit": [
+     "Redirects from alternative spacings",
+     "Redirects from other capitalisations"
+    ],
+    "WebCore": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "WebKit bug": [
+     "Redirects from subtopics"
+    ],
+    "WebKit bugs": [
+     "Redirects from plurals",
+     "Redirects from subtopics"
+    ],
+    "WebKit2": [],
+    "WebKitGTK": [
+     "Redirects from subtopics",
+     "Redirects with possibilities"
+    ],
+    "WebKitGTK+": [
+     "Redirects from subtopics",
+     "Redirects to sections",
+     "Redirects with possibilities"
+    ],
+    "Webkit": [
+     "Redirects from other capitalisations"
+    ],
+    "Webkit 2": []
+   },
+   "title": "WebKit",
+   "wikidata": [
+    "AppleWebKit",
+    "WebCore",
+    "Webkit"
+   ]
+  },
+  "XNU": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>XNU</b> (\"X is Not Unix\") is the computer operating system (OS) kernel developed at Apple Inc. since December 1996 for use in the Mac OS X (now macOS) operating system and released as free and open-source software as part of the Darwin OS, which, in addition to being the basis for macOS, is also the basis for iOS, iPadOS, watchOS, visionOS, and tvOS.",
+   "missing": false,
+   "qid": "Q14583",
+   "redirects": {
+    "Darwin kernel": [],
+    "I/O Kit": [],
+    "IOKit": [],
+    "X is not unix": [],
+    "XNU is not unix": [],
+    "XNU kernel": [],
+    "Xnu": [
+     "Redirects from other capitalisations"
+    ],
+    "Xnu (kernel)": []
+   },
+   "title": "XNU",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "Apple Core Image": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Core Image"
+  },
+  "Apple CoreText": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Core Text"
+  },
+  "Apple MapKit": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "MapKit"
+  },
+  "Apple PictureViewer": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "QuickTime"
+  },
+  "Apple Quick Look": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Quick Look"
+  },
+  "Apple QuickTime": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "QuickTime"
+  },
+  "AppleWebKit": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "WebKit"
+  },
+  "Drosera": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": "Drosera"
+  },
+  "GLK": {
+   "disambiguation": true,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": "GLK"
+  },
+  "Image Units": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Core Image"
+  },
+  "JavascriptCore": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "WebKit"
+  },
+  "MoviePlayer": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "QuickTime"
+  },
+  "Nitro": {
+   "disambiguation": true,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": "Nitro"
+  },
+  "PictureViewer": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "QuickTime"
+  },
+  "QTW": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "QuickTime"
+  },
+  "QTX": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "QuickTime"
+  },
+  "QuickTime PictureViewer": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "QuickTime"
+  },
+  "QuickTime Player": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "QuickTime"
+  },
+  "Quicktime player by apple": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "QuickTime"
+  },
+  "Quicktime.exe": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "QuickTime"
+  },
+  "Qviktaym": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "QuickTime"
+  },
+  "Safari Nitro": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "WebKit"
+  },
+  "SquirrelFish": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "WebKit"
+  },
+  "SquirrelFish Extreme": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "WebKit"
+  },
+  "Sunspider JavaScript Benchmark": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "WebKit"
+  },
+  "Web Platform for Embedded": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "WebKit"
+  },
+  "WebCore": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from subtopics",
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "WebKit"
+  },
+  "libxpc": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

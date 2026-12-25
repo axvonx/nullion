@@ -162,5 +162,433 @@
  "Inter-App Audio": {
   "score": 0.66,
   "confidence": 0.74
+ },
+ "DriverKit": {
+  "score": 1.16,
+  "confidence": 0.7
+ },
+ "External Accessory": {
+  "score": 1.03,
+  "confidence": 0.78
+ },
+ "GLKit": {
+  "score": 1.12,
+  "confidence": 0.8
+ },
+ "Game Controller": {
+  "score": 1.71,
+  "confidence": 0.6
+ },
+ "GameKit": {
+  "score": 2.18,
+  "confidence": 0.69
+ },
+ "GameplayKit": {
+  "score": 1.41,
+  "confidence": 0.76
+ },
+ "Image I/O": {
+  "score": 1.67,
+  "confidence": 0.6
+ },
+ "MessageUI": {
+  "score": 1.87,
+  "confidence": 0.61
+ },
+ "MetalKit": {
+  "score": 1.89,
+  "confidence": 0.68
+ },
+ "OpenCL": {
+  "score": 1.35,
+  "confidence": 0.64
+ },
+ "PassKit": {
+  "score": 1.63,
+  "confidence": 0.66
+ },
+ "PencilKit": {
+  "score": 1.7,
+  "confidence": 0.62
+ },
+ "PhotoKit": {
+  "score": 2.9,
+  "confidence": 0.47
+ },
+ "ReplayKit": {
+  "score": 1.44,
+  "confidence": 0.72
+ },
+ "ScreenCaptureKit": {
+  "score": 1.36,
+  "confidence": 0.73
+ },
+ "ShazamKit": {
+  "score": 1.44,
+  "confidence": 0.67
+ },
+ "Swift Charts": {
+  "score": 1.66,
+  "confidence": 0.64
+ },
+ "SystemConfiguration": {
+  "score": 1.73,
+  "confidence": 0.58
+ },
+ "UserNotifications": {
+  "score": 2.6,
+  "confidence": 0.54
+ },
+ "Virtualization": {
+  "score": 0.92,
+  "confidence": 0.52
+ },
+ "XPC": {
+  "score": 1.89,
+  "confidence": 0.47
+ },
+ "TVUIKit": {
+  "score": 0.71,
+  "confidence": 0.72
+ },
+ "ActivityKit": {
+  "score": 1.33,
+  "confidence": 0.73
+ },
+ "Core MIDI": {
+  "score": 1.31,
+  "confidence": 0.74
+ },
+ "Metal Performance Shaders": {
+  "score": 1.0,
+  "confidence": 0.76
+ },
+ "Model I/O": {
+  "score": 1.13,
+  "confidence": 0.76
+ },
+ "Accelerate": {
+  "score": 1.68,
+  "confidence": 0.6
+ },
+ "Core Bluetooth": {
+  "score": 2.42,
+  "confidence": 0.64
+ },
+ "Multipeer Connectivity": {
+  "score": 1.37,
+  "confidence": 0.74
+ },
+ "CryptoKit": {
+  "score": 1.78,
+  "confidence": 0.67
+ },
+ "LocalAuthentication": {
+  "score": 1.79,
+  "confidence": 0.65
+ },
+ "AuthenticationServices": {
+  "score": 2.06,
+  "confidence": 0.59
+ },
+ "AccessorySetupKit": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "App Store Connect API": {
+  "score": 0.9,
+  "confidence": 0.72
+ },
+ "App Store Server API": {
+  "score": 0.77,
+  "confidence": 0.72
+ },
+ "Apple Music API": {
+  "score": 1.15,
+  "confidence": 0.68
+ },
+ "Apple Pay on the Web": {
+  "score": 0.82,
+  "confidence": 0.68
+ },
+ "Assets Library": {
+  "score": 1.67,
+  "confidence": 0.62
+ },
+ "Calendar Store": {
+  "score": 1.14,
+  "confidence": 0.43
+ },
+ "ClassKit": {
+  "score": 0.88,
+  "confidence": 0.78
+ },
+ "CloudKit JS": {
+  "score": 0.64,
+  "confidence": 0.69
+ },
+ "CoreTelephony": {
+  "score": 1.45,
+  "confidence": 0.69
+ },
+ "CoreWLAN": {
+  "score": 1.8,
+  "confidence": 0.56
+ },
+ "Disk Arbitration": {
+  "score": 0.85,
+  "confidence": 0.69
+ },
+ "Endpoint Security": {
+  "score": 0.68,
+  "confidence": 0.64
+ },
+ "EventKit": {
+  "score": 1.82,
+  "confidence": 0.66
+ },
+ "FamilyControls": {
+  "score": 0.73,
+  "confidence": 0.66
+ },
+ "GroupActivities": {
+  "score": 0.95,
+  "confidence": 0.67
+ },
+ "Hypervisor": {
+  "score": 1.1,
+  "confidence": 0.46
+ },
+ "MapKit JS": {
+  "score": 0.78,
+  "confidence": 0.69
+ },
+ "SwiftData": {
+  "score": 2.66,
+  "confidence": 0.55
+ },
+ "SpriteKit": {
+  "score": 2.61,
+  "confidence": 0.62
+ },
+ "SceneKit": {
+  "score": 2.28,
+  "confidence": 0.72
+ },
+ "RealityKit": {
+  "score": 1.91,
+  "confidence": 0.72
+ },
+ "Address Book": {
+  "score": 1.91,
+  "confidence": 0.36
+ },
+ "PDFKit": {
+  "score": 1.65,
+  "confidence": 0.66
+ },
+ "WidgetKit": {
+  "score": 1.88,
+  "confidence": 0.64
+ },
+ "WatchKit": {
+  "score": 2.04,
+  "confidence": 0.68
+ },
+ "OpenGL ES": {
+  "score": 1.89,
+  "confidence": 0.46
+ },
+ "Vision": {
+  "score": 2.38,
+  "confidence": 0.57
+ },
+ "Natural Language": {
+  "score": 1.93,
+  "confidence": 0.49
+ },
+ "Combine": {
+  "score": 2.7,
+  "confidence": 0.52
+ },
+ "Core Motion": {
+  "score": 2.02,
+  "confidence": 0.66
+ },
+ "StoreKit": {
+  "score": 2.65,
+  "confidence": 0.56
+ },
+ "CallKit": {
+  "score": 1.63,
+  "confidence": 0.66
+ },
+ "AVKit": {
+  "score": 2.17,
+  "confidence": 0.62
+ },
+ "Accounts": {
+  "score": 1.92,
+  "confidence": 0.47
+ },
+ "App Intents": {
+  "score": 1.31,
+  "confidence": 0.72
+ },
+ "Apple Events": {
+  "score": 0.98,
+  "confidence": 0.72
+ },
+ "AudioToolbox": {
+  "score": 1.82,
+  "confidence": 0.65
+ },
+ "Contacts": {
+  "score": 2.31,
+  "confidence": 0.48
+ },
+ "Core Haptics": {
+  "score": 1.38,
+  "confidence": 0.76
+ },
+ "Core Media": {
+  "score": 2.24,
+  "confidence": 0.61
+ },
+ "Core NFC": {
+  "score": 1.32,
+  "confidence": 0.75
+ },
+ "Core Spotlight": {
+  "score": 1.46,
+  "confidence": 0.71
+ },
+ "Nearby Interaction": {
+  "score": 1.25,
+  "confidence": 0.68
+ },
+ "Observation": {
+  "score": 1.99,
+  "confidence": 0.24
+ },
+ "Quartz Composer": {
+  "score": 1.06,
+  "confidence": 0.79
+ },
+ "Resource Manager": {
+  "score": 0.69,
+  "confidence": 0.67
+ },
+ "RoomPlan": {
+  "score": 0.99,
+  "confidence": 0.78
+ },
+ "SafariServices": {
+  "score": 2.06,
+  "confidence": 0.62
+ },
+ "SensorKit": {
+  "score": 1.37,
+  "confidence": 0.6
+ },
+ "ServiceManagement": {
+  "score": 1.48,
+  "confidence": 0.57
+ },
+ "Social": {
+  "score": 2.25,
+  "confidence": 0.29
+ },
+ "Sound Manager": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Speech Manager": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "SystemExtensions": {
+  "score": 1.18,
+  "confidence": 0.7
+ },
+ "TipKit": {
+  "score": 1.09,
+  "confidence": 0.78
+ },
+ "Translation": {
+  "score": 1.61,
+  "confidence": 0.42
+ },
+ "VideoToolbox": {
+  "score": 1.67,
+  "confidence": 0.62
+ },
+ "VisionKit": {
+  "score": 1.72,
+  "confidence": 0.6
+ },
+ "QuickDraw": {
+  "score": 1.04,
+  "confidence": 0.76
+ },
+ "Create ML": {
+  "score": 1.91,
+  "confidence": 0.67
+ },
+ "Foundation Models": {
+  "score": 2.52,
+  "confidence": 0.0
+ },
+ "Game Sprockets": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "MacTCP": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "Macintosh Toolbox": {
+  "score": 0.74,
+  "confidence": 0.7
+ },
+ "Navigation Services": {
+  "score": 0.64,
+  "confidence": 0.69
+ },
+ "Newsstand Kit": {
+  "score": 0.82,
+  "confidence": 0.76
+ },
+ "Open Transport": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "QTKit": {
+  "score": 0.73,
+  "confidence": 0.72
+ },
+ "QuickDraw 3D": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "QuickDraw GX": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "Sync Services": {
+  "score": 0.75,
+  "confidence": 0.71
+ },
+ "TVML": {
+  "score": 0.73,
+  "confidence": 0.78
+ },
+ "TVMLKit JS": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "WatchConnectivity": {
+  "score": 1.62,
+  "confidence": 0.66
  }
 }

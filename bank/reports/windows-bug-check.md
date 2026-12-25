@@ -616,3 +616,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/windows-bug-check.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 12:35 UTC (Sonnet; its 5 unsure to Opus, which answered 5; precision check 7/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (rejected): REGISTRY_LIVE_DUMP (No source line; only model memory, and I cannot confirm this exact name.); INVALID_THREAD_AFFINITY_STATE (No source line; only model memory, and I cannot confirm it exists as a bug check.); BREAKAWAY_CABLE_TRANSITION (No source line; only model memory, and I cannot confirm this bug check name or its 0x1E3 code.); CRASHDUMP_WATCHDOG_TIMEOUT (Memory-only with no source line or article, and I am not sure it exists.); AZURE_DEVICE_FW_DUMP (Memory-only with no source line or article, and I cannot confirm this symbolic bug check exists.))
+
+- Accepted into their suggested tiers as (auto), no source names them (12): CLUSTER_CSV_STATE_TRANSITION_INTERVAL_LIVEDUMP, WVR_LIVEDUMP_APP_IO_TIMEOUT, WVR_LIVEDUMP_CRITICAL_ERROR, WVR_LIVEDUMP_RECOVERY_IOCONTEXT_TIMEOUT, WVR_LIVEDUMP_REPLICATION_IOCONTEXT_TIMEOUT, WVR_LIVEDUMP_STATE_FAILURE, WVR_LIVEDUMP_STATE_TRANSITION_TIMEOUT, XBOX_CORRUPTED_IMAGE_BASE, XBOX_INVERTED_FUNCTION_TABLE_OVERFLOW, XBOX_SHUTDOWN_WATCHDOG_TIMEOUT, XBOX_VMCTRL_CS_TIMEOUT, XBOX_XDS_WATCHDOG_TIMEOUT.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/windows-bug-check.md: 5.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

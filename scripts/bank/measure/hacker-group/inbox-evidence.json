@@ -1,4 +1,68 @@
 {
+ "29A": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 29A Labs",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "8Base": [
+  {
+   "source": "github:joshhighet/ransomwatch groups.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.ransomware.live/groups",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 8Base ransomware group",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "8lgm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Eight Little Green Men",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ADM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Association De Malfaiteurs",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Agrius": [
+  {
+   "source": "local:refs/attack-enterprise.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://attack.mitre.org/groups/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called BlackShadow, Pink Sandstorm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Andariel": [
   {
    "source": "model memory",
@@ -7,12 +71,78 @@
    "when": "2026-12-06"
   }
  ],
+ "Ashiyane Digital Security Team": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Ashiyane",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "BianLian": [
+  {
+   "source": "github:joshhighet/ransomwatch groups.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.ransomware.live/groups",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Ransomware",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:BianLian",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Black Basta": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "BlackTech": [
+  {
+   "source": "github:MISP/misp-galaxy clusters/threat-actor.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "local:refs/attack-enterprise.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://attack.mitre.org/groups/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Circuit Panda, Palmerworm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Bureau 121": [
@@ -49,6 +179,26 @@
    "when": "2026-12-06"
   }
  ],
+ "Cyber Army of Russia Reborn": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called CARR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:MISP/misp-galaxy clusters/threat-actor.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CARR, Cyber Army of Russia Reborn",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "CyberAv3ngers": [
   {
    "source": "model memory",
@@ -74,12 +224,78 @@
    "when": "2026-12-06"
   }
  ],
+ "FIN11": [
+  {
+   "source": "github:MISP/misp-galaxy clusters/threat-actor.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Lace Tempest",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "FIN6": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "FIN8": [
+  {
+   "source": "github:MISP/misp-galaxy clusters/threat-actor.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "local:refs/attack-enterprise.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://attack.mitre.org/groups/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Syssphinx",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Gallmaker": [
+  {
+   "source": "github:MISP/misp-galaxy clusters/threat-actor.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "local:refs/attack-enterprise.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://attack.mitre.org/groups/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "GnosticPlayers": [
@@ -98,6 +314,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Hacking for Girlies": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HFG",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Helith": [
   {
    "source": "batch-00.txt line 74",
@@ -105,6 +329,34 @@
    "under": "Wikipedia Category:Hacker groups (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Hunters International": [
+  {
+   "source": "url:https://www.ransomware.live/groups",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Inner Circle": [
+  {
+   "source": "url:http://www.textfiles.com/magazines/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called The Inner Circle",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Jabaroot": [
@@ -125,6 +377,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Konni": [
+  {
+   "source": "local:refs/attack-enterprise.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Legion of Doom": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Magecart": [
   {
    "source": "model memory",
@@ -133,31 +407,212 @@
    "when": "2026-12-06"
   }
  ],
- "Plover-NET": [
+ "Medusa": [
   {
-   "source": "batch-00.txt line 142",
-   "text": "Plover-NET",
-   "under": "Wikipedia Category:Hacker groups (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "source": "github:joshhighet/ransomwatch groups.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.ransomware.live/groups",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Medusa ransomware group, MedusaLocker group",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
- "Scybers": [
+ "Moonstone Sleet": [
   {
-   "source": "batch-02.txt line 265",
-   "text": "Scybers",
-   "under": "Wikipedia page: Advanced persistent threat (list entries)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "source": "local:refs/attack-enterprise.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://attack.mitre.org/groups/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
- "Spies for Peace": [
+ "Moses Staff": [
   {
-   "source": "batch-01.txt line 980",
-   "text": "Spies for Peace",
-   "under": "Wikipedia Category:Cyberwarfare (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "source": "local:refs/attack-enterprise.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://attack.mitre.org/groups/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Cobalt Sapling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NuKE": [
+  {
+   "source": "url:http://www.textfiles.com/magazines/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Phalcon/Skism": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called P/S, Phalcon Skism",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "PoizonBox": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PoizonB0x",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "REvil": [
+  {
+   "source": "github:MISP/misp-galaxy clusters/threat-actor.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "local:refs/attack-enterprise.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://attack.mitre.org/groups/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Pinchy Spider",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "RansomHub": [
+  {
+   "source": "github:joshhighet/ransomwatch groups.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.ransomware.live/groups",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Silence": [
+  {
+   "source": "github:MISP/misp-galaxy clusters/threat-actor.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "local:refs/attack-enterprise.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://attack.mitre.org/groups/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Silence (software)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Silence Group, Whisper Spider",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Silver Lords": [
+  {
+   "source": "url:http://attrition.org/mirror/attrition/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Silver Lordz",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Star Blizzard": [
+  {
+   "source": "github:MISP/misp-galaxy clusters/microsoft-activity-group.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:MISP/misp-galaxy clusters/threat-actor.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://learn.microsoft.com/en-us/unified-secops/microsoft-threat-actor-naming",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Callisto Group, ColdRiver, Seaborgium",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "TA505": [
@@ -177,6 +632,60 @@
    "when": "2026-12-06"
   }
  ],
+ "TeamTNT": [
+  {
+   "source": "github:MISP/misp-galaxy clusters/threat-actor.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "local:refs/attack-enterprise.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://attack.mitre.org/groups/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:TeamTNT",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Tortoiseshell": [
+  {
+   "source": "local:refs/attack-enterprise.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Crimson Sandstorm, Imperial Kitten",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "TraderTraitor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Jade Sleet, UNC4899",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Urpage": [
   {
    "source": "batch-02.txt line 266",
@@ -186,22 +695,44 @@
    "when": "2026-12-06"
   }
  ],
- "Voiceless Victims": [
+ "Winter Vivern": [
   {
-   "source": "batch-01.txt line 1112",
-   "text": "Voiceless Victims",
-   "under": "Wikipedia Category:Cyberwarfare (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "source": "github:MISP/misp-galaxy clusters/threat-actor.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "local:refs/attack-enterprise.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://attack.mitre.org/groups/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TA473, UAC-0114",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
- "Zeroday Emergency Response Team": [
+ "XakNet": [
   {
-   "source": "batch-01.txt line 1168",
-   "text": "Zeroday Emergency Response Team",
-   "under": "Wikipedia Category:Cyberwarfare (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "source": "github:MISP/misp-galaxy clusters/threat-actor.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called XakNet Team",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ]
 }

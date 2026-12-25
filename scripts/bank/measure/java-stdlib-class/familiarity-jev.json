@@ -3110,5 +3110,529 @@
  "InternalFrameFocusTraversalPolicy": {
   "score": 0.23,
   "confidence": 0.89
+ },
+ "KeyEvent": {
+  "score": 2.24,
+  "confidence": 0.61
+ },
+ "KeyListener": {
+  "score": 1.95,
+  "confidence": 0.5
+ },
+ "Matcher": {
+  "score": 1.92,
+  "confidence": 0.66
+ },
+ "MouseAdapter": {
+  "score": 2.19,
+  "confidence": 0.59
+ },
+ "MouseEvent": {
+  "score": 2.46,
+  "confidence": 0.52
+ },
+ "PhantomReference": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "SoftReference": {
+  "score": 1.46,
+  "confidence": 0.66
+ },
+ "WeakReference": {
+  "score": 1.95,
+  "confidence": 0.64
+ },
+ "Locale.Category": {
+  "score": 0.96,
+  "confidence": 0.55
+ },
+ "ResourceBundle.Control": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "MappedByteBuffer": {
+  "score": 1.1,
+  "confidence": 0.74
+ },
+ "ReentrantLock": {
+  "score": 2.23,
+  "confidence": 0.62
+ },
+ "MathContext": {
+  "score": 0.9,
+  "confidence": 0.76
+ },
+ "MethodHandle": {
+  "score": 0.74,
+  "confidence": 0.73
+ },
+ "MethodHandles": {
+  "score": 0.78,
+  "confidence": 0.75
+ },
+ "SSLContext": {
+  "score": 1.58,
+  "confidence": 0.64
+ },
+ "ImageIO": {
+  "score": 1.98,
+  "confidence": 0.68
+ },
+ "Thread.State": {
+  "score": 1.62,
+  "confidence": 0.54
+ },
+ "ChronoUnit": {
+  "score": 1.51,
+  "confidence": 0.68
+ },
+ "RoundingMode": {
+  "score": 1.81,
+  "confidence": 0.57
+ },
+ "RetentionPolicy": {
+  "score": 1.37,
+  "confidence": 0.68
+ },
+ "ElementType": {
+  "score": 1.4,
+  "confidence": 0.66
+ },
+ "AffineTransform": {
+  "score": 1.18,
+  "confidence": 0.78
+ },
+ "AtomicReference": {
+  "score": 1.75,
+  "confidence": 0.58
+ },
+ "Base64.Encoder": {
+  "score": 2.19,
+  "confidence": 0.58
+ },
+ "PrimitiveIterator.OfInt": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "ServiceLoader.Provider": {
+  "score": 0.73,
+  "confidence": 0.71
+ },
+ "Spliterators.AbstractSpliterator": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "StringTemplate": {
+  "score": 0.85,
+  "confidence": 0.56
+ },
+ "LazyConstant": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "BinaryEncodable": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "PEM": {
+  "score": 0.53,
+  "confidence": 0.73
+ },
+ "PEMDecoder": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "PEMEncoder": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Cleaner": {
+  "score": 1.12,
+  "confidence": 0.7
+ },
+ "StampedLock": {
+  "score": 1.18,
+  "confidence": 0.74
+ },
+ "LongAdder": {
+  "score": 1.15,
+  "confidence": 0.76
+ },
+ "VarHandle": {
+  "score": 0.72,
+  "confidence": 0.65
+ },
+ "TemporalAdjusters": {
+  "score": 0.91,
+  "confidence": 0.8
+ },
+ "Arena": {
+  "score": 0.5,
+  "confidence": 0.74
+ },
+ "Character.UnicodeBlock": {
+  "score": 1.09,
+  "confidence": 0.7
+ },
+ "Collector.Characteristics": {
+  "score": 0.88,
+  "confidence": 0.66
+ },
+ "DefaultMutableTreeNode": {
+  "score": 1.03,
+  "confidence": 0.8
+ },
+ "DefaultTableModel": {
+  "score": 1.09,
+  "confidence": 0.69
+ },
+ "DocumentBuilder": {
+  "score": 1.72,
+  "confidence": 0.58
+ },
+ "DocumentBuilderFactory": {
+  "score": 1.43,
+  "confidence": 0.72
+ },
+ "EmptyBorder": {
+  "score": 0.84,
+  "confidence": 0.73
+ },
+ "Flow.Subscriber": {
+  "score": 0.98,
+  "confidence": 0.72
+ },
+ "FormatStyle": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "GCMParameterSpec": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "Pattern": {
+  "score": 3.03,
+  "confidence": 0.21
+ },
+ "BigInteger": {
+  "score": 2.94,
+  "confidence": 0.45
+ },
+ "Logger": {
+  "score": 3.31,
+  "confidence": 0.29
+ },
+ "Map.Entry": {
+  "score": 2.79,
+  "confidence": 0.32
+ },
+ "Rectangle2D": {
+  "score": 1.53,
+  "confidence": 0.7
+ },
+ "ResultSet": {
+  "score": 2.86,
+  "confidence": 0.49
+ },
+ "ZipFile": {
+  "score": 1.84,
+  "confidence": 0.56
+ },
+ "ByteBuffer": {
+  "score": 2.71,
+  "confidence": 0.61
+ },
+ "DateTimeFormatter": {
+  "score": 2.43,
+  "confidence": 0.57
+ },
+ "HttpClient": {
+  "score": 2.96,
+  "confidence": 0.43
+ },
+ "Cipher": {
+  "score": 2.28,
+  "confidence": 0.62
+ },
+ "BufferedImage": {
+  "score": 2.63,
+  "confidence": 0.54
+ },
+ "DataSource": {
+  "score": 1.97,
+  "confidence": 0.42
+ },
+ "Connection": {
+  "score": 2.9,
+  "confidence": 0.3
+ },
+ "PreparedStatement": {
+  "score": 2.91,
+  "confidence": 0.46
+ },
+ "StandardCharsets": {
+  "score": 2.17,
+  "confidence": 0.58
+ },
+ "AbstractMap.SimpleEntry": {
+  "score": 0.98,
+  "confidence": 0.76
+ },
+ "ActionListener": {
+  "score": 2.83,
+  "confidence": 0.42
+ },
+ "AtomicLong": {
+  "score": 1.96,
+  "confidence": 0.66
+ },
+ "CharBuffer": {
+  "score": 1.77,
+  "confidence": 0.58
+ },
+ "Charset": {
+  "score": 2.32,
+  "confidence": 0.59
+ },
+ "GZIPInputStream": {
+  "score": 2.01,
+  "confidence": 0.66
+ },
+ "HttpRequest": {
+  "score": 1.43,
+  "confidence": 0.29
+ },
+ "HttpResponse": {
+  "score": 1.07,
+  "confidence": 0.48
+ },
+ "JarFile": {
+  "score": 1.65,
+  "confidence": 0.62
+ },
+ "BasicFileAttributes": {
+  "score": 1.26,
+  "confidence": 0.7
+ },
+ "ByteOrder": {
+  "score": 1.28,
+  "confidence": 0.7
+ },
+ "CRC32": {
+  "score": 1.78,
+  "confidence": 0.58
+ },
+ "CharsetDecoder": {
+  "score": 1.27,
+  "confidence": 0.7
+ },
+ "ChronoField": {
+  "score": 0.95,
+  "confidence": 0.76
+ },
+ "Condition": {
+  "score": 1.66,
+  "confidence": 0.53
+ },
+ "DriverManager": {
+  "score": 2.34,
+  "confidence": 0.66
+ },
+ "InitialContext": {
+  "score": 1.17,
+  "confidence": 0.7
+ },
+ "IntBuffer": {
+  "score": 1.57,
+  "confidence": 0.65
+ },
+ "KeyGenerator": {
+  "score": 1.28,
+  "confidence": 0.68
+ },
+ "LockSupport": {
+  "score": 1.07,
+  "confidence": 0.71
+ },
+ "MBeanServer": {
+  "score": 0.99,
+  "confidence": 0.74
+ },
+ "Mac": {
+  "score": 1.13,
+  "confidence": 0.42
+ },
+ "NimbusLookAndFeel": {
+  "score": 1.0,
+  "confidence": 0.79
+ },
+ "Preferences": {
+  "score": 1.48,
+  "confidence": 0.66
+ },
+ "ReentrantReadWriteLock": {
+  "score": 1.65,
+  "confidence": 0.62
+ },
+ "Retention": {
+  "score": 1.66,
+  "confidence": 0.16
+ },
+ "SSLSocket": {
+  "score": 1.74,
+  "confidence": 0.58
+ },
+ "SecretKeySpec": {
+  "score": 0.9,
+  "confidence": 0.77
+ },
+ "Stream.Builder": {
+  "score": 1.41,
+  "confidence": 0.62
+ },
+ "Temporal": {
+  "score": 1.53,
+  "confidence": 0.4
+ },
+ "Thread.UncaughtExceptionHandler": {
+  "score": 1.23,
+  "confidence": 0.71
+ },
+ "X509Certificate": {
+  "score": 1.12,
+  "confidence": 0.74
+ },
+ "AbstractMap.SimpleImmutableEntry": {
+  "score": 0.78,
+  "confidence": 0.7
+ },
+ "Locale.LanguageRange": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "HijrahDate": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "JTextComponent": {
+  "score": 1.14,
+  "confidence": 0.75
+ },
+ "JapaneseDate": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "LambdaMetafactory": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Locale.Builder": {
+  "score": 0.77,
+  "confidence": 0.72
+ },
+ "MemorySegment": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "ModuleDescriptor": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "PKCS8EncodedKeySpec": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "PosixFilePermission": {
+  "score": 1.02,
+  "confidence": 0.74
+ },
+ "ProcessBuilder.Redirect": {
+  "score": 1.35,
+  "confidence": 0.66
+ },
+ "RSAPublicKey": {
+  "score": 1.31,
+  "confidence": 0.74
+ },
+ "Thread.Builder": {
+  "score": 1.16,
+  "confidence": 0.62
+ },
+ "ThreadPoolExecutor.CallerRunsPolicy": {
+  "score": 0.87,
+  "confidence": 0.58
+ },
+ "TitledBorder": {
+  "score": 1.16,
+  "confidence": 0.78
+ },
+ "ZoneRules": {
+  "score": 0.77,
+  "confidence": 0.72
+ },
+ "Base64.Decoder": {
+  "score": 2.15,
+  "confidence": 0.59
+ },
+ "Calendar.Builder": {
+  "score": 0.91,
+  "confidence": 0.57
+ },
+ "FormatProcessor": {
+  "score": 0.13,
+  "confidence": 0.96
+ },
+ "Formatter.BigDecimalLayoutForm": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "Locale.FilteringMode": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "Locale.IsoCountryCode": {
+  "score": 1.09,
+  "confidence": 0.43
+ },
+ "PrimitiveIterator.OfDouble": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "PrimitiveIterator.OfLong": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Spliterator.OfDouble": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Spliterator.OfInt": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ "Spliterator.OfLong": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "Spliterator.OfPrimitive": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "Spliterators.AbstractDoubleSpliterator": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "Spliterators.AbstractIntSpliterator": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "Spliterators.AbstractLongSpliterator": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "StringTemplate.Processor": {
+  "score": 0.38,
+  "confidence": 0.8
  }
 }

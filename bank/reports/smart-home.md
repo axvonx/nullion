@@ -346,3 +346,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/smart-home.md: 0.
 - Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 12:25 UTC (Sonnet; its 3 unsure to Opus, which answered 3; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (60): Legrand, HomeView, Amazon Sidewalk, Weave, AMX, Amazon Dash Button, Brilliant, CEBus, Calaos, Clear Connect, Clova, DECT ULE, ELAN, ESPurna, ECHONET Lite, Furbo, Geeni, GiGA Genie, Gladys Assistant, HAL2000, Haier U+, Heyu, HomeGenie, HomeLogic, Huawei HiLink, IBM Home Director, JDS Stargate, Jibo, Josh.ai, Kakao Mini, Level Lock, LiteTouch, Lockitron, Lockly, Marusia, Midea MSmartHome, MisterHouse, NEEO, NUGU, Nabaztag, Naver Clova, Neon AI, OpenBeken, OpenMQTTGateway, OpenRemote, OpenVoiceOS, Osram Lightify, Panasonic AiSEG, Petcube, Pimatic, RTI, SEPIA, Snips, Somfy RTS, URC, Ultraloq, Vantage, Xiao AI, Xiaodu, io-homecontrol.
+- Folded into an existing answer as an alias (4): ActiveHome -> X10, Nest Secure -> Google Home, SK Telecom NUGU -> NUGU, URC Total Control -> URC.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/smart-home.md: 1.
+- Left for you in the Inbox: 1 (0 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -1079,3 +1079,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/php-function.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 12:19 UTC (Sonnet; its 1 unsure to Opus, which answered 1; precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.))
+
+- Accepted into their suggested tiers as (auto), no source names them (84): bindtextdomain, bzcompress, class_implements, collator_compare, collator_create, debug_backtrace, dom_import_simplexml, error_log, error_reporting, escapeshellarg, exec, exif_read_data, finfo_open, ftp_connect, ftp_get, ftp_login, ftp_put, gettext, grapheme_strlen, gzcompress, gzencode, gzopen, hash, hash_equals, hash_hmac, idn_to_ascii, imap_open, iterator_to_array, json_last_error, json_validate, ldap_bind, ldap_connect, ldap_search, locale_get_default, mail, mime_content_type, msgfmt_format_message, mysqli_connect, mysqli_fetch_assoc, mysqli_real_escape_string, ngettext, normalizer_normalize, numfmt_create, numfmt_format, odbc_connect, odbc_exec, opcache_reset, opendir, openssl_encrypt, openssl_random_pseudo_bytes, passthru, password_hash, password_verify, pcntl_fork, pcntl_signal, pg_connect, pg_query, posix_getpid, posix_kill, proc_open, random_bytes, readline, scandir, sem_acquire, set_error_handler, set_exception_handler, shell_exec, shmop_open, simplexml_load_file, snmpget, snmpwalk, socket_bind, socket_create, socket_select, sodium_crypto_secretbox, spl_autoload_register, spl_object_hash, system, token_get_all, transliterator_transliterate, trigger_error, xml_parser_create, xmlwriter_open_memory, zip_open.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/php-function.md: 1.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -1,0 +1,395 @@
+{
+ "Aluratek Libre": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Aluratek's dedicated e-reader line."
+  }
+ ],
+ "Bambook": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Shanda's dedicated e-ink reader."
+  }
+ ],
+ "BenQ nReader": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "BenQ's dedicated e-reader line."
+  }
+ ],
+ "Bigme": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Brand of e-ink readers and notetakers."
+  }
+ ],
+ "Bigme inkNote": [
+  {
+   "of": "Bigme",
+   "outcome": "aliased to Bigme",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Bigme's notetaker sub-line."
+  }
+ ],
+ "Boox Note Air": [
+  {
+   "of": "Boox Note",
+   "outcome": "aliased to Boox Note",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Variant of the Boox Note line."
+  }
+ ],
+ "Boox Tab": [
+  {
+   "of": "Onyx Boox",
+   "outcome": "aliased to Onyx Boox",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Boox Tab is an Onyx Boox e-paper sub-line."
+  }
+ ],
+ "Boox Tab X": [
+  {
+   "of": "Onyx Boox",
+   "outcome": "aliased to Onyx Boox",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Specific Boox Tab model."
+  }
+ ],
+ "Energy Sistem eReader": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Energy Sistem's dedicated e-reader line."
+  }
+ ],
+ "Infibeam Pi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Infibeam's Indian e-ink reader."
+  }
+ ],
+ "Kobo Elipsa 2E": [
+  {
+   "of": "Kobo",
+   "outcome": "aliased to Kobo",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Model generation of a Kobo device."
+  }
+ ],
+ "Kogan eReader": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Kogan's dedicated e-reader line."
+  }
+ ],
+ "Kyobo SAM": [
+  {
+   "first_why": "SAM is partly a Kyobo subscription service name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Kyobo sold a dedicated e-ink reader named SAM from 2013."
+  }
+ ],
+ "Kyobo eBook": [
+  {
+   "first_why": "Generic-sounding name for Kyobo's readers.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Names Kyobo's e-book store and service, not a distinct device line."
+  }
+ ],
+ "Kyobo eReader": [
+  {
+   "first_why": "Descriptive name; overlaps other Kyobo entries.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Real 2011 Kyobo dedicated reader with Mirasol display, sold under this name."
+  }
+ ],
+ "Meebook": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Brand of Android e-ink readers."
+  }
+ ],
+ "Moaan": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Xiaomi-ecosystem e-reader brand."
+  }
+ ],
+ "Moaan InkPalm": [
+  {
+   "of": "Moaan",
+   "outcome": "aliased to Moaan",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "InkPalm is Moaan's reader line."
+  }
+ ],
+ "Panasonic Sigma Book": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Panasonic's early dedicated e-book reader."
+  }
+ ],
+ "Panasonic Words Gear": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Panasonic's Words Gear dedicated reader."
+  }
+ ],
+ "Papyrix": [
+  {
+   "first_why": "May be third-party reader firmware rather than a device.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Third-party firmware for Xteink readers, software rather than a device."
+  }
+ ],
+ "Penstar eNote": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Penstar's e-paper notetaker."
+  }
+ ],
+ "PineNote": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Pine64's e-ink notetaker."
+  }
+ ],
+ "RIDIPAPER": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Ridibooks' dedicated e-reader line."
+  }
+ ],
+ "Skiff Reader": [
+  {
+   "first_why": "Announced dedicated reader that apparently never shipped.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Real named dedicated e-reader shown at CES 2010, though never commercially released."
+  }
+ ],
+ "Tagus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Casa del Libro's e-reader line."
+  }
+ ],
+ "The Open Book": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Open-hardware dedicated e-reader."
+  }
+ ],
+ "TrekStor Pyrus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "TrekStor's e-reader line."
+  }
+ ],
+ "Vivlio": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "French e-reader brand."
+  }
+ ],
+ "Viwoods AiPaper": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Viwoods' e-paper notetaker line."
+  }
+ ],
+ "Xiaomi Mi Reader": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Xiaomi's dedicated e-ink reader."
+  }
+ ],
+ "Xteink X4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Pocket-sized dedicated e-ink reader."
+  }
+ ],
+ "bq Cervantes": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "bq's dedicated e-reader line."
+  }
+ ],
+ "crema": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Korean e-reader line from Yes24 and partners."
+  }
+ ],
+ "eBookwise": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Historical dedicated e-book reader."
+  }
+ ],
+ "goReader": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Historical dedicated e-textbook reader."
+  }
+ ],
+ "hiebook": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Historical Korean dedicated e-book reader."
+  }
+ ],
+ "iFlytek AINote": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "iFlytek's e-paper notetaker line."
+  }
+ ],
+ "iReader": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Zhangyue's dedicated e-reader line."
+  }
+ ],
+ "iRex DR1000": [
+  {
+   "first_why": "Real iRex device, but a model number beside iLiad.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Real iRex Digital Reader line, distinct from iLiad; known by this name."
+  }
+ ],
+ "mooInk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:51 UTC",
+   "why": "Readmoo's dedicated e-ink reader line, sold in Taiwan."
+  }
+ ]
+}

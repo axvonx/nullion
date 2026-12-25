@@ -358,5 +358,241 @@
  "URIBL": {
   "score": 1.87,
   "confidence": 0.64
+ },
+ "QRESYNC": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "REQUIRETLS": {
+  "score": 1.48,
+  "confidence": 0.64
+ },
+ "Reverse MX": {
+  "score": 2.43,
+  "confidence": 0.52
+ },
+ "pEp": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "ManageSieve": {
+  "score": 1.04,
+  "confidence": 0.71
+ },
+ "POP2": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "ATPS": {
+  "score": 1.91,
+  "confidence": 0.08
+ },
+ "Caller ID for Email": {
+  "score": 2.38,
+  "confidence": 0.17
+ },
+ "TLS-RPT": {
+  "score": 0.77,
+  "confidence": 0.72
+ },
+ "PGP/MIME": {
+  "score": 2.2,
+  "confidence": 0.4
+ },
+ "Web Key Directory (WKD)": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "Autocrypt": {
+  "score": 1.06,
+  "confidence": 0.76
+ },
+ "UUCP mail": {
+  "score": 1.05,
+  "confidence": 0.66
+ },
+ "RFC 733": {
+  "score": 0.74,
+  "confidence": 0.62
+ },
+ "Early talker detection": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "CHUNKING": {
+  "score": 0.93,
+  "confidence": 0.54
+ },
+ "SMTP Pipelining": {
+  "score": 1.22,
+  "confidence": 0.68
+ },
+ "BURL": {
+  "score": 0.89,
+  "confidence": 0.66
+ },
+ "BinHex": {
+  "score": 0.75,
+  "confidence": 0.63
+ },
+ "ACP 123": {
+  "score": 1.12,
+  "confidence": 0.42
+ },
+ "BinkP": {
+  "score": 0.42,
+  "confidence": 0.78
+ },
+ "EMSI": {
+  "score": 1.25,
+  "confidence": 0.39
+ },
+ "Identified Internet Mail": {
+  "score": 1.81,
+  "confidence": 0.34
+ },
+ "MIXER": {
+  "score": 0.88,
+  "confidence": 0.53
+ },
+ "MSG": {
+  "score": 1.0,
+  "confidence": 0.5
+ },
+ "Mail Box Protocol": {
+  "score": 1.58,
+  "confidence": 0.19
+ },
+ "QMQP": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "QMTP": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "SMIMEA": {
+  "score": 0.62,
+  "confidence": 0.69
+ },
+ "UIDPLUS": {
+  "score": 0.96,
+  "confidence": 0.72
+ },
+ "X.411": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "X.413": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "X.420": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "X.435": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "EML": {
+  "score": 1.81,
+  "confidence": 0.48
+ },
+ "One-Click Unsubscribe": {
+  "score": 1.82,
+  "confidence": 0.5
+ },
+ "SIZE": {
+  "score": 1.12,
+  "confidence": 0.66
+ },
+ "8BITMIME": {
+  "score": 1.0,
+  "confidence": 0.7
+ },
+ "APOP": {
+  "score": 1.64,
+  "confidence": 0.56
+ },
+ "Babyl": {
+  "score": 1.08,
+  "confidence": 0.48
+ },
+ "Batch SMTP": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "CONDSTORE": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "DELIVERBY": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "DKIM2": {
+  "score": 1.15,
+  "confidence": 0.45
+ },
+ "DMSP": {
+  "score": 2.61,
+  "confidence": 0.07
+ },
+ "DNSWL": {
+  "score": 1.74,
+  "confidence": 0.57
+ },
+ "De-Mail": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "Designated Mailers Protocol": {
+  "score": 1.14,
+  "confidence": 0.45
+ },
+ "EMLX": {
+  "score": 0.64,
+  "confidence": 0.71
+ },
+ "ENHANCEDSTATUSCODES": {
+  "score": 1.32,
+  "confidence": 0.64
+ },
+ "Encoded-word": {
+  "score": 0.96,
+  "confidence": 0.72
+ },
+ "FTS-0001": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "Format=Flowed": {
+  "score": 0.82,
+  "confidence": 0.7
+ },
+ "IMAP METADATA": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "IMAP MOVE": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "IMAP NAMESPACE": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "IMAP NOTIFY": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "OPENPGPKEY": {
+  "score": 0.72,
+  "confidence": 0.71
+ },
+ "PST": {
+  "score": 1.32,
+  "confidence": 0.32
  }
 }

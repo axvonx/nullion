@@ -1,6 +1,6 @@
 # Owner review queue
 
-Updated 2026-12-24 (0.27.0-alpha). Things only the owner can decide, most important first. Read and decide the sheets
+Updated 2026-12-25 (0.27.0-alpha). Things only the owner can decide, most important first. Read and decide the sheets
 in `npm run review` (http://127.0.0.1:4871: ticks, holds, objections and notes go straight into the sheet), or edit
 them by hand. Tick or delete items as they're done; tell Claude which ones passed and it does the mechanical part (pinning, approving, moving files,
 re-running the pipeline). Claude keeps this file current as part of every task (`docs/review-sheets.md`, "Keep the
@@ -8,7 +8,7 @@ queue current").
 
 ## Review sheets, most important first
 
-1. **`REVIEW-picks.md`: 91 built drafts from rounds 2 and 4 (2026-12-06), 83 ticked to approve, 8 need you.** Each
+1. **`REVIEW-picks.md`: 91 built drafts from rounds 2 and 4 (2026-12-06), 82 approved and swept (2026-12-25), the unticked need you.** Each
    item is one draft with its pinned Bit Flip (Opus judge) and Works on my machine (none by default). Ticked = approve
    as it stands; a swap goes in the item's owner line (`owner: Bit Flip <contender>`). The 8 that need you: 7 whose
    pick record a plan redraft cleared (the bank's picks stand, no runners-up shown) and computer-pre-1960, whose bank
@@ -21,9 +21,10 @@ queue current").
    target (a 100-day gap, about 700 approved), the everyday-computing lane (52 of the 100) and the platform peers the
    Linux/x86 trenches lack. Tick, then tell Claude: it builds the ticked ones. Round 2's 45 and the 77 unheld
    round-4 drafts are built or stopped (2026-12-06: their picks are sheet 1). **Prompt vet (2026-12-05):** 25 of the 100 ticked prompts read differently
-   from their proposal and were held. **All decided (owner, 2026-12-24):** 24 are released with a reword and building
+   from their proposal and were held. **All decided (owner, 2026-12-24):** 24 are released with a reword, 21 of them built
    (`tech-law`, `software-company` and `system-sound` with shorter wordings than the vet's). Only `emoticon` stays held,
-   its reword approved, until a category can match symbols (`design/symbol-matching.md`). Nothing here waits on you.
+   its reword approved, until a category can match symbols (`design/symbol-matching.md`). Three are not built:
+   `cs-book` and `macos-command` wait on the two questions below, `system-sound` on a source that lists its sounds.
 3. **`REVIEW-prompts.md`: how players read the 222 approved prompts (2026-12-05).** A read-only pass
    (`scripts/bank/vet.py`): simulated players read each prompt cold, the game's matcher scored their guesses, each
    player saw the reveal, and Sonnet judged everything against the scope. Section 1 is the 40 highest-risk prompts,
@@ -71,6 +72,15 @@ queue current").
    Condition, tier (an estimate) and reward for each, names and descriptions blank for you. The first 7 need you: new
    saved data (hearts per round, run length: a minor bump), the Void's waking, and the secret ones' definitions. Tick,
    name what you like, then tell Claude: it builds the ticked ones into `src/game/` in place of the lorem ipsum.
+
+## Two stopped drafts, one question each (2026-12-25)
+
+- **cs-book: do well-known books without their own Wikipedia article count?** Claude's draft scope requires one, so Learning
+  Python, Windows Internals and Tanenbaum's Computer Networks were rejected (58 in all) and well-known answers sit at 74%
+  of the 80% bar. Claude recommends yes: a real published book on the subject counts.
+- **macos-command: should a name the Inbox judge rejected stop counting as a miss in the head-recall check?** The check puts it
+  back in the Inbox and counts it again, so reruns cannot pass (71%; `natpmp` is no command on this Mac). The cost: a
+  wrong rejection no longer shows as a miss. Claude recommends yes, with those names listed in each report.
 
 ## Three drafts just under the recall bar (2026-12-07)
 

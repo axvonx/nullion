@@ -159,3 +159,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): MBC30 -> MBC3.
 - Rejected to design/inbox-rejected/cartridge-chip.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 07:44 UTC (Sonnet; its 8 unsure to Opus, which answered 8; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (56): Sega mapper, Realtec mapper, 3F, ASCII16, ASCII8, Action 53, Atari 7800 SuperGame, CBS RAM Plus, CDFJ, Camerica BF9097, Codemasters mapper, ColecoVision MegaCart, Color Dreams, Cross Blaim mapper, E0, E7, F4, F6, F8, FE, FK23C, Hitek, J.Y. Company ASIC, Jaleco SS88006, Janggun mapper, Kaiser KS202, MAC-GBD, MAD-1, MSU-1, MX15001, NEO-CMC, NEO-PVC, NEO-SMA, NEO-ZMC, NINA-001, NINA-003, Namco 108, Namco 175, Namco 340, PRO-CT0, Rainbow, SSF2 mapper, Sachen 8259, Sachen MMC1, Sachen MMC2, Sega 315-5208, Sega 315-5235, Street Fighter II mapper, Superchip, Taito X1-017, Tengen RAMBO-1, Wisdom Tree mapper, HES NTD-8, Jaleco JF-13, M161, NES-EVENT.
+- Folded into an existing answer as an alias (23): DPC+ -> DPC, UNROM 512 -> UxROM, FxROM -> MMC4, MxROM -> GxROM, PxROM -> MMC2, Sunsoft 5A -> Sunsoft FME-7, TQROM -> MMC3, VRC2a -> VRC2, VRC2b -> VRC2, VRC4a -> VRC4, VRC4b -> VRC4, VRC4c -> VRC4, VRC4d -> VRC4, VRC4e -> VRC4, VRC6a -> VRC6, VRC6b -> VRC6, FA -> CBS RAM Plus, NEO-ZMC2 -> NEO-ZMC, Sega 315-5709 -> SSF2 mapper, DxROM -> Namco 108, NINA-03/NINA-06 -> NINA-003, Namco 118 -> Namco 108, RAMBO-1 -> Tengen RAMBO-1.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (1): ExROM -> MMC5.
+- Rejected to design/inbox-rejected/cartridge-chip.md: 6.
+- Left for you in the Inbox: 1 (0 unsure, 1 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -229,3 +229,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): port-out scam -> SIM swapping.
 - Rejected to design/inbox-rejected/online-scam.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 12:16 UTC (Sonnet; its 4 unsure to Opus, which answered 4; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (59): AI voice cloning scam, Ad fraud, Affiliate fraud, Approval phishing, Bitcoin ATM scam, Browser-in-the-browser, Car warranty scam, Chinese police scam, Click fraud, ClickFix, Cloud mining scam, Consent phishing, Credit repair scam, Debt relief scam, Fake ICO, Fake airdrop, Fake review scam, Government grant scam, Honeypot scam, Medicare scam, Money mule scam, Mortgage relief scam, One-ring scam, Payroll diversion, Phone cramming, Premium-rate number scam, Puppy scam, Refund fraud, SMS pumping, Student loan forgiveness scam, Subscription trap, Tax refund scam, Telephone slamming, Timeshare scam, Vacation scam, Vehicle scam, Courier fraud, Deepfake investment scam, Deepfake scam, Digital arrest scam, Fake airdrop scam, Fake check scam, Fake crypto exchange, Honeypot token, Ice phishing, Loan app scam, Mandate fraud, Pet scam, Premium rate scam, Refund scam, Robocall scam, Seed phrase phishing, Ticket scam, Toll scam, Triangulation fraud, Utility scam, Voice cloning scam, Wallet drainer, Wangiri.
+- Folded into an existing answer as an alias (2): Ore ore sagi -> grandparent scam, Crypto ATM scam -> Bitcoin ATM scam.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/online-scam.md: 1.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

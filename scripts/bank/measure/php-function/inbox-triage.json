@@ -1,0 +1,770 @@
+{
+ "bindtextdomain": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Bundled gettext extension function."
+  }
+ ],
+ "bzcompress": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Bundled bz2 extension function."
+  }
+ ],
+ "class_implements": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "SPL function."
+  }
+ ],
+ "collator_compare": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Procedural intl Collator function."
+  }
+ ],
+ "collator_create": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Procedural intl Collator function."
+  }
+ ],
+ "debug_backtrace": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Core error handling function."
+  }
+ ],
+ "dom_import_simplexml": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Bundled DOM extension function."
+  }
+ ],
+ "error_log": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Core function."
+  }
+ ],
+ "error_reporting": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Core function."
+  }
+ ],
+ "escapeshellarg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Core program execution function."
+  }
+ ],
+ "exec": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Core program execution function."
+  }
+ ],
+ "exif_read_data": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Bundled exif extension function."
+  }
+ ],
+ "finfo_open": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Procedural fileinfo function."
+  }
+ ],
+ "ftp_connect": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Bundled FTP extension function."
+  }
+ ],
+ "ftp_get": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Bundled FTP extension function."
+  }
+ ],
+ "ftp_login": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Bundled FTP extension function."
+  }
+ ],
+ "ftp_put": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Bundled FTP extension function."
+  }
+ ],
+ "gettext": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Bundled gettext extension function."
+  }
+ ],
+ "grapheme_strlen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Bundled intl grapheme function."
+  }
+ ],
+ "gzcompress": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Bundled zlib function."
+  }
+ ],
+ "gzencode": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Bundled zlib function."
+  }
+ ],
+ "gzopen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Bundled zlib function."
+  }
+ ],
+ "hash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Core hash function."
+  }
+ ],
+ "hash_equals": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Core hash extension function."
+  }
+ ],
+ "hash_hmac": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Core hash extension function."
+  }
+ ],
+ "idn_to_ascii": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Bundled intl IDN function."
+  }
+ ],
+ "imap_open": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "IMAP function, bundled until PHP 8.4."
+  }
+ ],
+ "iterator_to_array": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "SPL function."
+  }
+ ],
+ "json_last_error": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Bundled JSON function."
+  }
+ ],
+ "json_validate": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "JSON function added in PHP 8.3."
+  }
+ ],
+ "ldap_bind": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Bundled LDAP function."
+  }
+ ],
+ "ldap_connect": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Bundled LDAP function."
+  }
+ ],
+ "ldap_search": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Bundled LDAP function."
+  }
+ ],
+ "locale_get_default": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Procedural intl Locale function."
+  }
+ ],
+ "mail": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Core mail function."
+  }
+ ],
+ "mime_content_type": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Bundled fileinfo function."
+  }
+ ],
+ "msgfmt_format_message": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Procedural intl MessageFormatter function."
+  }
+ ],
+ "mysqli_connect": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Procedural mysqli function."
+  }
+ ],
+ "mysqli_fetch_assoc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Procedural mysqli function."
+  }
+ ],
+ "mysqli_real_escape_string": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Documented mysqli procedural function."
+  }
+ ],
+ "ngettext": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Gettext extension function."
+  }
+ ],
+ "normalizer_normalize": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Intl procedural function."
+  }
+ ],
+ "numfmt_create": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Intl NumberFormatter procedural function."
+  }
+ ],
+ "numfmt_format": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Intl NumberFormatter procedural function."
+  }
+ ],
+ "odbc_connect": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "ODBC extension function."
+  }
+ ],
+ "odbc_exec": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "ODBC extension function."
+  }
+ ],
+ "opcache_reset": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "OPcache extension function."
+  }
+ ],
+ "opendir": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Core directory function."
+  }
+ ],
+ "openssl_encrypt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "OpenSSL extension function."
+  }
+ ],
+ "openssl_random_pseudo_bytes": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "OpenSSL extension function."
+  }
+ ],
+ "passthru": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Core program execution function."
+  }
+ ],
+ "password_hash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Core password hashing function."
+  }
+ ],
+ "password_verify": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Core password hashing function."
+  }
+ ],
+ "pcntl_fork": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "PCNTL extension function."
+  }
+ ],
+ "pcntl_signal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "PCNTL extension function."
+  }
+ ],
+ "pg_connect": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "PostgreSQL extension function."
+  }
+ ],
+ "pg_query": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "PostgreSQL extension function."
+  }
+ ],
+ "posix_getpid": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "POSIX extension function."
+  }
+ ],
+ "posix_kill": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "POSIX extension function."
+  }
+ ],
+ "proc_open": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Core program execution function."
+  }
+ ],
+ "random_bytes": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Core random function."
+  }
+ ],
+ "readline": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Readline extension function."
+  }
+ ],
+ "scandir": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Core directory function."
+  }
+ ],
+ "sem_acquire": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Semaphore extension function."
+  }
+ ],
+ "set_error_handler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Core error handling function."
+  }
+ ],
+ "set_exception_handler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Core error handling function."
+  }
+ ],
+ "shell_exec": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Core program execution function."
+  }
+ ],
+ "shmop_open": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Shmop extension function."
+  }
+ ],
+ "simplexml_load_file": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "SimpleXML extension function."
+  }
+ ],
+ "snmpget": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "SNMP extension function."
+  }
+ ],
+ "snmpwalk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "SNMP extension function."
+  }
+ ],
+ "socket_bind": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Sockets extension function."
+  }
+ ],
+ "socket_create": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Sockets extension function."
+  }
+ ],
+ "socket_select": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Sockets extension function."
+  }
+ ],
+ "sodium_crypto_secretbox": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Sodium extension function."
+  }
+ ],
+ "spl_autoload_register": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "SPL function."
+  }
+ ],
+ "spl_object_hash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "SPL function."
+  }
+ ],
+ "stream_notification_callback": [
+  {
+   "first_why": "Has a manual page, but documents a user-defined callback prototype.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "the precision check: The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides."
+  }
+ ],
+ "system": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Core program execution function."
+  }
+ ],
+ "token_get_all": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Tokenizer extension function."
+  }
+ ],
+ "transliterator_transliterate": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Bundled intl extension function documented in the php.net manual."
+  }
+ ],
+ "trigger_error": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Core error-handling function documented in the manual."
+  }
+ ],
+ "xml_parser_create": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Bundled XML Parser extension function."
+  }
+ ],
+ "xmlwriter_open_memory": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Documented procedural form of XMLWriter::openMemory in bundled xmlwriter extension."
+  }
+ ],
+ "zip_open": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): stream_notification_callback (The php/doc-en stream file name is real, but the page documents a callback signature the user implements, not a function PHP provides.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:19 UTC",
+   "why": "Procedural Zip extension function, deprecated but still documented."
+  }
+ ]
+}

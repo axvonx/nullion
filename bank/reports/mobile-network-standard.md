@@ -389,3 +389,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): EDGE Evolution -> EDGE.
 - Rejected to design/inbox-rejected/mobile-network-standard.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 12:09 UTC (Sonnet; its 16 unsure to Opus, which answered 16; precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.))
+
+- Accepted into their suggested tiers as (auto), no source names them (17): WiMAX 2, 5G NSA, 5G RedCap, C-V2X, CDMA2000 1X Advanced, CSD, DataTAC, FRMCS, HSCSD, LTE-R, Mobitex, RTMI, RTMS, WiBro, XGP, iBurst, TD-CDMA.
+- Folded into an existing answer as an alias (35): 3xRTT -> CDMA2000, DC-HSDPA -> HSDPA, EV-DO Rev. 0 -> EV-DO, EV-DO Rev. A -> EV-DO, EV-DO Rev. B -> EV-DO, FDD-LTE -> LTE, IEEE 802.16e -> WiMAX, IMT-2030 -> 6G, IS-2000 -> CDMA2000, IS-54 -> D-AMPS, IS-856 -> EV-DO, IS-95B -> cdmaOne, LAA -> LTE, LTE Cat 0 -> LTE, LTE Cat 1 -> LTE, LTE Cat 1 bis -> LTE, LTE Cat M1 -> LTE-M, LTE Cat NB1 -> NB-IoT, LTE Cat NB2 -> NB-IoT, LTE-LAA -> LTE, LTE-U -> LTE, NMT-450 -> NMT, NMT-900 -> NMT, NR-U -> 5G NR, NTACS -> TACS, UTRA-FDD -> W-CDMA, 1xEV-DO Revision A -> EV-DO, CDMA2000 1xEV-DO Release 0 -> EV-DO, CDMA2000 1xEV-DO Revision A -> EV-DO, EV-DO Revision B -> EV-DO, EV-DO Revision C -> EV-DO, IEEE 802.16m -> WiMAX, Mobile WiMAX -> WiMAX, TDMA -> D-AMPS, WiDEN -> iDEN.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/mobile-network-standard.md: 22.
+- Left for you in the Inbox: 3 (2 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

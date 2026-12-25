@@ -7,6 +7,20 @@
    "when": "2026-12-06"
   }
  ],
+ "5G NR": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/5G-Advanced",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called 5G NR in unlicensed spectrum, 5G NR-U, NR Unlicensed",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "5G NSA": [
   {
    "source": "model memory",
@@ -15,12 +29,226 @@
    "when": "2026-12-06"
   }
  ],
+ "5G RedCap": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Narrowband_IoT",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called NR RedCap, NR-Light, RedCap, Reduced Capability",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/1G",
+   "text": "5G RedCap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+   "text": "5G RedCap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "5G eRedCap": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Enhanced RedCap, Enhanced Reduced Capability, eRedCap",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "6G": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/6G",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called IMT 2030, International Mobile Telecommunications-2030",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "C-V2X": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cellular V2X, Cellular vehicle-to-everything, LTE-V2X",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CDMA2000": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CDMA2000 3x, CDMA2000 3xRTT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_mobile_phone_standards",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/IEEE_802.16",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Interim Standard 2000, TIA-2000",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CDMA2000 1X Advanced": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Evolution-Data_Optimized",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 1X Advanced, 1x Advanced",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/1G",
+   "text": "CDMA2000 1X Advanced",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+   "text": "CDMA2000 1X Advanced",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "CSD": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Circuit Switched Data, Circuit-Switched Data",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/1G",
+   "text": "CSD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+   "text": "CSD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "D-AMPS": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_mobile_phone_standards",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/IEEE_802.16",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IS-54B, Interim Standard 54",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/1G",
+   "text": "TDMA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+   "text": "TDMA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "DataTAC": [
+  {
+   "source": "wiki:DataTAC",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/1G",
+   "text": "DataTAC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+   "text": "DataTAC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "EC-GSM-IoT": [
@@ -39,12 +267,188 @@
    "when": "2026-12-06"
   }
  ],
+ "EV-DO": [
+  {
+   "source": "https://en.wikipedia.org/wiki/1G",
+   "text": "1xEV-DO Revision A",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+   "text": "1xEV-DO Revision A",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/1G",
+   "text": "CDMA2000 1xEV-DO Release 0",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+   "text": "CDMA2000 1xEV-DO Release 0",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/1G",
+   "text": "CDMA2000 1xEV-DO Revision A",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+   "text": "CDMA2000 1xEV-DO Revision A",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called EV-DO Release 0, EV-DO Rev 0, EVDO Rev 0",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Evolution-Data_Optimized",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called EV-DO Rev A, EV-DO Revision A, EVDO Rev A",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called EV-DO Rev B, EV-DO Revision B, EVDO Rev B",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/1G",
+   "text": "EV-DO Revision B",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+   "text": "EV-DO Revision B",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/1G",
+   "text": "EV-DO Revision C",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+   "text": "EV-DO Revision C",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_mobile_phone_standards",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/IEEE_802.16",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Interim Standard 856, TIA-856",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "FRMCS": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/GSM-R",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:FRMCS",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Future Railway Mobile Communication System",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Flash-OFDM": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "HSCSD": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called High Speed Circuit Switched Data, High-Speed Circuit-Switched Data",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "HSDPA": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Dual Cell HSDPA, Dual-Carrier HSDPA, Dual-Cell HSDPA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/1G",
+   "text": "DC-HSDPA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+   "text": "DC-HSDPA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "JTACS": [
@@ -55,6 +459,250 @@
    "when": "2026-12-06"
   }
  ],
+ "LTE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LTE FDD, LTE-FDD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called License Assisted Access",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Narrowband_IoT",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cat 0, LTE Cat-0, LTE Category 0",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cat 1, LTE Cat-1, LTE Category 1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cat 1 bis, Cat-1bis, LTE Cat 1bis",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LAA, License Assisted Access, Licensed Assisted Access",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/LTE_(telecommunication)",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/LTE_in_unlicensed_spectrum",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called LTE Unlicensed, LTE in unlicensed spectrum, LTE-Unlicensed",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "LTE-M": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Narrowband_IoT",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cat M1, Cat-M1, LTE-M1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "LTE-R": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/GSM-R",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called LTE for Railway, LTE-Railway",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Mobile WiMAX (IEEE 802.16e)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/1G",
+   "text": "Mobile WiMAX IEEE 802.16e",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+   "text": "Mobile WiMAX IEEE 802.16e",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Mobitex": [
+  {
+   "source": "wiki:Mobitex",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/1G",
+   "text": "Mobitex",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+   "text": "Mobitex",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "NB-IoT": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Narrowband_IoT",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cat NB1, Cat-NB1, NB1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cat NB2, Cat-NB2, NB2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NMT": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/1G",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called NMT 450, NMT450, Nordic Mobile Telephone 450",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called NMT 900, NMT900, Nordic Mobile Telephone 900",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "RTMI": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/1G",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Advanced_Mobile_Phone_System",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Total_Access_Communication_System",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called RTMS, Radio Telefono Mobile Integrato",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/1G",
+   "text": "RTMI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+   "text": "RTMI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "RTMS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Radio Telephone Mobile System",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "TACS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called N-TACS, Narrowband TACS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "TD-CDMA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/1G",
+   "text": "UTRA-TDD HCR / TD-CDMA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+   "text": "UTRA-TDD HCR / TD-CDMA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "UMB": [
   {
    "source": "model memory",
@@ -63,12 +711,136 @@
    "when": "2026-12-06"
   }
  ],
+ "W-CDMA": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called UMTS-FDD, UTRA FDD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "WiBro": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/4G",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_mobile_phone_standards",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_wireless_data_standards",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:WiBro",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Mobile WiMAX Korea, Wireless Broadband",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/1G",
+   "text": "WiBro",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+   "text": "WiBro",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "WiMAX": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_mobile_phone_standards",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/IEEE_802.16",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 802.16e, 802.16e-2005, Mobile WiMAX",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/1G",
+   "text": "IEEE 802.16e",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+   "text": "IEEE 802.16e",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/1G",
+   "text": "IEEE 802.16m",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+   "text": "IEEE 802.16m",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/1G",
+   "text": "Mobile WiMAX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+   "text": "Mobile WiMAX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "WiMAX 2": [
@@ -77,6 +849,124 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/4G",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_mobile_phone_standards",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_wireless_data_standards",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called 802.16m, IEEE 802.16m, Mobile WiMAX Release 2, WirelessMAN-Advanced",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "XGP": [
+  {
+   "source": "wiki:XGP",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Next-generation PHS, eXtended Global Platform",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "cdmaOne": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IS-95-B, TIA/EIA-95-B",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "eRedCap": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called enhanced RedCap",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "iBurst": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/4G",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_mobile_phone_standards",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_wireless_data_standards",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called HC-SDMA, High Capacity Spatial Division Multiple Access",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/1G",
+   "text": "iBurst",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+   "text": "iBurst",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "iDEN": [
+  {
+   "source": "https://en.wikipedia.org/wiki/1G",
+   "text": "WiDEN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+   "text": "WiDEN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ]
 }

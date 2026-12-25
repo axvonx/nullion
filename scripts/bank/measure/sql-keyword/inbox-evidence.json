@@ -1,4 +1,72 @@
 {
+ "ACCORDING": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "ACCORDING",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "ADA": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "ADA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "ALLOCATE": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "ALLOCATE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "ALTER SYSTEM": [
+  {
+   "source": "https://github.com/apache/calcite/site/_docs/reference.md",
+   "text": "ALTER { SYSTEM | SESSION }",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "ANTI JOIN": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ANTI, ANTI JOIN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ARE": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "ARE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "ASOF JOIN": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ASOF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ASOF JOIN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "AUTO_INCREMENT": [
   {
    "source": "model memory",
@@ -7,12 +75,298 @@
    "when": "2026-12-06"
   }
  ],
+ "BEGIN_FRAME": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "BEGIN_FRAME",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "BEGIN_PARTITION": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "BEGIN_PARTITION",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "BERNOULLI": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "BERNOULLI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "BINARY": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "BINARY",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "BY": [
+  {
+   "source": "https://www.sqlite.org/lang_keywords.html",
+   "text": "BY",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "BY",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "CASCADED": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "CASCADED",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "CATALOG_NAME": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "CATALOG_NAME",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "CHARACTERS": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "CHARACTERS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "CHARACTER_SET_CATALOG": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "CHARACTER_​SET_​CATALOG",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "CHARACTER_SET_NAME": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "CHARACTER_SET_NAME",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "CHARACTER_SET_SCHEMA": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "CHARACTER_SET_SCHEMA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "CLASS_ORIGIN": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "CLASS_ORIGIN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "CLUSTER BY": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CLUSTERED": [
+  {
+   "source": "github:MicrosoftDocs/sql-docs docs/t-sql/language-elements/reserved-keywords-transact-sql.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://learn.microsoft.com/en-us/sql/t-sql/language-elements/reserved-keywords-transact-sql",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CLUSTERED INDEX",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "COLLATION_CATALOG": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "COLLATION_CATALOG",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "COLLATION_NAME": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "COLLATION_NAME",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "COLLATION_SCHEMA": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "COLLATION_SCHEMA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "COLUMN_NAME": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "COLUMN_NAME",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "COMMAND_FUNCTION": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "COMMAND_FUNCTION",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "COMMAND_FUNCTION_CODE": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "COMMAND_​FUNCTION_​CODE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "CONDITION": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "CONDITION",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "CONDITION_NUMBER": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "CONDITION_NUMBER",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "CONNECT": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "CONNECT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "CONNECT BY": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "CONNECTION_NAME": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "CONNECTION_NAME",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "CONSTRAINT_CATALOG": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "CONSTRAINT_CATALOG",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "CONSTRAINT_NAME": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "CONSTRAINT_NAME",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "CONSTRAINT_SCHEMA": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "CONSTRAINT_SCHEMA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "CONSTRUCTOR": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "CONSTRUCTOR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "CONTAINS": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "CONTAINS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "CONTROL": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "CONTROL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "COPARTITION": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "COPARTITION",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "CORRESPONDING": [
+  {
+   "source": "url:https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CORRESPONDING BY",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "CORRESPONDING",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "CROSS APPLY": [
@@ -31,12 +385,266 @@
    "when": "2026-12-06"
   }
  ],
+ "CURRENT_CATALOG": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "CURRENT_CATALOG",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "CURRENT_DATE": [
+  {
+   "source": "https://www.sqlite.org/lang_keywords.html",
+   "text": "CURRENT_DATE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "CURRENT_DATE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "CURRENT_DEFAULT_TRANSFORM_GROUP": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "CURRENT_​DEFAULT_​TRANSFORM_​GROUP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "CURRENT_PATH": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "CURRENT_PATH",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "CURRENT_ROLE": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "CURRENT_ROLE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "CURRENT_SCHEMA": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "CURRENT_SCHEMA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "CURRENT_TIME": [
+  {
+   "source": "https://www.sqlite.org/lang_keywords.html",
+   "text": "CURRENT_TIME",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "CURRENT_TIME",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "CURRENT_TIMESTAMP": [
+  {
+   "source": "https://www.sqlite.org/lang_keywords.html",
+   "text": "CURRENT_TIMESTAMP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "CURRENT_TIMESTAMP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "CURRENT_TRANSFORM_GROUP_FOR_TYPE": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "CURRENT_​TRANSFORM_​GROUP_​FOR_​TYPE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "CURSOR_NAME": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "CURSOR_NAME",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "DATETIME_INTERVAL_CODE": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "DATETIME_​INTERVAL_​CODE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "DATETIME_INTERVAL_PRECISION": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "DATETIME_​INTERVAL_​PRECISION",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "DEFINE": [
+  {
+   "source": "github:apache/calcite site/_docs/reference.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "DEFINE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "DEGREE": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "DEGREE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "DELAYED": [
+  {
+   "source": "github:MariaDB/server sql/lex.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:mysql/mysql-server sql/lex.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called INSERT DELAYED",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "DENY": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "DESCRIBE": [
+  {
+   "source": "url:https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "DESCRIBE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "DESCRIPTOR": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "DESCRIPTOR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "DETERMINISTIC": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "DETERMINISTIC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "DIAGNOSTICS": [
+  {
+   "source": "github:mysql/mysql-server sql/lex.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called GET DIAGNOSTICS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "DIAGNOSTICS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "DISCONNECT": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "DISCONNECT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "DISTINCTROW": [
+  {
+   "source": "github:MariaDB/server sql/lex.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:mysql/mysql-server sql/lex.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DISTRIBUTE BY": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "DO NOTHING": [
@@ -47,12 +655,174 @@
    "when": "2026-12-06"
   }
  ],
+ "DYNAMIC": [
+  {
+   "source": "url:https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "DYNAMIC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "DYNAMIC_FUNCTION": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "DYNAMIC_FUNCTION",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "DYNAMIC_FUNCTION_CODE": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "DYNAMIC_​FUNCTION_​CODE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "ELSEIF": [
+  {
+   "source": "github:mysql/mysql-server sql/lex.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "END-EXEC": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "END-EXEC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "END_FRAME": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "END_FRAME",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "END_PARTITION": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "END_PARTITION",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "EQUALS": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "EQUALS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "EVERY": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "EVERY",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "EXCEPTION": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "EXCEPTION",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "EXIT": [
+  {
+   "source": "github:mysql/mysql-server sql/lex.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called EXIT WHEN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "FAIL": [
+  {
+   "source": "github:sqlite/sqlite tool/mkkeywordhash.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.sqlite.org/lang_keywords.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ON CONFLICT FAIL, OR FAIL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://www.sqlite.org/lang_keywords.html",
+   "text": "FAIL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "FETCH FIRST": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "FILE": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "FILE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "FINAL": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "FINAL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "FLAG": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "FLAG",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "FOR UPDATE": [
@@ -63,12 +833,80 @@
    "when": "2026-12-06"
   }
  ],
+ "FORTRAN": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "FORTRAN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "FOUND": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "FOUND",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "FRAME_ROW": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "FRAME_ROW",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "FREE": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "FREE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "FULLTEXT": [
+  {
+   "source": "github:MariaDB/server sql/lex.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:mysql/mysql-server sql/lex.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FULLTEXT INDEX",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "GENERAL": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "GENERAL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "GENERATED ALWAYS": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "GET": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "GET",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "GLOB": [
@@ -79,6 +917,180 @@
    "when": "2026-12-06"
   }
  ],
+ "GOTO": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "GOTO",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "GRANTED": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "GRANTED",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "GROUP BY": [
+  {
+   "source": "https://www.sqlite.org/lang_keywords.html",
+   "text": "GROUP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "GROUP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "HIERARCHY": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "HIERARCHY",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "HIGH_PRIORITY": [
+  {
+   "source": "github:MariaDB/server sql/lex.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:mysql/mysql-server sql/lex.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called HIGH PRIORITY",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "HOLDLOCK": [
+  {
+   "source": "github:MicrosoftDocs/sql-docs docs/t-sql/language-elements/reserved-keywords-transact-sql.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://learn.microsoft.com/en-us/sql/t-sql/language-elements/reserved-keywords-transact-sql",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IDENTIFIED": [
+  {
+   "source": "url:https://docs.oracle.com/en/database/oracle/oracle-database/23/sqlrf/Oracle-SQL-Reserved-Words.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called IDENTIFIED BY",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IDENTITY_INSERT": [
+  {
+   "source": "github:MicrosoftDocs/sql-docs docs/t-sql/language-elements/reserved-keywords-transact-sql.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://learn.microsoft.com/en-us/sql/t-sql/language-elements/reserved-keywords-transact-sql",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called IDENTITY INSERT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IMPLEMENTATION": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "IMPLEMENTATION",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "INDEXED": [
+  {
+   "source": "github:sqlite/sqlite tool/mkkeywordhash.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.sqlite.org/lang_keywords.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called INDEXED BY, NOT INDEXED",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://www.sqlite.org/lang_keywords.html",
+   "text": "INDEXED",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "INDICATOR": [
+  {
+   "source": "url:https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "INDICATOR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "INITIAL": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "INITIAL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "INITIALLY DEFERRED": [
   {
    "source": "model memory",
@@ -87,12 +1099,28 @@
    "when": "2026-12-06"
   }
  ],
- "INSERT OR REPLACE": [
+ "INSTANCE": [
   {
-   "source": "model memory",
-   "under": "memory.json (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "INSTANCE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "INSTANTIABLE": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "INSTANTIABLE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "INTERVAL": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "INTERVAL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "IS DISTINCT FROM": [
@@ -109,6 +1137,98 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ITERATE": [
+  {
+   "source": "github:mysql/mysql-server sql/lex.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "JSON_TABLE_PRIMITIVE": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "JSON_TABLE_PRIMITIVE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "LATERAL VIEW": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LATERAL VIEW EXPLODE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "LEAVE": [
+  {
+   "source": "github:mysql/mysql-server sql/lex.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "LIBRARY": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "LIBRARY",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "LIKE_REGEX": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "LIKE_REGEX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "LINK": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "LINK",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "LOCALTIME": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "LOCALTIME",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "LOCALTIMESTAMP": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "LOCALTIMESTAMP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "LOCATOR": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "LOCATOR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "LOOP": [
@@ -134,6 +1254,46 @@
    "under": "src/postgres-kw/src/include/parser/kwlist.h (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "LSN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "MAP": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "MAP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "MATCH_RECOGNIZE": [
+  {
+   "source": "github:apache/calcite site/_docs/reference.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MATCH RECOGNIZE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "MATCH_RECOGNIZE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "MATERIALIZED VIEW": [
@@ -144,6 +1304,58 @@
    "when": "2026-12-06"
   }
  ],
+ "MEASURES": [
+  {
+   "source": "github:apache/calcite site/_docs/reference.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "MEASURES",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "MEMBER": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "MEMBER",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "MESSAGE_LENGTH": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "MESSAGE_LENGTH",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "MESSAGE_OCTET_LENGTH": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "MESSAGE_OCTET_LENGTH",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "MESSAGE_TEXT": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "MESSAGE_TEXT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "MINUS": [
   {
    "source": "model memory",
@@ -152,12 +1364,192 @@
    "when": "2026-12-06"
   }
  ],
+ "MODIFIES": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "MODIFIES",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "MODULE": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "MODULE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "MULTISET": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "MULTISET",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "NAMESPACE": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "NAMESPACE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "NESTING": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "NESTING",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "NO": [
+  {
+   "source": "https://www.sqlite.org/lang_keywords.html",
+   "text": "NO",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "NO",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "NOAUDIT": [
+  {
+   "source": "url:https://docs.oracle.com/en/database/oracle/oracle-database/23/sqlrf/Oracle-SQL-Reserved-Words.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NOCOMPRESS": [
+  {
+   "source": "url:https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/Oracle-SQL-Reserved-Words.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://docs.oracle.com/en/database/oracle/oracle-database/23/sqlrf/Oracle-SQL-Reserved-Words.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NOCYCLE": [
+  {
+   "source": "url:https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/Hierarchical-Queries.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://docs.oracle.com/en/database/oracle/oracle-database/23/sqlrf/Hierarchical-Queries.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CONNECT BY NOCYCLE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NOLOCK": [
+  {
+   "source": "url:https://learn.microsoft.com/en-us/sql/t-sql/queries/hints-transact-sql-table",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called WITH (NOLOCK)",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NONCLUSTERED": [
+  {
+   "source": "github:MicrosoftDocs/sql-docs docs/t-sql/language-elements/reserved-keywords-transact-sql.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://learn.microsoft.com/en-us/sql/t-sql/language-elements/reserved-keywords-transact-sql",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called NONCLUSTERED INDEX",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NORMALIZED": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "NORMALIZED",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "NULLS FIRST": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "OCCURRENCE": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "OCCURRENCE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "OCTETS": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "OCTETS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "OF": [
+  {
+   "source": "https://www.sqlite.org/lang_keywords.html",
+   "text": "OF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "OF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "ON CONFLICT": [
@@ -176,6 +1568,52 @@
    "when": "2026-12-06"
   }
  ],
+ "ON NULL": [
+  {
+   "source": "https://github.com/apache/calcite/site/_docs/reference.md",
+   "text": "ON NULL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "ONE": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "ONE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "OPEN": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "OPEN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "ORDER BY": [
+  {
+   "source": "https://www.sqlite.org/lang_keywords.html",
+   "text": "ORDER",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "ORDER",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "ORDERING": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "ORDERING",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "OUTER APPLY": [
   {
    "source": "model memory",
@@ -192,12 +1630,160 @@
    "when": "2026-12-06"
   }
  ],
+ "OVERFLOW": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "OVERFLOW",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "PAD": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "PAD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "PASCAL": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "PASCAL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "PASS": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "PASS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "PASSTHROUGH": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "PASSTHROUGH",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "PAST": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "PAST",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "PATTERN": [
+  {
+   "source": "github:apache/calcite site/_docs/reference.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "PATTERN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "PCTFREE": [
+  {
+   "source": "url:https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/Oracle-SQL-Reserved-Words.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://docs.oracle.com/en/database/oracle/oracle-database/23/sqlrf/Oracle-SQL-Reserved-Words.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "PERCENT": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "PERCENT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "PERMUTE": [
+  {
+   "source": "github:apache/calcite site/_docs/reference.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "PERMUTE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "PIPE": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "PIPE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "PIVOT": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PLI": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "PLI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "PORTION": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "PORTION",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "POSITIONAL JOIN": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "PRAGMA": [
@@ -208,12 +1794,82 @@
    "when": "2026-12-06"
   }
  ],
+ "PRECEDES": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "PRECEDES",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "PUBLIC": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "PUBLIC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "QUALIFY": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "RAISE": [
+  {
+   "source": "github:sqlite/sqlite tool/mkkeywordhash.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.sqlite.org/lang_keywords.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://www.sqlite.org/lang_keywords.html",
+   "text": "RAISE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "RAISERROR": [
+  {
+   "source": "github:MicrosoftDocs/sql-docs docs/t-sql/language-elements/reserved-keywords-transact-sql.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://learn.microsoft.com/en-us/sql/t-sql/language-elements/reserved-keywords-transact-sql",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "RECOVERY": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "RECOVERY",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "REGEXP": [
@@ -224,12 +1880,362 @@
    "when": "2026-12-06"
   }
  ],
+ "REPLACE": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "RESIGNAL": [
+  {
+   "source": "github:mysql/mysql-server sql/lex.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "RESTORE": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "RESTORE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "RESULT": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "RESULT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "RETURNED_CARDINALITY": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "RETURNED_CARDINALITY",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "RETURNED_LENGTH": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "RETURNED_LENGTH",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "RETURNED_OCTET_LENGTH": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "RETURNED_​OCTET_​LENGTH",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "RETURNED_SQLSTATE": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "RETURNED_SQLSTATE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "ROUTINE_CATALOG": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "ROUTINE_CATALOG",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "ROUTINE_NAME": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "ROUTINE_NAME",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "ROUTINE_SCHEMA": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "ROUTINE_SCHEMA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "ROWGUIDCOL": [
+  {
+   "source": "github:MicrosoftDocs/sql-docs docs/t-sql/language-elements/reserved-keywords-transact-sql.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://learn.microsoft.com/en-us/sql/t-sql/language-elements/reserved-keywords-transact-sql",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ROWID": [
+  {
+   "source": "url:https://docs.oracle.com/en/database/oracle/oracle-database/23/sqlrf/Oracle-SQL-Reserved-Words.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "ROWNUM": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ROW_COUNT": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "ROW_COUNT",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "RUNNING": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "RUNNING",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "SAMPLE": [
+  {
+   "source": "url:https://cloud.google.com/bigquery/docs/reference/standard-sql/lexical#reserved_keywords",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://docs.snowflake.com/en/sql-reference/reserved-keywords",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SCALE": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "SCALE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "SCHEMA_NAME": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "SCHEMA_NAME",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "SCOPE": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "SCOPE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "SCOPE_CATALOG": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "SCOPE_CATALOG",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "SCOPE_NAME": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "SCOPE_NAME",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "SCOPE_SCHEMA": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "SCOPE_SCHEMA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "SECTION": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "SECTION",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "SEEK": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "SEEK",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "SELECTIVE": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "SELECTIVE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "SELF": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "SELF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "SEMANTICS": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "SEMANTICS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "SEMI JOIN": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SEMI, SEMI JOIN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SENSITIVE": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "SENSITIVE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "SERVER_NAME": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "SERVER_NAME",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "SIGNAL": [
+  {
+   "source": "github:mysql/mysql-server sql/lex.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:SIGNAL (programming language)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SIZE": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "SIZE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "SORT BY": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SORT_DIRECTION": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "SORT_DIRECTION",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "SPACE": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "SPACE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "SPECIFIC": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "SPECIFIC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "SPECIFIC_NAME": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "SPECIFIC_NAME",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "SQL": [
@@ -239,6 +2245,120 @@
    "under": "src/postgres-kw/src/include/parser/kwlist.h (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SQLCODE": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "SQLCODE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "SQLERROR": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "SQLERROR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "SQLEXCEPTION": [
+  {
+   "source": "github:apache/calcite site/_docs/reference.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "SQLEXCEPTION",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "SQLSTATE": [
+  {
+   "source": "url:https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:SQLSTATE",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "SQLSTATE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "SQLWARNING": [
+  {
+   "source": "github:apache/calcite site/_docs/reference.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "SQLWARNING",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "SQL_CALC_FOUND_ROWS": [
+  {
+   "source": "github:MariaDB/server sql/lex.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:mysql/mysql-server sql/lex.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "START TRANSACTION": [
@@ -255,6 +2375,22 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "STATE": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "STATE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "STATIC": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "STATIC",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "STRAIGHT_JOIN": [
@@ -274,12 +2410,152 @@
    "when": "2026-12-06"
   }
  ],
+ "STRUCTURE": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "STRUCTURE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "STYLE": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "STYLE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "SUBCLASS_ORIGIN": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "SUBCLASS_ORIGIN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "SUBMULTISET": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "SUBMULTISET",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "SUBSET": [
+  {
+   "source": "github:apache/calcite site/_docs/reference.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "SUBSET",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "SUCCEEDS": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "SUCCEEDS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "SUMMARIZE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SYNONYM": [
+  {
+   "source": "url:https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/Oracle-SQL-Reserved-Words.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CREATE SYNONYM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SYSTEM_TIME": [
+  {
+   "source": "github:apache/calcite site/_docs/reference.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called FOR SYSTEM_TIME",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "SYSTEM_TIME",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "TIMEZONE_HOUR": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "TIMEZONE_HOUR",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "TIMEZONE_MINUTE": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "TIMEZONE_MINUTE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "TOP": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "TRANSACTION": [
+  {
+   "source": "github:MicrosoftDocs/sql-docs docs/t-sql/language-elements/reserved-keywords-transact-sql.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called BEGIN TRAN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "TRANSLATION": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "TRANSLATION",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "UNBOUNDED PRECEDING": [
@@ -290,6 +2566,22 @@
    "when": "2026-12-06"
   }
  ],
+ "UNDER": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "UNDER",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "UNDROP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "UNION ALL": [
   {
    "source": "model memory",
@@ -298,12 +2590,106 @@
    "when": "2026-12-06"
   }
  ],
+ "UNLINK": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "UNLINK",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "UNMATCHED": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "UNMATCHED",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "UNNEST": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "UNNEST",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "UNPIVOT": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "USAGE": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "USAGE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "VERSIONING": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "VERSIONING",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "WAITFOR": [
+  {
+   "source": "github:MicrosoftDocs/sql-docs docs/t-sql/language-elements/reserved-keywords-transact-sql.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://learn.microsoft.com/en-us/sql/t-sql/language-elements/reserved-keywords-transact-sql",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called WAITFOR DELAY",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "WHENEVER": [
+  {
+   "source": "url:https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "WHENEVER",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "WHILE": [
+  {
+   "source": "github:mysql/mysql-server sql/lex.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "WITHIN GROUP": [
@@ -320,6 +2706,82 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "XMLATTRIBUTES": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "XMLATTRIBUTES",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "XMLBINARY": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "XMLBINARY",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "XMLCAST": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "XMLCAST",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "XMLDECLARATION": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "XMLDECLARATION",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "XMLEXISTS": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "XMLEXISTS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "XMLNAMESPACES": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "XMLNAMESPACES",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "XMLSCHEMA": [
+  {
+   "source": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+   "text": "XMLSCHEMA",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "ZEROFILL": [
+  {
+   "source": "github:MariaDB/server sql/lex.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:mysql/mysql-server sql/lex.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ]
 }

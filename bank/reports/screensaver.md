@@ -262,3 +262,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/screensaver.md: 0.
 - Left for you in the Inbox: 32 (32 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 12:24 UTC (Sonnet; its 20 unsure to Opus, which answered 19; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (86): Dumpster Fire, Synthwave City, Hadas, Beziers, Spectrum, Moebius, Cubenetic, Pedal, Satori, Rain, Fish!, Lunatic Fringe, Mowing Man, Bad Dog, SETI@home Screensaver, Padbury Clock, BOINC Screensaver, Chromecast Ambient Mode, Ken Burns, Samsung Art Mode, Fire TV Ambient Experience, Origami, Shifting Tiles, Sliding Panels, Vintage Prints, Reflections, Plasma, Kaleidescope, Rotzoomer, 3D Flower Box, Album Artwork, Asciiquarium, BeanFlinger, Boris, Brooklyn, Colors, Cosmos, Curves and Colors, Cyclone, Da Vinci, Daredevil Dan, Disney Collection Screen Saver, Dream Aquarium, Field Lines, Fish World, Floating Feet, Flocks, Flux, Fountain, Gravity, Grid Clock, Hard Rain, Helios, Hyperspace, KPendulum, KRotation, Lattice, Looney Tunes Screen Saver, Lorenz, Mercury Pool, Microcosm, Monterey, Mowin' Man, Nature, Nocturnes, Opus 'n Bill Brain Saver, Photo Frame, Photo Mobile, Photo Table, Predator, Rainstorm, Rat Race, Robot Circus, SETI@home, Samsung Ambient Mode, Sand Pendulum, SaveHollywood, Skyrocket, Solar Winds, Star Trek: The Screen Saver, Starry Night, The Simpsons Screen Saver, Warp!, WebViewScreenSaver, Windows Energy, Word Clock.
+- Folded into an existing answer as an alias (1): Lava Lamp -> Lavalite.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/screensaver.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

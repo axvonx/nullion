@@ -1,0 +1,541 @@
+{
+ "669": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Composer 669 tracker module format."
+  }
+ ],
+ "AY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "AY chiptune format for ZX Spectrum and Amstrad music."
+  }
+ ],
+ "Acidized WAV": [
+  {
+   "of": "WAV",
+   "outcome": "aliased to WAV",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "WAV file carrying ACID loop metadata."
+  }
+ ],
+ "Apple Loops": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Apple's named loop audio file format."
+  }
+ ],
+ "Audio Vivid": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Chinese immersive audio codec standard."
+  }
+ ],
+ "Auro-3D": [
+  {
+   "first_why": "Immersive sound system; format or technology is debatable.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Named immersive audio format with its own codec, Auro-Codec, carried in PCM."
+  }
+ ],
+ "BCSTM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Nintendo 3DS streamed audio format."
+  }
+ ],
+ "BFSTM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Nintendo Wii U and Switch streamed audio format."
+  }
+ ],
+ "DBM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "DigiBooster Pro tracker module format."
+  }
+ ],
+ "DTS:X": [
+  {
+   "first_why": "Object-based surround technology; format or branding is debatable.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Named object-based audio format from DTS, distinct from DTS-HD MA."
+  }
+ ],
+ "Descript Audio Codec": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Named neural audio codec, DAC."
+  }
+ ],
+ "Dolby Atmos": [
+  {
+   "first_why": "Immersive audio technology carried by other codecs; owner's call.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Widely named object-based audio format; players would reasonably type it."
+  }
+ ],
+ "EXS24": [
+  {
+   "first_why": "Sampler instrument format that mainly maps external audio.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Logic's software sampler; its instrument files map external samples, not hold audio."
+  }
+ ],
+ "FAR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Farandole Composer tracker module format."
+  }
+ ],
+ "FS-1015": [
+  {
+   "of": "LPC-10",
+   "outcome": "aliased to LPC-10",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Federal standard number for the LPC-10 vocoder."
+  }
+ ],
+ "FunCodec": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Neural codec toolkit, which is software rather than a format."
+  }
+ ],
+ "GUS patch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Gravis Ultrasound instrument format holding sample audio."
+  }
+ ],
+ "GYM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Sega Genesis sound register log music format."
+  }
+ ],
+ "GigaStudio GIG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "GigaStudio sample instrument format containing audio."
+  }
+ ],
+ "HES": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "PC Engine chiptune music format."
+  }
+ ],
+ "HiFi-Codec": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Named neural audio codec."
+  }
+ ],
+ "IMBE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Speech codec used in digital radio."
+  }
+ ],
+ "IVAS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "3GPP immersive voice and audio codec."
+  }
+ ],
+ "KSS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "MSX chiptune music format."
+  }
+ ],
+ "LC3plus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Distinctly named ETSI codec extending LC3."
+  }
+ ],
+ "LLAC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Low-latency Bluetooth audio codec in the LHDC family."
+  }
+ ],
+ "LPC-10": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Classic linear predictive speech codec."
+  }
+ ],
+ "M4R": [
+  {
+   "of": "M4A",
+   "outcome": "aliased to MP4",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "M4A file renamed for iPhone ringtones."
+  }
+ ],
+ "MED": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "OctaMED tracker module format."
+  }
+ ],
+ "MPTM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "OpenMPT's native module format."
+  }
+ ],
+ "MTM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "MultiTracker module format."
+  }
+ ],
+ "Mimi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Kyutai's neural audio codec."
+  }
+ ],
+ "OKT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Oktalyzer tracker module format."
+  }
+ ],
+ "PTM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "PolyTracker module format."
+  }
+ ],
+ "RMID": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "RIFF-based MIDI container format."
+  }
+ ],
+ "RTTTL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Nokia's text ringtone music format."
+  }
+ ],
+ "RTX": [
+  {
+   "of": "RTTTL",
+   "outcome": "aliased to RTTTL",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Extended variant of RTTTL."
+  }
+ ],
+ "SF3": [
+  {
+   "of": "SoundFont",
+   "outcome": "aliased to SoundFont",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Compressed-sample variant of SoundFont."
+  }
+ ],
+ "SFZ": [
+  {
+   "first_why": "Text instrument definition referencing external audio files.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Text instrument definition referencing external samples; holds no audio or sequence."
+  }
+ ],
+ "SNDH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Atari ST chiptune music format."
+  }
+ ],
+ "SP-MIDI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Scalable Polyphony MIDI is a published, distinctly named MIDI specification."
+  }
+ ],
+ "STM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Scream Tracker 2's module format, a real tracker format."
+  }
+ ],
+ "Samsung Scalable Codec": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Samsung's proprietary Bluetooth audio codec."
+  }
+ ],
+ "Sony 360 Reality Audio": [
+  {
+   "first_why": "Sony's immersive music format built on MPEG-H 3D Audio; partly branding.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Named Sony immersive music format built on MPEG-H 3D Audio."
+  }
+ ],
+ "SoundStream": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Google's neural audio codec, described in a paper."
+  }
+ ],
+ "SpeechTokenizer": [
+  {
+   "first_why": "Neural speech tokenizer model; whether it counts as a codec is debatable.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Named neural speech codec from the SpeechTokenizer paper; encodes and decodes speech tokens."
+  }
+ ],
+ "TETRA ACELP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "The speech codec standardised for TETRA radio."
+  }
+ ],
+ "ULT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "UltraTracker's module format."
+  }
+ ],
+ "WEM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Audiokinetic Wwise's encoded audio container, common in game files."
+  }
+ ],
+ "WavTokenizer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Neural audio codec tokenizer described in a paper."
+  }
+ ],
+ "XMA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Microsoft's Xbox 360 audio codec."
+  }
+ ],
+ "XWB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "XACT wave bank, a container holding game audio."
+  }
+ ],
+ "YM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Chiptune music format for Yamaha YM2149 sound, Atari ST."
+  }
+ ],
+ "aptX Adaptive": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Distinctly named aptX codec variant with its own behaviour."
+  }
+ ],
+ "aptX Lossless": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Distinctly named lossless member of the aptX family."
+  }
+ ],
+ "iMelody": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Text-based monophonic ringtone format."
+  }
+ ],
+ "mSBC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Modified SBC, the named wideband speech codec in Bluetooth HFP."
+  }
+ ]
+}

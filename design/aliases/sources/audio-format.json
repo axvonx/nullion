@@ -1,0 +1,317 @@
+{
+ "articles": {
+  "CELT": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>Constrained Energy Lapped Transform</b> (<b>CELT</b>) is an open, royalty-free lossy audio compression format and a free software codec with especially low algorithmic delay for use in low-latency audio communication. The algorithms are openly documented and may be used free of software patent restrictions. Development of the format was maintained by the Xiph.Org Foundation (as part of the Ogg codec family) and later coordinated by the Opus working group of the Internet Engineering Task Force (IETF).",
+   "missing": false,
+   "qid": "Q1128269",
+   "redirects": {
+    "Constrained Energy Lapped Transform": [
+     "Redirects to acronyms"
+    ],
+    "Libcelt": []
+   },
+   "title": "CELT",
+   "wikidata": [
+    "CELT"
+   ]
+  },
+  "MP3 Surround": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>MP3 Surround</b> is an extension of MP3 for multi-channel audio support including 5.1 surround sound. It was developed by Fraunhofer IIS in collaboration with Thomson and Agere Systems, and released in December 2004.",
+   "missing": false,
+   "qid": "Q3273677",
+   "redirects": {
+    "MP3 surround": [
+     "Redirects from other capitalisations"
+    ],
+    "Mp3 Surround": [
+     "Redirects from other capitalisations"
+    ],
+    "Mp3 surround": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "MP3 Surround",
+   "wikidata": []
+  },
+  "MPEG Multichannel": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>MPEG Multichannel</b>, also known as MPEG-2 Backwards Compatible, or MPEG-2 BC, is an extension to the MPEG-1 Layer II audio compression specification, as defined in the MPEG-2 Audio standard (ISO/IEC 13818-3) which allows it provide up to 5.1-channels (surround sound) of audio. To maintain backwards compatibility with the older 2-channel (stereo) audio specification, it uses a channel matrixing scheme, where the additional channels are mixed into the two backwards compatible channels. Extra information in the data stream (ignored by older hardware) contains signals to process extra channels from the matrix.",
+   "missing": false,
+   "qid": "Q1881754",
+   "redirects": {},
+   "title": "MPEG Multichannel",
+   "wikidata": []
+  },
+  "Mp3HD": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>MPEG-1 Audio Layer III HD</b> (more commonly known by its abbreviation <b>mp3HD</b>) was an audio compression codec developed by Technicolor, formerly known as Thomson.",
+   "missing": false,
+   "qid": "Q6928178",
+   "redirects": {
+    "MP3HD": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Mp3HD",
+   "wikidata": [
+    "mp3HD",
+    ".mp3"
+   ]
+  },
+  "Mp3PRO": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>mp3PRO</b> is an unmaintained proprietary audio compression codec that combines the MP3 audio format with the spectral band replication (SBR) compression method. At the time it was developed it could reduce the size of a stereo MP3 by as much as 50% while maintaining the same relative quality. This works, fundamentally, by discarding the higher half of the frequency range and algorithmically replicating that information while decoding.",
+   "missing": false,
+   "qid": "Q310001",
+   "redirects": {
+    "MP3 PRO": [],
+    "MP3 Pro": [],
+    "MP3 pro": [],
+    "MP3-PRO": [],
+    "MP3-pro": [],
+    "MP3PRO": [
+     "Redirects from other capitalisations"
+    ],
+    "MP3Pro": [
+     "Redirects from other capitalisations"
+    ],
+    "MP3pro": [
+     "Redirects from other capitalisations"
+    ],
+    "Mp3 PRO": [],
+    "Mp3 pro": [],
+    "Mp3-PRO": [],
+    "Mp3-pro": [],
+    "Mp3pro": [
+     "Redirects from other capitalisations"
+    ],
+    "Thomson Demo mp3PRO Player": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges",
+     "Redirects to sections"
+    ]
+   },
+   "title": "Mp3PRO",
+   "wikidata": []
+  },
+  "SVOPC": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>SVOPC</b> (<b>Sinusoidal Voice Over Packet Coder</b>) is a compression method for audio which is used by VoIP applications. It is a lossy speech compression codec designed specifically towards communication channels suffering from packet loss. It uses more bandwidth than best bandwidth-optimised codecs, but it is packet loss resistant instead.",
+   "missing": false,
+   "qid": "Q3509047",
+   "redirects": {},
+   "title": "SVOPC",
+   "wikidata": []
+  },
+  "Siren (codec)": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>Siren</b> is a family of patented, transform-based, wideband audio coding formats and their audio codec implementations developed and licensed by PictureTel Corporation (acquired by Polycom, Inc. in 2001). There are three Siren codecs: Siren 7, Siren 14 and Siren 22.",
+   "missing": false,
+   "qid": "Q4269207",
+   "redirects": {
+    "Siren 14": [
+     "Redirects from alternative names"
+    ],
+    "Siren 22": [
+     "Redirects from alternative names"
+    ],
+    "Siren 7": [
+     "Redirects from alternative names"
+    ],
+    "Siren Codec": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Siren (codec)",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "360 Reality Audio": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Composer 669": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Constrained Energy Lapped Transform": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects to acronyms"
+   ],
+   "redirect": true,
+   "to": "CELT"
+  },
+  "DAC": {
+   "disambiguation": true,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": "DAC"
+  },
+  "DigiBooster Pro": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Farandole Composer": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "GigaSampler": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Gravis Ultrasound patch": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Immersive Voice and Audio Services": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Libcelt": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "CELT"
+  },
+  "MPEG-1 Audio Layer III HD": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Modified SBC": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MultiTracker Module": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "OctaMED": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": "OctaMED"
+  },
+  "Oktalyzer": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PolyTracker": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RIFF MIDI": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SSC": {
+   "disambiguation": true,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": "SSC"
+  },
+  "Scalable Polyphony MIDI": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Scream Tracker": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": "Scream Tracker"
+  },
+  "Sinusoidal Voice Over Packet Coder": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "UltraTracker": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Wwise Encoded Media": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "XACT Wave Bank": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Xbox Media Audio": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

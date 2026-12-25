@@ -886,5 +886,401 @@
  "Amazon WorkSpaces Thin Client": {
   "score": 0.83,
   "confidence": 0.73
+ },
+ "AWS Management Console": {
+  "score": 3.08,
+  "confidence": 0.24
+ },
+ "Amazon Q": {
+  "score": 1.61,
+  "confidence": 0.64
+ },
+ "AWS Client VPN": {
+  "score": 1.47,
+  "confidence": 0.68
+ },
+ "AWS Cloud WAN": {
+  "score": 0.87,
+  "confidence": 0.76
+ },
+ "AWS IQ": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "AWS Local Zones": {
+  "score": 1.0,
+  "confidence": 0.76
+ },
+ "AWS Managed Services": {
+  "score": 1.07,
+  "confidence": 0.73
+ },
+ "AWS Pricing Calculator": {
+  "score": 1.76,
+  "confidence": 0.6
+ },
+ "AWS Schema Conversion Tool": {
+  "score": 0.87,
+  "confidence": 0.79
+ },
+ "Amazon Flexible Payments Service": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "Amazon Mobile Analytics": {
+  "score": 0.73,
+  "confidence": 0.76
+ },
+ "VMware Cloud on AWS": {
+  "score": 1.21,
+  "confidence": 0.72
+ },
+ "AWS Billing and Cost Management": {
+  "score": 1.86,
+  "confidence": 0.55
+ },
+ "AWS Marketplace": {
+  "score": 2.69,
+  "confidence": 0.54
+ },
+ "AWS Resource Groups": {
+  "score": 1.57,
+  "confidence": 0.64
+ },
+ "AWS Snow Family": {
+  "score": 1.54,
+  "confidence": 0.68
+ },
+ "AWS Support": {
+  "score": 2.04,
+  "confidence": 0.46
+ },
+ "Amazon Augmented AI": {
+  "score": 0.61,
+  "confidence": 0.74
+ },
+ "Amazon Linux": {
+  "score": 2.28,
+  "confidence": 0.54
+ },
+ "Amazon Nova": {
+  "score": 0.54,
+  "confidence": 0.76
+ },
+ "AWS Service Quotas": {
+  "score": 1.37,
+  "confidence": 0.72
+ },
+ "AWS Wavelength": {
+  "score": 0.87,
+  "confidence": 0.8
+ },
+ "AWS Snowcone": {
+  "score": 1.36,
+  "confidence": 0.74
+ },
+ "AWS DeepRacer": {
+  "score": 1.13,
+  "confidence": 0.82
+ },
+ "AWS DeepLens": {
+  "score": 0.81,
+  "confidence": 0.8
+ },
+ "Alexa for Business": {
+  "score": 1.01,
+  "confidence": 0.72
+ },
+ "AWS CloudEndure": {
+  "score": 1.19,
+  "confidence": 0.76
+ },
+ "Amazon Elastic Inference": {
+  "score": 0.74,
+  "confidence": 0.75
+ },
+ "AWS IoT Wireless": {
+  "score": 0.73,
+  "confidence": 0.75
+ },
+ "AWS Elemental Conductor": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "AWS Elemental Delta": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "AWS Elemental Link": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "AWS Elemental Live": {
+  "score": 0.66,
+  "confidence": 0.74
+ },
+ "AWS Elemental Server": {
+  "score": 0.71,
+  "confidence": 0.74
+ },
+ "AWS Thinkbox Deadline": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "AWS re:Post Private": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Amazon Fulfillment Web Service": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "Red Hat OpenShift Service on AWS": {
+  "score": 0.79,
+  "confidence": 0.75
+ },
+ "AWS Blockchain Templates": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "AWS Elemental Inference": {
+  "score": 0.26,
+  "confidence": 0.9
+ },
+ "AWS HealthScribe": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "AWS Incident Detection and Response": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "AWS Interconnect": {
+  "score": 1.15,
+  "confidence": 0.7
+ },
+ "AWS IoT Device Defender": {
+  "score": 1.01,
+  "confidence": 0.78
+ },
+ "AWS IoT ExpressLink": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "AWS Microservice Extractor for .NET": {
+  "score": 0.07,
+  "confidence": 0.98
+ },
+ "AWS Private 5G": {
+  "score": 0.79,
+  "confidence": 0.76
+ },
+ "AWS RTB Fabric": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Amazon WorkSpaces Core": {
+  "score": 0.62,
+  "confidence": 0.72
+ },
+ "AWS Data Transfer Terminal": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "AWS Deep Learning AMIs": {
+  "score": 0.85,
+  "confidence": 0.77
+ },
+ "AWS Deep Learning Containers": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "AWS Health": {
+  "score": 1.38,
+  "confidence": 0.74
+ },
+ "AWS IoT Device Management": {
+  "score": 1.44,
+  "confidence": 0.71
+ },
+ "AWS MCP Server": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "AWS Security Incident Response": {
+  "score": 1.01,
+  "confidence": 0.63
+ },
+ "AWS Telco Network Builder": {
+  "score": 0.22,
+  "confidence": 0.89
+ },
+ "AWS User Notifications": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "Amazon Chime SDK": {
+  "score": 1.16,
+  "confidence": 0.8
+ },
+ "Amazon Connect Decisions": {
+  "score": 0.39,
+  "confidence": 0.84
+ },
+ "Amazon Connect Health": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "Amazon Connect Talent": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Amazon Data Lifecycle Manager": {
+  "score": 0.9,
+  "confidence": 0.72
+ },
+ "Amazon Elastic VMware Service": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Amazon GameLift Streams": {
+  "score": 0.31,
+  "confidence": 0.87
+ },
+ "AWS OpsWorks Stacks": {
+  "score": 1.03,
+  "confidence": 0.74
+ },
+ "AWS OpsWorks for Chef Automate": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "AWS OpsWorks for Puppet Enterprise": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "Oracle Database@AWS": {
+  "score": 1.41,
+  "confidence": 0.64
+ },
+ "AWS Site-to-Site VPN": {
+  "score": 2.3,
+  "confidence": 0.62
+ },
+ "AWS Resource Explorer": {
+  "score": 0.86,
+  "confidence": 0.76
+ },
+ "Amazon Route 53 Application Recovery Controller": {
+  "score": 0.83,
+  "confidence": 0.72
+ },
+ "Amazon Sumerian": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "Amazon Honeycode": {
+  "score": 0.88,
+  "confidence": 0.8
+ },
+ "AWS CloudShell": {
+  "score": 1.71,
+  "confidence": 0.62
+ },
+ "Amazon CodeWhisperer": {
+  "score": 1.99,
+  "confidence": 0.5
+ },
+ "AWS Transit Gateway": {
+  "score": 1.72,
+  "confidence": 0.6
+ },
+ "AWS PrivateLink": {
+  "score": 1.9,
+  "confidence": 0.66
+ },
+ "AWS Console Mobile Application": {
+  "score": 1.19,
+  "confidence": 0.66
+ },
+ "AWS DeepComposer": {
+  "score": 0.56,
+  "confidence": 0.75
+ },
+ "AWS DevOps Agent": {
+  "score": 0.52,
+  "confidence": 0.72
+ },
+ "AWS Infrastructure Composer": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "AWS IoT 1-Click": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "AWS Mobile Hub": {
+  "score": 1.0,
+  "confidence": 0.78
+ },
+ "AWS Security Agent": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "AWS Transform": {
+  "score": 0.94,
+  "confidence": 0.54
+ },
+ "AWS Verified Access": {
+  "score": 0.88,
+  "confidence": 0.77
+ },
+ "Alexa Top Sites": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Alexa Web Information Service": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "Amazon DCV": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Amazon DevPay": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "Amazon EKS Anywhere": {
+  "score": 0.81,
+  "confidence": 0.73
+ },
+ "Amazon Monitron": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Amazon SageMaker Studio Lab": {
+  "score": 1.08,
+  "confidence": 0.8
+ },
+ "Kiro": {
+  "score": 1.11,
+  "confidence": 0.44
+ },
+ "PartyRock": {
+  "score": 0.91,
+  "confidence": 0.76
+ },
+ "AWS App Studio": {
+  "score": 0.79,
+  "confidence": 0.77
+ },
+ "AWS App2Container": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "AWS Cloud Control API": {
+  "score": 0.63,
+  "confidence": 0.7
  }
 }

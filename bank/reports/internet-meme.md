@@ -400,3 +400,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/internet-meme.md: 0.
 - Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 11:49 UTC (Sonnet; its 5 unsure to Opus, which answered 5; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (60): Lisp alien technology, There are only two hard things in computer science, MissingNo, Barbenheimer, Girl Dinner, Ackchyually, Ah shit, here we go again, Ancient Aliens Guy, Ballerina Cappuccina, Bee Movie script, Bombardiro Crocodilo, Cereal Guy, Derpina, El Risitas, Enhance!, Fanum tax, Forever Alone, GNU/Linux interjection, Git gud, Good Guy Greg, Gru's Plan, Hacker voice: I'm in, Have you tried turning it off and on again, How do I exit Vim, I like turtles, Insanity Wolf, Install Gentoo, Is This a Pigeon?, It's always DNS, It's not a bug, it's a feature, Kono Dio da, Left Exit 12 Off Ramp, Math Lady, Me Gusta, Mocking SpongeBob, Moo Deng, Navy Seal copypasta, Okay Guy, Ola k ase, Omae wa mou shindeiru, Panik Kalm Panik, Praise the Sun, Press X to Jason, Roll Safe, Socially Awkward Penguin, Stonks, Sudo make me a sandwich, There is no cloud, it's just someone else's computer, To be fair, you have to have a very high IQ, Two Buttons, Very demure, War. War never changes, Wololo, Would you kindly, Y U No, YOU DIED, Yaranaika, Year of the Linux desktop, You're the man now, dog, Zhdun.
+- Folded into an existing answer as an alias (2): Hello IT, have you tried turning it off and on again? -> Have you tried turning it off and on again, I'd just like to interject for a moment -> GNU/Linux interjection.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/internet-meme.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

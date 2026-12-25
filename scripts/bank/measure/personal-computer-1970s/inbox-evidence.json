@@ -7,6 +7,44 @@
    "when": "2026-12-06"
   }
  ],
+ "Byt-8": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BYT-8, Byte Shop Byt-8",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Compucolor 8001": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Intecolor 8001",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DREAM 6800": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Electronics_Australia",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DREAM-6800, Dream 6800",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Digital Group Z80 System": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Digital Group, The Digital Group computer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Dyna-micro": [
   {
    "source": "model memory",
@@ -15,12 +53,34 @@
    "when": "2026-12-06"
   }
  ],
+ "Elektor SC/MP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Elektor SC/MP computer, Elektor SCMP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Equinox 100": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Parasitic Engineering Equinox 100",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Heathkit ET-3400": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ET-3400, ET3400, Heathkit ET3400",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Hitachi Basic Master": [
@@ -31,7 +91,23 @@
    "when": "2026-12-06"
   }
  ],
- "Interact Model One": [
+ "Hitachi H68/TR": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called H68/TR, H68TR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Intel SDK-80": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SDK-80",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Interact Home Computer": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
@@ -45,6 +121,26 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "wiki:Category:Computer-related introductions in 1979",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SuperBrain, Superbrain",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Ithaca Intersystems DPS-1": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DPS-1, InterSystems DPS-1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Jolt": [
@@ -53,6 +149,26 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called JOLT, Microcomputer Associates Jolt",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Mini Scamp": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Electronics_Australia",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called EA Mini Scamp, Miniscamp",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "NEC PC-8001": [
@@ -71,6 +187,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Ohio Scientific Challenger": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called C1P, Challenger 1P, OSI C1P",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Panafacom LKIT-16": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called L-kit 16, LKIT-16, Panafacom Lkit-16",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Poly-88": [
   {
    "source": "model memory",
@@ -86,6 +218,12 @@
    "under": "Wikipedia page: List of early microcomputers (list entries)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Q1 Corporation Q1, Q1 Lite",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Sharp MZ-40K": [
@@ -94,6 +232,12 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MZ-40K",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Signetics Instructor 50": [
@@ -104,28 +248,34 @@
    "when": "2026-12-06"
   }
  ],
+ "Smoke Signal Chieftain": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Chieftain, Smoke Signal Broadcasting Chieftain",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Sord M200": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "The Digital Group": [
-  {
-   "source": "batch-00.txt line 1284",
-   "text": "The Digital Group",
-   "under": "Wikipedia Category:Z80-based home computers (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   },
   {
-   "source": "batch-00.txt line 1339",
-   "text": "The Digital Group",
-   "under": "Wikipedia page: List of early microcomputers (list entries)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called M200, Sord M200 Smart Home Computer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Toshiba EX-80": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called EX-80",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Vector 1": [
@@ -134,6 +284,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Xitan Alpha 1": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TDL Xitan, Technical Design Labs Xitan, Xitan",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ]
 }

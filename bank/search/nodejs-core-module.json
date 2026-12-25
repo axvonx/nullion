@@ -34,6 +34,9 @@
  "_http_client": "Node.js _http_client internal http module",
  "_http_server": "Node.js _http_server internal http module",
  "vm": "Node.js vm module",
+ "_linklist": "Node.js _linklist legacy linked list module",
+ "freelist": "Node.js freelist deprecated object pool module",
+ "quic": "Node.js QUIC transport protocol module",
  "tty": "Node.js tty module",
  "trace_events": "Node.js trace_events module",
  "sea": "Node.js node:sea single executable applications",
@@ -55,5 +58,8 @@
  "_stream_transform": "Node.js _stream_transform legacy stream module",
  "_stream_passthrough": "Node.js _stream_passthrough legacy stream module",
  "_stream_wrap": "Node.js _stream_wrap legacy stream module",
+ "_tls_common": "Node.js _tls_common legacy TLS module",
+ "_tls_wrap": "Node.js _tls_wrap legacy TLS wrapper module",
+ "smalloc": "Node.js smalloc slab allocator module",
  "test": "Node.js node:test test runner module"
 }

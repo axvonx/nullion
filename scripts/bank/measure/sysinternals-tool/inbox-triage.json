@@ -1,0 +1,269 @@
+{
+ "CPUFrob": [
+  {
+   "first_why": "Possibly an early Sysinternals utility; existence and Wikipedia documentation unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 7/7; flagged (rejected): NTFrob (No source line or article; unsure it exists as a distinct Sysinternals tool.); NTFSCHK (Source line reads None; unsure it was a Sysinternals suite tool rather than a Winternals product feature.); CPUFrob (No source line or article; memory of it as a Sysinternals tool is too uncertain.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "the precision check: No source line or article; memory of it as a Sysinternals tool is too uncertain."
+  }
+ ],
+ "CPUMon": [
+  {
+   "first_why": "Likely a real early NT monitor, but Wikipedia documentation unconfirmed.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/7; flagged (rejected): NTFrob (No source line or article; unsure it exists as a distinct Sysinternals tool.); NTFSCHK (Source line reads None; unsure it was a Sysinternals suite tool rather than a Winternals product feature.); CPUFrob (No source line or article; memory of it as a Sysinternals tool is too uncertain.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Real retired Sysinternals processor performance counter monitor"
+  }
+ ],
+ "Chkdskx": [
+  {
+   "first_why": "Possibly a retired Sysinternals utility; Wikipedia documentation unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/7; flagged (rejected): NTFrob (No source line or article; unsure it exists as a distinct Sysinternals tool.); NTFSCHK (Source line reads None; unsure it was a Sysinternals suite tool rather than a Winternals product feature.); CPUFrob (No source line or article; memory of it as a Sysinternals tool is too uncertain.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Real retired Sysinternals chkdsk reimplementation, published with source"
+  }
+ ],
+ "DLLView": [
+  {
+   "first_why": "Possibly an early DLL viewer; relation to ListDLLs unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/7; flagged (rejected): NTFrob (No source line or article; unsure it exists as a distinct Sysinternals tool.); NTFSCHK (Source line reads None; unsure it was a Sysinternals suite tool rather than a Winternals product feature.); CPUFrob (No source line or article; memory of it as a Sysinternals tool is too uncertain.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Early NT Internals DLL viewer, separate from command-line ListDLLs"
+  }
+ ],
+ "ELogDump": [
+  {
+   "first_why": "Possibly a retired event log dumper; unconfirmed, maybe PsLogList predecessor.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "PsLogList",
+   "outcome": "aliased to PsLogList",
+   "run": "precision check 7/10, second sample 7/7; flagged (rejected): NTFrob (No source line or article; unsure it exists as a distinct Sysinternals tool.); NTFSCHK (Source line reads None; unsure it was a Sysinternals suite tool rather than a Winternals product feature.); CPUFrob (No source line or article; memory of it as a Sysinternals tool is too uncertain.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Earlier Sysinternals event log dumper, superseded by PsLogList"
+  }
+ ],
+ "FAT32 for Windows NT 4.0": [
+  {
+   "first_why": "Real-seeming driver product; tool status and Wikipedia documentation unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/7; flagged (rejected): NTFrob (No source line or article; unsure it exists as a distinct Sysinternals tool.); NTFSCHK (Source line reads None; unsure it was a Sysinternals suite tool rather than a Winternals product feature.); CPUFrob (No source line or article; memory of it as a Sysinternals tool is too uncertain.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Real retired Sysinternals FAT32 driver utility for NT 4.0"
+  }
+ ],
+ "Formatx": [
+  {
+   "first_why": "Possibly a retired Sysinternals utility; Wikipedia documentation unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/7; flagged (rejected): NTFrob (No source line or article; unsure it exists as a distinct Sysinternals tool.); NTFSCHK (Source line reads None; unsure it was a Sysinternals suite tool rather than a Winternals product feature.); CPUFrob (No source line or article; memory of it as a Sysinternals tool is too uncertain.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Real retired Sysinternals format reimplementation, companion to Chkdskx"
+  }
+ ],
+ "Fundelete": [
+  {
+   "first_why": "Likely real retired tool, but Wikipedia documentation unconfirmed.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/7; flagged (rejected): NTFrob (No source line or article; unsure it exists as a distinct Sysinternals tool.); NTFSCHK (Source line reads None; unsure it was a Sysinternals suite tool rather than a Winternals product feature.); CPUFrob (No source line or article; memory of it as a Sysinternals tool is too uncertain.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Real retired Sysinternals undelete tool replacing NT's Recycle Bin"
+  }
+ ],
+ "GetSid": [
+  {
+   "first_why": "May be PsGetSid's short form or a non-Sysinternals getsid.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "PsGetSid",
+   "outcome": "aliased to PsGetSid",
+   "run": "precision check 7/10, second sample 7/7; flagged (rejected): NTFrob (No source line or article; unsure it exists as a distinct Sysinternals tool.); NTFSCHK (Source line reads None; unsure it was a Sysinternals suite tool rather than a Winternals product feature.); CPUFrob (No source line or article; memory of it as a Sysinternals tool is too uncertain.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Earlier name and short form of PsGetSid"
+  }
+ ],
+ "HandleEx": [
+  {
+   "of": "Process Explorer",
+   "outcome": "aliased to Process Explorer",
+   "run": "precision check 7/10, second sample 7/7; flagged (rejected): NTFrob (No source line or article; unsure it exists as a distinct Sysinternals tool.); NTFSCHK (Source line reads None; unsure it was a Sysinternals suite tool rather than a Winternals product feature.); CPUFrob (No source line or article; memory of it as a Sysinternals tool is too uncertain.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "HandleEx was Process Explorer's earlier name."
+  }
+ ],
+ "NTCrash": [
+  {
+   "first_why": "Possibly a retired stress-testing tool; Wikipedia documentation unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/7; flagged (rejected): NTFrob (No source line or article; unsure it exists as a distinct Sysinternals tool.); NTFSCHK (Source line reads None; unsure it was a Sysinternals suite tool rather than a Winternals product feature.); CPUFrob (No source line or article; memory of it as a Sysinternals tool is too uncertain.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Real retired NT Internals system call stress tester"
+  }
+ ],
+ "NTCrash2": [
+  {
+   "first_why": "Possibly a later NTCrash version; neither is confirmed in the category.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "NTCrash",
+   "outcome": "aliased to NTCrash",
+   "run": "precision check 7/10, second sample 7/7; flagged (rejected): NTFrob (No source line or article; unsure it exists as a distinct Sysinternals tool.); NTFSCHK (Source line reads None; unsure it was a Sysinternals suite tool rather than a Winternals product feature.); CPUFrob (No source line or article; memory of it as a Sysinternals tool is too uncertain.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Second version of NTCrash"
+  }
+ ],
+ "NTFS for Windows 98": [
+  {
+   "first_why": "Real-seeming driver product; suite membership and Wikipedia documentation unclear.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/7; flagged (rejected): NTFrob (No source line or article; unsure it exists as a distinct Sysinternals tool.); NTFSCHK (Source line reads None; unsure it was a Sysinternals suite tool rather than a Winternals product feature.); CPUFrob (No source line or article; memory of it as a Sysinternals tool is too uncertain.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Real retired Sysinternals NTFS driver utility for Windows 98"
+  }
+ ],
+ "NTFSCHK": [
+  {
+   "first_why": "Possibly a retired disk checker; Wikipedia documentation unconfirmed.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 7/7; flagged (rejected): NTFrob (No source line or article; unsure it exists as a distinct Sysinternals tool.); NTFSCHK (Source line reads None; unsure it was a Sysinternals suite tool rather than a Winternals product feature.); CPUFrob (No source line or article; memory of it as a Sysinternals tool is too uncertain.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "the precision check: Source line reads None; unsure it was a Sysinternals suite tool rather than a Winternals product feature."
+  }
+ ],
+ "NTFSDOS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/7; flagged (rejected): NTFrob (No source line or article; unsure it exists as a distinct Sysinternals tool.); NTFSCHK (Source line reads None; unsure it was a Sysinternals suite tool rather than a Winternals product feature.); CPUFrob (No source line or article; memory of it as a Sysinternals tool is too uncertain.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Retired Sysinternals NTFS driver for DOS with its own Wikipedia article."
+  }
+ ],
+ "NTFSWin": [
+  {
+   "first_why": "Existence as a distinct Sysinternals tool unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "NTFS for Windows 98",
+   "outcome": "aliased to NTFS for Windows 98",
+   "run": "precision check 7/10, second sample 7/7; flagged (rejected): NTFrob (No source line or article; unsure it exists as a distinct Sysinternals tool.); NTFSCHK (Source line reads None; unsure it was a Sysinternals suite tool rather than a Winternals product feature.); CPUFrob (No source line or article; memory of it as a Sysinternals tool is too uncertain.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Shortened form of the NTFSWin98 name"
+  }
+ ],
+ "NTFilmon": [
+  {
+   "of": "Filemon",
+   "outcome": "aliased to Filemon",
+   "run": "precision check 7/10, second sample 7/7; flagged (rejected): NTFrob (No source line or article; unsure it exists as a distinct Sysinternals tool.); NTFSCHK (Source line reads None; unsure it was a Sysinternals suite tool rather than a Winternals product feature.); CPUFrob (No source line or article; memory of it as a Sysinternals tool is too uncertain.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "NT variant name of Filemon."
+  }
+ ],
+ "NTFrob": [
+  {
+   "first_why": "Possibly an early quantum-tweaking tool; unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 7/7; flagged (rejected): NTFrob (No source line or article; unsure it exists as a distinct Sysinternals tool.); NTFSCHK (Source line reads None; unsure it was a Sysinternals suite tool rather than a Winternals product feature.); CPUFrob (No source line or article; memory of it as a Sysinternals tool is too uncertain.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "the precision check: No source line or article; unsure it exists as a distinct Sysinternals tool."
+  }
+ ],
+ "Netstatp": [
+  {
+   "first_why": "Possibly only a sample program preceding TCPView; unconfirmed.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/7; flagged (rejected): NTFrob (No source line or article; unsure it exists as a distinct Sysinternals tool.); NTFSCHK (Source line reads None; unsure it was a Sysinternals suite tool rather than a Winternals product feature.); CPUFrob (No source line or article; memory of it as a Sysinternals tool is too uncertain.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Real retired Sysinternals netstat showing owning processes, published with source"
+  }
+ ],
+ "PMon": [
+  {
+   "first_why": "Name collides with the Windows resource kit's PMon.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/7; flagged (rejected): NTFrob (No source line or article; unsure it exists as a distinct Sysinternals tool.); NTFSCHK (Source line reads None; unsure it was a Sysinternals suite tool rather than a Winternals product feature.); CPUFrob (No source line or article; memory of it as a Sysinternals tool is too uncertain.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Real retired Sysinternals process and thread monitor, despite resource kit namesake"
+  }
+ ],
+ "PsUptime": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/7; flagged (rejected): NTFrob (No source line or article; unsure it exists as a distinct Sysinternals tool.); NTFSCHK (Source line reads None; unsure it was a Sysinternals suite tool rather than a Winternals product feature.); CPUFrob (No source line or article; memory of it as a Sysinternals tool is too uncertain.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Retired PsTools member; scope includes every PsTools member."
+  }
+ ],
+ "Tokenmon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/7; flagged (rejected): NTFrob (No source line or article; unsure it exists as a distinct Sysinternals tool.); NTFSCHK (Source line reads None; unsure it was a Sysinternals suite tool rather than a Winternals product feature.); CPUFrob (No source line or article; memory of it as a Sysinternals tool is too uncertain.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Well-known retired Sysinternals security monitor, superseded by Process Monitor."
+  }
+ ],
+ "VxDMon": [
+  {
+   "first_why": "Likely real Windows 9x monitor; Wikipedia documentation unconfirmed.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/7; flagged (rejected): NTFrob (No source line or article; unsure it exists as a distinct Sysinternals tool.); NTFSCHK (Source line reads None; unsure it was a Sysinternals suite tool rather than a Winternals product feature.); CPUFrob (No source line or article; memory of it as a Sysinternals tool is too uncertain.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:29 UTC",
+   "why": "Real retired Sysinternals Windows 9x VxD call monitor"
+  }
+ ]
+}

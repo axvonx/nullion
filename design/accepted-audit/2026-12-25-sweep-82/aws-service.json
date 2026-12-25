@@ -1,0 +1,49 @@
+{
+ "since": "4382b320f",
+ "new": 92,
+ "flags": [
+  {
+   "name": "Amazon Application Recovery Controller",
+   "v": "same",
+   "why": "Same service, renamed without the Route 53 prefix",
+   "of": "Amazon Route 53 Application Recovery Controller"
+  },
+  {
+   "name": "Amazon EC2 Image Builder",
+   "v": "same",
+   "why": "Full name of EC2 Image Builder",
+   "of": "Image Builder"
+  },
+  {
+   "name": "Amazon Managed Service for Apache Flink",
+   "v": "same",
+   "why": "Same service, renamed in 2023",
+   "of": "Kinesis Data Analytics"
+  },
+  {
+   "name": "Amazon PartyRock",
+   "v": "same",
+   "why": "Same name with Amazon prefix",
+   "of": "PartyRock"
+  },
+  {
+   "name": "Amazon Simple Workflow Service",
+   "v": "same",
+   "why": "Same name with Amazon prefix",
+   "of": "Simple Workflow Service"
+  },
+  {
+   "name": "Amazon WorkSpaces Secure Browser",
+   "v": "same",
+   "why": "Same service, renamed from WorkSpaces Web",
+   "of": "Amazon WorkSpaces Web"
+  },
+  {
+   "name": "AWS Private Certificate Authority",
+   "v": "same",
+   "why": "Expansion of Private CA",
+   "of": "Private CA"
+  }
+ ],
+ "applied": true
+}

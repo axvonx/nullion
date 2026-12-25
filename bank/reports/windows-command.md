@@ -416,3 +416,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/windows-command.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 12:37 UTC (Sonnet; its 57 unsure to Opus, which answered 57; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (144): dpath, CheckNetIsolation, appcmd, bootsect, copype, csvde, curl, cvt, delprof, devcon, diruse, djoin, drvload, dsacls, dsadd, dsamain, dsget, dsmod, dsmove, dsquery, dsregcmd, dsrm, esentutl, fixboot, fixmbr, fltmc, forcedos, hcsdiag, iisreset, ImageX, instsrv, ipsec6, ipv6, ldifde, lfnfor, linkd, listsvc, lock, logon, map, MdmDiagnosticsTool, nltest, oclist, ocsetup, oscdimg, pkgmgr, powercfg, pulist, rcp, reagentc, redircmp, redirusr, repadmin, rmtshare, scanreg, sconfig, scp, sdbinst, sftp, showacls, slmgr, ssh, ssh-add, ssh-keygen, subinacl, sudo, tar, timethis, tlist, w32tm, winget, WinRM, wpeinit, wpeutil, wsl, xcacls, ADDUSERS, changepk, CSCcmd, certoc, cluster, dfscmd, dirquota, DisplaySwitch, dsdbutil, dsmgmt, Eventquery.vbs, Eventtriggers, Extrac32, Filescrn, Hashgen, IfMember, INUSE, Ie4uinit, iediagcmd, infdefaultinstall, MBR2GPT, Mavinject, MpCmdRun, MSDT, MSTSC, NMBIND, NTDSUtil, NTRIGHTS, NVSPBIND, NETDIAG, NLB, Odbcconf, PortQry, PrintBrm, Pagefileconfig.vbs, Prncnfg.vbs, Prndrvr.vbs, Prnjobs.vbs, Prnmngr.vbs, Prnport.vbs, Prnqctl.vbs, Pubprn.vbs, query process, query session, query termserver, query user, rasdial, Rasautou, Rdrleakdiag, Register-CimProvider, Rsm, ScriptRunner, Setres, Stordiag, Storrept, SyncAppvPublishingServer, ttdinject, tttracer, Uddiconfig, unregmp2, verclsid, winmgmt, wpr, wuauclt, wusa, wlbs, wsreset, setupugc.
+- Folded into an existing answer as an alias (9): Certreq2 -> certreq, Convert2 -> convert, net computer -> net, net group -> net, net localgroup -> net, net print -> net, net session -> net, net share -> net, net view -> net.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/windows-command.md: 66.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

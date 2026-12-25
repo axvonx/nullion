@@ -1,4 +1,174 @@
 {
+ "AEADBadTagException": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/javax/crypto",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called javax.crypto.AEADBadTagException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AWTError": [
+  {
+   "source": "github:openjdk/jdk src/java.desktop/share/classes/java/awt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called java.awt.AWTError",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AWTException": [
+  {
+   "source": "github:openjdk/jdk src/java.desktop/share/classes/java/awt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called java.awt.AWTException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AbsentInformationException": [
+  {
+   "source": "github:openjdk/jdk src/jdk.jdi/share/classes/com/sun/jdi",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called com.sun.jdi.AbsentInformationException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AgentInitializationException": [
+  {
+   "source": "github:openjdk/jdk src/jdk.attach/share/classes/com/sun/tools/attach",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called com.sun.tools.attach.AgentInitializationException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AgentLoadException": [
+  {
+   "source": "github:openjdk/jdk src/jdk.attach/share/classes/com/sun/tools/attach",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called com.sun.tools.attach.AgentLoadException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AlreadyBoundException": [
+  {
+   "source": "github:openjdk/jdk src/java.rmi/share/classes/java/rmi",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called java.rmi.AlreadyBoundException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AnnotationFormatError": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/java/lang/annotation",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called java.lang.annotation.AnnotationFormatError",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AnnotationTypeMismatchException": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/java/lang/annotation",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AsynchronousCloseException": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called java.nio.channels.AsynchronousCloseException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AttachNotSupportedException": [
+  {
+   "source": "github:openjdk/jdk src/jdk.attach/share/classes/com/sun/tools/attach",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called com.sun.tools.attach.AttachNotSupportedException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "BadLocationException": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called javax.swing.text.BadLocationException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "BadPaddingException": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/javax/crypto",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called javax.crypto.BadPaddingException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "BufferOverflowException": [
   {
    "source": "model memory",
@@ -15,6 +185,202 @@
    "when": "2026-12-06"
   }
  ],
+ "CancelledKeyException": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called java.nio.channels.CancelledKeyException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CertPathValidatorException": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/java/security/cert",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called java.security.cert.CertPathValidatorException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CertificateException": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/java/security/cert",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called java.security.cert.CertificateException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CertificateExpiredException": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/java/security/cert",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called java.security.cert.CertificateExpiredException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CertificateNotYetValidException": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/java/security/cert",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CharacterCodingException": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ClosedByInterruptException": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called java.nio.channels.ClosedByInterruptException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ClosedChannelException": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called java.nio.channels.ClosedChannelException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CommunicationException": [
+  {
+   "source": "github:openjdk/jdk src/java.naming/share/classes/javax/naming",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called javax.naming.CommunicationException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DOMException": [
+  {
+   "source": "github:openjdk/jdk src/java.xml/share/classes/org/w3c/dom",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called org.w3c.dom.DOMException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DatatypeConfigurationException": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "FactoryConfigurationError": [
+  {
+   "source": "github:openjdk/jdk src/java.xml/share/classes/javax/xml/parsers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called javax.xml.parsers.FactoryConfigurationError",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "FailedLoginException": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/javax/security/auth/login",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called javax.security.auth.login.FailedLoginException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "FindException": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called java.lang.module.FindException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "FontFormatException": [
+  {
+   "source": "github:openjdk/jdk src/java.desktop/share/classes/java/awt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called java.awt.FontFormatException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "HeadlessException": [
+  {
+   "source": "github:openjdk/jdk src/java.desktop/share/classes/java/awt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called java.awt.HeadlessException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IIOException": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "IdentityException": [
   {
    "source": "batch-00.txt line 17",
@@ -22,6 +388,134 @@
    "under": "openjdk/jdk/src/java.base/share/classes/java/lang (file names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "IllegalBlockSizeException": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/javax/crypto",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called javax.crypto.IllegalBlockSizeException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IllegalComponentStateException": [
+  {
+   "source": "github:openjdk/jdk src/java.desktop/share/classes/java/awt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IncompatibleThreadStateException": [
+  {
+   "source": "github:openjdk/jdk src/jdk.jdi/share/classes/com/sun/jdi",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called com.sun.jdi.IncompatibleThreadStateException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IncompleteAnnotationException": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/java/lang/annotation",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "InstanceAlreadyExistsException": [
+  {
+   "source": "github:openjdk/jdk src/java.management/share/classes/javax/management",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called javax.management.InstanceAlreadyExistsException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "InstanceNotFoundException": [
+  {
+   "source": "github:openjdk/jdk src/java.management/share/classes/javax/management",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called javax.management.InstanceNotFoundException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "InvalidKeySpecException": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/java/security/spec",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called java.security.spec.InvalidKeySpecException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "InvalidMarkException": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "InvalidSearchFilterException": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called javax.naming.directory.InvalidSearchFilterException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "InvalidStackFrameException": [
+  {
+   "source": "github:openjdk/jdk src/jdk.jdi/share/classes/com/sun/jdi",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called com.sun.jdi.InvalidStackFrameException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "LambdaConversionException": [
@@ -32,12 +526,538 @@
    "when": "2026-12-06"
   }
  ],
+ "LdapReferralException": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called javax.naming.ldap.LdapReferralException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "LineUnavailableException": [
+  {
+   "source": "github:openjdk/jdk src/java.desktop/share/classes/javax/sound/sampled",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called javax.sound.sampled.LineUnavailableException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "LoginException": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/javax/security/auth/login",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called javax.security.auth.login.LoginException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "MBeanException": [
+  {
+   "source": "github:openjdk/jdk src/java.management/share/classes/javax/management",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "MBeanRegistrationException": [
+  {
+   "source": "github:openjdk/jdk src/java.management/share/classes/javax/management",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called javax.management.MBeanRegistrationException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "MalformedObjectNameException": [
+  {
+   "source": "github:openjdk/jdk src/java.management/share/classes/javax/management",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called javax.management.MalformedObjectNameException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "MidiUnavailableException": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NameAlreadyBoundException": [
+  {
+   "source": "github:openjdk/jdk src/java.naming/share/classes/javax/naming",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called javax.naming.NameAlreadyBoundException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NameNotFoundException": [
+  {
+   "source": "github:openjdk/jdk src/java.naming/share/classes/javax/naming",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called javax.naming.NameNotFoundException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NamingException": [
+  {
+   "source": "github:openjdk/jdk src/java.naming/share/classes/javax/naming",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called javax.naming.NamingException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NoInitialContextException": [
+  {
+   "source": "github:openjdk/jdk src/java.naming/share/classes/javax/naming",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called javax.naming.NoInitialContextException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NoSuchObjectException": [
+  {
+   "source": "github:openjdk/jdk src/java.rmi/share/classes/java/rmi",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called java.rmi.NoSuchObjectException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NoSuchPaddingException": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/javax/crypto",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called javax.crypto.NoSuchPaddingException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NotBoundException": [
+  {
+   "source": "github:openjdk/jdk src/java.rmi/share/classes/java/rmi",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called java.rmi.NotBoundException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NotCompliantMBeanException": [
+  {
+   "source": "github:openjdk/jdk src/java.management/share/classes/javax/management",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called javax.management.NotCompliantMBeanException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NotYetConnectedException": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called java.nio.channels.NotYetConnectedException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ObjectCollectedException": [
+  {
+   "source": "github:openjdk/jdk src/jdk.jdi/share/classes/com/sun/jdi",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called com.sun.jdi.ObjectCollectedException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "OverlappingFileLockException": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called java.nio.channels.OverlappingFileLockException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ParseException": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/java/text",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ParserConfigurationException": [
+  {
+   "source": "github:openjdk/jdk src/java.xml/share/classes/javax/xml/parsers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called javax.xml.parsers.ParserConfigurationException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "PrinterException": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called java.awt.print.PrinterException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "PropertyVetoException": [
+  {
+   "source": "github:openjdk/jdk src/java.desktop/share/classes/java/beans",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called java.beans.PropertyVetoException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "RemoteException": [
+  {
+   "source": "github:openjdk/jdk src/java.rmi/share/classes/java/rmi",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called java.rmi.RemoteException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SAXException": [
+  {
+   "source": "github:openjdk/jdk src/java.xml/share/classes/org/xml/sax",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called org.xml.sax.SAXException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SAXNotRecognizedException": [
+  {
+   "source": "github:openjdk/jdk src/java.xml/share/classes/org/xml/sax",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called org.xml.sax.SAXNotRecognizedException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SAXParseException": [
+  {
+   "source": "github:openjdk/jdk src/java.xml/share/classes/org/xml/sax",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called org.xml.sax.SAXParseException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ServiceUnavailableException": [
+  {
+   "source": "github:openjdk/jdk src/java.naming/share/classes/javax/naming",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called javax.naming.ServiceUnavailableException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ShortBufferException": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/javax/crypto",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SizeLimitExceededException": [
+  {
+   "source": "github:openjdk/jdk src/java.naming/share/classes/javax/naming",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called javax.naming.SizeLimitExceededException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "TransformerConfigurationException": [
+  {
+   "source": "github:openjdk/jdk src/java.xml/share/classes/javax/xml/transform",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called javax.xml.transform.TransformerConfigurationException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "TransformerException": [
+  {
+   "source": "github:openjdk/jdk src/java.xml/share/classes/javax/xml/transform",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called javax.xml.transform.TransformerException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "TransformerFactoryConfigurationError": [
+  {
+   "source": "github:openjdk/jdk src/java.xml/share/classes/javax/xml/transform",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "UnmarshalException": [
+  {
+   "source": "github:openjdk/jdk src/java.rmi/share/classes/java/rmi",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called java.rmi.UnmarshalException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "UnresolvedReferenceException": [
+  {
+   "source": "github:openjdk/jdk src/jdk.jshell/share/classes/jdk/jshell",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called jdk.jshell.UnresolvedReferenceException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "UnsupportedAudioFileException": [
+  {
+   "source": "github:openjdk/jdk src/java.desktop/share/classes/javax/sound/sampled",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "UnsupportedFlavorException": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called java.awt.datatransfer.UnsupportedFlavorException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "UnsupportedLookAndFeelException": [
+  {
+   "source": "github:openjdk/jdk src/java.desktop/share/classes/javax/swing",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called javax.swing.UnsupportedLookAndFeelException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "UnsupportedTemporalTypeException": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "VMDisconnectedException": [
+  {
+   "source": "github:openjdk/jdk src/jdk.jdi/share/classes/com/sun/jdi",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called com.sun.jdi.VMDisconnectedException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "WrongMethodTypeException": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/java/lang/invoke",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called java.lang.invoke.WrongMethodTypeException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "XMLStreamException": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called javax.xml.stream.XMLStreamException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "XPathExpressionException": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called javax.xml.xpath.XPathExpressionException",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "ZoneRulesException": [

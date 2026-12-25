@@ -236,3 +236,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/email-standard.md: 0.
 - Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 07:56 UTC (Sonnet; its 10 unsure to Opus, which answered 10; precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.))
+
+- Accepted into their suggested tiers as (auto), no source names them (48): CHUNKING, SMTP Pipelining, BURL, BinHex, 8BITMIME, ACP 123, APOP, Babyl, Batch SMTP, BinkP, CONDSTORE, DELIVERBY, DKIM2, DMSP, DNSWL, De-Mail, Designated Mailers Protocol, EML, EMLX, EMSI, ENHANCEDSTATUSCODES, Encoded-word, FTS-0001, Format=Flowed, IMAP METADATA, IMAP MOVE, IMAP NAMESPACE, IMAP NOTIFY, Identified Internet Mail, MIXER, MSG, Mail Box Protocol, OPENPGPKEY, One-Click Unsubscribe, PST, QMQP, QMTP, QRESYNC, REQUIRETLS, Reverse MX, SIZE, SMIMEA, UIDPLUS, X.411, X.413, X.420, X.435, pEp.
+- Folded into an existing answer as an alias (4): DMARCbis -> DMARC, IMAP2 -> IMAP, RHSBL -> DNSBL, PIPELINING -> SMTP Pipelining.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/email-standard.md: 2.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

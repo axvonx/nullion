@@ -1,0 +1,631 @@
+{
+ "Agenda": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Node.js job scheduling library."
+  }
+ ],
+ "Alibaba Cloud SchedulerX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Alibaba Cloud's distributed job scheduling service."
+  }
+ ],
+ "Amazon MWAA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Named AWS managed workflow orchestration service, running Airflow."
+  }
+ ],
+ "Apache YuniKorn": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Apache batch and cluster resource scheduler."
+  }
+ ],
+ "Armada": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Multi-cluster Kubernetes batch job scheduler."
+  }
+ ],
+ "Azure Automation": [
+  {
+   "first_why": "Runs scheduled runbooks, but is mainly a broader automation service.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Managed cloud service that runs runbooks on named schedules; fits managed schedule services."
+  }
+ ],
+ "Azure Data Factory": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Orchestrates data pipelines with schedule triggers."
+  }
+ ],
+ "Azure Logic Apps": [
+  {
+   "first_why": "Integration workflow service with recurrence triggers; borderline scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Workflow orchestrator with recurrence-scheduled runs; Microsoft's named replacement for Azure Scheduler."
+  }
+ ],
+ "Bree": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Node.js job scheduler library."
+  }
+ ],
+ "CA 7": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Mainframe workload automation scheduler."
+  }
+ ],
+ "Cloud Composer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Google's managed workflow orchestration service."
+  }
+ ],
+ "Cloudflare Cron Triggers": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Managed service running Workers at set times."
+  }
+ ],
+ "Cobalt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Argonne's HPC job scheduler and resource manager."
+  }
+ ],
+ "Cylc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Workflow engine for cycling, scheduled workflows."
+  }
+ ],
+ "Digdag": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Workflow orchestrator with built-in scheduling."
+  }
+ ],
+ "Disjob": [
+  {
+   "first_why": "Little-known distributed scheduler; cannot confirm confidently.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Real open-source Java distributed job scheduling framework."
+  }
+ ],
+ "ESP Workload Automation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Broadcom enterprise workload automation product."
+  }
+ ],
+ "ElasticJob": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Distributed job scheduling framework."
+  }
+ ],
+ "Flux": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Flux Framework is an HPC workload manager."
+  }
+ ],
+ "Flyte": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Workflow orchestrator with scheduled launch plans."
+  }
+ ],
+ "Google Cloud Composer": [
+  {
+   "of": "Cloud Composer",
+   "outcome": "aliased to Cloud Composer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Same service with vendor prefix."
+  }
+ ],
+ "HyperQueue": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "HPC task scheduler from IT4Innovations."
+  }
+ ],
+ "JAMS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Enterprise job scheduler."
+  }
+ ],
+ "JobRunr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Java background job scheduler."
+  }
+ ],
+ "KAI Scheduler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "NVIDIA's Kubernetes scheduler for AI workloads."
+  }
+ ],
+ "Koordinator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Kubernetes co-location and batch workload scheduling system."
+  }
+ ],
+ "Kubeflow Pipelines": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Pipeline orchestrator supporting recurring scheduled runs."
+  }
+ ],
+ "Kueue": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Kubernetes job queueing and workload manager."
+  }
+ ],
+ "Mage AI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Data pipeline orchestrator with scheduling."
+  }
+ ],
+ "MySQL Event Scheduler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Database component running tasks at set times."
+  }
+ ],
+ "NQS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Classic Unix batch queueing system."
+  }
+ ],
+ "NQSV": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "NEC's batch job management system, distinct product."
+  }
+ ],
+ "Ofelia": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Docker job scheduler."
+  }
+ ],
+ "OpCon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "SMA's workload automation platform."
+  }
+ ],
+ "Oracle Scheduler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Oracle Database's built-in job scheduler."
+  }
+ ],
+ "PTC Scheduler": [
+  {
+   "first_why": "Cannot confirm what product this title refers to.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Wikipedia article categorised as 1983 software and job scheduling; a real named product."
+  }
+ ],
+ "Pinball": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Pinterest's workflow manager with scheduling."
+  }
+ ],
+ "PowerJob": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Distributed job scheduling framework."
+  }
+ ],
+ "Redwood RunMyJobs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Redwood's workload automation service."
+  }
+ ],
+ "Run:ai": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Workload scheduler for GPU jobs on clusters."
+  }
+ ],
+ "RunMyJobs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Redwood's enterprise workload automation and job scheduler."
+  }
+ ],
+ "SQL Server Agent": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "SQL Server's built-in scheduled job service."
+  }
+ ],
+ "Saturn": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Vipshop's open-source distributed job scheduler."
+  }
+ ],
+ "SchedulerX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Alibaba's distributed job scheduling service."
+  }
+ ],
+ "Slinky": [
+  {
+   "first_why": "SchedMD's Slurm-Kubernetes toolkit; may not be a separate scheduler.",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "Slurm",
+   "outcome": "aliased to Slurm",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "SchedMD's toolkit running Slurm on Kubernetes; the scheduler is still Slurm."
+  }
+ ],
+ "Snowflake Tasks": [
+  {
+   "first_why": "Scheduled SQL feature inside a data warehouse; borderline as named scheduler.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Named Snowflake component running SQL jobs and task graphs on cron schedules."
+  }
+ ],
+ "Son of Grid Engine": [
+  {
+   "of": "Grid Engine",
+   "outcome": "aliased to Grid Engine",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Community fork of Grid Engine."
+  }
+ ],
+ "Stonebranch": [
+  {
+   "of": "Stonebranch Universal Automation Center",
+   "outcome": "aliased to Stonebranch Universal Automation Center",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Vendor name used for its automation product."
+  }
+ ],
+ "Stonebranch Universal Automation Center": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Enterprise workload automation and job scheduling platform."
+  }
+ ],
+ "Supercronic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Cron implementation designed for containers."
+  }
+ ],
+ "Supervisor Monitoring Scheduler": [
+  {
+   "first_why": "Cannot confirm this is a job scheduler rather than a namesake.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Wikipedia article categorised as Linux software and job scheduling; a real named scheduler."
+  }
+ ],
+ "Temporal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Workflow orchestrator with built-in Schedules."
+  }
+ ],
+ "Tidal": [
+  {
+   "of": "Tidal Workload Automation",
+   "outcome": "aliased to Tidal Workload Automation",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Short name of the same product."
+  }
+ ],
+ "Tidal Workload Automation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Enterprise job scheduler, formerly owned by Cisco."
+  }
+ ],
+ "Volcano": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Kubernetes batch scheduler project."
+  }
+ ],
+ "Windmill": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Open-source workflow engine with scheduled runs."
+  }
+ ],
+ "XXL-JOB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Distributed job scheduling platform."
+  }
+ ],
+ "bcron": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Bruce Guenter's cron replacement."
+  }
+ ],
+ "db-scheduler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Java persistent task scheduler library."
+  }
+ ],
+ "gocron": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Go job scheduling library."
+  }
+ ],
+ "kube-batch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Kubernetes batch scheduler, predecessor to Volcano."
+  }
+ ],
+ "mcron": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "GNU's Guile-based cron implementation."
+  }
+ ],
+ "pgAgent": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "PostgreSQL job scheduling agent."
+  }
+ ],
+ "pg_cron": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Cron-style job scheduler extension for PostgreSQL."
+  }
+ ],
+ "pg_timetable": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Standalone job scheduler for PostgreSQL."
+  }
+ ],
+ "sidekiq-cron": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Named scheduling component for Sidekiq."
+  }
+ ],
+ "systemd-cron": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:01 UTC",
+   "why": "Project running crontabs through systemd timers."
+  }
+ ]
+}

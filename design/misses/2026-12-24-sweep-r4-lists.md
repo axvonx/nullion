@@ -1,0 +1,8024 @@
+# nullion missed guesses (lists finds)
+
+## aws-service · Name an AWS service
+- .NET · ×1
+- API for ML · ×1
+- AWS Abuse Signal API · ×1
+- AWS Account Management · ×1
+- AWS Account Management Manage your AWS accounts as a group · ×1
+- AWS AmplifyiOS · ×1
+- AWS App Mesh Monitor and control microservices · ×1
+- AWS App Monetization · ×1
+- AWS App Studio · ×1
+- AWS App2Container · ×1
+- AWS Artifact On-demand access to AWS compliance reports · ×1
+- AWS Assurance · ×1
+- AWS Backup Centralized backup across AWS services · ×1
+- AWS Batch Run batch jobs at any scale · ×1
+- AWS Billing and Cost Management · ×1
+- AWS Blockchain Templates · ×1
+- AWS CDK · ×1
+- AWS CLI User Guide · ×1
+- AWS Cloud Control API · ×1
+- AWS Cloud Development Kit · ×1
+- AWS Cloud Digital Interface SDK · ×1
+- AWS Cloud Map Service discovery for cloud resources · ×1
+- AWS Cloud Security · ×1
+- AWS Cloud9 Write · ×1
+- AWS CloudTrail or Amazon CloudWatch? · ×1
+- AWS CodeBuild Build and test code · ×1
+- AWS CodeDeploy Automate code deployments · ×1
+- AWS CodePipeline Release software using continuous delivery · ×1
+- AWS Coding Plugin for SAP ABAP · ×1
+- AWS Command Line Interface · ×1
+- AWS Compute Optimizer Identify optimal AWS compute resources · ×1
+- AWS Config Track and evaluate configuration changes · ×1
+- AWS Console Mobile Application · ×1
+- AWS Contact Center Intelligence · ×1
+- AWS Continuum · ×1
+- AWS Crypto Tools · ×1
+- AWS Data Transfer Terminal · ×1
+- AWS DataSync Simple · ×1
+- AWS Deep Learning AMIs · ×1
+- AWS Deep Learning AMIs Deep learning on Amazon EC2 · ×1
+- AWS Deep Learning Containers · ×1
+- AWS Deep Learning Containers Docker images for deep learning · ×1
+- AWS DeepComposer · ×1
+- AWS DevOps Agent · ×1
+- AWS Diagnostic Tools · ×1
+- AWS Direct Connect Dedicated network connection to AWS · ×1
+- AWS Elastic Beanstalk Run and manage web apps · ×1
+- AWS Elemental Inference · ×1
+- AWS Elemental MediaConvert Convert file-based video content · ×1
+- AWS Elemental MediaLive Convert live video content · ×1
+- AWS Elemental MediaPackage Video origination and packaging · ×1
+- AWS Elemental On-Premises · ×1
+- AWS Emulator · ×1
+- AWS End User Messaging Push · ×1
+- AWS End User Messaging SMS · ×1
+- AWS End User Messaging Social · ×1
+- AWS Events API · ×1
+- AWS Fargate Serverless compute for containers · ×1
+- AWS Fargate or AWS Lambda? · ×1
+- AWS Flat-Rate Plans · ×1
+- AWS Glossary · ×1
+- AWS Glossary Find definitions for AWS terms · ×1
+- AWS Glue Simple · ×1
+- AWS GovCloud · ×1
+- AWS Greenlight · ×1
+- AWS Ground Station Fully managed ground station as a service · ×1
+- AWS Health · ×1
+- AWS Health Dashboard · ×1
+- AWS HealthImaging Manage medical imaging data · ×1
+- AWS HealthOmics Transform omics data into insights · ×1
+- AWS HealthScribe · ×1
+- AWS Incident Detection and Response · ×1
+- AWS Infrastructure Composer · ×1
+- AWS Interconnect · ×1
+- AWS IoT Core Connect devices to the cloud · ×1
+- AWS IoT Device Defender · ×1
+- AWS IoT Device Defender Security management for IoT devices · ×1
+- AWS IoT Device Management · ×1
+- AWS IoT ExpressLink · ×1
+- AWS IoT FleetWise Unlock the value of vehicle data · ×1
+- AWS IoT SiteWise IoT data collector and interpreter · ×1
+- AWS IoT Wireless · ×1
+- AWS Lake Formation Build a secure data lake in days · ×1
+- AWS Lambda Run code without thinking about servers · ×1
+- AWS Lifecycle changes · ×1
+- AWS Local Zones · ×1
+- AWS MCP Server · ×1
+- AWS Managed Services · ×1
+- AWS Management Console · ×1
+- AWS Marketplace · ×1
+- AWS Marketplace Buy or sell software that runs on AWS · ×1
+- AWS Microservice Extractor for .NET · ×1
+- AWS Migration Hub Track migrations from a single place · ×1
+- AWS Mobile SDK for Unity · ×1
+- AWS Network Security Manager · ×1
+- AWS Networking and Content Delivery · ×1
+- AWS Outposts Run AWS infrastructure on-premises · ×1
+- AWS ParallelCluster · ×1
+- AWS Partner Central · ×1
+- AWS Payments Manager · ×1
+- AWS Pricing Calculator · ×1
+- AWS Private 5G · ×1
+- AWS Private Certificate Authority · ×1
+- AWS PrivateLink · ×1
+- AWS Professional Services · ×1
+- AWS Quick · ×1
+- AWS Quick Fast business analytics service · ×1
+- AWS RTB Fabric · ×1
+- AWS Reference Architecture Diagrams · ×1
+- AWS Regions · ×1
+- AWS Resource Groups · ×1
+- AWS SDK for .NET · ×1
+- AWS SDK for C++ · ×1
+- AWS SDK for C++ Develop applications with C++-specific APIs · ×1
+- AWS SDK for Go · ×1
+- AWS SDK for Java · ×1
+- AWS SDK for JavaScript · ×1
+- AWS SDK for Kotlin · ×1
+- AWS SDK for PHP · ×1
+- AWS SDK for Python · ×1
+- AWS SDK for Ruby · ×1
+- AWS Savings Plan · ×1
+- AWS Schema Conversion Tool · ×1
+- AWS Secrets Manager Rotate · ×1
+- AWS Security Agent · ×1
+- AWS Security Credentials · ×1
+- AWS Security Hub Unified security and compliance center · ×1
+- AWS Security Incident Response · ×1
+- AWS Serverless Application Model · ×1
+- AWS Service Catalog Create and use standardized products · ×1
+- AWS Service Endpoints · ×1
+- AWS Service Management Connector · ×1
+- AWS Shield DDoS protection · ×1
+- AWS Sign-In · ×1
+- AWS Sign-In Find help signing in and out of your account · ×1
+- AWS Snow Family · ×1
+- AWS Snowball Edge · ×1
+- AWS Step Functions Coordination for distributed applications · ×1
+- AWS Storage Gateway Hybrid storage integration · ×1
+- AWS Support · ×1
+- AWS Sustainability · ×1
+- AWS Systems Manager Incident Manager · ×1
+- AWS Telco Network Builder · ×1
+- AWS Toolkit for JetBrains · ×1
+- AWS Toolkit for Microsoft Azure DevOps · ×1
+- AWS Toolkit for Visual Studio Code · ×1
+- AWS Tools for PowerShell · ×1
+- AWS Training and Certification · ×1
+- AWS Trainium · ×1
+- AWS Transform · ×1
+- AWS Transform MGN · ×1
+- AWS Transit Gateway · ×1
+- AWS Trusted Advisor Optimize performance and security · ×1
+- AWS User Notifications · ×1
+- AWS Verified Access · ×1
+- AWS Virtual Private Network · ×1
+- AWS WAF Filter malicious web traffic · ×1
+- AWS WAF or AWS Shield? · ×1
+- AWS Well-Architected Framework · ×1
+- AWS Well-Architected Tool Review and improve your workloads · ×1
+- AWS Whitepaper · ×1
+- AWS Whitepapers · ×1
+- AWS X-Ray Analyze and debug your applications · ×1
+- AWS assistant · ×1
+- AWS re:Post Private · ×1
+- AWS services · ×1
+- Agent Toolkit for AWS · ×1
+- Amazon A2I · ×1
+- Amazon A2I Easily implement human review of ML predictions · ×1
+- Amazon API Gateway Build · ×1
+- Amazon Application Recovery Controller · ×1
+- Amazon Athena Query data in Amazon S3 using SQL · ×1
+- Amazon Augmented AI · ×1
+- Amazon Bedrock or Amazon SageMaker AI? · ×1
+- Amazon Braket Accelerate quantum computing research · ×1
+- Amazon Chime SDK · ×1
+- Amazon CloudFront Global content delivery network · ×1
+- Amazon CloudSearch Managed search service · ×1
+- Amazon CloudWatch Logs · ×1
+- Amazon CloudWatch Monitor resources and applications · ×1
+- Amazon CodeGuru Find your most expensive lines of code · ×1
+- Amazon Cognito Identity management for your apps · ×1
+- Amazon Connect Customer · ×1
+- Amazon Connect Customer Omnichannel cloud contact center · ×1
+- Amazon Connect Decisions · ×1
+- Amazon Connect Health · ×1
+- Amazon Connect Talent · ×1
+- Amazon Corretto · ×1
+- Amazon DCV · ×1
+- Amazon Data Lifecycle Manager · ×1
+- Amazon Detective Investigate potential security issues · ×1
+- Amazon DynamoDB Managed NoSQL database · ×1
+- Amazon DynamoDB Managed NoSQL database service · ×1
+- Amazon EC2 Image Builder · ×1
+- Amazon EC2 Spot Instances · ×1
+- Amazon EC2 instance types · ×1
+- Amazon EC2 pricing · ×1
+- Amazon ECS Anywhere · ×1
+- Amazon EKS Anywhere · ×1
+- Amazon EMR Hosted Hadoop framework · ×1
+- Amazon ElastiCache In-memory caching service · ×1
+- Amazon Elastic Block Store · ×1
+- Amazon Elastic Block Store Amazon EC2 block storage volumes · ×1
+- Amazon Elastic VMware Service · ×1
+- Amazon Fraud Detector Detect more online fraud faster · ×1
+- Amazon GameLift Servers · ×1
+- Amazon GameLift Streams · ×1
+- Amazon Glacier Low-cost archive storage in the AWS Cloud · ×1
+- Amazon GuardDuty Managed threat detection service · ×1
+- Amazon Kendra Reinvent enterprise search with ML · ×1
+- Amazon Kinesis Analyze real-time video and data streams · ×1
+- Amazon Lex Build voice and text chatbots · ×1
+- Amazon Lightsail Launch and manage virtual private servers · ×1
+- Amazon Lightsail or Amazon EC2? · ×1
+- Amazon Linux · ×1
+- Amazon Linux 2023 · ×1
+- Amazon Lumberyard · ×1
+- Amazon MQ Managed message broker service · ×1
+- Amazon MWAA Managed orchestration service for Apache Airflow · ×1
+- Amazon Managed Service for Apache Flink · ×1
+- Amazon Monitron · ×1
+- Amazon Neptune Fully managed graph database service · ×1
+- Amazon Nova · ×1
+- Amazon Nova A family of foundation models for Amazon Bedrock · ×1
+- Amazon Nova foundation models · ×1
+- Amazon PartyRock · ×1
+- Amazon Pinpoint Multichannel marketing communications · ×1
+- Amazon Polly Turn text into life-like speech · ×1
+- Amazon Q Developer in chat applications · ×1
+- Amazon Q Developer in chat applications ChatOps for AWS · ×1
+- Amazon Q Generative AI-powered assistants · ×1
+- Amazon Rekognition Analyze image and video · ×1
+- Amazon SageMaker AI · ×1
+- Amazon SageMaker AI Autopilot · ×1
+- Amazon SageMaker AI Canvas · ×1
+- Amazon SageMaker AI Clarify · ×1
+- Amazon SageMaker AI Data Wrangler · ×1
+- Amazon SageMaker AI Edge · ×1
+- Amazon SageMaker AI Feature Store · ×1
+- Amazon SageMaker AI HyperPod · ×1
+- Amazon SageMaker AI JumpStart · ×1
+- Amazon SageMaker AI Pipelines · ×1
+- Amazon SageMaker AI Studio Lab · ×1
+- Amazon SageMaker AI geospatial capabilities · ×1
+- Amazon SageMaker The center for all data · ×1
+- Amazon Silk · ×1
+- Amazon Simple Queue Service Managed message queues · ×1
+- Amazon Simple Workflow Service · ×1
+- Amazon Textract Extract text and data from documents · ×1
+- Amazon Timestream Fully managed time series database · ×1
+- Amazon Transcribe Automatic speech recognition · ×1
+- Amazon Transcribe Call Analytics · ×1
+- Amazon Transcribe Medical · ×1
+- Amazon Translate Natural and fluent language translation · ×1
+- Amazon Virtual Private Cloud Isolated cloud resources · ×1
+- Amazon WorkMail Secure email and calendaring · ×1
+- Amazon WorkSpaces Applications · ×1
+- Amazon WorkSpaces Core · ×1
+- Amazon WorkSpaces Secure Browser · ×1
+- Amazon WorkSpaces Virtual desktops in the cloud · ×1
+- Apache MXNet · ×1
+- Apache MXNet on AWS · ×1
+- Azure DevOps · ×1
+- Build and scale the next wave of AI innovation on AWS · ×1
+- C++ · ×1
+- C7g Instances · ×1
+- Category · ×1
+- Choosing AWS frontend and mobile services · ×1
+- Choosing AWS migration services and tools · ×1
+- Choosing AWS security · ×1
+- Choosing a generative AI service · ×1
+- Choosing a modern application strategy · ×1
+- Choosing an AWS IoT service · ×1
+- Choosing an AWS analytics service · ×1
+- Choosing an AWS application integration service · ×1
+- Choosing an AWS cloud governance service · ×1
+- Choosing an AWS compute service · ×1
+- Choosing an AWS container service · ×1
+- Choosing an AWS cost management strategy · ×1
+- Choosing an AWS cryptography service · ×1
+- Choosing an AWS database service · ×1
+- Choosing an AWS identity service · ×1
+- Choosing an AWS machine learning service · ×1
+- Choosing an AWS monitoring and observability service · ×1
+- Choosing an AWS networking and content delivery service · ×1
+- Choosing an AWS storage service · ×1
+- Classic Load Balancer · ×1
+- Claude Platform on AWS · ×1
+- CloudFormation templates · ×1
+- Compare AWS compute services · ×1
+- Comparing Amazon Linux 2 and Amazon Linux 2023 · ×1
+- Compute on AWS · ×1
+- Configure the AWS CLI · ×1
+- Containers · ×1
+- Cost and capacity management · ×1
+- Dedicated Host · ×1
+- Document Conventions · ×1
+- Documentation · ×1
+- Edge and hybrid · ×1
+- Envoy proxy · ×1
+- FreeRTOS · ×1
+- FreeRTOS Real-time operating system for microcontrollers · ×1
+- Gateway Load Balancer · ×1
+- Getting Started with AWS · ×1
+- Gluon · ×1
+- Go · ×1
+- Hugging Face on Amazon SageMaker AI · ×1
+- Inf2 Instances · ×1
+- Install the latest version of the AWS CLI · ×1
+- Instances · ×1
+- Integrated Private Wireless on AWS · ×1
+- Java · ×1
+- JavaScript · ×1
+- JetBrains · ×1
+- Kiro · ×1
+- Kiro AI coding with spec-driven development · ×1
+- Kotlin · ×1
+- M7g instances · ×1
+- Management and Governance on AWS · ×1
+- Microsoft Teams · ×1
+- Network Load Balancer · ×1
+- OpsWorks Stacks · ×1
+- OpsWorks for Chef Automate · ×1
+- OpsWorks for Puppet Enterprise · ×1
+- Oracle Database@AWS · ×1
+- PHP · ×1
+- Porting Assistant for .NET · ×1
+- PowerShell · ×1
+- PyTorch · ×1
+- Python · ×1
+- R7g Instances · ×1
+- Red Hat OpenShift Service on AWS · ×1
+- Research and Engineering Studio on AWS · ×1
+- Reserved Instances · ×1
+- Ruby · ×1
+- Rust · ×1
+- SAP ABAP · ×1
+- SDK for Rust · ×1
+- SDK for SAP ABAP · ×1
+- SDK for Swift · ×1
+- SDKs and Tools Reference Guide · ×1
+- Savings Plans · ×1
+- Savings Plans Save on compute usage with flexible pricing · ×1
+- Security Documentation · ×1
+- Security Documentation Security documentation by category · ×1
+- Serverless · ×1
+- Service Quotas · ×1
+- Service Quotas reference · ×1
+- Set up your AWS environment · ×1
+- Site-to-Site VPN · ×1
+- Slack · ×1
+- Spot Instances · ×1
+- Swift · ×1
+- Tag Editor · ×1
+- Tagging AWS Resources · ×1
+- TensorFlow · ×1
+- Toolkit for .NET Refactoring · ×1
+- Toolkit for Visual Studio · ×1
+- TorchServe · ×1
+- Transitioning off Amazon Lookout for Metrics · ×1
+- Trn1 Instances · ×1
+- User Notifications API · ×1
+- VMware Cloud on AWS · ×1
+- View a markdown version of this page · ×1
+- View all SDKs & toolkits · ×1
+- Visual Studio · ×1
+- Visual Studio Code · ×1
+- Well-Architected optimization · ×1
+- build ML models · ×1
+- containers · ×1
+- data labeling · ×1
+- deploy ML models · ×1
+- microservices · ×1
+- no additional charge · ×1
+- publish it to the AWS Serverless Application Repository · ×1
+- sample templates · ×1
+- train and tune ML models · ×1
+
+## browser-extension · Name a browser extension
+- AllPeers · ×1
+- Automatik Text Reader · ×1
+- ChatZilla · ×1
+- CoScripter · ×1
+- Firefox Environment Backup Extension · ×1
+- Firesheep · ×1
+- FlashGot · ×1
+- Google Browser Sync · ×1
+- LibX · ×1
+- Lucifox · ×1
+- Morning Coffee · ×1
+- Operator · ×1
+- Petname · ×1
+- ScrapBook · ×1
+- Stop Tony Meow · ×1
+- UProxy · ×1
+- Ubiquity · ×1
+- Yahoo Axis · ×1
+
+## c-stdlib-function · Name a C standard library function
+- <float.h> · ×1
+- <inttypes.h> · ×1
+- <math.h> · ×1
+- <stdlib.h> · ×1
+- Algorithms · ×1
+- Arguments and return values · ×1
+- Basic operations · ×1
+- Bit manipulation · ×1
+- C++ documentation · ×1
+- C++ documentation for Common mathematical functions · ×1
+- C++ documentation for std Symbol Index · ×1
+- C11 standard · ×1
+- C17 standard · ×1
+- C23 standard · ×1
+- C89/C90 standard · ×1
+- C99 standard · ×1
+- Checked integer arithmetic · ×1
+- Classification · ×1
+- Classification and comparison · ×1
+- Common mathematical functions · ×1
+- Compiler support · ×1
+- Complex number arithmetic · ×1
+- Concurrency support · ×1
+- Date and time utilities · ×1
+- Decimal re-encoding functions · ×1
+- Defined in header <float.h> · ×1
+- Defined in header <inttypes.h> · ×1
+- Defined in header <math.h> · ×1
+- Defined in header <stdlib.h> · ×1
+- Dynamic memory management · ×1
+- Error and gamma functions · ×1
+- Error handling · ×1
+- Exponential functions · ×1
+- FILE · ×1
+- FLT_RADIX · ×1
+- FLT_SNAN DBL_SNAN LDBL_SNAN · ×1
+- FP_FAST_FADD FP_FAST_FADDL FP_FAST_DADDL FP_FAST_D M ADDD N · ×1
+- FP_FAST_FDIV FP_FAST_FDIVL FP_FAST_DDIVL FP_FAST_D M DIVD N · ×1
+- FP_FAST_FFMA FP_FAST_FFMAL FP_FAST_DFMAL FP_FAST_D M FMAD N · ×1
+- FP_FAST_FMAF FP_FAST_FMA · ×1
+- FP_FAST_FMAF FP_FAST_FMA FP_FAST_FMAL · ×1
+- FP_FAST_FMAL FP_FAST_FMAD N · ×1
+- FP_FAST_FMUL FP_FAST_FMULL FP_FAST_DMULL FP_FAST_D M MULD N · ×1
+- FP_FAST_FSUB FP_FAST_FSUBL FP_FAST_DSUBL FP_FAST_D M SUBD N · ×1
+- FP_ILOGB0 FP_ILOGBNAN · ×1
+- FP_LLOGB0 FP_LLOGBNAN · ×1
+- FP_NORMAL FP_SUBNORMAL FP_ZERO FP_INFINITE FP_NAN · ×1
+- Fast operation indicators · ×1
+- Floating-point environment · ×1
+- Floating-point manipulation · ×1
+- Floating-point manipulation functions · ×1
+- Function names with · ×1
+- Functions · ×1
+- Generic · ×1
+- HUGE_VAL HUGE_VALF HUGE_VALL HUGE_VALD N · ×1
+- HUGE_VALF HUGE_VAL HUGE_VALL · ×1
+- Headers · ×1
+- Hyperbolic functions · ×1
+- INFINITY · ×1
+- INFINITY DEC_INFINITY · ×1
+- Input/output support · ×1
+- Language · ×1
+- Localization support · ×1
+- MATH_ERRNO MATH_ERRNOEXCEPT · ×1
+- Macro constants · ×1
+- Macro symbols · ×1
+- Macros · ×1
+- Maximum/minimum operations · ×1
+- NAN DEC_NAN · ×1
+- Narrowing operations · ×1
+- Nearest integer floating-point · ×1
+- Nearest integer floating-point operations · ×1
+- Numerics · ×1
+- Power functions · ×1
+- Program utilities · ×1
+- Pseudo-random number generation · ×1
+- Quantum and quantum exponent · ×1
+- Special floating-point values · ×1
+- Strings library · ×1
+- Symbol index · ×1
+- Technical Specifications · ×1
+- Total order and payload functions · ×1
+- Trigonometric and hyperbolic functions · ×1
+- Trigonometric functions · ×1
+- Type support · ×1
+- Type-generic math · ×1
+- Types · ×1
+- Variadic function support · ×1
+- _Decimal32_t _Decimal64_t · ×1
+- abort_handler_s · ×1
+- abs labs llabs · ×1
+- abs labs llabs imaxabs · ×1
+- acos acosf acosl · ×1
+- acosh acoshf acoshl · ×1
+- acoshl · ×1
+- asctime_s · ×1
+- asin asinf asinl · ×1
+- asinh asinhf asinhl · ×1
+- asinhl · ×1
+- asinl · ×1
+- atan atanf atanl · ×1
+- atan2 atan2f atan2l · ×1
+- atan2pi · ×1
+- atanh atanhf atanhl · ×1
+- atanhl · ×1
+- atanl · ×1
+- atomic_ type · ×1
+- atomic_bool · ×1
+- atomic_char · ×1
+- atomic_char16_t · ×1
+- atomic_char32_t · ×1
+- atomic_compare_exchange_strong · ×1
+- atomic_compare_exchange_strong_explicit · ×1
+- atomic_compare_exchange_weak · ×1
+- atomic_compare_exchange_weak_explicit · ×1
+- atomic_exchange · ×1
+- atomic_exchange_explicit · ×1
+- atomic_fetch_add · ×1
+- atomic_fetch_add_explicit · ×1
+- atomic_fetch_and · ×1
+- atomic_fetch_and_explicit · ×1
+- atomic_fetch_or · ×1
+- atomic_fetch_or_explicit · ×1
+- atomic_fetch_sub · ×1
+- atomic_fetch_sub_explicit · ×1
+- atomic_fetch_xor · ×1
+- atomic_fetch_xor_explicit · ×1
+- atomic_flag · ×1
+- atomic_flag_clear · ×1
+- atomic_flag_clear_explicit · ×1
+- atomic_flag_test_and_set · ×1
+- atomic_flag_test_and_set_explicit · ×1
+- atomic_init · ×1
+- atomic_int · ×1
+- atomic_int_fast16_t · ×1
+- atomic_int_fast32_t · ×1
+- atomic_int_fast64_t · ×1
+- atomic_int_fast8_t · ×1
+- atomic_int_least16_t · ×1
+- atomic_int_least32_t · ×1
+- atomic_int_least64_t · ×1
+- atomic_int_least8_t · ×1
+- atomic_intmax_t · ×1
+- atomic_intptr_t · ×1
+- atomic_is_lock_free · ×1
+- atomic_llong · ×1
+- atomic_load_explicit · ×1
+- atomic_long · ×1
+- atomic_ptrdiff_t · ×1
+- atomic_schar · ×1
+- atomic_short · ×1
+- atomic_signal_fence · ×1
+- atomic_size_t · ×1
+- atomic_store · ×1
+- atomic_store_explicit · ×1
+- atomic_thread_fence · ×1
+- atomic_uchar · ×1
+- atomic_uint · ×1
+- atomic_uint_fast16_t · ×1
+- atomic_uint_fast32_t · ×1
+- atomic_uint_fast64_t · ×1
+- atomic_uint_fast8_t · ×1
+- atomic_uint_least16_t · ×1
+- atomic_uint_least32_t · ×1
+- atomic_uint_least64_t · ×1
+- atomic_uint_least8_t · ×1
+- atomic_uintmax_t · ×1
+- atomic_uintptr_t · ×1
+- atomic_ullong · ×1
+- atomic_ulong · ×1
+- atomic_ushort · ×1
+- atomic_wchar_t · ×1
+- atomics · ×1
+- bsearch_s · ×1
+- btowc · ×1
+- c16rtomb · ×1
+- c32rtomb · ×1
+- cabs · ×1
+- cabsf · ×1
+- cabsl · ×1
+- cacos · ×1
+- cacosf · ×1
+- cacosh · ×1
+- cacoshf · ×1
+- cacoshl · ×1
+- cacosl · ×1
+- carg · ×1
+- cargf · ×1
+- cargl · ×1
+- casin · ×1
+- casinf · ×1
+- casinh · ×1
+- casinhf · ×1
+- casinhl · ×1
+- casinl · ×1
+- catan · ×1
+- catanf · ×1
+- catanh · ×1
+- catanhf · ×1
+- catanhl · ×1
+- catanl · ×1
+- cbrt cbrtf cbrtl · ×1
+- cbrtl · ×1
+- ccos · ×1
+- ccosf · ×1
+- ccosh · ×1
+- ccoshf · ×1
+- ccoshl · ×1
+- ccosl · ×1
+- ceil ceilf ceill · ×1
+- cexp · ×1
+- cexpf · ×1
+- cexpl · ×1
+- char16_t · ×1
+- char32_t · ×1
+- cimag · ×1
+- cimagf · ×1
+- cimagl · ×1
+- clock_t · ×1
+- clog · ×1
+- clogf · ×1
+- clogl · ×1
+- cnd_t · ×1
+- compound · ×1
+- conj · ×1
+- conjf · ×1
+- conjl · ×1
+- constraint_handler_t · ×1
+- copysign copysignf copysignl · ×1
+- cos cosf cosl · ×1
+- cosh coshf coshl · ×1
+- coshl · ×1
+- cosl · ×1
+- cpow · ×1
+- cpowf · ×1
+- cpowl · ×1
+- cproj · ×1
+- cprojf · ×1
+- cprojl · ×1
+- creal · ×1
+- crealf · ×1
+- creall · ×1
+- csin · ×1
+- csinf · ×1
+- csinh · ×1
+- csinhf · ×1
+- csinhl · ×1
+- csinl · ×1
+- csqrtf · ×1
+- csqrtl · ×1
+- ctan · ×1
+- ctanf · ×1
+- ctanh · ×1
+- ctanhf · ×1
+- ctanhl · ×1
+- ctanl · ×1
+- ctime_s · ×1
+- decodebind N · ×1
+- decodedecd N · ×1
+- div ldiv lldiv · ×1
+- div ldiv lldiv imaxdiv · ×1
+- div_t · ×1
+- div_t ldiv_t lldiv_t imaxdiv_t · ×1
+- double_t · ×1
+- encodebind N · ×1
+- encodedecd N · ×1
+- erf erff erfl · ×1
+- erfc · ×1
+- erfc erfcf erfcl · ×1
+- erfcf · ×1
+- erfcl · ×1
+- erfl · ×1
+- errno_t · ×1
+- exp expf expl · ×1
+- exp2 exp2f exp2l · ×1
+- exp2l · ×1
+- expl · ×1
+- expm1 expm1f expm1l · ×1
+- expm1l · ×1
+- fabs fabsf fabsl · ×1
+- fdim fdimf fdiml · ×1
+- feclearexcept · ×1
+- fegetenv · ×1
+- fegetexceptflag · ×1
+- fegetround · ×1
+- feholdexcept · ×1
+- fenv_t · ×1
+- feraiseexcept · ×1
+- fesetenv · ×1
+- fesetexceptflag · ×1
+- fesetround · ×1
+- fetestexcept · ×1
+- feupdateenv · ×1
+- fexcept_t · ×1
+- fgetws · ×1
+- float_t · ×1
+- float_t double_t · ×1
+- floor floorf floorl · ×1
+- fma fmaf fmal · ×1
+- fmal · ×1
+- fmax fmaxf fmaxl · ×1
+- fmaximum fmaximumf fmaximuml · ×1
+- fmaximum_mag fmaximum_magf fmaximum_magl · ×1
+- fmaximum_mag_num fmaximum_mag_numf fmaximum_mag_numl · ×1
+- fmaximum_num fmaximum_numf fmaximum_numl · ×1
+- fmin fminf fminl · ×1
+- fminimum fminimumf fminimuml · ×1
+- fminimum_mag fminimum_magf fminimum_magl · ×1
+- fminimum_mag_num fminimum_mag_numf fminimum_mag_numl · ×1
+- fminimum_num fminimum_numf fminimum_numl · ×1
+- fmod fmodf fmodl · ×1
+- fopen_s · ×1
+- fpclassify · ×1
+- fpos_t · ×1
+- fprintf_s · ×1
+- fputwc · ×1
+- fputws · ×1
+- freopen_s · ×1
+- frexp frexpf frexpl · ×1
+- fromfp fromfpx ufromfp ufromfpx · ×1
+- fscanf_s · ×1
+- fwide · ×1
+- fwprintf · ×1
+- fwprintf_s · ×1
+- fwscanf · ×1
+- fwscanf_s · ×1
+- getenv_s · ×1
+- gets_s · ×1
+- getwc · ×1
+- getwchar · ×1
+- gmtime_r · ×1
+- gmtime_s · ×1
+- hypot hypotf hypotl · ×1
+- hypotl · ×1
+- ignore_handler_s · ×1
+- ilogb ilogbf ilogbl · ×1
+- ilogb llogb · ×1
+- imaxabs · ×1
+- imaxdiv · ×1
+- imaxdiv_t · ×1
+- int width _t · ×1
+- int16_t · ×1
+- int32_t · ×1
+- int64_t · ×1
+- int8_t · ×1
+- int_fast16_t · ×1
+- int_fast32_t · ×1
+- int_fast64_t · ×1
+- int_fast8_t · ×1
+- int_least16_t · ×1
+- int_least32_t · ×1
+- int_least64_t · ×1
+- int_least8_t · ×1
+- intmax_t · ×1
+- intptr_t · ×1
+- iseqsig · ×1
+- isfinite · ×1
+- isgreater · ×1
+- isgreaterequal · ×1
+- isinf · ×1
+- isless · ×1
+- islessequal · ×1
+- islessgreater · ×1
+- isnormal · ×1
+- issubnormal · ×1
+- isunordered · ×1
+- iswalnum · ×1
+- iswalpha · ×1
+- iswblank · ×1
+- iswcntrl · ×1
+- iswctype · ×1
+- iswdigit · ×1
+- iswgraph · ×1
+- iswlower · ×1
+- iswprint · ×1
+- iswpunct · ×1
+- iswspace · ×1
+- iswupper · ×1
+- iswxdigit · ×1
+- iszero · ×1
+- jmp_buf · ×1
+- lconv · ×1
+- ldexp ldexpf ldexpl · ×1
+- ldiv_t · ×1
+- lgamma lgammaf lgammal · ×1
+- lgammal · ×1
+- lldiv_t · ×1
+- llquantexpd N · ×1
+- localeconv · ×1
+- localtime_r · ×1
+- localtime_s · ×1
+- log logf logl · ×1
+- log10 log10f log10l · ×1
+- log10l · ×1
+- log1p log1pf log1pl · ×1
+- log1p logp1 · ×1
+- log1pl · ×1
+- log2 log2f log2l · ×1
+- log2l · ×1
+- logb logbf logbl · ×1
+- logl · ×1
+- math_errhandling · ×1
+- math_errhandling MATH_ERRNO MATH_ERREXCEPT · ×1
+- max_align_t · ×1
+- mbrlen · ×1
+- mbrtoc16 · ×1
+- mbrtoc32 · ×1
+- mbrtowc · ×1
+- mbsinit · ×1
+- mbsrtowcs · ×1
+- mbsrtowcs_s · ×1
+- mbstate_t · ×1
+- mbstowcs_s · ×1
+- memcpy_s · ×1
+- memmove_s · ×1
+- memory_order · ×1
+- memory_order_acq_rel · ×1
+- memory_order_acquire · ×1
+- memory_order_consume · ×1
+- memory_order_relaxed · ×1
+- memory_order_release · ×1
+- memory_order_seq_cst · ×1
+- memset_s · ×1
+- modf modff modfl · ×1
+- mtx_plain · ×1
+- mtx_recursive · ×1
+- mtx_t · ×1
+- mtx_timed · ×1
+- nan nanf nanl · ×1
+- nan nanf nanl nand N · ×1
+- nearbyint nearbyintf nearbyintl · ×1
+- nextafter nexttoward · ×1
+- nextup nextdown · ×1
+- nextup nextupf nextupl nextdown nextdownf nextdownl · ×1
+- once_flag · ×1
+- pow powf powl · ×1
+- powl · ×1
+- pown · ×1
+- powr · ×1
+- printf_s · ×1
+- ptrdiff_t · ×1
+- putwc · ×1
+- putwchar · ×1
+- qsort_s · ×1
+- quantized N · ×1
+- quantumd N · ×1
+- raise · ×1
+- remainder remainderf remainderl · ×1
+- remquo remquof remquol · ×1
+- rint lrint llrint · ×1
+- rint rintf rintl lrint lrintf lrintl llrint llrintf llrintl · ×1
+- rootn · ×1
+- round lround llround · ×1
+- rsize_t · ×1
+- samequantumd N · ×1
+- scalbn scalbln · ×1
+- scalbn scalbnf scalbnl scalbln scalblnf scalblnl · ×1
+- scanf_s · ×1
+- set_constraint_handler_s · ×1
+- setlocale · ×1
+- sig_atomic_t · ×1
+- signbit · ×1
+- sin sinf sinl · ×1
+- sinh sinhf sinhl · ×1
+- sinhl · ×1
+- sinl · ×1
+- size_t · ×1
+- snprintf_s · ×1
+- snwprintf_s · ×1
+- sprintf_s · ×1
+- sqrt sqrtf sqrtl · ×1
+- sscanf_s · ×1
+- strcat_s · ×1
+- strcpy_s · ×1
+- strdup · ×1
+- strerror_s · ×1
+- strerrorlen_s · ×1
+- strncat_s · ×1
+- strncpy_s · ×1
+- strtoimax · ×1
+- strtok_s · ×1
+- strtoumax · ×1
+- swprintf · ×1
+- swprintf_s · ×1
+- swscanf · ×1
+- swscanf_s · ×1
+- tan tanf tanl · ×1
+- tanh tanhf tanhl · ×1
+- tanhl · ×1
+- tanl · ×1
+- tgamma tgammaf tgammal · ×1
+- tgammal · ×1
+- thrd_busy · ×1
+- thrd_error · ×1
+- thrd_nomem · ×1
+- thrd_start_t · ×1
+- thrd_success · ×1
+- thrd_t · ×1
+- thrd_timedout · ×1
+- time_t · ×1
+- timespec · ×1
+- timespec_getres · ×1
+- tm · ×1
+- tmpfile_s · ×1
+- tmpnam_s · ×1
+- towctrans · ×1
+- towlower · ×1
+- trunc truncf truncl · ×1
+- tss_dtor_t · ×1
+- tss_t · ×1
+- uint width _t · ×1
+- uint16_t · ×1
+- uint32_t · ×1
+- uint64_t · ×1
+- uint8_t · ×1
+- uint_fast16_t · ×1
+- uint_fast32_t · ×1
+- uint_fast64_t · ×1
+- uint_fast8_t · ×1
+- uint_least16_t · ×1
+- uint_least32_t · ×1
+- uint_least64_t · ×1
+- uint_least8_t · ×1
+- uintmax_t · ×1
+- uintptr_t · ×1
+- ungetwc · ×1
+- vfprintf_s · ×1
+- vfscanf_s · ×1
+- vfwprintf · ×1
+- vfwprintf_s · ×1
+- vfwscanf · ×1
+- vfwscanf_s · ×1
+- vprintf_s · ×1
+- vscanf_s · ×1
+- vsnprintf_s · ×1
+- vsnwprintf_s · ×1
+- vsprintf_s · ×1
+- vsscanf_s · ×1
+- vswprintf · ×1
+- vswprintf_s · ×1
+- vswscanf · ×1
+- vswscanf_s · ×1
+- vwprintf · ×1
+- vwprintf_s · ×1
+- vwscanf · ×1
+- vwscanf_s · ×1
+- wchar_t · ×1
+- wcrtomb · ×1
+- wcrtomb_s · ×1
+- wcscat · ×1
+- wcscat_s · ×1
+- wcschr · ×1
+- wcscmp · ×1
+- wcscoll · ×1
+- wcscpy_s · ×1
+- wcscspn · ×1
+- wcsftime · ×1
+- wcsncat · ×1
+- wcsncat_s · ×1
+- wcsncmp · ×1
+- wcsncpy · ×1
+- wcsncpy_s · ×1
+- wcsnlen_s · ×1
+- wcspbrk · ×1
+- wcsrchr · ×1
+- wcsrtombs · ×1
+- wcsrtombs_s · ×1
+- wcsspn · ×1
+- wcsstr · ×1
+- wcstod · ×1
+- wcstof · ×1
+- wcstoimax · ×1
+- wcstok · ×1
+- wcstok_s · ×1
+- wcstol · ×1
+- wcstold · ×1
+- wcstoll · ×1
+- wcstombs_s · ×1
+- wcstoul · ×1
+- wcstoull · ×1
+- wcstoumax · ×1
+- wcsxfrm · ×1
+- wctob · ×1
+- wctomb_s · ×1
+- wctrans · ×1
+- wctrans_t · ×1
+- wctype · ×1
+- wctype_t · ×1
+- wint_t · ×1
+- wmemchr · ×1
+- wmemcmp · ×1
+- wmemcpy · ×1
+- wmemcpy_s · ×1
+- wmemmove · ×1
+- wmemmove_s · ×1
+- wmemset · ×1
+- wprintf · ×1
+- wprintf_s · ×1
+- wscanf · ×1
+- wscanf_s · ×1
+
+## calculator · Name a calculator
+- Dataman · ×1
+- Little Professor · ×1
+- Solar powered calculator · ×1
+- TI 1030 · ×1
+- TI 1031 · ×1
+- TI 108 · ×1
+- TI 12 Math Explorer · ×1
+- TI 15 Explorer · ×1
+- TI 32 Math Explorer Plus · ×1
+- TI 34 · ×1
+- TI 35 · ×1
+- TI 36 · ×1
+- TI 54 · ×1
+- TI 7 MathMate · ×1
+- TI BASIC · ×1
+- Texas Instruments signing key controversy · ×1
+- ViewScreen · ×1
+
+## cartridge-chip · Name a cartridge enhancement chip or mapper
+- $2FFF · ×1
+- $3FFF · ×1
+- 100-in-1 Contra Function 16 · ×1
+- Action 52 · ×1
+- Address and data masking · ×1
+- After Burner · ×1
+- Ayu · ×1
+- Bandai EPROM · ×1
+- CNROM with protection diodes · ×1
+- Camerica/Codemasters · ×1
+- Camerica/Codemasters Quattro · ×1
+- Cartridge board · ×1
+- Coal · ×1
+- Color Dreams · ×1
+- Crazy Climber · ×1
+- DxROM · ×1
+- Echo RAM · ×1
+- ExROM · ×1
+- FxROM · ×1
+- HES NTD-8 · ×1
+- How mappers work · ×1
+- INES Mapper 207 · ×1
+- JALECO-JF-13 · ×1
+- Jaleco SS8806 · ×1
+- Light · ×1
+- M161 · ×1
+- MBC Timing Issues · ×1
+- MBC Unmapped RAM Bank Access · ×1
+- MBC2’s quirks · ×1
+- MBC3’s ROM bank switch · ×1
+- MBCs · ×1
+- MxROM · ×1
+- NES 2.0 Mapper 552 · ×1
+- NES-EVENT · ×1
+- NINA-001 · ×1
+- NINA-03/NINA-06 · ×1
+- Namco 109 variant · ×1
+- Namco 118 / MIMIC-1 · ×1
+- Namco 175 and 340 · ×1
+- Navy · ×1
+- No MBC · ×1
+- Other MBCs · ×1
+- Pin name · ×1
+- Pirate MMC3 derivative · ×1
+- PxROM · ×1
+- RAMBO-1 · ×1
+- Rust · ×1
+- SUBOR · ×1
+- Senjou no Ookami · ×1
+- Sunsoft 5A · ×1
+- TQROM · ×1
+- Taito X1-017 · ×1
+- VRC2a · ×1
+- VRC2b · ×1
+- VRC4a · ×1
+- VRC4b · ×1
+- VRC4c · ×1
+- VRC4d · ×1
+- VRC4e · ×1
+- VRC6a · ×1
+- VRC6b · ×1
+- Wisdom Tree · ×1
+- a whole-ass processor · ×1
+- by writes to the MBC5 · ×1
+- iNES Mapper · ×1
+- in the cartridge header · ×1
+- the Game Boy’s own · ×1
+- the VIN pin · ×1
+
+## certificate-authority · Name a certificate authority
+- Agence Nationale de Certification Electronique · ×1
+- Asseco Data Systems S.A · ×1
+- Atos · ×1
+- Autoridad de Certificacion Firmaprofesional · ×1
+- Autoridad de Certificación · ×1
+- BEIJING CERTIFICATE AUTHORITY Co · ×1
+- Certainly LLC · ×1
+- China Financial Certification Authority · ×1
+- Cybertrust Japan / JCSI · ×1
+- Deutsche Telekom Security GmbH · ×1
+- Disig · ×1
+- Government of Hong Kong · ×1
+- Government of Turkey · ×1
+- IdenTrust Services · ×1
+- Izenpe S.A · ×1
+- Krajowa Izba Rozliczeniowa S.A · ×1
+- Microsec Ltd · ×1
+- Microsoft Corporation · ×1
+- NAVER Cloud Trust Services · ×1
+- No records to display · ×1
+- OISTE · ×1
+- Owner · ×1
+- SECOM Trust Systems Co · ×1
+- Shanghai Electronic Certification Authority Co · ×1
+- SwissSign AG · ×1
+- Taiwan-CA Inc · ×1
+- Telia Company · ×1
+- TrustAsia Technologies · ×1
+- certSIGN · ×1
+- eMudhra Technologies Limited · ×1
+- https://acme.trust.telia.com/directory · ×1
+- https://repository.secomtrust.net/SC-ECC-Root1/ · ×1
+- https://repository.secomtrust.net/SC-Root2/index.html · ×1
+- iTrusChina Co · ×1
+
+## cpp-stdlib-name · Name a C++ standard library component
+- algorithm · ×1
+- bit · ×1
+- charconv · ×1
+- chrono · ×1
+- concepts · ×1
+- contracts · ×1
+- coroutine · ×1
+- debugging · ×1
+- execution · ×1
+- filesystem · ×1
+- functional · ×1
+- generator · ×1
+- iomanip · ×1
+- iosfwd · ×1
+- limits · ×1
+- memory · ×1
+- memory_resource · ×1
+- meta · ×1
+- numbers · ×1
+- numeric · ×1
+- random · ×1
+- ranges · ×1
+- scoped_allocator · ×1
+- semaphore · ×1
+- simd · ×1
+- spanstream · ×1
+- sstream · ×1
+- stacktrace · ×1
+- stdexcept · ×1
+- stdfloat · ×1
+- syncstream · ×1
+- system_error · ×1
+- type_traits · ×1
+- utility · ×1
+- version · ×1
+
+## dating-app · Name a dating app or site
+- 10.1191/0309132503ph437oa · ×1
+- AnastasiaDate · ×1
+- Are We Dating The Same Guy? · ×1
+- Arranged Marriages · ×1
+- Arranged marriage · ×1
+- Bangladesh · ×1
+- Be2 · ×1
+- BeautifulPeople · ×1
+- Behaviours · ×1
+- BharatMatrimony · ×1
+- Breadcrumbing · ×1
+- Bumble Inc · ×1
+- Burned Haystack Dating Method · ×1
+- Category · ×1
+- Catfishing · ×1
+- Chatfishing · ×1
+- Christian Connection · ×1
+- Companies · ×1
+- Cupid · ×1
+- Dating agency · ×1
+- Defunct · ×1
+- Ditto · ×1
+- DontDateHimGirl.com · ×1
+- Eastern Europe · ×1
+- Flirtomatic · ×1
+- Ghosting · ×1
+- Gleeden · ×1
+- Grindr Unwrapped · ×1
+- Huggle · ×1
+- India · ×1
+- JOYclub · ×1
+- Jeevansathi.com · ×1
+- Jigsaw · ×1
+- LGBTQ-focused · ×1
+- Lovestruck.com · ×1
+- Lulu · ×1
+- Lumen · ×1
+- ManCrunch · ×1
+- Match Group · ×1
+- Matchmaking · ×1
+- Matrimony · ×1
+- Matrimony.com · ×1
+- Mouse Mingle · ×1
+- MySingleFriend · ×1
+- Online dating · ×1
+- Online dating service · ×1
+- Pakistan · ×1
+- Pig butchering · ×1
+- PositiveSingles · ×1
+- Romance scam · ×1
+- Romance scam Pig butchering · ×1
+- Russia · ×1
+- S2CID · ×1
+- Services · ×1
+- Sexting · ×1
+- Shaadi · ×1
+- Shehnai please · ×1
+- South Asia · ×1
+- South Asians settled overseas · ×1
+- Spark · ×1
+- Spark Networks · ×1
+- Spoonr · ×1
+- Surveillance DontDateHimGirl.com · ×1
+- Tea · ×1
+- TeaOnHer · ×1
+- The New York Times · ×1
+- The Tribune · ×1
+- The mating Game · ×1
+- Ukraine · ×1
+- Unwrapped · ×1
+- VIDA Select · ×1
+- dating websites · ×1
+- dead link · ×1
+- doi · ×1
+- marriage · ×1
+- marriage tourism · ×1
+- religion · ×1
+
+## dos-game · Name an MS-DOS game
+- 1830: Railroads & Robber Barons · ×1
+- 1869 · ×1
+- 1942: The Pacific Air War · ×1
+- 221B Baker Street · ×1
+- 2400 A.D. · ×1
+- 3 Skulls of the Toltecs · ×1
+- 3 in 1 College & Pro Football · ×1
+- 3D Construction Kit II · ×1
+- 3D Lemmings · ×1
+- 4 Soccer Simulators · ×1
+- 4D Sports Boxing · ×1
+- 4D Sports Tennis · ×1
+- 4th & Inches · ×1
+- 50 Mission Crush · ×1
+- 500 cc Grand Prix · ×1
+- 5th Fleet · ×1
+- 688 Attack Sub · ×1
+- 7 Colors · ×1
+- 7 dní a 7 nocí · ×1
+- A 10 Tank Killer · ×1
+- A Jax · ×1
+- A Line in the Sand · ×1
+- A Question of Sport · ×1
+- A Train III · ×1
+- A View to a Kill · ×1
+- A320 Airbus · ×1
+- ABC Monday Night Football · ×1
+- ABC Wide World of Sports Boxing · ×1
+- ACE · ×1
+- ACE 2 · ×1
+- AD&D Masterpiece Collection · ×1
+- AEGIS: Guardian of the Fleet · ×1
+- ALF: The First Adventure · ×1
+- APB · ×1
+- APBA Major League Players Baseball · ×1
+- AV 8B Harrier Assault · ×1
+- Aaargh! · ×1
+- Abenteuer Europa · ×1
+- Abrams Battle Tank · ×1
+- Absolute Pinball · ×1
+- Absolute Zero · ×1
+- Academy · ×1
+- Ace of Aces · ×1
+- Achtung, die Kurve! · ×1
+- Action Fighter · ×1
+- Action Soccer · ×1
+- Action Stations! · ×1
+- Action in the North Atlantic · ×1
+- Actua Soccer · ×1
+- Advanced Destroyer Simulator · ×1
+- Advantage Tennis · ×1
+- Adventure Construction Set · ×1
+- After the War · ×1
+- Air Bucks · ×1
+- Air Power · ×1
+- Air Traffic Controller · ×1
+- Air Warrior · ×1
+- Airlines · ×1
+- Alcatraz · ×1
+- Aldo's Adventure · ×1
+- Alex Higgins' World Snooker · ×1
+- Ali Baba and the Forty Thieves of Bagdad · ×1
+- Alien Breed: Tower Assault · ×1
+- Alien Incident · ×1
+- Alien Legacy · ×1
+- Alien Logic: A Skyrealms of Jorune Adventure · ×1
+- Alien Odyssey · ×1
+- Alien Olympics · ×1
+- Alien Syndrome · ×1
+- Alien Virus · ×1
+- All New World of Lemmings · ×1
+- Altered Destiny · ×1
+- Alternate Reality · ×1
+- Alternate Reality: The City · ×1
+- Amarillo Slim Dealer's Choice · ×1
+- Amazing Learning Games with Rayman · ×1
+- Amazon · ×1
+- Amazon: Guardians of Eden · ×1
+- Amberstar · ×1
+- Ambush at Sorinor · ×1
+- American Challenge: A Sailing Simulation · ×1
+- American Dream: The Business Management Simulation · ×1
+- American Gladiators · ×1
+- Amulets & Armor · ×1
+- Anacreon: Reconstruction 4021 · ×1
+- Anatema: Legenda o prekliati · ×1
+- Ancient Domains of Mystery · ×1
+- Ancients 1: Death Watch · ×1
+- Andromeda Conquest · ×1
+- Angel Devoid: Face of the Enemy · ×1
+- Annals of Rome · ×1
+- Anvil of Dawn · ×1
+- Apache Strike · ×1
+- Apollo 18: Mission to the Moon · ×1
+- AquaNox · ×1
+- Arac · ×1
+- Arachnophobia · ×1
+- Arcade Pool · ×1
+- Arcade Volleyball · ×1
+- Archer Maclean's Pool · ×1
+- Archimedean Dynasty · ×1
+- Archipelagos · ×1
+- Archon Ultra · ×1
+- Arctic Moves · ×1
+- Arcticfox · ×1
+- Are We There Yet? · ×1
+- Are You Afraid of the Dark? The Tale of Orpheo's Curse · ×1
+- Ark of Time · ×1
+- Armada 2525 · ×1
+- Armor Alley · ×1
+- Armored Fist · ×1
+- Armored Fist 2 · ×1
+- Armored Moon: The Next Eden · ×1
+- Armour Geddon · ×1
+- Army Moves · ×1
+- Arnhem · ×1
+- Arnie 2 · ×1
+- Arya Vaiv · ×1
+- Ascendancy · ×1
+- Ashes of Empire · ×1
+- Asmodeus: Tajemný kraj Ruthaniolu · ×1
+- Assault Rigs · ×1
+- Asterix & Obelix · ×1
+- Asterix and the Magic Carpet · ×1
+- Astonishia Story · ×1
+- AstroFire · ×1
+- At the Carnival · ×1
+- Atlantis: The Lost Tales · ×1
+- Atomino · ×1
+- Atomix · ×1
+- Attack of the Mutant Penguins · ×1
+- Austerlitz · ×1
+- Avalon Hill's Advanced Civilization · ×1
+- Azrael's Tear · ×1
+- B 1 Nuclear Bomber · ×1
+- B 17 Flying Fortress · ×1
+- B.A.T. II – The Koshan Conspiracy · ×1
+- BC Racers · ×1
+- BSS Jane Seymour · ×1
+- Baal · ×1
+- Back to Baghdad · ×1
+- Back to the Future Part II · ×1
+- Back to the Future Part III · ×1
+- Bad Blood · ×1
+- Bad Street Brawler · ×1
+- Balance of the Planet · ×1
+- Baldies · ×1
+- Ballistix · ×1
+- Bandit Kings of Ancient China · ×1
+- Barbie · ×1
+- Barbie: Super Model · ×1
+- Bargon Attack · ×1
+- Barney Bear · ×1
+- Baron: The Real Estate Simulation · ×1
+- Baseball Fanatic · ×1
+- Batman Forever · ×1
+- Batman Forever: The Arcade Game · ×1
+- Battle Arena Toshinden · ×1
+- Battle Beast · ×1
+- Battle Bugs · ×1
+- Battle Chess II: Chinese Chess · ×1
+- Battle Command · ×1
+- Battle Isle 2200 · ×1
+- Battle Master · ×1
+- Battle for Normandy · ×1
+- Battle of Antietam · ×1
+- Battlecruiser 3000AD · ×1
+- Battlehawks 1942 · ×1
+- Battles of Destiny · ×1
+- Battles of Napoleon · ×1
+- Battleship Bismarck: Operation Rhine   May 1941 · ×1
+- Battletoads · ×1
+- Beast · ×1
+- Beat the House · ×1
+- Bedlam · ×1
+- Beethoven: The Ultimate Canine Caper · ×1
+- Begin · ×1
+- Berserker Raids · ×1
+- Beverly Hills Cop · ×1
+- Beyond the Black Hole · ×1
+- Beyond the Tesseract · ×1
+- Bible Builder · ×1
+- Big Bang · ×1
+- Big Red Racing · ×1
+- Bill & Ted's Excellent Adventure · ×1
+- Bill Elliott's NASCAR Challenge · ×1
+- Birds of Prey · ×1
+- Birthright: The Gorgon's Alliance · ×1
+- Black Gold · ×1
+- BlackJack Academy · ×1
+- Blackthorne · ×1
+- Blade Warrior · ×1
+- Blades of Steel · ×1
+- Blitzkrieg at the Ardennes · ×1
+- Blood & Magic · ×1
+- Blood Bowl · ×1
+- Blood Money · ×1
+- Bloodie · ×1
+- Bloodstone: An Epic Dwarven Tale · ×1
+- Blue Angels: Formation Flight Simulation · ×1
+- Blue Force · ×1
+- Blue Ice · ×1
+- Blue Max: Aces of the Great War · ×1
+- Bo Jackson Baseball · ×1
+- Bobby Fischer Teaches Chess · ×1
+- Bodyworks Voyager: Missions in Anatomy · ×1
+- Bolo · ×1
+- Bomberman · ×1
+- Bombuzal · ×1
+- Boovie · ×1
+- Bot Soccer · ×1
+- Brain Dead 13 · ×1
+- Bram Stoker's Dracula · ×1
+- Brandish · ×1
+- Breach · ×1
+- Breach 2 · ×1
+- Breach 3 · ×1
+- BreakThru! · ×1
+- Breakers · ×1
+- Brett Hull Hockey '95 · ×1
+- Brian Clough's Football Fortunes · ×1
+- Brian Lara Cricket · ×1
+- Brix · ×1
+- Bruce Lee · ×1
+- Bruce Lee Lives · ×1
+- Brutal Sports Football · ×1
+- Bubble Dizzy · ×1
+- Bud Tucker in Double Trouble · ×1
+- Bug Adventure · ×1
+- Bumpy · ×1
+- Bureau 13 · ×1
+- Burnout: Championship Drag Racing · ×1
+- Burntime · ×1
+- BushBuck Charms, Viking Ships & Dodo Eggs · ×1
+- Buster Bros. · ×1
+- C Dogs · ×1
+- C.E.O. · ×1
+- Cabal · ×1
+- Cadaver · ×1
+- Cadillacs and Dinosaurs: The Second Cataclysm · ×1
+- Caesar · ×1
+- Caesar II · ×1
+- Call to Arms · ×1
+- Callahan's Crosstime Saloon · ×1
+- Campaign · ×1
+- Campaign II · ×1
+- Campaign Promises · ×1
+- Captain Bible in Dome of Darkness · ×1
+- Captain Dynamo · ×1
+- Car and Driver · ×1
+- Carlos Sainz: World Rally Championship · ×1
+- Carrier Strike · ×1
+- Carriers at War · ×1
+- Carriers at War II · ×1
+- Cartels & Cutthroats · ×1
+- Casino Tournament of Champions · ×1
+- Castle Adventure · ×1
+- Castle of Dr. Brain · ×1
+- Castles II: Siege and Conquest · ×1
+- Castlevania · ×1
+- Caveman Ughlympics · ×1
+- Celtic Tales: Balor of the Evil Eye · ×1
+- Centerfold Squares · ×1
+- Centurion: Defender of Rome · ×1
+- Challenge of the Ancient Empires! · ×1
+- Champion of the Raj · ×1
+- Championship Baseball · ×1
+- Championship Blackjack · ×1
+- Championship Manager · ×1
+- Championship Manager 93/94 · ×1
+- Chaos Control · ×1
+- Chess 7 · ×1
+- Chess Champion 2175 · ×1
+- Chess Player 2150 · ×1
+- Chess Simulator · ×1
+- Chess Wars · ×1
+- Chessmaster 3000 · ×1
+- Chewy: Esc from F5 · ×1
+- Chill Manor · ×1
+- Chronomaster · ×1
+- Chuckie Egg · ×1
+- Circuit's Edge · ×1
+- Cisco Heat · ×1
+- Clash · ×1
+- Clash of Steel · ×1
+- Classic Text Adventure Masterpieces of Infocom · ×1
+- Clive Barker's Nightbreed: The Interactive Movie · ×1
+- Clockwiser · ×1
+- Clonk · ×1
+- Cloud Kingdoms · ×1
+- Clyde's Adventure · ×1
+- Coaster · ×1
+- Cobra Mission: Panic in Cobra City · ×1
+- Codename: ICEMAN · ×1
+- Colony 28 · ×1
+- Color Lines · ×1
+- Colorado · ×1
+- Colossus Chess · ×1
+- Columns · ×1
+- Comanche 3 · ×1
+- Comanche: Maximum Overkill · ×1
+- Combat Air Patrol · ×1
+- Command HQ · ×1
+- Companions of Xanth · ×1
+- Complete Onside Soccer · ×1
+- Computer Baseball · ×1
+- Computer Facts in Five · ×1
+- Computer Stocks & Bonds · ×1
+- Computerized Coloring Books · ×1
+- Conan the Cimmerian · ×1
+- Conflict: Europe · ×1
+- Conflict: Korea – The First Year 1950–51 · ×1
+- Conflict: Middle East · ×1
+- Conflict: Middle East Political Simulator · ×1
+- Conquered Kingdoms · ×1
+- Conqueror · ×1
+- Conqueror A.D. 1086 · ×1
+- Conquest Earth · ×1
+- Conquests of Camelot: The Search for the Grail · ×1
+- Conquests of the Longbow: The Legend of Robin Hood · ×1
+- Constructor · ×1
+- Contra · ×1
+- Contraption Zack · ×1
+- Cool Croc Twins · ×1
+- Cool Spot · ×1
+- Cool World · ×1
+- Cosmic Soldier · ×1
+- Countdown · ×1
+- Countdown to Doom · ×1
+- Counter Action · ×1
+- Cover Girl Strip Poker · ×1
+- Crazy Drake · ×1
+- Crazy Sue · ×1
+- Create with Garfield · ×1
+- Creation · ×1
+- Creature Shock · ×1
+- Creepers · ×1
+- Cribbage King / Gin King · ×1
+- Cricket 97 · ×1
+- Crime Patrol 2: Drug Wars · ×1
+- Crime Wave · ×1
+- Crime and Punishment · ×1
+- Crisis in the Kremlin · ×1
+- Crossbow · ×1
+- Crosscountry · ×1
+- Cruise for a Corpse · ×1
+- Crusade in Europe · ×1
+- Crush, Crumble and Chomp! · ×1
+- Curse of Enchantia · ×1
+- Cyber Empires · ×1
+- CyberJudas · ×1
+- CyberRace · ×1
+- CyberStrike · ×1
+- Cyberball · ×1
+- Cyberbykes: Shadow Racer VR · ×1
+- Cybergenic Ranger: Secret of the Seventh Planet · ×1
+- Cyberwar · ×1
+- Cyclemania · ×1
+- D · ×1
+- D Day: America Invades · ×1
+- D.R.A.G.O.N. Force · ×1
+- D/Generation · ×1
+- DOS/4G · ×1
+- Dalek Attack · ×1
+- Dangerous Dave in the Haunted Mansion · ×1
+- Dangerous Streets · ×1
+- Dark Castle · ×1
+- Dark Legions · ×1
+- Dark Seed · ×1
+- DarkSpyre · ×1
+- Darker · ×1
+- Darklight Conflict · ×1
+- Das Boot · ×1
+- Das Stundenglas · ×1
+- Daughter of Serpents · ×1
+- David Wolf: Secret Agent · ×1
+- Dawn Patrol · ×1
+- Dazzeloids · ×1
+- Death Gate · ×1
+- Deathbringer · ×1
+- Deathtrack · ×1
+- Decisive Battles of the American Civil War, Vol. 2 · ×1
+- Decisive Battles of the American Civil War, Vol. 3 · ×1
+- Deep Space: Operation Copernicus · ×1
+- Defcon 5 · ×1
+- Delta V · ×1
+- Demon Stalkers · ×1
+- Demon's Winter · ×1
+- Derby Stallion · ×1
+- Descent to Undermountain · ×1
+- Desert Strike · ×1
+- Design Your Own Railroad · ×1
+- Designasaurus · ×1
+- Destroyer · ×1
+- Destruction Derby · ×1
+- Detroit · ×1
+- Deus · ×1
+- Deuteros · ×1
+- Die Hard · ×1
+- Die Kathedrale · ×1
+- Dino Dini's Goal · ×1
+- Dino Wars · ×1
+- DinoPark Tycoon · ×1
+- Dinotopia · ×1
+- Disciples of Steel · ×1
+- Discoveries of the Deep · ×1
+- Discovery: In the Steps of Columbus · ×1
+- Discworld · ×1
+- Discworld II: Missing Presumed...!? · ×1
+- Disney's Aladdin · ×1
+- Dive Bomber · ×1
+- Dizzy Down the Rapids · ×1
+- Dizzy: Prince of the Yolkfolk · ×1
+- Dnieper River Line · ×1
+- Dogfight · ×1
+- Dominus · ×1
+- Don't Go Alone · ×1
+- Donald Duck's Playground · ×1
+- Donald's Alphabet Chase · ×1
+- Double Dare · ×1
+- Down in the Dumps · ×1
+- Downhill Challenge · ×1
+- Dracula Unleashed · ×1
+- Drag Race Eliminator · ×1
+- Dragon Knight 4 · ×1
+- Dragon Lord · ×1
+- Dragon Slayer: The Legend of Heroes II · ×1
+- Dragon Spirit · ×1
+- Dragon's Lair II: Time Warp · ×1
+- Dragon's Lair III: The Curse of Mordread · ×1
+- DragonStrike · ×1
+- Dragonflight · ×1
+- Dragonworld · ×1
+- Drakkhen · ×1
+- Dračí Historie · ×1
+- Dreadnoughts · ×1
+- Dream Zone · ×1
+- DreamWeb · ×1
+- Drug Wars · ×1
+- Druid: Daemons of the Mind · ×1
+- Dráscula: The Vampire Strikes Back · ×1
+- DuckTales: The Quest for Gold · ×1
+- Dune · ×1
+- Dungeon Hack · ×1
+- Dusk of the Gods · ×1
+- Dōkyūsei · ×1
+- Dōkyūsei 2 · ×1
+- E Motion · ×1
+- E.S.S. Mega · ×1
+- EF2000 · ×1
+- ESPN Baseball Tonight · ×1
+- ESPN Extreme Games · ×1
+- ESPN National Hockey Night · ×1
+- Eagle Eye Mysteries · ×1
+- Eamon · ×1
+- Early Games · ×1
+- Early Learning House · ×1
+- Earth 2140 · ×1
+- Earthrise · ×1
+- East vs. West: Berlin 1948 · ×1
+- Echelon · ×1
+- Ecstatica II · ×1
+- Edward O. Thorp's Real Blackjack · ×1
+- Eight Ball Deluxe · ×1
+- El Fish · ×1
+- Elf · ×1
+- Elite Plus · ×1
+- Elvira II: The Jaws of Cerberus · ×1
+- Elvira: Mistress of the Dark · ×1
+- Elvira: The Arcade Game · ×1
+- Emergency Room · ×1
+- Emmanuelle · ×1
+- Empire · ×1
+- Empire II: The Art of War · ×1
+- Empire of the Over Mind · ×1
+- Encyclopedia of War: Ancient Battles · ×1
+- Epic · ×1
+- Epidemic! · ×1
+- Escape from Hell · ×1
+- Escape from Singe's Castle · ×1
+- Escape from the Planet of the Robot Monsters · ×1
+- Eternam · ×1
+- European Championship 1992 · ×1
+- European Superleague · ×1
+- Evidence: The Last Report · ×1
+- Exodus: Journey to the Promised Land · ×1
+- Exploration · ×1
+- Extase · ×1
+- Extractors · ×1
+- Extreme Assault · ×1
+- Extreme PaintBrawl · ×1
+- Extreme Pinball · ×1
+- Eye of Horus · ×1
+- F 117A Nighthawk Stealth Fighter 2 · ×1
+- F 15 Strike Eagle II · ×1
+- F 19 Stealth Fighter · ×1
+- F 22 Lightning II · ×1
+- F29 Retaliator · ×1
+- FIFA 97 · ×1
+- FIFA International Soccer · ×1
+- FIFA Soccer 96 · ×1
+- Fable · ×1
+- Face Off! · ×1
+- Faces...tris III · ×1
+- Fade to Black · ×1
+- Faery Tale Adventure II: Halls of the Dead · ×1
+- Falcon · ×1
+- Fantastic Dizzy · ×1
+- Fantasy Empires · ×1
+- Fantasy World Dizzy · ×1
+- Fascination · ×1
+- Fast Break · ×1
+- Fast Food · ×1
+- Fatty Bear's Birthday Surprise · ×1
+- Ferrari Formula One · ×1
+- Feud · ×1
+- Fields of Glory · ×1
+- Fiendish Freddy's Big Top o' Fun · ×1
+- Fight 'N' Jokes · ×1
+- Fighter Duel · ×1
+- Fighter Wing · ×1
+- Final Assault · ×1
+- Fire & Forget II · ×1
+- Fire Brigade: The Battle for Kiev   1943 · ×1
+- Fire Hawk: Thexder   The Second Contact · ×1
+- Fire King · ×1
+- Fire Power · ×1
+- Fire and Ice · ×1
+- Firestorm: Thunderhawk 2 · ×1
+- Fireteam 2200 · ×1
+- Firezone · ×1
+- First Expedition · ×1
+- First Over Germany · ×1
+- First Samurai · ×1
+- Flame Dragon Plus: Marks of Wind · ×1
+- Flames of Freedom · ×1
+- Flash Traffic: City of Angels · ×1
+- Flashback · ×1
+- Fleet Defender · ×1
+- Flight Assignment: A.T.P. · ×1
+- Flight Unlimited · ×1
+- Flight of the Amazon Queen · ×1
+- Flight of the Intruder · ×1
+- FlipOut! · ×1
+- FlixMix · ×1
+- Floor 13 · ×1
+- Flying Corps · ×1
+- Flying Shark · ×1
+- Fooblitzky · ×1
+- Football · ×1
+- Football Glory · ×1
+- Football Manager · ×1
+- Football Manager 2 · ×1
+- Formula One Grand Prix · ×1
+- Fountain of Dreams · ×1
+- Fragile Allegiance · ×1
+- Frank Thomas Big Hurt Baseball · ×1
+- Franko: The Crazy Revenge · ×1
+- Freakin' Funky Fuzzballs · ×1
+- Freddy Pharkas: Frontier Pharmacist · ×1
+- Freddy's Rescue Roundup · ×1
+- Free D.C! · ×1
+- Frightmare · ×1
+- Front Lines · ×1
+- Front Page Sports Baseball · ×1
+- Frontier: Elite II · ×1
+- Frontier: First Encounters · ×1
+- Frédérick Raynal · ×1
+- Full Metal Planet · ×1
+- Fun House · ×1
+- Fun School · ×1
+- Fury of the Furries · ×1
+- Future Wars · ×1
+- GNU Chess · ×1
+- Galactic Empire · ×1
+- Galactic Warrior Rats · ×1
+- Galaxy · ×1
+- Galleons of Glory: The Secret Voyage of Magellan · ×1
+- Gambys · ×1
+- Gary Grigsby's Pacific War · ×1
+- Gateway · ×1
+- Gateway II: Homeworld · ×1
+- Gateworld · ×1
+- Gato · ×1
+- Gazza II · ×1
+- Geisha · ×1
+- Gemfire · ×1
+- Gender Wars · ×1
+- Genewars · ×1
+- Genghis Khan · ×1
+- Genghis Khan II: Clan of the Gray Wolf · ×1
+- Gertrude's Secrets · ×1
+- Gettysburg: The Turning Point · ×1
+- Ghostbusters II · ×1
+- Global Conquest · ×1
+- Global Domination · ×1
+- Global Effect · ×1
+- Gnome Ranger · ×1
+- Gods · ×1
+- Gold of the Americas: The Conquest of the New World · ×1
+- Golden Basket · ×1
+- Golden Oldies: Volume 1   Computer Software Classics · ×1
+- Golf's Best: St. Andrews   The Home of Golf · ×1
+- Gone Fishin · ×1
+- Goody · ×1
+- Graham Gooch World Class Cricket · ×1
+- Grand Fleet · ×1
+- Grand Monster Slam · ×1
+- Grand Prix Unlimited · ×1
+- Grand Slam Bridge · ×1
+- Grand Slam Bridge II · ×1
+- Grand Theft Auto · ×1
+- Grandmaster Chess · ×1
+- Gravity Force · ×1
+- Great Naval Battles · ×1
+- Great Naval Battles: Guadalcanal 1942–43 · ×1
+- Great Naval Battles: North Atlantic 1939–43 · ×1
+- Guilty · ×1
+- Gulf Strike · ×1
+- Gunboat · ×1
+- Gunmetal · ×1
+- Gunship 2000 · ×1
+- Guy Spy and the Crystals of Armageddon · ×1
+- H.U.R.L. · ×1
+- Halls of Montezuma: A Battle History of the U.S. Marine Corps · ×1
+- Hammer of the Gods · ×1
+- Hamurabi · ×1
+- Hannibal · ×1
+- Hanse   Die Expedition · ×1
+- Hard Nova · ×1
+- HardBall 5 · ×1
+- HardBall II · ×1
+- HardBall III · ×1
+- HardBall IV · ×1
+- Hardline · ×1
+- Hare Raising Havoc · ×1
+- Harlem Globetrotters · ×1
+- Harley Davidson: The Road to Sturgis · ×1
+- Harpoon · ×1
+- Harpoon II · ×1
+- Harrier Jump Jet · ×1
+- Harvester · ×1
+- Headline Harry and the Great Paper Race · ×1
+- Heart of China · ×1
+- Heartlight · ×1
+- Heaven & Earth · ×1
+- Heavy Barrel · ×1
+- Heavy Metal · ×1
+- Heimdall · ×1
+- Heimdall 2 · ×1
+- Hell: A Cyberpunk Thriller · ×1
+- Heroes of Jin Yong · ×1
+- Heroes of Might and Magic II: The Price of Loyalty · ×1
+- Heroes of the 357th · ×1
+- Hexuma · ×1
+- Hi Octane · ×1
+- Hidden Agenda · ×1
+- High Seas Trader · ×1
+- Highway Hunter · ×1
+- Highway Patrol 2 · ×1
+- Hillsfar · ×1
+- Hired Guns · ×1
+- History Line: 1914–1918 · ×1
+- Hollywood Mogul · ×1
+- Hollywood Squares · ×1
+- Home Alone · ×1
+- Homey D. Clown · ×1
+- Hong Kong Mahjong Pro · ×1
+- Hook · ×1
+- Horké léto · ×1
+- Horror Zombies from the Crypt · ×1
+- HotShot · ×1
+- Hoyle's Official Book of Games · ×1
+- Hugo II, Whodunit? · ×1
+- Hugo III, Jungle of Doom! · ×1
+- Hutsell Computer War Games · ×1
+- Hyper 3 D Pinball · ×1
+- Hyper Dyne Side Arms · ×1
+- Hyperspeed · ×1
+- ICON: Quest for the Ring · ×1
+- If It Moves, Shoot It! · ×1
+- Ignition · ×1
+- Igor: Objective Uikokahonia · ×1
+- Ikari III: The Rescue · ×1
+- Imperium · ×1
+- Imperium Galactica · ×1
+- In Search of Dr. Riptide · ×1
+- In Search of the Most Amazing Thing · ×1
+- Inca · ×1
+- Inca II: Wiracocha · ×1
+- Incidente em Varginha · ×1
+- Incunabula · ×1
+- Index of DOS games · ×1
+- Indiana Jones and the Last Crusade: The Graphic Adventure · ×1
+- Indiana Jones and the Temple of Doom · ×1
+- Indiana Jones in Revenge of the Ancients · ×1
+- Indianapolis 500: The Simulation · ×1
+- Indoor Sports · ×1
+- IndyCar Racing II · ×1
+- Inferno · ×1
+- Infestation · ×1
+- Infiltrator · ×1
+- Infiltrator II · ×1
+- Ingrid's Back · ×1
+- Inindo: Way of the Ninja · ×1
+- Inner Worlds · ×1
+- Innocent Until Caught · ×1
+- Inside Trader: The Authentic Stock Trading Game · ×1
+- Inspector Gadget: Mission 1 – Global Terror! · ×1
+- International Karate · ×1
+- International Rugby League · ×1
+- International Soccer Challenge · ×1
+- International Tennis Open · ×1
+- Interphase · ×1
+- Into the Eagle's Nest · ×1
+- Into the Void · ×1
+- Iron Man and X O Manowar in Heavy Metal · ×1
+- Isaac Asimov's Science Adventure · ×1
+- Ishido: The Way of Stones · ×1
+- Island Peril · ×1
+- It Came from the Desert · ×1
+- Italy 1990 · ×1
+- J. R. R. Tolkien's Riders of Rohan · ×1
+- J.B. Harold Murder Club · ×1
+- J.R.R. Tolkien's The Lord of the Rings, Vol. I · ×1
+- J.R.R. Tolkien's The Lord of the Rings, Vol. II: The Two Towers · ×1
+- Jabbertalky · ×1
+- Jack Nicklaus Golf & Course Design: Signature Edition · ×1
+- Jack Nicklaus' Unlimited Golf & Course Design · ×1
+- Jack Orlando · ×1
+- Jackal · ×1
+- James Clavell's Shōgun · ×1
+- James Pond 2 · ×1
+- Jammit · ×1
+- Jane's AH 64D Longbow · ×1
+- Jane's ATF: Advanced Tactical Fighters · ×1
+- Jet · ×1
+- JetFighter: The Adventure · ×1
+- Jetfighter · ×1
+- Jetfighter III · ×1
+- Jetfighter: Full Burn · ×1
+- Jetstrike · ×1
+- Jewels of Darkness · ×1
+- Jim Power: The Lost Dimension in 3 D · ×1
+- Jimmy White's 'Whirlwind' Snooker · ×1
+- Joan of Arc: Siege & the Sword · ×1
+- Joe & Mac · ×1
+- Joe Montana Football · ×1
+- Johnny Bazookatone · ×1
+- Jonah Lomu Rugby · ×1
+- Jones in the Fast Lane · ×1
+- Jonny Quest: Curse of the Mayan Warriors · ×1
+- Joshua & the Battle of Jericho · ×1
+- Judge Dredd · ×1
+- Jump 'n Bump · ×1
+- JumpStart Kindergarten · ×1
+- Jurassic Park · ×1
+- KGB · ×1
+- KKnD · ×1
+- KZ Manager · ×1
+- Kajko i Kokosz · ×1
+- Kampfgruppe · ×1
+- Kasparov's Gambit · ×1
+- Katharsis · ×1
+- Keef the Thief · ×1
+- Kickoff '97 · ×1
+- Kids on Keys · ×1
+- Kids on Site · ×1
+- Kiko World Football · ×1
+- Killerball · ×1
+- King's Quest VII · ×1
+- Kingdom II: Shadoan · ×1
+- Kingdom O' Magic · ×1
+- Kingdoms of England II: Vikings, Fields of Conquest · ×1
+- Kingmaker · ×1
+- Kings of the Beach · ×1
+- Klondike Moon · ×1
+- Knight Force · ×1
+- Knight Games · ×1
+- Knight Orc · ×1
+- Knights of Legend · ×1
+- Knights of Xentar · ×1
+- Knights of the Desert · ×1
+- Knights of the Sky · ×1
+- Krusty's Fun House · ×1
+- Krypton Egg · ×1
+- Kult: The Temple of Flying Saucers · ×1
+- Kwik Snax · ×1
+- L.A. Blaster · ×1
+- LA Law: The Computer Game · ×1
+- LHX Attack Chopper · ×1
+- La Abadía del Crimen · ×1
+- Lakers versus Celtics and the NBA Playoffs · ×1
+- Lamborghini American Challenge · ×1
+- Lancelot · ×1
+- Laser Squad · ×1
+- Last Action Hero · ×1
+- Last Half of Darkness · ×1
+- Last Ninja 2 · ×1
+- Last Ninja 3 · ×1
+- Last Rites · ×1
+- Le Fétiche Maya · ×1
+- League of Pain · ×1
+- Leather Goddesses of Phobos 2 · ×1
+- Legacy of the Ancients · ×1
+- Legend · ×1
+- Legend of Djel · ×1
+- Legend of Faerghail · ×1
+- Legend of the Red Dragon · ×1
+- Legend of the Sword · ×1
+- Legends of Valour · ×1
+- Leisure Suit Larry 5: Passionate Patti Does a Little Undercover Work · ×1
+- Leisure Suit Larry 6: Shape Up or Slip Out! · ×1
+- Leisure Suit Larry Goes Looking for Love · ×1
+- Leisure Suit Larry III: Passionate Patti in Pursuit of the Pulsating Pectorals · ×1
+- Lemmings 2: The Tribes · ×1
+- Lemonade Stand · ×1
+- Les Manley in: Lost in L.A. · ×1
+- Les Manley in: Search for the King · ×1
+- Lethal Weapon · ×1
+- Lexi Cross · ×1
+- Liberty or Death · ×1
+- Licence to Kill · ×1
+- Life & Death · ×1
+- Life & Death II: The Brain · ×1
+- Lighthouse: The Dark Being · ×1
+- Lightning Warrior Raidy · ×1
+- Lightning Warrior Raidy II: Temple of Desire · ×1
+- Lightspeed · ×1
+- Links 386 Pro · ×1
+- Links LS 1997 · ×1
+- Linus Spacehead's Cosmic Crusade · ×1
+- Lion · ×1
+- Liquid War · ×1
+- Liverpool · ×1
+- Livingstone II · ×1
+- Llamatron · ×1
+- Loadstar: The Legend of Tully Bodine · ×1
+- Locus · ×1
+- Lode Runner: The Legend Returns · ×1
+- Lombard RAC Rally · ×1
+- Loopz · ×1
+- Lord of the Rings: Game One · ×1
+- Lords of Midnight: The Citadel · ×1
+- Lords of Time · ×1
+- Lords of the Realm II · ×1
+- Lost Dutchman Mine · ×1
+- Lost Eden · ×1
+- Lost Patrol · ×1
+- Lost Secret of the Rainforest · ×1
+- Lost in Time · ×1
+- Lotus · ×1
+- Lotus III: The Ultimate Challenge · ×1
+- Lurid Land · ×1
+- Léto s Oskarem · ×1
+- M.C. Kids · ×1
+- M1 Tank Platoon · ×1
+- MDK · ×1
+- MTV: Club Dead · ×1
+- Maabus · ×1
+- MacArthur's War: Battles for Korea · ×1
+- Macadam Bumper · ×1
+- Mach 3 · ×1
+- Mad Dog II: The Lost Gold · ×1
+- Mad TV · ×1
+- MadSpace · ×1
+- Madden NFL '96 · ×1
+- Magic Boy · ×1
+- Magic Johnson's Fast Break · ×1
+- Magic Pockets · ×1
+- Magicland Dizzy · ×1
+- Make Your Own Murder Party · ×1
+- Malice · ×1
+- Malta Storm · ×1
+- Man Enough · ×1
+- Man of War · ×1
+- Manchester United Europe · ×1
+- Manhunter 2: San Francisco · ×1
+- Manic Karts · ×1
+- Marine Doom · ×1
+- Mario Andretti's Racing Challenge · ×1
+- Mario Is Missing! · ×1
+- Mario Teaches Typing · ×1
+- Mario's Early Years! · ×1
+- Mario's Game Gallery · ×1
+- Mario's Time Machine · ×1
+- Mass Destruction · ×1
+- Master of Orion II: Battle at Antares · ×1
+- Masterblazer · ×1
+- Math Blaster Episode I: In Search of Spot · ×1
+- Maupiti Island · ×1
+- Mavlin: Vesmírný únik · ×1
+- McPixel 3 · ×1
+- Meantime · ×1
+- Mech Brigade · ×1
+- MechWarrior 2: 31st Century Combat · ×1
+- MechWarrior 2: Ghost Bear's Legacy · ×1
+- MechWarrior 2: Mercenaries · ×1
+- Medieval Lords: Soldier Kings of Europe · ×1
+- Medieval Warriors · ×1
+- Mega Lo Mania · ×1
+- Mega Man X · ×1
+- Mega Turrican · ×1
+- MegaTraveller 1: The Zhodani Conspiracy · ×1
+- MegaTraveller 2: Quest for the Ancients · ×1
+- Megafortress · ×1
+- Menace · ×1
+- Menzoberranzan · ×1
+- Merchant Prince · ×1
+- Metal & Lace: The Battle of the Robo Babes · ×1
+- Metal Gear · ×1
+- Metal Masters · ×1
+- Metal Mutant · ×1
+- Metaltech: Battledrome · ×1
+- MiG 29 Fulcrum · ×1
+- MiG 29M Super Fulcrum · ×1
+- Michael Jordan in Flight · ×1
+- Mickey's 123: The Big Surprise Party · ×1
+- Mickey's Space Adventure · ×1
+- Micro Machines · ×1
+- Micro Machines 2: Turbo Tournament · ×1
+- MicroLeague Baseball: The Manager's Challenge · ×1
+- MicroLeague Football: The Coach's Challenge · ×1
+- MicroLeague Wrestling · ×1
+- MicroProse Golf · ×1
+- Microcosm · ×1
+- Microsoft Flight Simulator 3 · ×1
+- Microsoft Flight Simulator 4 · ×1
+- Microsoft Flight Simulator 5 · ×1
+- Microsoft Space Simulator · ×1
+- Midnight Rescue! · ×1
+- Midway Campaign · ×1
+- Midway: The Battle that Doomed Japan · ×1
+- Mike Ditka Ultimate Football · ×1
+- Military Madness · ×1
+- Millennia: Altered Destinies · ×1
+- Millennium 2 · ×1
+- Millionaire: The Stock Market Simulation · ×1
+- Mindfighter · ×1
+- Mines of Titan · ×1
+- Mini Putt · ×1
+- Mirage · ×1
+- Mise Quadam · ×1
+- Mission Critical · ×1
+- Mission: Impossible · ×1
+- Mixed Up Fairy Tales · ×1
+- Modem Wars · ×1
+- Monkey Island 2: LeChuck's Revenge · ×1
+- Moonbase · ×1
+- Moonstone: A Hard Days Knight · ×1
+- Mortal Coil: Adrenalin Intelligence · ×1
+- Mortal Kombat Trilogy · ×1
+- Motor Mash · ×1
+- Mugen · ×1
+- Multiplayer BattleTech: EGA · ×1
+- Mundial de Fútbol · ×1
+- Muppet Adventure: Chaos at the Carnival · ×1
+- Murder! · ×1
+- Murders in Space · ×1
+- Murders in Venice · ×1
+- Museum Madness · ×1
+- Mutation of J.B. · ×1
+- Muzzle Velocity · ×1
+- Mysterious Song · ×1
+- Mystery House · ×1
+- Mystery at the Museums · ×1
+- Mystery of the Mummy · ×1
+- Myth · ×1
+- Méwilo · ×1
+- NASCAR Racing · ×1
+- NASCAR Racing 2 · ×1
+- NBA Live 95 · ×1
+- NBA Live 96 · ×1
+- NCAA Basketball: Road to the Final Four · ×1
+- NCAA Basketball: Road to the Final Four 2 · ×1
+- NFL Challenge · ×1
+- NFL Pro League Football · ×1
+- NFL Quarterback Club 97 · ×1
+- NHL '94 · ×1
+- NHL 95 · ×1
+- NHL 96 · ×1
+- NHL 97 · ×1
+- NIRA Intense Import Drag Racing · ×1
+- Napoleon in Russia: Borodino 1812 · ×1
+- Napoleon vs. The Evil Monarchies: The Battle of Austerlitz · ×1
+- Navy Strike · ×1
+- Nectaris · ×1
+- Nemesis: The Wizardry Adventure · ×1
+- NeoHunter · ×1
+- Nerves of Steel · ×1
+- NetWars · ×1
+- Netherworld · ×1
+- Network Q RAC Rally · ×1
+- Network Q RAC Rally Championship · ×1
+- Netzone · ×1
+- Never Mind · ×1
+- Nick Faldo's Championship Golf · ×1
+- Nickelodeon Director's Lab · ×1
+- Nicky 2 · ×1
+- Nicky Boom · ×1
+- Night Shift · ×1
+- Night Trap · ×1
+- Nine Princes in Amber · ×1
+- Ninja · ×1
+- Ninja Gaiden · ×1
+- Ninja Gaiden II: The Dark Sword of Chaos · ×1
+- Ninja Rabbits · ×1
+- Nippon Safes Inc. · ×1
+- Nitro Racers · ×1
+- No Greater Glory: The American Civil War · ×1
+- Nobunaga's Ambition II · ×1
+- Noctis · ×1
+- Noctropolis · ×1
+- Nomad · ×1
+- Northern Fleet · ×1
+- Nova 9: The Return of Gir Draxon · ×1
+- Novastorm · ×1
+- Nuclear War · ×1
+- Obitus · ×1
+- Objection! · ×1
+- Obliterator · ×1
+- Ocean Ranger · ×1
+- Ocean Trader · ×1
+- Oddworld: Abe's Oddysee · ×1
+- Ogre · ×1
+- Oh No! More Lemmings · ×1
+- Oil Barons · ×1
+- Oil's Well · ×1
+- Old Time Baseball · ×1
+- Olympic Soccer · ×1
+- Omar Sharif on Bridge · ×1
+- Omega · ×1
+- Omni Play Basketball · ×1
+- Omni Play Horse Racing · ×1
+- Omnicron Conspiracy · ×1
+- On the Ball · ×1
+- Onslaught · ×1
+- Oo Topos · ×1
+- Operation Crusader · ×1
+- Operation Europe: Path to Victory · ×1
+- Operation Stealth · ×1
+- Orbiter · ×1
+- Orion Burger · ×1
+- OsWALD · ×1
+- Oscar · ×1
+- OutNumbered! · ×1
+- OverKill · ×1
+- Overdrive · ×1
+- Overlord · ×1
+- Oxyd · ×1
+- P 47: The Phantom Fighter · ×1
+- P.T.O. II · ×1
+- PC Fútbol 5 · ×1
+- PGA Tour Golf · ×1
+- PGA Tour Golf 486 · ×1
+- PHM Pegasus · ×1
+- PT 109 · ×1
+- Pac In Time · ×1
+- Pacific Islands · ×1
+- Pacific Strike · ×1
+- Paladin · ×1
+- Paladin II · ×1
+- Panza Kick Boxing · ×1
+- Panzer Battles · ×1
+- Panzer General · ×1
+- Paragliding Simulation · ×1
+- Paranoia · ×1
+- Patriot · ×1
+- Patton Strikes Back · ×1
+- Patton Versus Rommel · ×1
+- Paul Whitehead Teaches Chess · ×1
+- Pepper's Adventures in Time · ×1
+- Perestroika · ×1
+- Perfect Assassin · ×1
+- Perry Mason: The Case of the Mandarin Murder · ×1
+- Pete Sampras Tennis '97 · ×1
+- Phantasie III · ×1
+- Pharaoh's Revenge · ×1
+- Pick 'n Pile · ×1
+- Pickle Wars · ×1
+- Pinball Illusions · ×1
+- Pirates of the Barbary Coast · ×1
+- Pirates! Gold · ×1
+- Pizza Tycoon · ×1
+- Plan 9 from Outer Space · ×1
+- Planet of Lust · ×1
+- Planet's Edge · ×1
+- PlayMaker Football · ×1
+- Polanie · ×1
+- Pole Position · ×1
+- Pole Position II · ×1
+- Police Quest: SWAT 2 · ×1
+- Ports of Call · ×1
+- Power Drift · ×1
+- Power Drive · ×1
+- Powerdrome · ×1
+- Powermonger · ×1
+- Predator 2 · ×1
+- Premier Manager · ×1
+- Premier Manager 2 · ×1
+- Premier Manager 3 · ×1
+- President Elect: 1988 Edition · ×1
+- Presumed Guilty! · ×1
+- Primal Rage · ×1
+- Prince of Persia 2: The Shadow and the Flame · ×1
+- Princess Maker 2 · ×1
+- Prisoner 2 · ×1
+- Pro Manager · ×1
+- Pro Pinball: The Web · ×1
+- Pro Tennis Tour 2 · ×1
+- Profezia · ×1
+- Project Space Station · ×1
+- Project X · ×1
+- Prokletí Eridenu · ×1
+- Promille · ×1
+- Prophecy of the Shadow · ×1
+- Prophecy: The Fall of Trinadon · ×1
+- Protostar: War on the Frontier · ×1
+- Psychic Detective · ×1
+- Psycho Pinball · ×1
+- Pure Stat Baseball · ×1
+- Purple Saturn Day · ×1
+- Pursue the Pennant · ×1
+- Push Over · ×1
+- Putt Putt Goes to the Moon · ×1
+- Putt Putt Joins the Parade · ×1
+- Putt Putt and Pep's Balloon o Rama · ×1
+- Putty Squad · ×1
+- Puzzle Bobble 2 · ×1
+- Qix · ×1
+- Quadrax · ×1
+- Quadrel · ×1
+- Quarky & Quaysoo's Turbo Science · ×1
+- Quarterback Attack with Mike Ditka · ×1
+- Queen: The Eye · ×1
+- Questprobe featuring Spider Man · ×1
+- Questprobe featuring The Hulk · ×1
+- Questprobe featuring the Human Torch and the Thing · ×1
+- Questron II · ×1
+- Quiver · ×1
+- R.B.I. Baseball 2 · ×1
+- Race Drivin · ×1
+- Rack 'Em · ×1
+- Radio Baseball · ×1
+- Ragnarok · ×1
+- Raiden · ×1
+- Railroad Tycoon Deluxe · ×1
+- Rally Championships · ×1
+- Ralph Bosson's High Seas · ×1
+- Rama · ×1
+- Rambo III · ×1
+- Ramonovo Kouzlo · ×1
+- Rampart · ×1
+- Re Loaded · ×1
+- Reach for the Skies · ×1
+- Reach for the Stars · ×1
+- Reader Rabbit 2 · ×1
+- Reader Rabbit 3 · ×1
+- Reader Rabbit's Ready for Letters · ×1
+- Realms · ×1
+- Rebel Charge at Chickamauga · ×1
+- Red Lightning · ×1
+- Red Moon · ×1
+- Red Storm Rising · ×1
+- Rendezvous with Rama · ×1
+- Renegade · ×1
+- Renegade II: Return to Jacob's Star · ×1
+- Renegade Legion: Interceptor · ×1
+- Renegade: The Battle for Jacob's Star · ×1
+- Rescue: The Embassy Mission · ×1
+- Resolution 101 · ×1
+- Retribution · ×1
+- Retro City Rampage · ×1
+- Return of the Phantom · ×1
+- Reunion · ×1
+- Revenge of the Mutant Camels · ×1
+- Revolt of Don's Knights · ×1
+- Revolution '76 · ×1
+- Revolution X · ×1
+- Richard Scarry's Busytown · ×1
+- Rings of Medusa · ×1
+- Ringworld: Revenge of the Patriarch · ×1
+- Ripley's Believe It or Not!: The Riddle of Master Lu · ×1
+- Ripper · ×1
+- Rise 2: Resurrection · ×1
+- Rise of the Dragon · ×1
+- Risk · ×1
+- Risky Woods · ×1
+- Road Runner · ×1
+- Roadwar 2000 · ×1
+- Roadwar Europa · ×1
+- Robbo · ×1
+- Robot Rascals · ×1
+- Robotfindskitten · ×1
+- Rock 'n' Roll · ×1
+- Rock'n Wrestle · ×1
+- Rockford · ×1
+- Rocks'n'Diamonds · ×1
+- Roketz · ×1
+- Roller Coaster Rumbler · ×1
+- Rollerblade Racer · ×1
+- Rollin · ×1
+- Romance of the Three Kingdoms · ×1
+- Romance of the Three Kingdoms II · ×1
+- Romance of the Three Kingdoms III: Dragon of Destiny · ×1
+- Rome: Pathway to Power · ×1
+- Rommel: Battles for North Africa · ×1
+- Rorke's Drift · ×1
+- Rugby World Cup '95 · ×1
+- Rules of Engagement · ×1
+- Run for the Money · ×1
+- Rush'n Attack · ×1
+- Rusty · ×1
+- Rytíři Grálu · ×1
+- S.C · ×1
+- S.D.I. · ×1
+- S.T.U.N. Runner · ×1
+- SEAL Team · ×1
+- SODA Off Road Racing · ×1
+- SWIV 3D · ×1
+- Saboteur II: Avenging Angel · ×1
+- Sabre Team · ×1
+- Sands of Fire · ×1
+- Sandstorm · ×1
+- Sandwarriors · ×1
+- Sango Fighter · ×1
+- Sangokushi V · ×1
+- Santa Fe Mysteries: Sacred Ground · ×1
+- Santa Fe Mysteries: The Elk Moon Murder · ×1
+- Santa Paravia en Fiumaccio · ×1
+- Sapiens · ×1
+- Sargon 4 · ×1
+- Sargon III · ×1
+- Sargon V: World Class Chess · ×1
+- Savage · ×1
+- Savage Warriors · ×1
+- Scapeghost · ×1
+- Scavengers of the Mutant World · ×1
+- Scorched Planet · ×1
+- Scorcher · ×1
+- ScubaVenture: The Search for Pirate's Treasure · ×1
+- Sea Dragon · ×1
+- Sea Legends · ×1
+- Sea Rogue · ×1
+- Search for the Titanic · ×1
+- Season of the Sakura · ×1
+- Second Front: Germany Turns East · ×1
+- Secret Weapons of the Luftwaffe · ×1
+- Seek and Destroy · ×1
+- Sensible Golf · ×1
+- Sentient · ×1
+- Sentinel Worlds I: Future Magic · ×1
+- Sex Olympics · ×1
+- Sex Vixens from Space · ×1
+- Seymour Goes to Hollywood · ×1
+- Shade · ×1
+- Shadow Knights · ×1
+- Shadow Sorcerer · ×1
+- Shadowlands · ×1
+- Shadows of Cairn · ×1
+- Shadows of Mordor · ×1
+- Shanghai II: Dragon's Eye · ×1
+- Shannara · ×1
+- Shard of Spring · ×1
+- Shariki · ×1
+- Shattered Steel · ×1
+- Shellshock · ×1
+- Sherlock Holmes: Consulting Detective · ×1
+- Sherlock Holmes: Consulting Detective Vol. II · ×1
+- Sherlock Holmes: Consulting Detective Vol. III · ×1
+- Shiloh: Grant's Trial in the West · ×1
+- Shkarchi tank · ×1
+- Shuttle · ×1
+- Sid & Al's Incredible Toons · ×1
+- Siege · ×1
+- Sierra's 3 D Helicopter Simulator · ×1
+- Sign of the Sun · ×1
+- Silent Hunter · ×1
+- Silicon Dreams · ×1
+- Silverball · ×1
+- Silverload · ×1
+- SimAnt · ×1
+- SimEarth · ×1
+- SimFarm · ×1
+- SimIsle: Missions in the Rainforest · ×1
+- SimLife · ×1
+- Simulman · ×1
+- Sinbad and the Throne of the Falcon · ×1
+- Sink or Swim · ×1
+- Sito Pons 500cc Grand Prix · ×1
+- Skaut Kwatermaster · ×1
+- Ski or Die · ×1
+- Skull & Crossbones · ×1
+- Sky Runner · ×1
+- SkyChase · ×1
+- Skyfox II: The Cygnus Conflict · ×1
+- Slater & Charlie Go Camping · ×1
+- Sleeping Gods Lie · ×1
+- Sleepwalker · ×1
+- Sleuth · ×1
+- Slordax: The Unknown Enemy · ×1
+- Snood · ×1
+- Snooper Troops · ×1
+- Soccer Kid · ×1
+- Solar Winds · ×1
+- Soldier Boyz · ×1
+- Solid Ice · ×1
+- Solidarność · ×1
+- Solitaire Royale · ×1
+- Solitaire's Journey · ×1
+- Sons of Liberty · ×1
+- Sorcerer Lord · ×1
+- Sorcerian · ×1
+- Sołtys · ×1
+- Space Dude · ×1
+- Space Harrier · ×1
+- Space Jam · ×1
+- Space Pirates · ×1
+- Space: 1889 · ×1
+- SpaceKids · ×1
+- Spaceward Ho! · ×1
+- Special Forces · ×1
+- Spectre · ×1
+- Speed Haste · ×1
+- Speed Racer in The Challenge of Racer X · ×1
+- Speedball · ×1
+- Spellbound! · ×1
+- Spellcraft: Aspects of Valor · ×1
+- Spirit of Adventure · ×1
+- Spore · ×1
+- Spot: The Video Game · ×1
+- Spy Snatcher · ×1
+- Spy vs. Spy III: Arctic Antics · ×1
+- Squire: The Financial Planning Simulation · ×1
+- Star Command · ×1
+- Star Command: Revolution · ×1
+- Star Crusader · ×1
+- Star Dust · ×1
+- Star Fighter · ×1
+- Star Fleet · ×1
+- Star Fleet I: The War Begins · ×1
+- Star Fleet II: Krellan Commander · ×1
+- Star General · ×1
+- Star Goose · ×1
+- Star Legions · ×1
+- Star Quest 1 in the 27th century · ×1
+- Star Rangers · ×1
+- Star Rank Boxing II · ×1
+- Star Reach · ×1
+- Star Saga · ×1
+- Star Saga One: Beyond the Boundary · ×1
+- Star Saga: Two   The Clathran Menace · ×1
+- Star Trek Pinball · ×1
+- Star Trek V: The Final Frontier · ×1
+- Star Trek: Deep Space Nine: Harbinger · ×1
+- Star Trek: First Contact · ×1
+- Star Trek: The Kobayashi Alternative · ×1
+- Star Trek: The Next Generation – A Final Unity · ×1
+- Star Trek: The Promethean Prophecy · ×1
+- Star Trek: The Rebel Universe · ×1
+- Star Wars · ×1
+- Star Wars Chess · ×1
+- Stardust · ×1
+- Starglider 2 · ×1
+- Starlord · ×1
+- Starquake · ×1
+- Steel Panthers III: Brigade Command 1939–1999 · ×1
+- Steel Thunder · ×1
+- Steg · ×1
+- Stellar Crusade · ×1
+- Storm Across Europe · ×1
+- Storm Master · ×1
+- Stormlord · ×1
+- Stormovik: SU 25 Soviet Attack Fighter · ×1
+- Stratego · ×1
+- Street Fighter · ×1
+- Street Racer · ×1
+- Street Rod · ×1
+- Street Rod 2 · ×1
+- Street Sports Baseball · ×1
+- Street Sports Soccer · ×1
+- Strider · ×1
+- Strike Fleet · ×1
+- Strike Force Harrier · ×1
+- Striker · ×1
+- Striker '96 · ×1
+- Stronghold · ×1
+- Stunt Driver · ×1
+- Stunt Island · ×1
+- Stíny noci · ×1
+- Su 27 Flanker · ×1
+- Sub Battle Simulator · ×1
+- Subtrade · ×1
+- Supaplex · ×1
+- Super Cars II · ×1
+- Super Cauldron · ×1
+- Super Contra · ×1
+- Super Fighter · ×1
+- Super Huey UH IX · ×1
+- Super Star Wars · ×1
+- Super Stardust · ×1
+- Super Street Fighter II · ×1
+- Super Street Fighter II Turbo · ×1
+- Super Tetris · ×1
+- SuperKarts · ×1
+- Superbike Challenge · ×1
+- Superhero League of Hoboken · ×1
+- Superman: The Man of Steel · ×1
+- Superstar Ice Hockey · ×1
+- Supremacy: Your Will Be Done · ×1
+- Suzuki's RM 250 Motocross · ×1
+- Swigridova kletba · ×1
+- Swing · ×1
+- Sword of Aragon · ×1
+- Sword of Honour · ×1
+- Syndicate: American Revolt · ×1
+- Synnergist · ×1
+- T MEK · ×1
+- TFX · ×1
+- TRACON · ×1
+- TRAZ · ×1
+- TV Sports: Basketball · ×1
+- TV Sports: Football · ×1
+- Tactical Manager · ×1
+- Tajemnica Statuetki · ×1
+- Tajemství Oslího ostrova · ×1
+- Tangled Tales: The Misadventures of a Wizard's Apprentice · ×1
+- Tank Commander · ×1
+- Targhan · ×1
+- Task Force 1942 · ×1
+- Tau Ceti · ×1
+- Team Suzuki · ×1
+- Team Yankee · ×1
+- Teenage Mutant Ninja Turtles: Manhattan Missions · ×1
+- Tegel's Mercenaries · ×1
+- Tempest 2000 · ×1
+- Tennis Cup · ×1
+- Terminator 2 · ×1
+- TerraFire · ×1
+- Thayer's Quest · ×1
+- The 11th Hour · ×1
+- The Adventures of Maddog Williams in the Dungeons of Duridian · ×1
+- The Adventures of Robin Hood · ×1
+- The Aethra Chronicles · ×1
+- The Amazing Spider Man · ×1
+- The Amazing Spider Man and Captain America in Dr. Doom's Revenge! · ×1
+- The Amazon Trail · ×1
+- The Ancient Art of War in the Skies · ×1
+- The Atlas · ×1
+- The Backyard · ×1
+- The Bard's Tale Construction Set · ×1
+- The Beverly Hillbillies · ×1
+- The Big Red Adventure · ×1
+- The Blues Brothers: Jukebox Adventure · ×1
+- The Brainies · ×1
+- The Bugs Bunny Cartoon Workshop · ×1
+- The Cardinal of the Kremlin · ×1
+- The Case of the Cautious Condor · ×1
+- The Chaos Engine · ×1
+- The City of Lost Children · ×1
+- The Civil War · ×1
+- The Colonel's Bequest · ×1
+- The Colony · ×1
+- The Computer Edition of Risk: The World Conquest Game · ×1
+- The Computer Edition of Scrabble · ×1
+- The Cottage · ×1
+- The Cycles: International Grand Prix Racing · ×1
+- The Daedalus Encounter · ×1
+- The Dagger of Amon Ra · ×1
+- The Dam Busters · ×1
+- The Dame Was Loaded · ×1
+- The Dark Half · ×1
+- The Dark Heart of Uukrul · ×1
+- The Dig · ×1
+- The Discoverers · ×1
+- The Eye of Typhoon · ×1
+- The Faery Tale Adventure · ×1
+- The Final Battle · ×1
+- The Fleet Street Phantom · ×1
+- The Fool's Errand · ×1
+- The Ford Simulator · ×1
+- The Forgotten Realms Archives · ×1
+- The Fortress of Dr. Radiaki · ×1
+- The Games '92: España · ×1
+- The Games: Winter Challenge · ×1
+- The Gene Machine · ×1
+- The Global Dilemma: Guns or Butter · ×1
+- The Godfather · ×1
+- The Gold Sheet: Pro Football Analyst · ×1
+- The Gold of the Aztecs · ×1
+- The Grandest Fleet · ×1
+- The Great Escape · ×1
+- The Horde · ×1
+- The Hound of Shadow · ×1
+- The Humans · ×1
+- The Incredible Machine 2 · ×1
+- The Keys to Maramon · ×1
+- The King of Chicago · ×1
+- The Kristal · ×1
+- The Labyrinth of Time · ×1
+- The Laffer Utilities · ×1
+- The Last Bounty Hunter · ×1
+- The Last Eichhof · ×1
+- The Last Ninja · ×1
+- The Lawnmower Man · ×1
+- The Legacy: Realm of Terror · ×1
+- The Legend of Kyrandia · ×1
+- The Legend of Kyrandia: Malcolm's Revenge · ×1
+- The Legend of Sword and Fairy · ×1
+- The Lion King · ×1
+- The Lost Crown of Queen Anne · ×1
+- The Lost Treasures of Infocom · ×1
+- The Lost Vikings 2 · ×1
+- The Magic Candle II: The Four and Forty · ×1
+- The Magic Candle III · ×1
+- The Magnetic Scrolls Collection · ×1
+- The Manhole · ×1
+- The Need for Speed · ×1
+- The Orion Conspiracy · ×1
+- The Palace of Deceit · ×1
+- The Perfect General · ×1
+- The Playroom · ×1
+- The Prophecy · ×1
+- The Punisher · ×1
+- The Pure Wargame · ×1
+- The Quest · ×1
+- The Quivering · ×1
+- The Railroad Works · ×1
+- The Raven Project · ×1
+- The Red Crystal: The Seven Secrets of Life · ×1
+- The Return of Medusa · ×1
+- The Sacred Armour of Antiriad · ×1
+- The Scoop · ×1
+- The Secret Island of Dr. Quandary · ×1
+- The Sentinel · ×1
+- The Seven Spirits of Ra · ×1
+- The Shadow of Yserbius · ×1
+- The Simpsons · ×1
+- The Simpsons: Bart's House of Weirdness · ×1
+- The Spy Who Loved Me · ×1
+- The Spy's Adventures in Europe · ×1
+- The Spy's Adventures in North America · ×1
+- The Stalingrad Campaign · ×1
+- The Summoning · ×1
+- The Terminator · ×1
+- The Third Courier · ×1
+- The Three Musketeers · ×1
+- The Three Stooges · ×1
+- The Town with No Name · ×1
+- The Train: Escape to Normandy · ×1
+- The Treehouse · ×1
+- The Universal Military Simulator · ×1
+- The Untouchables · ×1
+- The War College: Universal Military Simulator 3 · ×1
+- The Warp Factor · ×1
+- The Wizard of Oz · ×1
+- Their Finest Hour · ×1
+- Theme Park Mystery · ×1
+- Three Sisters' Story · ×1
+- Thud Ridge: American Aces In 'Nam · ×1
+- Thunder Blade · ×1
+- Thunderchopper · ×1
+- Thunderhawk · ×1
+- Thunderstrike · ×1
+- Tie Break · ×1
+- Tiger Road · ×1
+- Tigers in the Snow · ×1
+- Tigers on the Prowl · ×1
+- Tigers on the Prowl 2 · ×1
+- Tiles of the Dragon · ×1
+- Time Bandit · ×1
+- Time Gate: Knight's Chase · ×1
+- Time Paradox · ×1
+- Time Riders in American History · ×1
+- Time and Magik · ×1
+- Timequest · ×1
+- Tintin on the Moon · ×1
+- Tiny Toon Adventures: Buster and the Beanstalk · ×1
+- Titan · ×1
+- Titanic · ×1
+- Tomahawk · ×1
+- Tongue of the Fatman · ×1
+- Tony La Russa Baseball · ×1
+- Tony La Russa Baseball 3: 1996 Edition · ×1
+- Tony La Russa's Ultimate Baseball · ×1
+- Toobin · ×1
+- Toonstruck · ×1
+- Top Gun: Danger Zone · ×1
+- Top Gun: Fire at Will · ×1
+- Total Carnage · ×1
+- Total Extreme Wrestling · ×1
+- Touché: The Adventures of the Fifth Musketeer · ×1
+- Tournament Golf · ×1
+- Tower FRA · ×1
+- Tower of Souls · ×1
+- Towers: Lord Baniff's Deceit · ×1
+- Toxic Bunny · ×1
+- Toyota Celica GT Rally · ×1
+- Traders · ×1
+- Traffic Department 2192 · ×1
+- Trans World · ×1
+- Transarctica · ×1
+- Transylvania · ×1
+- Trantor: The Last Stormtrooper · ×1
+- Trash It · ×1
+- Treasure Cove! · ×1
+- Treasure Galaxy! · ×1
+- Treasure Island · ×1
+- Treasure MathStorm! · ×1
+- Treasure Mountain! · ×1
+- Trek73 · ×1
+- Triple Play 97 · ×1
+- Troddlers · ×1
+- Trog · ×1
+- Troika · ×1
+- Trojan · ×1
+- Trolls · ×1
+- Trump Castle · ×1
+- Trump Castle II · ×1
+- Tuneland · ×1
+- Tunnels & Trolls: Crusaders of Khazan · ×1
+- Tunnels of Armageddon · ×1
+- Turrican II: The Final Fight · ×1
+- Twilight's Ransom · ×1
+- Twilight: 2000 · ×1
+- Tycoon: The Commodity Market Simulation · ×1
+- Typhoon of Steel · ×1
+- U.S. Navy Fighters · ×1
+- UEFA Euro 96 England · ×1
+- UFO · ×1
+- UMS II: Nations at War · ×1
+- Ugh! · ×1
+- Ultimate Domain · ×1
+- Ultimate NFL Coaches Club Football · ×1
+- Ultimate Pinball Quest · ×1
+- Ultimate Soccer Manager · ×1
+- Ultrabots · ×1
+- Uncharted Waters · ×1
+- Under Fire! · ×1
+- Under the Ice · ×1
+- Universe · ×1
+- Universe 3 · ×1
+- Unlimited Warriors · ×1
+- Unnatural Selection · ×1
+- Unnecessary Roughness '95 · ×1
+- Unreal · ×1
+- Urban Runner · ×1
+- Uridium · ×1
+- Utopia: The Creation of a Nation · ×1
+- V for Victory: D Day Utah Beach · ×1
+- V for Victory: Gold Juno Sword · ×1
+- V for Victory: Market Garden · ×1
+- V for Victory: Velikiye Luki · ×1
+- VGA Planets · ×1
+- Variable Geo · ×1
+- Vaxine · ×1
+- Ve stínu havrana · ×1
+- Vegas Jackpot · ×1
+- Veil of Darkness · ×1
+- Vengeance of Excalibur · ×1
+- Vette! · ×1
+- Video Trek 88 · ×1
+- Viking Child · ×1
+- Vinyl Goddess from Mars · ×1
+- Virtua Chess · ×1
+- Virtual Karts · ×1
+- Virtual Pool · ×1
+- Virtual Snooker · ×1
+- Virtuoso · ×1
+- Visions of Aftermath: The Boomtown · ×1
+- Vixen · ×1
+- Viz: The Game · ×1
+- Volfied · ×1
+- Voyager · ×1
+- Voyeur · ×1
+- Voyeur II · ×1
+- Vroom · ×1
+- Vulcan: The Tunisian Campaign · ×1
+- WWF European Rampage Tour · ×1
+- WWF In Your House · ×1
+- WWF WrestleMania · ×1
+- WWF WrestleMania: The Arcade Game · ×1
+- WWII GI · ×1
+- Wall Street Raider · ×1
+- Wall Street Wizard · ×1
+- Wall$treet · ×1
+- Walls of Rome · ×1
+- War Diary · ×1
+- War Inc. · ×1
+- War in the Gulf · ×1
+- War of the Lance · ×1
+- Warcraft II: Beyond the Dark Portal · ×1
+- Wargame Construction Set · ×1
+- Wargame Construction Set III: Age of Rifles 1846–1905 · ×1
+- Warlords · ×1
+- Warlords II · ×1
+- Waterloo · ×1
+- Wayne Gretzky Hockey · ×1
+- Wayne Gretzky Hockey 2 · ×1
+- Wayne Gretzky Hockey 3 · ×1
+- Weird Dreams · ×1
+- Welcome to Pia Carrot!! · ×1
+- Welcome to the Future · ×1
+- Werewolf vs. Comanche · ×1
+- Western Front: The Liberation of Europe 1944–1945 · ×1
+- Wetlands · ×1
+- Wheel of Fortune video games · ×1
+- When Two Worlds War · ×1
+- Where Time Stood Still · ×1
+- Where in America's Past Is Carmen Sandiego? · ×1
+- Where in North Dakota Is Carmen Sandiego? · ×1
+- Where in Space Is Carmen Sandiego? · ×1
+- Where in the U.S.A. Is Carmen Sandiego? Deluxe · ×1
+- Where in the World Is Carmen Sandiego? Deluxe · ×1
+- White Death · ×1
+- Whizz · ×1
+- Who Shot Johnny Rock? · ×1
+- Wicked · ×1
+- Widget Workshop · ×1
+- Wiggins in Storyland · ×1
+- Wild Wheels · ×1
+- Wilderness: A Survival Adventure · ×1
+- Wing Nuts: Battle in the Sky · ×1
+- Wings · ×1
+- Wings of Glory · ×1
+- Winnie the Pooh in the Hundred Acre Wood · ×1
+- Winter Olympics · ×1
+- Wipeout · ×1
+- Wizard Warz · ×1
+- Wizball · ×1
+- Wizkid: The Story of Wizball II · ×1
+- Wolf · ×1
+- Wolfpack · ×1
+- Wonderland · ×1
+- Wooden Ships and Iron Men · ×1
+- Word Attack! · ×1
+- Wordtris · ×1
+- World Championship Boxing Manager · ×1
+- World Championship Soccer · ×1
+- World Cup Golf: Hyatt Dorado Beach · ×1
+- World Cup Soccer: Italia '90 · ×1
+- World Cup USA '94 · ×1
+- World Empire · ×1
+- World Hockey 95 · ×1
+- World Rally Fever · ×1
+- World Tour Golf · ×1
+- World at War: Stalingrad · ×1
+- Worlds at War · ×1
+- Worlds of Legend: Son of the Empire · ×1
+- Wrath of the Demon · ×1
+- X It · ×1
+- X Men II: The Fall of the Mutants · ×1
+- X Men: Children of the Atom · ×1
+- X Men: Madness in Murderworld · ×1
+- X Men: The Ravages of Apocalypse · ×1
+- XCar: Experimental Racing · ×1
+- XF5700 Mantis Experimental Fighter · ×1
+- XS · ×1
+- Xatax · ×1
+- Xenocide · ×1
+- Xenomorph · ×1
+- Xenon · ×1
+- Xenophage: Alien Bloodsport · ×1
+- Yes, Prime Minister · ×1
+- Ys I · ×1
+- Z · ×1
+- Zak McKracken and the Alien Mindbenders · ×1
+- Zany Golf · ×1
+- Zarch · ×1
+- Zeliard · ×1
+- Zephyr · ×1
+- Zeppelin · ×1
+- Zombi · ×1
+- Zool 2 · ×1
+- Zoom! · ×1
+- Zoop · ×1
+- Zork Anthology · ×1
+- Zurk's Learning Safari · ×1
+- İstanbul Efsaneleri: Lale Savaşçıları · ×1
+
+## early-video-game · Name a video game made before 1980
+- 3 D Docking Mission · ×1
+- Air Raid · ×1
+- Air Sea War – Battle · ×1
+- Air Traffic Controller · ×1
+- Alto Trek · ×1
+- Android Nim · ×1
+- Astro Battle 2009 · ×1
+- Baseball! · ×1
+- Blasto · ×1
+- Clowns · ×1
+- Cosmic Conflict · ×1
+- Dungeon Campaign · ×1
+- Fairchild Channel F Videocarts · ×1
+- Football · ×1
+- Hangman · ×1
+- Mystery Mansion · ×1
+- Personk · ×1
+- Phasor Zap · ×1
+- Race – Spin out – Cryptogram · ×1
+- Sargon · ×1
+- Space Battle · ×1
+- Starfleet Orion · ×1
+- Time Trek · ×1
+- Turnir · ×1
+
+## electronic-component · Name an electronic component
+- / l iː d z / · ×1
+- 0R01 = 0.01 Ω · ×1
+- 0R22 = 0.22 Ω · ×1
+- 1/ f noise · ×1
+- 4-terminal resistors · ×1
+- 4R7 = 4.7 Ω · ×1
+- ANSI · ×1
+- ANSI and IEC symbols · ×1
+- Adjustable · ×1
+- An array of axial-lead resistors · ×1
+- Antifuse · ×1
+- Application-specific integrated circuit · ×1
+- Applications · ×1
+- Arthur C. Ruge · ×1
+- Asynchronous logic · ×1
+- Ayrton–Perry · ×1
+- Ayrton–Perry winding · ×1
+- BB · ×1
+- BS 1852 · ×1
+- Ballistic collection transistor · ×1
+- Ballistic deflection transistor · ×1
+- Basics of Linear Fixed Resistors · ×1
+- Beginners' Guide to Potentiometers · ×1
+- BiCMOS · ×1
+- Bifacial solar cells · ×1
+- BioFET · ×1
+- BnF data · ×1
+- Boolean algebra · ×1
+- Boolean circuit · ×1
+- Boost · ×1
+- Buck · ×1
+- Buck–boost · ×1
+- CB · ×1
+- Capacitor types · ×1
+- Cermet · ×1
+- Charactron · ×1
+- Charge pump · ×1
+- Chua's diode · ×1
+- Circuit design · ×1
+- Circuit minimization · ×1
+- Code · ×1
+- Color Coded Resistance Calculator · ×1
+- Combinational logic · ×1
+- Complementary MOS · ×1
+- Complex programmable logic device · ×1
+- Component type · ×1
+- Components · ×1
+- Computer architecture · ×1
+- Computer hardware · ×1
+- Computer hardware Hardware acceleration · ×1
+- Computron tube · ×1
+- Connector audio and video · ×1
+- Contact cleaner · ×1
+- Czech Republic · ×1
+- DIN 40825 · ×1
+- DIN 41429 · ×1
+- DNA field-effect transistor · ×1
+- Decade box · ×1
+- Depletion-load NMOS · ×1
+- Design · ×1
+- Design issues · ×1
+- Difference between types of resistors · ×1
+- Digital audio · ×1
+- Digital audio radio · ×1
+- Digital electronics · ×1
+- Digital photography · ×1
+- Digital signal · ×1
+- Digital signal Digital signal processing · ×1
+- Digital signal processing · ×1
+- Digital telephone · ×1
+- Digital video · ×1
+- Digital video cinematography · ×1
+- Digits · ×1
+- Dummy load · ×1
+- Dye-sensitized solar cell · ×1
+- E-series of preferred numbers · ×1
+- E6 series · ×1
+- E96 series · ×1
+- EB · ×1
+- EIA RS-279 · ×1
+- EIA RS-279 / DIN 41429 · ×1
+- EOSFET · ×1
+- Edward E. Simmons · ×1
+- Electric resistors</span>"}]]}'> United States · ×1
+- Electrical impedance · ×1
+- Electrical resistance · ×1
+- Electronic circuit · ×1
+- Electronic color code · ×1
+- Electronic components · ×1
+- Electronic literature · ×1
+- Electronic symbol · ×1
+- Electronics · ×1
+- Electronics portal · ×1
+- Emitter-coupled logic · ×1
+- Erasable programmable logic device · ×1
+- Fast diode · ×1
+- Fe FET · ×1
+- Felix Zandman · ×1
+- Ferrite · ×1
+- Field-programmable gate array · ×1
+- Field-programmable object array · ×1
+- Final digit gives the tolerance · ×1
+- Finite-state machine · ×1
+- Finite-state machine Hierarchical state machine · ×1
+- Flip-flop · ×1
+- Formal equivalence checking · ×1
+- France · ×1
+- Fuse resettable · ×1
+- GB · ×1
+- GM · ×1
+- GND · ×1
+- Gas-filled tubes · ×1
+- Gate equivalent · ×1
+- Generic Array Logic · ×1
+- Georg Simon Ohm · ×1
+- HB · ×1
+- HM · ×1
+- Hardware acceleration · ×1
+- Hardware description language · ×1
+- Heterojunction solar cell · ×1
+- Heterostructure barrier varactor · ×1
+- Heterostructure-emitter bipolar transistor · ×1
+- Hierarchical state machine · ×1
+- High value resistors · ×1
+- High-level synthesis · ×1
+- Hole accumulation diode · ×1
+- Hybrid integrated circuit · ×1
+- Hybrid pixel detector · ×1
+- Hybrid solar cell · ×1
+- IEC · ×1
+- IEC 60062 · ×1
+- IEC 60062:2016 · ×1
+- IEC 60063 · ×1
+- IEC resistor symbol · ×1
+- IS 8186 · ×1
+- ITFET · ×1
+- Iconoscope · ×1
+- Industrial type designation · ×1
+- Integrated Circuits · ×1
+- Integrated circuit · ×1
+- Interband cascade laser · ×1
+- International · ×1
+- Iron-hydrogen resistor · ×1
+- Israel · ×1
+- JIS C 5062 · ×1
+- JIS C 5063 · ×1
+- Japan · ×1
+- Johnson noise · ×1
+- Johnson–Nyquist noise · ×1
+- Josephson diode · ×1
+- Junction Gate FET · ×1
+- Junctionless nanowire transistor · ×1
+- Kelvin clips · ×1
+- Klaus von Klitzing · ×1
+- Light emitting capacitor · ×1
+- Light-emitting transistor · ×1
+- Linear regulator · ×1
+- List of resistors · ×1
+- Logic gate · ×1
+- Logic in computer science · ×1
+- Logic synthesis · ×1
+- Lr-diode · ×1
+- MELF · ×1
+- MIL-PRF-26 · ×1
+- MIL-PRF-32159 · ×1
+- MIL-PRF-39007 · ×1
+- MIL-PRF-55342 · ×1
+- MIL-PRF-914 · ×1
+- MIL-R-11 · ×1
+- MIL-R-11 Standard Canceled · ×1
+- MIL-R-39008 · ×1
+- MOS composite static induction thyristor · ×1
+- MOS field-effect transistor · ×1
+- MOS integrated circuit · ×1
+- MOS transistors · ×1
+- Macrocell array · ×1
+- Magnetic tunnel junction · ×1
+- Maser · ×1
+- Memory cell · ×1
+- Memtransistor · ×1
+- Metal-oxide varistor · ×1
+- Metal–insulator–metal diode · ×1
+- Metastability · ×1
+- Micropup · ×1
+- Mixed-signal integrated circuit · ×1
+- Multi-gate field-effect transistor · ×1
+- Multi-junction solar cell · ×1
+- NMOS · ×1
+- NOMFET · ×1
+- Nanoscale vacuum-channel transistor · ×1
+- National · ×1
+- Native transistor · ×1
+- Neutron tube · ×1
+- Noise · ×1
+- Number of terminals · ×1
+- Ohm's law · ×1
+- Organic FET · ×1
+- Organic electrochemical transistor · ×1
+- Organic semiconductor · ×1
+- Other · ×1
+- Other devices · ×1
+- Other transistors · ×1
+- Oxide thin-film transistor · ×1
+- PCB manufacturing · ×1
+- PMOS · ×1
+- Passive · ×1
+- Pentode transistor · ×1
+- Phenolic · ×1
+- Phosphorescent organic light-emitting diode · ×1
+- Photoelectrochemical cell · ×1
+- Photomultiplier · ×1
+- Photonic integrated circuit · ×1
+- Piezoresistive effect · ×1
+- Place and route · ×1
+- Place and route Placement · ×1
+- Placement · ×1
+- Planar Hall sensor · ×1
+- Plasmonic solar cell · ×1
+- Potentiometer digital · ×1
+- Printed circuit board · ×1
+- Printed electronics · ×1
+- Programmable Array Logic · ×1
+- Programmable logic array · ×1
+- Programmable logic device · ×1
+- Psion Organiser · ×1
+- Pull-up resistor · ×1
+- QFET · ×1
+- Quantum Tunnelling Composite · ×1
+- Quantum cascade detector · ×1
+- Quantum dot display · ×1
+- Quantum dot laser · ×1
+- Quantum dot solar cell · ×1
+- Quantum well infrared photodetector · ×1
+- Quantum-cascade laser · ×1
+- R300 = 0.30 Ω · ×1
+- RF · ×1
+- RF CMOS · ×1
+- RKM code · ×1
+- RMA · ×1
+- Reactive · ×1
+- Register-transfer level · ×1
+- Register-transfer level Hardware description language · ×1
+- Relay reed relay · ×1
+- Resistor Types · ×1
+- Resistor color code · ×1
+- Resonant-cavity-enhanced photo detector · ×1
+- Routing · ×1
+- Runt pulse · ×1
+- SEPIC · ×1
+- SI · ×1
+- SMD · ×1
+- SMT · ×1
+- SQUID · ×1
+- Schottky junction solar cell · ×1
+- Semiconductor detector · ×1
+- Semiconductor devices · ×1
+- Sequential logic · ×1
+- Series and parallel circuits · ×1
+- Shot noise · ×1
+- Silicon-controlled switch · ×1
+- Spin transistor · ×1
+- Spin valve · ×1
+- Split-pi · ×1
+- Standard · ×1
+- Storage tube · ×1
+- Surface mounted · ×1
+- Surface-mount · ×1
+- Sutton tube · ×1
+- Switched capacitor · ×1
+- Switching circuit theory · ×1
+- Synaptic transistor · ×1
+- Synchronous logic · ×1
+- System on a chip · ×1
+- Tantalum · ×1
+- Tensor Processing Unit · ×1
+- Theory · ×1
+- Thin-film diode · ×1
+- Third digit is the multiplier · ×1
+- Three-dimensional integrated circuit · ×1
+- Through-hole · ×1
+- Transaction-level modeling · ×1
+- Trochotron · ×1
+- Tunnel field-effect transistor · ×1
+- Type no · ×1
+- UL 1412 · ×1
+- UMOS · ×1
+- United States · ×1
+- Vertical-cavity surface-emitting laser · ×1
+- Video camera tube · ×1
+- Vircator · ×1
+- Voltage divider · ×1
+- Water resistor · ×1
+- Wheatstone bridge · ×1
+- Wire chamber · ×1
+- Working principle · ×1
+- X-ray tube · ×1
+- Y-Δ transform · ×1
+- Yale LUX · ×1
+- ammeter shunt · ×1
+- amorphous · ×1
+- ampere · ×1
+- amperes · ×1
+- audio and video · ×1
+- bias · ×1
+- bifilar · ×1
+- bifilar winding · ×1
+- bill of materials · ×1
+- bismuth iridate · ×1
+- bismuth ruthenate · ×1
+- calibration · ×1
+- capacitance · ×1
+- cement · ×1
+- cermet · ×1
+- cinematography · ×1
+- circuit diagram · ×1
+- color-coding · ×1
+- common on a thin former · ×1
+- contact resistance · ×1
+- control grid · ×1
+- current · ×1
+- current surges · ×1
+- decimal separator · ×1
+- digital · ×1
+- divide voltages · ×1
+- dynamic braking · ×1
+- eFuse · ×1
+- electric current · ×1
+- electrical networks · ×1
+- electrical power · ×1
+- electrical resistance · ×1
+- electronic circuits · ×1
+- electronic component · ×1
+- electronic equipment · ×1
+- electronic noise · ×1
+- enamel · ×1
+- field current · ×1
+- fluctuation–dissipation theorem · ×1
+- four-terminal connections · ×1
+- full citation needed · ×1
+- generators · ×1
+- geometric progression · ×1
+- ggNMOS · ×1
+- heat sink · ×1
+- heat sinks · ×1
+- helix · ×1
+- hydraulic analogy · ×1
+- inductance · ×1
+- instrumentation amplifiers · ×1
+- integrated circuits · ×1
+- kelvin · ×1
+- laboratory · ×1
+- laser trimming · ×1
+- laser-trimming technology · ×1
+- lead oxide · ×1
+- leaded · ×1
+- load banking · ×1
+- locomotives · ×1
+- low-noise amplifiers · ×1
+- manganin · ×1
+- manufacturing tolerance · ×1
+- marking code · ×1
+- matrix methods · ×1
+- mechanical strain · ×1
+- meter movement · ×1
+- micrometers · ×1
+- multimeter · ×1
+- multiplier · ×1
+- nichrome · ×1
+- nickel chromium · ×1
+- noise · ×1
+- ohm · ×1
+- ohmmeter · ×1
+- ohms · ×1
+- operating temperature · ×1
+- orders of magnitude · ×1
+- passive · ×1
+- phosphor bronze · ×1
+- photo-sensitive material · ×1
+- potential · ×1
+- power · ×1
+- power of ten · ×1
+- ppm/K · ×1
+- preferred number · ×1
+- primary standard · ×1
+- printed circuit board · ×1
+- printed circuit boards · ×1
+- pull-up resistors · ×1
+- p–n diode · ×1
+- quantized Hall effect · ×1
+- radio · ×1
+- radix point · ×1
+- reactance · ×1
+- resettable · ×1
+- resistivity · ×1
+- rezistory</span>"}]]}'> Czech Republic · ×1
+- ruthenium oxide · ×1
+- schematic diagram · ×1
+- screen-printed · ×1
+- sensitive · ×1
+- significant digits · ×1
+- sintered · ×1
+- sputtering · ×1
+- surface-mount technology · ×1
+- tantalum nitride · ×1
+- television · ×1
+- temperature coefficient · ×1
+- temperature coefficient of resistance · ×1
+- terminals · ×1
+- the original · ×1
+- thermoelectric effect · ×1
+- tolerance · ×1
+- transmission lines · ×1
+- two-terminal · ×1
+- types · ×1
+- ultraviolet · ×1
+- vacuum deposition · ×1
+- volt · ×1
+- voltage · ×1
+- voltage divider · ×1
+- watts · ×1
+- zero-ohm links · ×1
+- zero-ohm resistors · ×1
+- Ćuk · ×1
+
+## emoji · Name an emoji
+- Pisces · ×1
+- SOON arrow · ×1
+- SOS button · ×1
+- Sagittarius · ×1
+- Santa Claus · ×1
+- Scorpio · ×1
+- Statue of Liberty · ×1
+- T-Rex · ×1
+- TOP arrow · ×1
+- Taurus · ×1
+- Tokyo tower · ×1
+- UP! button · ×1
+- VS button · ×1
+- Virgo · ×1
+- ZZZ · ×1
+- ballet dancer · ×1
+- couple with heart · ×1
+- deaf man · ×1
+- deaf woman · ×1
+- distorted face · ×1
+- enraged face · ×1
+- face with crossed-out eyes · ×1
+- family · ×1
+- fight cloud · ×1
+- flag Afghanistan · ×1
+- flag Albania · ×1
+- flag Algeria · ×1
+- flag American Samoa · ×1
+- flag Andorra · ×1
+- flag Angola · ×1
+- flag Anguilla · ×1
+- flag Antigua & Barbuda · ×1
+- flag Argentina · ×1
+- flag Armenia · ×1
+- flag Aruba · ×1
+- flag Australia · ×1
+- flag Austria · ×1
+- flag Azerbaijan · ×1
+- flag Bahamas · ×1
+- flag Bahrain · ×1
+- flag Bangladesh · ×1
+- flag Barbados · ×1
+- flag Belarus · ×1
+- flag Belgium · ×1
+- flag Belize · ×1
+- flag Benin · ×1
+- flag Bermuda · ×1
+- flag Bhutan · ×1
+- flag Bolivia · ×1
+- flag Bosnia & Herzegovina · ×1
+- flag Botswana · ×1
+- flag Brazil · ×1
+- flag British Indian Ocean Territory · ×1
+- flag British Virgin Islands · ×1
+- flag Brunei · ×1
+- flag Bulgaria · ×1
+- flag Burkina Faso · ×1
+- flag Burundi · ×1
+- flag Cambodia · ×1
+- flag Cameroon · ×1
+- flag Canada · ×1
+- flag Cape Verde · ×1
+- flag Caribbean Netherlands · ×1
+- flag Cayman Islands · ×1
+- flag Central African Republic · ×1
+- flag Chad · ×1
+- flag Chile · ×1
+- flag China · ×1
+- flag Christmas Island · ×1
+- flag Cocos (Keeling) Islands · ×1
+- flag Colombia · ×1
+- flag Comoros · ×1
+- flag Congo - Brazzaville · ×1
+- flag Congo - Kinshasa · ×1
+- flag Cook Islands · ×1
+- flag Costa Rica · ×1
+- flag Croatia · ×1
+- flag Cuba · ×1
+- flag Curaçao · ×1
+- flag Cyprus · ×1
+- flag Czechia · ×1
+- flag Côte d’Ivoire · ×1
+- flag Denmark · ×1
+- flag Djibouti · ×1
+- flag Dominica · ×1
+- flag Dominican Republic · ×1
+- flag Ecuador · ×1
+- flag Egypt · ×1
+- flag El Salvador · ×1
+- flag England · ×1
+- flag Equatorial Guinea · ×1
+- flag Eritrea · ×1
+- flag Estonia · ×1
+- flag Eswatini · ×1
+- flag Ethiopia · ×1
+- flag Falkland Islands · ×1
+- flag Faroe Islands · ×1
+- flag Fiji · ×1
+- flag Finland · ×1
+- flag French Guiana · ×1
+- flag French Polynesia · ×1
+- flag French Southern Territories · ×1
+- flag Gabon · ×1
+- flag Gambia · ×1
+- flag Georgia · ×1
+- flag Ghana · ×1
+- flag Gibraltar · ×1
+- flag Greece · ×1
+- flag Greenland · ×1
+- flag Grenada · ×1
+- flag Guadeloupe · ×1
+- flag Guam · ×1
+- flag Guatemala · ×1
+- flag Guernsey · ×1
+- flag Guinea · ×1
+- flag Guinea-Bissau · ×1
+- flag Guyana · ×1
+- flag Haiti · ×1
+- flag Heard & McDonald Islands · ×1
+- flag Honduras · ×1
+- flag Hong Kong SAR China · ×1
+- flag Hungary · ×1
+- flag Iceland · ×1
+- flag India · ×1
+- flag Indonesia · ×1
+- flag Iran · ×1
+- flag Iraq · ×1
+- flag Ireland · ×1
+- flag Isle of Man · ×1
+- flag Israel · ×1
+- flag Italy · ×1
+- flag Jamaica · ×1
+- flag Jersey · ×1
+- flag Jordan · ×1
+- flag Kazakhstan · ×1
+- flag Kenya · ×1
+- flag Kiribati · ×1
+- flag Kosovo · ×1
+- flag Kuwait · ×1
+- flag Kyrgyzstan · ×1
+- flag Laos · ×1
+- flag Latvia · ×1
+- flag Lebanon · ×1
+- flag Lesotho · ×1
+- flag Liberia · ×1
+- flag Libya · ×1
+- flag Liechtenstein · ×1
+- flag Lithuania · ×1
+- flag Luxembourg · ×1
+- flag Macao SAR China · ×1
+- flag Madagascar · ×1
+- flag Malawi · ×1
+- flag Malaysia · ×1
+- flag Maldives · ×1
+- flag Mali · ×1
+- flag Malta · ×1
+- flag Marshall Islands · ×1
+- flag Martinique · ×1
+- flag Mauritania · ×1
+- flag Mauritius · ×1
+- flag Mayotte · ×1
+- flag Mexico · ×1
+- flag Micronesia · ×1
+- flag Moldova · ×1
+- flag Monaco · ×1
+- flag Mongolia · ×1
+- flag Montenegro · ×1
+- flag Montserrat · ×1
+- flag Morocco · ×1
+- flag Mozambique · ×1
+- flag Myanmar (Burma) · ×1
+- flag Namibia · ×1
+- flag Nauru · ×1
+- flag Nepal · ×1
+- flag Netherlands · ×1
+- flag New Caledonia · ×1
+- flag New Zealand · ×1
+- flag Nicaragua · ×1
+- flag Niger · ×1
+- flag Nigeria · ×1
+- flag Niue · ×1
+- flag Norfolk Island · ×1
+- flag North Korea · ×1
+- flag North Macedonia · ×1
+- flag Northern Mariana Islands · ×1
+- flag Norway · ×1
+- flag Oman · ×1
+- flag Pakistan · ×1
+- flag Palau · ×1
+- flag Palestinian Territories · ×1
+- flag Panama · ×1
+- flag Papua New Guinea · ×1
+- flag Paraguay · ×1
+- flag Peru · ×1
+- flag Philippines · ×1
+- flag Pitcairn Islands · ×1
+- flag Poland · ×1
+- flag Portugal · ×1
+- flag Puerto Rico · ×1
+- flag Qatar · ×1
+- flag Romania · ×1
+- flag Russia · ×1
+- flag Rwanda · ×1
+- flag Réunion · ×1
+- flag Samoa · ×1
+- flag San Marino · ×1
+- flag Saudi Arabia · ×1
+- flag Senegal · ×1
+- flag Serbia · ×1
+- flag Seychelles · ×1
+- flag Sierra Leone · ×1
+- flag Singapore · ×1
+- flag Sint Maarten · ×1
+- flag Slovakia · ×1
+- flag Slovenia · ×1
+- flag Solomon Islands · ×1
+- flag Somalia · ×1
+- flag South Africa · ×1
+- flag South Georgia & South Sandwich Islands · ×1
+- flag South Korea · ×1
+- flag South Sudan · ×1
+- flag Spain · ×1
+- flag Sri Lanka · ×1
+- flag St. Barthélemy · ×1
+- flag St. Helena · ×1
+- flag St. Kitts & Nevis · ×1
+- flag St. Lucia · ×1
+- flag St. Martin · ×1
+- flag St. Pierre & Miquelon · ×1
+- flag St. Vincent & Grenadines · ×1
+- flag Sudan · ×1
+- flag Suriname · ×1
+- flag Sweden · ×1
+- flag Switzerland · ×1
+- flag Syria · ×1
+- flag São Tomé & Príncipe · ×1
+- flag Taiwan · ×1
+- flag Tajikistan · ×1
+- flag Tanzania · ×1
+- flag Thailand · ×1
+- flag Timor-Leste · ×1
+- flag Togo · ×1
+- flag Tokelau · ×1
+- flag Tonga · ×1
+- flag Trinidad & Tobago · ×1
+- flag Tunisia · ×1
+- flag Turkmenistan · ×1
+- flag Turks & Caicos Islands · ×1
+- flag Tuvalu · ×1
+- flag Türkiye · ×1
+- flag U.S. Outlying Islands · ×1
+- flag U.S. Virgin Islands · ×1
+- flag Uganda · ×1
+- flag Ukraine · ×1
+- flag United Arab Emirates · ×1
+- flag Uruguay · ×1
+- flag Uzbekistan · ×1
+- flag Vanuatu · ×1
+- flag Vatican City · ×1
+- flag Venezuela · ×1
+- flag Vietnam · ×1
+- flag Wallis & Futuna · ×1
+- flag Western Sahara · ×1
+- flag Yemen · ×1
+- flag Zambia · ×1
+- flag Zimbabwe · ×1
+- genie · ×1
+- hairy creature · ×1
+- landslide · ×1
+- mage · ×1
+- man artist · ×1
+- man astronaut · ×1
+- man bald · ×1
+- man beard · ×1
+- man biking · ×1
+- man blond hair · ×1
+- man bouncing ball · ×1
+- man bowing · ×1
+- man cartwheeling · ×1
+- man climbing · ×1
+- man construction worker · ×1
+- man cook · ×1
+- man curly hair · ×1
+- man dancing · ×1
+- man detective · ×1
+- man elf · ×1
+- man facepalming · ×1
+- man factory worker · ×1
+- man fairy · ×1
+- man farmer · ×1
+- man feeding baby · ×1
+- man firefighter · ×1
+- man frowning · ×1
+- man genie · ×1
+- man gesturing NO · ×1
+- man gesturing OK · ×1
+- man getting haircut · ×1
+- man getting massage · ×1
+- man golfing · ×1
+- man guard · ×1
+- man health worker · ×1
+- man in lotus position · ×1
+- man in manual wheelchair · ×1
+- man in manual wheelchair facing right · ×1
+- man in motorized wheelchair · ×1
+- man in motorized wheelchair facing right · ×1
+- man in steamy room · ×1
+- man in tuxedo · ×1
+- man judge · ×1
+- man juggling · ×1
+- man kneeling · ×1
+- man kneeling facing right · ×1
+- man lifting weights · ×1
+- man mage · ×1
+- man mechanic · ×1
+- man mountain biking · ×1
+- man office worker · ×1
+- man pilot · ×1
+- man playing handball · ×1
+- man playing water polo · ×1
+- man police officer · ×1
+- man pouting · ×1
+- man raising hand · ×1
+- man red hair · ×1
+- man rowing boat · ×1
+- man running · ×1
+- man running facing right · ×1
+- man scientist · ×1
+- man shrugging · ×1
+- man singer · ×1
+- man standing · ×1
+- man student · ×1
+- man superhero · ×1
+- man supervillain · ×1
+- man surfing · ×1
+- man swimming · ×1
+- man teacher · ×1
+- man technologist · ×1
+- man tipping hand · ×1
+- man vampire · ×1
+- man walking · ×1
+- man walking facing right · ×1
+- man wearing turban · ×1
+- man white hair · ×1
+- man with veil · ×1
+- man with white cane · ×1
+- man with white cane facing right · ×1
+- man zombie · ×1
+- men holding hands · ×1
+- men with bunny ears · ×1
+- men wrestling · ×1
+- mermaid · ×1
+- merman · ×1
+- merperson · ×1
+- orca · ×1
+- people holding hands · ×1
+- people with bunny ears · ×1
+- people wrestling · ×1
+- person · ×1
+- person frowning · ×1
+- person gesturing NO · ×1
+- person gesturing OK · ×1
+- person getting haircut · ×1
+- person getting massage · ×1
+- person golfing · ×1
+- person in bed · ×1
+- person in lotus position · ×1
+- person in manual wheelchair · ×1
+- person in manual wheelchair facing right · ×1
+- person in motorized wheelchair · ×1
+- person in motorized wheelchair facing right · ×1
+- person in steamy room · ×1
+- person in tuxedo · ×1
+- person juggling · ×1
+- person kneeling · ×1
+- person kneeling facing right · ×1
+- person lifting weights · ×1
+- person mountain biking · ×1
+- person playing handball · ×1
+- person playing water polo · ×1
+- person pouting · ×1
+- person raising hand · ×1
+- person red hair · ×1
+- person rowing boat · ×1
+- person running · ×1
+- person running facing right · ×1
+- person shrugging · ×1
+- person standing · ×1
+- person surfing · ×1
+- person swimming · ×1
+- person taking bath · ×1
+- person tipping hand · ×1
+- person walking · ×1
+- person walking facing right · ×1
+- person wearing turban · ×1
+- person white hair · ×1
+- person with crown · ×1
+- person with skullcap · ×1
+- person with veil · ×1
+- person with white cane · ×1
+- person with white cane facing right · ×1
+- petri dish · ×1
+- phoenix · ×1
+- pick · ×1
+- pickup truck · ×1
+- pie · ×1
+- pig · ×1
+- pig face · ×1
+- pig nose · ×1
+- pill · ×1
+- pilot · ×1
+- pinched fingers · ×1
+- pinching hand · ×1
+- pine decoration · ×1
+- ping pong · ×1
+- piñata · ×1
+- placard · ×1
+- place of worship · ×1
+- play button · ×1
+- play or pause button · ×1
+- plunger · ×1
+- plus · ×1
+- polar bear · ×1
+- police car · ×1
+- police car light · ×1
+- police officer · ×1
+- poodle · ×1
+- pool 8 ball · ×1
+- popcorn · ×1
+- postal horn · ×1
+- postbox · ×1
+- pot of food · ×1
+- potable water · ×1
+- potato · ×1
+- potted plant · ×1
+- poultry leg · ×1
+- pound banknote · ×1
+- pouring liquid · ×1
+- pouting cat · ×1
+- prayer beads · ×1
+- pregnant man · ×1
+- pregnant person · ×1
+- pregnant woman · ×1
+- pretzel · ×1
+- prince · ×1
+- princess · ×1
+- printer · ×1
+- prohibited · ×1
+- purple circle · ×1
+- purple heart · ×1
+- purple square · ×1
+- purse · ×1
+- pushpin · ×1
+- puzzle piece · ×1
+- rabbit · ×1
+- rabbit face · ×1
+- raccoon · ×1
+- racing car · ×1
+- radio · ×1
+- radio button · ×1
+- railway car · ×1
+- railway track · ×1
+- raised back of hand · ×1
+- raised fist · ×1
+- raised hand · ×1
+- raising hands · ×1
+- ram · ×1
+- rat · ×1
+- razor · ×1
+- receipt · ×1
+- record button · ×1
+- red apple · ×1
+- red circle · ×1
+- red envelope · ×1
+- red exclamation mark · ×1
+- red paper lantern · ×1
+- red question mark · ×1
+- red square · ×1
+- red triangle pointed down · ×1
+- red triangle pointed up · ×1
+- registered · ×1
+- relieved face · ×1
+- reminder ribbon · ×1
+- repeat button · ×1
+- repeat single button · ×1
+- rescue worker’s helmet · ×1
+- restroom · ×1
+- reverse button · ×1
+- revolving hearts · ×1
+- rhinoceros · ×1
+- ribbon · ×1
+- rice ball · ×1
+- rice cracker · ×1
+- right anger bubble · ×1
+- right arrow · ×1
+- right arrow curving down · ×1
+- right arrow curving left · ×1
+- right arrow curving up · ×1
+- right-facing fist · ×1
+- rightwards hand · ×1
+- ring · ×1
+- ring buoy · ×1
+- roasted sweet potato · ×1
+- rock · ×1
+- roll of paper · ×1
+- rolled-up newspaper · ×1
+- roller coaster · ×1
+- roller skate · ×1
+- rolling on the floor laughing · ×1
+- rooster · ×1
+- rose · ×1
+- rosette · ×1
+- round pushpin · ×1
+- rugby football · ×1
+- running shirt · ×1
+- running shoe · ×1
+- sad but relieved face · ×1
+- safety pin · ×1
+- safety vest · ×1
+- sailboat · ×1
+- sake · ×1
+- salt · ×1
+- sandwich · ×1
+- sari · ×1
+- satellite · ×1
+- satellite antenna · ×1
+- sauropod · ×1
+- saxophone · ×1
+- scarf · ×1
+- school · ×1
+- scientist · ×1
+- scissors · ×1
+- scorpion · ×1
+- screwdriver · ×1
+- scroll · ×1
+- seal · ×1
+- seat · ×1
+- seedling · ×1
+- selfie · ×1
+- service dog · ×1
+- seven o’clock · ×1
+- seven-thirty · ×1
+- sewing needle · ×1
+- shallow pan of food · ×1
+- shamrock · ×1
+- shark · ×1
+- shaved ice · ×1
+- sheaf of rice · ×1
+- shield · ×1
+- shinto shrine · ×1
+- ship · ×1
+- shooting star · ×1
+- shopping bags · ×1
+- shopping cart · ×1
+- shortcake · ×1
+- shorts · ×1
+- shower · ×1
+- shrimp · ×1
+- shuffle tracks button · ×1
+- shushing face · ×1
+- sign of the horns · ×1
+- singer · ×1
+- six o’clock · ×1
+- six-thirty · ×1
+- skateboard · ×1
+- skier · ×1
+- skis · ×1
+- skull and crossbones · ×1
+- skunk · ×1
+- sled · ×1
+- sleeping face · ×1
+- sleepy face · ×1
+- slightly frowning face · ×1
+- slightly smiling face · ×1
+- slot machine · ×1
+- sloth · ×1
+- small airplane · ×1
+- small blue diamond · ×1
+- small orange diamond · ×1
+- smiling cat with heart-eyes · ×1
+- smiling face · ×1
+- smiling face with halo · ×1
+- smiling face with hearts · ×1
+- smiling face with horns · ×1
+- smiling face with open hands · ×1
+- smiling face with smiling eyes · ×1
+- smiling face with tear · ×1
+- smirking face · ×1
+- snail · ×1
+- sneezing face · ×1
+- snow-capped mountain · ×1
+- snowboarder · ×1
+- snowflake · ×1
+- snowman · ×1
+- snowman without snow · ×1
+- soap · ×1
+- socks · ×1
+- soft ice cream · ×1
+- softball · ×1
+- spade suit · ×1
+- spaghetti · ×1
+- sparkle · ×1
+- sparkler · ×1
+- sparkling heart · ×1
+- speak-no-evil monkey · ×1
+- speaker high volume · ×1
+- speaker low volume · ×1
+- speaker medium volume · ×1
+- speaking head · ×1
+- speech balloon · ×1
+- speedboat · ×1
+- spider · ×1
+- spider web · ×1
+- spiral calendar · ×1
+- spiral notepad · ×1
+- spiral shell · ×1
+- splatter · ×1
+- sponge · ×1
+- spoon · ×1
+- sport utility vehicle · ×1
+- sports medal · ×1
+- spouting whale · ×1
+- squid · ×1
+- squinting face with tongue · ×1
+- stadium · ×1
+- star · ×1
+- star and crescent · ×1
+- star of David · ×1
+- star-struck · ×1
+- station · ×1
+- steaming bowl · ×1
+- stethoscope · ×1
+- stop button · ×1
+- stop sign · ×1
+- stopwatch · ×1
+- straight ruler · ×1
+- strawberry · ×1
+- student · ×1
+- studio microphone · ×1
+- stuffed flatbread · ×1
+- sun · ×1
+- sun behind cloud · ×1
+- sun behind large cloud · ×1
+- sun behind rain cloud · ×1
+- sun behind small cloud · ×1
+- sun with face · ×1
+- sunflower · ×1
+- sunrise · ×1
+- sunrise over mountains · ×1
+- sunset · ×1
+- superhero · ×1
+- supervillain · ×1
+- sushi · ×1
+- suspension railway · ×1
+- swan · ×1
+- sweat droplets · ×1
+- synagogue · ×1
+- syringe · ×1
+- t-shirt · ×1
+- takeout box · ×1
+- tamale · ×1
+- tanabata tree · ×1
+- tangerine · ×1
+- taxi · ×1
+- teacher · ×1
+- teacup without handle · ×1
+- teapot · ×1
+- tear-off calendar · ×1
+- teddy bear · ×1
+- telephone · ×1
+- telephone receiver · ×1
+- telescope · ×1
+- television · ×1
+- ten o’clock · ×1
+- ten-thirty · ×1
+- tennis · ×1
+- tent · ×1
+- test tube · ×1
+- thermometer · ×1
+- thong sandal · ×1
+- thought balloon · ×1
+- thread · ×1
+- three o’clock · ×1
+- three-thirty · ×1
+- thumbs down · ×1
+- ticket · ×1
+- tiger · ×1
+- tiger face · ×1
+- timer clock · ×1
+- tired face · ×1
+- toilet · ×1
+- tomato · ×1
+- tongue · ×1
+- toolbox · ×1
+- tooth · ×1
+- toothbrush · ×1
+- top hat · ×1
+- tornado · ×1
+- trackball · ×1
+- tractor · ×1
+- trade mark · ×1
+- train · ×1
+- tram · ×1
+- tram car · ×1
+- treasure chest · ×1
+- triangular flag · ×1
+- triangular ruler · ×1
+- troll · ×1
+- trolleybus · ×1
+- tropical drink · ×1
+- tropical fish · ×1
+- trumpet · ×1
+- tulip · ×1
+- tumbler glass · ×1
+- turkey · ×1
+- turtle · ×1
+- twelve o’clock · ×1
+- twelve-thirty · ×1
+- two hearts · ×1
+- two o’clock · ×1
+- two-hump camel · ×1
+- two-thirty · ×1
+- umbrella · ×1
+- umbrella on ground · ×1
+- umbrella with rain drops · ×1
+- unamused face · ×1
+- unlocked · ×1
+- up arrow · ×1
+- up-down arrow · ×1
+- up-left arrow · ×1
+- up-right arrow · ×1
+- upside-down face · ×1
+- upwards button · ×1
+- vampire · ×1
+- vertical traffic light · ×1
+- vibration mode · ×1
+- victory hand · ×1
+- video camera · ×1
+- videocassette · ×1
+- violin · ×1
+- volcano · ×1
+- volleyball · ×1
+- vulcan salute · ×1
+- waffle · ×1
+- waning crescent moon · ×1
+- waning gibbous moon · ×1
+- wastebasket · ×1
+- watch · ×1
+- water buffalo · ×1
+- water closet · ×1
+- water wave · ×1
+- watermelon · ×1
+- waxing crescent moon · ×1
+- waxing gibbous moon · ×1
+- weary cat · ×1
+- weary face · ×1
+- wedding · ×1
+- whale · ×1
+- wheel of dharma · ×1
+- wheelchair symbol · ×1
+- white cane · ×1
+- white circle · ×1
+- white exclamation mark · ×1
+- white flag · ×1
+- white flower · ×1
+- white heart · ×1
+- white large square · ×1
+- white medium square · ×1
+- white medium-small square · ×1
+- white question mark · ×1
+- white small square · ×1
+- white square button · ×1
+- wind chime · ×1
+- wind face · ×1
+- window · ×1
+- wine glass · ×1
+- winking face with tongue · ×1
+- wolf · ×1
+- woman · ×1
+- woman and man holding hands · ×1
+- woman artist · ×1
+- woman astronaut · ×1
+- woman bald · ×1
+- woman beard · ×1
+- woman biking · ×1
+- woman blond hair · ×1
+- woman bouncing ball · ×1
+- woman bowing · ×1
+- woman cartwheeling · ×1
+- woman climbing · ×1
+- woman construction worker · ×1
+- woman cook · ×1
+- woman curly hair · ×1
+- woman dancing · ×1
+- woman detective · ×1
+- woman elf · ×1
+- woman facepalming · ×1
+- woman factory worker · ×1
+- woman fairy · ×1
+- woman farmer · ×1
+- woman feeding baby · ×1
+- woman firefighter · ×1
+- woman frowning · ×1
+- woman genie · ×1
+- woman gesturing NO · ×1
+- woman gesturing OK · ×1
+- woman getting haircut · ×1
+- woman getting massage · ×1
+- woman golfing · ×1
+- woman guard · ×1
+- woman health worker · ×1
+- woman in lotus position · ×1
+- woman in manual wheelchair · ×1
+- woman in manual wheelchair facing right · ×1
+- woman in motorized wheelchair · ×1
+- woman in motorized wheelchair facing right · ×1
+- woman in steamy room · ×1
+- woman in tuxedo · ×1
+- woman judge · ×1
+- woman juggling · ×1
+- woman kneeling · ×1
+- woman kneeling facing right · ×1
+- woman lifting weights · ×1
+- woman mage · ×1
+- woman mechanic · ×1
+- woman mountain biking · ×1
+- woman office worker · ×1
+- woman pilot · ×1
+- woman playing handball · ×1
+- woman playing water polo · ×1
+- woman police officer · ×1
+- woman pouting · ×1
+- woman raising hand · ×1
+- woman red hair · ×1
+- woman rowing boat · ×1
+- woman running · ×1
+- woman running facing right · ×1
+- woman scientist · ×1
+- woman shrugging · ×1
+- woman singer · ×1
+- woman standing · ×1
+- woman student · ×1
+- woman superhero · ×1
+- woman supervillain · ×1
+- woman surfing · ×1
+- woman swimming · ×1
+- woman teacher · ×1
+- woman technologist · ×1
+- woman tipping hand · ×1
+- woman vampire · ×1
+- woman walking · ×1
+- woman walking facing right · ×1
+- woman wearing turban · ×1
+- woman white hair · ×1
+- woman with veil · ×1
+- woman with white cane · ×1
+- woman with white cane facing right · ×1
+- woman zombie · ×1
+- woman’s boot · ×1
+- woman’s clothes · ×1
+- woman’s hat · ×1
+- woman’s sandal · ×1
+- women holding hands · ×1
+- women with bunny ears · ×1
+- women wrestling · ×1
+- women’s room · ×1
+- wood · ×1
+- woozy face · ×1
+- worm · ×1
+- worried face · ×1
+- wrapped gift · ×1
+- wrench · ×1
+- writing hand · ×1
+- x-ray · ×1
+- yarn · ×1
+- yawning face · ×1
+- yellow circle · ×1
+- yellow heart · ×1
+- yellow square · ×1
+- yen banknote · ×1
+- yo-yo · ×1
+- zany face · ×1
+- zebra · ×1
+- zipper-mouth face · ×1
+- zombie · ×1
+
+## etc-file · Name a file in /etc
+- Makefile · ×1
+- a.out · ×1
+- acct · ×1
+- afpovertcp · ×1
+- ar · ×1
+- bluetooth.device.conf · ×1
+- bluetooth.hosts · ×1
+- bluetooth.protocols · ×1
+- boot.config · ×1
+- core · ×1
+- devfs.conf · ×1
+- devfs.rules · ×1
+- device.hints · ×1
+- dir · ×1
+- elf · ×1
+- eui64 · ×1
+- fbtab · ×1
+- forward · ×1
+- freebsd-update.conf · ×1
+- fs · ×1
+- hesiod.conf · ×1
+- hosts.lpd · ×1
+- intro · ×1
+- kern_loader · ×1
+- libmap.conf · ×1
+- link · ×1
+- make.conf · ×1
+- manpaths · ×1
+- mount.conf · ×1
+- nsmb.conf · ×1
+- paths · ×1
+- pbm · ×1
+- pf.os · ×1
+- portindex · ×1
+- quota.user · ×1
+- rctl.conf · ×1
+- regdomain · ×1
+- resolver · ×1
+- src.conf · ×1
+- stab · ×1
+- style.Makefile · ×1
+- style.mdoc · ×1
+- update-services · ×1
+
+## game-company · Name a video game company
+- 1 Up Studio · ×1
+- 100% Pascal sensei · ×1
+- 1047 Games · ×1
+- 17 Bit · ×1
+- 1993 European Grand Prix · ×1
+- 2011 PlayStation Network outage · ×1
+- 2015 · ×1
+- 2020 Ubisoft sexual misconduct litigation and accusations · ×1
+- 21st Street Games · ×1
+- 22cans · ×1
+- 4J Studios · ×1
+- 4mm Games · ×1
+- 8 4 · ×1
+- 8Realms · ×1
+- ABA Games · ×1
+- Aardman Animations · ×1
+- Abaddon Books · ×1
+- Abby Howard · ×1
+- Abema · ×1
+- Absurd Ventures · ×1
+- Ace of Diamond · ×1
+- Ace of Spades · ×1
+- Actual Entertainment · ×1
+- Adam Saltsman · ×1
+- AdventureQuest · ×1
+- AdventureQuest Worlds · ×1
+- Aftershock PC · ×1
+- Agatha Christie's Great Detectives Poirot and Marple · ×1
+- Age 12 · ×1
+- Aidan Strong · ×1
+- AirG Inc. · ×1
+- Airship Syndicate · ×1
+- Airtight Games · ×1
+- Aladdin Deck Enhancer · ×1
+- Alcachofa Soft · ×1
+- Aldnoah · ×1
+- Alec Holowka · ×1
+- Alex Seropian · ×1
+- Aliasworlds Entertainment · ×1
+- Alice & Smith · ×1
+- Alien Rampage · ×1
+- Allods Team · ×1
+- AlphaSim · ×1
+- Alvion · ×1
+- Ameba · ×1
+- AmnesiaGames · ×1
+- Andreas Thorstensson · ×1
+- André Young · ×1
+- Andy Schatz · ×1
+- Anime Limited · ×1
+- Anino Games · ×1
+- Antaeus Cinema Line · ×1
+- Apex Computer Productions · ×1
+- Aphelion · ×1
+- Apocalypse Hotel · ×1
+- Apple v. Epic Games · ×1
+- Aquapet · ×1
+- Arcade Archives · ×1
+- Archetype Entertainment · ×1
+- Archimage · ×1
+- Argonaut Games · ×1
+- Ari Gibson · ×1
+- Armature Studio · ×1
+- Art Data Interactive · ×1
+- Asher Vollmer · ×1
+- Asobu · ×1
+- Asphere Innovations · ×1
+- Ateam Inc. · ×1
+- Athena · ×1
+- Atod · ×1
+- Atomic Games · ×1
+- AudioGaming · ×1
+- Audiokinetic · ×1
+- Auroch Digital · ×1
+- Avantgarden · ×1
+- Avatar Reality · ×1
+- Awem · ×1
+- B2B Games · ×1
+- Backbone Entertainment · ×1
+- BanG Dream! · ×1
+- Bandcamp · ×1
+- Bang! Howdy · ×1
+- Banishers: Ghosts of New Eden · ×1
+- Banjo Kazooie · ×1
+- Barking Lizards Technologies · ×1
+- Bart Bonte · ×1
+- Battle · ×1
+- Battlefront · ×1
+- Battletoads · ×1
+- Beachhead Studio · ×1
+- Beatshapers · ×1
+- Bee Card · ×1
+- Bee and PuppyCat · ×1
+- Behdad Sami · ×1
+- Bemani · ×1
+- Benjamin Rivers · ×1
+- Bennett Foddy · ×1
+- Bergsala · ×1
+- Berserk · ×1
+- Best Student Council · ×1
+- BetaDwarf · ×1
+- Betrayal at Falador · ×1
+- Beyblade Burst · ×1
+- Beyblade X · ×1
+- Beyond the Labyrinth · ×1
+- Beyond: Two Souls · ×1
+- Big Red Software · ×1
+- Bigbig Studios · ×1
+- Bignic · ×1
+- Bigpoint · ×1
+- Binchō tan · ×1
+- Birthday · ×1
+- Bit Corporation · ×1
+- Bit Managers · ×1
+- Bittomo × Heroine Kirameki Powers! · ×1
+- Black Hole Entertainment · ×1
+- Black Ops Entertainment · ×1
+- Black Widow Games · ×1
+- Blackbird Interactive · ×1
+- Blackfish Publishing · ×1
+- Blendo Games · ×1
+- Blitzchung controversy · ×1
+- BlizzCon · ×1
+- Blizzard Albany · ×1
+- Blizzard Boston · ×1
+- Blue Planet Software · ×1
+- Blue Sky Rangers · ×1
+- Blue Tea Games · ×1
+- Blue Wizard Digital · ×1
+- BlueSky Software · ×1
+- Bnetd · ×1
+- Boffo Games · ×1
+- Bonfire Studios · ×1
+- Bonjour Sweet Love Patisserie · ×1
+- Bonnie Ross · ×1
+- Boomzap Entertainment · ×1
+- Boss Game Studios · ×1
+- Bossa Games · ×1
+- Bottle Rocket · ×1
+- BottleRocket Entertainment · ×1
+- Brad Wardell · ×1
+- Brainwash Gang · ×1
+- Brainy Studio · ×1
+- Brandon Sheffield · ×1
+- Bravo Team · ×1
+- Brian Fargo · ×1
+- Brian Mitsoda · ×1
+- Brianna Wu · ×1
+- Bright Star Technology · ×1
+- Broken Rules · ×1
+- Brownies · ×1
+- Bubble Bobble Part 2 · ×1
+- Buddy Daddies · ×1
+- Bugdom · ×1
+- Bulldog Interactive · ×1
+- Bungo and Alchemist · ×1
+- Busou Shinki · ×1
+- CAM Entertainment · ×1
+- CBE Software · ×1
+- CD Projekt Red Boston · ×1
+- CIMA: The Enemy · ×1
+- Cacoma Knight in Bizyland · ×1
+- Camouflaj · ×1
+- Campo Santo · ×1
+- Canaan · ×1
+- Canalside Studios · ×1
+- Capcom Coin Op · ×1
+- Capcom U.S.A. Inc. v. Data East Corp. · ×1
+- Captain N: The Game Master · ×1
+- Capybara Games · ×1
+- Cardfight!! Vanguard · ×1
+- Career Soft · ×1
+- Carmine Guida · ×1
+- Carnival Phantasm · ×1
+- Casey Muratori · ×1
+- Catacomb · ×1
+- Catacomb 3 D · ×1
+- Catacomb Abyss · ×1
+- Cate Archer · ×1
+- Celestial Games · ×1
+- Cellufun · ×1
+- Charles Games · ×1
+- Chartboost · ×1
+- Cheetah Mobile · ×1
+- Chibig · ×1
+- Chimera Entertainment · ×1
+- Choice Provisions · ×1
+- Choice of Games · ×1
+- Chouseishin Gransazer · ×1
+- Chris Avellone · ×1
+- Christian Whitehead · ×1
+- Christine Love · ×1
+- Christopher Bell · ×1
+- Christopher Taylor · ×1
+- Chromatic Games · ×1
+- Cine Bazar · ×1
+- Cipher Prime · ×1
+- Circle Studio · ×1
+- Classic Series · ×1
+- Cliff Bleszinski · ×1
+- Climax Graphics · ×1
+- Cloudgine · ×1
+- Cluster Edge · ×1
+- Coalition for App Fairness · ×1
+- Codeminion · ×1
+- Collavier Corporation · ×1
+- Comic Party · ×1
+- Commander Keen in Keen Dreams · ×1
+- Compile Maru · ×1
+- Conker · ×1
+- Control Vision · ×1
+- Cooking Mama Limited · ×1
+- Corpse Killer · ×1
+- Cotton 100% · ×1
+- Craneballs Studio · ×1
+- Crazy Monkey Studios · ×1
+- Creative Assembly Sofia · ×1
+- CreativeForge Games · ×1
+- Critical Gameplay · ×1
+- Cro Mag Rally · ×1
+- Croket! · ×1
+- Crunchfish · ×1
+- Crystal Tools · ×1
+- Crytek USA · ×1
+- Cubis 2 · ×1
+- CyberAgent · ×1
+- CyberFight · ×1
+- CyberFight Festival 2021 · ×1
+- CyberFight Festival 2022 · ×1
+- CyberFlix · ×1
+- Cyberlore · ×1
+- Cyclone Studios · ×1
+- Cypic · ×1
+- DC Studios · ×1
+- DDT Pro Wrestling · ×1
+- DICE · ×1
+- DMM · ×1
+- DR Studios · ×1
+- DSI Games · ×1
+- Daiei Film · ×1
+- Daisuke Amaya · ×1
+- Dan Paladin · ×1
+- Dangerous Dave · ×1
+- Dangerous Dave in the Haunted Mansion · ×1
+- Daniel James · ×1
+- Dark Energy Digital · ×1
+- Dark Gathering · ×1
+- Datcroft Games · ×1
+- David Braben · ×1
+- David Cage · ×1
+- David Kazi · ×1
+- David Szymanski · ×1
+- Debbie Bestwick · ×1
+- Deca Games · ×1
+- Decima · ×1
+- Deck Nine · ×1
+- Deconstructeam · ×1
+- Delta Tao Software · ×1
+- Deltora Quest · ×1
+- Delusional Monthly Magazine · ×1
+- Demis Hassabis · ×1
+- Demonware · ×1
+- Denki · ×1
+- Derek Paxton · ×1
+- Derek Yu · ×1
+- Desire · ×1
+- Destination Games · ×1
+- Detention · ×1
+- Detroit: Become Human · ×1
+- Development of The Last of Us · ×1
+- Development of The Last of Us Part II · ×1
+- Devotion · ×1
+- DigiFX Interactive · ×1
+- Digic Pictures · ×1
+- Digital Anvil · ×1
+- Digital Cybercherries · ×1
+- Digital Devil Story · ×1
+- Digital Illusions Canada · ×1
+- Digital Legends · ×1
+- Digital Praise · ×1
+- DigitalMania · ×1
+- DigixArt · ×1
+- Dimple Entertainment · ×1
+- Dingo Inc. · ×1
+- Directive 8020 · ×1
+- Disk Original Group · ×1
+- Diskworld · ×1
+- Disney Games Group · ×1
+- Divi Dead · ×1
+- Dlala Studios · ×1
+- Doctor Who: The Eternity Clock · ×1
+- Doctor Who: Worlds in Time · ×1
+- Don't Toy with Me, Miss Nagatoro · ×1
+- Donald Mustard · ×1
+- Donkey Kong · ×1
+- Doraemon Story of Seasons · ×1
+- Double Eleven · ×1
+- Double Switch · ×1
+- DoubleBear Productions · ×1
+- Dragon Collection · ×1
+- DragonFable · ×1
+- Dragonfly · ×1
+- Dramatic Infinity 2024 · ×1
+- Dramatic Infinity 2025 · ×1
+- Dramatic Infinity 2026 · ×1
+- Draugen · ×1
+- Dreadlocks · ×1
+- DreamFactory · ×1
+- DreamForge Intertainment · ×1
+- DreamRift · ×1
+- Dreamatrix Game Studios · ×1
+- Dreamfall Chapters · ×1
+- Dreamloop Games · ×1
+- Dreams · ×1
+- Drinkbox Studios · ×1
+- Dungeon People · ×1
+- Duran Duboi · ×1
+- Dustborn · ×1
+- Dynamo Games · ×1
+- EA Bright Light · ×1
+- EA Mobile · ×1
+- EA Montreal · ×1
+- EA Pacific · ×1
+- ENVER · ×1
+- EVE Burst Error · ×1
+- Edge of Reality · ×1
+- Edmark · ×1
+- Edmund McMillen · ×1
+- Eidos Hungary · ×1
+- Eipix Entertainment · ×1
+- Eirik Suhrke · ×1
+- Eisen Flügel · ×1
+- Elephant Games · ×1
+- Elixir Studios · ×1
+- Elsinore Multimedia · ×1
+- Enigmo · ×1
+- Epic Citadel · ×1
+- Epic Games Store · ×1
+- Epic Games v. Apple · ×1
+- Epic Games v. Google · ×1
+- Eric Barone · ×1
+- Eutechnyx · ×1
+- Evolution Championship Series · ×1
+- Exient · ×1
+- Exis Interactive · ×1
+- Exist Archive · ×1
+- Expelled from Paradise · ×1
+- FC Machida Zelvia · ×1
+- FOG Inc. · ×1
+- FTX Games · ×1
+- Factor 5 · ×1
+- Failbetter Games · ×1
+- FarSight Studios · ×1
+- Farbs · ×1
+- Fate/Apocrypha · ×1
+- Fate/Grand Order – Absolute Demonic Front: Babylonia · ×1
+- Fate/Grand Order: Final Singularity Grand Temple of Time: Solomon · ×1
+- Fate/Hollow Ataraxia · ×1
+- Fate/Prototype · ×1
+- Fate/Stay Night · ×1
+- Fate/Stay Night: Heaven's Feel · ×1
+- Fate/Stay Night: Heaven's Feel I. Presage Flower · ×1
+- Fate/Stay Night: Heaven's Feel II. Lost Butterfly · ×1
+- Fate/Stay Night: Heaven's Feel III. Spring Song · ×1
+- Fate/Stay Night: Unlimited Blade Works · ×1
+- Fate/Tiger Colosseum · ×1
+- Fate/Zero · ×1
+- Fate/stay tune · ×1
+- Feargus Urquhart · ×1
+- Feline Fuelled Games · ×1
+- Fifth Season · ×1
+- Figure 17 · ×1
+- FinBlade · ×1
+- Final Fantasy Record Keeper · ×1
+- Final Fantasy XIII 2 · ×1
+- Fire Emblem · ×1
+- Fire Maple Games · ×1
+- Firebrand Games · ×1
+- Fireproof Studios · ×1
+- Flagship · ×1
+- Flazm · ×1
+- Flix Interactive · ×1
+- ForgeLight · ×1
+- Forgotten Empires · ×1
+- Fortnite · ×1
+- Fortyfive · ×1
+- Four Door Lemon · ×1
+- Fox Engine · ×1
+- Fox Video Games · ×1
+- Frag Dolls · ×1
+- Free Fall Associates · ×1
+- Free Lives · ×1
+- Free to Play · ×1
+- Frima Studio · ×1
+- From Yellow to Orange · ×1
+- Frozen Codebase · ×1
+- Full Fat · ×1
+- Full Metal Daemon: Muramasa · ×1
+- Fullbright · ×1
+- FunOrb · ×1
+- Future Card Buddyfight · ×1
+- G · ×1
+- G Mode · ×1
+- GDEV · ×1
+- GKIDS · ×1
+- Gabriel Entertainment · ×1
+- Gaikai · ×1
+- Gakuen Idolmaster · ×1
+- Gakuen Utopia Manabi Straight! · ×1
+- Gala Inc. · ×1
+- Game Boy Player · ×1
+- Game Genie · ×1
+- Game Over · ×1
+- Game Refuge · ×1
+- Game Republic · ×1
+- Game Technology Solutions · ×1
+- GameSim · ×1
+- Gameforge · ×1
+- Gamelab · ×1
+- Gameloft Barcelona · ×1
+- Gameloft Montreal · ×1
+- Gamenauts · ×1
+- Gamerizon · ×1
+- Games Distillery · ×1
+- Gamious · ×1
+- Gamsole · ×1
+- Gamtec · ×1
+- Ganbare Pro Wrestling · ×1
+- Gangan Comics · ×1
+- GarageGames · ×1
+- Gareth Damian Martin · ×1
+- GaruGaku · ×1
+- Gary Carr · ×1
+- Gaslamp Games · ×1
+- Gazelle · ×1
+- Gekkō no Carnevale · ×1
+- General Computer Corporation · ×1
+- General Entertainment · ×1
+- Genius Factor Games · ×1
+- George Fan · ×1
+- Gerda: A Flame in Winter · ×1
+- Giant Sparrow · ×1
+- Giant Squid · ×1
+- Gift · ×1
+- Girl Friend Beta · ×1
+- Girls × Heroine · ×1
+- Givro Corporation · ×1
+- Glenn Corpes · ×1
+- Glitchers · ×1
+- GlyphX · ×1
+- Go · ×1
+- Go Shiina · ×1
+- God Bless DDT 2024 · ×1
+- Godannar · ×1
+- Godus · ×1
+- GolemLabs · ×1
+- Good Smile Company · ×1
+- Grace Bruxner · ×1
+- Grand Knights History · ×1
+- Gray Matter · ×1
+- Greenheart Games · ×1
+- Greg Lobanov · ×1
+- Greg Wohlwend · ×1
+- Grey Alien Games · ×1
+- Grey Dog Software · ×1
+- Grip Digital · ×1
+- Groove Media · ×1
+- Ground Zero: Texas · ×1
+- Grubby Hands Limited · ×1
+- Grumpyface Studios · ×1
+- Guerilla Tea · ×1
+- Guild Software · ×1
+- Guild Wars 2 · ×1
+- Guillaume de Fondaumière · ×1
+- Guilty Crown · ×1
+- GunCon · ×1
+- Gunsmith Cats · ×1
+- Gurren Lagann · ×1
+- Guyver: The Bioboosted Armor · ×1
+- H2O · ×1
+- HOYO MiX · ×1
+- HTC Vive · ×1
+- Hacka Doll · ×1
+- Half Minute Hero · ×1
+- Half Minute Hero: The Second Coming · ×1
+- Hangame · ×1
+- Hap Inc. · ×1
+- Happinet · ×1
+- Hardlight · ×1
+- Harmony Gold USA · ×1
+- Harmony: The Fall of Reverie · ×1
+- Harvest Moon 3D: A New Beginning · ×1
+- Harvest Moon DS · ×1
+- Harvest Moon DS: Island of Happiness · ×1
+- Harvest Moon DS: Sunshine Islands · ×1
+- Harvest Moon: Animal Parade · ×1
+- Harvest Moon: Back to Nature · ×1
+- Harvest Moon: Hero of Leaf Valley · ×1
+- Harvest Moon: Magical Melody · ×1
+- Harvest Moon: The Tale of Two Towns · ×1
+- Harvest Moon: Tree of Tranquility · ×1
+- Havok · ×1
+- Haze · ×1
+- Headfirst Productions · ×1
+- Heart Machine · ×1
+- Heatwave Interactive · ×1
+- Heavy Rain · ×1
+- Herotopia · ×1
+- Hexage · ×1
+- Hi Rez Studios · ×1
+- Hidden Agenda · ×1
+- Hideo Yoshizawa · ×1
+- Hidetaka Miyazaki · ×1
+- Himitsu no AiPri · ×1
+- HipSoft · ×1
+- Hiro Matsuoka · ×1
+- Hiroshi Ono · ×1
+- Hiroyuki Goto · ×1
+- Hitcents · ×1
+- Hobonichi · ×1
+- Holistic Design · ×1
+- Homecoming Servers · ×1
+- Hot Wheels Let's Race · ×1
+- Hothouse Creations · ×1
+- House House · ×1
+- House of Tales · ×1
+- Houseparty · ×1
+- Hudson Soft HuC6280 · ×1
+- Hulu Japan · ×1
+- Human Code · ×1
+- Hummer Team · ×1
+- HuneX · ×1
+- HyperDevbox Japan · ×1
+- Hypixel Studios · ×1
+- Hypnotix · ×1
+- I Dream of Mimi · ×1
+- I Parry Everything · ×1
+- I.O. Entertainment · ×1
+- ICE Software · ×1
+- IDog · ×1
+- IEntertainment Network · ×1
+- IQue · ×1
+- ISOTX · ×1
+- Iceflake Studios · ×1
+- Ideaworks Game Studio · ×1
+- Idol × Warrior Miracle Tunes! · ×1
+- Iguana Entertainment · ×1
+- IllFonic · ×1
+- Illumination · ×1
+- Illusion Labs · ×1
+- Illwinter Game Design · ×1
+- Image Space Incorporated · ×1
+- Immortal · ×1
+- Imperial Theatre · ×1
+- Inazuma Eleven · ×1
+- Inazuma Eleven GO · ×1
+- Inazuma Eleven: Ares · ×1
+- Inazuma Eleven: Orion no Kokuin · ×1
+- Incinerator Studios · ×1
+- Increpare · ×1
+- Indigo Prophecy · ×1
+- Industrial Toys · ×1
+- Infamous Adventures · ×1
+- Infamous Quests · ×1
+- Infinite Dreams Inc. · ×1
+- Infinite Undiscovery · ×1
+- Infinity Engine · ×1
+- Infinity Plus Two · ×1
+- Information Global Service · ×1
+- Inkle · ×1
+- InnoGames · ×1
+- Innocent Life: A Futuristic Harvest Moon · ×1
+- Inscape · ×1
+- InstantAction · ×1
+- Interior Night · ×1
+- Investigate North · ×1
+- Invictus Games · ×1
+- Invincible King Tri Zenon · ×1
+- Invoke Studios · ×1
+- Iron Realms Entertainment · ×1
+- Ironclad Games · ×1
+- Isotope 244 · ×1
+- J Cart · ×1
+- Jack of All Games · ×1
+- Jade Raymond · ×1
+- Japão Brasil Network Television · ×1
+- Jason D. Anderson · ×1
+- Jason Jones · ×1
+- Jason Rohrer · ×1
+- Jellyvision · ×1
+- Jenova Chen · ×1
+- Jens Bergensten · ×1
+- Jessica Mak · ×1
+- Jingai Makyō · ×1
+- Jogcon · ×1
+- John Baez · ×1
+- John Clowder · ×1
+- Johnny Two Shoes · ×1
+- Jonas Eneroth · ×1
+- Jonatan Söderström · ×1
+- Jonathan Blow · ×1
+- Jordan Magnuson · ×1
+- Jorudan · ×1
+- Joseph Staten · ×1
+- Josh Holmes · ×1
+- Josh Sawyer · ×1
+- Joymax · ×1
+- Julian Eggebrecht · ×1
+- Junction Point Studios · ×1
+- Junebud · ×1
+- Juno Morrow · ×1
+- Jupiter Corporation · ×1
+- Jusant · ×1
+- Just Add Water · ×1
+- K2 · ×1
+- KID · ×1
+- KW Studios · ×1
+- Kadokawa Shoten · ×1
+- Kaitō Royale · ×1
+- Kamen Rider Gaim · ×1
+- Kamisama Minarai: Himitsu no Cocotama · ×1
+- Kan Gao · ×1
+- Kara Stone · ×1
+- Karl Hörnell · ×1
+- Karoliina Korppoo · ×1
+- Kashimashi: Girl Meets Girl · ×1
+- Katsuhiro Harada · ×1
+- Kazuaki Kishida · ×1
+- Keiichi Okabe · ×1
+- Keiji Muto Grand Final Pro Wrestling "Last" Love · ×1
+- Keita Takahashi · ×1
+- Kendo Rage · ×1
+- Kenichiro Takaki · ×1
+- Kenji Yamada · ×1
+- Kenneth Young · ×1
+- Kenzo Tsujimoto · ×1
+- Kerberos Productions · ×1
+- Kheops Studio · ×1
+- Kian Bashiri · ×1
+- Kids Web Services · ×1
+- Kids on Site · ×1
+- Kiki Wolfkill · ×1
+- Kikokugai: The Cyber Slayer · ×1
+- Killer Instinct · ×1
+- Killzone · ×1
+- Kim Taek jin · ×1
+- Kinesoft · ×1
+- King Art Games · ×1
+- King of Kings · ×1
+- King's Raid: Successors of the Will · ×1
+- KingsIsle Entertainment · ×1
+- Kingsoft GmbH · ×1
+- Kinoko Nasu · ×1
+- Kira Kira Happy Hirake! Cocotama · ×1
+- Kirby Café · ×1
+- Kiro'o Games · ×1
+- Kitfox Games · ×1
+- Kitty Horrorshow · ×1
+- Kixeye · ×1
+- Kobojo · ×1
+- Kohta Takahashi · ×1
+- Kolibri Games · ×1
+- Komi Can't Communicate · ×1
+- Konami Code · ×1
+- Konami Game Master · ×1
+- Konami Justifier · ×1
+- Kong: King of the Apes · ×1
+- Koramgame · ×1
+- Kowloon Nights · ×1
+- Kronos Digital Entertainment · ×1
+- Krool Toys · ×1
+- Kroz · ×1
+- Kru Interactive · ×1
+- Kung Fu Factory · ×1
+- Kunst stoff GmbH · ×1
+- L.A. Noire · ×1
+- LAI Games · ×1
+- Lamborghini · ×1
+- Laminar Research · ×1
+- Landka · ×1
+- Large Animal Games · ×1
+- Larry Hryb · ×1
+- Last Order: Final Fantasy VII · ×1
+- Laughing Jackal · ×1
+- Lazy 8 Studios · ×1
+- Lazy Bear Games · ×1
+- League of Geeks · ×1
+- Lemon · ×1
+- Lemon Sky Studios · ×1
+- Lena Raine · ×1
+- Leonard Boyarsky · ×1
+- Les Edgar · ×1
+- Let's Play · ×1
+- Leti Arts · ×1
+- Level 5 Osaka Office · ×1
+- Life Is Strange · ×1
+- Life Is Strange 2 · ×1
+- Life with an Ordinary Guy Who Reincarnated into a Total Fantasy Knockout · ×1
+- Light Brick Studio · ×1
+- Lightweight · ×1
+- Lillymo Games · ×1
+- Limbic Software · ×1
+- Liona Interactive · ×1
+- LithTech · ×1
+- Little Battlers Experience · ×1
+- Little King's Story · ×1
+- Little Nightmares III · ×1
+- LittleBigPlanet · ×1
+- LittleBigPlanet 2 · ×1
+- Loadstar · ×1
+- Lobotomy Software · ×1
+- Localization of Square Enix video games · ×1
+- Lolapps · ×1
+- London Detective Mysteria · ×1
+- Longbow Games · ×1
+- Loot Drop · ×1
+- Loot Interactive · ×1
+- Lost Records: Bloom & Rage · ×1
+- Lost Song · ×1
+- Lotus Creative Entertainment · ×1
+- Love All Play · ×1
+- Lucas Learning · ×1
+- Lucas Pope · ×1
+- Lucid Games · ×1
+- Lucky Chicken Games · ×1
+- Ludia · ×1
+- Luke Smith · ×1
+- Luminous Arc · ×1
+- Luminous Arc 2 · ×1
+- Luminous Arc 3 · ×1
+- Luminous Arc Infinity · ×1
+- Luminous Engine · ×1
+- Lux Pain · ×1
+- Lysfanga: The Time Shift Warrior · ×1
+- M2 · ×1
+- MT Framework · ×1
+- Machine Zone · ×1
+- Maddy Thorson · ×1
+- Madfinger Games · ×1
+- Madison Paige · ×1
+- Magic Pixel Games · ×1
+- Magical × Heroine Magimajo Pures! · ×1
+- Magnet Interactive Studios · ×1
+- Magnetic Fields · ×1
+- Major 2nd · ×1
+- Makai Senki Disgaea · ×1
+- Make My Video · ×1
+- Makeruna! Makendō 2: Kimero Youkai Souri · ×1
+- Manga Box · ×1
+- Manga Up! · ×1
+- Mango Protocol · ×1
+- Manley & Associates · ×1
+- Manveer Heir · ×1
+- Marigul Management · ×1
+- Mark Healey · ×1
+- Mark Rein · ×1
+- Mark Sheeky · ×1
+- Mark Webley · ×1
+- Markus Persson · ×1
+- Martin O'Donnell · ×1
+- Marvel Games · ×1
+- Mary Flanagan · ×1
+- Masanobu Endō · ×1
+- Masaya Nakamura · ×1
+- Masked Ninja Akakage · ×1
+- Mass Effect 3 ending controversy · ×1
+- Mass Media · ×1
+- Massive Development · ×1
+- Mat Dickie · ×1
+- Maximum Surge · ×1
+- Me and the Alien MuMu · ×1
+- Meadows Games · ×1
+- MechQuest · ×1
+- Media Station · ×1
+- Mega Cat Studios · ×1
+- Megaton Musashi · ×1
+- Meine Liebe · ×1
+- Mektek Studios · ×1
+- Melsoft Games · ×1
+- Melty Blood · ×1
+- Melty Blood: Type Lumina · ×1
+- Mere Mortals · ×1
+- Metacore · ×1
+- Metropolis · ×1
+- Michael Brough · ×1
+- Michael Hicks · ×1
+- Micro Forté · ×1
+- Microsoft Game Studios Japan · ×1
+- MidBoss · ×1
+- Midway Studios Austin · ×1
+- Midway Studios Los Angeles · ×1
+- Mikengreg · ×1
+- Minami Ichikawa · ×1
+- Mind Control Software · ×1
+- MindArk · ×1
+- Minovate · ×1
+- Mirage Technologies (Multimedia) Ltd. · ×1
+- Mix · ×1
+- Mizuiro · ×1
+- Mobage · ×1
+- Mobalytics · ×1
+- Mobile21 · ×1
+- Mohawk Games · ×1
+- Mojacko · ×1
+- Monaco 2 · ×1
+- Monaco: What's Yours Is Mine · ×1
+- Mongoose Publishing · ×1
+- Monkey Turn · ×1
+- Monkeystone Games · ×1
+- Monster Retsuden Oreca Battle · ×1
+- Motion Blur · ×1
+- Motorsport Games · ×1
+- Movaya · ×1
+- Mr.Goodliving · ×1
+- Mucky Foot Productions · ×1
+- Murder Princess · ×1
+- Muse Games · ×1
+- Music of Fate/Grand Order · ×1
+- Musya · ×1
+- Muzzy Lane · ×1
+- My Nintendo · ×1
+- Mystery Studio · ×1
+- Mythic Quest · ×1
+- Mythos Games · ×1
+- Mytopia · ×1
+- N Innovation 2022 · ×1
+- N3V Games · ×1
+- NC · ×1
+- NC Dinos · ×1
+- NDreams · ×1
+- NEC · ×1
+- NEOGEO Station · ×1
+- NESYS · ×1
+- NESiCAxLive · ×1
+- NGDEV · ×1
+- NITRO CHiRAL · ×1
+- NStigate Games · ×1
+- NaDa · ×1
+- Namco 50th Anniversary · ×1
+- Namco Arcade Stick · ×1
+- Namco Community Magazine NG · ×1
+- Namco Funscape · ×1
+- Namco Networks · ×1
+- Nanosaur · ×1
+- Nanosaur 2: Hatchling · ×1
+- Nathalie Lawhead · ×1
+- Nazca Corporation · ×1
+- NeGcon · ×1
+- Neo Geo · ×1
+- Neo Geo Battle Coliseum · ×1
+- Neo Geo X · ×1
+- NeocoreGames · ×1
+- Neon Giant · ×1
+- Neowiz MUCA · ×1
+- Neppu Kairiku Bushi Road · ×1
+- Netbabyworld · ×1
+- Never Mind 2021 · ×1
+- Never Mind 2022 · ×1
+- New Game! · ×1
+- New Japan Pro Wrestling · ×1
+- New Star Games · ×1
+- New World Interactive · ×1
+- Nex Entertainment · ×1
+- Ngmoco · ×1
+- Niantic Spatial · ×1
+- Niantic, Inc. · ×1
+- Nicky Case · ×1
+- Nifflas · ×1
+- Night Light Interactive · ×1
+- Night Trap · ×1
+- Night of the Living Cat · ×1
+- Nine Sols · ×1
+- Ninjala · ×1
+- Nintendo Account · ×1
+- Nintendo Cube · ×1
+- Nintendo Entertainment Planning & Development · ×1
+- Nintendo European Research & Development · ×1
+- Nintendo Research & Development 1 · ×1
+- Nintendo Research & Development 2 · ×1
+- Nintendo Selects · ×1
+- Nintendo System Development · ×1
+- Nintendo Technology Development Division · ×1
+- Nintendo marketing · ×1
+- Nintendo thumb · ×1
+- Nitrome · ×1
+- Nitroplus Blasterz: Heroines Infinite Duel · ×1
+- Nixxes Software · ×1
+- No More Heroes · ×1
+- No More Heroes 2: Desperate Struggle · ×1
+- No More Heroes III · ×1
+- Noah Apex Conquest 2026 · ×1
+- Noah Ariake Triumph 2022 · ×1
+- Noah Bumper Crop 2022 In Sendai · ×1
+- Noah Cross Over in Hiroshima 2021 · ×1
+- Noah Cross Over in Sendai 2021 · ×1
+- Noah Cross Over in Sendai 2024 · ×1
+- Noah Cross Over in Sendai 2025 · ×1
+- Noah Deathnity · ×1
+- Noah Demolition Stage 2021 · ×1
+- Noah Demolition Stage in Fukuoka 2023 · ×1
+- Noah Departure 2022 · ×1
+- Noah Destination 2022 · ×1
+- Noah Destination 2024 · ×1
+- Noah Dream On Final 2022 · ×1
+- Noah Gain Control 2022 In Nagoya · ×1
+- Noah Global Honored Crown 2022 · ×1
+- Noah Grand Ship In Nagoya 2022 · ×1
+- Noah Grand Ship In Nagoya 2023 · ×1
+- Noah Grand Ship In Yokohama · ×1
+- Noah Grand Square 2021 · ×1
+- Noah Great Journey in Nagoya 2023 · ×1
+- Noah Great Voyage in Fukuoka 2022 · ×1
+- Noah Great Voyage in Osaka 2023 · ×1
+- Noah Great Voyage in Yokohama 2023 · ×1
+- Noah Great Voyage in Yokohama 2024 · ×1
+- Noah Green Journey in Sendai 2023 · ×1
+- Noah Higher Ground 2022 · ×1
+- Noah Legacy Rise 2026 · ×1
+- Noah Limit Break 2 · ×1
+- Noah Majestic 2022 · ×1
+- Noah Majestic 2023 · ×1
+- Noah Memorial Voyage in Kokugikan · ×1
+- Noah Memorial Voyage in Yokohama · ×1
+- Noah Mitsuharu Misawa Memorial 2021 · ×1
+- Noah New Departure 2025 · ×1
+- Noah Spring Mayhem · ×1
+- Noah Star Navigation 2023 · ×1
+- Noah Star Navigation 2024 · ×1
+- Noah Star Navigation 2025 · ×1
+- Noah Star Navigation Premium 2025 · ×1
+- Noah Star Navigation Premium: Akitoshi Saito Road Last · ×1
+- Noah Star Navigation in Tokyo 2024 · ×1
+- Noah Summer Epic 2026 · ×1
+- Noah Sunny Voyage 2024 · ×1
+- Noah The Best 2021 · ×1
+- Noah The Best 2022 · ×1
+- Noah The Glory 2021 · ×1
+- Noah The New Year 2022 · ×1
+- Noah The New Year 2023 · ×1
+- Noah The New Year 2024 · ×1
+- Noah The New Year 2025 · ×1
+- Noah The New Year 2026 · ×1
+- Noah Wrestle Magic · ×1
+- Nobuyoshi Sano · ×1
+- Noise · ×1
+- North Wind · ×1
+- Northway Games · ×1
+- Nosotek · ×1
+- Novel, Inc. · ×1
+- Ntreev Soft · ×1
+- Nucleosys · ×1
+- OLM · ×1
+- OUAT Entertainment · ×1
+- Odd Taxi · ×1
+- Oh My Goddess! · ×1
+- Ojiro Fumoto · ×1
+- Old School RuneScape · ×1
+- Omakase! Miracle Cat dan · ×1
+- Onegai AiPri · ×1
+- Openmaru · ×1
+- Operation Rainfall · ×1
+- Other Ocean · ×1
+- Otogi Jūshi Akazukin · ×1
+- Otto Matic · ×1
+- Outerra · ×1
+- Overwatch animated media · ×1
+- Owlcat Games · ×1
+- Oxide Games · ×1
+- PC FX · ×1
+- Pac Man and the Ghostly Adventures · ×1
+- Panache Digital Games · ×1
+- Panasonic M2 · ×1
+- Panic Button · ×1
+- Paolo Pedercini · ×1
+- Paon DP · ×1
+- Papyrus Design Group · ×1
+- Particle Systems · ×1
+- Paul Eibeler · ×1
+- Peak Games · ×1
+- Peck Building · ×1
+- Perfect Dark · ×1
+- Perfect Entertainment · ×1
+- Perpetual Entertainment · ×1
+- Persuasive Games · ×1
+- Peter Molyneux · ×1
+- Petri Purho · ×1
+- Phantasy Star Nova · ×1
+- Phantom of Inferno · ×1
+- Phil Fish · ×1
+- Phil Spencer · ×1
+- Phoenix Labs · ×1
+- Piano: The Melody of a Young Girl's Heart · ×1
+- Pikaia! · ×1
+- Piko Interactive · ×1
+- Pilot Academy · ×1
+- Pistol Shrimp Games · ×1
+- Pitbull Studio · ×1
+- Pixel Press · ×1
+- PixelJAM Games · ×1
+- Planet Moon Studios · ×1
+- Planetarion · ×1
+- Platine Dispositif · ×1
+- PlayAround · ×1
+- PlayOnline · ×1
+- PlaySide Studios · ×1
+- PlayStation · ×1
+- PlayStation Hero Projects · ×1
+- PlayStation Productions · ×1
+- Playdead · ×1
+- Playdek · ×1
+- Playnormous · ×1
+- Playrix · ×1
+- Playtonic Games · ×1
+- Playtronic · ×1
+- Poisoft · ×1
+- Pokémon Chronicles · ×1
+- Pokémon Evolutions · ×1
+- Pokémon Generations · ×1
+- Pokémon Masters EX · ×1
+- Pokémon Origins · ×1
+- Police × Heroine Lovepatrina! · ×1
+- Polygon Magic · ×1
+- Pon no Michi · ×1
+- Ponos Corporation · ×1
+- Portalarium · ×1
+- Possibility Space · ×1
+- Poupéegirl · ×1
+- Power Factory Featuring C+C Music Factory · ×1
+- Power Pete · ×1
+- PriPri Chi chan!! · ×1
+- Princess Princess · ×1
+- Prize Fighter · ×1
+- Pro Wrestling Noah · ×1
+- Project · ×1
+- Propaganda Games · ×1
+- Prope · ×1
+- Proper Games · ×1
+- Pseudo Interactive · ×1
+- Psycho Pass · ×1
+- Puella Magi Madoka Magica · ×1
+- Punchline · ×1
+- Puppet Combo · ×1
+- Puppy Games · ×1
+- Puzzle Pirates · ×1
+- Pyro Studios · ×1
+- Quarterback Attack with Mike Ditka · ×1
+- Queen Emeraldas · ×1
+- Quicksilver Software · ×1
+- Qureate · ×1
+- RE Engine · ×1
+- RGG Studio · ×1
+- Radiant Entertainment · ×1
+- Radiata Stories · ×1
+- Rage of Bahamut · ×1
+- Rami Ismail · ×1
+- Ranch Rush · ×1
+- Ratbag Games · ×1
+- Ravn Studio · ×1
+- Razorback Developments · ×1
+- Re Logic · ×1
+- Re:Zero · ×1
+- Red Candle Games · ×1
+- Redbana Corporation · ×1
+- Redboss · ×1
+- Redtribe · ×1
+- Reece Millidge · ×1
+- Rejet · ×1
+- Relentless Software · ×1
+- Remember Me · ×1
+- Remote Play · ×1
+- Remow · ×1
+- Renee Gittins · ×1
+- Renegade Kid · ×1
+- Rescue Rover · ×1
+- Resonance of Fate · ×1
+- Restaurant to Another World · ×1
+- Revenger · ×1
+- RewardVille · ×1
+- Riot Sydney · ×1
+- Ritual Entertainment · ×1
+- Robert Boyd · ×1
+- Robert Yang · ×1
+- Robinson Technologies · ×1
+- Roblox Corporation · ×1
+- Robotics;Notes · ×1
+- RocketWerkz · ×1
+- Rod Fergusson · ×1
+- Rogue Entertainment · ×1
+- Rogue Rocket Games · ×1
+- Ronimo Games · ×1
+- Room 8 Group · ×1
+- Room for PlayStation Portable · ×1
+- Rooster Teeth Games · ×1
+- Ruby Party · ×1
+- Rune Factory · ×1
+- Rune Factory 2 · ×1
+- Rune Factory 3 · ×1
+- Rune Factory 4 · ×1
+- Rune Factory 5 · ×1
+- Rune Factory Frontier · ×1
+- Rune Factory: A Fantasy Harvest Moon · ×1
+- Rune Factory: Tides of Destiny · ×1
+- RuneScape · ×1
+- RuneScape: Dragonwilds · ×1
+- Runecraft · ×1
+- Runner Duck · ×1
+- Rusty Rabbit · ×1
+- S2 Games · ×1
+- SN Systems · ×1
+- SOOP Corp. · ×1
+- SYBO · ×1
+- Saber Porto · ×1
+- Sackboy · ×1
+- Saffire · ×1
+- Saint October · ×1
+- Sakevisual · ×1
+- Sakura Note: Ima ni Tsunagaru Mirai · ×1
+- Sanritsu Denki · ×1
+- Santa Cruz Games · ×1
+- Sarbakan · ×1
+- Satoru Kōsaki · ×1
+- Savage Entertainment · ×1
+- Saxxy Awards · ×1
+- Saya no Uta: The Song of Saya · ×1
+- School Live! · ×1
+- Science Saru · ×1
+- Scott Cawthon · ×1
+- Scott Jennings · ×1
+- Screen Burn · ×1
+- ScubaVenture: The Search for Pirate's Treasure · ×1
+- Scum of the Brave · ×1
+- Sea of Solitude · ×1
+- Seattle Mariners · ×1
+- Second Sight · ×1
+- Secret Lab · ×1
+- Secret × Heroine Phantomirage! · ×1
+- Sega AM1 · ×1
+- Sega AM2 · ×1
+- Sega AM3 · ×1
+- Sega Heroes · ×1
+- Sega Racing Studio · ×1
+- Sega Sports R&D · ×1
+- Sega Studios San Francisco · ×1
+- Sega Technical Institute · ×1
+- Sega v. Accolade · ×1
+- SegaSoft · ×1
+- SegaWorld London · ×1
+- Sensory Sweep Studios · ×1
+- Serellan · ×1
+- Serious Games Interactive · ×1
+- Seven Lights · ×1
+- Sewer Shark · ×1
+- Shadow Knights · ×1
+- Shanghai Hippo Animation · ×1
+- Shichisei Tōshin Guyferd · ×1
+- Shield of Straw · ×1
+- Shiki Jitsu · ×1
+- Shinji Hosoe · ×1
+- Shinkansen Henkei Robo Shinkalion · ×1
+- Shiny Entertainment · ×1
+- Showroom · ×1
+- Shōeisha · ×1
+- Siactro · ×1
+- Sickhead Games · ×1
+- Side Quest · ×1
+- Sigil Games Online · ×1
+- Signal Studios · ×1
+- Silicon Dreams Studio · ×1
+- Silicon Sisters · ×1
+- Silver Style Entertainment · ×1
+- SilverBirch Studios · ×1
+- Silverback Productions · ×1
+- Silverball Studios · ×1
+- Simian Squared · ×1
+- Simogo · ×1
+- Simulmondo · ×1
+- Siobhan Reddy · ×1
+- Six Invitational · ×1
+- Sixteen Tons Entertainment · ×1
+- Size Five Games · ×1
+- Sjoerd De Jong · ×1
+- Ska Studios · ×1
+- Sketchfab · ×1
+- Skygoblin · ×1
+- Slam City with Scottie Pippen · ×1
+- Slingshot Cartel · ×1
+- Slordax: The Unknown Enemy · ×1
+- Small Rockets · ×1
+- Smash Box controller · ×1
+- Smile of the Arsnotoria · ×1
+- Smule · ×1
+- Snack World · ×1
+- SnapDragon Games · ×1
+- Sniper Elite · ×1
+- Snowdrop · ×1
+- Snowman · ×1
+- SockMonkey Studios · ×1
+- Softalk · ×1
+- Sokpop Collective · ×1
+- Solaris Books · ×1
+- Solid Clouds · ×1
+- Soma Games · ×1
+- Songyee Yoon · ×1
+- Sonic Powered · ×1
+- Sonic Team · ×1
+- Sony Depthsensing Solutions · ×1
+- Soup2Nuts · ×1
+- Source 2 · ×1
+- Southend Interactive · ×1
+- Spark Unlimited · ×1
+- Special FX Software · ×1
+- Spiderweb Software · ×1
+- Spiral Knights · ×1
+- Spry Fox · ×1
+- Squanch Games · ×1
+- Square Enix Image Studio Division · ×1
+- Square Enix Montreal · ×1
+- St · ×1
+- Star Blazers: Space Battleship Yamato 2199 · ×1
+- Star Ocean · ×1
+- Star Ocean: Anamnesis · ×1
+- Star Ocean: Blue Sphere · ×1
+- Star Ocean: Integrity and Faithlessness · ×1
+- Star Ocean: The Divine Force · ×1
+- Star Ocean: The Last Hope · ×1
+- Star Ocean: The Second Story · ×1
+- Star Ocean: Till the End of Time · ×1
+- Star Wars: Battlefront · ×1
+- Starship Group · ×1
+- Start the Party! · ×1
+- State of Play · ×1
+- Station · ×1
+- Steam Frame · ×1
+- Steel Angel Kurumi · ×1
+- Steel Wool Studios · ×1
+- Steins;Gate Drama CD Alpha, Beta, and Gamma · ×1
+- Stellar Dawn · ×1
+- Stepico Games · ×1
+- Steve Jackson · ×1
+- Steve Polge · ×1
+- Sting · ×1
+- Stormling Studios · ×1
+- Story of Seasons · ×1
+- Story of Seasons: Trio of Towns · ×1
+- Storytaco · ×1
+- Straandlooper · ×1
+- Strauss Zelnick · ×1
+- Streum On Studio · ×1
+- Studio 33 · ×1
+- Studio Alex · ×1
+- Studio FOW · ×1
+- Studio Ghibli · ×1
+- Studio Oleomingus · ×1
+- Studio Roqovan · ×1
+- Studio Élan · ×1
+- Subatomic Studios · ×1
+- Sugoi Hebereke · ×1
+- Sulake · ×1
+- Suleputer · ×1
+- Summer Eternal · ×1
+- Summer Time Rendering · ×1
+- Super Game Boy · ×1
+- Super Nintendo World · ×1
+- Super Robot Wars Original Generation: Divine Wars · ×1
+- Super Sonico · ×1
+- Supermono Studios · ×1
+- Superscape · ×1
+- Supersonic Software · ×1
+- Supreme Warrior · ×1
+- Suzak Inc. · ×1
+- Sweet Baby Inc. · ×1
+- Sweet Dreams! 2023 · ×1
+- Sweet Dreams! 2024 · ×1
+- Swift v. Zynga · ×1
+- Symphonic Odysseys · ×1
+- Synergy Inc. · ×1
+- Synthetic Dimensions · ×1
+- SystemSoft Alpha · ×1
+- THQ Nordic Mobile · ×1
+- TV Asahi · ×1
+- TX Digital Illusions · ×1
+- Taito of Brazil · ×1
+- Taiyō ni Hoero! · ×1
+- Takahashi Meijin · ×1
+- Takashi Nishiyama · ×1
+- Takashi Takeuchi · ×1
+- Takeru · ×1
+- Takumi Corporation · ×1
+- Tale of Tales · ×1
+- Tamagotchi! · ×1
+- Tamatem Games · ×1
+- Targem Games · ×1
+- Tarn Adams · ×1
+- Team Arcana · ×1
+- Team Hoi · ×1
+- Team Silent · ×1
+- Team6 Game Studios · ×1
+- TeamTNT · ×1
+- Tearaway · ×1
+- Tearaway Unfolded · ×1
+- Telecomsoft · ×1
+- Tell Me Why · ×1
+- Temmie Chang · ×1
+- Terraglyph Interactive Studios · ×1
+- Terry Cavanagh · ×1
+- The Apothecary Diaries · ×1
+- The Arcade · ×1
+- The Astronauts · ×1
+- The Awesome Adventures of Captain Spirit · ×1
+- The Behemoth · ×1
+- The Case Files of Lord El Melloi II · ×1
+- The Casting of Frank Stone · ×1
+- The Cat and the Dragon · ×1
+- The Collective · ×1
+- The Dark Pictures · ×1
+- The Dark Pictures Anthology: House of Ashes · ×1
+- The Dark Pictures Anthology: Little Hope · ×1
+- The Dark Pictures Anthology: Man of Medan · ×1
+- The Dark Pictures Anthology: The Devil in Me · ×1
+- The Dark Pictures: Switchback VR · ×1
+- The Familiar of Zero · ×1
+- The Faraway Paladin · ×1
+- The Game Bakers · ×1
+- The Garden of Sinners · ×1
+- The Gender of Mona Lisa · ×1
+- The Great Muta Final "Bye Bye · ×1
+- The Inpatient · ×1
+- The King of Fighters · ×1
+- The King of Fighters XI · ×1
+- The Logic Factory · ×1
+- The Lost Crown of Queen Anne · ×1
+- The Most Heretical Last Boss Queen · ×1
+- The Nomad Soul · ×1
+- The Odd Gentlemen · ×1
+- The Omni Group · ×1
+- The Quarry · ×1
+- The Quintessential Quintuplets · ×1
+- The Sandbox · ×1
+- The Thousand Musketeers · ×1
+- Theatrix Interactive · ×1
+- Thecatamites · ×1
+- Thing Trunk · ×1
+- Think Garage · ×1
+- Third Wire · ×1
+- Thunder Lotus Games · ×1
+- Thunderbolt Fantasy · ×1
+- Tiger Style · ×1
+- Tigon Studios · ×1
+- Tiles of the Dragon · ×1
+- Tiltfactor Lab · ×1
+- Tim Rogers · ×1
+- Tim Schafer · ×1
+- Tim Sweeney · ×1
+- TimeSplitters · ×1
+- TimeSplitters 2 · ×1
+- TimeSplitters: Future Perfect · ×1
+- Tinpo · ×1
+- TinyCo · ×1
+- Titan · ×1
+- To Heart · ×1
+- To Heart 2 · ×1
+- Toby Fox · ×1
+- Today's Menu for the Emiya Family · ×1
+- Toei Animation · ×1
+- Toei Company · ×1
+- Toei Kyoto Studio Park · ×1
+- Toho · ×1
+- Toho Animation Studio · ×1
+- Toho Cinemas · ×1
+- Toho International · ×1
+- Toho Studios · ×1
+- Toho strikes · ×1
+- TohoScope · ×1
+- Toio · ×1
+- Toka · ×1
+- Tokimeki Memorial Only Love · ×1
+- Tokyo Eiga · ×1
+- Tokyo Joshi Pro Wrestling · ×1
+- Tokyo Laboratory · ×1
+- Tokyo Takarazuka Theater · ×1
+- Tokyo Verdy · ×1
+- Tom Clancy's Splinter Cell: Remake · ×1
+- Tomb Raider · ×1
+- Tomica Bond Combination Earth Granner · ×1
+- Tomoko Namba · ×1
+- Tomorrow Corporation · ×1
+- Tomy · ×1
+- Tonbo! · ×1
+- Tono to Inu · ×1
+- Tooth and Tail · ×1
+- Torn Banner Studios · ×1
+- Totally Games · ×1
+- Touch! Generations · ×1
+- Touken Ranbu · ×1
+- Trauma Studios · ×1
+- Travian Games · ×1
+- Travis Strikes Again: No More Heroes · ×1
+- Treasury of British Comics · ×1
+- Trecision · ×1
+- Tree Men Games · ×1
+- Triangle Studios · ×1
+- Tribute Games · ×1
+- Trickstar Games · ×1
+- Trickster Arts · ×1
+- Tsukihime · ×1
+- Turbo Tape Games · ×1
+- TurboGrafx 16 Mini · ×1
+- Turbulenz · ×1
+- Twilight · ×1
+- Twin Mirror · ×1
+- Twisted Pixel Games · ×1
+- Tyler Glaiel · ×1
+- Typhoon Studios · ×1
+- Tōru Iwatani · ×1
+- UDraw GameTablet · ×1
+- Uber Entertainment · ×1
+- UbiArt Framework · ×1
+- Ubisoft Anvil · ×1
+- Ubisoft Barcelona · ×1
+- Ubisoft Connect · ×1
+- Ubisoft Montpellier · ×1
+- Ubisoft Quebec · ×1
+- Ubisoft Singapore · ×1
+- Ubisoft Toronto · ×1
+- Ubisoft+ · ×1
+- Uken Games · ×1
+- Under the Waves · ×1
+- Unity Technologies · ×1
+- Universe · ×1
+- Unreal Engine · ×1
+- Until Dawn · ×1
+- Until Dawn: Rush of Blood · ×1
+- Ustwo · ×1
+- Utawarerumono · ×1
+- V.R.T.O. · ×1
+- VD dev · ×1
+- VG Entertainment · ×1
+- VIS Entertainment · ×1
+- VOGL · ×1
+- Valhalla Knights · ×1
+- Valhalla Knights 2 · ×1
+- Valhalla Knights 3 · ×1
+- Valhalla Knights: Eldar Saga · ×1
+- Valkyrie Drive · ×1
+- Valkyrie Profile · ×1
+- Valkyrie Profile 2: Silmeria · ×1
+- Valkyrie Profile: Covenant of the Plume · ×1
+- Valve Anti Cheat · ×1
+- Valve Index · ×1
+- Vampyr · ×1
+- Vavel Games · ×1
+- VectorCell · ×1
+- Vektor Grafix · ×1
+- Venture Arctic · ×1
+- Viacom NEXT · ×1
+- Vicious Cycle Software · ×1
+- Victor Entertainment · ×1
+- Victor Interactive Software · ×1
+- Vid Kidz · ×1
+- Vince Zampella · ×1
+- Virtual Playground · ×1
+- Viva Piñata · ×1
+- Vlambeer · ×1
+- WB Games Montréal · ×1
+- WB Games New York · ×1
+- WMS Industries · ×1
+- Walking with Dinosaurs · ×1
+- War of Legends · ×1
+- Wars · ×1
+- Wave!! · ×1
+- Waver Velvet · ×1
+- Wedding Peach · ×1
+- Welcome to the Outcast's Restaurant! · ×1
+- Whirled · ×1
+- Whore of the Orient · ×1
+- WildWorks · ×1
+- Wildfire Games · ×1
+- Wildlife Tycoon: Venture Africa · ×1
+- William Pellen · ×1
+- William Pugh · ×1
+- WisdomTools Enterprises · ×1
+- Witch on the Holy Night · ×1
+- Wizarbox · ×1
+- Wizard Video · ×1
+- Wonder Eggs · ×1
+- Wooga · ×1
+- WorkJam · ×1
+- World Championship Rugby · ×1
+- World Conquest Zvezda Plot · ×1
+- World Forge · ×1
+- Wrestle Odyssey · ×1
+- Wrestle Odyssey 2 · ×1
+- Wrestle Peter Pan 2021 · ×1
+- Wrestle Peter Pan 2022 · ×1
+- Wrestle Peter Pan 2023 · ×1
+- Wrestle Peter Pan 2024 · ×1
+- Wrestle Peter Pan 2025 · ×1
+- Wrestle Peter Pan 2026 · ×1
+- Wrestle Princess I · ×1
+- Wrestle Princess II · ×1
+- Wrestle Princess III · ×1
+- Wrestle Princess IV · ×1
+- Wrestle Princess V · ×1
+- Wrestle Princess VI · ×1
+- Wrestle Princess VII · ×1
+- Wrestle Sekigahara · ×1
+- Wrestle Universe · ×1
+- XGen Studios · ×1
+- XLink Kai · ×1
+- XMG Studio · ×1
+- XOR Corporation · ×1
+- XS Software · ×1
+- Xam'd: Lost Memories · ×1
+- Xbox Entertainment Studios · ×1
+- Xona Games · ×1
+- Yo kai Watch · ×1
+- Yo kai Watch Shadowside · ×1
+- Yo kai Watch! · ×1
+- YoYo Games · ×1
+- Yoko Taro · ×1
+- Yokohama DeNA BayStars · ×1
+- Yoo Jung hyun · ×1
+- You Can't Be in a Rom Com with Your Childhood Friends! · ×1
+- You and Me and Her: A Love Story · ×1
+- Young Horses · ×1
+- Yu Gi Oh! 5D's · ×1
+- Yu Gi Oh! Trading Card Game · ×1
+- Yullaby · ×1
+- Yuu Miyake · ×1
+- Z2 · ×1
+- ZUN · ×1
+- Zach Gage · ×1
+- Zeebo Inc. · ×1
+- ZeniMax v. Oculus · ×1
+- ZeptoLab · ×1
+- Zimag · ×1
+- Zinkia Entertainment · ×1
+- Zoids Wild · ×1
+- Zoink · ×1
+- Zono · ×1
+- Zoobles! · ×1
+- Zoom · ×1
+- Zoonami · ×1
+- Zoë Quinn · ×1
+- Zynga Eugene · ×1
+- Zynga with Friends · ×1
+
+## gui-widget · Name a GUI widget
+- AI Disclaimer · ×1
+- About · ×1
+- Airtable · ×1
+- Animation · ×1
+- Astro · ×1
+- Blog · ×1
+- Button group · ×1
+- Changelog · ×1
+- Cloudflare Pages · ×1
+- ComboBoxEx · ×1
+- Components · ×1
+- Consumer Health Privacy · ×1
+- Contribute · ×1
+- Dark · ×1
+- Date and Time Picker · ×1
+- Date input · ×1
+- Design systems · ×1
+- Empty state · ×1
+- File · ×1
+- File upload · ×1
+- Flat Scroll Bar · ×1
+- Footer · ×1
+- Form · ×1
+- Header · ×1
+- Header Control · ×1
+- Heading · ×1
+- Hero · ×1
+- High contrast · ×1
+- Hot Key · ×1
+- IP Address Control · ×1
+- Iain Bean · ×1
+- Image · ×1
+- Image List · ×1
+- Instrument Sans · ×1
+- Instrument Serif · ×1
+- JetBrains Mono · ×1
+- Light · ×1
+- Microsoft 2026 · ×1
+- Month Calendar · ×1
+- Navigation · ×1
+- Pagefind · ×1
+- Previous Versions · ×1
+- Privacy · ×1
+- Property Sheet · ×1
+- Quote · ×1
+- Rebar · ×1
+- Rich Edit · ×1
+- Skip link · ×1
+- Stack · ×1
+- Static Control · ×1
+- SysLink · ×1
+- Tailwind · ×1
+- Task Dialog · ×1
+- Terms of Use · ×1
+- The Component Gallery · ×1
+- Topic · ×1
+- Trademarks · ×1
+- Video · ×1
+- Visually hidden · ×1
+- changing directories · ×1
+- description list · ×1
+- dialog-modal · ×1
+- feed · ×1
+- grid · ×1
+- landmarks · ×1
+- menu-button · ×1
+- meter · ×1
+- ordered list · ×1
+- signing in · ×1
+- slider-multithumb · ×1
+- this puppeteer script · ×1
+- treegrid · ×1
+- windowsplitter · ×1
+
+## isp · Name an internet service provider
+- 263 · ×1
+- 2degrees · ×1
+- AARNet · ×1
+- ARNES · ×1
+- ASAHI Net · ×1
+- AT&T Communications · ×1
+- ATM Mobilis · ×1
+- ATOM Myanmar · ×1
+- Access Communications · ×1
+- Actcom · ×1
+- Active 24 · ×1
+- Advanced Network and Services · ×1
+- Afrihost · ×1
+- Algar Telecom · ×1
+- All inkl · ×1
+- Allente · ×1
+- Amis · ×1
+- Arminco · ×1
+- Asian Vision · ×1
+- Asiatech Data Transmission · ×1
+- Atlantic · ×1
+- Atruvia · ×1
+- Avantel · ×1
+- Axtel · ×1
+- AzQTel · ×1
+- BELNET · ×1
+- BH Telecom · ×1
+- BIGLOBE · ×1
+- BT Business and Public Sector · ×1
+- BT Enterprise · ×1
+- BT Ireland · ×1
+- BT Italia · ×1
+- Bahnhof · ×1
+- Banglalion · ×1
+- Bayan Telecommunications · ×1
+- Beeline · ×1
+- Bell Aliant · ×1
+- Bezeq · ×1
+- Bouygues Telecom · ×1
+- Bragatel · ×1
+- Brasil Online · ×1
+- Bredbandsbolaget · ×1
+- Broadband for the Rural North · ×1
+- Burgeo Broadcasting System · ×1
+- CIK Telecom · ×1
+- Cable Axion · ×1
+- Cablelink · ×1
+- Caiway · ×1
+- CallPlus · ×1
+- Camtel · ×1
+- Canal Digital · ×1
+- Captive Audience · ×1
+- Cariaccess Communications · ×1
+- Casema · ×1
+- Caspian Telecom · ×1
+- Celcom · ×1
+- CelcomDigi · ×1
+- Cell C · ×1
+- Centracom · ×1
+- Chebucto Community Net · ×1
+- China Mobile · ×1
+- China Mobile Tietong · ×1
+- China Netcom · ×1
+- China Telecommunications Corporation · ×1
+- China Unicom · ×1
+- Chorus Limited · ×1
+- CityFibre · ×1
+- Cityline · ×1
+- Claro Brasil · ×1
+- Cogeco · ×1
+- Cogent Communications · ×1
+- Com Hem · ×1
+- Converge ICT · ×1
+- Cool Ideas · ×1
+- Craig Wireless · ×1
+- Crnogorski Telekom · ×1
+- Cyber Internet Services · ×1
+- CyberBunker · ×1
+- Cyberia · ×1
+- DEMOS · ×1
+- DNA Oyj · ×1
+- Daisy Group · ×1
+- Dataphone · ×1
+- Delta · ×1
+- Dery Telecom · ×1
+- Dhiraagu · ×1
+- Digi Communications · ×1
+- Digiweb · ×1
+- Distributel · ×1
+- Djezzy · ×1
+- Du · ×1
+- Dutakom Wibawa Putra · ×1
+- EBOX · ×1
+- EDPnet · ×1
+- ETAPA · ×1
+- EWorld · ×1
+- Eastern Communications · ×1
+- EasyCall · ×1
+- EasyDNS · ×1
+- Econet Global · ×1
+- EdgeUno · ×1
+- Edzcom · ×1
+- Eir · ×1
+- ElasticHosts · ×1
+- Elisa · ×1
+- Elisa Saunalahti · ×1
+- Elta Kabel · ×1
+- Embratel · ×1
+- Epifora · ×1
+- Etisalat Egypt · ×1
+- Everus Communications · ×1
+- EzerNet · ×1
+- Farice · ×1
+- Fibertel · ×1
+- Fiducia IT · ×1
+- First Media · ×1
+- Fonus Mobile · ×1
+- Freenet AG · ×1
+- French Data Network · ×1
+- GMO Internet · ×1
+- GWI · ×1
+- Get AS · ×1
+- Giganews · ×1
+- Global Capacity · ×1
+- Global OnLine Japan · ×1
+- Global Village Telecom · ×1
+- Globe Telecom · ×1
+- Glocalnet · ×1
+- Golden Telecom · ×1
+- GrenoblIX · ×1
+- Guifi · ×1
+- HT Eronet · ×1
+- Haut Débit Radio Régional · ×1
+- Hellas Online · ×1
+- Herotel · ×1
+- Hive · ×1
+- Hot · ×1
+- Hurricane Electric · ×1
+- IAsiaWorks · ×1
+- ICELL Network · ×1
+- ICONZ · ×1
+- IDM · ×1
+- ISPANZ · ×1
+- Ihug · ×1
+- Ilevo · ×1
+- Infolink · ×1
+- Information To Every One · ×1
+- Intelig Telecom · ×1
+- Internet Group · ×1
+- Internet Initiative Japan · ×1
+- Internet Service Providers Association · ×1
+- Internex Online · ×1
+- Inukshuk Wireless · ×1
+- Ionos · ×1
+- Irish Broadband · ×1
+- Japan Computer Access Network · ×1
+- Jaring · ×1
+- Jazz · ×1
+- K Telecom · ×1
+- KPNQwest · ×1
+- KSC Commercial Internet · ×1
+- Kabelnoord · ×1
+- Libya Telecom & Technology · ×1
+- Lightwire Limited · ×1
+- Link3 · ×1
+- Logicworks · ×1
+- Look Communications · ×1
+- Lyon Internet Exchange · ×1
+- Lyse AS · ×1
+- M&H Company · ×1
+- M1 · ×1
+- MDS America · ×1
+- MEO · ×1
+- MNSi Telecom · ×1
+- MSN Dial Up Internet Access · ×1
+- MTN Group · ×1
+- MWEB · ×1
+- Matrix Business Technologies · ×1
+- MaximaTelecom · ×1
+- Maxis Communications · ×1
+- McColo · ×1
+- Merit Network · ×1
+- Miranda · ×1
+- Miss · ×1
+- Mobile TeleSystems · ×1
+- Mobinnet · ×1
+- Mountain Cablevision · ×1
+- Movistar Argentina · ×1
+- Mozcom · ×1
+- Mu Space · ×1
+- MyRepublic · ×1
+- Mytel · ×1
+- NBN Co · ×1
+- NET · ×1
+- NLnet Foundation · ×1
+- NOS · ×1
+- NTL Ireland · ×1
+- NTT Inc. · ×1
+- NTT Plala · ×1
+- Nando · ×1
+- Nate Communications · ×1
+- National Capital FreeNet · ×1
+- Nayatel · ×1
+- NetCologne · ×1
+- NetSmart · ×1
+- Networx BG · ×1
+- Neuf Cegetel · ×1
+- Nexfibre · ×1
+- NextGenTel · ×1
+- Nifty Corporation · ×1
+- Nodo50 · ×1
+- Nord Trøndelag Elektrisitetsverk · ×1
+- Northcom Group · ×1
+- Northwestel · ×1
+- Nova · ×1
+- Novus Entertainment · ×1
+- Nowo · ×1
+- OTE Group · ×1
+- Ohio Public Library Information Network · ×1
+- Oi · ×1
+- Oleane · ×1
+- Olé · ×1
+- Omantel · ×1
+- On Telecoms · ×1
+- One Maryland Inter County Broadband Network · ×1
+- One NZ · ×1
+- Ontera · ×1
+- Ooredoo Algeria · ×1
+- OpNet · ×1
+- Open Computer Network · ×1
+- OpenWeb · ×1
+- Openreach · ×1
+- Optimus Clix · ×1
+- Optimus Comunicações · ×1
+- Orange Belgium · ×1
+- Orange Group · ×1
+- Orcon Limited · ×1
+- Oslonett · ×1
+- Otenet · ×1
+- Ozone Wireless · ×1
+- PJSC VimpelCom · ×1
+- PLDT · ×1
+- PRQ · ×1
+- PTCL · ×1
+- Parasat Cable Television · ×1
+- Pars Online · ×1
+- Partner Communications Company · ×1
+- Persona Communications · ×1
+- Peterstar · ×1
+- PlanHub · ×1
+- PowerTech Information Systems · ×1
+- Project Chapleau · ×1
+- Pulsant · ×1
+- QSC AG · ×1
+- Quicksilver · ×1
+- Quik Internet (NZ) Ltd · ×1
+- RELCOM · ×1
+- Raajjé Online · ×1
+- Railway Information Systems · ×1
+- Red Link Communications · ×1
+- Rogers Xfinity Internet · ×1
+- Rush Communications Ltd. · ×1
+- SFR · ×1
+- SMS.ac, Inc. · ×1
+- SSi Canada · ×1
+- Sabanet · ×1
+- Salamfone · ×1
+- SaskTel · ×1
+- Scarlet · ×1
+- Seaside Communications · ×1
+- Selectel · ×1
+- Sepanta · ×1
+- Sercomtel · ×1
+- Serious Tubes Networks · ×1
+- Shatel · ×1
+- Simba Telecom · ×1
+- Sky Cable · ×1
+- Sky Cable Corporation · ×1
+- Slingshot · ×1
+- Smart Communications · ×1
+- So net · ×1
+- Socket · ×1
+- SoftBank Group · ×1
+- Softdisk · ×1
+- Source Cable · ×1
+- Special Communications Organization · ×1
+- StarText · ×1
+- Start Network · ×1
+- Strato AG · ×1
+- Streamtech · ×1
+- Sunbeach · ×1
+- Sunrise LLC · ×1
+- Svyazinvest · ×1
+- Syrian Telecom · ×1
+- Syriatel · ×1
+- Síminn · ×1
+- Sýn · ×1
+- TIM Brasil · ×1
+- TIME dotCom · ×1
+- TM Net · ×1
+- TTNET · ×1
+- TV Rey · ×1
+- TVTEL · ×1
+- Tbaytel · ×1
+- TekSavvy · ×1
+- TelOne Zimbabwe · ×1
+- Telcom · ×1
+- Tele2 · ×1
+- TeleBarbados · ×1
+- Telecel Zimbabwe · ×1
+- Telecom Argentina · ×1
+- Telecom Personal · ×1
+- Telefónica Germany · ×1
+- Telefônica Brasil · ×1
+- Telekom Deutschland · ×1
+- Telemach · ×1
+- Telenet Group · ×1
+- Telenor · ×1
+- Telenor Denmark · ×1
+- Telenor Myanmar · ×1
+- Telenor Pakistan · ×1
+- Telenordia · ×1
+- Telesphere · ×1
+- Telia Company · ×1
+- Telinea · ×1
+- Telkom · ×1
+- Telkom Indonesia · ×1
+- Telkomcel · ×1
+- Telmex · ×1
+- Telus Communications · ×1
+- Terra · ×1
+- Tessellis · ×1
+- Texas · ×1
+- The Planet Internet Services · ×1
+- Timor Telecom · ×1
+- Totality Corporation · ×1
+- Transworld Associates · ×1
+- Travel Wifi · ×1
+- Troms Kraft · ×1
+- Tuenti Argentina · ×1
+- Tune Talk · ×1
+- TurkNet · ×1
+- Turkcell · ×1
+- Télébec · ×1
+- Télédiffusion d'Algérie · ×1
+- Télésonique · ×1
+- Türk Telekom · ×1
+- Türksat · ×1
+- U Mobile · ×1
+- U9 Myanmar · ×1
+- UPC Netherlands · ×1
+- UPC Romania · ×1
+- UPC Switzerland · ×1
+- Ucom · ×1
+- Ufone · ×1
+- Unifi · ×1
+- Unifi Mobile · ×1
+- Uninett · ×1
+- United Internet · ×1
+- Universo Online · ×1
+- Uralsvyazinform · ×1
+- Vancouver Community Network · ×1
+- Veon · ×1
+- Videocon Group · ×1
+- Vidéotron · ×1
+- ViewQwest · ×1
+- Virgin Media Ireland · ×1
+- Vivo · ×1
+- Vivodi Telecom · ×1
+- Vodacom · ×1
+- Vodafone Iceland · ×1
+- Vodafone Ireland · ×1
+- Vodafone Portugal · ×1
+- Vodafone Turkey · ×1
+- Vortex · ×1
+- Vox Telecom · ×1
+- Wateen · ×1
+- Wi tribe · ×1
+- Wind Hellas · ×1
+- Wind Telecomunicazioni · ×1
+- Wind Tre · ×1
+- Wireless Nomad · ×1
+- WiscNet · ×1
+- World NET · ×1
+- WorldCall · ×1
+- XS4ALL · ×1
+- Xfone · ×1
+- Xplore Inc. · ×1
+- Xtra · ×1
+- YTL Communications · ×1
+- Ya · ×1
+- Ygnition · ×1
+- YouSee · ×1
+- Zong · ×1
+- Ålcom · ×1
+
+## java-stdlib-class · Name a Java standard library class
+- AbstractMap.SimpleEntry · ×1
+- AbstractMap.SimpleImmutableEntry · ×1
+- Base64.Decoder · ×1
+- Base64.Encoder · ×1
+- Calendar.Builder · ×1
+- Character.isValidCodePoint · ×1
+- Classes and Interfaces · ×1
+- Collections Framework Documentation · ×1
+- Collections Framework Tutorial · ×1
+- ConcurrentModificationException · ×1
+- Copyright · ×1
+- Description · ×1
+- Description | · ×1
+- DuplicateFormatFlagsException · ×1
+- EmptyStackException · ×1
+- FormatFlagsConversionMismatchException · ×1
+- FormatProcessor · ×1
+- Formattable.formatTo · ×1
+- Formatter.BigDecimalLayoutForm · ×1
+- FormatterClosedException · ×1
+- IllegalFormatCodePointException · ×1
+- IllegalFormatConversionException · ×1
+- IllegalFormatException · ×1
+- IllegalFormatFlagsException · ×1
+- IllegalFormatPrecisionException · ×1
+- IllegalFormatWidthException · ×1
+- IllformedLocaleException · ×1
+- InputMismatchException · ×1
+- InvalidPropertiesFormatException · ×1
+- Java SE Documentation · ×1
+- Locale.Builder · ×1
+- Locale.Category · ×1
+- Locale.FilteringMode · ×1
+- Locale.IsoCountryCode · ×1
+- Locale.LanguageRange · ×1
+- Map.Entry · ×1
+- MissingFormatArgumentException · ×1
+- MissingFormatWidthException · ×1
+- MissingResourceException · ×1
+- New · ×1
+- NoSuchElementException · ×1
+- Other versions · ×1
+- Overview · ×1
+- PREVIEW · ×1
+- Preview · ×1
+- PrimitiveIterator.OfDouble · ×1
+- PrimitiveIterator.OfInt · ×1
+- PrimitiveIterator.OfLong · ×1
+- RFC 4647 Matching of Language Tags · ×1
+- Related Packages · ×1
+- Related Packages | · ×1
+- Report a bug or suggest an enhancement · ×1
+- ResourceBundle.Control · ×1
+- ResourceBundle.getBundle · ×1
+- SEARCH · ×1
+- ServiceConfigurationError · ×1
+- ServiceLoader.Provider · ×1
+- Skip navigation links · ×1
+- Spliterator.OfDouble · ×1
+- Spliterator.OfInt · ×1
+- Spliterator.OfLong · ×1
+- Spliterator.OfPrimitive · ×1
+- Spliterators.AbstractDoubleSpliterator · ×1
+- Spliterators.AbstractIntSpliterator · ×1
+- Spliterators.AbstractLongSpliterator · ×1
+- Spliterators.AbstractSpliterator · ×1
+- StringTemplate · ×1
+- StringTemplate.Processor · ×1
+- TooManyListenersException · ×1
+- Tree · ×1
+- UnknownFormatConversionException · ×1
+- UnknownFormatFlagsException · ×1
+- Use · ×1
+- calendar fields · ×1
+- documentation redistribution policy · ×1
+- java.base · ×1
+- java.logging · ×1
+- java.prefs · ×1
+- java.util.concurrent · ×1
+- java.util.function · ×1
+- java.util.jar · ×1
+- java.util.logging · ×1
+- java.util.prefs · ×1
+- java.util.regex · ×1
+- java.util.spi · ×1
+- java.util.stream · ×1
+- java.util.zip · ×1
+- license terms · ×1
+
+## javascript-builtin · Name a JavaScript built-in
+- Symbol.dispose · ×1
+- chunks · ×1
+- constructor · ×1
+- drop · ×1
+- take · ×1
+- toArray · ×1
+- windows · ×1
+
+## keyboard-key · Name a keyboard key
+- ACK · ×1
+- Alt / Option · ×1
+- Any key · ×1
+- BEL · ×1
+- BS · ×1
+- Break/Pause · ×1
+- CAN · ×1
+- CR · ×1
+- Chapter 2 · ×1
+- Chapter 4 · ×1
+- Compose Character · ×1
+- Contextual · ×1
+- Control Character Mnemonic · ×1
+- DATA/TALK · ×1
+- DC1 · ×1
+- DC2 · ×1
+- DC3 · ×1
+- DC4 · ×1
+- DLE · ×1
+- DO · ×1
+- Dead keys · ×1
+- DeepL · ×1
+- EM · ×1
+- ENQ · ×1
+- EOT · ×1
+- ETB · ×1
+- ETX · ×1
+- Editing · ×1
+- Emacs · ×1
+- Enter/Return · ×1
+- Enter/Return Carriage return · ×1
+- FF · ×1
+- FS · ×1
+- Figure 3-1 · ×1
+- Figure 3-2 · ×1
+- For more guidance · ×1
+- Front + G · ×1
+- Front + ⇧ Shift + G · ×1
+- GS · ×1
+- Google Translate · ×1
+- Greek · ×1
+- Group A · ×1
+- HOLD SCREEN · ×1
+- HT · ×1
+- Host Transmit Speed · ×1
+- INSERT HERE · ×1
+- If the keyboard output buffer is full · ×1
+- Incompatible Timesharing System · ×1
+- Jargon File · ×1
+- Jargon File entry · ×1
+- Jargon File entry on the space-cadet keyboard · ×1
+- Key · ×1
+- Key pressed · ×1
+- Keyboard · ×1
+- Keyboard layout · ×1
+- Keyboard mapping · ×1
+- Keyboard shortcut · ×1
+- Keyboard technology · ×1
+- Knight keyboard · ×1
+- LF · ×1
+- LLM translation guideline · ×1
+- Language input · ×1
+- Lisp machine · ×1
+- Lisp machines · ×1
+- Lock · ×1
+- Lock keys · ×1
+- MIT CADR · ×1
+- Massachusetts Institute of Technology · ×1
+- Microsoft · ×1
+- Misc · ×1
+- Modifier keys · ×1
+- NAK · ×1
+- NEXT SCREEN · ×1
+- NUL · ×1
+- Name on Legend Strip · ×1
+- Navigation keys · ×1
+- Numeric keypad · ×1
+- PF1 · ×1
+- PF2 · ×1
+- PF3 · ×1
+- PF4 · ×1
+- PREV SCREEN · ×1
+- Page Up/Page Down · ×1
+- Power management keys · ×1
+- REMOVE · ×1
+- RS · ×1
+- SI · ×1
+- SO · ×1
+- SOH · ×1
+- STX · ×1
+- SUB · ×1
+- SYN · ×1
+- Shift + G · ×1
+- Space Cadet · ×1
+- Space-cadet Keyboard and Lisp Machine Keyboards · ×1
+- Symbolics · ×1
+- Symbolics keyboard · ×1
+- Table 2-1 · ×1
+- Table 3-1 · ×1
+- Table 3-2 · ×1
+- Table 3-3 · ×1
+- Table 3-4 · ×1
+- Table 3-5 · ×1
+- The Lisp keyboards · ×1
+- Top + G · ×1
+- US · ×1
+- VT · ×1
+- View · ×1
+- Wikipedia:Translation · ×1
+- adding a topic · ×1
+- bucky bits · ×1
+- chording · ×1
+- citation needed · ×1
+- computer science · ×1
+- copyright attribution · ×1
+- discuss · ×1
+- dubious · ×1
+- edit summary · ×1
+- gamma · ×1
+- interlanguage link · ×1
+- main category · ×1
+- modifier keys · ×1
+- or · ×1
+- roman numeral · ×1
+- talk page · ×1
+- the corresponding article · ×1
+
+## killed-by-google · Name a Google product that was shut down
+- Aardvark · ×1
+- AdSense (mobile app) · ×1
+- AdSense for Feeds · ×1
+- Android @ Home · ×1
+- Android Auto for phone screens · ×1
+- Android Instant Apps · ×1
+- AngularJS · ×1
+- Apture · ×1
+- Areo · ×1
+- Backup and Sync · ×1
+- Blog Compass · ×1
+- BufferBox · ×1
+- Bump! · ×1
+- CallJoy · ×1
+- Chatbase · ×1
+- ChromeOS · ×1
+- Chromebook Pixel · ×1
+- Chromecast Audio · ×1
+- Conversational Actions · ×1
+- Dark Web Reports · ×1
+- Data Saver Extension for Chrome · ×1
+- Doppl · ×1
+- Dragonfly · ×1
+- Duplex on the Web · ×1
+- Encrypted Search · ×1
+- Enhanced 404 Pages · ×1
+- Expeditions · ×1
+- Fabric · ×1
+- Field Trip · ×1
+- Firebase Studio · ×1
+- Firebase Test Lab · ×1
+- Fitbit Coach · ×1
+- Fitstar Yoga · ×1
+- Focals by North · ×1
+- Follow Your World · ×1
+- Freebase · ×1
+- G Suite (Legacy Free Edition) · ×1
+- G Suite Training · ×1
+- Game Builder · ×1
+- Gizmo5 · ×1
+- Glass Enterprise Edition · ×1
+- Glass OS · ×1
+- Google Audio Ads · ×1
+- Google Blog Search API · ×1
+- Google Cache · ×1
+- Google Chart API · ×1
+- Google Chrome Apps · ×1
+- Google Click-to-Call · ×1
+- Google Cloud Connect · ×1
+- Google Cloud Messaging (GCM) · ×1
+- Google Cloud Prediction API · ×1
+- Google Commerce Search · ×1
+- Google Contributor · ×1
+- Google Crisis Map · ×1
+- Google Currents (2019) · ×1
+- Google Duo · ×1
+- Google Earth Browser Plug-in · ×1
+- Google Earth Pro · ×1
+- Google Flu Vaccine Finder · ×1
+- Google Gemini (CLI and Code Assist) · ×1
+- Google Glass Explorer Edition · ×1
+- Google Home Max · ×1
+- Google Image Swirl · ×1
+- Google Jules · ×1
+- Google Maps Coordinate · ×1
+- Google My Business (app) · ×1
+- Google My Maps · ×1
+- Google Nearby Notifications · ×1
+- Google News & Weather · ×1
+- Google Notification Widget (Mr. Jingles) · ×1
+- Google Now · ×1
+- Google One Pass · ×1
+- Google Photos Print · ×1
+- Google Pinyin IME · ×1
+- Google Play Edition · ×1
+- Google Play Movies & TV · ×1
+- Google Play Newsstand · ×1
+- Google Portfolios · ×1
+- Google Public Alerts · ×1
+- Google Public Service Search · ×1
+- Google Radio Automation · ×1
+- Google Real-Time Search · ×1
+- Google Realtime API · ×1
+- Google Rebang · ×1
+- Google Refine · ×1
+- Google Related · ×1
+- Google Ride Finder · ×1
+- Google Shared Stuff · ×1
+- Google Shopping Mobile App · ×1
+- Google Site Search · ×1
+- Google Sites (Classic) · ×1
+- Google Specialized Search · ×1
+- Google Spotlight Stories · ×1
+- Google Street View (standalone app) · ×1
+- Google Toolbar · ×1
+- Google Trader · ×1
+- Google URL Shortener · ×1
+- Google Video Player · ×1
+- Google Wallet Card · ×1
+- Google Web APIs · ×1
+- Grand Central · ×1
+- Hangouts on Air · ×1
+- Hello · ×1
+- Kormo Jobs · ×1
+- Loon · ×1
+- Material Gallery · ×1
+- Measure · ×1
+- Message Center · ×1
+- Needlebase · ×1
+- Nexus Player · ×1
+- Noop Programming Language · ×1
+- On2 Flix Cloud · ×1
+- Personal Blocklist · ×1
+- Pie · ×1
+- Pigeon Transit · ×1
+- Pixate · ×1
+- Pixel Pass · ×1
+- Pixel Studio · ×1
+- Playground AR · ×1
+- Polymer · ×1
+- Postini · ×1
+- Posts on Google · ×1
+- Punchd · ×1
+- Real Estate On Google Maps · ×1
+- Reply · ×1
+- Revolv · ×1
+- Save to Google Chrome Extension · ×1
+- Science Journal · ×1
+- SlickLogin · ×1
+- Socratic · ×1
+- Songza · ×1
+- SoundStage · ×1
+- Sparrow · ×1
+- Steam for Chromebooks · ×1
+- Streams · ×1
+- Swift for TensorFlow · ×1
+- Tables by A120 · ×1
+- Tenor API · ×1
+- Tez · ×1
+- Threadit · ×1
+- Tilt Brush · ×1
+- Timeful · ×1
+- Together · ×1
+- Trusted Contacts · ×1
+- Urchin · ×1
+- VR180 Creator · ×1
+- Web Hosting in Google Drive · ×1
+- Wildfire Interactive · ×1
+- Word Lens · ×1
+- Works with Nest API · ×1
+- Writely · ×1
+- YouTube Community Contributions · ×1
+- YouTube Go · ×1
+- YouTube Messages · ×1
+- YouTube Stories · ×1
+- YouTube Streams · ×1
+- YouTube VR (SteamVR) · ×1
+- YouTube Video Annotations · ×1
+- YouTube Video Editor · ×1
+- YouTube for Nintendo 3DS · ×1
+- YouTube for PS Vita · ×1
+- YouTube for Wii · ×1
+- Your News Update · ×1
+- Zeitgeist · ×1
+- ZygoteBody · ×1
+- Zync Render · ×1
+- fflick · ×1
+- qpx-express-API · ×1
+- reCAPTCHA Mailhide · ×1
+- uWeave · ×1
+
+## mobile-network-standard · Name a mobile network standard
+- /doc · ×1
+- 0G 1G · ×1
+- 0G radio telephones · ×1
+- 1xEV-DO Revision A · ×1
+- 2.9G · ×1
+- 2G transitional · ×1
+- 3.9G/3.95G · ×1
+- 3G transitional · ×1
+- 3GPP · ×1
+- 3GPP family · ×1
+- 3GPP2 · ×1
+- 3GPP2 family · ×1
+- 4.9G · ×1
+- 4G/4.5G · ×1
+- 5G RedCap · ×1
+- AMPS family · ×1
+- AMTS · ×1
+- Ameritech · ×1
+- Analog · ×1
+- Autotel · ×1
+- Bell Laboratories · ×1
+- CDMA2000 1X Advanced · ×1
+- CDMA2000 1xEV-DO Release 0 · ×1
+- CDMA2000 1xEV-DO Revision A · ×1
+- CSD · ×1
+- CT1 · ×1
+- CT2 · ×1
+- Cellular network · ×1
+- Cellular networks · ×1
+- Channel access methods · ×1
+- Channel access methods FDMA OFDMA · ×1
+- Chicago · ×1
+- Comparison of standards · ×1
+- DC-HSDPA · ×1
+- DECT · ×1
+- DECT-2020 · ×1
+- DataTAC · ×1
+- Digital · ×1
+- EDGE/EGPRS · ×1
+- ETSI · ×1
+- ETSI family · ×1
+- EV-DO Revision B · ×1
+- EV-DO Revision C · ×1
+- FDMA · ×1
+- FOMA · ×1
+- France Télécom · ×1
+- Frequency bands · ×1
+- Frequency bands GSM · ×1
+- GSM / 3GPP family · ×1
+- GSM /3GPP family · ×1
+- HSPA HSDPA · ×1
+- HSPA+ DC-HSDPA · ×1
+- HiperMAN · ×1
+- IEEE · ×1
+- IEEE 802.16e · ×1
+- IEEE 802.16m · ×1
+- IEEE family · ×1
+- IMS · ×1
+- IMS VoLTE · ×1
+- IMTS · ×1
+- ISBN · ×1
+- List of mobile phone generations · ×1
+- MCS-L1 and MCS-L2 · ×1
+- MIMO · ×1
+- MTA · ×1
+- MTS · ×1
+- Mobile WiMAX · ×1
+- Mobile WiMAX IEEE 802.16e · ×1
+- Mobile broadband · ×1
+- Mobile telecommunications · ×1
+- Mobile telephony · ×1
+- Mobitex · ×1
+- Motorola DynaTAC · ×1
+- Multimedia Broadcast Multicast Service · ×1
+- NGMN Alliance · ×1
+- NTT · ×1
+- Nippon Telegraph and Telephone · ×1
+- Nordic countries · ×1
+- OFDMA · ×1
+- Osmocom · ×1
+- Other · ×1
+- Part of a series on the · ×1
+- Push-to-talk · ×1
+- RTMI · ×1
+- Related articles · ×1
+- SDMA · ×1
+- SSMA · ×1
+- SSMA CDMA · ×1
+- STDMA · ×1
+- Spectral efficiency comparison table · ×1
+- Subpages of this template · ×1
+- TDMA · ×1
+- TDMA STDMA · ×1
+- Telecommunication portal · ×1
+- Telecommunication portal Telephones portal · ×1
+- Telephones portal · ×1
+- Template:Cellular network standards/doc · ×1
+- UMTS UTRA-FDD / W-CDMA FOMA · ×1
+- UTRA-FDD / W-CDMA · ×1
+- UTRA-TDD HCR / TD-CDMA · ×1
+- UTRA-TDD LCR / TD-SCDMA · ×1
+- ViLTE · ×1
+- ViNR · ×1
+- VoLTE · ×1
+- VoNR · ×1
+- Wi-Fi Calling · ×1
+- WiBro · ×1
+- WiDEN · ×1
+- Wireless network technologies · ×1
+- a series · ×1
+- cellular network · ×1
+- create · ×1
+- documentation · ×1
+- iBurst · ×1
+- land mobile radio systems · ×1
+- mirror · ×1
+- mobile telecommunications · ×1
+- navbox · ×1
+- parameter · ×1
+- purge · ×1
+- radio telephones · ×1
+- roaming · ×1
+- table with the collapsible attribute · ×1
+- transcluded · ×1
+- view · ×1
+
+## pda · Name a PDA or handheld computer
+- Casio FX 702P · ×1
+- Casio FX 850P · ×1
+- Microwriter · ×1
+- Pocket computer · ×1
+- Sharp PC 1211 · ×1
+- Sharp PC 1251 · ×1
+- Sharp PC 1350 · ×1
+- Sharp PC 1401 · ×1
+- Sharp PC 1403 · ×1
+- Sharp PC 1600 · ×1
+- Sharp PC 3000 · ×1
+- Sharp PC E220 · ×1
+- Sharp PC E500S · ×1
+
+## soviet-computer · Name a Soviet or Eastern Bloc computer
+- 64-bit · ×1
+- Afghanistan · ×1
+- American national anthem · ×1
+- Angela Merkel · ×1
+- Argon · ×1
+- Armenia · ×1
+- Bulgaria · ×1
+- CUM-1 · ×1
+- CoCom · ×1
+- Comecon · ×1
+- Cuba · ×1
+- Czechoslovakia · ×1
+- ECL · ×1
+- ES 5066 · ×1
+- ES 7186 · ×1
+- ES 8607 · ×1
+- East Germany · ×1
+- Eastern Bloc · ×1
+- Elektronika 85 · ×1
+- Elektronika BK · ×1
+- Elektronika MS 1502 · ×1
+- Elektronika SS BIS · ×1
+- GVS-100 · ×1
+- Historical Overview of the ES Computers · ×1
+- History of computer hardware in Eastern Bloc countries · ×1
+- History of computing in the Soviet Union · ×1
+- Hrazdan · ×1
+- Hungary · ×1
+- IBM · ×1
+- Irisha · ×1
+- Iskra · ×1
+- JSTOR · ×1
+- KVM-1 · ×1
+- Learn how and when to remove this message · ×1
+- List of Soviet computer systems · ×1
+- MIPS · ×1
+- Microsha · ×1
+- Minsk Production Group for Computing Machinery · ×1
+- Moscow · ×1
+- NII EVM · ×1
+- OS ES · ×1
+- OS/360 · ×1
+- Operating Systems of ES EVM · ×1
+- PS-3000 · ×1
+- Penza · ×1
+- Penza Electronic Computer Factory · ×1
+- Penza Scientific Research Institute of Computer Machinery · ×1
+- Pioneers of Soviet Computing · ×1
+- Poland · ×1
+- Promina · ×1
+- Radon · ×1
+- Riad · ×1
+- Romania · ×1
+- Russian · ×1
+- SVS · ×1
+- Scientific Research Center for Electronic Computer Machinery · ×1
+- Sneg · ×1
+- Soviet Union · ×1
+- System/360 · ×1
+- System/370 · ×1
+- TTL · ×1
+- UM · ×1
+- Vesna · ×1
+- Yerevan · ×1
+- Yerevan Computer Research and Development Institute · ×1
+- adding citations to reliable sources · ×1
+- books · ×1
+- disassembling · ×1
+- electronics · ×1
+- improve this article · ×1
+- kIPS · ×1
+- mainframe computers · ×1
+- more citations · ×1
+- needs update · ×1
+- news · ×1
+- newspapers · ×1
+- operating system · ×1
+- removed · ×1
+- reverse engineering · ×1
+- romanized · ×1
+- ru · ×1
+- scholar · ×1
+- secret command · ×1
+
+## sql-keyword · Name a SQL keyword
+- ABS · ×1
+- ACCORDING · ×1
+- ACOS · ×1
+- ADA · ×1
+- ALLOCATE · ×1
+- ALTER { SYSTEM | SESSION } · ×1
+- ANY_VALUE · ×1
+- ARE · ×1
+- ARRAY_AGG · ×1
+- ARRAY_​MAX_​CARDINALITY · ×1
+- ASIN · ×1
+- ATAN · ×1
+- AVG · ×1
+- About · ×1
+- About PostgreSQL · ×1
+- Appendix C. SQL Key Words · ×1
+- B.7. Julian Dates · ×1
+- BASE64 · ×1
+- BEGIN_FRAME · ×1
+- BEGIN_PARTITION · ×1
+- BERNOULLI · ×1
+- BIGINT · ×1
+- BINARY · ×1
+- BINARY(N) · ×1
+- BIT · ×1
+- BIT_LENGTH · ×1
+- BLOB · ×1
+- BLOCKED · ×1
+- BOM · ×1
+- BOOLEAN · ×1
+- BTRIM · ×1
+- BY · ×1
+- CARDINALITY · ×1
+- CASCADED · ×1
+- CATALOG_NAME · ×1
+- CEIL · ×1
+- CEILING · ×1
+- CHAINING · ×1
+- CHAR · ×1
+- CHAR(N) · ×1
+- CHARACTER · ×1
+- CHARACTERS · ×1
+- CHARACTER_LENGTH · ×1
+- CHARACTER_SET_NAME · ×1
+- CHARACTER_SET_SCHEMA · ×1
+- CHARACTER_​SET_​CATALOG · ×1
+- CHAR_LENGTH · ×1
+- CLASSIFIER · ×1
+- CLASS_ORIGIN · ×1
+- CLOB · ×1
+- COALESCE · ×1
+- COBOL · ×1
+- COLLATION_CATALOG · ×1
+- COLLATION_NAME · ×1
+- COLLATION_SCHEMA · ×1
+- COLLECT · ×1
+- COLUMN_NAME · ×1
+- COMMAND_FUNCTION · ×1
+- COMMAND_​FUNCTION_​CODE · ×1
+- CONDITION · ×1
+- CONDITION_NUMBER · ×1
+- CONNECT · ×1
+- CONNECTION_NAME · ×1
+- CONSTRAINT_CATALOG · ×1
+- CONSTRAINT_NAME · ×1
+- CONSTRAINT_SCHEMA · ×1
+- CONSTRUCTOR · ×1
+- CONTAINS · ×1
+- CONTROL · ×1
+- CONVERT · ×1
+- COPARTITION · ×1
+- CORR · ×1
+- CORRESPONDING · ×1
+- COS · ×1
+- COSH · ×1
+- COUNT · ×1
+- COVAR_POP · ×1
+- COVAR_SAMP · ×1
+- CUME_DIST · ×1
+- CURRENT_CATALOG · ×1
+- CURRENT_DATE · ×1
+- CURRENT_PATH · ×1
+- CURRENT_ROLE · ×1
+- CURRENT_SCHEMA · ×1
+- CURRENT_TIME · ×1
+- CURRENT_TIMESTAMP · ×1
+- CURRENT_USER · ×1
+- CURRENT_​DEFAULT_​TRANSFORM_​GROUP · ×1
+- CURRENT_​TRANSFORM_​GROUP_​FOR_​TYPE · ×1
+- CURSOR_NAME · ×1
+- Code of Conduct · ×1
+- Community · ×1
+- Contact · ×1
+- DATALINK · ×1
+- DATE · ×1
+- DATETIME_​INTERVAL_​CODE · ×1
+- DATETIME_​INTERVAL_​PRECISION · ×1
+- DB · ×1
+- DEC · ×1
+- DECFLOAT · ×1
+- DECIMAL · ×1
+- DEFINE · ×1
+- DEFINED · ×1
+- DEGREE · ×1
+- DENSE_RANK · ×1
+- DEREF · ×1
+- DERIVED · ×1
+- DESCRIBE · ×1
+- DESCRIPTOR · ×1
+- DETERMINISTIC · ×1
+- DIAGNOSTICS · ×1
+- DISCONNECT · ×1
+- DISPATCH · ×1
+- DLNEWCOPY · ×1
+- DLPREVIOUSCOPY · ×1
+- DLURLCOMPLETE · ×1
+- DLURLCOMPLETEONLY · ×1
+- DLURLCOMPLETEWRITE · ×1
+- DLURLPATH · ×1
+- DLURLPATHONLY · ×1
+- DLURLPATHWRITE · ×1
+- DLURLSCHEME · ×1
+- DLURLSERVER · ×1
+- DLVALUE · ×1
+- DOUBLE · ×1
+- DYNAMIC · ×1
+- DYNAMIC_FUNCTION · ×1
+- DYNAMIC_​FUNCTION_​CODE · ×1
+- Developers · ×1
+- Documentation · ×1
+- Download · ×1
+- ELEMENT · ×1
+- END-EXEC · ×1
+- END_FRAME · ×1
+- END_PARTITION · ×1
+- EQUALS · ×1
+- EVERY · ×1
+- EXCEPTION · ×1
+- EXP · ×1
+- EXTRACT · ×1
+- FAIL · ×1
+- FILE · ×1
+- FINAL · ×1
+- FINISH · ×1
+- FIRST_VALUE · ×1
+- FLAG · ×1
+- FLOAT · ×1
+- FLOOR · ×1
+- FORTRAN · ×1
+- FOUND · ×1
+- FRAME_ROW · ×1
+- FREE · ×1
+- FS · ×1
+- FULFILL · ×1
+- FUSION · ×1
+- GENERAL · ×1
+- GET · ×1
+- GO · ×1
+- GOTO · ×1
+- GRANTED · ×1
+- GREATEST · ×1
+- GROUP · ×1
+- HEX · ×1
+- HIERARCHY · ×1
+- Home · ×1
+- ID · ×1
+- IMMEDIATELY · ×1
+- IMPLEMENTATION · ×1
+- INDEXED · ×1
+- INDICATOR · ×1
+- INITIAL · ×1
+- INSTANCE · ×1
+- INSTANTIABLE · ×1
+- INT · ×1
+- INTEGER · ×1
+- INTEGRITY · ×1
+- INTERSECTION · ×1
+- INTERVAL · ×1
+- JOIN ON ROW(a, b) = ROW(c, d) · ×1
+- JSON · ×1
+- JSON_ARRAY · ×1
+- JSON_ARRAYAGG · ×1
+- JSON_DEPTH · ×1
+- JSON_EXISTS · ×1
+- JSON_LENGTH · ×1
+- JSON_OBJECT · ×1
+- JSON_OBJECTAGG · ×1
+- JSON_QUERY · ×1
+- JSON_SCALAR · ×1
+- JSON_SERIALIZE · ×1
+- JSON_TABLE · ×1
+- JSON_TABLE_PRIMITIVE · ×1
+- JSON_TYPE · ×1
+- JSON_VALUE · ×1
+- KEY_MEMBER · ×1
+- KEY_TYPE · ×1
+- Key Word · ×1
+- LAG · ×1
+- LAST_VALUE · ×1
+- LEAD · ×1
+- LEAST · ×1
+- LENGTH · ×1
+- LIBRARY · ×1
+- LIKE_REGEX · ×1
+- LINK · ×1
+- LISTAGG · ×1
+- LN · ×1
+- LOCALTIME · ×1
+- LOCALTIMESTAMP · ×1
+- LOCATOR · ×1
+- LOG · ×1
+- LOG10 · ×1
+- LOWER · ×1
+- LPAD · ×1
+- LSN · ×1
+- LTRIM · ×1
+- License · ×1
+- MAP · ×1
+- MATCH_NUMBER · ×1
+- MATCH_RECOGNIZE · ×1
+- MAX · ×1
+- MEASURES · ×1
+- MEMBER · ×1
+- MERGE_ACTION · ×1
+- MESSAGE_LENGTH · ×1
+- MESSAGE_OCTET_LENGTH · ×1
+- MESSAGE_TEXT · ×1
+- MIN · ×1
+- MOD · ×1
+- MODIFIES · ×1
+- MODULE · ×1
+- MULTISET · ×1
+- MUMPS · ×1
+- Menu · ×1
+- NAMESPACE · ×1
+- NCHAR · ×1
+- NCLOB · ×1
+- NESTING · ×1
+- NIL · ×1
+- NO · ×1
+- NORMALIZE · ×1
+- NORMALIZED · ×1
+- NTH_VALUE · ×1
+- NTILE · ×1
+- NULLABLE · ×1
+- NULLIF · ×1
+- NULL_ORDERING · ×1
+- NUMBER · ×1
+- NUMERIC · ×1
+- OCCURRENCE · ×1
+- OCCURRENCES_REGEX · ×1
+- OCTETS · ×1
+- OCTET_LENGTH · ×1
+- OF · ×1
+- ON NULL · ×1
+- ONE · ×1
+- OPEN · ×1
+- ORDER · ×1
+- ORDERING · ×1
+- OVERFLOW · ×1
+- OVERLAY · ×1
+- PAD · ×1
+- PARAMETER_MODE · ×1
+- PARAMETER_NAME · ×1
+- PARAMETER_​ORDINAL_​POSITION · ×1
+- PARAMETER_​SPECIFIC_​CATALOG · ×1
+- PARAMETER_​SPECIFIC_​NAME · ×1
+- PARAMETER_​SPECIFIC_​SCHEMA · ×1
+- PASCAL · ×1
+- PASS · ×1
+- PASSTHROUGH · ×1
+- PAST · ×1
+- PATTERN · ×1
+- PER · ×1
+- PERCENT · ×1
+- PERCENTILE_CONT · ×1
+- PERCENTILE_DISC · ×1
+- PERCENT_RANK · ×1
+- PERMISSION · ×1
+- PERMUTE · ×1
+- PIPE · ×1
+- PLI · ×1
+- PORTION · ×1
+- POSITION · ×1
+- POSITION_REGEX · ×1
+- POWER · ×1
+- PRECEDES · ×1
+- PREV · ×1
+- PRIVATE · ×1
+- PRUNE · ×1
+- PTF · ×1
+- PUBLIC · ×1
+- PostgreSQL 19 · ×1
+- PostgreSQL 19 Released! · ×1
+- Prev · ×1
+- Purchase · ×1
+- QUERY · ×1
+- QUOTE · ×1
+- RAISE · ×1
+- RANK · ×1
+- REAL · ×1
+- RECOVERY · ×1
+- REGR_AVGX · ×1
+- REGR_AVGY · ×1
+- REGR_COUNT · ×1
+- REGR_INTERCEPT · ×1
+- REGR_R2 · ×1
+- REGR_SLOPE · ×1
+- REGR_SXX · ×1
+- REGR_SXY · ×1
+- REGR_SYY · ×1
+- REQUIRING · ×1
+- RESTORE · ×1
+- RESULT · ×1
+- RETURNED_CARDINALITY · ×1
+- RETURNED_LENGTH · ×1
+- RETURNED_SQLSTATE · ×1
+- RETURNED_​OCTET_​LENGTH · ×1
+- ROUTINE_CATALOG · ×1
+- ROUTINE_NAME · ×1
+- ROUTINE_SCHEMA · ×1
+- ROW_COUNT · ×1
+- ROW_NUMBER · ×1
+- RPAD · ×1
+- RTRIM · ×1
+- RUNNING · ×1
+- RelHint · ×1
+- SCALE · ×1
+- SCHEMA_NAME · ×1
+- SCOPE · ×1
+- SCOPE_CATALOG · ×1
+- SCOPE_NAME · ×1
+- SCOPE_SCHEMA · ×1
+- SECTION · ×1
+- SEEK · ×1
+- SELECTIVE · ×1
+- SELF · ×1
+- SEMANTICS · ×1
+- SENSITIVE · ×1
+- SERVER_NAME · ×1
+- SIN · ×1
+- SINH · ×1
+- SIZE · ×1
+- SMALLINT · ×1
+- SORT_DIRECTION · ×1
+- SPACE · ×1
+- SPECIFIC · ×1
+- SPECIFICTYPE · ×1
+- SPECIFIC_NAME · ×1
+- SQLCODE · ×1
+- SQLERROR · ×1
+- SQLEXCEPTION · ×1
+- SQLSTATE · ×1
+- SQLWARNING · ×1
+- SQRT · ×1
+- STATE · ×1
+- STATIC · ×1
+- STDDEV_POP · ×1
+- STDDEV_SAMP · ×1
+- STRUCTURE · ×1
+- STYLE · ×1
+- SUBCLASS_ORIGIN · ×1
+- SUBMULTISET · ×1
+- SUBSET · ×1
+- SUBSTRING · ×1
+- SUBSTRING_REGEX · ×1
+- SUCCEEDS · ×1
+- SUM · ×1
+- SYSTEM_TIME · ×1
+- Section 4.1.1 · ×1
+- Section 7.3.2 · ×1
+- TABLE_NAME · ×1
+- TAN · ×1
+- TANH · ×1
+- TEXT · ×1
+- THROUGH · ×1
+- TIME · ×1
+- TIMESTAMP · ×1
+- TIMEZONE_HOUR · ×1
+- TIMEZONE_MINUTE · ×1
+- TOKEN · ×1
+- TOP_LEVEL_COUNT · ×1
+- TRANSACTIONS_​COMMITTED · ×1
+- TRANSACTIONS_​ROLLED_​BACK · ×1
+- TRANSACTION_ACTIVE · ×1
+- TRANSLATE · ×1
+- TRANSLATE_REGEX · ×1
+- TRANSLATION · ×1
+- TRIGGER_CATALOG · ×1
+- TRIGGER_NAME · ×1
+- TRIGGER_SCHEMA · ×1
+- TRIM · ×1
+- TRIM_ARRAY · ×1
+- Table C.1 · ×1
+- UNDER · ×1
+- UNLINK · ×1
+- UNMATCHED · ×1
+- UNNAMED · ×1
+- UNNEST · ×1
+- UNTYPED · ×1
+- UPPER · ×1
+- URI · ×1
+- USAGE · ×1
+- USER_​DEFINED_​TYPE_​CATALOG · ×1
+- USER_​DEFINED_​TYPE_​CODE · ×1
+- USER_​DEFINED_​TYPE_​NAME · ×1
+- USER_​DEFINED_​TYPE_​SCHEMA · ×1
+- UTF16 · ×1
+- UTF32 · ×1
+- UTF8 · ×1
+- Up · ×1
+- VALUE_OF · ×1
+- VARBINARY · ×1
+- VARCHAR · ×1
+- VAR_POP · ×1
+- VAR_SAMP · ×1
+- VERSIONING · ×1
+- WHENEVER · ×1
+- WIDTH_BUCKET · ×1
+- XML · ×1
+- XMLAGG · ×1
+- XMLATTRIBUTES · ×1
+- XMLBINARY · ×1
+- XMLCAST · ×1
+- XMLCOMMENT · ×1
+- XMLCONCAT · ×1
+- XMLDECLARATION · ×1
+- XMLDOCUMENT · ×1
+- XMLELEMENT · ×1
+- XMLEXISTS · ×1
+- XMLFOREST · ×1
+- XMLITERATE · ×1
+- XMLNAMESPACES · ×1
+- XMLPARSE · ×1
+- XMLPI · ×1
+- XMLQUERY · ×1
+- XMLROOT · ×1
+- XMLSCHEMA · ×1
+- XMLSERIALIZE · ×1
+- XMLTABLE · ×1
+- XMLTEXT · ×1
+- XMLVALIDATE · ×1
+- Your account · ×1
+- a", "b · ×1
+- a", "d · ×1
+- compile-time options · ×1
+- devel · ×1
+- f(1, 2) · ×1
+- f(1, 2, 3, 4) · ×1
+- f(1, 2, 3, 4, 5) · ×1
+- f(1, 2, DEFAULT, 4) · ×1
+- f(1, DEFAULT, 3) · ×1
+- f(1, DEFAULT, 3, DEFAULT, DEFAULT) · ×1
+- f(c => 3, d => 1) · ×1
+- f(c => 3, d => 1, a => 0) · ×1
+- keyword · ×1
+- sqlite3_keyword_check · ×1
+- sqlite3_keyword_count · ×1
+- sqlite3_keyword_name · ×1
+- this form · ×1
+
+## volunteer-computing · Name a volunteer computing project
+- Active · ×1
+- Active hosts · ×1
+- Active users · ×1
+- Alpha · ×1
+- Android · ×1
+- Antiviral Drug · ×1
+- Archived · ×1
+- Astropulse · ×1
+- AutoDock · ×1
+- Average performance · ×1
+- BBC Climate Change Experiment · ×1
+- BOINC Credit System · ×1
+- BOINC Credit System#Cobblestones · ×1
+- BOINC client–server technology · ×1
+- Beijing · ×1
+- Belo Horizonte · ×1
+- Beta · ×1
+- Brazil · ×1
+- Brazilian · ×1
+- Broad Institute · ×1
+- Bubonic Plague · ×1
+- CNRS · ×1
+- COVID-19 · ×1
+- COVID-19 pandemic · ×1
+- CPU · ×1
+- Capsid protein · ×1
+- Chiba Cancer Center Research Institute · ×1
+- Chiba University · ×1
+- Colombia · ×1
+- Computational Biology Research Group · ×1
+- Dengue · ×1
+- Developer · ×1
+- Development status · ×1
+- Discovering Dengue Drugs · ×1
+- Décrypthon · ×1
+- Ebola · ×1
+- Ebola virus disease · ×1
+- Energy & Environmental Science · ×1
+- FIOCRUZ-Minas · ×1
+- Filariasis · ×1
+- Fiocruz · ×1
+- Fox01 · ×1
+- French National Center for Scientific Research · ×1
+- Galveston · ×1
+- Grid MP · ×1
+- HIV · ×1
+- Harvard University · ×1
+- Helicase · ×1
+- Help Fight Childhood Cancer · ×1
+- Hepatitis C · ×1
+- Hyper-threading · ×1
+- IBM · ×1
+- Illinois · ×1
+- Influenza Antiviral Drug Search · ×1
+- Infórium University · ×1
+- Initial release · ×1
+- Institute for Systems Biology · ×1
+- Internet · ×1
+- Krembil Research Institute · ×1
+- Kryptos@Home · ×1
+- LODA · ×1
+- Leishmaniasis · ×1
+- Linux · ×1
+- List of volunteer computing projects · ×1
+- MRSA · ×1
+- Mac OS · ×1
+- Malaria · ×1
+- Medellín · ×1
+- Microsoft Windows · ×1
+- Mycobacterium tuberculosis · ×1
+- Nature Nanotechnology · ×1
+- Nutritious Rice for the World · ×1
+- ODLK1 · ×1
+- Official website · ×1
+- Ontario · ×1
+- Ontario Cancer Institute · ×1
+- Operating system · ×1
+- PRDM14 · ×1
+- Plasmodium · ×1
+- Platform · ×1
+- Q-Chem · ×1
+- Ram Samudrala · ×1
+- Ramanujan Machine · ×1
+- Raspberry Pi OS · ×1
+- Saccharomyces cerevisiae · ×1
+- Scripps Research · ×1
+- Scripps Research Institute · ×1
+- Severe acute respiratory syndrome coronavirus 2 · ×1
+- Simons Foundation · ×1
+- Smash Childhood Cancer · ×1
+- Stable release · ×1
+- TFLOPS · ×1
+- TThrottle · ×1
+- Technology · ×1
+- Terminated or inactive · ×1
+- Texas · ×1
+- The Scripps Research Institute · ×1
+- The University of Texas · ×1
+- The University of Texas Medical Branch · ×1
+- Toronto · ×1
+- Total hosts · ×1
+- Total users · ×1
+- Tsinghua University · ×1
+- Tuberculosis · ×1
+- Type · ×1
+- University Health Network · ×1
+- University of Antioquia · ×1
+- University of California San Diego · ×1
+- University of Chicago · ×1
+- University of Texas · ×1
+- University of Virginia · ×1
+- University of Washington · ×1
+- VGTU@Home · ×1
+- Volunteer computing · ×1
+- Wayback Machine · ×1
+- Website · ×1
+- West Nile · ×1
+- West Nile virus · ×1
+- World community · ×1
+- X-ray crystallography · ×1
+- XtremLab · ×1
+- Yellow Fever · ×1
+- Zika virus · ×1
+- bacterium · ×1
+- benchmarks · ×1
+- binding affinity · ×1
+- bioavailable · ×1
+- biomarkers · ×1
+- breed · ×1
+- cancer · ×1
+- chemotherapy treatment · ×1
+- citation needed · ×1
+- crop yields · ×1
+- dengue · ×1
+- dengue fever · ×1
+- disease · ×1
+- diseases · ×1
+- dock · ×1
+- dynamic frequency scaling · ×1
+- electronic structure · ×1
+- energy storage · ×1
+- farmers · ×1
+- flaviviridae · ×1
+- graphene · ×1
+- graphics processing units · ×1
+- https://www.cs.toronto.edu/~juris/jlab/wcg.html · ×1
+- human genome · ×1
+- human microbiome · ×1
+- iThena · ×1
+- influenza · ×1
+- interval · ×1
+- macOS · ×1
+- macromolecules · ×1
+- malaria · ×1
+- malnutrition · ×1
+- molecular mechanics · ×1
+- muscular dystrophy · ×1
+- mycolic acids · ×1
+- neuroblastoma · ×1
+- neuromuscular diseases · ×1
+- nutrients · ×1
+- osteopontin · ×1
+- pediatric cancers · ×1
+- performance per watt · ×1
+- pest · ×1
+- phonons · ×1
+- power management · ×1
+- protease · ×1
+- protease inhibitor · ×1
+- proteins · ×1
+- protein–protein interactions · ×1
+- rice · ×1
+- rice crop yields · ×1
+- schistosomiasis · ×1
+- smallpox · ×1
+- solar cells · ×1
+- solar energy · ×1
+- solid tumors · ×1
+- strains · ×1
+- system tray · ×1
+- tissue microarrays · ×1
+- tuberculosis · ×1
+- virtual screening · ×1
+- volunteer computing · ×1
+- water purification · ×1
+- www .worldcommunitygrid .org · ×1
+- yellow fever · ×1
+
+## windows-command · Name a Windows command
+- A categorized list · ×1
+- ADDUSERS · ×1
+- AI Disclaimer · ×1
+- AccessChk · ×1
+- Addinutil · ×1
+- AppInstaller · ×1
+- Applaunch · ×1
+- Aspnet_Compiler · ×1
+- Atbroker · ×1
+- Bash · ×1
+- Blog · ×1
+- Break3 · ×1
+- CHANGEPK · ×1
+- CON · ×1
+- CSCcmd · ×1
+- CSVDE · ×1
+- CURL · ×1
+- Certoc · ×1
+- Certreq2 · ×1
+- Click the Layout tab · ×1
+- Click the Options tab · ×1
+- Cluadmin · ×1
+- Cluster · ×1
+- Cmdl32 · ×1
+- Colorcpl · ×1
+- Command-line reference A-Z · ×1
+- ComputerDefaults · ×1
+- ConfigSecurityPolicy · ×1
+- Conhost · ×1
+- Consumer Health Privacy · ×1
+- Contribute · ×1
+- Control · ×1
+- Convert2 · ×1
+- Coreinfo · ×1
+- Cprofile · ×1
+- Csc · ×1
+- Cscript · ×1
+- Csvde · ×1
+- CustomShellHost · ×1
+- DELPROF · ×1
+- DSACLs · ×1
+- DSAdd · ×1
+- DSGet · ×1
+- DSMod · ×1
+- DSMove · ×1
+- DSQuery · ×1
+- DSREGCMD · ×1
+- DSRM · ×1
+- DU · ×1
+- Dark · ×1
+- DataSvcUtil · ×1
+- Desktopimgdownldr · ×1
+- DevCon · ×1
+- DeviceCredentialDeployment · ×1
+- Dfscmd · ×1
+- Dfsvc · ×1
+- Dirquota · ×1
+- Diskedit · ×1
+- DisplaySwitch · ×1
+- Djoin · ×1
+- Dsacls · ×1
+- Dsadd · ×1
+- Dsamain · ×1
+- Dsdbutil · ×1
+- Dsget · ×1
+- Dsmgmt · ×1
+- Dsmod · ×1
+- Dsmove · ×1
+- Dsquery · ×1
+- Dsrm · ×1
+- ESENTUTL · ×1
+- EXPLORER · ×1
+- Esentutl · ×1
+- Eudcedit · ×1
+- Eventquery.vbs · ×1
+- Eventtriggers · ×1
+- Eventvwr · ×1
+- Exit3 · ×1
+- Explorer · ×1
+- Extexport · ×1
+- Extrac32 · ×1
+- FLTMC · ×1
+- FOR /F · ×1
+- Feature description · ×1
+- Feature/functionality · ×1
+- Filescrn · ×1
+- FltMC · ×1
+- Format2 · ×1
+- Gettype · ×1
+- Gpscript · ×1
+- Hashgen · ×1
+- Help1 · ×1
+- Helpctr · ×1
+- Hh · ×1
+- High contrast · ×1
+- How-to · ×1
+- IEXPRESS · ×1
+- IFMEMBER · ×1
+- IMEWDBLD · ×1
+- INUSE · ×1
+- Ie4uinit · ×1
+- Iediagcmd · ×1
+- Ieexec · ×1
+- Ilasm · ×1
+- In Screen Buffer Size · ×1
+- In Window Size · ×1
+- Infdefaultinstall · ×1
+- Installutil · ×1
+- Internal · ×1
+- Inuse · ×1
+- Iscsicpl · ×1
+- Ismserv · ×1
+- Jsc · ×1
+- LGPO · ×1
+- Last updated on 2016-08-31 · ×1
+- Ldifde · ×1
+- Ldp · ×1
+- Light · ×1
+- MBR2GPT · ×1
+- MSINFO32 · ×1
+- MSTSC · ×1
+- Mavinject · ×1
+- May 2021 · ×1
+- Microsoft 2026 · ×1
+- Microsoft.Workflow.Compiler · ×1
+- Mmc · ×1
+- Mount · ×1
+- MpCmdRun · ×1
+- Mqsvc · ×1
+- Mqtgsvc · ×1
+- Msbuild · ×1
+- Msconfig · ×1
+- Msdt · ×1
+- Msedge · ×1
+- Mshta · ×1
+- Msinfo32 · ×1
+- Msoxmled · ×1
+- Mstsc · ×1
+- NLTEST · ×1
+- NMBIND · ×1
+- NTDSUtil · ×1
+- NTRIGHTS · ×1
+- NVSPBIND · ×1
+- Net computer · ×1
+- Net group · ×1
+- Net localgroup · ×1
+- Net print · ×1
+- Net session · ×1
+- Net share · ×1
+- Net view · ×1
+- Netdiag · ×1
+- New and deprecated functionality · ×1
+- Ngen · ×1
+- Ngentask · ×1
+- Nlb · ×1
+- Nlbmgr · ×1
+- Nltest · ×1
+- Ntdsutil · ×1
+- Odbcconf · ×1
+- OfflineScannerShell · ×1
+- OneDriveStandaloneUpdater · ×1
+- PORTQRY · ×1
+- POWERCFG · ×1
+- PRINTBRM · ×1
+- Pagefileconfig.vbs · ×1
+- Pcalua · ×1
+- Pcwrun · ×1
+- Perfmon · ×1
+- PowerShell · ×1
+- PowerShell_Ise · ×1
+- Powercfg · ×1
+- Presentationhost · ×1
+- Previous Versions · ×1
+- PrintBrm · ×1
+- Privacy · ×1
+- Prncnfg.vbs · ×1
+- Prndrvr.vbs · ×1
+- Prnjobs.vbs · ×1
+- Prnmngr.vbs · ×1
+- Prnport.vbs · ×1
+- Prnqctl.vbs · ×1
+- ProcDump · ×1
+- Provlaunch · ×1
+- PsExec · ×1
+- PsFile · ×1
+- PsGetSid · ×1
+- PsInfo · ×1
+- PsKill · ×1
+- PsList · ×1
+- PsLogList · ×1
+- PsLoggedOn · ×1
+- PsPasswd · ×1
+- PsPing · ×1
+- PsService · ×1
+- PsShutdown · ×1
+- PsSuspend · ×1
+- Psr · ×1
+- Pubprn.vbs · ×1
+- Query Process · ×1
+- Query Session · ×1
+- Query TermServer · ×1
+- Query User · ×1
+- RASDIAL · ×1
+- RASPHONE · ×1
+- REAgentC · ×1
+- REGEDIT · ×1
+- RMTSHARE · ×1
+- RUN · ×1
+- Rasautou · ×1
+- Rasdial · ×1
+- Rcp · ×1
+- Rdrleakdiag · ×1
+- Reagentc · ×1
+- Recover1 · ×1
+- Redircmp · ×1
+- Redirusr · ×1
+- Reference · ×1
+- Regasm · ×1
+- Regedit · ×1
+- Register-cimprovider · ×1
+- Regsvcs · ×1
+- Rem2 · ×1
+- Rendom · ×1
+- Repadmin · ×1
+- Reset · ×1
+- Rsm · ×1
+- Rss · ×1
+- Runexehelper · ×1
+- Runonce · ×1
+- Runscripthelper · ×1
+- SHORTCUT · ×1
+- SIGCHECK · ×1
+- SLMGR · ×1
+- SS64 · ×1
+- SS64.com · ×1
+- SSH · ×1
+- START-RUN · ×1
+- STREAMS · ×1
+- STRINGS · ×1
+- SUBINACL · ×1
+- SYSMON · ×1
+- Scp · ×1
+- ScriptRunner · ×1
+- Scriptrunner · ×1
+- Set2 · ×1
+- SetObjectSecurity · ×1
+- Setres · ×1
+- SettingSyncHost · ×1
+- Sftp · ×1
+- ShellRunAs · ×1
+- Sigverif · ×1
+- Ssh · ×1
+- Start | RUN · ×1
+- Stordiag · ×1
+- Storrept · ×1
+- Syncappvpublishingserver · ×1
+- TAR · ×1
+- TLIST · ×1
+- TOUCH · ×1
+- Tar · ×1
+- Terms of Use · ×1
+- Trademarks · ×1
+- Ttdinject · ×1
+- Tttracer · ×1
+- Uddiconfig · ×1
+- Umount · ×1
+- Unregmp2 · ×1
+- VBC · ×1
+- VMConnect · ×1
+- Vbc · ×1
+- Verclsid · ×1
+- W32TM · ×1
+- W32tm · ×1
+- WHOIS · ×1
+- WINDIFF · ×1
+- WINGET · ×1
+- WINMGMT · ×1
+- WINRM · ×1
+- WPEUTIL · ×1
+- WPR · ×1
+- WT · ×1
+- WUAUCLT · ×1
+- WUSA · ×1
+- Wab · ×1
+- Wbemtest · ×1
+- Websites · ×1
+- Windows & Windows Server · ×1
+- Windows 7 · ×1
+- Windows 8 · ×1
+- Windows Server 2003 · ×1
+- Windows Server 2003 R2 · ×1
+- Windows Server 2008 · ×1
+- Windows Server 2008 R2 · ×1
+- Windows Vista · ×1
+- Windows XP · ×1
+- Winget · ×1
+- Winpop · ×1
+- Wlbs · ×1
+- Wlrmdr · ×1
+- WorkFolders · ×1
+- Wscript · ×1
+- Wsreset · ×1
+- Wuauclt · ×1
+- XCACLS · ×1
+- Xwizard · ×1
+- changing directories · ×1
+- computer · ×1
+- group · ×1
+- locale · ×1
+- msedge_proxy · ×1
+- msedgewebview2 · ×1
+- odbcad32 · ×1
+- setupugc · ×1
+- signing in · ×1
+- ssh-keygen · ×1
+- user · ×1
+- write · ×1
+- wt · ×1

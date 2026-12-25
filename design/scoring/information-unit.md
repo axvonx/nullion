@@ -1,16 +1,16 @@
 # Scoring: information-unit (Name a unit of information)
 
-47 answers (Bit Flip and Works on my machine left out); 13 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families); Hacker News people {'strong': 99, 'some': 18}.
+82 answers (Bit Flip and Works on my machine left out); 15 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families); Hacker News people {'strong': 99, 'some': 18}.
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
-| off-by-one | 7 (15%) | 6 | 0 |
-| npe | 17 (36%) | 3 | 0 |
-| leak | 0 (0%) | 7 | 0 |
-| race | 1 (2%) | 12 | 0 |
-| heisenbug | 22 (47%) | 19 | 0 |
+| off-by-one | 7 (9%) | 7 | 0 |
+| npe | 17 (21%) | 17 | 0 |
+| leak | 0 (0%) | 1 | 0 |
+| race | 3 (4%) | 15 | 0 |
+| heisenbug | 55 (67%) | 42 | 0 |
 
-Same tier as today: 22/47 (47%).
+Same tier as today: 65/82 (79%).
 
 ## Off-by-one (7)
 
@@ -24,12 +24,12 @@ gigabit 4.0* [0c 331q 0f 0s 0p], petabyte 4.0* [0c 0q 0f 0s 0p], megabit 4.0* [0
 
 
 
-## Race condition (1)
+## Race condition (3)
 
-quebibyte 0.6 [3248c 0q 0f 0s 0p]
+quebibyte 0.6 [3248c 0q 0f 0s 0p], cobit 0.5 [1596c 0q 0f 0s 0p], tribit 0.4 [3484c 0q 0f 0s 0p]
 
-## Heisenbug (22)
+## Heisenbug (55)
 
-yottabyte 1.9 [0c 0q 2f 0s 0p], pebibyte 1.8 [0c 0q 0f 0s 0p], zebibyte 1.8 [0c 0q 0f 0s 0p], exbibyte 1.8 [0c 0q 0f 0s 0p], gibibit 1.7 [0c 0q 0f 0s 0p], petabit 1.7 [0c 0q 0f 0s 0p], kibibit 1.6 [0c 0q 0f 0s 0p], exabit 1.6 [0c 0q 0f 0s 0p], mebibit 1.6 [0c 0q 0f 0s 0p], robibyte 1.5 [0c 0q 0f 0s 0p], halfword 1.5 [0c 0q 0f 0s 0p], yobibyte 1.4 [0c 0q 0f 0s 0p], tebibit 1.4 [0c 0q 0f 0s 0p], trit 1.2 [0c 0q 0f 0s 0p], longword 1.2 [0c 0q 0f 0s 0p], hartley 1.0 [0c 0q 0f 0s 0p], ronnabyte 0.9 [0c 0q 0f 0s 0p], hextet 0.8 [239c 0q 0f 0s 0p], qudit 0.8 [785c 0q 0f 0s 0p], nat 0.7 [1226c 0q 0f 0s 0p], qutrit 0.6 [606c 0q 0f 0s 0p], quettabyte 0.6 [0c 0q 0f 0s 0p]
+yottabyte 1.9 [0c 0q 2f 0s 0p], zebibyte 1.8 [0c 0q 0f 0s 0p], pebibyte 1.8 [0c 0q 0f 0s 0p], exbibyte 1.8 [0c 0q 0f 0s 0p], gibibit 1.7 [0c 0q 0f 0s 0p], petabit 1.7 [0c 0q 0f 0s 0p], zettabit 1.6 [0c 0q 0f 0s 0p], kibibit 1.6 [0c 0q 0f 0s 0p], exabit 1.6 [0c 0q 0f 0s 0p], mebibit 1.6 [0c 0q 0f 0s 0p], robibyte 1.5 [0c 0q 0f 0s 0p], halfword 1.5 [0c 0q 0f 0s 0p], yobibyte 1.4 [0c 0q 0f 0s 0p], octlet 1.4 [0c 0q 0f 0s 0p], tebibit 1.4 [0c 0q 0f 0s 0p], kiloword 1.3 [0c 0q 0f 0s 0p], trit 1.2 [0c 0q 0f 0s 0p], tetrabyte 1.2 [0c 0q 0f 0s 0p], yottabit 1.2 [0c 0q 0f 0s 0p], longword 1.2 [0c 0q 0f 0s 0p], nickel 1.2 [0c 0q 13f 0s 0p], zebibit 1.1 [0c 0q 0f 0s 0p], megaword 1.1 [0c 0q 0f 0s 0p], quettabit 1.1 [0c 0q 0f 0s 0p], hartley 1.0 [0c 0q 0f 0s 0p], pebibit 1.0 [0c 0q 0f 0s 0p], ronnabyte 0.9 [0c 0q 0f 0s 0p], crumb 0.8 [0c 0q 3f 0s 0p], paragraph 0.8 [0c 0q 0f 0s 0p], wyde 0.8 [0c 0q 0f 0s 0p], octaword 0.8 [0c 0q 0f 0s 0p], hextet 0.8 [239c 0q 0f 0s 0p], chawmp 0.8 [0c 0q 0f 0s 0p], decle 0.8 [0c 0q 0f 0s 0p], qudit 0.8 [785c 0q 0f 0s 0p], hexaword 0.7 [0c 0q 0f 0s 0p], quadlet 0.7 [0c 0q 0f 0s 0p], sextet 0.7 [0c 0q 0f 0s 0p], yobibit 0.7 [0c 0q 0f 0s 0p], nat 0.7 [1226c 0q 0f 0s 0p], tryte 0.6 [0c 0q 0f 0s 0p], doublet 0.6 [0c 0q 0f 0s 0p], exbibit 0.6 [0c 0q 0f 0s 0p], dynner 0.6 [0c 0q 0f 0s 0p], qutrit 0.6 [606c 0q 0f 0s 0p], quettabyte 0.6 [0c 0q 0f 0s 0p], XMMWORD 0.6 [0c 0q 0f 0s 0p], ronnabit 0.6 [0c 0q 0f 0s 0p], septet 0.5 [0c 0q 0f 0s 0p], ZMMWORD 0.4 [0c 0q 0f 0s 0p], ququart 0.3 [0c 0q 0f 0s 0p], centiban 0.3 [0c 0q 0f 0s 0p], millishannon 0.1 [0c 0q 0f 0s 0p], rebit 0.0* [0c 0q 0f 0s 0p], YMMWORD 0.0* [0c 0q 0f 0s 0p]
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars, Hacker News people]

@@ -195,3 +195,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/apple-framework.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 07:38 UTC (Sonnet; its 1 unsure to Opus, which answered 1; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (80): AVKit, AccessorySetupKit, Accounts, Address Book, App Intents, App Store Connect API, App Store Server API, Apple Events, Apple Music API, Apple Pay on the Web, Assets Library, AudioToolbox, Calendar Store, ClassKit, CloudKit JS, Contacts, Core Haptics, Core Media, Core NFC, Core Spotlight, CoreTelephony, CoreWLAN, Disk Arbitration, DriverKit, Endpoint Security, EventKit, External Accessory, FamilyControls, GLKit, Game Controller, Game Sprockets, GameKit, GameplayKit, GroupActivities, Hypervisor, Image I/O, MacTCP, Macintosh Toolbox, MapKit JS, MessageUI, MetalKit, Navigation Services, Nearby Interaction, Newsstand Kit, Observation, Open Transport, OpenCL, PDFKit, PassKit, PencilKit, PhotoKit, QTKit, Quartz Composer, QuickDraw 3D, QuickDraw GX, ReplayKit, Resource Manager, RoomPlan, SafariServices, ScreenCaptureKit, SensorKit, ServiceManagement, ShazamKit, Social, Sound Manager, Speech Manager, Swift Charts, Sync Services, SystemConfiguration, SystemExtensions, TVML, TVMLKit JS, TipKit, Translation, UserNotifications, VideoToolbox, Virtualization, VisionKit, WatchConnectivity, XPC.
+- Folded into an existing answer as an alias (1): Apple Event Manager -> Apple Events.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/apple-framework.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

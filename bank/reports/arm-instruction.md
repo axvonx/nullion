@@ -718,3 +718,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/arm-instruction.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 07:40 UTC (Sonnet; its 0 unsure to Opus, which answered 0; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (93): ADDG, ADDHA, ADDVA, AUTIASP, BCAX, BFDOT, BFMOPA, BLRAA, BLXNS, BRKA, BXNS, CASP, CDP, CFINV, CNTB, COMPACT, CPYE, CPYM, CPYP, DLS, EOR3, FADDA, FCMLA, FJCVTZS, FMOPA, FMOPS, HISTCNT, INCD, IRG, LD1W, LDAPR, LDCLR, LDEOR, LDFF1B, LDG, LDSET, LDSMAX, LDUMIN, LETP, LUTI2, MCR, MOVPRFX, MRC, PACIA, PACIASP, PFALSE, PTEST, PTRUE, RAX1, RDSVL, RDVL, RFE, RMIF, SDOT, SETF8, SETM, SETP, SG, SHA512H, SMOPA, SMSTART, SMSTOP, SPLICE, SRS, ST1D, STADD, STG, STLUR, TBB, TBH, TT, UDOT, UMOPA, VCTP, VDUP, VEXT, VLDM, VMLA, VMLADAV, VMULL, VPST, VQADD, VREV64, VST1, VTBL, VUZP, VZIP, WHILELO, WHILELT, WLS, XAR, XPACI, XPACLRI.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/arm-instruction.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

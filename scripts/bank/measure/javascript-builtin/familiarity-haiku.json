@@ -199,5 +199,35 @@
  },
  "Math.LN2": {
   "score": 1.0
+ },
+ "Date.now": {
+  "score": 5.0
+ },
+ "Function.prototype.call": {
+  "score": 3.0
+ },
+ "Promise.prototype.then": {
+  "score": 5.0
+ },
+ "Function.prototype.bind": {
+  "score": 4.0
+ },
+ "Number.prototype.toFixed": {
+  "score": 4.0
+ },
+ "Object.prototype.hasOwnProperty": {
+  "score": 4.0
+ },
+ "Promise.prototype.finally": {
+  "score": 3.0
+ },
+ "RegExp.prototype.exec": {
+  "score": 3.0
+ },
+ "Number.isInteger": {
+  "score": 2.0
+ },
+ "Array.of": {
+  "score": 1.0
  }
 }

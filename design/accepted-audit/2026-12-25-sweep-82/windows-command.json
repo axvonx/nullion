@@ -1,0 +1,79 @@
+{
+ "since": "4382b320f",
+ "new": 144,
+ "flags": [
+  {
+   "name": "Pagefileconfig.vbs",
+   "v": "same",
+   "why": "Same script, with file extension",
+   "of": "pagefileconfig"
+  },
+  {
+   "name": "Prncnfg.vbs",
+   "v": "same",
+   "why": "Same script, with file extension",
+   "of": "prncnfg"
+  },
+  {
+   "name": "Prndrvr.vbs",
+   "v": "same",
+   "why": "Same script, with file extension",
+   "of": "prndrvr"
+  },
+  {
+   "name": "Prnjobs.vbs",
+   "v": "same",
+   "why": "Same script, with file extension",
+   "of": "prnjobs"
+  },
+  {
+   "name": "Prnmngr.vbs",
+   "v": "same",
+   "why": "Same script, with file extension",
+   "of": "prnmngr"
+  },
+  {
+   "name": "Prnport.vbs",
+   "v": "same",
+   "why": "Same script, with file extension",
+   "of": "prnport"
+  },
+  {
+   "name": "Prnqctl.vbs",
+   "v": "same",
+   "why": "Same script, with file extension",
+   "of": "prnqctl"
+  },
+  {
+   "name": "Pubprn.vbs",
+   "v": "same",
+   "why": "Same script, with file extension",
+   "of": "pubprn"
+  },
+  {
+   "name": "query process",
+   "v": "same",
+   "why": "Subcommand of query, documented as identical to qprocess",
+   "of": "qprocess"
+  },
+  {
+   "name": "query session",
+   "v": "same",
+   "why": "Subcommand of query, documented as identical to qwinsta",
+   "of": "qwinsta"
+  },
+  {
+   "name": "query termserver",
+   "v": "same",
+   "why": "Subcommand of query, documented as identical to qappsrv",
+   "of": "qappsrv"
+  },
+  {
+   "name": "query user",
+   "v": "same",
+   "why": "Subcommand of query, documented as identical to quser",
+   "of": "quser"
+  }
+ ],
+ "applied": true
+}

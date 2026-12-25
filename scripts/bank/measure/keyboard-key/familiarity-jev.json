@@ -1102,5 +1102,357 @@
  "Setup": {
   "score": 0.75,
   "confidence": 0.64
+ },
+ "Mission Control": {
+  "score": 2.36,
+  "confidence": 0.0
+ },
+ "RUN/STOP": {
+  "score": 0.74,
+  "confidence": 0.66
+ },
+ "CLR/HOME": {
+  "score": 1.66,
+  "confidence": 0.45
+ },
+ "Closed Apple": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "Hold Screen": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "INST/DEL": {
+  "score": 2.06,
+  "confidence": 0.28
+ },
+ "Launchpad": {
+  "score": 1.3,
+  "confidence": 0.54
+ },
+ "Network": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "Next Screen": {
+  "score": 1.89,
+  "confidence": 0.27
+ },
+ "No Scroll": {
+  "score": 0.85,
+  "confidence": 0.6
+ },
+ "Office key": {
+  "score": 1.14,
+  "confidence": 0.59
+ },
+ "Open Apple": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "Quick Insert key": {
+  "score": 0.99,
+  "confidence": 0.48
+ },
+ "RESTORE": {
+  "score": 1.18,
+  "confidence": 0.38
+ },
+ "Remove": {
+  "score": 2.82,
+  "confidence": 0.03
+ },
+ "Repeat": {
+  "score": 0.74,
+  "confidence": 0.63
+ },
+ "Reset": {
+  "score": 0.59,
+  "confidence": 0.68
+ },
+ "ThinkVantage": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "RUS": {
+  "score": 2.05,
+  "confidence": 0.29
+ },
+ "Aspect Ratio": {
+  "score": 0.22,
+  "confidence": 0.91
+ },
+ "New": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "On-Screen Keyboard": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Symbol Shift": {
+  "score": 1.3,
+  "confidence": 0.32
+ },
+ "Abort": {
+  "score": 1.3,
+  "confidence": 0.34
+ },
+ "Atari key": {
+  "score": 0.97,
+  "confidence": 0.53
+ },
+ "F32": {
+  "score": 1.19,
+  "confidence": 0.41
+ },
+ "F33": {
+  "score": 0.41,
+  "confidence": 0.79
+ },
+ "F34": {
+  "score": 0.54,
+  "confidence": 0.76
+ },
+ "F35": {
+  "score": 1.09,
+  "confidence": 0.46
+ },
+ "Brightness Adjust": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "Cycle Angle": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "Jump": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Presentation": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "Subtitle": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "To Do List": {
+  "score": 0.27,
+  "confidence": 0.9
+ },
+ "Xfer": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Voice Command": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "Rotate Windows": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "Program function key": {
+  "score": 1.15,
+  "confidence": 0.64
+ },
+ "Rubout": {
+  "score": 1.62,
+  "confidence": 0.56
+ },
+ "Caps Shift": {
+  "score": 2.23,
+  "confidence": 0.23
+ },
+ "Keypad Clear": {
+  "score": 1.16,
+  "confidence": 0.64
+ },
+ "Hangul Jamo": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "Launch key": {
+  "score": 0.83,
+  "confidence": 0.58
+ },
+ "BRK RLS": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Circle": {
+  "score": 0.99,
+  "confidence": 0.5
+ },
+ "Data/Talk": {
+  "score": 0.67,
+  "confidence": 0.7
+ },
+ "Do": {
+  "score": 1.29,
+  "confidence": 0.38
+ },
+ "Extend Mode": {
+  "score": 0.84,
+  "confidence": 0.6
+ },
+ "FIGS": {
+  "score": 1.78,
+  "confidence": 0.1
+ },
+ "Field Exit": {
+  "score": 1.51,
+  "confidence": 0.25
+ },
+ "Field Minus": {
+  "score": 1.02,
+  "confidence": 0.5
+ },
+ "Field Plus": {
+  "score": 1.15,
+  "confidence": 0.4
+ },
+ "Greek": {
+  "score": 1.17,
+  "confidence": 0.41
+ },
+ "Here Is": {
+  "score": 1.62,
+  "confidence": 0.17
+ },
+ "Hold Output": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "MULT PCH": {
+  "score": 1.05,
+  "confidence": 0.48
+ },
+ "Record Backspace": {
+  "score": 1.34,
+  "confidence": 0.34
+ },
+ "Resume": {
+  "score": 0.89,
+  "confidence": 0.56
+ },
+ "Right Thumb Shift": {
+  "score": 1.65,
+  "confidence": 0.38
+ },
+ "Stop Output": {
+  "score": 1.19,
+  "confidence": 0.42
+ },
+ "XF1": {
+  "score": 1.64,
+  "confidence": 0.18
+ },
+ "vf1": {
+  "score": 1.67,
+  "confidence": 0.18
+ },
+ "Copilot key": {
+  "score": 1.38,
+  "confidence": 0.59
+ },
+ "FCTN": {
+  "score": 1.12,
+  "confidence": 0.43
+ },
+ "GRAPH": {
+  "score": 0.6,
+  "confidence": 0.68
+ },
+ "Globe key": {
+  "score": 1.07,
+  "confidence": 0.68
+ },
+ "LTRS": {
+  "score": 1.51,
+  "confidence": 0.24
+ },
+ "Left Thumb Shift": {
+  "score": 2.06,
+  "confidence": 0.29
+ },
+ "OPT.1": {
+  "score": 1.83,
+  "confidence": 0.1
+ },
+ "OPT.2": {
+  "score": 1.57,
+  "confidence": 0.24
+ },
+ "REL": {
+  "score": 1.04,
+  "confidence": 0.47
+ },
+ "Roll Down": {
+  "score": 0.94,
+  "confidence": 0.51
+ },
+ "Roll Up": {
+  "score": 1.23,
+  "confidence": 0.38
+ },
+ "WRU": {
+  "score": 0.69,
+  "confidence": 0.64
+ },
+ "LAT": {
+  "score": 2.09,
+  "confidence": 0.21
+ },
+ "RUS/LAT": {
+  "score": 2.11,
+  "confidence": 0.3
+ },
+ "PF1": {
+  "score": 1.53,
+  "confidence": 0.54
+ },
+ "PF2": {
+  "score": 1.25,
+  "confidence": 0.62
+ },
+ "PF3": {
+  "score": 1.1,
+  "confidence": 0.6
+ },
+ "PF4": {
+  "score": 1.38,
+  "confidence": 0.57
+ },
+ "F25": {
+  "score": 0.68,
+  "confidence": 0.65
+ },
+ "F26": {
+  "score": 0.75,
+  "confidence": 0.65
+ },
+ "F27": {
+  "score": 0.47,
+  "confidence": 0.79
+ },
+ "F28": {
+  "score": 0.73,
+  "confidence": 0.66
+ },
+ "F29": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "F30": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "F31": {
+  "score": 0.54,
+  "confidence": 0.74
  }
 }

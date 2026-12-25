@@ -214,3 +214,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/dating-app.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-25 07:49 UTC (Sonnet; its 9 unsure to Opus, which answered 7; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (68): Huggle, Spoonr, AdopteUnMec, Alt.com, Amanda, AsianDating, Baihe, Betterhalf, BharatMatrimony, Boo, ChristianCafe, Contact, Dateline, EastMeetEast, EliteSingles, FilipinoCupid, Fruitz, Gleeden, Hot or Not, HowAboutWe, Illicit Encounters, Iris, JOYclub, Jeevansathi, Kippo, LatinAmericanCupid, Lexa, LoveScout24, Mamba, Nerve Personals, Noondate, Omiai, Pairs, Par Perfeito, Project TACT, QuackQuack, Secret Benefits, SeniorPeopleMeet, Shaadi.com, SimplyMarry, Sitch, Snack, SugarDaddyMeet, Sympatia, Tapple, ThaiCupid, Udate, Victoria Milan, Woo, Youbride, Zexy Enmusubi, AnastasiaDate, Be2, BeautifulPeople, Christian Connection, Cupid, Ditto, Flirtomatic, Jeevansathi.com, Jigsaw, Lovestruck.com, Lumen, ManCrunch, Matrimony.com, Mouse Mingle, MySingleFriend, PositiveSingles, Spark.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/dating-app.md: 7.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

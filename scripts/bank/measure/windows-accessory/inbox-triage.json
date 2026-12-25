@@ -1,0 +1,392 @@
+{
+ "Briefcase": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "My Briefcase shipped with Windows 95 and later."
+  }
+ ],
+ "DISM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "Named command-line servicing tool included with Windows."
+  }
+ ],
+ "Dial-Up Networking": [
+  {
+   "first_why": "More a networking component or folder than a distinct program.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "Named Windows 95/98 communications accessory users launched from Accessories; optional Windows component."
+  }
+ ],
+ "Drive Converter (FAT32)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "FAT32 conversion utility bundled with Windows 98."
+  }
+ ],
+ "Files and Settings Transfer Wizard": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "Migration wizard bundled with Windows XP."
+  }
+ ],
+ "FrontPage Express": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "HTML editor bundled with Windows 98."
+  }
+ ],
+ "Get Help": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "Bundled support app in Windows 10 and 11."
+  }
+ ],
+ "HTML Help": [
+  {
+   "first_why": "hh.exe viewer ships with Windows, but the name mainly denotes a help format.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "hh.exe, the HTML Help viewer, shipped with Windows since 98 as a launchable program."
+  }
+ ],
+ "Hold 'Em": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "Windows Hold 'Em was a Vista Ultimate Extras game."
+  }
+ ],
+ "IExpress": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "Self-extracting package builder included with Windows."
+  }
+ ],
+ "Live Captions": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "Built-in accessibility captioning program in Windows 11."
+  }
+ ],
+ "Lose Your Marbles": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "Game included in Microsoft Plus! 98."
+  }
+ ],
+ "MS-DOS Executive": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "The shell program of Windows 1.0 and 2.x."
+  }
+ ],
+ "MSN Explorer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "MSN's browser client was bundled with Windows XP."
+  }
+ ],
+ "Maintenance Wizard": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "Bundled scheduling utility in Windows 98."
+  }
+ ],
+ "Microsoft Fax": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "Fax program bundled with Windows 95."
+  }
+ ],
+ "Net Watcher": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "Network share monitoring utility in Windows 9x."
+  }
+ ],
+ "PIF Editor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "Bundled editor for program information files in Windows 3.x."
+  }
+ ],
+ "Personal Web Server": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "Optional web server included with Windows 98."
+  }
+ ],
+ "Print Manager": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "Print queue program bundled with Windows 3.x."
+  }
+ ],
+ "QBasic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "Shipped on Windows 95/98 discs and with Windows NT."
+  }
+ ],
+ "Recorder": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "Macro recorder accessory in Windows 3.x."
+  }
+ ],
+ "Registry Checker": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "ScanReg registry utility shipped with Windows 98."
+  }
+ ],
+ "Resource Meter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "System resource monitor bundled with Windows 9x."
+  }
+ ],
+ "Russian Square": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "Game from the Microsoft Plus! pack for Windows XP."
+  }
+ ],
+ "Scan": [
+  {
+   "first_why": "Ambiguous: ScanDisk, Fax and Scan, or the separate Scan app.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "Ambiguous fragment; Windows Scan was a separate Store download, not bundled."
+  }
+ ],
+ "Skype": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "Preinstalled with Windows 8.1 and Windows 10."
+  }
+ ],
+ "Steps Recorder": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "Problem-recording tool bundled since Windows 7."
+  }
+ ],
+ "Tablet PC Input Panel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "Handwriting and touch input program bundled with Windows."
+  }
+ ],
+ "Terminal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "Windows 3.x communications program, distinct from Windows Terminal."
+  }
+ ],
+ "Tinker": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "Game released as a Vista Ultimate Extra."
+  }
+ ],
+ "Voice Access": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "Built-in voice control accessibility program in Windows 11."
+  }
+ ],
+ "Voice Typing": [
+  {
+   "first_why": "A dictation feature rather than a standalone program.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "Input feature of Windows 11 (Win+H), not a standalone bundled program."
+  }
+ ],
+ "WebTV for Windows": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "TV program included with Windows 98."
+  }
+ ],
+ "WinChat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "Network chat program bundled with Windows for Workgroups and NT."
+  }
+ ],
+ "XPS Viewer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "Document viewer bundled since Windows Vista."
+  }
+ ],
+ "bcdedit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "Named boot configuration command-line tool in Windows."
+  }
+ ],
+ "bitsadmin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "Named command-line transfer tool included with Windows."
+  }
+ ],
+ "icacls": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "Named permissions command-line tool in Windows."
+  }
+ ],
+ "powercfg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "Named power configuration command-line tool in Windows."
+  }
+ ],
+ "tzutil": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "Time zone command-line utility shipped with Windows 7 and later."
+  }
+ ],
+ "wevtutil": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:33 UTC",
+   "why": "Event log command-line tool shipped since Vista; not a console snap-in."
+  }
+ ]
+}

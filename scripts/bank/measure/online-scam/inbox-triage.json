@@ -1,0 +1,574 @@
+{
+ "AI voice cloning scam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Recognised phone scam using cloned voices to impersonate people."
+  }
+ ],
+ "Ad fraud": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Recognised kind of online fraud against advertisers."
+  }
+ ],
+ "Affiliate fraud": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Established online fraud type abusing affiliate programmes."
+  }
+ ],
+ "Approval phishing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Named crypto phishing variant tricking victims into signing token approvals."
+  }
+ ],
+ "Bitcoin ATM scam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Named scam directing victims to deposit cash into crypto ATMs."
+  }
+ ],
+ "Browser-in-the-browser": [
+  {
+   "first_why": "Phishing technique using fake popup windows; may not count as scam type.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Named phishing technique (BitB) faking login popups to steal credentials; phishing variants are in scope."
+  }
+ ],
+ "Car warranty scam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Well-known phone scam in consumer-protection guidance."
+  }
+ ],
+ "Chinese police scam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Documented phone scam impersonating Chinese authorities."
+  }
+ ],
+ "Click fraud": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Recognised online fraud against pay-per-click advertising."
+  }
+ ],
+ "ClickFix": [
+  {
+   "first_why": "Social engineering lure that mainly delivers malware.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Named fake-CAPTCHA/fix con tricking victims; Wikipedia lists it under confidence tricks."
+  }
+ ],
+ "Cloud mining scam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Recognised crypto investment scam."
+  }
+ ],
+ "Consent phishing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Named phishing variant abusing OAuth consent."
+  }
+ ],
+ "Courier fraud": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Named UK phone scam in police guidance."
+  }
+ ],
+ "Credit repair scam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Consumer-protection guidance names it; run by phone and online."
+  }
+ ],
+ "Crypto ATM scam": [
+  {
+   "of": "Bitcoin ATM scam",
+   "outcome": "aliased to Bitcoin ATM scam",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Same scam as line 4 under another name."
+  }
+ ],
+ "Debt relief scam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Named scam type in consumer-protection guidance."
+  }
+ ],
+ "Deepfake investment scam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Recognised investment scam using deepfaked endorsements."
+  }
+ ],
+ "Deepfake scam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Recognised AI impersonation scam type."
+  }
+ ],
+ "Digital arrest scam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Recognised scam: fake police hold victims on video calls."
+  }
+ ],
+ "Fake ICO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Recognised crypto investment scam."
+  }
+ ],
+ "Fake airdrop": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Recognised crypto giveaway-style scam with its own name."
+  }
+ ],
+ "Fake airdrop scam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Known crypto scam baiting victims with bogus token airdrops."
+  }
+ ],
+ "Fake check scam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Standard consumer-protection scam category."
+  }
+ ],
+ "Fake crypto exchange": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Recognised investment scam type using bogus trading platforms."
+  }
+ ],
+ "Fake review scam": [
+  {
+   "first_why": "Fake reviews are deceptive practice more than a distinct scam.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Review fraud is a recognised online consumer fraud type named in consumer-protection guidance."
+  }
+ ],
+ "Government grant scam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Named scam type in FTC guidance."
+  }
+ ],
+ "Honeypot scam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Named crypto scam using unsellable tokens or bait contracts."
+  }
+ ],
+ "Honeypot token": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Named crypto scam: tokens buyers cannot sell."
+  }
+ ],
+ "Ice phishing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Named phishing variant tricking users into approving token access."
+  }
+ ],
+ "Loan app scam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Recognised scam involving predatory or fake instant-loan apps."
+  }
+ ],
+ "MFA fatigue": [
+  {
+   "first_why": "Account attack technique rather than clearly a scam type.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Authentication attack technique enabling account access, like credential stuffing; not a scam type."
+  }
+ ],
+ "Mandate fraud": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Established term for diverting payments via changed bank details."
+  }
+ ],
+ "Medicare scam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Common phone scam named in official guidance."
+  }
+ ],
+ "Money mule scam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Recognised scam recruiting victims to launder money."
+  }
+ ],
+ "Mortgage relief scam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Named scam type in consumer-protection guidance."
+  }
+ ],
+ "One-ring scam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Wangiri is a recognised phone scam."
+  }
+ ],
+ "Ore ore sagi": [
+  {
+   "of": "grandparent scam",
+   "outcome": "aliased to grandparent scam",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Japanese 'it's me' form of the family-impersonation phone scam."
+  }
+ ],
+ "Payroll diversion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Named fraud redirecting salary deposits, usually via email."
+  }
+ ],
+ "Pet scam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Recognised scam selling nonexistent pets online."
+  }
+ ],
+ "Phone cramming": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Recognised telephone billing fraud."
+  }
+ ],
+ "Premium rate scam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Known phone scam luring calls or texts to premium numbers."
+  }
+ ],
+ "Premium-rate number scam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Recognised phone fraud using premium-rate numbers."
+  }
+ ],
+ "Puppy scam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Well-documented online fake pet sale scam."
+  }
+ ],
+ "Refund fraud": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Recognised fraud type, commonly run against online retailers."
+  }
+ ],
+ "Refund scam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Known con where fake refunds extract money or access."
+  }
+ ],
+ "Robocall scam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Consumer-protection guidance names robocall scams."
+  }
+ ],
+ "SMS pumping": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Recognised telecom fraud generating paid SMS traffic."
+  }
+ ],
+ "Seed phrase phishing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Phishing variant stealing crypto wallet recovery phrases."
+  }
+ ],
+ "Student loan forgiveness scam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Named scam type in official warnings."
+  }
+ ],
+ "Subscription trap": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Recognised online scam using hidden recurring charges."
+  }
+ ],
+ "Tax refund scam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Common named scam type in tax authority warnings."
+  }
+ ],
+ "Telephone slamming": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Recognised telephone fraud switching carriers without consent."
+  }
+ ],
+ "Ticket scam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Common named scam selling fake event tickets."
+  }
+ ],
+ "Timeshare scam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Named scam type, commonly run by phone."
+  }
+ ],
+ "Toll scam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Widely warned-about unpaid-toll text scam."
+  }
+ ],
+ "Triangulation fraud": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Established e-commerce fraud type."
+  }
+ ],
+ "Utility scam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Recognised impersonation scam threatening utility shutoff."
+  }
+ ],
+ "Vacation scam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Recognised travel scam run online and by phone."
+  }
+ ],
+ "Vehicle scam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Recognised online vehicle sale scam."
+  }
+ ],
+ "Voice cloning scam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Recognised AI voice impersonation scam type."
+  }
+ ],
+ "Wallet drainer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Recognised crypto theft scam luring victims to sign malicious transactions."
+  }
+ ],
+ "Wangiri": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:16 UTC",
+   "why": "Established one-ring callback phone scam."
+  }
+ ]
+}

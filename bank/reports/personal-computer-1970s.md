@@ -184,3 +184,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/personal-computer-1970s.md: 0.
 - Left for you in the Inbox: 8 (8 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 12:19 UTC (Sonnet; its 6 unsure to Opus, which answered 6; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (21): Q1, Heathkit ET-3400, Jolt, Sord M200, Interact Model One, Sharp MZ-40K, Intertec Superbrain, Byt-8, Compucolor 8001, DREAM 6800, Digital Group Z80 System, Elektor SC/MP, Equinox 100, Hitachi H68/TR, Intel SDK-80, Ithaca Intersystems DPS-1, Panafacom LKIT-16, Mini Scamp, Smoke Signal Chieftain, Toshiba EX-80, Xitan Alpha 1.
+- Folded into an existing answer as an alias (1): Ohio Scientific Challenger 1P -> Ohio Scientific Challenger.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/personal-computer-1970s.md: 1.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

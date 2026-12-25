@@ -1,10 +1,1174 @@
 {
+ "abort_handler_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "abort_handler_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "acoshl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "acoshl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "asctime_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "asctime_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "asinhl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "asinhl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "asinl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "asinl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "atan2pi": [
+  {
+   "source": "https://en.cppreference.com/w/c/numeric/math",
+   "text": "atan2pi",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "atanhl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "atanhl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "atanl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "atanl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "atomic_compare_exchange_strong": [
+  {
+   "source": "github:llvm/llvm-project clang/lib/Headers/stdatomic.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.cppreference.com/w/c/atomic",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called atomic_compare_exchange_strong_explicit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "atomic_compare_exchange_strong",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "atomic_compare_exchange_strong_explicit": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "atomic_compare_exchange_strong_explicit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "atomic_compare_exchange_weak": [
+  {
+   "source": "github:llvm/llvm-project clang/lib/Headers/stdatomic.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.cppreference.com/w/c/atomic",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called atomic_compare_exchange_weak_explicit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "atomic_compare_exchange_weak",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "atomic_compare_exchange_weak_explicit": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "atomic_compare_exchange_weak_explicit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "atomic_exchange": [
+  {
+   "source": "github:llvm/llvm-project clang/lib/Headers/stdatomic.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.cppreference.com/w/c/atomic",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called atomic_exchange_explicit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "atomic_exchange",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "atomic_exchange_explicit": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "atomic_exchange_explicit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "atomic_fetch_add": [
+  {
+   "source": "github:llvm/llvm-project clang/lib/Headers/stdatomic.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.cppreference.com/w/c/atomic",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called atomic_fetch_add_explicit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "atomic_fetch_add",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "atomic_fetch_add_explicit": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "atomic_fetch_add_explicit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "atomic_fetch_and": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "atomic_fetch_and",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "atomic_fetch_and_explicit": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "atomic_fetch_and_explicit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "atomic_fetch_or": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "atomic_fetch_or",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "atomic_fetch_or_explicit": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "atomic_fetch_or_explicit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "atomic_fetch_sub": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "atomic_fetch_sub",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "atomic_fetch_sub_explicit": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "atomic_fetch_sub_explicit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "atomic_fetch_xor": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "atomic_fetch_xor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "atomic_fetch_xor_explicit": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "atomic_fetch_xor_explicit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "atomic_flag_clear": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "atomic_flag_clear",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "atomic_flag_clear_explicit": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "atomic_flag_clear_explicit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "atomic_flag_test_and_set": [
+  {
+   "source": "github:llvm/llvm-project clang/lib/Headers/stdatomic.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.cppreference.com/w/c/atomic",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called atomic_flag_test_and_set_explicit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "atomic_flag_test_and_set",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "atomic_flag_test_and_set_explicit": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "atomic_flag_test_and_set_explicit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "atomic_init": [
+  {
+   "source": "github:llvm/llvm-project clang/lib/Headers/stdatomic.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.cppreference.com/w/c/atomic",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "atomic_init",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "atomic_is_lock_free": [
+  {
+   "source": "github:llvm/llvm-project clang/lib/Headers/stdatomic.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.cppreference.com/w/c/atomic",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "atomic_is_lock_free",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "atomic_load": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "atomic_load_explicit": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "atomic_load_explicit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "atomic_signal_fence": [
+  {
+   "source": "github:llvm/llvm-project clang/lib/Headers/stdatomic.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.cppreference.com/w/c/atomic",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "atomic_signal_fence",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "atomic_store": [
+  {
+   "source": "github:llvm/llvm-project clang/lib/Headers/stdatomic.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.cppreference.com/w/c/atomic",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called atomic_store_explicit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "atomic_store",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "atomic_store_explicit": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "atomic_store_explicit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "atomic_thread_fence": [
+  {
+   "source": "github:llvm/llvm-project clang/lib/Headers/stdatomic.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.cppreference.com/w/c/atomic",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "atomic_thread_fence",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "bsearch_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "bsearch_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "btowc": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "btowc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "c16rtomb": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "c16rtomb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "c32rtomb": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "c32rtomb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "cabs": [
+  {
+   "source": "github:llvm/llvm-project libc/src/complex",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.cppreference.com/w/c/numeric/complex",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called cabsf, cabsl",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "cabs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "cabsf": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "cabsf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "cabsl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "cabsl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "cacos": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "cacos",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "cacosf": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "cacosf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "cacosh": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "cacosh",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "cacoshf": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "cacoshf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "cacoshl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "cacoshl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "cacosl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "cacosl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "carg": [
+  {
+   "source": "github:llvm/llvm-project libc/src/complex",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.cppreference.com/w/c/numeric/complex",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called cargf, cargl",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "carg",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "cargf": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "cargf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "cargl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "cargl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "casin": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "casin",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "casinf": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "casinf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "casinh": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "casinh",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "casinhf": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "casinhf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "casinhl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "casinhl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "casinl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "casinl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "catan": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "catan",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "catanf": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "catanf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "catanh": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "catanh",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "catanhf": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "catanhf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "catanhl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "catanhl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "catanl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "catanl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "cbrtl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "cbrtl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "ccos": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "ccos",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "ccosf": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "ccosf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "ccosh": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "ccosh",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "ccoshf": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "ccoshf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "ccoshl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "ccoshl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "ccosl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "ccosl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "cexp": [
+  {
+   "source": "url:https://en.cppreference.com/w/c/numeric/complex",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called cexpf, cexpl",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "cexp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "cexpf": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "cexpf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "cexpl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "cexpl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "cimag": [
+  {
+   "source": "github:llvm/llvm-project libc/src/complex",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.cppreference.com/w/c/numeric/complex",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called cimagf, cimagl",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "cimag",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "cimagf": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "cimagf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "cimagl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "cimagl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "ckd_add": [
+  {
+   "source": "github:llvm/llvm-project clang/lib/Headers/stdckdint.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ckd_mul": [
+  {
+   "source": "github:llvm/llvm-project clang/lib/Headers/stdckdint.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ckd_sub": [
+  {
+   "source": "github:llvm/llvm-project clang/lib/Headers/stdckdint.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "clog": [
+  {
+   "source": "url:https://en.cppreference.com/w/c/numeric/complex",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called clogf, clogl",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "clog",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "clogf": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "clogf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "clogl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "clogl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "conj": [
+  {
+   "source": "github:llvm/llvm-project libc/src/complex",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.cppreference.com/w/c/numeric/complex",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called conjf, conjl",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "conj",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "conjf": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "conjf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "conjl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "conjl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "coshl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "coshl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "cosl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "cosl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "cpow": [
+  {
+   "source": "url:https://en.cppreference.com/w/c/numeric/complex",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called cpowf, cpowl",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "cpow",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "cpowf": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "cpowf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "cpowl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "cpowl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "cproj": [
+  {
+   "source": "github:llvm/llvm-project libc/src/complex",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.cppreference.com/w/c/numeric/complex",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called cprojf, cprojl",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "cproj",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "cprojf": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "cprojf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "cprojl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "cprojl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "creal": [
+  {
+   "source": "github:llvm/llvm-project libc/src/complex",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.cppreference.com/w/c/numeric/complex",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called crealf, creall",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "creal",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "crealf": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "crealf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "creall": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "creall",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "csin": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "csin",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "csinf": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "csinf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "csinh": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "csinh",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "csinhf": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "csinhf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "csinhl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "csinhl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "csinl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "csinl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "csqrt": [
@@ -15,12 +1179,458 @@
    "when": "2026-12-06"
   }
  ],
+ "csqrtf": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "csqrtf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "csqrtl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "csqrtl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "ctan": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "ctan",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "ctanf": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "ctanf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "ctanh": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "ctanh",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "ctanhf": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "ctanhf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "ctanhl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "ctanhl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "ctanl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "ctanl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "ctime_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "ctime_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "erfc": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "erfc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/numeric/math",
+   "text": "erfc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "erfcf": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "erfcf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "erfcl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "erfcl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "erfl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "erfl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "exp2l": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "exp2l",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "expl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "expl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "expm1l": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "expm1l",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "feclearexcept": [
+  {
+   "source": "github:llvm/llvm-project libc/src/fenv",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.cppreference.com/w/c/numeric/fenv",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "feclearexcept",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "fegetenv": [
+  {
+   "source": "github:llvm/llvm-project libc/src/fenv",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.cppreference.com/w/c/numeric/fenv",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "fegetenv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "fegetexceptflag": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "fegetexceptflag",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "fegetround": [
+  {
+   "source": "github:llvm/llvm-project libc/src/fenv",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.cppreference.com/w/c/numeric/fenv",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "fegetround",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "feholdexcept": [
+  {
+   "source": "github:llvm/llvm-project libc/src/fenv",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.cppreference.com/w/c/numeric/fenv",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "feholdexcept",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "feraiseexcept": [
+  {
+   "source": "github:llvm/llvm-project libc/src/fenv",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.cppreference.com/w/c/numeric/fenv",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "feraiseexcept",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "fesetenv": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "fesetenv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "fesetexceptflag": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "fesetexceptflag",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "fesetround": [
+  {
+   "source": "github:llvm/llvm-project libc/src/fenv",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.cppreference.com/w/c/numeric/fenv",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "fesetround",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "fetestexcept": [
+  {
+   "source": "github:llvm/llvm-project libc/src/fenv",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.cppreference.com/w/c/numeric/fenv",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "fetestexcept",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "feupdateenv": [
+  {
+   "source": "github:llvm/llvm-project libc/src/fenv",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "feupdateenv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "fgetwc": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "fgetws": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "fgetws",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "fmal": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "fmal",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "fopen_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "fopen_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "fpclassify": [
+  {
+   "source": "url:https://en.cppreference.com/w/c/numeric/math",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/numeric/math",
+   "text": "fpclassify",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "fprintf_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "fprintf_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "fputwc": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "fputwc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "fputws": [
+  {
+   "source": "github:llvm/llvm-project libc/src/wchar",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.cppreference.com/w/c/symbol_index",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "fputws",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "free_sized": [
@@ -31,12 +1641,578 @@
    "when": "2026-12-06"
   }
  ],
+ "freopen_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "freopen_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "fscanf_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "fscanf_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "fwide": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "fwide",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "fwprintf": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "fwprintf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "fwprintf_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "fwprintf_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "fwscanf": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "fwscanf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "fwscanf_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "fwscanf_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "getenv_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "getenv_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "gets": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "gets_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "gets_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "getwc": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "getwc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "getwchar": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "getwchar",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "gmtime_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "gmtime_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "hypotl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "hypotl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "ignore_handler_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "ignore_handler_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "imaxabs": [
+  {
+   "source": "github:llvm/llvm-project libc/src/inttypes",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "imaxabs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/numeric/math",
+   "text": "imaxabs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "imaxdiv": [
+  {
+   "source": "github:llvm/llvm-project libc/src/inttypes",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "imaxdiv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/numeric/math",
+   "text": "imaxdiv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "iseqsig": [
+  {
+   "source": "https://en.cppreference.com/w/c/numeric/math",
+   "text": "iseqsig",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "isfinite": [
+  {
+   "source": "url:https://en.cppreference.com/w/c/numeric/math",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/numeric/math",
+   "text": "isfinite",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "isgreater": [
+  {
+   "source": "url:https://en.cppreference.com/w/c/numeric/math",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/numeric/math",
+   "text": "isgreater",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "isgreaterequal": [
+  {
+   "source": "https://en.cppreference.com/w/c/numeric/math",
+   "text": "isgreaterequal",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "isinf": [
+  {
+   "source": "url:https://en.cppreference.com/w/c/numeric/math",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/numeric/math",
+   "text": "isinf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "isless": [
+  {
+   "source": "url:https://en.cppreference.com/w/c/numeric/math",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/numeric/math",
+   "text": "isless",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "islessequal": [
+  {
+   "source": "https://en.cppreference.com/w/c/numeric/math",
+   "text": "islessequal",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "islessgreater": [
+  {
+   "source": "url:https://en.cppreference.com/w/c/numeric/math",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/numeric/math",
+   "text": "islessgreater",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "isnormal": [
+  {
+   "source": "url:https://en.cppreference.com/w/c/numeric/math",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/numeric/math",
+   "text": "isnormal",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "issubnormal": [
+  {
+   "source": "https://en.cppreference.com/w/c/numeric/math",
+   "text": "issubnormal",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "isunordered": [
+  {
+   "source": "url:https://en.cppreference.com/w/c/numeric/math",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/numeric/math",
+   "text": "isunordered",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "iswalnum": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "iswalnum",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "iswalpha": [
+  {
+   "source": "github:llvm/llvm-project libc/src/wctype",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.cppreference.com/w/c/symbol_index",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://port70.net/~nsz/c/c11/n1570.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "iswalpha",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "iswblank": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "iswblank",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "iswcntrl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "iswcntrl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "iswctype": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "iswctype",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "iswdigit": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "iswdigit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "iswgraph": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "iswgraph",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "iswlower": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "iswlower",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "iswprint": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "iswprint",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "iswpunct": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "iswpunct",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "iswspace": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "iswspace",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "iswupper": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "iswupper",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "iswxdigit": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "iswxdigit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "iszero": [
+  {
+   "source": "https://en.cppreference.com/w/c/numeric/math",
+   "text": "iszero",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "kill_dependency": [
+  {
+   "source": "github:llvm/llvm-project clang/lib/Headers/stdatomic.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.cppreference.com/w/c/atomic",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "lgammal": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "lgammal",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "localeconv": [
+  {
+   "source": "github:llvm/llvm-project libc/src/locale",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://port70.net/~nsz/c/c11/n1570.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "localeconv",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "localtime_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "localtime_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "log10l": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "log10l",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "log1pl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "log1pl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "log2l": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "log2l",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "logl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "logl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "longjmp": [
@@ -47,12 +2223,286 @@
    "when": "2026-12-06"
   }
  ],
+ "mbrlen": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "mbrlen",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "mbrtoc16": [
+  {
+   "source": "url:https://port70.net/~nsz/c/c11/n1570.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "mbrtoc16",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "mbrtoc32": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "mbrtoc32",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "mbrtoc8": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "mbrtowc": [
+  {
+   "source": "github:llvm/llvm-project libc/src/wchar",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.cppreference.com/w/c/symbol_index",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://port70.net/~nsz/c/c11/n1570.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "mbrtowc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "mbsinit": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "mbsinit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "mbsrtowcs": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "mbsrtowcs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "mbsrtowcs_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "mbsrtowcs_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "mbstowcs_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "mbstowcs_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "memcpy_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "memcpy_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "memmove_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "memmove_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "memset_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "memset_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "powl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "powl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "pown": [
+  {
+   "source": "https://en.cppreference.com/w/c/numeric/math",
+   "text": "pown",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "powr": [
+  {
+   "source": "https://en.cppreference.com/w/c/numeric/math",
+   "text": "powr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "printf_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "printf_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "putwc": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "putwc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "putwchar": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "putwchar",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "qsort_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "qsort_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "raise": [
+  {
+   "source": "github:llvm/llvm-project libc/src/signal",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://port70.net/~nsz/c/c11/n1570.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "raise",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "scanf_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "scanf_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "set_constraint_handler_s": [
+  {
+   "source": "url:https://en.cppreference.com/w/c/symbol_index",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://port70.net/~nsz/c/c11/n1570.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "set_constraint_handler_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "setjmp": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "setlocale": [
+  {
+   "source": "github:llvm/llvm-project libc/src/locale",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://port70.net/~nsz/c/c11/n1570.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "setlocale",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "signal": [
@@ -63,12 +2513,374 @@
    "when": "2026-12-06"
   }
  ],
+ "signbit": [
+  {
+   "source": "url:https://en.cppreference.com/w/c/numeric/math",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/numeric/math",
+   "text": "signbit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "sinhl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "sinhl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "sinl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "sinl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "snprintf_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "snprintf_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "snwprintf_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "snwprintf_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "sprintf_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "sprintf_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "sscanf_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "sscanf_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "stdc_bit_ceil": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called stdc_bit_ceil_ui",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "stdc_bit_floor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called stdc_bit_floor_ui",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "stdc_bit_width": [
+  {
+   "source": "url:https://en.cppreference.com/w/c/numeric/bit_manip",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called stdc_bit_width_ui",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "stdc_count_ones": [
+  {
+   "source": "url:https://en.cppreference.com/w/c/numeric/bit_manip",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called stdc_count_ones_ui",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "stdc_has_single_bit": [
+  {
+   "source": "url:https://en.cppreference.com/w/c/numeric/bit_manip",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called stdc_has_single_bit_ui",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "stdc_leading_zeros": [
+  {
+   "source": "url:https://en.cppreference.com/w/c/numeric/bit_manip",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called stdc_leading_zeros_ui",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "stdc_trailing_zeros": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called stdc_trailing_zeros_ui",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "strcat_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "strcat_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "strcpy_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "strcpy_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "strdup": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "strdup",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "strerror_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "strerror_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "strerrorlen_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "strerrorlen_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "strncat_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "strncat_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "strncpy_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "strncpy_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "strtoimax": [
+  {
+   "source": "github:llvm/llvm-project libc/src/inttypes",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "strtoimax",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "strtok_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "strtok_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "strtoumax": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "strtoumax",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "swprintf": [
+  {
+   "source": "github:llvm/llvm-project libc/src/wchar",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.cppreference.com/w/c/symbol_index",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "swprintf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "swprintf_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "swprintf_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "swscanf": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "swscanf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "swscanf_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "swscanf_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "tanhl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "tanhl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "tanl": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "tanl",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "tgammal": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "tgammal",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "timespec_getres": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "timespec_getres",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "tmpfile_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "tmpfile_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "tmpnam_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "tmpnam_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "towctrans": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "towctrans",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "towlower": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "towlower",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "towupper": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ungetwc": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "ungetwc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "va_arg": [
@@ -103,6 +2915,258 @@
    "when": "2026-12-06"
   }
  ],
+ "vfprintf_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "vfprintf_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "vfscanf_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "vfscanf_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "vfwprintf": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "vfwprintf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "vfwprintf_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "vfwprintf_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "vfwscanf": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "vfwscanf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "vfwscanf_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "vfwscanf_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "vprintf_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "vprintf_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "vscanf_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "vscanf_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "vsnprintf_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "vsnprintf_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "vsnwprintf_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "vsnwprintf_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "vsprintf_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "vsprintf_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "vsscanf_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "vsscanf_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "vswprintf": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "vswprintf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "vswprintf_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "vswprintf_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "vswscanf": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "vswscanf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "vswscanf_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "vswscanf_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "vwprintf": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "vwprintf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "vwprintf_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "vwprintf_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "vwscanf": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "vwscanf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "vwscanf_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "vwscanf_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wcrtomb": [
+  {
+   "source": "github:llvm/llvm-project libc/src/wchar",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.cppreference.com/w/c/symbol_index",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wcrtomb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wcrtomb_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wcrtomb_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wcscat": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wcscat",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wcscat_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wcscat_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wcschr": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wcschr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wcscmp": [
+  {
+   "source": "github:llvm/llvm-project libc/src/wchar",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.cppreference.com/w/c/symbol_index",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wcscmp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wcscoll": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wcscoll",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "wcscpy": [
   {
    "source": "model memory",
@@ -111,12 +3175,416 @@
    "when": "2026-12-06"
   }
  ],
+ "wcscpy_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wcscpy_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wcscspn": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wcscspn",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wcsftime": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wcsftime",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "wcslen": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "wcsncat": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wcsncat",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wcsncat_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wcsncat_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wcsncmp": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wcsncmp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wcsncpy": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wcsncpy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wcsncpy_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wcsncpy_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wcsnlen_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wcsnlen_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wcspbrk": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wcspbrk",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wcsrchr": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wcsrchr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wcsrtombs": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wcsrtombs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wcsrtombs_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wcsrtombs_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wcsspn": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wcsspn",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wcsstr": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wcsstr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wcstod": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wcstod",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wcstof": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wcstof",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wcstoimax": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wcstoimax",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wcstok": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wcstok",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wcstok_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wcstok_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wcstol": [
+  {
+   "source": "github:llvm/llvm-project libc/src/wchar",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.cppreference.com/w/c/symbol_index",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://port70.net/~nsz/c/c11/n1570.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wcstol",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wcstold": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wcstold",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wcstoll": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wcstoll",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wcstombs_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wcstombs_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wcstoul": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wcstoul",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wcstoull": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wcstoull",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wcstoumax": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wcstoumax",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wcsxfrm": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wcsxfrm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wctob": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wctob",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wctomb_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wctomb_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wctrans": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wctrans",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wctype": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wctype",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wmemchr": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wmemchr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wmemcmp": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wmemcmp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wmemcpy": [
+  {
+   "source": "github:llvm/llvm-project libc/src/wchar",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://port70.net/~nsz/c/c11/n1570.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wmemcpy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wmemcpy_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wmemcpy_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wmemmove": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wmemmove",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wmemmove_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wmemmove_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wmemset": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wmemset",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wprintf": [
+  {
+   "source": "url:https://en.cppreference.com/w/c/symbol_index",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://port70.net/~nsz/c/c11/n1570.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wprintf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wprintf_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wprintf_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wscanf": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wscanf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "wscanf_s": [
+  {
+   "source": "https://en.cppreference.com/w/c/symbol_index",
+   "text": "wscanf_s",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ]
 }

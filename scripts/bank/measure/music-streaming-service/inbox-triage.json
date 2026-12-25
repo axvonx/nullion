@@ -1,0 +1,530 @@
+{
+ "AWA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Japanese subscription music streaming service."
+  }
+ ],
+ "Beatport Streaming": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Beatport's DJ streaming subscription, distinct from its download store."
+  }
+ ],
+ "Beatsource": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Beatsource offers a DJ music streaming subscription."
+  }
+ ],
+ "BlackBerry Music": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "BBM Music was BlackBerry's defunct social music subscription service."
+  }
+ ],
+ "Blip.fm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Defunct social music service streaming user-picked tracks."
+  }
+ ],
+ "Brain.fm": [
+  {
+   "first_why": "Functional focus audio; unclear whether it counts as music streaming.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Named subscription service streaming its own functional music catalogue to listeners."
+  }
+ ],
+ "Calm Radio": [
+  {
+   "first_why": "Offers channels of streaming music; may be internet radio.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Internet radio network of themed channels; stations are out of scope."
+  }
+ ],
+ "Cdigix": [
+  {
+   "first_why": "Defunct campus digital media service; streaming role needs checking.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Campus digital media service; its Ctrax offered subscription music streaming to students."
+  }
+ ],
+ "Classical Archives": [
+  {
+   "first_why": "Classical download and streaming site; streaming extent uncertain.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Classical music site with subscription on-demand streaming alongside downloads."
+  }
+ ],
+ "Cloud Cover Music": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Business music streaming service, formerly associated with Pandora."
+  }
+ ],
+ "DatPiff": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Mixtape hosting and streaming platform."
+  }
+ ],
+ "Endel": [
+  {
+   "first_why": "Generative soundscape app; borderline as a streaming service.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Subscription service delivering personalised generative music streams; Wikipedia namesake is irrelevant."
+  }
+ ],
+ "FLO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "South Korean music streaming service."
+  }
+ ],
+ "Fizy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Turkcell's Turkish music streaming service."
+  }
+ ],
+ "Focus@Will": [
+  {
+   "first_why": "Productivity music service; borderline functional audio.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Subscription service streaming personalised instrumental music for concentration."
+  }
+ ],
+ "Free Music Archive": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Online library streaming freely licensed independent music."
+  }
+ ],
+ "Freegal Music": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Library music service offering streaming and downloads."
+  }
+ ],
+ "Funkwhale": [
+  {
+   "first_why": "Self-hosted federated software rather than a single service.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Self-hosted federated server software, not a single service with a catalogue."
+  }
+ ],
+ "HTC Listen": [
+  {
+   "first_why": "Cannot confirm it was a streaming service.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "HTC Listen was reported as a music store; streaming cannot be confirmed."
+  }
+ ],
+ "Huawei Music": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Huawei's music streaming service."
+  }
+ ],
+ "Hype Machine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Music blog aggregator that streams tracks on demand."
+  }
+ ],
+ "Marquis Classics": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Classical record label, not a streaming service."
+  }
+ ],
+ "Mdundo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "African music streaming and download service."
+  }
+ ],
+ "Mi Music": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Xiaomi's music streaming service."
+  }
+ ],
+ "Migu Music": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "China Mobile's music streaming service."
+  }
+ ],
+ "Mirlo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Cooperative-minded platform for streaming and buying independent music."
+  }
+ ],
+ "Muud": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Türk Telekom's music streaming service."
+  }
+ ],
+ "Mziiki": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "African music streaming service."
+  }
+ ],
+ "Nina Protocol": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Independent music streaming platform."
+  }
+ ],
+ "Playlist.com": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Project Playlist let users stream music playlists online."
+  }
+ ],
+ "Pressplay": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Defunct label-backed subscription streaming service."
+  }
+ ],
+ "PureVolume": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Defunct artist upload platform for streaming independent music."
+  }
+ ],
+ "Radio Javan": [
+  {
+   "first_why": "Persian media service; radio versus on-demand streaming identity unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Persian music service with on-demand songs, albums and playlists in its app."
+  }
+ ],
+ "Rakuten Music": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Rakuten's Japanese music streaming service."
+  }
+ ],
+ "Resonate": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Cooperative music streaming service."
+  }
+ ],
+ "ReverbNation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Artist upload platform with music streaming."
+  }
+ ],
+ "Rockbot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Background music streaming service for businesses."
+  }
+ ],
+ "Soda Music": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "ByteDance's Chinese music streaming app, Qishui Music."
+  }
+ ],
+ "Songa": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Safaricom's Kenyan music streaming service."
+  }
+ ],
+ "Sound.xyz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Web3 platform for streaming and collecting artists' music."
+  }
+ ],
+ "Soundtrack Your Brand": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Real business-focused music streaming service, formerly Spotify Business."
+  }
+ ],
+ "Spinlet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Nigerian digital music service offering streaming."
+  }
+ ],
+ "Spinrilla": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Hip-hop mixtape streaming service."
+  }
+ ],
+ "SpiralFrog": [
+  {
+   "first_why": "Ad-supported free downloads; streaming role unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Ad-supported download service; tracks were downloaded as DRM files, not streamed."
+  }
+ ],
+ "Sprint Music Plus": [
+  {
+   "first_why": "Sprint music offering; may have been mainly a download store.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Mainly a carrier store selling song, ringtone and ringback downloads."
+  }
+ ],
+ "Stationhead": [
+  {
+   "first_why": "Social listening parties layered on other streaming services.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Named social music streaming service with user-hosted listening, comparable to Turntable.fm."
+  }
+ ],
+ "Telmore Musik": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Danish telecom Telmore's music streaming service."
+  }
+ ],
+ "This Is My Jam": [
+  {
+   "first_why": "Social song-sharing site relying largely on third-party audio.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Defunct online music service for sharing and playing users' chosen songs."
+  }
+ ],
+ "Urge": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "MTV's defunct subscription music service with streaming."
+  }
+ ],
+ "V CAST Music": [
+  {
+   "first_why": "Verizon service was mainly music downloads.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Verizon's named music service; included Rhapsody subscription streaming besides downloads."
+  }
+ ],
+ "Virgin Digital": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Defunct Virgin service with a streaming subscription tier."
+  }
+ ],
+ "We7": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "UK streaming service, later rebranded Blinkbox Music."
+  }
+ ],
+ "YouSee Musik": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Danish telecom YouSee's music streaming service."
+  }
+ ],
+ "uduX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:11 UTC",
+   "why": "Nigerian music streaming service."
+  }
+ ]
+}

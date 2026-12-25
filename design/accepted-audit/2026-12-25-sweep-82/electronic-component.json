@@ -1,0 +1,19 @@
+{
+ "since": "4382b320f",
+ "new": 137,
+ "flags": [
+  {
+   "name": "Ammeter shunt",
+   "v": "same",
+   "why": "An ammeter shunt is a current-sensing shunt resistor under another name",
+   "of": "shunt resistor"
+  },
+  {
+   "name": "Gas-filled tube",
+   "v": "same",
+   "why": "Gas-filled tube and gas discharge tube are two names for one device",
+   "of": "Gas discharge tube"
+  }
+ ],
+ "applied": true
+}

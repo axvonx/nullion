@@ -190,3 +190,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/cloud-storage.md: 0.
 - Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 07:47 UTC (Sonnet; its 10 unsure to Opus, which answered 10; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (47): MediaFire, Degoo, Memopal, Minus, 123pan, ASUS WebStorage, AT&T Locker, ASUSTOR EZ Sync, CERNBox, CTERA, CloudStor, Cloudreve, Datto Workplace, Elkjøp Cloud, FileCloud, FolderShare, GMX Cloud, Immich, Kiteworks, Kuaipan, LRZ Sync+Share, Le Cloud d'Orange, MEO Cloud, Micro Focus Filr, Naver MYBOX, Nutstore, OmniDrive, Onlime, QNAP Qsync, Quark Drive, SURFdrive, SWITCHdrive, Skiff Drive, Streamload, Sunet Drive, Swisscom myCloud, Telia Cloud, TeraBox, Tianyi Cloud, Twake Drive, Verizon Cloud, WD My Cloud, WEB.DE Online-Speicher, bwSync&Share, Kodbox, sciebo, vivo Cloud.
+- Folded into an existing answer as an alias (2): Orange Cloud -> Le Cloud d'Orange, Qsync -> QNAP Qsync.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/cloud-storage.md: 6.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

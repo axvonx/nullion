@@ -1,10 +1,50 @@
 {
+ "SuSE-release": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /etc/SuSE-release",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "acct": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/share/man/man5",
+   "text": "acct",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "adduser.conf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called /etc/adduser.conf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "adjtime": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "alpine-release": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called /etc/alpine-release",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "alternatives": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called /etc/alternatives",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "anacrontab": [
@@ -15,12 +55,56 @@
    "when": "2026-12-06"
   }
  ],
+ "apk": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "apparmor.d": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "apt": [
+  {
+   "source": "url:https://deb.debian.org/debian/dists/stable/main/Contents-amd64.gz",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called /etc/apt, apt directory",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "arch-release": [
+  {
+   "source": "url:https://gitlab.archlinux.org/archlinux/packaging/packages/filesystem/-/raw/main/PKGBUILD",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called /etc/arch-release",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "asl.conf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /etc/asl.conf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "at.allow": [
@@ -37,6 +121,22 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "auto_home": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "autofs.conf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /etc/autofs.conf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "bash.bash_logout": [
@@ -63,12 +163,36 @@
    "when": "2026-12-06"
   }
  ],
+ "bashrc_Apple_Terminal": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called /etc/bashrc_Apple_Terminal",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "binfmt.d": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ca-certificates.conf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /etc/ca-certificates.conf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "centos-release": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called /etc/centos-release",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "cron.allow": [
@@ -159,6 +283,14 @@
    "when": "2026-12-06"
   }
  ],
+ "debconf.conf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /etc/debconf.conf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "debian_version": [
   {
    "source": "model memory",
@@ -175,6 +307,58 @@
    "when": "2026-12-06"
   }
  ],
+ "defaultrouter": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /etc/defaultrouter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "deluser.conf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called /etc/deluser.conf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "devd.conf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /etc/devd.conf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "devfs.conf": [
+  {
+   "source": "github:freebsd/freebsd-src share/man/man5",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /etc/devfs.conf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://github.com/freebsd/freebsd-src/share/man/man5",
+   "text": "devfs.conf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "devfs.rules": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/share/man/man5",
+   "text": "devfs.rules",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "dircolors": [
   {
    "source": "model memory",
@@ -183,12 +367,76 @@
    "when": "2026-12-06"
   }
  ],
+ "dnf": [
+  {
+   "source": "url:https://src.fedoraproject.org/rpms/fedora-release/blob/rawhide/f/fedora-release.spec",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://src.fedoraproject.org/rpms/fedora-release/raw/rawhide/f/fedora-release.spec",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://src.fedoraproject.org/rpms/setup/raw/rawhide/f/setup.spec",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called /etc/dnf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "doas.conf": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "dpkg": [
+  {
+   "source": "url:https://packages.debian.org/sid/all/base-files/filelist",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called /etc/dpkg",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "driver_aliases": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /etc/driver_aliases",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "dumpadm.conf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /etc/dumpadm.conf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "env.d": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "environment": [
@@ -207,6 +455,34 @@
    "when": "2026-12-06"
   }
  ],
+ "fbtab": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/share/man/man5",
+   "text": "fbtab",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "fedora-release": [
+  {
+   "source": "url:https://src.fedoraproject.org/rpms/fedora-release/blob/rawhide/f/fedora-release.spec",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://src.fedoraproject.org/rpms/fedora-release/raw/rawhide/f/fedora-release.spec",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called /etc/fedora-release",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "filesystems": [
   {
    "source": "model memory",
@@ -215,12 +491,56 @@
    "when": "2026-12-06"
   }
  ],
+ "freebsd-update.conf": [
+  {
+   "source": "github:freebsd/freebsd-src share/man/man5",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /etc/freebsd-update.conf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://github.com/freebsd/freebsd-src/share/man/man5",
+   "text": "freebsd-update.conf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "gai.conf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called /etc/gai.conf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "gentoo-release": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called /etc/gentoo-release",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "gshadow": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "hesiod.conf": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/share/man/man5",
+   "text": "hesiod.conf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "host.conf": [
@@ -255,12 +575,50 @@
    "when": "2026-12-06"
   }
  ],
+ "hosts.lpd": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/share/man/man5",
+   "text": "hosts.lpd",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "issue.net": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "jail.conf": [
+  {
+   "source": "github:freebsd/freebsd-src etc/mtree/BSD.root.dist",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /etc/jail.conf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "kcpassword": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "launchd.conf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /etc/launchd.conf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "ld.so.cache": [
@@ -287,6 +645,22 @@
    "when": "2026-12-06"
   }
  ],
+ "ld.so.preload": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /etc/ld.so.preload",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "libmap.conf": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/share/man/man5",
+   "text": "libmap.conf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "locale.conf": [
   {
    "source": "model memory",
@@ -309,6 +683,12 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "login.defs": [
@@ -343,6 +723,22 @@
    "when": "2026-12-06"
   }
  ],
+ "lvmtab": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /etc/lvmtab",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "mac.conf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /etc/mac.conf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "machine-id": [
   {
    "source": "model memory",
@@ -351,11 +747,43 @@
    "when": "2026-12-06"
   }
  ],
+ "machine-info": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "mailer.conf": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "mailname": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "make.conf": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/share/man/man5",
+   "text": "make.conf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "makepkg.conf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called /etc/makepkg.conf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "manpath.config": [
@@ -366,6 +794,34 @@
    "when": "2026-12-06"
   }
  ],
+ "manpaths": [
+  {
+   "source": "github:apple-oss-distributions/files private/etc",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called /etc/manpaths",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://github.com/apple-oss-distributions/files/private/etc",
+   "text": "manpaths",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "manpaths.d": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /etc/manpaths.d",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "master.passwd": [
   {
    "source": "model memory",
@@ -374,12 +830,28 @@
    "when": "2026-12-06"
   }
  ],
+ "minor_perm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /etc/minor_perm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "mke2fs.conf": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "mkinitcpio.conf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called /etc/mkinitcpio.conf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "mnttab": [
@@ -422,12 +894,80 @@
    "when": "2026-12-06"
   }
  ],
+ "name_to_major": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /etc/name_to_major",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "netgroup": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "nodename": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /etc/nodename",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "nologin": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "nsmb.conf": [
+  {
+   "source": "github:freebsd/freebsd-src share/man/man5",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /etc/nsmb.conf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://github.com/freebsd/freebsd-src/share/man/man5",
+   "text": "nsmb.conf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "objrepos": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /etc/objrepos",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "pacman.conf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called /etc/pacman.conf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "pacman.d": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /etc/pacman.d",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "papersize": [
@@ -438,12 +978,56 @@
    "when": "2026-12-06"
   }
  ],
+ "path_to_inst": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /etc/path_to_inst",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "paths": [
+  {
+   "source": "github:apple-oss-distributions/files private/etc",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called /etc/paths",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://github.com/apple-oss-distributions/files/private/etc",
+   "text": "paths",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "paths.d": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called /etc/paths.d",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "periodic.conf": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "pf.os": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/share/man/man5",
+   "text": "pf.os",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "polkit-1": [
@@ -454,12 +1038,36 @@
    "when": "2026-12-06"
   }
  ],
+ "portage": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called /etc/portage",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "portsnap.conf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /etc/portsnap.conf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "profile.d": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "qconfig": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /etc/qconfig",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "rc.conf": [
@@ -486,12 +1094,52 @@
    "when": "2026-12-06"
   }
  ],
+ "rc.tcpip": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /etc/rc.tcpip",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "rctl.conf": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/share/man/man5",
+   "text": "rctl.conf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "redhat-release": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "regdomain.xml": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /etc/regdomain.xml",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "request-key.conf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /etc/request-key.conf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "resolver": [
+  {
+   "source": "https://github.com/freebsd/freebsd-src/share/man/man5",
+   "text": "resolver",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "rsyslog.conf": [
@@ -518,6 +1166,34 @@
    "when": "2026-12-06"
   }
  ],
+ "slackware-version": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /etc/slackware-version",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "src.conf": [
+  {
+   "source": "github:freebsd/freebsd-src share/man/man5",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /etc/src.conf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://github.com/freebsd/freebsd-src/share/man/man5",
+   "text": "src.conf",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "subgid": [
   {
    "source": "model memory",
@@ -542,12 +1218,100 @@
    "when": "2026-12-06"
   }
  ],
+ "swapspaces": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /etc/swapspaces",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "synthetic.conf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called /etc/synthetic.conf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "sysconfig": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called /etc/sysconfig",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "sysconfigtab": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /etc/sysconfigtab",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "sysctl.d": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "system": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /etc/system",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "system-release": [
+  {
+   "source": "url:https://src.fedoraproject.org/rpms/fedora-release/blob/rawhide/f/fedora-release.spec",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://src.fedoraproject.org/rpms/fedora-release/raw/rawhide/f/fedora-release.spec",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://src.fedoraproject.org/rpms/setup/raw/rawhide/f/setup.spec",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called /etc/system-release",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "system-release-cpe": [
+  {
+   "source": "url:https://src.fedoraproject.org/rpms/fedora-release/blob/rawhide/f/fedora-release.spec",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "sysusers.d": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "timezone": [
@@ -566,6 +1330,22 @@
    "when": "2026-12-06"
   }
  ],
+ "update-motd.d": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /etc/update-motd.d",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "user_attr": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /etc/user_attr",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "vconsole.conf": [
   {
    "source": "model memory",
@@ -574,12 +1354,34 @@
    "when": "2026-12-06"
   }
  ],
+ "yum.conf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called /etc/yum.conf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "yum.repos.d": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called /etc/yum.repos.d",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "zprofile": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "zshenv": [
@@ -596,6 +1398,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "zshrc_Apple_Terminal": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called /etc/zshrc_Apple_Terminal",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ]
 }

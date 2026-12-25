@@ -1,0 +1,1448 @@
+{
+ "articles": {
+  "Atan2": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "In computing and mathematics, the function <b>atan2</b> is the <span>2-argument</span> arctangent. By definition, <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>θ</mi><mo stretchy=\"false\">=</mo><mi mathvariant=\"normal\" data-mjx-texclass=\"OP\">atan2</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>y</mi><mo>,</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is the angle measure between the positive <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math>-axis and the ray from the origin to the point <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mspace width=\"0.167em\"></mspace><mi>y</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> in the Cartesian plane, measured in radians with <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">−</mo><mi>π</mi><mo>&lt;</mo><mi>θ</mi><mo stretchy=\"false\">≤</mo><mi>π</mi></mstyle></mrow></math>. Equivalently, <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\" data-mjx-texclass=\"OP\">atan2</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>y</mi><mo>,</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is the argument (also called <i>phase</i> or <i>angle</i>) of the complex number <span>⁠<math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi><mo stretchy=\"false\">+</mo><mi>i</mi><mi>y</mi></mstyle></mrow></math>⁠</span>. (The <i>argument</i> of a function and the <i>argument</i> of a complex number, each mentioned above, should not be confused.)",
+   "missing": false,
+   "qid": "Q776598",
+   "redirects": {
+    "4-quadrant arctangent": [],
+    "Arctan2": [
+     "Redirects from mathematical expressions"
+    ],
+    "Atan2(c)": []
+   },
+   "title": "Atan2",
+   "wikidata": []
+  },
+  "Clamp (function)": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "In computer science, <b>clamping</b>, or <b>clipping</b> is the process of limiting a value to a range between a minimum and a maximum value. Unlike wrapping, Clamping moves a value to the nearest boundary if it is outside the allowed range.",
+   "missing": false,
+   "qid": "Q5125465",
+   "redirects": {
+    "Clamping (function)": [
+     "Redirects from moves"
+    ],
+    "Clamping (graphics)": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Clamp (function)",
+   "wikidata": [
+    "clamp",
+    "clamp function",
+    "clamping function"
+   ]
+  },
+  "Exponential function": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "In mathematics, the <b>exponential function</b> is the unique real function which maps zero to one and has a derivative everywhere equal to its value. It is denoted <span>⁠<math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>e</mi><mrow data-mjx-texclass=\"ORD\"><mi>x</mi></mrow></msup></mstyle></mrow></math>⁠</span> or <span>⁠<math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>exp</mi><mo>⁡</mo><mi>x</mi></mstyle></mrow></math>⁠</span>; the latter is preferred when the argument <span>⁠<math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math>⁠</span> is a complicated expression. It is called <i>exponential</i> because its argument can be seen as an exponent to which a constant number <span><i>e</i> ≈ 2.718</span>, the base, is raised. There are several other definitions of the exponential function, which are all equivalent although being of very different nature.",
+   "missing": false,
+   "qid": "Q168698",
+   "redirects": {
+    "Base e anti-logarithm": [
+     "Redirects to related topics"
+    ],
+    "Base e antilogarithm": [
+     "Redirects to related topics"
+    ],
+    "Cb^x": [
+     "Redirects from mathematical expressions"
+    ],
+    "Complex exponential": [
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Complex exponential function": [
+     "Redirects to sections"
+    ],
+    "Complex exponentials": [],
+    "E to the x": [],
+    "E**x": [
+     "Redirects from mathematical expressions"
+    ],
+    "E^X-1": [
+     "Redirects to related topics"
+    ],
+    "E^x": [
+     "Redirects from mathematical expressions"
+    ],
+    "E^x-1": [
+     "Redirects to related topics"
+    ],
+    "E^x−1": [],
+    "Exp (programming)": [],
+    "Exp(x)": [
+     "Redirects from mathematical expressions"
+    ],
+    "Exp(x)-1": [
+     "Redirects to related topics"
+    ],
+    "Exp(x)−1": [],
+    "Exp-1": [
+     "Redirects to related topics"
+    ],
+    "Exp1m": [
+     "Redirects to related topics"
+    ],
+    "Exp1m(x)": [
+     "Redirects to related topics"
+    ],
+    "Expm1": [
+     "Redirects to related topics"
+    ],
+    "Expm1(x)": [
+     "Redirects to related topics"
+    ],
+    "Exponent of e": [
+     "Redirects to related topics"
+    ],
+    "Exponential Function": [
+     "Redirects from other capitalisations"
+    ],
+    "Exponential base": [],
+    "Exponential equation": [
+     "Redirects from alternative names"
+    ],
+    "Exponential equations": [
+     "Redirects from alternative names"
+    ],
+    "Exponential minus 1": [
+     "Redirects to related topics"
+    ],
+    "Exponential minus 1 function": [
+     "Redirects to related topics"
+    ],
+    "Exponential minus one": [
+     "Redirects to related topics"
+    ],
+    "Exponential minus one function": [
+     "Redirects to related topics"
+    ],
+    "Exponential near 0": [
+     "Redirects to related topics"
+    ],
+    "Exponential near zero": [
+     "Redirects to related topics"
+    ],
+    "Exponention function": [],
+    "Eˣ": [
+     "Redirects to related topics"
+    ],
+    "Eˣ - 1": [
+     "Redirects to related topics"
+    ],
+    "Eˣ − 1": [
+     "Redirects to related topics"
+    ],
+    "Eˣ-1": [
+     "Redirects to related topics"
+    ],
+    "Eˣ−1": [
+     "Redirects to related topics"
+    ],
+    "General complex exponential function": [
+     "Redirects to related topics"
+    ],
+    "Natural exponent": [],
+    "Natural exponential": [
+     "Redirects to related topics"
+    ],
+    "Natural exponential function": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Natural exponential minus 1": [
+     "Redirects to related topics"
+    ],
+    "Natural exponential minus one": [
+     "Redirects to related topics"
+    ],
+    "Natural exponential minus one function": [
+     "Redirects to related topics"
+    ],
+    "Natural exponential near 0": [
+     "Redirects to related topics"
+    ],
+    "Natural exponential near zero": [
+     "Redirects to related topics"
+    ],
+    "Real exponential function": [],
+    "ⅇ": [
+     "Redirects from Unicode characters",
+     "Redirects from mathematical expressions",
+     "Redirects from symbols"
+    ]
+   },
+   "title": "Exponential function",
+   "wikidata": [
+    "exponential",
+    "exponential function of base a",
+    "exponential map"
+   ]
+  },
+  "Glob (programming)": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b><span>glob()</span></b> (<span></span>) is a POSIX C function for <i><b>globbing</b></i>, which is the archetypal use of pattern matching against the names in a filesystem directory such that a name pattern is expanded into a list of names matching that pattern. Although <i>globbing</i> may now refer to <code>glob()</code>-style pattern matching of any string, not just expansion into a list of filesystem names, the original meaning of the term is still widespread.",
+   "missing": false,
+   "qid": "Q3283875",
+   "redirects": {
+    "Extended globbing": [
+     "Redirects from alternative names"
+    ],
+    "Extended wildcard": [
+     "Redirects from alternative names"
+    ],
+    "Extended wildcard expansion": [
+     "Redirects from alternative names"
+    ],
+    "Extended wildcards": [
+     "Redirects from alternative names",
+     "Redirects from plurals"
+    ],
+    "Fnmatch": [],
+    "Glob (Unix)": [],
+    "Glob (function)": [],
+    "Glob expression": [
+     "Redirects from related words"
+    ],
+    "Glob pattern": [],
+    "Glob()": [],
+    "Globbing": [],
+    "Pathname expansion": [
+     "Redirects from alternative names"
+    ],
+    "Pathname pattern expansion": [
+     "Redirects from alternative names"
+    ],
+    "Wildcard expansion": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Glob (programming)",
+   "wikidata": [
+    "globbing",
+    "wildcard expansion"
+   ]
+  },
+  "Hyperbolic functions": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "In mathematics, <b>hyperbolic functions</b> are analogues of the ordinary trigonometric functions, but defined using the hyperbola rather than the circle. Just as the points <span>(cos <i>t</i>, sin <i>t</i>)</span> form a circle with a unit radius, the points <span>(cosh <i>t</i>, sinh <i>t</i>)</span> form the right half of the unit hyperbola. Also, similarly to how the derivatives of <span>sin(<i>t</i>)</span> and <span>cos(<i>t</i>)</span> are <span>cos(<i>t</i>)</span> and <span>–sin(<i>t</i>)</span>, the derivatives of <span>sinh(<i>t</i>)</span> and <span>cosh(<i>t</i>)</span> are <span>cosh(<i>t</i>)</span> and <span>sinh(<i>t</i>)</span>.",
+   "missing": false,
+   "qid": "Q204034",
+   "redirects": {
+    "Ch (mathematical function)": [
+     "Redirects from alternative names"
+    ],
+    "Cosecans hyperbolicus": [
+     "Redirects from Latin-language terms",
+     "Redirects to English-language terms",
+     "Redirects to embedded anchors"
+    ],
+    "Cosech": [
+     "Redirects from mathematical expressions",
+     "Redirects to related topics"
+    ],
+    "Cosh (mathematical function)": [
+     "Redirects from mathematical expressions"
+    ],
+    "Cosh(x)": [
+     "Redirects from mathematical expressions"
+    ],
+    "Coshc function": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "Cosinus hyperbolicus": [
+     "Redirects from Latin-language terms",
+     "Redirects to English-language terms",
+     "Redirects to embedded anchors"
+    ],
+    "Cotangens hyperbolicus": [
+     "Redirects from Latin-language terms",
+     "Redirects to English-language terms",
+     "Redirects to embedded anchors"
+    ],
+    "Coth": [
+     "Redirects from mathematical expressions",
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "Coth(x)": [
+     "Redirects from mathematical expressions"
+    ],
+    "Csch": [
+     "Redirects from mathematical expressions",
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "Ctanh": [
+     "Redirects from mathematical expressions"
+    ],
+    "Cth (mathematical function)": [
+     "Redirects from alternative names"
+    ],
+    "Hyberbolic cosecant": [
+     "Redirects to related topics"
+    ],
+    "Hyberbolic cosine": [
+     "Redirects to related topics"
+    ],
+    "Hyberbolic cotangent": [
+     "Redirects to related topics"
+    ],
+    "Hyberbolic secant": [
+     "Redirects to related topics"
+    ],
+    "Hyberbolic sine": [
+     "Redirects to related topics"
+    ],
+    "Hyberbolic tangent": [
+     "Redirects to related topics"
+    ],
+    "Hyper-sine": [],
+    "Hyperbolic cosecant": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics"
+    ],
+    "Hyperbolic cosine": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics"
+    ],
+    "Hyperbolic cotangent": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics"
+    ],
+    "Hyperbolic curve": [
+     "Redirects from alternative names",
+     "Redirects mentioned in hatnotes"
+    ],
+    "Hyperbolic function": [
+     "Redirects to plurals"
+    ],
+    "Hyperbolic identities": [],
+    "Hyperbolic map": [],
+    "Hyperbolic polar sine": [],
+    "Hyperbolic secant": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics"
+    ],
+    "Hyperbolic sin": [],
+    "Hyperbolic sine": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics"
+    ],
+    "Hyperbolic sinus": [],
+    "Hyperbolic sinusoid": [],
+    "Hyperbolic tan": [],
+    "Hyperbolic tangent": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics"
+    ],
+    "Hyperbolic tangent function": [],
+    "Hyperbolic trig functions": [],
+    "Hyperbolic trig identities": [],
+    "Hyperbolic trigonometric function": [],
+    "Hyperbolic trigonometric functions": [],
+    "Osborn's Rule": [
+     "Redirects from other capitalisations"
+    ],
+    "Osborn's rule": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to sections"
+    ],
+    "Osborne rule": [
+     "Redirects from misspellings",
+     "Redirects to sections"
+    ],
+    "Osborne's rule": [
+     "Redirects from misspellings"
+    ],
+    "Secans hyperbolicus": [
+     "Redirects from Latin-language terms",
+     "Redirects to English-language terms"
+    ],
+    "Sech (function)": [
+     "Redirects from mathematical expressions",
+     "Redirects mentioned in hatnotes",
+     "Redirects to embedded anchors",
+     "Redirects to related topics"
+    ],
+    "Sh (mathematical function)": [
+     "Redirects from alternative names"
+    ],
+    "Sinh (mathematical function)": [
+     "Redirects from mathematical expressions",
+     "Redirects to related topics"
+    ],
+    "Sinh(x)": [
+     "Redirects from mathematical expressions"
+    ],
+    "Sinus hyperbolicus": [
+     "Redirects from Latin-language terms",
+     "Redirects to English-language terms"
+    ],
+    "Tangens hyperbolicus": [
+     "Redirects from Latin-language terms",
+     "Redirects to English-language terms"
+    ],
+    "Tanh": [
+     "Redirects from mathematical expressions",
+     "Redirects to related topics"
+    ],
+    "Tanh (mathematical function)": [
+     "Redirects from mathematical expressions",
+     "Redirects to related topics"
+    ],
+    "Tanh(x)": [
+     "Redirects from mathematical expressions"
+    ],
+    "Tanhc function": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics"
+    ],
+    "Th (mathematical function)": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Hyperbolic functions",
+   "wikidata": []
+  },
+  "Logarithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "In mathematics, the <b>logarithm</b> of a number is the exponent by which another fixed value, the <b>base</b>, must be raised to produce that number. For example, the logarithm of <span>1000</span> to base <span>10</span> is <span>3</span>, because <span>1000</span> is <span>10</span> to the <span>3</span>rd power: <span>1000 = 10<sup>3</sup> = 10 × 10 × 10</span>. More generally, if <span><i>x</i> = <i>b</i><sup><i>y</i></sup></span>, then <span>y</span> is the logarithm of <span>x</span> to base <span>b</span>, written <span>log<sub><i>b</i></sub> <i>x</i> = <i>y</i></span>, so <span>log<sub>10</sub> 1000 = 3</span>. As a single-variable function, the logarithm to base <span>b</span> is the inverse of exponentiation with base <span>b</span>.",
+   "missing": false,
+   "qid": "Q11197",
+   "redirects": {
+    "3-logarithm": [],
+    "Anti-Logarithm": [
+     "Redirects to sections"
+    ],
+    "Anti-logarithm": [
+     "Redirects to sections"
+    ],
+    "Antilog": [
+     "Redirects to sections"
+    ],
+    "Antilogarithm": [
+     "Redirects to sections"
+    ],
+    "Antilogs": [
+     "Redirects from plurals",
+     "Redirects to sections"
+    ],
+    "Base of a logarithm": [],
+    "Binary antilogarithm": [
+     "Redirects to related topics"
+    ],
+    "Change of base rule": [
+     "Redirects to sections"
+    ],
+    "Colog": [
+     "Redirects from alternative names"
+    ],
+    "Cologarithm": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from related words",
+     "Redirects to embedded anchors",
+     "Redirects with history"
+    ],
+    "Common antilogarithm": [
+     "Redirects to related topics"
+    ],
+    "Decadic antilogarithm": [
+     "Redirects to related topics"
+    ],
+    "Decimal antilogarithm": [
+     "Redirects to related topics"
+    ],
+    "Double logarithm": [
+     "Redirects to related topics"
+    ],
+    "General antilogarithm": [
+     "Redirects to related topics"
+    ],
+    "Generic logarithm": [
+     "Redirects from alternative names"
+    ],
+    "Log (algebra)": [
+     "Redirects from abbreviations",
+     "Redirects from predictable disambiguation"
+    ],
+    "Log (function)": [
+     "Redirects from abbreviations",
+     "Redirects from predictable disambiguation"
+    ],
+    "Log (math)": [
+     "Redirects from abbreviations",
+     "Redirects from predictable disambiguation"
+    ],
+    "Log (mathematics)": [
+     "Redirects from abbreviations",
+     "Redirects from predictable disambiguation"
+    ],
+    "Log algebra": [
+     "Redirects from other disambiguation"
+    ],
+    "Log function": [],
+    "Log math": [
+     "Redirects from other disambiguation"
+    ],
+    "Log()": [
+     "Redirects from alternative names",
+     "Redirects from common nouns"
+    ],
+    "Log(x)": [],
+    "Log-transform": [],
+    "Logarhythm": [
+     "Redirects from misspellings"
+    ],
+    "Logarithim": [
+     "Redirects from misspellings"
+    ],
+    "Logarithm Table in Trigonometry": [],
+    "Logarithm base": [],
+    "Logarithm function": [],
+    "Logarithm of a number": [],
+    "Logarithmand": [],
+    "Logarithmic algorithm": [],
+    "Logarithmic base": [],
+    "Logarithmic function": [],
+    "Logarithmic functions": [],
+    "Logarithmically": [
+     "Redirects from adverbs"
+    ],
+    "Logarithms": [
+     "Redirects from plurals"
+    ],
+    "Logarithmus": [
+     "Redirects from Latin-language terms",
+     "Redirects from former names",
+     "Redirects to English-language terms"
+    ],
+    "Logarithym": [
+     "Redirects from misspellings"
+    ],
+    "Logaritm": [
+     "Redirects from misspellings"
+    ],
+    "Logarthym": [
+     "Redirects from misspellings"
+    ],
+    "Logathrims": [
+     "Redirects from misspellings"
+    ],
+    "Logrithm": [
+     "Redirects from misspellings"
+    ],
+    "Napier logarithm": [],
+    "Natural antilogarithm": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Logarithm",
+   "wikidata": [
+    "log",
+    "logarithmic function",
+    "logarithm function",
+    "logarithms"
+   ]
+  },
+  "MD5": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "The <b>MD5 message-digest algorithm</b> is a widely used hash function producing a 128-bit hash value. MD5 was designed by Ronald Rivest in 1991 to replace an earlier hash function MD4, and was specified in 1992 as RFC 1321. Historically it was widely used as a cryptographic hash function. By the early 21st century, due to low security strength and vulnerabilities, it became unusable for cryptographic applications.",
+   "missing": false,
+   "qid": "Q185235",
+   "redirects": {
+    ".md5": [],
+    "MD5 - A Message Digest Algorithm": [],
+    "MD5 Hash": [],
+    "MD5 attack": [
+     "Redirects to sections"
+    ],
+    "MD5 encoder": [],
+    "MD5 hash": [],
+    "MD5s": [
+     "Redirects from plurals"
+    ],
+    "Md5": [
+     "Redirects from miscapitalisations"
+    ],
+    "Md5 Hash": [],
+    "Message Digest Algorithm 5": []
+   },
+   "title": "MD5",
+   "wikidata": [
+    "MD5 Message-Digest Algorithm",
+    "Message Digest Algorithm 5"
+   ]
+  },
+  "Natural logarithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "The <b>natural logarithm</b> of a number is its logarithm to the base of the mathematical constant <span>e</span>, which is an irrational and transcendental number approximately equal to <span><span><span data-sort-value=\"7000271800000000000♠\"></span>2.718</span></span>. The natural logarithm of <span>x</span> is generally written as <span>ln <i>x</i></span>, <span>log<sub><i>e</i></sub> <i>x</i></span>,  or sometimes, if the base <span>e</span> is implicit, simply <span>log <i>x</i></span>. Parentheses are sometimes added for clarity, giving <span>ln(<i>x</i>)</span>, <span>log<sub><i>e</i></sub>(<i>x</i>)</span>, or <span>log(<i>x</i>)</span>. This is done particularly when the argument to the logarithm is not a single symbol, so as to prevent ambiguity.",
+   "missing": false,
+   "qid": "Q204037",
+   "redirects": {
+    "Base e": [
+     "Redirects from alternative names",
+     "Redirects mentioned in hatnotes"
+    ],
+    "Base e logarithm": [
+     "Redirects to related topics"
+    ],
+    "Base-e logarithm": [
+     "Redirects to related topics"
+    ],
+    "Integrating the derivative of the logarithm of a function": [],
+    "LN(1+X)": [
+     "Redirects to related topics"
+    ],
+    "LN1+X": [
+     "Redirects to related topics"
+    ],
+    "Ln (math)": [],
+    "Ln x": [
+     "Redirects from mathematical expressions"
+    ],
+    "Ln(1 + x)": [
+     "Redirects to related topics"
+    ],
+    "Ln(1+x)": [
+     "Redirects to related topics"
+    ],
+    "Ln(x + 1)": [
+     "Redirects to related topics"
+    ],
+    "Ln(x)": [
+     "Redirects from mathematical expressions"
+    ],
+    "Ln(x+1)": [
+     "Redirects to related topics"
+    ],
+    "Ln+1": [
+     "Redirects to related topics"
+    ],
+    "Ln1p": [
+     "Redirects to related topics"
+    ],
+    "Ln1p(x)": [
+     "Redirects to related topics"
+    ],
+    "Lnp1": [
+     "Redirects from more specific names",
+     "Redirects from short names",
+     "Redirects to embedded anchors"
+    ],
+    "Lnp1(x)": [
+     "Redirects to related topics"
+    ],
+    "Log natural": [],
+    "Log1p": [
+     "Redirects to related topics"
+    ],
+    "Log1p(x)": [
+     "Redirects to related topics"
+    ],
+    "Logarithm of the base e": [
+     "Redirects to related topics"
+    ],
+    "Logarithmus naturalis": [
+     "Redirects from Latin-language terms",
+     "Redirects to English-language terms"
+    ],
+    "Logh (function)": [
+     "Redirects from alternative names"
+    ],
+    "Logh (mathematics)": [
+     "Redirects from alternative names"
+    ],
+    "Naperian logarithm": [],
+    "Naperian system of logarithms": [
+     "Redirects to related topics"
+    ],
+    "Napier's logarithm": [],
+    "Natural Log": [],
+    "Natural Logarithm": [
+     "Redirects from other capitalisations"
+    ],
+    "Natural log": [
+     "Redirects from short names"
+    ],
+    "Natural logarithm integral condition": [],
+    "Natural logarithm near 1": [
+     "Redirects to related topics"
+    ],
+    "Natural logarithm near one": [
+     "Redirects to related topics"
+    ],
+    "Natural logarithm plus 1": [
+     "Redirects to related topics"
+    ],
+    "Natural logarithm plus 1 function": [
+     "Redirects to related topics"
+    ],
+    "Natural logarithm plus one": [
+     "Redirects to related topics"
+    ],
+    "Natural logarithm plus one function": [
+     "Redirects to related topics"
+    ],
+    "Natural logarithms": [],
+    "Natural system of logarithms": [
+     "Redirects to related topics"
+    ],
+    "㏑": [
+     "Redirects from Unicode characters",
+     "Redirects from mathematical expressions",
+     "Redirects from symbols"
+    ]
+   },
+   "title": "Natural logarithm",
+   "wikidata": [
+    "ln x",
+    "natural logarithm function",
+    "natural logarithmic function",
+    "natural log",
+    "natural lg",
+    "ln(x)",
+    "Napierian logarithm",
+    "Naperian logarithm",
+    "logarithmus naturalis",
+    "hyperbolic logarithm",
+    "base-e logarithm",
+    "logarithm base e",
+    "log base e"
+   ]
+  },
+  "Range of a function": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "In mathematics, the <b>range of a function</b> may refer to either of two closely related concepts:",
+   "missing": false,
+   "qid": "Q1806121",
+   "redirects": {
+    "Function range": [],
+    "Range (function)": []
+   },
+   "title": "Range of a function",
+   "wikidata": [
+    "range",
+    "function range",
+    "image or codomain"
+   ]
+  },
+  "SHA-1": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "In cryptography, <b>SHA-1</b> (<b>Secure Hash Algorithm 1</b>) is a hash function which takes an input and produces a 160-bit (20-byte) hash value known as a message digest – typically rendered as 40 hexadecimal digits. It was designed by the United States National Security Agency, and is a U.S. Federal Information Processing Standard. The algorithm has been cryptographically broken but is still widely used.",
+   "missing": false,
+   "qid": "Q13414952",
+   "redirects": {
+    ".SHA1": [
+     "Redirects from file extensions",
+     "Redirects to an article without mention"
+    ],
+    "SHA 0": [],
+    "SHA 1": [],
+    "SHA 160": [],
+    "SHA-0": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to embedded anchors",
+     "Redirects to subtopics"
+    ],
+    "SHA-1 hash": [],
+    "SHA-160": [],
+    "SHA0": [
+     "Redirects from miscapitalisations",
+     "Redirects to embedded anchors"
+    ],
+    "SHA1": [
+     "Redirects from alternative hyphenations"
+    ],
+    "SHA1-160": [],
+    "SHA160": [],
+    "SHAttered": [],
+    "Sha-0": [
+     "Redirects from miscapitalisations",
+     "Redirects to embedded anchors"
+    ],
+    "Sha-1": [
+     "Redirects from other capitalisations"
+    ],
+    "Sha0": [
+     "Redirects from misspellings",
+     "Redirects to embedded anchors"
+    ],
+    "Sha1": [],
+    "The shappening": []
+   },
+   "title": "SHA-1",
+   "wikidata": [
+    "SHA 1",
+    "Secure Hash Algorithm 1",
+    "SHA-160",
+    "SHA1"
+   ]
+  },
+  "Search algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "In computer science, a <b>search algorithm</b> is an algorithm designed to solve a search problem. Search algorithms work to retrieve information stored within a particular data structure, or calculated in the search space of a problem domain, with either discrete or continuous values.",
+   "missing": false,
+   "qid": "Q755673",
+   "redirects": {
+    "Adversarial search": [],
+    "Applications of search algorithms": [
+     "Redirects to sections"
+    ],
+    "Array search": [],
+    "Informed search": [
+     "Redirects with possibilities"
+    ],
+    "Informed search algorithm": [],
+    "Keyword Search Method": [],
+    "Quantum search algorithm": [
+     "Redirects to sections"
+    ],
+    "Ranking Algorithm": [],
+    "Search Algorithm": [
+     "Redirects from other capitalisations"
+    ],
+    "Search Algorithms": [],
+    "Search algorithms": [],
+    "Search ranking algorithm": [],
+    "Searching algorithm": [],
+    "Searching algorithms": [],
+    "Uninformed search algorithm": []
+   },
+   "title": "Search algorithm",
+   "wikidata": []
+  },
+  "Square root": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "In mathematics, a <b>square root</b> of a number <span>x</span> is a number <span>y</span> such that <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>y</mi><mrow data-mjx-texclass=\"ORD\"><mn>2</mn></mrow></msup><mo stretchy=\"false\">=</mo><mi>x</mi></mstyle></mrow></math>; in other words, a number <span>y</span> whose <i>square</i> (the result of multiplying the number by itself, or <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>y</mi><mo stretchy=\"false\">⋅</mo><mi>y</mi></mstyle></mrow></math>) is <span>x</span>. For example, 4 and −4 are square roots of 16 because <math class=\"mwe-math-element mwe-math-element-inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow data-mjx-texclass=\"ORD\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mn>4</mn><mrow data-mjx-texclass=\"ORD\"><mn>2</mn></mrow></msup><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">−</mo><mn>4</mn><msup><mo stretchy=\"false\">)</mo><mrow data-mjx-texclass=\"ORD\"><mn>2</mn></mrow></msup><mo stretchy=\"false\">=</mo><mn>16</mn></mstyle></mrow></math>.",
+   "missing": false,
+   "qid": "Q134237",
+   "redirects": {
+    "Complex square root": [],
+    "Double radicals": [],
+    "List of square roots": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Power 1/2": [],
+    "Principal square root": [],
+    "Principle square root": [],
+    "SQRT": [
+     "Redirects from other capitalisations"
+    ],
+    "Second root": [
+     "Redirects from alternative names"
+    ],
+    "Sq root": [
+     "Redirects from abbreviations"
+    ],
+    "Sqrt": [
+     "Redirects from abbreviations"
+    ],
+    "Sqrt()": [
+     "Redirects from mathematical expressions"
+    ],
+    "Sqrt(x)": [
+     "Redirects from mathematical expressions"
+    ],
+    "Square Root": [
+     "Redirects from other capitalisations"
+    ],
+    "Square root function": [],
+    "Square root of": [],
+    "Square root of 0": [],
+    "Square root of integers": [
+     "Redirects to related topics"
+    ],
+    "Square roots": [
+     "Redirects from plurals",
+     "Redirects mentioned in hatnotes"
+    ],
+    "Square route": [
+     "Redirects from misspellings"
+    ],
+    "Square-root": [
+     "Redirects from alternative hyphenations"
+    ],
+    "SquareRoot": [
+     "Redirects with old history"
+    ],
+    "^0.5": []
+   },
+   "title": "Square root",
+   "wikidata": [
+    "2nd root",
+    "second root",
+    "square root function",
+    "second root function",
+    "2nd root function"
+   ]
+  },
+  "Trigonometric functions": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "In mathematics, the <b>trigonometric functions</b> (also called <b>circular functions</b>, <b>angle functions</b> or <b>goniometric functions</b>) are real functions which relate an angle of a right-angled triangle to ratios of two side lengths. They are widely used in all sciences that are related to geometry, such as navigation, solid mechanics, celestial mechanics, geodesy, and many others. They are among the simplest periodic functions, and are widely used for studying periodic phenomena through Fourier analysis.",
+   "missing": false,
+   "qid": "Q93344",
+   "redirects": {
+    "Adjacent side (right triangle)": [
+     "Redirects to sections"
+    ],
+    "Angle function": [
+     "Redirects from alternative names"
+    ],
+    "Angle functions": [
+     "Redirects from alternative names"
+    ],
+    "Circular function": [],
+    "Circular functions": [],
+    "Circular trigonometric function": [],
+    "Cos X": [
+     "Redirects from mathematical expressions"
+    ],
+    "Cos.": [
+     "Redirects from former names",
+     "Redirects from mathematical expressions"
+    ],
+    "Cos. (trigonometry)": [
+     "Redirects from former names",
+     "Redirects from mathematical expressions"
+    ],
+    "Cosec": [
+     "Redirects from mathematical expressions",
+     "Redirects to related topics"
+    ],
+    "Cosec (trigonometry)": [
+     "Redirects from mathematical expressions",
+     "Redirects to related topics"
+    ],
+    "Cosec(x)": [
+     "Redirects from mathematical expressions",
+     "Redirects to related topics"
+    ],
+    "Cosecans": [
+     "Redirects from Latin-language terms",
+     "Redirects to English-language terms",
+     "Redirects to embedded anchors"
+    ],
+    "Cosecant": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Cosecant (trigonometry)": [
+     "Redirects to related topics",
+     "Redirects to sections"
+    ],
+    "Cosecant function": [
+     "Redirects from subtopics"
+    ],
+    "Cosinus rectus": [
+     "Redirects from Latin-language terms",
+     "Redirects to English-language terms",
+     "Redirects to embedded anchors"
+    ],
+    "Cot (trigonometry)": [
+     "Redirects from mathematical expressions",
+     "Redirects to related topics"
+    ],
+    "Cot(x)": [
+     "Redirects from mathematical expressions"
+    ],
+    "Cotan (trigonometry)": [
+     "Redirects from mathematical expressions",
+     "Redirects to related topics"
+    ],
+    "Cotangens": [
+     "Redirects from Latin-language terms",
+     "Redirects to English-language terms",
+     "Redirects to embedded anchors"
+    ],
+    "Cotangent": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics",
+     "Redirects to sections"
+    ],
+    "Cotangent (trigonometric function)": [
+     "Redirects from mathematical expressions"
+    ],
+    "Cotangent function": [
+     "Redirects from subtopics"
+    ],
+    "Cotg": [
+     "Redirects from mathematical expressions"
+    ],
+    "Csc (trigonometry)": [
+     "Redirects from mathematical expressions",
+     "Redirects to related topics"
+    ],
+    "Csc(x)": [
+     "Redirects from mathematical expressions"
+    ],
+    "Ctg (trigonometric function)": [
+     "Redirects from mathematical expressions",
+     "Redirects to related topics"
+    ],
+    "Ctg (trigonometry)": [
+     "Redirects from mathematical expressions",
+     "Redirects to related topics"
+    ],
+    "Goniometric function": [
+     "Redirects from alternative names",
+     "Redirects to plurals"
+    ],
+    "Goniometric functions": [
+     "Redirects from alternative names"
+    ],
+    "Kosekans": [
+     "Redirects to related topics"
+    ],
+    "Kosinus": [
+     "Redirects to related topics"
+    ],
+    "Kotangens": [
+     "Redirects to related topics"
+    ],
+    "Local cosine tree": [],
+    "Logarithmic compound function": [
+     "Redirects to related topics"
+    ],
+    "Logarithmic cosecant": [
+     "Redirects to related topics"
+    ],
+    "Logarithmic cosine": [
+     "Redirects to related topics"
+    ],
+    "Logarithmic cotangent": [
+     "Redirects to related topics"
+    ],
+    "Logarithmic secant": [
+     "Redirects to related topics"
+    ],
+    "Logarithmic sine": [],
+    "Logarithmic tangent": [],
+    "Natural cosecant": [
+     "Redirects to related topics"
+    ],
+    "Natural cosine": [
+     "Redirects to related topics"
+    ],
+    "Natural cotangent": [
+     "Redirects to related topics"
+    ],
+    "Natural secant": [
+     "Redirects to related topics"
+    ],
+    "Natural tangent": [
+     "Redirects to related topics"
+    ],
+    "Prosinus": [
+     "Redirects from Latin-language terms",
+     "Redirects from former names",
+     "Redirects to English-language terms"
+    ],
+    "Sc (trigonometry)": [
+     "Redirects from former names",
+     "Redirects from mathematical expressions"
+    ],
+    "Sco (trigonometry)": [
+     "Redirects from former names",
+     "Redirects from mathematical expressions"
+    ],
+    "Sec (trigonometry)": [
+     "Redirects from mathematical expressions",
+     "Redirects to related topics"
+    ],
+    "Sec(x)": [
+     "Redirects from mathematical expressions"
+    ],
+    "Secans": [
+     "Redirects from Latin-language terms",
+     "Redirects from former names",
+     "Redirects to English-language terms",
+     "Redirects to related topics"
+    ],
+    "Secans complementi": [
+     "Redirects to related topics"
+    ],
+    "Secans interior": [
+     "Redirects from Latin-language terms",
+     "Redirects from former names",
+     "Redirects to English-language terms",
+     "Redirects to related topics"
+    ],
+    "Secant (trigonometric function)": [
+     "Redirects to related topics"
+    ],
+    "Secant (trigonometry)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics"
+    ],
+    "Secant and cosecant": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to related topics",
+     "Redirects with possibilities"
+    ],
+    "Secant complement": [
+     "Redirects from former names",
+     "Redirects to embedded anchors"
+    ],
+    "Secant function": [
+     "Redirects from subtopics"
+    ],
+    "Sekans": [
+     "Redirects to related topics"
+    ],
+    "Sin cos tan": [],
+    "Sin-cos-tan": [],
+    "Sin. com.": [
+     "Redirects from former names",
+     "Redirects from mathematical expressions"
+    ],
+    "Sin^2(x)": [],
+    "Sincostan": [],
+    "Sine complement": [
+     "Redirects from former names",
+     "Redirects to embedded anchors"
+    ],
+    "Sine cosine tangent": [],
+    "Sine-cosine-tangent": [],
+    "Sinus rectus secundus": [
+     "Redirects from Latin-language terms",
+     "Redirects from former names",
+     "Redirects to English-language terms",
+     "Redirects to embedded anchors"
+    ],
+    "Sinus secundus": [
+     "Redirects from Latin-language terms",
+     "Redirects from former names",
+     "Redirects to English-language terms",
+     "Redirects to embedded anchors"
+    ],
+    "Sinus secundus arcus": [
+     "Redirects from Latin-language terms",
+     "Redirects from former names",
+     "Redirects to English-language terms",
+     "Redirects to embedded anchors"
+    ],
+    "T (trigonometry)": [
+     "Redirects from former names",
+     "Redirects from mathematical expressions"
+    ],
+    "Tan (function)": [
+     "Redirects to sections"
+    ],
+    "Tan (trigonometry)": [
+     "Redirects from mathematical expressions",
+     "Redirects to related topics"
+    ],
+    "Tan function": [
+     "Redirects to related topics"
+    ],
+    "Tan()": [
+     "Redirects from mathematical expressions"
+    ],
+    "Tan(x)": [
+     "Redirects from mathematical expressions"
+    ],
+    "Tan. (trigonometry)": [
+     "Redirects from former names",
+     "Redirects from mathematical expressions"
+    ],
+    "Tang. (trigonometry)": [
+     "Redirects from former names",
+     "Redirects from mathematical expressions"
+    ],
+    "Tangens": [
+     "Redirects from Latin-language terms",
+     "Redirects from former names",
+     "Redirects to English-language terms",
+     "Redirects to related topics"
+    ],
+    "Tangens complementi": [
+     "Redirects to related topics"
+    ],
+    "Tangent (function)": [
+     "Redirects to sections"
+    ],
+    "Tangent (trigonometric function)": [
+     "Redirects to sections"
+    ],
+    "Tangent (trigonometry)": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics",
+     "Redirects with possibilities"
+    ],
+    "Tangent and cotangent": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Tangent complement": [
+     "Redirects from former names",
+     "Redirects to embedded anchors"
+    ],
+    "Tangent function": [
+     "Redirects from subtopics"
+    ],
+    "Tc (trigonometry)": [
+     "Redirects from former names",
+     "Redirects from mathematical expressions"
+    ],
+    "Tg (trigonometric function)": [
+     "Redirects from mathematical expressions",
+     "Redirects to related topics"
+    ],
+    "Tg (trigonometry)": [
+     "Redirects from mathematical expressions",
+     "Redirects to related topics"
+    ],
+    "Trig function": [],
+    "Trig functions": [],
+    "Trig ratios": [],
+    "Trigonmetic function": [
+     "Redirects from misspellings"
+    ],
+    "Trigonometic functions": [
+     "Redirects from misspellings"
+    ],
+    "Trigonometric Function": [
+     "Redirects from other capitalisations"
+    ],
+    "Trigonometric Functions": [
+     "Redirects from other capitalisations"
+    ],
+    "Trigonometric function": [
+     "Redirects from moves",
+     "Redirects to plurals"
+    ],
+    "Trigonometric ratio": [],
+    "TrigonometricFunctions": [
+     "Redirects with old history"
+    ],
+    "Vertical cosine": [
+     "Redirects from former names"
+    ],
+    "Wrapping function": [],
+    "Wrapping functions": []
+   },
+   "title": "Trigonometric functions",
+   "wikidata": [
+    "circular function",
+    "angle function",
+    "goniometric function",
+    "trig function"
+   ]
+  }
+ },
+ "names": {
+  "4-quadrant arctangent": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Atan2"
+  },
+  "Arctan2": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects from mathematical expressions"
+   ],
+   "redirect": true,
+   "to": "Atan2"
+  },
+  "Extended globbing": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Glob (programming)"
+  },
+  "Extended wildcard": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Glob (programming)"
+  },
+  "Extended wildcard expansion": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Glob (programming)"
+  },
+  "Glob pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Glob (programming)"
+  },
+  "MD5 - A Message Digest Algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "MD5"
+  },
+  "MD5 Hash": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "MD5"
+  },
+  "MD5 encoder": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "MD5"
+  },
+  "MD5 message-digest algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Message Digest Algorithm 5": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "MD5"
+  },
+  "Pathname expansion": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Glob (programming)"
+  },
+  "Pathname pattern expansion": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Glob (programming)"
+  },
+  "SHA 0": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "SHA-1"
+  },
+  "SHA-1 hash": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "SHA-1"
+  },
+  "SHAttered": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "SHA-1"
+  },
+  "Secure Hash Algorithm 1": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "The shappening": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "SHA-1"
+  },
+  "clamping": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Wheel clamp"
+  },
+  "clamping function": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "function range": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Range of a function"
+  },
+  "globbing": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Glob (programming)"
+  },
+  "image or codomain": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "mysqli_escape_string": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "user_error": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": "User error"
+  },
+  "wildcard expansion": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Glob (programming)"
+  }
+ }
+}

@@ -232,3 +232,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (2): PCManFM-Qt -> PCManFM, Magellan -> Lotus Magellan.
 - Rejected to design/inbox-rejected/file-manager.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 10:30 UTC (Sonnet; its 5 unsure to Opus, which answered 5; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (37): 1dir, 3DShell, CRAX Commander, Cloud Commander, Documents by Readdle, FE File Explorer, File Commander, FilePilot, FileGator, Filer, Filestash, Filza, GEM Desktop, GodMode9, KFM, KodExplorer, Multi Commander, NX-Shell, Norton Navigator, QSpace, RISC OS Filer, SID, Tablacus Explorer, Tiny File Manager, Tracker, VitaShell, WiiXplorer, Workbench, dtfile, eXtplorer, elFinder, felix, fman, hunter, superfile, uLaunchELF, walk.
+- Folded into an existing answer as an alias (3): Directory Opus Magellan -> Directory Opus, GNOME Midnight Commander -> Midnight Commander, far2l -> Far Manager.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/file-manager.md: 2.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

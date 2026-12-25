@@ -1,0 +1,705 @@
+{
+ "AR2 (AltGr)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "not asked",
+   "when": "2026-12-25 12:03 UTC",
+   "why": ""
+  }
+ ],
+ "Abort": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Named key on Lisp machine keyboards."
+  }
+ ],
+ "Atari key": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Atari 8-bit computers have the Atari logo key."
+  }
+ ],
+ "BRK RLS": [
+  {
+   "first_why": "Cannot confirm this key label.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Break Release key on Teletype terminals such as the Model 33."
+  }
+ ],
+ "CLR/HOME": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Commodore CLR/HOME key."
+  }
+ ],
+ "Circle": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Circle key on Symbolics keyboards."
+  }
+ ],
+ "Clear Input": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "the precision check: No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input)."
+  }
+ ],
+ "Closed Apple": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Apple II and III modifier key."
+  }
+ ],
+ "Compose Character": [
+  {
+   "of": "Compose",
+   "outcome": "aliased to Compose",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "DEC's full name for the Compose key."
+  }
+ ],
+ "Copilot key": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Microsoft Copilot key on Windows keyboards."
+  }
+ ],
+ "Data/Talk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "DEC VT220 Data/Talk key."
+  }
+ ],
+ "Do": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "DEC LK201 Do key."
+  }
+ ],
+ "Error Reset": [
+  {
+   "first_why": "IBM terminal reset key; may duplicate Reset.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Reset",
+   "outcome": "aliased to Reset",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "IBM 5250 terminal label for the Reset key that clears keyboard errors."
+  }
+ ],
+ "Extend Mode": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "ZX Spectrum+ Extend Mode key."
+  }
+ ],
+ "FCTN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "TI-99/4A FCTN key."
+  }
+ ],
+ "FIGS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Figures shift key on teleprinter keyboards used as terminals."
+  }
+ ],
+ "Field Exit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "IBM 5250 Field Exit key."
+  }
+ ],
+ "Field Minus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "IBM 5250 Field Minus key."
+  }
+ ],
+ "Field Plus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "IBM 5250 Field Plus key."
+  }
+ ],
+ "GRAPH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Graph modifier key on several home computers."
+  }
+ ],
+ "GRPH": [
+  {
+   "of": "GRAPH",
+   "outcome": "aliased to GRAPH",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Abbreviated label of the Graph key."
+  }
+ ],
+ "Globe key": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Apple Globe key."
+  }
+ ],
+ "Greek": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Space-cadet keyboard Greek key."
+  }
+ ],
+ "Hangul Jamo": [
+  {
+   "first_why": "X11 Korean keysym; unclear it names a physical key players recognise.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Named X11 Korean keyboard function keysym; obscure but a real logical key name."
+  }
+ ],
+ "Here Is": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Here Is key on Teletypes and terminals."
+  }
+ ],
+ "Hold Output": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Lisp machine Hold Output key."
+  }
+ ],
+ "Hold Screen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "DEC Hold Screen key."
+  }
+ ],
+ "INST/DEL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Commodore INST/DEL key."
+  }
+ ],
+ "Kana Switch": [
+  {
+   "first_why": "X11 kana_switch is a Mode_switch synonym; target answer unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Mode Switch",
+   "outcome": "aliased to Mode Switch",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "X11 defines kana_switch as an alias for Mode_switch, same keysym value."
+  }
+ ],
+ "LAT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Latin-mode key on Soviet computer keyboards."
+  }
+ ],
+ "LF": [
+  {
+   "of": "Line Feed",
+   "outcome": "aliased to Line Feed",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Keycap abbreviation of Line Feed."
+  }
+ ],
+ "LTRS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Letters shift key on teleprinter keyboards."
+  }
+ ],
+ "Launch key": [
+  {
+   "first_why": "Generic programmable launch keysyms; unclear as one named key.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Programmable launch keys on multimedia keyboards, named in X11 keysyms."
+  }
+ ],
+ "Launchpad": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Apple keyboard Launchpad key."
+  }
+ ],
+ "Left Thumb Shift": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Thumb-shift keyboard modifier key."
+  }
+ ],
+ "MULT PCH": [
+  {
+   "first_why": "Keypunch-style key; computer keyboard status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Multiple punch key on the IBM 029 keypunch keyboard; historical data-entry key."
+  }
+ ],
+ "Mission Control": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Apple keyboard Mission Control key."
+  }
+ ],
+ "NFER": [
+  {
+   "of": "Muhenkan",
+   "outcome": "aliased to Muhenkan",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "NEC label for the non-conversion key."
+  }
+ ],
+ "Network": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Network key on Lisp machine keyboards."
+  }
+ ],
+ "Next Screen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "DEC LK201 Next Screen key."
+  }
+ ],
+ "No Scroll": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "VT100 and Commodore 128 No Scroll key."
+  }
+ ],
+ "OPT.1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Sharp X68000 OPT.1 key."
+  }
+ ],
+ "OPT.2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Sharp X68000 OPT.2 key."
+  }
+ ],
+ "Office key": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Office key on Microsoft keyboards."
+  }
+ ],
+ "Open Apple": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Named Apple II and III modifier key."
+  }
+ ],
+ "PF1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "DEC keypad function key PF1."
+  }
+ ],
+ "PF2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "DEC keypad function key PF2."
+  }
+ ],
+ "PF3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "DEC keypad function key PF3."
+  }
+ ],
+ "PF4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "DEC keypad function key PF4."
+  }
+ ],
+ "POVT": [
+  {
+   "of": "Repeat",
+   "outcome": "aliased to Repeat",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Russian abbreviation labelling the repeat key."
+  }
+ ],
+ "Page Up / Page Down": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Names two separate keys, not one."
+  }
+ ],
+ "Prev Screen": [
+  {
+   "of": "Page Up",
+   "outcome": "aliased to Page Up",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "DEC's name for the previous-page key."
+  }
+ ],
+ "Quick Insert key": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Named key on Chromebook Plus keyboards."
+  }
+ ],
+ "REL": [
+  {
+   "first_why": "Release key attribution unclear without a source.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Release key on IBM 026/029 keypunch keyboards; the gene article is a namesake."
+  }
+ ],
+ "REPT": [
+  {
+   "of": "Repeat",
+   "outcome": "aliased to Repeat",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Abbreviated keycap label of the Repeat key."
+  }
+ ],
+ "RESTORE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Commodore 64 RESTORE key."
+  }
+ ],
+ "RUN/STOP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Commodore RUN/STOP is one key."
+  }
+ ],
+ "RUS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Cyrillic-mode key on Soviet computer keyboards."
+  }
+ ],
+ "RUS/LAT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Script toggle key on Soviet and Russian keyboards."
+  }
+ ],
+ "Record Backspace": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Key on IBM terminal keyboards, labelled Rec Bksp."
+  }
+ ],
+ "Remove": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "DEC LK201 editing key, distinct from Delete."
+  }
+ ],
+ "Repeat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Repeat key on Apple II and early terminals."
+  }
+ ],
+ "Reset": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Real key on 3270 terminals and home computers."
+  }
+ ],
+ "Resume": [
+  {
+   "first_why": "No clear keyboard source for a Resume key.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Resume key on MIT space-cadet and Symbolics Lisp machine keyboards."
+  }
+ ],
+ "Right Thumb Shift": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Key on Fujitsu thumb-shift keyboards."
+  }
+ ],
+ "Roll Down": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Named key on IBM midrange and PC-98 keyboards."
+  }
+ ],
+ "Roll Up": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Named key on IBM midrange and PC-98 keyboards."
+  }
+ ],
+ "SU": [
+  {
+   "of": "Ctrl",
+   "outcome": "aliased to Ctrl",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Soviet keycap label for the Control key."
+  }
+ ],
+ "Solid Apple": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Apple II and III modifier key beside Open Apple."
+  }
+ ],
+ "Stop Output": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Key on the MIT space-cadet keyboard."
+  }
+ ],
+ "ThinkVantage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Dedicated blue key on ThinkPad keyboards."
+  }
+ ],
+ "WRU": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Teletype Who Are You key."
+  }
+ ],
+ "XF1": [
+  {
+   "first_why": "XF1 key source uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "Sharp X68000 keyboard has extra function keys XF1 to XF5."
+  }
+ ],
+ "vf1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:03 UTC",
+   "why": "NEC PC-98 vf·1 function key."
+  }
+ ]
+}
