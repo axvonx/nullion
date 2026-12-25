@@ -1,0 +1,607 @@
+{
+ "cid": "browser-extension",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Media, download and screen-capture utilities",
+   "why": "The Wikipedia categories only list extensions with their own article, and most store utilities with millions of users never got one.",
+   "answers": [
+    {
+     "name": "Video DownloadHelper",
+     "aliases": [
+      "DownloadHelper",
+      "Video Download Helper"
+     ]
+    },
+    {
+     "name": "GoFullPage",
+     "aliases": [
+      "Go Full Page",
+      "Full Page Screen Capture"
+     ]
+    },
+    {
+     "name": "Awesome Screenshot",
+     "aliases": [
+      "Awesome Screenshot & Screen Recorder"
+     ]
+    },
+    {
+     "name": "FireShot",
+     "aliases": [
+      "Fire Shot"
+     ]
+    },
+    {
+     "name": "Nimbus Screenshot",
+     "aliases": [
+      "Nimbus",
+      "Nimbus Capture"
+     ]
+    },
+    {
+     "name": "Screencastify",
+     "aliases": []
+    },
+    {
+     "name": "Volume Master",
+     "aliases": []
+    },
+    {
+     "name": "Video Speed Controller",
+     "aliases": []
+    },
+    {
+     "name": "Image Downloader",
+     "aliases": []
+    },
+    {
+     "name": "SingleFile",
+     "aliases": [
+      "Single File"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&sort=users&page_size=50",
+     "path": "",
+     "why": "Firefox extensions ranked by users; paginate"
+    },
+    {
+     "kind": "url",
+     "ref": "https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&category=photos-music-videos&sort=users&page_size=50",
+     "path": "",
+     "why": "media category by users"
+    },
+    {
+     "kind": "github",
+     "ref": "learn-anything/chrome-extensions",
+     "path": "",
+     "why": "curated Chrome extension list"
+    }
+   ]
+  },
+  {
+   "kind": "Developer and web-debugging tools",
+   "why": "Framework devtools, inspectors and header or cookie editors are documented in stores and repositories, not in encyclopedia categories.",
+   "answers": [
+    {
+     "name": "Vue.js devtools",
+     "aliases": [
+      "Vue DevTools",
+      "Vue devtools"
+     ]
+    },
+    {
+     "name": "Angular DevTools",
+     "aliases": []
+    },
+    {
+     "name": "JSONView",
+     "aliases": [
+      "JSON View"
+     ]
+    },
+    {
+     "name": "JSON Formatter",
+     "aliases": []
+    },
+    {
+     "name": "ColorZilla",
+     "aliases": [
+      "Color Zilla"
+     ]
+    },
+    {
+     "name": "WhatFont",
+     "aliases": [
+      "What Font"
+     ]
+    },
+    {
+     "name": "EditThisCookie",
+     "aliases": [
+      "Edit This Cookie"
+     ]
+    },
+    {
+     "name": "ModHeader",
+     "aliases": [
+      "Mod Header"
+     ]
+    },
+    {
+     "name": "axe DevTools",
+     "aliases": [
+      "axe"
+     ]
+    },
+    {
+     "name": "Octotree",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&category=web-development&sort=users&page_size=50",
+     "path": "",
+     "why": "web development category by users"
+    },
+    {
+     "kind": "github",
+     "ref": "stefanbuck/awesome-browser-extensions-for-github",
+     "path": "",
+     "why": "lists GitHub-related extensions"
+    }
+   ]
+  },
+  {
+   "kind": "Enhancers for one site or game platform",
+   "why": "Fan-made add-ons for Twitch, Reddit, YouTube, Steam or Roblox are known inside those communities and rarely have a categorised article.",
+   "answers": [
+    {
+     "name": "BetterTTV",
+     "aliases": [
+      "BTTV",
+      "Better TTV"
+     ]
+    },
+    {
+     "name": "FrankerFaceZ",
+     "aliases": [
+      "FFZ"
+     ]
+    },
+    {
+     "name": "7TV",
+     "aliases": [
+      "Seven TV"
+     ]
+    },
+    {
+     "name": "Reddit Enhancement Suite",
+     "aliases": [
+      "RES"
+     ]
+    },
+    {
+     "name": "Augmented Steam",
+     "aliases": []
+    },
+    {
+     "name": "BTRoblox",
+     "aliases": [
+      "BTR",
+      "Better Roblox"
+     ]
+    },
+    {
+     "name": "RoPro",
+     "aliases": []
+    },
+    {
+     "name": "Unhook",
+     "aliases": [
+      "Unhook YouTube"
+     ]
+    },
+    {
+     "name": "Old Reddit Redirect",
+     "aliases": []
+    },
+    {
+     "name": "Teleparty",
+     "aliases": [
+      "Netflix Party"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&category=games-entertainment&sort=users&page_size=50",
+     "path": "",
+     "why": "games and entertainment by users"
+    },
+    {
+     "kind": "url",
+     "ref": "https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&category=social-communication&sort=users&page_size=50",
+     "path": "",
+     "why": "social site add-ons by users"
+    }
+   ]
+  },
+  {
+   "kind": "Translation, dictionary and language-learning extensions",
+   "why": "The only language source is the grammar-checker category, so translators, pop-up dictionaries and non-English-market tools fall outside it.",
+   "answers": [
+    {
+     "name": "Google Translate",
+     "aliases": [
+      "Google Translate extension"
+     ]
+    },
+    {
+     "name": "Immersive Translate",
+     "aliases": []
+    },
+    {
+     "name": "Language Reactor",
+     "aliases": [
+      "Language Learning with Netflix",
+      "LLN"
+     ]
+    },
+    {
+     "name": "ImTranslator",
+     "aliases": []
+    },
+    {
+     "name": "Mate Translate",
+     "aliases": [
+      "Mate"
+     ]
+    },
+    {
+     "name": "Yomichan",
+     "aliases": []
+    },
+    {
+     "name": "Yomitan",
+     "aliases": []
+    },
+    {
+     "name": "Rikaikun",
+     "aliases": []
+    },
+    {
+     "name": "Zhongwen",
+     "aliases": [
+      "Zhongwen Chinese-English Dictionary"
+     ]
+    },
+    {
+     "name": "Simple Translate",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&category=language-support&sort=users&page_size=50",
+     "path": "",
+     "why": "language support category by users"
+    },
+    {
+     "kind": "url",
+     "ref": "https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&q=translate&sort=users&page_size=50",
+     "path": "",
+     "why": "translators by users"
+    }
+   ]
+  },
+  {
+   "kind": "Shopping, coupon and price-tracking extensions",
+   "why": "Wikipedia files these under their parent retail or cashback company, so extension and advertising categories miss them.",
+   "answers": [
+    {
+     "name": "Capital One Shopping",
+     "aliases": [
+      "Wikibuy"
+     ]
+    },
+    {
+     "name": "Rakuten",
+     "aliases": [
+      "Ebates",
+      "Rakuten Cash Back Button"
+     ]
+    },
+    {
+     "name": "Keepa",
+     "aliases": [
+      "Keepa Amazon Price Tracker"
+     ]
+    },
+    {
+     "name": "The Camelizer",
+     "aliases": [
+      "Camelizer",
+      "CamelCamelCamel"
+     ]
+    },
+    {
+     "name": "Fakespot",
+     "aliases": []
+    },
+    {
+     "name": "RetailMeNot",
+     "aliases": [
+      "RetailMeNot Deal Finder"
+     ]
+    },
+    {
+     "name": "Karma",
+     "aliases": [
+      "Shoptagr"
+     ]
+    },
+    {
+     "name": "InvisibleHand",
+     "aliases": [
+      "Invisible Hand"
+     ]
+    },
+    {
+     "name": "Coupert",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&category=shopping&sort=users&page_size=50",
+     "path": "",
+     "why": "shopping category by users"
+    }
+   ]
+  },
+  {
+   "kind": "AI assistant and writing extensions",
+   "why": "They mostly appeared after 2022, too recently and too commercially for Wikipedia's extension categories.",
+   "answers": [
+    {
+     "name": "Monica",
+     "aliases": [
+      "Monica AI"
+     ]
+    },
+    {
+     "name": "Sider",
+     "aliases": [
+      "Sider AI"
+     ]
+    },
+    {
+     "name": "Merlin",
+     "aliases": [
+      "Merlin AI"
+     ]
+    },
+    {
+     "name": "MaxAI",
+     "aliases": [
+      "MaxAI.me",
+      "UseChatGPT.AI"
+     ]
+    },
+    {
+     "name": "HARPA AI",
+     "aliases": [
+      "Harpa"
+     ]
+    },
+    {
+     "name": "QuillBot",
+     "aliases": [
+      "Quill Bot"
+     ]
+    },
+    {
+     "name": "WebChatGPT",
+     "aliases": [
+      "Web ChatGPT"
+     ]
+    },
+    {
+     "name": "ChatGPT for Google",
+     "aliases": [
+      "ChatGPTBox for Google"
+     ]
+    },
+    {
+     "name": "Tactiq",
+     "aliases": []
+    },
+    {
+     "name": "Compose AI",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&q=chatgpt&sort=users&page_size=50",
+     "path": "",
+     "why": "AI assistants by users"
+    },
+    {
+     "kind": "url",
+     "ref": "https://chromewebstore.google.com/search/ai%20assistant?itemType=EXTENSIONS",
+     "path": "",
+     "why": "Chrome store AI assistants"
+    }
+   ]
+  },
+  {
+   "kind": "Cryptocurrency wallet extensions",
+   "why": "Wallets are classed as cryptocurrency software, a field none of the current categories touches.",
+   "answers": [
+    {
+     "name": "MetaMask",
+     "aliases": [
+      "Meta Mask"
+     ]
+    },
+    {
+     "name": "Phantom",
+     "aliases": [
+      "Phantom Wallet"
+     ]
+    },
+    {
+     "name": "Coinbase Wallet",
+     "aliases": [
+      "Coinbase Wallet extension"
+     ]
+    },
+    {
+     "name": "Rabby",
+     "aliases": [
+      "Rabby Wallet"
+     ]
+    },
+    {
+     "name": "Keplr",
+     "aliases": [
+      "Keplr Wallet"
+     ]
+    },
+    {
+     "name": "TronLink",
+     "aliases": [
+      "Tron Link"
+     ]
+    },
+    {
+     "name": "OKX Wallet",
+     "aliases": [
+      "OKX"
+     ]
+    },
+    {
+     "name": "Solflare",
+     "aliases": [
+      "Solflare Wallet"
+     ]
+    },
+    {
+     "name": "Trust Wallet",
+     "aliases": [
+      "Trust Wallet extension"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rainbow-me/rainbowkit",
+     "path": "packages/rainbowkit/src/wallets/walletConnectors",
+     "why": "one directory per supported wallet"
+    },
+    {
+     "kind": "url",
+     "ref": "https://chromewebstore.google.com/search/crypto%20wallet?itemType=EXTENSIONS",
+     "path": "",
+     "why": "Chrome store wallets"
+    }
+   ]
+  },
+  {
+   "kind": "Legacy XUL-era Firefox add-ons",
+   "why": "The Firefox categories used cover WebExtensions only, while add-ons that died with Firefox 57 also vanished from the store.",
+   "answers": [
+    {
+     "name": "Tab Mix Plus",
+     "aliases": [
+      "TabMixPlus",
+      "TMP"
+     ]
+    },
+    {
+     "name": "Classic Theme Restorer",
+     "aliases": [
+      "CTR"
+     ]
+    },
+    {
+     "name": "DownThemAll!",
+     "aliases": [
+      "DownThemAll",
+      "DTA"
+     ]
+    },
+    {
+     "name": "FlashGot",
+     "aliases": [
+      "Flash Got"
+     ]
+    },
+    {
+     "name": "FireFTP",
+     "aliases": [
+      "Fire FTP"
+     ]
+    },
+    {
+     "name": "ScrapBook",
+     "aliases": [
+      "Scrap Book"
+     ]
+    },
+    {
+     "name": "Download Statusbar",
+     "aliases": [
+      "Download Status Bar"
+     ]
+    },
+    {
+     "name": "Fasterfox",
+     "aliases": [
+      "Faster Fox"
+     ]
+    },
+    {
+     "name": "Xmarks",
+     "aliases": [
+      "Foxmarks"
+     ]
+    },
+    {
+     "name": "ChatZilla",
+     "aliases": [
+      "Chat Zilla"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Free Firefox legacy extensions",
+     "path": "",
+     "why": "pre-WebExtension Firefox add-ons"
+    },
+    {
+     "kind": "github",
+     "ref": "JustOff/ca-archive",
+     "path": "",
+     "why": "Classic Add-ons Archive catalogue"
+    }
+   ]
+  }
+ ]
+}

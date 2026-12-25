@@ -1,0 +1,665 @@
+{
+ "cid": "java-exception",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Desktop exceptions: AWT, Swing, Java 2D, ImageIO, printing, sound, beans",
+   "why": "The listings cover only java.base and java.sql packages, so nothing from the java.desktop module is read.",
+   "answers": [
+    {
+     "name": "HeadlessException",
+     "aliases": [
+      "java.awt.HeadlessException"
+     ]
+    },
+    {
+     "name": "AWTException",
+     "aliases": [
+      "java.awt.AWTException"
+     ]
+    },
+    {
+     "name": "AWTError",
+     "aliases": [
+      "java.awt.AWTError"
+     ]
+    },
+    {
+     "name": "FontFormatException",
+     "aliases": [
+      "java.awt.FontFormatException"
+     ]
+    },
+    {
+     "name": "BadLocationException",
+     "aliases": [
+      "javax.swing.text.BadLocationException"
+     ]
+    },
+    {
+     "name": "UnsupportedLookAndFeelException",
+     "aliases": [
+      "javax.swing.UnsupportedLookAndFeelException"
+     ]
+    },
+    {
+     "name": "UnsupportedFlavorException",
+     "aliases": [
+      "java.awt.datatransfer.UnsupportedFlavorException"
+     ]
+    },
+    {
+     "name": "LineUnavailableException",
+     "aliases": [
+      "javax.sound.sampled.LineUnavailableException"
+     ]
+    },
+    {
+     "name": "PrinterException",
+     "aliases": [
+      "java.awt.print.PrinterException"
+     ]
+    },
+    {
+     "name": "PropertyVetoException",
+     "aliases": [
+      "java.beans.PropertyVetoException"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.desktop/share/classes/java/awt",
+     "why": "AWT exception and error files, with subpackages"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.desktop/share/classes/javax",
+     "why": "Swing, ImageIO, print and sound exceptions in subpackages"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.desktop/share/classes/java/beans",
+     "why": "Beans exceptions"
+    }
+   ]
+  },
+  {
+   "kind": "NIO buffer, channel and charset exceptions generated at build time",
+   "why": "Most have no .java file in the source tree, being generated from template files named 'exceptions', and only java/nio/file is listed.",
+   "answers": [
+    {
+     "name": "BufferOverflowException",
+     "aliases": [
+      "java.nio.BufferOverflowException"
+     ]
+    },
+    {
+     "name": "BufferUnderflowException",
+     "aliases": [
+      "java.nio.BufferUnderflowException"
+     ]
+    },
+    {
+     "name": "ReadOnlyBufferException",
+     "aliases": [
+      "java.nio.ReadOnlyBufferException"
+     ]
+    },
+    {
+     "name": "ClosedChannelException",
+     "aliases": [
+      "java.nio.channels.ClosedChannelException"
+     ]
+    },
+    {
+     "name": "AsynchronousCloseException",
+     "aliases": [
+      "java.nio.channels.AsynchronousCloseException"
+     ]
+    },
+    {
+     "name": "ClosedByInterruptException",
+     "aliases": [
+      "java.nio.channels.ClosedByInterruptException"
+     ]
+    },
+    {
+     "name": "CancelledKeyException",
+     "aliases": [
+      "java.nio.channels.CancelledKeyException"
+     ]
+    },
+    {
+     "name": "OverlappingFileLockException",
+     "aliases": [
+      "java.nio.channels.OverlappingFileLockException"
+     ]
+    },
+    {
+     "name": "NotYetConnectedException",
+     "aliases": [
+      "java.nio.channels.NotYetConnectedException"
+     ]
+    },
+    {
+     "name": "UnsupportedCharsetException",
+     "aliases": [
+      "java.nio.charset.UnsupportedCharsetException"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/nio/channels/exceptions",
+     "why": "Template defining the channel exceptions"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/nio/exceptions",
+     "why": "Template defining the buffer exceptions"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/nio/charset/exceptions",
+     "why": "Template defining the charset exceptions"
+    }
+   ]
+  },
+  {
+   "kind": "JNDI naming and directory exceptions",
+   "why": "They live in the separate java.naming module, which no listing covers.",
+   "answers": [
+    {
+     "name": "NamingException",
+     "aliases": [
+      "javax.naming.NamingException"
+     ]
+    },
+    {
+     "name": "NameNotFoundException",
+     "aliases": [
+      "javax.naming.NameNotFoundException"
+     ]
+    },
+    {
+     "name": "NoInitialContextException",
+     "aliases": [
+      "javax.naming.NoInitialContextException"
+     ]
+    },
+    {
+     "name": "CommunicationException",
+     "aliases": [
+      "javax.naming.CommunicationException"
+     ]
+    },
+    {
+     "name": "ServiceUnavailableException",
+     "aliases": [
+      "javax.naming.ServiceUnavailableException"
+     ]
+    },
+    {
+     "name": "NameAlreadyBoundException",
+     "aliases": [
+      "javax.naming.NameAlreadyBoundException"
+     ]
+    },
+    {
+     "name": "SizeLimitExceededException",
+     "aliases": [
+      "javax.naming.SizeLimitExceededException"
+     ]
+    },
+    {
+     "name": "InvalidSearchFilterException",
+     "aliases": [
+      "javax.naming.directory.InvalidSearchFilterException"
+     ]
+    },
+    {
+     "name": "LdapReferralException",
+     "aliases": [
+      "javax.naming.ldap.LdapReferralException"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.naming/share/classes/javax/naming",
+     "why": "One file per naming exception, with directory and ldap subpackages"
+    }
+   ]
+  },
+  {
+   "kind": "JMX management and RMI remoting exceptions",
+   "why": "They belong to the java.management and java.rmi modules, outside the java.base and java.sql listings.",
+   "answers": [
+    {
+     "name": "InstanceNotFoundException",
+     "aliases": [
+      "javax.management.InstanceNotFoundException"
+     ]
+    },
+    {
+     "name": "MalformedObjectNameException",
+     "aliases": [
+      "javax.management.MalformedObjectNameException"
+     ]
+    },
+    {
+     "name": "MBeanRegistrationException",
+     "aliases": [
+      "javax.management.MBeanRegistrationException"
+     ]
+    },
+    {
+     "name": "NotCompliantMBeanException",
+     "aliases": [
+      "javax.management.NotCompliantMBeanException"
+     ]
+    },
+    {
+     "name": "InstanceAlreadyExistsException",
+     "aliases": [
+      "javax.management.InstanceAlreadyExistsException"
+     ]
+    },
+    {
+     "name": "RemoteException",
+     "aliases": [
+      "java.rmi.RemoteException"
+     ]
+    },
+    {
+     "name": "NotBoundException",
+     "aliases": [
+      "java.rmi.NotBoundException"
+     ]
+    },
+    {
+     "name": "AlreadyBoundException",
+     "aliases": [
+      "java.rmi.AlreadyBoundException"
+     ]
+    },
+    {
+     "name": "UnmarshalException",
+     "aliases": [
+      "java.rmi.UnmarshalException"
+     ]
+    },
+    {
+     "name": "NoSuchObjectException",
+     "aliases": [
+      "java.rmi.NoSuchObjectException"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.management/share/classes/javax/management",
+     "why": "One file per JMX exception"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.rmi/share/classes/java/rmi",
+     "why": "One file per RMI exception, with server and activation-era subpackages"
+    }
+   ]
+  },
+  {
+   "kind": "Cryptography, certificate and authentication exceptions",
+   "why": "Only the top java/security directory and javax/net/ssl are listed, not javax.crypto, java.security subpackages or javax.security.auth.",
+   "answers": [
+    {
+     "name": "BadPaddingException",
+     "aliases": [
+      "javax.crypto.BadPaddingException"
+     ]
+    },
+    {
+     "name": "AEADBadTagException",
+     "aliases": [
+      "javax.crypto.AEADBadTagException"
+     ]
+    },
+    {
+     "name": "IllegalBlockSizeException",
+     "aliases": [
+      "javax.crypto.IllegalBlockSizeException"
+     ]
+    },
+    {
+     "name": "NoSuchPaddingException",
+     "aliases": [
+      "javax.crypto.NoSuchPaddingException"
+     ]
+    },
+    {
+     "name": "CertificateException",
+     "aliases": [
+      "java.security.cert.CertificateException"
+     ]
+    },
+    {
+     "name": "CertificateExpiredException",
+     "aliases": [
+      "java.security.cert.CertificateExpiredException"
+     ]
+    },
+    {
+     "name": "CertPathValidatorException",
+     "aliases": [
+      "java.security.cert.CertPathValidatorException"
+     ]
+    },
+    {
+     "name": "InvalidKeySpecException",
+     "aliases": [
+      "java.security.spec.InvalidKeySpecException"
+     ]
+    },
+    {
+     "name": "LoginException",
+     "aliases": [
+      "javax.security.auth.login.LoginException"
+     ]
+    },
+    {
+     "name": "FailedLoginException",
+     "aliases": [
+      "javax.security.auth.login.FailedLoginException"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/javax/crypto",
+     "why": "JCE exception files"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/security/cert",
+     "why": "Certificate, CRL and CertPath exceptions"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/javax/security/auth/login",
+     "why": "JAAS login exceptions"
+    }
+   ]
+  },
+  {
+   "kind": "java.base subpackage exceptions: time, zip, invoke, module, annotation",
+   "why": "Listings read single directories, so subpackages of java.lang and java.util, and all of java.time, are skipped.",
+   "answers": [
+    {
+     "name": "DateTimeException",
+     "aliases": [
+      "java.time.DateTimeException"
+     ]
+    },
+    {
+     "name": "DateTimeParseException",
+     "aliases": [
+      "java.time.format.DateTimeParseException"
+     ]
+    },
+    {
+     "name": "UnsupportedTemporalTypeException",
+     "aliases": [
+      "java.time.temporal.UnsupportedTemporalTypeException"
+     ]
+    },
+    {
+     "name": "ZoneRulesException",
+     "aliases": [
+      "java.time.zone.ZoneRulesException"
+     ]
+    },
+    {
+     "name": "ZipException",
+     "aliases": [
+      "java.util.zip.ZipException"
+     ]
+    },
+    {
+     "name": "DataFormatException",
+     "aliases": [
+      "java.util.zip.DataFormatException"
+     ]
+    },
+    {
+     "name": "WrongMethodTypeException",
+     "aliases": [
+      "java.lang.invoke.WrongMethodTypeException"
+     ]
+    },
+    {
+     "name": "LambdaConversionException",
+     "aliases": [
+      "java.lang.invoke.LambdaConversionException"
+     ]
+    },
+    {
+     "name": "FindException",
+     "aliases": [
+      "java.lang.module.FindException"
+     ]
+    },
+    {
+     "name": "AnnotationFormatError",
+     "aliases": [
+      "java.lang.annotation.AnnotationFormatError"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/time",
+     "why": "java.time exceptions, with format, temporal and zone subpackages"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/util/zip",
+     "why": "Zip and inflater exceptions"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/lang",
+     "why": "Recurse into invoke, module and annotation"
+    }
+   ]
+  },
+  {
+   "kind": "XML processing exceptions: SAX, DOM, StAX, XPath, XSLT",
+   "why": "They sit in the java.xml module under javax.xml and org.xml or org.w3c packages, none of which are listed.",
+   "answers": [
+    {
+     "name": "SAXException",
+     "aliases": [
+      "org.xml.sax.SAXException"
+     ]
+    },
+    {
+     "name": "SAXParseException",
+     "aliases": [
+      "org.xml.sax.SAXParseException"
+     ]
+    },
+    {
+     "name": "SAXNotRecognizedException",
+     "aliases": [
+      "org.xml.sax.SAXNotRecognizedException"
+     ]
+    },
+    {
+     "name": "DOMException",
+     "aliases": [
+      "org.w3c.dom.DOMException"
+     ]
+    },
+    {
+     "name": "ParserConfigurationException",
+     "aliases": [
+      "javax.xml.parsers.ParserConfigurationException"
+     ]
+    },
+    {
+     "name": "XMLStreamException",
+     "aliases": [
+      "javax.xml.stream.XMLStreamException"
+     ]
+    },
+    {
+     "name": "XPathExpressionException",
+     "aliases": [
+      "javax.xml.xpath.XPathExpressionException"
+     ]
+    },
+    {
+     "name": "TransformerException",
+     "aliases": [
+      "javax.xml.transform.TransformerException"
+     ]
+    },
+    {
+     "name": "TransformerConfigurationException",
+     "aliases": [
+      "javax.xml.transform.TransformerConfigurationException"
+     ]
+    },
+    {
+     "name": "FactoryConfigurationError",
+     "aliases": [
+      "javax.xml.parsers.FactoryConfigurationError"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.xml/share/classes/javax/xml",
+     "why": "JAXP exceptions and errors in subpackages"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.xml/share/classes/org/xml/sax",
+     "why": "SAX exception files"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.xml/share/classes/org/w3c/dom",
+     "why": "DOM exception files"
+    }
+   ]
+  },
+  {
+   "kind": "JDK tooling API exceptions: debugger, attach, JShell",
+   "why": "These public com.sun.* and jdk.* packages are in jdk.* modules, while the listings cover only java.* and javax.* packages.",
+   "answers": [
+    {
+     "name": "VMDisconnectedException",
+     "aliases": [
+      "com.sun.jdi.VMDisconnectedException"
+     ]
+    },
+    {
+     "name": "AbsentInformationException",
+     "aliases": [
+      "com.sun.jdi.AbsentInformationException"
+     ]
+    },
+    {
+     "name": "IncompatibleThreadStateException",
+     "aliases": [
+      "com.sun.jdi.IncompatibleThreadStateException"
+     ]
+    },
+    {
+     "name": "ObjectCollectedException",
+     "aliases": [
+      "com.sun.jdi.ObjectCollectedException"
+     ]
+    },
+    {
+     "name": "InvalidStackFrameException",
+     "aliases": [
+      "com.sun.jdi.InvalidStackFrameException"
+     ]
+    },
+    {
+     "name": "AttachNotSupportedException",
+     "aliases": [
+      "com.sun.tools.attach.AttachNotSupportedException"
+     ]
+    },
+    {
+     "name": "AgentLoadException",
+     "aliases": [
+      "com.sun.tools.attach.AgentLoadException"
+     ]
+    },
+    {
+     "name": "AgentInitializationException",
+     "aliases": [
+      "com.sun.tools.attach.AgentInitializationException"
+     ]
+    },
+    {
+     "name": "UnresolvedReferenceException",
+     "aliases": [
+      "jdk.jshell.UnresolvedReferenceException"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/jdk.jdi/share/classes/com/sun/jdi",
+     "why": "Java Debug Interface exceptions"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/jdk.attach/share/classes/com/sun/tools/attach",
+     "why": "Attach API exceptions"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/jdk.jshell/share/classes/jdk/jshell",
+     "why": "JShell API exceptions"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,562 @@
+{
+ "cid": "windows-command",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "System32 command-line tools documented outside the Windows commands reference",
+   "why": "The Microsoft listing covers one server-docs folder, while many inbox executables are documented only in hardware, driver, identity or app docs, or not at all.",
+   "answers": [
+    {
+     "name": "powercfg",
+     "aliases": [
+      "powercfg.exe"
+     ]
+    },
+    {
+     "name": "w32tm",
+     "aliases": [
+      "w32tm.exe"
+     ]
+    },
+    {
+     "name": "esentutl",
+     "aliases": [
+      "esentutl.exe"
+     ]
+    },
+    {
+     "name": "fltmc",
+     "aliases": [
+      "fltmc.exe"
+     ]
+    },
+    {
+     "name": "dsregcmd",
+     "aliases": [
+      "dsregcmd.exe"
+     ]
+    },
+    {
+     "name": "CheckNetIsolation",
+     "aliases": [
+      "checknetisolation.exe"
+     ]
+    },
+    {
+     "name": "tpmtool",
+     "aliases": [
+      "tpmtool.exe"
+     ]
+    },
+    {
+     "name": "sdbinst",
+     "aliases": [
+      "sdbinst.exe"
+     ]
+    },
+    {
+     "name": "hcsdiag",
+     "aliases": [
+      "hcsdiag.exe"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ss64.com/nt/",
+     "path": "",
+     "why": "A-Z index of Windows CMD commands"
+    },
+    {
+     "kind": "github",
+     "ref": "LOLBAS-Project/LOLBAS",
+     "path": "yml/OSBinaries",
+     "why": "one file per inbox Windows binary; filter out GUI programs"
+    }
+   ]
+  },
+  {
+   "kind": "Resource Kit and Support Tools utilities",
+   "why": "These shipped on separate Microsoft kits for NT, 2000, XP and 2003, so current docs, DOS lists and ReactOS mostly skip them.",
+   "answers": [
+    {
+     "name": "subinacl",
+     "aliases": [
+      "subinacl.exe"
+     ]
+    },
+    {
+     "name": "xcacls",
+     "aliases": [
+      "xcacls.exe"
+     ]
+    },
+    {
+     "name": "linkd",
+     "aliases": [
+      "linkd.exe"
+     ]
+    },
+    {
+     "name": "instsrv",
+     "aliases": [
+      "instsrv.exe"
+     ]
+    },
+    {
+     "name": "tlist",
+     "aliases": [
+      "tlist.exe"
+     ]
+    },
+    {
+     "name": "pulist",
+     "aliases": [
+      "pulist.exe"
+     ]
+    },
+    {
+     "name": "timethis",
+     "aliases": [
+      "timethis.exe"
+     ]
+    },
+    {
+     "name": "diruse",
+     "aliases": [
+      "diruse.exe"
+     ]
+    },
+    {
+     "name": "delprof",
+     "aliases": [
+      "delprof.exe"
+     ]
+    },
+    {
+     "name": "rmtshare",
+     "aliases": [
+      "rmtshare.exe"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ss64.com/nt/",
+     "path": "",
+     "why": "index includes Resource Kit and Support Tools commands"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Resource_Kit",
+     "path": "",
+     "why": "article on the kits and their tools"
+    }
+   ]
+  },
+  {
+   "kind": "Active Directory and domain administration tools",
+   "why": "They install with server roles or RSAT and are often documented in identity or archived docs instead of the commands folder.",
+   "answers": [
+    {
+     "name": "dcdiag",
+     "aliases": [
+      "dcdiag.exe"
+     ]
+    },
+    {
+     "name": "repadmin",
+     "aliases": [
+      "repadmin.exe"
+     ]
+    },
+    {
+     "name": "nltest",
+     "aliases": [
+      "nltest.exe"
+     ]
+    },
+    {
+     "name": "setspn",
+     "aliases": [
+      "setspn.exe"
+     ]
+    },
+    {
+     "name": "dsacls",
+     "aliases": [
+      "dsacls.exe"
+     ]
+    },
+    {
+     "name": "dsamain",
+     "aliases": [
+      "dsamain.exe"
+     ]
+    },
+    {
+     "name": "djoin",
+     "aliases": [
+      "djoin.exe"
+     ]
+    },
+    {
+     "name": "dfsrmig",
+     "aliases": [
+      "dfsrmig.exe"
+     ]
+    },
+    {
+     "name": "redircmp",
+     "aliases": [
+      "redircmp.exe"
+     ]
+    },
+    {
+     "name": "redirusr",
+     "aliases": [
+      "redirusr.exe"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/cc754340(v=ws.11)",
+     "path": "",
+     "why": "archived A-Z command reference"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ss64.com/nt/",
+     "path": "",
+     "why": "index includes directory service commands"
+    }
+   ]
+  },
+  {
+   "kind": "Recently bundled command-line tools in Windows 10 and 11",
+   "why": "They arrived as inbox ports, optional features or app packages with their own docs, after the DOS and ReactOS lists took shape.",
+   "answers": [
+    {
+     "name": "winget",
+     "aliases": [
+      "winget.exe",
+      "Windows Package Manager"
+     ]
+    },
+    {
+     "name": "curl",
+     "aliases": [
+      "curl.exe"
+     ]
+    },
+    {
+     "name": "tar",
+     "aliases": [
+      "tar.exe"
+     ]
+    },
+    {
+     "name": "ssh",
+     "aliases": [
+      "ssh.exe"
+     ]
+    },
+    {
+     "name": "scp",
+     "aliases": [
+      "scp.exe"
+     ]
+    },
+    {
+     "name": "sftp",
+     "aliases": [
+      "sftp.exe"
+     ]
+    },
+    {
+     "name": "ssh-keygen",
+     "aliases": [
+      "ssh-keygen.exe"
+     ]
+    },
+    {
+     "name": "sudo",
+     "aliases": [
+      "sudo.exe",
+      "Sudo for Windows"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ss64.com/nt/",
+     "path": "",
+     "why": "index covers newer inbox commands"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windowsserverdocs",
+     "path": "WindowsServerDocs/administration/OpenSSH",
+     "why": "docs for the bundled OpenSSH tools"
+    }
+   ]
+  },
+  {
+   "kind": "Windows PE, imaging, boot repair and deployment tools",
+   "why": "They ship in Windows PE, the recovery environment, setup media or the ADK and are documented under hardware manufacturing.",
+   "answers": [
+    {
+     "name": "bootrec",
+     "aliases": [
+      "bootrec.exe"
+     ]
+    },
+    {
+     "name": "bootsect",
+     "aliases": [
+      "bootsect.exe"
+     ]
+    },
+    {
+     "name": "reagentc",
+     "aliases": [
+      "reagentc.exe"
+     ]
+    },
+    {
+     "name": "wpeutil",
+     "aliases": [
+      "wpeutil.exe"
+     ]
+    },
+    {
+     "name": "wpeinit",
+     "aliases": [
+      "wpeinit.exe"
+     ]
+    },
+    {
+     "name": "drvload",
+     "aliases": [
+      "drvload.exe"
+     ]
+    },
+    {
+     "name": "imagex",
+     "aliases": [
+      "imagex.exe"
+     ]
+    },
+    {
+     "name": "oscdimg",
+     "aliases": [
+      "oscdimg.exe"
+     ]
+    },
+    {
+     "name": "copype",
+     "aliases": [
+      "copype.cmd"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/wpeutil-command-line-options",
+     "path": "",
+     "why": "Windows PE tool reference in the manufacturing docs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ss64.com/nt/",
+     "path": "",
+     "why": "index includes some boot and recovery commands"
+    }
+   ]
+  },
+  {
+   "kind": "Windows feature, web server and licensing administration commands",
+   "why": "They belong to optional components or are script-backed commands, so generic command listings leave them to each product's docs.",
+   "answers": [
+    {
+     "name": "iisreset",
+     "aliases": [
+      "iisreset.exe"
+     ]
+    },
+    {
+     "name": "appcmd",
+     "aliases": [
+      "appcmd.exe"
+     ]
+    },
+    {
+     "name": "winrm",
+     "aliases": [
+      "winrm.cmd"
+     ]
+    },
+    {
+     "name": "slmgr",
+     "aliases": [
+      "slmgr.vbs"
+     ]
+    },
+    {
+     "name": "sconfig",
+     "aliases": [
+      "sconfig.cmd"
+     ]
+    },
+    {
+     "name": "ocsetup",
+     "aliases": [
+      "ocsetup.exe"
+     ]
+    },
+    {
+     "name": "oclist",
+     "aliases": [
+      "oclist.exe"
+     ]
+    },
+    {
+     "name": "pkgmgr",
+     "aliases": [
+      "pkgmgr.exe"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ss64.com/nt/",
+     "path": "",
+     "why": "index includes several feature and licensing commands"
+    },
+    {
+     "kind": "github",
+     "ref": "LOLBAS-Project/LOLBAS",
+     "path": "yml",
+     "why": "covers inbox binaries, scripts and optional tools"
+    }
+   ]
+  },
+  {
+   "kind": "Windows 9x-only command-line utilities",
+   "why": "Windows 95, 98 and Me tools fall between DOS lists centred on standalone MS-DOS and Microsoft docs covering only the NT line.",
+   "answers": [
+    {
+     "name": "scanreg",
+     "aliases": [
+      "scanreg.exe"
+     ]
+    },
+    {
+     "name": "extract",
+     "aliases": [
+      "extract.exe"
+     ]
+    },
+    {
+     "name": "lock",
+     "aliases": []
+    },
+    {
+     "name": "unlock",
+     "aliases": []
+    },
+    {
+     "name": "cvt",
+     "aliases": [
+      "cvt.exe"
+     ]
+    },
+    {
+     "name": "drvspace",
+     "aliases": [
+      "drvspace.exe",
+      "DriveSpace"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.computerhope.com/msdos.htm",
+     "path": "",
+     "why": "command index covering MS-DOS and Windows 9x"
+    }
+   ]
+  },
+  {
+   "kind": "Commands removed from early NT, 2000 and XP",
+   "why": "Compatibility and legacy networking tools dropped before current docs existed are neither DOS commands nor likely ReactOS ports.",
+   "answers": [
+    {
+     "name": "forcedos",
+     "aliases": [
+      "forcedos.exe"
+     ]
+    },
+    {
+     "name": "pentnt",
+     "aliases": [
+      "pentnt.exe"
+     ]
+    },
+    {
+     "name": "ipxroute",
+     "aliases": [
+      "ipxroute.exe"
+     ]
+    },
+    {
+     "name": "ipv6",
+     "aliases": [
+      "ipv6.exe"
+     ]
+    },
+    {
+     "name": "ipsec6",
+     "aliases": [
+      "ipsec6.exe"
+     ]
+    },
+    {
+     "name": "rcp",
+     "aliases": [
+      "rcp.exe"
+     ]
+    },
+    {
+     "name": "rexec",
+     "aliases": [
+      "rexec.exe"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.computerhope.com/msdos.htm",
+     "path": "",
+     "why": "index marks commands by Windows version"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ss64.com/nt/",
+     "path": "",
+     "why": "index retains some discontinued NT commands"
+    }
+   ]
+  }
+ ]
+}

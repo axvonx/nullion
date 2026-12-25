@@ -1,0 +1,622 @@
+{
+ "cid": "game-company",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "small indie studios known for one hit",
+   "why": "The sources lean on publisher categories and a developer list limited to notable companies, so studios whose game has an article but which have none themselves are left out.",
+   "answers": [
+    {
+     "name": "Mega Crit",
+     "aliases": [
+      "Mega Crit Games",
+      "MegaCrit"
+     ]
+    },
+    {
+     "name": "Hopoo Games",
+     "aliases": [
+      "Hopoo"
+     ]
+    },
+    {
+     "name": "Kinetic Games",
+     "aliases": []
+    },
+    {
+     "name": "poncle",
+     "aliases": [
+      "Poncle Limited"
+     ]
+    },
+    {
+     "name": "Landfall Games",
+     "aliases": [
+      "Landfall"
+     ]
+    },
+    {
+     "name": "Aggro Crab",
+     "aliases": [
+      "Aggro Crab Games"
+     ]
+    },
+    {
+     "name": "Ghost Ship Games",
+     "aliases": [
+      "Ghost Ship"
+     ]
+    },
+    {
+     "name": "Iron Gate Studio",
+     "aliases": [
+      "Iron Gate",
+      "Iron Gate AB"
+     ]
+    },
+    {
+     "name": "Extremely OK Games",
+     "aliases": [
+      "EXOK",
+      "Maddy Makes Games"
+     ]
+    },
+    {
+     "name": "Innersloth",
+     "aliases": [
+      "InnerSloth LLC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Indie video game developers",
+     "path": "",
+     "why": "indie studios with articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_indie_game_developers",
+     "path": "",
+     "why": "list of indie developers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.mobygames.com/company/",
+     "path": "",
+     "why": "company index that includes studios without articles"
+    }
+   ]
+  },
+  {
+   "kind": "studios founded or broken out in the 2020s",
+   "why": "Hand-kept lists trail new studios, and the categories used favour publishers, defunct firms and older companies.",
+   "answers": [
+    {
+     "name": "Sandfall Interactive",
+     "aliases": [
+      "Sandfall"
+     ]
+    },
+    {
+     "name": "Pocketpair",
+     "aliases": [
+      "Pocket Pair"
+     ]
+    },
+    {
+     "name": "Embark Studios",
+     "aliases": [
+      "Embark"
+     ]
+    },
+    {
+     "name": "Semiwork",
+     "aliases": [
+      "semiwork studios"
+     ]
+    },
+    {
+     "name": "Shift Up",
+     "aliases": [
+      "SHIFT UP Corporation"
+     ]
+    },
+    {
+     "name": "Game Science",
+     "aliases": []
+    },
+    {
+     "name": "Frost Giant Studios",
+     "aliases": [
+      "Frost Giant"
+     ]
+    },
+    {
+     "name": "Neowiz",
+     "aliases": [
+      "Neowiz Games"
+     ]
+    },
+    {
+     "name": "Dreamhaven",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game companies established in 2020",
+     "path": "",
+     "why": "recent companies by founding year"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game companies established in 2021",
+     "path": "",
+     "why": "recent companies by founding year"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game development companies",
+     "path": "",
+     "why": "broad developer category, not only publishers"
+    }
+   ]
+  },
+  {
+   "kind": "mobile, casual and hypercasual firms",
+   "why": "The sources have no mobile category, and the general lists centre on console and PC companies.",
+   "answers": [
+    {
+     "name": "Voodoo",
+     "aliases": [
+      "Voodoo.io"
+     ]
+    },
+    {
+     "name": "Dream Games",
+     "aliases": []
+    },
+    {
+     "name": "Peak Games",
+     "aliases": [
+      "Peak"
+     ]
+    },
+    {
+     "name": "Playrix",
+     "aliases": []
+    },
+    {
+     "name": "Moon Active",
+     "aliases": []
+    },
+    {
+     "name": "Scopely",
+     "aliases": []
+    },
+    {
+     "name": "SayGames",
+     "aliases": [
+      "Say Games"
+     ]
+    },
+    {
+     "name": "Ketchapp",
+     "aliases": []
+    },
+    {
+     "name": "Halfbrick Studios",
+     "aliases": [
+      "Halfbrick"
+     ]
+    },
+    {
+     "name": "Outfit7",
+     "aliases": [
+      "Outfit 7"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile game companies",
+     "path": "",
+     "why": "mobile developers and publishers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.pocketgamer.biz/",
+     "path": "",
+     "why": "trade site that ranks top mobile game makers"
+    }
+   ]
+  },
+  {
+   "kind": "visual novel, eroge and doujin makers",
+   "why": "Many are Japanese brand names or hobby circles that general English-language company lists seldom carry.",
+   "answers": [
+    {
+     "name": "Type-Moon",
+     "aliases": [
+      "TYPE-MOON",
+      "Notes Co."
+     ]
+    },
+    {
+     "name": "Key",
+     "aliases": [
+      "Key Visual Arts"
+     ]
+    },
+    {
+     "name": "Nitroplus",
+     "aliases": [
+      "Nitro+"
+     ]
+    },
+    {
+     "name": "07th Expansion",
+     "aliases": []
+    },
+    {
+     "name": "Leaf",
+     "aliases": [
+      "Aquaplus"
+     ]
+    },
+    {
+     "name": "AliceSoft",
+     "aliases": [
+      "Alice Soft"
+     ]
+    },
+    {
+     "name": "Team Shanghai Alice",
+     "aliases": [
+      "Shanghai Alice"
+     ]
+    },
+    {
+     "name": "Nekoworks",
+     "aliases": [
+      "NEKO WORKs"
+     ]
+    },
+    {
+     "name": "Frontwing",
+     "aliases": [
+      "Front Wing"
+     ]
+    },
+    {
+     "name": "Navel",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://vndb.org/p/all",
+     "path": "",
+     "why": "visual novel database's producer index"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Doujin soft developers",
+     "path": "",
+     "why": "doujin circles"
+    }
+   ]
+  },
+  {
+   "kind": "8-bit home computer software houses",
+   "why": "Many short-lived 1980s Spectrum, C64 and Amstrad labels have no article, so neither the defunct category nor the lists show them.",
+   "answers": [
+    {
+     "name": "Ultimate Play the Game",
+     "aliases": [
+      "Ultimate",
+      "Ashby Computers and Graphics"
+     ]
+    },
+    {
+     "name": "Bug-Byte",
+     "aliases": [
+      "Bug Byte",
+      "Bug-Byte Software"
+     ]
+    },
+    {
+     "name": "Durell Software",
+     "aliases": [
+      "Durell"
+     ]
+    },
+    {
+     "name": "Vortex Software",
+     "aliases": [
+      "Vortex"
+     ]
+    },
+    {
+     "name": "Hewson Consultants",
+     "aliases": [
+      "Hewson"
+     ]
+    },
+    {
+     "name": "Quicksilva",
+     "aliases": []
+    },
+    {
+     "name": "Gargoyle Games",
+     "aliases": []
+    },
+    {
+     "name": "Alligata",
+     "aliases": [
+      "Alligata Software"
+     ]
+    },
+    {
+     "name": "Artic Computing",
+     "aliases": [
+      "Artic"
+     ]
+    },
+    {
+     "name": "CRL Group",
+     "aliases": [
+      "CRL"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://spectrumcomputing.co.uk/",
+     "path": "",
+     "why": "ZX Spectrum archive with publisher records"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.lemon64.com/games/",
+     "path": "",
+     "why": "C64 game database with publisher data"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Defunct video game companies of the United Kingdom",
+     "path": "",
+     "why": "defunct British companies"
+    }
+   ]
+  },
+  {
+   "kind": "first-party and in-house studios of big parents",
+   "why": "Only Take-Two and defunct Activision subsidiaries were harvested, so studios under Sony, Microsoft, Nintendo, EA and Ubisoft depend on the general lists.",
+   "answers": [
+    {
+     "name": "Team Asobi",
+     "aliases": [
+      "Asobi Team"
+     ]
+    },
+    {
+     "name": "The Initiative",
+     "aliases": []
+    },
+    {
+     "name": "World's Edge",
+     "aliases": [
+      "Worlds Edge"
+     ]
+    },
+    {
+     "name": "Nintendo EPD",
+     "aliases": [
+      "Nintendo Entertainment Planning & Development"
+     ]
+    },
+    {
+     "name": "Retro Studios",
+     "aliases": [
+      "Retro"
+     ]
+    },
+    {
+     "name": "San Diego Studio",
+     "aliases": [
+      "SIE San Diego Studio",
+      "Sony San Diego"
+     ]
+    },
+    {
+     "name": "Motive Studio",
+     "aliases": [
+      "EA Motive",
+      "Motive Studios"
+     ]
+    },
+    {
+     "name": "Ubisoft Montreal",
+     "aliases": [
+      "Ubisoft Montréal"
+     ]
+    },
+    {
+     "name": "Next Level Games",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/PlayStation_Studios",
+     "path": "",
+     "why": "table of Sony's studios"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Xbox_Game_Studios",
+     "path": "",
+     "why": "list of Microsoft's studios"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Nintendo divisions and subsidiaries",
+     "path": "",
+     "why": "Nintendo's internal and owned studios"
+    }
+   ]
+  },
+  {
+   "kind": "browser and Flash game makers",
+   "why": "Web game companies sit outside the console and PC publishing trade that the sources describe.",
+   "answers": [
+    {
+     "name": "Nitrome",
+     "aliases": []
+    },
+    {
+     "name": "Ninja Kiwi",
+     "aliases": []
+    },
+    {
+     "name": "Armor Games",
+     "aliases": [
+      "Armor Games Studios"
+     ]
+    },
+    {
+     "name": "Miniclip",
+     "aliases": []
+    },
+    {
+     "name": "Kongregate",
+     "aliases": []
+    },
+    {
+     "name": "Artix Entertainment",
+     "aliases": [
+      "Artix"
+     ]
+    },
+    {
+     "name": "InnoGames",
+     "aliases": [
+      "Inno Games"
+     ]
+    },
+    {
+     "name": "Bigpoint",
+     "aliases": [
+      "Bigpoint Games"
+     ]
+    },
+    {
+     "name": "The Behemoth",
+     "aliases": [
+      "Behemoth"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Browser game developers",
+     "path": "",
+     "why": "web game companies"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_browser_games",
+     "path": "",
+     "why": "browser games with their developers"
+    }
+   ]
+  },
+  {
+   "kind": "porting, remaster and co-development studios",
+   "why": "They work under other companies' brands, so publisher-based sources rarely surface them.",
+   "answers": [
+    {
+     "name": "Panic Button",
+     "aliases": [
+      "Panic Button Games"
+     ]
+    },
+    {
+     "name": "Nixxes Software",
+     "aliases": [
+      "Nixxes"
+     ]
+    },
+    {
+     "name": "Bluepoint Games",
+     "aliases": [
+      "Bluepoint"
+     ]
+    },
+    {
+     "name": "Iron Galaxy",
+     "aliases": [
+      "Iron Galaxy Studios"
+     ]
+    },
+    {
+     "name": "Virtuos",
+     "aliases": []
+    },
+    {
+     "name": "Saber Interactive",
+     "aliases": [
+      "Saber"
+     ]
+    },
+    {
+     "name": "Aspyr",
+     "aliases": [
+      "Aspyr Media"
+     ]
+    },
+    {
+     "name": "Feral Interactive",
+     "aliases": [
+      "Feral"
+     ]
+    },
+    {
+     "name": "Digital Eclipse",
+     "aliases": []
+    },
+    {
+     "name": "Nightdive Studios",
+     "aliases": [
+      "Nightdive",
+      "Night Dive Studios"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game development companies",
+     "path": "",
+     "why": "covers developers that do not publish"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.mobygames.com/company/",
+     "path": "",
+     "why": "company index with porting and support credits"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,408 @@
+{
+ "cid": "well-known-port",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Game server ports above 9999",
+   "why": "The extract regex keeps only 1-4 digit ports, so every five-digit game port is dropped, and IANA and nmap rarely register game defaults anyway.",
+   "answers": [
+    {
+     "name": "25565",
+     "aliases": [
+      "Minecraft",
+      "Minecraft Java"
+     ]
+    },
+    {
+     "name": "19132",
+     "aliases": [
+      "Minecraft Bedrock"
+     ]
+    },
+    {
+     "name": "27015",
+     "aliases": [
+      "Source",
+      "Steam",
+      "Source Dedicated Server",
+      "SRCDS"
+     ]
+    },
+    {
+     "name": "26000",
+     "aliases": [
+      "Quake"
+     ]
+    },
+    {
+     "name": "27500",
+     "aliases": [
+      "QuakeWorld"
+     ]
+    },
+    {
+     "name": "27910",
+     "aliases": [
+      "Quake II",
+      "Quake 2"
+     ]
+    },
+    {
+     "name": "27960",
+     "aliases": [
+      "Quake III",
+      "Quake 3",
+      "Quake III Arena"
+     ]
+    },
+    {
+     "name": "28960",
+     "aliases": [
+      "Call of Duty"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/quake2",
+     "path": "",
+     "why": "PORT_SERVER 27910 is defined in the engine source"
+    },
+    {
+     "kind": "local",
+     "ref": "src/quake",
+     "path": "",
+     "why": "Default net host port 26000 and QuakeWorld 27500 are in the source"
+    },
+    {
+     "kind": "url",
+     "ref": "https://help.steampowered.com/en/faqs/view/2EA8-4D75-DA21-31EB",
+     "path": "",
+     "why": "Valve lists the Steam and Source ports"
+    }
+   ]
+  },
+  {
+   "kind": "Data store and messaging ports above 9999",
+   "why": "Popular databases, caches and brokers default to five-digit ports, and the 1-4 digit regex removes all of them.",
+   "answers": [
+    {
+     "name": "27017",
+     "aliases": [
+      "MongoDB",
+      "mongod"
+     ]
+    },
+    {
+     "name": "11211",
+     "aliases": [
+      "memcached",
+      "Memcache"
+     ]
+    },
+    {
+     "name": "26379",
+     "aliases": [
+      "Redis Sentinel"
+     ]
+    },
+    {
+     "name": "16379",
+     "aliases": [
+      "Redis Cluster bus"
+     ]
+    },
+    {
+     "name": "15672",
+     "aliases": [
+      "RabbitMQ management"
+     ]
+    },
+    {
+     "name": "26257",
+     "aliases": [
+      "CockroachDB"
+     ]
+    },
+    {
+     "name": "28015",
+     "aliases": [
+      "RethinkDB"
+     ]
+    },
+    {
+     "name": "27018",
+     "aliases": [
+      "MongoDB shard"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/redis",
+     "path": "sentinel.conf",
+     "why": "Sentinel port 26379 and the cluster bus offset are defined here"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.mongodb.com/docs/manual/reference/default-mongodb-port/",
+     "path": "",
+     "why": "Lists 27017, 27018 and 27019"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.rabbitmq.com/docs/networking",
+     "path": "",
+     "why": "Lists the RabbitMQ ports, including 15672"
+    }
+   ]
+  },
+  {
+   "kind": "Cloud-native control-plane and observability ports",
+   "why": "Kubernetes, etcd, Prometheus and OpenTelemetry ports are recent and mostly unregistered, so nmap gives them old or unrelated names and drops the five-digit ones.",
+   "answers": [
+    {
+     "name": "6443",
+     "aliases": [
+      "Kubernetes API server",
+      "kube-apiserver"
+     ]
+    },
+    {
+     "name": "10250",
+     "aliases": [
+      "kubelet"
+     ]
+    },
+    {
+     "name": "10257",
+     "aliases": [
+      "kube-controller-manager"
+     ]
+    },
+    {
+     "name": "10259",
+     "aliases": [
+      "kube-scheduler"
+     ]
+    },
+    {
+     "name": "2379",
+     "aliases": [
+      "etcd",
+      "etcd client"
+     ]
+    },
+    {
+     "name": "2380",
+     "aliases": [
+      "etcd peer"
+     ]
+    },
+    {
+     "name": "9100",
+     "aliases": [
+      "node_exporter",
+      "Prometheus node exporter"
+     ]
+    },
+    {
+     "name": "4317",
+     "aliases": [
+      "OTLP gRPC",
+      "OpenTelemetry"
+     ]
+    },
+    {
+     "name": "4318",
+     "aliases": [
+      "OTLP HTTP"
+     ]
+    },
+    {
+     "name": "2375",
+     "aliases": [
+      "Docker daemon",
+      "dockerd"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "kubernetes/website",
+     "path": "content/en/docs/reference/networking/ports-and-protocols.md",
+     "why": "Official Kubernetes port table"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/prometheus/prometheus/wiki/Default-port-allocations",
+     "path": "",
+     "why": "Enumerates the default ports of Prometheus and its exporters"
+    },
+    {
+     "kind": "github",
+     "ref": "open-telemetry/opentelemetry-specification",
+     "path": "specification/protocol/exporter.md",
+     "why": "Defines the OTLP default ports 4317 and 4318"
+    }
+   ]
+  },
+  {
+   "kind": "Recent developer and AI tool defaults",
+   "why": "These ports are recent conventions of dev servers and ML tools, never registered, so nmap lists the numbers under unrelated legacy names or not at all.",
+   "answers": [
+    {
+     "name": "11434",
+     "aliases": [
+      "Ollama"
+     ]
+    },
+    {
+     "name": "5173",
+     "aliases": [
+      "Vite"
+     ]
+    },
+    {
+     "name": "8888",
+     "aliases": [
+      "Jupyter",
+      "Jupyter Notebook"
+     ]
+    },
+    {
+     "name": "6006",
+     "aliases": [
+      "TensorBoard"
+     ]
+    },
+    {
+     "name": "7860",
+     "aliases": [
+      "Gradio"
+     ]
+    },
+    {
+     "name": "8501",
+     "aliases": [
+      "Streamlit"
+     ]
+    },
+    {
+     "name": "4200",
+     "aliases": [
+      "Angular",
+      "ng serve"
+     ]
+    },
+    {
+     "name": "3000",
+     "aliases": [
+      "Grafana",
+      "Node dev server",
+      "Rails"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ollama/ollama",
+     "path": "docs/faq.md",
+     "why": "Documents the 11434 default"
+    },
+    {
+     "kind": "github",
+     "ref": "vitejs/vite",
+     "path": "docs/config/server-options.md",
+     "why": "Documents server.port 5173"
+    },
+    {
+     "kind": "github",
+     "ref": "grafana/grafana",
+     "path": "conf/defaults.ini",
+     "why": "http_port = 3000"
+    }
+   ]
+  },
+  {
+   "kind": "Self-hosted admin and media web UIs",
+   "why": "Home-lab and appliance web consoles sit on unregistered or five-digit ports, which the regex and IANA-derived names miss.",
+   "answers": [
+    {
+     "name": "10000",
+     "aliases": [
+      "Webmin"
+     ]
+    },
+    {
+     "name": "32400",
+     "aliases": [
+      "Plex",
+      "Plex Media Server"
+     ]
+    },
+    {
+     "name": "8006",
+     "aliases": [
+      "Proxmox VE"
+     ]
+    },
+    {
+     "name": "9443",
+     "aliases": [
+      "Portainer"
+     ]
+    },
+    {
+     "name": "19999",
+     "aliases": [
+      "Netdata"
+     ]
+    },
+    {
+     "name": "8384",
+     "aliases": [
+      "Syncthing GUI"
+     ]
+    },
+    {
+     "name": "22000",
+     "aliases": [
+      "Syncthing"
+     ]
+    },
+    {
+     "name": "9091",
+     "aliases": [
+      "Transmission web"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_TCP_and_UDP_port_numbers.json",
+     "path": "",
+     "why": "The registered-port tables include many of these with application names"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.syncthing.net/users/firewall.html",
+     "path": "",
+     "why": "Lists the Syncthing ports 22000 and 8384"
+    },
+    {
+     "kind": "url",
+     "ref": "https://pve.proxmox.com/wiki/Ports",
+     "path": "",
+     "why": "Proxmox port table"
+    }
+   ]
+  }
+ ]
+}

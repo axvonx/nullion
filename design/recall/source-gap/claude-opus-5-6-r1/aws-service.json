@@ -1,0 +1,554 @@
+{
+ "cid": "aws-service",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Products sharing another service's API namespace",
+   "why": "SDK and CDK directories list one entry per API, so products run through the EC2, RDS, ECS or Kinesis APIs never get their own directory.",
+   "answers": [
+    {
+     "name": "AWS Transit Gateway",
+     "aliases": [
+      "Transit Gateway",
+      "TGW"
+     ]
+    },
+    {
+     "name": "AWS PrivateLink",
+     "aliases": [
+      "PrivateLink"
+     ]
+    },
+    {
+     "name": "AWS Site-to-Site VPN",
+     "aliases": [
+      "Site-to-Site VPN",
+      "AWS VPN",
+      "AWS Managed VPN"
+     ]
+    },
+    {
+     "name": "AWS Client VPN",
+     "aliases": [
+      "Client VPN"
+     ]
+    },
+    {
+     "name": "AWS Cloud WAN",
+     "aliases": [
+      "Cloud WAN"
+     ]
+    },
+    {
+     "name": "AWS Verified Access",
+     "aliases": [
+      "Verified Access"
+     ]
+    },
+    {
+     "name": "AWS Fargate",
+     "aliases": [
+      "Fargate"
+     ]
+    },
+    {
+     "name": "Amazon Virtual Private Cloud",
+     "aliases": [
+      "VPC",
+      "Amazon VPC"
+     ]
+    },
+    {
+     "name": "Amazon EKS Anywhere",
+     "aliases": [
+      "EKS Anywhere",
+      "EKS-A"
+     ]
+    },
+    {
+     "name": "Amazon ECS Anywhere",
+     "aliases": [
+      "ECS Anywhere"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/networking-services.html",
+     "path": "",
+     "why": "official overview of networking products"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/compute-services.html",
+     "path": "",
+     "why": "official overview of compute products"
+    },
+    {
+     "kind": "url",
+     "ref": "https://aws.amazon.com/compliance/hipaa-eligible-services-reference/",
+     "path": "",
+     "why": "lists services by marketing name"
+    }
+   ]
+  },
+  {
+   "kind": "Console-only and web tools without a public SDK client",
+   "why": "The SDK listings only cover services with a published API model, so tools used through a browser or app are absent.",
+   "answers": [
+    {
+     "name": "AWS CloudShell",
+     "aliases": [
+      "CloudShell"
+     ]
+    },
+    {
+     "name": "AWS Management Console",
+     "aliases": [
+      "AWS Console",
+      "Management Console"
+     ]
+    },
+    {
+     "name": "AWS Infrastructure Composer",
+     "aliases": [
+      "Infrastructure Composer",
+      "AWS Application Composer",
+      "Application Composer"
+     ]
+    },
+    {
+     "name": "AWS Pricing Calculator",
+     "aliases": [
+      "Pricing Calculator"
+     ]
+    },
+    {
+     "name": "PartyRock",
+     "aliases": [
+      "Amazon PartyRock",
+      "PartyRock Amazon Bedrock Playground"
+     ]
+    },
+    {
+     "name": "Amazon SageMaker Studio Lab",
+     "aliases": [
+      "SageMaker Studio Lab",
+      "Studio Lab"
+     ]
+    },
+    {
+     "name": "AWS Console Mobile Application",
+     "aliases": [
+      "AWS Console Mobile App",
+      "AWS Console app"
+     ]
+    },
+    {
+     "name": "Amazon Honeycode",
+     "aliases": [
+      "Honeycode"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/management-governance.html",
+     "path": "",
+     "why": "official list of management tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/developer-tools.html",
+     "path": "",
+     "why": "official list of developer tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.aws.amazon.com/",
+     "path": "",
+     "why": "documentation index by product"
+    }
+   ]
+  },
+  {
+   "kind": "Retired services gone from current SDKs",
+   "why": "The listings are snapshots of current SDK trees, so services that closed early or had their clients removed do not appear.",
+   "answers": [
+    {
+     "name": "Amazon Flexible Payments Service",
+     "aliases": [
+      "Amazon FPS",
+      "Flexible Payments Service"
+     ]
+    },
+    {
+     "name": "Amazon DevPay",
+     "aliases": [
+      "DevPay"
+     ]
+    },
+    {
+     "name": "Alexa Web Information Service",
+     "aliases": [
+      "AWIS"
+     ]
+    },
+    {
+     "name": "Alexa Top Sites",
+     "aliases": [
+      "AWS Alexa Top Sites"
+     ]
+    },
+    {
+     "name": "Amazon Mobile Analytics",
+     "aliases": [
+      "Mobile Analytics"
+     ]
+    },
+    {
+     "name": "AWS Mobile Hub",
+     "aliases": [
+      "Mobile Hub"
+     ]
+    },
+    {
+     "name": "Amazon Sumerian",
+     "aliases": [
+      "Sumerian"
+     ]
+    },
+    {
+     "name": "Amazon Fulfillment Web Service",
+     "aliases": [
+      "Amazon FWS",
+      "Fulfillment Web Service"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Timeline_of_Amazon_Web_Services",
+     "path": "",
+     "why": "dated launches including early services"
+    },
+    {
+     "kind": "url",
+     "ref": "https://aws.amazon.com/products/lifecycle/",
+     "path": "",
+     "why": "official list of services closing or closed"
+    },
+    {
+     "kind": "github",
+     "ref": "boto/boto",
+     "path": "boto",
+     "why": "legacy SDK with early service modules"
+    }
+   ]
+  },
+  {
+   "kind": "Physical devices and hardware-backed offerings",
+   "why": "Devices are ordered or managed through a parent API or the console, so their own names are not SDK directories.",
+   "answers": [
+    {
+     "name": "AWS Snowmobile",
+     "aliases": [
+      "Snowmobile"
+     ]
+    },
+    {
+     "name": "AWS Snowcone",
+     "aliases": [
+      "Snowcone"
+     ]
+    },
+    {
+     "name": "AWS Snowball Edge",
+     "aliases": [
+      "Snowball Edge"
+     ]
+    },
+    {
+     "name": "AWS DeepLens",
+     "aliases": [
+      "DeepLens"
+     ]
+    },
+    {
+     "name": "AWS DeepRacer",
+     "aliases": [
+      "DeepRacer"
+     ]
+    },
+    {
+     "name": "AWS DeepComposer",
+     "aliases": [
+      "DeepComposer"
+     ]
+    },
+    {
+     "name": "Amazon Monitron",
+     "aliases": [
+      "Monitron"
+     ]
+    },
+    {
+     "name": "AWS Elemental Link",
+     "aliases": [
+      "Elemental Link"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/machine-learning.html",
+     "path": "",
+     "why": "covers ML devices"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/storage-services.html",
+     "path": "",
+     "why": "covers the Snow family"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Timeline_of_Amazon_Web_Services",
+     "path": "",
+     "why": "dated hardware launches"
+    }
+   ]
+  },
+  {
+   "kind": "Recent AI assistants and agent products",
+   "why": "These are sold as IDEs, apps or agents, often recent or renamed, so SDK directories omit them or use internal codenames.",
+   "answers": [
+    {
+     "name": "Kiro",
+     "aliases": [
+      "AWS Kiro",
+      "Amazon Kiro"
+     ]
+    },
+    {
+     "name": "Amazon Q Developer",
+     "aliases": [
+      "Q Developer"
+     ]
+    },
+    {
+     "name": "Amazon CodeWhisperer",
+     "aliases": [
+      "CodeWhisperer"
+     ]
+    },
+    {
+     "name": "AWS Transform",
+     "aliases": [
+      "Amazon Q Developer transform"
+     ]
+    },
+    {
+     "name": "Amazon Quick Suite",
+     "aliases": [
+      "Quick Suite",
+      "Amazon Quick"
+     ]
+    },
+    {
+     "name": "Amazon Nova Act",
+     "aliases": [
+      "Nova Act"
+     ]
+    },
+    {
+     "name": "AWS DevOps Agent",
+     "aliases": [
+      "DevOps Agent"
+     ]
+    },
+    {
+     "name": "AWS Security Agent",
+     "aliases": [
+      "Security Agent"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://aws.amazon.com/ai/services/",
+     "path": "",
+     "why": "AWS AI product list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://aws.amazon.com/products/",
+     "path": "",
+     "why": "current product catalogue"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.aws.amazon.com/",
+     "path": "",
+     "why": "documentation index by product"
+    }
+   ]
+  },
+  {
+   "kind": "Acquired and downloadable software products",
+   "why": "Installed or licensed software from Elemental, Thinkbox, NICE and similar teams has no cloud API client to list.",
+   "answers": [
+    {
+     "name": "AWS Elemental Live",
+     "aliases": [
+      "Elemental Live"
+     ]
+    },
+    {
+     "name": "AWS Elemental Server",
+     "aliases": [
+      "Elemental Server"
+     ]
+    },
+    {
+     "name": "AWS Elemental Conductor",
+     "aliases": [
+      "Elemental Conductor"
+     ]
+    },
+    {
+     "name": "AWS Elemental Delta",
+     "aliases": [
+      "Elemental Delta"
+     ]
+    },
+    {
+     "name": "AWS Thinkbox Deadline",
+     "aliases": [
+      "Thinkbox Deadline"
+     ]
+    },
+    {
+     "name": "AWS Thinkbox Krakatoa",
+     "aliases": [
+      "Thinkbox Krakatoa",
+      "Krakatoa"
+     ]
+    },
+    {
+     "name": "Amazon DCV",
+     "aliases": [
+      "NICE DCV",
+      "DCV"
+     ]
+    },
+    {
+     "name": "NICE EnginFrame",
+     "aliases": [
+      "EnginFrame",
+      "AWS EnginFrame"
+     ]
+    },
+    {
+     "name": "AWS Schema Conversion Tool",
+     "aliases": [
+      "Schema Conversion Tool",
+      "AWS SCT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://docs.aws.amazon.com/elemental-onprem/",
+     "path": "",
+     "why": "Elemental on-premises product docs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.aws.amazon.com/",
+     "path": "",
+     "why": "documentation index by product"
+    },
+    {
+     "kind": "url",
+     "ref": "https://aws.amazon.com/products/",
+     "path": "",
+     "why": "current product catalogue"
+    }
+   ]
+  },
+  {
+   "kind": "Edge infrastructure, partner-run and human-delivered offerings",
+   "why": "These are sold as locations, jointly operated platforms or staffed services, so they have no API model of their own.",
+   "answers": [
+    {
+     "name": "AWS Local Zones",
+     "aliases": [
+      "Local Zones"
+     ]
+    },
+    {
+     "name": "AWS Wavelength",
+     "aliases": [
+      "Wavelength"
+     ]
+    },
+    {
+     "name": "VMware Cloud on AWS",
+     "aliases": [
+      "VMC on AWS"
+     ]
+    },
+    {
+     "name": "Red Hat OpenShift Service on AWS",
+     "aliases": [
+      "ROSA"
+     ]
+    },
+    {
+     "name": "AWS Managed Services",
+     "aliases": [
+      "AMS"
+     ]
+    },
+    {
+     "name": "AWS IQ",
+     "aliases": []
+    },
+    {
+     "name": "AWS re:Post Private",
+     "aliases": [
+      "re:Post Private"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/compute-services.html",
+     "path": "",
+     "why": "covers edge and hybrid compute"
+    },
+    {
+     "kind": "url",
+     "ref": "https://aws.amazon.com/products/",
+     "path": "",
+     "why": "current product catalogue"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.aws.amazon.com/",
+     "path": "",
+     "why": "documentation index by product"
+    }
+   ]
+  }
+ ]
+}

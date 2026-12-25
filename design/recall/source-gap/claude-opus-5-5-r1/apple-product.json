@@ -1,0 +1,340 @@
+{
+ "cid": "apple-product",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "named models and generations below the product line (non-iPhone)",
+   "why": "Only iPhone has a model wikilist; the categories and heads give lines like iPad, iPod and Apple Watch, not the generation and variant names players type.",
+   "answers": [
+    {
+     "name": "iPod classic",
+     "aliases": [
+      "iPod Classic"
+     ]
+    },
+    {
+     "name": "iPod mini",
+     "aliases": []
+    },
+    {
+     "name": "iPad mini",
+     "aliases": []
+    },
+    {
+     "name": "iPad Air",
+     "aliases": []
+    },
+    {
+     "name": "iPad Pro",
+     "aliases": []
+    },
+    {
+     "name": "Apple Watch SE",
+     "aliases": []
+    },
+    {
+     "name": "Apple Watch Ultra",
+     "aliases": [
+      "Watch Ultra"
+     ]
+    },
+    {
+     "name": "AirPods Pro",
+     "aliases": []
+    },
+    {
+     "name": "AirPods Max",
+     "aliases": []
+    },
+    {
+     "name": "Apple TV 4K",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_iPad_models",
+     "path": "",
+     "why": "enumerates every iPad model and variant"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_iPod_models",
+     "path": "",
+     "why": "enumerates iPod lines and generations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Apple_Watch",
+     "path": "",
+     "why": "series, SE and Ultra model table"
+    }
+   ]
+  },
+  {
+   "kind": "cables, adapters, remotes, cases and small accessories",
+   "why": "Small accessories rarely get Wikipedia articles or categories and have no emulator or kernel driver, so none of the harvested sources lists them.",
+   "answers": [
+    {
+     "name": "EarPods",
+     "aliases": [
+      "Apple EarPods"
+     ]
+    },
+    {
+     "name": "Apple Remote",
+     "aliases": []
+    },
+    {
+     "name": "Siri Remote",
+     "aliases": []
+    },
+    {
+     "name": "MagSafe Battery Pack",
+     "aliases": []
+    },
+    {
+     "name": "Smart Battery Case",
+     "aliases": []
+    },
+    {
+     "name": "Smart Cover",
+     "aliases": [
+      "iPad Smart Cover"
+     ]
+    },
+    {
+     "name": "Smart Folio",
+     "aliases": []
+    },
+    {
+     "name": "iPod Radio Remote",
+     "aliases": []
+    },
+    {
+     "name": "Lightning to 3.5 mm Headphone Jack Adapter",
+     "aliases": [
+      "Lightning headphone adapter",
+      "Lightning dongle"
+     ]
+    },
+    {
+     "name": "USB-C Digital AV Multiport Adapter",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.apple.com/shop/accessories/all",
+     "path": "",
+     "why": "Apple's own current accessory catalogue"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Apple_Remote",
+     "path": "",
+     "why": "Apple Remote and Siri Remote generations"
+    }
+   ]
+  },
+  {
+   "kind": "legacy keyboards, mice, scanners, drives and monitors",
+   "why": "MAME covers machines, not their peripherals, and the peripherals category is sparse for 1980s–2000s input devices, scanners, CD drives and monitors.",
+   "answers": [
+    {
+     "name": "Apple Extended Keyboard",
+     "aliases": [
+      "AEK",
+      "Apple Extended Keyboard II"
+     ]
+    },
+    {
+     "name": "Apple Adjustable Keyboard",
+     "aliases": []
+    },
+    {
+     "name": "AppleDesign Keyboard",
+     "aliases": []
+    },
+    {
+     "name": "Apple Pro Mouse",
+     "aliases": []
+    },
+    {
+     "name": "Mighty Mouse",
+     "aliases": [
+      "Apple Mighty Mouse"
+     ]
+    },
+    {
+     "name": "Apple USB Mouse",
+     "aliases": [
+      "hockey puck mouse",
+      "puck mouse"
+     ]
+    },
+    {
+     "name": "AppleCD",
+     "aliases": [
+      "AppleCD SC",
+      "AppleCD 300"
+     ]
+    },
+    {
+     "name": "Apple Scanner",
+     "aliases": [
+      "Apple OneScanner",
+      "Color OneScanner"
+     ]
+    },
+    {
+     "name": "AppleVision",
+     "aliases": [
+      "AppleVision 1710"
+     ]
+    },
+    {
+     "name": "Apple Studio Display",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Apple_keyboards",
+     "path": "",
+     "why": "enumerates Apple keyboard models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Apple_mouse",
+     "path": "",
+     "why": "enumerates Apple mouse models"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux",
+     "path": "drivers/hid/hid-ids.h",
+     "why": "USB_DEVICE_ID_APPLE_* entries name keyboards, mice and trackpads"
+    }
+   ]
+  },
+  {
+   "kind": "releases from 2024 to 2026",
+   "why": "Wiki categories and the timeline lag new launches, so recent non-iPhone hardware is thin or absent.",
+   "answers": [
+    {
+     "name": "AirPods Pro 3",
+     "aliases": []
+    },
+    {
+     "name": "AirPods 4",
+     "aliases": []
+    },
+    {
+     "name": "Apple Watch Series 10",
+     "aliases": []
+    },
+    {
+     "name": "Apple Watch Series 11",
+     "aliases": []
+    },
+    {
+     "name": "Apple Watch Ultra 3",
+     "aliases": []
+    },
+    {
+     "name": "Apple Pencil Pro",
+     "aliases": []
+    },
+    {
+     "name": "Apple Pencil (USB-C)",
+     "aliases": [
+      "USB-C Apple Pencil"
+     ]
+    },
+    {
+     "name": "Magic Keyboard for iPad Pro",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Timeline_of_Apple_Inc._products",
+     "path": "",
+     "why": "check the 2024–2026 rows directly"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.apple.com/newsroom/",
+     "path": "",
+     "why": "announcements of recent hardware"
+    }
+   ]
+  },
+  {
+   "kind": "Newton-family, server and experimental hardware that is not a Mac",
+   "why": "These one-off or enterprise devices fall between the consumer heads and the Apple II and Mac emulator drivers.",
+   "answers": [
+    {
+     "name": "eMate 300",
+     "aliases": [
+      "Apple eMate"
+     ]
+    },
+    {
+     "name": "MessagePad 2000",
+     "aliases": []
+    },
+    {
+     "name": "MessagePad 2100",
+     "aliases": []
+    },
+    {
+     "name": "Apple Network Server",
+     "aliases": [
+      "ANS"
+     ]
+    },
+    {
+     "name": "Xserve RAID",
+     "aliases": []
+    },
+    {
+     "name": "Apple Interactive Television Box",
+     "aliases": []
+    },
+    {
+     "name": "AirPort Base Station",
+     "aliases": [
+      "Graphite AirPort"
+     ]
+    },
+    {
+     "name": "Time Capsule",
+     "aliases": [
+      "AirPort Time Capsule"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Apple Newton",
+     "path": "",
+     "why": "Newton devices including eMate"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Apple_Network_Server",
+     "path": "",
+     "why": "AIX servers that were not Macs"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,642 @@
+{
+ "cid": "analog-computer",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Branded commercial desk calculators, about 1885-1970",
+   "why": "The Wikipedia categories hold only machines with their own article, while most production brands and models appear only in collector catalogues.",
+   "answers": [
+    {
+     "name": "Brunsviga",
+     "aliases": [
+      "Brunsviga calculator",
+      "Brunsviga 13 RK",
+      "Brunsviga 20"
+     ]
+    },
+    {
+     "name": "Friden STW-10",
+     "aliases": [
+      "Friden STW",
+      "Friden calculator"
+     ]
+    },
+    {
+     "name": "Marchant Figurematic",
+     "aliases": [
+      "Marchant calculator",
+      "Marchant Silent Speed"
+     ]
+    },
+    {
+     "name": "Mercedes-Euklid",
+     "aliases": [
+      "Mercedes Euklid",
+      "Euklid calculator"
+     ]
+    },
+    {
+     "name": "MADAS",
+     "aliases": [
+      "Madas calculator",
+      "Egli MADAS"
+     ]
+    },
+    {
+     "name": "Triumphator",
+     "aliases": [
+      "Triumphator CRN1",
+      "Triumphator calculator"
+     ]
+    },
+    {
+     "name": "Olivetti Divisumma 24",
+     "aliases": [
+      "Divisumma",
+      "Divisumma 24"
+     ]
+    },
+    {
+     "name": "Felix arithmometer",
+     "aliases": [
+      "Felix",
+      "Feliks",
+      "Felix-M"
+     ]
+    },
+    {
+     "name": "Facit C1-13",
+     "aliases": [
+      "Facit calculator",
+      "Facit"
+     ]
+    },
+    {
+     "name": "Monroe calculator",
+     "aliases": [
+      "Monroe Model K",
+      "Monroe LA-5"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "http://www.johnwolff.id.au/calculators/",
+     "path": "",
+     "why": "museum pages by maker and model"
+    },
+    {
+     "kind": "url",
+     "ref": "http://www.rechnerlexikon.de/",
+     "path": "",
+     "why": "encyclopedia of mechanical calculators"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Mechanical calculator companies",
+     "path": "",
+     "why": "makers whose names serve as machine names"
+    }
+   ]
+  },
+  {
+   "kind": "Naval, anti-aircraft and bombing computers",
+   "why": "These are usually filed under military equipment rather than under analog computers or calculators.",
+   "answers": [
+    {
+     "name": "Torpedo Data Computer",
+     "aliases": [
+      "TDC"
+     ]
+    },
+    {
+     "name": "Dreyer Table",
+     "aliases": [
+      "Dreyer Fire Control Table"
+     ]
+    },
+    {
+     "name": "Argo Clock",
+     "aliases": [
+      "Argo Aim Corrector",
+      "Pollen's Argo Clock"
+     ]
+    },
+    {
+     "name": "Admiralty Fire Control Table",
+     "aliases": [
+      "AFCT"
+     ]
+    },
+    {
+     "name": "Dumaresq",
+     "aliases": [
+      "Dumaresq calculator"
+     ]
+    },
+    {
+     "name": "Mark I Fire Control Computer",
+     "aliases": [
+      "Mark 1 Fire Control Computer",
+      "Mark 1A Fire Control Computer"
+     ]
+    },
+    {
+     "name": "Kerrison Predictor",
+     "aliases": [
+      "Kerrison Director"
+     ]
+    },
+    {
+     "name": "Mark XIV bomb sight",
+     "aliases": [
+      "Blackett sight",
+      "Sperry T-1"
+     ]
+    },
+    {
+     "name": "Stabilized Automatic Bomb Sight",
+     "aliases": [
+      "SABS"
+     ]
+    },
+    {
+     "name": "Lotfernrohr 7",
+     "aliases": [
+      "Lotfe 7",
+      "Carl Zeiss Lotfernrohr 7"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Fire-control computers of World War II",
+     "path": "",
+     "why": "wartime fire-control machines"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Optical bombsights",
+     "path": "",
+     "why": "named bombsights"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Ship_gun_fire-control_system",
+     "path": "",
+     "why": "names naval tables and computers"
+    }
+   ]
+  },
+  {
+   "kind": "Named slide rules: cylindrical, circular and flagship models",
+   "why": "The sources treat the slide rule mostly as one device, while individual designs and models are catalogued by collectors.",
+   "answers": [
+    {
+     "name": "Otis King calculator",
+     "aliases": [
+      "Otis King",
+      "Otis King's Patent Calculator"
+     ]
+    },
+    {
+     "name": "Fuller calculator",
+     "aliases": [
+      "Fuller's cylindrical slide rule",
+      "Fuller slide rule"
+     ]
+    },
+    {
+     "name": "Thacher's Calculating Instrument",
+     "aliases": [
+      "Thacher slide rule",
+      "Thacher cylindrical slide rule"
+     ]
+    },
+    {
+     "name": "Pickett N600-ES",
+     "aliases": [
+      "Pickett N600",
+      "Apollo slide rule"
+     ]
+    },
+    {
+     "name": "Faber-Castell 2/83N",
+     "aliases": [
+      "Novo-Duplex",
+      "Faber-Castell 2/83N Novo-Duplex"
+     ]
+    },
+    {
+     "name": "K&E Log Log Duplex Decitrig",
+     "aliases": [
+      "Keuffel & Esser 4081",
+      "K&E 4081"
+     ]
+    },
+    {
+     "name": "Loga calculator",
+     "aliases": [
+      "Loga cylinder",
+      "Loga Rechenwalze"
+     ]
+    },
+    {
+     "name": "Gunter's scale",
+     "aliases": [
+      "Gunter's rule",
+      "Gunter's line"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.sliderulemuseum.com/",
+     "path": "",
+     "why": "catalogue by maker and model"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.oughtred.org/",
+     "path": "",
+     "why": "slide rule collectors' society"
+    }
+   ]
+  },
+  {
+   "kind": "Pocket stylus, slide and dial adders",
+   "why": "Cheap consumer adders rarely have their own Wikipedia articles and are lumped under the generic adding machine.",
+   "answers": [
+    {
+     "name": "Addiator",
+     "aliases": [
+      "Addiator Duplex"
+     ]
+    },
+    {
+     "name": "Troncet Arithmographe",
+     "aliases": [
+      "Arithmographe Troncet",
+      "Troncet"
+     ]
+    },
+    {
+     "name": "Webb Adder",
+     "aliases": [
+      "Webb's Adder",
+      "The Adder"
+     ]
+    },
+    {
+     "name": "Golden Gem",
+     "aliases": [
+      "Golden Gem adding machine"
+     ]
+    },
+    {
+     "name": "Addometer",
+     "aliases": [
+      "Reliable Addometer"
+     ]
+    },
+    {
+     "name": "Locke Adder",
+     "aliases": [
+      "Locke adding machine"
+     ]
+    },
+    {
+     "name": "Lightning Portable Adding Machine",
+     "aliases": [
+      "Lightning Adding Machine",
+      "Lightning Calculator"
+     ]
+    },
+    {
+     "name": "Magic Brain calculator",
+     "aliases": [
+      "Magic Brain"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "http://www.rechnerlexikon.de/",
+     "path": "",
+     "why": "includes slide and stylus adders"
+    },
+    {
+     "kind": "url",
+     "ref": "https://americanhistory.si.edu/collections/object-groups/adding-machines",
+     "path": "",
+     "why": "Smithsonian adding machine collection"
+    }
+   ]
+  },
+  {
+   "kind": "Early one-off machines and rods, 17th-19th century",
+   "why": "Prototypes known by their inventor's name are often described only inside biographies, not as device articles.",
+   "answers": [
+    {
+     "name": "Schickard's calculating clock",
+     "aliases": [
+      "Schickard calculator",
+      "Rechenuhr",
+      "Calculating clock"
+     ]
+    },
+    {
+     "name": "Morland's adding machine",
+     "aliases": [
+      "Samuel Morland's calculator",
+      "Morland calculating machine"
+     ]
+    },
+    {
+     "name": "Poleni's calculating machine",
+     "aliases": [
+      "Poleni calculator",
+      "Giovanni Poleni's machine"
+     ]
+    },
+    {
+     "name": "Hahn's calculating machine",
+     "aliases": [
+      "Philipp Matthäus Hahn calculator",
+      "Hahn calculator"
+     ]
+    },
+    {
+     "name": "Müller's calculating machine",
+     "aliases": [
+      "J. H. Müller calculator",
+      "Johann Helfrich Müller's machine"
+     ]
+    },
+    {
+     "name": "Stanhope's calculating machine",
+     "aliases": [
+      "Stanhope calculator",
+      "Earl Stanhope's machine"
+     ]
+    },
+    {
+     "name": "Genaille-Lucas rulers",
+     "aliases": [
+      "Genaille's rods",
+      "Genaille–Lucas rods"
+     ]
+    },
+    {
+     "name": "Staffel's calculating machine",
+     "aliases": [
+      "Staffel calculator",
+      "Izrael Staffel's machine"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://history-computer.com/",
+     "path": "",
+     "why": "pages on early calculator inventors"
+    },
+    {
+     "kind": "url",
+     "ref": "http://www.rechnerlexikon.de/",
+     "path": "",
+     "why": "covers historic prototypes"
+    }
+   ]
+  },
+  {
+   "kind": "Integrators, curve analysers and equation solvers",
+   "why": "Laboratory instruments are filed under measuring or drawing instruments, and individual installations lie below the article level.",
+   "answers": [
+    {
+     "name": "Integraph",
+     "aliases": [
+      "Abdank-Abakanowicz integraph",
+      "Coradi integraph"
+     ]
+    },
+    {
+     "name": "Prytz planimeter",
+     "aliases": [
+      "Hatchet planimeter"
+     ]
+    },
+    {
+     "name": "Amsler polar planimeter",
+     "aliases": [
+      "Polar planimeter",
+      "Amsler planimeter"
+     ]
+    },
+    {
+     "name": "Ball-and-disk integrator",
+     "aliases": [
+      "Ball and disk integrator",
+      "Disk integrator"
+     ]
+    },
+    {
+     "name": "Rockefeller Differential Analyzer",
+     "aliases": [
+      "Rockefeller Differential Analyser",
+      "RDA"
+     ]
+    },
+    {
+     "name": "Mallock machine",
+     "aliases": [
+      "Mallock's machine"
+     ]
+    },
+    {
+     "name": "Doodson-Légé Tide Predicting Machine",
+     "aliases": [
+      "Doodson-Lege machine",
+      "Doodson–Légé TPM"
+     ]
+    },
+    {
+     "name": "Michelson harmonic analyzer",
+     "aliases": [
+      "Michelson-Stratton harmonic analyzer",
+      "Harmonic synthesizer"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Measuring instruments",
+     "path": "",
+     "why": "files instruments outside computing"
+    },
+    {
+     "kind": "url",
+     "ref": "https://americanhistory.si.edu/collections/object-groups/planimeters",
+     "path": "",
+     "why": "Smithsonian planimeter collection"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Tide-predicting_machine",
+     "path": "",
+     "why": "lists individual tide machines"
+    }
+   ]
+  },
+  {
+   "kind": "Flight, space and trade computing aids",
+   "why": "Special-purpose aids are classed under aviation, spaceflight or engineering rather than calculating devices.",
+   "answers": [
+    {
+     "name": "E6B",
+     "aliases": [
+      "E6-B",
+      "E6B flight computer",
+      "Whiz wheel",
+      "Dalton Dead Reckoning Computer"
+     ]
+    },
+    {
+     "name": "Jeppesen CR-3",
+     "aliases": [
+      "CR-3 flight computer",
+      "Jeppesen CR"
+     ]
+    },
+    {
+     "name": "Globus IMP",
+     "aliases": [
+      "Globus",
+      "Globus INK",
+      "Voskhod Spacecraft Globus"
+     ]
+    },
+    {
+     "name": "Bendix Central Air Data Computer",
+     "aliases": [
+      "Bendix CADC",
+      "MG-1A Central Air Data Computer"
+     ]
+    },
+    {
+     "name": "Nuclear Bomb Effects Computer",
+     "aliases": [
+      "Nuclear weapon effects computer"
+     ]
+    },
+    {
+     "name": "Smith chart",
+     "aliases": [
+      "Smith diagram"
+     ]
+    },
+    {
+     "name": "Volvelle",
+     "aliases": [
+      "Wheel chart"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Navigational equipment",
+     "path": "",
+     "why": "navigation aids including flight computers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.righto.com/",
+     "path": "",
+     "why": "teardowns of the Globus and Bendix CADC"
+    }
+   ]
+  },
+  {
+   "kind": "Named astronomical clocks, planetaria and medieval instruments",
+   "why": "Individual astronomical machines are filed under clocks or museums, not under generic instrument types.",
+   "answers": [
+    {
+     "name": "Astrarium of Giovanni de' Dondi",
+     "aliases": [
+      "Astrarium",
+      "Dondi's Astrarium",
+      "De' Dondi astrarium"
+     ]
+    },
+    {
+     "name": "Albion",
+     "aliases": [
+      "Albion of Richard of Wallingford",
+      "Wallingford's Albion"
+     ]
+    },
+    {
+     "name": "Torquetum",
+     "aliases": [
+      "Turquet"
+     ]
+    },
+    {
+     "name": "Eisinga Planetarium",
+     "aliases": [
+      "Eise Eisinga Planetarium",
+      "Royal Eise Eisinga Planetarium"
+     ]
+    },
+    {
+     "name": "Al-Jazari's castle clock",
+     "aliases": [
+      "Castle clock"
+     ]
+    },
+    {
+     "name": "Su Song's astronomical clock tower",
+     "aliases": [
+      "Su Song's clock",
+      "Cosmic Engine"
+     ]
+    },
+    {
+     "name": "Strasbourg astronomical clock",
+     "aliases": [
+      "Strasbourg Cathedral clock"
+     ]
+    },
+    {
+     "name": "Prague astronomical clock",
+     "aliases": [
+      "Prague Orloj",
+      "Orloj"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Astronomical clocks",
+     "path": "",
+     "why": "lists individual astronomical clocks"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Astronomical_clock",
+     "path": "",
+     "why": "describes notable examples"
+    }
+   ]
+  }
+ ]
+}

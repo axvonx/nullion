@@ -1,0 +1,270 @@
+{
+ "cid": "sysinternals-tool",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "retired system and disk utilities",
+   "why": "The Learn listing holds only current tools, and the generic Wikipedia admin and software categories hold no article for most retired Sysinternals utilities.",
+   "answers": [
+    {
+     "name": "NewSID",
+     "aliases": [
+      "newsid.exe"
+     ]
+    },
+    {
+     "name": "RootkitRevealer",
+     "aliases": [
+      "Rootkit Revealer"
+     ]
+    },
+    {
+     "name": "PageDefrag",
+     "aliases": [
+      "pagedfrg",
+      "Page Defrag"
+     ]
+    },
+    {
+     "name": "Bluescreen Screen Saver",
+     "aliases": [
+      "Bluescreen",
+      "BlueScreen screensaver"
+     ]
+    },
+    {
+     "name": "NTFSDOS",
+     "aliases": [
+      "NTFS DOS"
+     ]
+    },
+    {
+     "name": "NTFSWin",
+     "aliases": [
+      "NTFS Win"
+     ]
+    },
+    {
+     "name": "Fundelete",
+     "aliases": [
+      "Undelete for NT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Sysinternals",
+     "path": "",
+     "why": "article lists current and retired tools"
+    },
+    {
+     "kind": "url",
+     "ref": "http://web.archive.org/web/2006/http://www.sysinternals.com/utilities.html",
+     "path": "",
+     "why": "pre-Microsoft utilities index with later-retired tools"
+    },
+    {
+     "kind": "url",
+     "ref": "http://web.archive.org/web/2003/http://www.sysinternals.com/ntw2k/utilities.shtml",
+     "path": "",
+     "why": "early freeware index (NTFSDOS, Fundelete era)"
+    }
+   ]
+  },
+  {
+   "kind": "retired monitors superseded by Process Monitor",
+   "why": "Filemon, Regmon and their sibling monitors were removed from the index when Process Monitor replaced them, so a current-files listing cannot contain them.",
+   "answers": [
+    {
+     "name": "Filemon",
+     "aliases": [
+      "File Monitor",
+      "filemon.exe"
+     ]
+    },
+    {
+     "name": "Regmon",
+     "aliases": [
+      "Registry Monitor",
+      "regmon.exe"
+     ]
+    },
+    {
+     "name": "TDIMon",
+     "aliases": [
+      "TDI Monitor"
+     ]
+    },
+    {
+     "name": "Tokenmon",
+     "aliases": [
+      "Token Monitor"
+     ]
+    },
+    {
+     "name": "NTFilmon",
+     "aliases": [
+      "NT Filemon"
+     ]
+    },
+    {
+     "name": "HandleEx",
+     "aliases": [
+      "Handle Explorer"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Sysinternals",
+     "path": "",
+     "why": "documents Filemon and Regmon as retired"
+    },
+    {
+     "kind": "url",
+     "ref": "http://web.archive.org/web/2006/http://www.sysinternals.com/utilities.html",
+     "path": "",
+     "why": "lists the monitor family before the merge"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Process_Monitor",
+     "path": "",
+     "why": "names the tools Process Monitor replaced"
+    }
+   ]
+  },
+  {
+   "kind": "tools hidden behind short file slugs or shared pages",
+   "why": "The listing takes file names, so short slugs (ru, du) never yield the display name, and a tool that shares another tool's page (MoveFile on pendmoves) gets no file of its own.",
+   "answers": [
+    {
+     "name": "Registry Usage",
+     "aliases": [
+      "RU",
+      "ru.exe"
+     ]
+    },
+    {
+     "name": "Disk Usage",
+     "aliases": [
+      "DU",
+      "du.exe"
+     ]
+    },
+    {
+     "name": "MoveFile",
+     "aliases": [
+      "movefile.exe"
+     ]
+    },
+    {
+     "name": "Active Directory Explorer",
+     "aliases": [
+      "AD Explorer",
+      "AdExplorer"
+     ]
+    },
+    {
+     "name": "AD Insight",
+     "aliases": [
+      "AdInsight"
+     ]
+    },
+    {
+     "name": "Remote Desktop Connection Manager",
+     "aliases": [
+      "RDCMan"
+     ]
+    },
+    {
+     "name": "DebugView",
+     "aliases": [
+      "Dbgview"
+     ]
+    },
+    {
+     "name": "LogonSessions",
+     "aliases": [
+      "logonsessions.exe"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sysinternals",
+     "path": "sysinternals/downloads/toc.yml",
+     "why": "display names for every slug (the plan excluded this file)"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sysinternals",
+     "path": "sysinternals/downloads/pendmoves.md",
+     "why": "shared page documenting MoveFile"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sysinternals",
+     "path": "sysinternals/downloads/index.md",
+     "why": "category index with full tool names (also excluded)"
+    }
+   ]
+  },
+  {
+   "kind": "PsTools members named only on the suite page",
+   "why": "If any PsTools member lacks its own file and is described only on pstools.md, the file listing yields 'pstools' alone and misses that member.",
+   "answers": [
+    {
+     "name": "PsFile",
+     "aliases": [
+      "psfile.exe"
+     ]
+    },
+    {
+     "name": "PsGetSid",
+     "aliases": [
+      "psgetsid.exe",
+      "PsGetSID"
+     ]
+    },
+    {
+     "name": "PsLogList",
+     "aliases": [
+      "psloglist.exe"
+     ]
+    },
+    {
+     "name": "PsPasswd",
+     "aliases": [
+      "pspasswd.exe"
+     ]
+    },
+    {
+     "name": "PsSuspend",
+     "aliases": [
+      "pssuspend.exe"
+     ]
+    },
+    {
+     "name": "PsLoggedOn",
+     "aliases": [
+      "psloggedon.exe",
+      "PsLoggedOn"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sysinternals",
+     "path": "sysinternals/downloads/pstools.md",
+     "why": "enumerates every PsTools member"
+    }
+   ]
+  }
+ ]
+}

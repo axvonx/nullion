@@ -1,0 +1,665 @@
+{
+ "cid": "dotnet-class",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Reflection and Reflection.Emit types",
+   "why": "The listings cover CoreLib's System, IO, Threading, Text and other folders but not System/Reflection or its Emit subfolder, so the whole metadata and codegen API is missing.",
+   "answers": [
+    {
+     "name": "Assembly",
+     "aliases": [
+      "System.Reflection.Assembly"
+     ]
+    },
+    {
+     "name": "MethodInfo",
+     "aliases": [
+      "System.Reflection.MethodInfo"
+     ]
+    },
+    {
+     "name": "PropertyInfo",
+     "aliases": [
+      "System.Reflection.PropertyInfo"
+     ]
+    },
+    {
+     "name": "FieldInfo",
+     "aliases": [
+      "System.Reflection.FieldInfo"
+     ]
+    },
+    {
+     "name": "ConstructorInfo",
+     "aliases": [
+      "System.Reflection.ConstructorInfo"
+     ]
+    },
+    {
+     "name": "MemberInfo",
+     "aliases": [
+      "System.Reflection.MemberInfo"
+     ]
+    },
+    {
+     "name": "ParameterInfo",
+     "aliases": [
+      "System.Reflection.ParameterInfo"
+     ]
+    },
+    {
+     "name": "ILGenerator",
+     "aliases": [
+      "System.Reflection.Emit.ILGenerator"
+     ]
+    },
+    {
+     "name": "DynamicMethod",
+     "aliases": [
+      "System.Reflection.Emit.DynamicMethod"
+     ]
+    },
+    {
+     "name": "TypeBuilder",
+     "aliases": [
+      "System.Reflection.Emit.TypeBuilder"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Private.CoreLib/src/System/Reflection",
+     "why": "Reflection info types"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Private.CoreLib/src/System/Reflection/Emit",
+     "why": "Emit builders and ILGenerator"
+    }
+   ]
+  },
+  {
+   "kind": "Cryptography types",
+   "why": "System.Security.Cryptography is its own library and none of its source folders were listed.",
+   "answers": [
+    {
+     "name": "Aes",
+     "aliases": [
+      "System.Security.Cryptography.Aes"
+     ]
+    },
+    {
+     "name": "SHA256",
+     "aliases": [
+      "System.Security.Cryptography.SHA256"
+     ]
+    },
+    {
+     "name": "MD5",
+     "aliases": [
+      "System.Security.Cryptography.MD5"
+     ]
+    },
+    {
+     "name": "RSA",
+     "aliases": [
+      "System.Security.Cryptography.RSA"
+     ]
+    },
+    {
+     "name": "ECDsa",
+     "aliases": [
+      "System.Security.Cryptography.ECDsa"
+     ]
+    },
+    {
+     "name": "HMACSHA256",
+     "aliases": [
+      "System.Security.Cryptography.HMACSHA256"
+     ]
+    },
+    {
+     "name": "RandomNumberGenerator",
+     "aliases": [
+      "System.Security.Cryptography.RandomNumberGenerator"
+     ]
+    },
+    {
+     "name": "Rfc2898DeriveBytes",
+     "aliases": [
+      "System.Security.Cryptography.Rfc2898DeriveBytes"
+     ]
+    },
+    {
+     "name": "CryptoStream",
+     "aliases": [
+      "System.Security.Cryptography.CryptoStream"
+     ]
+    },
+    {
+     "name": "X509Certificate2",
+     "aliases": [
+      "System.Security.Cryptography.X509Certificates.X509Certificate2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Security.Cryptography/src/System/Security/Cryptography",
+     "why": "all crypto algorithm classes"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Security.Cryptography/src/System/Security/Cryptography/X509Certificates",
+     "why": "certificate types"
+    }
+   ]
+  },
+  {
+   "kind": "LINQ and expression tree types",
+   "why": "System.Linq and System.Linq.Expressions are separate libraries outside the listed paths.",
+   "answers": [
+    {
+     "name": "Enumerable",
+     "aliases": [
+      "System.Linq.Enumerable"
+     ]
+    },
+    {
+     "name": "Queryable",
+     "aliases": [
+      "System.Linq.Queryable"
+     ]
+    },
+    {
+     "name": "ParallelEnumerable",
+     "aliases": [
+      "System.Linq.ParallelEnumerable"
+     ]
+    },
+    {
+     "name": "Lookup",
+     "aliases": [
+      "System.Linq.Lookup"
+     ]
+    },
+    {
+     "name": "Expression",
+     "aliases": [
+      "System.Linq.Expressions.Expression"
+     ]
+    },
+    {
+     "name": "LambdaExpression",
+     "aliases": [
+      "System.Linq.Expressions.LambdaExpression"
+     ]
+    },
+    {
+     "name": "ExpressionVisitor",
+     "aliases": [
+      "System.Linq.Expressions.ExpressionVisitor"
+     ]
+    },
+    {
+     "name": "BinaryExpression",
+     "aliases": [
+      "System.Linq.Expressions.BinaryExpression"
+     ]
+    },
+    {
+     "name": "MethodCallExpression",
+     "aliases": [
+      "System.Linq.Expressions.MethodCallExpression"
+     ]
+    },
+    {
+     "name": "ParameterExpression",
+     "aliases": [
+      "System.Linq.Expressions.ParameterExpression"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Linq/src/System/Linq",
+     "why": "Enumerable, Lookup"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Linq.Expressions/src/System/Linq/Expressions",
+     "why": "expression node classes"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Linq.Queryable/src/System/Linq",
+     "why": "Queryable"
+    }
+   ]
+  },
+  {
+   "kind": "Runtime.CompilerServices types",
+   "why": "Only Runtime/InteropServices was listed, so the sibling CompilerServices folder holding the low-level helpers is missed, including spec examples Unsafe and ConditionalWeakTable.",
+   "answers": [
+    {
+     "name": "Unsafe",
+     "aliases": [
+      "System.Runtime.CompilerServices.Unsafe"
+     ]
+    },
+    {
+     "name": "ConditionalWeakTable",
+     "aliases": [
+      "System.Runtime.CompilerServices.ConditionalWeakTable"
+     ]
+    },
+    {
+     "name": "RuntimeHelpers",
+     "aliases": [
+      "System.Runtime.CompilerServices.RuntimeHelpers"
+     ]
+    },
+    {
+     "name": "TaskAwaiter",
+     "aliases": [
+      "System.Runtime.CompilerServices.TaskAwaiter"
+     ]
+    },
+    {
+     "name": "AsyncTaskMethodBuilder",
+     "aliases": [
+      "System.Runtime.CompilerServices.AsyncTaskMethodBuilder"
+     ]
+    },
+    {
+     "name": "ConfiguredTaskAwaitable",
+     "aliases": [
+      "System.Runtime.CompilerServices.ConfiguredTaskAwaitable"
+     ]
+    },
+    {
+     "name": "CallerMemberNameAttribute",
+     "aliases": [
+      "CallerMemberName"
+     ]
+    },
+    {
+     "name": "MethodImplAttribute",
+     "aliases": [
+      "MethodImpl"
+     ]
+    },
+    {
+     "name": "InternalsVisibleToAttribute",
+     "aliases": [
+      "InternalsVisibleTo"
+     ]
+    },
+    {
+     "name": "DefaultInterpolatedStringHandler",
+     "aliases": [
+      "System.Runtime.CompilerServices.DefaultInterpolatedStringHandler"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Private.CoreLib/src/System/Runtime/CompilerServices",
+     "why": "all CompilerServices types"
+    }
+   ]
+  },
+  {
+   "kind": "Concurrent, channel and ObjectModel collections",
+   "why": "Only Collections/Generic and Immutable were listed, so the Collections/Concurrent, ObjectModel and Threading.Channels folders are missed, including the spec example ConcurrentDictionary.",
+   "answers": [
+    {
+     "name": "ConcurrentDictionary",
+     "aliases": [
+      "System.Collections.Concurrent.ConcurrentDictionary"
+     ]
+    },
+    {
+     "name": "ConcurrentQueue",
+     "aliases": [
+      "System.Collections.Concurrent.ConcurrentQueue"
+     ]
+    },
+    {
+     "name": "ConcurrentBag",
+     "aliases": [
+      "System.Collections.Concurrent.ConcurrentBag"
+     ]
+    },
+    {
+     "name": "ConcurrentStack",
+     "aliases": [
+      "System.Collections.Concurrent.ConcurrentStack"
+     ]
+    },
+    {
+     "name": "BlockingCollection",
+     "aliases": [
+      "System.Collections.Concurrent.BlockingCollection"
+     ]
+    },
+    {
+     "name": "Partitioner",
+     "aliases": [
+      "System.Collections.Concurrent.Partitioner"
+     ]
+    },
+    {
+     "name": "Channel",
+     "aliases": [
+      "System.Threading.Channels.Channel"
+     ]
+    },
+    {
+     "name": "ObservableCollection",
+     "aliases": [
+      "System.Collections.ObjectModel.ObservableCollection"
+     ]
+    },
+    {
+     "name": "ReadOnlyCollection",
+     "aliases": [
+      "System.Collections.ObjectModel.ReadOnlyCollection"
+     ]
+    },
+    {
+     "name": "KeyedCollection",
+     "aliases": [
+      "System.Collections.ObjectModel.KeyedCollection"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Collections.Concurrent/src/System/Collections/Concurrent",
+     "why": "ConcurrentDictionary, BlockingCollection, Bag, Stack"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Threading.Channels/src/System/Threading/Channels",
+     "why": "Channel types"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.ObjectModel/src/System/Collections/ObjectModel",
+     "why": "ObservableCollection, KeyedCollection"
+    }
+   ]
+  },
+  {
+   "kind": "System.Text.Json types",
+   "why": "System.Text.Json is a separate, recent library that is not in the listings, and many of its files are dotted partials that the exclude pattern would drop anyway.",
+   "answers": [
+    {
+     "name": "JsonSerializer",
+     "aliases": [
+      "System.Text.Json.JsonSerializer"
+     ]
+    },
+    {
+     "name": "JsonDocument",
+     "aliases": [
+      "System.Text.Json.JsonDocument"
+     ]
+    },
+    {
+     "name": "JsonElement",
+     "aliases": [
+      "System.Text.Json.JsonElement"
+     ]
+    },
+    {
+     "name": "Utf8JsonReader",
+     "aliases": [
+      "System.Text.Json.Utf8JsonReader"
+     ]
+    },
+    {
+     "name": "Utf8JsonWriter",
+     "aliases": [
+      "System.Text.Json.Utf8JsonWriter"
+     ]
+    },
+    {
+     "name": "JsonSerializerOptions",
+     "aliases": [
+      "System.Text.Json.JsonSerializerOptions"
+     ]
+    },
+    {
+     "name": "JsonNode",
+     "aliases": [
+      "System.Text.Json.Nodes.JsonNode"
+     ]
+    },
+    {
+     "name": "JsonObject",
+     "aliases": [
+      "System.Text.Json.Nodes.JsonObject"
+     ]
+    },
+    {
+     "name": "JsonArray",
+     "aliases": [
+      "System.Text.Json.Nodes.JsonArray"
+     ]
+    },
+    {
+     "name": "JsonPropertyNameAttribute",
+     "aliases": [
+      "JsonPropertyName"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/dotnet/api/system.text.json",
+     "path": "",
+     "why": "namespace class list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/dotnet/api/system.text.json.nodes",
+     "path": "",
+     "why": "JsonNode family"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Text.Json/src/System/Text/Json/Document",
+     "why": "JsonDocument, JsonElement"
+    }
+   ]
+  },
+  {
+   "kind": "XML and LINQ to XML types",
+   "why": "System.Private.Xml and System.Private.Xml.Linq were never listed.",
+   "answers": [
+    {
+     "name": "XmlDocument",
+     "aliases": [
+      "System.Xml.XmlDocument"
+     ]
+    },
+    {
+     "name": "XmlReader",
+     "aliases": [
+      "System.Xml.XmlReader"
+     ]
+    },
+    {
+     "name": "XmlWriter",
+     "aliases": [
+      "System.Xml.XmlWriter"
+     ]
+    },
+    {
+     "name": "XmlNode",
+     "aliases": [
+      "System.Xml.XmlNode"
+     ]
+    },
+    {
+     "name": "XmlSerializer",
+     "aliases": [
+      "System.Xml.Serialization.XmlSerializer"
+     ]
+    },
+    {
+     "name": "XPathNavigator",
+     "aliases": [
+      "System.Xml.XPath.XPathNavigator"
+     ]
+    },
+    {
+     "name": "XslCompiledTransform",
+     "aliases": [
+      "System.Xml.Xsl.XslCompiledTransform"
+     ]
+    },
+    {
+     "name": "XDocument",
+     "aliases": [
+      "System.Xml.Linq.XDocument"
+     ]
+    },
+    {
+     "name": "XElement",
+     "aliases": [
+      "System.Xml.Linq.XElement"
+     ]
+    },
+    {
+     "name": "XAttribute",
+     "aliases": [
+      "System.Xml.Linq.XAttribute"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Private.Xml/src/System/Xml",
+     "why": "core XML DOM and readers"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Private.Xml.Linq/src/System/Xml/Linq",
+     "why": "XDocument, XElement"
+    }
+   ]
+  },
+  {
+   "kind": "Diagnostics types",
+   "why": "CoreLib's System/Diagnostics folder and the Process and DiagnosticSource libraries were never listed.",
+   "answers": [
+    {
+     "name": "Stopwatch",
+     "aliases": [
+      "System.Diagnostics.Stopwatch"
+     ]
+    },
+    {
+     "name": "Debug",
+     "aliases": [
+      "System.Diagnostics.Debug"
+     ]
+    },
+    {
+     "name": "Debugger",
+     "aliases": [
+      "System.Diagnostics.Debugger"
+     ]
+    },
+    {
+     "name": "StackTrace",
+     "aliases": [
+      "System.Diagnostics.StackTrace"
+     ]
+    },
+    {
+     "name": "StackFrame",
+     "aliases": [
+      "System.Diagnostics.StackFrame"
+     ]
+    },
+    {
+     "name": "Process",
+     "aliases": [
+      "System.Diagnostics.Process"
+     ]
+    },
+    {
+     "name": "ProcessStartInfo",
+     "aliases": [
+      "System.Diagnostics.ProcessStartInfo"
+     ]
+    },
+    {
+     "name": "Activity",
+     "aliases": [
+      "System.Diagnostics.Activity"
+     ]
+    },
+    {
+     "name": "ActivitySource",
+     "aliases": [
+      "System.Diagnostics.ActivitySource"
+     ]
+    },
+    {
+     "name": "EventSource",
+     "aliases": [
+      "System.Diagnostics.Tracing.EventSource"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Private.CoreLib/src/System/Diagnostics",
+     "why": "Stopwatch, Debug, Debugger, StackTrace"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Diagnostics.Process/src/System/Diagnostics",
+     "why": "Process, ProcessStartInfo"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Diagnostics.DiagnosticSource/src/System/Diagnostics",
+     "why": "Activity, ActivitySource"
+    }
+   ]
+  }
+ ]
+}

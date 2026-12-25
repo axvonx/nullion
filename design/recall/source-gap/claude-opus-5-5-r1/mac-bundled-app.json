@@ -1,0 +1,370 @@
+{
+ "cid": "mac-bundled-app",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Utilities-folder and CoreServices helper apps",
+   "why": "Most small bundled utilities have no Wikipedia article of their own, so the Apple-software categories never list them.",
+   "answers": [
+    {
+     "name": "Digital Color Meter",
+     "aliases": [
+      "DigitalColor Meter"
+     ]
+    },
+    {
+     "name": "ColorSync Utility",
+     "aliases": []
+    },
+    {
+     "name": "Audio MIDI Setup",
+     "aliases": []
+    },
+    {
+     "name": "Bluetooth File Exchange",
+     "aliases": []
+    },
+    {
+     "name": "System Information",
+     "aliases": [
+      "Apple System Profiler",
+      "System Profiler"
+     ]
+    },
+    {
+     "name": "Migration Assistant",
+     "aliases": []
+    },
+    {
+     "name": "Boot Camp Assistant",
+     "aliases": []
+    },
+    {
+     "name": "VoiceOver Utility",
+     "aliases": []
+    },
+    {
+     "name": "Archive Utility",
+     "aliases": [
+      "BOMArchiveHelper"
+     ]
+    },
+    {
+     "name": "Wireless Diagnostics",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_macOS_built-in_apps",
+     "path": "",
+     "why": "Enumerates Applications and Utilities folder apps, including ones without their own article"
+    },
+    {
+     "kind": "url",
+     "ref": "https://support.apple.com/guide/mac-help/apps-included-with-your-mac-mh35837/mac",
+     "path": "",
+     "why": "Apple's own list of the apps included with a Mac"
+    }
+   ]
+  },
+  {
+   "kind": "Classic Mac OS desk accessories",
+   "why": "Desk accessories are tiny Apple-menu items that are documented inside one overview article, not as categorized software pages.",
+   "answers": [
+    {
+     "name": "Key Caps",
+     "aliases": []
+    },
+    {
+     "name": "Scrapbook",
+     "aliases": []
+    },
+    {
+     "name": "Puzzle",
+     "aliases": []
+    },
+    {
+     "name": "Note Pad",
+     "aliases": [
+      "NotePad"
+     ]
+    },
+    {
+     "name": "Alarm Clock",
+     "aliases": []
+    },
+    {
+     "name": "Control Panel",
+     "aliases": []
+    },
+    {
+     "name": "Chooser",
+     "aliases": []
+    },
+    {
+     "name": "Find File",
+     "aliases": []
+    },
+    {
+     "name": "Calculator",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Desk_accessory",
+     "path": "",
+     "why": "Lists the original Mac desk accessories"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+     "path": "",
+     "why": "Describes the bundled DAs and utilities by system version"
+    }
+   ]
+  },
+  {
+   "kind": "Recently added macOS apps (2018 onward)",
+   "why": "Apps ported from iOS or added in recent macOS releases are often filed under iOS or Apple services categories, or have no Mac-only category yet.",
+   "answers": [
+    {
+     "name": "Freeform",
+     "aliases": []
+    },
+    {
+     "name": "Shortcuts",
+     "aliases": []
+    },
+    {
+     "name": "Home",
+     "aliases": []
+    },
+    {
+     "name": "News",
+     "aliases": [
+      "Apple News"
+     ]
+    },
+    {
+     "name": "Stocks",
+     "aliases": []
+    },
+    {
+     "name": "Voice Memos",
+     "aliases": []
+    },
+    {
+     "name": "Passwords",
+     "aliases": []
+    },
+    {
+     "name": "Find My",
+     "aliases": []
+    },
+    {
+     "name": "Weather",
+     "aliases": []
+    },
+    {
+     "name": "iPhone Mirroring",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_macOS_built-in_apps",
+     "path": "",
+     "why": "Lists apps by the macOS version that introduced them"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:IOS software",
+     "path": "",
+     "why": "Catalyst and ported apps are filed here"
+    }
+   ]
+  },
+  {
+   "kind": "Classic Mac OS system utilities and installers",
+   "why": "Era-bound setup and maintenance tools from System 1 through Mac OS 9 were rarely given standalone articles or Mac-only categories.",
+   "answers": [
+    {
+     "name": "TeachText",
+     "aliases": []
+    },
+    {
+     "name": "SimpleText",
+     "aliases": []
+    },
+    {
+     "name": "Disk First Aid",
+     "aliases": []
+    },
+    {
+     "name": "Font/DA Mover",
+     "aliases": [
+      "Font DA Mover"
+     ]
+    },
+    {
+     "name": "Apple HD SC Setup",
+     "aliases": []
+    },
+    {
+     "name": "Drive Setup",
+     "aliases": []
+    },
+    {
+     "name": "Sherlock",
+     "aliases": []
+    },
+    {
+     "name": "Apple System Profiler",
+     "aliases": []
+    },
+    {
+     "name": "Apple Video Player",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/System_7",
+     "path": "",
+     "why": "Lists the bundled System 7 utilities"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Mac_OS_9",
+     "path": "",
+     "why": "Lists the Mac OS 8/9 bundled apps"
+    }
+   ]
+  },
+  {
+   "kind": "Retired early Mac OS X apps",
+   "why": "Apps removed or folded into successors are absorbed into the successor's article, so they drop out of the current categories.",
+   "answers": [
+    {
+     "name": "iSync",
+     "aliases": []
+    },
+    {
+     "name": "Internet Connect",
+     "aliases": []
+    },
+    {
+     "name": "Printer Setup Utility",
+     "aliases": [
+      "Print Center"
+     ]
+    },
+    {
+     "name": "NetInfo Manager",
+     "aliases": []
+    },
+    {
+     "name": "Front Row",
+     "aliases": []
+    },
+    {
+     "name": "Dashboard",
+     "aliases": []
+    },
+    {
+     "name": "Network Utility",
+     "aliases": []
+    },
+    {
+     "name": "iCal",
+     "aliases": [
+      "Calendar"
+     ]
+    },
+    {
+     "name": "Address Book",
+     "aliases": [
+      "Contacts"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Mac_OS_X_Panther",
+     "path": "",
+     "why": "Lists the bundled apps of that era"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Mac_OS_X_Leopard",
+     "path": "",
+     "why": "Lists the bundled apps and their removals"
+    }
+   ]
+  },
+  {
+   "kind": "Media and system apps named after features",
+   "why": "Apps that share a name with an OS feature are categorized as the feature, not as an application.",
+   "answers": [
+    {
+     "name": "Time Machine",
+     "aliases": []
+    },
+    {
+     "name": "DVD Player",
+     "aliases": []
+    },
+    {
+     "name": "Font Book",
+     "aliases": []
+    },
+    {
+     "name": "Automator",
+     "aliases": []
+    },
+    {
+     "name": "Image Capture",
+     "aliases": []
+    },
+    {
+     "name": "Screenshot",
+     "aliases": [
+      "Grab"
+     ]
+    },
+    {
+     "name": "Screen Sharing",
+     "aliases": []
+    },
+    {
+     "name": "Script Editor",
+     "aliases": [
+      "AppleScript Editor"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_macOS_built-in_apps",
+     "path": "",
+     "why": "Lists these as apps"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:MacOS",
+     "path": "",
+     "why": "The feature articles live here; check their subpages"
+    }
+   ]
+  }
+ ]
+}

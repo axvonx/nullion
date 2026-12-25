@@ -1,0 +1,627 @@
+{
+ "cid": "internet-meme",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "image macro and advice-animal templates",
+   "why": "Wikipedia only covers templates notable enough for an article, so most named macro formats of the 2008-2014 era are absent.",
+   "answers": [
+    {
+     "name": "Bad Luck Brian",
+     "aliases": [
+      "Bad Luck Brian meme"
+     ]
+    },
+    {
+     "name": "Scumbag Steve",
+     "aliases": [
+      "Scumbag Steve hat"
+     ]
+    },
+    {
+     "name": "Philosoraptor",
+     "aliases": [
+      "Philosoraptor meme"
+     ]
+    },
+    {
+     "name": "Socially Awkward Penguin",
+     "aliases": [
+      "Awkward Penguin"
+     ]
+    },
+    {
+     "name": "Overly Attached Girlfriend",
+     "aliases": [
+      "OAG"
+     ]
+    },
+    {
+     "name": "First World Problems",
+     "aliases": [
+      "First World Problems woman"
+     ]
+    },
+    {
+     "name": "Good Guy Greg",
+     "aliases": [
+      "GGG"
+     ]
+    },
+    {
+     "name": "Condescending Wonka",
+     "aliases": [
+      "Creepy Wonka",
+      "Willy Wonka meme"
+     ]
+    },
+    {
+     "name": "Ancient Aliens Guy",
+     "aliases": [
+      "Ancient Aliens",
+      "Aliens guy"
+     ]
+    },
+    {
+     "name": "Insanity Wolf",
+     "aliases": [
+      "Insanity Wolf meme"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://imgflip.com/memetemplates",
+     "path": "",
+     "why": "ranked list of named macro templates"
+    },
+    {
+     "kind": "url",
+     "ref": "https://api.imgflip.com/get_memes",
+     "path": "",
+     "why": "JSON of the most used template names"
+    },
+    {
+     "kind": "github",
+     "ref": "jacebrowning/memegen",
+     "path": "templates",
+     "why": "one directory per named template"
+    }
+   ]
+  },
+  {
+   "kind": "modern reaction and exploitable templates",
+   "why": "Formats from about 2015 onward are named by template sites, while Wikipedia rarely gives a screenshot format its own article or list entry.",
+   "answers": [
+    {
+     "name": "Drake Hotline Bling",
+     "aliases": [
+      "Drakeposting",
+      "Drake meme"
+     ]
+    },
+    {
+     "name": "Two Buttons",
+     "aliases": [
+      "Daily Struggle",
+      "Sweating button guy"
+     ]
+    },
+    {
+     "name": "Expanding Brain",
+     "aliases": [
+      "Galaxy Brain"
+     ]
+    },
+    {
+     "name": "Change My Mind",
+     "aliases": [
+      "Steven Crowder's Change My Mind"
+     ]
+    },
+    {
+     "name": "Is This a Pigeon?",
+     "aliases": [
+      "Is this a pigeon"
+     ]
+    },
+    {
+     "name": "Surprised Pikachu",
+     "aliases": [
+      "Shocked Pikachu"
+     ]
+    },
+    {
+     "name": "Mocking SpongeBob",
+     "aliases": [
+      "Spongemock",
+      "Mocking Spongebob"
+     ]
+    },
+    {
+     "name": "Left Exit 12 Off Ramp",
+     "aliases": [
+      "Car drifting off highway",
+      "Exit 12"
+     ]
+    },
+    {
+     "name": "Panik Kalm Panik",
+     "aliases": [
+      "Panik",
+      "Kalm"
+     ]
+    },
+    {
+     "name": "Gru's Plan",
+     "aliases": [
+      "Gru presentation"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://api.imgflip.com/get_memes",
+     "path": "",
+     "why": "JSON of the most used template names"
+    },
+    {
+     "kind": "url",
+     "ref": "https://imgflip.com/memetemplates",
+     "path": "",
+     "why": "ranked list of named templates"
+    }
+   ]
+  },
+  {
+   "kind": "developer and tech-culture memes",
+   "why": "These spread inside programmer communities and are recorded in repos and wikis, not in Wikipedia's general meme categories.",
+   "answers": [
+    {
+     "name": "It works on my machine",
+     "aliases": [
+      "works on my machine"
+     ]
+    },
+    {
+     "name": "I use Arch btw",
+     "aliases": [
+      "btw I use Arch",
+      "Arch btw"
+     ]
+    },
+    {
+     "name": "Hello IT, have you tried turning it off and on again?",
+     "aliases": [
+      "have you tried turning it off and on again",
+      "turn it off and on again"
+     ]
+    },
+    {
+     "name": "There is no cloud, it's just someone else's computer",
+     "aliases": [
+      "there is no cloud",
+      "someone else's computer"
+     ]
+    },
+    {
+     "name": "It's not a bug, it's a feature",
+     "aliases": [
+      "not a bug, a feature"
+     ]
+    },
+    {
+     "name": "I'd just like to interject for a moment",
+     "aliases": [
+      "GNU/Linux copypasta",
+      "GNU plus Linux"
+     ]
+    },
+    {
+     "name": "Install Gentoo",
+     "aliases": [
+      "just install Gentoo"
+     ]
+    },
+    {
+     "name": "It's always DNS",
+     "aliases": [
+      "it was DNS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://knowyourmeme.com/memes/subcultures/programming",
+     "path": "",
+     "why": "programming subculture and its sub-entries"
+    },
+    {
+     "kind": "url",
+     "ref": "https://knowyourmeme.com/memes/subcultures/linux",
+     "path": "",
+     "why": "Linux subculture and its sub-entries"
+    }
+   ]
+  },
+  {
+   "kind": "gaming catchphrases and in-game moments",
+   "why": "The Wikipedia game categories hold only lines with their own article, so most memes from game dialogue and streams are left out.",
+   "answers": [
+    {
+     "name": "Arrow in the knee",
+     "aliases": [
+      "I took an arrow in the knee",
+      "I used to be an adventurer like you"
+     ]
+    },
+    {
+     "name": "Do a barrel roll",
+     "aliases": [
+      "barrel roll"
+     ]
+    },
+    {
+     "name": "It's dangerous to go alone",
+     "aliases": [
+      "It's dangerous to go alone! Take this"
+     ]
+    },
+    {
+     "name": "Would you kindly",
+     "aliases": [
+      "would you kindly?"
+     ]
+    },
+    {
+     "name": "Ah shit, here we go again",
+     "aliases": [
+      "here we go again",
+      "CJ here we go again"
+     ]
+    },
+    {
+     "name": "Wasted",
+     "aliases": [
+      "GTA Wasted"
+     ]
+    },
+    {
+     "name": "YOU DIED",
+     "aliases": [
+      "Dark Souls You Died"
+     ]
+    },
+    {
+     "name": "Git gud",
+     "aliases": [
+      "get good"
+     ]
+    },
+    {
+     "name": "Praise the Sun",
+     "aliases": [
+      "Solaire praise the sun"
+     ]
+    },
+    {
+     "name": "Big Chungus",
+     "aliases": [
+      "Chungus"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://knowyourmeme.com/categories/meme?sort=views",
+     "path": "",
+     "why": "most viewed confirmed memes, many from games"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Internet_phenomena",
+     "path": "",
+     "why": "gaming section, check for unlinked entries"
+    }
+   ]
+  },
+  {
+   "kind": "recent short-form video and slang memes",
+   "why": "TikTok-era memes appear faster than encyclopedia articles and categories are written, and the fads category stops at the 2010s.",
+   "answers": [
+    {
+     "name": "Hawk tuah",
+     "aliases": [
+      "Hawk Tuah Girl"
+     ]
+    },
+    {
+     "name": "Italian brainrot",
+     "aliases": [
+      "Tralalero Tralala",
+      "Tung Tung Tung Sahur"
+     ]
+    },
+    {
+     "name": "Chill guy",
+     "aliases": [
+      "Just a chill guy",
+      "My new character"
+     ]
+    },
+    {
+     "name": "Very demure",
+     "aliases": [
+      "very demure, very mindful"
+     ]
+    },
+    {
+     "name": "Grimace Shake",
+     "aliases": [
+      "Grimace Shake trend"
+     ]
+    },
+    {
+     "name": "Only in Ohio",
+     "aliases": [
+      "Ohio",
+      "Down in Ohio"
+     ]
+    },
+    {
+     "name": "Fanum tax",
+     "aliases": [
+      "Fanum taxing"
+     ]
+    },
+    {
+     "name": "Girl dinner",
+     "aliases": [
+      "girl dinner trend"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:2020s fads and trends",
+     "path": "",
+     "why": "the decade missing from the current plan"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet memes introduced in 2024",
+     "path": "",
+     "why": "by-year meme category"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet memes introduced in 2025",
+     "path": "",
+     "why": "by-year meme category"
+    }
+   ]
+  },
+  {
+   "kind": "rage comic faces and characters",
+   "why": "Wikipedia folds the individual faces into one rage comic article, so the named faces never appear as entries.",
+   "answers": [
+    {
+     "name": "Trollface",
+     "aliases": [
+      "Troll face",
+      "Problem?"
+     ]
+    },
+    {
+     "name": "Forever Alone",
+     "aliases": [
+      "Forever Alone guy"
+     ]
+    },
+    {
+     "name": "Me Gusta",
+     "aliases": [
+      "Me Gusta face"
+     ]
+    },
+    {
+     "name": "Y U No",
+     "aliases": [
+      "Y U NO guy"
+     ]
+    },
+    {
+     "name": "FFFUUU",
+     "aliases": [
+      "Rage Guy",
+      "FFFFFFFUUUUUUUUUUUU"
+     ]
+    },
+    {
+     "name": "Okay Guy",
+     "aliases": [
+      "Okay face"
+     ]
+    },
+    {
+     "name": "Cereal Guy",
+     "aliases": [
+      "Cereal Guy spitting"
+     ]
+    },
+    {
+     "name": "Derpina",
+     "aliases": [
+      "Derp and Derpina"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Rage_comic",
+     "path": "",
+     "why": "names the main faces in prose"
+    },
+    {
+     "kind": "url",
+     "ref": "https://knowyourmeme.com/memes/rage-comics",
+     "path": "",
+     "why": "lists the notable faces"
+    }
+   ]
+  },
+  {
+   "kind": "early web and forum-era memes",
+   "why": "Flash animations, YTMND pages and forum jokes predate wide press coverage, so few have the citations Wikipedia lists require.",
+   "answers": [
+    {
+     "name": "You're the man now, dog",
+     "aliases": [
+      "YTMND",
+      "You're the man now dog"
+     ]
+    },
+    {
+     "name": "Badger Badger Badger",
+     "aliases": [
+      "Badgers",
+      "Mushroom Mushroom",
+      "The Badger Song"
+     ]
+    },
+    {
+     "name": "Peanut Butter Jelly Time",
+     "aliases": [
+      "Dancing Banana",
+      "PBJ Time"
+     ]
+    },
+    {
+     "name": "O RLY?",
+     "aliases": [
+      "O RLY owl",
+      "ORLY"
+     ]
+    },
+    {
+     "name": "Longcat",
+     "aliases": [
+      "Long cat"
+     ]
+    },
+    {
+     "name": "Ceiling Cat",
+     "aliases": [
+      "Ceiling Cat is watching you"
+     ]
+    },
+    {
+     "name": "Domo-kun",
+     "aliases": [
+      "Every time you masturbate God kills a kitten",
+      "Domo"
+     ]
+    },
+    {
+     "name": "I like turtles",
+     "aliases": [
+      "Turtle boy",
+      "Zombie kid likes turtles"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet memes introduced in the 2000s",
+     "path": "",
+     "why": "decade category for early memes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Internet_phenomena",
+     "path": "",
+     "why": "check unlinked early entries"
+    }
+   ]
+  },
+  {
+   "kind": "copypasta and creepypasta",
+   "why": "Text memes are filed under copypasta or internet folklore rather than under the meme categories harvested.",
+   "answers": [
+    {
+     "name": "Navy Seal copypasta",
+     "aliases": [
+      "What the fuck did you just say about me",
+      "Gorilla warfare"
+     ]
+    },
+    {
+     "name": "Slender Man",
+     "aliases": [
+      "Slenderman"
+     ]
+    },
+    {
+     "name": "The Tragedy of Darth Plagueis the Wise",
+     "aliases": [
+      "Darth Plagueis copypasta",
+      "Did you ever hear the tragedy of Darth Plagueis the Wise"
+     ]
+    },
+    {
+     "name": "Bee Movie script",
+     "aliases": [
+      "According to all known laws of aviation"
+     ]
+    },
+    {
+     "name": "The Backrooms",
+     "aliases": [
+      "Backrooms"
+     ]
+    },
+    {
+     "name": "Jeff the Killer",
+     "aliases": [
+      "Go to sleep"
+     ]
+    },
+    {
+     "name": "Loss",
+     "aliases": [
+      "Loss.jpg",
+      "Is this loss?"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Creepypasta",
+     "path": "",
+     "why": "enumerates creepypasta characters and stories"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Copypasta",
+     "path": "",
+     "why": "names the best known copypastas"
+    },
+    {
+     "kind": "url",
+     "ref": "https://knowyourmeme.com/memes/copypasta",
+     "path": "",
+     "why": "lists notable examples"
+    }
+   ]
+  }
+ ]
+}

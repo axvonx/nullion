@@ -1,0 +1,585 @@
+{
+ "cid": "modern-ai-system",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "game-playing systems beyond Go",
+   "why": "Only Category:AlphaGo covers games, so poker, chess, shogi, StarCraft, Dota and Diplomacy systems filed under game or engine categories are missed.",
+   "answers": [
+    {
+     "name": "Libratus",
+     "aliases": []
+    },
+    {
+     "name": "Pluribus",
+     "aliases": [
+      "Pluribus poker bot"
+     ]
+    },
+    {
+     "name": "DeepStack",
+     "aliases": []
+    },
+    {
+     "name": "Cepheus",
+     "aliases": [
+      "Cepheus poker bot"
+     ]
+    },
+    {
+     "name": "OpenAI Five",
+     "aliases": [
+      "OpenAI Dota 2 bot"
+     ]
+    },
+    {
+     "name": "AlphaStar",
+     "aliases": [
+      "DeepMind AlphaStar"
+     ]
+    },
+    {
+     "name": "MuZero",
+     "aliases": [
+      "Mu Zero"
+     ]
+    },
+    {
+     "name": "Leela Chess Zero",
+     "aliases": [
+      "Lc0",
+      "LCZero"
+     ]
+    },
+    {
+     "name": "KataGo",
+     "aliases": []
+    },
+    {
+     "name": "Leela Zero",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Game artificial intelligence",
+     "path": "",
+     "why": "game AI systems across games"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Computer_poker_player",
+     "path": "",
+     "why": "names the poker systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Google_DeepMind",
+     "path": "",
+     "why": "covers DeepMind game systems"
+    }
+   ]
+  },
+  {
+   "kind": "science, maths and weather systems",
+   "why": "The sources centre on language, chat and art, while these systems are filed under biology, mathematics, forecasting or their lab.",
+   "answers": [
+    {
+     "name": "AlphaFold",
+     "aliases": [
+      "AlphaFold 2",
+      "AlphaFold 3"
+     ]
+    },
+    {
+     "name": "RoseTTAFold",
+     "aliases": [
+      "RosettaFold"
+     ]
+    },
+    {
+     "name": "AlphaGeometry",
+     "aliases": []
+    },
+    {
+     "name": "AlphaProof",
+     "aliases": []
+    },
+    {
+     "name": "AlphaTensor",
+     "aliases": []
+    },
+    {
+     "name": "AlphaDev",
+     "aliases": []
+    },
+    {
+     "name": "AlphaEvolve",
+     "aliases": []
+    },
+    {
+     "name": "GraphCast",
+     "aliases": []
+    },
+    {
+     "name": "GNoME",
+     "aliases": [
+      "Graph Networks for Materials Exploration"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Google_DeepMind",
+     "path": "",
+     "why": "sections on each science system"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_protein_structure_prediction_software",
+     "path": "",
+     "why": "lists protein folding systems"
+    }
+   ]
+  },
+  {
+   "kind": "computer vision models",
+   "why": "The architecture category holds mostly general techniques, and vision models are filed under computer vision or object recognition instead.",
+   "answers": [
+    {
+     "name": "VGGNet",
+     "aliases": [
+      "VGG",
+      "VGG16",
+      "VGG-16",
+      "VGG19"
+     ]
+    },
+    {
+     "name": "Inception",
+     "aliases": [
+      "GoogLeNet",
+      "Inception v3"
+     ]
+    },
+    {
+     "name": "MobileNet",
+     "aliases": [
+      "MobileNetV2"
+     ]
+    },
+    {
+     "name": "EfficientNet",
+     "aliases": []
+    },
+    {
+     "name": "SqueezeNet",
+     "aliases": []
+    },
+    {
+     "name": "YOLO",
+     "aliases": [
+      "You Only Look Once",
+      "YOLOv3"
+     ]
+    },
+    {
+     "name": "U-Net",
+     "aliases": [
+      "UNet"
+     ]
+    },
+    {
+     "name": "DeepFace",
+     "aliases": [
+      "Facebook DeepFace"
+     ]
+    },
+    {
+     "name": "FaceNet",
+     "aliases": []
+    },
+    {
+     "name": "CLIP",
+     "aliases": [
+      "Contrastive Language-Image Pre-training",
+      "OpenAI CLIP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "pytorch/vision",
+     "path": "torchvision/models",
+     "why": "one file per published vision model"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Convolutional_neural_network",
+     "path": "",
+     "why": "links the landmark CNNs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Facial_recognition_system",
+     "path": "",
+     "why": "covers the face recognition models"
+    }
+   ]
+  },
+  {
+   "kind": "music, speech and audio models",
+   "why": "The generative sources lean to text and images, while audio systems sit under music software and speech synthesis or recognition.",
+   "answers": [
+    {
+     "name": "WaveNet",
+     "aliases": []
+    },
+    {
+     "name": "Suno",
+     "aliases": [
+      "Suno AI"
+     ]
+    },
+    {
+     "name": "Udio",
+     "aliases": []
+    },
+    {
+     "name": "AIVA",
+     "aliases": [
+      "Artificial Intelligence Virtual Artist"
+     ]
+    },
+    {
+     "name": "Riffusion",
+     "aliases": []
+    },
+    {
+     "name": "15.ai",
+     "aliases": [
+      "15 ai"
+     ]
+    },
+    {
+     "name": "Whisper",
+     "aliases": [
+      "OpenAI Whisper"
+     ]
+    },
+    {
+     "name": "MuseNet",
+     "aliases": [
+      "OpenAI MuseNet"
+     ]
+    },
+    {
+     "name": "Jukebox",
+     "aliases": [
+      "OpenAI Jukebox"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Music_and_artificial_intelligence",
+     "path": "",
+     "why": "names the music generators"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Deep_learning_speech_synthesis",
+     "path": "",
+     "why": "names the neural speech systems"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Speech synthesis software",
+     "path": "",
+     "why": "speech generators by name"
+    }
+   ]
+  },
+  {
+   "kind": "coding assistants and autonomous agents",
+   "why": "They are filed as developer tools, editors or agents rather than as language models or chatbots.",
+   "answers": [
+    {
+     "name": "GitHub Copilot",
+     "aliases": [
+      "Copilot"
+     ]
+    },
+    {
+     "name": "Devin",
+     "aliases": [
+      "Devin AI"
+     ]
+    },
+    {
+     "name": "Claude Code",
+     "aliases": []
+    },
+    {
+     "name": "OpenAI Codex",
+     "aliases": [
+      "Codex"
+     ]
+    },
+    {
+     "name": "Cursor",
+     "aliases": [
+      "Cursor AI"
+     ]
+    },
+    {
+     "name": "AutoGPT",
+     "aliases": [
+      "Auto-GPT"
+     ]
+    },
+    {
+     "name": "Manus",
+     "aliases": [
+      "Manus AI"
+     ]
+    },
+    {
+     "name": "Tabnine",
+     "aliases": []
+    },
+    {
+     "name": "AlphaCode",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "e2b-dev/awesome-ai-agents",
+     "path": "README.md",
+     "why": "lists agents and coding assistants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/AI-assisted_software_development",
+     "path": "",
+     "why": "names coding tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/AI_agent",
+     "path": "",
+     "why": "names agent products"
+    }
+   ]
+  },
+  {
+   "kind": "video generation models",
+   "why": "Only text-to-image has its own source, so video models, many of them recent and Chinese, are left to the broad generative category.",
+   "answers": [
+    {
+     "name": "Sora",
+     "aliases": [
+      "OpenAI Sora",
+      "Sora 2"
+     ]
+    },
+    {
+     "name": "Veo",
+     "aliases": [
+      "Google Veo",
+      "Veo 3"
+     ]
+    },
+    {
+     "name": "Kling",
+     "aliases": [
+      "Kling AI"
+     ]
+    },
+    {
+     "name": "Dream Machine",
+     "aliases": [
+      "Luma Dream Machine"
+     ]
+    },
+    {
+     "name": "Hailuo AI",
+     "aliases": [
+      "Hailuo",
+      "MiniMax Hailuo"
+     ]
+    },
+    {
+     "name": "Seedance",
+     "aliases": [
+      "Seedance 2.0",
+      "ByteDance Seedance"
+     ]
+    },
+    {
+     "name": "Runway Gen-2",
+     "aliases": [
+      "Gen-2"
+     ]
+    },
+    {
+     "name": "Make-A-Video",
+     "aliases": [
+      "Meta Make-A-Video"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Text-to-video_model",
+     "path": "",
+     "why": "compares the video models"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Text-to-video generation",
+     "path": "",
+     "why": "video models by name"
+    }
+   ]
+  },
+  {
+   "kind": "face, photo and deepfake apps",
+   "why": "These consumer AI products are filed as mobile apps, photo software or deepfakes, not as AI models.",
+   "answers": [
+    {
+     "name": "FaceApp",
+     "aliases": []
+    },
+    {
+     "name": "Prisma",
+     "aliases": [
+      "Prisma app"
+     ]
+    },
+    {
+     "name": "Lensa",
+     "aliases": [
+      "Lensa AI"
+     ]
+    },
+    {
+     "name": "DeepDream",
+     "aliases": [
+      "Deep Dream",
+      "Google DeepDream"
+     ]
+    },
+    {
+     "name": "DeepNude",
+     "aliases": []
+    },
+    {
+     "name": "Zao",
+     "aliases": [
+      "Zao app"
+     ]
+    },
+    {
+     "name": "StyleGAN",
+     "aliases": [
+      "StyleGAN2",
+      "This Person Does Not Exist"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Deepfakes",
+     "path": "",
+     "why": "face-swap and synthetic face tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Deepfake",
+     "path": "",
+     "why": "names the apps and models"
+    }
+   ]
+  },
+  {
+   "kind": "releases from 2024 onward",
+   "why": "The year categories used stop at 2023, so newer models and products appear only if a topic category already caught them.",
+   "answers": [
+    {
+     "name": "GPT-5",
+     "aliases": [
+      "GPT5",
+      "ChatGPT 5"
+     ]
+    },
+    {
+     "name": "OpenAI o1",
+     "aliases": [
+      "o1"
+     ]
+    },
+    {
+     "name": "OpenAI o3",
+     "aliases": [
+      "o3"
+     ]
+    },
+    {
+     "name": "Nano Banana",
+     "aliases": [
+      "Gemini 2.5 Flash Image"
+     ]
+    },
+    {
+     "name": "Grokipedia",
+     "aliases": []
+    },
+    {
+     "name": "Kimi",
+     "aliases": [
+      "Kimi K2",
+      "Moonshot Kimi"
+     ]
+    },
+    {
+     "name": "ChatGPT Atlas",
+     "aliases": []
+    },
+    {
+     "name": "Apple Intelligence",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:2025 in artificial intelligence",
+     "path": "",
+     "why": "year category not harvested"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:2024 in artificial intelligence",
+     "path": "",
+     "why": "year category not harvested"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:2026 in artificial intelligence",
+     "path": "",
+     "why": "newest releases"
+    }
+   ]
+  }
+ ]
+}

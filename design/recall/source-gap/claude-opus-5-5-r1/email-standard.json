@@ -1,0 +1,585 @@
+{
+ "cid": "email-standard",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "SMTP service extensions (ESMTP keywords)",
+   "why": "Wikipedia categories hold articles, and most ESMTP extensions are defined only in RFCs and the IANA registry, with no article of their own.",
+   "answers": [
+    {
+     "name": "8BITMIME",
+     "aliases": [
+      "8-bit MIME transport"
+     ]
+    },
+    {
+     "name": "PIPELINING",
+     "aliases": [
+      "SMTP pipelining",
+      "command pipelining"
+     ]
+    },
+    {
+     "name": "CHUNKING",
+     "aliases": [
+      "BDAT",
+      "BINARYMIME"
+     ]
+    },
+    {
+     "name": "DSN",
+     "aliases": [
+      "Delivery Status Notification",
+      "delivery status notifications"
+     ]
+    },
+    {
+     "name": "SMTPUTF8",
+     "aliases": [
+      "EAI",
+      "Email Address Internationalization",
+      "internationalized email"
+     ]
+    },
+    {
+     "name": "SMTP AUTH",
+     "aliases": [
+      "SMTP-AUTH",
+      "SMTP authentication"
+     ]
+    },
+    {
+     "name": "ETRN",
+     "aliases": [
+      "Extended TURN",
+      "Remote Message Queue Starting"
+     ]
+    },
+    {
+     "name": "REQUIRETLS",
+     "aliases": []
+    },
+    {
+     "name": "ENHANCEDSTATUSCODES",
+     "aliases": [
+      "enhanced status codes",
+      "RFC 3463"
+     ]
+    },
+    {
+     "name": "SIZE",
+     "aliases": [
+      "SMTP SIZE extension",
+      "message size declaration"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/assignments/mail-parameters/mail-parameters.xhtml",
+     "path": "",
+     "why": "IANA registry of SMTP service extension keywords"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/rfc-index.xml",
+     "path": "refs/rfc-index.xml",
+     "why": "titles of every SMTP extension RFC"
+    }
+   ]
+  },
+  {
+   "kind": "IMAP extensions and mail-access side protocols",
+   "why": "IMAP capabilities and companion protocols such as Sieve live in RFCs and IANA registries, not in Wikipedia's mail-protocol categories.",
+   "answers": [
+    {
+     "name": "IMAP IDLE",
+     "aliases": [
+      "IDLE",
+      "RFC 2177"
+     ]
+    },
+    {
+     "name": "CONDSTORE",
+     "aliases": [
+      "conditional STORE"
+     ]
+    },
+    {
+     "name": "QRESYNC",
+     "aliases": [
+      "quick resynchronization"
+     ]
+    },
+    {
+     "name": "Sieve",
+     "aliases": [
+      "Sieve mail filtering language",
+      "RFC 5228"
+     ]
+    },
+    {
+     "name": "ManageSieve",
+     "aliases": [
+      "RFC 5804"
+     ]
+    },
+    {
+     "name": "ACAP",
+     "aliases": [
+      "Application Configuration Access Protocol"
+     ]
+    },
+    {
+     "name": "IMSP",
+     "aliases": [
+      "Internet Message Support Protocol"
+     ]
+    },
+    {
+     "name": "ODMR",
+     "aliases": [
+      "On-Demand Mail Relay",
+      "ATRN"
+     ]
+    },
+    {
+     "name": "LEMONADE",
+     "aliases": [
+      "Lemonade profile"
+     ]
+    },
+    {
+     "name": "UIDPLUS",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/assignments/imap-capabilities/imap-capabilities.xhtml",
+     "path": "",
+     "why": "IANA registry of IMAP capabilities"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/assignments/sieve-extensions/sieve-extensions.xhtml",
+     "path": "",
+     "why": "Sieve and its extensions"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/rfc-index.xml",
+     "path": "refs/rfc-index.xml",
+     "why": "RFC titles for IMAP extensions and ACAP/ODMR"
+    }
+   ]
+  },
+  {
+   "kind": "Mailbox, message-store and attachment encoding formats",
+   "why": "File formats and encodings sit in file-format categories, not under email, so the email categories skip them.",
+   "answers": [
+    {
+     "name": "TNEF",
+     "aliases": [
+      "winmail.dat",
+      "Transport Neutral Encapsulation Format"
+     ]
+    },
+    {
+     "name": "Quoted-printable",
+     "aliases": [
+      "QP encoding"
+     ]
+    },
+    {
+     "name": "yEnc",
+     "aliases": []
+    },
+    {
+     "name": "BinHex",
+     "aliases": []
+    },
+    {
+     "name": "uuencode",
+     "aliases": [
+      "uuencoding",
+      "UUE"
+     ]
+    },
+    {
+     "name": "MHTML",
+     "aliases": [
+      "MIME HTML",
+      "MHT"
+     ]
+    },
+    {
+     "name": "EML",
+     "aliases": [
+      ".eml"
+     ]
+    },
+    {
+     "name": "PST",
+     "aliases": [
+      "Personal Storage Table",
+      ".pst"
+     ]
+    },
+    {
+     "name": "MH",
+     "aliases": [
+      "MH message format",
+      "MH mailbox"
+     ]
+    },
+    {
+     "name": "Encoded-word",
+     "aliases": [
+      "RFC 2047",
+      "MIME encoded-word"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/git/libmagic",
+     "path": "magic/Magdir/mail.news",
+     "why": "magic rules for mail and mailbox formats"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/DROID_SignatureFile_V125.xml",
+     "path": "refs/DROID_SignatureFile_V125.xml",
+     "why": "PRONOM entries for EML, MSG, PST, TNEF and MBX"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_file_formats.json",
+     "path": "refs/wikipedia-lists/List_of_file_formats.json",
+     "why": "email section of the file-format list"
+    }
+   ]
+  },
+  {
+   "kind": "Pre-SMTP and non-Internet mail standards",
+   "why": "Early ARPANET, FidoNet, DECnet and vendor messaging standards are filed under their own networks rather than under Internet mail.",
+   "answers": [
+    {
+     "name": "FTS-0001",
+     "aliases": [
+      "FidoNet netmail",
+      "FidoNet Technical Standard 1"
+     ]
+    },
+    {
+     "name": "BinkP",
+     "aliases": [
+      "Binkley protocol"
+     ]
+    },
+    {
+     "name": "EMSI",
+     "aliases": [
+      "Electronic Mail Standard Identification"
+     ]
+    },
+    {
+     "name": "Mail Transfer Protocol",
+     "aliases": [
+      "MTP",
+      "RFC 780"
+     ]
+    },
+    {
+     "name": "RFC 733",
+     "aliases": []
+    },
+    {
+     "name": "POP2",
+     "aliases": [
+      "Post Office Protocol version 2"
+     ]
+    },
+    {
+     "name": "Novell MHS",
+     "aliases": [
+      "Message Handling System",
+      "MHS"
+     ]
+    },
+    {
+     "name": "CMC",
+     "aliases": [
+      "Common Messaging Calls"
+     ]
+    },
+    {
+     "name": "QMTP",
+     "aliases": [
+      "Quick Mail Transfer Protocol"
+     ]
+    },
+    {
+     "name": "QMQP",
+     "aliases": [
+      "Quick Mail Queuing Protocol"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ftsc.org/docs/",
+     "path": "",
+     "why": "FidoNet Technical Standards Committee documents"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/rfc-index.xml",
+     "path": "refs/rfc-index.xml",
+     "why": "early ARPANET mail RFCs and POP2"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "refs/foldoc-Dictionary.txt",
+     "why": "legacy messaging entries"
+    }
+   ]
+  },
+  {
+   "kind": "Recent and DNS-published email security standards",
+   "why": "Many recent IETF and community specs have no Wikipedia article yet or sit only in DNS and crypto registries.",
+   "answers": [
+    {
+     "name": "Autocrypt",
+     "aliases": []
+    },
+    {
+     "name": "Web Key Directory",
+     "aliases": [
+      "WKD"
+     ]
+    },
+    {
+     "name": "OPENPGPKEY",
+     "aliases": [
+      "OPENPGPKEY record",
+      "RFC 7929"
+     ]
+    },
+    {
+     "name": "SMIMEA",
+     "aliases": [
+      "SMIMEA record",
+      "RFC 8162"
+     ]
+    },
+    {
+     "name": "Privacy-Enhanced Mail",
+     "aliases": [
+      "PEM"
+     ]
+    },
+    {
+     "name": "MOSS",
+     "aliases": [
+      "MIME Object Security Services"
+     ]
+    },
+    {
+     "name": "pretty Easy privacy",
+     "aliases": [
+      "pEp"
+     ]
+    },
+    {
+     "name": "DMARCbis",
+     "aliases": []
+    },
+    {
+     "name": "DKIM2",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/iana-dns-parameters.csv",
+     "path": "refs/iana-dns-parameters.csv",
+     "why": "OPENPGPKEY and SMIMEA record types"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_DNS_record_types.json",
+     "path": "refs/wikipedia-lists/List_of_DNS_record_types.json",
+     "why": "mail-related DNS record types"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/rfc-index.xml",
+     "path": "refs/rfc-index.xml",
+     "why": "PEM, MOSS, WKD and OPENPGPKEY RFCs"
+    }
+   ]
+  },
+  {
+   "kind": "Mail-flow, bounce and abuse-reporting techniques",
+   "why": "Envelope rewriting, bounce handling and feedback formats are operational practice documented in RFCs and drafts, not in article categories.",
+   "answers": [
+    {
+     "name": "SRS",
+     "aliases": [
+      "Sender Rewriting Scheme"
+     ]
+    },
+    {
+     "name": "VERP",
+     "aliases": [
+      "Variable envelope return path"
+     ]
+    },
+    {
+     "name": "ARF",
+     "aliases": [
+      "Abuse Reporting Format",
+      "feedback loop report"
+     ]
+    },
+    {
+     "name": "MDN",
+     "aliases": [
+      "Message Disposition Notification",
+      "read receipt"
+     ]
+    },
+    {
+     "name": "BATV",
+     "aliases": [
+      "Bounce Address Tag Validation"
+     ]
+    },
+    {
+     "name": "One-Click Unsubscribe",
+     "aliases": [
+      "List-Unsubscribe-Post",
+      "RFC 8058"
+     ]
+    },
+    {
+     "name": "List-Unsubscribe",
+     "aliases": [
+      "RFC 2369"
+     ]
+    },
+    {
+     "name": "Callback verification",
+     "aliases": [
+      "sender callout",
+      "callout verification",
+      "SAV"
+     ]
+    },
+    {
+     "name": "CSV",
+     "aliases": [
+      "Certified Server Validation"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/rfc-index.xml",
+     "path": "refs/rfc-index.xml",
+     "why": "RFCs for ARF, MDN, List-Unsubscribe and RFC 8058"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Spam filtering",
+     "path": "",
+     "why": "articles on SRS, BATV and callback verification"
+    }
+   ]
+  },
+  {
+   "kind": "Network-level anti-spam techniques",
+   "why": "Small SMTP-session tricks are often filed under spam-fighting subcategories or exist only as jargon, so the harvested categories catch them unevenly.",
+   "answers": [
+    {
+     "name": "Tarpit",
+     "aliases": [
+      "tarpitting",
+      "teergrubing"
+     ]
+    },
+    {
+     "name": "Nolisting",
+     "aliases": []
+    },
+    {
+     "name": "FCrDNS",
+     "aliases": [
+      "forward-confirmed reverse DNS",
+      "iprev"
+     ]
+    },
+    {
+     "name": "URIBL",
+     "aliases": [
+      "SURBL",
+      "URI DNSBL"
+     ]
+    },
+    {
+     "name": "Spamtrap",
+     "aliases": [
+      "spam trap",
+      "honeypot address"
+     ]
+    },
+    {
+     "name": "Distributed Checksum Clearinghouse",
+     "aliases": [
+      "DCC"
+     ]
+    },
+    {
+     "name": "Challenge-response spam filtering",
+     "aliases": [
+      "challenge-response"
+     ]
+    },
+    {
+     "name": "Unlisting",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Spam filtering",
+     "path": "",
+     "why": "subcategory of anti-spam techniques"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/jargon",
+     "path": "refs/jargon",
+     "why": "Jargon File entries such as teergrube and spamtrap"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "refs/foldoc-Dictionary.txt",
+     "why": "anti-spam technique definitions"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,621 @@
+{
+ "cid": "javascript-builtin",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "prototype methods of Function, Object, Number, RegExp, Promise, Map and other unlisted constructors",
+   "why": "Prototype directories are listed only for Array, String, Date, TypedArray and Set, so instance methods of every other constructor are never enumerated.",
+   "answers": [
+    {
+     "name": "Function.prototype.bind",
+     "aliases": [
+      "bind"
+     ]
+    },
+    {
+     "name": "Function.prototype.call",
+     "aliases": [
+      "call"
+     ]
+    },
+    {
+     "name": "Function.prototype.apply",
+     "aliases": [
+      "apply"
+     ]
+    },
+    {
+     "name": "Object.prototype.hasOwnProperty",
+     "aliases": [
+      "hasOwnProperty"
+     ]
+    },
+    {
+     "name": "Object.prototype.isPrototypeOf",
+     "aliases": [
+      "isPrototypeOf"
+     ]
+    },
+    {
+     "name": "Number.prototype.toFixed",
+     "aliases": [
+      "toFixed"
+     ]
+    },
+    {
+     "name": "Number.prototype.toPrecision",
+     "aliases": [
+      "toPrecision"
+     ]
+    },
+    {
+     "name": "RegExp.prototype.exec",
+     "aliases": [
+      "exec"
+     ]
+    },
+    {
+     "name": "Promise.prototype.then",
+     "aliases": [
+      "then"
+     ]
+    },
+    {
+     "name": "Promise.prototype.finally",
+     "aliases": [
+      "finally"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tc39/ecma262",
+     "path": "spec.html",
+     "why": "full spec text, every prototype method has a clause"
+    },
+    {
+     "kind": "github",
+     "ref": "microsoft/TypeScript",
+     "path": "src/lib/es5.d.ts",
+     "why": "declares Function, Object, Number and RegExp instance methods"
+    },
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins/Promise/prototype",
+     "why": "lists then, catch, finally"
+    }
+   ]
+  },
+  {
+   "kind": "static methods and constants of Array, String, Number, Date, JSON, Symbol and other unlisted constructors",
+   "why": "Static members are listed only for Object, Math, Promise, Reflect and Atomics, while other constructors appear just as top-level names or through their prototypes.",
+   "answers": [
+    {
+     "name": "Array.from",
+     "aliases": []
+    },
+    {
+     "name": "Array.isArray",
+     "aliases": [
+      "isArray"
+     ]
+    },
+    {
+     "name": "JSON.stringify",
+     "aliases": [
+      "stringify"
+     ]
+    },
+    {
+     "name": "JSON.parse",
+     "aliases": []
+    },
+    {
+     "name": "String.fromCharCode",
+     "aliases": [
+      "fromCharCode"
+     ]
+    },
+    {
+     "name": "String.raw",
+     "aliases": []
+    },
+    {
+     "name": "Number.isInteger",
+     "aliases": [
+      "isInteger"
+     ]
+    },
+    {
+     "name": "Number.MAX_SAFE_INTEGER",
+     "aliases": [
+      "MAX_SAFE_INTEGER"
+     ]
+    },
+    {
+     "name": "Number.EPSILON",
+     "aliases": [
+      "EPSILON"
+     ]
+    },
+    {
+     "name": "Date.now",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tc39/ecma262",
+     "path": "spec.html",
+     "why": "full spec text, every static member has a clause"
+    },
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins/Number",
+     "why": "lists Number statics and constants"
+    },
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins/Array",
+     "why": "lists from, of, isArray, fromAsync"
+    }
+   ]
+  },
+  {
+   "kind": "concrete typed array and native error constructors",
+   "why": "test262 nests these under the umbrella directories TypedArrayConstructors and NativeErrors, so the top-level listing shows only the umbrella names.",
+   "answers": [
+    {
+     "name": "Uint8Array",
+     "aliases": []
+    },
+    {
+     "name": "Int8Array",
+     "aliases": []
+    },
+    {
+     "name": "Uint8ClampedArray",
+     "aliases": []
+    },
+    {
+     "name": "Float32Array",
+     "aliases": []
+    },
+    {
+     "name": "Float64Array",
+     "aliases": []
+    },
+    {
+     "name": "BigInt64Array",
+     "aliases": []
+    },
+    {
+     "name": "TypeError",
+     "aliases": []
+    },
+    {
+     "name": "RangeError",
+     "aliases": []
+    },
+    {
+     "name": "SyntaxError",
+     "aliases": []
+    },
+    {
+     "name": "URIError",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins/TypedArrayConstructors",
+     "why": "one directory per typed array type"
+    },
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins/NativeErrors",
+     "why": "one directory per native error type"
+    }
+   ]
+  },
+  {
+   "kind": "Intl static and instance methods",
+   "why": "The intl402 listing stops at the constructor level, so methods inside each Intl class directory are not seen.",
+   "answers": [
+    {
+     "name": "Intl.DateTimeFormat.prototype.formatToParts",
+     "aliases": [
+      "formatToParts"
+     ]
+    },
+    {
+     "name": "Intl.DateTimeFormat.prototype.formatRange",
+     "aliases": [
+      "formatRange"
+     ]
+    },
+    {
+     "name": "Intl.DateTimeFormat.prototype.formatRangeToParts",
+     "aliases": [
+      "formatRangeToParts"
+     ]
+    },
+    {
+     "name": "Intl.DateTimeFormat.prototype.resolvedOptions",
+     "aliases": [
+      "resolvedOptions"
+     ]
+    },
+    {
+     "name": "Intl.DateTimeFormat.supportedLocalesOf",
+     "aliases": [
+      "supportedLocalesOf"
+     ]
+    },
+    {
+     "name": "Intl.PluralRules.prototype.selectRange",
+     "aliases": [
+      "selectRange"
+     ]
+    },
+    {
+     "name": "Intl.Locale.prototype.maximize",
+     "aliases": [
+      "maximize"
+     ]
+    },
+    {
+     "name": "Intl.Locale.prototype.minimize",
+     "aliases": [
+      "minimize"
+     ]
+    },
+    {
+     "name": "Intl.Segmenter.prototype.segment",
+     "aliases": [
+      "segment"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/intl402/DateTimeFormat/prototype",
+     "why": "lists the formatting methods"
+    },
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/intl402/Locale/prototype",
+     "why": "lists Intl.Locale members"
+    },
+    {
+     "kind": "github",
+     "ref": "tc39/ecma402",
+     "path": "spec",
+     "why": "one spec file per Intl class"
+    }
+   ]
+  },
+  {
+   "kind": "DataView and ArrayBuffer accessors and methods",
+   "why": "Only the TypedArray prototype is listed for binary data, so the DataView getters and setters and the buffer methods are missed.",
+   "answers": [
+    {
+     "name": "DataView.prototype.getInt8",
+     "aliases": [
+      "getInt8"
+     ]
+    },
+    {
+     "name": "DataView.prototype.getUint8",
+     "aliases": [
+      "getUint8"
+     ]
+    },
+    {
+     "name": "DataView.prototype.setUint16",
+     "aliases": [
+      "setUint16"
+     ]
+    },
+    {
+     "name": "DataView.prototype.getFloat32",
+     "aliases": [
+      "getFloat32"
+     ]
+    },
+    {
+     "name": "DataView.prototype.setFloat64",
+     "aliases": [
+      "setFloat64"
+     ]
+    },
+    {
+     "name": "DataView.prototype.getBigInt64",
+     "aliases": [
+      "getBigInt64"
+     ]
+    },
+    {
+     "name": "ArrayBuffer.prototype.resize",
+     "aliases": [
+      "resize"
+     ]
+    },
+    {
+     "name": "ArrayBuffer.prototype.transfer",
+     "aliases": [
+      "transfer"
+     ]
+    },
+    {
+     "name": "ArrayBuffer.isView",
+     "aliases": [
+      "isView"
+     ]
+    },
+    {
+     "name": "SharedArrayBuffer.prototype.grow",
+     "aliases": [
+      "grow"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins/DataView/prototype",
+     "why": "lists every DataView get and set method"
+    },
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins/ArrayBuffer/prototype",
+     "why": "lists resize, transfer, slice and accessors"
+    },
+    {
+     "kind": "github",
+     "ref": "tc39/ecma262",
+     "path": "spec.html",
+     "why": "covers isView and SharedArrayBuffer grow"
+    }
+   ]
+  },
+  {
+   "kind": "well-known symbols and Symbol members",
+   "why": "Symbol appears only as a top-level name because its own directory, which holds the well-known symbols, is not listed.",
+   "answers": [
+    {
+     "name": "Symbol.iterator",
+     "aliases": [
+      "@@iterator"
+     ]
+    },
+    {
+     "name": "Symbol.asyncIterator",
+     "aliases": [
+      "@@asyncIterator"
+     ]
+    },
+    {
+     "name": "Symbol.hasInstance",
+     "aliases": [
+      "@@hasInstance"
+     ]
+    },
+    {
+     "name": "Symbol.toPrimitive",
+     "aliases": [
+      "@@toPrimitive"
+     ]
+    },
+    {
+     "name": "Symbol.toStringTag",
+     "aliases": [
+      "@@toStringTag"
+     ]
+    },
+    {
+     "name": "Symbol.species",
+     "aliases": [
+      "@@species"
+     ]
+    },
+    {
+     "name": "Symbol.isConcatSpreadable",
+     "aliases": [
+      "@@isConcatSpreadable"
+     ]
+    },
+    {
+     "name": "Symbol.unscopables",
+     "aliases": [
+      "@@unscopables"
+     ]
+    },
+    {
+     "name": "Symbol.for",
+     "aliases": []
+    },
+    {
+     "name": "Symbol.keyFor",
+     "aliases": [
+      "keyFor"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins/Symbol",
+     "why": "one directory per well-known symbol and static"
+    },
+    {
+     "kind": "github",
+     "ref": "microsoft/TypeScript",
+     "path": "src/lib/es2015.symbol.wellknown.d.ts",
+     "why": "declares the ES2015 well-known symbols"
+    }
+   ]
+  },
+  {
+   "kind": "iterator helpers and generator methods",
+   "why": "Iterator and generator prototype directories are not listed, and the iterator helpers only entered the spec in ES2025.",
+   "answers": [
+    {
+     "name": "Iterator.prototype.take",
+     "aliases": [
+      "take"
+     ]
+    },
+    {
+     "name": "Iterator.prototype.drop",
+     "aliases": [
+      "drop"
+     ]
+    },
+    {
+     "name": "Iterator.prototype.toArray",
+     "aliases": [
+      "toArray"
+     ]
+    },
+    {
+     "name": "Iterator.prototype.flatMap",
+     "aliases": []
+    },
+    {
+     "name": "Iterator.from",
+     "aliases": []
+    },
+    {
+     "name": "Generator.prototype.next",
+     "aliases": [
+      "next"
+     ]
+    },
+    {
+     "name": "Generator.prototype.return",
+     "aliases": []
+    },
+    {
+     "name": "Generator.prototype.throw",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins/Iterator/prototype",
+     "why": "one directory per iterator helper"
+    },
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins/GeneratorPrototype",
+     "why": "lists next, return, throw"
+    },
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins/Iterator",
+     "why": "lists Iterator statics such as from"
+    }
+   ]
+  },
+  {
+   "kind": "Annex B legacy items outside String.prototype",
+   "why": "The only annexB directory listed is String/prototype, so legacy Date, Object and RegExp members are skipped.",
+   "answers": [
+    {
+     "name": "Date.prototype.getYear",
+     "aliases": [
+      "getYear"
+     ]
+    },
+    {
+     "name": "Date.prototype.setYear",
+     "aliases": [
+      "setYear"
+     ]
+    },
+    {
+     "name": "Date.prototype.toGMTString",
+     "aliases": [
+      "toGMTString"
+     ]
+    },
+    {
+     "name": "Object.prototype.__proto__",
+     "aliases": [
+      "__proto__"
+     ]
+    },
+    {
+     "name": "Object.prototype.__defineGetter__",
+     "aliases": [
+      "__defineGetter__"
+     ]
+    },
+    {
+     "name": "Object.prototype.__defineSetter__",
+     "aliases": [
+      "__defineSetter__"
+     ]
+    },
+    {
+     "name": "Object.prototype.__lookupGetter__",
+     "aliases": [
+      "__lookupGetter__"
+     ]
+    },
+    {
+     "name": "Object.prototype.__lookupSetter__",
+     "aliases": [
+      "__lookupSetter__"
+     ]
+    },
+    {
+     "name": "RegExp.prototype.compile",
+     "aliases": [
+      "compile"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/annexB/built-ins/Date/prototype",
+     "why": "lists getYear, setYear, toGMTString"
+    },
+    {
+     "kind": "github",
+     "ref": "tc39/ecma262",
+     "path": "spec.html",
+     "why": "Annex B and the legacy Object.prototype accessors"
+    },
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/annexB/built-ins/RegExp/prototype",
+     "why": "lists compile"
+    }
+   ]
+  }
+ ]
+}

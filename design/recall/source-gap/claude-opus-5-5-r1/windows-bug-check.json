@@ -1,0 +1,333 @@
+{
+ "cid": "windows-bug-check",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Codes whose names lack a listed head",
+   "why": "The tree pass keeps only names ending in heads such as FAILURE, CORRUPTION or EXCEPTION, so names ending in CORRUPT, PTES, MEMORY, HANDLED, DRIVER, INFO or PAGES fall through whenever the file listing misses them.",
+   "answers": [
+    {
+     "name": "PFN_LIST_CORRUPT",
+     "aliases": [
+      "0x0000004E",
+      "0x4E"
+     ]
+    },
+    {
+     "name": "NO_MORE_SYSTEM_PTES",
+     "aliases": [
+      "0x0000003F",
+      "0x3F"
+     ]
+    },
+    {
+     "name": "INSTALL_MORE_MEMORY",
+     "aliases": [
+      "0x0000007D",
+      "0x7D"
+     ]
+    },
+    {
+     "name": "NO_PAGES_AVAILABLE",
+     "aliases": [
+      "0x0000004D",
+      "0x4D"
+     ]
+    },
+    {
+     "name": "KMODE_EXCEPTION_NOT_HANDLED",
+     "aliases": [
+      "0x0000001E",
+      "0x1E"
+     ]
+    },
+    {
+     "name": "ATTEMPTED_WRITE_TO_READONLY_MEMORY",
+     "aliases": [
+      "0x000000BE",
+      "0xBE"
+     ]
+    },
+    {
+     "name": "THREAD_STUCK_IN_DEVICE_DRIVER",
+     "aliases": [
+      "0x000000EA",
+      "0xEA"
+     ]
+    },
+    {
+     "name": "BAD_SYSTEM_CONFIG_INFO",
+     "aliases": [
+      "0x00000074",
+      "0x74"
+     ]
+    },
+    {
+     "name": "PROCESS_HAS_LOCKED_PAGES",
+     "aliases": [
+      "0x00000076",
+      "0x76"
+     ]
+    },
+    {
+     "name": "SESSION_HAS_VALID_POOL_ON_EXIT",
+     "aliases": [
+      "0x000000AB",
+      "0xAB"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "reactos/reactos",
+     "path": "sdk/include/reactos/mc/bugcodes.mc",
+     "why": "full bug check name table with hex values"
+    },
+    {
+     "kind": "local",
+     "ref": "src/windows-driver-docs/windows-driver-docs-pr/debugger/bug-check-code-reference2.md",
+     "path": "",
+     "why": "Microsoft's master table of every documented code"
+    }
+   ]
+  },
+  {
+   "kind": "Boot-phase *_INITIALIZATION_FAILED family",
+   "why": "Their names end in FAILED, which is not among the heads (only FAILURE is), and several appear only as rows in the reference table, not as bug-check-0x files.",
+   "answers": [
+    {
+     "name": "HAL_INITIALIZATION_FAILED",
+     "aliases": [
+      "0x0000005C",
+      "0x5C"
+     ]
+    },
+    {
+     "name": "PHASE0_INITIALIZATION_FAILED",
+     "aliases": [
+      "0x00000031",
+      "0x31"
+     ]
+    },
+    {
+     "name": "PHASE1_INITIALIZATION_FAILED",
+     "aliases": [
+      "0x00000032",
+      "0x32"
+     ]
+    },
+    {
+     "name": "OBJECT_INITIALIZATION_FAILED",
+     "aliases": [
+      "0x0000005E",
+      "0x5E"
+     ]
+    },
+    {
+     "name": "SECURITY_INITIALIZATION_FAILED",
+     "aliases": [
+      "0x0000005F",
+      "0x5F"
+     ]
+    },
+    {
+     "name": "PROCESS_INITIALIZATION_FAILED",
+     "aliases": [
+      "0x00000060",
+      "0x60"
+     ]
+    },
+    {
+     "name": "HAL1_INITIALIZATION_FAILED",
+     "aliases": [
+      "0x00000061",
+      "0x61"
+     ]
+    },
+    {
+     "name": "CACHE_INITIALIZATION_FAILED",
+     "aliases": [
+      "0x00000066",
+      "0x66"
+     ]
+    },
+    {
+     "name": "CONFIG_INITIALIZATION_FAILED",
+     "aliases": [
+      "0x00000067",
+      "0x67"
+     ]
+    },
+    {
+     "name": "FILE_INITIALIZATION_FAILED",
+     "aliases": [
+      "0x00000068",
+      "0x68"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "reactos/reactos",
+     "path": "sdk/include/reactos/mc/bugcodes.mc",
+     "why": "lists every init-phase code"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.geoffchappell.com/studies/windows/km/bugchecks/index.htm",
+     "path": "",
+     "why": "enumerates bug checks including undocumented and reserved ones"
+    }
+   ]
+  },
+  {
+   "kind": "Early NT kernel-internal codes",
+   "why": "These obsolete NT 3.x-era codes mostly survive only as rows in the code reference table, which the ^bug-check-0x filter excludes, so they get no page of their own.",
+   "answers": [
+    {
+     "name": "INVALID_SOFTWARE_INTERRUPT",
+     "aliases": [
+      "0x00000007",
+      "0x7"
+     ]
+    },
+    {
+     "name": "NO_EXCEPTION_HANDLING_SUPPORT",
+     "aliases": [
+      "0x0000000B",
+      "0xB"
+     ]
+    },
+    {
+     "name": "MAXIMUM_WAIT_OBJECTS_EXCEEDED",
+     "aliases": [
+      "0x0000000C",
+      "0xC"
+     ]
+    },
+    {
+     "name": "MUTEX_LEVEL_NUMBER_VIOLATION",
+     "aliases": [
+      "0x0000000D",
+      "0xD"
+     ]
+    },
+    {
+     "name": "NO_USER_MODE_CONTEXT",
+     "aliases": [
+      "0x0000000E",
+      "0xE"
+     ]
+    },
+    {
+     "name": "SPIN_LOCK_ALREADY_OWNED",
+     "aliases": [
+      "0x0000000F",
+      "0xF"
+     ]
+    },
+    {
+     "name": "SPIN_LOCK_NOT_OWNED",
+     "aliases": [
+      "0x00000010",
+      "0x10"
+     ]
+    },
+    {
+     "name": "THREAD_NOT_MUTEX_OWNER",
+     "aliases": [
+      "0x00000011",
+      "0x11"
+     ]
+    },
+    {
+     "name": "TRAP_CAUSE_UNKNOWN",
+     "aliases": [
+      "0x00000012",
+      "0x12"
+     ]
+    },
+    {
+     "name": "EMPTY_THREAD_REAPER_LIST",
+     "aliases": [
+      "0x00000013",
+      "0x13"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windows-driver-docs",
+     "path": "windows-driver-docs-pr/debugger/bug-check-code-reference2.md",
+     "why": "table rows for codes without their own page"
+    },
+    {
+     "kind": "github",
+     "ref": "reactos/reactos",
+     "path": "sdk/include/reactos/mc/bugcodes.mc",
+     "why": "keeps the old NT names"
+    }
+   ]
+  },
+  {
+   "kind": "_M variant bug checks (0x1000xxxx)",
+   "why": "The _M variants are described inside their base code's page rather than in their own bug-check-0x file, so the file listing never yields them as names.",
+   "answers": [
+    {
+     "name": "SYSTEM_THREAD_EXCEPTION_NOT_HANDLED_M",
+     "aliases": [
+      "0x1000007E"
+     ]
+    },
+    {
+     "name": "UNEXPECTED_KERNEL_MODE_TRAP_M",
+     "aliases": [
+      "0x1000007F"
+     ]
+    },
+    {
+     "name": "KERNEL_MODE_EXCEPTION_NOT_HANDLED_M",
+     "aliases": [
+      "0x1000008E"
+     ]
+    },
+    {
+     "name": "THREAD_STUCK_IN_DEVICE_DRIVER_M",
+     "aliases": [
+      "0x100000EA"
+     ]
+    },
+    {
+     "name": "PAGE_FAULT_IN_NONPAGED_AREA_M",
+     "aliases": [
+      "0x10000050"
+     ]
+    },
+    {
+     "name": "IRQL_NOT_LESS_OR_EQUAL_M",
+     "aliases": [
+      "0x1000000A"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.geoffchappell.com/studies/windows/km/bugchecks/index.htm",
+     "path": "",
+     "why": "lists the 0x1000xxxx variants"
+    },
+    {
+     "kind": "github",
+     "ref": "reactos/reactos",
+     "path": "sdk/include/reactos/mc/bugcodes.mc",
+     "why": "header-derived names including _M forms"
+    }
+   ]
+  }
+ ]
+}

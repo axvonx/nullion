@@ -1,0 +1,554 @@
+{
+ "cid": "killed-by-google",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Area 120 and other in-house experiment apps",
+   "why": "Most were short-lived apps with no Wikipedia article of their own, so article categories and the main product list skip them.",
+   "answers": [
+    {
+     "name": "Shoelace",
+     "aliases": [
+      "Google Shoelace"
+     ]
+    },
+    {
+     "name": "Touring Bird",
+     "aliases": [
+      "Google Touring Bird"
+     ]
+    },
+    {
+     "name": "Keen",
+     "aliases": [
+      "Google Keen"
+     ]
+    },
+    {
+     "name": "Threadit",
+     "aliases": [
+      "Google Threadit"
+     ]
+    },
+    {
+     "name": "CallJoy",
+     "aliases": [
+      "Google CallJoy"
+     ]
+    },
+    {
+     "name": "Tangi",
+     "aliases": [
+      "Google Tangi"
+     ]
+    },
+    {
+     "name": "Shoploop",
+     "aliases": [
+      "Google Shoploop"
+     ]
+    },
+    {
+     "name": "Game Builder",
+     "aliases": [
+      "Google Game Builder"
+     ]
+    },
+    {
+     "name": "Rivet",
+     "aliases": [
+      "Google Rivet",
+      "Rivet reading app"
+     ]
+    },
+    {
+     "name": "Grasshopper",
+     "aliases": [
+      "Google Grasshopper"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "codyogden/killedbygoogle",
+     "path": "graveyard.json",
+     "why": "full Killed by Google data, including Area 120 apps"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Area_120",
+     "path": "",
+     "why": "lists the incubator's projects"
+    }
+   ]
+  },
+  {
+   "kind": "Acquired startups shut down under Google",
+   "why": "They keep their pre-Google names and are filed under their own field or as acquisitions, while the sources only reach acquired social and microblogging services.",
+   "answers": [
+    {
+     "name": "Songza",
+     "aliases": []
+    },
+    {
+     "name": "Picnik",
+     "aliases": []
+    },
+    {
+     "name": "Aardvark",
+     "aliases": [
+      "Google Aardvark",
+      "Vark"
+     ]
+    },
+    {
+     "name": "Bump",
+     "aliases": [
+      "Bump app"
+     ]
+    },
+    {
+     "name": "Quickoffice",
+     "aliases": [
+      "Quick Office"
+     ]
+    },
+    {
+     "name": "Sparrow",
+     "aliases": [
+      "Sparrow mail"
+     ]
+    },
+    {
+     "name": "Meebo",
+     "aliases": [
+      "Meebo Bar"
+     ]
+    },
+    {
+     "name": "Postini",
+     "aliases": [
+      "Google Postini",
+      "Postini Services"
+     ]
+    },
+    {
+     "name": "Revolv",
+     "aliases": [
+      "Revolv hub"
+     ]
+    },
+    {
+     "name": "Timeful",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Google acquisitions",
+     "path": "",
+     "why": "articles on acquired companies and products"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_mergers_and_acquisitions_by_Alphabet",
+     "path": "",
+     "why": "enumerates acquisitions; needs filtering for shutdowns"
+    },
+    {
+     "kind": "github",
+     "ref": "codyogden/killedbygoogle",
+     "path": "graveyard.json",
+     "why": "includes acquired products Google ended"
+    }
+   ]
+  },
+  {
+   "kind": "Enterprise, cloud and workplace products",
+   "why": "The sources lean on consumer social, blogging, messaging and hardware categories, with none for business or cloud services.",
+   "answers": [
+    {
+     "name": "Google Cloud Print",
+     "aliases": [
+      "Cloud Print"
+     ]
+    },
+    {
+     "name": "Google Cloud IoT Core",
+     "aliases": [
+      "Cloud IoT Core",
+      "IoT Core"
+     ]
+    },
+    {
+     "name": "Google Search Appliance",
+     "aliases": [
+      "GSA"
+     ]
+    },
+    {
+     "name": "Google Mini",
+     "aliases": [
+      "Google Mini search appliance"
+     ]
+    },
+    {
+     "name": "Google Site Search",
+     "aliases": [
+      "Site Search"
+     ]
+    },
+    {
+     "name": "Hire by Google",
+     "aliases": [
+      "Google Hire"
+     ]
+    },
+    {
+     "name": "Google App Maker",
+     "aliases": [
+      "App Maker"
+     ]
+    },
+    {
+     "name": "Google Fusion Tables",
+     "aliases": [
+      "Fusion Tables"
+     ]
+    },
+    {
+     "name": "Google Optimize",
+     "aliases": [
+      "Optimize"
+     ]
+    },
+    {
+     "name": "Google Jamboard",
+     "aliases": [
+      "Jamboard"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "codyogden/killedbygoogle",
+     "path": "graveyard.json",
+     "why": "covers enterprise and cloud shutdowns"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Discontinued Google services",
+     "path": "",
+     "why": "discontinued services of every type"
+    }
+   ]
+  },
+  {
+   "kind": "Small mobile apps and companion apps",
+   "why": "Single-purpose phone apps fall outside the social, messaging and hardware categories and often appear only in shutdown trackers.",
+   "answers": [
+    {
+     "name": "Google Trips",
+     "aliases": [
+      "Trips"
+     ]
+    },
+    {
+     "name": "Inbox by Gmail",
+     "aliases": [
+      "Google Inbox",
+      "Inbox"
+     ]
+    },
+    {
+     "name": "Google Goggles",
+     "aliases": [
+      "Goggles"
+     ]
+    },
+    {
+     "name": "Datally",
+     "aliases": [
+      "Google Datally"
+     ]
+    },
+    {
+     "name": "Trusted Contacts",
+     "aliases": [
+      "Google Trusted Contacts"
+     ]
+    },
+    {
+     "name": "YouTube Go",
+     "aliases": []
+    },
+    {
+     "name": "YouTube Gaming",
+     "aliases": [
+      "YouTube Gaming app"
+     ]
+    },
+    {
+     "name": "Field Trip",
+     "aliases": [
+      "Google Field Trip"
+     ]
+    },
+    {
+     "name": "Google Now Launcher",
+     "aliases": [
+      "Google Experience Launcher"
+     ]
+    },
+    {
+     "name": "Google Gesture Search",
+     "aliases": [
+      "Gesture Search"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "codyogden/killedbygoogle",
+     "path": "graveyard.json",
+     "why": "tags entries as app, service or hardware"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Discontinued Google software",
+     "path": "",
+     "why": "discontinued Google apps with articles"
+    }
+   ]
+  },
+  {
+   "kind": "Commerce, payments and advertising services",
+   "why": "No source category covers shopping, payments or ad sales, and many of these closed early with little coverage.",
+   "answers": [
+    {
+     "name": "Google Checkout",
+     "aliases": [
+      "Checkout"
+     ]
+    },
+    {
+     "name": "Google Offers",
+     "aliases": [
+      "Offers"
+     ]
+    },
+    {
+     "name": "Google Catalogs",
+     "aliases": [
+      "Catalogs"
+     ]
+    },
+    {
+     "name": "Google Express",
+     "aliases": [
+      "Google Shopping Express"
+     ]
+    },
+    {
+     "name": "Google Compare",
+     "aliases": [
+      "Google Advisor"
+     ]
+    },
+    {
+     "name": "Google TV Ads",
+     "aliases": [
+      "TV Ads"
+     ]
+    },
+    {
+     "name": "Google Audio Ads",
+     "aliases": [
+      "Google Radio Ads"
+     ]
+    },
+    {
+     "name": "Google Print Ads",
+     "aliases": [
+      "Print Ads"
+     ]
+    },
+    {
+     "name": "Google One Pass",
+     "aliases": [
+      "One Pass"
+     ]
+    },
+    {
+     "name": "Google Helpouts",
+     "aliases": [
+      "Helpouts"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Discontinued Google services",
+     "path": "",
+     "why": "includes closed commerce services"
+    },
+    {
+     "kind": "github",
+     "ref": "codyogden/killedbygoogle",
+     "path": "graveyard.json",
+     "why": "includes ad and payment products"
+    }
+   ]
+  },
+  {
+   "kind": "Recent shutdowns, 2023 onward",
+   "why": "Static categories and product lists lag behind closures, so these may still be listed as active or be missing.",
+   "answers": [
+    {
+     "name": "Google Podcasts",
+     "aliases": [
+      "Podcasts"
+     ]
+    },
+    {
+     "name": "Google Domains",
+     "aliases": [
+      "Domains"
+     ]
+    },
+    {
+     "name": "VPN by Google One",
+     "aliases": [
+      "Google One VPN"
+     ]
+    },
+    {
+     "name": "Google Currents",
+     "aliases": [
+      "Currents"
+     ]
+    },
+    {
+     "name": "Google Album Archive",
+     "aliases": [
+      "Album Archive"
+     ]
+    },
+    {
+     "name": "Pixel Pass",
+     "aliases": [
+      "Google Pixel Pass"
+     ]
+    },
+    {
+     "name": "Chromecast",
+     "aliases": [
+      "Google Chromecast"
+     ]
+    },
+    {
+     "name": "Nest Protect",
+     "aliases": [
+      "Google Nest Protect"
+     ]
+    },
+    {
+     "name": "Nest Secure",
+     "aliases": [
+      "Google Nest Secure"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "codyogden/killedbygoogle",
+     "path": "graveyard.json",
+     "why": "has closing dates, so recent entries can be filtered"
+    },
+    {
+     "kind": "url",
+     "ref": "https://killedbygoogle.com/",
+     "path": "",
+     "why": "rendered list, newest closures first"
+    }
+   ]
+  },
+  {
+   "kind": "Developer-facing products, hosting and coding contests",
+   "why": "The sources have no developer-tools or events category, and whole developer products are easily lost among the excluded APIs.",
+   "answers": [
+    {
+     "name": "Google Code",
+     "aliases": [
+      "Google Code Project Hosting",
+      "Google Project Hosting"
+     ]
+    },
+    {
+     "name": "Google Code Search",
+     "aliases": [
+      "Code Search"
+     ]
+    },
+    {
+     "name": "Google Code Jam",
+     "aliases": [
+      "Code Jam"
+     ]
+    },
+    {
+     "name": "Google Hash Code",
+     "aliases": [
+      "Hash Code"
+     ]
+    },
+    {
+     "name": "Google Kick Start",
+     "aliases": [
+      "Kick Start"
+     ]
+    },
+    {
+     "name": "Google Gears",
+     "aliases": [
+      "Gears"
+     ]
+    },
+    {
+     "name": "Google Swiffy",
+     "aliases": [
+      "Swiffy"
+     ]
+    },
+    {
+     "name": "Android Things",
+     "aliases": [
+      "Brillo",
+      "Project Brillo"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "codyogden/killedbygoogle",
+     "path": "graveyard.json",
+     "why": "lists developer products and contests"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Discontinued Google software",
+     "path": "",
+     "why": "includes discontinued developer software"
+    }
+   ]
+  }
+ ]
+}

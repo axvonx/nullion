@@ -1,0 +1,584 @@
+{
+ "cid": "file-manager",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Closed-source mobile file managers (Android, OEM, iOS)",
+   "why": "F-Droid lists only open-source Android apps, and the Wikipedia categories and comparison lean heavily to desktop programs.",
+   "answers": [
+    {
+     "name": "MiXplorer",
+     "aliases": [
+      "Mi Xplorer",
+      "MiXplorer Silver"
+     ]
+    },
+    {
+     "name": "FX File Explorer",
+     "aliases": [
+      "FX Explorer",
+      "FX"
+     ]
+    },
+    {
+     "name": "X-plore",
+     "aliases": [
+      "X-plore File Manager",
+      "Xplore"
+     ]
+    },
+    {
+     "name": "ASTRO File Manager",
+     "aliases": [
+      "Astro"
+     ]
+    },
+    {
+     "name": "Samsung My Files",
+     "aliases": [
+      "My Files"
+     ]
+    },
+    {
+     "name": "Cx File Explorer",
+     "aliases": [
+      "Cx Explorer"
+     ]
+    },
+    {
+     "name": "Root Explorer",
+     "aliases": []
+    },
+    {
+     "name": "File Commander",
+     "aliases": [
+      "MobiSystems File Commander"
+     ]
+    },
+    {
+     "name": "Filza",
+     "aliases": [
+      "Filza File Manager"
+     ]
+    },
+    {
+     "name": "Documents by Readdle",
+     "aliases": [
+      "Readdle Documents",
+      "Documents"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://play.google.com/store/search?q=file%20manager&c=apps",
+     "path": "",
+     "why": "Play Store file manager listing"
+    },
+    {
+     "kind": "url",
+     "ref": "https://alternativeto.net/software/es-file-explorer/",
+     "path": "",
+     "why": "Lists rivals of ES File Explorer"
+    }
+   ]
+  },
+  {
+   "kind": "Modern terminal file managers",
+   "why": "Most are recent GitHub projects without Wikipedia articles, and EPEL 7 is too old to package them.",
+   "answers": [
+    {
+     "name": "yazi",
+     "aliases": [
+      "ya"
+     ]
+    },
+    {
+     "name": "lf",
+     "aliases": [
+      "list files"
+     ]
+    },
+    {
+     "name": "nnn",
+     "aliases": [
+      "n³"
+     ]
+    },
+    {
+     "name": "broot",
+     "aliases": [
+      "br"
+     ]
+    },
+    {
+     "name": "xplr",
+     "aliases": []
+    },
+    {
+     "name": "joshuto",
+     "aliases": []
+    },
+    {
+     "name": "superfile",
+     "aliases": [
+      "spf"
+     ]
+    },
+    {
+     "name": "clifm",
+     "aliases": [
+      "CliFM"
+     ]
+    },
+    {
+     "name": "fff",
+     "aliases": [
+      "fucking fast file-manager"
+     ]
+    },
+    {
+     "name": "felix",
+     "aliases": [
+      "felix-rs",
+      "fx"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "agarrharr/awesome-cli-apps",
+     "path": "readme.md",
+     "why": "Has a file managers section"
+    },
+    {
+     "kind": "github",
+     "ref": "toolleeo/awesome-cli-apps-in-a-csv",
+     "path": "README.md",
+     "why": "Large list with a file managers section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.archlinux.org/title/List_of_applications/Utilities",
+     "path": "",
+     "why": "Lists console file managers"
+    }
+   ]
+  },
+  {
+   "kind": "Third-party macOS file managers",
+   "why": "The sources include Windows and GTK categories and Linux, Windows, Android and Amiga repositories, but nothing specific to the Mac.",
+   "answers": [
+    {
+     "name": "Path Finder",
+     "aliases": [
+      "PathFinder",
+      "Cocoatech Path Finder"
+     ]
+    },
+    {
+     "name": "ForkLift",
+     "aliases": [
+      "Fork Lift"
+     ]
+    },
+    {
+     "name": "Commander One",
+     "aliases": []
+    },
+    {
+     "name": "Marta",
+     "aliases": [
+      "Marta File Manager"
+     ]
+    },
+    {
+     "name": "Nimble Commander",
+     "aliases": [
+      "Files Lite"
+     ]
+    },
+    {
+     "name": "QSpace",
+     "aliases": [
+      "QSpace Pro"
+     ]
+    },
+    {
+     "name": "fman",
+     "aliases": []
+    },
+    {
+     "name": "CRAX Commander",
+     "aliases": [
+      "Crax"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "jaywcjlove/awesome-mac",
+     "path": "README.md",
+     "why": "Mac app list covering file tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://alternativeto.net/software/path-finder/",
+     "path": "",
+     "why": "Lists rivals of Path Finder"
+    }
+   ]
+  },
+  {
+   "kind": "Third-party Windows shareware and newer Windows apps",
+   "why": "Wikipedia omits products without their own article, and Npackd carries only a small volunteer-packaged selection.",
+   "answers": [
+    {
+     "name": "Files",
+     "aliases": [
+      "Files App",
+      "Files UWP",
+      "Files Community"
+     ]
+    },
+    {
+     "name": "OneCommander",
+     "aliases": [
+      "One Commander"
+     ]
+    },
+    {
+     "name": "File Pilot",
+     "aliases": [
+      "FilePilot"
+     ]
+    },
+    {
+     "name": "Q-Dir",
+     "aliases": [
+      "QDir",
+      "Quad Explorer"
+     ]
+    },
+    {
+     "name": "Multi Commander",
+     "aliases": [
+      "MultiCommander"
+     ]
+    },
+    {
+     "name": "Tablacus Explorer",
+     "aliases": [
+      "Tablacus"
+     ]
+    },
+    {
+     "name": "Unreal Commander",
+     "aliases": []
+    },
+    {
+     "name": "XYplorer",
+     "aliases": [
+      "XY plorer"
+     ]
+    },
+    {
+     "name": "Explorer++",
+     "aliases": [
+      "Explorer Plus Plus"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Awesome-Windows/Awesome",
+     "path": "README.md",
+     "why": "Windows app list covering file managers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://alternativeto.net/software/total-commander/",
+     "path": "",
+     "why": "Lists rivals of Total Commander"
+    }
+   ]
+  },
+  {
+   "kind": "File managers bundled with historical desktops and non-Windows systems",
+   "why": "They are usually described inside an article on the desktop or operating system, so file manager categories do not list them by name.",
+   "answers": [
+    {
+     "name": "dtfile",
+     "aliases": [
+      "CDE File Manager"
+     ]
+    },
+    {
+     "name": "Workspace Manager",
+     "aliases": [
+      "NeXTSTEP Workspace Manager",
+      "NeXT File Viewer"
+     ]
+    },
+    {
+     "name": "Tracker",
+     "aliases": [
+      "BeOS Tracker",
+      "OpenTracker",
+      "Haiku Tracker"
+     ]
+    },
+    {
+     "name": "Workbench",
+     "aliases": [
+      "Amiga Workbench"
+     ]
+    },
+    {
+     "name": "RISC OS Filer",
+     "aliases": [
+      "Filer"
+     ]
+    },
+    {
+     "name": "GEM Desktop",
+     "aliases": [
+      "GEM"
+     ]
+    },
+    {
+     "name": "KFM",
+     "aliases": [
+      "K File Manager",
+      "KDE File Manager"
+     ]
+    },
+    {
+     "name": "GNU Midnight Commander for GNOME",
+     "aliases": [
+      "GMC",
+      "GNOME Midnight Commander"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Desktop environments",
+     "path": "",
+     "why": "Desktops whose articles name their file manager"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/File_manager",
+     "path": "",
+     "why": "Overview article with historical examples"
+    }
+   ]
+  },
+  {
+   "kind": "Web-based, self-hosted file managers",
+   "why": "They are server apps run in a browser, while the sources cover desktop programs and packages for client systems.",
+   "answers": [
+    {
+     "name": "File Browser",
+     "aliases": [
+      "filebrowser"
+     ]
+    },
+    {
+     "name": "elFinder",
+     "aliases": [
+      "el Finder"
+     ]
+    },
+    {
+     "name": "Tiny File Manager",
+     "aliases": [
+      "TinyFileManager"
+     ]
+    },
+    {
+     "name": "FileGator",
+     "aliases": [
+      "File Gator"
+     ]
+    },
+    {
+     "name": "Cloud Commander",
+     "aliases": [
+      "cloudcmd"
+     ]
+    },
+    {
+     "name": "eXtplorer",
+     "aliases": [
+      "extplorer"
+     ]
+    },
+    {
+     "name": "KodExplorer",
+     "aliases": [
+      "KodCloud",
+      "Kod Explorer"
+     ]
+    },
+    {
+     "name": "Filestash",
+     "aliases": [
+      "Nuage"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "awesome-selfhosted/awesome-selfhosted",
+     "path": "README.md",
+     "why": "Has a web-based file managers section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://awesome-selfhosted.net/tags/file-transfer---web-based-file-managers.html",
+     "path": "",
+     "why": "Page for that section alone"
+    }
+   ]
+  },
+  {
+   "kind": "DOS-era shells and commander clones",
+   "why": "This shareware predates package repositories, and many titles have no Wikipedia article of their own.",
+   "answers": [
+    {
+     "name": "Volkov Commander",
+     "aliases": [
+      "VC"
+     ]
+    },
+    {
+     "name": "DOS Navigator",
+     "aliases": [
+      "DN",
+      "Dos Navigator"
+     ]
+    },
+    {
+     "name": "Necromancer's Dos Navigator",
+     "aliases": [
+      "NDN"
+     ]
+    },
+    {
+     "name": "PathMinder",
+     "aliases": [
+      "Path Minder"
+     ]
+    },
+    {
+     "name": "1dir",
+     "aliases": [
+      "1DIR+",
+      "One Dir"
+     ]
+    },
+    {
+     "name": "PC Shell",
+     "aliases": [
+      "PCShell",
+      "PC Tools Shell"
+     ]
+    },
+    {
+     "name": "ZTreeWin",
+     "aliases": [
+      "ZTree"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.softpanorama.org/OFM/index.shtml",
+     "path": "",
+     "why": "History of orthodox file managers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:DOS software",
+     "path": "",
+     "why": "DOS programs, including shells"
+    }
+   ]
+  },
+  {
+   "kind": "Game console homebrew file managers",
+   "why": "Console homebrew is distributed through scene sites and GitHub, which none of the sources cover.",
+   "answers": [
+    {
+     "name": "VitaShell",
+     "aliases": [
+      "Vita Shell"
+     ]
+    },
+    {
+     "name": "GodMode9",
+     "aliases": [
+      "GM9",
+      "God Mode 9"
+     ]
+    },
+    {
+     "name": "NX-Shell",
+     "aliases": [
+      "NXShell"
+     ]
+    },
+    {
+     "name": "uLaunchELF",
+     "aliases": [
+      "uLE",
+      "wLaunchELF",
+      "LaunchELF"
+     ]
+    },
+    {
+     "name": "multiMAN",
+     "aliases": [
+      "mmCM"
+     ]
+    },
+    {
+     "name": "WiiXplorer",
+     "aliases": [
+      "Wii Xplorer"
+     ]
+    },
+    {
+     "name": "3DShell",
+     "aliases": [
+      "3D Shell"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://wiibrew.org/wiki/List_of_homebrew_applications",
+     "path": "",
+     "why": "Wii homebrew list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.gamebrew.org/wiki/Main_Page",
+     "path": "",
+     "why": "Homebrew wiki index across consoles"
+    }
+   ]
+  }
+ ]
+}

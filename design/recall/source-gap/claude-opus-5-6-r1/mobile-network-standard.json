@@ -1,0 +1,683 @@
+{
+ "cid": "mobile-network-standard",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Regional and variant analog 1G systems",
+   "why": "Wikipedia categories list only systems with their own article, while national and band variants of AMPS, TACS and NMT are mentioned inside parent pages.",
+   "answers": [
+    {
+     "name": "NAMPS",
+     "aliases": [
+      "N-AMPS",
+      "Narrowband AMPS",
+      "Narrowband Advanced Mobile Phone System"
+     ]
+    },
+    {
+     "name": "ETACS",
+     "aliases": [
+      "E-TACS",
+      "Extended TACS",
+      "Extended Total Access Communication System"
+     ]
+    },
+    {
+     "name": "JTACS",
+     "aliases": [
+      "J-TACS",
+      "Japanese TACS",
+      "Japan Total Access Communication System"
+     ]
+    },
+    {
+     "name": "NTACS",
+     "aliases": [
+      "N-TACS",
+      "Narrowband TACS"
+     ]
+    },
+    {
+     "name": "NMT-450",
+     "aliases": [
+      "NMT 450",
+      "Nordic Mobile Telephone 450"
+     ]
+    },
+    {
+     "name": "NMT-900",
+     "aliases": [
+      "NMT 900",
+      "Nordic Mobile Telephone 900"
+     ]
+    },
+    {
+     "name": "RTMI",
+     "aliases": [
+      "Radio Telefono Mobile Integrato"
+     ]
+    },
+    {
+     "name": "RTMS",
+     "aliases": [
+      "Radio Telephone Mobile System"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/1G",
+     "path": "",
+     "why": "names national 1G systems by country"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+     "path": "",
+     "why": "navbox grouping standards by generation"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Total_Access_Communication_System",
+     "path": "",
+     "why": "describes TACS variants"
+    }
+   ]
+  },
+  {
+   "kind": "CDMA2000 revisions and successors",
+   "why": "Revisions are sections or redirects within the CDMA2000 and EV-DO articles, so category harvesting returns only the family names.",
+   "answers": [
+    {
+     "name": "1xRTT",
+     "aliases": [
+      "CDMA2000 1xRTT",
+      "CDMA2000 1X",
+      "1X"
+     ]
+    },
+    {
+     "name": "3xRTT",
+     "aliases": [
+      "CDMA2000 3x",
+      "CDMA2000 3xRTT"
+     ]
+    },
+    {
+     "name": "EV-DO Rev. 0",
+     "aliases": [
+      "EV-DO Rev 0",
+      "EV-DO Release 0",
+      "EVDO Rev 0"
+     ]
+    },
+    {
+     "name": "EV-DO Rev. A",
+     "aliases": [
+      "EV-DO Rev A",
+      "EVDO Rev A",
+      "EV-DO Revision A"
+     ]
+    },
+    {
+     "name": "EV-DO Rev. B",
+     "aliases": [
+      "EV-DO Rev B",
+      "EVDO Rev B",
+      "EV-DO Revision B"
+     ]
+    },
+    {
+     "name": "EV-DV",
+     "aliases": [
+      "EVDV",
+      "1xEV-DV",
+      "Evolution-Data and Voice"
+     ]
+    },
+    {
+     "name": "CDMA2000 1X Advanced",
+     "aliases": [
+      "1X Advanced",
+      "1x Advanced"
+     ]
+    },
+    {
+     "name": "UMB",
+     "aliases": [
+      "Ultra Mobile Broadband",
+      "EV-DO Rev. C"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/CDMA2000",
+     "path": "",
+     "why": "sections for each family member"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Evolution-Data_Optimized",
+     "path": "",
+     "why": "sections for each EV-DO revision"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+     "path": "",
+     "why": "lists the 3GPP2 family"
+    }
+   ]
+  },
+  {
+   "kind": "GSM and UMTS upgrade steps and duplex modes",
+   "why": "These sub-standards mostly live as redirects or sections under GSM, EDGE, HSPA and UMTS rather than as category members.",
+   "answers": [
+    {
+     "name": "HSCSD",
+     "aliases": [
+      "High-Speed Circuit-Switched Data",
+      "High Speed Circuit Switched Data"
+     ]
+    },
+    {
+     "name": "CSD",
+     "aliases": [
+      "Circuit Switched Data",
+      "Circuit-Switched Data"
+     ]
+    },
+    {
+     "name": "Evolved EDGE",
+     "aliases": [
+      "EDGE Evolution",
+      "E-EDGE",
+      "EGPRS2"
+     ]
+    },
+    {
+     "name": "DC-HSDPA",
+     "aliases": [
+      "Dual-Cell HSDPA",
+      "Dual-Carrier HSDPA",
+      "Dual Cell HSDPA"
+     ]
+    },
+    {
+     "name": "DC-HSPA+",
+     "aliases": [
+      "DC-HSPA",
+      "Dual-Carrier HSPA+",
+      "Dual-Cell HSPA"
+     ]
+    },
+    {
+     "name": "TD-CDMA",
+     "aliases": [
+      "Time Division CDMA",
+      "UTRA-TDD HCR"
+     ]
+    },
+    {
+     "name": "UTRA-TDD",
+     "aliases": [
+      "UMTS-TDD",
+      "UTRA TDD"
+     ]
+    },
+    {
+     "name": "UTRA-FDD",
+     "aliases": [
+      "UMTS-FDD",
+      "UTRA FDD"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+     "path": "",
+     "why": "lists 3GPP family steps"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/UMTS",
+     "path": "",
+     "why": "covers the air-interface variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/High_Speed_Packet_Access",
+     "path": "",
+     "why": "covers HSPA and dual-cell variants"
+    }
+   ]
+  },
+  {
+   "kind": "Non-3GPP mobile broadband and packet data rivals",
+   "why": "Vendor, IEEE and East Asian systems are filed under wireless broadband or packet radio categories, outside the phone-standard and 3GPP-centred sources.",
+   "answers": [
+    {
+     "name": "WiBro",
+     "aliases": [
+      "Wireless Broadband",
+      "Mobile WiMAX Korea"
+     ]
+    },
+    {
+     "name": "WiMAX 2",
+     "aliases": [
+      "WirelessMAN-Advanced",
+      "IEEE 802.16m",
+      "802.16m",
+      "Mobile WiMAX Release 2"
+     ]
+    },
+    {
+     "name": "iBurst",
+     "aliases": [
+      "HC-SDMA",
+      "High Capacity Spatial Division Multiple Access"
+     ]
+    },
+    {
+     "name": "Flash-OFDM",
+     "aliases": [
+      "FLASH-OFDM",
+      "Fast Low-latency Access with Seamless Handoff OFDM"
+     ]
+    },
+    {
+     "name": "IEEE 802.20",
+     "aliases": [
+      "802.20",
+      "MBWA",
+      "Mobile Broadband Wireless Access"
+     ]
+    },
+    {
+     "name": "XGP",
+     "aliases": [
+      "eXtended Global Platform",
+      "Next-generation PHS"
+     ]
+    },
+    {
+     "name": "PHS",
+     "aliases": [
+      "Personal Handy-phone System",
+      "Personal Handyphone System",
+      "Xiaolingtong"
+     ]
+    },
+    {
+     "name": "CDPD",
+     "aliases": [
+      "Cellular Digital Packet Data"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+     "path": "",
+     "why": "has IEEE and other-family rows"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Wireless broadband",
+     "path": "",
+     "why": "groups non-3GPP broadband systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_wireless_data_standards",
+     "path": "",
+     "why": "tabulates rival mobile data standards"
+    }
+   ]
+  },
+  {
+   "kind": "IoT device-category and reduced-capability standards",
+   "why": "They are recent and named at the device-category level, so they appear in tables inside LTE-M, NB-IoT and 5G pages instead of as article titles.",
+   "answers": [
+    {
+     "name": "LTE Cat 1",
+     "aliases": [
+      "Cat 1",
+      "LTE Cat-1",
+      "LTE Category 1"
+     ]
+    },
+    {
+     "name": "LTE Cat 1 bis",
+     "aliases": [
+      "Cat 1 bis",
+      "Cat-1bis",
+      "LTE Cat 1bis"
+     ]
+    },
+    {
+     "name": "LTE Cat 0",
+     "aliases": [
+      "Cat 0",
+      "LTE Cat-0",
+      "LTE Category 0"
+     ]
+    },
+    {
+     "name": "LTE Cat M1",
+     "aliases": [
+      "Cat M1",
+      "Cat-M1",
+      "LTE-M1"
+     ]
+    },
+    {
+     "name": "LTE Cat NB1",
+     "aliases": [
+      "Cat NB1",
+      "Cat-NB1",
+      "NB1"
+     ]
+    },
+    {
+     "name": "LTE Cat NB2",
+     "aliases": [
+      "Cat NB2",
+      "Cat-NB2",
+      "NB2"
+     ]
+    },
+    {
+     "name": "5G RedCap",
+     "aliases": [
+      "RedCap",
+      "NR RedCap",
+      "Reduced Capability",
+      "NR-Light"
+     ]
+    },
+    {
+     "name": "5G eRedCap",
+     "aliases": [
+      "eRedCap",
+      "Enhanced RedCap",
+      "Enhanced Reduced Capability"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Narrowband_IoT",
+     "path": "",
+     "why": "table comparing cellular IoT categories"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/LTE-M",
+     "path": "",
+     "why": "same category comparison for LTE-M"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.3gpp.org/technologies/redcap",
+     "path": "",
+     "why": "3GPP overview of RedCap"
+    }
+   ]
+  },
+  {
+   "kind": "Fractional generations and ITU IMT names",
+   "why": "Intermediate labels are usually redirects to whole generations, and the IMT names are filed under ITU rather than under phone standards.",
+   "answers": [
+    {
+     "name": "2.75G",
+     "aliases": [
+      "2.75 G"
+     ]
+    },
+    {
+     "name": "3.75G",
+     "aliases": [
+      "3.75 G"
+     ]
+    },
+    {
+     "name": "4.5G",
+     "aliases": [
+      "4.5 G"
+     ]
+    },
+    {
+     "name": "5.5G",
+     "aliases": [
+      "5.5 G",
+      "5G-Advanced",
+      "5G Advanced",
+      "5G-A"
+     ]
+    },
+    {
+     "name": "IMT-2000",
+     "aliases": [
+      "IMT 2000",
+      "International Mobile Telecommunications-2000"
+     ]
+    },
+    {
+     "name": "IMT-Advanced",
+     "aliases": [
+      "IMT Advanced",
+      "International Mobile Telecommunications-Advanced"
+     ]
+    },
+    {
+     "name": "IMT-2020",
+     "aliases": [
+      "IMT 2020",
+      "International Mobile Telecommunications-2020"
+     ]
+    },
+    {
+     "name": "IMT-2030",
+     "aliases": [
+      "IMT 2030",
+      "International Mobile Telecommunications-2030"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+     "path": "",
+     "why": "groups standards under intermediate generations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/International_Mobile_Telecommunications",
+     "path": "",
+     "why": "may cover the IMT family"
+    }
+   ]
+  },
+  {
+   "kind": "Sector-specific, unlicensed and duplex variants of GSM, LTE and NR",
+   "why": "Railway, vehicle and unlicensed-spectrum variants are filed under rail, automotive or spectrum topics, not consumer phone standards.",
+   "answers": [
+    {
+     "name": "GSM-R",
+     "aliases": [
+      "GSM-Railway",
+      "Global System for Mobile Communications - Railway"
+     ]
+    },
+    {
+     "name": "LTE-R",
+     "aliases": [
+      "LTE-Railway",
+      "LTE for Railway"
+     ]
+    },
+    {
+     "name": "TD-LTE",
+     "aliases": [
+      "LTE-TDD",
+      "LTE TDD",
+      "Time-Division LTE"
+     ]
+    },
+    {
+     "name": "FDD-LTE",
+     "aliases": [
+      "LTE-FDD",
+      "LTE FDD"
+     ]
+    },
+    {
+     "name": "LTE-U",
+     "aliases": [
+      "LTE in unlicensed spectrum",
+      "LTE-Unlicensed"
+     ]
+    },
+    {
+     "name": "LTE-LAA",
+     "aliases": [
+      "LAA",
+      "Licensed Assisted Access",
+      "License Assisted Access"
+     ]
+    },
+    {
+     "name": "MulteFire",
+     "aliases": [
+      "Multefire"
+     ]
+    },
+    {
+     "name": "NR-U",
+     "aliases": [
+      "5G NR-U",
+      "NR Unlicensed",
+      "5G NR in unlicensed spectrum"
+     ]
+    },
+    {
+     "name": "C-V2X",
+     "aliases": [
+      "Cellular V2X",
+      "LTE-V2X",
+      "Cellular vehicle-to-everything"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/LTE_in_unlicensed_spectrum",
+     "path": "",
+     "why": "covers LTE-U, LAA and related variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/GSM-R",
+     "path": "",
+     "why": "covers railway cellular and its successors"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/LTE_(telecommunication)",
+     "path": "",
+     "why": "covers the TDD and FDD variants"
+    }
+   ]
+  },
+  {
+   "kind": "Standards known by TIA, ANSI or IEEE designations",
+   "why": "The sources list common names, so the formal designations that engineers type appear only in article text or as redirects.",
+   "answers": [
+    {
+     "name": "IS-95",
+     "aliases": [
+      "TIA-EIA-95",
+      "Interim Standard 95",
+      "cdmaOne"
+     ]
+    },
+    {
+     "name": "IS-95B",
+     "aliases": [
+      "IS-95-B",
+      "TIA/EIA-95-B"
+     ]
+    },
+    {
+     "name": "IS-54",
+     "aliases": [
+      "Interim Standard 54",
+      "IS-54B"
+     ]
+    },
+    {
+     "name": "IS-136",
+     "aliases": [
+      "Interim Standard 136",
+      "ANSI-136",
+      "TIA/EIA-136"
+     ]
+    },
+    {
+     "name": "IS-2000",
+     "aliases": [
+      "TIA-2000",
+      "Interim Standard 2000"
+     ]
+    },
+    {
+     "name": "IS-856",
+     "aliases": [
+      "TIA-856",
+      "Interim Standard 856"
+     ]
+    },
+    {
+     "name": "IEEE 802.16e",
+     "aliases": [
+      "802.16e",
+      "802.16e-2005",
+      "Mobile WiMAX"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Template:Cellular_network_standards",
+     "path": "",
+     "why": "shows designations beside common names"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_mobile_phone_standards",
+     "path": "",
+     "why": "compares standards with their designations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/IEEE_802.16",
+     "path": "",
+     "why": "tabulates the 802.16 amendments"
+    }
+   ]
+  }
+ ]
+}

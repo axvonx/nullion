@@ -1,0 +1,661 @@
+{
+ "cid": "online-scam",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Consumer-protection text, call and doorstep-to-phone scams",
+   "why": "Wikipedia categories and dblp papers list classic cons and academic terms, not the everyday scam names that the FTC, FCC and BBB publish as consumer alerts.",
+   "answers": [
+    {
+     "name": "Toll scam",
+     "aliases": [
+      "unpaid toll scam",
+      "toll road scam",
+      "toll text scam",
+      "E-ZPass scam"
+     ]
+    },
+    {
+     "name": "Package delivery scam",
+     "aliases": [
+      "delivery scam",
+      "parcel scam",
+      "missed delivery scam",
+      "fake delivery text"
+     ]
+    },
+    {
+     "name": "Wrong number scam",
+     "aliases": [
+      "wrong number text scam",
+      "wrong number text"
+     ]
+    },
+    {
+     "name": "One-ring scam",
+     "aliases": [
+      "wangiri",
+      "wangiri fraud",
+      "one ring phone scam"
+     ]
+    },
+    {
+     "name": "Jury duty scam",
+     "aliases": [
+      "missed jury duty scam",
+      "arrest warrant scam"
+     ]
+    },
+    {
+     "name": "Utility scam",
+     "aliases": [
+      "utility bill scam",
+      "utility shutoff scam",
+      "power company scam"
+     ]
+    },
+    {
+     "name": "Car warranty scam",
+     "aliases": [
+      "extended warranty scam",
+      "auto warranty scam"
+     ]
+    },
+    {
+     "name": "Gift card scam",
+     "aliases": [
+      "gift card payment scam",
+      "gift card fraud"
+     ]
+    },
+    {
+     "name": "Say yes scam",
+     "aliases": [
+      "can you hear me scam",
+      "yes scam"
+     ]
+    },
+    {
+     "name": "Medicare scam",
+     "aliases": [
+      "medicare card scam",
+      "health insurance scam"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.fcc.gov/scam-glossary",
+     "path": "",
+     "why": "FCC glossary of call and text scams"
+    },
+    {
+     "kind": "url",
+     "ref": "https://consumer.ftc.gov/scams",
+     "path": "",
+     "why": "FTC index of scam advice"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.usps.com/smishing",
+     "path": "",
+     "why": "package and smishing text scams"
+    }
+   ]
+  },
+  {
+   "kind": "Banking and payment-industry fraud types",
+   "why": "Bank and card-industry fraud taxonomies use trade names that sit outside the confidence-trick and cyberattack categories harvested.",
+   "answers": [
+    {
+     "name": "Authorised push payment fraud",
+     "aliases": [
+      "APP fraud",
+      "APP scam",
+      "authorized push payment fraud",
+      "push payment scam"
+     ]
+    },
+    {
+     "name": "Chargeback fraud",
+     "aliases": [
+      "friendly fraud",
+      "first-party fraud"
+     ]
+    },
+    {
+     "name": "Refund fraud",
+     "aliases": [
+      "refund scam",
+      "return fraud"
+     ]
+    },
+    {
+     "name": "Triangulation fraud",
+     "aliases": [
+      "triangulation scam"
+     ]
+    },
+    {
+     "name": "Safe account scam",
+     "aliases": [
+      "safe account fraud"
+     ]
+    },
+    {
+     "name": "Mandate fraud",
+     "aliases": [
+      "payment diversion fraud",
+      "payment redirection scam"
+     ]
+    },
+    {
+     "name": "Payroll diversion",
+     "aliases": [
+      "payroll diversion fraud",
+      "direct deposit scam"
+     ]
+    },
+    {
+     "name": "Synthetic identity fraud",
+     "aliases": [
+      "synthetic identity theft"
+     ]
+    },
+    {
+     "name": "Money mule scam",
+     "aliases": [
+      "money mule",
+      "money muling"
+     ]
+    },
+    {
+     "name": "Carding",
+     "aliases": [
+      "card testing",
+      "card cracking"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Credit card fraud",
+     "path": "",
+     "why": "card and payment fraud types"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Credit_card_fraud",
+     "path": "",
+     "why": "describes card fraud variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.actionfraud.police.uk/a-z-of-fraud",
+     "path": "",
+     "why": "UK A-Z of fraud types"
+    }
+   ]
+  },
+  {
+   "kind": "Housing, travel, ticket and marketplace scams",
+   "why": "These are named by the item being sold in marketplace and police guidance, a naming level that Wikipedia's trick articles and dblp rarely use.",
+   "answers": [
+    {
+     "name": "Rental scam",
+     "aliases": [
+      "apartment scam",
+      "fake rental listing",
+      "rental fraud"
+     ]
+    },
+    {
+     "name": "Ticket scam",
+     "aliases": [
+      "ticket fraud",
+      "fake ticket scam",
+      "concert ticket scam"
+     ]
+    },
+    {
+     "name": "Puppy scam",
+     "aliases": [
+      "pet scam",
+      "pet adoption scam",
+      "fake puppy scam"
+     ]
+    },
+    {
+     "name": "Timeshare scam",
+     "aliases": [
+      "timeshare resale scam",
+      "timeshare fraud"
+     ]
+    },
+    {
+     "name": "Vacation scam",
+     "aliases": [
+      "holiday scam",
+      "travel scam",
+      "holiday fraud"
+     ]
+    },
+    {
+     "name": "Brushing scam",
+     "aliases": [
+      "brushing"
+     ]
+    },
+    {
+     "name": "Subscription trap",
+     "aliases": [
+      "free trial scam",
+      "subscription scam"
+     ]
+    },
+    {
+     "name": "Moving scam",
+     "aliases": [
+      "moving company scam",
+      "hostage load scam"
+     ]
+    },
+    {
+     "name": "Vehicle scam",
+     "aliases": [
+      "car buying scam",
+      "online vehicle sale scam"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.actionfraud.police.uk/a-z-of-fraud",
+     "path": "",
+     "why": "lists rental, ticket, holiday and timeshare fraud"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.bbb.org/scamtracker",
+     "path": "",
+     "why": "BBB scam type listing"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Internet_fraud",
+     "path": "",
+     "why": "overview with purchase and ticket fraud"
+    }
+   ]
+  },
+  {
+   "kind": "Crypto and DeFi con techniques",
+   "why": "The cryptocurrency scams category mostly holds named incidents and coins, while technique names live in security-firm and exchange glossaries.",
+   "answers": [
+    {
+     "name": "Address poisoning",
+     "aliases": [
+      "address poisoning scam",
+      "address poisoning attack"
+     ]
+    },
+    {
+     "name": "Approval phishing",
+     "aliases": [
+      "token approval scam",
+      "approval scam"
+     ]
+    },
+    {
+     "name": "Ice phishing",
+     "aliases": []
+    },
+    {
+     "name": "Honeypot scam",
+     "aliases": [
+      "honeypot token",
+      "honeypot contract",
+      "crypto honeypot"
+     ]
+    },
+    {
+     "name": "Wallet drainer",
+     "aliases": [
+      "crypto drainer",
+      "wallet drainer scam"
+     ]
+    },
+    {
+     "name": "Exit scam",
+     "aliases": [
+      "exit scamming"
+     ]
+    },
+    {
+     "name": "Fake airdrop",
+     "aliases": [
+      "airdrop scam",
+      "crypto airdrop scam"
+     ]
+    },
+    {
+     "name": "Cloud mining scam",
+     "aliases": [
+      "crypto mining scam",
+      "fake cloud mining"
+     ]
+    },
+    {
+     "name": "Bitcoin ATM scam",
+     "aliases": [
+      "crypto ATM scam"
+     ]
+    },
+    {
+     "name": "Fake ICO",
+     "aliases": [
+      "ICO scam",
+      "initial coin offering scam"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://dfpi.ca.gov/crypto-scams/",
+     "path": "",
+     "why": "California crypto scam tracker with glossary"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Cryptocurrency_and_crime",
+     "path": "",
+     "why": "covers crypto fraud types"
+    }
+   ]
+  },
+  {
+   "kind": "Recent AI-era and new-channel scams",
+   "why": "These names spread from about 2019 onward in vendor blogs and agency alerts, so encyclopedia categories and older corpora lag behind them.",
+   "answers": [
+    {
+     "name": "Deepfake scam",
+     "aliases": [
+      "deepfake fraud",
+      "deepfake video call scam"
+     ]
+    },
+    {
+     "name": "AI voice cloning scam",
+     "aliases": [
+      "voice cloning scam",
+      "voice clone scam",
+      "AI voice scam"
+     ]
+    },
+    {
+     "name": "Task scam",
+     "aliases": [
+      "gamified job scam",
+      "task-based scam"
+     ]
+    },
+    {
+     "name": "Digital arrest scam",
+     "aliases": [
+      "digital arrest"
+     ]
+    },
+    {
+     "name": "Angler phishing",
+     "aliases": [
+      "social media phishing"
+     ]
+    },
+    {
+     "name": "Callback phishing",
+     "aliases": [
+      "telephone-oriented attack delivery",
+      "TOAD"
+     ]
+    },
+    {
+     "name": "Consent phishing",
+     "aliases": [
+      "OAuth phishing"
+     ]
+    },
+    {
+     "name": "Browser-in-the-browser",
+     "aliases": [
+      "BitB",
+      "browser in the browser attack"
+     ]
+    },
+    {
+     "name": "MFA fatigue",
+     "aliases": [
+      "MFA bombing",
+      "push bombing",
+      "MFA fatigue attack"
+     ]
+    },
+    {
+     "name": "ClickFix",
+     "aliases": [
+      "ClickFix scam",
+      "fake CAPTCHA scam"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Phishing",
+     "path": "",
+     "why": "lists newer phishing variants"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/attack-enterprise.json",
+     "path": "",
+     "why": "ATT&CK phishing and MFA prompt techniques"
+    },
+    {
+     "kind": "url",
+     "ref": "https://consumer.ftc.gov/scams",
+     "path": "",
+     "why": "covers task and voice cloning scams"
+    }
+   ]
+  },
+  {
+   "kind": "Scams on victims' finances, debts and benefits",
+   "why": "These come from financial regulators' and government-benefit warnings, which the confidence-trick and computing sources do not index.",
+   "answers": [
+    {
+     "name": "Recovery scam",
+     "aliases": [
+      "recovery room scam",
+      "asset recovery scam",
+      "refund and recovery scam"
+     ]
+    },
+    {
+     "name": "Debt collection scam",
+     "aliases": [
+      "fake debt collector",
+      "phantom debt scam"
+     ]
+    },
+    {
+     "name": "Debt relief scam",
+     "aliases": [
+      "debt settlement scam"
+     ]
+    },
+    {
+     "name": "Student loan forgiveness scam",
+     "aliases": [
+      "student loan scam"
+     ]
+    },
+    {
+     "name": "Credit repair scam",
+     "aliases": [
+      "credit repair fraud"
+     ]
+    },
+    {
+     "name": "Government grant scam",
+     "aliases": [
+      "grant scam",
+      "fake grant scam"
+     ]
+    },
+    {
+     "name": "Tax refund scam",
+     "aliases": [
+      "tax scam",
+      "tax refund fraud",
+      "tax identity theft"
+     ]
+    },
+    {
+     "name": "Mortgage relief scam",
+     "aliases": [
+      "foreclosure rescue scam",
+      "foreclosure relief scam"
+     ]
+    },
+    {
+     "name": "Affinity fraud",
+     "aliases": [
+      "affinity scam"
+     ]
+    },
+    {
+     "name": "Boiler room scam",
+     "aliases": [
+      "boiler room",
+      "boiler room fraud"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.consumerfinance.gov/consumer-tools/fraud/",
+     "path": "",
+     "why": "CFPB list of common financial scams"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.investor.gov/protect-your-investments/fraud/types-fraud",
+     "path": "",
+     "why": "SEC list of investment fraud types"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.usa.gov/common-scams-frauds",
+     "path": "",
+     "why": "US government common scams index"
+    }
+   ]
+  },
+  {
+   "kind": "Advertising, telecom and platform-abuse fraud",
+   "why": "Ad-tech and telecom trade bodies name these, and they are filed under online advertising or telephony instead of scams or confidence tricks.",
+   "answers": [
+    {
+     "name": "Click fraud",
+     "aliases": [
+      "pay-per-click fraud",
+      "PPC fraud"
+     ]
+    },
+    {
+     "name": "Ad fraud",
+     "aliases": [
+      "advertising fraud",
+      "impression fraud"
+     ]
+    },
+    {
+     "name": "Affiliate fraud",
+     "aliases": [
+      "affiliate marketing fraud",
+      "cookie stuffing"
+     ]
+    },
+    {
+     "name": "Premium-rate number scam",
+     "aliases": [
+      "premium rate fraud",
+      "international revenue share fraud",
+      "IRSF"
+     ]
+    },
+    {
+     "name": "Phone cramming",
+     "aliases": [
+      "cramming",
+      "bill cramming"
+     ]
+    },
+    {
+     "name": "Telephone slamming",
+     "aliases": [
+      "slamming",
+      "phone slamming"
+     ]
+    },
+    {
+     "name": "Domain slamming",
+     "aliases": [
+      "domain renewal scam",
+      "domain name scam"
+     ]
+    },
+    {
+     "name": "Fake review scam",
+     "aliases": [
+      "fake reviews",
+      "review fraud"
+     ]
+    },
+    {
+     "name": "SMS pumping",
+     "aliases": [
+      "SMS toll fraud",
+      "artificially inflated traffic"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Phone_fraud",
+     "path": "",
+     "why": "enumerates telephone fraud types"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Ad_fraud",
+     "path": "",
+     "why": "ad fraud types"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.fcc.gov/scam-glossary",
+     "path": "",
+     "why": "defines cramming, slamming and similar"
+    }
+   ]
+  }
+ ]
+}

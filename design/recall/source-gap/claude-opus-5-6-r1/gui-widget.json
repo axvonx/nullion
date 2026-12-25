@@ -1,0 +1,766 @@
+{
+ "cid": "gui-widget",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Classic Windows and Fluent desktop controls",
+   "why": "The listed repos are web and mobile libraries, and the win32 tree is only searched for head words, so controls with other names never surface.",
+   "answers": [
+    {
+     "name": "IP address control",
+     "aliases": [
+      "IP address box",
+      "IP address field"
+     ]
+    },
+    {
+     "name": "hot key control",
+     "aliases": [
+      "hotkey control",
+      "hotkey field",
+      "shortcut recorder"
+     ]
+    },
+    {
+     "name": "rebar",
+     "aliases": [
+      "rebar control",
+      "coolbar",
+      "cool bar"
+     ]
+    },
+    {
+     "name": "property sheet",
+     "aliases": [
+      "property page",
+      "tabbed dialog"
+     ]
+    },
+    {
+     "name": "header control",
+     "aliases": [
+      "column header",
+      "list header"
+     ]
+    },
+    {
+     "name": "group box",
+     "aliases": [
+      "groupbox",
+      "frame",
+      "fieldset"
+     ]
+    },
+    {
+     "name": "list view",
+     "aliases": [
+      "listview",
+      "list-view control"
+     ]
+    },
+    {
+     "name": "task dialog",
+     "aliases": [
+      "taskdialog"
+     ]
+    },
+    {
+     "name": "teaching tip",
+     "aliases": [
+      "teachingtip",
+      "coach mark"
+     ]
+    },
+    {
+     "name": "InfoBar",
+     "aliases": [
+      "info bar",
+      "information bar",
+      "message bar"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/win32",
+     "path": "desktop-src/Controls",
+     "why": "Common controls documentation, by control"
+    },
+    {
+     "kind": "github",
+     "ref": "microsoft/microsoft-ui-xaml",
+     "path": "src/controls/dev",
+     "why": "WinUI control directories"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/windows/win32/controls/individual-control-info",
+     "path": "",
+     "why": "Index of Win32 controls"
+    }
+   ]
+  },
+  {
+   "kind": "Game HUD and in-game interface elements",
+   "why": "The sources cover application toolkits and general GUI categories, not video game interfaces.",
+   "answers": [
+    {
+     "name": "health bar",
+     "aliases": [
+      "life bar",
+      "HP bar",
+      "hit point bar"
+     ]
+    },
+    {
+     "name": "minimap",
+     "aliases": [
+      "mini-map",
+      "mini map",
+      "radar"
+     ]
+    },
+    {
+     "name": "crosshair",
+     "aliases": [
+      "reticle",
+      "reticule",
+      "aiming reticle"
+     ]
+    },
+    {
+     "name": "hotbar",
+     "aliases": [
+      "action bar",
+      "quickbar",
+      "skill bar"
+     ]
+    },
+    {
+     "name": "dialogue wheel",
+     "aliases": [
+      "dialog wheel",
+      "conversation wheel"
+     ]
+    },
+    {
+     "name": "virtual joystick",
+     "aliases": [
+      "on-screen joystick",
+      "virtual thumbstick",
+      "touch joystick"
+     ]
+    },
+    {
+     "name": "kill feed",
+     "aliases": [
+      "killfeed",
+      "kill log"
+     ]
+    },
+    {
+     "name": "inventory grid",
+     "aliases": [
+      "inventory slots",
+      "item grid"
+     ]
+    },
+    {
+     "name": "ammo counter",
+     "aliases": [
+      "ammunition counter",
+      "ammo display"
+     ]
+    },
+    {
+     "name": "compass bar",
+     "aliases": [
+      "compass strip",
+      "HUD compass"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/HUD_(video_games)",
+     "path": "",
+     "why": "Lists common HUD elements"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.gameuidatabase.com/",
+     "path": "",
+     "why": "Game screens filed by interface element"
+    }
+   ]
+  },
+  {
+   "kind": "Apple macOS and iOS native controls",
+   "why": "Apple's toolkits are closed source, and Flutter's Cupertino folder copies only a small iOS subset and almost nothing from the Mac.",
+   "answers": [
+    {
+     "name": "disclosure triangle",
+     "aliases": [
+      "disclosure button",
+      "disclosure widget",
+      "expander"
+     ]
+    },
+    {
+     "name": "level indicator",
+     "aliases": [
+      "capacity indicator",
+      "NSLevelIndicator"
+     ]
+    },
+    {
+     "name": "path control",
+     "aliases": [
+      "path bar"
+     ]
+    },
+    {
+     "name": "token field",
+     "aliases": [
+      "tokenized text field"
+     ]
+    },
+    {
+     "name": "image well",
+     "aliases": [
+      "image view well"
+     ]
+    },
+    {
+     "name": "color well",
+     "aliases": [
+      "colour well",
+      "color swatch button"
+     ]
+    },
+    {
+     "name": "column view",
+     "aliases": [
+      "Miller columns",
+      "browser view",
+      "cascading lists"
+     ]
+    },
+    {
+     "name": "page control",
+     "aliases": [
+      "page indicator",
+      "page dots",
+      "pager dots"
+     ]
+    },
+    {
+     "name": "pull-down button",
+     "aliases": [
+      "pulldown button",
+      "pull-down menu button"
+     ]
+    },
+    {
+     "name": "source list",
+     "aliases": [
+      "source list sidebar"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://developer.apple.com/design/human-interface-guidelines/components",
+     "path": "",
+     "why": "Apple's index of interface components"
+    },
+    {
+     "kind": "url",
+     "ref": "https://developer.apple.com/documentation/appkit/views-and-controls",
+     "path": "",
+     "why": "AppKit list of native Mac controls"
+    }
+   ]
+  },
+  {
+   "kind": "Editor and creative-tool widgets",
+   "why": "General-purpose component libraries omit the specialised panels of IDEs, 3D packages, and image and video editors.",
+   "answers": [
+    {
+     "name": "property grid",
+     "aliases": [
+      "property inspector",
+      "property editor",
+      "inspector"
+     ]
+    },
+    {
+     "name": "node editor",
+     "aliases": [
+      "node graph",
+      "graph editor",
+      "node graph editor"
+     ]
+    },
+    {
+     "name": "curve editor",
+     "aliases": [
+      "curves control",
+      "spline editor"
+     ]
+    },
+    {
+     "name": "gradient editor",
+     "aliases": [
+      "gradient picker",
+      "color ramp"
+     ]
+    },
+    {
+     "name": "color wheel",
+     "aliases": [
+      "colour wheel",
+      "hue wheel"
+     ]
+    },
+    {
+     "name": "transform gizmo",
+     "aliases": [
+      "gizmo",
+      "manipulator",
+      "3D manipulator"
+     ]
+    },
+    {
+     "name": "timeline",
+     "aliases": [
+      "timeline editor",
+      "track view"
+     ]
+    },
+    {
+     "name": "ruler",
+     "aliases": [
+      "ruler bar",
+      "ruler control"
+     ]
+    },
+    {
+     "name": "gutter",
+     "aliases": [
+      "editor gutter",
+      "line number gutter",
+      "margin"
+     ]
+    },
+    {
+     "name": "view cube",
+     "aliases": [
+      "ViewCube",
+      "navigation cube"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/godot-docs",
+     "path": "classes",
+     "why": "Godot control and editor class pages"
+    },
+    {
+     "kind": "github",
+     "ref": "blender/blender",
+     "path": "source/blender/editors/interface",
+     "why": "Blender's interface widget code"
+    },
+    {
+     "kind": "github",
+     "ref": "ocornut/imgui",
+     "path": "docs",
+     "why": "Dear ImGui docs, with links to tool widgets and extensions"
+    }
+   ]
+  },
+  {
+   "kind": "Audio, instrumentation and gauge widgets",
+   "why": "Virtual-instrument and measurement interfaces have their own toolkits, none of which is among the web and mobile repos.",
+   "answers": [
+    {
+     "name": "VU meter",
+     "aliases": [
+      "level meter",
+      "volume meter",
+      "peak meter"
+     ]
+    },
+    {
+     "name": "piano roll",
+     "aliases": [
+      "piano roll editor",
+      "note editor"
+     ]
+    },
+    {
+     "name": "XY pad",
+     "aliases": [
+      "X-Y pad",
+      "XY controller",
+      "2D slider"
+     ]
+    },
+    {
+     "name": "step sequencer",
+     "aliases": [
+      "sequencer grid"
+     ]
+    },
+    {
+     "name": "envelope editor",
+     "aliases": [
+      "ADSR editor",
+      "envelope generator display"
+     ]
+    },
+    {
+     "name": "waveform display",
+     "aliases": [
+      "waveform view",
+      "audio waveform"
+     ]
+    },
+    {
+     "name": "piano keyboard",
+     "aliases": [
+      "on-screen piano",
+      "MIDI keyboard component"
+     ]
+    },
+    {
+     "name": "gauge",
+     "aliases": [
+      "radial gauge",
+      "dial gauge",
+      "speedometer",
+      "meter"
+     ]
+    },
+    {
+     "name": "LED indicator",
+     "aliases": [
+      "LED",
+      "indicator light",
+      "status light"
+     ]
+    },
+    {
+     "name": "thumbwheel",
+     "aliases": [
+      "thumb wheel",
+      "wheel control",
+      "jog wheel"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "nexus-js/ui",
+     "path": "lib/interfaces",
+     "why": "Web audio interface widgets, one file each"
+    },
+    {
+     "kind": "github",
+     "ref": "juce-framework/JUCE",
+     "path": "modules/juce_audio_utils/gui",
+     "why": "JUCE audio interface components"
+    },
+    {
+     "kind": "url",
+     "ref": "https://qwt.sourceforge.io/annotated.html",
+     "path": "",
+     "why": "Qwt technical widgets, including dials, wheels and thermometers"
+    }
+   ]
+  },
+  {
+   "kind": "Motif, Athena and other X11-era widgets",
+   "why": "The listed repos are all modern, so 1980s and 1990s Unix widgets and their vocabulary are absent.",
+   "answers": [
+    {
+     "name": "tear-off menu",
+     "aliases": [
+      "tearoff menu",
+      "torn-off menu",
+      "detachable menu"
+     ]
+    },
+    {
+     "name": "option menu",
+     "aliases": [
+      "optionmenu"
+     ]
+    },
+    {
+     "name": "cascade button",
+     "aliases": [
+      "cascading menu button"
+     ]
+    },
+    {
+     "name": "arrow button",
+     "aliases": [
+      "arrowbutton"
+     ]
+    },
+    {
+     "name": "panner",
+     "aliases": [
+      "panner widget",
+      "pan control"
+     ]
+    },
+    {
+     "name": "repeater",
+     "aliases": [
+      "repeat button",
+      "repeater button",
+      "auto-repeat button"
+     ]
+    },
+    {
+     "name": "sash",
+     "aliases": [
+      "grip",
+      "pane handle",
+      "sash handle"
+     ]
+    },
+    {
+     "name": "strip chart",
+     "aliases": [
+      "stripchart",
+      "strip chart widget"
+     ]
+    },
+    {
+     "name": "pushpin",
+     "aliases": [
+      "push pin",
+      "menu pushpin"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.x.org/releases/current/doc/libXaw/libXaw.html",
+     "path": "",
+     "why": "Athena widget set manual, by widget"
+    },
+    {
+     "kind": "github",
+     "ref": "thentenaar/motif",
+     "path": "lib/Xm",
+     "why": "Motif widget sources, one file per widget"
+    }
+   ]
+  },
+  {
+   "kind": "Business and newer web components",
+   "why": "The three chosen React libraries leave out many enterprise components and recent patterns, or ship them in separate packages outside the listed folders.",
+   "answers": [
+    {
+     "name": "command palette",
+     "aliases": [
+      "command menu",
+      "command bar",
+      "command launcher"
+     ]
+    },
+    {
+     "name": "kanban board",
+     "aliases": [
+      "kanban",
+      "task board"
+     ]
+    },
+    {
+     "name": "Gantt chart",
+     "aliases": [
+      "gantt",
+      "gantt view"
+     ]
+    },
+    {
+     "name": "pivot table",
+     "aliases": [
+      "pivot grid",
+      "pivotgrid"
+     ]
+    },
+    {
+     "name": "query builder",
+     "aliases": [
+      "filter builder",
+      "rule builder"
+     ]
+    },
+    {
+     "name": "mega menu",
+     "aliases": [
+      "megamenu",
+      "mega dropdown"
+     ]
+    },
+    {
+     "name": "lightbox",
+     "aliases": [
+      "image lightbox",
+      "image viewer overlay"
+     ]
+    },
+    {
+     "name": "event calendar",
+     "aliases": [
+      "scheduler",
+      "calendar view",
+      "agenda view"
+     ]
+    },
+    {
+     "name": "cookie banner",
+     "aliases": [
+      "cookie notice",
+      "cookie consent banner"
+     ]
+    },
+    {
+     "name": "signature pad",
+     "aliases": [
+      "signature field",
+      "signature capture"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://js.devexpress.com/jQuery/Documentation/Guide/UI_Components/",
+     "path": "",
+     "why": "DevExtreme enterprise component guides"
+    },
+    {
+     "kind": "github",
+     "ref": "primefaces/primevue",
+     "path": "packages/primevue/src",
+     "why": "Large component set, one directory each"
+    },
+    {
+     "kind": "github",
+     "ref": "shadcn-ui/ui",
+     "path": "apps/v4/content/docs/components",
+     "why": "Recent web component names"
+    }
+   ]
+  },
+  {
+   "kind": "Research widgets from HCI papers",
+   "why": "These were named in CHI and UIST papers and rarely shipped in a toolkit, so code listings cannot show them.",
+   "answers": [
+    {
+     "name": "marking menu",
+     "aliases": [
+      "marking menus",
+      "hierarchical marking menu"
+     ]
+    },
+    {
+     "name": "toolglass",
+     "aliases": [
+      "toolglass widget",
+      "click-through tool"
+     ]
+    },
+    {
+     "name": "magic lens",
+     "aliases": [
+      "magic lens filter",
+      "magic lenses"
+     ]
+    },
+    {
+     "name": "fisheye menu",
+     "aliases": [
+      "fisheye menus",
+      "fish-eye menu"
+     ]
+    },
+    {
+     "name": "alphaslider",
+     "aliases": [
+      "alpha slider",
+      "alphasliders"
+     ]
+    },
+    {
+     "name": "FlowMenu",
+     "aliases": [
+      "flow menu"
+     ]
+    },
+    {
+     "name": "hyperbolic tree",
+     "aliases": [
+      "hyperbolic browser",
+      "hypertree"
+     ]
+    },
+    {
+     "name": "perspective wall",
+     "aliases": [
+      "the perspective wall"
+     ]
+    },
+    {
+     "name": "split menu",
+     "aliases": [
+      "split menus",
+      "adaptive split menu"
+     ]
+    },
+    {
+     "name": "Hotbox",
+     "aliases": [
+      "hot box",
+      "Maya hotbox"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Pie_menu",
+     "path": "",
+     "why": "Covers radial menu variants and related research"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.billbuxton.com/papers.html",
+     "path": "",
+     "why": "Buxton's papers on marking menus, toolglass and related widgets"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:User interface techniques",
+     "path": "",
+     "why": "Articles on named interface techniques, some of them widgets"
+    }
+   ]
+  }
+ ]
+}

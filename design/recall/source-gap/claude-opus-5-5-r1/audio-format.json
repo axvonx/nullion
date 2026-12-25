@@ -1,0 +1,477 @@
+{
+ "cid": "audio-format",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Video game middleware and console stream formats",
+   "why": "FFmpeg and libsndfile list only the few console formats they decode, and wiki codec categories rarely cover proprietary game SDK formats.",
+   "answers": [
+    {
+     "name": "BRSTM",
+     "aliases": [
+      "Binary Revolution Stream"
+     ]
+    },
+    {
+     "name": "BCSTM",
+     "aliases": []
+    },
+    {
+     "name": "BFSTM",
+     "aliases": []
+    },
+    {
+     "name": "HCA",
+     "aliases": [
+      "CRI HCA",
+      "High Compression Audio"
+     ]
+    },
+    {
+     "name": "ADX",
+     "aliases": [
+      "CRI ADX"
+     ]
+    },
+    {
+     "name": "FSB",
+     "aliases": [
+      "FMOD Sample Bank",
+      "FMOD Sound Bank"
+     ]
+    },
+    {
+     "name": "WEM",
+     "aliases": [
+      "Wwise Encoded Media",
+      "Wwise audio"
+     ]
+    },
+    {
+     "name": "XMA",
+     "aliases": [
+      "Xbox Media Audio"
+     ]
+    },
+    {
+     "name": "VAG",
+     "aliases": [
+      "PlayStation VAG",
+      "Sony VAG"
+     ]
+    },
+    {
+     "name": "ATRAC9",
+     "aliases": [
+      "AT9"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "vgmstream/vgmstream",
+     "path": "src/meta",
+     "why": "one decoder per game stream format"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/DROID_SignatureFile_V125.xml",
+     "path": "",
+     "why": "PRONOM registry of file formats"
+    }
+   ]
+  },
+  {
+   "kind": "Chiptune and sound-chip music rip formats",
+   "why": "These are register-log and player formats that run as console emulators, so codec listings, codec categories and tracker package categories skip them.",
+   "answers": [
+    {
+     "name": "NSF",
+     "aliases": [
+      "NES Sound Format"
+     ]
+    },
+    {
+     "name": "SPC",
+     "aliases": [
+      "SPC700",
+      "SNES SPC"
+     ]
+    },
+    {
+     "name": "GBS",
+     "aliases": [
+      "Game Boy Sound System"
+     ]
+    },
+    {
+     "name": "VGM",
+     "aliases": [
+      "Video Game Music format"
+     ]
+    },
+    {
+     "name": "HES",
+     "aliases": []
+    },
+    {
+     "name": "KSS",
+     "aliases": []
+    },
+    {
+     "name": "SAP",
+     "aliases": [
+      "Slight Atari Player"
+     ]
+    },
+    {
+     "name": "YM",
+     "aliases": [
+      "YM file"
+     ]
+    },
+    {
+     "name": "AY",
+     "aliases": [
+      "ZX Spectrum AY"
+     ]
+    },
+    {
+     "name": "SNDH",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "libgme/game-music-emu",
+     "path": "gme",
+     "why": "one emulator per rip format"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game music file formats",
+     "path": "",
+     "why": "enumerates rip formats"
+    }
+   ]
+  },
+  {
+   "kind": "Lesser tracker module formats",
+   "why": "FFmpeg and libsndfile hold no per-tracker loaders, and one os4depot category covers only Amiga tools.",
+   "answers": [
+    {
+     "name": "MED",
+     "aliases": [
+      "OctaMED",
+      "MMD"
+     ]
+    },
+    {
+     "name": "669",
+     "aliases": [
+      "Composer 669"
+     ]
+    },
+    {
+     "name": "MTM",
+     "aliases": [
+      "MultiTracker Module"
+     ]
+    },
+    {
+     "name": "ULT",
+     "aliases": [
+      "UltraTracker"
+     ]
+    },
+    {
+     "name": "STM",
+     "aliases": [
+      "Scream Tracker 2"
+     ]
+    },
+    {
+     "name": "FAR",
+     "aliases": [
+      "Farandole Composer"
+     ]
+    },
+    {
+     "name": "PTM",
+     "aliases": [
+      "PolyTracker"
+     ]
+    },
+    {
+     "name": "OKT",
+     "aliases": [
+      "Oktalyzer"
+     ]
+    },
+    {
+     "name": "AHX",
+     "aliases": [
+      "Abyss' Highest eXperience"
+     ]
+    },
+    {
+     "name": "DBM",
+     "aliases": [
+      "DigiBooster Pro"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "OpenMPT/openmpt",
+     "path": "soundlib",
+     "why": "Load_*.cpp per module format"
+    },
+    {
+     "kind": "github",
+     "ref": "libxmp/libxmp",
+     "path": "src/loaders",
+     "why": "one loader per tracker format"
+    }
+   ]
+  },
+  {
+   "kind": "Military, government and land-mobile radio vocoders",
+   "why": "These are standardized for radios and secure voice in hardware, so open-source codec trees and distro packages rarely implement them.",
+   "answers": [
+    {
+     "name": "LPC-10",
+     "aliases": [
+      "LPC-10e",
+      "FS-1015"
+     ]
+    },
+    {
+     "name": "MELP",
+     "aliases": [
+      "MELPe",
+      "STANAG 4591"
+     ]
+    },
+    {
+     "name": "CVSD",
+     "aliases": [
+      "Continuously Variable Slope Delta"
+     ]
+    },
+    {
+     "name": "AMBE",
+     "aliases": [
+      "AMBE+2"
+     ]
+    },
+    {
+     "name": "IMBE",
+     "aliases": []
+    },
+    {
+     "name": "FS-1016 CELP",
+     "aliases": [
+      "FS-1016",
+      "CELP"
+     ]
+    },
+    {
+     "name": "TETRA ACELP",
+     "aliases": [
+      "ACELP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Speech codecs",
+     "path": "",
+     "why": "lists vocoders"
+    }
+   ]
+  },
+  {
+   "kind": "Recent and vendor Bluetooth codecs",
+   "why": "These are recent proprietary vendor codecs that live in Bluetooth stacks rather than in FFmpeg, libsndfile or the wiki codec categories.",
+   "answers": [
+    {
+     "name": "LHDC",
+     "aliases": [
+      "Low-latency High-Definition Audio Codec"
+     ]
+    },
+    {
+     "name": "LLAC",
+     "aliases": [
+      "LHDC LL"
+     ]
+    },
+    {
+     "name": "aptX HD",
+     "aliases": []
+    },
+    {
+     "name": "aptX Adaptive",
+     "aliases": []
+    },
+    {
+     "name": "aptX Lossless",
+     "aliases": []
+    },
+    {
+     "name": "LC3plus",
+     "aliases": []
+    },
+    {
+     "name": "Samsung Scalable Codec",
+     "aliases": [
+      "SSC"
+     ]
+    },
+    {
+     "name": "mSBC",
+     "aliases": [
+      "modified SBC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://gitlab.freedesktop.org/pipewire/pipewire/-/tree/master/spa/plugins/bluez5",
+     "path": "",
+     "why": "a2dp-codec-*.c per codec"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/git/bluetooth",
+     "path": "",
+     "why": "Bluetooth stack codec IDs"
+    }
+   ]
+  },
+  {
+   "kind": "Broadcast, cinema, immersive and national-standard audio",
+   "why": "These are licensed broadcast formats and national (Chinese) standards that open decoders and free-codec categories rarely carry.",
+   "answers": [
+    {
+     "name": "AC-4",
+     "aliases": [
+      "Dolby AC-4"
+     ]
+    },
+    {
+     "name": "MPEG-H 3D Audio",
+     "aliases": [
+      "MPEG-H Audio"
+     ]
+    },
+    {
+     "name": "Dolby E",
+     "aliases": []
+    },
+    {
+     "name": "DRA",
+     "aliases": [
+      "Dynamic Resolution Adaptation"
+     ]
+    },
+    {
+     "name": "NICAM",
+     "aliases": [
+      "NICAM 728"
+     ]
+    },
+    {
+     "name": "DTS:X",
+     "aliases": []
+    },
+    {
+     "name": "MPEG Surround",
+     "aliases": []
+    },
+    {
+     "name": "Audio Vivid",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Surround sound",
+     "path": "",
+     "why": "surround and immersive formats"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/DROID_SignatureFile_V125.xml",
+     "path": "",
+     "why": "PRONOM format registry"
+    }
+   ]
+  },
+  {
+   "kind": "Sampler and instrument bank formats",
+   "why": "These belong to music-production software and hardware samplers, so codec trees and codec categories leave them out.",
+   "answers": [
+    {
+     "name": "SoundFont",
+     "aliases": [
+      "SF2"
+     ]
+    },
+    {
+     "name": "SF3",
+     "aliases": [
+      "compressed SoundFont"
+     ]
+    },
+    {
+     "name": "DLS",
+     "aliases": [
+      "Downloadable Sounds"
+     ]
+    },
+    {
+     "name": "GigaStudio GIG",
+     "aliases": [
+      "GIG",
+      "Gigasampler"
+     ]
+    },
+    {
+     "name": "EXS24",
+     "aliases": [
+      "EXS"
+     ]
+    },
+    {
+     "name": "Akai S1000",
+     "aliases": [
+      "Akai sampler format"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/git/libmagic",
+     "path": "magic/Magdir/audio",
+     "why": "magic signatures for audio formats"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/DROID_SignatureFile_V125.xml",
+     "path": "",
+     "why": "PRONOM format registry"
+    }
+   ]
+  }
+ ]
+}

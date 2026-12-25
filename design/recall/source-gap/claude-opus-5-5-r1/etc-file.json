@@ -1,0 +1,379 @@
+{
+ "cid": "etc-file",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Debian and Ubuntu distro-specific files",
+   "why": "The listings come only from OpenBSD and NetBSD, and the trees are kernels, FreeBSD, illumos and systemd, so files shipped by dpkg-based distributions' own base packages are never enumerated.",
+   "answers": [
+    {
+     "name": "debian_version",
+     "aliases": []
+    },
+    {
+     "name": "adduser.conf",
+     "aliases": []
+    },
+    {
+     "name": "deluser.conf",
+     "aliases": []
+    },
+    {
+     "name": "alternatives",
+     "aliases": []
+    },
+    {
+     "name": "apt",
+     "aliases": []
+    },
+    {
+     "name": "dpkg",
+     "aliases": []
+    },
+    {
+     "name": "mailname",
+     "aliases": []
+    },
+    {
+     "name": "papersize",
+     "aliases": []
+    },
+    {
+     "name": "lsb-release",
+     "aliases": []
+    },
+    {
+     "name": "bash.bashrc",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://packages.debian.org/sid/all/base-files/filelist",
+     "path": "",
+     "why": "Debian base-files /etc contents"
+    },
+    {
+     "kind": "url",
+     "ref": "https://packages.debian.org/sid/adduser",
+     "path": "",
+     "why": "adduser.conf, deluser.conf"
+    }
+   ]
+  },
+  {
+   "kind": "Red Hat, Fedora and CentOS family files",
+   "why": "No RPM-distribution packaging such as setup, redhat-release or dnf appears in any source, so their release and sysconfig files are absent.",
+   "answers": [
+    {
+     "name": "redhat-release",
+     "aliases": []
+    },
+    {
+     "name": "system-release",
+     "aliases": []
+    },
+    {
+     "name": "system-release-cpe",
+     "aliases": []
+    },
+    {
+     "name": "fedora-release",
+     "aliases": []
+    },
+    {
+     "name": "centos-release",
+     "aliases": []
+    },
+    {
+     "name": "sysconfig",
+     "aliases": []
+    },
+    {
+     "name": "yum.conf",
+     "aliases": []
+    },
+    {
+     "name": "yum.repos.d",
+     "aliases": []
+    },
+    {
+     "name": "dnf",
+     "aliases": []
+    },
+    {
+     "name": "selinux",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://pagure.io/setup/blob/master/f/",
+     "path": "",
+     "why": "Fedora setup package /etc files"
+    },
+    {
+     "kind": "url",
+     "ref": "https://src.fedoraproject.org/rpms/fedora-release/blob/rawhide/f/fedora-release.spec",
+     "path": "",
+     "why": "release-file names"
+    }
+   ]
+  },
+  {
+   "kind": "macOS /etc files",
+   "why": "No Apple open-source tree or macOS listing is among the sources, so Darwin-only top-level files are missed.",
+   "answers": [
+    {
+     "name": "paths",
+     "aliases": []
+    },
+    {
+     "name": "paths.d",
+     "aliases": []
+    },
+    {
+     "name": "manpaths",
+     "aliases": []
+    },
+    {
+     "name": "synthetic.conf",
+     "aliases": []
+    },
+    {
+     "name": "auto_master",
+     "aliases": []
+    },
+    {
+     "name": "auto_home",
+     "aliases": []
+    },
+    {
+     "name": "kcpassword",
+     "aliases": []
+    },
+    {
+     "name": "bashrc_Apple_Terminal",
+     "aliases": []
+    },
+    {
+     "name": "zshrc",
+     "aliases": []
+    },
+    {
+     "name": "zprofile",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "apple-oss-distributions/files",
+     "path": "private/etc",
+     "why": "Darwin base /etc files"
+    },
+    {
+     "kind": "github",
+     "ref": "apple-oss-distributions/shell_cmds",
+     "path": "",
+     "why": "path_helper reads paths, paths.d"
+    }
+   ]
+  },
+  {
+   "kind": "Arch, Alpine and Gentoo base files",
+   "why": "Smaller distributions' baselayout and filesystem packages are not in any source, so their package-manager and release files never appear.",
+   "answers": [
+    {
+     "name": "pacman.conf",
+     "aliases": []
+    },
+    {
+     "name": "makepkg.conf",
+     "aliases": []
+    },
+    {
+     "name": "mkinitcpio.conf",
+     "aliases": []
+    },
+    {
+     "name": "locale.gen",
+     "aliases": []
+    },
+    {
+     "name": "arch-release",
+     "aliases": []
+    },
+    {
+     "name": "alpine-release",
+     "aliases": []
+    },
+    {
+     "name": "apk",
+     "aliases": []
+    },
+    {
+     "name": "gentoo-release",
+     "aliases": []
+    },
+    {
+     "name": "portage",
+     "aliases": []
+    },
+    {
+     "name": "env.d",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://gitlab.archlinux.org/archlinux/packaging/packages/filesystem/-/tree/main",
+     "path": "",
+     "why": "Arch filesystem package /etc files"
+    },
+    {
+     "kind": "github",
+     "ref": "gentoo/baselayout",
+     "path": "etc",
+     "why": "Gentoo baselayout /etc"
+    },
+    {
+     "kind": "url",
+     "ref": "https://gitlab.alpinelinux.org/alpine/aports/-/tree/master/main/alpine-baselayout",
+     "path": "",
+     "why": "Alpine baselayout /etc"
+    }
+   ]
+  },
+  {
+   "kind": "glibc and shadow-utils Linux files",
+   "why": "The Linux material is kernel source and an admin guide, not glibc or shadow-utils, so userland Linux files that BSD lacks are missed.",
+   "answers": [
+    {
+     "name": "subuid",
+     "aliases": []
+    },
+    {
+     "name": "subgid",
+     "aliases": []
+    },
+    {
+     "name": "gai.conf",
+     "aliases": []
+    },
+    {
+     "name": "host.conf",
+     "aliases": []
+    },
+    {
+     "name": "ld.so.cache",
+     "aliases": []
+    },
+    {
+     "name": "ld.so.conf.d",
+     "aliases": []
+    },
+    {
+     "name": "rpc",
+     "aliases": []
+    },
+    {
+     "name": "nologin",
+     "aliases": []
+    },
+    {
+     "name": "login.access",
+     "aliases": []
+    },
+    {
+     "name": "sysctl.conf",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/git/man-pages",
+     "path": "man5",
+     "why": "section 5 man pages name /etc files"
+    },
+    {
+     "kind": "github",
+     "ref": "shadow-maint/shadow",
+     "path": "etc",
+     "why": "shadow-utils shipped /etc files"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/man-pages-names.txt",
+     "path": "",
+     "why": "man page name index"
+    }
+   ]
+  },
+  {
+   "kind": "systemd-era drop-in directories and identity files",
+   "why": "The heads (conf, passwd, hosts, fstab) catch classic files, so the .d drop-in directories and newer identity files in the systemd tree are likely not harvested.",
+   "answers": [
+    {
+     "name": "machine-info",
+     "aliases": []
+    },
+    {
+     "name": "vconsole.conf",
+     "aliases": []
+    },
+    {
+     "name": "adjtime",
+     "aliases": []
+    },
+    {
+     "name": "tmpfiles.d",
+     "aliases": []
+    },
+    {
+     "name": "sysctl.d",
+     "aliases": []
+    },
+    {
+     "name": "modules-load.d",
+     "aliases": []
+    },
+    {
+     "name": "binfmt.d",
+     "aliases": []
+    },
+    {
+     "name": "sysusers.d",
+     "aliases": []
+    },
+    {
+     "name": "udev",
+     "aliases": []
+    },
+    {
+     "name": "modprobe.d",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/systemd",
+     "path": "man",
+     "why": "systemd man pages per /etc file"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/git/man-pages",
+     "path": "man5",
+     "why": "file-format pages"
+    }
+   ]
+  }
+ ]
+}

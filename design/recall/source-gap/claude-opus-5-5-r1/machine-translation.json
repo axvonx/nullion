@@ -1,0 +1,405 @@
+{
+ "cid": "machine-translation",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Chinese, Korean, Japanese and other regional commercial MT services",
+   "why": "English Wikipedia categories mostly list Western products, so big domestic engines from China, Korea, Japan, Russia and the Baltics have no articles or no category tags.",
+   "answers": [
+    {
+     "name": "Youdao Translate",
+     "aliases": [
+      "NetEase Youdao Translate",
+      "Youdao Fanyi"
+     ]
+    },
+    {
+     "name": "Tencent TranSmart",
+     "aliases": [
+      "TranSmart",
+      "QQ Translate",
+      "Tencent Translate"
+     ]
+    },
+    {
+     "name": "Alibaba Translate",
+     "aliases": [
+      "Alibaba Cloud Machine Translation"
+     ]
+    },
+    {
+     "name": "Sogou Translate",
+     "aliases": [
+      "Sogou Fanyi"
+     ]
+    },
+    {
+     "name": "Caiyun Xiaoyi",
+     "aliases": [
+      "Caiyun Translate",
+      "LingoCloud"
+     ]
+    },
+    {
+     "name": "Volcengine Translate",
+     "aliases": [
+      "Volcano Translate",
+      "ByteDance Volcengine Translate"
+     ]
+    },
+    {
+     "name": "Kakao i Translate",
+     "aliases": [
+      "Kakao Translate"
+     ]
+    },
+    {
+     "name": "Mirai Translate",
+     "aliases": [
+      "Mirai Translator"
+     ]
+    },
+    {
+     "name": "Tilde MT",
+     "aliases": [
+      "Tilde Machine Translation"
+     ]
+    },
+    {
+     "name": "Lingvanex",
+     "aliases": [
+      "Lingvanex Translator"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "UlionTse/translators",
+     "path": "README.md",
+     "why": "lists dozens of online translation engines by vendor"
+    }
+   ]
+  },
+  {
+   "kind": "Historical research and early commercial rule-based systems",
+   "why": "Pre-web systems from the 1960s to the 1990s, especially Japanese and European ones, rarely carry the modern software categories.",
+   "answers": [
+    {
+     "name": "METAL",
+     "aliases": [
+      "Siemens METAL"
+     ]
+    },
+    {
+     "name": "SUSY",
+     "aliases": [
+      "Saarbrücker Übersetzungssystem"
+     ]
+    },
+    {
+     "name": "Ariane",
+     "aliases": [
+      "Ariane-78",
+      "GETA Ariane"
+     ]
+    },
+    {
+     "name": "ATLAS",
+     "aliases": [
+      "Fujitsu ATLAS"
+     ]
+    },
+    {
+     "name": "PIVOT",
+     "aliases": [
+      "NEC PIVOT"
+     ]
+    },
+    {
+     "name": "Mu",
+     "aliases": [
+      "Mu project"
+     ]
+    },
+    {
+     "name": "ETAP-3",
+     "aliases": [
+      "ETAP"
+     ]
+    },
+    {
+     "name": "PROMT",
+     "aliases": [
+      "Stylus",
+      "PROMT Translator"
+     ]
+    },
+    {
+     "name": "Weidner",
+     "aliases": [
+      "Weidner MicroCat",
+      "Weidner MacroCat"
+     ]
+    },
+    {
+     "name": "ALPS",
+     "aliases": [
+      "ALPS translation system"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/History_of_machine_translation",
+     "path": "",
+     "why": "narrates historical systems by name"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.hutchinsweb.me.uk/Compendium.htm",
+     "path": "",
+     "why": "Hutchins' compendium enumerates commercial MT systems"
+    }
+   ]
+  },
+  {
+   "kind": "Academic NMT and SMT toolkits",
+   "why": "Research toolkits live on GitHub and in papers and are seldom tagged as machine translation software on Wikipedia.",
+   "answers": [
+    {
+     "name": "Nematus",
+     "aliases": []
+    },
+    {
+     "name": "Joey NMT",
+     "aliases": [
+      "JoeyNMT"
+     ]
+    },
+    {
+     "name": "THUMT",
+     "aliases": []
+    },
+    {
+     "name": "Neural Monkey",
+     "aliases": []
+    },
+    {
+     "name": "XNMT",
+     "aliases": []
+    },
+    {
+     "name": "NiuTrans",
+     "aliases": [
+      "NiuTrans.SMT",
+      "NiuTrans.NMT"
+     ]
+    },
+    {
+     "name": "Jane",
+     "aliases": [
+      "RWTH Jane"
+     ]
+    },
+    {
+     "name": "Thot",
+     "aliases": []
+    },
+    {
+     "name": "Pharaoh",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "jonsafari/nmt-list",
+     "path": "README.md",
+     "why": "lists NMT toolkits"
+    }
+   ]
+  },
+  {
+   "kind": "Self-hosted and in-browser open-source translators",
+   "why": "These are recent, community-built and offline-first, so few of them have Wikipedia articles or category tags yet.",
+   "answers": [
+    {
+     "name": "LibreTranslate",
+     "aliases": []
+    },
+    {
+     "name": "Argos Translate",
+     "aliases": []
+    },
+    {
+     "name": "Firefox Translations",
+     "aliases": [
+      "Firefox Translate"
+     ]
+    },
+    {
+     "name": "Bergamot",
+     "aliases": [
+      "Bergamot Translator",
+      "Project Bergamot"
+     ]
+    },
+    {
+     "name": "Opus-MT",
+     "aliases": [
+      "OPUS-MT",
+      "Helsinki-NLP Opus-MT"
+     ]
+    },
+    {
+     "name": "TranslateLocally",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "LibreTranslate/LibreTranslate",
+     "path": "README.md",
+     "why": "LibreTranslate and its Argos engine"
+    },
+    {
+     "kind": "github",
+     "ref": "Helsinki-NLP/Opus-MT",
+     "path": "README.md",
+     "why": "Opus-MT system"
+    },
+    {
+     "kind": "github",
+     "ref": "browsermt/bergamot-translator",
+     "path": "README.md",
+     "why": "Bergamot, Firefox Translations, TranslateLocally"
+    }
+   ]
+  },
+  {
+   "kind": "Dedicated translation models from the LLM era (2022 to 2026)",
+   "why": "They appeared too recently for the categories and are released as model cards rather than as products.",
+   "answers": [
+    {
+     "name": "SeamlessM4T",
+     "aliases": [
+      "Seamless M4T",
+      "Seamless"
+     ]
+    },
+    {
+     "name": "SeamlessStreaming",
+     "aliases": []
+    },
+    {
+     "name": "MADLAD-400",
+     "aliases": [
+      "MADLAD"
+     ]
+    },
+    {
+     "name": "Tower",
+     "aliases": [
+      "TowerLLM",
+      "TowerInstruct",
+      "Unbabel Tower"
+     ]
+    },
+    {
+     "name": "ALMA",
+     "aliases": [
+      "ALMA-R"
+     ]
+    },
+    {
+     "name": "Hunyuan-MT",
+     "aliases": [
+      "Hunyuan-MT-7B",
+      "Tencent Hunyuan-MT"
+     ]
+    },
+    {
+     "name": "TranslateGemma",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "facebookresearch/seamless_communication",
+     "path": "README.md",
+     "why": "Seamless family"
+    },
+    {
+     "kind": "github",
+     "ref": "fe1ixxu/ALMA",
+     "path": "README.md",
+     "why": "ALMA"
+    },
+    {
+     "kind": "url",
+     "ref": "https://huggingface.co/models?pipeline_tag=translation",
+     "path": "",
+     "why": "translation model listings"
+    }
+   ]
+  },
+  {
+   "kind": "Handheld translator devices and their software",
+   "why": "These are consumer hardware, so they are categorised as gadgets rather than as MT software.",
+   "answers": [
+    {
+     "name": "Pocketalk",
+     "aliases": []
+    },
+    {
+     "name": "ili",
+     "aliases": [
+      "ili translator"
+     ]
+    },
+    {
+     "name": "Timekettle",
+     "aliases": [
+      "Timekettle WT2"
+     ]
+    },
+    {
+     "name": "Vasco Translator",
+     "aliases": [
+      "Vasco"
+     ]
+    },
+    {
+     "name": "Travis Touch",
+     "aliases": [
+      "Travis"
+     ]
+    },
+    {
+     "name": "Waverly Labs Pilot",
+     "aliases": [
+      "Pilot earpiece",
+      "Ambassador"
+     ]
+    },
+    {
+     "name": "Langogo",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Mobile_translation",
+     "path": "",
+     "why": "mentions translator devices and apps"
+    }
+   ]
+  }
+ ]
+}

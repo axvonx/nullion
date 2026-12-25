@@ -1,0 +1,570 @@
+{
+ "cid": "volunteer-computing",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Small independent and hobbyist-run BOINC projects",
+   "why": "Wikipedia categories need an article, and most one-person or small-team BOINC projects never got one.",
+   "answers": [
+    {
+     "name": "Amicable Numbers",
+     "aliases": [
+      "Amicable Numbers BOINC"
+     ]
+    },
+    {
+     "name": "SRBase",
+     "aliases": [
+      "SR Base"
+     ]
+    },
+    {
+     "name": "NumberFields@home",
+     "aliases": [
+      "NumberFields",
+      "Number Fields at home"
+     ]
+    },
+    {
+     "name": "WUProp@Home",
+     "aliases": [
+      "WUProp"
+     ]
+    },
+    {
+     "name": "GoofyxGrid@Home",
+     "aliases": [
+      "GoofyxGrid",
+      "Goofyx Grid"
+     ]
+    },
+    {
+     "name": "Private GFN Server",
+     "aliases": [
+      "PrivateGFNServer"
+     ]
+    },
+    {
+     "name": "DENIS@Home",
+     "aliases": [
+      "DENIS",
+      "Denis at home"
+     ]
+    },
+    {
+     "name": "TN-Grid",
+     "aliases": [
+      "TN-Grid Platform",
+      "gene@home"
+     ]
+    },
+    {
+     "name": "LODA",
+     "aliases": [
+      "LODA BOINC"
+     ]
+    },
+    {
+     "name": "Minecraft@Home",
+     "aliases": [
+      "Minecraft at home"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "BOINC/boinc",
+     "path": "win_build/installerv2/redist/all_projects_list.xml",
+     "why": "project list shipped with the BOINC client"
+    },
+    {
+     "kind": "url",
+     "ref": "https://boinc.berkeley.edu/projects.php",
+     "path": "",
+     "why": "official list of current projects"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.boincstats.com/",
+     "path": "",
+     "why": "statistics for current and retired projects"
+    }
+   ]
+  },
+  {
+   "kind": "Named sub-projects of umbrella platforms",
+   "why": "The sources list the umbrella (World Community Grid, LHC@home), not the research projects volunteers actually chose within it.",
+   "answers": [
+    {
+     "name": "FightAIDS@Home",
+     "aliases": [
+      "Fight AIDS at Home",
+      "FAAH"
+     ]
+    },
+    {
+     "name": "OpenZika",
+     "aliases": [
+      "Open Zika"
+     ]
+    },
+    {
+     "name": "Mapping Cancer Markers",
+     "aliases": [
+      "MCM"
+     ]
+    },
+    {
+     "name": "OpenPandemics",
+     "aliases": [
+      "OpenPandemics - COVID-19",
+      "Open Pandemics"
+     ]
+    },
+    {
+     "name": "Help Conquer Cancer",
+     "aliases": [
+      "HCC"
+     ]
+    },
+    {
+     "name": "Human Proteome Folding Project",
+     "aliases": [
+      "Human Proteome Folding",
+      "HPF"
+     ]
+    },
+    {
+     "name": "Outsmart Ebola Together",
+     "aliases": [
+      "Outsmart Ebola"
+     ]
+    },
+    {
+     "name": "Africa Rainfall Project",
+     "aliases": [
+      "African Rainfall Project",
+      "ARP"
+     ]
+    },
+    {
+     "name": "ATLAS@Home",
+     "aliases": [
+      "ATLAS at home"
+     ]
+    },
+    {
+     "name": "Test4Theory",
+     "aliases": [
+      "LHC@home 2.0",
+      "vLHC@home"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/World_Community_Grid",
+     "path": "",
+     "why": "lists active and completed sub-projects"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.worldcommunitygrid.org/research/viewAllProjects.do",
+     "path": "",
+     "why": "official list of research projects"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/LHC@home",
+     "path": "",
+     "why": "describes the LHC@home applications"
+    }
+   ]
+  },
+  {
+   "kind": "Pre-BOINC and dot-com era projects",
+   "why": "These ended around 1997 to 2007, before Wikipedia coverage was thorough, so many have no article of their own.",
+   "answers": [
+    {
+     "name": "DESCHALL",
+     "aliases": [
+      "DESCHALL Project"
+     ]
+    },
+    {
+     "name": "United Devices Cancer Research Project",
+     "aliases": [
+      "United Devices",
+      "grid.org",
+      "UD Agent"
+     ]
+    },
+    {
+     "name": "Popular Power",
+     "aliases": [
+      "PopularPower"
+     ]
+    },
+    {
+     "name": "Entropia",
+     "aliases": [
+      "Entropia network"
+     ]
+    },
+    {
+     "name": "Compute Against Cancer",
+     "aliases": [
+      "Parabon Compute Against Cancer"
+     ]
+    },
+    {
+     "name": "Find-a-Drug",
+     "aliases": [
+      "Find a Drug",
+      "FaD"
+     ]
+    },
+    {
+     "name": "Genome@home",
+     "aliases": [
+      "Genome at home"
+     ]
+    },
+    {
+     "name": "D2OL",
+     "aliases": [
+      "Drug Design and Optimization Lab"
+     ]
+    },
+    {
+     "name": "Golem@Home",
+     "aliases": [
+      "Golem at home"
+     ]
+    },
+    {
+     "name": "evolution@home",
+     "aliases": [
+      "evolution at home"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://distributedcomputing.info/projects.html",
+     "path": "",
+     "why": "long-running directory of distributed computing projects"
+    },
+    {
+     "kind": "url",
+     "ref": "https://distributedcomputing.info/",
+     "path": "",
+     "why": "entry point to its project pages"
+    }
+   ]
+  },
+  {
+   "kind": "Standalone prime-hunting and number-theory efforts",
+   "why": "They were coordinated through forums and personal sites with their own clients, outside BOINC lists and often without a Wikipedia article.",
+   "answers": [
+    {
+     "name": "Seventeen or Bust",
+     "aliases": [
+      "SoB",
+      "17 or Bust"
+     ]
+    },
+    {
+     "name": "Riesel Sieve",
+     "aliases": [
+      "Riesel Sieve Project"
+     ]
+    },
+    {
+     "name": "No Prime Left Behind",
+     "aliases": [
+      "NPLB"
+     ]
+    },
+    {
+     "name": "Conjectures 'R Us",
+     "aliases": [
+      "CRUS",
+      "Conjectures R Us"
+     ]
+    },
+    {
+     "name": "Prime Sierpinski Problem",
+     "aliases": [
+      "Prime Sierpinski Project",
+      "PSP"
+     ]
+    },
+    {
+     "name": "Twin Prime Search",
+     "aliases": [
+      "TPS"
+     ]
+    },
+    {
+     "name": "GPU to 72",
+     "aliases": [
+      "GPU72",
+      "GPUto72"
+     ]
+    },
+    {
+     "name": "NFSNET",
+     "aliases": [
+      "NFS Net"
+     ]
+    },
+    {
+     "name": "ECMNET",
+     "aliases": [
+      "ECM Net"
+     ]
+    },
+    {
+     "name": "Wieferich@Home",
+     "aliases": [
+      "Wieferich at home"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.mersenneforum.org/",
+     "path": "",
+     "why": "hosts forums for many of these projects"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.rieselprime.de/",
+     "path": "",
+     "why": "prime-search data and project links"
+    },
+    {
+     "kind": "url",
+     "ref": "https://distributedcomputing.info/projects.html",
+     "path": "",
+     "why": "directory that includes mathematics projects"
+    }
+   ]
+  },
+  {
+   "kind": "National and regional projects outside the English-speaking world",
+   "why": "English Wikipedia and the BOINC categories under-cover projects run by Russian, Polish, Spanish, Hungarian, Chinese and German groups.",
+   "answers": [
+    {
+     "name": "Gerasim@Home",
+     "aliases": [
+      "Gerasim"
+     ]
+    },
+    {
+     "name": "SAT@home",
+     "aliases": [
+      "SAT at home"
+     ]
+    },
+    {
+     "name": "Acoustics@home",
+     "aliases": [
+      "Acoustics at home"
+     ]
+    },
+    {
+     "name": "Universe@Home",
+     "aliases": [
+      "Universe at home"
+     ]
+    },
+    {
+     "name": "Radioactive@Home",
+     "aliases": [
+      "Radioactive at home"
+     ]
+    },
+    {
+     "name": "Ibercivis",
+     "aliases": [
+      "Ibercivis BOINC"
+     ]
+    },
+    {
+     "name": "SZTAKI Desktop Grid",
+     "aliases": [
+      "SZDG",
+      "SZTAKI"
+     ]
+    },
+    {
+     "name": "CAS@home",
+     "aliases": [
+      "CAS at home"
+     ]
+    },
+    {
+     "name": "RNA World",
+     "aliases": [
+      "RNA World BOINC"
+     ]
+    },
+    {
+     "name": "SiDock@home",
+     "aliases": [
+      "SiDock"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.rechenkraft.net/wiki/",
+     "path": "",
+     "why": "German volunteer computing wiki with project pages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://boinc.ru/",
+     "path": "",
+     "why": "Russian BOINC community site"
+    },
+    {
+     "kind": "github",
+     "ref": "BOINC/boinc",
+     "path": "win_build/installerv2/redist/all_projects_list.xml",
+     "why": "includes projects from many countries"
+    }
+   ]
+  },
+  {
+   "kind": "Game-engine testing and self-play networks",
+   "why": "They are filed under chess or Go software rather than volunteer computing, and use their own clients.",
+   "answers": [
+    {
+     "name": "Fishtest",
+     "aliases": [
+      "Stockfish Testing Framework",
+      "Stockfish Fishtest"
+     ]
+    },
+    {
+     "name": "Leela Chess Zero",
+     "aliases": [
+      "Lc0",
+      "LCZero"
+     ]
+    },
+    {
+     "name": "Leela Zero",
+     "aliases": [
+      "LeelaZero"
+     ]
+    },
+    {
+     "name": "KataGo distributed training",
+     "aliases": [
+      "KataGo",
+      "KataGo Training"
+     ]
+    },
+    {
+     "name": "fishnet",
+     "aliases": [
+      "Lichess fishnet"
+     ]
+    },
+    {
+     "name": "ChessBrain",
+     "aliases": [
+      "Chess Brain"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.chessprogramming.org/Leela_Chess_Zero",
+     "path": "",
+     "why": "covers Lc0 and related distributed efforts"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Chess engines",
+     "path": "",
+     "why": "lists the engines behind some of these networks"
+    }
+   ]
+  },
+  {
+   "kind": "Phone apps, charity fronts and branded access platforms",
+   "why": "They were published as mobile apps, corporate campaigns or sign-up portals, so they are not catalogued as science projects.",
+   "answers": [
+    {
+     "name": "DreamLab",
+     "aliases": [
+      "Vodafone DreamLab",
+      "Dream Lab"
+     ]
+    },
+    {
+     "name": "HTC Power To Give",
+     "aliases": [
+      "Power To Give"
+     ]
+    },
+    {
+     "name": "Samsung Power Sleep",
+     "aliases": [
+      "Power Sleep"
+     ]
+    },
+    {
+     "name": "Charity Engine",
+     "aliases": [
+      "CharityEngine"
+     ]
+    },
+    {
+     "name": "GridRepublic",
+     "aliases": [
+      "Grid Republic"
+     ]
+    },
+    {
+     "name": "Progress Thru Processors",
+     "aliases": [
+      "Intel Progress Thru Processors"
+     ]
+    },
+    {
+     "name": "Science United",
+     "aliases": [
+      "ScienceUnited"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Volunteer_computing",
+     "path": "",
+     "why": "overview article that may name such platforms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Berkeley_Open_Infrastructure_for_Network_Computing",
+     "path": "",
+     "why": "covers BOINC front ends and account managers"
+    }
+   ]
+  }
+ ]
+}

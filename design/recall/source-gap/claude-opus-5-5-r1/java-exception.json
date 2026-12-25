@@ -1,0 +1,441 @@
+{
+ "cid": "java-exception",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "JDK desktop module exceptions (AWT, Swing, Sound, ImageIO, print)",
+   "why": "No listing covers the java.desktop module, so its AWT, Swing, javax.sound, javax.imageio and printing throwables are never harvested.",
+   "answers": [
+    {
+     "name": "HeadlessException",
+     "aliases": []
+    },
+    {
+     "name": "AWTException",
+     "aliases": []
+    },
+    {
+     "name": "AWTError",
+     "aliases": []
+    },
+    {
+     "name": "IllegalComponentStateException",
+     "aliases": []
+    },
+    {
+     "name": "LineUnavailableException",
+     "aliases": []
+    },
+    {
+     "name": "UnsupportedAudioFileException",
+     "aliases": []
+    },
+    {
+     "name": "MidiUnavailableException",
+     "aliases": []
+    },
+    {
+     "name": "IIOException",
+     "aliases": []
+    },
+    {
+     "name": "PrinterException",
+     "aliases": []
+    },
+    {
+     "name": "UnsupportedLookAndFeelException",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.desktop/share/classes/java/awt",
+     "why": "HeadlessException, AWTException, AWTError, IllegalComponentStateException"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.desktop/share/classes/javax/sound/sampled",
+     "why": "LineUnavailableException, UnsupportedAudioFileException"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.desktop/share/classes/javax/swing",
+     "why": "UnsupportedLookAndFeelException"
+    }
+   ]
+  },
+  {
+   "kind": "XML stack exceptions (JAXP, SAX, StAX, XPath, transform)",
+   "why": "The java.xml module is outside every listed path, so parser, transformer and XPath throwables are missed.",
+   "answers": [
+    {
+     "name": "ParserConfigurationException",
+     "aliases": []
+    },
+    {
+     "name": "SAXException",
+     "aliases": []
+    },
+    {
+     "name": "SAXParseException",
+     "aliases": []
+    },
+    {
+     "name": "TransformerException",
+     "aliases": []
+    },
+    {
+     "name": "TransformerConfigurationException",
+     "aliases": []
+    },
+    {
+     "name": "TransformerFactoryConfigurationError",
+     "aliases": []
+    },
+    {
+     "name": "XPathExpressionException",
+     "aliases": []
+    },
+    {
+     "name": "XMLStreamException",
+     "aliases": []
+    },
+    {
+     "name": "FactoryConfigurationError",
+     "aliases": []
+    },
+    {
+     "name": "DatatypeConfigurationException",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.xml/share/classes/javax/xml/parsers",
+     "why": "ParserConfigurationException, FactoryConfigurationError"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.xml/share/classes/org/xml/sax",
+     "why": "SAXException, SAXParseException"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.xml/share/classes/javax/xml/transform",
+     "why": "TransformerException family"
+    }
+   ]
+  },
+  {
+   "kind": "Template-generated java.nio buffer, channel and charset exceptions",
+   "why": "These classes have no .java source files: they are generated at build time from 'exceptions' spec files, so a file listing of the source tree cannot see them.",
+   "answers": [
+    {
+     "name": "BufferOverflowException",
+     "aliases": []
+    },
+    {
+     "name": "BufferUnderflowException",
+     "aliases": []
+    },
+    {
+     "name": "ReadOnlyBufferException",
+     "aliases": []
+    },
+    {
+     "name": "InvalidMarkException",
+     "aliases": []
+    },
+    {
+     "name": "ClosedChannelException",
+     "aliases": []
+    },
+    {
+     "name": "AsynchronousCloseException",
+     "aliases": []
+    },
+    {
+     "name": "ClosedByInterruptException",
+     "aliases": []
+    },
+    {
+     "name": "NotYetConnectedException",
+     "aliases": []
+    },
+    {
+     "name": "CharacterCodingException",
+     "aliases": []
+    },
+    {
+     "name": "UnsupportedCharsetException",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/nio/exceptions",
+     "why": "spec for the buffer exceptions"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/nio/channels/exceptions",
+     "why": "spec for the channel exceptions"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/nio/charset/exceptions",
+     "why": "spec for the charset exceptions"
+    }
+   ]
+  },
+  {
+   "kind": "Other java.base subpackages (text, regex, zip, invoke, annotation)",
+   "why": "The listings take only selected top-level directories and none of their subpackages.",
+   "answers": [
+    {
+     "name": "ParseException",
+     "aliases": []
+    },
+    {
+     "name": "PatternSyntaxException",
+     "aliases": []
+    },
+    {
+     "name": "ZipException",
+     "aliases": []
+    },
+    {
+     "name": "DataFormatException",
+     "aliases": []
+    },
+    {
+     "name": "JarException",
+     "aliases": []
+    },
+    {
+     "name": "WrongMethodTypeException",
+     "aliases": []
+    },
+    {
+     "name": "LambdaConversionException",
+     "aliases": []
+    },
+    {
+     "name": "AnnotationFormatError",
+     "aliases": []
+    },
+    {
+     "name": "IncompleteAnnotationException",
+     "aliases": []
+    },
+    {
+     "name": "AnnotationTypeMismatchException",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/text",
+     "why": "ParseException"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/lang/invoke",
+     "why": "WrongMethodTypeException, LambdaConversionException"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/lang/annotation",
+     "why": "annotation errors and exceptions"
+    }
+   ]
+  },
+  {
+   "kind": "Cryptography and certificate exceptions",
+   "why": "Only top-level java.security is listed, so javax.crypto, java.security.cert and java.security.spec are missed.",
+   "answers": [
+    {
+     "name": "BadPaddingException",
+     "aliases": []
+    },
+    {
+     "name": "IllegalBlockSizeException",
+     "aliases": []
+    },
+    {
+     "name": "NoSuchPaddingException",
+     "aliases": []
+    },
+    {
+     "name": "AEADBadTagException",
+     "aliases": []
+    },
+    {
+     "name": "ShortBufferException",
+     "aliases": []
+    },
+    {
+     "name": "CertificateException",
+     "aliases": []
+    },
+    {
+     "name": "CertificateExpiredException",
+     "aliases": []
+    },
+    {
+     "name": "CertificateNotYetValidException",
+     "aliases": []
+    },
+    {
+     "name": "CertPathValidatorException",
+     "aliases": []
+    },
+    {
+     "name": "InvalidKeySpecException",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/javax/crypto",
+     "why": "cipher exceptions"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/security/cert",
+     "why": "certificate exceptions"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/security/spec",
+     "why": "InvalidKeySpecException, InvalidParameterSpecException"
+    }
+   ]
+  },
+  {
+   "kind": "Naming, RMI and management module exceptions",
+   "why": "The java.naming, java.rmi and java.management modules are not in any listing.",
+   "answers": [
+    {
+     "name": "NamingException",
+     "aliases": []
+    },
+    {
+     "name": "NameNotFoundException",
+     "aliases": []
+    },
+    {
+     "name": "RemoteException",
+     "aliases": []
+    },
+    {
+     "name": "NotBoundException",
+     "aliases": []
+    },
+    {
+     "name": "AlreadyBoundException",
+     "aliases": []
+    },
+    {
+     "name": "InstanceNotFoundException",
+     "aliases": []
+    },
+    {
+     "name": "MalformedObjectNameException",
+     "aliases": []
+    },
+    {
+     "name": "MBeanException",
+     "aliases": []
+    },
+    {
+     "name": "InstanceAlreadyExistsException",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.naming/share/classes/javax/naming",
+     "why": "JNDI exceptions"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.rmi/share/classes/java/rmi",
+     "why": "RMI exceptions"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.management/share/classes/javax/management",
+     "why": "JMX exceptions"
+    }
+   ]
+  },
+  {
+   "kind": "java.time date and time exceptions",
+   "why": "The java.time package and its subpackages are never listed.",
+   "answers": [
+    {
+     "name": "DateTimeException",
+     "aliases": []
+    },
+    {
+     "name": "DateTimeParseException",
+     "aliases": []
+    },
+    {
+     "name": "UnsupportedTemporalTypeException",
+     "aliases": []
+    },
+    {
+     "name": "ZoneRulesException",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/time",
+     "why": "DateTimeException"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/time/format",
+     "why": "DateTimeParseException"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/time/temporal",
+     "why": "UnsupportedTemporalTypeException"
+    }
+   ]
+  }
+ ]
+}

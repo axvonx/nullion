@@ -1,0 +1,598 @@
+{
+ "cid": "keyboard-key",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "8-bit and 16-bit home computer keys",
+   "why": "The sources are modern OS, terminal-emulator and keysym tables, which omit most keys unique to 1980s home computers.",
+   "answers": [
+    {
+     "name": "Commodore key",
+     "aliases": [
+      "C= key",
+      "Commodore logo key"
+     ]
+    },
+    {
+     "name": "Run/Stop",
+     "aliases": [
+      "Run Stop",
+      "RunStop"
+     ]
+    },
+    {
+     "name": "Restore",
+     "aliases": [
+      "Restore key"
+     ]
+    },
+    {
+     "name": "Symbol Shift",
+     "aliases": [
+      "Sym Shift"
+     ]
+    },
+    {
+     "name": "Caps Shift",
+     "aliases": [
+      "Spectrum Caps Shift"
+     ]
+    },
+    {
+     "name": "Extend Mode",
+     "aliases": [
+      "Extended Mode"
+     ]
+    },
+    {
+     "name": "Open Apple",
+     "aliases": [
+      "Open Apple key"
+     ]
+    },
+    {
+     "name": "Solid Apple",
+     "aliases": [
+      "Closed Apple"
+     ]
+    },
+    {
+     "name": "Amiga key",
+     "aliases": [
+      "Left Amiga",
+      "Right Amiga",
+      "A key"
+     ]
+    },
+    {
+     "name": "FCTN",
+     "aliases": [
+      "TI-99/4A Function key"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame/commodore",
+     "why": "input port names for Commodore and Amiga keys"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame/sinclair",
+     "why": "Spectrum key names"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame/apple",
+     "why": "Apple II key names"
+    }
+   ]
+  },
+  {
+   "kind": "Lisp machine and space-cadet keys",
+   "why": "X11 keysyms kept only a few Lisp machine modifiers, such as Hyper and Super, not the command keys.",
+   "answers": [
+    {
+     "name": "Top",
+     "aliases": [
+      "Top key"
+     ]
+    },
+    {
+     "name": "Greek",
+     "aliases": [
+      "Greek key"
+     ]
+    },
+    {
+     "name": "Rub Out",
+     "aliases": [
+      "Rubout"
+     ]
+    },
+    {
+     "name": "Abort",
+     "aliases": [
+      "Abort key"
+     ]
+    },
+    {
+     "name": "Resume",
+     "aliases": [
+      "Resume key"
+     ]
+    },
+    {
+     "name": "Thumbs Up",
+     "aliases": [
+      "Thumb Up"
+     ]
+    },
+    {
+     "name": "Clear Input",
+     "aliases": [
+      "Clear Input key"
+     ]
+    },
+    {
+     "name": "Hold Output",
+     "aliases": [
+      "Hold Output key"
+     ]
+    },
+    {
+     "name": "Stop Output",
+     "aliases": [
+      "Stop Output key"
+     ]
+    },
+    {
+     "name": "Network",
+     "aliases": [
+      "Network key"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Space-cadet_keyboard",
+     "path": "",
+     "why": "describes the keyboard and its special keys"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/jargon",
+     "path": "",
+     "why": "space-cadet keyboard and bucky bits entries"
+    }
+   ]
+  },
+  {
+   "kind": "DEC and other ASCII video terminal keys",
+   "why": "Terminal emulators document escape sequences and PC keys, not the legends of local-function keys on real terminals.",
+   "answers": [
+    {
+     "name": "Hold Screen",
+     "aliases": [
+      "Hold Screen key"
+     ]
+    },
+    {
+     "name": "Set-Up",
+     "aliases": [
+      "Setup",
+      "Set Up"
+     ]
+    },
+    {
+     "name": "No Scroll",
+     "aliases": [
+      "No Scroll key"
+     ]
+    },
+    {
+     "name": "Data/Talk",
+     "aliases": [
+      "Data Talk"
+     ]
+    },
+    {
+     "name": "Gold key",
+     "aliases": [
+      "Gold",
+      "PF1"
+     ]
+    },
+    {
+     "name": "Do",
+     "aliases": [
+      "Do key"
+     ]
+    },
+    {
+     "name": "Prev Screen",
+     "aliases": [
+      "Previous Screen"
+     ]
+    },
+    {
+     "name": "Next Screen",
+     "aliases": [
+      "Next Screen key"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://vt100.net/docs/vt220-rm/chapter3.html",
+     "path": "",
+     "why": "VT220 manual keyboard chapter"
+    },
+    {
+     "kind": "url",
+     "ref": "https://vt100.net/docs/vt100-ug/chapter3.html",
+     "path": "",
+     "why": "VT100 user guide key descriptions"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame/dec",
+     "why": "DEC terminal keyboard port names"
+    }
+   ]
+  },
+  {
+   "kind": "Teletype and keypunch keys",
+   "why": "These electromechanical devices predate the operating systems and keysym headers being harvested.",
+   "answers": [
+    {
+     "name": "Here Is",
+     "aliases": [
+      "Here Is key"
+     ]
+    },
+    {
+     "name": "WRU",
+     "aliases": [
+      "Who Are You"
+     ]
+    },
+    {
+     "name": "REPT",
+     "aliases": [
+      "Repeat"
+     ]
+    },
+    {
+     "name": "LTRS",
+     "aliases": [
+      "Letters",
+      "Letters Shift"
+     ]
+    },
+    {
+     "name": "FIGS",
+     "aliases": [
+      "Figures",
+      "Figures Shift"
+     ]
+    },
+    {
+     "name": "BRK RLS",
+     "aliases": [
+      "Break Release"
+     ]
+    },
+    {
+     "name": "MULT PCH",
+     "aliases": [
+      "Multiple Punch",
+      "Multipunch"
+     ]
+    },
+    {
+     "name": "REL",
+     "aliases": [
+      "Release"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Teletype_Model_33",
+     "path": "",
+     "why": "Model 33 keyboard and its special keys"
+    },
+    {
+     "kind": "url",
+     "ref": "http://www.columbia.edu/cu/computinghistory/029.html",
+     "path": "",
+     "why": "IBM 029 keypunch and its keyboard"
+    }
+   ]
+  },
+  {
+   "kind": "Japanese domestic computer keys",
+   "why": "The sources cover PC-style Japanese IME keys, not the vendor keys of PC-98, X68000, FM Towns or thumb-shift machines.",
+   "answers": [
+    {
+     "name": "XFER",
+     "aliases": [
+      "Transfer key"
+     ]
+    },
+    {
+     "name": "NFER",
+     "aliases": [
+      "Non-transfer key"
+     ]
+    },
+    {
+     "name": "GRPH",
+     "aliases": [
+      "Graph",
+      "Graph key"
+     ]
+    },
+    {
+     "name": "OPT.1",
+     "aliases": [
+      "OPT1",
+      "Option 1"
+     ]
+    },
+    {
+     "name": "OPT.2",
+     "aliases": [
+      "OPT2",
+      "Option 2"
+     ]
+    },
+    {
+     "name": "XF1",
+     "aliases": [
+      "XF1 key"
+     ]
+    },
+    {
+     "name": "vf1",
+     "aliases": [
+      "VF1 key"
+     ]
+    },
+    {
+     "name": "Left Thumb Shift",
+     "aliases": [
+      "Oyayubi Left",
+      "Left Oyayubi"
+     ]
+    },
+    {
+     "name": "Right Thumb Shift",
+     "aliases": [
+      "Oyayubi Right",
+      "Right Oyayubi"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame/nec",
+     "why": "PC-88 and PC-98 key names"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame/sharp",
+     "why": "X68000 and other Sharp key names"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Thumb-shift_keyboard",
+     "path": "",
+     "why": "thumb-shift keys"
+    }
+   ]
+  },
+  {
+   "kind": "Recent and vendor-branded laptop keys",
+   "why": "Vendor marketing names rarely enter kernel or keysym tables, which use generic names or map the key to a chord.",
+   "answers": [
+    {
+     "name": "Copilot key",
+     "aliases": [
+      "Copilot",
+      "Microsoft Copilot key"
+     ]
+    },
+    {
+     "name": "Globe key",
+     "aliases": [
+      "Globe",
+      "Fn/Globe"
+     ]
+    },
+    {
+     "name": "Launcher key",
+     "aliases": [
+      "Chromebook Launcher key",
+      "Everything Button"
+     ]
+    },
+    {
+     "name": "Office key",
+     "aliases": [
+      "Microsoft Office key"
+     ]
+    },
+    {
+     "name": "Touch ID",
+     "aliases": [
+      "Touch ID key",
+      "Touch ID button"
+     ]
+    },
+    {
+     "name": "Mission Control",
+     "aliases": [
+      "Mission Control key",
+      "Exposé key"
+     ]
+    },
+    {
+     "name": "Launchpad",
+     "aliases": [
+      "Launchpad key"
+     ]
+    },
+    {
+     "name": "ThinkVantage",
+     "aliases": [
+      "ThinkVantage button",
+      "Access IBM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://support.google.com/chromebook/answer/1047364",
+     "path": "",
+     "why": "Chromebook special keys"
+    },
+    {
+     "kind": "url",
+     "ref": "https://support.apple.com/en-us/102650",
+     "path": "",
+     "why": "Apple keyboard key names"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Windows_key",
+     "path": "",
+     "why": "Windows, Office and Copilot key history"
+    }
+   ]
+  },
+  {
+   "kind": "IBM midrange (5250) keys",
+   "why": "X11 has a 3270 keysym block but no equivalent for AS/400 and System/3x 5250 keyboards.",
+   "answers": [
+    {
+     "name": "Field Exit",
+     "aliases": [
+      "Field Exit key"
+     ]
+    },
+    {
+     "name": "Field Plus",
+     "aliases": [
+      "Field+"
+     ]
+    },
+    {
+     "name": "Field Minus",
+     "aliases": [
+      "Field-"
+     ]
+    },
+    {
+     "name": "Roll Up",
+     "aliases": [
+      "Roll Up key"
+     ]
+    },
+    {
+     "name": "Roll Down",
+     "aliases": [
+      "Roll Down key"
+     ]
+    },
+    {
+     "name": "Error Reset",
+     "aliases": [
+      "Reset"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tn5250/tn5250",
+     "path": "",
+     "why": "5250 emulator with key definitions and keyboard maps"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/IBM_5250",
+     "path": "",
+     "why": "5250 terminal family overview"
+    }
+   ]
+  },
+  {
+   "kind": "Soviet computer keys",
+   "why": "The sources are Western and list Cyrillic letters, not the function legends of Soviet machines.",
+   "answers": [
+    {
+     "name": "РУС",
+     "aliases": [
+      "RUS",
+      "Rus key"
+     ]
+    },
+    {
+     "name": "ЛАТ",
+     "aliases": [
+      "LAT",
+      "Lat key"
+     ]
+    },
+    {
+     "name": "РУС/ЛАТ",
+     "aliases": [
+      "RUS/LAT",
+      "Rus Lat"
+     ]
+    },
+    {
+     "name": "АР2",
+     "aliases": [
+      "AR2"
+     ]
+    },
+    {
+     "name": "СУ",
+     "aliases": [
+      "SU"
+     ]
+    },
+    {
+     "name": "ПОВТ",
+     "aliases": [
+      "POVT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame/ussr",
+     "why": "key names for Soviet home computers"
+    }
+   ]
+  }
+ ]
+}

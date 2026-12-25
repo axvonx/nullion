@@ -1,0 +1,507 @@
+{
+ "cid": "antivirus",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "non-English-market national antivirus vendors (China, Korea, India, Vietnam, Ukraine, Iran)",
+   "why": "English Wikipedia categories under-cover vendors that sell mainly at home and often have no English article.",
+   "answers": [
+    {
+     "name": "AhnLab V3",
+     "aliases": [
+      "V3",
+      "AhnLab",
+      "V3 Lite"
+     ]
+    },
+    {
+     "name": "ALYac",
+     "aliases": [
+      "ESTsoft ALYac"
+     ]
+    },
+    {
+     "name": "Rising Antivirus",
+     "aliases": [
+      "Rising",
+      "Ruixing"
+     ]
+    },
+    {
+     "name": "Kingsoft Antivirus",
+     "aliases": [
+      "Kingsoft",
+      "Duba"
+     ]
+    },
+    {
+     "name": "Jiangmin Antivirus",
+     "aliases": [
+      "Jiangmin",
+      "KV"
+     ]
+    },
+    {
+     "name": "Huorong",
+     "aliases": [
+      "Huorong Security"
+     ]
+    },
+    {
+     "name": "Quick Heal",
+     "aliases": [
+      "Quick Heal Total Security"
+     ]
+    },
+    {
+     "name": "K7 Total Security",
+     "aliases": [
+      "K7",
+      "K7 Antivirus"
+     ]
+    },
+    {
+     "name": "Bkav",
+     "aliases": [
+      "Bkav Pro"
+     ]
+    },
+    {
+     "name": "Zillya!",
+     "aliases": [
+      "Zillya"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_antivirus_software",
+     "path": "",
+     "why": "table of vendors and products by country"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.virustotal.com/docs/contributors",
+     "path": "",
+     "why": "lists every engine vendor contributing to VirusTotal"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer security software companies",
+     "path": "",
+     "why": "vendor companies whose products are not in the product categories"
+    }
+   ]
+  },
+  {
+   "kind": "DOS-era and early-1990s PC scanners",
+   "why": "Many dead DOS tools have no article, or are filed under DOS software rather than the antivirus categories.",
+   "answers": [
+    {
+     "name": "Microsoft Anti-Virus",
+     "aliases": [
+      "MSAV",
+      "MWAV"
+     ]
+    },
+    {
+     "name": "AntiViral Toolkit Pro",
+     "aliases": [
+      "AVP"
+     ]
+    },
+    {
+     "name": "Aidstest",
+     "aliases": []
+    },
+    {
+     "name": "Norman Virus Control",
+     "aliases": [
+      "Norman",
+      "NVC"
+     ]
+    },
+    {
+     "name": "Integrity Master",
+     "aliases": []
+    },
+    {
+     "name": "Command AntiVirus",
+     "aliases": [
+      "CSAV",
+      "Command Software AntiVirus"
+     ]
+    },
+    {
+     "name": "InVircible",
+     "aliases": []
+    },
+    {
+     "name": "Vi-Spy",
+     "aliases": [
+      "ViSpy"
+     ]
+    },
+    {
+     "name": "IBM AntiVirus",
+     "aliases": [
+      "IBMAV"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:DOS software",
+     "path": "",
+     "why": "DOS utilities, including scanners missing from antivirus categories"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.virusbulletin.com/virusbulletin/archive/",
+     "path": "",
+     "why": "1989-onward comparative reviews naming every scanner tested"
+    }
+   ]
+  },
+  {
+   "kind": "Amiga, Atari ST and classic Mac OS virus checkers",
+   "why": "The categories in use are modern Windows, macOS and Linux ones, so pre-OS X Mac and 16-bit home-computer tools fall outside them.",
+   "answers": [
+    {
+     "name": "Disinfectant",
+     "aliases": []
+    },
+    {
+     "name": "Virex",
+     "aliases": []
+    },
+    {
+     "name": "Symantec AntiVirus for Macintosh",
+     "aliases": [
+      "SAM"
+     ]
+    },
+    {
+     "name": "Gatekeeper",
+     "aliases": []
+    },
+    {
+     "name": "Interferon",
+     "aliases": []
+    },
+    {
+     "name": "Virus Detective",
+     "aliases": []
+    },
+    {
+     "name": "VirusChecker",
+     "aliases": [
+      "Virus Checker"
+     ]
+    },
+    {
+     "name": "VirusZ",
+     "aliases": []
+    },
+    {
+     "name": "BootX",
+     "aliases": []
+    },
+    {
+     "name": "Ultimate Virus Killer",
+     "aliases": [
+      "UVK"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://aminet.net/tree?path=util/virus",
+     "path": "",
+     "why": "Aminet directory of Amiga virus checkers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Classic Mac OS software",
+     "path": "",
+     "why": "pre-OS X Mac utilities including scanners"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Amiga software",
+     "path": "",
+     "why": "Amiga utilities including virus killers"
+    }
+   ]
+  },
+  {
+   "kind": "free removal tools, second-opinion scanners and rescue disks",
+   "why": "Vendor side tools and bootable rescue media rarely get their own article; they are mentioned inside vendor pages.",
+   "answers": [
+    {
+     "name": "Dr.Web CureIt!",
+     "aliases": [
+      "CureIt"
+     ]
+    },
+    {
+     "name": "Kaspersky Virus Removal Tool",
+     "aliases": [
+      "KVRT"
+     ]
+    },
+    {
+     "name": "Emsisoft Emergency Kit",
+     "aliases": [
+      "EEK"
+     ]
+    },
+    {
+     "name": "ESET Online Scanner",
+     "aliases": []
+    },
+    {
+     "name": "Norton Power Eraser",
+     "aliases": []
+    },
+    {
+     "name": "Malicious Software Removal Tool",
+     "aliases": [
+      "MSRT",
+      "Windows Malicious Software Removal Tool"
+     ]
+    },
+    {
+     "name": "SUPERAntiSpyware",
+     "aliases": []
+    },
+    {
+     "name": "AdwCleaner",
+     "aliases": [
+      "Malwarebytes AdwCleaner"
+     ]
+    },
+    {
+     "name": "Kaspersky Rescue Disk",
+     "aliases": []
+    },
+    {
+     "name": "Ad-Aware",
+     "aliases": [
+      "Lavasoft Ad-Aware",
+      "Adaware"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.bleepingcomputer.com/download/windows/security/",
+     "path": "",
+     "why": "download index of removal and scanning tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.majorgeeks.com/files/categories/antivirus.html",
+     "path": "",
+     "why": "enumerates freeware antivirus and removal tools"
+    }
+   ]
+  },
+  {
+   "kind": "mobile (Android and iOS) security apps",
+   "why": "Mobile apps are filed under app-store or Android categories, not the desktop security categories that were harvested.",
+   "answers": [
+    {
+     "name": "Lookout",
+     "aliases": [
+      "Lookout Mobile Security"
+     ]
+    },
+    {
+     "name": "Avast Mobile Security",
+     "aliases": []
+    },
+    {
+     "name": "Kaspersky Mobile Security",
+     "aliases": [
+      "Kaspersky Internet Security for Android"
+     ]
+    },
+    {
+     "name": "Norton Mobile Security",
+     "aliases": []
+    },
+    {
+     "name": "Bitdefender Mobile Security",
+     "aliases": []
+    },
+    {
+     "name": "CM Security",
+     "aliases": [
+      "Cheetah Mobile Security"
+     ]
+    },
+    {
+     "name": "360 Security",
+     "aliases": [
+      "360 Mobile Security"
+     ]
+    },
+    {
+     "name": "NQ Mobile Security",
+     "aliases": [
+      "NetQin"
+     ]
+    },
+    {
+     "name": "Zoner AntiVirus",
+     "aliases": []
+    },
+    {
+     "name": "Avira Antivirus Security",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.av-test.org/en/antivirus/mobile-devices/",
+     "path": "",
+     "why": "lists every Android security app tested"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Android (operating system) software",
+     "path": "",
+     "why": "Android apps, including security suites"
+    }
+   ]
+  },
+  {
+   "kind": "recent and lesser-covered consumer brands (2015 onward)",
+   "why": "Newer and VPN-bundled antivirus brands appeared after or outside the Wikipedia category coverage.",
+   "answers": [
+    {
+     "name": "TotalAV",
+     "aliases": [
+      "Total AV"
+     ]
+    },
+    {
+     "name": "Surfshark Antivirus",
+     "aliases": []
+    },
+    {
+     "name": "PC Matic",
+     "aliases": []
+    },
+    {
+     "name": "Heimdal",
+     "aliases": [
+      "Heimdal Security"
+     ]
+    },
+    {
+     "name": "VIPRE",
+     "aliases": [
+      "VIPRE Antivirus"
+     ]
+    },
+    {
+     "name": "G Data",
+     "aliases": [
+      "G DATA Antivirus",
+      "GData"
+     ]
+    },
+    {
+     "name": "Emsisoft Anti-Malware",
+     "aliases": [
+      "Emsisoft"
+     ]
+    },
+    {
+     "name": "Total Defense",
+     "aliases": []
+    },
+    {
+     "name": "Webroot SecureAnywhere",
+     "aliases": [
+      "Webroot"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.av-comparatives.org/consumer/",
+     "path": "",
+     "why": "current consumer products under test"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.av-test.org/en/antivirus/home-windows/",
+     "path": "",
+     "why": "lists all home Windows products tested"
+    }
+   ]
+  },
+  {
+   "kind": "small macOS and Linux scanners and front-ends",
+   "why": "Small or GUI-wrapper tools for Mac and Linux lack articles, so the platform categories skip them.",
+   "answers": [
+    {
+     "name": "ClamXAV",
+     "aliases": [
+      "ClamXav"
+     ]
+    },
+    {
+     "name": "Intego VirusBarrier",
+     "aliases": [
+      "VirusBarrier",
+      "Intego"
+     ]
+    },
+    {
+     "name": "MacScan",
+     "aliases": []
+    },
+    {
+     "name": "iAntiVirus",
+     "aliases": []
+    },
+    {
+     "name": "ClamTk",
+     "aliases": []
+    },
+    {
+     "name": "Linux Malware Detect",
+     "aliases": [
+      "LMD",
+      "maldet"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.av-test.org/en/antivirus/home-macos/",
+     "path": "",
+     "why": "Mac products under test"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.archlinux.org/title/List_of_applications/Security",
+     "path": "",
+     "why": "Linux antivirus and front-end list"
+    }
+   ]
+  }
+ ]
+}

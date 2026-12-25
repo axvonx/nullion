@@ -1,0 +1,663 @@
+{
+ "cid": "ibm-computer",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Individual mainframe models and generations",
+   "why": "Wikipedia categories hold mostly family articles, so numbered System/370, 303x, 308x and 43xx models and recent Z machines live only in tables inside those articles.",
+   "answers": [
+    {
+     "name": "IBM z10",
+     "aliases": [
+      "System z10",
+      "z10 EC",
+      "z10 BC"
+     ]
+    },
+    {
+     "name": "IBM zEnterprise 196",
+     "aliases": [
+      "z196",
+      "zEnterprise 196"
+     ]
+    },
+    {
+     "name": "IBM zEC12",
+     "aliases": [
+      "zEC12",
+      "zEnterprise EC12"
+     ]
+    },
+    {
+     "name": "IBM z17",
+     "aliases": [
+      "z17"
+     ]
+    },
+    {
+     "name": "IBM z990",
+     "aliases": [
+      "z990",
+      "eServer zSeries 990"
+     ]
+    },
+    {
+     "name": "IBM 3033",
+     "aliases": [
+      "3033"
+     ]
+    },
+    {
+     "name": "IBM 3081",
+     "aliases": [
+      "3081"
+     ]
+    },
+    {
+     "name": "IBM 4341",
+     "aliases": [
+      "4341"
+     ]
+    },
+    {
+     "name": "System/370 Model 168",
+     "aliases": [
+      "370/168",
+      "IBM 370/168"
+     ]
+    },
+    {
+     "name": "IBM LinuxONE Emperor",
+     "aliases": [
+      "LinuxONE Emperor",
+      "LinuxONE"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/IBM_Z",
+     "path": "",
+     "why": "lists Z generations"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux/arch/s390/Kconfig",
+     "path": "",
+     "why": "processor options name z machine generations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/IBM_System/370",
+     "path": "",
+     "why": "table of System/370 and successor models"
+    }
+   ]
+  },
+  {
+   "kind": "POWER server and Unix workstation models",
+   "why": "The sources name the RS/6000, pSeries and Power Systems lines, but individual models appear only in tables and vendor documents.",
+   "answers": [
+    {
+     "name": "IBM Power System AC922",
+     "aliases": [
+      "AC922",
+      "Power AC922"
+     ]
+    },
+    {
+     "name": "IBM Power System S822LC",
+     "aliases": [
+      "S822LC",
+      "Power S822LC"
+     ]
+    },
+    {
+     "name": "IBM Power E1080",
+     "aliases": [
+      "E1080",
+      "Power E1080"
+     ]
+    },
+    {
+     "name": "IBM Power System E980",
+     "aliases": [
+      "E980",
+      "Power E980"
+     ]
+    },
+    {
+     "name": "IBM Power S1022",
+     "aliases": [
+      "S1022",
+      "Power S1022"
+     ]
+    },
+    {
+     "name": "IBM Power 795",
+     "aliases": [
+      "Power 795"
+     ]
+    },
+    {
+     "name": "IBM Power 775",
+     "aliases": [
+      "Power 775"
+     ]
+    },
+    {
+     "name": "IBM pSeries 690",
+     "aliases": [
+      "p690",
+      "Regatta",
+      "eServer p690"
+     ]
+    },
+    {
+     "name": "IBM RS/6000 SP",
+     "aliases": [
+      "RS/6000 SP",
+      "Scalable POWERparallel",
+      "IBM SP2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/IBM_Power_Systems",
+     "path": "",
+     "why": "lists models by POWER generation"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/IBM_RS/6000",
+     "path": "",
+     "why": "RS/6000 model tables"
+    }
+   ]
+  },
+  {
+   "kind": "x86 rack, blade and modular server models",
+   "why": "Category pages stop at the System x or BladeCenter line, and MAME does not emulate these servers.",
+   "answers": [
+    {
+     "name": "IBM System x3650",
+     "aliases": [
+      "x3650",
+      "System x3650"
+     ]
+    },
+    {
+     "name": "IBM System x3550",
+     "aliases": [
+      "x3550",
+      "System x3550"
+     ]
+    },
+    {
+     "name": "IBM System x3850",
+     "aliases": [
+      "x3850",
+      "System x3850"
+     ]
+    },
+    {
+     "name": "IBM BladeCenter HS20",
+     "aliases": [
+      "HS20",
+      "BladeCenter HS20"
+     ]
+    },
+    {
+     "name": "IBM BladeCenter HS22",
+     "aliases": [
+      "HS22",
+      "BladeCenter HS22"
+     ]
+    },
+    {
+     "name": "IBM BladeCenter LS21",
+     "aliases": [
+      "LS21",
+      "BladeCenter LS21"
+     ]
+    },
+    {
+     "name": "IBM System x iDataPlex",
+     "aliases": [
+      "iDataPlex"
+     ]
+    },
+    {
+     "name": "IBM Flex System",
+     "aliases": [
+      "Flex System",
+      "PureFlex",
+      "PureFlex System"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/IBM_System_x",
+     "path": "",
+     "why": "lists xSeries and System x models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/IBM_BladeCenter",
+     "path": "",
+     "why": "lists blade models"
+    }
+   ]
+  },
+  {
+   "kind": "ThinkPad models and series sold before the Lenovo sale",
+   "why": "ThinkPads have their own category and list pages, and the harvested IBM PC categories mostly give only the brand.",
+   "answers": [
+    {
+     "name": "ThinkPad 701",
+     "aliases": [
+      "ThinkPad 701c",
+      "ThinkPad 701cs",
+      "Butterfly ThinkPad"
+     ]
+    },
+    {
+     "name": "ThinkPad 700C",
+     "aliases": [
+      "ThinkPad 700",
+      "IBM 700C"
+     ]
+    },
+    {
+     "name": "ThinkPad 600",
+     "aliases": [
+      "IBM ThinkPad 600",
+      "ThinkPad 600E",
+      "ThinkPad 600X"
+     ]
+    },
+    {
+     "name": "ThinkPad 760",
+     "aliases": [
+      "IBM ThinkPad 760",
+      "ThinkPad 760ED"
+     ]
+    },
+    {
+     "name": "ThinkPad 770",
+     "aliases": [
+      "IBM ThinkPad 770"
+     ]
+    },
+    {
+     "name": "ThinkPad T20",
+     "aliases": [
+      "IBM T20",
+      "T20"
+     ]
+    },
+    {
+     "name": "ThinkPad T42",
+     "aliases": [
+      "IBM T42",
+      "T42"
+     ]
+    },
+    {
+     "name": "ThinkPad X40",
+     "aliases": [
+      "IBM X40",
+      "X40"
+     ]
+    },
+    {
+     "name": "ThinkPad TransNote",
+     "aliases": [
+      "TransNote",
+      "IBM TransNote"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:ThinkPad",
+     "path": "",
+     "why": "ThinkPad articles; filter to pre-Lenovo models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/ThinkPad",
+     "path": "",
+     "why": "covers the model series by era"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux/drivers/platform/x86/thinkpad_acpi.c",
+     "path": "",
+     "why": "comments and quirk tables name old IBM models"
+    }
+   ]
+  },
+  {
+   "kind": "Military, aerospace and guidance computers",
+   "why": "IBM Federal Systems machines are usually filed under avionics, guidance or military computers instead of the IBM product categories.",
+   "answers": [
+    {
+     "name": "IBM AP-101",
+     "aliases": [
+      "AP-101",
+      "AP-101S",
+      "Space Shuttle computer"
+     ]
+    },
+    {
+     "name": "IBM System/4 Pi",
+     "aliases": [
+      "System/4 Pi",
+      "4 Pi"
+     ]
+    },
+    {
+     "name": "Gemini Guidance Computer",
+     "aliases": [
+      "Gemini Spacecraft On-Board Computer",
+      "Gemini computer"
+     ]
+    },
+    {
+     "name": "Launch Vehicle Digital Computer",
+     "aliases": [
+      "LVDC",
+      "Saturn V computer"
+     ]
+    },
+    {
+     "name": "ASC-15",
+     "aliases": [
+      "IBM ASC-15"
+     ]
+    },
+    {
+     "name": "AN/FSQ-31",
+     "aliases": [
+      "FSQ-31",
+      "AN/FSQ-31V"
+     ]
+    },
+    {
+     "name": "AN/FSQ-32",
+     "aliases": [
+      "FSQ-32",
+      "Q-32"
+     ]
+    },
+    {
+     "name": "IBM RAD6000",
+     "aliases": [
+      "RAD6000"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Guidance computers",
+     "path": "",
+     "why": "spacecraft and missile computers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Military computers",
+     "path": "",
+     "why": "defense machines"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Avionics computers",
+     "path": "",
+     "why": "airborne and space computers"
+    }
+   ]
+  },
+  {
+   "kind": "Named IBM-built supercomputers at customer sites",
+   "why": "Site-named systems are often filed under the laboratory, country or Blue Gene article, so the IBM supercomputer category is incomplete.",
+   "answers": [
+    {
+     "name": "Sequoia",
+     "aliases": [
+      "IBM Sequoia"
+     ]
+    },
+    {
+     "name": "Mira",
+     "aliases": [
+      "IBM Mira"
+     ]
+    },
+    {
+     "name": "MareNostrum",
+     "aliases": [
+      "Mare Nostrum"
+     ]
+    },
+    {
+     "name": "SuperMUC",
+     "aliases": [
+      "Super MUC"
+     ]
+    },
+    {
+     "name": "JUGENE",
+     "aliases": [
+      "Jülich Blue Gene"
+     ]
+    },
+    {
+     "name": "JUQUEEN",
+     "aliases": [
+      "Juqueen"
+     ]
+    },
+    {
+     "name": "Lassen",
+     "aliases": [
+      "Lassen supercomputer"
+     ]
+    },
+    {
+     "name": "ASCI Blue Pacific",
+     "aliases": [
+      "Blue Pacific"
+     ]
+    },
+    {
+     "name": "ASC Purple",
+     "aliases": [
+      "ASCI Purple"
+     ]
+    },
+    {
+     "name": "Yellowstone",
+     "aliases": [
+      "Yellowstone supercomputer"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/IBM_Blue_Gene",
+     "path": "",
+     "why": "names Blue Gene installations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.top500.org/lists/top500/2012/06/",
+     "path": "",
+     "why": "ranked systems with manufacturer, IBM-heavy year"
+    }
+   ]
+  },
+  {
+   "kind": "Desktop, workstation and regional PC models",
+   "why": "Categories and MAME favour the early PC and well-known families, while PS/2 submodels, later desktops and Japan-market machines sit in model lists.",
+   "answers": [
+    {
+     "name": "IBM PS/2 Model 80",
+     "aliases": [
+      "PS/2 Model 80",
+      "IBM 8580"
+     ]
+    },
+    {
+     "name": "IBM PS/2 Model 30",
+     "aliases": [
+      "PS/2 Model 30",
+      "IBM 8530"
+     ]
+    },
+    {
+     "name": "IBM PS/ValuePoint",
+     "aliases": [
+      "ValuePoint",
+      "PS/ValuePoint"
+     ]
+    },
+    {
+     "name": "IBM NetVista",
+     "aliases": [
+      "NetVista"
+     ]
+    },
+    {
+     "name": "IBM IntelliStation",
+     "aliases": [
+      "IntelliStation"
+     ]
+    },
+    {
+     "name": "IBM PC Series 300",
+     "aliases": [
+      "PC 300",
+      "IBM PC 300"
+     ]
+    },
+    {
+     "name": "IBM JX",
+     "aliases": [
+      "PC JX",
+      "IBM PC JX"
+     ]
+    },
+    {
+     "name": "IBM 5550",
+     "aliases": [
+      "Multistation 5550",
+      "5550"
+     ]
+    },
+    {
+     "name": "IBM PS/55",
+     "aliases": [
+      "PS/55",
+      "Personal System/55"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_IBM_Personal_Computer_models",
+     "path": "",
+     "why": "lists IBM PC models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_IBM_PS/2_models",
+     "path": "",
+     "why": "lists PS/2 submodels"
+    }
+   ]
+  },
+  {
+   "kind": "Industrial control, distributed and research systems",
+   "why": "These fall between the mainframe, midrange and PC families, and experimental or quantum systems are filed under research topics.",
+   "answers": [
+    {
+     "name": "IBM 1800",
+     "aliases": [
+      "1800",
+      "IBM 1800 Data Acquisition and Control System"
+     ]
+    },
+    {
+     "name": "IBM 1710",
+     "aliases": [
+      "1710"
+     ]
+    },
+    {
+     "name": "IBM System/7",
+     "aliases": [
+      "System/7"
+     ]
+    },
+    {
+     "name": "IBM Series/1",
+     "aliases": [
+      "Series/1"
+     ]
+    },
+    {
+     "name": "IBM 8100",
+     "aliases": [
+      "8100",
+      "IBM 8100 Information System"
+     ]
+    },
+    {
+     "name": "IBM 801",
+     "aliases": [
+      "801",
+      "801 minicomputer"
+     ]
+    },
+    {
+     "name": "IBM Quantum System One",
+     "aliases": [
+      "Quantum System One",
+      "IBM Q System One"
+     ]
+    },
+    {
+     "name": "IBM Quantum System Two",
+     "aliases": [
+      "Quantum System Two"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_IBM_products",
+     "path": "",
+     "why": "has sections for control and distributed systems; recheck harvest"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/IBM_Quantum_Platform",
+     "path": "",
+     "why": "IBM quantum systems context"
+    }
+   ]
+  }
+ ]
+}

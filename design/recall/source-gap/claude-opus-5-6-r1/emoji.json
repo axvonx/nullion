@@ -1,0 +1,486 @@
+{
+ "cid": "emoji",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Country flags",
+   "why": "Fluent Emoji ships no country flag artwork, and the Wikipedia categories only cover emoji with their own articles.",
+   "answers": [
+    {
+     "name": "flag: France",
+     "aliases": [
+      "🇫🇷",
+      "French flag",
+      ":fr:"
+     ]
+    },
+    {
+     "name": "flag: Japan",
+     "aliases": [
+      "🇯🇵",
+      "Japanese flag",
+      ":jp:"
+     ]
+    },
+    {
+     "name": "flag: United States",
+     "aliases": [
+      "🇺🇸",
+      "American flag",
+      "US flag",
+      ":us:"
+     ]
+    },
+    {
+     "name": "flag: Germany",
+     "aliases": [
+      "🇩🇪",
+      "German flag",
+      ":de:"
+     ]
+    },
+    {
+     "name": "flag: Brazil",
+     "aliases": [
+      "🇧🇷",
+      "Brazilian flag",
+      ":brazil:"
+     ]
+    },
+    {
+     "name": "flag: Canada",
+     "aliases": [
+      "🇨🇦",
+      "Canadian flag",
+      ":canada:"
+     ]
+    },
+    {
+     "name": "flag: India",
+     "aliases": [
+      "🇮🇳",
+      "Indian flag",
+      ":india:"
+     ]
+    },
+    {
+     "name": "flag: United Kingdom",
+     "aliases": [
+      "🇬🇧",
+      "UK flag",
+      "Union Jack",
+      ":gb:"
+     ]
+    },
+    {
+     "name": "flag: South Korea",
+     "aliases": [
+      "🇰🇷",
+      "South Korean flag",
+      ":kr:"
+     ]
+    },
+    {
+     "name": "flag: Nepal",
+     "aliases": [
+      "🇳🇵",
+      "Nepalese flag",
+      ":nepal:"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://unicode.org/Public/17.0.0/emoji/emoji-test.txt",
+     "path": "",
+     "why": "official list, country-flag subgroup"
+    },
+    {
+     "kind": "github",
+     "ref": "github/gemoji",
+     "path": "db/emoji.json",
+     "why": "flags with shortcodes"
+    }
+   ]
+  },
+  {
+   "kind": "Emoji late in the alphabet (roughly S to Z)",
+   "why": "The 993-answer total suggests the assets listing was cut at GitHub's 1,000-entry directory limit, which would drop alphabetically late folders.",
+   "answers": [
+    {
+     "name": "zebra",
+     "aliases": [
+      "🦓",
+      ":zebra:"
+     ]
+    },
+    {
+     "name": "yo-yo",
+     "aliases": [
+      "🪀",
+      "yoyo",
+      ":yo_yo:"
+     ]
+    },
+    {
+     "name": "yawning face",
+     "aliases": [
+      "🥱",
+      "yawn",
+      ":yawning_face:"
+     ]
+    },
+    {
+     "name": "wrapped gift",
+     "aliases": [
+      "🎁",
+      "present",
+      ":gift:"
+     ]
+    },
+    {
+     "name": "wolf",
+     "aliases": [
+      "🐺",
+      "wolf face",
+      ":wolf:"
+     ]
+    },
+    {
+     "name": "wine glass",
+     "aliases": [
+      "🍷",
+      "red wine",
+      ":wine_glass:"
+     ]
+    },
+    {
+     "name": "watermelon",
+     "aliases": [
+      "🍉",
+      ":watermelon:"
+     ]
+    },
+    {
+     "name": "volcano",
+     "aliases": [
+      "🌋",
+      ":volcano:"
+     ]
+    },
+    {
+     "name": "unicorn",
+     "aliases": [
+      "🦄",
+      "unicorn face",
+      ":unicorn:"
+     ]
+    },
+    {
+     "name": "zombie",
+     "aliases": [
+      "🧟",
+      ":zombie:"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "muan/unicode-emoji-json",
+     "path": "data-by-emoji.json",
+     "why": "full set in one file, no directory limit"
+    },
+    {
+     "kind": "github",
+     "ref": "github/gemoji",
+     "path": "db/emoji.json",
+     "why": "full set with aliases"
+    }
+   ]
+  },
+  {
+   "kind": "Territory and subdivision flags",
+   "why": "Fluent Emoji omits regional and tag-sequence flags as well as country flags, and they rarely have Wikipedia emoji articles.",
+   "answers": [
+    {
+     "name": "flag: England",
+     "aliases": [
+      "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "English flag",
+      ":england:"
+     ]
+    },
+    {
+     "name": "flag: Scotland",
+     "aliases": [
+      "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+      "Scottish flag",
+      ":scotland:"
+     ]
+    },
+    {
+     "name": "flag: Wales",
+     "aliases": [
+      "🏴󠁧󠁢󠁷󠁬󠁳󠁿",
+      "Welsh flag",
+      ":wales:"
+     ]
+    },
+    {
+     "name": "flag: European Union",
+     "aliases": [
+      "🇪🇺",
+      "EU flag",
+      ":eu:"
+     ]
+    },
+    {
+     "name": "flag: Antarctica",
+     "aliases": [
+      "🇦🇶",
+      "Antarctica flag",
+      ":antarctica:"
+     ]
+    },
+    {
+     "name": "flag: Greenland",
+     "aliases": [
+      "🇬🇱",
+      "Greenland flag",
+      ":greenland:"
+     ]
+    },
+    {
+     "name": "flag: Puerto Rico",
+     "aliases": [
+      "🇵🇷",
+      "Puerto Rican flag",
+      ":puerto_rico:"
+     ]
+    },
+    {
+     "name": "flag: United Nations",
+     "aliases": [
+      "🇺🇳",
+      "UN flag",
+      ":united_nations:"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://unicode.org/Public/17.0.0/emoji/emoji-test.txt",
+     "path": "",
+     "why": "country-flag and subdivision-flag subgroups"
+    },
+    {
+     "kind": "github",
+     "ref": "github/gemoji",
+     "path": "db/emoji.json",
+     "why": "includes territories and UK nations"
+    }
+   ]
+  },
+  {
+   "kind": "Emoji 16.0 additions (2024)",
+   "why": "The Fluent Emoji repository lags behind Unicode releases, and these are too new for most Wikipedia articles.",
+   "answers": [
+    {
+     "name": "face with bags under eyes",
+     "aliases": [
+      "🫩",
+      "tired eyes face"
+     ]
+    },
+    {
+     "name": "fingerprint",
+     "aliases": [
+      "🫆"
+     ]
+    },
+    {
+     "name": "splatter",
+     "aliases": [
+      "🫟",
+      "paint splatter"
+     ]
+    },
+    {
+     "name": "root vegetable",
+     "aliases": [
+      "🫜"
+     ]
+    },
+    {
+     "name": "leafless tree",
+     "aliases": [
+      "🪾",
+      "bare tree"
+     ]
+    },
+    {
+     "name": "harp",
+     "aliases": [
+      "🪉"
+     ]
+    },
+    {
+     "name": "shovel",
+     "aliases": [
+      "🪏"
+     ]
+    },
+    {
+     "name": "flag: Sark",
+     "aliases": [
+      "🇨🇶",
+      "Sark flag"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://unicode.org/Public/emoji/16.0/emoji-test.txt",
+     "path": "",
+     "why": "tags each emoji with its version, E16.0"
+    },
+    {
+     "kind": "github",
+     "ref": "muan/unicode-emoji-json",
+     "path": "data-by-emoji.json",
+     "why": "names plus emoji_version field"
+    }
+   ]
+  },
+  {
+   "kind": "Emoji 17.0 additions (2025)",
+   "why": "They were encoded in September 2025, after the bulk of the Fluent asset set was published.",
+   "answers": [
+    {
+     "name": "distorted face",
+     "aliases": [
+      "🫪"
+     ]
+    },
+    {
+     "name": "hairy creature",
+     "aliases": [
+      "🫈",
+      "bigfoot",
+      "sasquatch"
+     ]
+    },
+    {
+     "name": "fight cloud",
+     "aliases": [
+      "🫯"
+     ]
+    },
+    {
+     "name": "orca",
+     "aliases": [
+      "🫍",
+      "killer whale"
+     ]
+    },
+    {
+     "name": "trombone",
+     "aliases": [
+      "🪊"
+     ]
+    },
+    {
+     "name": "landslide",
+     "aliases": [
+      "🛘"
+     ]
+    },
+    {
+     "name": "treasure chest",
+     "aliases": [
+      "🪎"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://unicode.org/Public/17.0.0/emoji/emoji-test.txt",
+     "path": "",
+     "why": "tags each emoji with its version, E17.0"
+    },
+    {
+     "kind": "url",
+     "ref": "https://emojipedia.org/emoji-17.0",
+     "path": "",
+     "why": "lists the 17.0 additions"
+    }
+   ]
+  },
+  {
+   "kind": "Emoji 15.1 sequence additions (2023)",
+   "why": "They are ZWJ sequences rather than new codepoints and arrived after the main Fluent asset release, so an older asset set lacks them.",
+   "answers": [
+    {
+     "name": "phoenix",
+     "aliases": [
+      "🐦‍🔥",
+      "phoenix bird"
+     ]
+    },
+    {
+     "name": "lime",
+     "aliases": [
+      "🍋‍🟩"
+     ]
+    },
+    {
+     "name": "brown mushroom",
+     "aliases": [
+      "🍄‍🟫"
+     ]
+    },
+    {
+     "name": "broken chain",
+     "aliases": [
+      "⛓️‍💥"
+     ]
+    },
+    {
+     "name": "head shaking horizontally",
+     "aliases": [
+      "🙂‍↔️",
+      "shaking head no"
+     ]
+    },
+    {
+     "name": "head shaking vertically",
+     "aliases": [
+      "🙂‍↕️",
+      "nodding head",
+      "nodding face"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://unicode.org/Public/emoji/15.1/emoji-test.txt",
+     "path": "",
+     "why": "tags each emoji with its version, E15.1"
+    },
+    {
+     "kind": "url",
+     "ref": "https://unicode.org/Public/emoji/15.1/emoji-zwj-sequences.txt",
+     "path": "",
+     "why": "enumerates the ZWJ sequences"
+    }
+   ]
+  }
+ ]
+}

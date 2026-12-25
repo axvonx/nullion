@@ -1,0 +1,650 @@
+{
+ "cid": "electronic-component",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "resistors and capacitors by construction or material",
+   "why": "The Wikipedia categories list only parts with their own article, while construction types are sections inside the Resistor and Capacitor types articles or entries in distributor catalogues.",
+   "answers": [
+    {
+     "name": "carbon film resistor",
+     "aliases": [
+      "carbon film"
+     ]
+    },
+    {
+     "name": "metal film resistor",
+     "aliases": [
+      "metal film"
+     ]
+    },
+    {
+     "name": "wirewound resistor",
+     "aliases": [
+      "wire wound resistor",
+      "wire-wound resistor"
+     ]
+    },
+    {
+     "name": "carbon composition resistor",
+     "aliases": [
+      "carbon comp resistor"
+     ]
+    },
+    {
+     "name": "thick film resistor",
+     "aliases": [
+      "thick-film resistor"
+     ]
+    },
+    {
+     "name": "resistor network",
+     "aliases": [
+      "resistor array",
+      "SIP resistor"
+     ]
+    },
+    {
+     "name": "shunt resistor",
+     "aliases": [
+      "current sense resistor",
+      "current shunt"
+     ]
+    },
+    {
+     "name": "polypropylene capacitor",
+     "aliases": [
+      "PP capacitor",
+      "polypropylene film capacitor"
+     ]
+    },
+    {
+     "name": "silver mica capacitor",
+     "aliases": [
+      "mica capacitor",
+      "silvered mica capacitor"
+     ]
+    },
+    {
+     "name": "paper capacitor",
+     "aliases": [
+      "paper-in-oil capacitor",
+      "PIO capacitor"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Resistor",
+     "path": "",
+     "why": "sections on each fixed and variable resistor construction"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Capacitor_types",
+     "path": "",
+     "why": "lists capacitors by dielectric and construction"
+    }
+   ]
+  },
+  {
+   "kind": "batteries and cells by chemistry or format",
+   "why": "No battery or photovoltaic category is in the plan, although the scope lists battery and solar cell as sources.",
+   "answers": [
+    {
+     "name": "coin cell",
+     "aliases": [
+      "button cell",
+      "coin battery",
+      "button battery"
+     ]
+    },
+    {
+     "name": "lithium-ion battery",
+     "aliases": [
+      "Li-ion battery",
+      "lithium ion cell"
+     ]
+    },
+    {
+     "name": "lithium polymer battery",
+     "aliases": [
+      "LiPo",
+      "LiPo battery"
+     ]
+    },
+    {
+     "name": "nickel-metal hydride battery",
+     "aliases": [
+      "NiMH",
+      "NiMH battery"
+     ]
+    },
+    {
+     "name": "nickel-cadmium battery",
+     "aliases": [
+      "NiCd",
+      "NiCad battery"
+     ]
+    },
+    {
+     "name": "alkaline battery",
+     "aliases": [
+      "alkaline cell"
+     ]
+    },
+    {
+     "name": "lead-acid battery",
+     "aliases": [
+      "lead acid battery"
+     ]
+    },
+    {
+     "name": "zinc-air battery",
+     "aliases": [
+      "zinc-air cell"
+     ]
+    },
+    {
+     "name": "silver-oxide battery",
+     "aliases": [
+      "silver oxide cell"
+     ]
+    },
+    {
+     "name": "nine-volt battery",
+     "aliases": [
+      "9V battery",
+      "PP3 battery"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_battery_types",
+     "path": "",
+     "why": "enumerates cells by chemistry"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_battery_sizes",
+     "path": "",
+     "why": "enumerates cells by format"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Battery types",
+     "path": "",
+     "why": "articles on individual battery types"
+    }
+   ]
+  },
+  {
+   "kind": "optocoupler variants and LED display parts",
+   "why": "The optical sources cover diodes and vacuum displays only, not packaged emitter-detector pairs or solid-state indicator parts.",
+   "answers": [
+    {
+     "name": "photointerrupter",
+     "aliases": [
+      "photo interrupter",
+      "slotted optical switch",
+      "opto interrupter"
+     ]
+    },
+    {
+     "name": "seven-segment display",
+     "aliases": [
+      "7-segment display",
+      "7 segment display"
+     ]
+    },
+    {
+     "name": "fourteen-segment display",
+     "aliases": [
+      "14-segment display",
+      "starburst display"
+     ]
+    },
+    {
+     "name": "sixteen-segment display",
+     "aliases": [
+      "16-segment display"
+     ]
+    },
+    {
+     "name": "LED bar graph",
+     "aliases": [
+      "bar graph display",
+      "LED bargraph"
+     ]
+    },
+    {
+     "name": "dot-matrix display",
+     "aliases": [
+      "LED matrix",
+      "dot matrix display"
+     ]
+    },
+    {
+     "name": "photodarlington",
+     "aliases": [
+      "photo-Darlington",
+      "photodarlington transistor"
+     ]
+    },
+    {
+     "name": "resistive opto-isolator",
+     "aliases": [
+      "Vactrol",
+      "photoresistive optocoupler"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Optoelectronics",
+     "path": "",
+     "why": "optoelectronic devices beyond diodes"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Display technology",
+     "path": "",
+     "why": "segment and matrix displays"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Opto-isolator",
+     "path": "",
+     "why": "table of opto-isolator types"
+    }
+   ]
+  },
+  {
+   "kind": "frequency-control parts: resonators, packaged oscillators and filters",
+   "why": "None of the head words or categories targets piezoelectric timing and filter parts.",
+   "answers": [
+    {
+     "name": "ceramic resonator",
+     "aliases": [
+      "ceramic oscillator"
+     ]
+    },
+    {
+     "name": "SAW filter",
+     "aliases": [
+      "surface acoustic wave filter"
+     ]
+    },
+    {
+     "name": "crystal filter",
+     "aliases": [
+      "quartz filter"
+     ]
+    },
+    {
+     "name": "ceramic filter",
+     "aliases": [
+      "piezoelectric ceramic filter"
+     ]
+    },
+    {
+     "name": "TCXO",
+     "aliases": [
+      "temperature-compensated crystal oscillator"
+     ]
+    },
+    {
+     "name": "OCXO",
+     "aliases": [
+      "oven-controlled crystal oscillator"
+     ]
+    },
+    {
+     "name": "VCXO",
+     "aliases": [
+      "voltage-controlled crystal oscillator"
+     ]
+    },
+    {
+     "name": "MEMS oscillator",
+     "aliases": [
+      "microelectromechanical oscillator"
+     ]
+    },
+    {
+     "name": "dielectric resonator",
+     "aliases": [
+      "DR"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Crystal_oscillator",
+     "path": "",
+     "why": "lists crystal oscillator types and abbreviations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Electronic_filter",
+     "path": "",
+     "why": "covers crystal, SAW and other filter technologies"
+    }
+   ]
+  },
+  {
+   "kind": "circuit-protection parts",
+   "why": "The voltage-stability and resistive categories touch only a few protectors, and no source enumerates fuses, arresters or thermal cutoffs.",
+   "answers": [
+    {
+     "name": "resettable fuse",
+     "aliases": [
+      "polyfuse",
+      "PPTC",
+      "polyswitch"
+     ]
+    },
+    {
+     "name": "thermal fuse",
+     "aliases": [
+      "thermal cutoff",
+      "thermal link"
+     ]
+    },
+    {
+     "name": "gas discharge tube",
+     "aliases": [
+      "GDT",
+      "gas tube arrester"
+     ]
+    },
+    {
+     "name": "spark gap",
+     "aliases": [
+      "sparkgap"
+     ]
+    },
+    {
+     "name": "slow-blow fuse",
+     "aliases": [
+      "time-delay fuse",
+      "slo-blo fuse"
+     ]
+    },
+    {
+     "name": "blade fuse",
+     "aliases": [
+      "automotive fuse",
+      "ATO fuse"
+     ]
+    },
+    {
+     "name": "circuit breaker",
+     "aliases": [
+      "breaker"
+     ]
+    },
+    {
+     "name": "metal oxide varistor",
+     "aliases": [
+      "MOV"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Fuse_(electrical)",
+     "path": "",
+     "why": "fuse types and related protectors"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Surge_protector",
+     "path": "",
+     "why": "lists surge-suppression components"
+    }
+   ]
+  },
+  {
+   "kind": "electroacoustic parts by operating principle",
+   "why": "The Transducers category gives the broad parent terms, while microphone and speaker types sit in their own categories.",
+   "answers": [
+    {
+     "name": "electret microphone",
+     "aliases": [
+      "electret mic",
+      "electret condenser microphone"
+     ]
+    },
+    {
+     "name": "MEMS microphone",
+     "aliases": [
+      "silicon microphone",
+      "MEMS mic"
+     ]
+    },
+    {
+     "name": "condenser microphone",
+     "aliases": [
+      "capacitor microphone",
+      "condenser mic"
+     ]
+    },
+    {
+     "name": "carbon microphone",
+     "aliases": [
+      "carbon mic"
+     ]
+    },
+    {
+     "name": "ribbon microphone",
+     "aliases": [
+      "ribbon mic"
+     ]
+    },
+    {
+     "name": "piezo buzzer",
+     "aliases": [
+      "piezoelectric buzzer",
+      "piezo sounder"
+     ]
+    },
+    {
+     "name": "piezoelectric speaker",
+     "aliases": [
+      "piezo speaker"
+     ]
+    },
+    {
+     "name": "tweeter",
+     "aliases": [
+      "treble speaker"
+     ]
+    },
+    {
+     "name": "woofer",
+     "aliases": [
+      "bass speaker"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Microphones",
+     "path": "",
+     "why": "microphone types"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Loudspeakers",
+     "path": "",
+     "why": "speaker driver types"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Microphone",
+     "path": "",
+     "why": "sections on each microphone principle"
+    }
+   ]
+  },
+  {
+   "kind": "wound magnetics by function or core",
+   "why": "The electromagnetic category stays at family level, while chokes and transformers are mostly named by job or core shape inside the parent articles.",
+   "answers": [
+    {
+     "name": "common-mode choke",
+     "aliases": [
+      "common mode choke",
+      "CMC"
+     ]
+    },
+    {
+     "name": "toroidal inductor",
+     "aliases": [
+      "toroid",
+      "toroidal coil"
+     ]
+    },
+    {
+     "name": "flyback transformer",
+     "aliases": [
+      "line output transformer",
+      "LOPT"
+     ]
+    },
+    {
+     "name": "pulse transformer",
+     "aliases": [
+      "gate drive transformer"
+     ]
+    },
+    {
+     "name": "autotransformer",
+     "aliases": [
+      "auto transformer"
+     ]
+    },
+    {
+     "name": "current transformer",
+     "aliases": [
+      "CT"
+     ]
+    },
+    {
+     "name": "isolation transformer",
+     "aliases": [
+      "isolating transformer"
+     ]
+    },
+    {
+     "name": "balun",
+     "aliases": [
+      "balanced-to-unbalanced transformer"
+     ]
+    },
+    {
+     "name": "variometer",
+     "aliases": [
+      "variable inductor"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Transformer_types",
+     "path": "",
+     "why": "enumerates transformers by function and core"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Inductor",
+     "path": "",
+     "why": "sections on inductor constructions"
+    }
+   ]
+  },
+  {
+   "kind": "connectors and interconnect parts",
+   "why": "No connector source is in the plan, and the scope neither names nor excludes this family, so it needs a scope ruling.",
+   "answers": [
+    {
+     "name": "pin header",
+     "aliases": [
+      "header pins",
+      "male header"
+     ]
+    },
+    {
+     "name": "terminal block",
+     "aliases": [
+      "screw terminal",
+      "terminal strip"
+     ]
+    },
+    {
+     "name": "IC socket",
+     "aliases": [
+      "DIP socket",
+      "chip socket"
+     ]
+    },
+    {
+     "name": "ZIF socket",
+     "aliases": [
+      "zero insertion force socket"
+     ]
+    },
+    {
+     "name": "banana connector",
+     "aliases": [
+      "banana plug",
+      "banana jack"
+     ]
+    },
+    {
+     "name": "BNC connector",
+     "aliases": [
+      "BNC"
+     ]
+    },
+    {
+     "name": "SMA connector",
+     "aliases": [
+      "SMA"
+     ]
+    },
+    {
+     "name": "barrel jack",
+     "aliases": [
+      "DC barrel connector",
+      "coaxial power connector"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Electrical connectors",
+     "path": "",
+     "why": "connector types"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Electrical_connector",
+     "path": "",
+     "why": "overview of connector families"
+    }
+   ]
+  }
+ ]
+}

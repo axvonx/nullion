@@ -1,0 +1,553 @@
+{
+ "cid": "c-stdlib-function",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "wide-character, wide classification and Unicode conversion functions (<wchar.h>, <wctype.h>, <uchar.h>)",
+   "why": "The listings cover only the narrow string, ctype and stdio directories, while these functions live in separate wchar, wctype and uchar directories.",
+   "answers": [
+    {
+     "name": "wcslen",
+     "aliases": []
+    },
+    {
+     "name": "wcscpy",
+     "aliases": []
+    },
+    {
+     "name": "wmemcpy",
+     "aliases": []
+    },
+    {
+     "name": "fgetwc",
+     "aliases": []
+    },
+    {
+     "name": "wprintf",
+     "aliases": []
+    },
+    {
+     "name": "wcstol",
+     "aliases": []
+    },
+    {
+     "name": "iswalpha",
+     "aliases": []
+    },
+    {
+     "name": "towupper",
+     "aliases": []
+    },
+    {
+     "name": "mbrtowc",
+     "aliases": []
+    },
+    {
+     "name": "mbrtoc16",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libc/src/wchar",
+     "why": "one file per wchar.h function"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libc/src/wctype",
+     "why": "one file per wctype.h function"
+    },
+    {
+     "kind": "url",
+     "ref": "https://port70.net/~nsz/c/c11/n1570.html",
+     "path": "",
+     "why": "C11 draft, Annex B lists every library function by header"
+    }
+   ]
+  },
+  {
+   "kind": "atomic operations (<stdatomic.h>, C11)",
+   "why": "Atomics are generic macros supplied by the compiler's header, so a libc source tree has no per-function files for them.",
+   "answers": [
+    {
+     "name": "atomic_load",
+     "aliases": [
+      "atomic_load_explicit"
+     ]
+    },
+    {
+     "name": "atomic_store",
+     "aliases": [
+      "atomic_store_explicit"
+     ]
+    },
+    {
+     "name": "atomic_exchange",
+     "aliases": [
+      "atomic_exchange_explicit"
+     ]
+    },
+    {
+     "name": "atomic_compare_exchange_strong",
+     "aliases": [
+      "atomic_compare_exchange_strong_explicit"
+     ]
+    },
+    {
+     "name": "atomic_compare_exchange_weak",
+     "aliases": [
+      "atomic_compare_exchange_weak_explicit"
+     ]
+    },
+    {
+     "name": "atomic_fetch_add",
+     "aliases": [
+      "atomic_fetch_add_explicit"
+     ]
+    },
+    {
+     "name": "atomic_flag_test_and_set",
+     "aliases": [
+      "atomic_flag_test_and_set_explicit"
+     ]
+    },
+    {
+     "name": "atomic_thread_fence",
+     "aliases": []
+    },
+    {
+     "name": "atomic_signal_fence",
+     "aliases": []
+    },
+    {
+     "name": "atomic_is_lock_free",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "clang/lib/Headers/stdatomic.h",
+     "why": "defines the full stdatomic.h set"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/c/atomic",
+     "path": "",
+     "why": "index of C atomic operations"
+    }
+   ]
+  },
+  {
+   "kind": "Annex K bounds-checked functions (_s suffix)",
+   "why": "LLVM libc does not generally implement the optional Annex K interfaces, so its directories do not list them.",
+   "answers": [
+    {
+     "name": "strcpy_s",
+     "aliases": []
+    },
+    {
+     "name": "strcat_s",
+     "aliases": []
+    },
+    {
+     "name": "strtok_s",
+     "aliases": []
+    },
+    {
+     "name": "memcpy_s",
+     "aliases": []
+    },
+    {
+     "name": "fopen_s",
+     "aliases": []
+    },
+    {
+     "name": "scanf_s",
+     "aliases": []
+    },
+    {
+     "name": "gets_s",
+     "aliases": []
+    },
+    {
+     "name": "qsort_s",
+     "aliases": []
+    },
+    {
+     "name": "localtime_s",
+     "aliases": []
+    },
+    {
+     "name": "set_constraint_handler_s",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://port70.net/~nsz/c/c11/n1570.html",
+     "path": "",
+     "why": "C11 draft, Annex K specifies all of them"
+    },
+    {
+     "kind": "github",
+     "ref": "rurban/safeclib",
+     "path": "src",
+     "why": "Annex K implementation; also has non-ISO extras to filter"
+    }
+   ]
+  },
+  {
+   "kind": "complex-number functions (<complex.h>, C99)",
+   "why": "Complex functions sit in their own directory, not in the listed libc/src/math.",
+   "answers": [
+    {
+     "name": "cabs",
+     "aliases": [
+      "cabsf",
+      "cabsl"
+     ]
+    },
+    {
+     "name": "csqrt",
+     "aliases": [
+      "csqrtf",
+      "csqrtl"
+     ]
+    },
+    {
+     "name": "cexp",
+     "aliases": [
+      "cexpf",
+      "cexpl"
+     ]
+    },
+    {
+     "name": "clog",
+     "aliases": [
+      "clogf",
+      "clogl"
+     ]
+    },
+    {
+     "name": "cpow",
+     "aliases": [
+      "cpowf",
+      "cpowl"
+     ]
+    },
+    {
+     "name": "carg",
+     "aliases": [
+      "cargf",
+      "cargl"
+     ]
+    },
+    {
+     "name": "conj",
+     "aliases": [
+      "conjf",
+      "conjl"
+     ]
+    },
+    {
+     "name": "creal",
+     "aliases": [
+      "crealf",
+      "creall"
+     ]
+    },
+    {
+     "name": "cimag",
+     "aliases": [
+      "cimagf",
+      "cimagl"
+     ]
+    },
+    {
+     "name": "cproj",
+     "aliases": [
+      "cprojf",
+      "cprojl"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "bminor/musl",
+     "path": "src/complex",
+     "why": "one file per complex function"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/c/numeric/complex",
+     "path": "",
+     "why": "index of complex.h"
+    }
+   ]
+  },
+  {
+   "kind": "small-header functions and macros (stdarg, setjmp, signal, locale, assert, stddef)",
+   "why": "The plan lists seven large directories and skips the small headers, several of whose members are macros with no source file.",
+   "answers": [
+    {
+     "name": "va_start",
+     "aliases": []
+    },
+    {
+     "name": "va_arg",
+     "aliases": []
+    },
+    {
+     "name": "va_end",
+     "aliases": []
+    },
+    {
+     "name": "va_copy",
+     "aliases": []
+    },
+    {
+     "name": "setjmp",
+     "aliases": []
+    },
+    {
+     "name": "longjmp",
+     "aliases": []
+    },
+    {
+     "name": "raise",
+     "aliases": []
+    },
+    {
+     "name": "setlocale",
+     "aliases": []
+    },
+    {
+     "name": "localeconv",
+     "aliases": []
+    },
+    {
+     "name": "offsetof",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://port70.net/~nsz/c/c11/n1570.html",
+     "path": "",
+     "why": "Annex B lists the contents of every header, macros included"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/git/man-pages",
+     "path": "",
+     "why": "man3 pages for these names; filter by the C standard in STANDARDS"
+    }
+   ]
+  },
+  {
+   "kind": "floating-point classification and comparison macros (<math.h>, C99)",
+   "why": "These are type-generic macros defined in a header, so a listing of math source files does not show most of them.",
+   "answers": [
+    {
+     "name": "fpclassify",
+     "aliases": []
+    },
+    {
+     "name": "isfinite",
+     "aliases": []
+    },
+    {
+     "name": "isinf",
+     "aliases": []
+    },
+    {
+     "name": "isnormal",
+     "aliases": []
+    },
+    {
+     "name": "signbit",
+     "aliases": []
+    },
+    {
+     "name": "isgreater",
+     "aliases": []
+    },
+    {
+     "name": "isless",
+     "aliases": []
+    },
+    {
+     "name": "islessgreater",
+     "aliases": []
+    },
+    {
+     "name": "isunordered",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/c/numeric/math",
+     "path": "",
+     "why": "has a classification and comparison section"
+    },
+    {
+     "kind": "github",
+     "ref": "bminor/musl",
+     "path": "include/math.h",
+     "why": "defines the macros"
+    }
+   ]
+  },
+  {
+   "kind": "floating-point environment and greatest-width integer functions (<fenv.h>, <inttypes.h>)",
+   "why": "Both C99 headers have their own source directories, which the plan does not list.",
+   "answers": [
+    {
+     "name": "feclearexcept",
+     "aliases": []
+    },
+    {
+     "name": "feraiseexcept",
+     "aliases": []
+    },
+    {
+     "name": "fetestexcept",
+     "aliases": []
+    },
+    {
+     "name": "fegetround",
+     "aliases": []
+    },
+    {
+     "name": "fesetround",
+     "aliases": []
+    },
+    {
+     "name": "feholdexcept",
+     "aliases": []
+    },
+    {
+     "name": "feupdateenv",
+     "aliases": []
+    },
+    {
+     "name": "imaxabs",
+     "aliases": []
+    },
+    {
+     "name": "imaxdiv",
+     "aliases": []
+    },
+    {
+     "name": "strtoimax",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libc/src/fenv",
+     "why": "one file per fenv.h function; skip GNU feenableexcept, fedisableexcept, fegetexcept"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libc/src/inttypes",
+     "why": "one file per inttypes.h function"
+    }
+   ]
+  },
+  {
+   "kind": "C23 bit utilities and checked integer arithmetic (<stdbit.h>, <stdckdint.h>)",
+   "why": "These headers arrived with C23 and sit outside the seven listed directories, with the checked arithmetic existing only as macros.",
+   "answers": [
+    {
+     "name": "stdc_leading_zeros",
+     "aliases": [
+      "stdc_leading_zeros_ui"
+     ]
+    },
+    {
+     "name": "stdc_trailing_zeros",
+     "aliases": [
+      "stdc_trailing_zeros_ui"
+     ]
+    },
+    {
+     "name": "stdc_count_ones",
+     "aliases": [
+      "stdc_count_ones_ui"
+     ]
+    },
+    {
+     "name": "stdc_has_single_bit",
+     "aliases": [
+      "stdc_has_single_bit_ui"
+     ]
+    },
+    {
+     "name": "stdc_bit_width",
+     "aliases": [
+      "stdc_bit_width_ui"
+     ]
+    },
+    {
+     "name": "stdc_bit_floor",
+     "aliases": [
+      "stdc_bit_floor_ui"
+     ]
+    },
+    {
+     "name": "stdc_bit_ceil",
+     "aliases": [
+      "stdc_bit_ceil_ui"
+     ]
+    },
+    {
+     "name": "ckd_add",
+     "aliases": []
+    },
+    {
+     "name": "ckd_sub",
+     "aliases": []
+    },
+    {
+     "name": "ckd_mul",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libc/src/stdbit",
+     "why": "one file per typed stdbit.h function"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "clang/lib/Headers/stdckdint.h",
+     "why": "defines the ckd_ macros"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3220.pdf",
+     "path": "",
+     "why": "post-C23 draft, Annex B lists both headers"
+    }
+   ]
+  }
+ ]
+}

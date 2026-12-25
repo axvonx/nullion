@@ -1,0 +1,509 @@
+{
+ "cid": "powershell-cmdlet",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Windows networking module cmdlets (NetTCPIP, NetAdapter, DnsClient, NetSecurity, SmbShare, VpnClient)",
+   "why": "The listings cover only Microsoft.PowerShell.*-style modules from PowerShell-Docs, while Windows modules are documented in the separate windows-powershell-docs repo.",
+   "answers": [
+    {
+     "name": "Test-NetConnection",
+     "aliases": [
+      "tnc"
+     ]
+    },
+    {
+     "name": "Get-NetIPAddress",
+     "aliases": []
+    },
+    {
+     "name": "Get-NetAdapter",
+     "aliases": []
+    },
+    {
+     "name": "Get-NetTCPConnection",
+     "aliases": []
+    },
+    {
+     "name": "New-NetIPAddress",
+     "aliases": []
+    },
+    {
+     "name": "Resolve-DnsName",
+     "aliases": []
+    },
+    {
+     "name": "Clear-DnsClientCache",
+     "aliases": []
+    },
+    {
+     "name": "New-NetFirewallRule",
+     "aliases": []
+    },
+    {
+     "name": "Get-SmbShare",
+     "aliases": []
+    },
+    {
+     "name": "Add-VpnConnection",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windows-powershell-docs",
+     "path": "docset/winserver2022-ps/nettcpip",
+     "why": "one file per NetTCPIP cmdlet"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windows-powershell-docs",
+     "path": "docset/winserver2022-ps/netadapter",
+     "why": "one file per NetAdapter cmdlet"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windows-powershell-docs",
+     "path": "docset/winserver2022-ps/netsecurity",
+     "why": "one file per firewall and IPsec cmdlet"
+    }
+   ]
+  },
+  {
+   "kind": "Storage and disk management cmdlets",
+   "why": "The Storage module is a Windows component documented outside PowerShell-Docs, so none of its pages are in the listed directories.",
+   "answers": [
+    {
+     "name": "Get-Disk",
+     "aliases": []
+    },
+    {
+     "name": "Get-Volume",
+     "aliases": []
+    },
+    {
+     "name": "Get-Partition",
+     "aliases": []
+    },
+    {
+     "name": "New-Partition",
+     "aliases": []
+    },
+    {
+     "name": "Format-Volume",
+     "aliases": []
+    },
+    {
+     "name": "Initialize-Disk",
+     "aliases": []
+    },
+    {
+     "name": "Clear-Disk",
+     "aliases": []
+    },
+    {
+     "name": "Get-PhysicalDisk",
+     "aliases": []
+    },
+    {
+     "name": "Mount-DiskImage",
+     "aliases": []
+    },
+    {
+     "name": "Optimize-Volume",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windows-powershell-docs",
+     "path": "docset/winserver2022-ps/storage",
+     "why": "one file per Storage cmdlet"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/powershell/module/storage/",
+     "path": "",
+     "why": "module index of all Storage cmdlets"
+    }
+   ]
+  },
+  {
+   "kind": "Windows security module cmdlets (Defender, BitLocker, TPM, Secure Boot, PKI, AppLocker)",
+   "why": "Only Microsoft.PowerShell.Security is listed, which omits the security feature modules that ship with Windows itself.",
+   "answers": [
+    {
+     "name": "Get-MpComputerStatus",
+     "aliases": []
+    },
+    {
+     "name": "Set-MpPreference",
+     "aliases": []
+    },
+    {
+     "name": "Start-MpScan",
+     "aliases": []
+    },
+    {
+     "name": "Update-MpSignature",
+     "aliases": []
+    },
+    {
+     "name": "Enable-BitLocker",
+     "aliases": []
+    },
+    {
+     "name": "Get-BitLockerVolume",
+     "aliases": []
+    },
+    {
+     "name": "Get-Tpm",
+     "aliases": []
+    },
+    {
+     "name": "Confirm-SecureBootUEFI",
+     "aliases": []
+    },
+    {
+     "name": "New-SelfSignedCertificate",
+     "aliases": []
+    },
+    {
+     "name": "Get-AppLockerPolicy",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windows-powershell-docs",
+     "path": "docset/winserver2022-ps/defender",
+     "why": "one file per Defender cmdlet"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windows-powershell-docs",
+     "path": "docset/winserver2022-ps/bitlocker",
+     "why": "one file per BitLocker cmdlet"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windows-powershell-docs",
+     "path": "docset/winserver2022-ps/pki",
+     "why": "one file per certificate cmdlet"
+    }
+   ]
+  },
+  {
+   "kind": "App package and Windows image servicing cmdlets (Appx, Dism)",
+   "why": "Appx and Dism are Windows deployment modules, documented with the operating system and not with the PowerShell engine.",
+   "answers": [
+    {
+     "name": "Get-AppxPackage",
+     "aliases": []
+    },
+    {
+     "name": "Add-AppxPackage",
+     "aliases": []
+    },
+    {
+     "name": "Remove-AppxPackage",
+     "aliases": []
+    },
+    {
+     "name": "Get-AppxPackageManifest",
+     "aliases": []
+    },
+    {
+     "name": "Get-AppxProvisionedPackage",
+     "aliases": []
+    },
+    {
+     "name": "Enable-WindowsOptionalFeature",
+     "aliases": []
+    },
+    {
+     "name": "Get-WindowsOptionalFeature",
+     "aliases": []
+    },
+    {
+     "name": "Add-WindowsCapability",
+     "aliases": []
+    },
+    {
+     "name": "Mount-WindowsImage",
+     "aliases": []
+    },
+    {
+     "name": "Repair-WindowsImage",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windows-powershell-docs",
+     "path": "docset/winserver2022-ps/appx",
+     "why": "one file per Appx cmdlet"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windows-powershell-docs",
+     "path": "docset/winserver2022-ps/dism",
+     "why": "one file per DISM cmdlet"
+    }
+   ]
+  },
+  {
+   "kind": "Bundled PowerShell modules outside the listed ones (CimCmdlets, Diagnostics, Archive, PSReadLine, PackageManagement, PowerShellGet, ThreadJob)",
+   "why": "The plan names individual module directories in PowerShell-Docs and skips these sibling modules that also ship in the box.",
+   "answers": [
+    {
+     "name": "Get-CimInstance",
+     "aliases": [
+      "gcim"
+     ]
+    },
+    {
+     "name": "Invoke-CimMethod",
+     "aliases": [
+      "icim"
+     ]
+    },
+    {
+     "name": "Get-WinEvent",
+     "aliases": []
+    },
+    {
+     "name": "Get-Counter",
+     "aliases": []
+    },
+    {
+     "name": "Compress-Archive",
+     "aliases": []
+    },
+    {
+     "name": "Expand-Archive",
+     "aliases": []
+    },
+    {
+     "name": "Set-PSReadLineOption",
+     "aliases": []
+    },
+    {
+     "name": "Install-Module",
+     "aliases": [
+      "inmo"
+     ]
+    },
+    {
+     "name": "Install-Package",
+     "aliases": []
+    },
+    {
+     "name": "Start-ThreadJob",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/PowerShell-Docs",
+     "path": "reference/5.1/CimCmdlets",
+     "why": "one file per CIM cmdlet"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/PowerShell-Docs",
+     "path": "reference/5.1/Microsoft.PowerShell.Diagnostics",
+     "why": "one file per event log and counter cmdlet"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/PowerShell-Docs",
+     "path": "reference/7.4/PSReadLine",
+     "why": "one file per PSReadLine cmdlet"
+    }
+   ]
+  },
+  {
+   "kind": "Task scheduling and scheduled job cmdlets",
+   "why": "ScheduledTasks is a Windows module and PSScheduledJob is a 5.1-only module, and neither directory is listed.",
+   "answers": [
+    {
+     "name": "Get-ScheduledTask",
+     "aliases": []
+    },
+    {
+     "name": "Register-ScheduledTask",
+     "aliases": []
+    },
+    {
+     "name": "Unregister-ScheduledTask",
+     "aliases": []
+    },
+    {
+     "name": "Start-ScheduledTask",
+     "aliases": []
+    },
+    {
+     "name": "New-ScheduledTaskTrigger",
+     "aliases": []
+    },
+    {
+     "name": "New-ScheduledTaskAction",
+     "aliases": []
+    },
+    {
+     "name": "Register-ScheduledJob",
+     "aliases": []
+    },
+    {
+     "name": "Get-ScheduledJob",
+     "aliases": []
+    },
+    {
+     "name": "New-JobTrigger",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windows-powershell-docs",
+     "path": "docset/winserver2022-ps/scheduledtasks",
+     "why": "one file per ScheduledTasks cmdlet"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/PowerShell-Docs",
+     "path": "reference/5.1/PSScheduledJob",
+     "why": "one file per scheduled job cmdlet"
+    }
+   ]
+  },
+  {
+   "kind": "Printer, device and file transfer cmdlets (PrintManagement, PnpDevice, BitsTransfer)",
+   "why": "These manage Windows peripherals and services through OS-supplied modules that the engine module listings never include.",
+   "answers": [
+    {
+     "name": "Get-Printer",
+     "aliases": []
+    },
+    {
+     "name": "Add-Printer",
+     "aliases": []
+    },
+    {
+     "name": "Remove-Printer",
+     "aliases": []
+    },
+    {
+     "name": "Get-PrintJob",
+     "aliases": []
+    },
+    {
+     "name": "Add-PrinterDriver",
+     "aliases": []
+    },
+    {
+     "name": "Get-PnpDevice",
+     "aliases": []
+    },
+    {
+     "name": "Disable-PnpDevice",
+     "aliases": []
+    },
+    {
+     "name": "Start-BitsTransfer",
+     "aliases": []
+    },
+    {
+     "name": "Get-BitsTransfer",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windows-powershell-docs",
+     "path": "docset/winserver2022-ps/printmanagement",
+     "why": "one file per printing cmdlet"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windows-powershell-docs",
+     "path": "docset/winserver2022-ps/pnpdevice",
+     "why": "one file per PnP device cmdlet"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windows-powershell-docs",
+     "path": "docset/winserver2022-ps/bitstransfer",
+     "why": "one file per BITS cmdlet"
+    }
+   ]
+  },
+  {
+   "kind": "Language, region and Windows settings cmdlets (International, StartLayout, WindowsUpdate, WindowsErrorReporting)",
+   "why": "Small Windows configuration modules live only in the OS documentation set, not in the PowerShell engine reference.",
+   "answers": [
+    {
+     "name": "Get-WinUserLanguageList",
+     "aliases": []
+    },
+    {
+     "name": "Set-WinUserLanguageList",
+     "aliases": []
+    },
+    {
+     "name": "Get-WinSystemLocale",
+     "aliases": []
+    },
+    {
+     "name": "Set-WinSystemLocale",
+     "aliases": []
+    },
+    {
+     "name": "Set-WinHomeLocation",
+     "aliases": []
+    },
+    {
+     "name": "Export-StartLayout",
+     "aliases": []
+    },
+    {
+     "name": "Get-WindowsUpdateLog",
+     "aliases": []
+    },
+    {
+     "name": "Disable-WindowsErrorReporting",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windows-powershell-docs",
+     "path": "docset/winserver2022-ps/international",
+     "why": "one file per language and region cmdlet"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windows-powershell-docs",
+     "path": "docset/winserver2022-ps/startlayout",
+     "why": "one file per Start layout cmdlet"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windows-powershell-docs",
+     "path": "docset/winserver2022-ps/windowserrorreporting",
+     "why": "one file per error reporting cmdlet"
+    }
+   ]
+  }
+ ]
+}

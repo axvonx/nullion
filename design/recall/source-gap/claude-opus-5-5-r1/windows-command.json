@@ -1,0 +1,443 @@
+{
+ "cid": "windows-command",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Windows 10/11 bundled CLIs from recent releases",
+   "why": "The windows-commands reference is organized around Server administration and lags newly shipped client tools and the OpenSSH/bsdtar/curl ports, which also fall outside ReactOS and the DOS-era wiki lists.",
+   "answers": [
+    {
+     "name": "winget",
+     "aliases": [
+      "winget.exe"
+     ]
+    },
+    {
+     "name": "wsl",
+     "aliases": [
+      "wsl.exe"
+     ]
+    },
+    {
+     "name": "sudo",
+     "aliases": [
+      "sudo.exe"
+     ]
+    },
+    {
+     "name": "tar",
+     "aliases": [
+      "tar.exe",
+      "bsdtar"
+     ]
+    },
+    {
+     "name": "curl",
+     "aliases": [
+      "curl.exe"
+     ]
+    },
+    {
+     "name": "ssh",
+     "aliases": [
+      "ssh.exe"
+     ]
+    },
+    {
+     "name": "scp",
+     "aliases": [
+      "scp.exe"
+     ]
+    },
+    {
+     "name": "sftp",
+     "aliases": [
+      "sftp.exe"
+     ]
+    },
+    {
+     "name": "ssh-keygen",
+     "aliases": [
+      "ssh-keygen.exe"
+     ]
+    },
+    {
+     "name": "ssh-add",
+     "aliases": [
+      "ssh-add.exe"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/git/tldr",
+     "path": "pages/windows",
+     "why": "tldr pages for Windows-only commands"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windowsserverdocs",
+     "path": "WindowsServerDocs/administration/OpenSSH",
+     "why": "docs for the bundled OpenSSH client tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ss64.com/nt/",
+     "path": "",
+     "why": "A-Z of cmd commands including new ones"
+    }
+   ]
+  },
+  {
+   "kind": "Resource Kit and Support Tools CLIs (NT4 to 2003)",
+   "why": "These shipped in separate kits that the current docs, ReactOS and Wikipedia categories mostly never listed.",
+   "answers": [
+    {
+     "name": "tlist",
+     "aliases": [
+      "tlist.exe"
+     ]
+    },
+    {
+     "name": "kill",
+     "aliases": [
+      "kill.exe"
+     ]
+    },
+    {
+     "name": "sleep",
+     "aliases": [
+      "sleep.exe"
+     ]
+    },
+    {
+     "name": "now",
+     "aliases": [
+      "now.exe"
+     ]
+    },
+    {
+     "name": "linkd",
+     "aliases": [
+      "linkd.exe"
+     ]
+    },
+    {
+     "name": "diruse",
+     "aliases": [
+      "diruse.exe"
+     ]
+    },
+    {
+     "name": "xcacls",
+     "aliases": [
+      "xcacls.exe"
+     ]
+    },
+    {
+     "name": "subinacl",
+     "aliases": [
+      "subinacl.exe"
+     ]
+    },
+    {
+     "name": "showacls",
+     "aliases": [
+      "showacls.exe"
+     ]
+    },
+    {
+     "name": "pulist",
+     "aliases": [
+      "pulist.exe"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ss64.com/nt/",
+     "path": "",
+     "why": "lists Resource Kit commands alongside built-ins"
+    }
+   ]
+  },
+  {
+   "kind": "Active Directory command-line tools",
+   "why": "The AD DS ds* tools and replication utilities are documented in archived Server 2003/2008 references or role docs, not in the current windows-commands folder.",
+   "answers": [
+    {
+     "name": "dsquery",
+     "aliases": [
+      "dsquery.exe"
+     ]
+    },
+    {
+     "name": "dsadd",
+     "aliases": [
+      "dsadd.exe"
+     ]
+    },
+    {
+     "name": "dsmod",
+     "aliases": [
+      "dsmod.exe"
+     ]
+    },
+    {
+     "name": "dsget",
+     "aliases": [
+      "dsget.exe"
+     ]
+    },
+    {
+     "name": "dsrm",
+     "aliases": [
+      "dsrm.exe"
+     ]
+    },
+    {
+     "name": "dsmove",
+     "aliases": [
+      "dsmove.exe"
+     ]
+    },
+    {
+     "name": "csvde",
+     "aliases": [
+      "csvde.exe"
+     ]
+    },
+    {
+     "name": "ldifde",
+     "aliases": [
+      "ldifde.exe"
+     ]
+    },
+    {
+     "name": "repadmin",
+     "aliases": [
+      "repadmin.exe"
+     ]
+    },
+    {
+     "name": "dcdiag",
+     "aliases": [
+      "dcdiag.exe"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ss64.com/nt/",
+     "path": "",
+     "why": "includes the ds* and AD tools"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows administration",
+     "path": "",
+     "why": "articles on admin CLIs"
+    }
+   ]
+  },
+  {
+   "kind": "Deployment, recovery and device-management tools",
+   "why": "These are documented under the Windows hardware/ADK, Entra or Intune docs rather than the Server windows-commands folder.",
+   "answers": [
+    {
+     "name": "reagentc",
+     "aliases": [
+      "reagentc.exe"
+     ]
+    },
+    {
+     "name": "powercfg",
+     "aliases": [
+      "powercfg.exe"
+     ]
+    },
+    {
+     "name": "wpeutil",
+     "aliases": [
+      "wpeutil.exe"
+     ]
+    },
+    {
+     "name": "oscdimg",
+     "aliases": [
+      "oscdimg.exe"
+     ]
+    },
+    {
+     "name": "bootsect",
+     "aliases": [
+      "bootsect.exe"
+     ]
+    },
+    {
+     "name": "dsregcmd",
+     "aliases": [
+      "dsregcmd.exe"
+     ]
+    },
+    {
+     "name": "mdmdiagnosticstool",
+     "aliases": [
+      "mdmdiagnosticstool.exe"
+     ]
+    },
+    {
+     "name": "devcon",
+     "aliases": [
+      "devcon.exe"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/windows-driver-docs",
+     "path": "",
+     "why": "documents devcon and related device CLIs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ss64.com/nt/",
+     "path": "",
+     "why": "lists powercfg, reagentc, dsregcmd"
+    }
+   ]
+  },
+  {
+   "kind": "Windows 2000/XP Recovery Console commands",
+   "why": "The Recovery Console had its own command set that was removed after XP, so it is missing from the current docs, ReactOS and the DOS lists.",
+   "answers": [
+    {
+     "name": "fixmbr",
+     "aliases": []
+    },
+    {
+     "name": "fixboot",
+     "aliases": []
+    },
+    {
+     "name": "listsvc",
+     "aliases": []
+    },
+    {
+     "name": "systemroot",
+     "aliases": []
+    },
+    {
+     "name": "logon",
+     "aliases": []
+    },
+    {
+     "name": "map",
+     "aliases": []
+    },
+    {
+     "name": "enable",
+     "aliases": []
+    },
+    {
+     "name": "disable",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Recovery_Console",
+     "path": "",
+     "why": "lists the Recovery Console commands"
+    }
+   ]
+  },
+  {
+   "kind": "MS-DOS 6 and Windows 9x bundled utilities",
+   "why": "The Wikipedia DOS list and categories favour core commands, so add-on utilities and 9x-only commands bundled with the OS are sparsely covered.",
+   "answers": [
+    {
+     "name": "scanreg",
+     "aliases": [
+      "scanreg.exe"
+     ]
+    },
+    {
+     "name": "smartdrv",
+     "aliases": [
+      "smartdrv.exe",
+      "smartdrive"
+     ]
+    },
+    {
+     "name": "memmaker",
+     "aliases": [
+      "memmaker.exe"
+     ]
+    },
+    {
+     "name": "msav",
+     "aliases": [
+      "msav.exe"
+     ]
+    },
+    {
+     "name": "msbackup",
+     "aliases": [
+      "msbackup.exe"
+     ]
+    },
+    {
+     "name": "dblspace",
+     "aliases": [
+      "dblspace.exe",
+      "doublespace"
+     ]
+    },
+    {
+     "name": "drvspace",
+     "aliases": [
+      "drvspace.exe",
+      "drivespace"
+     ]
+    },
+    {
+     "name": "interlnk",
+     "aliases": [
+      "interlnk.exe"
+     ]
+    },
+    {
+     "name": "intersvr",
+     "aliases": [
+      "intersvr.exe"
+     ]
+    },
+    {
+     "name": "lfnfor",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.computerhope.com/msdos.htm",
+     "path": "",
+     "why": "full MS-DOS and 9x command list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ss64.com/nt/",
+     "path": "",
+     "why": "notes legacy 9x commands"
+    }
+   ]
+  }
+ ]
+}

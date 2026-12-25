@@ -1,0 +1,381 @@
+{
+ "cid": "http-header",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "WebDAV, versioning and CalDAV extension headers",
+   "why": "MDN documents browser-facing headers and Wikipedia's list covers mostly core HTTP, so fields defined in the WebDAV family of RFCs are left out.",
+   "answers": [
+    {
+     "name": "Depth",
+     "aliases": []
+    },
+    {
+     "name": "Destination",
+     "aliases": []
+    },
+    {
+     "name": "Overwrite",
+     "aliases": []
+    },
+    {
+     "name": "Lock-Token",
+     "aliases": []
+    },
+    {
+     "name": "DAV",
+     "aliases": []
+    },
+    {
+     "name": "If",
+     "aliases": []
+    },
+    {
+     "name": "Timeout",
+     "aliases": []
+    },
+    {
+     "name": "Ordering-Type",
+     "aliases": []
+    },
+    {
+     "name": "Schedule-Tag",
+     "aliases": []
+    },
+    {
+     "name": "If-Schedule-Tag-Match",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/assignments/http-fields/field-names.csv",
+     "path": "",
+     "why": "full IANA HTTP field name registry"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc4918.txt",
+     "path": "",
+     "why": "WebDAV header definitions, section 10"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc6638.txt",
+     "path": "",
+     "why": "CalDAV scheduling headers"
+    }
+   ]
+  },
+  {
+   "kind": "Obsolete 1990s protocol-experiment headers",
+   "why": "They come from abandoned RFCs and W3C notes that browsers never adopted, so MDN has no pages for them and they survive only in the IANA registry.",
+   "answers": [
+    {
+     "name": "Content-Base",
+     "aliases": []
+    },
+    {
+     "name": "Content-Version",
+     "aliases": []
+    },
+    {
+     "name": "Derived-From",
+     "aliases": []
+    },
+    {
+     "name": "Public",
+     "aliases": []
+    },
+    {
+     "name": "URI",
+     "aliases": []
+    },
+    {
+     "name": "Cookie2",
+     "aliases": []
+    },
+    {
+     "name": "Set-Cookie2",
+     "aliases": []
+    },
+    {
+     "name": "PICS-Label",
+     "aliases": []
+    },
+    {
+     "name": "Meter",
+     "aliases": []
+    },
+    {
+     "name": "Safe",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc4229.txt",
+     "path": "",
+     "why": "initial HTTP header registrations, including the historic ones"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/assignments/http-fields/field-names.csv",
+     "path": "",
+     "why": "registry with obsoleted entries"
+    }
+   ]
+  },
+  {
+   "kind": "Authentication, token and message-security headers",
+   "why": "They are used by API clients, ACME tools and OAuth libraries rather than web pages, so browser-centred documentation skips them.",
+   "answers": [
+    {
+     "name": "DPoP",
+     "aliases": []
+    },
+    {
+     "name": "DPoP-Nonce",
+     "aliases": []
+    },
+    {
+     "name": "Replay-Nonce",
+     "aliases": []
+    },
+    {
+     "name": "Authentication-Info",
+     "aliases": []
+    },
+    {
+     "name": "Proxy-Authentication-Info",
+     "aliases": []
+    },
+    {
+     "name": "Authentication-Control",
+     "aliases": []
+    },
+    {
+     "name": "Optional-WWW-Authenticate",
+     "aliases": []
+    },
+    {
+     "name": "Sec-Token-Binding",
+     "aliases": []
+    },
+    {
+     "name": "OSCORE",
+     "aliases": []
+    },
+    {
+     "name": "Signature-Input",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/assignments/http-fields/field-names.csv",
+     "path": "",
+     "why": "registry lists all of these fields"
+    }
+   ]
+  },
+  {
+   "kind": "Recent IETF proxy, cache and CDN headers",
+   "why": "They were standardised recently for intermediaries and servers, which MDN covers patchily and Wikipedia's list updates slowly.",
+   "answers": [
+    {
+     "name": "Cache-Status",
+     "aliases": []
+    },
+    {
+     "name": "Proxy-Status",
+     "aliases": []
+    },
+    {
+     "name": "CDN-Cache-Control",
+     "aliases": []
+    },
+    {
+     "name": "CDN-Loop",
+     "aliases": []
+    },
+    {
+     "name": "Client-Cert",
+     "aliases": []
+    },
+    {
+     "name": "Client-Cert-Chain",
+     "aliases": []
+    },
+    {
+     "name": "Capsule-Protocol",
+     "aliases": []
+    },
+    {
+     "name": "Cache-Groups",
+     "aliases": []
+    },
+    {
+     "name": "Cache-Group-Invalidation",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/assignments/http-fields/field-names.csv",
+     "path": "",
+     "why": "registry includes recent RFC fields"
+    }
+   ]
+  },
+  {
+   "kind": "Content negotiation, variant and archive headers",
+   "why": "Transparent negotiation, Memento and profile negotiation are niche server or library-archive specifications that browsers do not implement.",
+   "answers": [
+    {
+     "name": "Accept-Features",
+     "aliases": []
+    },
+    {
+     "name": "Alternates",
+     "aliases": []
+    },
+    {
+     "name": "Negotiate",
+     "aliases": []
+    },
+    {
+     "name": "TCN",
+     "aliases": []
+    },
+    {
+     "name": "Variant-Vary",
+     "aliases": []
+    },
+    {
+     "name": "Memento-Datetime",
+     "aliases": []
+    },
+    {
+     "name": "Accept-Additions",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc2295.txt",
+     "path": "",
+     "why": "transparent content negotiation headers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc7089.txt",
+     "path": "",
+     "why": "Memento headers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/assignments/http-fields/field-names.csv",
+     "path": "",
+     "why": "full registry"
+    }
+   ]
+  },
+  {
+   "kind": "Web service and enterprise API headers",
+   "why": "They are defined by W3C, OASIS and similar bodies for SOAP, OData, OSLC and publishing APIs, outside MDN's browser scope.",
+   "answers": [
+    {
+     "name": "SOAPAction",
+     "aliases": []
+    },
+    {
+     "name": "OData-Version",
+     "aliases": []
+    },
+    {
+     "name": "OData-MaxVersion",
+     "aliases": []
+    },
+    {
+     "name": "OData-EntityId",
+     "aliases": []
+    },
+    {
+     "name": "OData-Isolation",
+     "aliases": []
+    },
+    {
+     "name": "OSLC-Core-Version",
+     "aliases": []
+    },
+    {
+     "name": "SLUG",
+     "aliases": []
+    },
+    {
+     "name": "EDIINT-Features",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/assignments/http-fields/field-names.csv",
+     "path": "",
+     "why": "registry includes OASIS and W3C registrations"
+    }
+   ]
+  },
+  {
+   "kind": "Push, scheduling and server-notification headers",
+   "why": "They pass between application servers and push services or calendar and job endpoints, so page-facing header references omit them.",
+   "answers": [
+    {
+     "name": "TTL",
+     "aliases": []
+    },
+    {
+     "name": "Urgency",
+     "aliases": []
+    },
+    {
+     "name": "Topic",
+     "aliases": []
+    },
+    {
+     "name": "Hobareg",
+     "aliases": []
+    },
+    {
+     "name": "Sunset",
+     "aliases": []
+    },
+    {
+     "name": "ALPN",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc8030.txt",
+     "path": "",
+     "why": "Web Push headers TTL, Urgency and Topic"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/assignments/http-fields/field-names.csv",
+     "path": "",
+     "why": "full registry"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,501 @@
+{
+ "cid": "game-company",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Small indie studios",
+   "why": "Publisher categories and the developer list favour firms with corporate articles, so small indie teams known through one or two games are left out.",
+   "answers": [
+    {
+     "name": "Team Cherry",
+     "aliases": []
+    },
+    {
+     "name": "Supergiant Games",
+     "aliases": [
+      "Supergiant"
+     ]
+    },
+    {
+     "name": "Klei Entertainment",
+     "aliases": [
+      "Klei"
+     ]
+    },
+    {
+     "name": "Re-Logic",
+     "aliases": [
+      "Relogic"
+     ]
+    },
+    {
+     "name": "Mega Crit",
+     "aliases": [
+      "Mega Crit Games"
+     ]
+    },
+    {
+     "name": "Motion Twin",
+     "aliases": []
+    },
+    {
+     "name": "Innersloth",
+     "aliases": []
+    },
+    {
+     "name": "Subset Games",
+     "aliases": []
+    },
+    {
+     "name": "Red Hook Studios",
+     "aliases": [
+      "Red Hook"
+     ]
+    },
+    {
+     "name": "Playdead",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Indie video game developers",
+     "path": "",
+     "why": "enumerates indie studios"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game development companies",
+     "path": "",
+     "why": "all developer studio articles"
+    }
+   ]
+  },
+  {
+   "kind": "Japanese developers and arcade makers",
+   "why": "The only country category in the plan is China, so Japanese studios that are not big publishers are missing.",
+   "answers": [
+    {
+     "name": "Toaplan",
+     "aliases": []
+    },
+    {
+     "name": "Cave",
+     "aliases": [
+      "Cave Co., Ltd."
+     ]
+    },
+    {
+     "name": "Compile",
+     "aliases": []
+    },
+    {
+     "name": "Nihon Falcom",
+     "aliases": [
+      "Falcom"
+     ]
+    },
+    {
+     "name": "Vanillaware",
+     "aliases": []
+    },
+    {
+     "name": "Gust",
+     "aliases": [
+      "Gust Co. Ltd."
+     ]
+    },
+    {
+     "name": "tri-Ace",
+     "aliases": [
+      "triAce"
+     ]
+    },
+    {
+     "name": "Treasure",
+     "aliases": [
+      "Treasure Co. Ltd."
+     ]
+    },
+    {
+     "name": "Arc System Works",
+     "aliases": [
+      "ArcSys"
+     ]
+    },
+    {
+     "name": "Grasshopper Manufacture",
+     "aliases": [
+      "Grasshopper"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game companies of Japan",
+     "path": "",
+     "why": "enumerates Japanese game firms"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame",
+     "why": "arcade driver files name each manufacturer"
+    }
+   ]
+  },
+  {
+   "kind": "First-party subsidiary studios",
+   "why": "Wholly owned studios publish under their parent, so publisher categories skip them; only Take-Two and Activision subsidiaries were harvested.",
+   "answers": [
+    {
+     "name": "Sucker Punch Productions",
+     "aliases": [
+      "Sucker Punch"
+     ]
+    },
+    {
+     "name": "Guerrilla Games",
+     "aliases": [
+      "Guerrilla"
+     ]
+    },
+    {
+     "name": "Santa Monica Studio",
+     "aliases": [
+      "Sony Santa Monica"
+     ]
+    },
+    {
+     "name": "Media Molecule",
+     "aliases": []
+    },
+    {
+     "name": "Housemarque",
+     "aliases": []
+    },
+    {
+     "name": "Retro Studios",
+     "aliases": [
+      "Retro"
+     ]
+    },
+    {
+     "name": "Monolith Soft",
+     "aliases": []
+    },
+    {
+     "name": "Playground Games",
+     "aliases": [
+      "Playground"
+     ]
+    },
+    {
+     "name": "Turn 10 Studios",
+     "aliases": [
+      "Turn 10"
+     ]
+    },
+    {
+     "name": "Ninja Theory",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:PlayStation Studios",
+     "path": "",
+     "why": "Sony first-party studios"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Nintendo divisions and subsidiaries",
+     "path": "",
+     "why": "Nintendo studios"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Xbox Game Studios",
+     "path": "",
+     "why": "Microsoft studios"
+    }
+   ]
+  },
+  {
+   "kind": "UK 8-bit home-computer era houses",
+   "why": "Small British software houses of the ZX Spectrum and C64 era are poorly covered by current publisher lists and the generic defunct category.",
+   "answers": [
+    {
+     "name": "Ultimate Play the Game",
+     "aliases": [
+      "Ultimate"
+     ]
+    },
+    {
+     "name": "Ocean Software",
+     "aliases": [
+      "Ocean"
+     ]
+    },
+    {
+     "name": "Imagine Software",
+     "aliases": [
+      "Imagine"
+     ]
+    },
+    {
+     "name": "Gremlin Graphics",
+     "aliases": [
+      "Gremlin Interactive"
+     ]
+    },
+    {
+     "name": "Hewson Consultants",
+     "aliases": [
+      "Hewson"
+     ]
+    },
+    {
+     "name": "Mastertronic",
+     "aliases": []
+    },
+    {
+     "name": "Quicksilva",
+     "aliases": []
+    },
+    {
+     "name": "Bug-Byte",
+     "aliases": [
+      "Bug Byte"
+     ]
+    },
+    {
+     "name": "Firebird",
+     "aliases": [
+      "Firebird Software"
+     ]
+    },
+    {
+     "name": "U.S. Gold",
+     "aliases": [
+      "US Gold"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Defunct video game companies of the United Kingdom",
+     "path": "",
+     "why": "defunct UK game firms"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game companies of the United Kingdom",
+     "path": "",
+     "why": "all UK game firms"
+    }
+   ]
+  },
+  {
+   "kind": "Eastern European studios",
+   "why": "No country category for Poland, Ukraine or Russia was harvested, and the English lists are thin on mid-size developers from there.",
+   "answers": [
+    {
+     "name": "Techland",
+     "aliases": []
+    },
+    {
+     "name": "11 bit studios",
+     "aliases": [
+      "11bit"
+     ]
+    },
+    {
+     "name": "Bloober Team",
+     "aliases": []
+    },
+    {
+     "name": "Flying Wild Hog",
+     "aliases": []
+    },
+    {
+     "name": "People Can Fly",
+     "aliases": [
+      "PCF"
+     ]
+    },
+    {
+     "name": "GSC Game World",
+     "aliases": [
+      "GSC"
+     ]
+    },
+    {
+     "name": "4A Games",
+     "aliases": []
+    },
+    {
+     "name": "Frogwares",
+     "aliases": []
+    },
+    {
+     "name": "Owlcat Games",
+     "aliases": [
+      "Owlcat"
+     ]
+    },
+    {
+     "name": "Nival",
+     "aliases": [
+      "Nival Interactive"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game companies of Poland",
+     "path": "",
+     "why": "Polish studios"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game companies of Ukraine",
+     "path": "",
+     "why": "Ukrainian studios"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game companies of Russia",
+     "path": "",
+     "why": "Russian studios"
+    }
+   ]
+  },
+  {
+   "kind": "South Korean online-game firms",
+   "why": "Korean PC-online and mobile makers are missing because only the China country category was harvested.",
+   "answers": [
+    {
+     "name": "Nexon",
+     "aliases": []
+    },
+    {
+     "name": "NCSoft",
+     "aliases": [
+      "NCsoft"
+     ]
+    },
+    {
+     "name": "Netmarble",
+     "aliases": []
+    },
+    {
+     "name": "Krafton",
+     "aliases": [
+      "Bluehole"
+     ]
+    },
+    {
+     "name": "Pearl Abyss",
+     "aliases": []
+    },
+    {
+     "name": "Smilegate",
+     "aliases": []
+    },
+    {
+     "name": "Shift Up",
+     "aliases": []
+    },
+    {
+     "name": "Com2uS",
+     "aliases": []
+    },
+    {
+     "name": "Gravity",
+     "aliases": [
+      "Gravity Co."
+     ]
+    },
+    {
+     "name": "Webzen",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game companies of South Korea",
+     "path": "",
+     "why": "Korean game firms"
+    }
+   ]
+  },
+  {
+   "kind": "Mobile and casual developers",
+   "why": "Mobile-first studios often self-publish on app stores, so they rarely appear in publisher categories or in lists built around console and PC.",
+   "answers": [
+    {
+     "name": "Halfbrick Studios",
+     "aliases": [
+      "Halfbrick"
+     ]
+    },
+    {
+     "name": "Playrix",
+     "aliases": []
+    },
+    {
+     "name": "Niantic",
+     "aliases": []
+    },
+    {
+     "name": "Scopely",
+     "aliases": []
+    },
+    {
+     "name": "Miniclip",
+     "aliases": []
+    },
+    {
+     "name": "Kiloo",
+     "aliases": []
+    },
+    {
+     "name": "Voodoo",
+     "aliases": []
+    },
+    {
+     "name": "Moon Active",
+     "aliases": []
+    },
+    {
+     "name": "Peak Games",
+     "aliases": [
+      "Peak"
+     ]
+    },
+    {
+     "name": "Glu Mobile",
+     "aliases": [
+      "Glu"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile game companies",
+     "path": "",
+     "why": "enumerates mobile game firms"
+    }
+   ]
+  }
+ ]
+}

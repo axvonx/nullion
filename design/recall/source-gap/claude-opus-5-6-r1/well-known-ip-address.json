@@ -1,0 +1,433 @@
+{
+ "cid": "well-known-ip-address",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "vendor-specific router, modem and gateway defaults",
+   "why": "The Wikipedia categories and address-block lists cover protocols and allocations, not the factory LAN address each hardware vendor ships.",
+   "answers": [
+    {
+     "name": "192.168.1.254",
+     "aliases": []
+    },
+    {
+     "name": "192.168.100.1",
+     "aliases": []
+    },
+    {
+     "name": "192.168.178.1",
+     "aliases": []
+    },
+    {
+     "name": "192.168.88.1",
+     "aliases": []
+    },
+    {
+     "name": "192.168.50.1",
+     "aliases": []
+    },
+    {
+     "name": "192.168.8.1",
+     "aliases": []
+    },
+    {
+     "name": "192.168.31.1",
+     "aliases": []
+    },
+    {
+     "name": "192.168.86.1",
+     "aliases": []
+    },
+    {
+     "name": "192.168.10.1",
+     "aliases": []
+    },
+    {
+     "name": "192.168.1.20",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.techspot.com/guides/287-default-router-ip-addresses/",
+     "path": "",
+     "why": "default router addresses by brand"
+    }
+   ]
+  },
+  {
+   "kind": "container, VM and local-software defaults",
+   "why": "These addresses are set by software such as Docker, QEMU, Kubernetes and systemd, so they appear in product docs rather than in IP allocation lists.",
+   "answers": [
+    {
+     "name": "172.17.0.1",
+     "aliases": []
+    },
+    {
+     "name": "172.17.0.0/16",
+     "aliases": [
+      "172.17.0.0"
+     ]
+    },
+    {
+     "name": "10.0.2.2",
+     "aliases": []
+    },
+    {
+     "name": "10.0.2.15",
+     "aliases": []
+    },
+    {
+     "name": "192.168.122.1",
+     "aliases": []
+    },
+    {
+     "name": "192.168.56.1",
+     "aliases": []
+    },
+    {
+     "name": "127.0.0.53",
+     "aliases": []
+    },
+    {
+     "name": "127.0.0.11",
+     "aliases": []
+    },
+    {
+     "name": "10.96.0.1",
+     "aliases": []
+    },
+    {
+     "name": "10.244.0.0/16",
+     "aliases": [
+      "10.244.0.0"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://developer.android.com/studio/run/emulator-networking",
+     "path": "",
+     "why": "emulator 10.0.2.x address table"
+    },
+    {
+     "kind": "local",
+     "ref": "src/systemd/man/systemd-resolved.service.xml",
+     "path": "",
+     "why": "local stub resolver addresses"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.virtualbox.org/manual/ch06.html",
+     "path": "",
+     "why": "NAT and host-only network defaults"
+    }
+   ]
+  },
+  {
+   "kind": "cloud metadata and platform service addresses",
+   "why": "Cloud vendors document these fixed internal endpoints themselves, and the general IP articles list only the enclosing link-local range.",
+   "answers": [
+    {
+     "name": "169.254.169.254",
+     "aliases": []
+    },
+    {
+     "name": "fd00:ec2::254",
+     "aliases": []
+    },
+    {
+     "name": "169.254.170.2",
+     "aliases": []
+    },
+    {
+     "name": "169.254.169.253",
+     "aliases": []
+    },
+    {
+     "name": "169.254.169.123",
+     "aliases": []
+    },
+    {
+     "name": "168.63.129.16",
+     "aliases": []
+    },
+    {
+     "name": "100.100.100.200",
+     "aliases": []
+    },
+    {
+     "name": "100.100.100.100",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "swisskyrepo/PayloadsAllTheThings",
+     "path": "Server Side Request Forgery/SSRF-Cloud-Instances.md",
+     "why": "metadata endpoints by cloud"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.aws.amazon.com/vpc/latest/userguide/subnet-sizing.html",
+     "path": "",
+     "why": "AWS reserved addresses"
+    }
+   ]
+  },
+  {
+   "kind": "DNS root server addresses",
+   "why": "The sources cover recursive resolvers and address blocks, while root server addresses live in the root hints file and the root server article.",
+   "answers": [
+    {
+     "name": "198.41.0.4",
+     "aliases": []
+    },
+    {
+     "name": "170.247.170.2",
+     "aliases": []
+    },
+    {
+     "name": "192.33.4.12",
+     "aliases": []
+    },
+    {
+     "name": "199.7.91.13",
+     "aliases": []
+    },
+    {
+     "name": "192.5.5.241",
+     "aliases": []
+    },
+    {
+     "name": "192.36.148.17",
+     "aliases": []
+    },
+    {
+     "name": "192.58.128.30",
+     "aliases": []
+    },
+    {
+     "name": "193.0.14.129",
+     "aliases": []
+    },
+    {
+     "name": "199.7.83.42",
+     "aliases": []
+    },
+    {
+     "name": "202.12.27.33",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.internic.net/domain/named.root",
+     "path": "",
+     "why": "official root hints, all addresses"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Root_name_server",
+     "path": "",
+     "why": "table of root servers"
+    }
+   ]
+  },
+  {
+   "kind": "regional, ISP and filtering-variant resolvers",
+   "why": "The Wikipedia resolver list favours notable global services and omits many Asian, ISP-run and unofficial resolvers and filtering variants.",
+   "answers": [
+    {
+     "name": "114.114.114.114",
+     "aliases": []
+    },
+    {
+     "name": "223.5.5.5",
+     "aliases": []
+    },
+    {
+     "name": "119.29.29.29",
+     "aliases": []
+    },
+    {
+     "name": "180.76.76.76",
+     "aliases": []
+    },
+    {
+     "name": "168.95.1.1",
+     "aliases": []
+    },
+    {
+     "name": "168.126.63.1",
+     "aliases": []
+    },
+    {
+     "name": "101.101.101.101",
+     "aliases": []
+    },
+    {
+     "name": "4.2.2.2",
+     "aliases": []
+    },
+    {
+     "name": "4.2.2.1",
+     "aliases": []
+    },
+    {
+     "name": "1.1.1.3",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "AdguardTeam/KnowledgeBaseDNS",
+     "path": "docs/general/dns-providers.md",
+     "why": "large list of resolvers with addresses"
+    },
+    {
+     "kind": "url",
+     "ref": "https://adguard-dns.io/kb/general/dns-providers/",
+     "path": "",
+     "why": "rendered version of the same list"
+    }
+   ]
+  },
+  {
+   "kind": "minor and recent IANA special-purpose assignments",
+   "why": "The encyclopedia lists centre on /8 blocks and the main reserved ranges, so small anycast, transition and newly registered entries slip through.",
+   "answers": [
+    {
+     "name": "192.88.99.1",
+     "aliases": []
+    },
+    {
+     "name": "192.0.0.9",
+     "aliases": [
+      "192.0.0.9/32"
+     ]
+    },
+    {
+     "name": "192.0.0.10",
+     "aliases": [
+      "192.0.0.10/32"
+     ]
+    },
+    {
+     "name": "192.0.0.170",
+     "aliases": [
+      "192.0.0.170/32"
+     ]
+    },
+    {
+     "name": "192.31.196.0/24",
+     "aliases": [
+      "192.31.196.0"
+     ]
+    },
+    {
+     "name": "192.52.193.0/24",
+     "aliases": [
+      "192.52.193.0"
+     ]
+    },
+    {
+     "name": "192.175.48.0/24",
+     "aliases": [
+      "192.175.48.0"
+     ]
+    },
+    {
+     "name": "3fff::/20",
+     "aliases": [
+      "3fff::"
+     ]
+    },
+    {
+     "name": "5f00::/16",
+     "aliases": [
+      "5f00::"
+     ]
+    },
+    {
+     "name": "2001:20::/28",
+     "aliases": [
+      "2001:20::"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/assignments/iana-ipv4-special-registry/iana-ipv4-special-registry.xhtml",
+     "path": "",
+     "why": "full IPv4 special-purpose registry"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/assignments/iana-ipv6-special-registry/iana-ipv6-special-registry.xhtml",
+     "path": "",
+     "why": "full IPv6 special-purpose registry"
+    }
+   ]
+  },
+  {
+   "kind": "phone hotspot, tethering and gadget access-point defaults",
+   "why": "These are hard-coded in phone operating systems and device firmware, which none of the network-theory or DNS sources describe.",
+   "answers": [
+    {
+     "name": "172.20.10.1",
+     "aliases": []
+    },
+    {
+     "name": "192.168.43.1",
+     "aliases": []
+    },
+    {
+     "name": "192.168.137.1",
+     "aliases": []
+    },
+    {
+     "name": "192.168.4.1",
+     "aliases": []
+    },
+    {
+     "name": "192.168.49.1",
+     "aliases": []
+    },
+    {
+     "name": "192.168.42.129",
+     "aliases": []
+    },
+    {
+     "name": "10.42.0.1",
+     "aliases": []
+    },
+    {
+     "name": "10.5.5.9",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://networkmanager.dev/docs/api/latest/nm-settings-nmcli.html",
+     "path": "",
+     "why": "shared-connection default range"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/network/esp_netif.html",
+     "path": "",
+     "why": "ESP32 access-point defaults"
+    }
+   ]
+  }
+ ]
+}

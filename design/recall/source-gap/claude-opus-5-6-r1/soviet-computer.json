@@ -1,0 +1,666 @@
+{
+ "cid": "soviet-computer",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Polish mainframes, minis and micros",
+   "why": "No Poland-specific source is listed, and the home/personal computer categories skip Polish institutional machines.",
+   "answers": [
+    {
+     "name": "Odra 1305",
+     "aliases": [
+      "Odra",
+      "Odra 1300",
+      "Elwro Odra"
+     ]
+    },
+    {
+     "name": "Odra 1204",
+     "aliases": [
+      "Odra 1200"
+     ]
+    },
+    {
+     "name": "K-202",
+     "aliases": [
+      "K202"
+     ]
+    },
+    {
+     "name": "MERA-400",
+     "aliases": [
+      "Mera 400",
+      "Mera"
+     ]
+    },
+    {
+     "name": "XYZ",
+     "aliases": [
+      "XYZ computer"
+     ]
+    },
+    {
+     "name": "ZAM-41",
+     "aliases": [
+      "ZAM 41",
+      "ZAM"
+     ]
+    },
+    {
+     "name": "UMC-1",
+     "aliases": [
+      "UMC 1"
+     ]
+    },
+    {
+     "name": "AKAT-1",
+     "aliases": [
+      "AKAT 1"
+     ]
+    },
+    {
+     "name": "Elwro 800 Junior",
+     "aliases": [
+      "Elwro 800",
+      "Elwro Junior"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/History_of_computing_in_Poland",
+     "path": "",
+     "why": "Polish machines by era"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/History_of_computer_hardware_in_Eastern_Bloc_countries",
+     "path": "",
+     "why": "country-by-country overview"
+    }
+   ]
+  },
+  {
+   "kind": "Soviet ZX Spectrum clones",
+   "why": "The sources cover Apple II and PDP-11 clones but no Spectrum clone list.",
+   "answers": [
+    {
+     "name": "Leningrad",
+     "aliases": [
+      "Leningrad 48K",
+      "Leningrad-1",
+      "Ленинград"
+     ]
+    },
+    {
+     "name": "ATM Turbo",
+     "aliases": [
+      "ATM-Turbo",
+      "MicroART ATM"
+     ]
+    },
+    {
+     "name": "Profi",
+     "aliases": [
+      "ZX Profi",
+      "Profi 1024"
+     ]
+    },
+    {
+     "name": "Moskva",
+     "aliases": [
+      "Moscow 48K",
+      "Moskva 128K",
+      "Москва"
+     ]
+    },
+    {
+     "name": "Hobbit",
+     "aliases": [
+      "Хоббит"
+     ]
+    },
+    {
+     "name": "Dubna 48K",
+     "aliases": [
+      "Dubna"
+     ]
+    },
+    {
+     "name": "Baltic",
+     "aliases": [
+      "Baltik",
+      "Балтик"
+     ]
+    },
+    {
+     "name": "Byte",
+     "aliases": [
+      "Bajt",
+      "Байт"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:ZX Spectrum clones",
+     "path": "",
+     "why": "clone articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_ZX_Spectrum_clones",
+     "path": "",
+     "why": "clones by country"
+    },
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/mame/sinclair",
+     "why": "Spectrum clone drivers"
+    }
+   ]
+  },
+  {
+   "kind": "Romanian computers",
+   "why": "No source is organised around Romania, so its research machines, Felix mainframes and home micros are missed.",
+   "answers": [
+    {
+     "name": "CIFA-1",
+     "aliases": [
+      "CIFA"
+     ]
+    },
+    {
+     "name": "MECIPT-1",
+     "aliases": [
+      "MECIPT"
+     ]
+    },
+    {
+     "name": "DACICC-1",
+     "aliases": [
+      "DACICC"
+     ]
+    },
+    {
+     "name": "Felix C-256",
+     "aliases": [
+      "Felix C256",
+      "Felix"
+     ]
+    },
+    {
+     "name": "Independent I-100",
+     "aliases": [
+      "Independent",
+      "I-100"
+     ]
+    },
+    {
+     "name": "Coral 4011",
+     "aliases": [
+      "Coral"
+     ]
+    },
+    {
+     "name": "aMIC",
+     "aliases": [
+      "a-MIC"
+     ]
+    },
+    {
+     "name": "TIM-S",
+     "aliases": [
+      "TIM S",
+      "TIMS"
+     ]
+    },
+    {
+     "name": "PRAE",
+     "aliases": [
+      "PRAE-M"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/History_of_computer_hardware_in_Eastern_Bloc_countries",
+     "path": "",
+     "why": "has Romanian machines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_ZX_Spectrum_clones",
+     "path": "",
+     "why": "Romanian Spectrum clones"
+    }
+   ]
+  },
+  {
+   "kind": "Hungarian computers",
+   "why": "No source is organised around Hungary, so KFKI, EMG and Videoton machines and small-run micros fall through.",
+   "answers": [
+    {
+     "name": "TPA-1140",
+     "aliases": [
+      "TPA 1140",
+      "TPA-11",
+      "KFKI TPA"
+     ]
+    },
+    {
+     "name": "TPA-i",
+     "aliases": [
+      "TPA/i"
+     ]
+    },
+    {
+     "name": "EMG 830",
+     "aliases": [
+      "EMG-830"
+     ]
+    },
+    {
+     "name": "Videoton R-10",
+     "aliases": [
+      "Videoton R10",
+      "ES-1010",
+      "EC-1010"
+     ]
+    },
+    {
+     "name": "Homelab",
+     "aliases": [
+      "Homelab 2",
+      "Homelab 3",
+      "Homelab 4"
+     ]
+    },
+    {
+     "name": "HT-1080Z",
+     "aliases": [
+      "HT 1080Z",
+      "HT-1080Z School Computer"
+     ]
+    },
+    {
+     "name": "Aircomp-16",
+     "aliases": [
+      "Aircomp 16",
+      "Homelab 2"
+     ]
+    },
+    {
+     "name": "Proper-16",
+     "aliases": [
+      "Proper 16"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/History_of_computer_hardware_in_Eastern_Bloc_countries",
+     "path": "",
+     "why": "has Hungarian machines"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "",
+     "why": "drivers for Homelab, HT-1080Z and Primo"
+    }
+   ]
+  },
+  {
+   "kind": "Czechoslovak mainframes and school micros",
+   "why": "No source is organised around Czechoslovakia, so only machines filed as home computers get in.",
+   "answers": [
+    {
+     "name": "SAPO",
+     "aliases": [
+      "SAPO computer"
+     ]
+    },
+    {
+     "name": "EPOS 1",
+     "aliases": [
+      "EPOS",
+      "EPOS-1"
+     ]
+    },
+    {
+     "name": "EPOS 2",
+     "aliases": [
+      "EPOS-2"
+     ]
+    },
+    {
+     "name": "IQ 151",
+     "aliases": [
+      "IQ-151",
+      "IQ151"
+     ]
+    },
+    {
+     "name": "SAPI-1",
+     "aliases": [
+      "SAPI 1",
+      "Tesla SAPI-1"
+     ]
+    },
+    {
+     "name": "PMI-80",
+     "aliases": [
+      "Tesla PMI-80",
+      "PMI 80"
+     ]
+    },
+    {
+     "name": "Maťo",
+     "aliases": [
+      "Mato",
+      "MAŤO"
+     ]
+    },
+    {
+     "name": "Consul 2717",
+     "aliases": [
+      "Zbrojovka Consul 2717"
+     ]
+    },
+    {
+     "name": "PP 01",
+     "aliases": [
+      "PP-01",
+      "PP01"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/History_of_computer_hardware_in_Eastern_Bloc_countries",
+     "path": "",
+     "why": "has Czechoslovak machines"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "",
+     "why": "drivers for IQ 151, SAPI-1, PMI-80 and PP 01"
+    }
+   ]
+  },
+  {
+   "kind": "Soviet 8080 hobby and school micros and IBM PC compatibles",
+   "why": "The clone sources cover Apple II and PDP-11 only, and English categories hold few of these regional factory and magazine designs.",
+   "answers": [
+    {
+     "name": "Orion-128",
+     "aliases": [
+      "Orion 128",
+      "Орион-128"
+     ]
+    },
+    {
+     "name": "Specialist",
+     "aliases": [
+      "Spetsialist",
+      "Специалист"
+     ]
+    },
+    {
+     "name": "Mikrosha",
+     "aliases": [
+      "Microsha",
+      "Микроша"
+     ]
+    },
+    {
+     "name": "Partner 01.01",
+     "aliases": [
+      "Partner",
+      "Партнер 01.01"
+     ]
+    },
+    {
+     "name": "Apogey BK-01",
+     "aliases": [
+      "Apogee BK-01",
+      "Апогей БК-01"
+     ]
+    },
+    {
+     "name": "Lviv PC-01",
+     "aliases": [
+      "Lvov PC-01",
+      "PK-01 Lvov",
+      "Львов ПК-01"
+     ]
+    },
+    {
+     "name": "Poisk",
+     "aliases": [
+      "Poisk-1",
+      "Поиск"
+     ]
+    },
+    {
+     "name": "Iskra-1030",
+     "aliases": [
+      "Iskra 1030",
+      "Искра-1030"
+     ]
+    },
+    {
+     "name": "Elektronika MS 1502",
+     "aliases": [
+      "Electronika MS 1502",
+      "MS 1502"
+     ]
+    },
+    {
+     "name": "Okean-240",
+     "aliases": [
+      "Okean 240",
+      "Океан-240"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/mame/ussr",
+     "why": "Soviet micro drivers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Soviet_computer_systems",
+     "path": "",
+     "why": "broad Soviet list"
+    }
+   ]
+  },
+  {
+   "kind": "Early Soviet scientific, control and military computers",
+   "why": "Many of these institute, republic-built, missile-defence and onboard machines lack English articles, so category harvests miss them.",
+   "answers": [
+    {
+     "name": "Nairi",
+     "aliases": [
+      "Nairi-1",
+      "Наири"
+     ]
+    },
+    {
+     "name": "Hrazdan",
+     "aliases": [
+      "Razdan",
+      "Razdan-2",
+      "Раздан"
+     ]
+    },
+    {
+     "name": "Dnepr",
+     "aliases": [
+      "Dnipro",
+      "UMShN",
+      "Днепр"
+     ]
+    },
+    {
+     "name": "Promin",
+     "aliases": [
+      "Promin computer",
+      "Проминь"
+     ]
+    },
+    {
+     "name": "M-1",
+     "aliases": [
+      "M1",
+      "М-1"
+     ]
+    },
+    {
+     "name": "M-2",
+     "aliases": [
+      "M2",
+      "М-2"
+     ]
+    },
+    {
+     "name": "M-40",
+     "aliases": [
+      "M40",
+      "М-40"
+     ]
+    },
+    {
+     "name": "5E26",
+     "aliases": [
+      "5Э26"
+     ]
+    },
+    {
+     "name": "Argon-16",
+     "aliases": [
+      "Argon 16",
+      "Argon",
+      "Аргон-16"
+     ]
+    },
+    {
+     "name": "PS-2000",
+     "aliases": [
+      "PS 2000",
+      "ПС-2000"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Soviet_computer_systems",
+     "path": "",
+     "why": "lists machines without articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ru.wikipedia.org/wiki/Список_советских_компьютерных_систем",
+     "path": "",
+     "why": "possible fuller Russian list"
+    }
+   ]
+  },
+  {
+   "kind": "East German early computers, trainer boards and amateur kits",
+   "why": "The Robotron page centres on that firm's main products, not Zeiss, Cellatron, university or hobbyist designs.",
+   "answers": [
+    {
+     "name": "Oprema",
+     "aliases": [
+      "OPREMA",
+      "Zeiss Oprema"
+     ]
+    },
+    {
+     "name": "ZRA 1",
+     "aliases": [
+      "ZRA1",
+      "Zeiss-Rechen-Automat 1"
+     ]
+    },
+    {
+     "name": "D4a",
+     "aliases": [
+      "Dresden D4a"
+     ]
+    },
+    {
+     "name": "Cellatron SER 2",
+     "aliases": [
+      "SER 2",
+      "Cellatron"
+     ]
+    },
+    {
+     "name": "Robotron 300",
+     "aliases": [
+      "R 300",
+      "R300"
+     ]
+    },
+    {
+     "name": "LC 80",
+     "aliases": [
+      "LC-80",
+      "Lerncomputer LC 80"
+     ]
+    },
+    {
+     "name": "Poly-880",
+     "aliases": [
+      "Poly 880",
+      "Polycomputer 880"
+     ]
+    },
+    {
+     "name": "AC1",
+     "aliases": [
+      "Amateurcomputer AC1"
+     ]
+    },
+    {
+     "name": "BIC A5105",
+     "aliases": [
+      "A 5105",
+      "Bildungscomputer",
+      "Robotron A 5105"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.robotrontechnik.de/",
+     "path": "",
+     "why": "catalogue of East German computers"
+    },
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/mame/ddr",
+     "why": "East German micro drivers"
+    }
+   ]
+  }
+ ]
+}

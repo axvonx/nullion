@@ -1,0 +1,413 @@
+{
+ "cid": "killed-by-google",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "consumer mobile apps killed after a short life",
+   "why": "The categories cover social, IM, microblogging and hardware, and the product lists keep only the famous names, so the many small Android and iOS apps that Google killed have no category that lists them.",
+   "answers": [
+    {
+     "name": "Inbox by Gmail",
+     "aliases": [
+      "Inbox",
+      "Google Inbox"
+     ]
+    },
+    {
+     "name": "Google Trips",
+     "aliases": []
+    },
+    {
+     "name": "Google Spaces",
+     "aliases": [
+      "Spaces"
+     ]
+    },
+    {
+     "name": "Google Play Music",
+     "aliases": [
+      "Play Music",
+      "Google Music"
+     ]
+    },
+    {
+     "name": "Google Bulletin",
+     "aliases": [
+      "Bulletin"
+     ]
+    },
+    {
+     "name": "Google Play Movies & TV",
+     "aliases": [
+      "Play Movies"
+     ]
+    },
+    {
+     "name": "Google Goggles",
+     "aliases": [
+      "Goggles"
+     ]
+    },
+    {
+     "name": "Google Latitude",
+     "aliases": [
+      "Latitude"
+     ]
+    },
+    {
+     "name": "Google Clips app",
+     "aliases": []
+    },
+    {
+     "name": "Google Schemer",
+     "aliases": [
+      "Schemer"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "codyogden/killedbygoogle",
+     "path": "graveyard.json",
+     "why": "full Killed by Google graveyard data"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Discontinued Google software",
+     "path": "",
+     "why": "defunct Google apps"
+    }
+   ]
+  },
+  {
+   "kind": "enterprise, ads and analytics products",
+   "why": "The sources lean consumer and social, so business tools such as appliances, ad tools and analytics suites that Google retired are missing.",
+   "answers": [
+    {
+     "name": "Google Search Appliance",
+     "aliases": [
+      "GSA"
+     ]
+    },
+    {
+     "name": "Google Mini",
+     "aliases": []
+    },
+    {
+     "name": "Google Optimize",
+     "aliases": [
+      "Optimize 360"
+     ]
+    },
+    {
+     "name": "Google Surveys",
+     "aliases": [
+      "Google Consumer Surveys"
+     ]
+    },
+    {
+     "name": "Google Hire",
+     "aliases": [
+      "Hire by Google"
+     ]
+    },
+    {
+     "name": "Google App Maker",
+     "aliases": [
+      "App Maker"
+     ]
+    },
+    {
+     "name": "Google Fusion Tables",
+     "aliases": [
+      "Fusion Tables"
+     ]
+    },
+    {
+     "name": "Postini",
+     "aliases": []
+    },
+    {
+     "name": "Google Attribution",
+     "aliases": []
+    },
+    {
+     "name": "Universal Analytics",
+     "aliases": [
+      "Google Analytics Universal"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "codyogden/killedbygoogle",
+     "path": "graveyard.json",
+     "why": "lists enterprise and ads shutdowns"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Discontinued Google services",
+     "path": "",
+     "why": "defunct Google services"
+    }
+   ]
+  },
+  {
+   "kind": "recent shutdowns, 2022 onward",
+   "why": "The categories and product lists lag behind, so products ended in the last few years are often not yet filed as defunct.",
+   "answers": [
+    {
+     "name": "Google Podcasts",
+     "aliases": []
+    },
+    {
+     "name": "Jamboard",
+     "aliases": [
+      "Google Jamboard"
+     ]
+    },
+    {
+     "name": "Google Domains",
+     "aliases": []
+    },
+    {
+     "name": "Google Currents",
+     "aliases": [
+      "Currents"
+     ]
+    },
+    {
+     "name": "Google Hangouts",
+     "aliases": [
+      "Hangouts"
+     ]
+    },
+    {
+     "name": "Google Album Archive",
+     "aliases": [
+      "Album Archive"
+     ]
+    },
+    {
+     "name": "Pixel Pass",
+     "aliases": []
+    },
+    {
+     "name": "Google Cloud IoT Core",
+     "aliases": [
+      "Cloud IoT Core"
+     ]
+    },
+    {
+     "name": "Google Cloud Print",
+     "aliases": [
+      "Cloud Print"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "codyogden/killedbygoogle",
+     "path": "graveyard.json",
+     "why": "dated entries up to now"
+    },
+    {
+     "kind": "url",
+     "ref": "https://killedbygoogle.com/",
+     "path": "",
+     "why": "live graveyard"
+    }
+   ]
+  },
+  {
+   "kind": "Area 120 and regional or emerging-market apps",
+   "why": "Small experiments and country-specific apps never make the general Google product lists or the English social categories.",
+   "answers": [
+    {
+     "name": "Google Station",
+     "aliases": []
+    },
+    {
+     "name": "Areo",
+     "aliases": []
+    },
+    {
+     "name": "Neighbourly",
+     "aliases": [
+      "Google Neighbourly"
+     ]
+    },
+    {
+     "name": "Shoelace",
+     "aliases": []
+    },
+    {
+     "name": "Google Free Zone",
+     "aliases": []
+    },
+    {
+     "name": "Kormo Jobs",
+     "aliases": [
+      "Kormo"
+     ]
+    },
+    {
+     "name": "Threadit",
+     "aliases": []
+    },
+    {
+     "name": "Keen",
+     "aliases": []
+    },
+    {
+     "name": "Tangi",
+     "aliases": []
+    },
+    {
+     "name": "Grasshopper",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "codyogden/killedbygoogle",
+     "path": "graveyard.json",
+     "why": "includes Area 120 and regional apps"
+    }
+   ]
+  },
+  {
+   "kind": "hardware lines outside the Nexus brand",
+   "why": "Category:Google hardware mostly files current devices, so ended lines from the Pixel, Chromecast and Nest families and acquired lines are thin.",
+   "answers": [
+    {
+     "name": "Chromecast Audio",
+     "aliases": []
+    },
+    {
+     "name": "Google Clips",
+     "aliases": [
+      "Clips"
+     ]
+    },
+    {
+     "name": "Nexus Player",
+     "aliases": []
+    },
+    {
+     "name": "Pixel C",
+     "aliases": []
+    },
+    {
+     "name": "OnHub",
+     "aliases": [
+      "Google OnHub"
+     ]
+    },
+    {
+     "name": "Chromebook Pixel",
+     "aliases": []
+    },
+    {
+     "name": "Pixelbook",
+     "aliases": []
+    },
+    {
+     "name": "Nest Secure",
+     "aliases": []
+    },
+    {
+     "name": "Revolv",
+     "aliases": []
+    },
+    {
+     "name": "Dropcam",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "codyogden/killedbygoogle",
+     "path": "graveyard.json",
+     "why": "lists ended hardware lines"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Discontinued Google hardware",
+     "path": "",
+     "why": "defunct devices"
+    }
+   ]
+  },
+  {
+   "kind": "browser plug-ins and web-platform products",
+   "why": "None of the harvested categories cover browser extensions, plug-ins or Chrome-era web platforms.",
+   "answers": [
+    {
+     "name": "Google Gears",
+     "aliases": [
+      "Gears"
+     ]
+    },
+    {
+     "name": "Google Chrome Frame",
+     "aliases": [
+      "Chrome Frame"
+     ]
+    },
+    {
+     "name": "Google Browser Sync",
+     "aliases": []
+    },
+    {
+     "name": "Google Lively",
+     "aliases": [
+      "Lively"
+     ]
+    },
+    {
+     "name": "Google Toolbar",
+     "aliases": [
+      "Google Toolbar for Internet Explorer"
+     ]
+    },
+    {
+     "name": "Chrome Apps",
+     "aliases": [
+      "Chrome packaged apps"
+     ]
+    },
+    {
+     "name": "Google Code",
+     "aliases": [
+      "Google Code Project Hosting"
+     ]
+    },
+    {
+     "name": "Google Code Search",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "codyogden/killedbygoogle",
+     "path": "graveyard.json",
+     "why": "lists plug-ins and web platforms"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Discontinued Google software",
+     "path": "",
+     "why": "defunct Google software"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,586 @@
+{
+ "cid": "hacker-group",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "MITRE ATT&CK-tracked APT groups without a Wikipedia article",
+   "why": "Wikipedia only covers the most notable state actors, while most threat-report clusters exist only in ATT&CK and vendor reports.",
+   "answers": [
+    {
+     "name": "Gamaredon Group",
+     "aliases": [
+      "Gamaredon",
+      "Primitive Bear",
+      "Shuckworm",
+      "Aqua Blizzard",
+      "Armageddon"
+     ]
+    },
+    {
+     "name": "MuddyWater",
+     "aliases": [
+      "Static Kitten",
+      "Mango Sandstorm",
+      "Mercury",
+      "Seedworm"
+     ]
+    },
+    {
+     "name": "Mustang Panda",
+     "aliases": [
+      "Bronze President",
+      "RedDelta",
+      "Twill Typhoon",
+      "TA416"
+     ]
+    },
+    {
+     "name": "Patchwork",
+     "aliases": [
+      "Dropping Elephant",
+      "Hangover Group",
+      "Monsoon"
+     ]
+    },
+    {
+     "name": "Transparent Tribe",
+     "aliases": [
+      "APT36",
+      "Mythic Leopard",
+      "ProjectM"
+     ]
+    },
+    {
+     "name": "Winter Vivern",
+     "aliases": [
+      "TA473",
+      "UAC-0114"
+     ]
+    },
+    {
+     "name": "Tropic Trooper",
+     "aliases": [
+      "Pirate Panda",
+      "KeyBoy"
+     ]
+    },
+    {
+     "name": "Gallmaker",
+     "aliases": []
+    },
+    {
+     "name": "Windshift",
+     "aliases": [
+      "Bahamut"
+     ]
+    },
+    {
+     "name": "BlackTech",
+     "aliases": [
+      "Palmerworm",
+      "Circuit Panda"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/attack-enterprise.json",
+     "path": "",
+     "why": "intrusion-set objects with aliases"
+    },
+    {
+     "kind": "url",
+     "ref": "https://attack.mitre.org/groups/",
+     "path": "",
+     "why": "full ATT&CK group table with associated names"
+    },
+    {
+     "kind": "github",
+     "ref": "MISP/misp-galaxy",
+     "path": "clusters/threat-actor.json",
+     "why": "large threat actor list with synonyms"
+    }
+   ]
+  },
+  {
+   "kind": "Ransomware and data-extortion gangs",
+   "why": "Wikipedia files most of these under ransomware or malware rather than hacker groups, and many have no article.",
+   "answers": [
+    {
+     "name": "Akira",
+     "aliases": [
+      "Akira ransomware group"
+     ]
+    },
+    {
+     "name": "Play",
+     "aliases": [
+      "PlayCrypt",
+      "Play ransomware group"
+     ]
+    },
+    {
+     "name": "Black Basta",
+     "aliases": [
+      "BlackBasta"
+     ]
+    },
+    {
+     "name": "Qilin",
+     "aliases": [
+      "Agenda"
+     ]
+    },
+    {
+     "name": "RansomHub",
+     "aliases": []
+    },
+    {
+     "name": "Medusa",
+     "aliases": [
+      "MedusaLocker group",
+      "Medusa ransomware group"
+     ]
+    },
+    {
+     "name": "BianLian",
+     "aliases": []
+    },
+    {
+     "name": "Hunters International",
+     "aliases": []
+    },
+    {
+     "name": "8Base",
+     "aliases": [
+      "8Base ransomware group"
+     ]
+    },
+    {
+     "name": "Royal",
+     "aliases": [
+      "BlackSuit",
+      "Royal ransomware group"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "joshhighet/ransomwatch",
+     "path": "groups.json",
+     "why": "leak-site list keyed by gang name"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.ransomware.live/groups",
+     "path": "",
+     "why": "index of tracked ransomware groups"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Ransomware",
+     "path": "",
+     "why": "articles covering gangs and their malware"
+    }
+   ]
+  },
+  {
+   "kind": "Vendor weather, animal and element tracker names",
+   "why": "The sources list one title per group, so the parallel Microsoft, CrowdStrike and Secureworks naming schemes are mostly absent.",
+   "answers": [
+    {
+     "name": "Salt Typhoon",
+     "aliases": [
+      "GhostEmperor",
+      "FamousSparrow",
+      "Earth Estries"
+     ]
+    },
+    {
+     "name": "Flax Typhoon",
+     "aliases": [
+      "Ethereal Panda",
+      "RedJuliett"
+     ]
+    },
+    {
+     "name": "Silk Typhoon",
+     "aliases": [
+      "Hafnium"
+     ]
+    },
+    {
+     "name": "Star Blizzard",
+     "aliases": [
+      "Callisto Group",
+      "Seaborgium",
+      "ColdRiver"
+     ]
+    },
+    {
+     "name": "Cadet Blizzard",
+     "aliases": [
+      "Ember Bear",
+      "DEV-0586",
+      "UNC2589"
+     ]
+    },
+    {
+     "name": "Peach Sandstorm",
+     "aliases": [
+      "APT33",
+      "Elfin",
+      "Refined Kitten",
+      "Holmium"
+     ]
+    },
+    {
+     "name": "Wicked Panda",
+     "aliases": [
+      "APT41",
+      "Brass Typhoon",
+      "Barium",
+      "Double Dragon"
+     ]
+    },
+    {
+     "name": "Stardust Chollima",
+     "aliases": [
+      "APT38",
+      "Bluenoroff",
+      "Sapphire Sleet"
+     ]
+    },
+    {
+     "name": "Velvet Chollima",
+     "aliases": [
+      "Kimsuky",
+      "Emerald Sleet",
+      "Thallium"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/unified-secops/microsoft-threat-actor-naming",
+     "path": "",
+     "why": "Microsoft names mapped to other vendors' names"
+    },
+    {
+     "kind": "github",
+     "ref": "MISP/misp-galaxy",
+     "path": "clusters/microsoft-activity-group.json",
+     "why": "Microsoft actor names with synonyms"
+    },
+    {
+     "kind": "github",
+     "ref": "MISP/misp-galaxy",
+     "path": "clusters/threat-actor.json",
+     "why": "cross-vendor synonyms"
+    }
+   ]
+  },
+  {
+   "kind": "Financially motivated intrusion and carding crews",
+   "why": "Crime crews are known mainly from vendor reports, and the plan's only crime-focused category is about attacks on banks.",
+   "answers": [
+    {
+     "name": "TA505",
+     "aliases": [
+      "Hive0065",
+      "Spandex Tempest"
+     ]
+    },
+    {
+     "name": "FIN6",
+     "aliases": [
+      "Magecart Group 6",
+      "Skeleton Spider",
+      "ITG08"
+     ]
+    },
+    {
+     "name": "FIN8",
+     "aliases": [
+      "Syssphinx"
+     ]
+    },
+    {
+     "name": "FIN11",
+     "aliases": [
+      "Lace Tempest"
+     ]
+    },
+    {
+     "name": "Wizard Spider",
+     "aliases": [
+      "Grim Spider",
+      "Periwinkle Tempest"
+     ]
+    },
+    {
+     "name": "Silence",
+     "aliases": [
+      "Silence Group",
+      "Whisper Spider"
+     ]
+    },
+    {
+     "name": "Cobalt Group",
+     "aliases": [
+      "Cobalt Gang",
+      "Cobalt Spider"
+     ]
+    },
+    {
+     "name": "Magecart",
+     "aliases": []
+    },
+    {
+     "name": "TeamTNT",
+     "aliases": []
+    },
+    {
+     "name": "GOLD SOUTHFIELD",
+     "aliases": [
+      "Pinchy Spider"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/attack-enterprise.json",
+     "path": "",
+     "why": "intrusion sets include FIN and TA groups"
+    },
+    {
+     "kind": "url",
+     "ref": "https://attack.mitre.org/groups/",
+     "path": "",
+     "why": "same groups with descriptions and aliases"
+    },
+    {
+     "kind": "github",
+     "ref": "MISP/misp-galaxy",
+     "path": "clusters/threat-actor.json",
+     "why": "covers criminal actors too"
+    }
+   ]
+  },
+  {
+   "kind": "Hacktivist crews of the Ukraine and Middle East conflicts since 2022",
+   "why": "These are recent, short-lived Telegram-based groups that rarely get their own Wikipedia article.",
+   "answers": [
+    {
+     "name": "NoName057(16)",
+     "aliases": [
+      "NoName057",
+      "NoName05716"
+     ]
+    },
+    {
+     "name": "Anonymous Sudan",
+     "aliases": [
+      "Storm-1359"
+     ]
+    },
+    {
+     "name": "XakNet",
+     "aliases": [
+      "XakNet Team"
+     ]
+    },
+    {
+     "name": "People's Cyber Army",
+     "aliases": [
+      "Cyber Army of Russia Reborn",
+      "CARR"
+     ]
+    },
+    {
+     "name": "CyberAv3ngers",
+     "aliases": [
+      "Cyber Avengers"
+     ]
+    },
+    {
+     "name": "Predatory Sparrow",
+     "aliases": [
+      "Gonjeshke Darande"
+     ]
+    },
+    {
+     "name": "GhostSec",
+     "aliases": [
+      "Ghost Security"
+     ]
+    },
+    {
+     "name": "SiegedSec",
+     "aliases": []
+    },
+    {
+     "name": "Dark Storm Team",
+     "aliases": [
+      "Dark Storm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Hacktivists",
+     "path": "",
+     "why": "hacktivist people and groups"
+    },
+    {
+     "kind": "github",
+     "ref": "MISP/misp-galaxy",
+     "path": "clusters/threat-actor.json",
+     "why": "includes recent hacktivist actors"
+    }
+   ]
+  },
+  {
+   "kind": "1980s and 1990s BBS, phreak and zine crews",
+   "why": "Pre-web underground groups are documented in textfiles and e-zines, and few have Wikipedia pages.",
+   "answers": [
+    {
+     "name": "Phone Losers of America",
+     "aliases": [
+      "PLA"
+     ]
+    },
+    {
+     "name": "Legion of Hackers",
+     "aliases": []
+    },
+    {
+     "name": "Knights of Shadow",
+     "aliases": [
+      "KOS"
+     ]
+    },
+    {
+     "name": "Phalcon/Skism",
+     "aliases": [
+      "Phalcon Skism",
+      "P/S"
+     ]
+    },
+    {
+     "name": "NuKE",
+     "aliases": []
+    },
+    {
+     "name": "29A",
+     "aliases": [
+      "29A Labs"
+     ]
+    },
+    {
+     "name": "8lgm",
+     "aliases": [
+      "Eight Little Green Men"
+     ]
+    },
+    {
+     "name": "Inner Circle",
+     "aliases": [
+      "The Inner Circle"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "http://www.textfiles.com/groups/",
+     "path": "",
+     "why": "directory of textfile and underground groups"
+    },
+    {
+     "kind": "url",
+     "ref": "http://www.textfiles.com/magazines/",
+     "path": "",
+     "why": "e-zines listed with the crews behind them"
+    },
+    {
+     "kind": "url",
+     "ref": "http://phrack.org/issues/7/1.html",
+     "path": "",
+     "why": "Phrack issues name contemporary crews"
+    }
+   ]
+  },
+  {
+   "kind": "Web defacement and exploit crews of the late 1990s to 2010s",
+   "why": "Defacers were recorded in mirror archives and news of the day, not in encyclopedia categories.",
+   "answers": [
+    {
+     "name": "gH",
+     "aliases": [
+      "Global Hell",
+      "globalHell"
+     ]
+    },
+    {
+     "name": "Hacking for Girlies",
+     "aliases": [
+      "HFG"
+     ]
+    },
+    {
+     "name": "PoizonBox",
+     "aliases": [
+      "PoizonB0x"
+     ]
+    },
+    {
+     "name": "World of Hell",
+     "aliases": [
+      "WoH"
+     ]
+    },
+    {
+     "name": "Prime Suspectz",
+     "aliases": []
+    },
+    {
+     "name": "Silver Lords",
+     "aliases": [
+      "Silver Lordz"
+     ]
+    },
+    {
+     "name": "Iranian Cyber Army",
+     "aliases": []
+    },
+    {
+     "name": "Ashiyane Digital Security Team",
+     "aliases": [
+      "Ashiyane"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "http://attrition.org/mirror/attrition/",
+     "path": "",
+     "why": "defacement mirror listing by crew"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.zone-h.org/archive",
+     "path": "",
+     "why": "defacement archive by notifier or team"
+    }
+   ]
+  }
+ ]
+}

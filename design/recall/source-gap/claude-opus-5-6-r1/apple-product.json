@@ -1,0 +1,636 @@
+{
+ "cid": "apple-product",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Small first-party accessories: cases, chargers, adapters, remotes",
+   "why": "Wikipedia categories and timelines list items with their own articles, and most Apple Store accessories have none.",
+   "answers": [
+    {
+     "name": "Polishing Cloth",
+     "aliases": [
+      "Apple Polishing Cloth"
+     ]
+    },
+    {
+     "name": "Smart Cover",
+     "aliases": [
+      "iPad Smart Cover"
+     ]
+    },
+    {
+     "name": "Smart Folio",
+     "aliases": [
+      "iPad Smart Folio"
+     ]
+    },
+    {
+     "name": "Smart Battery Case",
+     "aliases": [
+      "iPhone Smart Battery Case"
+     ]
+    },
+    {
+     "name": "MagSafe Battery Pack",
+     "aliases": [
+      "Apple MagSafe Battery"
+     ]
+    },
+    {
+     "name": "MagSafe Duo Charger",
+     "aliases": [
+      "MagSafe Duo"
+     ]
+    },
+    {
+     "name": "Siri Remote",
+     "aliases": [
+      "Apple TV Remote"
+     ]
+    },
+    {
+     "name": "Lightning to 3.5 mm Headphone Jack Adapter",
+     "aliases": [
+      "headphone dongle",
+      "Lightning headphone adapter"
+     ]
+    },
+    {
+     "name": "iPad Camera Connection Kit",
+     "aliases": [
+      "Camera Connection Kit"
+     ]
+    },
+    {
+     "name": "iPhone Leather Wallet",
+     "aliases": [
+      "MagSafe Wallet",
+      "Leather Wallet with MagSafe"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.apple.com/shop/accessories/all",
+     "path": "",
+     "why": "Apple's current accessory catalogue"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Template:Apple_hardware",
+     "path": "",
+     "why": "navbox including accessories"
+    }
+   ]
+  },
+  {
+   "kind": "Named generations and recent models of current lines",
+   "why": "Category members are mostly line-level articles, and only iPhone has a model list among the sources, so numbered and recent models of other lines slip through.",
+   "answers": [
+    {
+     "name": "Apple Watch Series 10",
+     "aliases": [
+      "Series 10",
+      "Watch Series 10"
+     ]
+    },
+    {
+     "name": "Apple Watch Series 11",
+     "aliases": [
+      "Series 11",
+      "Watch Series 11"
+     ]
+    },
+    {
+     "name": "Apple Watch Ultra 3",
+     "aliases": [
+      "Watch Ultra 3"
+     ]
+    },
+    {
+     "name": "Apple Watch SE",
+     "aliases": [
+      "Watch SE"
+     ]
+    },
+    {
+     "name": "AirPods Pro 2",
+     "aliases": [
+      "AirPods Pro (2nd generation)"
+     ]
+    },
+    {
+     "name": "AirPods Pro 3",
+     "aliases": [
+      "AirPods Pro (3rd generation)"
+     ]
+    },
+    {
+     "name": "AirPods 4",
+     "aliases": [
+      "AirPods (4th generation)"
+     ]
+    },
+    {
+     "name": "Apple TV 4K",
+     "aliases": [
+      "ATV 4K"
+     ]
+    },
+    {
+     "name": "iPhone Air",
+     "aliases": []
+    },
+    {
+     "name": "Apple Pencil Pro",
+     "aliases": [
+      "Pencil Pro"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "littlebyteorg/appledb",
+     "path": "deviceFiles",
+     "why": "per-device files grouped by product line"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Template:Apple_hardware",
+     "path": "",
+     "why": "navbox of current lines and models"
+    }
+   ]
+  },
+  {
+   "kind": "Individual keyboards, mice, cameras, speakers and earphones",
+   "why": "Wikipedia merges these models into overview articles, so a category listing yields the overview title and not the models.",
+   "answers": [
+    {
+     "name": "Apple Extended Keyboard II",
+     "aliases": [
+      "Extended Keyboard II",
+      "AEK II"
+     ]
+    },
+    {
+     "name": "Apple Adjustable Keyboard",
+     "aliases": [
+      "Adjustable Keyboard"
+     ]
+    },
+    {
+     "name": "Apple Wireless Keyboard",
+     "aliases": [
+      "Wireless Keyboard"
+     ]
+    },
+    {
+     "name": "Apple USB Mouse",
+     "aliases": [
+      "hockey puck mouse",
+      "puck mouse"
+     ]
+    },
+    {
+     "name": "Apple Pro Mouse",
+     "aliases": [
+      "Pro Mouse"
+     ]
+    },
+    {
+     "name": "Apple Desktop Bus Mouse",
+     "aliases": [
+      "ADB Mouse"
+     ]
+    },
+    {
+     "name": "Apple Mighty Mouse",
+     "aliases": [
+      "Mighty Mouse"
+     ]
+    },
+    {
+     "name": "iSight",
+     "aliases": [
+      "iSight camera",
+      "Apple iSight"
+     ]
+    },
+    {
+     "name": "Apple Pro Speakers",
+     "aliases": [
+      "Pro Speakers"
+     ]
+    },
+    {
+     "name": "EarPods",
+     "aliases": [
+      "Apple EarPods"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Apple_keyboards",
+     "path": "",
+     "why": "keyboard models by era"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Apple_pointing_devices",
+     "path": "",
+     "why": "mouse and trackpad models"
+    }
+   ]
+  },
+  {
+   "kind": "Apple II expansion cards and add-on drives",
+   "why": "The MAME listing covers only src/mame/apple machine drivers, while slot cards live under the bus devices and few have Wikipedia articles.",
+   "answers": [
+    {
+     "name": "Super Serial Card",
+     "aliases": [
+      "Apple Super Serial Card",
+      "Apple II Super Serial Card"
+     ]
+    },
+    {
+     "name": "Apple Language Card",
+     "aliases": [
+      "Language Card"
+     ]
+    },
+    {
+     "name": "Apple II Mouse Card",
+     "aliases": [
+      "AppleMouse II",
+      "Mouse Interface Card"
+     ]
+    },
+    {
+     "name": "Extended 80-Column Text Card",
+     "aliases": [
+      "Apple IIe Extended 80-Column Card",
+      "Extended 80 Column Card"
+     ]
+    },
+    {
+     "name": "Apple II High-Speed SCSI Card",
+     "aliases": [
+      "High Speed SCSI Card"
+     ]
+    },
+    {
+     "name": "Apple II Memory Expansion Card",
+     "aliases": [
+      "Memory Expansion Card"
+     ]
+    },
+    {
+     "name": "Apple Graphics Tablet",
+     "aliases": [
+      "Graphics Tablet"
+     ]
+    },
+    {
+     "name": "DuoDisk",
+     "aliases": [
+      "Apple DuoDisk"
+     ]
+    },
+    {
+     "name": "UniDisk 3.5",
+     "aliases": [
+      "Apple UniDisk 3.5",
+      "UniDisk"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/devices/bus/a2bus",
+     "why": "one source file per Apple II card"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/devices/bus/a2bus",
+     "why": "local copy, if this subtree is present"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Apple II peripherals",
+     "path": "",
+     "why": "article bodies name cards that titles do not"
+    }
+   ]
+  },
+  {
+   "kind": "1980s and 1990s drives, scanners, modems and network adapters",
+   "why": "These beige-era peripherals are covered in shared articles or table rows, not as separate category members.",
+   "answers": [
+    {
+     "name": "AppleCD SC",
+     "aliases": [
+      "Apple CD SC"
+     ]
+    },
+    {
+     "name": "AppleCD 300",
+     "aliases": [
+      "AppleCD 300e"
+     ]
+    },
+    {
+     "name": "PowerCD",
+     "aliases": [
+      "Apple PowerCD"
+     ]
+    },
+    {
+     "name": "Hard Disk 20SC",
+     "aliases": [
+      "Apple Hard Disk 20SC",
+      "HD20SC"
+     ]
+    },
+    {
+     "name": "Apple Tape Backup 40SC",
+     "aliases": [
+      "Tape Backup 40SC"
+     ]
+    },
+    {
+     "name": "Apple Scanner",
+     "aliases": []
+    },
+    {
+     "name": "Apple OneScanner",
+     "aliases": [
+      "OneScanner"
+     ]
+    },
+    {
+     "name": "Apple Personal Modem",
+     "aliases": [
+      "Personal Modem"
+     ]
+    },
+    {
+     "name": "GeoPort Telecom Adapter",
+     "aliases": [
+      "Apple GeoPort Telecom Adapter",
+      "GeoPort adapter"
+     ]
+    },
+    {
+     "name": "Apple USB SuperDrive",
+     "aliases": [
+      "USB SuperDrive",
+      "MacBook Air SuperDrive"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/AppleCD",
+     "path": "",
+     "why": "AppleCD drive models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Template:Apple_hardware",
+     "path": "",
+     "why": "navbox of historic peripherals"
+    }
+   ]
+  },
+  {
+   "kind": "CRT-era monitors",
+   "why": "The display source is an LCD category, which excludes CRTs, and Wikipedia folds the CRT models into one overview article.",
+   "answers": [
+    {
+     "name": "Apple Monitor III",
+     "aliases": [
+      "Monitor III"
+     ]
+    },
+    {
+     "name": "Apple Monitor II",
+     "aliases": [
+      "Monitor II"
+     ]
+    },
+    {
+     "name": "AppleColor High-Resolution RGB Monitor",
+     "aliases": [
+      "AppleColor High-Resolution RGB",
+      "AppleColor RGB"
+     ]
+    },
+    {
+     "name": "AppleColor Composite Monitor",
+     "aliases": [
+      "AppleColor Composite"
+     ]
+    },
+    {
+     "name": "Macintosh Portrait Display",
+     "aliases": [
+      "Apple Portrait Display",
+      "Portrait Display"
+     ]
+    },
+    {
+     "name": "Apple AudioVision 14 Display",
+     "aliases": [
+      "AudioVision 14"
+     ]
+    },
+    {
+     "name": "AppleVision 1710AV",
+     "aliases": [
+      "AppleVision 1710AV Display"
+     ]
+    },
+    {
+     "name": "Apple Multiple Scan 15 Display",
+     "aliases": [
+      "Multiple Scan 15"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Apple_displays",
+     "path": "",
+     "why": "overview of CRT and LCD models"
+    }
+   ]
+  },
+  {
+   "kind": "Individual printer and plotter models",
+   "why": "The printer category works at family level (LaserWriter, StyleWriter), so model names and minor one-off printers are absent.",
+   "answers": [
+    {
+     "name": "LaserWriter IINT",
+     "aliases": [
+      "LaserWriter II NT"
+     ]
+    },
+    {
+     "name": "Personal LaserWriter",
+     "aliases": [
+      "Apple Personal LaserWriter"
+     ]
+    },
+    {
+     "name": "LaserWriter Select 360",
+     "aliases": [
+      "Apple LaserWriter Select 360"
+     ]
+    },
+    {
+     "name": "Color LaserWriter 12/600 PS",
+     "aliases": [
+      "Color LaserWriter 12/600"
+     ]
+    },
+    {
+     "name": "Color StyleWriter 2400",
+     "aliases": [
+      "Apple Color StyleWriter 2400"
+     ]
+    },
+    {
+     "name": "ImageWriter LQ",
+     "aliases": [
+      "Apple ImageWriter LQ"
+     ]
+    },
+    {
+     "name": "Apple Dot Matrix Printer",
+     "aliases": [
+      "Apple DMP"
+     ]
+    },
+    {
+     "name": "Apple Scribe Printer",
+     "aliases": [
+      "Apple Scribe"
+     ]
+    },
+    {
+     "name": "Apple Color Plotter",
+     "aliases": [
+      "Apple 410 Color Plotter",
+      "Apple Plotter"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/LaserWriter",
+     "path": "",
+     "why": "LaserWriter models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/StyleWriter",
+     "path": "",
+     "why": "StyleWriter models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/ImageWriter",
+     "path": "",
+     "why": "ImageWriter models"
+    }
+   ]
+  },
+  {
+   "kind": "Non-Mac servers, limited-release devices and unreleased prototypes",
+   "why": "Consumer product categories and release timelines favour hardware sold at retail, so enterprise, trial and cancelled devices fall outside them.",
+   "answers": [
+    {
+     "name": "Apple Network Server",
+     "aliases": [
+      "Network Server 500",
+      "Network Server 700",
+      "ANS"
+     ]
+    },
+    {
+     "name": "Xserve RAID",
+     "aliases": [
+      "Apple Xserve RAID"
+     ]
+    },
+    {
+     "name": "Apple Interactive Television Box",
+     "aliases": [
+      "AITB",
+      "Apple Set Top Box"
+     ]
+    },
+    {
+     "name": "AirPower",
+     "aliases": [
+      "Apple AirPower",
+      "AirPower mat"
+     ]
+    },
+    {
+     "name": "W.A.L.T.",
+     "aliases": [
+      "WALT",
+      "Wizzy Active Lifestyle Telephone"
+     ]
+    },
+    {
+     "name": "Apple Paladin",
+     "aliases": [
+      "Paladin"
+     ]
+    },
+    {
+     "name": "Apple Security Research Device",
+     "aliases": [
+      "Security Research Device",
+      "SRD"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Template:Apple_hardware",
+     "path": "",
+     "why": "navbox including servers and unreleased hardware"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Apple_Network_Server",
+     "path": "",
+     "why": "Network Server models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Apple_Interactive_Television_Box",
+     "path": "",
+     "why": "set-top box and related links"
+    }
+   ]
+  }
+ ]
+}

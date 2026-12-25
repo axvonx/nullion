@@ -1,0 +1,498 @@
+{
+ "cid": "graphics-pioneer",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "real-time and game engine graphics programmers",
+   "why": "Studio and game engineers rarely become ACM fellows, NAE members or academic researchers, so the research-oriented categories skip them even when their techniques are standard.",
+   "answers": [
+    {
+     "name": "Ken Silverman",
+     "aliases": [
+      "Silverman"
+     ]
+    },
+    {
+     "name": "Tim Sweeney",
+     "aliases": [
+      "Sweeney"
+     ]
+    },
+    {
+     "name": "Michael Abrash",
+     "aliases": [
+      "Abrash"
+     ]
+    },
+    {
+     "name": "Brian Karis",
+     "aliases": [
+      "Karis"
+     ]
+    },
+    {
+     "name": "Johan Andersson",
+     "aliases": [
+      "repi"
+     ]
+    },
+    {
+     "name": "Tiago Sousa",
+     "aliases": []
+    },
+    {
+     "name": "Natalya Tatarchuk",
+     "aliases": [
+      "Tatarchuk"
+     ]
+    },
+    {
+     "name": "Wolfgang Engel",
+     "aliases": []
+    },
+    {
+     "name": "Eric Lengyel",
+     "aliases": [
+      "Lengyel"
+     ]
+    },
+    {
+     "name": "Iñigo Quilez",
+     "aliases": [
+      "Inigo Quilez",
+      "iq",
+      "Quilez"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game programmers",
+     "path": "",
+     "why": "enumerates engine and game programmers"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_game_engines.links.txt",
+     "path": "",
+     "why": "engine pages link to their creators"
+    },
+    {
+     "kind": "local",
+     "ref": "src/quake",
+     "path": "",
+     "why": "source comments credit rendering authors"
+    }
+   ]
+  },
+  {
+   "kind": "computer and generative art pioneers",
+   "why": "Artists who wrote code sit in art categories, not in graphics research, engineering or technical-award categories.",
+   "answers": [
+    {
+     "name": "Vera Molnár",
+     "aliases": [
+      "Vera Molnar",
+      "Molnar"
+     ]
+    },
+    {
+     "name": "Frieder Nake",
+     "aliases": [
+      "Nake"
+     ]
+    },
+    {
+     "name": "Georg Nees",
+     "aliases": [
+      "Nees"
+     ]
+    },
+    {
+     "name": "Manfred Mohr",
+     "aliases": [
+      "Mohr"
+     ]
+    },
+    {
+     "name": "Harold Cohen",
+     "aliases": []
+    },
+    {
+     "name": "Lillian Schwartz",
+     "aliases": [
+      "Lillian F. Schwartz"
+     ]
+    },
+    {
+     "name": "Ken Knowlton",
+     "aliases": [
+      "Kenneth Knowlton",
+      "Knowlton"
+     ]
+    },
+    {
+     "name": "A. Michael Noll",
+     "aliases": [
+      "Michael Noll",
+      "Noll"
+     ]
+    },
+    {
+     "name": "Herbert W. Franke",
+     "aliases": [
+      "Herbert Franke"
+     ]
+    },
+    {
+     "name": "Larry Cuba",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer artists",
+     "path": "",
+     "why": "enumerates code-based artists"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Digital artists",
+     "path": "",
+     "why": "broader digital art pioneers"
+    }
+   ]
+  },
+  {
+   "kind": "curve, surface and subdivision (CAGD) mathematicians",
+   "why": "Geometric-modelling people are filed as mathematicians or CAD researchers, not under graphics categories.",
+   "answers": [
+    {
+     "name": "Paul de Casteljau",
+     "aliases": [
+      "de Casteljau",
+      "Casteljau"
+     ]
+    },
+    {
+     "name": "Carl de Boor",
+     "aliases": [
+      "de Boor"
+     ]
+    },
+    {
+     "name": "Steven Anson Coons",
+     "aliases": [
+      "Steven Coons",
+      "Coons"
+     ]
+    },
+    {
+     "name": "Malcolm Sabin",
+     "aliases": [
+      "Sabin"
+     ]
+    },
+    {
+     "name": "Charles Loop",
+     "aliases": [
+      "Loop"
+     ]
+    },
+    {
+     "name": "Richard Riesenfeld",
+     "aliases": [
+      "Riesenfeld"
+     ]
+    },
+    {
+     "name": "Elaine Cohen",
+     "aliases": []
+    },
+    {
+     "name": "Gerald Farin",
+     "aliases": [
+      "Farin"
+     ]
+    },
+    {
+     "name": "Lyle Ramshaw",
+     "aliases": [
+      "Ramshaw"
+     ]
+    },
+    {
+     "name": "Robin Forrest",
+     "aliases": [
+      "A. Robin Forrest"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Approximation theorists",
+     "path": "",
+     "why": "spline and curve mathematicians"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_algorithms.links.txt",
+     "path": "",
+     "why": "named curve and subdivision algorithms link to their authors"
+    }
+   ]
+  },
+  {
+   "kind": "graphics chip and home computer video hardware designers",
+   "why": "Chip designers at consumer vendors are filed as hardware engineers or company people, not as graphics researchers.",
+   "answers": [
+    {
+     "name": "Jay Miner",
+     "aliases": [
+      "Miner"
+     ]
+    },
+    {
+     "name": "Joe Decuir",
+     "aliases": [
+      "Decuir"
+     ]
+    },
+    {
+     "name": "Karl Guttag",
+     "aliases": [
+      "Guttag"
+     ]
+    },
+    {
+     "name": "Curtis Priem",
+     "aliases": [
+      "Priem"
+     ]
+    },
+    {
+     "name": "Chris Malachowsky",
+     "aliases": [
+      "Malachowsky"
+     ]
+    },
+    {
+     "name": "Erik Lindholm",
+     "aliases": []
+    },
+    {
+     "name": "David Kirk",
+     "aliases": [
+      "David B. Kirk"
+     ]
+    },
+    {
+     "name": "Steve Wozniak",
+     "aliases": [
+      "Woz",
+      "Wozniak"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer hardware engineers",
+     "path": "",
+     "why": "enumerates chip designers"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "",
+     "why": "video chip drivers credit their designers in comments and docs"
+    }
+   ]
+  },
+  {
+   "kind": "procedural noise and texture authors cited in codebases",
+   "why": "Their credit lives in code and shader docs, not in award or fellowship categories.",
+   "answers": [
+    {
+     "name": "Steven Worley",
+     "aliases": [
+      "Worley"
+     ]
+    },
+    {
+     "name": "F. Kenton Musgrave",
+     "aliases": [
+      "Ken Musgrave",
+      "Musgrave"
+     ]
+    },
+    {
+     "name": "Darwyn Peachey",
+     "aliases": [
+      "Peachey"
+     ]
+    },
+    {
+     "name": "Stefan Gustavson",
+     "aliases": [
+      "Gustavson"
+     ]
+    },
+    {
+     "name": "Ken Perlin",
+     "aliases": [
+      "Perlin"
+     ]
+    },
+    {
+     "name": "Benoit Mandelbrot",
+     "aliases": [
+      "Mandelbrot"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/blender-noise.txt",
+     "path": "",
+     "why": "Blender noise code cites Perlin, Worley and Musgrave"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/fastnoiselite.h",
+     "path": "",
+     "why": "noise library credits algorithm authors"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/blender-rna_texture.cc",
+     "path": "",
+     "why": "texture options name their inventors"
+    }
+   ]
+  },
+  {
+   "kind": "recent neural and physically based rendering researchers",
+   "why": "Researchers active after about 2015 are too new for fellowships and NAE membership, and are often missing from the graphics categories.",
+   "answers": [
+    {
+     "name": "Ben Mildenhall",
+     "aliases": [
+      "Mildenhall"
+     ]
+    },
+    {
+     "name": "Bernhard Kerbl",
+     "aliases": [
+      "Kerbl"
+     ]
+    },
+    {
+     "name": "Jonathan T. Barron",
+     "aliases": [
+      "Jon Barron"
+     ]
+    },
+    {
+     "name": "Wenzel Jakob",
+     "aliases": [
+      "Jakob"
+     ]
+    },
+    {
+     "name": "Matt Pharr",
+     "aliases": [
+      "Pharr"
+     ]
+    },
+    {
+     "name": "Greg Humphreys",
+     "aliases": []
+    },
+    {
+     "name": "Thomas Müller",
+     "aliases": [
+      "Thomas Muller"
+     ]
+    },
+    {
+     "name": "Tzu-Mao Li",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.siggraph.org/about/awards/",
+     "path": "",
+     "why": "Significant New Researcher award lists recent names"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer graphics researchers",
+     "path": "",
+     "why": "recheck for newer entries"
+    }
+   ]
+  },
+  {
+   "kind": "Japanese and non-Western graphics pioneers",
+   "why": "English-language Wikipedia categories under-tag pioneers outside the US and Western Europe.",
+   "answers": [
+    {
+     "name": "Yoichiro Kawaguchi",
+     "aliases": [
+      "Kawaguchi"
+     ]
+    },
+    {
+     "name": "Tomoyuki Nishita",
+     "aliases": [
+      "Nishita"
+     ]
+    },
+    {
+     "name": "Eihachiro Nakamae",
+     "aliases": [
+      "Nakamae"
+     ]
+    },
+    {
+     "name": "Hiroshi Kawano",
+     "aliases": [
+      "Kawano"
+     ]
+    },
+    {
+     "name": "Masaki Fujihata",
+     "aliases": [
+      "Fujihata"
+     ]
+    },
+    {
+     "name": "Nikolai Konstantinov",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Japanese computer scientists",
+     "path": "",
+     "why": "Japanese researchers including graphics"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Japanese digital artists",
+     "path": "",
+     "why": "early Japanese computer artists"
+    }
+   ]
+  }
+ ]
+}

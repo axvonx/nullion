@@ -1,0 +1,554 @@
+{
+ "cid": "calculator",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Slide rules and analog calculating aids by model",
+   "why": "No source lists slide rules: the wiki categories cover HP, Casio, graphing, programmable and mechanical calculators, and slide rule appears only as context, not as an enumerated source.",
+   "answers": [
+    {
+     "name": "Keuffel & Esser Log Log Duplex Decitrig",
+     "aliases": [
+      "K&E 4081-3",
+      "K&E Decitrig",
+      "Log Log Duplex Decitrig"
+     ]
+    },
+    {
+     "name": "Pickett N600-ES",
+     "aliases": [
+      "Pickett N600",
+      "Apollo slide rule"
+     ]
+    },
+    {
+     "name": "Faber-Castell 2/83N",
+     "aliases": [
+      "Faber-Castell Novo-Duplex 2/83N",
+      "2/83N"
+     ]
+    },
+    {
+     "name": "Otis King calculator",
+     "aliases": [
+      "Otis King",
+      "Otis King's patent calculator"
+     ]
+    },
+    {
+     "name": "Fuller calculator",
+     "aliases": [
+      "Fuller's calculator",
+      "Fuller cylindrical slide rule"
+     ]
+    },
+    {
+     "name": "Thacher calculating instrument",
+     "aliases": [
+      "Thacher cylindrical slide rule",
+      "Thacher slide rule"
+     ]
+    },
+    {
+     "name": "E6B flight computer",
+     "aliases": [
+      "E6B",
+      "E-6B"
+     ]
+    },
+    {
+     "name": "Aristo Studio",
+     "aliases": [
+      "Aristo 0968",
+      "Aristo 968 Studio"
+     ]
+    },
+    {
+     "name": "Pickett N4-ES",
+     "aliases": [
+      "Pickett N4"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Slide rules",
+     "path": "",
+     "why": "enumerates slide rule models and makers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.sliderulemuseum.com/",
+     "path": "",
+     "why": "International Slide Rule Museum catalogues models by maker"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Slide_rule",
+     "path": "",
+     "why": "names notable models and cylindrical rules"
+    }
+   ]
+  },
+  {
+   "kind": "1970s pocket electronics from small or defunct makers",
+   "why": "The sources are organised by surviving brands (HP, Casio, TI, Sharp) and MAME drivers, so the early-70s pocket boom from Sinclair, Bowmar, Busicom, Canon and Commodore falls outside them.",
+   "answers": [
+    {
+     "name": "Sinclair Executive",
+     "aliases": [
+      "Executive"
+     ]
+    },
+    {
+     "name": "Sinclair Cambridge",
+     "aliases": [
+      "Cambridge"
+     ]
+    },
+    {
+     "name": "Sinclair Scientific",
+     "aliases": []
+    },
+    {
+     "name": "Sinclair Oxford",
+     "aliases": []
+    },
+    {
+     "name": "Bowmar Brain",
+     "aliases": [
+      "Bowmar 901B"
+     ]
+    },
+    {
+     "name": "Busicom LE-120A",
+     "aliases": [
+      "Busicom Handy",
+      "Busicom Handy-LE"
+     ]
+    },
+    {
+     "name": "Canon Pocketronic",
+     "aliases": [
+      "Pocketronic"
+     ]
+    },
+    {
+     "name": "Casio Mini",
+     "aliases": [
+      "Casio Personal Mini"
+     ]
+    },
+    {
+     "name": "Sharp EL-805",
+     "aliases": [
+      "EL-805"
+     ]
+    },
+    {
+     "name": "TI-2500 Datamath",
+     "aliases": [
+      "Datamath",
+      "TI-2500"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "http://www.vintagecalculators.com/",
+     "path": "",
+     "why": "Vintage Calculators Web Museum lists early pocket models by maker"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Sinclair_Radionics",
+     "path": "",
+     "why": "lists Sinclair calculator models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Pocket_calculator",
+     "path": "",
+     "why": "names early pocket models and makers"
+    }
+   ]
+  },
+  {
+   "kind": "Electronic desktop calculators of the 1960s",
+   "why": "Category:Mechanical calculators covers gear machines and the programmable categories cover programmables, so the first non-programmable electronic desk machines fall between the two.",
+   "answers": [
+    {
+     "name": "ANITA Mk VIII",
+     "aliases": [
+      "Sumlock ANITA",
+      "ANITA"
+     ]
+    },
+    {
+     "name": "Friden EC-130",
+     "aliases": [
+      "EC-130"
+     ]
+    },
+    {
+     "name": "Sharp Compet CS-10A",
+     "aliases": [
+      "Compet CS-10A",
+      "CS-10A"
+     ]
+    },
+    {
+     "name": "Canon Canola 130",
+     "aliases": [
+      "Canola 130"
+     ]
+    },
+    {
+     "name": "Toshiba BC-1411",
+     "aliases": [
+      "BC-1411"
+     ]
+    },
+    {
+     "name": "Wang LOCI-2",
+     "aliases": [
+      "LOCI-2",
+      "Wang LOCI"
+     ]
+    },
+    {
+     "name": "Busicom 141-PF",
+     "aliases": [
+      "Busicom 141PF",
+      "NCR 18-36"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "http://www.oldcalculatormuseum.com/",
+     "path": "",
+     "why": "Old Calculator Web Museum catalogues electronic desktop models"
+    },
+    {
+     "kind": "url",
+     "ref": "http://www.vintagecalculators.com/html/desk_calculators.html",
+     "path": "",
+     "why": "lists early electronic desk calculators"
+    }
+   ]
+  },
+  {
+   "kind": "Soviet and Eastern Bloc calculators",
+   "why": "Every source is English-language and centred on US or Japanese makers, and MAME's ti, casio and sharp folders exclude Elektronika and Eastern Bloc devices.",
+   "answers": [
+    {
+     "name": "Elektronika MK-52",
+     "aliases": [
+      "MK-52",
+      "Электроника МК-52"
+     ]
+    },
+    {
+     "name": "Elektronika MK-61",
+     "aliases": [
+      "MK-61",
+      "Электроника МК-61"
+     ]
+    },
+    {
+     "name": "Elektronika B3-34",
+     "aliases": [
+      "B3-34",
+      "Б3-34"
+     ]
+    },
+    {
+     "name": "Elektronika MK-54",
+     "aliases": [
+      "MK-54"
+     ]
+    },
+    {
+     "name": "Elektronika B3-21",
+     "aliases": [
+      "B3-21"
+     ]
+    },
+    {
+     "name": "Felix arithmometer",
+     "aliases": [
+      "Feliks",
+      "Felix"
+     ]
+    },
+    {
+     "name": "Elka 22",
+     "aliases": [
+      "ELKA 22"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Elektronika",
+     "path": "",
+     "why": "lists Elektronika calculator models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ru.wikipedia.org/wiki/Категория:Советские_калькуляторы",
+     "path": "",
+     "why": "Russian category enumerating Soviet calculators"
+    }
+   ]
+  },
+  {
+   "kind": "Recent models and new makers (2015 onward)",
+   "why": "Wiki categories and the HP and TI lists lag new releases, and newcomer makers like NumWorks and SwissMicros fall outside every vendor category used.",
+   "answers": [
+    {
+     "name": "NumWorks",
+     "aliases": [
+      "NumWorks N0110",
+      "NumWorks N0120"
+     ]
+    },
+    {
+     "name": "SwissMicros DM42",
+     "aliases": [
+      "DM42"
+     ]
+    },
+    {
+     "name": "SwissMicros DM32",
+     "aliases": [
+      "DM32"
+     ]
+    },
+    {
+     "name": "SwissMicros DM15L",
+     "aliases": [
+      "DM15L",
+      "DM15"
+     ]
+    },
+    {
+     "name": "SwissMicros DM41X",
+     "aliases": [
+      "DM41X"
+     ]
+    },
+    {
+     "name": "Casio fx-CG100",
+     "aliases": [
+      "fx-CG100",
+      "Casio Graph Math+"
+     ]
+    },
+    {
+     "name": "Casio fx-991CW",
+     "aliases": [
+      "fx-991CW",
+      "ClassWiz CW"
+     ]
+    },
+    {
+     "name": "TI-84 Plus CE Python",
+     "aliases": [
+      "TI-84 CE Python"
+     ]
+    },
+    {
+     "name": "HP Prime G2",
+     "aliases": [
+      "HP Prime"
+     ]
+    },
+    {
+     "name": "Casio fx-CG50",
+     "aliases": [
+      "fx-CG50",
+      "Prizm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.swissmicros.com/products",
+     "path": "",
+     "why": "lists current SwissMicros models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/NumWorks",
+     "path": "",
+     "why": "NumWorks models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.casio.com/intl/scientific-calculators/",
+     "path": "",
+     "why": "current Casio scientific and graphing lineup"
+    }
+   ]
+  },
+  {
+   "kind": "Non-programmable TI scientific, basic and financial models",
+   "why": "The TI sources are limited to programmable and graphing models, so TI's large scientific, four-function and financial lines are missed.",
+   "answers": [
+    {
+     "name": "TI-30",
+     "aliases": [
+      "TI-30X",
+      "TI-30XS MultiView",
+      "TI-30XIIS"
+     ]
+    },
+    {
+     "name": "TI-36X Pro",
+     "aliases": [
+      "TI-36X"
+     ]
+    },
+    {
+     "name": "TI-34 MultiView",
+     "aliases": [
+      "TI-34"
+     ]
+    },
+    {
+     "name": "TI-108",
+     "aliases": []
+    },
+    {
+     "name": "SR-50",
+     "aliases": [
+      "TI SR-50"
+     ]
+    },
+    {
+     "name": "SR-10",
+     "aliases": [
+      "TI SR-10"
+     ]
+    },
+    {
+     "name": "TI BA II Plus",
+     "aliases": [
+      "BA II Plus",
+      "BA2 Plus"
+     ]
+    },
+    {
+     "name": "TI-1795",
+     "aliases": [
+      "TI-1795 SV"
+     ]
+    },
+    {
+     "name": "TI-15 Explorer",
+     "aliases": [
+      "TI-15"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "http://www.datamath.org/",
+     "path": "",
+     "why": "Datamath Calculator Museum enumerates every TI model"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Texas Instruments calculators",
+     "path": "",
+     "why": "TI calculator articles beyond programmables"
+    }
+   ]
+  },
+  {
+   "kind": "Other Japanese makers' scientific and business models",
+   "why": "The Sharp source is MAME, which emulates mostly pocket computers, and no source covers Canon or Citizen, so their scientific, financial and printing desk models are missed.",
+   "answers": [
+    {
+     "name": "Sharp EL-506",
+     "aliases": [
+      "EL-506W",
+      "Sharp EL-506X"
+     ]
+    },
+    {
+     "name": "Sharp EL-W516",
+     "aliases": [
+      "EL-W516X",
+      "EL-W516T"
+     ]
+    },
+    {
+     "name": "Sharp EL-738",
+     "aliases": [
+      "EL-738FB"
+     ]
+    },
+    {
+     "name": "Canon F-789SGA",
+     "aliases": [
+      "F-789SGA"
+     ]
+    },
+    {
+     "name": "Citizen SR-270",
+     "aliases": [
+      "SR-270X"
+     ]
+    },
+    {
+     "name": "Casio FC-200V",
+     "aliases": [
+      "FC-200V"
+     ]
+    },
+    {
+     "name": "Casio HR-100RC",
+     "aliases": [
+      "HR-100RC"
+     ]
+    },
+    {
+     "name": "Canon MP11DX",
+     "aliases": [
+      "MP11DX"
+     ]
+    },
+    {
+     "name": "Sharp EL-1801V",
+     "aliases": [
+      "EL-1801V"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://global.sharp/products/calculator/",
+     "path": "",
+     "why": "Sharp's current calculator lineup"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.canon.co.jp/calculator/",
+     "path": "",
+     "why": "Canon calculator catalogue"
+    }
+   ]
+  }
+ ]
+}

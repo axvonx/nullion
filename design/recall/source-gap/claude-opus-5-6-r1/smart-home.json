@@ -1,0 +1,578 @@
+{
+ "cid": "smart-home",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "rival self-hosted home automation controllers",
+   "why": "Home Assistant and openHAB list the devices they connect to, not the competing controllers people run instead.",
+   "answers": [
+    {
+     "name": "ioBroker",
+     "aliases": [
+      "io broker"
+     ]
+    },
+    {
+     "name": "FHEM",
+     "aliases": []
+    },
+    {
+     "name": "Jeedom",
+     "aliases": []
+    },
+    {
+     "name": "Gladys Assistant",
+     "aliases": [
+      "Gladys"
+     ]
+    },
+    {
+     "name": "Domoticz",
+     "aliases": []
+    },
+    {
+     "name": "MisterHouse",
+     "aliases": [
+      "Mister House"
+     ]
+    },
+    {
+     "name": "Calaos",
+     "aliases": []
+    },
+    {
+     "name": "HomeGenie",
+     "aliases": [
+      "Home Genie"
+     ]
+    },
+    {
+     "name": "pimatic",
+     "aliases": []
+    },
+    {
+     "name": "LinuxMCE",
+     "aliases": [
+      "Linux MCE"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "awesome-selfhosted/awesome-selfhosted",
+     "path": "README.md",
+     "why": "IoT and automation sections list controllers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Home_automation",
+     "path": "",
+     "why": "overview article linking platforms"
+    }
+   ]
+  },
+  {
+   "kind": "app-only consumer device brands",
+   "why": "Brands without an official open API are supported by community add-ons or only their own app, so they are often missing from core integration directories and Zigbee lists.",
+   "answers": [
+    {
+     "name": "Wyze",
+     "aliases": [
+      "Wyze Cam",
+      "Wyze Labs"
+     ]
+    },
+    {
+     "name": "Eufy",
+     "aliases": [
+      "eufy Security",
+      "Anker Eufy",
+      "eufyCam"
+     ]
+    },
+    {
+     "name": "Lockly",
+     "aliases": []
+    },
+    {
+     "name": "Ultraloq",
+     "aliases": [
+      "U-tec",
+      "U-tec Ultraloq"
+     ]
+    },
+    {
+     "name": "Level Lock",
+     "aliases": [
+      "Level",
+      "Level Home"
+     ]
+    },
+    {
+     "name": "Cync",
+     "aliases": [
+      "C by GE",
+      "GE Cync"
+     ]
+    },
+    {
+     "name": "Furbo",
+     "aliases": [
+      "Furbo Dog Camera"
+     ]
+    },
+    {
+     "name": "Petcube",
+     "aliases": []
+    },
+    {
+     "name": "Geeni",
+     "aliases": [
+      "Merkury Geeni"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "hacs/default",
+     "path": "integration",
+     "why": "index of community integrations, many for unsupported brands"
+    },
+    {
+     "kind": "url",
+     "ref": "https://templates.blakadder.com/",
+     "path": "",
+     "why": "device database by brand"
+    }
+   ]
+  },
+  {
+   "kind": "discontinued hubs, speakers and home gadgets",
+   "why": "Integration directories remove dead products once their cloud shuts down, and many never had a Wikipedia article.",
+   "answers": [
+    {
+     "name": "Lowe's Iris",
+     "aliases": [
+      "Iris by Lowe's",
+      "Iris"
+     ]
+    },
+    {
+     "name": "Staples Connect",
+     "aliases": []
+    },
+    {
+     "name": "Revolv",
+     "aliases": [
+      "Revolv Hub"
+     ]
+    },
+    {
+     "name": "Ninja Sphere",
+     "aliases": [
+      "Ninja Blocks"
+     ]
+    },
+    {
+     "name": "Nabaztag",
+     "aliases": [
+      "Karotz"
+     ]
+    },
+    {
+     "name": "Harman Kardon Invoke",
+     "aliases": [
+      "Invoke",
+      "Cortana speaker"
+     ]
+    },
+    {
+     "name": "Amazon Dash Button",
+     "aliases": [
+      "Dash Button",
+      "Amazon Dash"
+     ]
+    },
+    {
+     "name": "Jibo",
+     "aliases": []
+    },
+    {
+     "name": "Nest Secure",
+     "aliases": [
+      "Nest Guard"
+     ]
+    },
+    {
+     "name": "Dropcam",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "codyogden/killedbygoogle",
+     "path": "graveyard.json",
+     "why": "lists dead Google home products"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Smart speakers",
+     "path": "",
+     "why": "includes discontinued speakers"
+    }
+   ]
+  },
+  {
+   "kind": "Asian and Russian voice assistants and home ecosystems",
+   "why": "The sources lean towards Western vendors, while these products use local-language clouds with little English coverage.",
+   "answers": [
+    {
+     "name": "Tmall Genie",
+     "aliases": [
+      "AliGenie",
+      "Alibaba Tmall Genie"
+     ]
+    },
+    {
+     "name": "Xiao AI",
+     "aliases": [
+      "XiaoAI",
+      "Xiaomi Xiao AI",
+      "Xiao Ai Tongxue"
+     ]
+    },
+    {
+     "name": "Xiaodu",
+     "aliases": [
+      "DuerOS",
+      "Baidu Xiaodu"
+     ]
+    },
+    {
+     "name": "Yandex Station",
+     "aliases": [
+      "Yandex Alice",
+      "Alice",
+      "Alisa"
+     ]
+    },
+    {
+     "name": "Naver Clova",
+     "aliases": [
+      "Clova",
+      "Line Clova",
+      "Clova Wave"
+     ]
+    },
+    {
+     "name": "Kakao Mini",
+     "aliases": [
+      "Kakao i"
+     ]
+    },
+    {
+     "name": "SK Telecom NUGU",
+     "aliases": [
+      "NUGU",
+      "SKT NUGU"
+     ]
+    },
+    {
+     "name": "Huawei HiLink",
+     "aliases": [
+      "HiLink",
+      "Huawei AI Life"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Virtual assistants",
+     "path": "",
+     "why": "covers assistants from all regions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Smart_speaker",
+     "path": "",
+     "why": "names speakers and assistants by vendor"
+    }
+   ]
+  },
+  {
+   "kind": "professional and luxury install systems",
+   "why": "Dealer-installed systems have closed APIs and little hobbyist demand, so open-source integration lists cover them thinly.",
+   "answers": [
+    {
+     "name": "Savant",
+     "aliases": [
+      "Savant Systems"
+     ]
+    },
+    {
+     "name": "AMX",
+     "aliases": [
+      "AMX NetLinx"
+     ]
+    },
+    {
+     "name": "Josh.ai",
+     "aliases": [
+      "Josh",
+      "Josh AI"
+     ]
+    },
+    {
+     "name": "RTI",
+     "aliases": [
+      "Remote Technologies Incorporated"
+     ]
+    },
+    {
+     "name": "URC Total Control",
+     "aliases": [
+      "URC",
+      "Universal Remote Control"
+     ]
+    },
+    {
+     "name": "ELAN",
+     "aliases": [
+      "ELAN Home Systems",
+      "ELAN g!"
+     ]
+    },
+    {
+     "name": "LiteTouch",
+     "aliases": [
+      "Savant LiteTouch"
+     ]
+    },
+    {
+     "name": "Brilliant",
+     "aliases": [
+      "Brilliant Smart Home",
+      "Brilliant Control"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.cepro.com/",
+     "path": "",
+     "why": "trade press covering install brands"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Home_automation",
+     "path": "",
+     "why": "overview linking vendors"
+    }
+   ]
+  },
+  {
+   "kind": "DIY device firmware and radio bridge software",
+   "why": "These run on the device or sit behind MQTT, so integration directories tend to list the generic protocol or device brand instead.",
+   "answers": [
+    {
+     "name": "ESPurna",
+     "aliases": []
+    },
+    {
+     "name": "ESP Easy",
+     "aliases": [
+      "ESPEasy"
+     ]
+    },
+    {
+     "name": "OpenBeken",
+     "aliases": [
+      "OpenBK7231T",
+      "OpenBK"
+     ]
+    },
+    {
+     "name": "Zigbee2MQTT",
+     "aliases": [
+      "Z2M",
+      "zigbee 2 mqtt"
+     ]
+    },
+    {
+     "name": "OpenMQTTGateway",
+     "aliases": [
+      "OMG",
+      "Open MQTT Gateway"
+     ]
+    },
+    {
+     "name": "Valetudo",
+     "aliases": []
+    },
+    {
+     "name": "Z-Wave JS UI",
+     "aliases": [
+      "zwavejs2mqtt",
+      "Z-Wave JS"
+     ]
+    },
+    {
+     "name": "Tuya-Convert",
+     "aliases": [
+      "tuya convert"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "frenck/awesome-home-assistant",
+     "path": "README.md",
+     "why": "sections on DIY firmware and bridges"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/home-automation",
+     "path": "",
+     "why": "topic page of home automation projects"
+    }
+   ]
+  },
+  {
+   "kind": "early home automation systems and standards",
+   "why": "Integration sources only cover hardware someone still connects today, so systems from the 1960s to 1990s rarely appear.",
+   "answers": [
+    {
+     "name": "ECHO IV",
+     "aliases": [
+      "Electronic Computing Home Operator",
+      "Westinghouse ECHO IV"
+     ]
+    },
+    {
+     "name": "CEBus",
+     "aliases": [
+      "Consumer Electronics Bus",
+      "EIA-600"
+     ]
+    },
+    {
+     "name": "European Home Systems Protocol",
+     "aliases": [
+      "EHS",
+      "European Home Systems"
+     ]
+    },
+    {
+     "name": "BatiBUS",
+     "aliases": [
+      "Bati BUS"
+     ]
+    },
+    {
+     "name": "European Installation Bus",
+     "aliases": [
+      "EIB",
+      "Instabus"
+     ]
+    },
+    {
+     "name": "Universal Powerline Bus",
+     "aliases": [
+      "UPB"
+     ]
+    },
+    {
+     "name": "HomeSeer",
+     "aliases": [
+      "Home Seer"
+     ]
+    },
+    {
+     "name": "ActiveHome",
+     "aliases": [
+      "X10 ActiveHome",
+      "ActiveHome Pro"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Home_automation",
+     "path": "",
+     "why": "history section and protocol links"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/KNX",
+     "path": "",
+     "why": "names the predecessor standards"
+    }
+   ]
+  },
+  {
+   "kind": "open-source and privacy-first voice assistants",
+   "why": "They are standalone assistant projects rather than devices, so device integration lists and smart home categories pass over them.",
+   "answers": [
+    {
+     "name": "Mycroft",
+     "aliases": [
+      "Mycroft AI",
+      "Mycroft Mark II"
+     ]
+    },
+    {
+     "name": "Rhasspy",
+     "aliases": []
+    },
+    {
+     "name": "OpenVoiceOS",
+     "aliases": [
+      "OVOS",
+      "Open Voice OS"
+     ]
+    },
+    {
+     "name": "Snips",
+     "aliases": [
+      "Snips AI"
+     ]
+    },
+    {
+     "name": "SEPIA",
+     "aliases": [
+      "SEPIA Framework"
+     ]
+    },
+    {
+     "name": "Neon AI",
+     "aliases": [
+      "Neon",
+      "NeonAI"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Virtual assistants",
+     "path": "",
+     "why": "includes open-source assistants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/voice-assistant",
+     "path": "",
+     "why": "topic page of assistant projects"
+    }
+   ]
+  }
+ ]
+}

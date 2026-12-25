@@ -1,0 +1,637 @@
+{
+ "cid": "cpp-stdlib-name",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "type traits and metaprogramming templates",
+   "why": "The listings cover only __algorithm, __memory, __functional, __iterator and __utility, so the hundreds of trait templates in libcxx/include/__type_traits are never listed.",
+   "answers": [
+    {
+     "name": "is_same",
+     "aliases": [
+      "std::is_same",
+      "is_same_v"
+     ]
+    },
+    {
+     "name": "enable_if",
+     "aliases": [
+      "std::enable_if",
+      "enable_if_t"
+     ]
+    },
+    {
+     "name": "decay",
+     "aliases": [
+      "std::decay",
+      "decay_t"
+     ]
+    },
+    {
+     "name": "remove_reference",
+     "aliases": [
+      "std::remove_reference",
+      "remove_reference_t"
+     ]
+    },
+    {
+     "name": "conditional",
+     "aliases": [
+      "std::conditional",
+      "conditional_t"
+     ]
+    },
+    {
+     "name": "is_integral",
+     "aliases": [
+      "std::is_integral",
+      "is_integral_v"
+     ]
+    },
+    {
+     "name": "integral_constant",
+     "aliases": [
+      "std::integral_constant"
+     ]
+    },
+    {
+     "name": "is_trivially_copyable",
+     "aliases": [
+      "std::is_trivially_copyable"
+     ]
+    },
+    {
+     "name": "underlying_type",
+     "aliases": [
+      "std::underlying_type",
+      "underlying_type_t"
+     ]
+    },
+    {
+     "name": "invoke_result",
+     "aliases": [
+      "std::invoke_result",
+      "invoke_result_t"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libcxx/include/__type_traits",
+     "why": "one file per trait"
+    }
+   ]
+  },
+  {
+   "kind": "C++20 ranges views and range adaptors",
+   "why": "The views live in libcxx/include/__ranges, which is not a listed directory, and are nested names that a header listing cannot reveal.",
+   "answers": [
+    {
+     "name": "views::filter",
+     "aliases": [
+      "std::views::filter",
+      "filter_view",
+      "ranges::filter_view"
+     ]
+    },
+    {
+     "name": "views::transform",
+     "aliases": [
+      "std::views::transform",
+      "transform_view",
+      "ranges::transform_view"
+     ]
+    },
+    {
+     "name": "views::iota",
+     "aliases": [
+      "std::views::iota",
+      "iota_view"
+     ]
+    },
+    {
+     "name": "views::reverse",
+     "aliases": [
+      "std::views::reverse",
+      "reverse_view"
+     ]
+    },
+    {
+     "name": "views::take",
+     "aliases": [
+      "std::views::take",
+      "take_view"
+     ]
+    },
+    {
+     "name": "views::drop",
+     "aliases": [
+      "std::views::drop",
+      "drop_view"
+     ]
+    },
+    {
+     "name": "views::join",
+     "aliases": [
+      "std::views::join",
+      "join_view"
+     ]
+    },
+    {
+     "name": "views::split",
+     "aliases": [
+      "std::views::split",
+      "split_view"
+     ]
+    },
+    {
+     "name": "views::zip",
+     "aliases": [
+      "std::views::zip",
+      "zip_view"
+     ]
+    },
+    {
+     "name": "ranges::to",
+     "aliases": [
+      "std::ranges::to"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libcxx/include/__ranges",
+     "why": "one file per view and adaptor"
+    }
+   ]
+  },
+  {
+   "kind": "concurrency primitives beyond header names",
+   "why": "Only top-level header names such as thread and mutex are listed, so the lock, semaphore and stop-token types in __mutex, __thread and __stop_token are missed.",
+   "answers": [
+    {
+     "name": "unique_lock",
+     "aliases": [
+      "std::unique_lock"
+     ]
+    },
+    {
+     "name": "scoped_lock",
+     "aliases": [
+      "std::scoped_lock"
+     ]
+    },
+    {
+     "name": "recursive_mutex",
+     "aliases": [
+      "std::recursive_mutex"
+     ]
+    },
+    {
+     "name": "timed_mutex",
+     "aliases": [
+      "std::timed_mutex"
+     ]
+    },
+    {
+     "name": "jthread",
+     "aliases": [
+      "std::jthread"
+     ]
+    },
+    {
+     "name": "stop_token",
+     "aliases": [
+      "std::stop_token"
+     ]
+    },
+    {
+     "name": "counting_semaphore",
+     "aliases": [
+      "std::counting_semaphore"
+     ]
+    },
+    {
+     "name": "call_once",
+     "aliases": [
+      "std::call_once"
+     ]
+    },
+    {
+     "name": "once_flag",
+     "aliases": [
+      "std::once_flag"
+     ]
+    },
+    {
+     "name": "atomic_flag",
+     "aliases": [
+      "std::atomic_flag"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libcxx/include/__mutex",
+     "why": "lock and mutex types"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libcxx/include/__stop_token",
+     "why": "stop_token and stop_source"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libcxx/include/semaphore",
+     "why": "semaphore types"
+    }
+   ]
+  },
+  {
+   "kind": "random engines and distributions",
+   "why": "The random header appears only as the name 'random', and the engine and distribution files in __random are never listed.",
+   "answers": [
+    {
+     "name": "mt19937",
+     "aliases": [
+      "std::mt19937"
+     ]
+    },
+    {
+     "name": "mt19937_64",
+     "aliases": [
+      "std::mt19937_64"
+     ]
+    },
+    {
+     "name": "random_device",
+     "aliases": [
+      "std::random_device"
+     ]
+    },
+    {
+     "name": "uniform_int_distribution",
+     "aliases": [
+      "std::uniform_int_distribution"
+     ]
+    },
+    {
+     "name": "uniform_real_distribution",
+     "aliases": [
+      "std::uniform_real_distribution"
+     ]
+    },
+    {
+     "name": "normal_distribution",
+     "aliases": [
+      "std::normal_distribution"
+     ]
+    },
+    {
+     "name": "bernoulli_distribution",
+     "aliases": [
+      "std::bernoulli_distribution"
+     ]
+    },
+    {
+     "name": "discrete_distribution",
+     "aliases": [
+      "std::discrete_distribution"
+     ]
+    },
+    {
+     "name": "default_random_engine",
+     "aliases": [
+      "std::default_random_engine"
+     ]
+    },
+    {
+     "name": "minstd_rand",
+     "aliases": [
+      "std::minstd_rand"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libcxx/include/__random",
+     "why": "one file per engine and distribution"
+    }
+   ]
+  },
+  {
+   "kind": "chrono clocks, durations and calendar types",
+   "why": "These are nested std::chrono names defined in the unlisted __chrono directory, so a header listing shows only 'chrono'.",
+   "answers": [
+    {
+     "name": "chrono::steady_clock",
+     "aliases": [
+      "steady_clock",
+      "std::chrono::steady_clock"
+     ]
+    },
+    {
+     "name": "chrono::system_clock",
+     "aliases": [
+      "system_clock",
+      "std::chrono::system_clock"
+     ]
+    },
+    {
+     "name": "chrono::high_resolution_clock",
+     "aliases": [
+      "high_resolution_clock"
+     ]
+    },
+    {
+     "name": "chrono::time_point",
+     "aliases": [
+      "time_point",
+      "std::chrono::time_point"
+     ]
+    },
+    {
+     "name": "chrono::duration_cast",
+     "aliases": [
+      "duration_cast",
+      "std::chrono::duration_cast"
+     ]
+    },
+    {
+     "name": "chrono::milliseconds",
+     "aliases": [
+      "milliseconds",
+      "std::chrono::milliseconds"
+     ]
+    },
+    {
+     "name": "chrono::year_month_day",
+     "aliases": [
+      "year_month_day"
+     ]
+    },
+    {
+     "name": "chrono::zoned_time",
+     "aliases": [
+      "zoned_time"
+     ]
+    },
+    {
+     "name": "chrono::hh_mm_ss",
+     "aliases": [
+      "hh_mm_ss"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libcxx/include/__chrono",
+     "why": "one file per clock and calendar type"
+    }
+   ]
+  },
+  {
+   "kind": "C++20/23 formatting and print",
+   "why": "These are recent additions that live in the unlisted __format directory, and the listing shows only the header names format and print.",
+   "answers": [
+    {
+     "name": "format_to",
+     "aliases": [
+      "std::format_to"
+     ]
+    },
+    {
+     "name": "format_to_n",
+     "aliases": [
+      "std::format_to_n"
+     ]
+    },
+    {
+     "name": "vformat",
+     "aliases": [
+      "std::vformat"
+     ]
+    },
+    {
+     "name": "formatter",
+     "aliases": [
+      "std::formatter"
+     ]
+    },
+    {
+     "name": "format_string",
+     "aliases": [
+      "std::format_string"
+     ]
+    },
+    {
+     "name": "make_format_args",
+     "aliases": [
+      "std::make_format_args"
+     ]
+    },
+    {
+     "name": "formatted_size",
+     "aliases": [
+      "std::formatted_size"
+     ]
+    },
+    {
+     "name": "println",
+     "aliases": [
+      "std::println"
+     ]
+    },
+    {
+     "name": "format_error",
+     "aliases": [
+      "std::format_error"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libcxx/include/__format",
+     "why": "format functions and types"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libcxx/include/print",
+     "why": "print and println"
+    }
+   ]
+  },
+  {
+   "kind": "I/O manipulators",
+   "why": "Manipulators are functions declared inside the iomanip, ios and ostream headers, so a listing of file names never shows them.",
+   "answers": [
+    {
+     "name": "setw",
+     "aliases": [
+      "std::setw"
+     ]
+    },
+    {
+     "name": "setprecision",
+     "aliases": [
+      "std::setprecision"
+     ]
+    },
+    {
+     "name": "endl",
+     "aliases": [
+      "std::endl"
+     ]
+    },
+    {
+     "name": "flush",
+     "aliases": [
+      "std::flush"
+     ]
+    },
+    {
+     "name": "hex",
+     "aliases": [
+      "std::hex"
+     ]
+    },
+    {
+     "name": "boolalpha",
+     "aliases": [
+      "std::boolalpha"
+     ]
+    },
+    {
+     "name": "fixed",
+     "aliases": [
+      "std::fixed"
+     ]
+    },
+    {
+     "name": "quoted",
+     "aliases": [
+      "std::quoted"
+     ]
+    },
+    {
+     "name": "put_time",
+     "aliases": [
+      "std::put_time"
+     ]
+    },
+    {
+     "name": "setfill",
+     "aliases": [
+      "std::setfill"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libcxx/include/iomanip",
+     "why": "setw, setprecision, quoted, put_time"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libcxx/include/ios",
+     "why": "boolalpha, hex, fixed"
+    }
+   ]
+  },
+  {
+   "kind": "std::filesystem types and functions",
+   "why": "These are nested names in the unlisted __filesystem directory, and the listing shows only the header name filesystem.",
+   "answers": [
+    {
+     "name": "filesystem::directory_iterator",
+     "aliases": [
+      "directory_iterator",
+      "fs::directory_iterator"
+     ]
+    },
+    {
+     "name": "filesystem::recursive_directory_iterator",
+     "aliases": [
+      "recursive_directory_iterator"
+     ]
+    },
+    {
+     "name": "filesystem::directory_entry",
+     "aliases": [
+      "directory_entry"
+     ]
+    },
+    {
+     "name": "filesystem::exists",
+     "aliases": [
+      "fs::exists"
+     ]
+    },
+    {
+     "name": "filesystem::create_directories",
+     "aliases": [
+      "create_directories",
+      "fs::create_directories"
+     ]
+    },
+    {
+     "name": "filesystem::file_size",
+     "aliases": [
+      "file_size"
+     ]
+    },
+    {
+     "name": "filesystem::current_path",
+     "aliases": [
+      "current_path"
+     ]
+    },
+    {
+     "name": "filesystem::remove_all",
+     "aliases": [
+      "remove_all"
+     ]
+    },
+    {
+     "name": "filesystem::copy_file",
+     "aliases": [
+      "copy_file"
+     ]
+    },
+    {
+     "name": "filesystem::filesystem_error",
+     "aliases": [
+      "filesystem_error"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libcxx/include/__filesystem",
+     "why": "path, iterators and operations"
+    }
+   ]
+  }
+ ]
+}

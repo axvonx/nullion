@@ -1,0 +1,662 @@
+{
+ "cid": "wireless-technology",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "RFID, NFC and contactless card standards",
+   "why": "The sources centre on networking, while tag and smart-card air interfaces are filed under identification, ticketing and ISO standards.",
+   "answers": [
+    {
+     "name": "FeliCa",
+     "aliases": [
+      "Sony FeliCa",
+      "NFC-F"
+     ]
+    },
+    {
+     "name": "MIFARE",
+     "aliases": [
+      "MIFARE Classic",
+      "MIFARE DESFire"
+     ]
+    },
+    {
+     "name": "ISO/IEC 14443",
+     "aliases": [
+      "ISO 14443",
+      "14443"
+     ]
+    },
+    {
+     "name": "ISO/IEC 15693",
+     "aliases": [
+      "ISO 15693",
+      "NFC-V",
+      "vicinity card"
+     ]
+    },
+    {
+     "name": "EPC Gen2",
+     "aliases": [
+      "EPC Class 1 Generation 2",
+      "ISO 18000-6C",
+      "ISO/IEC 18000-63",
+      "RAIN RFID"
+     ]
+    },
+    {
+     "name": "Calypso",
+     "aliases": [
+      "Calypso card"
+     ]
+    },
+    {
+     "name": "CIPURSE",
+     "aliases": []
+    },
+    {
+     "name": "iCLASS",
+     "aliases": [
+      "HID iCLASS"
+     ]
+    },
+    {
+     "name": "EM4100",
+     "aliases": [
+      "EM4102",
+      "EM410x"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Radio-frequency identification",
+     "path": "",
+     "why": "RFID standards and systems"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Contactless smart cards",
+     "path": "",
+     "why": "contactless card technologies"
+    },
+    {
+     "kind": "github",
+     "ref": "RfidResearchGroup/proxmark3",
+     "path": "doc",
+     "why": "docs covering many tag families"
+    }
+   ]
+  },
+  {
+   "kind": "Low-power wide-area networks",
+   "why": "Many LPWAN systems are recent, single-vendor or alliance technologies that appear mainly in LPWAN comparisons, not in general wireless categories.",
+   "answers": [
+    {
+     "name": "Sigfox",
+     "aliases": [
+      "Sigfox 0G"
+     ]
+    },
+    {
+     "name": "LoRaWAN",
+     "aliases": [
+      "LoRa WAN"
+     ]
+    },
+    {
+     "name": "Weightless",
+     "aliases": [
+      "Weightless-P",
+      "Weightless-N",
+      "Weightless-W"
+     ]
+    },
+    {
+     "name": "MIOTY",
+     "aliases": [
+      "TS-UNB",
+      "Telegram Splitting"
+     ]
+    },
+    {
+     "name": "Wi-SUN",
+     "aliases": [
+      "WiSUN",
+      "Wi-SUN FAN"
+     ]
+    },
+    {
+     "name": "RPMA",
+     "aliases": [
+      "Random Phase Multiple Access",
+      "Ingenu"
+     ]
+    },
+    {
+     "name": "DASH7",
+     "aliases": [
+      "DASH7 Alliance Protocol",
+      "D7A"
+     ]
+    },
+    {
+     "name": "ELTRES",
+     "aliases": [
+      "Sony ELTRES"
+     ]
+    },
+    {
+     "name": "NB-Fi",
+     "aliases": [
+      "NB-Fi Protocol",
+      "WAVIoT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Low-power_wide-area_network",
+     "path": "",
+     "why": "lists LPWAN platforms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_wireless_data_standards",
+     "path": "",
+     "why": "compares wireless standards, including wide-area"
+    }
+   ]
+  },
+  {
+   "kind": "Optical and infrared links and remote-control protocols",
+   "why": "The sources are radio-centred, so light-based links and consumer infrared codes sit outside their categories.",
+   "answers": [
+    {
+     "name": "Li-Fi",
+     "aliases": [
+      "LiFi",
+      "IEEE 802.11bb"
+     ]
+    },
+    {
+     "name": "Free-space optical communication",
+     "aliases": [
+      "FSO",
+      "free-space optics",
+      "laser communication"
+     ]
+    },
+    {
+     "name": "Visible light communication",
+     "aliases": [
+      "VLC",
+      "IEEE 802.15.7"
+     ]
+    },
+    {
+     "name": "Consumer IR",
+     "aliases": [
+      "CIR",
+      "consumer infrared"
+     ]
+    },
+    {
+     "name": "RC-5",
+     "aliases": [
+      "RC5",
+      "Philips RC-5"
+     ]
+    },
+    {
+     "name": "RC-6",
+     "aliases": [
+      "RC6",
+      "Philips RC-6"
+     ]
+    },
+    {
+     "name": "NEC infrared protocol",
+     "aliases": [
+      "NEC protocol",
+      "NEC IR"
+     ]
+    },
+    {
+     "name": "SIRC",
+     "aliases": [
+      "Sony SIRC",
+      "Sony IR"
+     ]
+    },
+    {
+     "name": "RONJA",
+     "aliases": [
+      "Reasonable Optical Near Joint Access"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "crankyoldgit/IRremoteESP8266",
+     "path": "SupportedProtocols.md",
+     "why": "table of infrared protocols"
+    },
+    {
+     "kind": "github",
+     "ref": "Arduino-IRremote/Arduino-IRremote",
+     "path": "README.md",
+     "why": "lists supported infrared protocols"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Optical communications",
+     "path": "",
+     "why": "optical link technologies"
+    }
+   ]
+  },
+  {
+   "kind": "Wireless power standards and methods",
+   "why": "The sources cover communication and networking, while power transfer is filed under charging and electrical engineering.",
+   "answers": [
+    {
+     "name": "Qi",
+     "aliases": [
+      "Qi charging",
+      "Qi wireless charging",
+      "Qi2"
+     ]
+    },
+    {
+     "name": "AirFuel",
+     "aliases": [
+      "AirFuel Alliance",
+      "AirFuel Resonant"
+     ]
+    },
+    {
+     "name": "Rezence",
+     "aliases": [
+      "A4WP",
+      "Alliance for Wireless Power"
+     ]
+    },
+    {
+     "name": "PMA",
+     "aliases": [
+      "Power Matters Alliance"
+     ]
+    },
+    {
+     "name": "SAE J2954",
+     "aliases": [
+      "J2954"
+     ]
+    },
+    {
+     "name": "Inductive charging",
+     "aliases": [
+      "wireless charging",
+      "inductive power transfer"
+     ]
+    },
+    {
+     "name": "Resonant inductive coupling",
+     "aliases": [
+      "magnetic resonance charging",
+      "resonant charging"
+     ]
+    },
+    {
+     "name": "Microwave power transmission",
+     "aliases": [
+      "microwave power transfer",
+      "power beaming"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Inductive_charging",
+     "path": "",
+     "why": "has a section on charging standards"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Wireless_power_transfer",
+     "path": "",
+     "why": "surveys transfer methods"
+    }
+   ]
+  },
+  {
+   "kind": "Industrial, metering and sub-GHz device protocols",
+   "why": "These are defined by industry bodies or device vendors and filed under automation, metering or remote controls instead of wireless networking.",
+   "answers": [
+    {
+     "name": "WirelessHART",
+     "aliases": [
+      "Wireless HART",
+      "IEC 62591"
+     ]
+    },
+    {
+     "name": "ISA100.11a",
+     "aliases": [
+      "ISA100",
+      "ISA100 Wireless",
+      "IEC 62734"
+     ]
+    },
+    {
+     "name": "Wireless M-Bus",
+     "aliases": [
+      "wM-Bus",
+      "WMBus",
+      "EN 13757-4"
+     ]
+    },
+    {
+     "name": "KNX RF",
+     "aliases": [
+      "KNX-RF"
+     ]
+    },
+    {
+     "name": "io-homecontrol",
+     "aliases": [
+      "io homecontrol"
+     ]
+    },
+    {
+     "name": "WIA-PA",
+     "aliases": [
+      "IEC 62601"
+     ]
+    },
+    {
+     "name": "MiWi",
+     "aliases": [
+      "Microchip MiWi"
+     ]
+    },
+    {
+     "name": "Enhanced ShockBurst",
+     "aliases": [
+      "ShockBurst",
+      "ESB"
+     ]
+    },
+    {
+     "name": "KeeLoq",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "merbanan/rtl_433",
+     "path": "README.md",
+     "why": "lists decoded sub-GHz device protocols"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_automation_protocols",
+     "path": "",
+     "why": "lists automation and meter-reading protocols"
+    }
+   ]
+  },
+  {
+   "kind": "Cordless telephony and digital two-way radio",
+   "why": "These come from telephony, public-safety and amateur radio, which are categorised apart from computer networking.",
+   "answers": [
+    {
+     "name": "DECT",
+     "aliases": [
+      "Digital Enhanced Cordless Telecommunications",
+      "DECT 6.0"
+     ]
+    },
+    {
+     "name": "CT2",
+     "aliases": [
+      "Cordless Telephone 2",
+      "Telepoint"
+     ]
+    },
+    {
+     "name": "TETRA",
+     "aliases": [
+      "Terrestrial Trunked Radio"
+     ]
+    },
+    {
+     "name": "DMR",
+     "aliases": [
+      "Digital Mobile Radio"
+     ]
+    },
+    {
+     "name": "Project 25",
+     "aliases": [
+      "P25",
+      "APCO-25"
+     ]
+    },
+    {
+     "name": "D-STAR",
+     "aliases": [
+      "DSTAR"
+     ]
+    },
+    {
+     "name": "NXDN",
+     "aliases": []
+    },
+    {
+     "name": "dPMR",
+     "aliases": [
+      "Digital Private Mobile Radio"
+     ]
+    },
+    {
+     "name": "TETRAPOL",
+     "aliases": []
+    },
+    {
+     "name": "Packet radio",
+     "aliases": [
+      "AX.25",
+      "amateur packet radio"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Trunked radio systems",
+     "path": "",
+     "why": "professional digital radio systems"
+    },
+    {
+     "kind": "github",
+     "ref": "DSheirer/sdrtrunk",
+     "path": "README.md",
+     "why": "decoder covering trunked radio protocols"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Digital_mobile_radio",
+     "path": "",
+     "why": "links DMR and related standards"
+    }
+   ]
+  },
+  {
+   "kind": "Wireless video, audio and cable-replacement links",
+   "why": "They come from consumer-electronics consortia and are filed under display, audio or USB interfaces, and several are defunct.",
+   "answers": [
+    {
+     "name": "WirelessHD",
+     "aliases": [
+      "Wireless HD",
+      "WiHD",
+      "UltraGig"
+     ]
+    },
+    {
+     "name": "WHDI",
+     "aliases": [
+      "Wireless Home Digital Interface"
+     ]
+    },
+    {
+     "name": "WiGig",
+     "aliases": [
+      "802.11ad",
+      "60 GHz Wi-Fi"
+     ]
+    },
+    {
+     "name": "Wireless USB",
+     "aliases": [
+      "WUSB",
+      "Certified Wireless USB"
+     ]
+    },
+    {
+     "name": "TransferJet",
+     "aliases": []
+    },
+    {
+     "name": "WiSA",
+     "aliases": [
+      "Wireless Speaker and Audio"
+     ]
+    },
+    {
+     "name": "SKAA",
+     "aliases": []
+    },
+    {
+     "name": "NearLink",
+     "aliases": [
+      "SparkLink",
+      "Huawei NearLink"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/WirelessHD",
+     "path": "",
+     "why": "links competing wireless video standards"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Wireless_USB",
+     "path": "",
+     "why": "compares short-range high-rate links"
+    }
+   ]
+  },
+  {
+   "kind": "Fixed wireless, metropolitan and early packet networks",
+   "why": "Many are pre-Wi-Fi or regional systems filed under broadband access, ETSI standards or network history.",
+   "answers": [
+    {
+     "name": "LMDS",
+     "aliases": [
+      "Local Multipoint Distribution Service"
+     ]
+    },
+    {
+     "name": "MMDS",
+     "aliases": [
+      "Multichannel Multipoint Distribution Service",
+      "wireless cable"
+     ]
+    },
+    {
+     "name": "HiperLAN",
+     "aliases": [
+      "HiperLAN/2",
+      "HIPERLAN"
+     ]
+    },
+    {
+     "name": "HiperMAN",
+     "aliases": [
+      "High Performance Radio Metropolitan Area Network"
+     ]
+    },
+    {
+     "name": "WiBro",
+     "aliases": [
+      "Wireless Broadband"
+     ]
+    },
+    {
+     "name": "IEEE 802.22",
+     "aliases": [
+      "802.22",
+      "WRAN",
+      "Wireless Regional Area Network"
+     ]
+    },
+    {
+     "name": "HomeRF",
+     "aliases": [
+      "SWAP",
+      "Shared Wireless Access Protocol"
+     ]
+    },
+    {
+     "name": "ALOHAnet",
+     "aliases": [
+      "ALOHA",
+      "ALOHA System"
+     ]
+    },
+    {
+     "name": "WaveLAN",
+     "aliases": []
+    },
+    {
+     "name": "Ricochet",
+     "aliases": [
+      "Metricom Ricochet"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Wireless_broadband",
+     "path": "",
+     "why": "covers fixed wireless access technologies"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_wireless_data_standards",
+     "path": "",
+     "why": "compares LAN and metropolitan standards"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:IEEE 802",
+     "path": "",
+     "why": "IEEE wireless working-group standards"
+    }
+   ]
+  }
+ ]
+}

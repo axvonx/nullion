@@ -1,0 +1,456 @@
+{
+ "cid": "semiconductor-company",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "power, discrete and power-management chipmakers",
+   "why": "Linux DTS trees list SoC vendors, the wiki categories cover only fabless, foundry or Taiwanese firms, and the fab list misses fab-light or fabless power specialists.",
+   "answers": [
+    {
+     "name": "Monolithic Power Systems",
+     "aliases": [
+      "MPS",
+      "Monolithic Power"
+     ]
+    },
+    {
+     "name": "Richtek",
+     "aliases": [
+      "Richtek Technology"
+     ]
+    },
+    {
+     "name": "Silergy",
+     "aliases": [
+      "Silergy Corp"
+     ]
+    },
+    {
+     "name": "Power Integrations",
+     "aliases": [
+      "POWI"
+     ]
+    },
+    {
+     "name": "Navitas Semiconductor",
+     "aliases": [
+      "Navitas"
+     ]
+    },
+    {
+     "name": "Efficient Power Conversion",
+     "aliases": [
+      "EPC"
+     ]
+    },
+    {
+     "name": "Alpha and Omega Semiconductor",
+     "aliases": [
+      "AOS",
+      "Alpha & Omega"
+     ]
+    },
+    {
+     "name": "Littelfuse",
+     "aliases": []
+    },
+    {
+     "name": "Nexperia",
+     "aliases": []
+    },
+    {
+     "name": "Rohm",
+     "aliases": [
+      "ROHM Semiconductor",
+      "Rohm Co"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "drivers/regulator",
+     "why": "PMIC and regulator drivers named by vendor"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "Documentation/devicetree/bindings/vendor-prefixes.yaml",
+     "why": "enumerates every chip vendor with a DT prefix"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Power semiconductor companies",
+     "path": "",
+     "why": "category of power chip firms"
+    }
+   ]
+  },
+  {
+   "kind": "sensor, MEMS and image-sensor makers",
+   "why": "These firms rarely appear as SoC DTS directories or in fabless or foundry categories, because they sell peripheral sensors.",
+   "answers": [
+    {
+     "name": "Bosch Sensortec",
+     "aliases": [
+      "Bosch"
+     ]
+    },
+    {
+     "name": "InvenSense",
+     "aliases": [
+      "TDK InvenSense"
+     ]
+    },
+    {
+     "name": "Sensirion",
+     "aliases": []
+    },
+    {
+     "name": "ams OSRAM",
+     "aliases": [
+      "ams",
+      "ams AG",
+      "OSRAM"
+     ]
+    },
+    {
+     "name": "Melexis",
+     "aliases": []
+    },
+    {
+     "name": "Allegro MicroSystems",
+     "aliases": [
+      "Allegro"
+     ]
+    },
+    {
+     "name": "Memsic",
+     "aliases": []
+    },
+    {
+     "name": "OmniVision",
+     "aliases": [
+      "OmniVision Technologies",
+      "OVT"
+     ]
+    },
+    {
+     "name": "GalaxyCore",
+     "aliases": []
+    },
+    {
+     "name": "Sony Semiconductor Solutions",
+     "aliases": [
+      "Sony Semiconductor"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "drivers/iio",
+     "why": "IIO sensor drivers per vendor part"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "drivers/media/i2c",
+     "why": "camera image-sensor drivers (ov*, gc*, imx*)"
+    }
+   ]
+  },
+  {
+   "kind": "RISC-V, MIPS and LoongArch SoC vendors",
+   "why": "The plan lists only arch/arm and arch/arm64 DTS trees, so vendors whose chips live under other architectures are skipped.",
+   "answers": [
+    {
+     "name": "SiFive",
+     "aliases": []
+    },
+    {
+     "name": "StarFive",
+     "aliases": [
+      "StarFive Technology"
+     ]
+    },
+    {
+     "name": "Sophgo",
+     "aliases": []
+    },
+    {
+     "name": "Canaan",
+     "aliases": [
+      "Canaan Creative",
+      "Kendryte"
+     ]
+    },
+    {
+     "name": "T-Head",
+     "aliases": [
+      "T-Head Semiconductor",
+      "Pingtouge"
+     ]
+    },
+    {
+     "name": "Ingenic",
+     "aliases": [
+      "Ingenic Semiconductor"
+     ]
+    },
+    {
+     "name": "Loongson",
+     "aliases": [
+      "Loongson Technology"
+     ]
+    },
+    {
+     "name": "Andes Technology",
+     "aliases": [
+      "Andes"
+     ]
+    },
+    {
+     "name": "Bouffalo Lab",
+     "aliases": [
+      "Bouffalo"
+     ]
+    },
+    {
+     "name": "SpacemiT",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "arch/riscv/boot/dts",
+     "why": "one directory per RISC-V SoC vendor"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "arch/mips/boot/dts",
+     "why": "MIPS SoC vendors"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "arch/loongarch/boot/dts",
+     "why": "Loongson boards"
+    }
+   ]
+  },
+  {
+   "kind": "Chinese microcontroller makers",
+   "why": "Small MCU vendors have no Linux-capable SoCs and are thinly covered by English wiki categories.",
+   "answers": [
+    {
+     "name": "GigaDevice",
+     "aliases": [
+      "GigaDevice Semiconductor"
+     ]
+    },
+    {
+     "name": "WCH",
+     "aliases": [
+      "Nanjing Qinheng",
+      "WinChipHead",
+      "Qinheng"
+     ]
+    },
+    {
+     "name": "Artery Technology",
+     "aliases": [
+      "Artery",
+      "AT32"
+     ]
+    },
+    {
+     "name": "Puya Semiconductor",
+     "aliases": [
+      "Puya"
+     ]
+    },
+    {
+     "name": "Geehy Semiconductor",
+     "aliases": [
+      "Geehy"
+     ]
+    },
+    {
+     "name": "MindMotion",
+     "aliases": [
+      "MindMotion Microelectronics"
+     ]
+    },
+    {
+     "name": "Nations Technologies",
+     "aliases": [
+      "Nations"
+     ]
+    },
+    {
+     "name": "HDSC",
+     "aliases": [
+      "Huada Semiconductor",
+      "Xiaohua Semiconductor"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Semiconductor companies of China",
+     "path": "",
+     "why": "country category of chipmakers"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "Documentation/devicetree/bindings/vendor-prefixes.yaml",
+     "why": "vendor prefixes include small MCU firms"
+    }
+   ]
+  },
+  {
+   "kind": "interface, USB-bridge and audio chip vendors",
+   "why": "Their chips sit behind USB, serial or audio drivers rather than in SoC DTS trees or the fabless and foundry categories.",
+   "answers": [
+    {
+     "name": "FTDI",
+     "aliases": [
+      "Future Technology Devices International"
+     ]
+    },
+    {
+     "name": "Prolific",
+     "aliases": [
+      "Prolific Technology"
+     ]
+    },
+    {
+     "name": "Cirrus Logic",
+     "aliases": [
+      "Cirrus"
+     ]
+    },
+    {
+     "name": "ESS Technology",
+     "aliases": [
+      "ESS"
+     ]
+    },
+    {
+     "name": "Asahi Kasei Microdevices",
+     "aliases": [
+      "AKM",
+      "AsahiKASEI"
+     ]
+    },
+    {
+     "name": "Genesys Logic",
+     "aliases": []
+    },
+    {
+     "name": "VIA Labs",
+     "aliases": [
+      "VLI"
+     ]
+    },
+    {
+     "name": "Synaptics",
+     "aliases": []
+    },
+    {
+     "name": "ASMedia",
+     "aliases": [
+      "ASMedia Technology"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "drivers/usb/serial",
+     "why": "USB-serial bridge drivers by vendor"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "sound/soc/codecs",
+     "why": "audio codec drivers by vendor"
+    }
+   ]
+  },
+  {
+   "kind": "recent AI-accelerator chip startups",
+   "why": "They appeared recently, sell no ARM SoCs, and are often missing from older wiki categories.",
+   "answers": [
+    {
+     "name": "Cerebras",
+     "aliases": [
+      "Cerebras Systems"
+     ]
+    },
+    {
+     "name": "Groq",
+     "aliases": []
+    },
+    {
+     "name": "Tenstorrent",
+     "aliases": []
+    },
+    {
+     "name": "SambaNova",
+     "aliases": [
+      "SambaNova Systems"
+     ]
+    },
+    {
+     "name": "Graphcore",
+     "aliases": []
+    },
+    {
+     "name": "Hailo",
+     "aliases": [
+      "Hailo Technologies"
+     ]
+    },
+    {
+     "name": "Etched",
+     "aliases": []
+    },
+    {
+     "name": "Axelera AI",
+     "aliases": [
+      "Axelera"
+     ]
+    },
+    {
+     "name": "Blaize",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/AI_accelerator",
+     "path": "",
+     "why": "lists accelerator vendors"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "drivers/accel",
+     "why": "accelerator drivers by vendor"
+    }
+   ]
+  }
+ ]
+}

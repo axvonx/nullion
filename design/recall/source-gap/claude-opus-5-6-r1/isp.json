@@ -1,0 +1,635 @@
+{
+ "cid": "isp",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Fixed-line and cable ISPs of continental Europe",
+   "why": "The per-country Wikipedia categories used cover only India, the US and the UK, and the Europe list covers mobile network operators, so fixed-only and defunct European brands are missed.",
+   "answers": [
+    {
+     "name": "XS4ALL",
+     "aliases": [
+      "xs4all.nl"
+     ]
+    },
+    {
+     "name": "Ziggo",
+     "aliases": [
+      "VodafoneZiggo"
+     ]
+    },
+    {
+     "name": "Fastweb",
+     "aliases": [
+      "Fastweb Italy"
+     ]
+    },
+    {
+     "name": "Free",
+     "aliases": [
+      "Free.fr",
+      "Freebox",
+      "Proxad"
+     ]
+    },
+    {
+     "name": "Wanadoo",
+     "aliases": []
+    },
+    {
+     "name": "M-net",
+     "aliases": [
+      "M-net Telekommunikations"
+     ]
+    },
+    {
+     "name": "NetCologne",
+     "aliases": [
+      "Net Cologne"
+     ]
+    },
+    {
+     "name": "Bahnhof",
+     "aliases": [
+      "Bahnhof AB"
+     ]
+    },
+    {
+     "name": "Init7",
+     "aliases": [
+      "Init 7",
+      "Fiber7"
+     ]
+    },
+    {
+     "name": "Telenet",
+     "aliases": [
+      "Telenet Belgium"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet service providers of Germany",
+     "path": "",
+     "why": "German ISPs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet service providers of the Netherlands",
+     "path": "",
+     "why": "Dutch ISPs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet service providers of France",
+     "path": "",
+     "why": "French ISPs"
+    }
+   ]
+  },
+  {
+   "kind": "Fixed-line ISPs of Canada, Australia and New Zealand",
+   "why": "No category for these countries is harvested, and the regional lists name only mobile network operators, not DSL, cable or fibre resellers.",
+   "answers": [
+    {
+     "name": "TekSavvy",
+     "aliases": [
+      "Tek Savvy",
+      "TekSavvy Solutions"
+     ]
+    },
+    {
+     "name": "iiNet",
+     "aliases": [
+      "ii Net"
+     ]
+    },
+    {
+     "name": "Internode",
+     "aliases": [
+      "Internode Australia"
+     ]
+    },
+    {
+     "name": "Aussie Broadband",
+     "aliases": [
+      "Aussie BB"
+     ]
+    },
+    {
+     "name": "OzEmail",
+     "aliases": [
+      "Oz Email"
+     ]
+    },
+    {
+     "name": "Dodo",
+     "aliases": [
+      "Dodo Internet",
+      "Dodo Services"
+     ]
+    },
+    {
+     "name": "Superloop",
+     "aliases": []
+    },
+    {
+     "name": "Cogeco",
+     "aliases": [
+      "Cogeco Connexion"
+     ]
+    },
+    {
+     "name": "Distributel",
+     "aliases": []
+    },
+    {
+     "name": "Orcon",
+     "aliases": [
+      "Orcon Internet"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet service providers of Australia",
+     "path": "",
+     "why": "Australian ISPs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet service providers of Canada",
+     "path": "",
+     "why": "Canadian ISPs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet service providers of New Zealand",
+     "path": "",
+     "why": "New Zealand ISPs"
+    }
+   ]
+  },
+  {
+   "kind": "Mobile virtual network operators and prepaid data brands",
+   "why": "The mobile lists cover operators that own networks, so resellers and sub-brands selling mobile data are left out.",
+   "answers": [
+    {
+     "name": "Mint Mobile",
+     "aliases": [
+      "Mint"
+     ]
+    },
+    {
+     "name": "Google Fi",
+     "aliases": [
+      "Google Fi Wireless",
+      "Project Fi"
+     ]
+    },
+    {
+     "name": "Visible",
+     "aliases": [
+      "Visible by Verizon"
+     ]
+    },
+    {
+     "name": "Cricket Wireless",
+     "aliases": [
+      "Cricket"
+     ]
+    },
+    {
+     "name": "giffgaff",
+     "aliases": [
+      "giff gaff"
+     ]
+    },
+    {
+     "name": "Straight Talk",
+     "aliases": [
+      "Straight Talk Wireless"
+     ]
+    },
+    {
+     "name": "Lebara",
+     "aliases": [
+      "Lebara Mobile"
+     ]
+    },
+    {
+     "name": "Lycamobile",
+     "aliases": [
+      "Lyca Mobile",
+      "Lyca"
+     ]
+    },
+    {
+     "name": "Consumer Cellular",
+     "aliases": []
+    },
+    {
+     "name": "Ting Mobile",
+     "aliases": [
+      "Ting"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile virtual network operators",
+     "path": "",
+     "why": "MVNOs worldwide"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_United_States_mobile_virtual_network_operators",
+     "path": "",
+     "why": "US MVNO table"
+    }
+   ]
+  },
+  {
+   "kind": "Recent US fiber brands, spin-offs and rebrands",
+   "why": "Wikipedia categories list company articles, so new consumer brands often exist only as redirects or mentions under the parent or former name.",
+   "answers": [
+    {
+     "name": "Quantum Fiber",
+     "aliases": [
+      "Lumen Quantum Fiber"
+     ]
+    },
+    {
+     "name": "Brightspeed",
+     "aliases": [
+      "Bright Speed"
+     ]
+    },
+    {
+     "name": "Breezeline",
+     "aliases": [
+      "Atlantic Broadband"
+     ]
+    },
+    {
+     "name": "altafiber",
+     "aliases": [
+      "Cincinnati Bell",
+      "alta fiber"
+     ]
+    },
+    {
+     "name": "Fidium Fiber",
+     "aliases": [
+      "Fidium"
+     ]
+    },
+    {
+     "name": "Kinetic",
+     "aliases": [
+      "Kinetic by Windstream"
+     ]
+    },
+    {
+     "name": "Metronet",
+     "aliases": [
+      "MetroNet"
+     ]
+    },
+    {
+     "name": "GoNetspeed",
+     "aliases": [
+      "Go Netspeed"
+     ]
+    },
+    {
+     "name": "Astound Broadband",
+     "aliases": [
+      "Astound"
+     ]
+    },
+    {
+     "name": "Hotwire Communications",
+     "aliases": [
+      "Hotwire",
+      "Fision"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://broadbandnow.com/All-Providers",
+     "path": "",
+     "why": "directory of US providers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Cable television companies of the United States",
+     "path": "",
+     "why": "cable firms that sell broadband"
+    }
+   ]
+  },
+  {
+   "kind": "UK full-fibre altnets",
+   "why": "Most launched or grew recently and lack their own Wikipedia articles, so the UK category misses them.",
+   "answers": [
+    {
+     "name": "Hyperoptic",
+     "aliases": [
+      "Hyper Optic"
+     ]
+    },
+    {
+     "name": "Community Fibre",
+     "aliases": [
+      "Community Fibre London"
+     ]
+    },
+    {
+     "name": "Gigaclear",
+     "aliases": [
+      "Giga Clear"
+     ]
+    },
+    {
+     "name": "YouFibre",
+     "aliases": [
+      "You Fibre"
+     ]
+    },
+    {
+     "name": "toob",
+     "aliases": []
+    },
+    {
+     "name": "Trooli",
+     "aliases": []
+    },
+    {
+     "name": "B4RN",
+     "aliases": [
+      "Broadband for the Rural North"
+     ]
+    },
+    {
+     "name": "BeFibre",
+     "aliases": [
+      "Be Fibre"
+     ]
+    },
+    {
+     "name": "Lit Fibre",
+     "aliases": [
+      "LitFibre"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.ispreview.co.uk/isp_list/",
+     "path": "",
+     "why": "UK ISP directory"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.thinkbroadband.com/isps",
+     "path": "",
+     "why": "UK provider listings"
+    }
+   ]
+  },
+  {
+   "kind": "US municipal and utility-owned ISPs",
+   "why": "City and utility broadband services are usually described inside a utility or city article, not filed as ISP companies.",
+   "answers": [
+    {
+     "name": "EPB",
+     "aliases": [
+      "EPB Fiber Optics",
+      "Electric Power Board",
+      "EPB Chattanooga"
+     ]
+    },
+    {
+     "name": "LUS Fiber",
+     "aliases": [
+      "Lafayette Utilities System",
+      "LFT Fiber"
+     ]
+    },
+    {
+     "name": "NextLight",
+     "aliases": [
+      "Longmont NextLight"
+     ]
+    },
+    {
+     "name": "Greenlight",
+     "aliases": [
+      "Greenlight Community Broadband",
+      "Greenlight Wilson"
+     ]
+    },
+    {
+     "name": "FairlawnGig",
+     "aliases": [
+      "Fairlawn Gig"
+     ]
+    },
+    {
+     "name": "Fort Collins Connexion",
+     "aliases": [
+      "Connexion"
+     ]
+    },
+    {
+     "name": "Cedar Falls Utilities",
+     "aliases": [
+      "CFU"
+     ]
+    },
+    {
+     "name": "Burlington Telecom",
+     "aliases": [
+      "BT Burlington"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Municipal_broadband",
+     "path": "",
+     "why": "names municipal networks"
+    },
+    {
+     "kind": "url",
+     "ref": "https://communitynetworks.org/communitymap",
+     "path": "",
+     "why": "map of US community networks"
+    }
+   ]
+  },
+  {
+   "kind": "Fixed-line and dial-up ISPs of Asia, Africa and Latin America",
+   "why": "Outside India these regions are covered only by mobile operator lists, which skip fixed broadband firms and old dial-up portals.",
+   "answers": [
+    {
+     "name": "BIGLOBE",
+     "aliases": [
+      "NEC Biglobe"
+     ]
+    },
+    {
+     "name": "So-net",
+     "aliases": [
+      "Sony Network Communications",
+      "So-net Entertainment"
+     ]
+    },
+    {
+     "name": "HiNet",
+     "aliases": [
+      "Chunghwa Telecom HiNet"
+     ]
+    },
+    {
+     "name": "Hong Kong Broadband Network",
+     "aliases": [
+      "HKBN"
+     ]
+    },
+    {
+     "name": "Converge ICT",
+     "aliases": [
+      "Converge",
+      "Converge ICT Solutions"
+     ]
+    },
+    {
+     "name": "MWEB",
+     "aliases": [
+      "M-Web"
+     ]
+    },
+    {
+     "name": "Afrihost",
+     "aliases": []
+    },
+    {
+     "name": "Universo Online",
+     "aliases": [
+      "UOL"
+     ]
+    },
+    {
+     "name": "Nayatel",
+     "aliases": []
+    },
+    {
+     "name": "Izzi Telecom",
+     "aliases": [
+      "izzi",
+      "Cablevisión Mexico"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet service providers of Japan",
+     "path": "",
+     "why": "Japanese ISPs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet service providers of South Africa",
+     "path": "",
+     "why": "South African ISPs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet service providers by country",
+     "path": "",
+     "why": "parent of all country categories"
+    }
+   ]
+  },
+  {
+   "kind": "Wi-Fi hotspot, in-flight and travel internet providers",
+   "why": "They sell access by the session at airports, hotels or on aircraft, so they are often filed under Wi-Fi, aviation or roaming rather than as ISPs.",
+   "answers": [
+    {
+     "name": "Boingo",
+     "aliases": [
+      "Boingo Wireless"
+     ]
+    },
+    {
+     "name": "Gogo",
+     "aliases": [
+      "Gogo Inflight Internet",
+      "Aircell"
+     ]
+    },
+    {
+     "name": "iPass",
+     "aliases": [
+      "iPass Inc."
+     ]
+    },
+    {
+     "name": "Wayport",
+     "aliases": [
+      "Wayport Inc."
+     ]
+    },
+    {
+     "name": "The Cloud",
+     "aliases": [
+      "Sky WiFi",
+      "The Cloud Networks"
+     ]
+    },
+    {
+     "name": "Fon",
+     "aliases": [
+      "FON Wireless"
+     ]
+    },
+    {
+     "name": "Airalo",
+     "aliases": []
+    },
+    {
+     "name": "Connexion by Boeing",
+     "aliases": [
+      "Boeing Connexion"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Wi-Fi providers",
+     "path": "",
+     "why": "hotspot companies"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/In-flight_connectivity",
+     "path": "",
+     "why": "names in-flight providers"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,639 @@
+{
+ "cid": "internet-acronym",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Everyday texting and chat initialisms with no article of their own",
+   "why": "Wikipedia categories list only terms notable enough for an article, so routine chat initialisms are absent.",
+   "answers": [
+    {
+     "name": "IDC",
+     "aliases": [
+      "I don't care"
+     ]
+    },
+    {
+     "name": "NVM",
+     "aliases": [
+      "never mind",
+      "nevermind"
+     ]
+    },
+    {
+     "name": "OMW",
+     "aliases": [
+      "on my way"
+     ]
+    },
+    {
+     "name": "HMU",
+     "aliases": [
+      "hit me up"
+     ]
+    },
+    {
+     "name": "WYD",
+     "aliases": [
+      "what you doing",
+      "what are you doing"
+     ]
+    },
+    {
+     "name": "JK",
+     "aliases": [
+      "J/K",
+      "just kidding"
+     ]
+    },
+    {
+     "name": "LMK",
+     "aliases": [
+      "let me know"
+     ]
+    },
+    {
+     "name": "ILY",
+     "aliases": [
+      "I love you"
+     ]
+    },
+    {
+     "name": "IKR",
+     "aliases": [
+      "I know, right"
+     ]
+    },
+    {
+     "name": "G2G",
+     "aliases": [
+      "GTG",
+      "got to go"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rishabhverma17/sms_slang_translator",
+     "path": "slang.txt",
+     "why": "plain list of SMS abbreviations with expansions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wiktionary.org/wiki/Category:English_text_messaging_slang",
+     "path": "",
+     "why": "dictionary category of texting slang"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.netlingo.com/acronyms.php",
+     "path": "",
+     "why": "very large list of chat acronyms"
+    }
+   ]
+  },
+  {
+   "kind": "2020s social-media and Gen Z acronyms",
+   "why": "The slang categories used stop at the 2010s, and recent acronyms rarely get their own articles.",
+   "answers": [
+    {
+     "name": "ONG",
+     "aliases": [
+      "on god"
+     ]
+    },
+    {
+     "name": "TFTI",
+     "aliases": [
+      "thanks for the invite"
+     ]
+    },
+    {
+     "name": "OOMF",
+     "aliases": [
+      "one of my followers",
+      "one of my friends"
+     ]
+    },
+    {
+     "name": "GRWM",
+     "aliases": [
+      "get ready with me"
+     ]
+    },
+    {
+     "name": "OOTD",
+     "aliases": [
+      "outfit of the day"
+     ]
+    },
+    {
+     "name": "WTW",
+     "aliases": [
+      "what's the word",
+      "what's the move"
+     ]
+    },
+    {
+     "name": "HYD",
+     "aliases": [
+      "how you doing"
+     ]
+    },
+    {
+     "name": "SYBAU",
+     "aliases": [
+      "shut your bitch ass up"
+     ]
+    },
+    {
+     "name": "FYP",
+     "aliases": [
+      "for you page"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Glossary_of_2020s_slang",
+     "path": "",
+     "why": "glossary of recent slang, including acronyms"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:2020s slang",
+     "path": "",
+     "why": "the decade missing from the current plan"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wiktionary.org/wiki/Category:English_internet_slang",
+     "path": "",
+     "why": "dictionary category that admits recent terms"
+    }
+   ]
+  },
+  {
+   "kind": "Usenet, IRC and BBS discussion initialisms",
+   "why": "The old conversational tail was recorded in hacker glossaries and netiquette lists, not as encyclopedia articles.",
+   "answers": [
+    {
+     "name": "TIA",
+     "aliases": [
+      "thanks in advance"
+     ]
+    },
+    {
+     "name": "AFAICT",
+     "aliases": [
+      "as far as I can tell"
+     ]
+    },
+    {
+     "name": "IANAL",
+     "aliases": [
+      "I am not a lawyer"
+     ]
+    },
+    {
+     "name": "HTH",
+     "aliases": [
+      "hope this helps"
+     ]
+    },
+    {
+     "name": "BBL",
+     "aliases": [
+      "be back later"
+     ]
+    },
+    {
+     "name": "TANSTAAFL",
+     "aliases": [
+      "there ain't no such thing as a free lunch"
+     ]
+    },
+    {
+     "name": "TTFN",
+     "aliases": [
+      "ta ta for now"
+     ]
+    },
+    {
+     "name": "OTOH",
+     "aliases": [
+      "on the other hand"
+     ]
+    },
+    {
+     "name": "BTDT",
+     "aliases": [
+      "been there, done that"
+     ]
+    },
+    {
+     "name": "WRT",
+     "aliases": [
+      "with respect to",
+      "with regard to"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/jargon",
+     "path": "",
+     "why": "Jargon File entries on Usenet and chat abbreviations"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "FOLDOC defines many net abbreviations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wiktionary.org/wiki/Appendix:English_internet_slang",
+     "path": "",
+     "why": "enumerates internet initialisms, including older ones"
+    }
+   ]
+  },
+  {
+   "kind": "Profane and dismissive reaction initialisms",
+   "why": "Vulgar variants are usually redirects or passing mentions in Wikipedia, so category harvesting skips them.",
+   "answers": [
+    {
+     "name": "STFU",
+     "aliases": [
+      "shut the fuck up"
+     ]
+    },
+    {
+     "name": "GTFO",
+     "aliases": [
+      "get the fuck out"
+     ]
+    },
+    {
+     "name": "WTAF",
+     "aliases": [
+      "what the actual fuck"
+     ]
+    },
+    {
+     "name": "IDGAF",
+     "aliases": [
+      "I don't give a fuck"
+     ]
+    },
+    {
+     "name": "FFS",
+     "aliases": [
+      "for fuck's sake"
+     ]
+    },
+    {
+     "name": "LMFAO",
+     "aliases": [
+      "laughing my fucking ass off"
+     ]
+    },
+    {
+     "name": "DILLIGAF",
+     "aliases": [
+      "do I look like I give a fuck"
+     ]
+    },
+    {
+     "name": "KYS",
+     "aliases": [
+      "kill yourself"
+     ]
+    },
+    {
+     "name": "AF",
+     "aliases": [
+      "as fuck"
+     ]
+    },
+    {
+     "name": "OMFG",
+     "aliases": [
+      "oh my fucking god"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wiktionary.org/wiki/Category:English_internet_slang",
+     "path": "",
+     "why": "includes vulgar initialisms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.netlingo.com/acronyms.php",
+     "path": "",
+     "why": "uncensored chat acronym list"
+    },
+    {
+     "kind": "github",
+     "ref": "rishabhverma17/sms_slang_translator",
+     "path": "slang.txt",
+     "why": "texting list with some vulgar entries"
+    }
+   ]
+  },
+  {
+   "kind": "Reddit and forum posting shorthand",
+   "why": "These are thread conventions and post labels documented in community glossaries, not in encyclopedia categories.",
+   "answers": [
+    {
+     "name": "AITA",
+     "aliases": [
+      "am I the asshole"
+     ]
+    },
+    {
+     "name": "CMV",
+     "aliases": [
+      "change my view"
+     ]
+    },
+    {
+     "name": "LPT",
+     "aliases": [
+      "life pro tip"
+     ]
+    },
+    {
+     "name": "YSK",
+     "aliases": [
+      "you should know"
+     ]
+    },
+    {
+     "name": "NSFL",
+     "aliases": [
+      "not safe for life"
+     ]
+    },
+    {
+     "name": "OOP",
+     "aliases": [
+      "original original poster"
+     ]
+    },
+    {
+     "name": "TIFU",
+     "aliases": [
+      "today I fucked up"
+     ]
+    },
+    {
+     "name": "ITT",
+     "aliases": [
+      "in this thread"
+     ]
+    },
+    {
+     "name": "IAMA",
+     "aliases": [
+      "I am a"
+     ]
+    },
+    {
+     "name": "MRW",
+     "aliases": [
+      "my reaction when"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wiktionary.org/wiki/Category:English_internet_slang",
+     "path": "",
+     "why": "covers forum and Reddit initialisms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wiktionary.org/wiki/Appendix:English_internet_slang",
+     "path": "",
+     "why": "lists forum shorthand with expansions"
+    }
+   ]
+  },
+  {
+   "kind": "Gaming and streaming chat initialisms used in general chat",
+   "why": "Wikipedia files these under video game terminology, which the plan does not harvest.",
+   "answers": [
+    {
+     "name": "GLHF",
+     "aliases": [
+      "GL HF",
+      "good luck have fun"
+     ]
+    },
+    {
+     "name": "GGWP",
+     "aliases": [
+      "GG WP",
+      "good game well played"
+     ]
+    },
+    {
+     "name": "GGEZ",
+     "aliases": [
+      "GG EZ",
+      "good game easy"
+     ]
+    },
+    {
+     "name": "WP",
+     "aliases": [
+      "well played"
+     ]
+    },
+    {
+     "name": "KEKW",
+     "aliases": []
+    },
+    {
+     "name": "GJ",
+     "aliases": [
+      "good job"
+     ]
+    },
+    {
+     "name": "NT",
+     "aliases": [
+      "nice try"
+     ]
+    },
+    {
+     "name": "OP",
+     "aliases": [
+      "overpowered"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
+     "path": "",
+     "why": "enumerates player slang, including chat initialisms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wiktionary.org/wiki/Category:en:Video_games",
+     "path": "",
+     "why": "dictionary category of gaming terms"
+    }
+   ]
+  },
+  {
+   "kind": "Online dating, relationship and parenting-forum acronyms",
+   "why": "They grew up in personal ads, dating apps and parenting boards, which computing and slang-by-decade categories do not cover.",
+   "answers": [
+    {
+     "name": "NSA",
+     "aliases": [
+      "no strings attached"
+     ]
+    },
+    {
+     "name": "FWB",
+     "aliases": [
+      "friends with benefits"
+     ]
+    },
+    {
+     "name": "DTF",
+     "aliases": [
+      "down to fuck"
+     ]
+    },
+    {
+     "name": "LDR",
+     "aliases": [
+      "long-distance relationship"
+     ]
+    },
+    {
+     "name": "ASL",
+     "aliases": [
+      "A/S/L",
+      "age sex location"
+     ]
+    },
+    {
+     "name": "SO",
+     "aliases": [
+      "significant other"
+     ]
+    },
+    {
+     "name": "SAHM",
+     "aliases": [
+      "stay-at-home mom",
+      "stay-at-home mum"
+     ]
+    },
+    {
+     "name": "MIL",
+     "aliases": [
+      "mother-in-law"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.netlingo.com/acronyms.php",
+     "path": "",
+     "why": "includes dating and family chat acronyms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wiktionary.org/wiki/Category:English_internet_slang",
+     "path": "",
+     "why": "covers dating and forum initialisms"
+    }
+   ]
+  },
+  {
+   "kind": "Fandom and fan-fiction acronyms",
+   "why": "Fan communities record their shorthand in fan wikis, outside computing and general slang categories.",
+   "answers": [
+    {
+     "name": "OTP",
+     "aliases": [
+      "one true pairing"
+     ]
+    },
+    {
+     "name": "OC",
+     "aliases": [
+      "original character",
+      "original content"
+     ]
+    },
+    {
+     "name": "OOC",
+     "aliases": [
+      "out of character"
+     ]
+    },
+    {
+     "name": "PWP",
+     "aliases": [
+      "plot what plot",
+      "porn without plot"
+     ]
+    },
+    {
+     "name": "AU",
+     "aliases": [
+      "alternate universe"
+     ]
+    },
+    {
+     "name": "NOTP",
+     "aliases": []
+    },
+    {
+     "name": "DNI",
+     "aliases": [
+      "do not interact"
+     ]
+    },
+    {
+     "name": "TPTB",
+     "aliases": [
+      "the powers that be"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://fanlore.org/wiki/Category:Glossary",
+     "path": "",
+     "why": "fan-run glossary of fandom terms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wiktionary.org/wiki/Category:English_fandom_slang",
+     "path": "",
+     "why": "dictionary category of fandom slang"
+    }
+   ]
+  }
+ ]
+}

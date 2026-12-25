@@ -1,0 +1,646 @@
+{
+ "cid": "microsoft-api",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Windows subsystem APIs known by a component name",
+   "why": "The Win32 docs are searched by heads such as API and Framework, so components titled with a bare name or acronym slip through, and Wikipedia covers only some of them.",
+   "answers": [
+    {
+     "name": "Windows Imaging Component",
+     "aliases": [
+      "WIC"
+     ]
+    },
+    {
+     "name": "DirectComposition",
+     "aliases": [
+      "DComp"
+     ]
+    },
+    {
+     "name": "Windows Filtering Platform",
+     "aliases": [
+      "WFP"
+     ]
+    },
+    {
+     "name": "Background Intelligent Transfer Service",
+     "aliases": [
+      "BITS"
+     ]
+    },
+    {
+     "name": "WinHTTP",
+     "aliases": [
+      "Windows HTTP Services"
+     ]
+    },
+    {
+     "name": "WinINet",
+     "aliases": [
+      "Windows Internet API"
+     ]
+    },
+    {
+     "name": "Cryptography API: Next Generation",
+     "aliases": [
+      "CNG"
+     ]
+    },
+    {
+     "name": "UI Automation",
+     "aliases": [
+      "UIA",
+      "Microsoft UI Automation"
+     ]
+    },
+    {
+     "name": "Text Services Framework",
+     "aliases": [
+      "TSF"
+     ]
+    },
+    {
+     "name": "Event Tracing for Windows",
+     "aliases": [
+      "ETW"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/win32",
+     "path": "desktop-src",
+     "why": "One directory per Windows component"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/sdk-api",
+     "path": "",
+     "why": "Reference grouped by header and technology"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/windows/win32/apiindex/windows-api-list",
+     "path": "",
+     "why": "Index of Windows APIs by area"
+    }
+   ]
+  },
+  {
+   "kind": "Modern open-source .NET frameworks and libraries",
+   "why": "No .NET repository or documentation tree is harvested, and the Wikipedia categories lag on recent GitHub and NuGet projects.",
+   "answers": [
+    {
+     "name": ".NET MAUI",
+     "aliases": [
+      "MAUI",
+      ".NET Multi-platform App UI"
+     ]
+    },
+    {
+     "name": "SignalR",
+     "aliases": [
+      "ASP.NET Core SignalR"
+     ]
+    },
+    {
+     "name": "ML.NET",
+     "aliases": [
+      "Microsoft.ML"
+     ]
+    },
+    {
+     "name": "Orleans",
+     "aliases": [
+      "Microsoft Orleans"
+     ]
+    },
+    {
+     "name": "YARP",
+     "aliases": [
+      "Yet Another Reverse Proxy"
+     ]
+    },
+    {
+     "name": "Aspire",
+     "aliases": [
+      ".NET Aspire"
+     ]
+    },
+    {
+     "name": "Semantic Kernel",
+     "aliases": [
+      "Microsoft Semantic Kernel"
+     ]
+    },
+    {
+     "name": "Reactive Extensions",
+     "aliases": [
+      "Rx.NET",
+      "Rx"
+     ]
+    },
+    {
+     "name": "Razor Pages",
+     "aliases": [
+      "ASP.NET Core Razor Pages"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "dotnet/docs",
+     "path": "docs",
+     "why": ".NET documentation tree by technology"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/AspNetCore.Docs",
+     "path": "aspnetcore",
+     "why": "ASP.NET Core frameworks by directory"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/dotnet/",
+     "path": "",
+     "why": "Hub linking the current .NET frameworks"
+    }
+   ]
+  },
+  {
+   "kind": "Driver class models, port drivers and class extensions",
+   "why": "The driver docs are in the corpus, but these names end in Model, Port, Cx or an acronym rather than the harvested heads.",
+   "answers": [
+    {
+     "name": "NDIS",
+     "aliases": [
+      "Network Driver Interface Specification"
+     ]
+    },
+    {
+     "name": "WDDM",
+     "aliases": [
+      "Windows Display Driver Model"
+     ]
+    },
+    {
+     "name": "Storport",
+     "aliases": [
+      "Storport driver"
+     ]
+    },
+    {
+     "name": "AVStream",
+     "aliases": [
+      "AVStream minidriver"
+     ]
+    },
+    {
+     "name": "PortCls",
+     "aliases": [
+      "Port Class"
+     ]
+    },
+    {
+     "name": "NetAdapterCx",
+     "aliases": [
+      "Network Adapter WDF Class Extension"
+     ]
+    },
+    {
+     "name": "IddCx",
+     "aliases": [
+      "Indirect Display Driver Class Extension"
+     ]
+    },
+    {
+     "name": "WinUSB",
+     "aliases": [
+      "Windows USB"
+     ]
+    },
+    {
+     "name": "VxD",
+     "aliases": [
+      "Virtual device driver"
+     ]
+    },
+    {
+     "name": "Broadcast Driver Architecture",
+     "aliases": [
+      "BDA"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/windows-driver-docs",
+     "path": "windows-driver-docs-pr",
+     "why": "One directory per driver technology"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/windows-hardware/drivers/",
+     "path": "",
+     "why": "Driver technology hub"
+    }
+   ]
+  },
+  {
+   "kind": ".NET Framework era technologies, now legacy",
+   "why": "Many 2002-2012 .NET subsystems and patterns & practices libraries have no .NET documentation source here and are filed inconsistently on Wikipedia.",
+   "answers": [
+    {
+     "name": "Windows Workflow Foundation",
+     "aliases": [
+      "WF",
+      "Workflow Foundation"
+     ]
+    },
+    {
+     "name": "Managed Extensibility Framework",
+     "aliases": [
+      "MEF"
+     ]
+    },
+    {
+     "name": ".NET Remoting",
+     "aliases": [
+      "Remoting"
+     ]
+    },
+    {
+     "name": "LINQ to SQL",
+     "aliases": [
+      "DLINQ"
+     ]
+    },
+    {
+     "name": "Task Parallel Library",
+     "aliases": [
+      "TPL"
+     ]
+    },
+    {
+     "name": "WCF Data Services",
+     "aliases": [
+      "ADO.NET Data Services"
+     ]
+    },
+    {
+     "name": "WCF RIA Services",
+     "aliases": [
+      "RIA Services"
+     ]
+    },
+    {
+     "name": "Dynamic Language Runtime",
+     "aliases": [
+      "DLR"
+     ]
+    },
+    {
+     "name": "Enterprise Library",
+     "aliases": [
+      "Microsoft Enterprise Library",
+      "EntLib"
+     ]
+    },
+    {
+     "name": "ASP.NET Web Forms",
+     "aliases": [
+      "Web Forms"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "dotnet/docs",
+     "path": "docs/framework",
+     "why": ".NET Framework documentation by subsystem"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/dotnet/framework/",
+     "path": "",
+     "why": ".NET Framework hub"
+    }
+   ]
+  },
+  {
+   "kind": "Native C++ libraries and runtimes",
+   "why": "Libraries shipped with Visual C++ or on GitHub are documented in the C++ docs and their own repositories, none of which are harvested.",
+   "answers": [
+    {
+     "name": "Windows Template Library",
+     "aliases": [
+      "WTL"
+     ]
+    },
+    {
+     "name": "C++/WinRT",
+     "aliases": [
+      "CppWinRT"
+     ]
+    },
+    {
+     "name": "Windows Runtime C++ Template Library",
+     "aliases": [
+      "WRL"
+     ]
+    },
+    {
+     "name": "Windows Implementation Libraries",
+     "aliases": [
+      "WIL"
+     ]
+    },
+    {
+     "name": "C++ AMP",
+     "aliases": [
+      "C++ Accelerated Massive Parallelism"
+     ]
+    },
+    {
+     "name": "Parallel Patterns Library",
+     "aliases": [
+      "PPL"
+     ]
+    },
+    {
+     "name": "Concurrency Runtime",
+     "aliases": [
+      "ConcRT"
+     ]
+    },
+    {
+     "name": "Asynchronous Agents Library",
+     "aliases": [
+      "Agents Library"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/cpp-docs",
+     "path": "docs",
+     "why": "Visual C++ docs, including ATL, MFC and parallel libraries"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/cpp/parallel/parallel-programming-in-visual-cpp",
+     "path": "",
+     "why": "Lists the native parallel libraries"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/microsoft/wil",
+     "path": "",
+     "why": "WIL repository"
+    }
+   ]
+  },
+  {
+   "kind": "Newer or auxiliary DirectX and game components",
+   "why": "The DirectX category favours the classic members with their own articles, while newer features and helper libraries live in specs and GitHub repositories.",
+   "answers": [
+    {
+     "name": "DirectStorage",
+     "aliases": [
+      "Microsoft DirectStorage"
+     ]
+    },
+    {
+     "name": "DirectX Raytracing",
+     "aliases": [
+      "DXR"
+     ]
+    },
+    {
+     "name": "DXGI",
+     "aliases": [
+      "DirectX Graphics Infrastructure"
+     ]
+    },
+    {
+     "name": "DirectXMath",
+     "aliases": [
+      "XNAMath"
+     ]
+    },
+    {
+     "name": "DirectX Tool Kit",
+     "aliases": [
+      "DirectXTK"
+     ]
+    },
+    {
+     "name": "D3DX",
+     "aliases": [
+      "Direct3D Extension"
+     ]
+    },
+    {
+     "name": "X3DAudio",
+     "aliases": []
+    },
+    {
+     "name": "GameInput",
+     "aliases": [
+      "GameInput API"
+     ]
+    },
+    {
+     "name": "DirectSR",
+     "aliases": [
+      "DirectX Super Resolution"
+     ]
+    },
+    {
+     "name": "Managed DirectX",
+     "aliases": [
+      "MDX"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "microsoft/DirectX-Specs",
+     "path": "",
+     "why": "Specifications for newer DirectX features"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:DirectX",
+     "path": "",
+     "why": "Re-read articles and redirects for components"
+    },
+    {
+     "kind": "url",
+     "ref": "https://devblogs.microsoft.com/directx/",
+     "path": "",
+     "why": "Announces new DirectX components"
+    }
+   ]
+  },
+  {
+   "kind": "Office, server and administration programming interfaces",
+   "why": "These belong to Office, IIS, SQL Server or Windows administration, so Windows API and .NET categories cover them only patchily.",
+   "answers": [
+    {
+     "name": "MAPI",
+     "aliases": [
+      "Messaging Application Programming Interface"
+     ]
+    },
+    {
+     "name": "Visual Studio Tools for Office",
+     "aliases": [
+      "VSTO"
+     ]
+    },
+    {
+     "name": "Collaboration Data Objects",
+     "aliases": [
+      "CDO",
+      "OLE Messaging"
+     ]
+    },
+    {
+     "name": "ISAPI",
+     "aliases": [
+      "Internet Server Application Programming Interface"
+     ]
+    },
+    {
+     "name": "ADSI",
+     "aliases": [
+      "Active Directory Service Interfaces"
+     ]
+    },
+    {
+     "name": "WMI",
+     "aliases": [
+      "Windows Management Instrumentation"
+     ]
+    },
+    {
+     "name": "SQL Server Management Objects",
+     "aliases": [
+      "SMO"
+     ]
+    },
+    {
+     "name": "ADOMD.NET",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/office-developer-client-docs",
+     "path": "docs",
+     "why": "Office client APIs, including MAPI"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sql-docs",
+     "path": "docs/relational-databases/server-management-objects-smo",
+     "why": "SMO documentation"
+    },
+    {
+     "kind": "local",
+     "ref": "src/win32",
+     "path": "desktop-src",
+     "why": "Contains the ADSI and WMI sections"
+    }
+   ]
+  },
+  {
+   "kind": "1990s Windows and early web technologies",
+   "why": "Technologies retired before the current documentation trees survive mainly in old articles and dictionaries outside the chosen categories.",
+   "answers": [
+    {
+     "name": "Dynamic Data Exchange",
+     "aliases": [
+      "DDE"
+     ]
+    },
+    {
+     "name": "WinG",
+     "aliases": []
+    },
+    {
+     "name": "Video for Windows",
+     "aliases": [
+      "VfW"
+     ]
+    },
+    {
+     "name": "Win32s",
+     "aliases": []
+    },
+    {
+     "name": "Remote Data Objects",
+     "aliases": [
+      "RDO"
+     ]
+    },
+    {
+     "name": "Visual Basic Extension",
+     "aliases": [
+      "VBX"
+     ]
+    },
+    {
+     "name": "Active Server Pages",
+     "aliases": [
+      "ASP",
+      "Classic ASP"
+     ]
+    },
+    {
+     "name": "Microsoft Agent",
+     "aliases": [
+      "MS Agent"
+     ]
+    },
+    {
+     "name": "Microsoft Transaction Server",
+     "aliases": [
+      "MTS"
+     ]
+    },
+    {
+     "name": "Windows Open Services Architecture",
+     "aliases": [
+      "WOSA"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "1990s computing dictionary with many Microsoft entries"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Discontinued Microsoft software",
+     "path": "",
+     "why": "Retired Microsoft technologies"
+    }
+   ]
+  }
+ ]
+}

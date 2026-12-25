@@ -99,7 +99,7 @@ def list_items(s: dict) -> list[str]:
     return []  # local corpora: a plan's extract reads those
 
 
-def lists(runs: list[dict], jobs: int = 8) -> tuple[Finds, list[str]]:
+def lists(runs: list[dict], jobs: int = 8, share: float = LIST_SHARE) -> tuple[Finds, list[str]]:
     todo: dict[tuple[str, str, str, str], dict] = {}
     for r in runs:
         for g in r["gaps"]:
@@ -121,7 +121,7 @@ def lists(runs: list[dict], jobs: int = 8) -> tuple[Finds, list[str]]:
             its = [AF.bare(x) for x in its if misses.norm(x) and len(x) <= 80]
             its = list(dict.fromkeys(its))
             have = sum(misses.norm(x) in known for x in its)
-            take = have >= LIST_KNOWN and have >= LIST_SHARE * len(its)
+            take = have >= LIST_KNOWN and have >= share * len(its)
             notes.append(f"{'TAKEN' if take else 'left '} {cid} {ref} {path}: " + (err or f"{len(its)} items, {have} in the bank"))
             if take:
                 url = {"wiki": f"wiki:{ref}", "url": ref, "github": f"https://github.com/{ref.split(':')[0]}/{path}"}[kind]
@@ -137,13 +137,15 @@ def main() -> None:
     ap.add_argument("--out", required=True)
     ap.add_argument("--checked", type=pathlib.Path, default=CHECKED)
     ap.add_argument("--dry-run", action="store_true", help="lists: only say which lists would be taken")
+    ap.add_argument("--share", type=float, default=LIST_SHARE, help="lists: the least share of a list already in the bank "
+                    "(0.25 for categories with full harvests: at 0.05 the 82 of 2026-12-24 got 49,506 names, mostly page links)")
     a = ap.parse_args()
     if a.what == "vet":
         found = vet(P.REPO / "design" / "vet")
     elif a.what == "source-gap":
         found = source_gap(json.loads(a.checked.read_text())["names"])
     else:
-        found, notes = lists(json.loads(a.checked.read_text())["runs"])
+        found, notes = lists(json.loads(a.checked.read_text())["runs"], share=a.share)
         print("\n".join(sorted(notes)))
         if a.dry_run:
             print({c: len(v) for c, v in found.items()}, sum(map(len, found.values())))

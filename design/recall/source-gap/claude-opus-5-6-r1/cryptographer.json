@@ -1,0 +1,685 @@
+{
+ "cid": "cryptographer",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "post-quantum and lattice/isogeny scheme designers",
+   "why": "Most are mid-career academics who became notable through the recent NIST competition and have no Wikipedia biography, so categories and lists of articles miss them.",
+   "answers": [
+    {
+     "name": "Peter Schwabe",
+     "aliases": [
+      "Schwabe"
+     ]
+    },
+    {
+     "name": "Vadim Lyubashevsky",
+     "aliases": [
+      "Lyubashevsky"
+     ]
+    },
+    {
+     "name": "Léo Ducas",
+     "aliases": [
+      "Leo Ducas",
+      "Ducas"
+     ]
+    },
+    {
+     "name": "Damien Stehlé",
+     "aliases": [
+      "Damien Stehle",
+      "Stehlé"
+     ]
+    },
+    {
+     "name": "Eike Kiltz",
+     "aliases": [
+      "Kiltz"
+     ]
+    },
+    {
+     "name": "Thomas Prest",
+     "aliases": [
+      "Prest"
+     ]
+    },
+    {
+     "name": "Andreas Hülsing",
+     "aliases": [
+      "Andreas Hulsing",
+      "Andreas Huelsing",
+      "Hülsing"
+     ]
+    },
+    {
+     "name": "Joppe Bos",
+     "aliases": [
+      "Joppe W. Bos"
+     ]
+    },
+    {
+     "name": "Luca De Feo",
+     "aliases": [
+      "De Feo"
+     ]
+    },
+    {
+     "name": "Wouter Castryck",
+     "aliases": [
+      "Castryck"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://pq-crystals.org/",
+     "path": "",
+     "why": "Kyber and Dilithium team"
+    },
+    {
+     "kind": "url",
+     "ref": "https://falcon-sign.info/",
+     "path": "",
+     "why": "Falcon team"
+    },
+    {
+     "kind": "url",
+     "ref": "https://sphincs.org/",
+     "path": "",
+     "why": "SPHINCS+ team"
+    }
+   ]
+  },
+  {
+   "kind": "modern symmetric cipher and hash designers and cryptanalysts",
+   "why": "Wikipedia usually covers the cipher or hash with an article and only names its designers in the infobox, so the people never reach a category.",
+   "answers": [
+    {
+     "name": "Guido Bertoni",
+     "aliases": [
+      "Bertoni"
+     ]
+    },
+    {
+     "name": "Michaël Peeters",
+     "aliases": [
+      "Michael Peeters",
+      "Peeters"
+     ]
+    },
+    {
+     "name": "Gilles Van Assche",
+     "aliases": [
+      "Van Assche"
+     ]
+    },
+    {
+     "name": "Jean-Philippe Aumasson",
+     "aliases": [
+      "JP Aumasson",
+      "Aumasson"
+     ]
+    },
+    {
+     "name": "Maria Eichlseder",
+     "aliases": [
+      "Eichlseder"
+     ]
+    },
+    {
+     "name": "Christoph Dobraunig",
+     "aliases": [
+      "Dobraunig"
+     ]
+    },
+    {
+     "name": "Florian Mendel",
+     "aliases": [
+      "Mendel"
+     ]
+    },
+    {
+     "name": "Martin Schläffer",
+     "aliases": [
+      "Martin Schlaffer",
+      "Martin Schlaeffer"
+     ]
+    },
+    {
+     "name": "Christian Rechberger",
+     "aliases": [
+      "Rechberger"
+     ]
+    },
+    {
+     "name": "Samuel Neves",
+     "aliases": [
+      "Neves"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://keccak.team/team.html",
+     "path": "",
+     "why": "Keccak designers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ascon.isec.tugraz.at/",
+     "path": "",
+     "why": "Ascon designers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.blake2.net/",
+     "path": "",
+     "why": "BLAKE2 designers"
+    }
+   ]
+  },
+  {
+   "kind": "zero-knowledge and blockchain cryptographers",
+   "why": "The field grew quickly after about 2013 in startups and preprints, and its people rarely have Wikipedia biographies.",
+   "answers": [
+    {
+     "name": "Jens Groth",
+     "aliases": [
+      "Groth"
+     ]
+    },
+    {
+     "name": "Eli Ben-Sasson",
+     "aliases": [
+      "Ben-Sasson"
+     ]
+    },
+    {
+     "name": "Alessandro Chiesa",
+     "aliases": [
+      "Chiesa"
+     ]
+    },
+    {
+     "name": "Madars Virza",
+     "aliases": [
+      "Virza"
+     ]
+    },
+    {
+     "name": "Ariel Gabizon",
+     "aliases": [
+      "Gabizon"
+     ]
+    },
+    {
+     "name": "Zachary Williamson",
+     "aliases": [
+      "Zac Williamson",
+      "Zachary J. Williamson"
+     ]
+    },
+    {
+     "name": "Sean Bowe",
+     "aliases": [
+      "Bowe"
+     ]
+    },
+    {
+     "name": "Daira-Emma Hopwood",
+     "aliases": [
+      "Daira Hopwood"
+     ]
+    },
+    {
+     "name": "Benedikt Bünz",
+     "aliases": [
+      "Benedikt Bunz",
+      "Benedikt Buenz"
+     ]
+    },
+    {
+     "name": "Mary Maller",
+     "aliases": [
+      "Maller"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "matter-labs/awesome-zero-knowledge-proofs",
+     "path": "README.md",
+     "why": "papers and authors in the field"
+    },
+    {
+     "kind": "url",
+     "ref": "https://zips.z.cash/protocol/protocol.pdf",
+     "path": "",
+     "why": "Zcash authors and cited designers"
+    }
+   ]
+  },
+  {
+   "kind": "applied protocol and crypto-library designers",
+   "why": "Their work is in RFCs, specifications and open-source code, and Wikipedia tends to file them as programmers or not at all.",
+   "answers": [
+    {
+     "name": "Trevor Perrin",
+     "aliases": [
+      "Perrin"
+     ]
+    },
+    {
+     "name": "Moxie Marlinspike",
+     "aliases": [
+      "Moxie",
+      "Marlinspike"
+     ]
+    },
+    {
+     "name": "Jason Donenfeld",
+     "aliases": [
+      "Jason A. Donenfeld",
+      "zx2c4"
+     ]
+    },
+    {
+     "name": "Adam Langley",
+     "aliases": [
+      "agl"
+     ]
+    },
+    {
+     "name": "Mike Hamburg",
+     "aliases": [
+      "Hamburg"
+     ]
+    },
+    {
+     "name": "Filippo Valsorda",
+     "aliases": [
+      "FiloSottile",
+      "Valsorda"
+     ]
+    },
+    {
+     "name": "Thomas Pornin",
+     "aliases": [
+      "Pornin"
+     ]
+    },
+    {
+     "name": "Hugo Krawczyk",
+     "aliases": [
+      "Krawczyk"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://rwc.iacr.org/LevchinPrize/",
+     "path": "",
+     "why": "real-world cryptography prize winners"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/rfc-index.xml",
+     "path": "",
+     "why": "crypto RFC authors, initials only"
+    },
+    {
+     "kind": "url",
+     "ref": "https://noiseprotocol.org/noise.html",
+     "path": "",
+     "why": "Noise author and acknowledged contributors"
+    }
+   ]
+  },
+  {
+   "kind": "Bletchley Park codebreakers filed under other professions",
+   "why": "Many are categorised as Bletchley Park people, mathematicians, classicists or chess players rather than in the cryptographer categories harvested.",
+   "answers": [
+    {
+     "name": "Mavis Batey",
+     "aliases": [
+      "Mavis Lever"
+     ]
+    },
+    {
+     "name": "Keith Batey",
+     "aliases": []
+    },
+    {
+     "name": "Margaret Rock",
+     "aliases": []
+    },
+    {
+     "name": "Rolf Noskwith",
+     "aliases": [
+      "Noskwith"
+     ]
+    },
+    {
+     "name": "Jerry Roberts",
+     "aliases": [
+      "Captain Jerry Roberts",
+      "Raymond Roberts"
+     ]
+    },
+    {
+     "name": "John Herivel",
+     "aliases": [
+      "Herivel"
+     ]
+    },
+    {
+     "name": "Shaun Wylie",
+     "aliases": [
+      "Wylie"
+     ]
+    },
+    {
+     "name": "Peter Hilton",
+     "aliases": [
+      "Peter J. Hilton"
+     ]
+    },
+    {
+     "name": "Leslie Yoxall",
+     "aliases": [
+      "Yoxall"
+     ]
+    },
+    {
+     "name": "David Rees",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Bletchley Park people",
+     "path": "",
+     "why": "staff list; filter to codebreakers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_people_associated_with_Bletchley_Park",
+     "path": "",
+     "why": "list with roles"
+    }
+   ]
+  },
+  {
+   "kind": "American SIS, Navy and NSA codebreakers",
+   "why": "The plan names a GCHQ category but no American agency equivalent, and much of this work, often by women, was declassified late.",
+   "answers": [
+    {
+     "name": "Genevieve Grotjan",
+     "aliases": [
+      "Genevieve Grotjan Feinstein",
+      "Genevieve Feinstein"
+     ]
+    },
+    {
+     "name": "Ann Caracristi",
+     "aliases": [
+      "Ann Z. Caracristi",
+      "Caracristi"
+     ]
+    },
+    {
+     "name": "Wilma Davis",
+     "aliases": [
+      "Wilma Z. Davis"
+     ]
+    },
+    {
+     "name": "Gene Grabeel",
+     "aliases": [
+      "Grabeel"
+     ]
+    },
+    {
+     "name": "Meredith Gardner",
+     "aliases": [
+      "Meredith Knox Gardner"
+     ]
+    },
+    {
+     "name": "Joseph Rochefort",
+     "aliases": [
+      "Joe Rochefort",
+      "Rochefort"
+     ]
+    },
+    {
+     "name": "Thomas Dyer",
+     "aliases": [
+      "Thomas H. Dyer",
+      "Tommy Dyer"
+     ]
+    },
+    {
+     "name": "Frank Rowlett",
+     "aliases": [
+      "Frank B. Rowlett",
+      "Rowlett"
+     ]
+    },
+    {
+     "name": "Angeline Nanni",
+     "aliases": [
+      "Angie Nanni"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:American cryptographers",
+     "path": "",
+     "why": "national category"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:National Security Agency cryptographers",
+     "path": "",
+     "why": "agency category"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Signals Intelligence Service cryptographers",
+     "path": "",
+     "why": "wartime Army codebreakers"
+    }
+   ]
+  },
+  {
+   "kind": "continental European state codebreakers",
+   "why": "They sit in per-country categories, and their best coverage is often not in English.",
+   "answers": [
+    {
+     "name": "Erich Hüttenhain",
+     "aliases": [
+      "Erich Huettenhain",
+      "Erich Huttenhain"
+     ]
+    },
+    {
+     "name": "Wilhelm Tranow",
+     "aliases": [
+      "Tranow"
+     ]
+    },
+    {
+     "name": "Wilhelm Fenner",
+     "aliases": [
+      "Fenner"
+     ]
+    },
+    {
+     "name": "Hans Rohrbach",
+     "aliases": [
+      "Rohrbach"
+     ]
+    },
+    {
+     "name": "Arne Beurling",
+     "aliases": [
+      "Beurling"
+     ]
+    },
+    {
+     "name": "Yves Gyldén",
+     "aliases": [
+      "Yves Gylden",
+      "Gyldén"
+     ]
+    },
+    {
+     "name": "Reino Hallamaa",
+     "aliases": [
+      "Hallamaa"
+     ]
+    },
+    {
+     "name": "Georges Painvin",
+     "aliases": [
+      "Georges-Jean Painvin",
+      "Painvin"
+     ]
+    },
+    {
+     "name": "Ernst Fetterlein",
+     "aliases": [
+      "Ernst Constantin Fetterlein",
+      "Fetterlein"
+     ]
+    },
+    {
+     "name": "Antoni Palluth",
+     "aliases": [
+      "Palluth"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:German cryptographers",
+     "path": "",
+     "why": "national category"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:French cryptographers",
+     "path": "",
+     "why": "national category"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Polish cryptographers",
+     "path": "",
+     "why": "national category"
+    }
+   ]
+  },
+  {
+   "kind": "medieval to 19th-century cipher designers and breakers",
+   "why": "They are usually filed as scholars, clerics, diplomats or officers, and one harvested category is limited to modern cryptographers.",
+   "answers": [
+    {
+     "name": "Al-Kindi",
+     "aliases": [
+      "Alkindus",
+      "al Kindi"
+     ]
+    },
+    {
+     "name": "Ibn al-Durayhim",
+     "aliases": [
+      "Ali ibn al-Durayhim"
+     ]
+    },
+    {
+     "name": "Johannes Trithemius",
+     "aliases": [
+      "Trithemius"
+     ]
+    },
+    {
+     "name": "Giovan Battista Bellaso",
+     "aliases": [
+      "Giovanni Battista Bellaso",
+      "Bellaso"
+     ]
+    },
+    {
+     "name": "Giambattista della Porta",
+     "aliases": [
+      "Giovanni Battista della Porta",
+      "della Porta"
+     ]
+    },
+    {
+     "name": "Antoine Rossignol",
+     "aliases": [
+      "Rossignol"
+     ]
+    },
+    {
+     "name": "Thomas Phelippes",
+     "aliases": [
+      "Thomas Phillips",
+      "Phelippes"
+     ]
+    },
+    {
+     "name": "Edward Willes",
+     "aliases": [
+      "Willes"
+     ]
+    },
+    {
+     "name": "Friedrich Kasiski",
+     "aliases": [
+      "Kasiski"
+     ]
+    },
+    {
+     "name": "Auguste Kerckhoffs",
+     "aliases": [
+      "Kerckhoffs"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Pre-computer cryptographers",
+     "path": "",
+     "why": "era category"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Timeline_of_cryptography.links.txt",
+     "path": "",
+     "why": "linked historical figures"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/History_of_cryptography",
+     "path": "",
+     "why": "names figures by era"
+    }
+   ]
+  }
+ ]
+}

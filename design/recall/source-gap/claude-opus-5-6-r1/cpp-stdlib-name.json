@@ -1,0 +1,697 @@
+{
+ "cid": "cpp-stdlib-name",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "type traits and compile-time type utilities",
+   "why": "The listings skip libcxx/include/__type_traits, and the top level shows only the header name type_traits.",
+   "answers": [
+    {
+     "name": "enable_if",
+     "aliases": [
+      "enable_if_t",
+      "std::enable_if"
+     ]
+    },
+    {
+     "name": "is_same",
+     "aliases": [
+      "is_same_v",
+      "std::is_same"
+     ]
+    },
+    {
+     "name": "decay",
+     "aliases": [
+      "decay_t",
+      "std::decay"
+     ]
+    },
+    {
+     "name": "remove_reference",
+     "aliases": [
+      "remove_reference_t",
+      "std::remove_reference"
+     ]
+    },
+    {
+     "name": "conditional",
+     "aliases": [
+      "conditional_t",
+      "std::conditional"
+     ]
+    },
+    {
+     "name": "is_integral",
+     "aliases": [
+      "is_integral_v",
+      "std::is_integral"
+     ]
+    },
+    {
+     "name": "true_type",
+     "aliases": [
+      "std::true_type"
+     ]
+    },
+    {
+     "name": "integral_constant",
+     "aliases": [
+      "std::integral_constant"
+     ]
+    },
+    {
+     "name": "void_t",
+     "aliases": [
+      "std::void_t"
+     ]
+    },
+    {
+     "name": "is_base_of",
+     "aliases": [
+      "is_base_of_v",
+      "std::is_base_of"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libcxx/modules/std/type_traits.inc",
+     "why": "lists every exported type trait"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libcxx/include/__type_traits",
+     "why": "roughly one file per trait"
+    }
+   ]
+  },
+  {
+   "kind": "stream manipulators, stream objects and buffer classes",
+   "why": "Many of these are declared together inside ios, iomanip, ostream and similar headers, so a file listing never shows their names.",
+   "answers": [
+    {
+     "name": "endl",
+     "aliases": [
+      "std::endl"
+     ]
+    },
+    {
+     "name": "setw",
+     "aliases": [
+      "std::setw"
+     ]
+    },
+    {
+     "name": "setprecision",
+     "aliases": [
+      "std::setprecision"
+     ]
+    },
+    {
+     "name": "hex",
+     "aliases": [
+      "std::hex"
+     ]
+    },
+    {
+     "name": "boolalpha",
+     "aliases": [
+      "std::boolalpha"
+     ]
+    },
+    {
+     "name": "setfill",
+     "aliases": [
+      "std::setfill"
+     ]
+    },
+    {
+     "name": "flush",
+     "aliases": [
+      "std::flush"
+     ]
+    },
+    {
+     "name": "clog",
+     "aliases": [
+      "std::clog"
+     ]
+    },
+    {
+     "name": "wcout",
+     "aliases": [
+      "std::wcout"
+     ]
+    },
+    {
+     "name": "ws",
+     "aliases": [
+      "std::ws"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libcxx/modules/std/ios.inc",
+     "why": "exports hex, boolalpha and the other ios manipulators"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libcxx/modules/std/iomanip.inc",
+     "why": "exports setw, setfill, setprecision"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/cpp/io/manip",
+     "path": "",
+     "why": "table of all manipulators"
+    }
+   ]
+  },
+  {
+   "kind": "threading, locking and async types",
+   "why": "Lock, thread and future types sit in __mutex, __thread, __condition_variable or inside multi-symbol headers, none of which are listed by symbol.",
+   "answers": [
+    {
+     "name": "lock_guard",
+     "aliases": [
+      "std::lock_guard"
+     ]
+    },
+    {
+     "name": "unique_lock",
+     "aliases": [
+      "std::unique_lock"
+     ]
+    },
+    {
+     "name": "scoped_lock",
+     "aliases": [
+      "std::scoped_lock"
+     ]
+    },
+    {
+     "name": "jthread",
+     "aliases": [
+      "std::jthread"
+     ]
+    },
+    {
+     "name": "promise",
+     "aliases": [
+      "std::promise"
+     ]
+    },
+    {
+     "name": "async",
+     "aliases": [
+      "std::async"
+     ]
+    },
+    {
+     "name": "recursive_mutex",
+     "aliases": [
+      "std::recursive_mutex"
+     ]
+    },
+    {
+     "name": "counting_semaphore",
+     "aliases": [
+      "std::counting_semaphore"
+     ]
+    },
+    {
+     "name": "call_once",
+     "aliases": [
+      "std::call_once"
+     ]
+    },
+    {
+     "name": "atomic_flag",
+     "aliases": [
+      "std::atomic_flag"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libcxx/modules/std/mutex.inc",
+     "why": "exports mutex and lock names"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libcxx/modules/std/future.inc",
+     "why": "exports promise, async, packaged_task"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/cpp/thread",
+     "path": "",
+     "why": "index of the whole concurrency library"
+    }
+   ]
+  },
+  {
+   "kind": "chrono clocks, durations and calendar types",
+   "why": "These live in the unlisted __chrono directory and in a nested namespace, so only the header name chrono appears.",
+   "answers": [
+    {
+     "name": "chrono::system_clock",
+     "aliases": [
+      "system_clock",
+      "std::chrono::system_clock"
+     ]
+    },
+    {
+     "name": "chrono::steady_clock",
+     "aliases": [
+      "steady_clock",
+      "std::chrono::steady_clock"
+     ]
+    },
+    {
+     "name": "chrono::high_resolution_clock",
+     "aliases": [
+      "high_resolution_clock",
+      "std::chrono::high_resolution_clock"
+     ]
+    },
+    {
+     "name": "chrono::milliseconds",
+     "aliases": [
+      "milliseconds",
+      "std::chrono::milliseconds"
+     ]
+    },
+    {
+     "name": "chrono::seconds",
+     "aliases": [
+      "seconds",
+      "std::chrono::seconds"
+     ]
+    },
+    {
+     "name": "chrono::time_point",
+     "aliases": [
+      "time_point",
+      "std::chrono::time_point"
+     ]
+    },
+    {
+     "name": "chrono::duration_cast",
+     "aliases": [
+      "duration_cast",
+      "std::chrono::duration_cast"
+     ]
+    },
+    {
+     "name": "chrono::year_month_day",
+     "aliases": [
+      "year_month_day",
+      "std::chrono::year_month_day"
+     ]
+    },
+    {
+     "name": "chrono::zoned_time",
+     "aliases": [
+      "zoned_time",
+      "std::chrono::zoned_time"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libcxx/modules/std/chrono.inc",
+     "why": "exports the std::chrono names"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/cpp/chrono",
+     "path": "",
+     "why": "index of clocks, durations and calendar types"
+    }
+   ]
+  },
+  {
+   "kind": "random number engines and distributions",
+   "why": "The __random directory is not listed, and the top level gives only the header name random.",
+   "answers": [
+    {
+     "name": "mt19937",
+     "aliases": [
+      "std::mt19937",
+      "mersenne twister"
+     ]
+    },
+    {
+     "name": "random_device",
+     "aliases": [
+      "std::random_device"
+     ]
+    },
+    {
+     "name": "uniform_int_distribution",
+     "aliases": [
+      "std::uniform_int_distribution"
+     ]
+    },
+    {
+     "name": "uniform_real_distribution",
+     "aliases": [
+      "std::uniform_real_distribution"
+     ]
+    },
+    {
+     "name": "normal_distribution",
+     "aliases": [
+      "std::normal_distribution"
+     ]
+    },
+    {
+     "name": "bernoulli_distribution",
+     "aliases": [
+      "std::bernoulli_distribution"
+     ]
+    },
+    {
+     "name": "default_random_engine",
+     "aliases": [
+      "std::default_random_engine"
+     ]
+    },
+    {
+     "name": "mersenne_twister_engine",
+     "aliases": [
+      "std::mersenne_twister_engine"
+     ]
+    },
+    {
+     "name": "minstd_rand",
+     "aliases": [
+      "std::minstd_rand"
+     ]
+    },
+    {
+     "name": "seed_seq",
+     "aliases": [
+      "std::seed_seq"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libcxx/modules/std/random.inc",
+     "why": "exports all engines and distributions"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libcxx/include/__random",
+     "why": "one file per engine or distribution"
+    }
+   ]
+  },
+  {
+   "kind": "ranges views and adaptors",
+   "why": "Views sit in the unlisted __ranges directory under the nested ranges and views namespaces.",
+   "answers": [
+    {
+     "name": "views::filter",
+     "aliases": [
+      "ranges::filter_view",
+      "filter_view",
+      "std::views::filter"
+     ]
+    },
+    {
+     "name": "views::transform",
+     "aliases": [
+      "ranges::transform_view",
+      "transform_view",
+      "std::views::transform"
+     ]
+    },
+    {
+     "name": "views::take",
+     "aliases": [
+      "ranges::take_view",
+      "take_view",
+      "std::views::take"
+     ]
+    },
+    {
+     "name": "views::drop",
+     "aliases": [
+      "ranges::drop_view",
+      "drop_view",
+      "std::views::drop"
+     ]
+    },
+    {
+     "name": "views::iota",
+     "aliases": [
+      "ranges::iota_view",
+      "iota_view",
+      "std::views::iota"
+     ]
+    },
+    {
+     "name": "views::zip",
+     "aliases": [
+      "ranges::zip_view",
+      "zip_view",
+      "std::views::zip"
+     ]
+    },
+    {
+     "name": "views::join",
+     "aliases": [
+      "ranges::join_view",
+      "join_view",
+      "std::views::join"
+     ]
+    },
+    {
+     "name": "ranges::subrange",
+     "aliases": [
+      "subrange",
+      "std::ranges::subrange"
+     ]
+    },
+    {
+     "name": "ranges::to",
+     "aliases": [
+      "std::ranges::to"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libcxx/modules/std/ranges.inc",
+     "why": "exports views and adaptors"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libcxx/include/__ranges",
+     "why": "roughly one file per view"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/cpp/ranges",
+     "path": "",
+     "why": "table of range factories and adaptors"
+    }
+   ]
+  },
+  {
+   "kind": "text-processing names inside regex, locale, string, format and charconv",
+   "why": "These headers each declare many symbols, so file names reveal the header but not the functions and classes in it.",
+   "answers": [
+    {
+     "name": "to_string",
+     "aliases": [
+      "std::to_string"
+     ]
+    },
+    {
+     "name": "stoi",
+     "aliases": [
+      "std::stoi"
+     ]
+    },
+    {
+     "name": "getline",
+     "aliases": [
+      "std::getline"
+     ]
+    },
+    {
+     "name": "regex_match",
+     "aliases": [
+      "std::regex_match"
+     ]
+    },
+    {
+     "name": "regex_replace",
+     "aliases": [
+      "std::regex_replace"
+     ]
+    },
+    {
+     "name": "smatch",
+     "aliases": [
+      "std::smatch"
+     ]
+    },
+    {
+     "name": "from_chars",
+     "aliases": [
+      "std::from_chars"
+     ]
+    },
+    {
+     "name": "format_to",
+     "aliases": [
+      "std::format_to"
+     ]
+    },
+    {
+     "name": "use_facet",
+     "aliases": [
+      "std::use_facet"
+     ]
+    },
+    {
+     "name": "codecvt",
+     "aliases": [
+      "std::codecvt"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libcxx/modules/std/regex.inc",
+     "why": "exports the regex names"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libcxx/modules/std/string.inc",
+     "why": "exports getline, stoi, to_string"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/cpp/symbol_index",
+     "path": "",
+     "why": "full std:: symbol index"
+    }
+   ]
+  },
+  {
+   "kind": "recent C++23 and C++26 additions that libc++ lacks or added late",
+   "why": "The only implementation harvested is libc++, which trails other libraries on several new headers.",
+   "answers": [
+    {
+     "name": "generator",
+     "aliases": [
+      "std::generator"
+     ]
+    },
+    {
+     "name": "stacktrace",
+     "aliases": [
+      "std::stacktrace"
+     ]
+    },
+    {
+     "name": "basic_stacktrace",
+     "aliases": [
+      "std::basic_stacktrace"
+     ]
+    },
+    {
+     "name": "stacktrace_entry",
+     "aliases": [
+      "std::stacktrace_entry"
+     ]
+    },
+    {
+     "name": "spanstream",
+     "aliases": [
+      "std::spanstream"
+     ]
+    },
+    {
+     "name": "ispanstream",
+     "aliases": [
+      "std::ispanstream"
+     ]
+    },
+    {
+     "name": "inplace_vector",
+     "aliases": [
+      "std::inplace_vector"
+     ]
+    },
+    {
+     "name": "hive",
+     "aliases": [
+      "std::hive"
+     ]
+    },
+    {
+     "name": "copyable_function",
+     "aliases": [
+      "std::copyable_function"
+     ]
+    },
+    {
+     "name": "text_encoding",
+     "aliases": [
+      "std::text_encoding"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "gcc-mirror/gcc",
+     "path": "libstdc++-v3/include/std",
+     "why": "libstdc++ headers, including ones libc++ lacks"
+    },
+    {
+     "kind": "github",
+     "ref": "gcc-mirror/gcc",
+     "path": "libstdc++-v3/src/c++23/std.cc.in",
+     "why": "std module export list by symbol"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/cpp/26",
+     "path": "",
+     "why": "lists C++26 library additions"
+    }
+   ]
+  }
+ ]
+}

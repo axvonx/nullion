@@ -1,0 +1,303 @@
+{
+ "cid": "go-stdlib-package",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "two-level packages added in Go 1.1–1.20 under unlisted parents",
+   "why": "The API extract skips go1.1.txt through go1.20.txt, and the directory listings cover only src top level plus encoding, go, crypto, net and runtime, so new subpackages of io, math, hash, testing, debug and mime between 1.1 and 1.20 are never seen.",
+   "answers": [
+    {
+     "name": "io/fs",
+     "aliases": [
+      "fs"
+     ]
+    },
+    {
+     "name": "math/bits",
+     "aliases": [
+      "bits"
+     ]
+    },
+    {
+     "name": "hash/maphash",
+     "aliases": [
+      "maphash"
+     ]
+    },
+    {
+     "name": "testing/fstest",
+     "aliases": [
+      "fstest"
+     ]
+    },
+    {
+     "name": "debug/buildinfo",
+     "aliases": [
+      "buildinfo"
+     ]
+    },
+    {
+     "name": "mime/quotedprintable",
+     "aliases": [
+      "quotedprintable"
+     ]
+    },
+    {
+     "name": "debug/plan9obj",
+     "aliases": [
+      "plan9obj"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/golang/api/go1.16.txt",
+     "path": "",
+     "why": "io/fs and testing/fstest added"
+    },
+    {
+     "kind": "local",
+     "ref": "src/golang/api/go1.9.txt",
+     "path": "",
+     "why": "math/bits added"
+    },
+    {
+     "kind": "url",
+     "ref": "https://pkg.go.dev/std",
+     "path": "",
+     "why": "full current std package list"
+    }
+   ]
+  },
+  {
+   "kind": "three-level packages from Go 1.1–1.20, and packages with no exported API",
+   "why": "The listings go only one level below their parent directories, and the api/*.txt files never mention packages that export nothing (such as time/tzdata), so deeper mid-era packages and blank-import-only packages are absent.",
+   "answers": [
+    {
+     "name": "net/http/httptrace",
+     "aliases": [
+      "httptrace"
+     ]
+    },
+    {
+     "name": "net/http/cookiejar",
+     "aliases": [
+      "cookiejar"
+     ]
+    },
+    {
+     "name": "go/build/constraint",
+     "aliases": [
+      "constraint"
+     ]
+    },
+    {
+     "name": "go/doc/comment",
+     "aliases": [
+      "comment"
+     ]
+    },
+    {
+     "name": "image/color/palette",
+     "aliases": [
+      "palette"
+     ]
+    },
+    {
+     "name": "time/tzdata",
+     "aliases": [
+      "tzdata"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/golang/api/go1.7.txt",
+     "path": "",
+     "why": "net/http/httptrace added"
+    },
+    {
+     "kind": "local",
+     "ref": "src/golang/api/go1.19.txt",
+     "path": "",
+     "why": "go/doc/comment added"
+    },
+    {
+     "kind": "github",
+     "ref": "golang/go",
+     "path": "src/time/tzdata",
+     "why": "API-less package directory"
+    }
+   ]
+  },
+  {
+   "kind": "bare unique leaf names of Go 1.0 nested packages",
+   "why": "The extract and listings yield full import paths only, so the unique bare leaf names that the scope accepts (filepath, utf8) are never emitted as answers.",
+   "answers": [
+    {
+     "name": "filepath",
+     "aliases": [
+      "path/filepath"
+     ]
+    },
+    {
+     "name": "utf8",
+     "aliases": [
+      "unicode/utf8"
+     ]
+    },
+    {
+     "name": "utf16",
+     "aliases": [
+      "unicode/utf16"
+     ]
+    },
+    {
+     "name": "atomic",
+     "aliases": [
+      "sync/atomic"
+     ]
+    },
+    {
+     "name": "httptest",
+     "aliases": [
+      "net/http/httptest"
+     ]
+    },
+    {
+     "name": "httputil",
+     "aliases": [
+      "net/http/httputil"
+     ]
+    },
+    {
+     "name": "multipart",
+     "aliases": [
+      "mime/multipart"
+     ]
+    },
+    {
+     "name": "suffixarray",
+     "aliases": [
+      "index/suffixarray"
+     ]
+    },
+    {
+     "name": "heap",
+     "aliases": [
+      "container/heap"
+     ]
+    },
+    {
+     "name": "gzip",
+     "aliases": [
+      "compress/gzip"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/golang/api/go1.txt",
+     "path": "",
+     "why": "all Go 1.0 package paths, from which leaves derive"
+    },
+    {
+     "kind": "url",
+     "ref": "https://pkg.go.dev/std",
+     "path": "",
+     "why": "check that each leaf is unique"
+    }
+   ]
+  },
+  {
+   "kind": "bare unique leaf names of post-1.0 nested packages",
+   "why": "The sources emit full paths only, and many of these paths are themselves missing, so their bare leaves (slog, netip, maphash) are doubly absent.",
+   "answers": [
+    {
+     "name": "slog",
+     "aliases": [
+      "log/slog"
+     ]
+    },
+    {
+     "name": "netip",
+     "aliases": [
+      "net/netip"
+     ]
+    },
+    {
+     "name": "ecdh",
+     "aliases": [
+      "crypto/ecdh"
+     ]
+    },
+    {
+     "name": "maphash",
+     "aliases": [
+      "hash/maphash"
+     ]
+    },
+    {
+     "name": "fstest",
+     "aliases": [
+      "testing/fstest"
+     ]
+    },
+    {
+     "name": "httptrace",
+     "aliases": [
+      "net/http/httptrace"
+     ]
+    },
+    {
+     "name": "cookiejar",
+     "aliases": [
+      "net/http/cookiejar"
+     ]
+    },
+    {
+     "name": "buildinfo",
+     "aliases": [
+      "debug/buildinfo"
+     ]
+    },
+    {
+     "name": "synctest",
+     "aliases": [
+      "testing/synctest"
+     ]
+    },
+    {
+     "name": "slogtest",
+     "aliases": [
+      "testing/slogtest"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/golang/api/go1.21.txt",
+     "path": "",
+     "why": "log/slog and testing/slogtest"
+    },
+    {
+     "kind": "local",
+     "ref": "src/golang/api/go1.18.txt",
+     "path": "",
+     "why": "net/netip and debug/buildinfo"
+    },
+    {
+     "kind": "local",
+     "ref": "src/golang/api/go1.20.txt",
+     "path": "",
+     "why": "crypto/ecdh"
+    }
+   ]
+  }
+ ]
+}

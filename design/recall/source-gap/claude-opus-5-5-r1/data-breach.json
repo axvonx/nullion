@@ -1,0 +1,340 @@
+{
+ "cid": "data-breach",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Investigative-journalism and whistleblower document leaks",
+   "why": "The sources are breach and cyberattack lists and categories that file offshore-finance and intelligence leaks under journalism or politics, so names that do not use the 'breach/hack' heads are missed.",
+   "answers": [
+    {
+     "name": "Pandora Papers",
+     "aliases": []
+    },
+    {
+     "name": "Paradise Papers",
+     "aliases": []
+    },
+    {
+     "name": "Offshore Leaks",
+     "aliases": []
+    },
+    {
+     "name": "Swiss Leaks",
+     "aliases": [
+      "SwissLeaks",
+      "HSBC files"
+     ]
+    },
+    {
+     "name": "Luxembourg Leaks",
+     "aliases": [
+      "LuxLeaks"
+     ]
+    },
+    {
+     "name": "Bahamas Leaks",
+     "aliases": []
+    },
+    {
+     "name": "FinCEN Files",
+     "aliases": []
+    },
+    {
+     "name": "Luanda Leaks",
+     "aliases": []
+    },
+    {
+     "name": "Suisse Secrets",
+     "aliases": []
+    },
+    {
+     "name": "Vault 7",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.icij.org/investigations/",
+     "path": "",
+     "why": "ICIJ index of named leak investigations"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:News leaks",
+     "path": "",
+     "why": "named leaks outside breach categories"
+    }
+   ]
+  },
+  {
+   "kind": "Non-US national breaches",
+   "why": "English Wikipedia breach lists favour US incidents, so big breaches in Asia, Oceania, Latin America and Europe with mainly local coverage are thin.",
+   "answers": [
+    {
+     "name": "Aadhaar",
+     "aliases": [
+      "Aadhaar data leak",
+      "UIDAI breach"
+     ]
+    },
+    {
+     "name": "Optus",
+     "aliases": [
+      "Optus data breach"
+     ]
+    },
+    {
+     "name": "Medibank",
+     "aliases": [
+      "Medibank hack"
+     ]
+    },
+    {
+     "name": "Latitude Financial",
+     "aliases": [
+      "Latitude"
+     ]
+    },
+    {
+     "name": "Vastaamo",
+     "aliases": [
+      "Vastaamo data breach"
+     ]
+    },
+    {
+     "name": "Benesse",
+     "aliases": [
+      "Benesse Corporation"
+     ]
+    },
+    {
+     "name": "Korea Credit Bureau",
+     "aliases": [
+      "KCB breach"
+     ]
+    },
+    {
+     "name": "Shanghai police database",
+     "aliases": [
+      "Shanghai National Police database leak"
+     ]
+    },
+    {
+     "name": "Comelec",
+     "aliases": [
+      "Comeleak",
+      "Philippine Commission on Elections breach"
+     ]
+    },
+    {
+     "name": "Bulgarian National Revenue Agency",
+     "aliases": [
+      "NRA breach",
+      "Bulgaria tax agency hack"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.informationisbeautiful.net/visualizations/worlds-biggest-data-breaches-hacks/",
+     "path": "",
+     "why": "global named breach list with countries"
+    }
+   ]
+  },
+  {
+   "kind": "Consumer web-service breaches catalogued by HIBP",
+   "why": "Many mid-size site and app breaches (forums, games, edtech, fitness) never get Wikipedia pages but are well-known named dumps.",
+   "answers": [
+    {
+     "name": "Canva",
+     "aliases": []
+    },
+    {
+     "name": "MyFitnessPal",
+     "aliases": []
+    },
+    {
+     "name": "Zynga",
+     "aliases": [
+      "Words With Friends"
+     ]
+    },
+    {
+     "name": "Dubsmash",
+     "aliases": []
+    },
+    {
+     "name": "Wattpad",
+     "aliases": []
+    },
+    {
+     "name": "Chegg",
+     "aliases": []
+    },
+    {
+     "name": "Last.fm",
+     "aliases": [
+      "Lastfm"
+     ]
+    },
+    {
+     "name": "Dailymotion",
+     "aliases": []
+    },
+    {
+     "name": "Gawker",
+     "aliases": [
+      "Gawker 2010"
+     ]
+    },
+    {
+     "name": "Edmodo",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://haveibeenpwned.com/api/v3/breaches",
+     "path": "",
+     "why": "full machine-readable list of named breaches"
+    }
+   ]
+  },
+  {
+   "kind": "US healthcare breaches",
+   "why": "Health-record breaches are reported to the HHS portal, and most never reach Wikipedia breach categories.",
+   "answers": [
+    {
+     "name": "Community Health Systems",
+     "aliases": [
+      "CHS"
+     ]
+    },
+    {
+     "name": "American Medical Collection Agency",
+     "aliases": [
+      "AMCA"
+     ]
+    },
+    {
+     "name": "Banner Health",
+     "aliases": []
+    },
+    {
+     "name": "Excellus",
+     "aliases": [
+      "Excellus BlueCross BlueShield"
+     ]
+    },
+    {
+     "name": "CareFirst",
+     "aliases": [
+      "CareFirst BlueCross BlueShield"
+     ]
+    },
+    {
+     "name": "UCLA Health",
+     "aliases": []
+    },
+    {
+     "name": "HCA Healthcare",
+     "aliases": [
+      "HCA"
+     ]
+    },
+    {
+     "name": "MCNA Dental",
+     "aliases": [
+      "Managed Care of North America"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf",
+     "path": "",
+     "why": "HHS OCR breach portal ('wall of shame')"
+    }
+   ]
+  },
+  {
+   "kind": "2024–2025 breaches",
+   "why": "The plan pulls only the 2026 year category, and recent incidents may not be added to the long lists yet.",
+   "answers": [
+    {
+     "name": "Ticketmaster",
+     "aliases": [
+      "Ticketmaster 2024",
+      "Snowflake breach"
+     ]
+    },
+    {
+     "name": "AT&T",
+     "aliases": [
+      "AT&T 2024 breach"
+     ]
+    },
+    {
+     "name": "National Public Data",
+     "aliases": [
+      "NPD breach"
+     ]
+    },
+    {
+     "name": "PowerSchool",
+     "aliases": []
+    },
+    {
+     "name": "Coinbase",
+     "aliases": [
+      "Coinbase 2025 breach"
+     ]
+    },
+    {
+     "name": "Qantas",
+     "aliases": [
+      "Qantas 2025 breach"
+     ]
+    },
+    {
+     "name": "Tea app",
+     "aliases": [
+      "Tea Dating Advice"
+     ]
+    },
+    {
+     "name": "Internet Archive",
+     "aliases": [
+      "Internet Archive 2024 breach"
+     ]
+    },
+    {
+     "name": "Salesloft Drift",
+     "aliases": [
+      "Salesloft breach"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:2024 data breaches",
+     "path": "",
+     "why": "year category not in plan"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:2025 data breaches",
+     "path": "",
+     "why": "year category not in plan"
+    }
+   ]
+  }
+ ]
+}

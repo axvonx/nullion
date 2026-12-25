@@ -1,0 +1,351 @@
+{
+ "cid": "early-video-game",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "1970s microcomputer games (Apple II, TRS-80, PET, KIM-1)",
+   "why": "The sources cover mainframes, arcades and the Atari 2600 but no hobbyist home-computer platform or per-year game listing, so commercial cassette and disk games from 1976 to 1979 are invisible.",
+   "answers": [
+    {
+     "name": "Microchess",
+     "aliases": [
+      "MicroChess"
+     ]
+    },
+    {
+     "name": "Sargon",
+     "aliases": [
+      "Sargon chess"
+     ]
+    },
+    {
+     "name": "Adventureland",
+     "aliases": [
+      "Adventure International Adventureland"
+     ]
+    },
+    {
+     "name": "Pirate Adventure",
+     "aliases": [
+      "Pirate's Adventure"
+     ]
+    },
+    {
+     "name": "Temple of Apshai",
+     "aliases": [
+      "Apshai"
+     ]
+    },
+    {
+     "name": "Akalabeth",
+     "aliases": [
+      "Akalabeth: World of Doom"
+     ]
+    },
+    {
+     "name": "Beneath Apple Manor",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:1978 video games",
+     "path": "",
+     "why": "year enumeration across all platforms"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:1979 video games",
+     "path": "",
+     "why": "year enumeration across all platforms"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Apple II games",
+     "path": "",
+     "why": "home-computer platform list"
+    }
+   ]
+  },
+  {
+   "kind": "1970s arcade games from other American and Japanese makers",
+   "why": "The arcade categories are limited to Atari, Namco, Taito and Sega, so Midway, Exidy, Cinematronics, Gremlin, Kee and Nintendo cabinets are missed.",
+   "answers": [
+    {
+     "name": "Death Race",
+     "aliases": [
+      "Death Race 98"
+     ]
+    },
+    {
+     "name": "Blockade",
+     "aliases": []
+    },
+    {
+     "name": "Space Wars",
+     "aliases": [
+      "Cinematronics Space Wars"
+     ]
+    },
+    {
+     "name": "Star Hawk",
+     "aliases": [
+      "Starhawk"
+     ]
+    },
+    {
+     "name": "Sea Wolf",
+     "aliases": [
+      "Seawolf"
+     ]
+    },
+    {
+     "name": "Circus",
+     "aliases": [
+      "Exidy Circus"
+     ]
+    },
+    {
+     "name": "Tank",
+     "aliases": [
+      "Kee Games Tank"
+     ]
+    },
+    {
+     "name": "Sheriff",
+     "aliases": [
+      "Bandido"
+     ]
+    },
+    {
+     "name": "Space Fever",
+     "aliases": []
+    },
+    {
+     "name": "Computer Othello",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Exidy games",
+     "path": "",
+     "why": "Exidy cabinets"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Cinematronics games",
+     "path": "",
+     "why": "Cinematronics vector games"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Midway video games",
+     "path": "",
+     "why": "Midway arcade titles"
+    }
+   ]
+  },
+  {
+   "kind": "Pre-2600 and non-Atari home console games",
+   "why": "The only console list is the Atari 2600 one, so Magnavox Odyssey, Fairchild Channel F, RCA Studio II and Bally Astrocade cartridges are missed.",
+   "answers": [
+    {
+     "name": "Table Tennis",
+     "aliases": [
+      "Odyssey Table Tennis"
+     ]
+    },
+    {
+     "name": "Shooting Gallery",
+     "aliases": [
+      "Odyssey Shooting Gallery"
+     ]
+    },
+    {
+     "name": "Haunted House",
+     "aliases": [
+      "Odyssey Haunted House"
+     ]
+    },
+    {
+     "name": "Simon Says",
+     "aliases": [
+      "Odyssey Simon Says"
+     ]
+    },
+    {
+     "name": "Submarine",
+     "aliases": [
+      "Odyssey Submarine"
+     ]
+    },
+    {
+     "name": "Cat and Mouse",
+     "aliases": [
+      "Odyssey Cat and Mouse"
+     ]
+    },
+    {
+     "name": "Desert Fox",
+     "aliases": []
+    },
+    {
+     "name": "Spitfire",
+     "aliases": [
+      "Channel F Spitfire"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Magnavox Odyssey games",
+     "path": "",
+     "why": "Odyssey cartridges and overlays"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Fairchild Channel F games",
+     "path": "",
+     "why": "Channel F Videocarts"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Magnavox_Odyssey_games",
+     "path": "",
+     "why": "full Odyssey list"
+    }
+   ]
+  },
+  {
+   "kind": "PLATO and university networked games",
+   "why": "The mainframe category under-lists PLATO's CRPGs and flight games and does not cover early academic multi-user games.",
+   "answers": [
+    {
+     "name": "dnd",
+     "aliases": [
+      "DND",
+      "PLATO dnd"
+     ]
+    },
+    {
+     "name": "pedit5",
+     "aliases": [
+      "The Dungeon"
+     ]
+    },
+    {
+     "name": "Moria",
+     "aliases": [
+      "PLATO Moria"
+     ]
+    },
+    {
+     "name": "Oubliette",
+     "aliases": [
+      "PLATO Oubliette"
+     ]
+    },
+    {
+     "name": "Airfight",
+     "aliases": []
+    },
+    {
+     "name": "Panther",
+     "aliases": [
+      "PLATO Panther"
+     ]
+    },
+    {
+     "name": "Avatar",
+     "aliases": [
+      "PLATO Avatar"
+     ]
+    },
+    {
+     "name": "Empire",
+     "aliases": [
+      "PLATO Empire"
+     ]
+    },
+    {
+     "name": "MUD",
+     "aliases": [
+      "MUD1",
+      "Essex MUD"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:PLATO (computer system) games",
+     "path": "",
+     "why": "PLATO game articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/PLATO_(computer_system)",
+     "path": "",
+     "why": "games section lists titles"
+    }
+   ]
+  },
+  {
+   "kind": "Type-in BASIC listing games",
+   "why": "These games were published as printed listings in books and magazines, so they appear in no package tree, vendor category or console list.",
+   "answers": [
+    {
+     "name": "Hamurabi",
+     "aliases": [
+      "Hammurabi"
+     ]
+    },
+    {
+     "name": "The Sumer Game",
+     "aliases": [
+      "Sumer Game"
+     ]
+    },
+    {
+     "name": "Hurkle",
+     "aliases": []
+    },
+    {
+     "name": "Mugwump",
+     "aliases": []
+    },
+    {
+     "name": "Snark",
+     "aliases": []
+    },
+    {
+     "name": "Super Star Trek",
+     "aliases": []
+    },
+    {
+     "name": "Bagels",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "coding-horror/basic-computer-games",
+     "path": "",
+     "why": "one directory per Ahl game"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.atariarchives.org/basicgames/",
+     "path": "",
+     "why": "1978 book index"
+    }
+   ]
+  }
+ ]
+}

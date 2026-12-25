@@ -1,0 +1,591 @@
+{
+ "cid": "well-known-port",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Five-digit registered ports",
+   "why": "The nmap regex stops at 4 digits, so every registered port from 10000 to 49151 depends on the Wikipedia list alone.",
+   "answers": [
+    {
+     "name": "27017",
+     "aliases": [
+      "MongoDB"
+     ]
+    },
+    {
+     "name": "11211",
+     "aliases": [
+      "memcached"
+     ]
+    },
+    {
+     "name": "51820",
+     "aliases": [
+      "WireGuard"
+     ]
+    },
+    {
+     "name": "32400",
+     "aliases": [
+      "Plex",
+      "Plex Media Server"
+     ]
+    },
+    {
+     "name": "10000",
+     "aliases": [
+      "Webmin",
+      "NDMP"
+     ]
+    },
+    {
+     "name": "10050",
+     "aliases": [
+      "Zabbix agent"
+     ]
+    },
+    {
+     "name": "10051",
+     "aliases": [
+      "Zabbix server",
+      "Zabbix trapper"
+     ]
+    },
+    {
+     "name": "11434",
+     "aliases": [
+      "Ollama"
+     ]
+    },
+    {
+     "name": "50051",
+     "aliases": [
+      "gRPC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/iana-service-names-port-numbers.csv",
+     "path": "",
+     "why": "full IANA registry, including 5-digit ports"
+    },
+    {
+     "kind": "local",
+     "ref": "src/nmap/nmap-services",
+     "path": "",
+     "why": "same file without the 4-digit limit; filter by frequency"
+    }
+   ]
+  },
+  {
+   "kind": "Cloud-native and DevOps infrastructure ports",
+   "why": "nmap-services takes its names largely from older registrations and scans, so defaults of container-era tools are often absent, unknown or filed under another service.",
+   "answers": [
+    {
+     "name": "6443",
+     "aliases": [
+      "Kubernetes API server",
+      "kube-apiserver"
+     ]
+    },
+    {
+     "name": "2379",
+     "aliases": [
+      "etcd",
+      "etcd client"
+     ]
+    },
+    {
+     "name": "2380",
+     "aliases": [
+      "etcd peer"
+     ]
+    },
+    {
+     "name": "10250",
+     "aliases": [
+      "kubelet",
+      "kubelet API"
+     ]
+    },
+    {
+     "name": "9090",
+     "aliases": [
+      "Prometheus"
+     ]
+    },
+    {
+     "name": "9092",
+     "aliases": [
+      "Kafka",
+      "Apache Kafka"
+     ]
+    },
+    {
+     "name": "9100",
+     "aliases": [
+      "node exporter",
+      "JetDirect"
+     ]
+    },
+    {
+     "name": "9200",
+     "aliases": [
+      "Elasticsearch"
+     ]
+    },
+    {
+     "name": "8200",
+     "aliases": [
+      "Vault",
+      "HashiCorp Vault"
+     ]
+    },
+    {
+     "name": "8500",
+     "aliases": [
+      "Consul"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "kubernetes/website",
+     "path": "content/en/docs/reference/networking/ports-and-protocols.md",
+     "why": "Kubernetes and etcd port tables"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/prometheus/prometheus/wiki/Default-port-allocations",
+     "path": "",
+     "why": "Prometheus and exporter ports"
+    }
+   ]
+  },
+  {
+   "kind": "Development server and tool default ports",
+   "why": "These are framework conventions rather than IANA registrations, so registry-style lists show an unrelated official service or nothing.",
+   "answers": [
+    {
+     "name": "3000",
+     "aliases": [
+      "Grafana",
+      "Rails",
+      "Node dev server"
+     ]
+    },
+    {
+     "name": "5173",
+     "aliases": [
+      "Vite"
+     ]
+    },
+    {
+     "name": "4200",
+     "aliases": [
+      "Angular",
+      "Angular CLI"
+     ]
+    },
+    {
+     "name": "8000",
+     "aliases": [
+      "Django",
+      "Python http.server"
+     ]
+    },
+    {
+     "name": "5000",
+     "aliases": [
+      "Flask"
+     ]
+    },
+    {
+     "name": "8888",
+     "aliases": [
+      "Jupyter",
+      "Jupyter Notebook"
+     ]
+    },
+    {
+     "name": "1313",
+     "aliases": [
+      "Hugo"
+     ]
+    },
+    {
+     "name": "9229",
+     "aliases": [
+      "Node.js inspector",
+      "Node debugger"
+     ]
+    },
+    {
+     "name": "6006",
+     "aliases": [
+      "TensorBoard",
+      "Storybook"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers",
+     "path": "",
+     "why": "description column names unofficial uses"
+    },
+    {
+     "kind": "github",
+     "ref": "vitejs/vite",
+     "path": "packages/vite/src/node/constants.ts",
+     "why": "Vite default ports"
+    }
+   ]
+  },
+  {
+   "kind": "Industrial control, building automation and IoT ports",
+   "why": "Operational-technology protocols are rare in internet-wide scans, and several use 5-digit ports that the regex drops.",
+   "answers": [
+    {
+     "name": "502",
+     "aliases": [
+      "Modbus",
+      "Modbus TCP"
+     ]
+    },
+    {
+     "name": "102",
+     "aliases": [
+      "S7comm",
+      "ISO-TSAP"
+     ]
+    },
+    {
+     "name": "20000",
+     "aliases": [
+      "DNP3"
+     ]
+    },
+    {
+     "name": "44818",
+     "aliases": [
+      "EtherNet/IP"
+     ]
+    },
+    {
+     "name": "47808",
+     "aliases": [
+      "BACnet",
+      "BACnet/IP"
+     ]
+    },
+    {
+     "name": "4840",
+     "aliases": [
+      "OPC UA"
+     ]
+    },
+    {
+     "name": "2404",
+     "aliases": [
+      "IEC 60870-5-104",
+      "IEC 104"
+     ]
+    },
+    {
+     "name": "1883",
+     "aliases": [
+      "MQTT"
+     ]
+    },
+    {
+     "name": "8883",
+     "aliases": [
+      "MQTT over TLS",
+      "MQTTS"
+     ]
+    },
+    {
+     "name": "5683",
+     "aliases": [
+      "CoAP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ITI/ICS-Security-Tools",
+     "path": "protocols/PORTS.md",
+     "why": "ICS port list by protocol and vendor"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/iana-service-names-port-numbers.csv",
+     "path": "",
+     "why": "official registrations for these protocols"
+    }
+   ]
+  },
+  {
+   "kind": "Multiplayer game and game-server ports",
+   "why": "Game ports are mostly UDP, often 5-digit and seldom formally registered, so a general network scanner's table covers them poorly.",
+   "answers": [
+    {
+     "name": "25565",
+     "aliases": [
+      "Minecraft",
+      "Minecraft Java Edition"
+     ]
+    },
+    {
+     "name": "19132",
+     "aliases": [
+      "Minecraft Bedrock"
+     ]
+    },
+    {
+     "name": "27015",
+     "aliases": [
+      "Source engine",
+      "Counter-Strike",
+      "SRCDS"
+     ]
+    },
+    {
+     "name": "27960",
+     "aliases": [
+      "Quake III Arena",
+      "Quake 3"
+     ]
+    },
+    {
+     "name": "26000",
+     "aliases": [
+      "Quake"
+     ]
+    },
+    {
+     "name": "27910",
+     "aliases": [
+      "Quake II",
+      "Quake 2"
+     ]
+    },
+    {
+     "name": "3724",
+     "aliases": [
+      "World of Warcraft",
+      "WoW"
+     ]
+    },
+    {
+     "name": "6112",
+     "aliases": [
+      "Battle.net",
+      "dtspcd"
+     ]
+    },
+    {
+     "name": "3074",
+     "aliases": [
+      "Xbox Live",
+      "Xbox"
+     ]
+    },
+    {
+     "name": "7777",
+     "aliases": [
+      "Unreal Tournament",
+      "Terraria"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "gamedig/node-gamedig",
+     "path": "lib/games.js",
+     "why": "default port for each supported game"
+    },
+    {
+     "kind": "local",
+     "ref": "src/quake2",
+     "path": "",
+     "why": "Quake II port constants"
+    }
+   ]
+  },
+  {
+   "kind": "Peer-to-peer, cryptocurrency and anonymity network ports",
+   "why": "Decentralised software picks its own defaults without IANA registration, and much of it is newer than the core of nmap-services.",
+   "answers": [
+    {
+     "name": "8333",
+     "aliases": [
+      "Bitcoin"
+     ]
+    },
+    {
+     "name": "8332",
+     "aliases": [
+      "Bitcoin RPC",
+      "Bitcoin JSON-RPC"
+     ]
+    },
+    {
+     "name": "30303",
+     "aliases": [
+      "Ethereum"
+     ]
+    },
+    {
+     "name": "9735",
+     "aliases": [
+      "Lightning Network",
+      "Lightning"
+     ]
+    },
+    {
+     "name": "18080",
+     "aliases": [
+      "Monero"
+     ]
+    },
+    {
+     "name": "6881",
+     "aliases": [
+      "BitTorrent"
+     ]
+    },
+    {
+     "name": "9050",
+     "aliases": [
+      "Tor",
+      "Tor SOCKS"
+     ]
+    },
+    {
+     "name": "6346",
+     "aliases": [
+      "Gnutella"
+     ]
+    },
+    {
+     "name": "4662",
+     "aliases": [
+      "eMule",
+      "eDonkey"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "bitcoin/bitcoin",
+     "path": "src/kernel/chainparams.cpp",
+     "why": "Bitcoin P2P ports by network"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers",
+     "path": "",
+     "why": "lists unofficial P2P and coin ports"
+    }
+   ]
+  },
+  {
+   "kind": "Newer IETF assignments and secure protocol variants",
+   "why": "Later RFCs assigned these numbers, while nmap-services keeps many older names and seldom labels the TLS or call-home variant.",
+   "answers": [
+    {
+     "name": "853",
+     "aliases": [
+      "DNS over TLS",
+      "DoT",
+      "DNS over QUIC",
+      "DoQ"
+     ]
+    },
+    {
+     "name": "4460",
+     "aliases": [
+      "NTS-KE",
+      "Network Time Security"
+     ]
+    },
+    {
+     "name": "830",
+     "aliases": [
+      "NETCONF",
+      "NETCONF over SSH"
+     ]
+    },
+    {
+     "name": "6513",
+     "aliases": [
+      "NETCONF over TLS"
+     ]
+    },
+    {
+     "name": "4334",
+     "aliases": [
+      "NETCONF Call Home"
+     ]
+    },
+    {
+     "name": "6514",
+     "aliases": [
+      "syslog over TLS"
+     ]
+    },
+    {
+     "name": "2083",
+     "aliases": [
+      "RadSec",
+      "RADIUS over TLS"
+     ]
+    },
+    {
+     "name": "862",
+     "aliases": [
+      "TWAMP",
+      "TWAMP control"
+     ]
+    },
+    {
+     "name": "854",
+     "aliases": [
+      "DLEP"
+     ]
+    },
+    {
+     "name": "5684",
+     "aliases": [
+      "CoAPS",
+      "CoAP over DTLS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/iana-service-names-port-numbers.csv",
+     "path": "",
+     "why": "current assignments with RFC references"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml",
+     "path": "",
+     "why": "live registry"
+    }
+   ]
+  }
+ ]
+}

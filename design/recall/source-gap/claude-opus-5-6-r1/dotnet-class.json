@@ -1,0 +1,685 @@
+{
+ "cid": "dotnet-class",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Cryptography and certificate types (System.Security.Cryptography)",
+   "why": "The listings cover CoreLib and a few separate libraries, but not the System.Security.Cryptography library.",
+   "answers": [
+    {
+     "name": "Aes",
+     "aliases": [
+      "System.Security.Cryptography.Aes"
+     ]
+    },
+    {
+     "name": "RSA",
+     "aliases": [
+      "System.Security.Cryptography.RSA"
+     ]
+    },
+    {
+     "name": "SHA256",
+     "aliases": [
+      "System.Security.Cryptography.SHA256"
+     ]
+    },
+    {
+     "name": "HMACSHA256",
+     "aliases": [
+      "System.Security.Cryptography.HMACSHA256"
+     ]
+    },
+    {
+     "name": "RandomNumberGenerator",
+     "aliases": [
+      "System.Security.Cryptography.RandomNumberGenerator"
+     ]
+    },
+    {
+     "name": "Rfc2898DeriveBytes",
+     "aliases": [
+      "System.Security.Cryptography.Rfc2898DeriveBytes"
+     ]
+    },
+    {
+     "name": "CryptoStream",
+     "aliases": [
+      "System.Security.Cryptography.CryptoStream"
+     ]
+    },
+    {
+     "name": "AesGcm",
+     "aliases": [
+      "System.Security.Cryptography.AesGcm"
+     ]
+    },
+    {
+     "name": "ECDsa",
+     "aliases": [
+      "System.Security.Cryptography.ECDsa"
+     ]
+    },
+    {
+     "name": "X509Certificate2",
+     "aliases": [
+      "System.Security.Cryptography.X509Certificates.X509Certificate2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Security.Cryptography/ref/System.Security.Cryptography.cs",
+     "why": "reference file declaring every public crypto type"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Security.Cryptography/src/System/Security/Cryptography",
+     "why": "one file per type"
+    }
+   ]
+  },
+  {
+   "kind": "XML, JSON and ADO.NET data types",
+   "why": "System.Xml, System.Text.Json and System.Data live in their own libraries, and the System/Text listing does not reach Json.",
+   "answers": [
+    {
+     "name": "XmlDocument",
+     "aliases": [
+      "System.Xml.XmlDocument"
+     ]
+    },
+    {
+     "name": "XmlReader",
+     "aliases": [
+      "System.Xml.XmlReader"
+     ]
+    },
+    {
+     "name": "XmlWriter",
+     "aliases": [
+      "System.Xml.XmlWriter"
+     ]
+    },
+    {
+     "name": "XmlSerializer",
+     "aliases": [
+      "System.Xml.Serialization.XmlSerializer"
+     ]
+    },
+    {
+     "name": "JsonSerializer",
+     "aliases": [
+      "System.Text.Json.JsonSerializer"
+     ]
+    },
+    {
+     "name": "JsonDocument",
+     "aliases": [
+      "System.Text.Json.JsonDocument"
+     ]
+    },
+    {
+     "name": "Utf8JsonReader",
+     "aliases": [
+      "System.Text.Json.Utf8JsonReader"
+     ]
+    },
+    {
+     "name": "DataTable",
+     "aliases": [
+      "System.Data.DataTable"
+     ]
+    },
+    {
+     "name": "DataSet",
+     "aliases": [
+      "System.Data.DataSet"
+     ]
+    },
+    {
+     "name": "DbConnection",
+     "aliases": [
+      "System.Data.Common.DbConnection"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Xml.ReaderWriter/ref/System.Xml.ReaderWriter.cs",
+     "why": "public XML types"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Text.Json/ref/System.Text.Json.cs",
+     "why": "public JSON types"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Data.Common/ref/System.Data.Common.cs",
+     "why": "public ADO.NET types"
+    }
+   ]
+  },
+  {
+   "kind": "Reflection, code emission and compiler-services types",
+   "why": "The CoreLib listings are per directory and not recursive, and System/Reflection and System/Runtime/CompilerServices are not among them.",
+   "answers": [
+    {
+     "name": "Assembly",
+     "aliases": [
+      "System.Reflection.Assembly"
+     ]
+    },
+    {
+     "name": "MethodInfo",
+     "aliases": [
+      "System.Reflection.MethodInfo"
+     ]
+    },
+    {
+     "name": "PropertyInfo",
+     "aliases": [
+      "System.Reflection.PropertyInfo"
+     ]
+    },
+    {
+     "name": "FieldInfo",
+     "aliases": [
+      "System.Reflection.FieldInfo"
+     ]
+    },
+    {
+     "name": "ConstructorInfo",
+     "aliases": [
+      "System.Reflection.ConstructorInfo"
+     ]
+    },
+    {
+     "name": "ILGenerator",
+     "aliases": [
+      "System.Reflection.Emit.ILGenerator"
+     ]
+    },
+    {
+     "name": "DynamicMethod",
+     "aliases": [
+      "System.Reflection.Emit.DynamicMethod"
+     ]
+    },
+    {
+     "name": "RuntimeHelpers",
+     "aliases": [
+      "System.Runtime.CompilerServices.RuntimeHelpers"
+     ]
+    },
+    {
+     "name": "Unsafe",
+     "aliases": [
+      "System.Runtime.CompilerServices.Unsafe"
+     ]
+    },
+    {
+     "name": "CallerMemberNameAttribute",
+     "aliases": [
+      "CallerMemberName",
+      "System.Runtime.CompilerServices.CallerMemberNameAttribute"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Private.CoreLib/src/System/Reflection",
+     "why": "one file per reflection type"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Private.CoreLib/src/System/Reflection/Emit",
+     "why": "one file per emit type"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Private.CoreLib/src/System/Runtime/CompilerServices",
+     "why": "one file per compiler-services type"
+    }
+   ]
+  },
+  {
+   "kind": "Networking types outside HTTP client and sockets",
+   "why": "Only System.Net.Http and System.Net.Sockets are listed, while addressing, DNS, mail, TLS and legacy web types sit in other System.Net.* libraries.",
+   "answers": [
+    {
+     "name": "IPAddress",
+     "aliases": [
+      "System.Net.IPAddress"
+     ]
+    },
+    {
+     "name": "IPEndPoint",
+     "aliases": [
+      "System.Net.IPEndPoint"
+     ]
+    },
+    {
+     "name": "CookieContainer",
+     "aliases": [
+      "System.Net.CookieContainer"
+     ]
+    },
+    {
+     "name": "NetworkCredential",
+     "aliases": [
+      "System.Net.NetworkCredential"
+     ]
+    },
+    {
+     "name": "Dns",
+     "aliases": [
+      "System.Net.Dns"
+     ]
+    },
+    {
+     "name": "WebClient",
+     "aliases": [
+      "System.Net.WebClient"
+     ]
+    },
+    {
+     "name": "HttpListener",
+     "aliases": [
+      "System.Net.HttpListener"
+     ]
+    },
+    {
+     "name": "SmtpClient",
+     "aliases": [
+      "System.Net.Mail.SmtpClient"
+     ]
+    },
+    {
+     "name": "SslStream",
+     "aliases": [
+      "System.Net.Security.SslStream"
+     ]
+    },
+    {
+     "name": "Ping",
+     "aliases": [
+      "System.Net.NetworkInformation.Ping"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Net.Primitives/ref/System.Net.Primitives.cs",
+     "why": "address, cookie and credential types"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Net.Mail/ref/System.Net.Mail.cs",
+     "why": "mail types"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Net.Security/ref/System.Net.Security.cs",
+     "why": "TLS and authentication stream types"
+    }
+   ]
+  },
+  {
+   "kind": "Concurrent, non-generic, observable and frozen collections",
+   "why": "Only the Generic and Immutable collection directories are listed, not Concurrent, ObjectModel, Specialized, Frozen or the old non-generic System.Collections.",
+   "answers": [
+    {
+     "name": "ConcurrentDictionary",
+     "aliases": [
+      "ConcurrentDictionary<TKey, TValue>",
+      "System.Collections.Concurrent.ConcurrentDictionary"
+     ]
+    },
+    {
+     "name": "ConcurrentBag",
+     "aliases": [
+      "ConcurrentBag<T>",
+      "System.Collections.Concurrent.ConcurrentBag"
+     ]
+    },
+    {
+     "name": "ConcurrentStack",
+     "aliases": [
+      "ConcurrentStack<T>",
+      "System.Collections.Concurrent.ConcurrentStack"
+     ]
+    },
+    {
+     "name": "BlockingCollection",
+     "aliases": [
+      "BlockingCollection<T>",
+      "System.Collections.Concurrent.BlockingCollection"
+     ]
+    },
+    {
+     "name": "ArrayList",
+     "aliases": [
+      "System.Collections.ArrayList"
+     ]
+    },
+    {
+     "name": "Hashtable",
+     "aliases": [
+      "System.Collections.Hashtable"
+     ]
+    },
+    {
+     "name": "BitArray",
+     "aliases": [
+      "System.Collections.BitArray"
+     ]
+    },
+    {
+     "name": "ObservableCollection",
+     "aliases": [
+      "ObservableCollection<T>",
+      "System.Collections.ObjectModel.ObservableCollection"
+     ]
+    },
+    {
+     "name": "NameValueCollection",
+     "aliases": [
+      "System.Collections.Specialized.NameValueCollection"
+     ]
+    },
+    {
+     "name": "FrozenDictionary",
+     "aliases": [
+      "FrozenDictionary<TKey, TValue>",
+      "System.Collections.Frozen.FrozenDictionary"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Collections.Concurrent/ref/System.Collections.Concurrent.cs",
+     "why": "all public concurrent collections"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Private.CoreLib/src/System/Collections",
+     "why": "non-generic collections"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Collections.Immutable/src/System/Collections/Frozen",
+     "why": "frozen collections"
+    }
+   ]
+  },
+  {
+   "kind": "Diagnostics, process and tracing types",
+   "why": "System.Diagnostics is spread over an unlisted CoreLib subdirectory and separate Process and DiagnosticSource libraries.",
+   "answers": [
+    {
+     "name": "Process",
+     "aliases": [
+      "System.Diagnostics.Process"
+     ]
+    },
+    {
+     "name": "ProcessStartInfo",
+     "aliases": [
+      "System.Diagnostics.ProcessStartInfo"
+     ]
+    },
+    {
+     "name": "Stopwatch",
+     "aliases": [
+      "System.Diagnostics.Stopwatch"
+     ]
+    },
+    {
+     "name": "Debug",
+     "aliases": [
+      "System.Diagnostics.Debug"
+     ]
+    },
+    {
+     "name": "Debugger",
+     "aliases": [
+      "System.Diagnostics.Debugger"
+     ]
+    },
+    {
+     "name": "StackTrace",
+     "aliases": [
+      "System.Diagnostics.StackTrace"
+     ]
+    },
+    {
+     "name": "StackFrame",
+     "aliases": [
+      "System.Diagnostics.StackFrame"
+     ]
+    },
+    {
+     "name": "Activity",
+     "aliases": [
+      "System.Diagnostics.Activity"
+     ]
+    },
+    {
+     "name": "ActivitySource",
+     "aliases": [
+      "System.Diagnostics.ActivitySource"
+     ]
+    },
+    {
+     "name": "EventSource",
+     "aliases": [
+      "System.Diagnostics.Tracing.EventSource"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Private.CoreLib/src/System/Diagnostics",
+     "why": "core diagnostics types"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Diagnostics.Process/ref/System.Diagnostics.Process.cs",
+     "why": "public process types"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Diagnostics.DiagnosticSource/src/System/Diagnostics",
+     "why": "activity and tracing types"
+    }
+   ]
+  },
+  {
+   "kind": "LINQ, numerics and SIMD types",
+   "why": "System.Linq and System.Runtime.Numerics are separate libraries, and CoreLib's Numerics and Intrinsics subdirectories are not listed.",
+   "answers": [
+    {
+     "name": "Enumerable",
+     "aliases": [
+      "System.Linq.Enumerable"
+     ]
+    },
+    {
+     "name": "Lookup",
+     "aliases": [
+      "Lookup<TKey, TElement>",
+      "System.Linq.Lookup"
+     ]
+    },
+    {
+     "name": "BigInteger",
+     "aliases": [
+      "System.Numerics.BigInteger"
+     ]
+    },
+    {
+     "name": "Complex",
+     "aliases": [
+      "System.Numerics.Complex"
+     ]
+    },
+    {
+     "name": "Vector2",
+     "aliases": [
+      "System.Numerics.Vector2"
+     ]
+    },
+    {
+     "name": "Vector3",
+     "aliases": [
+      "System.Numerics.Vector3"
+     ]
+    },
+    {
+     "name": "Matrix4x4",
+     "aliases": [
+      "System.Numerics.Matrix4x4"
+     ]
+    },
+    {
+     "name": "Quaternion",
+     "aliases": [
+      "System.Numerics.Quaternion"
+     ]
+    },
+    {
+     "name": "BitOperations",
+     "aliases": [
+      "System.Numerics.BitOperations"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Private.CoreLib/src/System/Numerics",
+     "why": "vector, matrix and bit types"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Runtime.Numerics/ref/System.Runtime.Numerics.cs",
+     "why": "BigInteger and Complex"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Linq/ref/System.Linq.cs",
+     "why": "public LINQ types"
+    }
+   ]
+  },
+  {
+   "kind": "Compression, pipe, memory-mapped and file-watching I/O types",
+   "why": "The System/IO listing covers only CoreLib's top-level directory, while these types ship in separate System.IO.* libraries.",
+   "answers": [
+    {
+     "name": "GZipStream",
+     "aliases": [
+      "System.IO.Compression.GZipStream"
+     ]
+    },
+    {
+     "name": "DeflateStream",
+     "aliases": [
+      "System.IO.Compression.DeflateStream"
+     ]
+    },
+    {
+     "name": "BrotliStream",
+     "aliases": [
+      "System.IO.Compression.BrotliStream"
+     ]
+    },
+    {
+     "name": "ZipArchive",
+     "aliases": [
+      "System.IO.Compression.ZipArchive"
+     ]
+    },
+    {
+     "name": "ZipFile",
+     "aliases": [
+      "System.IO.Compression.ZipFile"
+     ]
+    },
+    {
+     "name": "NamedPipeServerStream",
+     "aliases": [
+      "System.IO.Pipes.NamedPipeServerStream"
+     ]
+    },
+    {
+     "name": "NamedPipeClientStream",
+     "aliases": [
+      "System.IO.Pipes.NamedPipeClientStream"
+     ]
+    },
+    {
+     "name": "MemoryMappedFile",
+     "aliases": [
+      "System.IO.MemoryMappedFiles.MemoryMappedFile"
+     ]
+    },
+    {
+     "name": "FileSystemWatcher",
+     "aliases": [
+      "System.IO.FileSystemWatcher"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.IO.Compression/ref/System.IO.Compression.cs",
+     "why": "public compression types"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.IO.Pipes/ref/System.IO.Pipes.cs",
+     "why": "public pipe types"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.IO.MemoryMappedFiles/ref/System.IO.MemoryMappedFiles.cs",
+     "why": "public memory-mapped file types"
+    }
+   ]
+  }
+ ]
+}

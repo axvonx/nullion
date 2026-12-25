@@ -1,0 +1,686 @@
+{
+ "cid": "java-stdlib-class",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "AWT and Swing subpackage types (events, geometry, images, tables, text, borders)",
+   "why": "The listings read only the files directly in java/awt and javax/swing, so every subpackage is skipped.",
+   "answers": [
+    {
+     "name": "ActionListener",
+     "aliases": [
+      "java.awt.event.ActionListener"
+     ]
+    },
+    {
+     "name": "MouseEvent",
+     "aliases": [
+      "java.awt.event.MouseEvent"
+     ]
+    },
+    {
+     "name": "KeyListener",
+     "aliases": [
+      "java.awt.event.KeyListener"
+     ]
+    },
+    {
+     "name": "BufferedImage",
+     "aliases": [
+      "java.awt.image.BufferedImage"
+     ]
+    },
+    {
+     "name": "AffineTransform",
+     "aliases": [
+      "java.awt.geom.AffineTransform"
+     ]
+    },
+    {
+     "name": "DefaultTableModel",
+     "aliases": [
+      "javax.swing.table.DefaultTableModel"
+     ]
+    },
+    {
+     "name": "DefaultMutableTreeNode",
+     "aliases": [
+      "javax.swing.tree.DefaultMutableTreeNode"
+     ]
+    },
+    {
+     "name": "JTextComponent",
+     "aliases": [
+      "javax.swing.text.JTextComponent"
+     ]
+    },
+    {
+     "name": "TitledBorder",
+     "aliases": [
+      "javax.swing.border.TitledBorder"
+     ]
+    },
+    {
+     "name": "NimbusLookAndFeel",
+     "aliases": [
+      "javax.swing.plaf.nimbus.NimbusLookAndFeel"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://docs.oracle.com/en/java/javase/21/docs/api/allclasses-index.html",
+     "path": "",
+     "why": "all SE types in one page"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.desktop/share/classes/java/awt/event",
+     "why": "AWT events and listeners"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.desktop/share/classes/javax/swing/table",
+     "why": "Swing table types"
+    }
+   ]
+  },
+  {
+   "kind": "Types from other SE modules (SQL, logging, HTTP client, management, naming, RMI, XML)",
+   "why": "The sources cover only the java.base and java.desktop modules, so types shipped in every other SE module are absent.",
+   "answers": [
+    {
+     "name": "HttpClient",
+     "aliases": [
+      "java.net.http.HttpClient"
+     ]
+    },
+    {
+     "name": "Connection",
+     "aliases": [
+      "java.sql.Connection"
+     ]
+    },
+    {
+     "name": "PreparedStatement",
+     "aliases": [
+      "java.sql.PreparedStatement"
+     ]
+    },
+    {
+     "name": "ResultSet",
+     "aliases": [
+      "java.sql.ResultSet"
+     ]
+    },
+    {
+     "name": "DataSource",
+     "aliases": [
+      "javax.sql.DataSource"
+     ]
+    },
+    {
+     "name": "Logger",
+     "aliases": [
+      "java.util.logging.Logger"
+     ]
+    },
+    {
+     "name": "Preferences",
+     "aliases": [
+      "java.util.prefs.Preferences"
+     ]
+    },
+    {
+     "name": "InitialContext",
+     "aliases": [
+      "javax.naming.InitialContext"
+     ]
+    },
+    {
+     "name": "MBeanServer",
+     "aliases": [
+      "javax.management.MBeanServer"
+     ]
+    },
+    {
+     "name": "DocumentBuilderFactory",
+     "aliases": [
+      "javax.xml.parsers.DocumentBuilderFactory"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://docs.oracle.com/en/java/javase/21/docs/api/allclasses-index.html",
+     "path": "",
+     "why": "covers every SE module"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.sql/share/classes/java/sql",
+     "why": "JDBC types"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.logging/share/classes/java/util/logging",
+     "why": "logging types"
+    }
+   ]
+  },
+  {
+   "kind": "java.util subpackage types (atomics, locks, regex, zip, jar)",
+   "why": "Only the top level of java/util and java/util/concurrent plus stream and function are listed, so the other subpackages are missed.",
+   "answers": [
+    {
+     "name": "AtomicInteger",
+     "aliases": [
+      "java.util.concurrent.atomic.AtomicInteger"
+     ]
+    },
+    {
+     "name": "LongAdder",
+     "aliases": [
+      "java.util.concurrent.atomic.LongAdder"
+     ]
+    },
+    {
+     "name": "ReentrantLock",
+     "aliases": [
+      "java.util.concurrent.locks.ReentrantLock"
+     ]
+    },
+    {
+     "name": "StampedLock",
+     "aliases": [
+      "java.util.concurrent.locks.StampedLock"
+     ]
+    },
+    {
+     "name": "LockSupport",
+     "aliases": [
+      "java.util.concurrent.locks.LockSupport"
+     ]
+    },
+    {
+     "name": "Pattern",
+     "aliases": [
+      "java.util.regex.Pattern"
+     ]
+    },
+    {
+     "name": "Matcher",
+     "aliases": [
+      "java.util.regex.Matcher"
+     ]
+    },
+    {
+     "name": "ZipFile",
+     "aliases": [
+      "java.util.zip.ZipFile"
+     ]
+    },
+    {
+     "name": "CRC32",
+     "aliases": [
+      "java.util.zip.CRC32"
+     ]
+    },
+    {
+     "name": "JarFile",
+     "aliases": [
+      "java.util.jar.JarFile"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/util/concurrent/atomic",
+     "why": "atomic types"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/util/concurrent/locks",
+     "why": "lock types"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/util/zip",
+     "why": "compression and checksum types"
+    }
+   ]
+  },
+  {
+   "kind": "java.lang subpackage types (invoke, ref, annotation, foreign, module)",
+   "why": "Only java/lang itself and java/lang/reflect are listed, so its other subpackages, including the recent foreign memory API, are missed.",
+   "answers": [
+    {
+     "name": "MethodHandle",
+     "aliases": [
+      "java.lang.invoke.MethodHandle"
+     ]
+    },
+    {
+     "name": "VarHandle",
+     "aliases": [
+      "java.lang.invoke.VarHandle"
+     ]
+    },
+    {
+     "name": "LambdaMetafactory",
+     "aliases": [
+      "java.lang.invoke.LambdaMetafactory"
+     ]
+    },
+    {
+     "name": "WeakReference",
+     "aliases": [
+      "java.lang.ref.WeakReference"
+     ]
+    },
+    {
+     "name": "PhantomReference",
+     "aliases": [
+      "java.lang.ref.PhantomReference"
+     ]
+    },
+    {
+     "name": "Cleaner",
+     "aliases": [
+      "java.lang.ref.Cleaner"
+     ]
+    },
+    {
+     "name": "Retention",
+     "aliases": [
+      "@Retention",
+      "java.lang.annotation.Retention"
+     ]
+    },
+    {
+     "name": "ElementType",
+     "aliases": [
+      "java.lang.annotation.ElementType"
+     ]
+    },
+    {
+     "name": "MemorySegment",
+     "aliases": [
+      "java.lang.foreign.MemorySegment"
+     ]
+    },
+    {
+     "name": "ModuleDescriptor",
+     "aliases": [
+      "java.lang.module.ModuleDescriptor"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/lang/invoke",
+     "why": "method and variable handles"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/lang/ref",
+     "why": "reference types"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/lang/foreign",
+     "why": "foreign memory API"
+    }
+   ]
+  },
+  {
+   "kind": "Cryptography, TLS and certificate types",
+   "why": "Only the top level of java/security is listed, so its cert and spec subpackages and all of javax.crypto and javax.net are missed.",
+   "answers": [
+    {
+     "name": "Cipher",
+     "aliases": [
+      "javax.crypto.Cipher"
+     ]
+    },
+    {
+     "name": "Mac",
+     "aliases": [
+      "javax.crypto.Mac"
+     ]
+    },
+    {
+     "name": "KeyGenerator",
+     "aliases": [
+      "javax.crypto.KeyGenerator"
+     ]
+    },
+    {
+     "name": "SecretKeySpec",
+     "aliases": [
+      "javax.crypto.spec.SecretKeySpec"
+     ]
+    },
+    {
+     "name": "GCMParameterSpec",
+     "aliases": [
+      "javax.crypto.spec.GCMParameterSpec"
+     ]
+    },
+    {
+     "name": "SSLContext",
+     "aliases": [
+      "javax.net.ssl.SSLContext"
+     ]
+    },
+    {
+     "name": "SSLSocket",
+     "aliases": [
+      "javax.net.ssl.SSLSocket"
+     ]
+    },
+    {
+     "name": "X509Certificate",
+     "aliases": [
+      "java.security.cert.X509Certificate"
+     ]
+    },
+    {
+     "name": "PKCS8EncodedKeySpec",
+     "aliases": [
+      "java.security.spec.PKCS8EncodedKeySpec"
+     ]
+    },
+    {
+     "name": "RSAPublicKey",
+     "aliases": [
+      "java.security.interfaces.RSAPublicKey"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/javax/crypto",
+     "why": "JCE types"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/javax/net/ssl",
+     "why": "TLS types"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/security/spec",
+     "why": "key and parameter specs"
+    }
+   ]
+  },
+  {
+   "kind": "NIO buffers, charsets and file attribute types",
+   "why": "java/nio itself is not listed and its buffer classes are generated from templates at build time, while charset and file/attribute are unlisted subpackages.",
+   "answers": [
+    {
+     "name": "ByteBuffer",
+     "aliases": [
+      "java.nio.ByteBuffer"
+     ]
+    },
+    {
+     "name": "CharBuffer",
+     "aliases": [
+      "java.nio.CharBuffer"
+     ]
+    },
+    {
+     "name": "IntBuffer",
+     "aliases": [
+      "java.nio.IntBuffer"
+     ]
+    },
+    {
+     "name": "MappedByteBuffer",
+     "aliases": [
+      "java.nio.MappedByteBuffer"
+     ]
+    },
+    {
+     "name": "ByteOrder",
+     "aliases": [
+      "java.nio.ByteOrder"
+     ]
+    },
+    {
+     "name": "Charset",
+     "aliases": [
+      "java.nio.charset.Charset"
+     ]
+    },
+    {
+     "name": "StandardCharsets",
+     "aliases": [
+      "java.nio.charset.StandardCharsets"
+     ]
+    },
+    {
+     "name": "CharsetDecoder",
+     "aliases": [
+      "java.nio.charset.CharsetDecoder"
+     ]
+    },
+    {
+     "name": "BasicFileAttributes",
+     "aliases": [
+      "java.nio.file.attribute.BasicFileAttributes"
+     ]
+    },
+    {
+     "name": "PosixFilePermission",
+     "aliases": [
+      "java.nio.file.attribute.PosixFilePermission"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/nio/package-summary.html",
+     "path": "",
+     "why": "includes generated buffer classes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/nio/charset/package-summary.html",
+     "path": "",
+     "why": "includes generated charset coders"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/nio/file/attribute",
+     "why": "file attribute types"
+    }
+   ]
+  },
+  {
+   "kind": "java.time subpackage and java.math types",
+   "why": "Only the top level of java/time is listed, so format, temporal, chrono and zone are missed, and java/math is not a source at all.",
+   "answers": [
+    {
+     "name": "BigDecimal",
+     "aliases": [
+      "java.math.BigDecimal"
+     ]
+    },
+    {
+     "name": "BigInteger",
+     "aliases": [
+      "java.math.BigInteger"
+     ]
+    },
+    {
+     "name": "RoundingMode",
+     "aliases": [
+      "java.math.RoundingMode"
+     ]
+    },
+    {
+     "name": "MathContext",
+     "aliases": [
+      "java.math.MathContext"
+     ]
+    },
+    {
+     "name": "DateTimeFormatter",
+     "aliases": [
+      "java.time.format.DateTimeFormatter"
+     ]
+    },
+    {
+     "name": "ChronoUnit",
+     "aliases": [
+      "java.time.temporal.ChronoUnit"
+     ]
+    },
+    {
+     "name": "TemporalAdjusters",
+     "aliases": [
+      "java.time.temporal.TemporalAdjusters"
+     ]
+    },
+    {
+     "name": "JapaneseDate",
+     "aliases": [
+      "java.time.chrono.JapaneseDate"
+     ]
+    },
+    {
+     "name": "ZoneRules",
+     "aliases": [
+      "java.time.zone.ZoneRules"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/math",
+     "why": "arbitrary-precision math types"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/time/temporal",
+     "why": "temporal units and fields"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/time/chrono",
+     "why": "calendar systems"
+    }
+   ]
+  },
+  {
+   "kind": "Public nested types",
+   "why": "The sources list file names, and a nested type is declared inside its outer type's file, so it never gets its own entry.",
+   "answers": [
+    {
+     "name": "Map.Entry",
+     "aliases": [
+      "Entry",
+      "java.util.Map.Entry"
+     ]
+    },
+    {
+     "name": "Thread.State",
+     "aliases": [
+      "java.lang.Thread.State"
+     ]
+    },
+    {
+     "name": "Thread.UncaughtExceptionHandler",
+     "aliases": [
+      "UncaughtExceptionHandler"
+     ]
+    },
+    {
+     "name": "AbstractMap.SimpleEntry",
+     "aliases": [
+      "SimpleEntry"
+     ]
+    },
+    {
+     "name": "Character.UnicodeBlock",
+     "aliases": [
+      "UnicodeBlock"
+     ]
+    },
+    {
+     "name": "ProcessBuilder.Redirect",
+     "aliases": [
+      "Redirect"
+     ]
+    },
+    {
+     "name": "Base64.Encoder",
+     "aliases": [
+      "java.util.Base64.Encoder"
+     ]
+    },
+    {
+     "name": "Locale.Builder",
+     "aliases": [
+      "java.util.Locale.Builder"
+     ]
+    },
+    {
+     "name": "Flow.Subscriber",
+     "aliases": [
+      "Subscriber",
+      "java.util.concurrent.Flow.Subscriber"
+     ]
+    },
+    {
+     "name": "ThreadPoolExecutor.CallerRunsPolicy",
+     "aliases": [
+      "CallerRunsPolicy"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://docs.oracle.com/en/java/javase/21/docs/api/allclasses-index.html",
+     "path": "",
+     "why": "lists nested types as Outer.Inner"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/package-summary.html",
+     "path": "",
+     "why": "java.util types including nested ones"
+    }
+   ]
+  }
+ ]
+}

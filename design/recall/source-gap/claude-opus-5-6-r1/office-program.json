@@ -1,0 +1,406 @@
+{
+ "cid": "office-program",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "newer Microsoft 365 web and cloud apps",
+   "why": "The sources centre on boxed Office versions, while these apps joined Microsoft 365 plans later and are filed as separate services.",
+   "answers": [
+    {
+     "name": "Microsoft To Do",
+     "aliases": [
+      "To Do",
+      "Microsoft To-Do",
+      "ToDo"
+     ]
+    },
+    {
+     "name": "Microsoft Lists",
+     "aliases": [
+      "Lists"
+     ]
+    },
+    {
+     "name": "Microsoft Bookings",
+     "aliases": [
+      "Bookings"
+     ]
+    },
+    {
+     "name": "Microsoft Stream",
+     "aliases": [
+      "Stream"
+     ]
+    },
+    {
+     "name": "Microsoft Whiteboard",
+     "aliases": [
+      "Whiteboard"
+     ]
+    },
+    {
+     "name": "Viva Engage",
+     "aliases": [
+      "Yammer",
+      "Microsoft Viva Engage"
+     ]
+    },
+    {
+     "name": "Power Automate",
+     "aliases": [
+      "Microsoft Flow",
+      "Microsoft Power Automate"
+     ]
+    },
+    {
+     "name": "Power Apps",
+     "aliases": [
+      "PowerApps",
+      "Microsoft Power Apps"
+     ]
+    },
+    {
+     "name": "Microsoft Kaizala",
+     "aliases": [
+      "Kaizala"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/office-365-platform-service-description",
+     "path": "",
+     "why": "Microsoft 365 plan service listing"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Microsoft_software",
+     "path": "",
+     "why": "lists Microsoft apps and services"
+    }
+   ]
+  },
+  {
+   "kind": "shared applets and OLE helper programs",
+   "why": "They were installed beside the main apps as shared components, so suite tables and categories rarely give them their own entry.",
+   "answers": [
+    {
+     "name": "Microsoft Equation Editor",
+     "aliases": [
+      "Equation Editor",
+      "Microsoft Equation 3.0"
+     ]
+    },
+    {
+     "name": "Microsoft Graph",
+     "aliases": [
+      "MS Graph",
+      "Microsoft Chart"
+     ]
+    },
+    {
+     "name": "WordArt",
+     "aliases": [
+      "Microsoft WordArt"
+     ]
+    },
+    {
+     "name": "Microsoft Organization Chart",
+     "aliases": [
+      "Organization Chart",
+      "MS Organization Chart",
+      "OrgChart"
+     ]
+    },
+    {
+     "name": "Microsoft Query",
+     "aliases": [
+      "MS Query",
+      "MSQuery"
+     ]
+    },
+    {
+     "name": "Microsoft ClipArt Gallery",
+     "aliases": [
+      "ClipArt Gallery",
+      "Clip Gallery",
+      "Microsoft Clip Gallery"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Microsoft_Office_shared_tools",
+     "path": "",
+     "why": "enumerates the shared tools"
+    }
+   ]
+  },
+  {
+   "kind": "Office Tools utilities from the Start menu folder",
+   "why": "Suite articles list headline apps per edition and skip the small maintenance and audit executables installed with them.",
+   "answers": [
+    {
+     "name": "Microsoft Office Document Scanning",
+     "aliases": [
+      "Office Document Scanning",
+      "Document Scanning"
+     ]
+    },
+    {
+     "name": "Office Upload Center",
+     "aliases": [
+      "Microsoft Office Upload Center",
+      "Upload Center"
+     ]
+    },
+    {
+     "name": "Spreadsheet Compare",
+     "aliases": [
+      "Microsoft Spreadsheet Compare"
+     ]
+    },
+    {
+     "name": "Database Compare",
+     "aliases": [
+      "Microsoft Database Compare"
+     ]
+    },
+    {
+     "name": "Office Telemetry Dashboard",
+     "aliases": [
+      "Telemetry Dashboard"
+     ]
+    },
+    {
+     "name": "Office Telemetry Log",
+     "aliases": [
+      "Telemetry Log"
+     ]
+    },
+    {
+     "name": "Microsoft Office Diagnostics",
+     "aliases": [
+      "Office Diagnostics"
+     ]
+    },
+    {
+     "name": "Office Language Preferences",
+     "aliases": [
+      "Microsoft Office Language Settings",
+      "Office Language Settings"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Microsoft_Office_shared_tools",
+     "path": "",
+     "why": "covers shared Office utilities"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/deployoffice/compat/compatibility-and-telemetry-in-office",
+     "path": "",
+     "why": "covers the telemetry tools"
+    }
+   ]
+  },
+  {
+   "kind": "programs bundled only in 1990s to 2007 premium and small business editions",
+   "why": "The version pages used start at Office 2003, so extras from Office 97, 2000 and XP editions are not reached.",
+   "answers": [
+    {
+     "name": "Microsoft PhotoDraw",
+     "aliases": [
+      "PhotoDraw",
+      "PhotoDraw 2000"
+     ]
+    },
+    {
+     "name": "Microsoft Office Accounting",
+     "aliases": [
+      "Office Accounting",
+      "Office Accounting Express",
+      "Small Business Accounting"
+     ]
+    },
+    {
+     "name": "Microsoft Small Business Customer Manager",
+     "aliases": [
+      "Small Business Customer Manager"
+     ]
+    },
+    {
+     "name": "Microsoft Direct Mail Manager",
+     "aliases": [
+      "Direct Mail Manager"
+     ]
+    },
+    {
+     "name": "Microsoft Automap Streets Plus",
+     "aliases": [
+      "Automap Streets Plus",
+      "Automap Streets"
+     ]
+    },
+    {
+     "name": "Microsoft Bookshelf Basics",
+     "aliases": [
+      "Bookshelf Basics",
+      "Microsoft Bookshelf"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Microsoft_Office_97",
+     "path": "",
+     "why": "edition contents table"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Microsoft_Office_2000",
+     "path": "",
+     "why": "edition contents table"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Microsoft_Office_2007",
+     "path": "",
+     "why": "lists Accounting Express by edition"
+    }
+   ]
+  },
+  {
+   "kind": "mobile and handheld Office apps",
+   "why": "The sources list desktop suites, while phone, tablet and Windows CE versions shipped under their own names and pages.",
+   "answers": [
+    {
+     "name": "Office Mobile",
+     "aliases": [
+      "Microsoft Office Mobile",
+      "Office Hub"
+     ]
+    },
+    {
+     "name": "Pocket Word",
+     "aliases": [
+      "Word Mobile",
+      "Microsoft Pocket Word"
+     ]
+    },
+    {
+     "name": "Pocket Excel",
+     "aliases": [
+      "Excel Mobile",
+      "Microsoft Pocket Excel"
+     ]
+    },
+    {
+     "name": "Pocket PowerPoint",
+     "aliases": [
+      "PowerPoint Mobile"
+     ]
+    },
+    {
+     "name": "Pocket Outlook",
+     "aliases": [
+      "Outlook Mobile"
+     ]
+    },
+    {
+     "name": "OneNote Mobile",
+     "aliases": [
+      "Microsoft OneNote Mobile"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Microsoft_Office_Mobile",
+     "path": "",
+     "why": "lists the mobile apps"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Pocket_Office",
+     "path": "",
+     "why": "names the handheld suite apps"
+    }
+   ]
+  },
+  {
+   "kind": "companion programs on Mac Office discs",
+   "why": "The single Mac overview page stresses the core apps and Entourage, not the companions bundled with particular Mac releases.",
+   "answers": [
+    {
+     "name": "Microsoft Messenger for Mac",
+     "aliases": [
+      "MSN Messenger for Mac",
+      "Messenger for Mac"
+     ]
+    },
+    {
+     "name": "Microsoft Document Connection",
+     "aliases": [
+      "Document Connection"
+     ]
+    },
+    {
+     "name": "Microsoft Communicator for Mac",
+     "aliases": [
+      "Communicator for Mac"
+     ]
+    },
+    {
+     "name": "Remote Desktop Connection for Mac",
+     "aliases": [
+      "Remote Desktop Connection",
+      "Microsoft Remote Desktop Connection"
+     ]
+    },
+    {
+     "name": "Virtual PC for Mac",
+     "aliases": [
+      "Virtual PC",
+      "Microsoft Virtual PC"
+     ]
+    },
+    {
+     "name": "Outlook Express for Mac",
+     "aliases": [
+      "Outlook Express",
+      "Outlook Express Macintosh Edition"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Microsoft_Office_for_Mac_2011",
+     "path": "",
+     "why": "edition contents for 2011"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Microsoft_Office_2008_for_Mac",
+     "path": "",
+     "why": "edition contents for 2008"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Classic Mac OS software",
+     "path": "",
+     "why": "older Mac programs"
+    }
+   ]
+  }
+ ]
+}

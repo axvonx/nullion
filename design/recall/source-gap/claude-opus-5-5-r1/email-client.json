@@ -1,0 +1,481 @@
+{
+ "cid": "email-client",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "national and regional consumer email services",
+   "why": "The wiki categories are English-centric and the repology repos only list installable software, so country-specific mail portals run by Russian, Chinese, Korean, German, Indian and Italian providers are missing.",
+   "answers": [
+    {
+     "name": "Mail.ru",
+     "aliases": [
+      "Mail.ru Mail",
+      "Почта Mail.ru"
+     ]
+    },
+    {
+     "name": "Yandex Mail",
+     "aliases": [
+      "Yandex.Mail",
+      "Яндекс Почта"
+     ]
+    },
+    {
+     "name": "GMX Mail",
+     "aliases": [
+      "GMX"
+     ]
+    },
+    {
+     "name": "Web.de",
+     "aliases": [
+      "WEB.DE FreeMail"
+     ]
+    },
+    {
+     "name": "QQ Mail",
+     "aliases": [
+      "QQ Mailbox",
+      "QQ邮箱"
+     ]
+    },
+    {
+     "name": "NetEase Mail",
+     "aliases": [
+      "163 Mail",
+      "126 Mail",
+      "163.com"
+     ]
+    },
+    {
+     "name": "Naver Mail",
+     "aliases": []
+    },
+    {
+     "name": "Daum Mail",
+     "aliases": [
+      "Hanmail"
+     ]
+    },
+    {
+     "name": "Rediffmail",
+     "aliases": [
+      "Rediff Mail"
+     ]
+    },
+    {
+     "name": "Libero Mail",
+     "aliases": [
+      "Libero"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_webmail_providers",
+     "path": "",
+     "why": "table of webmail providers worldwide"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Webmail",
+     "path": "",
+     "why": "check which national services are filed here"
+    }
+   ]
+  },
+  {
+   "kind": "privacy and encrypted email services",
+   "why": "These are mostly closed hosted services, often recent, so package repos never carry them and the client categories skip them.",
+   "answers": [
+    {
+     "name": "Tuta",
+     "aliases": [
+      "Tutanota",
+      "Tuta Mail"
+     ]
+    },
+    {
+     "name": "Mailfence",
+     "aliases": []
+    },
+    {
+     "name": "Posteo",
+     "aliases": []
+    },
+    {
+     "name": "StartMail",
+     "aliases": []
+    },
+    {
+     "name": "Hushmail",
+     "aliases": []
+    },
+    {
+     "name": "Lavabit",
+     "aliases": []
+    },
+    {
+     "name": "Runbox",
+     "aliases": []
+    },
+    {
+     "name": "mailbox.org",
+     "aliases": [
+      "Mailbox.org"
+     ]
+    },
+    {
+     "name": "Skiff Mail",
+     "aliases": [
+      "Skiff"
+     ]
+    },
+    {
+     "name": "CTemplar",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "pluja/awesome-privacy",
+     "path": "README.md",
+     "why": "lists encrypted email providers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.privacyguides.org/en/email/",
+     "path": "",
+     "why": "enumerates privacy email providers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_webmail_providers",
+     "path": "",
+     "why": "includes secure providers"
+    }
+   ]
+  },
+  {
+   "kind": "proprietary app-store mail apps (2010s on)",
+   "why": "Closed-source iOS, Android and macOS apps from startups are not in Linux, F-Droid or Amiga repos, and many recent or short-lived ones lack wiki category pages.",
+   "answers": [
+    {
+     "name": "Superhuman",
+     "aliases": []
+    },
+    {
+     "name": "Hey",
+     "aliases": [
+      "HEY",
+      "Hey.com"
+     ]
+    },
+    {
+     "name": "Sparrow",
+     "aliases": []
+    },
+    {
+     "name": "Mailbox",
+     "aliases": [
+      "Mailbox app",
+      "Dropbox Mailbox"
+     ]
+    },
+    {
+     "name": "Inbox by Gmail",
+     "aliases": [
+      "Google Inbox"
+     ]
+    },
+    {
+     "name": "Newton Mail",
+     "aliases": [
+      "CloudMagic"
+     ]
+    },
+    {
+     "name": "Edison Mail",
+     "aliases": []
+    },
+    {
+     "name": "Canary Mail",
+     "aliases": []
+    },
+    {
+     "name": "Mimestream",
+     "aliases": []
+    },
+    {
+     "name": "Aqua Mail",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_email_clients",
+     "path": "",
+     "why": "broad client table, including mobile and proprietary apps"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:IOS software",
+     "path": "",
+     "why": "iOS mail apps filed outside the email categories"
+    }
+   ]
+  },
+  {
+   "kind": "pre-web online-service and ISP mail",
+   "why": "Mail from dial-up online services and portals belongs to defunct proprietary networks that are neither software categories nor packages.",
+   "answers": [
+    {
+     "name": "AOL Mail",
+     "aliases": [
+      "AOL"
+     ]
+    },
+    {
+     "name": "CompuServe Mail",
+     "aliases": [
+      "CompuServe"
+     ]
+    },
+    {
+     "name": "MCI Mail",
+     "aliases": []
+    },
+    {
+     "name": "Juno",
+     "aliases": [
+      "Juno Email"
+     ]
+    },
+    {
+     "name": "Prodigy",
+     "aliases": [
+      "Prodigy Mail"
+     ]
+    },
+    {
+     "name": "NetZero",
+     "aliases": []
+    },
+    {
+     "name": "Lycos Mail",
+     "aliases": [
+      "Mail.com Lycos"
+     ]
+    },
+    {
+     "name": "Excite Mail",
+     "aliases": []
+    },
+    {
+     "name": "Mail.com",
+     "aliases": []
+    },
+    {
+     "name": "GEnie",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Pre–World Wide Web online services",
+     "path": "",
+     "why": "enumerates CompuServe, MCI Mail, GEnie and Prodigy"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_webmail_providers",
+     "path": "",
+     "why": "includes the old portals"
+    }
+   ]
+  },
+  {
+   "kind": "1980s-90s LAN office mail systems",
+   "why": "The DOS, NetWare and office-LAN products of that era sit under groupware or vendor categories, not under current email-client categories or repos.",
+   "answers": [
+    {
+     "name": "cc:Mail",
+     "aliases": [
+      "Lotus cc:Mail"
+     ]
+    },
+    {
+     "name": "Microsoft Mail",
+     "aliases": [
+      "MS Mail"
+     ]
+    },
+    {
+     "name": "QuickMail",
+     "aliases": [
+      "CE QuickMail"
+     ]
+    },
+    {
+     "name": "DaVinci eMail",
+     "aliases": [
+      "Da Vinci Mail"
+     ]
+    },
+    {
+     "name": "BeyondMail",
+     "aliases": []
+    },
+    {
+     "name": "WordPerfect Office",
+     "aliases": []
+    },
+    {
+     "name": "Microsoft Exchange Client",
+     "aliases": [
+      "Exchange Client"
+     ]
+    },
+    {
+     "name": "PROFS",
+     "aliases": [
+      "IBM PROFS",
+      "OfficeVision"
+     ]
+    },
+    {
+     "name": "All-in-1",
+     "aliases": [
+      "ALL-IN-1",
+      "DEC ALL-IN-1"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Groupware",
+     "path": "",
+     "why": "office groupware products including mail systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_email_clients",
+     "path": "",
+     "why": "includes discontinued clients"
+    }
+   ]
+  },
+  {
+   "kind": "editor-based (Emacs) mail readers",
+   "why": "Emacs packages are filed as Emacs modes or bundled in Emacs itself, so neither the email categories nor the distro client categories list them.",
+   "answers": [
+    {
+     "name": "Gnus",
+     "aliases": []
+    },
+    {
+     "name": "mu4e",
+     "aliases": []
+    },
+    {
+     "name": "Rmail",
+     "aliases": []
+    },
+    {
+     "name": "VM",
+     "aliases": [
+      "View Mail"
+     ]
+    },
+    {
+     "name": "Wanderlust",
+     "aliases": []
+    },
+    {
+     "name": "MH-E",
+     "aliases": [
+      "mh-e"
+     ]
+    },
+    {
+     "name": "Mew",
+     "aliases": []
+    },
+    {
+     "name": "notmuch-emacs",
+     "aliases": [
+      "notmuch.el"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Emacs modes",
+     "path": "",
+     "why": "Emacs packages, including mail readers"
+    },
+    {
+     "kind": "github",
+     "ref": "emacs-mirror/emacs",
+     "path": "lisp",
+     "why": "bundled rmail, gnus and mh-e directories"
+    }
+   ]
+  },
+  {
+   "kind": "East Asian desktop clients",
+   "why": "Japanese and Chinese shareware clients are on vendor sites and local wikis, not in English categories or Western repos.",
+   "answers": [
+    {
+     "name": "Foxmail",
+     "aliases": []
+    },
+    {
+     "name": "Becky! Internet Mail",
+     "aliases": [
+      "Becky!"
+     ]
+    },
+    {
+     "name": "Shuriken",
+     "aliases": [
+      "Shuriken Pro"
+     ]
+    },
+    {
+     "name": "Datula",
+     "aliases": []
+    },
+    {
+     "name": "Edmax",
+     "aliases": []
+    },
+    {
+     "name": "AL-Mail",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ja.wikipedia.org/wiki/電子メールクライアント",
+     "path": "",
+     "why": "Japanese list of mail clients"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_email_clients",
+     "path": "",
+     "why": "check Foxmail and Becky! entries"
+    }
+   ]
+  }
+ ]
+}

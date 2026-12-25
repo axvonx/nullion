@@ -1,0 +1,629 @@
+{
+ "cid": "apache-project",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "recently graduated top-level projects (about 2022 onward)",
+   "why": "Wikipedia categories need an article per project, and most new ASF projects have none yet.",
+   "answers": [
+    {
+     "name": "Apache Paimon",
+     "aliases": [
+      "Paimon",
+      "Flink Table Store"
+     ]
+    },
+    {
+     "name": "Apache OpenDAL",
+     "aliases": [
+      "OpenDAL"
+     ]
+    },
+    {
+     "name": "Apache Celeborn",
+     "aliases": [
+      "Celeborn"
+     ]
+    },
+    {
+     "name": "Apache Gravitino",
+     "aliases": [
+      "Gravitino"
+     ]
+    },
+    {
+     "name": "Apache Fory",
+     "aliases": [
+      "Fory",
+      "Apache Fury",
+      "Fury"
+     ]
+    },
+    {
+     "name": "Apache Answer",
+     "aliases": [
+      "Answer"
+     ]
+    },
+    {
+     "name": "Apache Pekko",
+     "aliases": [
+      "Pekko"
+     ]
+    },
+    {
+     "name": "Apache Kvrocks",
+     "aliases": [
+      "Kvrocks"
+     ]
+    },
+    {
+     "name": "Apache StreamPark",
+     "aliases": [
+      "StreamPark",
+      "StreamX"
+     ]
+    },
+    {
+     "name": "Apache HertzBeat",
+     "aliases": [
+      "HertzBeat"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://projects.apache.org/json/foundation/committees.json",
+     "path": "",
+     "why": "all current top-level committees"
+    },
+    {
+     "kind": "url",
+     "ref": "https://projects.apache.org/json/foundation/projects.json",
+     "path": "",
+     "why": "all listed projects"
+    }
+   ]
+  },
+  {
+   "kind": "retired Attic projects of the Hadoop and web-services eras",
+   "why": "Short-lived projects rarely got or kept Wikipedia articles, and the sources never read the Attic's own list.",
+   "answers": [
+    {
+     "name": "Apache Chukwa",
+     "aliases": [
+      "Chukwa"
+     ]
+    },
+    {
+     "name": "Apache Twill",
+     "aliases": [
+      "Twill"
+     ]
+    },
+    {
+     "name": "Apache Crunch",
+     "aliases": [
+      "Crunch"
+     ]
+    },
+    {
+     "name": "Apache MRUnit",
+     "aliases": [
+      "MRUnit"
+     ]
+    },
+    {
+     "name": "Apache Whirr",
+     "aliases": [
+      "Whirr"
+     ]
+    },
+    {
+     "name": "Apache Falcon",
+     "aliases": [
+      "Falcon"
+     ]
+    },
+    {
+     "name": "Apache Lens",
+     "aliases": [
+      "Lens"
+     ]
+    },
+    {
+     "name": "Apache Wink",
+     "aliases": [
+      "Wink"
+     ]
+    },
+    {
+     "name": "Apache DeviceMap",
+     "aliases": [
+      "DeviceMap"
+     ]
+    },
+    {
+     "name": "Apache HiveMind",
+     "aliases": [
+      "HiveMind"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://attic.apache.org/",
+     "path": "",
+     "why": "lists every retired project"
+    },
+    {
+     "kind": "url",
+     "ref": "https://projects.apache.org/json/foundation/committees-retired.json",
+     "path": "",
+     "why": "retired committees"
+    }
+   ]
+  },
+  {
+   "kind": "projects donated by Chinese companies",
+   "why": "Their coverage is mostly in Chinese, so English Wikipedia lists and categories lack them.",
+   "answers": [
+    {
+     "name": "Apache DolphinScheduler",
+     "aliases": [
+      "DolphinScheduler",
+      "Dolphin Scheduler"
+     ]
+    },
+    {
+     "name": "Apache ShenYu",
+     "aliases": [
+      "ShenYu",
+      "Soul"
+     ]
+    },
+    {
+     "name": "Apache SeaTunnel",
+     "aliases": [
+      "SeaTunnel",
+      "Waterdrop"
+     ]
+    },
+    {
+     "name": "Apache InLong",
+     "aliases": [
+      "InLong",
+      "TubeMQ"
+     ]
+    },
+    {
+     "name": "Apache EventMesh",
+     "aliases": [
+      "EventMesh"
+     ]
+    },
+    {
+     "name": "Apache Linkis",
+     "aliases": [
+      "Linkis"
+     ]
+    },
+    {
+     "name": "Apache Kyuubi",
+     "aliases": [
+      "Kyuubi"
+     ]
+    },
+    {
+     "name": "Apache brpc",
+     "aliases": [
+      "brpc",
+      "bRPC"
+     ]
+    },
+    {
+     "name": "Apache ServiceComb",
+     "aliases": [
+      "ServiceComb"
+     ]
+    },
+    {
+     "name": "Apache HugeGraph",
+     "aliases": [
+      "HugeGraph"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://projects.apache.org/json/foundation/committees.json",
+     "path": "",
+     "why": "graduated ones"
+    },
+    {
+     "kind": "url",
+     "ref": "https://incubator.apache.org/projects/",
+     "path": "",
+     "why": "current, graduated and retired podlings"
+    }
+   ]
+  },
+  {
+   "kind": "podlings, current and retired from incubation",
+   "why": "Incubating projects are seldom notable enough for a wiki article and turn over faster than the list page.",
+   "answers": [
+    {
+     "name": "Apache Amoro",
+     "aliases": [
+      "Amoro",
+      "Arctic"
+     ]
+    },
+    {
+     "name": "Apache XTable",
+     "aliases": [
+      "XTable",
+      "OneTable"
+     ]
+    },
+    {
+     "name": "Apache GraphAr",
+     "aliases": [
+      "GraphAr"
+     ]
+    },
+    {
+     "name": "Apache Cloudberry",
+     "aliases": [
+      "Cloudberry",
+      "Cloudberry Database"
+     ]
+    },
+    {
+     "name": "Apache Livy",
+     "aliases": [
+      "Livy"
+     ]
+    },
+    {
+     "name": "Apache Toree",
+     "aliases": [
+      "Toree",
+      "Spark Kernel"
+     ]
+    },
+    {
+     "name": "Apache Pegasus",
+     "aliases": [
+      "Pegasus"
+     ]
+    },
+    {
+     "name": "Apache Nemo",
+     "aliases": [
+      "Nemo"
+     ]
+    },
+    {
+     "name": "Apache ResilientDB",
+     "aliases": [
+      "ResilientDB"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://projects.apache.org/json/foundation/podlings.json",
+     "path": "",
+     "why": "podlings listed on projects.apache.org"
+    },
+    {
+     "kind": "url",
+     "ref": "https://incubator.apache.org/projects/",
+     "path": "",
+     "why": "full podling history"
+    }
+   ]
+  },
+  {
+   "kind": "separately listed subprojects of umbrella projects",
+   "why": "Wikipedia folds them into the parent article, while the ASF directory gives them their own entries.",
+   "answers": [
+    {
+     "name": "Apache log4net",
+     "aliases": [
+      "log4net"
+     ]
+    },
+    {
+     "name": "Apache log4cxx",
+     "aliases": [
+      "log4cxx"
+     ]
+    },
+    {
+     "name": "Apache MINA SSHD",
+     "aliases": [
+      "MINA SSHD",
+      "Apache SSHD"
+     ]
+    },
+    {
+     "name": "Apache FtpServer",
+     "aliases": [
+      "FtpServer",
+      "Apache FTP Server"
+     ]
+    },
+    {
+     "name": "Apache IvyDE",
+     "aliases": [
+      "IvyDE"
+     ]
+    },
+    {
+     "name": "Apache Rampart",
+     "aliases": [
+      "Rampart"
+     ]
+    },
+    {
+     "name": "Apache Axiom",
+     "aliases": [
+      "Axiom"
+     ]
+    },
+    {
+     "name": "Apache Neethi",
+     "aliases": [
+      "Neethi"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://projects.apache.org/json/foundation/projects.json",
+     "path": "",
+     "why": "includes subproject entries"
+    },
+    {
+     "kind": "url",
+     "ref": "https://projects.apache.org/projects.html",
+     "path": "",
+     "why": "browsable project directory"
+    }
+   ]
+  },
+  {
+   "kind": "small Java specification implementations and libraries",
+   "why": "They are plumbing inside application servers, below the notice of the platform and tool categories used.",
+   "answers": [
+    {
+     "name": "Apache OpenWebBeans",
+     "aliases": [
+      "OpenWebBeans"
+     ]
+    },
+    {
+     "name": "Apache BVal",
+     "aliases": [
+      "BVal",
+      "Bean Validation"
+     ]
+    },
+    {
+     "name": "Apache Johnzon",
+     "aliases": [
+      "Johnzon"
+     ]
+    },
+    {
+     "name": "Apache DeltaSpike",
+     "aliases": [
+      "DeltaSpike"
+     ]
+    },
+    {
+     "name": "Apache Juneau",
+     "aliases": [
+      "Juneau"
+     ]
+    },
+    {
+     "name": "Apache Santuario",
+     "aliases": [
+      "Santuario",
+      "XML Security"
+     ]
+    },
+    {
+     "name": "Apache Creadur",
+     "aliases": [
+      "Creadur"
+     ]
+    },
+    {
+     "name": "Apache Tamaya",
+     "aliases": [
+      "Tamaya"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://projects.apache.org/json/foundation/projects.json",
+     "path": "",
+     "why": "covers small libraries too"
+    },
+    {
+     "kind": "url",
+     "ref": "https://projects.apache.org/json/foundation/committees.json",
+     "path": "",
+     "why": "top-level ones with descriptions"
+    }
+   ]
+  },
+  {
+   "kind": "scientific, geospatial, industrial and IoT projects",
+   "why": "The categories cover web, Java, messaging, NoSQL and cloud, with none for science or industrial domains.",
+   "answers": [
+    {
+     "name": "Apache SIS",
+     "aliases": [
+      "SIS",
+      "Spatial Information System"
+     ]
+    },
+    {
+     "name": "Apache Sedona",
+     "aliases": [
+      "Sedona",
+      "GeoSpark"
+     ]
+    },
+    {
+     "name": "Apache cTAKES",
+     "aliases": [
+      "cTAKES"
+     ]
+    },
+    {
+     "name": "Apache Airavata",
+     "aliases": [
+      "Airavata"
+     ]
+    },
+    {
+     "name": "Apache SDAP",
+     "aliases": [
+      "SDAP",
+      "Science Data Analytics Platform"
+     ]
+    },
+    {
+     "name": "Apache PLC4X",
+     "aliases": [
+      "PLC4X"
+     ]
+    },
+    {
+     "name": "Apache StreamPipes",
+     "aliases": [
+      "StreamPipes"
+     ]
+    },
+    {
+     "name": "Apache Mynewt",
+     "aliases": [
+      "Mynewt"
+     ]
+    },
+    {
+     "name": "Apache Daffodil",
+     "aliases": [
+      "Daffodil"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://projects.apache.org/projects.html?category",
+     "path": "",
+     "why": "projects grouped by category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://projects.apache.org/json/foundation/committees.json",
+     "path": "",
+     "why": "names with short descriptions"
+    }
+   ]
+  },
+  {
+   "kind": "security, identity and cryptography projects",
+   "why": "No security or identity category is among the sources, so these depend on the general list alone.",
+   "answers": [
+    {
+     "name": "Apache Syncope",
+     "aliases": [
+      "Syncope"
+     ]
+    },
+    {
+     "name": "Apache Ranger",
+     "aliases": [
+      "Ranger",
+      "Argus"
+     ]
+    },
+    {
+     "name": "Apache Knox",
+     "aliases": [
+      "Knox",
+      "Knox Gateway"
+     ]
+    },
+    {
+     "name": "Apache Sentry",
+     "aliases": [
+      "Sentry"
+     ]
+    },
+    {
+     "name": "Apache Metron",
+     "aliases": [
+      "Metron",
+      "OpenSOC"
+     ]
+    },
+    {
+     "name": "Apache Milagro",
+     "aliases": [
+      "Milagro"
+     ]
+    },
+    {
+     "name": "Apache Teaclave",
+     "aliases": [
+      "Teaclave",
+      "MesaTEE"
+     ]
+    },
+    {
+     "name": "Apache Spot",
+     "aliases": [
+      "Spot"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://projects.apache.org/json/foundation/projects.json",
+     "path": "",
+     "why": "active and listed projects"
+    },
+    {
+     "kind": "url",
+     "ref": "https://attic.apache.org/",
+     "path": "",
+     "why": "retired ones such as Sentry and Metron"
+    },
+    {
+     "kind": "url",
+     "ref": "https://incubator.apache.org/projects/",
+     "path": "",
+     "why": "podlings such as Milagro and Spot"
+    }
+   ]
+  }
+ ]
+}

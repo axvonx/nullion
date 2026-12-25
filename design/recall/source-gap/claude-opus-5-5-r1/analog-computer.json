@@ -1,0 +1,515 @@
+{
+ "cid": "analog-computer",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "naval fire-control and gun-director computers",
+   "why": "These machines are filed under military and naval weapon-system categories, not under the calculator or analog-computer categories that were harvested.",
+   "answers": [
+    {
+     "name": "Dumaresq",
+     "aliases": [
+      "Dumaresq instrument"
+     ]
+    },
+    {
+     "name": "Dreyer table",
+     "aliases": [
+      "Dreyer Fire Control Table"
+     ]
+    },
+    {
+     "name": "Argo clock",
+     "aliases": [
+      "Pollen Argo clock"
+     ]
+    },
+    {
+     "name": "Admiralty Fire Control Table",
+     "aliases": [
+      "AFCT"
+     ]
+    },
+    {
+     "name": "Mark I Fire Control Computer",
+     "aliases": [
+      "Mark 1 fire control computer",
+      "Mk 1A computer"
+     ]
+    },
+    {
+     "name": "Torpedo Data Computer",
+     "aliases": [
+      "TDC"
+     ]
+    },
+    {
+     "name": "Kerrison Predictor",
+     "aliases": []
+    },
+    {
+     "name": "Vickers Predictor",
+     "aliases": [
+      "Vickers No. 1 Predictor"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Ship_gun_fire-control_system",
+     "path": "",
+     "why": "enumerates rangekeepers, tables and computers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Rangekeeper",
+     "path": "",
+     "why": "lists named rangekeepers by navy"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Director_(military)",
+     "path": "",
+     "why": "names anti-aircraft predictors"
+    }
+   ]
+  },
+  {
+   "kind": "bombsights other than Norden",
+   "why": "Bombsights are categorised as aircraft equipment, outside the calculator and analog-computer categories.",
+   "answers": [
+    {
+     "name": "Course Setting Bomb Sight",
+     "aliases": [
+      "CSBS"
+     ]
+    },
+    {
+     "name": "Mark XIV bomb sight",
+     "aliases": [
+      "Mk XIV bombsight"
+     ]
+    },
+    {
+     "name": "Stabilized Automatic Bomb Sight",
+     "aliases": [
+      "SABS"
+     ]
+    },
+    {
+     "name": "Lotfernrohr 7",
+     "aliases": [
+      "Lotfe 7"
+     ]
+    },
+    {
+     "name": "Sperry S-1 bombsight",
+     "aliases": [
+      "Sperry bombsight"
+     ]
+    },
+    {
+     "name": "T-1 bombsight",
+     "aliases": []
+    },
+    {
+     "name": "Estoppey bombsight",
+     "aliases": [
+      "Estoppey D-8"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Bombsights",
+     "path": "",
+     "why": "enumerates named bombsights"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Bombsight",
+     "path": "",
+     "why": "history section names each design"
+    }
+   ]
+  },
+  {
+   "kind": "specialised slide rules and navigation computers",
+   "why": "The harvest stopped at the generic slide rule level, and aviation and space navigation aids sit in aviation categories.",
+   "answers": [
+    {
+     "name": "E6B",
+     "aliases": [
+      "E6B flight computer",
+      "whiz wheel",
+      "Dalton computer"
+     ]
+    },
+    {
+     "name": "Otis King's calculator",
+     "aliases": [
+      "Otis King"
+     ]
+    },
+    {
+     "name": "Fuller's calculator",
+     "aliases": [
+      "Fuller calculator",
+      "Fuller's spiral slide rule"
+     ]
+    },
+    {
+     "name": "Bygrave slide rule",
+     "aliases": []
+    },
+    {
+     "name": "Thacher cylindrical slide rule",
+     "aliases": [
+      "Thacher's calculating instrument"
+     ]
+    },
+    {
+     "name": "Pickett N600-ES",
+     "aliases": [
+      "Apollo slide rule"
+     ]
+    },
+    {
+     "name": "Globus IMP",
+     "aliases": [
+      "Globus instrument"
+     ]
+    },
+    {
+     "name": "Gunter's scale",
+     "aliases": [
+      "Gunter's rule"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Flight_computer",
+     "path": "",
+     "why": "names E6B and related computers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Globus_IMP_instrument",
+     "path": "",
+     "why": "Soyuz mechanical navigation computer"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Slide_rule",
+     "path": "",
+     "why": "special-purpose and cylindrical rule sections"
+    }
+   ]
+  },
+  {
+   "kind": "geared astronomical clocks and planetaria",
+   "why": "These are filed as clocks and buildings, not as astronomical instruments or analog computers.",
+   "answers": [
+    {
+     "name": "Astrarium",
+     "aliases": [
+      "Astrarium of Giovanni Dondi"
+     ]
+    },
+    {
+     "name": "Su Song's astronomical clock tower",
+     "aliases": [
+      "Cosmic Engine"
+     ]
+    },
+    {
+     "name": "Strasbourg astronomical clock",
+     "aliases": []
+    },
+    {
+     "name": "Prague astronomical clock",
+     "aliases": [
+      "Prague Orloj"
+     ]
+    },
+    {
+     "name": "Jens Olsen's World Clock",
+     "aliases": [
+      "World Clock Copenhagen"
+     ]
+    },
+    {
+     "name": "Eise Eisinga Planetarium",
+     "aliases": [
+      "Royal Eise Eisinga Planetarium"
+     ]
+    },
+    {
+     "name": "Grand Orrery",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Astronomical clocks",
+     "path": "",
+     "why": "enumerates named astronomical clocks"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Astronomical_clock",
+     "path": "",
+     "why": "history list of notable clocks"
+    }
+   ]
+  },
+  {
+   "kind": "individual named engines and differential analyser builds",
+   "why": "Categories list device types, while named builds and lesser-known inventors' designs appear only inside article text.",
+   "answers": [
+    {
+     "name": "Difference Engine No. 2",
+     "aliases": []
+    },
+    {
+     "name": "Wiberg's difference engine",
+     "aliases": [
+      "Wiberg difference engine"
+     ]
+    },
+    {
+     "name": "Grant's difference engine",
+     "aliases": []
+    },
+    {
+     "name": "Müller's difference engine",
+     "aliases": [
+      "Mueller difference engine"
+     ]
+    },
+    {
+     "name": "Ludgate's analytical machine",
+     "aliases": [
+      "Ludgate analytical engine"
+     ]
+    },
+    {
+     "name": "Meccano differential analyser",
+     "aliases": [
+      "Manchester differential analyser"
+     ]
+    },
+    {
+     "name": "Rockefeller Differential Analyzer",
+     "aliases": []
+    },
+    {
+     "name": "Torres Quevedo's algebraic machine",
+     "aliases": [
+      "Máquina algebraica"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Difference_engine",
+     "path": "",
+     "why": "lists later difference engines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Differential_analyser",
+     "path": "",
+     "why": "names individual builds"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Percy_Ludgate",
+     "path": "",
+     "why": "Ludgate's design"
+    }
+   ]
+  },
+  {
+   "kind": "tide predictors, harmonic analysers and integrators",
+   "why": "Oceanographic and engineering instruments are filed outside the harvested categories and are named by builder.",
+   "answers": [
+    {
+     "name": "Ferrel's tide-predicting machine",
+     "aliases": [
+      "Ferrel tide predictor"
+     ]
+    },
+    {
+     "name": "Doodson-Légé tide predicting machine",
+     "aliases": [
+      "Doodson-Lege machine"
+     ]
+    },
+    {
+     "name": "Michelson-Stratton harmonic analyzer",
+     "aliases": [
+      "Michelson harmonic analyzer"
+     ]
+    },
+    {
+     "name": "Ball-and-disk integrator",
+     "aliases": [
+      "wheel-and-disc integrator"
+     ]
+    },
+    {
+     "name": "Integraph",
+     "aliases": [
+      "Coradi integraph"
+     ]
+    },
+    {
+     "name": "Amsler planimeter",
+     "aliases": [
+      "polar planimeter"
+     ]
+    },
+    {
+     "name": "Henrici harmonic analyser",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Tide-predicting_machine",
+     "path": "",
+     "why": "names each machine"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Harmonic_analyser",
+     "path": "",
+     "why": "names analysers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Ball-and-disk_integrator",
+     "path": "",
+     "why": "integrator kinds"
+    }
+   ]
+  },
+  {
+   "kind": "branded pocket adders and commercial calculator models",
+   "why": "These are often named only by brand or model inside articles about other devices, so they have no category entry of their own.",
+   "answers": [
+    {
+     "name": "Addiator",
+     "aliases": []
+    },
+    {
+     "name": "Comptometer",
+     "aliases": []
+    },
+    {
+     "name": "Brunsviga",
+     "aliases": []
+    },
+    {
+     "name": "Marchant calculator",
+     "aliases": [
+      "Marchant"
+     ]
+    },
+    {
+     "name": "Friden calculator",
+     "aliases": [
+      "Friden STW"
+     ]
+    },
+    {
+     "name": "Facit calculator",
+     "aliases": [
+      "Facit"
+     ]
+    },
+    {
+     "name": "Monroe calculator",
+     "aliases": [
+      "Monroe"
+     ]
+    },
+    {
+     "name": "Felix arithmometer",
+     "aliases": [
+      "Felix"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Addiator",
+     "path": "",
+     "why": "names adder clones"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Mechanical_calculator",
+     "path": "",
+     "why": "timeline names brands"
+    }
+   ]
+  },
+  {
+   "kind": "mechanical computer toys and modern builds",
+   "why": "Toys and recent products are categorised under games and educational toys, not under computing devices.",
+   "answers": [
+    {
+     "name": "Digi-Comp I",
+     "aliases": [
+      "DigiComp"
+     ]
+    },
+    {
+     "name": "Digi-Comp II",
+     "aliases": []
+    },
+    {
+     "name": "Dr. Nim",
+     "aliases": []
+    },
+    {
+     "name": "Turing Tumble",
+     "aliases": []
+    },
+    {
+     "name": "Think-a-Dot",
+     "aliases": []
+    },
+    {
+     "name": "Spintronics",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Mechanical_computer",
+     "path": "",
+     "why": "examples list includes toys"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Digi-Comp_I",
+     "path": "",
+     "why": "links related toys"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,561 @@
+{
+ "cid": "javascript-builtin",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Prototype methods of constructors without a listed prototype dir",
+   "why": "The plan expands only the Array, String, Date, TypedArray and Set prototypes, and it excludes Object/prototype and Promise/prototype, so the instance methods of Object, Promise, Map, RegExp, Function, Number and ArrayBuffer are never listed.",
+   "answers": [
+    {
+     "name": "hasOwnProperty",
+     "aliases": [
+      "Object.prototype.hasOwnProperty"
+     ]
+    },
+    {
+     "name": "isPrototypeOf",
+     "aliases": [
+      "Object.prototype.isPrototypeOf"
+     ]
+    },
+    {
+     "name": "propertyIsEnumerable",
+     "aliases": [
+      "Object.prototype.propertyIsEnumerable"
+     ]
+    },
+    {
+     "name": "then",
+     "aliases": [
+      "Promise.prototype.then"
+     ]
+    },
+    {
+     "name": "finally",
+     "aliases": [
+      "Promise.prototype.finally"
+     ]
+    },
+    {
+     "name": "bind",
+     "aliases": [
+      "Function.prototype.bind"
+     ]
+    },
+    {
+     "name": "apply",
+     "aliases": [
+      "Function.prototype.apply"
+     ]
+    },
+    {
+     "name": "exec",
+     "aliases": [
+      "RegExp.prototype.exec"
+     ]
+    },
+    {
+     "name": "toFixed",
+     "aliases": [
+      "Number.prototype.toFixed"
+     ]
+    },
+    {
+     "name": "toPrecision",
+     "aliases": [
+      "Number.prototype.toPrecision"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins/Object/prototype",
+     "why": "one dir per Object.prototype method"
+    },
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins/Function/prototype",
+     "why": "apply, bind, call"
+    },
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins/Number/prototype",
+     "why": "toFixed, toPrecision, toExponential"
+    }
+   ]
+  },
+  {
+   "kind": "Static methods and constants of unexpanded constructors",
+   "why": "Only the Object, Promise, Math, Reflect and Atomics dirs are opened, so statics on Array, Number, String, Date, JSON and Map stay hidden behind their top-level dir names.",
+   "answers": [
+    {
+     "name": "Array.from",
+     "aliases": [
+      "from"
+     ]
+    },
+    {
+     "name": "Array.isArray",
+     "aliases": [
+      "isArray"
+     ]
+    },
+    {
+     "name": "Array.of",
+     "aliases": []
+    },
+    {
+     "name": "Number.isInteger",
+     "aliases": [
+      "isInteger"
+     ]
+    },
+    {
+     "name": "Number.isSafeInteger",
+     "aliases": [
+      "isSafeInteger"
+     ]
+    },
+    {
+     "name": "Number.EPSILON",
+     "aliases": [
+      "EPSILON"
+     ]
+    },
+    {
+     "name": "Number.MAX_SAFE_INTEGER",
+     "aliases": [
+      "MAX_SAFE_INTEGER"
+     ]
+    },
+    {
+     "name": "String.raw",
+     "aliases": []
+    },
+    {
+     "name": "String.fromCharCode",
+     "aliases": [
+      "fromCharCode"
+     ]
+    },
+    {
+     "name": "Date.now",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins/Array",
+     "why": "Array statics as subdirs"
+    },
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins/Number",
+     "why": "Number statics and constants"
+    },
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins/String",
+     "why": "raw, fromCharCode, fromCodePoint"
+    }
+   ]
+  },
+  {
+   "kind": "Well-known symbols",
+   "why": "The Symbol dir is never expanded, so its static well-known symbol properties do not appear.",
+   "answers": [
+    {
+     "name": "Symbol.iterator",
+     "aliases": [
+      "@@iterator"
+     ]
+    },
+    {
+     "name": "Symbol.asyncIterator",
+     "aliases": [
+      "@@asyncIterator"
+     ]
+    },
+    {
+     "name": "Symbol.hasInstance",
+     "aliases": []
+    },
+    {
+     "name": "Symbol.toPrimitive",
+     "aliases": []
+    },
+    {
+     "name": "Symbol.toStringTag",
+     "aliases": []
+    },
+    {
+     "name": "Symbol.species",
+     "aliases": []
+    },
+    {
+     "name": "Symbol.unscopables",
+     "aliases": []
+    },
+    {
+     "name": "Symbol.isConcatSpreadable",
+     "aliases": []
+    },
+    {
+     "name": "Symbol.for",
+     "aliases": []
+    },
+    {
+     "name": "Symbol.keyFor",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins/Symbol",
+     "why": "one dir per well-known symbol and static"
+    }
+   ]
+  },
+  {
+   "kind": "Intl service methods and Intl statics",
+   "why": "Only the top level of test/intl402 is listed, which yields constructor names but not their prototype methods or the Intl namespace functions.",
+   "answers": [
+    {
+     "name": "formatToParts",
+     "aliases": [
+      "Intl.DateTimeFormat.prototype.formatToParts"
+     ]
+    },
+    {
+     "name": "resolvedOptions",
+     "aliases": []
+    },
+    {
+     "name": "formatRange",
+     "aliases": []
+    },
+    {
+     "name": "supportedLocalesOf",
+     "aliases": []
+    },
+    {
+     "name": "Intl.getCanonicalLocales",
+     "aliases": [
+      "getCanonicalLocales"
+     ]
+    },
+    {
+     "name": "Intl.supportedValuesOf",
+     "aliases": [
+      "supportedValuesOf"
+     ]
+    },
+    {
+     "name": "selectRange",
+     "aliases": [
+      "Intl.PluralRules.prototype.selectRange"
+     ]
+    },
+    {
+     "name": "segment",
+     "aliases": [
+      "Intl.Segmenter.prototype.segment"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/intl402/DateTimeFormat/prototype",
+     "why": "format, formatToParts, formatRange, resolvedOptions"
+    },
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/intl402/Intl",
+     "why": "getCanonicalLocales, supportedValuesOf"
+    }
+   ]
+  },
+  {
+   "kind": "Iterator helpers and iterator protocol",
+   "why": "These are recent additions (ES2025) that live under Iterator/prototype, which the plan never opens.",
+   "answers": [
+    {
+     "name": "Iterator.from",
+     "aliases": []
+    },
+    {
+     "name": "take",
+     "aliases": [
+      "Iterator.prototype.take"
+     ]
+    },
+    {
+     "name": "drop",
+     "aliases": [
+      "Iterator.prototype.drop"
+     ]
+    },
+    {
+     "name": "toArray",
+     "aliases": [
+      "Iterator.prototype.toArray"
+     ]
+    },
+    {
+     "name": "Iterator.prototype.flatMap",
+     "aliases": []
+    },
+    {
+     "name": "Iterator.prototype.reduce",
+     "aliases": []
+    },
+    {
+     "name": "Iterator.prototype.forEach",
+     "aliases": []
+    },
+    {
+     "name": "Iterator",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins/Iterator/prototype",
+     "why": "one dir per helper"
+    },
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins/Iterator",
+     "why": "Iterator.from"
+    }
+   ]
+  },
+  {
+   "kind": "Annex B legacy outside String",
+   "why": "Only annexB String/prototype is listed, so the legacy Date, RegExp, Object and global items are missed.",
+   "answers": [
+    {
+     "name": "getYear",
+     "aliases": [
+      "Date.prototype.getYear"
+     ]
+    },
+    {
+     "name": "setYear",
+     "aliases": [
+      "Date.prototype.setYear"
+     ]
+    },
+    {
+     "name": "toGMTString",
+     "aliases": [
+      "Date.prototype.toGMTString"
+     ]
+    },
+    {
+     "name": "compile",
+     "aliases": [
+      "RegExp.prototype.compile"
+     ]
+    },
+    {
+     "name": "__defineGetter__",
+     "aliases": []
+    },
+    {
+     "name": "__lookupGetter__",
+     "aliases": []
+    },
+    {
+     "name": "__defineSetter__",
+     "aliases": []
+    },
+    {
+     "name": "escape",
+     "aliases": []
+    },
+    {
+     "name": "unescape",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/annexB/built-ins/Date/prototype",
+     "why": "getYear, setYear, toGMTString"
+    },
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/annexB/built-ins/RegExp/prototype",
+     "why": "compile"
+    },
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/annexB/built-ins",
+     "why": "escape, unescape dirs"
+    }
+   ]
+  },
+  {
+   "kind": "Recent ES2024-2026 statics and methods",
+   "why": "Recent additions sit on Uint8Array, JSON, Error, RegExp, Map and ArrayBuffer, whose dirs are not expanded.",
+   "answers": [
+    {
+     "name": "Uint8Array.fromBase64",
+     "aliases": [
+      "fromBase64"
+     ]
+    },
+    {
+     "name": "toBase64",
+     "aliases": [
+      "Uint8Array.prototype.toBase64"
+     ]
+    },
+    {
+     "name": "Uint8Array.fromHex",
+     "aliases": [
+      "fromHex"
+     ]
+    },
+    {
+     "name": "RegExp.escape",
+     "aliases": []
+    },
+    {
+     "name": "Error.isError",
+     "aliases": []
+    },
+    {
+     "name": "Map.groupBy",
+     "aliases": []
+    },
+    {
+     "name": "Array.fromAsync",
+     "aliases": [
+      "fromAsync"
+     ]
+    },
+    {
+     "name": "transfer",
+     "aliases": [
+      "ArrayBuffer.prototype.transfer"
+     ]
+    },
+    {
+     "name": "resize",
+     "aliases": [
+      "ArrayBuffer.prototype.resize"
+     ]
+    },
+    {
+     "name": "JSON.rawJSON",
+     "aliases": [
+      "rawJSON"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins/Uint8Array",
+     "why": "fromBase64, fromHex, prototype/toBase64"
+    },
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins/ArrayBuffer/prototype",
+     "why": "transfer, resize"
+    },
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins/JSON",
+     "why": "parse, stringify, rawJSON, isRawJSON"
+    }
+   ]
+  },
+  {
+   "kind": "Map, WeakMap and WeakRef instance methods",
+   "why": "Only Set/prototype is listed, so get, set and the weak-collection methods never appear.",
+   "answers": [
+    {
+     "name": "get",
+     "aliases": [
+      "Map.prototype.get"
+     ]
+    },
+    {
+     "name": "set",
+     "aliases": [
+      "Map.prototype.set"
+     ]
+    },
+    {
+     "name": "deref",
+     "aliases": [
+      "WeakRef.prototype.deref"
+     ]
+    },
+    {
+     "name": "register",
+     "aliases": [
+      "FinalizationRegistry.prototype.register"
+     ]
+    },
+    {
+     "name": "unregister",
+     "aliases": [
+      "FinalizationRegistry.prototype.unregister"
+     ]
+    },
+    {
+     "name": "Map.prototype.forEach",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins/Map/prototype",
+     "why": "Map instance methods"
+    },
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins/WeakRef/prototype",
+     "why": "deref"
+    },
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins/FinalizationRegistry/prototype",
+     "why": "register, unregister"
+    }
+   ]
+  }
+ ]
+}

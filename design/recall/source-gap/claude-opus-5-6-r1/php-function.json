@@ -1,0 +1,533 @@
+{
+ "cid": "php-function",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "database extension functions",
+   "why": "No database extension directory is listed, and the mysqli procedural twins are documented on class-method pages rather than in a functions folder.",
+   "answers": [
+    {
+     "name": "mysqli_query",
+     "aliases": []
+    },
+    {
+     "name": "mysqli_connect",
+     "aliases": []
+    },
+    {
+     "name": "mysqli_fetch_assoc",
+     "aliases": []
+    },
+    {
+     "name": "mysqli_real_escape_string",
+     "aliases": []
+    },
+    {
+     "name": "mysql_query",
+     "aliases": []
+    },
+    {
+     "name": "mysql_connect",
+     "aliases": []
+    },
+    {
+     "name": "mysql_real_escape_string",
+     "aliases": []
+    },
+    {
+     "name": "pg_connect",
+     "aliases": []
+    },
+    {
+     "name": "pg_query",
+     "aliases": []
+    },
+    {
+     "name": "odbc_connect",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.php.net/manual/en/indexes.functions.php",
+     "path": "",
+     "why": "full manual function index"
+    },
+    {
+     "kind": "github",
+     "ref": "php/php-src",
+     "path": "ext/mysqli/mysqli.stub.php",
+     "why": "all procedural mysqli functions"
+    },
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/pgsql/functions",
+     "why": "all pg_ functions"
+    }
+   ]
+  },
+  {
+   "kind": "cryptography, hashing, password and random functions",
+   "why": "These live in the separate openssl, sodium, hash, password and random books, none of which is listed.",
+   "answers": [
+    {
+     "name": "password_hash",
+     "aliases": []
+    },
+    {
+     "name": "password_verify",
+     "aliases": []
+    },
+    {
+     "name": "hash",
+     "aliases": []
+    },
+    {
+     "name": "hash_hmac",
+     "aliases": []
+    },
+    {
+     "name": "hash_equals",
+     "aliases": []
+    },
+    {
+     "name": "openssl_encrypt",
+     "aliases": []
+    },
+    {
+     "name": "sodium_crypto_secretbox",
+     "aliases": []
+    },
+    {
+     "name": "random_int",
+     "aliases": []
+    },
+    {
+     "name": "random_bytes",
+     "aliases": []
+    },
+    {
+     "name": "mt_rand",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/openssl/functions",
+     "why": "all openssl_ functions"
+    },
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/sodium/functions",
+     "why": "all sodium_ functions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.php.net/manual/en/indexes.functions.php",
+     "path": "",
+     "why": "full index, covers hash, password and random"
+    }
+   ]
+  },
+  {
+   "kind": "process, POSIX, socket and shared-memory functions",
+   "why": "Program execution, pcntl, posix, sockets and System V IPC each have their own book outside the listed directories.",
+   "answers": [
+    {
+     "name": "exec",
+     "aliases": []
+    },
+    {
+     "name": "shell_exec",
+     "aliases": []
+    },
+    {
+     "name": "proc_open",
+     "aliases": []
+    },
+    {
+     "name": "escapeshellarg",
+     "aliases": []
+    },
+    {
+     "name": "pcntl_fork",
+     "aliases": []
+    },
+    {
+     "name": "posix_getpid",
+     "aliases": []
+    },
+    {
+     "name": "posix_kill",
+     "aliases": []
+    },
+    {
+     "name": "socket_create",
+     "aliases": []
+    },
+    {
+     "name": "sem_acquire",
+     "aliases": []
+    },
+    {
+     "name": "shmop_open",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/exec/functions",
+     "why": "program execution functions"
+    },
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/posix/functions",
+     "why": "all posix_ functions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.php.net/manual/en/indexes.functions.php",
+     "path": "",
+     "why": "full index, covers pcntl, sockets and IPC"
+    }
+   ]
+  },
+  {
+   "kind": "internationalization and localization functions",
+   "why": "Only mbstring and iconv are listed; gettext is a separate book and intl's procedural functions sit mostly on class-method pages.",
+   "answers": [
+    {
+     "name": "grapheme_strlen",
+     "aliases": []
+    },
+    {
+     "name": "numfmt_create",
+     "aliases": []
+    },
+    {
+     "name": "collator_create",
+     "aliases": []
+    },
+    {
+     "name": "normalizer_normalize",
+     "aliases": []
+    },
+    {
+     "name": "transliterator_transliterate",
+     "aliases": []
+    },
+    {
+     "name": "idn_to_ascii",
+     "aliases": []
+    },
+    {
+     "name": "locale_get_default",
+     "aliases": []
+    },
+    {
+     "name": "gettext",
+     "aliases": [
+      "_"
+     ]
+    },
+    {
+     "name": "ngettext",
+     "aliases": []
+    },
+    {
+     "name": "bindtextdomain",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "php/php-src",
+     "path": "ext/intl/php_intl.stub.php",
+     "why": "all procedural intl functions"
+    },
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/gettext/functions",
+     "why": "all gettext functions"
+    }
+   ]
+  },
+  {
+   "kind": "JSON, XML and markup-processing functions",
+   "why": "Data-format parsers are documented per extension (json, simplexml, xml, libxml, xmlwriter, tidy), and none is listed.",
+   "answers": [
+    {
+     "name": "json_encode",
+     "aliases": []
+    },
+    {
+     "name": "json_decode",
+     "aliases": []
+    },
+    {
+     "name": "json_last_error",
+     "aliases": []
+    },
+    {
+     "name": "json_validate",
+     "aliases": []
+    },
+    {
+     "name": "simplexml_load_string",
+     "aliases": []
+    },
+    {
+     "name": "simplexml_load_file",
+     "aliases": []
+    },
+    {
+     "name": "xml_parser_create",
+     "aliases": []
+    },
+    {
+     "name": "libxml_use_internal_errors",
+     "aliases": []
+    },
+    {
+     "name": "dom_import_simplexml",
+     "aliases": []
+    },
+    {
+     "name": "xmlwriter_open_memory",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/json/functions",
+     "why": "all json_ functions"
+    },
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/xml/functions",
+     "why": "XML parser functions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.php.net/manual/en/indexes.functions.php",
+     "path": "",
+     "why": "full index, covers simplexml, libxml and xmlwriter"
+    }
+   ]
+  },
+  {
+   "kind": "compression, archive, file-metadata and directory functions",
+   "why": "The filesystem listing omits the separate zlib, bzip2, zip, exif, fileinfo and directory books.",
+   "answers": [
+    {
+     "name": "gzcompress",
+     "aliases": []
+    },
+    {
+     "name": "gzencode",
+     "aliases": []
+    },
+    {
+     "name": "gzopen",
+     "aliases": []
+    },
+    {
+     "name": "bzcompress",
+     "aliases": []
+    },
+    {
+     "name": "zip_open",
+     "aliases": []
+    },
+    {
+     "name": "exif_read_data",
+     "aliases": []
+    },
+    {
+     "name": "finfo_open",
+     "aliases": []
+    },
+    {
+     "name": "mime_content_type",
+     "aliases": []
+    },
+    {
+     "name": "scandir",
+     "aliases": []
+    },
+    {
+     "name": "opendir",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/zlib/functions",
+     "why": "all zlib functions"
+    },
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/dir/functions",
+     "why": "all directory functions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.php.net/manual/en/indexes.functions.php",
+     "path": "",
+     "why": "full index, covers bzip2, zip, exif and fileinfo"
+    }
+   ]
+  },
+  {
+   "kind": "runtime, error-handling and engine-introspection functions",
+   "why": "Error handling, SPL, OPcache, tokenizer and readline are their own books, not part of the listed info, misc or classobj ones.",
+   "answers": [
+    {
+     "name": "error_reporting",
+     "aliases": []
+    },
+    {
+     "name": "error_log",
+     "aliases": []
+    },
+    {
+     "name": "trigger_error",
+     "aliases": [
+      "user_error"
+     ]
+    },
+    {
+     "name": "set_error_handler",
+     "aliases": []
+    },
+    {
+     "name": "debug_backtrace",
+     "aliases": []
+    },
+    {
+     "name": "spl_autoload_register",
+     "aliases": []
+    },
+    {
+     "name": "iterator_to_array",
+     "aliases": []
+    },
+    {
+     "name": "opcache_reset",
+     "aliases": []
+    },
+    {
+     "name": "token_get_all",
+     "aliases": []
+    },
+    {
+     "name": "readline",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/errorfunc/functions",
+     "why": "error-handling functions"
+    },
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/spl/functions",
+     "why": "SPL functions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.php.net/manual/en/indexes.functions.php",
+     "path": "",
+     "why": "full index, covers opcache, tokenizer and readline"
+    }
+   ]
+  },
+  {
+   "kind": "mail, FTP, LDAP and other remote-service functions",
+   "why": "The listed network and curl books do not include the per-protocol extensions, some of which later moved out of core.",
+   "answers": [
+    {
+     "name": "mail",
+     "aliases": []
+    },
+    {
+     "name": "ftp_connect",
+     "aliases": []
+    },
+    {
+     "name": "ftp_login",
+     "aliases": []
+    },
+    {
+     "name": "ftp_put",
+     "aliases": []
+    },
+    {
+     "name": "ldap_connect",
+     "aliases": []
+    },
+    {
+     "name": "ldap_bind",
+     "aliases": []
+    },
+    {
+     "name": "ldap_search",
+     "aliases": []
+    },
+    {
+     "name": "imap_open",
+     "aliases": []
+    },
+    {
+     "name": "snmpget",
+     "aliases": []
+    },
+    {
+     "name": "snmpwalk",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/ftp/functions",
+     "why": "all ftp_ functions"
+    },
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/ldap/functions",
+     "why": "all ldap_ functions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.php.net/manual/en/indexes.functions.php",
+     "path": "",
+     "why": "full index, covers mail, imap and snmp"
+    }
+   ]
+  }
+ ]
+}

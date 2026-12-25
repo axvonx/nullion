@@ -1,0 +1,526 @@
+{
+ "cid": "internet-acronym",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Usenet hedging and politeness initialisms",
+   "why": "The Wikipedia slang categories and list keep only the famous few (IMHO, YMMV), not the long Usenet and mailing-list tail of hedges and sign-offs, which have no articles of their own.",
+   "answers": [
+    {
+     "name": "AFAICT",
+     "aliases": [
+      "afaict"
+     ]
+    },
+    {
+     "name": "IANAL",
+     "aliases": [
+      "ianal"
+     ]
+    },
+    {
+     "name": "IMNSHO",
+     "aliases": [
+      "imnsho"
+     ]
+    },
+    {
+     "name": "ISTR",
+     "aliases": [
+      "istr"
+     ]
+    },
+    {
+     "name": "IIUC",
+     "aliases": [
+      "iiuc"
+     ]
+    },
+    {
+     "name": "HTH",
+     "aliases": [
+      "hth"
+     ]
+    },
+    {
+     "name": "TIA",
+     "aliases": [
+      "tia"
+     ]
+    },
+    {
+     "name": "YHBT",
+     "aliases": [
+      "yhbt"
+     ]
+    },
+    {
+     "name": "AIUI",
+     "aliases": [
+      "aiui"
+     ]
+    },
+    {
+     "name": "ICBW",
+     "aliases": [
+      "icbw"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/jargon",
+     "path": "",
+     "why": "Jargon File entries for Usenet abbreviations"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "FOLDOC defines many chat and Usenet initialisms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.netlingo.com/acronyms.php",
+     "path": "",
+     "why": "large flat list of online acronyms"
+    }
+   ]
+  },
+  {
+   "kind": "Everyday texting initialisms",
+   "why": "Mundane SMS shorthand rarely gets its own Wikipedia article, so the category harvest misses it even though it is the most common kind in real chat.",
+   "answers": [
+    {
+     "name": "LMK",
+     "aliases": [
+      "lmk"
+     ]
+    },
+    {
+     "name": "IKR",
+     "aliases": [
+      "ikr"
+     ]
+    },
+    {
+     "name": "ILY",
+     "aliases": [
+      "ily"
+     ]
+    },
+    {
+     "name": "JK",
+     "aliases": [
+      "jk"
+     ]
+    },
+    {
+     "name": "NP",
+     "aliases": [
+      "np"
+     ]
+    },
+    {
+     "name": "YW",
+     "aliases": [
+      "yw"
+     ]
+    },
+    {
+     "name": "IDC",
+     "aliases": [
+      "idc"
+     ]
+    },
+    {
+     "name": "OMW",
+     "aliases": [
+      "omw"
+     ]
+    },
+    {
+     "name": "TYSM",
+     "aliases": [
+      "tysm"
+     ]
+    },
+    {
+     "name": "NBD",
+     "aliases": [
+      "nbd"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wiktionary.org/wiki/Category:English_internet_slang",
+     "path": "",
+     "why": "Wiktionary has an entry for each initialism"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/SMS_language",
+     "path": "",
+     "why": "article on texting shorthand with examples"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.netlingo.com/acronyms.php",
+     "path": "",
+     "why": "texting acronym list"
+    }
+   ]
+  },
+  {
+   "kind": "Recent Gen Z and TikTok acronyms",
+   "why": "The decade slang categories stop at the 2010s, and recent coinages lag in getting Wikipedia articles.",
+   "answers": [
+    {
+     "name": "IJBOL",
+     "aliases": [
+      "ijbol"
+     ]
+    },
+    {
+     "name": "OOMF",
+     "aliases": [
+      "oomf"
+     ]
+    },
+    {
+     "name": "PFP",
+     "aliases": [
+      "pfp"
+     ]
+    },
+    {
+     "name": "FYP",
+     "aliases": [
+      "fyp"
+     ]
+    },
+    {
+     "name": "ONG",
+     "aliases": [
+      "ong"
+     ]
+    },
+    {
+     "name": "WYD",
+     "aliases": [
+      "wyd"
+     ]
+    },
+    {
+     "name": "HMU",
+     "aliases": [
+      "hmu"
+     ]
+    },
+    {
+     "name": "ATP",
+     "aliases": [
+      "atp"
+     ]
+    },
+    {
+     "name": "GRWM",
+     "aliases": [
+      "grwm"
+     ]
+    },
+    {
+     "name": "OOTD",
+     "aliases": [
+      "ootd"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wiktionary.org/wiki/Category:English_internet_slang",
+     "path": "",
+     "why": "covers recent coinages faster than Wikipedia"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.dictionary.com/e/slang/",
+     "path": "",
+     "why": "Dictionary.com slang entries for recent acronyms"
+    }
+   ]
+  },
+  {
+   "kind": "Reddit and forum community shorthand",
+   "why": "Subreddit and forum conventions are documented in community wikis, not in Wikipedia slang categories.",
+   "answers": [
+    {
+     "name": "AITA",
+     "aliases": [
+      "aita"
+     ]
+    },
+    {
+     "name": "NTA",
+     "aliases": [
+      "nta"
+     ]
+    },
+    {
+     "name": "YTA",
+     "aliases": [
+      "yta"
+     ]
+    },
+    {
+     "name": "ESH",
+     "aliases": [
+      "esh"
+     ]
+    },
+    {
+     "name": "TIFU",
+     "aliases": [
+      "tifu"
+     ]
+    },
+    {
+     "name": "MRW",
+     "aliases": [
+      "mrw"
+     ]
+    },
+    {
+     "name": "ETA",
+     "aliases": [
+      "eta"
+     ]
+    },
+    {
+     "name": "CMV",
+     "aliases": [
+      "cmv"
+     ]
+    },
+    {
+     "name": "PSA",
+     "aliases": [
+      "psa"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.reddit.com/r/AmItheAsshole/wiki/faq",
+     "path": "",
+     "why": "defines AITA, NTA, YTA and ESH"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.reddit.com/r/OutOfTheLoop/wiki/index",
+     "path": "",
+     "why": "glossary of Reddit shorthand"
+    }
+   ]
+  },
+  {
+   "kind": "Hacker and sysadmin in-joke acronyms",
+   "why": "Only PEBKAC-style user-error jokes have Wikipedia categories; the rest of the Jargon File acronyms are outside the harvested categories.",
+   "answers": [
+    {
+     "name": "RTFS",
+     "aliases": [
+      "rtfs",
+      "RTFSC"
+     ]
+    },
+    {
+     "name": "UTSL",
+     "aliases": [
+      "utsl"
+     ]
+    },
+    {
+     "name": "BOFH",
+     "aliases": [
+      "bofh"
+     ]
+    },
+    {
+     "name": "PICNIC",
+     "aliases": [
+      "picnic"
+     ]
+    },
+    {
+     "name": "LART",
+     "aliases": [
+      "lart"
+     ]
+    },
+    {
+     "name": "TLA",
+     "aliases": [
+      "tla"
+     ]
+    },
+    {
+     "name": "PEBCAK",
+     "aliases": [
+      "pebcak"
+     ]
+    },
+    {
+     "name": "HAND",
+     "aliases": [
+      "hand"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/jargon",
+     "path": "",
+     "why": "Jargon File 4.4.7 lexicon"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "FOLDOC hacker slang entries"
+    }
+   ]
+  },
+  {
+   "kind": "Gaming chat acronyms used beyond games",
+   "why": "Gaming glossaries are not in the harvested categories, so the chat calls and trade shorthand that spread into general use are missed.",
+   "answers": [
+    {
+     "name": "LFG",
+     "aliases": [
+      "lfg"
+     ]
+    },
+    {
+     "name": "GGWP",
+     "aliases": [
+      "ggwp"
+     ]
+    },
+    {
+     "name": "GGEZ",
+     "aliases": [
+      "ggez"
+     ]
+    },
+    {
+     "name": "WP",
+     "aliases": [
+      "wp"
+     ]
+    },
+    {
+     "name": "WTB",
+     "aliases": [
+      "wtb"
+     ]
+    },
+    {
+     "name": "WTS",
+     "aliases": [
+      "wts"
+     ]
+    },
+    {
+     "name": "WTT",
+     "aliases": [
+      "wtt"
+     ]
+    },
+    {
+     "name": "GLHF",
+     "aliases": [
+      "glhf"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
+     "path": "",
+     "why": "lists gaming chat abbreviations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wiktionary.org/wiki/Category:English_internet_slang",
+     "path": "",
+     "why": "has entries for gaming initialisms"
+    }
+   ]
+  },
+  {
+   "kind": "Non-English internet acronyms",
+   "why": "All the sources are from English Wikipedia, so texting slang in other languages is absent.",
+   "answers": [
+    {
+     "name": "MDR",
+     "aliases": [
+      "mdr"
+     ]
+    },
+    {
+     "name": "PTDR",
+     "aliases": [
+      "ptdr"
+     ]
+    },
+    {
+     "name": "JPP",
+     "aliases": [
+      "jpp"
+     ]
+    },
+    {
+     "name": "TQM",
+     "aliases": [
+      "tqm"
+     ]
+    },
+    {
+     "name": "HDGDL",
+     "aliases": [
+      "hdgdl"
+     ]
+    },
+    {
+     "name": "NTP",
+     "aliases": [
+      "ntp"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://fr.wikipedia.org/wiki/Langage_SMS",
+     "path": "",
+     "why": "French SMS and online abbreviations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://es.wikipedia.org/wiki/Lenguaje_SMS",
+     "path": "",
+     "why": "Spanish SMS abbreviations"
+    }
+   ]
+  }
+ ]
+}

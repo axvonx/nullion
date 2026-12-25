@@ -1,0 +1,470 @@
+{
+ "cid": "pda",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Rugged enterprise and industrial handhelds",
+   "why": "The wiki categories and heads list consumer PDAs, so warehouse, logistics and field-survey mobile computers from barcode and GPS vendors are mostly absent apart from Workabout.",
+   "answers": [
+    {
+     "name": "Honeywell Dolphin",
+     "aliases": [
+      "Hand Held Products Dolphin",
+      "Dolphin 7600"
+     ]
+    },
+    {
+     "name": "Symbol SPT 1500",
+     "aliases": [
+      "SPT1500",
+      "Symbol SPT"
+     ]
+    },
+    {
+     "name": "Datalogic Falcon",
+     "aliases": [
+      "Falcon X3"
+     ]
+    },
+    {
+     "name": "Intermec CN50",
+     "aliases": [
+      "CN50"
+     ]
+    },
+    {
+     "name": "Motorola MC55",
+     "aliases": [
+      "MC55",
+      "Symbol MC55"
+     ]
+    },
+    {
+     "name": "Trimble Juno",
+     "aliases": [
+      "Juno SB"
+     ]
+    },
+    {
+     "name": "Trimble Recon",
+     "aliases": [
+      "TDS Recon"
+     ]
+    },
+    {
+     "name": "Juniper Systems Archer",
+     "aliases": [
+      "Archer Field PC"
+     ]
+    },
+    {
+     "name": "Zebra TC51",
+     "aliases": [
+      "TC51"
+     ]
+    },
+    {
+     "name": "Symbol PDT 3100",
+     "aliases": [
+      "PDT3100"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Enterprise_digital_assistant",
+     "path": "",
+     "why": "lists EDA makers and models"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Rugged computers",
+     "path": "",
+     "why": "rugged handheld articles"
+    }
+   ]
+  },
+  {
+   "kind": "Programmable BASIC pocket computers",
+   "why": "Those are 1980s Japanese calculator-shaped computers, which sit outside the PDA, Palm OS and Windows CE categories, and only the PC-1500 is named.",
+   "answers": [
+    {
+     "name": "Sharp PC-1211",
+     "aliases": [
+      "PC-1211"
+     ]
+    },
+    {
+     "name": "Sharp PC-1251",
+     "aliases": [
+      "PC-1251"
+     ]
+    },
+    {
+     "name": "Sharp PC-1403",
+     "aliases": [
+      "PC-1403"
+     ]
+    },
+    {
+     "name": "Sharp PC-E500",
+     "aliases": [
+      "PC-E500"
+     ]
+    },
+    {
+     "name": "Casio PB-100",
+     "aliases": [
+      "PB-100"
+     ]
+    },
+    {
+     "name": "Casio FX-702P",
+     "aliases": [
+      "FX-702P"
+     ]
+    },
+    {
+     "name": "Casio PB-1000",
+     "aliases": [
+      "PB-1000"
+     ]
+    },
+    {
+     "name": "Casio FX-850P",
+     "aliases": [
+      "FX-850P"
+     ]
+    },
+    {
+     "name": "TRS-80 Pocket Computer",
+     "aliases": [
+      "Radio Shack PC-1",
+      "Tandy PC-1"
+     ]
+    },
+    {
+     "name": "Canon X-07",
+     "aliases": [
+      "X-07"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Pocket computers",
+     "path": "",
+     "why": "enumerates pocket computer models"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame/sharp/pocketc.cpp",
+     "why": "Sharp pocket computer drivers"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame/casio",
+     "why": "Casio PB/FX pocket computer drivers"
+    }
+   ]
+  },
+  {
+   "kind": "PDAs on minor or alternative OSes",
+   "why": "The sources are organised around Palm OS, Windows CE and Psion, so Linux, EPOC-licensee, Magic Cap and proprietary-OS PDAs from small vendors fall between them.",
+   "answers": [
+    {
+     "name": "Agenda VR3",
+     "aliases": [
+      "Agenda Computing VR3"
+     ]
+    },
+    {
+     "name": "Gmate Yopy",
+     "aliases": [
+      "Yopy"
+     ]
+    },
+    {
+     "name": "Franklin REX 6000",
+     "aliases": [
+      "REX 6000",
+      "Rex"
+     ]
+    },
+    {
+     "name": "HP OmniGo 100",
+     "aliases": [
+      "OmniGo"
+     ]
+    },
+    {
+     "name": "Geofox One",
+     "aliases": [
+      "geofox-one"
+     ]
+    },
+    {
+     "name": "Oregon Scientific Osaris",
+     "aliases": [
+      "Osaris"
+     ]
+    },
+    {
+     "name": "Ericsson MC218",
+     "aliases": [
+      "MC218"
+     ]
+    },
+    {
+     "name": "Sony Magic Link",
+     "aliases": [
+      "Magic Link PIC-1000"
+     ]
+    },
+    {
+     "name": "Motorola Envoy",
+     "aliases": [
+      "Envoy"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Linux-based devices",
+     "path": "",
+     "why": "Linux PDAs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/EPOC_(operating_system)",
+     "path": "",
+     "why": "lists EPOC licensee devices"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Magic_Cap",
+     "path": "",
+     "why": "lists Magic Cap devices"
+    }
+   ]
+  },
+  {
+   "kind": "Japan-market PDAs and handhelds",
+   "why": "The English Wikipedia categories under-cover devices sold mainly in Japan, and the heads only reach Zaurus.",
+   "answers": [
+    {
+     "name": "NEC MobileGear",
+     "aliases": [
+      "MobileGear"
+     ]
+    },
+    {
+     "name": "NEC MobilePro",
+     "aliases": [
+      "MobilePro"
+     ]
+    },
+    {
+     "name": "Casio Pocket Viewer",
+     "aliases": [
+      "Pocket Viewer"
+     ]
+    },
+    {
+     "name": "Fujitsu Pocket LOOX",
+     "aliases": [
+      "Pocket LOOX"
+     ]
+    },
+    {
+     "name": "Toshiba Genio",
+     "aliases": [
+      "Genio e"
+     ]
+    },
+    {
+     "name": "Sharp Zaurus PI-3000",
+     "aliases": [
+      "PI-3000"
+     ]
+    },
+    {
+     "name": "Sony PalmTop PTC-500",
+     "aliases": [
+      "Sony PalmTop"
+     ]
+    },
+    {
+     "name": "Sharp Mobilon",
+     "aliases": [
+      "Mobilon HC-4100"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ja.wikipedia.org/wiki/携帯情報端末",
+     "path": "",
+     "why": "Japanese PDA list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ja.wikipedia.org/wiki/ザウルス",
+     "path": "",
+     "why": "Zaurus model lineage"
+    }
+   ]
+  },
+  {
+   "kind": "Pre-Palm DOS palmtops and early organisers",
+   "why": "These late-1980s and early-1990s devices sit under DOS PC or organiser categories rather than PDA ones, and the 1993 introductions category covers only one year.",
+   "answers": [
+    {
+     "name": "Psion Organiser II",
+     "aliases": [
+      "Organiser II",
+      "Psion LZ"
+     ]
+    },
+    {
+     "name": "Poqet PC",
+     "aliases": [
+      "Poqet"
+     ]
+    },
+    {
+     "name": "HP 95LX",
+     "aliases": [
+      "95LX",
+      "Jaguar"
+     ]
+    },
+    {
+     "name": "HP 100LX",
+     "aliases": [
+      "100LX"
+     ]
+    },
+    {
+     "name": "Microwriter Agenda",
+     "aliases": [
+      "Agenda"
+     ]
+    },
+    {
+     "name": "Sharp Wizard OZ-7000",
+     "aliases": [
+      "OZ-7000"
+     ]
+    },
+    {
+     "name": "Tandy Zoomer",
+     "aliases": [
+      "Casio Z-7000"
+     ]
+    },
+    {
+     "name": "Psion Siena",
+     "aliases": [
+      "Siena"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Palmtop_PC",
+     "path": "",
+     "why": "lists DOS palmtops"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:IBM PC compatibles",
+     "path": "",
+     "why": "DOS palmtops"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame/psion",
+     "why": "Psion Organiser and Siena drivers"
+    }
+   ]
+  },
+  {
+   "kind": "Modern hobbyist and crowdfunded handhelds",
+   "why": "These appeared after the PDA era ended, so legacy PDA and Windows Mobile categories and the older device heads never list them.",
+   "answers": [
+    {
+     "name": "Gemini PDA",
+     "aliases": [
+      "Planet Computers Gemini"
+     ]
+    },
+    {
+     "name": "Cosmo Communicator",
+     "aliases": [
+      "Planet Cosmo"
+     ]
+    },
+    {
+     "name": "ClockworkPi DevTerm",
+     "aliases": [
+      "DevTerm"
+     ]
+    },
+    {
+     "name": "ClockworkPi uConsole",
+     "aliases": [
+      "uConsole"
+     ]
+    },
+    {
+     "name": "PocketCHIP",
+     "aliases": [
+      "Pocket C.H.I.P."
+     ]
+    },
+    {
+     "name": "DragonBox Pyra",
+     "aliases": [
+      "Pyra"
+     ]
+    },
+    {
+     "name": "OpenPandora",
+     "aliases": [
+      "Pandora"
+     ]
+    },
+    {
+     "name": "GPD MicroPC",
+     "aliases": [
+      "MicroPC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Gemini_PDA",
+     "path": "",
+     "why": "Planet Computers line"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Linux-based devices",
+     "path": "",
+     "why": "recent Linux handhelds"
+    }
+   ]
+  }
+ ]
+}

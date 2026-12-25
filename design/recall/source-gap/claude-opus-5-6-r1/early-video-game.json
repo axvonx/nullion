@@ -1,0 +1,564 @@
+{
+ "cid": "early-video-game",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Early home computer games (1977-79)",
+   "why": "The sources cover arcade, mainframe and Atari 2600 titles, with no listing for Apple II, TRS-80, PET or other microcomputer software.",
+   "answers": [
+    {
+     "name": "Adventureland",
+     "aliases": [
+      "Adventure Land",
+      "Scott Adams Adventureland"
+     ]
+    },
+    {
+     "name": "Pirate Adventure",
+     "aliases": [
+      "Pirate's Cove"
+     ]
+    },
+    {
+     "name": "Temple of Apshai",
+     "aliases": [
+      "Dunjonquest: Temple of Apshai",
+      "Apshai"
+     ]
+    },
+    {
+     "name": "Microchess",
+     "aliases": [
+      "Micro Chess"
+     ]
+    },
+    {
+     "name": "Sargon",
+     "aliases": [
+      "Sargon Chess"
+     ]
+    },
+    {
+     "name": "Beneath Apple Manor",
+     "aliases": []
+    },
+    {
+     "name": "Starfleet Orion",
+     "aliases": []
+    },
+    {
+     "name": "Android Nim",
+     "aliases": []
+    },
+    {
+     "name": "Santa Paravia en Fiumaccio",
+     "aliases": [
+      "Santa Paravia",
+      "Santa Paravia and Fiumaccio"
+     ]
+    },
+    {
+     "name": "Dog Star Adventure",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:1978 video games",
+     "path": "",
+     "why": "all 1978 games, any platform"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:1979 video games",
+     "path": "",
+     "why": "all 1979 games, any platform"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:TRS-80 games",
+     "path": "",
+     "why": "platform list; needs a date filter"
+    }
+   ]
+  },
+  {
+   "kind": "Arcade games from other American makers",
+   "why": "The arcade categories are per company for Atari, Namco, Taito and Sega only, so Exidy, Cinematronics, Midway, Gremlin and Vectorbeam appear only if tagged as discrete-logic games.",
+   "answers": [
+    {
+     "name": "Space Wars",
+     "aliases": [
+      "Space Wars (Cinematronics)"
+     ]
+    },
+    {
+     "name": "Starhawk",
+     "aliases": [
+      "Star Hawk"
+     ]
+    },
+    {
+     "name": "Tail Gunner",
+     "aliases": [
+      "Tailgunner"
+     ]
+    },
+    {
+     "name": "Warrior",
+     "aliases": [
+      "Warrior (Vectorbeam)"
+     ]
+    },
+    {
+     "name": "Speed Freak",
+     "aliases": []
+    },
+    {
+     "name": "Star Fire",
+     "aliases": [
+      "Starfire"
+     ]
+    },
+    {
+     "name": "Circus",
+     "aliases": [
+      "Circus (Exidy)"
+     ]
+    },
+    {
+     "name": "Sea Wolf",
+     "aliases": [
+      "Seawolf"
+     ]
+    },
+    {
+     "name": "Boot Hill",
+     "aliases": [
+      "Boothill"
+     ]
+    },
+    {
+     "name": "Depthcharge",
+     "aliases": [
+      "Depth Charge"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Cinematronics games",
+     "path": "",
+     "why": "maker's vector games"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Exidy games",
+     "path": "",
+     "why": "maker's arcade games"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Midway video games",
+     "path": "",
+     "why": "maker's games; needs a date filter"
+    }
+   ]
+  },
+  {
+   "kind": "Magnavox Odyssey games (1972-73)",
+   "why": "No source lists the first console's library, and most of its games have no article of their own to be categorised.",
+   "answers": [
+    {
+     "name": "Table Tennis",
+     "aliases": [
+      "Odyssey Table Tennis"
+     ]
+    },
+    {
+     "name": "Haunted House",
+     "aliases": [
+      "Haunted House (Odyssey)"
+     ]
+    },
+    {
+     "name": "Cat and Mouse",
+     "aliases": [
+      "Cat & Mouse"
+     ]
+    },
+    {
+     "name": "Simon Says",
+     "aliases": [
+      "Simon Says (Odyssey)"
+     ]
+    },
+    {
+     "name": "Analogic",
+     "aliases": []
+    },
+    {
+     "name": "Ski",
+     "aliases": [
+      "Ski (Odyssey)"
+     ]
+    },
+    {
+     "name": "Submarine",
+     "aliases": [
+      "Submarine (Odyssey)"
+     ]
+    },
+    {
+     "name": "Shooting Gallery",
+     "aliases": [
+      "Shooting Gallery (Odyssey)"
+     ]
+    },
+    {
+     "name": "Wipeout",
+     "aliases": [
+      "Wipeout (Odyssey)"
+     ]
+    },
+    {
+     "name": "Interplanetary Voyage",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Magnavox_Odyssey",
+     "path": "",
+     "why": "article has a table of the games"
+    }
+   ]
+  },
+  {
+   "kind": "Cartridge games for non-Atari 1970s consoles",
+   "why": "The only console list is for the Atari 2600, so Fairchild Channel F, Odyssey 2 and similar libraries are absent.",
+   "answers": [
+    {
+     "name": "Video Whizball",
+     "aliases": [
+      "Whizball (Channel F)"
+     ]
+    },
+    {
+     "name": "Dodge It",
+     "aliases": [
+      "Dodge-It"
+     ]
+    },
+    {
+     "name": "Desert Fox",
+     "aliases": [
+      "Desert Fox (Channel F)"
+     ]
+    },
+    {
+     "name": "Spitfire",
+     "aliases": [
+      "Spitfire (Channel F)"
+     ]
+    },
+    {
+     "name": "Sonar Search",
+     "aliases": []
+    },
+    {
+     "name": "Pinball Challenge",
+     "aliases": []
+    },
+    {
+     "name": "Cosmic Conflict!",
+     "aliases": [
+      "Cosmic Conflict"
+     ]
+    },
+    {
+     "name": "Take the Money and Run!",
+     "aliases": [
+      "Take the Money and Run"
+     ]
+    },
+    {
+     "name": "Showdown in 2100 A.D.",
+     "aliases": [
+      "Showdown in 2100 AD"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Fairchild_Channel_F",
+     "path": "",
+     "why": "article lists the Videocarts"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Magnavox_Odyssey_2_games",
+     "path": "",
+     "why": "library list; needs a date filter"
+    }
+   ]
+  },
+  {
+   "kind": "BASIC type-in and time-sharing games",
+   "why": "These circulated as printed listings in books and newsletters, so most have no Wikipedia article or package entry.",
+   "answers": [
+    {
+     "name": "Super Star Trek",
+     "aliases": [
+      "Super Startrek"
+     ]
+    },
+    {
+     "name": "Acey Ducey",
+     "aliases": [
+      "Acey Deucey",
+      "Aceyducey"
+     ]
+    },
+    {
+     "name": "Bagels",
+     "aliases": []
+    },
+    {
+     "name": "Mugwump",
+     "aliases": []
+    },
+    {
+     "name": "Hurkle",
+     "aliases": []
+    },
+    {
+     "name": "Chomp",
+     "aliases": []
+    },
+    {
+     "name": "Splat",
+     "aliases": []
+    },
+    {
+     "name": "Bombardment",
+     "aliases": []
+    },
+    {
+     "name": "Civil War",
+     "aliases": [
+      "Civil War (BASIC)"
+     ]
+    },
+    {
+     "name": "Gunner",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "coding-horror/basic-computer-games",
+     "path": "",
+     "why": "one directory per game from BASIC Computer Games"
+    }
+   ]
+  },
+  {
+   "kind": "Japanese arcade games outside Namco, Taito and Sega",
+   "why": "Nintendo, SNK, Universal and other Japanese makers have no category in the plan, and their late-1970s games run on microprocessors, not discrete logic.",
+   "answers": [
+    {
+     "name": "Sheriff",
+     "aliases": [
+      "Bandido"
+     ]
+    },
+    {
+     "name": "Computer Othello",
+     "aliases": [
+      "Othello (Nintendo)"
+     ]
+    },
+    {
+     "name": "Space Fever",
+     "aliases": []
+    },
+    {
+     "name": "Monkey Magic",
+     "aliases": []
+    },
+    {
+     "name": "Heiankyo Alien",
+     "aliases": [
+      "Heiankyō Alien",
+      "Digger"
+     ]
+    },
+    {
+     "name": "Ozma Wars",
+     "aliases": []
+    },
+    {
+     "name": "Safari Rally",
+     "aliases": []
+    },
+    {
+     "name": "Galaxy Wars",
+     "aliases": []
+    },
+    {
+     "name": "Cosmic Monsters",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Nintendo arcade games",
+     "path": "",
+     "why": "maker list; needs a date filter"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:SNK games",
+     "path": "",
+     "why": "maker list; needs a date filter"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "",
+     "why": "driver entries carry year, maker and title"
+    }
+   ]
+  },
+  {
+   "kind": "University text adventures, MUDs and multiplayer games",
+   "why": "Campus-only programs are often filed under interactive fiction or MUDs, not mainframe games, and few were packaged for BSD.",
+   "answers": [
+    {
+     "name": "MUD1",
+     "aliases": [
+      "MUD",
+      "Multi-User Dungeon",
+      "Essex MUD"
+     ]
+    },
+    {
+     "name": "Acheton",
+     "aliases": []
+    },
+    {
+     "name": "Wander",
+     "aliases": []
+    },
+    {
+     "name": "Stuga",
+     "aliases": [
+      "Stugan"
+     ]
+    },
+    {
+     "name": "Haunt",
+     "aliases": []
+    },
+    {
+     "name": "Mystery Mansion",
+     "aliases": []
+    },
+    {
+     "name": "DECWAR",
+     "aliases": [
+      "DEC War"
+     ]
+    },
+    {
+     "name": "Trek73",
+     "aliases": [
+      "Trek 73"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:1970s interactive fiction",
+     "path": "",
+     "why": "text adventures by decade"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:1978 video games",
+     "path": "",
+     "why": "includes MUD1 and campus games"
+    }
+   ]
+  },
+  {
+   "kind": "Lesser-known PLATO games",
+   "why": "The mainframe category holds only PLATO games with their own articles, while many lessons are named only inside histories of the system.",
+   "answers": [
+    {
+     "name": "Orthanc",
+     "aliases": []
+    },
+    {
+     "name": "Moonwar",
+     "aliases": [
+      "Moon War"
+     ]
+    },
+    {
+     "name": "Dogfight",
+     "aliases": [
+      "Dogfight (PLATO)"
+     ]
+    },
+    {
+     "name": "Airfight",
+     "aliases": [
+      "Air Fight"
+     ]
+    },
+    {
+     "name": "Panther",
+     "aliases": [
+      "Panther (PLATO)"
+     ]
+    },
+    {
+     "name": "Futurewar",
+     "aliases": [
+      "Future War"
+     ]
+    },
+    {
+     "name": "Drygulch",
+     "aliases": [
+      "Dry Gulch"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/PLATO_(computer_system)",
+     "path": "",
+     "why": "games section names many titles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.cyber1.org/",
+     "path": "",
+     "why": "preserved PLATO system that hosts the games"
+    }
+   ]
+  }
+ ]
+}

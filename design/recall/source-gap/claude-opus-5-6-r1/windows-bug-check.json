@@ -1,0 +1,377 @@
+{
+ "cid": "windows-bug-check",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Windows Phone / Windows 10 Mobile SAVER_* codes",
+   "why": "The harvest keeps only files named bug-check-0x*, while these phone-era codes are mostly defined in bugcodes.h without a page of their own.",
+   "answers": [
+    {
+     "name": "SAVER_BLANKSCREEN",
+     "aliases": [
+      "saver blank screen"
+     ]
+    },
+    {
+     "name": "SAVER_OUTOFMEMORY",
+     "aliases": [
+      "saver out of memory"
+     ]
+    },
+    {
+     "name": "SAVER_STARTNOTVISIBLE",
+     "aliases": [
+      "saver start not visible"
+     ]
+    },
+    {
+     "name": "SAVER_NAVSERVERTIMEOUT",
+     "aliases": [
+      "saver nav server timeout"
+     ]
+    },
+    {
+     "name": "SAVER_CHROMEPROCESSCRASH",
+     "aliases": [
+      "saver chrome process crash"
+     ]
+    },
+    {
+     "name": "SAVER_RILADAPTATIONCRASH",
+     "aliases": [
+      "saver ril adaptation crash"
+     ]
+    },
+    {
+     "name": "SAVER_RENDERTHREADHANG",
+     "aliases": [
+      "saver render thread hang"
+     ]
+    },
+    {
+     "name": "SAVER_AUDIODRIVERHANG",
+     "aliases": [
+      "saver audio driver hang"
+     ]
+    },
+    {
+     "name": "SAVER_BATTERYPULLOUT",
+     "aliases": [
+      "saver battery pullout"
+     ]
+    },
+    {
+     "name": "SAVER_SICKAPPLICATION",
+     "aliases": [
+      "saver sick application"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "microsoft/windows-rs",
+     "path": "crates/libs/windows-sys/src/Windows/Win32/System/Diagnostics/Debug/mod.rs",
+     "why": "BUGCHECK_ERROR constants generated from the SDK headers"
+    },
+    {
+     "kind": "github",
+     "ref": "tpn/winsdk-10",
+     "path": "Include/10.0.16299.0/shared/bugcodes.h",
+     "why": "copy of the header that defines the codes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.rs/windows-sys/latest/windows_sys/Win32/System/Diagnostics/Debug/index.html",
+     "path": "",
+     "why": "lists the same constants"
+    }
+   ]
+  },
+  {
+   "kind": "Server, cluster and storage-replication live dump codes",
+   "why": "These non-halting server codes are usually listed in reference tables or headers, which the bug-check-0x filename filter excludes.",
+   "answers": [
+    {
+     "name": "WVR_LIVEDUMP_REPLICATION_IOCONTEXT_TIMEOUT",
+     "aliases": [
+      "0x180"
+     ]
+    },
+    {
+     "name": "WVR_LIVEDUMP_STATE_TRANSITION_TIMEOUT",
+     "aliases": [
+      "0x181"
+     ]
+    },
+    {
+     "name": "WVR_LIVEDUMP_RECOVERY_IOCONTEXT_TIMEOUT",
+     "aliases": [
+      "0x182"
+     ]
+    },
+    {
+     "name": "WVR_LIVEDUMP_APP_IO_TIMEOUT",
+     "aliases": [
+      "0x183"
+     ]
+    },
+    {
+     "name": "WVR_LIVEDUMP_STATE_FAILURE",
+     "aliases": [
+      "0x185"
+     ]
+    },
+    {
+     "name": "WVR_LIVEDUMP_CRITICAL_ERROR",
+     "aliases": [
+      "0x186"
+     ]
+    },
+    {
+     "name": "CLUSTER_CSVFS_LIVEDUMP",
+     "aliases": [
+      "0x188"
+     ]
+    },
+    {
+     "name": "CLUSTER_SVHDX_LIVEDUMP",
+     "aliases": [
+      "0x19D"
+     ]
+    },
+    {
+     "name": "SMB_SERVER_LIVEDUMP",
+     "aliases": [
+      "0x195"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/windows-driver-docs/windows-driver-docs-pr/debugger/bug-check-code-reference2.md",
+     "path": "",
+     "why": "master code table, excluded by the filename filter"
+    },
+    {
+     "kind": "github",
+     "ref": "microsoft/windows-rs",
+     "path": "crates/libs/windows-sys/src/Windows/Win32/System/Diagnostics/Debug/mod.rs",
+     "why": "BUGCHECK_ERROR constants"
+    }
+   ]
+  },
+  {
+   "kind": "Recent Windows 11 and Azure-era codes",
+   "why": "New codes reach the header and master table before, or without, getting an individual documentation page.",
+   "answers": [
+    {
+     "name": "KASAN_ILLEGAL_ACCESS",
+     "aliases": [
+      "0x1F2"
+     ]
+    },
+    {
+     "name": "KASAN_ENLIGHTENMENT_VIOLATION",
+     "aliases": [
+      "0x1F1"
+     ]
+    },
+    {
+     "name": "CRASHDUMP_WATCHDOG_TIMEOUT",
+     "aliases": [
+      "0x1E6"
+     ]
+    },
+    {
+     "name": "INVALID_THREAD_AFFINITY_STATE",
+     "aliases": [
+      "0x1E8"
+     ]
+    },
+    {
+     "name": "AZURE_DEVICE_FW_DUMP",
+     "aliases": [
+      "0x1E2"
+     ]
+    },
+    {
+     "name": "BREAKAWAY_CABLE_TRANSITION",
+     "aliases": [
+      "0x1E3"
+     ]
+    },
+    {
+     "name": "REGISTRY_LIVE_DUMP",
+     "aliases": [
+      "0x1E7"
+     ]
+    },
+    {
+     "name": "DEVICE_DIAGNOSTIC_LOG_LIVEDUMP",
+     "aliases": [
+      "0x1E1"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/windows-driver-docs/windows-driver-docs-pr/debugger/bug-check-code-reference2.md",
+     "path": "",
+     "why": "master table includes codes without pages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/bug-check-code-reference2",
+     "path": "",
+     "why": "current published version of the table"
+    }
+   ]
+  },
+  {
+   "kind": "Client power, graphics and device live dump codes",
+   "why": "Live dumps are catalogued separately from fatal stop codes, so many lack a page matching the bug-check-0x filter.",
+   "answers": [
+    {
+     "name": "PDC_LOCK_WATCHDOG_LIVEDUMP",
+     "aliases": [
+      "0x17C"
+     ]
+    },
+    {
+     "name": "PDC_UNEXPECTED_REVOCATION_LIVEDUMP",
+     "aliases": [
+      "0x17D"
+     ]
+    },
+    {
+     "name": "UFX_LIVEDUMP",
+     "aliases": [
+      "0x198"
+     ]
+    },
+    {
+     "name": "WIN32K_CRITICAL_FAILURE_LIVEDUMP",
+     "aliases": [
+      "0x190"
+     ]
+    },
+    {
+     "name": "DRIPS_SW_HW_DIVERGENCE_LIVEDUMP",
+     "aliases": [
+      "0x1A4"
+     ]
+    },
+    {
+     "name": "USB_DRIPS_BLOCKER_SURPRISE_REMOVAL_LIVEDUMP",
+     "aliases": [
+      "0x1A5"
+     ]
+    },
+    {
+     "name": "SMB_REDIRECTOR_LIVEDUMP",
+     "aliases": [
+      "0x1A7"
+     ]
+    },
+    {
+     "name": "DIRECTED_FX_TRANSITION_LIVEDUMP",
+     "aliases": [
+      "0x1A9"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/windows-driver-docs/windows-driver-docs-pr/debugger/kernel-live-dump-code-reference.md",
+     "path": "",
+     "why": "dedicated live dump code list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/kernel-live-dump-code-reference",
+     "path": "",
+     "why": "published live dump list"
+    },
+    {
+     "kind": "local",
+     "ref": "src/windows-driver-docs/windows-driver-docs-pr/debugger/bug-check-code-reference2.md",
+     "path": "",
+     "why": "master code table"
+    }
+   ]
+  },
+  {
+   "kind": "Xbox-specific bug checks",
+   "why": "Console-only codes sit in the shared bugcodes.h but mostly have no page in the PC driver documentation.",
+   "answers": [
+    {
+     "name": "XBOX_VMCTRL_CS_TIMEOUT",
+     "aliases": [
+      "0x357"
+     ]
+    },
+    {
+     "name": "XBOX_CORRUPTED_IMAGE",
+     "aliases": [
+      "0x358"
+     ]
+    },
+    {
+     "name": "XBOX_INVERTED_FUNCTION_TABLE_OVERFLOW",
+     "aliases": [
+      "0x359"
+     ]
+    },
+    {
+     "name": "XBOX_CORRUPTED_IMAGE_BASE",
+     "aliases": [
+      "0x35A"
+     ]
+    },
+    {
+     "name": "XBOX_XDS_WATCHDOG_TIMEOUT",
+     "aliases": [
+      "0x35B"
+     ]
+    },
+    {
+     "name": "XBOX_SHUTDOWN_WATCHDOG_TIMEOUT",
+     "aliases": [
+      "0x35C"
+     ]
+    },
+    {
+     "name": "XBOX_360_SYSTEM_CRASH",
+     "aliases": [
+      "0x360"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "microsoft/windows-rs",
+     "path": "crates/libs/windows-sys/src/Windows/Win32/System/Diagnostics/Debug/mod.rs",
+     "why": "BUGCHECK_ERROR constants include XBOX_*"
+    },
+    {
+     "kind": "github",
+     "ref": "tpn/winsdk-10",
+     "path": "Include/10.0.16299.0/shared/bugcodes.h",
+     "why": "header definitions"
+    },
+    {
+     "kind": "local",
+     "ref": "src/windows-driver-docs/windows-driver-docs-pr/debugger/bug-check-code-reference2.md",
+     "path": "",
+     "why": "master code table"
+    }
+   ]
+  }
+ ]
+}

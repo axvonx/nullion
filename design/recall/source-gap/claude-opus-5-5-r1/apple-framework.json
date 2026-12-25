@@ -1,0 +1,472 @@
+{
+ "cid": "apple-framework",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Core-prefixed and plain-named SDK frameworks",
+   "why": "The heads only catch names ending in Kit, Foundation or Framework, and the Wikipedia categories cover only frameworks with their own articles, so Core X and single-word frameworks without articles are missed.",
+   "answers": [
+    {
+     "name": "Core Text",
+     "aliases": [
+      "CoreText"
+     ]
+    },
+    {
+     "name": "Core Image",
+     "aliases": [
+      "CoreImage",
+      "CIFilter framework"
+     ]
+    },
+    {
+     "name": "Core Video",
+     "aliases": [
+      "CoreVideo"
+     ]
+    },
+    {
+     "name": "Core Haptics",
+     "aliases": [
+      "CoreHaptics"
+     ]
+    },
+    {
+     "name": "Core NFC",
+     "aliases": [
+      "CoreNFC"
+     ]
+    },
+    {
+     "name": "Core Spotlight",
+     "aliases": [
+      "CoreSpotlight"
+     ]
+    },
+    {
+     "name": "Core Telephony",
+     "aliases": [
+      "CoreTelephony"
+     ]
+    },
+    {
+     "name": "Core Media",
+     "aliases": [
+      "CoreMedia"
+     ]
+    },
+    {
+     "name": "Core MIDI",
+     "aliases": [
+      "CoreMIDI"
+     ]
+    },
+    {
+     "name": "Core WLAN",
+     "aliases": [
+      "CoreWLAN"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://developer.apple.com/documentation/technologies",
+     "path": "",
+     "why": "Apple's full current technology index"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_macOS_components",
+     "path": "",
+     "why": "lists macOS frameworks by name"
+    }
+   ]
+  },
+  {
+   "kind": "Service and app-extension Kit frameworks without Wikipedia articles",
+   "why": "The Kit head can match only names that already appear in the chosen categories or in non-Apple source trees, and most iOS service kits have no article and appear in neither.",
+   "answers": [
+    {
+     "name": "PassKit",
+     "aliases": [
+      "Apple Pay framework",
+      "Wallet framework"
+     ]
+    },
+    {
+     "name": "EventKit",
+     "aliases": []
+    },
+    {
+     "name": "ReplayKit",
+     "aliases": []
+    },
+    {
+     "name": "GameplayKit",
+     "aliases": []
+    },
+    {
+     "name": "GameKit",
+     "aliases": [
+      "Game Center framework"
+     ]
+    },
+    {
+     "name": "PencilKit",
+     "aliases": []
+    },
+    {
+     "name": "VisionKit",
+     "aliases": []
+    },
+    {
+     "name": "ClassKit",
+     "aliases": []
+    },
+    {
+     "name": "Multipeer Connectivity",
+     "aliases": [
+      "MultipeerConnectivity"
+     ]
+    },
+    {
+     "name": "Nearby Interaction",
+     "aliases": [
+      "NearbyInteraction"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://developer.apple.com/documentation/technologies",
+     "path": "",
+     "why": "enumerates every current Kit framework"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Apple Inc. software",
+     "path": "",
+     "why": "broader Apple software category"
+    }
+   ]
+  },
+  {
+   "kind": "Frameworks introduced since 2019",
+   "why": "The frameworks are too new for the Wikipedia categories to list and are absent from the source trees used.",
+   "answers": [
+    {
+     "name": "SwiftData",
+     "aliases": [
+      "Swift Data"
+     ]
+    },
+    {
+     "name": "Swift Charts",
+     "aliases": [
+      "Charts"
+     ]
+    },
+    {
+     "name": "Observation",
+     "aliases": [
+      "Observation framework"
+     ]
+    },
+    {
+     "name": "App Intents",
+     "aliases": [
+      "AppIntents"
+     ]
+    },
+    {
+     "name": "TipKit",
+     "aliases": []
+    },
+    {
+     "name": "ActivityKit",
+     "aliases": [
+      "Live Activities"
+     ]
+    },
+    {
+     "name": "WidgetKit",
+     "aliases": []
+    },
+    {
+     "name": "Translation",
+     "aliases": [
+      "Translation framework"
+     ]
+    },
+    {
+     "name": "Foundation Models",
+     "aliases": [
+      "FoundationModels"
+     ]
+    },
+    {
+     "name": "Virtualization",
+     "aliases": [
+      "Virtualization framework"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://developer.apple.com/documentation/technologies",
+     "path": "",
+     "why": "current index includes new frameworks"
+    },
+    {
+     "kind": "url",
+     "ref": "https://developer.apple.com/documentation/updates",
+     "path": "",
+     "why": "per-release lists of new technologies"
+    }
+   ]
+  },
+  {
+   "kind": "System, driver and low-level frameworks",
+   "why": "These are plain-named C or system frameworks, and the XNU and LLVM trees mostly reference only kernel-side IOKit.",
+   "answers": [
+    {
+     "name": "DriverKit",
+     "aliases": []
+    },
+    {
+     "name": "System Extensions",
+     "aliases": [
+      "SystemExtensions"
+     ]
+    },
+    {
+     "name": "Network Extension",
+     "aliases": [
+      "NetworkExtension",
+      "NEVPNManager framework"
+     ]
+    },
+    {
+     "name": "Endpoint Security",
+     "aliases": [
+      "EndpointSecurity"
+     ]
+    },
+    {
+     "name": "Hypervisor",
+     "aliases": [
+      "Hypervisor framework",
+      "Hypervisor.framework"
+     ]
+    },
+    {
+     "name": "System Configuration",
+     "aliases": [
+      "SystemConfiguration"
+     ]
+    },
+    {
+     "name": "Metal Performance Shaders",
+     "aliases": [
+      "MPS",
+      "MetalPerformanceShaders"
+     ]
+    },
+    {
+     "name": "Kernel",
+     "aliases": [
+      "Kernel framework",
+      "Kernel.framework"
+     ]
+    },
+    {
+     "name": "Disk Arbitration",
+     "aliases": [
+      "DiskArbitration"
+     ]
+    },
+    {
+     "name": "FSEvents",
+     "aliases": [
+      "File System Events"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://developer.apple.com/documentation/technologies",
+     "path": "",
+     "why": "lists system and driver frameworks"
+    },
+    {
+     "kind": "local",
+     "ref": "src/xnu",
+     "path": "iokit",
+     "why": "kernel framework headers"
+    }
+   ]
+  },
+  {
+   "kind": "Classic Mac OS Toolbox managers and technologies",
+   "why": "These are pre-Mac OS X APIs from the Documentation Archive era, so the modern categories and source trees do not list them.",
+   "answers": [
+    {
+     "name": "QuickDraw GX",
+     "aliases": [
+      "GX"
+     ]
+    },
+    {
+     "name": "QuickDraw 3D",
+     "aliases": [
+      "QD3D"
+     ]
+    },
+    {
+     "name": "Open Transport",
+     "aliases": [
+      "OpenTransport"
+     ]
+    },
+    {
+     "name": "Apple Events",
+     "aliases": [
+      "AppleEvents"
+     ]
+    },
+    {
+     "name": "Navigation Services",
+     "aliases": []
+    },
+    {
+     "name": "Sound Manager",
+     "aliases": []
+    },
+    {
+     "name": "Resource Manager",
+     "aliases": []
+    },
+    {
+     "name": "ColorSync",
+     "aliases": []
+    },
+    {
+     "name": "Apple Type Services",
+     "aliases": [
+      "ATS",
+      "ATSUI"
+     ]
+    },
+    {
+     "name": "Macintosh Toolbox",
+     "aliases": [
+      "Mac Toolbox",
+      "Toolbox"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Macintosh_Toolbox",
+     "path": "",
+     "why": "enumerates Toolbox managers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Classic Mac OS",
+     "path": "",
+     "why": "historic Mac technologies"
+    },
+    {
+     "kind": "url",
+     "ref": "https://developer.apple.com/library/archive/navigation/",
+     "path": "",
+     "why": "Documentation Archive index"
+    }
+   ]
+  },
+  {
+   "kind": "Deprecated Mac OS X and iOS frameworks",
+   "why": "These retired frameworks have no articles in the chosen categories and are missing from the current index, so only the Documentation Archive lists them.",
+   "answers": [
+    {
+     "name": "OpenGL ES",
+     "aliases": [
+      "OpenGLES"
+     ]
+    },
+    {
+     "name": "OpenCL",
+     "aliases": []
+    },
+    {
+     "name": "QTKit",
+     "aliases": []
+    },
+    {
+     "name": "Quartz Composer",
+     "aliases": [
+      "QuartzComposer"
+     ]
+    },
+    {
+     "name": "iAd",
+     "aliases": [
+      "iAd framework"
+     ]
+    },
+    {
+     "name": "Address Book",
+     "aliases": [
+      "AddressBook"
+     ]
+    },
+    {
+     "name": "Sync Services",
+     "aliases": [
+      "SyncServices"
+     ]
+    },
+    {
+     "name": "Calendar Store",
+     "aliases": [
+      "CalendarStore"
+     ]
+    },
+    {
+     "name": "Instant Message",
+     "aliases": [
+      "InstantMessage"
+     ]
+    },
+    {
+     "name": "Assets Library",
+     "aliases": [
+      "AssetsLibrary",
+      "ALAssetsLibrary"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://developer.apple.com/library/archive/navigation/",
+     "path": "",
+     "why": "archived framework documentation"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_macOS_components",
+     "path": "",
+     "why": "includes legacy components"
+    }
+   ]
+  }
+ ]
+}

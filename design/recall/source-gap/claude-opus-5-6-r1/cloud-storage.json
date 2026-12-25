@@ -1,0 +1,641 @@
+{
+ "cid": "cloud-storage",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Chinese, Korean and other Asian consumer drives",
+   "why": "The sources are English Wikipedia categories and lists plus Western package repos, which rarely cover drives without an English article.",
+   "answers": [
+    {
+     "name": "Tencent Weiyun",
+     "aliases": [
+      "Weiyun",
+      "微云"
+     ]
+    },
+    {
+     "name": "115",
+     "aliases": [
+      "115 Cloud",
+      "115网盘",
+      "115 Netdisk"
+     ]
+    },
+    {
+     "name": "Aliyun Drive",
+     "aliases": [
+      "Alipan",
+      "AliyunDrive",
+      "Alibaba Cloud Drive",
+      "阿里云盘"
+     ]
+    },
+    {
+     "name": "Quark Drive",
+     "aliases": [
+      "Quark Netdisk",
+      "Quark Cloud Drive",
+      "夸克网盘"
+     ]
+    },
+    {
+     "name": "123Pan",
+     "aliases": [
+      "123 Cloud Drive",
+      "123云盘"
+     ]
+    },
+    {
+     "name": "Tianyi Cloud",
+     "aliases": [
+      "189 Cloud",
+      "Tianyi Cloud Drive",
+      "天翼云盘"
+     ]
+    },
+    {
+     "name": "Nutstore",
+     "aliases": [
+      "Jianguoyun",
+      "坚果云"
+     ]
+    },
+    {
+     "name": "Naver MYBOX",
+     "aliases": [
+      "MYBOX",
+      "Naver Cloud",
+      "Naver N Drive",
+      "NDrive"
+     ]
+    },
+    {
+     "name": "TeraBox",
+     "aliases": [
+      "Dubox"
+     ]
+    },
+    {
+     "name": "Kuaipan",
+     "aliases": [
+      "Kingsoft Kuaipan",
+      "金山快盘"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "OpenListTeam/OpenList",
+     "path": "drivers",
+     "why": "one directory per supported drive, mostly Chinese"
+    },
+    {
+     "kind": "github",
+     "ref": "AlistGo/alist",
+     "path": "drivers",
+     "why": "parent project with the same driver layout"
+    }
+   ]
+  },
+  {
+   "kind": "Telecom, ISP and retailer branded clouds",
+   "why": "Carrier-branded and white-label drives are usually a line in the operator's article, so category and comparison harvests miss them.",
+   "answers": [
+    {
+     "name": "MagentaCLOUD",
+     "aliases": [
+      "Telekom Cloud",
+      "Telekom MagentaCLOUD"
+     ]
+    },
+    {
+     "name": "Verizon Cloud",
+     "aliases": []
+    },
+    {
+     "name": "AT&T Locker",
+     "aliases": [
+      "ATT Locker"
+     ]
+    },
+    {
+     "name": "HiDrive",
+     "aliases": [
+      "STRATO HiDrive",
+      "IONOS HiDrive"
+     ]
+    },
+    {
+     "name": "MEO Cloud",
+     "aliases": [
+      "MEOCloud"
+     ]
+    },
+    {
+     "name": "Telia Cloud",
+     "aliases": [
+      "Telia Sky"
+     ]
+    },
+    {
+     "name": "Orange Cloud",
+     "aliases": [
+      "Le Cloud d'Orange"
+     ]
+    },
+    {
+     "name": "Swisscom myCloud",
+     "aliases": [
+      "myCloud"
+     ]
+    },
+    {
+     "name": "Onlime",
+     "aliases": [
+      "Onlime Cloud Storage"
+     ]
+    },
+    {
+     "name": "Elkjøp Cloud",
+     "aliases": [
+      "Elgiganten Cloud",
+      "Elkjop Cloud"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rclone/rclone",
+     "path": "docs/content/jottacloud.md",
+     "why": "names the Jottacloud white-label brands"
+    },
+    {
+     "kind": "github",
+     "ref": "rclone/rclone",
+     "path": "docs/content/_index.md",
+     "why": "full provider list, includes HiDrive"
+    }
+   ]
+  },
+  {
+   "kind": "Device-maker and NAS-vendor clouds",
+   "why": "These are features of phones, PCs or NAS boxes, so they are filed under the hardware vendor rather than file hosting.",
+   "answers": [
+    {
+     "name": "Synology Drive",
+     "aliases": [
+      "Synology Cloud Station",
+      "Cloud Station"
+     ]
+    },
+    {
+     "name": "Qsync",
+     "aliases": [
+      "QNAP Qsync"
+     ]
+    },
+    {
+     "name": "Xiaomi Cloud",
+     "aliases": [
+      "Mi Cloud"
+     ]
+    },
+    {
+     "name": "Huawei Mobile Cloud",
+     "aliases": [
+      "Huawei Cloud Drive",
+      "Huawei Drive"
+     ]
+    },
+    {
+     "name": "ASUS WebStorage",
+     "aliases": [
+      "WebStorage"
+     ]
+    },
+    {
+     "name": "WD My Cloud",
+     "aliases": [
+      "My Cloud",
+      "My Cloud Home"
+     ]
+    },
+    {
+     "name": "HeyTap Cloud",
+     "aliases": [
+      "OPPO Cloud"
+     ]
+    },
+    {
+     "name": "Amazon Photos",
+     "aliases": [
+      "Amazon Drive",
+      "Amazon Cloud Drive",
+      "Prime Photos"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Network-attached storage",
+     "path": "",
+     "why": "NAS vendors and product lines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.synology.com/en-global/dsm/packages",
+     "path": "",
+     "why": "Synology package list, includes its sync apps"
+    }
+   ]
+  },
+  {
+   "kind": "Newer and niche self-hosted file platforms",
+   "why": "Many live only on GitHub or as Docker images, without a Wikipedia article or an entry in the two package categories used.",
+   "answers": [
+    {
+     "name": "OpenCloud",
+     "aliases": [
+      "OpenCloud EU"
+     ]
+    },
+    {
+     "name": "ownCloud Infinite Scale",
+     "aliases": [
+      "oCIS"
+     ]
+    },
+    {
+     "name": "Pydio Cells",
+     "aliases": [
+      "Pydio",
+      "AjaXplorer"
+     ]
+    },
+    {
+     "name": "Cloudreve",
+     "aliases": []
+    },
+    {
+     "name": "FileRun",
+     "aliases": []
+    },
+    {
+     "name": "Filestash",
+     "aliases": []
+    },
+    {
+     "name": "File Browser",
+     "aliases": [
+      "filebrowser"
+     ]
+    },
+    {
+     "name": "Peergos",
+     "aliases": []
+    },
+    {
+     "name": "Twake Drive",
+     "aliases": [
+      "Cozy Drive"
+     ]
+    },
+    {
+     "name": "kodbox",
+     "aliases": [
+      "KodExplorer",
+      "KodCloud"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "awesome-selfhosted/awesome-selfhosted",
+     "path": "README.md",
+     "why": "sections on file transfer, synchronization and web file managers"
+    },
+    {
+     "kind": "github",
+     "ref": "awesome-selfhosted/awesome-selfhosted-data",
+     "path": "software",
+     "why": "one file per project"
+    }
+   ]
+  },
+  {
+   "kind": "Enterprise file sync and share (EFSS)",
+   "why": "Business products are categorized as collaboration or document management, or only under their vendor, not as file hosting.",
+   "answers": [
+    {
+     "name": "Egnyte",
+     "aliases": [
+      "Egnyte Connect"
+     ]
+    },
+    {
+     "name": "ShareFile",
+     "aliases": [
+      "Citrix ShareFile",
+      "Progress ShareFile"
+     ]
+    },
+    {
+     "name": "Syncplicity",
+     "aliases": [
+      "EMC Syncplicity",
+      "Syncplicity by Axway"
+     ]
+    },
+    {
+     "name": "Zoho WorkDrive",
+     "aliases": [
+      "WorkDrive",
+      "Zoho Docs"
+     ]
+    },
+    {
+     "name": "FileCloud",
+     "aliases": [
+      "CodeLathe FileCloud",
+      "Tonido FileCloud"
+     ]
+    },
+    {
+     "name": "Kiteworks",
+     "aliases": [
+      "Accellion",
+      "Accellion kiteworks"
+     ]
+    },
+    {
+     "name": "Micro Focus Filr",
+     "aliases": [
+      "Novell Filr",
+      "OpenText Filr",
+      "Filr"
+     ]
+    },
+    {
+     "name": "Datto Workplace",
+     "aliases": [
+      "Autotask Workplace",
+      "Soonr",
+      "Soonr Workplace"
+     ]
+    },
+    {
+     "name": "CTERA",
+     "aliases": [
+      "CTERA Drive"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Document management systems",
+     "path": "",
+     "why": "business content platforms"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Collaborative software",
+     "path": "",
+     "why": "business sharing suites"
+    }
+   ]
+  },
+  {
+   "kind": "Dot-com and early Web 2.0 online drives",
+   "why": "They closed before the term cloud storage was common, and current comparison tables drop dead services.",
+   "answers": [
+    {
+     "name": "Xdrive",
+     "aliases": [
+      "AOL Xdrive",
+      "X:drive"
+     ]
+    },
+    {
+     "name": "Yahoo! Briefcase",
+     "aliases": [
+      "Yahoo Briefcase"
+     ]
+    },
+    {
+     "name": "iDisk",
+     "aliases": [
+      "MobileMe iDisk",
+      ".Mac iDisk"
+     ]
+    },
+    {
+     "name": "FolderShare",
+     "aliases": [
+      "Windows Live FolderShare",
+      "Windows Live Sync"
+     ]
+    },
+    {
+     "name": "Omnidrive",
+     "aliases": []
+    },
+    {
+     "name": "Streamload",
+     "aliases": [
+      "MediaMax"
+     ]
+    },
+    {
+     "name": "ZumoDrive",
+     "aliases": [
+      "Zumo Drive"
+     ]
+    },
+    {
+     "name": "Bitcasa",
+     "aliases": [
+      "Bitcasa Infinite Drive"
+     ]
+    },
+    {
+     "name": "iFolder",
+     "aliases": [
+      "Novell iFolder"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Yahoo! services",
+     "path": "",
+     "why": "portal-era services, for Briefcase"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows Live",
+     "path": "",
+     "why": "Microsoft's early sync services"
+    },
+    {
+     "kind": "url",
+     "ref": "https://techcrunch.com/2006/01/31/the-online-storage-gang/",
+     "path": "",
+     "why": "2006 roundup of online storage startups"
+    }
+   ]
+  },
+  {
+   "kind": "Recent European and end-to-end encrypted drives",
+   "why": "Small or recent privacy services often lack a Wikipedia article and are slow to reach its comparison tables.",
+   "answers": [
+    {
+     "name": "Filen",
+     "aliases": [
+      "Filen.io"
+     ]
+    },
+    {
+     "name": "Internxt",
+     "aliases": [
+      "Internxt Drive"
+     ]
+    },
+    {
+     "name": "Icedrive",
+     "aliases": [
+      "Ice Drive"
+     ]
+    },
+    {
+     "name": "Koofr",
+     "aliases": []
+    },
+    {
+     "name": "kDrive",
+     "aliases": [
+      "Infomaniak kDrive"
+     ]
+    },
+    {
+     "name": "Jottacloud",
+     "aliases": [
+      "Jotta"
+     ]
+    },
+    {
+     "name": "Ente",
+     "aliases": [
+      "Ente Photos",
+      "ente.io"
+     ]
+    },
+    {
+     "name": "Cryptee",
+     "aliases": []
+    },
+    {
+     "name": "NordLocker",
+     "aliases": [
+      "Nord Locker"
+     ]
+    },
+    {
+     "name": "Skiff Drive",
+     "aliases": [
+      "Skiff"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.privacyguides.org/en/cloud/",
+     "path": "",
+     "why": "encrypted cloud storage picks"
+    },
+    {
+     "kind": "github",
+     "ref": "rclone/rclone",
+     "path": "docs/content/_index.md",
+     "why": "provider list with many small European drives"
+    }
+   ]
+  },
+  {
+   "kind": "Academic and research-network sync services",
+   "why": "National research networks and universities run these for members only, so consumer and business listings leave them out.",
+   "answers": [
+    {
+     "name": "CERNBox",
+     "aliases": [
+      "CERN Box"
+     ]
+    },
+    {
+     "name": "SURFdrive",
+     "aliases": [
+      "SURF drive"
+     ]
+    },
+    {
+     "name": "SWITCHdrive",
+     "aliases": [
+      "SWITCH drive"
+     ]
+    },
+    {
+     "name": "sciebo",
+     "aliases": [
+      "Campuscloud sciebo"
+     ]
+    },
+    {
+     "name": "bwSync&Share",
+     "aliases": [
+      "bwSyncAndShare",
+      "bwSync and Share"
+     ]
+    },
+    {
+     "name": "LRZ Sync+Share",
+     "aliases": [
+      "LRZ Sync and Share"
+     ]
+    },
+    {
+     "name": "CloudStor",
+     "aliases": [
+      "AARNet CloudStor"
+     ]
+    },
+    {
+     "name": "Sunet Drive",
+     "aliases": [
+      "SUNET Drive"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.cs3community.org/",
+     "path": "",
+     "why": "community of research sync-and-share operators"
+    },
+    {
+     "kind": "url",
+     "ref": "https://de.wikipedia.org/wiki/Sciebo",
+     "path": "",
+     "why": "German university cloud, links to related services"
+    }
+   ]
+  }
+ ]
+}

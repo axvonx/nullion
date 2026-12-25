@@ -1,0 +1,416 @@
+{
+ "cid": "ruby-gem",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "AWS SDK per-service gems",
+   "why": "Distros package at most the aws-sdk umbrella, but since v3 the SDK is split into hundreds of per-service gems, many of them among the most downloaded gems.",
+   "answers": [
+    {
+     "name": "aws-sdk-s3",
+     "aliases": [
+      "aws sdk s3"
+     ]
+    },
+    {
+     "name": "aws-sdk-ec2",
+     "aliases": []
+    },
+    {
+     "name": "aws-sdk-sqs",
+     "aliases": []
+    },
+    {
+     "name": "aws-sdk-kms",
+     "aliases": []
+    },
+    {
+     "name": "aws-sdk-sns",
+     "aliases": []
+    },
+    {
+     "name": "aws-sdk-dynamodb",
+     "aliases": []
+    },
+    {
+     "name": "aws-sdk-lambda",
+     "aliases": []
+    },
+    {
+     "name": "aws-sigv4",
+     "aliases": []
+    },
+    {
+     "name": "aws-partitions",
+     "aliases": []
+    },
+    {
+     "name": "aws-eventstream",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "aws/aws-sdk-ruby",
+     "path": "gems",
+     "why": "one directory per published aws-sdk gem"
+    }
+   ]
+  },
+  {
+   "kind": "Google Cloud and gRPC client gems",
+   "why": "Vendor client libraries generated per API are rarely packaged by Linux distros or MacPorts, and they have no Wikipedia category.",
+   "answers": [
+    {
+     "name": "google-protobuf",
+     "aliases": [
+      "protobuf"
+     ]
+    },
+    {
+     "name": "googleauth",
+     "aliases": []
+    },
+    {
+     "name": "grpc",
+     "aliases": []
+    },
+    {
+     "name": "google-cloud-storage",
+     "aliases": []
+    },
+    {
+     "name": "google-cloud-pubsub",
+     "aliases": []
+    },
+    {
+     "name": "google-cloud-bigquery",
+     "aliases": []
+    },
+    {
+     "name": "google-cloud-core",
+     "aliases": []
+    },
+    {
+     "name": "google-cloud-env",
+     "aliases": []
+    },
+    {
+     "name": "google-apis-core",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "googleapis/google-cloud-ruby",
+     "path": "",
+     "why": "one top-level directory per google-cloud gem"
+    },
+    {
+     "kind": "github",
+     "ref": "googleapis/google-api-ruby-client",
+     "path": "generated",
+     "why": "generated google-apis-* gems"
+    }
+   ]
+  },
+  {
+   "kind": "Recently extracted default and bundled gems",
+   "why": "Ruby 3.x split stdlib parts like net-smtp, base64 and drb into published gems, and distros ship them inside the ruby package rather than as separate dev-ruby entries.",
+   "answers": [
+    {
+     "name": "net-smtp",
+     "aliases": []
+    },
+    {
+     "name": "net-imap",
+     "aliases": []
+    },
+    {
+     "name": "net-pop",
+     "aliases": []
+    },
+    {
+     "name": "net-protocol",
+     "aliases": []
+    },
+    {
+     "name": "base64",
+     "aliases": []
+    },
+    {
+     "name": "drb",
+     "aliases": []
+    },
+    {
+     "name": "mutex_m",
+     "aliases": []
+    },
+    {
+     "name": "rackup",
+     "aliases": []
+    },
+    {
+     "name": "rack-session",
+     "aliases": []
+    },
+    {
+     "name": "faraday-net_http",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ruby/ruby",
+     "path": "gems/bundled_gems",
+     "why": "lists bundled gems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://stdgems.org/",
+     "path": "",
+     "why": "enumerates default and bundled gems"
+    }
+   ]
+  },
+  {
+   "kind": "Commercial APM and error-tracking agents",
+   "why": "Vendor SaaS agent gems are rarely packaged by distros and are not covered by the web-framework Wikipedia categories.",
+   "answers": [
+    {
+     "name": "newrelic_rpm",
+     "aliases": [
+      "newrelic",
+      "new relic"
+     ]
+    },
+    {
+     "name": "sentry-ruby",
+     "aliases": [
+      "sentry"
+     ]
+    },
+    {
+     "name": "sentry-rails",
+     "aliases": []
+    },
+    {
+     "name": "ddtrace",
+     "aliases": [
+      "datadog"
+     ]
+    },
+    {
+     "name": "bugsnag",
+     "aliases": []
+    },
+    {
+     "name": "rollbar",
+     "aliases": []
+    },
+    {
+     "name": "honeybadger",
+     "aliases": []
+    },
+    {
+     "name": "scout_apm",
+     "aliases": []
+    },
+    {
+     "name": "skylight",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "markets/awesome-ruby",
+     "path": "README.md",
+     "why": "error and monitoring sections"
+    }
+   ]
+  },
+  {
+   "kind": "Hotwire and Rails 7+ era gems",
+   "why": "These gems appeared recently and are usually vendored by apps rather than packaged by distros.",
+   "answers": [
+    {
+     "name": "turbo-rails",
+     "aliases": [
+      "turbo"
+     ]
+    },
+    {
+     "name": "stimulus-rails",
+     "aliases": [
+      "stimulus"
+     ]
+    },
+    {
+     "name": "importmap-rails",
+     "aliases": [
+      "importmap"
+     ]
+    },
+    {
+     "name": "propshaft",
+     "aliases": []
+    },
+    {
+     "name": "jsbundling-rails",
+     "aliases": []
+    },
+    {
+     "name": "cssbundling-rails",
+     "aliases": []
+    },
+    {
+     "name": "tailwindcss-rails",
+     "aliases": []
+    },
+    {
+     "name": "solid_queue",
+     "aliases": [
+      "solid queue"
+     ]
+    },
+    {
+     "name": "solid_cache",
+     "aliases": []
+    },
+    {
+     "name": "kamal",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rails/rails",
+     "path": "railties/lib/rails/generators/rails/app/templates/Gemfile.tt",
+     "why": "default gems of new Rails apps"
+    }
+   ]
+  },
+  {
+   "kind": "Linter plugins and code-quality gems",
+   "why": "Distros package rubocop itself but seldom its plugin gems and companion linters.",
+   "answers": [
+    {
+     "name": "rubocop-ast",
+     "aliases": []
+    },
+    {
+     "name": "rubocop-rails",
+     "aliases": []
+    },
+    {
+     "name": "rubocop-rspec",
+     "aliases": []
+    },
+    {
+     "name": "rubocop-performance",
+     "aliases": []
+    },
+    {
+     "name": "rubocop-capybara",
+     "aliases": []
+    },
+    {
+     "name": "rubocop-factory_bot",
+     "aliases": []
+    },
+    {
+     "name": "standard",
+     "aliases": [
+      "standardrb"
+     ]
+    },
+    {
+     "name": "erb_lint",
+     "aliases": []
+    },
+    {
+     "name": "brakeman",
+     "aliases": []
+    },
+    {
+     "name": "reek",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/rubocop",
+     "path": "",
+     "why": "RuboCop org repos, one per plugin gem"
+    },
+    {
+     "kind": "github",
+     "ref": "markets/awesome-ruby",
+     "path": "README.md",
+     "why": "code analysis section"
+    }
+   ]
+  },
+  {
+   "kind": "iOS and mobile build tooling gems",
+   "why": "macOS-only developer tools are outside Linux distro Ruby categories and the Wikipedia web-framework category.",
+   "answers": [
+    {
+     "name": "fastlane",
+     "aliases": []
+    },
+    {
+     "name": "xcodeproj",
+     "aliases": []
+    },
+    {
+     "name": "cocoapods-core",
+     "aliases": []
+    },
+    {
+     "name": "CFPropertyList",
+     "aliases": [
+      "cfpropertylist"
+     ]
+    },
+    {
+     "name": "xcpretty",
+     "aliases": []
+    },
+    {
+     "name": "claide",
+     "aliases": []
+    },
+    {
+     "name": "plist",
+     "aliases": []
+    },
+    {
+     "name": "cocoapods-downloader",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "fastlane/fastlane",
+     "path": "fastlane.gemspec",
+     "why": "lists its dependency gems"
+    },
+    {
+     "kind": "github",
+     "ref": "CocoaPods/CocoaPods",
+     "path": "cocoapods.gemspec",
+     "why": "lists CocoaPods sub-gems"
+    }
+   ]
+  }
+ ]
+}

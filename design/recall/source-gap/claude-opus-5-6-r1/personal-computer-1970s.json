@@ -1,0 +1,604 @@
+{
+ "cid": "personal-computer-1970s",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "S-100 and similar bus-based machines from small US makers",
+   "why": "The wiki categories only list machines with their own article, and most S-100 boxes appear only on a vendor page or in collector catalogues.",
+   "answers": [
+    {
+     "name": "North Star Horizon",
+     "aliases": [
+      "NorthStar Horizon",
+      "Horizon"
+     ]
+    },
+    {
+     "name": "Cromemco Z-2",
+     "aliases": [
+      "Z-2",
+      "Cromemco Z2"
+     ]
+    },
+    {
+     "name": "Poly-88",
+     "aliases": [
+      "PolyMorphic Systems Poly-88",
+      "Poly 88",
+      "Polymorphic 88"
+     ]
+    },
+    {
+     "name": "Vector 1",
+     "aliases": [
+      "Vector Graphic Vector 1",
+      "Vector Graphic Vector 1+"
+     ]
+    },
+    {
+     "name": "Equinox 100",
+     "aliases": [
+      "Parasitic Engineering Equinox 100"
+     ]
+    },
+    {
+     "name": "Xitan Alpha 1",
+     "aliases": [
+      "TDL Xitan",
+      "Technical Design Labs Xitan",
+      "Xitan"
+     ]
+    },
+    {
+     "name": "Byt-8",
+     "aliases": [
+      "Byte Shop Byt-8",
+      "BYT-8"
+     ]
+    },
+    {
+     "name": "Ithaca Intersystems DPS-1",
+     "aliases": [
+      "DPS-1",
+      "InterSystems DPS-1"
+     ]
+    },
+    {
+     "name": "Digital Group Z80 system",
+     "aliases": [
+      "The Digital Group computer",
+      "Digital Group"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:S-100 machines",
+     "path": "",
+     "why": "category for S-100 bus computers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/S-100_bus",
+     "path": "",
+     "why": "names S-100 makers and machines"
+    },
+    {
+     "kind": "url",
+     "ref": "http://www.s100computers.com/Hardware%20Folder/Hardware.htm",
+     "path": "",
+     "why": "S-100 hardware by manufacturer"
+    }
+   ]
+  },
+  {
+   "kind": "Single-board trainers and evaluation kits",
+   "why": "These are filed under microprocessor or vendor topics rather than home or personal computers, and the MAME listing covers only the Apple directory.",
+   "answers": [
+    {
+     "name": "SYM-1",
+     "aliases": [
+      "Synertek SYM-1",
+      "SYM",
+      "VIM-1"
+     ]
+    },
+    {
+     "name": "AIM-65",
+     "aliases": [
+      "Rockwell AIM-65",
+      "AIM 65"
+     ]
+    },
+    {
+     "name": "COSMAC ELF",
+     "aliases": [
+      "RCA COSMAC ELF",
+      "Cosmac Elf"
+     ]
+    },
+    {
+     "name": "COSMAC VIP",
+     "aliases": [
+      "RCA COSMAC VIP",
+      "VP-711"
+     ]
+    },
+    {
+     "name": "Netronics ELF II",
+     "aliases": [
+      "ELF II",
+      "Elf 2"
+     ]
+    },
+    {
+     "name": "Quest Super Elf",
+     "aliases": [
+      "Super Elf"
+     ]
+    },
+    {
+     "name": "Heathkit ET-3400",
+     "aliases": [
+      "ET-3400",
+      "Heathkit ET3400"
+     ]
+    },
+    {
+     "name": "MEK6800D2",
+     "aliases": [
+      "Motorola MEK6800D2",
+      "MEK6800D2 kit"
+     ]
+    },
+    {
+     "name": "Intel SDK-85",
+     "aliases": [
+      "SDK-85",
+      "SDK85"
+     ]
+    },
+    {
+     "name": "MMD-1",
+     "aliases": [
+      "E&L Instruments MMD-1",
+      "Mini-Micro Designer",
+      "Dyna-Micro"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame",
+     "why": "drivers for many trainer boards across vendor directories"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Microprocessor_development_board",
+     "path": "",
+     "why": "discusses and names early evaluation boards"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Single-board_computer",
+     "path": "",
+     "why": "history of early single-board machines"
+    }
+   ]
+  },
+  {
+   "kind": "Japanese kits and early personal computers",
+   "why": "English Wikipedia categories cover few 1970s Japanese machines, many of which are documented mainly in Japanese.",
+   "answers": [
+    {
+     "name": "NEC TK-80",
+     "aliases": [
+      "TK-80",
+      "TK80"
+     ]
+    },
+    {
+     "name": "NEC PC-8001",
+     "aliases": [
+      "PC-8001",
+      "PC8001"
+     ]
+    },
+    {
+     "name": "Hitachi Basic Master",
+     "aliases": [
+      "Basic Master",
+      "MB-6880",
+      "Basic Master MB-6880"
+     ]
+    },
+    {
+     "name": "Sharp MZ-80C",
+     "aliases": [
+      "MZ-80C"
+     ]
+    },
+    {
+     "name": "Sharp MZ-40K",
+     "aliases": [
+      "MZ-40K"
+     ]
+    },
+    {
+     "name": "Sord M200",
+     "aliases": [
+      "M200",
+      "Sord M200 Smart Home Computer"
+     ]
+    },
+    {
+     "name": "Lkit-16",
+     "aliases": [
+      "Panafacom Lkit-16",
+      "L-kit 16",
+      "LKIT-16"
+     ]
+    },
+    {
+     "name": "Toshiba EX-80",
+     "aliases": [
+      "EX-80"
+     ]
+    },
+    {
+     "name": "Hitachi H68/TR",
+     "aliases": [
+      "H68/TR",
+      "H68TR"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://museum.ipsj.or.jp/en/computer/personal/index.html",
+     "path": "",
+     "why": "IPSJ museum list of Japanese personal computers"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame/nec",
+     "why": "NEC machine drivers"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame/sharp",
+     "why": "Sharp MZ drivers"
+    }
+   ]
+  },
+  {
+   "kind": "British and continental European machines",
+   "why": "The sources lean towards US machines and the Z80 home-computer boom of the 1980s, so low-volume European 1970s models are thinly covered.",
+   "answers": [
+    {
+     "name": "Research Machines 380Z",
+     "aliases": [
+      "RML 380Z",
+      "380Z",
+      "RM 380Z"
+     ]
+    },
+    {
+     "name": "Compukit UK101",
+     "aliases": [
+      "UK101",
+      "UK-101"
+     ]
+    },
+    {
+     "name": "Nascom 2",
+     "aliases": [
+      "Nascom II",
+      "Nascom-2"
+     ]
+    },
+    {
+     "name": "Transam Triton",
+     "aliases": [
+      "Triton"
+     ]
+    },
+    {
+     "name": "Newbear 77-68",
+     "aliases": [
+      "77-68",
+      "Bear 77-68"
+     ]
+    },
+    {
+     "name": "ABC 80",
+     "aliases": [
+      "Luxor ABC 80",
+      "ABC80"
+     ]
+    },
+    {
+     "name": "ITT 2020",
+     "aliases": [
+      "ITT2020"
+     ]
+    },
+    {
+     "name": "Micral N",
+     "aliases": [
+      "Micral",
+      "R2E Micral"
+     ]
+    },
+    {
+     "name": "Powertran PSI Comp 80",
+     "aliases": [
+      "PSI Comp 80",
+      "Comp 80"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.computinghistory.org.uk/",
+     "path": "",
+     "why": "UK museum catalogue of machines by maker"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.old-computers.com/museum/",
+     "path": "",
+     "why": "international catalogue with maker, country and year"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame",
+     "why": "drivers for several European machines"
+    }
+   ]
+  },
+  {
+   "kind": "Late-1970s assembled home and desktop machines outside the big three",
+   "why": "The only year category used is 1977 and the home-computer category favours better-known machines, so 1978-1979 releases slip through.",
+   "answers": [
+    {
+     "name": "TI-99/4",
+     "aliases": [
+      "Texas Instruments TI-99/4",
+      "TI 99/4"
+     ]
+    },
+    {
+     "name": "Interact Home Computer",
+     "aliases": [
+      "Interact Model One",
+      "Interact"
+     ]
+    },
+    {
+     "name": "APF Imagination Machine",
+     "aliases": [
+      "Imagination Machine",
+      "APF IM-1"
+     ]
+    },
+    {
+     "name": "VideoBrain Family Computer",
+     "aliases": [
+      "VideoBrain",
+      "Video Brain"
+     ]
+    },
+    {
+     "name": "Heathkit H89",
+     "aliases": [
+      "H89",
+      "Heath H89",
+      "Zenith Z-89"
+     ]
+    },
+    {
+     "name": "Intertec SuperBrain",
+     "aliases": [
+      "SuperBrain",
+      "Superbrain"
+     ]
+    },
+    {
+     "name": "TRS-80 Model II",
+     "aliases": [
+      "Tandy Model II",
+      "TRS-80 Model 2"
+     ]
+    },
+    {
+     "name": "Compucolor 8001",
+     "aliases": [
+      "Intecolor 8001"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer-related introductions in 1979",
+     "path": "",
+     "why": "year category not yet harvested"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer-related introductions in 1978",
+     "path": "",
+     "why": "year category not yet harvested"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_home_computers",
+     "path": "",
+     "why": "home computers listed by maker"
+    }
+   ]
+  },
+  {
+   "kind": "US 6800 and 6502 systems and vendor model numbers",
+   "why": "Wikipedia covers these at company or family level, so individual models have no category entry of their own.",
+   "answers": [
+    {
+     "name": "Altair 680",
+     "aliases": [
+      "MITS Altair 680",
+      "Altair 680b"
+     ]
+    },
+    {
+     "name": "Sphere 1",
+     "aliases": [
+      "Sphere I",
+      "Sphere"
+     ]
+    },
+    {
+     "name": "Ohio Scientific Superboard II",
+     "aliases": [
+      "Superboard II",
+      "OSI Superboard II",
+      "OSI 600"
+     ]
+    },
+    {
+     "name": "Ohio Scientific Challenger 1P",
+     "aliases": [
+      "Challenger 1P",
+      "C1P",
+      "OSI C1P"
+     ]
+    },
+    {
+     "name": "Ohio Scientific Challenger 4P",
+     "aliases": [
+      "Challenger 4P",
+      "C4P",
+      "OSI C4P"
+     ]
+    },
+    {
+     "name": "Jolt",
+     "aliases": [
+      "JOLT",
+      "Microcomputer Associates Jolt"
+     ]
+    },
+    {
+     "name": "Wave Mate Jupiter II",
+     "aliases": [
+      "Jupiter II"
+     ]
+    },
+    {
+     "name": "Smoke Signal Chieftain",
+     "aliases": [
+      "Chieftain",
+      "Smoke Signal Broadcasting Chieftain"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Ohio_Scientific",
+     "path": "",
+     "why": "lists the OSI models"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame-6502",
+     "path": "",
+     "why": "6502 machine material"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.old-computers.com/museum/",
+     "path": "",
+     "why": "catalogue entries at model level"
+    }
+   ]
+  },
+  {
+   "kind": "Pre-Altair and magazine-project computers, including Canada and Australia",
+   "why": "They were sold in tiny numbers or published as construction articles, so they sit outside the commercial home-computer categories.",
+   "answers": [
+    {
+     "name": "SCELBI-8H",
+     "aliases": [
+      "Scelbi",
+      "SCELBI 8H"
+     ]
+    },
+    {
+     "name": "MCM/70",
+     "aliases": [
+      "MCM 70",
+      "Micro Computer Machines MCM/70"
+     ]
+    },
+    {
+     "name": "EDUC-8",
+     "aliases": [
+      "Educ-8",
+      "EDUC8"
+     ]
+    },
+    {
+     "name": "DREAM 6800",
+     "aliases": [
+      "Dream 6800",
+      "DREAM-6800"
+     ]
+    },
+    {
+     "name": "Mini Scamp",
+     "aliases": [
+      "Miniscamp",
+      "EA Mini Scamp"
+     ]
+    },
+    {
+     "name": "Elektor SC/MP",
+     "aliases": [
+      "Elektor SC/MP computer",
+      "Elektor SCMP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/History_of_personal_computers",
+     "path": "",
+     "why": "covers the early pre-Altair machines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Electronics_Australia",
+     "path": "",
+     "why": "names the magazine's computer projects"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.old-computers.com/museum/",
+     "path": "",
+     "why": "catalogue includes obscure kits"
+    }
+   ]
+  }
+ ]
+}

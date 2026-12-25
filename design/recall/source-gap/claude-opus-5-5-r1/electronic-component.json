@@ -1,0 +1,584 @@
+{
+ "cid": "electronic-component",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Electromechanical actuators and acoustic transducers",
+   "why": "The wiki categories cover semiconductors, tubes, switches and sensors, but none enumerates the output-side parts that move or make sound, and the kernel trees name them only as driver targets.",
+   "answers": [
+    {
+     "name": "solenoid",
+     "aliases": []
+    },
+    {
+     "name": "piezo buzzer",
+     "aliases": [
+      "piezoelectric buzzer",
+      "piezo"
+     ]
+    },
+    {
+     "name": "buzzer",
+     "aliases": [
+      "beeper"
+     ]
+    },
+    {
+     "name": "loudspeaker",
+     "aliases": [
+      "speaker"
+     ]
+    },
+    {
+     "name": "stepper motor",
+     "aliases": [
+      "stepping motor"
+     ]
+    },
+    {
+     "name": "servo motor",
+     "aliases": [
+      "servo"
+     ]
+    },
+    {
+     "name": "vibration motor",
+     "aliases": [
+      "vibrator motor",
+      "eccentric rotating mass"
+     ]
+    },
+    {
+     "name": "electret microphone",
+     "aliases": [
+      "electret mic"
+     ]
+    },
+    {
+     "name": "piezoelectric transducer",
+     "aliases": [
+      "piezo transducer"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Actuators",
+     "path": "",
+     "why": "lists solenoids, motors and piezo actuators"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Loudspeakers",
+     "path": "",
+     "why": "lists speaker and driver types"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Microphones",
+     "path": "",
+     "why": "lists microphone types such as electret and carbon"
+    }
+   ]
+  },
+  {
+   "kind": "Frequency-control and timing parts",
+   "why": "No harvested head or category covers crystals and resonators, so they appear only as stray mentions under oscillator circuits.",
+   "answers": [
+    {
+     "name": "quartz crystal",
+     "aliases": [
+      "crystal",
+      "xtal"
+     ]
+    },
+    {
+     "name": "crystal oscillator",
+     "aliases": [
+      "XO"
+     ]
+    },
+    {
+     "name": "ceramic resonator",
+     "aliases": []
+    },
+    {
+     "name": "TCXO",
+     "aliases": [
+      "temperature-compensated crystal oscillator"
+     ]
+    },
+    {
+     "name": "OCXO",
+     "aliases": [
+      "oven-controlled crystal oscillator"
+     ]
+    },
+    {
+     "name": "VCXO",
+     "aliases": [
+      "voltage-controlled crystal oscillator"
+     ]
+    },
+    {
+     "name": "SAW filter",
+     "aliases": [
+      "surface acoustic wave filter"
+     ]
+    },
+    {
+     "name": "MEMS oscillator",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Crystal_oscillator",
+     "path": "",
+     "why": "its types section names XO, VCXO, TCXO and OCXO"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Ceramic_resonator",
+     "path": "",
+     "why": "names resonator parts"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Surface_acoustic_wave",
+     "path": "",
+     "why": "names SAW filter parts"
+    }
+   ]
+  },
+  {
+   "kind": "RF and microwave passive parts",
+   "why": "The sources stop at semiconductor and tube categories, which leave out the waveguide and RF passives used in radio and microwave design.",
+   "answers": [
+    {
+     "name": "balun",
+     "aliases": []
+    },
+    {
+     "name": "circulator",
+     "aliases": [
+      "RF circulator"
+     ]
+    },
+    {
+     "name": "isolator",
+     "aliases": [
+      "RF isolator"
+     ]
+    },
+    {
+     "name": "directional coupler",
+     "aliases": []
+    },
+    {
+     "name": "attenuator",
+     "aliases": [
+      "RF attenuator"
+     ]
+    },
+    {
+     "name": "YIG filter",
+     "aliases": [
+      "YIG sphere"
+     ]
+    },
+    {
+     "name": "dielectric resonator",
+     "aliases": []
+    },
+    {
+     "name": "power divider",
+     "aliases": [
+      "Wilkinson power divider",
+      "splitter"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Microwave technology",
+     "path": "",
+     "why": "lists microwave components"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Radio electronics",
+     "path": "",
+     "why": "lists RF passive parts"
+    }
+   ]
+  },
+  {
+   "kind": "Circuit-protection devices",
+   "why": "Protection parts are spread across power-engineering categories that the plan never opens, apart from varistors under resistive components.",
+   "answers": [
+    {
+     "name": "resettable fuse",
+     "aliases": [
+      "polyfuse",
+      "PPTC",
+      "polyswitch"
+     ]
+    },
+    {
+     "name": "gas discharge tube",
+     "aliases": [
+      "GDT",
+      "gas discharge arrester"
+     ]
+    },
+    {
+     "name": "circuit breaker",
+     "aliases": [
+      "breaker"
+     ]
+    },
+    {
+     "name": "thermal fuse",
+     "aliases": [
+      "thermal cutoff"
+     ]
+    },
+    {
+     "name": "surge arrester",
+     "aliases": [
+      "lightning arrester"
+     ]
+    },
+    {
+     "name": "TVS diode",
+     "aliases": [
+      "transient voltage suppressor",
+      "transil"
+     ]
+    },
+    {
+     "name": "spark gap",
+     "aliases": []
+    },
+    {
+     "name": "crowbar",
+     "aliases": [
+      "crowbar circuit"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Electrical safety",
+     "path": "",
+     "why": "lists fuses, breakers and arresters"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Resettable_fuse",
+     "path": "",
+     "why": "names PPTC parts"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Surge_protector",
+     "path": "",
+     "why": "its component section lists MOV, GDT, TVS and spark gap"
+    }
+   ]
+  },
+  {
+   "kind": "Historic and obsolete devices",
+   "why": "The categories mostly reflect current parts, so pre-transistor rectifiers, detectors and gas tubes outside the main vacuum-tube category are missed.",
+   "answers": [
+    {
+     "name": "selenium rectifier",
+     "aliases": []
+    },
+    {
+     "name": "mercury-arc valve",
+     "aliases": [
+      "mercury arc rectifier"
+     ]
+    },
+    {
+     "name": "cat's whisker detector",
+     "aliases": [
+      "crystal detector",
+      "cat's whisker"
+     ]
+    },
+    {
+     "name": "coherer",
+     "aliases": []
+    },
+    {
+     "name": "dekatron",
+     "aliases": []
+    },
+    {
+     "name": "krytron",
+     "aliases": []
+    },
+    {
+     "name": "ignitron",
+     "aliases": []
+    },
+    {
+     "name": "barretter",
+     "aliases": [
+      "ballast tube"
+     ]
+    },
+    {
+     "name": "magic eye tube",
+     "aliases": [
+      "tuning eye",
+      "magic eye"
+     ]
+    },
+    {
+     "name": "magnetic amplifier",
+     "aliases": [
+      "mag amp",
+      "transductor"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Rectifiers",
+     "path": "",
+     "why": "lists selenium, copper-oxide and mercury-arc rectifiers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Gas-filled tubes",
+     "path": "",
+     "why": "lists dekatron, krytron, ignitron and neon lamp"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:History of radio",
+     "path": "",
+     "why": "lists coherer and crystal detector"
+    }
+   ]
+  },
+  {
+   "kind": "Optoelectronic and indicator parts",
+   "why": "The LED and optical-diode categories miss the non-diode optical parts and small display parts that are sold as single components.",
+   "answers": [
+    {
+     "name": "optocoupler",
+     "aliases": [
+      "optoisolator",
+      "opto"
+     ]
+    },
+    {
+     "name": "photointerrupter",
+     "aliases": [
+      "slotted optical switch",
+      "optical interrupter"
+     ]
+    },
+    {
+     "name": "seven-segment display",
+     "aliases": [
+      "7-segment display"
+     ]
+    },
+    {
+     "name": "neon lamp",
+     "aliases": [
+      "neon bulb",
+      "neon indicator"
+     ]
+    },
+    {
+     "name": "vacuum fluorescent display",
+     "aliases": [
+      "VFD"
+     ]
+    },
+    {
+     "name": "incandescent lamp",
+     "aliases": [
+      "light bulb",
+      "pilot lamp"
+     ]
+    },
+    {
+     "name": "photomultiplier tube",
+     "aliases": [
+      "photomultiplier",
+      "PMT"
+     ]
+    },
+    {
+     "name": "infrared LED",
+     "aliases": [
+      "IR LED"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Optoelectronics",
+     "path": "",
+     "why": "lists optocouplers, photointerrupters and photomultipliers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Display technology",
+     "path": "",
+     "why": "lists segment displays and VFDs"
+    }
+   ]
+  },
+  {
+   "kind": "Connectors and interconnect parts",
+   "why": "No head term or category in the plan covers connectors, though they are standard passive components bought and placed on boards.",
+   "answers": [
+    {
+     "name": "pin header",
+     "aliases": [
+      "header"
+     ]
+    },
+    {
+     "name": "terminal block",
+     "aliases": [
+      "screw terminal"
+     ]
+    },
+    {
+     "name": "jumper",
+     "aliases": [
+      "shunt jumper"
+     ]
+    },
+    {
+     "name": "IC socket",
+     "aliases": [
+      "DIP socket"
+     ]
+    },
+    {
+     "name": "banana connector",
+     "aliases": [
+      "banana jack",
+      "banana plug"
+     ]
+    },
+    {
+     "name": "BNC connector",
+     "aliases": [
+      "BNC"
+     ]
+    },
+    {
+     "name": "phone connector",
+     "aliases": [
+      "audio jack",
+      "TRS jack"
+     ]
+    },
+    {
+     "name": "edge connector",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Electrical connectors",
+     "path": "",
+     "why": "lists connector types"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:RF connectors",
+     "path": "",
+     "why": "lists BNC, SMA and similar connectors"
+    }
+   ]
+  },
+  {
+   "kind": "Battery and cell types",
+   "why": "The battery is in scope as a family, but no plan category lists its cell subtypes.",
+   "answers": [
+    {
+     "name": "button cell",
+     "aliases": [
+      "coin cell",
+      "CR2032"
+     ]
+    },
+    {
+     "name": "lithium-ion battery",
+     "aliases": [
+      "Li-ion",
+      "lithium ion"
+     ]
+    },
+    {
+     "name": "lithium polymer battery",
+     "aliases": [
+      "LiPo"
+     ]
+    },
+    {
+     "name": "nickel-metal hydride battery",
+     "aliases": [
+      "NiMH"
+     ]
+    },
+    {
+     "name": "nickel-cadmium battery",
+     "aliases": [
+      "NiCd",
+      "NiCad"
+     ]
+    },
+    {
+     "name": "alkaline battery",
+     "aliases": []
+    },
+    {
+     "name": "lead-acid battery",
+     "aliases": [
+      "lead acid"
+     ]
+    },
+    {
+     "name": "zinc-carbon battery",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Battery types",
+     "path": "",
+     "why": "lists cell chemistries and formats"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_battery_types",
+     "path": "",
+     "why": "lists cell types"
+    }
+   ]
+  }
+ ]
+}

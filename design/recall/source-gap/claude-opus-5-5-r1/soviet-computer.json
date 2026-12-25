@@ -1,0 +1,655 @@
+{
+ "cid": "soviet-computer",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Soviet and Bloc ZX Spectrum clones with distinct names",
+   "why": "The plan's categories cover Soviet systems, East Germany and Apple II clones, but no ZX Spectrum clone list, so the many Soviet and Romanian Spectrum derivatives fall through.",
+   "answers": [
+    {
+     "name": "Scorpion ZS-256",
+     "aliases": [
+      "Scorpion",
+      "ZS Scorpion"
+     ]
+    },
+    {
+     "name": "ATM Turbo",
+     "aliases": [
+      "ATM-Turbo",
+      "ATM"
+     ]
+    },
+    {
+     "name": "Kvorum",
+     "aliases": [
+      "Quorum",
+      "Kvorum 128"
+     ]
+    },
+    {
+     "name": "Leningrad",
+     "aliases": [
+      "Leningrad 48",
+      "Leningrad-1"
+     ]
+    },
+    {
+     "name": "Baltika",
+     "aliases": [
+      "Baltik"
+     ]
+    },
+    {
+     "name": "Profi",
+     "aliases": [
+      "Profi ZX"
+     ]
+    },
+    {
+     "name": "Hobbit",
+     "aliases": [
+      "Spectrum Hobbit"
+     ]
+    },
+    {
+     "name": "HC-91",
+     "aliases": [
+      "HC 91"
+     ]
+    },
+    {
+     "name": "TIM-S",
+     "aliases": [
+      "TIM S"
+     ]
+    },
+    {
+     "name": "CIP-03",
+     "aliases": [
+      "CIP 03",
+      "CIP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:ZX Spectrum clones",
+     "path": "",
+     "why": "enumerates named clones"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_ZX_Spectrum_clones",
+     "path": "",
+     "why": "clones listed by country"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame/sinclair",
+     "why": "MAME drivers for Pentagon, Scorpion, ATM and similar clones"
+    }
+   ]
+  },
+  {
+   "kind": "Model numbers inside the ES EVM and SM EVM families",
+   "why": "The sources name the series as articles, but individual models, many of them built in Bloc countries other than the USSR, have no category pages.",
+   "answers": [
+    {
+     "name": "ES-1020",
+     "aliases": [
+      "EC-1020",
+      "ES 1020",
+      "R-20"
+     ]
+    },
+    {
+     "name": "ES-1022",
+     "aliases": [
+      "EC-1022",
+      "ES 1022"
+     ]
+    },
+    {
+     "name": "ES-1033",
+     "aliases": [
+      "EC-1033",
+      "ES 1033"
+     ]
+    },
+    {
+     "name": "ES-1045",
+     "aliases": [
+      "EC-1045",
+      "ES 1045"
+     ]
+    },
+    {
+     "name": "ES-1055",
+     "aliases": [
+      "EC-1055",
+      "ES 1055",
+      "Robotron EC 1055"
+     ]
+    },
+    {
+     "name": "ES-1060",
+     "aliases": [
+      "EC-1060",
+      "ES 1060"
+     ]
+    },
+    {
+     "name": "ES-1066",
+     "aliases": [
+      "EC-1066",
+      "ES 1066"
+     ]
+    },
+    {
+     "name": "SM-1420",
+     "aliases": [
+      "SM 1420",
+      "CM-1420"
+     ]
+    },
+    {
+     "name": "SM-3",
+     "aliases": [
+      "SM 3",
+      "CM-3"
+     ]
+    },
+    {
+     "name": "SM-1800",
+     "aliases": [
+      "SM 1800",
+      "CM-1800"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/ES_EVM",
+     "path": "",
+     "why": "table of ES models and their builders"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ru.wikipedia.org/wiki/ЕС_ЭВМ",
+     "path": "",
+     "why": "full model list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ru.wikipedia.org/wiki/СМ_ЭВМ",
+     "path": "",
+     "why": "SM model list"
+    }
+   ]
+  },
+  {
+   "kind": "Soviet hobbyist and magazine 8080 micros",
+   "why": "These machines were published in Radio and Modelist-Konstruktor and built regionally, so many have no English article and miss the categories.",
+   "answers": [
+    {
+     "name": "Specialist",
+     "aliases": [
+      "Spetsialist",
+      "Специалист"
+     ]
+    },
+    {
+     "name": "Orion-128",
+     "aliases": [
+      "Orion 128",
+      "Орион-128"
+     ]
+    },
+    {
+     "name": "Apogey BK-01",
+     "aliases": [
+      "Apogee BK-01",
+      "Apogey"
+     ]
+    },
+    {
+     "name": "Mikrosha",
+     "aliases": [
+      "Микроша"
+     ]
+    },
+    {
+     "name": "Partner 01.01",
+     "aliases": [
+      "Partner",
+      "Партнёр 01.01"
+     ]
+    },
+    {
+     "name": "Lviv PK-01",
+     "aliases": [
+      "PK-01 Lviv",
+      "Lvov PK-01",
+      "Lviv"
+     ]
+    },
+    {
+     "name": "Irisha",
+     "aliases": [
+      "Ириша"
+     ]
+    },
+    {
+     "name": "Krista",
+     "aliases": [
+      "Криста"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame/ussr",
+     "why": "MAME drivers for Soviet micros"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ru.wikipedia.org/wiki/Категория:Появились_в_1987_году_в_СССР",
+     "path": "",
+     "why": "fallback; prefer ru wiki category Бытовые компьютеры СССР"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ru.wikipedia.org/wiki/Категория:Компьютеры_СССР",
+     "path": "",
+     "why": "Soviet computers on ru wiki"
+    }
+   ]
+  },
+  {
+   "kind": "Polish mainframes, minis and micros",
+   "why": "The plan has no Poland-specific category or list, and Polish context words alone will not surface Odra, MERA or Elwro.",
+   "answers": [
+    {
+     "name": "XYZ",
+     "aliases": [
+      "XYZ computer"
+     ]
+    },
+    {
+     "name": "ZAM-41",
+     "aliases": [
+      "ZAM 41"
+     ]
+    },
+    {
+     "name": "Odra 1305",
+     "aliases": [
+      "Odra",
+      "ODRA 1305"
+     ]
+    },
+    {
+     "name": "Odra 1204",
+     "aliases": [
+      "ODRA 1204"
+     ]
+    },
+    {
+     "name": "K-202",
+     "aliases": [
+      "K202"
+     ]
+    },
+    {
+     "name": "MERA 400",
+     "aliases": [
+      "MERA-400"
+     ]
+    },
+    {
+     "name": "Elwro 800 Junior",
+     "aliases": [
+      "Elwro Junior",
+      "Junior"
+     ]
+    },
+    {
+     "name": "Elwro",
+     "aliases": [
+      "Elwro 500"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://pl.wikipedia.org/wiki/Kategoria:Polskie_komputery",
+     "path": "",
+     "why": "Polish computers category"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Science and technology in Poland",
+     "path": "",
+     "why": "English-side articles"
+    }
+   ]
+  },
+  {
+   "kind": "Czechoslovak computers",
+   "why": "No Czechoslovak category is planned, so early relay machines and school micros other than the listed examples are missed.",
+   "answers": [
+    {
+     "name": "SAPO",
+     "aliases": [
+      "SAPO computer"
+     ]
+    },
+    {
+     "name": "EPOS",
+     "aliases": [
+      "EPOS 1"
+     ]
+    },
+    {
+     "name": "IQ 151",
+     "aliases": [
+      "IQ-151"
+     ]
+    },
+    {
+     "name": "Tesla Ondra",
+     "aliases": [
+      "Ondra"
+     ]
+    },
+    {
+     "name": "Didaktik Gama",
+     "aliases": [
+      "Gama"
+     ]
+    },
+    {
+     "name": "Didaktik M",
+     "aliases": [
+      "Didaktik M 90"
+     ]
+    },
+    {
+     "name": "Didaktik Kompakt",
+     "aliases": [
+      "Kompakt"
+     ]
+    },
+    {
+     "name": "SAPI-1",
+     "aliases": [
+      "SAPI 1",
+      "Tesla SAPI-1"
+     ]
+    },
+    {
+     "name": "PMD 85",
+     "aliases": [
+      "Tesla PMD 85",
+      "PMD-85"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://cs.wikipedia.org/wiki/Kategorie:Československé_počítače",
+     "path": "",
+     "why": "Czechoslovak computers category"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame",
+     "why": "pmd85, ondra, iq151, sapi1 drivers"
+    }
+   ]
+  },
+  {
+   "kind": "Hungarian and Romanian non-Spectrum machines",
+   "why": "No Hungary or Romania category is planned, and Videoton, Felix and the school micros sit outside the Soviet and GDR categories.",
+   "answers": [
+    {
+     "name": "MESz-1",
+     "aliases": [
+      "MESZ-1"
+     ]
+    },
+    {
+     "name": "Primo",
+     "aliases": [
+      "Microkey Primo"
+     ]
+    },
+    {
+     "name": "HT-1080Z",
+     "aliases": [
+      "HT 1080Z"
+     ]
+    },
+    {
+     "name": "Homelab",
+     "aliases": [
+      "Homelab 3",
+      "Aircomp"
+     ]
+    },
+    {
+     "name": "Videoton TV-Computer",
+     "aliases": [
+      "TVC",
+      "Videoton TVC"
+     ]
+    },
+    {
+     "name": "MECIPT-1",
+     "aliases": [
+      "MECIPT"
+     ]
+    },
+    {
+     "name": "Felix C-256",
+     "aliases": [
+      "Felix",
+      "FELIX C-256"
+     ]
+    },
+    {
+     "name": "aMIC",
+     "aliases": [
+      "AMIC"
+     ]
+    },
+    {
+     "name": "PRAE",
+     "aliases": [
+      "Prae"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame",
+     "why": "primo, homelab, tvc, ht1080z drivers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ro.wikipedia.org/wiki/Categorie:Calculatoare_românești",
+     "path": "",
+     "why": "Romanian computers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://hu.wikipedia.org/wiki/Kategória:Magyar_számítógépek",
+     "path": "",
+     "why": "Hungarian computers"
+    }
+   ]
+  },
+  {
+   "kind": "Bloc IBM PC compatibles and late micros",
+   "why": "PC clones fall under IBM PC compatible pages rather than Soviet or GDR categories, and the Soviet Iskra collides by name with the excluded Yugoslav Iskra.",
+   "answers": [
+    {
+     "name": "ES-1840",
+     "aliases": [
+      "EC-1840",
+      "ES 1840"
+     ]
+    },
+    {
+     "name": "ES-1841",
+     "aliases": [
+      "EC-1841",
+      "ES 1841"
+     ]
+    },
+    {
+     "name": "Iskra 1030",
+     "aliases": [
+      "Искра 1030"
+     ]
+    },
+    {
+     "name": "Poisk",
+     "aliases": [
+      "Поиск"
+     ]
+    },
+    {
+     "name": "Neiron I9.66",
+     "aliases": [
+      "Neuron",
+      "Нейрон"
+     ]
+    },
+    {
+     "name": "Elektronika MS 1502",
+     "aliases": [
+      "MS 1502"
+     ]
+    },
+    {
+     "name": "Robotron A 7150",
+     "aliases": [
+      "A7150",
+      "Robotron 7150"
+     ]
+    },
+    {
+     "name": "Robotron EC 1834",
+     "aliases": [
+      "EC 1834",
+      "ES 1834"
+     ]
+    },
+    {
+     "name": "Pravetz 16",
+     "aliases": [
+      "Pravets 16"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:IBM PC compatibles",
+     "path": "",
+     "why": "PC clones"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame/ussr",
+     "why": "ec184x, iskra, poisk drivers"
+    }
+   ]
+  },
+  {
+   "kind": "Elektronika DEC-clone and specialised models",
+   "why": "Category:PDP-11 lists DEC machines, not the Elektronika model numbers that cloned the PDP-8, the PDP-11 and the Cray.",
+   "answers": [
+    {
+     "name": "Elektronika 100",
+     "aliases": [
+      "Electronika 100",
+      "Elektronika-100"
+     ]
+    },
+    {
+     "name": "Elektronika 79",
+     "aliases": [
+      "Electronika 79"
+     ]
+    },
+    {
+     "name": "Elektronika 85",
+     "aliases": [
+      "Electronika 85"
+     ]
+    },
+    {
+     "name": "Elektronika SS BIS",
+     "aliases": [
+      "SS BIS"
+     ]
+    },
+    {
+     "name": "UKNC",
+     "aliases": [
+      "Elektronika MS 0511",
+      "MS 0511"
+     ]
+    },
+    {
+     "name": "Elektronika D3-28",
+     "aliases": [
+      "D3-28"
+     ]
+    },
+    {
+     "name": "BK-0011M",
+     "aliases": [
+      "Elektronika BK-0011M",
+      "BK-0011"
+     ]
+    },
+    {
+     "name": "DVK-3",
+     "aliases": [
+      "DVK 3"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ru.wikipedia.org/wiki/Электроника_(торговая_марка)",
+     "path": "",
+     "why": "Elektronika model list"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame/ussr",
+     "why": "bk, uknc, dvk drivers"
+    }
+   ]
+  }
+ ]
+}

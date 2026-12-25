@@ -1,0 +1,353 @@
+{
+ "cid": "android-version",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Point-release version numbers as aliases",
+   "why": "A per-release category and a harvest capped at 24 answers keep one entry per major release, so point and minor version numbers sit only inside table rows and never become aliases.",
+   "answers": [
+    {
+     "name": "Android 4.4",
+     "aliases": [
+      "4.4",
+      "KitKat 4.4"
+     ]
+    },
+    {
+     "name": "Android 8.1",
+     "aliases": [
+      "8.1",
+      "Oreo 8.1"
+     ]
+    },
+    {
+     "name": "Android 2.3",
+     "aliases": [
+      "2.3",
+      "Android 2.3.3"
+     ]
+    },
+    {
+     "name": "Android 7.1",
+     "aliases": [
+      "7.1",
+      "Nougat 7.1"
+     ]
+    },
+    {
+     "name": "Android 5.1",
+     "aliases": [
+      "5.1",
+      "Lollipop 5.1"
+     ]
+    },
+    {
+     "name": "Android 4.1",
+     "aliases": [
+      "4.1",
+      "Android 4.2",
+      "Android 4.3"
+     ]
+    },
+    {
+     "name": "Android 3.2",
+     "aliases": [
+      "3.2",
+      "Android 3.1"
+     ]
+    },
+    {
+     "name": "Android 2.0.1",
+     "aliases": [
+      "2.0.1",
+      "Android 2.1"
+     ]
+    },
+    {
+     "name": "Android 1.1",
+     "aliases": [
+      "1.1"
+     ]
+    },
+    {
+     "name": "Android 1.6",
+     "aliases": [
+      "1.6"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://source.android.com/docs/setup/reference/build-numbers",
+     "path": "",
+     "why": "AOSP table of codename, version and API level for every release"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Android_version_history",
+     "path": "",
+     "why": "per-version tables list every point release"
+    }
+   ]
+  },
+  {
+   "kind": "Internal dessert codenames of publicly named releases",
+   "why": "Wikipedia titles and categories use the marketed dessert name, so the internal dessert codename that each release carried inside Google appears only in passing prose, if at all.",
+   "answers": [
+    {
+     "name": "Key Lime Pie",
+     "aliases": [
+      "KLP"
+     ]
+    },
+    {
+     "name": "Lemon Meringue Pie",
+     "aliases": [
+      "LMP"
+     ]
+    },
+    {
+     "name": "Macadamia Nut Cookie",
+     "aliases": [
+      "MNC"
+     ]
+    },
+    {
+     "name": "New York Cheesecake",
+     "aliases": [
+      "NYC"
+     ]
+    },
+    {
+     "name": "Oatmeal Cookie",
+     "aliases": [
+      "OC"
+     ]
+    },
+    {
+     "name": "Pistachio Ice Cream",
+     "aliases": [
+      "PI"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Android_version_history",
+     "path": "",
+     "why": "per-release sections mention internal codenames"
+    },
+    {
+     "kind": "url",
+     "ref": "https://source.android.com/docs/setup/reference/build-numbers",
+     "path": "",
+     "why": "AOSP codename column"
+    }
+   ]
+  },
+  {
+   "kind": "Single-letter preview names of releases",
+   "why": "Google announced each release as \"Android L\", \"Android M\" and so on before naming it, and Wikipedia redirects those letter names to the final dessert or number title, so a harvest that reads titles never sees them.",
+   "answers": [
+    {
+     "name": "Android L",
+     "aliases": [
+      "L"
+     ]
+    },
+    {
+     "name": "Android M",
+     "aliases": [
+      "M"
+     ]
+    },
+    {
+     "name": "Android N",
+     "aliases": [
+      "N"
+     ]
+    },
+    {
+     "name": "Android O",
+     "aliases": [
+      "O"
+     ]
+    },
+    {
+     "name": "Android P",
+     "aliases": [
+      "P"
+     ]
+    },
+    {
+     "name": "Android Q",
+     "aliases": [
+      "Q"
+     ]
+    },
+    {
+     "name": "Android R",
+     "aliases": [
+      "R"
+     ]
+    },
+    {
+     "name": "Android S",
+     "aliases": [
+      "S"
+     ]
+    },
+    {
+     "name": "Android T",
+     "aliases": [
+      "T"
+     ]
+    },
+    {
+     "name": "Android U",
+     "aliases": [
+      "U"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://source.android.com/docs/setup/reference/build-numbers",
+     "path": "",
+     "why": "lists letter codenames next to versions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Android_version_history",
+     "path": "",
+     "why": "per-release sections give the preview letter names"
+    }
+   ]
+  },
+  {
+   "kind": "Named variant releases",
+   "why": "Variant releases are folded into their parent release's article, so the variant name never gets its own category entry or title.",
+   "answers": [
+    {
+     "name": "Android 12L",
+     "aliases": [
+      "12L",
+      "Snow Cone v2"
+     ]
+    },
+    {
+     "name": "Android 4.4W",
+     "aliases": [
+      "KitKat Watch",
+      "4.4W",
+      "KitKat Wear"
+     ]
+    },
+    {
+     "name": "Android 8.1",
+     "aliases": [
+      "Oreo MR1"
+     ]
+    },
+    {
+     "name": "Android 7.1",
+     "aliases": [
+      "Nougat MR1"
+     ]
+    },
+    {
+     "name": "Android 5.1",
+     "aliases": [
+      "Lollipop MR1"
+     ]
+    },
+    {
+     "name": "Android 6.0",
+     "aliases": [
+      "Marshmallow 6.0"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://developer.android.com/reference/android/os/Build.VERSION_CODES",
+     "path": "",
+     "why": "enumerates every variant, including KITKAT_WATCH and S_V2"
+    },
+    {
+     "kind": "url",
+     "ref": "https://source.android.com/docs/setup/reference/build-numbers",
+     "path": "",
+     "why": "AOSP variant rows"
+    }
+   ]
+  },
+  {
+   "kind": "Recent releases and their codenames",
+   "why": "Wikipedia categories and lists lag behind the newest releases, and those releases are marketed by number while their internal codename sits only in AOSP.",
+   "answers": [
+    {
+     "name": "Baklava",
+     "aliases": [
+      "Android 16",
+      "16"
+     ]
+    },
+    {
+     "name": "Cinnamon Bun",
+     "aliases": [
+      "Android 17",
+      "17"
+     ]
+    },
+    {
+     "name": "Vanilla Ice Cream",
+     "aliases": [
+      "Android 15",
+      "15"
+     ]
+    },
+    {
+     "name": "Upside Down Cake",
+     "aliases": [
+      "Android 14",
+      "14"
+     ]
+    },
+    {
+     "name": "Tiramisu",
+     "aliases": [
+      "Android 13",
+      "13"
+     ]
+    },
+    {
+     "name": "Snow Cone",
+     "aliases": [
+      "Android 12",
+      "12"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://source.android.com/docs/setup/reference/build-numbers",
+     "path": "",
+     "why": "current AOSP codename list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://developer.android.com/about/versions",
+     "path": "",
+     "why": "official list of recent releases"
+    }
+   ]
+  }
+ ]
+}

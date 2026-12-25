@@ -1,0 +1,195 @@
+{
+ "cid": "go-stdlib-package",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "nested packages added in Go 1.1 to 1.20 under parents that are not listed",
+   "why": "The API extracts jump from go1.txt to go1.21.txt, and the directory listings cover only encoding, go, crypto, net and runtime, so later additions under image, debug, mime, math, hash, io and testing are missed.",
+   "answers": [
+    {
+     "name": "math/bits",
+     "aliases": [
+      "bits"
+     ]
+    },
+    {
+     "name": "io/fs",
+     "aliases": [
+      "fs"
+     ]
+    },
+    {
+     "name": "hash/maphash",
+     "aliases": [
+      "maphash"
+     ]
+    },
+    {
+     "name": "testing/fstest",
+     "aliases": [
+      "fstest"
+     ]
+    },
+    {
+     "name": "image/color/palette",
+     "aliases": [
+      "palette"
+     ]
+    },
+    {
+     "name": "mime/quotedprintable",
+     "aliases": [
+      "quotedprintable"
+     ]
+    },
+    {
+     "name": "debug/buildinfo",
+     "aliases": [
+      "buildinfo"
+     ]
+    },
+    {
+     "name": "debug/plan9obj",
+     "aliases": [
+      "plan9obj"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/golang/api",
+     "path": "",
+     "why": "go1.1.txt to go1.20.txt hold every package added in the gap"
+    },
+    {
+     "kind": "url",
+     "ref": "https://pkg.go.dev/std",
+     "path": "",
+     "why": "full current package index"
+    }
+   ]
+  },
+  {
+   "kind": "third-level packages added in Go 1.1 to 1.20 inside listed parents",
+   "why": "The listings of src/net and src/go go only one level deep, and the API files for the releases that added these packages are not extracted.",
+   "answers": [
+    {
+     "name": "net/http/cookiejar",
+     "aliases": [
+      "cookiejar"
+     ]
+    },
+    {
+     "name": "net/http/httptrace",
+     "aliases": [
+      "httptrace"
+     ]
+    },
+    {
+     "name": "go/build/constraint",
+     "aliases": [
+      "constraint"
+     ]
+    },
+    {
+     "name": "go/doc/comment",
+     "aliases": [
+      "comment"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "golang/go",
+     "path": "src/net/http",
+     "why": "lists the net/http subpackages"
+    },
+    {
+     "kind": "github",
+     "ref": "golang/go",
+     "path": "src/go/build",
+     "why": "contains constraint"
+    },
+    {
+     "kind": "github",
+     "ref": "golang/go",
+     "path": "src/go/doc",
+     "why": "contains comment"
+    }
+   ]
+  },
+  {
+   "kind": "nested test-support packages new in Go 1.26",
+   "why": "The API extracts stop at go1.25.txt, and these packages sit below the depth or outside the parents that the listings cover.",
+   "answers": [
+    {
+     "name": "testing/cryptotest",
+     "aliases": [
+      "cryptotest"
+     ]
+    },
+    {
+     "name": "crypto/mlkem/mlkemtest",
+     "aliases": [
+      "mlkemtest"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "golang/go",
+     "path": "api/go1.26.txt",
+     "why": "API additions of Go 1.26"
+    },
+    {
+     "kind": "url",
+     "ref": "https://go.dev/doc/go1.26",
+     "path": "",
+     "why": "release notes name the new packages"
+    }
+   ]
+  },
+  {
+   "kind": "import-for-effect and platform-only packages",
+   "why": "The API files record exported symbols on a fixed set of platforms, so a package with no exported symbols or one built only for js/wasm never appears, and src/time and src/syscall are not listed.",
+   "answers": [
+    {
+     "name": "time/tzdata",
+     "aliases": [
+      "tzdata"
+     ]
+    },
+    {
+     "name": "syscall/js",
+     "aliases": [
+      "js"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "golang/go",
+     "path": "src/time",
+     "why": "contains the tzdata directory"
+    },
+    {
+     "kind": "github",
+     "ref": "golang/go",
+     "path": "src/syscall",
+     "why": "contains the js directory"
+    },
+    {
+     "kind": "url",
+     "ref": "https://pkg.go.dev/std",
+     "path": "",
+     "why": "index that does not depend on exported symbols"
+    }
+   ]
+  }
+ ]
+}

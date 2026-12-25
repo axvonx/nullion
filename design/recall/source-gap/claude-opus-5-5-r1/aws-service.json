@@ -1,0 +1,394 @@
+{
+ "cid": "aws-service",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "retired or sunset services dropped from current SDKs",
+   "why": "The listings are current SDK and CDK trees, so services that were shut down and had their clients removed no longer appear, and the Wikipedia categories rarely have pages for small retired products.",
+   "answers": [
+    {
+     "name": "AWS OpsWorks",
+     "aliases": [
+      "OpsWorks",
+      "OpsWorks Stacks",
+      "OpsWorks for Chef Automate"
+     ]
+    },
+    {
+     "name": "Amazon Honeycode",
+     "aliases": [
+      "Honeycode"
+     ]
+    },
+    {
+     "name": "AWS IoT Things Graph",
+     "aliases": [
+      "IoT Things Graph",
+      "Things Graph"
+     ]
+    },
+    {
+     "name": "AWS IoT 1-Click",
+     "aliases": [
+      "IoT 1-Click",
+      "IoT One Click"
+     ]
+    },
+    {
+     "name": "Amazon Lookout for Vision",
+     "aliases": [
+      "Lookout for Vision"
+     ]
+    },
+    {
+     "name": "Amazon Lookout for Metrics",
+     "aliases": [
+      "Lookout for Metrics"
+     ]
+    },
+    {
+     "name": "Amazon WorkDocs",
+     "aliases": [
+      "WorkDocs",
+      "Amazon Zocalo"
+     ]
+    },
+    {
+     "name": "Amazon Sumerian",
+     "aliases": [
+      "Sumerian"
+     ]
+    },
+    {
+     "name": "AWS Mobile Hub",
+     "aliases": [
+      "Mobile Hub"
+     ]
+    },
+    {
+     "name": "Amazon Elastic Inference",
+     "aliases": [
+      "Elastic Inference"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "aws/aws-sdk-go",
+     "path": "service",
+     "why": "archived v1 SDK keeps clients for services removed later"
+    },
+    {
+     "kind": "github",
+     "ref": "boto/boto",
+     "path": "boto",
+     "why": "legacy boto2 modules for early and retired services"
+    },
+    {
+     "kind": "url",
+     "ref": "https://aws.amazon.com/products/lifecycle/",
+     "path": "",
+     "why": "AWS product lifecycle page lists services in maintenance and sunset"
+    }
+   ]
+  },
+  {
+   "kind": "former names of renamed services",
+   "why": "SDK directories and CDK packages carry only the current namespace, so earlier brand names that players still type are absent.",
+   "answers": [
+    {
+     "name": "Amazon Elasticsearch Service",
+     "aliases": [
+      "Elasticsearch Service",
+      "Amazon ES",
+      "AWS Elasticsearch"
+     ]
+    },
+    {
+     "name": "AWS Single Sign-On",
+     "aliases": [
+      "AWS SSO",
+      "Single Sign-On"
+     ]
+    },
+    {
+     "name": "Amazon CloudWatch Events",
+     "aliases": [
+      "CloudWatch Events"
+     ]
+    },
+    {
+     "name": "Amazon Kinesis Data Analytics",
+     "aliases": [
+      "Kinesis Data Analytics",
+      "Kinesis Analytics"
+     ]
+    },
+    {
+     "name": "Amazon Kinesis Data Firehose",
+     "aliases": [
+      "Kinesis Firehose",
+      "Kinesis Data Firehose"
+     ]
+    },
+    {
+     "name": "Amazon CodeWhisperer",
+     "aliases": [
+      "CodeWhisperer"
+     ]
+    },
+    {
+     "name": "AWS Chatbot",
+     "aliases": [
+      "Chatbot"
+     ]
+    },
+    {
+     "name": "AWS Application Composer",
+     "aliases": [
+      "Application Composer"
+     ]
+    },
+    {
+     "name": "Amazon Elastic MapReduce",
+     "aliases": [
+      "Elastic MapReduce"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Timeline_of_Amazon_Web_Services",
+     "path": "",
+     "why": "dated launches under their original names"
+    },
+    {
+     "kind": "github",
+     "ref": "aws/aws-sdk-js",
+     "path": "apis",
+     "why": "v2 JS SDK API models carry older serviceFullName values"
+    }
+   ]
+  },
+  {
+   "kind": "full marketing names behind terse API namespaces",
+   "why": "Directory listings give short namespace slugs (drs, mgn, mwaa, ram), so the full product names players type may never be harvested.",
+   "answers": [
+    {
+     "name": "AWS Elastic Disaster Recovery",
+     "aliases": [
+      "Elastic Disaster Recovery",
+      "DRS"
+     ]
+    },
+    {
+     "name": "AWS Application Migration Service",
+     "aliases": [
+      "Application Migration Service",
+      "MGN"
+     ]
+    },
+    {
+     "name": "AWS Database Migration Service",
+     "aliases": [
+      "Database Migration Service",
+      "DMS"
+     ]
+    },
+    {
+     "name": "Amazon Managed Workflows for Apache Airflow",
+     "aliases": [
+      "MWAA",
+      "Managed Airflow"
+     ]
+    },
+    {
+     "name": "AWS Resource Access Manager",
+     "aliases": [
+      "Resource Access Manager",
+      "RAM"
+     ]
+    },
+    {
+     "name": "Amazon Simple Email Service",
+     "aliases": [
+      "SES",
+      "Simple Email Service"
+     ]
+    },
+    {
+     "name": "Amazon Simple Workflow Service",
+     "aliases": [
+      "SWF",
+      "Simple Workflow"
+     ]
+    },
+    {
+     "name": "AWS Entity Resolution",
+     "aliases": [
+      "Entity Resolution"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://docs.aws.amazon.com/general/latest/gr/aws-service-information.html",
+     "path": "",
+     "why": "endpoint pages per service under full names"
+    },
+    {
+     "kind": "url",
+     "ref": "https://aws.amazon.com/products/",
+     "path": "",
+     "why": "product catalogue with marketing names"
+    }
+   ]
+  },
+  {
+   "kind": "hardware, appliances and media software without an SDK client",
+   "why": "These products are sold as devices or on-premises software and have no API namespace of their own, so SDK and CDK listings cannot include them.",
+   "answers": [
+    {
+     "name": "AWS Elemental Live",
+     "aliases": [
+      "Elemental Live"
+     ]
+    },
+    {
+     "name": "AWS Elemental Server",
+     "aliases": [
+      "Elemental Server"
+     ]
+    },
+    {
+     "name": "AWS Elemental Conductor",
+     "aliases": [
+      "Elemental Conductor Live",
+      "Elemental Conductor File"
+     ]
+    },
+    {
+     "name": "AWS Elemental Delta",
+     "aliases": [
+      "Elemental Delta"
+     ]
+    },
+    {
+     "name": "AWS Elemental Link",
+     "aliases": [
+      "Elemental Link"
+     ]
+    },
+    {
+     "name": "AWS Snowcone",
+     "aliases": [
+      "Snowcone"
+     ]
+    },
+    {
+     "name": "AWS Snowmobile",
+     "aliases": [
+      "Snowmobile"
+     ]
+    },
+    {
+     "name": "AWS DeepLens",
+     "aliases": [
+      "DeepLens"
+     ]
+    },
+    {
+     "name": "AWS DeepComposer",
+     "aliases": [
+      "DeepComposer"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://aws.amazon.com/elemental-appliances-software/",
+     "path": "",
+     "why": "lists the Elemental appliance and software products"
+    },
+    {
+     "kind": "url",
+     "ref": "https://aws.amazon.com/snow/",
+     "path": "",
+     "why": "lists the Snow Family devices"
+    }
+   ]
+  },
+  {
+   "kind": "console-only and infrastructure offerings",
+   "why": "Services used only through the console or delivered as infrastructure placement have no SDK client and rarely get their own Wikipedia page.",
+   "answers": [
+    {
+     "name": "AWS CloudShell",
+     "aliases": [
+      "CloudShell"
+     ]
+    },
+    {
+     "name": "AWS Management Console",
+     "aliases": [
+      "AWS Console"
+     ]
+    },
+    {
+     "name": "AWS Console Mobile Application",
+     "aliases": [
+      "AWS Console Mobile App"
+     ]
+    },
+    {
+     "name": "AWS Local Zones",
+     "aliases": [
+      "Local Zones"
+     ]
+    },
+    {
+     "name": "AWS Wavelength",
+     "aliases": [
+      "Wavelength"
+     ]
+    },
+    {
+     "name": "AWS Managed Services",
+     "aliases": [
+      "AMS"
+     ]
+    },
+    {
+     "name": "AWS IQ",
+     "aliases": []
+    },
+    {
+     "name": "AWS Personal Health Dashboard",
+     "aliases": [
+      "Personal Health Dashboard",
+      "AWS Health Dashboard"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://aws.amazon.com/products/",
+     "path": "",
+     "why": "includes console-only tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://aws.amazon.com/about-aws/global-infrastructure/",
+     "path": "",
+     "why": "lists Local Zones, Wavelength and Outposts offerings"
+    }
+   ]
+  }
+ ]
+}

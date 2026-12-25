@@ -1,0 +1,445 @@
+{
+ "cid": "webcomic",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Korean webtoons",
+   "why": "The harvested categories are English-Wikipedia webcomic categories, while Korean portal series are filed under webtoon and manhwa categories that the plan never opened.",
+   "answers": [
+    {
+     "name": "Tower of God",
+     "aliases": [
+      "Sinui Tap"
+     ]
+    },
+    {
+     "name": "The God of High School",
+     "aliases": [
+      "God of High School"
+     ]
+    },
+    {
+     "name": "Noblesse",
+     "aliases": []
+    },
+    {
+     "name": "True Beauty",
+     "aliases": []
+    },
+    {
+     "name": "Sweet Home",
+     "aliases": []
+    },
+    {
+     "name": "Lookism",
+     "aliases": []
+    },
+    {
+     "name": "Hardcore Leveling Warrior",
+     "aliases": []
+    },
+    {
+     "name": "Cheese in the Trap",
+     "aliases": []
+    },
+    {
+     "name": "Misaeng",
+     "aliases": [
+      "Incomplete Life"
+     ]
+    },
+    {
+     "name": "Along with the Gods",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Webtoons",
+     "path": "",
+     "why": "enumerates webtoon series"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Manhwa titles",
+     "path": "",
+     "why": "Korean comic titles, many web-first"
+    }
+   ]
+  },
+  {
+   "kind": "Japanese web-first manga",
+   "why": "Manga that began on the web or in a web magazine are categorised as manga, not as webcomics.",
+   "answers": [
+    {
+     "name": "One-Punch Man",
+     "aliases": [
+      "One Punch Man",
+      "Onepunch-Man"
+     ]
+    },
+    {
+     "name": "Mob Psycho 100",
+     "aliases": []
+    },
+    {
+     "name": "Hetalia: Axis Powers",
+     "aliases": [
+      "Hetalia"
+     ]
+    },
+    {
+     "name": "Spy × Family",
+     "aliases": [
+      "Spy x Family",
+      "SpyxFamily"
+     ]
+    },
+    {
+     "name": "Kaiju No. 8",
+     "aliases": [
+      "Kaiju No 8"
+     ]
+    },
+    {
+     "name": "Hell's Paradise: Jigokuraku",
+     "aliases": [
+      "Hell's Paradise",
+      "Jigokuraku"
+     ]
+    },
+    {
+     "name": "Tomo-chan Is a Girl!",
+     "aliases": [
+      "Tomo-chan"
+     ]
+    },
+    {
+     "name": "Wotakoi: Love Is Hard for Otaku",
+     "aliases": [
+      "Wotakoi"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Japanese webcomics",
+     "path": "",
+     "why": "web-first Japanese comics"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Shōnen Jump+ manga",
+     "path": "",
+     "why": "web-magazine-first series"
+    }
+   ]
+  },
+  {
+   "kind": "English Webtoon and Tapas originals",
+   "why": "Platform-born English series from the 2010s and 2020s rarely get Wikipedia articles, so the categories omit them.",
+   "answers": [
+    {
+     "name": "Lore Olympus",
+     "aliases": []
+    },
+    {
+     "name": "Let's Play",
+     "aliases": []
+    },
+    {
+     "name": "Lumine",
+     "aliases": []
+    },
+    {
+     "name": "Castle Swimmer",
+     "aliases": []
+    },
+    {
+     "name": "Siren's Lament",
+     "aliases": []
+    },
+    {
+     "name": "SubZero",
+     "aliases": [
+      "Sub Zero"
+     ]
+    },
+    {
+     "name": "unOrdinary",
+     "aliases": [
+      "Unordinary"
+     ]
+    },
+    {
+     "name": "Midnight Poppy Land",
+     "aliases": []
+    },
+    {
+     "name": "Mage & Demon Queen",
+     "aliases": [
+      "Mage and Demon Queen"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.webtoons.com/en/originals",
+     "path": "",
+     "why": "lists Webtoon Originals"
+    },
+    {
+     "kind": "url",
+     "ref": "https://tapas.io/comics",
+     "path": "",
+     "why": "Tapas series index"
+    }
+   ]
+  },
+  {
+   "kind": "Independent long-form serials without Wikipedia articles",
+   "why": "Wikipedia notability rules leave out many well-known indie serials, so its categories never list them.",
+   "answers": [
+    {
+     "name": "Kill Six Billion Demons",
+     "aliases": [
+      "KSBD"
+     ]
+    },
+    {
+     "name": "Stand Still Stay Silent",
+     "aliases": [
+      "SSSS"
+     ]
+    },
+    {
+     "name": "Paranatural",
+     "aliases": []
+    },
+    {
+     "name": "Unsounded",
+     "aliases": []
+    },
+    {
+     "name": "Strong Female Protagonist",
+     "aliases": []
+    },
+    {
+     "name": "O Human Star",
+     "aliases": []
+    },
+    {
+     "name": "Never Satisfied",
+     "aliases": []
+    },
+    {
+     "name": "Prequel",
+     "aliases": []
+    },
+    {
+     "name": "Wilde Life",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://tvtropes.org/pmwiki/pmwiki.php/Main/Webcomics",
+     "path": "",
+     "why": "broad webcomic index"
+    },
+    {
+     "kind": "url",
+     "ref": "https://hiveworkscomics.com/",
+     "path": "",
+     "why": "lists Hiveworks member comics"
+    }
+   ]
+  },
+  {
+   "kind": "Social-media-first comics (Instagram, Tumblr, Twitter)",
+   "why": "Short comics born on social media after about 2012 are under-covered by the year-debut categories.",
+   "answers": [
+    {
+     "name": "Sarah's Scribbles",
+     "aliases": []
+    },
+    {
+     "name": "Strange Planet",
+     "aliases": []
+    },
+    {
+     "name": "The Awkward Yeti",
+     "aliases": [
+      "Heart and Brain"
+     ]
+    },
+    {
+     "name": "Poorly Drawn Lines",
+     "aliases": []
+    },
+    {
+     "name": "War and Peas",
+     "aliases": []
+    },
+    {
+     "name": "Safely Endangered",
+     "aliases": []
+    },
+    {
+     "name": "Extra Fabulous Comics",
+     "aliases": [
+      "EFC"
+     ]
+    },
+    {
+     "name": "Mr. Lovenstein",
+     "aliases": [
+      "Mr Lovenstein"
+     ]
+    },
+    {
+     "name": "Owlturd",
+     "aliases": [
+      "Owlturd Comix"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://tvtropes.org/pmwiki/pmwiki.php/Main/Webcomics",
+     "path": "",
+     "why": "indexes social-media comics"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Short form webcomics",
+     "path": "",
+     "why": "partial coverage, to check for misses"
+    }
+   ]
+  },
+  {
+   "kind": "Chinese web manhua",
+   "why": "Chinese portal series from Tencent and Bilibili are filed under manhua categories, which no English webcomic category lists.",
+   "answers": [
+    {
+     "name": "Fox Spirit Matchmaker",
+     "aliases": [
+      "Huyao Xiao Hongniang"
+     ]
+    },
+    {
+     "name": "The Outcast",
+     "aliases": [
+      "Yi Ren Zhi Xia",
+      "Hitori no Shita"
+     ]
+    },
+    {
+     "name": "Rakshasa Street",
+     "aliases": [
+      "Zhen Hun Jie"
+     ]
+    },
+    {
+     "name": "Spirit Pact",
+     "aliases": [
+      "Ling Qi"
+     ]
+    },
+    {
+     "name": "Silver Guardian",
+     "aliases": [
+      "Yin Zhi Shou Mu Zhe"
+     ]
+    },
+    {
+     "name": "Their Story",
+     "aliases": [
+      "Tamen de Gushi"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Chinese webcomics",
+     "path": "",
+     "why": "web-first Chinese comics"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Manhua titles",
+     "path": "",
+     "why": "Chinese titles, many web-first"
+    }
+   ]
+  },
+  {
+   "kind": "Non-English European and Latin American webcomics",
+   "why": "Only English Wikipedia categories were harvested, so French, German and Brazilian web-first comics are missed.",
+   "answers": [
+    {
+     "name": "Bouletcorp",
+     "aliases": [
+      "Boulet"
+     ]
+    },
+    {
+     "name": "Les Autres Gens",
+     "aliases": []
+    },
+    {
+     "name": "Nichtlustig",
+     "aliases": [
+      "Nicht lustig"
+     ]
+    },
+    {
+     "name": "Ma vie est tout à fait fascinante",
+     "aliases": []
+    },
+    {
+     "name": "Malvados",
+     "aliases": []
+    },
+    {
+     "name": "Um Sábado Qualquer",
+     "aliases": []
+    },
+    {
+     "name": "Sandra and Woo",
+     "aliases": [
+      "Sandra & Woo"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://fr.wikipedia.org/wiki/Catégorie:Blog_BD",
+     "path": "",
+     "why": "French web-first comic blogs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://de.wikipedia.org/wiki/Kategorie:Webcomic",
+     "path": "",
+     "why": "German webcomics"
+    },
+    {
+     "kind": "url",
+     "ref": "https://pt.wikipedia.org/wiki/Categoria:Webcomics",
+     "path": "",
+     "why": "Portuguese and Brazilian webcomics"
+    }
+   ]
+  }
+ ]
+}

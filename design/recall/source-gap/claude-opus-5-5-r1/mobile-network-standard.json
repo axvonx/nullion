@@ -1,0 +1,395 @@
+{
+ "cid": "mobile-network-standard",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "regional analog 1G variants",
+   "why": "Category pages list the parent system (TACS, NMT, AMPS) but not the national or band variants, which live only inside those articles' text.",
+   "answers": [
+    {
+     "name": "ETACS",
+     "aliases": [
+      "E-TACS",
+      "Extended TACS"
+     ]
+    },
+    {
+     "name": "JTACS",
+     "aliases": [
+      "J-TACS"
+     ]
+    },
+    {
+     "name": "NTACS",
+     "aliases": [
+      "N-TACS"
+     ]
+    },
+    {
+     "name": "N-AMPS",
+     "aliases": [
+      "NAMPS",
+      "Narrowband AMPS"
+     ]
+    },
+    {
+     "name": "NMT-450",
+     "aliases": [
+      "NMT450"
+     ]
+    },
+    {
+     "name": "NMT-900",
+     "aliases": [
+      "NMT900"
+     ]
+    },
+    {
+     "name": "Hicap",
+     "aliases": [
+      "NTT Hicap",
+      "MCS-L2"
+     ]
+    },
+    {
+     "name": "RTMI",
+     "aliases": [
+      "RTMS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/1G",
+     "path": "",
+     "why": "lists analog systems by country"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Total_Access_Communication_System",
+     "path": "",
+     "why": "ETACS, JTACS, NTACS variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Advanced_Mobile_Phone_System",
+     "path": "",
+     "why": "N-AMPS variant"
+    }
+   ]
+  },
+  {
+   "kind": "3GPP/3GPP2 radio-interface and evolution names",
+   "why": "The sources harvest page titles at the system level, so sub-standard names engineers use (radio interfaces, unlicensed variants, intermediate evolutions) are left inside articles.",
+   "answers": [
+    {
+     "name": "E-UTRA",
+     "aliases": [
+      "E-UTRAN",
+      "Evolved UTRA"
+     ]
+    },
+    {
+     "name": "TD-CDMA",
+     "aliases": [
+      "UTRA-TDD",
+      "UTRA TDD"
+     ]
+    },
+    {
+     "name": "EV-DV",
+     "aliases": [
+      "1xEV-DV"
+     ]
+    },
+    {
+     "name": "DC-HSPA+",
+     "aliases": [
+      "Dual-Carrier HSPA+",
+      "DC-HSDPA"
+     ]
+    },
+    {
+     "name": "Evolved EDGE",
+     "aliases": [
+      "EDGE Evolution"
+     ]
+    },
+    {
+     "name": "LTE-U",
+     "aliases": [
+      "LTE Unlicensed"
+     ]
+    },
+    {
+     "name": "LAA",
+     "aliases": [
+      "License Assisted Access"
+     ]
+    },
+    {
+     "name": "MulteFire",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_wireless_data_standards",
+     "path": "",
+     "why": "table of cellular data standards and variants"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:3GPP standards",
+     "path": "",
+     "why": "3GPP-published standards"
+    }
+   ]
+  },
+  {
+   "kind": "alternative and national 4G-era broadband standards",
+   "why": "Failed or regional rivals to LTE (Qualcomm, Korean, Japanese, Chinese, IEEE) have small articles that are often missing from the mobile-standard categories the pipeline uses.",
+   "answers": [
+    {
+     "name": "UMB",
+     "aliases": [
+      "Ultra Mobile Broadband"
+     ]
+    },
+    {
+     "name": "IEEE 802.20",
+     "aliases": [
+      "MBWA",
+      "Mobile Broadband Wireless Access"
+     ]
+    },
+    {
+     "name": "iBurst",
+     "aliases": [
+      "HC-SDMA"
+     ]
+    },
+    {
+     "name": "Flash-OFDM",
+     "aliases": [
+      "FLASH-OFDM"
+     ]
+    },
+    {
+     "name": "WiBro",
+     "aliases": [
+      "Wireless Broadband"
+     ]
+    },
+    {
+     "name": "WiMAX 2",
+     "aliases": [
+      "IEEE 802.16m",
+      "WirelessMAN-Advanced"
+     ]
+    },
+    {
+     "name": "XGP",
+     "aliases": [
+      "eXtended Global Platform"
+     ]
+    },
+    {
+     "name": "PHS",
+     "aliases": [
+      "Personal Handy-phone System"
+     ]
+    },
+    {
+     "name": "TD-LTE",
+     "aliases": [
+      "LTE TDD"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/4G",
+     "path": "",
+     "why": "lists 4G candidate systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_mobile_phone_standards",
+     "path": "",
+     "why": "standards by generation and region"
+    }
+   ]
+  },
+  {
+   "kind": "pre-3G wide-area mobile data networks",
+   "why": "The categories focus on voice-phone generations, so packet-radio and circuit-data networks from the 1990s fall outside them.",
+   "answers": [
+    {
+     "name": "CDPD",
+     "aliases": [
+      "Cellular Digital Packet Data"
+     ]
+    },
+    {
+     "name": "Mobitex",
+     "aliases": []
+    },
+    {
+     "name": "DataTAC",
+     "aliases": []
+    },
+    {
+     "name": "ARDIS",
+     "aliases": []
+    },
+    {
+     "name": "HSCSD",
+     "aliases": [
+      "High-Speed Circuit-Switched Data"
+     ]
+    },
+    {
+     "name": "CSD",
+     "aliases": [
+      "Circuit Switched Data"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "FOLDOC entries for 1990s mobile data networks"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Packet radio",
+     "path": "",
+     "why": "Mobitex, DataTAC, CDPD"
+    }
+   ]
+  },
+  {
+   "kind": "railway and public-safety cellular variants",
+   "why": "Rail and mission-critical radio standards sit under railway and trunked-radio categories, not under mobile phone standards.",
+   "answers": [
+    {
+     "name": "GSM-R",
+     "aliases": [
+      "GSM-Railway"
+     ]
+    },
+    {
+     "name": "LTE-R",
+     "aliases": [
+      "LTE-Railway"
+     ]
+    },
+    {
+     "name": "FRMCS",
+     "aliases": [
+      "Future Railway Mobile Communication System"
+     ]
+    },
+    {
+     "name": "TETRA",
+     "aliases": [
+      "Terrestrial Trunked Radio"
+     ]
+    },
+    {
+     "name": "TETRAPOL",
+     "aliases": []
+    },
+    {
+     "name": "MPT 1327",
+     "aliases": [
+      "MPT1327"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/GSM-R",
+     "path": "",
+     "why": "GSM-R, LTE-R, FRMCS"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Trunked radio systems",
+     "path": "",
+     "why": "TETRA, TETRAPOL, MPT 1327"
+    }
+   ]
+  },
+  {
+   "kind": "recent 5G evolutions and ITU umbrella labels",
+   "why": "Recent releases (5G-Advanced, RedCap) and ITU umbrella names postdate or sit outside the harvested categories.",
+   "answers": [
+    {
+     "name": "5G-Advanced",
+     "aliases": [
+      "5.5G",
+      "5G Advanced"
+     ]
+    },
+    {
+     "name": "RedCap",
+     "aliases": [
+      "NR RedCap",
+      "NR-Light",
+      "Reduced Capability"
+     ]
+    },
+    {
+     "name": "eRedCap",
+     "aliases": [
+      "enhanced RedCap"
+     ]
+    },
+    {
+     "name": "NR-U",
+     "aliases": [
+      "5G NR-U",
+      "NR Unlicensed"
+     ]
+    },
+    {
+     "name": "IMT-2020",
+     "aliases": []
+    },
+    {
+     "name": "IMT-2030",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/5G_NR",
+     "path": "",
+     "why": "NR variants incl. NR-U, RedCap"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/5G-Advanced",
+     "path": "",
+     "why": "5G-Advanced and its features"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/6G",
+     "path": "",
+     "why": "IMT-2030"
+    }
+   ]
+  }
+ ]
+}

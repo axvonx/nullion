@@ -1,0 +1,445 @@
+{
+ "cid": "c-stdlib-function",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "wide-character and multibyte functions (<wchar.h>, <wctype.h>)",
+   "why": "The listings cover only stdio, stdlib, string, math, ctype, time and threads, so the wchar and wctype directories are never read.",
+   "answers": [
+    {
+     "name": "wcslen",
+     "aliases": []
+    },
+    {
+     "name": "wcscmp",
+     "aliases": []
+    },
+    {
+     "name": "wcstol",
+     "aliases": []
+    },
+    {
+     "name": "mbrtowc",
+     "aliases": []
+    },
+    {
+     "name": "wcrtomb",
+     "aliases": []
+    },
+    {
+     "name": "fgetwc",
+     "aliases": []
+    },
+    {
+     "name": "fputws",
+     "aliases": []
+    },
+    {
+     "name": "wprintf",
+     "aliases": []
+    },
+    {
+     "name": "swprintf",
+     "aliases": []
+    },
+    {
+     "name": "iswalpha",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libc/src/wchar",
+     "why": "one file per wchar.h function"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libc/src/wctype",
+     "why": "wctype.h functions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/c/symbol_index",
+     "path": "",
+     "why": "full ISO C symbol index"
+    }
+   ]
+  },
+  {
+   "kind": "complex math (<complex.h>)",
+   "why": "The math directory holds real-valued math only; complex functions live in a separate complex directory that is not listed.",
+   "answers": [
+    {
+     "name": "cabs",
+     "aliases": []
+    },
+    {
+     "name": "csqrt",
+     "aliases": []
+    },
+    {
+     "name": "cexp",
+     "aliases": []
+    },
+    {
+     "name": "carg",
+     "aliases": []
+    },
+    {
+     "name": "creal",
+     "aliases": []
+    },
+    {
+     "name": "cimag",
+     "aliases": []
+    },
+    {
+     "name": "conj",
+     "aliases": []
+    },
+    {
+     "name": "cpow",
+     "aliases": []
+    },
+    {
+     "name": "clog",
+     "aliases": []
+    },
+    {
+     "name": "cproj",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libc/src/complex",
+     "why": "complex.h implementations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/c/numeric/complex",
+     "path": "",
+     "why": "enumerates complex.h"
+    }
+   ]
+  },
+  {
+   "kind": "atomic operations (<stdatomic.h>)",
+   "why": "The stdatomic header comes from the compiler rather than libc/src, so the llvm libc listings never contain it.",
+   "answers": [
+    {
+     "name": "atomic_load",
+     "aliases": []
+    },
+    {
+     "name": "atomic_store",
+     "aliases": []
+    },
+    {
+     "name": "atomic_exchange",
+     "aliases": []
+    },
+    {
+     "name": "atomic_compare_exchange_strong",
+     "aliases": []
+    },
+    {
+     "name": "atomic_compare_exchange_weak",
+     "aliases": []
+    },
+    {
+     "name": "atomic_fetch_add",
+     "aliases": []
+    },
+    {
+     "name": "atomic_flag_test_and_set",
+     "aliases": []
+    },
+    {
+     "name": "atomic_thread_fence",
+     "aliases": []
+    },
+    {
+     "name": "atomic_init",
+     "aliases": []
+    },
+    {
+     "name": "kill_dependency",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "clang/lib/Headers/stdatomic.h",
+     "why": "declares every stdatomic.h macro and function"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/c/atomic",
+     "path": "",
+     "why": "lists the atomic library"
+    }
+   ]
+  },
+  {
+   "kind": "Annex K bounds-checked _s functions",
+   "why": "llvm libc does not implement the optional Annex K, so no listed directory contains these names.",
+   "answers": [
+    {
+     "name": "strcpy_s",
+     "aliases": []
+    },
+    {
+     "name": "strcat_s",
+     "aliases": []
+    },
+    {
+     "name": "memcpy_s",
+     "aliases": []
+    },
+    {
+     "name": "fopen_s",
+     "aliases": []
+    },
+    {
+     "name": "printf_s",
+     "aliases": []
+    },
+    {
+     "name": "sprintf_s",
+     "aliases": []
+    },
+    {
+     "name": "gets_s",
+     "aliases": []
+    },
+    {
+     "name": "qsort_s",
+     "aliases": []
+    },
+    {
+     "name": "strtok_s",
+     "aliases": []
+    },
+    {
+     "name": "set_constraint_handler_s",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/c/symbol_index",
+     "path": "",
+     "why": "includes the Annex K _s names"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/c/string/byte",
+     "path": "",
+     "why": "string functions with _s variants"
+    }
+   ]
+  },
+  {
+   "kind": "program control, signals, varargs, locale and assert (<setjmp.h>, <signal.h>, <stdarg.h>, <locale.h>, <assert.h>)",
+   "why": "These headers have their own libc/src directories, or are compiler macros, and none of them is among the listed paths.",
+   "answers": [
+    {
+     "name": "setjmp",
+     "aliases": []
+    },
+    {
+     "name": "longjmp",
+     "aliases": []
+    },
+    {
+     "name": "signal",
+     "aliases": []
+    },
+    {
+     "name": "raise",
+     "aliases": []
+    },
+    {
+     "name": "va_start",
+     "aliases": []
+    },
+    {
+     "name": "va_arg",
+     "aliases": []
+    },
+    {
+     "name": "va_end",
+     "aliases": []
+    },
+    {
+     "name": "va_copy",
+     "aliases": []
+    },
+    {
+     "name": "setlocale",
+     "aliases": []
+    },
+    {
+     "name": "localeconv",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libc/src/setjmp",
+     "why": "setjmp.h functions"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libc/src/signal",
+     "why": "signal and raise"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libc/src/locale",
+     "why": "setlocale and localeconv"
+    }
+   ]
+  },
+  {
+   "kind": "floating-point environment and classification (<fenv.h>, math macros)",
+   "why": "fenv has its own unlisted directory, and classification macros such as fpclassify are header macros rather than one-file functions.",
+   "answers": [
+    {
+     "name": "feclearexcept",
+     "aliases": []
+    },
+    {
+     "name": "fegetround",
+     "aliases": []
+    },
+    {
+     "name": "fesetround",
+     "aliases": []
+    },
+    {
+     "name": "feraiseexcept",
+     "aliases": []
+    },
+    {
+     "name": "fetestexcept",
+     "aliases": []
+    },
+    {
+     "name": "fegetenv",
+     "aliases": []
+    },
+    {
+     "name": "feholdexcept",
+     "aliases": []
+    },
+    {
+     "name": "fpclassify",
+     "aliases": []
+    },
+    {
+     "name": "isfinite",
+     "aliases": []
+    },
+    {
+     "name": "signbit",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libc/src/fenv",
+     "why": "fenv.h functions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/c/numeric/fenv",
+     "path": "",
+     "why": "lists fenv.h"
+    }
+   ]
+  },
+  {
+   "kind": "C23 and integer-width additions (<stdbit.h>, <inttypes.h>, <uchar.h>)",
+   "why": "These newer or smaller headers have their own unlisted libc/src directories.",
+   "answers": [
+    {
+     "name": "stdc_count_ones",
+     "aliases": []
+    },
+    {
+     "name": "stdc_leading_zeros",
+     "aliases": []
+    },
+    {
+     "name": "stdc_bit_width",
+     "aliases": []
+    },
+    {
+     "name": "stdc_has_single_bit",
+     "aliases": []
+    },
+    {
+     "name": "imaxabs",
+     "aliases": []
+    },
+    {
+     "name": "imaxdiv",
+     "aliases": []
+    },
+    {
+     "name": "strtoimax",
+     "aliases": []
+    },
+    {
+     "name": "mbrtoc16",
+     "aliases": []
+    },
+    {
+     "name": "c16rtomb",
+     "aliases": []
+    },
+    {
+     "name": "mbrtoc8",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libc/src/stdbit",
+     "why": "stdbit.h functions"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libc/src/inttypes",
+     "why": "inttypes.h functions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/c/numeric/bit_manip",
+     "path": "",
+     "why": "lists stdbit.h"
+    }
+   ]
+  }
+ ]
+}

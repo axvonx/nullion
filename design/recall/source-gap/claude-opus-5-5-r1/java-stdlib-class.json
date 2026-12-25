@@ -1,0 +1,575 @@
+{
+ "cid": "java-stdlib-class",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "AWT and Swing subpackage types",
+   "why": "The java/awt and javax/swing listings are non-recursive, so event, image, geom, font, table, tree, border, text and other subpackages, plus javax.imageio, are never read.",
+   "answers": [
+    {
+     "name": "ActionListener",
+     "aliases": [
+      "java.awt.event.ActionListener"
+     ]
+    },
+    {
+     "name": "KeyEvent",
+     "aliases": [
+      "java.awt.event.KeyEvent"
+     ]
+    },
+    {
+     "name": "MouseAdapter",
+     "aliases": [
+      "java.awt.event.MouseAdapter"
+     ]
+    },
+    {
+     "name": "BufferedImage",
+     "aliases": [
+      "java.awt.image.BufferedImage"
+     ]
+    },
+    {
+     "name": "AffineTransform",
+     "aliases": [
+      "java.awt.geom.AffineTransform"
+     ]
+    },
+    {
+     "name": "Rectangle2D",
+     "aliases": [
+      "java.awt.geom.Rectangle2D"
+     ]
+    },
+    {
+     "name": "DefaultTableModel",
+     "aliases": [
+      "javax.swing.table.DefaultTableModel"
+     ]
+    },
+    {
+     "name": "DefaultMutableTreeNode",
+     "aliases": [
+      "javax.swing.tree.DefaultMutableTreeNode"
+     ]
+    },
+    {
+     "name": "EmptyBorder",
+     "aliases": [
+      "javax.swing.border.EmptyBorder"
+     ]
+    },
+    {
+     "name": "ImageIO",
+     "aliases": [
+      "javax.imageio.ImageIO"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.desktop/share/classes/java/awt/event",
+     "why": "AWT event types"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.desktop/share/classes/javax/swing/table",
+     "why": "Swing table types"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.oracle.com/en/java/javase/25/docs/api/java.desktop/module-summary.html",
+     "path": "",
+     "why": "all java.desktop packages"
+    }
+   ]
+  },
+  {
+   "kind": "Types in modules other than java.base and java.desktop",
+   "why": "Only java.base and java.desktop paths are listed, so the java.sql, java.net.http, java.logging, java.xml, java.rmi and java.management modules are absent.",
+   "answers": [
+    {
+     "name": "Connection",
+     "aliases": [
+      "java.sql.Connection"
+     ]
+    },
+    {
+     "name": "PreparedStatement",
+     "aliases": [
+      "java.sql.PreparedStatement"
+     ]
+    },
+    {
+     "name": "ResultSet",
+     "aliases": [
+      "java.sql.ResultSet"
+     ]
+    },
+    {
+     "name": "DriverManager",
+     "aliases": [
+      "java.sql.DriverManager"
+     ]
+    },
+    {
+     "name": "DataSource",
+     "aliases": [
+      "javax.sql.DataSource"
+     ]
+    },
+    {
+     "name": "HttpClient",
+     "aliases": [
+      "java.net.http.HttpClient"
+     ]
+    },
+    {
+     "name": "HttpRequest",
+     "aliases": [
+      "java.net.http.HttpRequest"
+     ]
+    },
+    {
+     "name": "HttpResponse",
+     "aliases": [
+      "java.net.http.HttpResponse"
+     ]
+    },
+    {
+     "name": "Logger",
+     "aliases": [
+      "java.util.logging.Logger"
+     ]
+    },
+    {
+     "name": "DocumentBuilder",
+     "aliases": [
+      "javax.xml.parsers.DocumentBuilder"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.sql/share/classes/java/sql",
+     "why": "JDBC types"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.net.http/share/classes/java/net/http",
+     "why": "HTTP client types"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.oracle.com/en/java/javase/25/docs/api/allclasses-index.html",
+     "path": "",
+     "why": "every SE type across all modules"
+    }
+   ]
+  },
+  {
+   "kind": "Unlisted java.base data and utility packages",
+   "why": "Packages such as java.util.regex, java.util.zip, java.math, java.nio.charset, javax.crypto and the java.nio root are not listed, and the nio buffers are generated from templates rather than stored as .java files.",
+   "answers": [
+    {
+     "name": "Pattern",
+     "aliases": [
+      "java.util.regex.Pattern"
+     ]
+    },
+    {
+     "name": "Matcher",
+     "aliases": [
+      "java.util.regex.Matcher"
+     ]
+    },
+    {
+     "name": "ZipFile",
+     "aliases": [
+      "java.util.zip.ZipFile"
+     ]
+    },
+    {
+     "name": "GZIPInputStream",
+     "aliases": [
+      "java.util.zip.GZIPInputStream"
+     ]
+    },
+    {
+     "name": "CRC32",
+     "aliases": [
+      "java.util.zip.CRC32"
+     ]
+    },
+    {
+     "name": "BigDecimal",
+     "aliases": [
+      "java.math.BigDecimal"
+     ]
+    },
+    {
+     "name": "BigInteger",
+     "aliases": [
+      "java.math.BigInteger"
+     ]
+    },
+    {
+     "name": "ByteBuffer",
+     "aliases": [
+      "java.nio.ByteBuffer"
+     ]
+    },
+    {
+     "name": "StandardCharsets",
+     "aliases": [
+      "java.nio.charset.StandardCharsets"
+     ]
+    },
+    {
+     "name": "Cipher",
+     "aliases": [
+      "javax.crypto.Cipher"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/util/regex",
+     "why": "regex types"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/math",
+     "why": "BigDecimal, BigInteger"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/nio/package-summary.html",
+     "path": "",
+     "why": "generated buffer classes"
+    }
+   ]
+  },
+  {
+   "kind": "java.lang subpackages (invoke, ref, annotation, foreign)",
+   "why": "The java/lang listing does not recurse, and only java/lang/reflect is added separately, so java.lang.invoke, ref, annotation and the newer java.lang.foreign are missed.",
+   "answers": [
+    {
+     "name": "VarHandle",
+     "aliases": [
+      "java.lang.invoke.VarHandle"
+     ]
+    },
+    {
+     "name": "MethodHandle",
+     "aliases": [
+      "java.lang.invoke.MethodHandle"
+     ]
+    },
+    {
+     "name": "MethodHandles",
+     "aliases": [
+      "java.lang.invoke.MethodHandles"
+     ]
+    },
+    {
+     "name": "WeakReference",
+     "aliases": [
+      "java.lang.ref.WeakReference"
+     ]
+    },
+    {
+     "name": "SoftReference",
+     "aliases": [
+      "java.lang.ref.SoftReference"
+     ]
+    },
+    {
+     "name": "Cleaner",
+     "aliases": [
+      "java.lang.ref.Cleaner"
+     ]
+    },
+    {
+     "name": "Retention",
+     "aliases": [
+      "java.lang.annotation.Retention"
+     ]
+    },
+    {
+     "name": "ElementType",
+     "aliases": [
+      "java.lang.annotation.ElementType"
+     ]
+    },
+    {
+     "name": "Arena",
+     "aliases": [
+      "java.lang.foreign.Arena"
+     ]
+    },
+    {
+     "name": "MemorySegment",
+     "aliases": [
+      "java.lang.foreign.MemorySegment"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/lang/invoke",
+     "why": "method and var handles"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/lang/ref",
+     "why": "reference types, Cleaner"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/lang/foreign",
+     "why": "FFM API (Java 22+)"
+    }
+   ]
+  },
+  {
+   "kind": "java.time subpackages (format, temporal, chrono, zone)",
+   "why": "The java/time listing does not recurse, so formatting, temporal-unit, chronology and zone-rule types are skipped.",
+   "answers": [
+    {
+     "name": "DateTimeFormatter",
+     "aliases": [
+      "java.time.format.DateTimeFormatter"
+     ]
+    },
+    {
+     "name": "ChronoUnit",
+     "aliases": [
+      "java.time.temporal.ChronoUnit"
+     ]
+    },
+    {
+     "name": "ChronoField",
+     "aliases": [
+      "java.time.temporal.ChronoField"
+     ]
+    },
+    {
+     "name": "TemporalAdjusters",
+     "aliases": [
+      "java.time.temporal.TemporalAdjusters"
+     ]
+    },
+    {
+     "name": "Temporal",
+     "aliases": [
+      "java.time.temporal.Temporal"
+     ]
+    },
+    {
+     "name": "FormatStyle",
+     "aliases": [
+      "java.time.format.FormatStyle"
+     ]
+    },
+    {
+     "name": "JapaneseDate",
+     "aliases": [
+      "java.time.chrono.JapaneseDate"
+     ]
+    },
+    {
+     "name": "HijrahDate",
+     "aliases": [
+      "java.time.chrono.HijrahDate"
+     ]
+    },
+    {
+     "name": "ZoneRules",
+     "aliases": [
+      "java.time.zone.ZoneRules"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/time/format",
+     "why": "formatter types"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/time/temporal",
+     "why": "units, fields, adjusters"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/time/chrono",
+     "why": "calendar systems"
+    }
+   ]
+  },
+  {
+   "kind": "Atomic and lock types in java.util.concurrent subpackages",
+   "why": "The java/util/concurrent listing does not recurse into atomic and locks, which hold several of the spec's own example answers.",
+   "answers": [
+    {
+     "name": "AtomicInteger",
+     "aliases": [
+      "java.util.concurrent.atomic.AtomicInteger"
+     ]
+    },
+    {
+     "name": "AtomicLong",
+     "aliases": [
+      "java.util.concurrent.atomic.AtomicLong"
+     ]
+    },
+    {
+     "name": "AtomicReference",
+     "aliases": [
+      "java.util.concurrent.atomic.AtomicReference"
+     ]
+    },
+    {
+     "name": "LongAdder",
+     "aliases": [
+      "java.util.concurrent.atomic.LongAdder"
+     ]
+    },
+    {
+     "name": "ReentrantLock",
+     "aliases": [
+      "java.util.concurrent.locks.ReentrantLock"
+     ]
+    },
+    {
+     "name": "ReentrantReadWriteLock",
+     "aliases": [
+      "java.util.concurrent.locks.ReentrantReadWriteLock"
+     ]
+    },
+    {
+     "name": "StampedLock",
+     "aliases": [
+      "java.util.concurrent.locks.StampedLock"
+     ]
+    },
+    {
+     "name": "Condition",
+     "aliases": [
+      "java.util.concurrent.locks.Condition"
+     ]
+    },
+    {
+     "name": "LockSupport",
+     "aliases": [
+      "java.util.concurrent.locks.LockSupport"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/util/concurrent/atomic",
+     "why": "atomic types"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/util/concurrent/locks",
+     "why": "lock types"
+    }
+   ]
+  },
+  {
+   "kind": "Public nested types",
+   "why": "File listings only yield top-level types, so nested types such as Map.Entry and Thread.State, which the spec accepts, never appear.",
+   "answers": [
+    {
+     "name": "Map.Entry",
+     "aliases": [
+      "Entry",
+      "java.util.Map.Entry"
+     ]
+    },
+    {
+     "name": "Thread.State",
+     "aliases": [
+      "java.lang.Thread.State"
+     ]
+    },
+    {
+     "name": "Thread.Builder",
+     "aliases": [
+      "java.lang.Thread.Builder"
+     ]
+    },
+    {
+     "name": "ProcessBuilder.Redirect",
+     "aliases": [
+      "java.lang.ProcessBuilder.Redirect"
+     ]
+    },
+    {
+     "name": "Character.UnicodeBlock",
+     "aliases": [
+      "java.lang.Character.UnicodeBlock"
+     ]
+    },
+    {
+     "name": "AbstractMap.SimpleEntry",
+     "aliases": [
+      "SimpleEntry",
+      "java.util.AbstractMap.SimpleEntry"
+     ]
+    },
+    {
+     "name": "Locale.Builder",
+     "aliases": [
+      "java.util.Locale.Builder"
+     ]
+    },
+    {
+     "name": "Stream.Builder",
+     "aliases": [
+      "java.util.stream.Stream.Builder"
+     ]
+    },
+    {
+     "name": "Collector.Characteristics",
+     "aliases": [
+      "java.util.stream.Collector.Characteristics"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://docs.oracle.com/en/java/javase/25/docs/api/allclasses-index.html",
+     "path": "",
+     "why": "lists nested types as Outer.Inner"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,370 @@
+{
+ "cid": "self-hosted-app",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Apps released or renamed in the last year or two",
+   "why": "awesome-selfhosted only merges projects after a minimum age and release history, and Wikipedia categories trail even further, so newly launched or renamed apps are absent.",
+   "answers": [
+    {
+     "name": "Karakeep",
+     "aliases": [
+      "Hoarder"
+     ]
+    },
+    {
+     "name": "Dawarich",
+     "aliases": []
+    },
+    {
+     "name": "Pocket ID",
+     "aliases": [
+      "PocketID"
+     ]
+    },
+    {
+     "name": "Pinchflat",
+     "aliases": []
+    },
+    {
+     "name": "Papra",
+     "aliases": []
+    },
+    {
+     "name": "Tududi",
+     "aliases": []
+    },
+    {
+     "name": "Ryot",
+     "aliases": []
+    },
+    {
+     "name": "Postiz",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://selfh.st/apps/",
+     "path": "",
+     "why": "Directory that adds new self-hosted apps quickly"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/self-hosted",
+     "path": "",
+     "why": "GitHub topic page for recent self-hosted repos"
+    }
+   ]
+  },
+  {
+   "kind": "Discontinued or archived self-hosted apps",
+   "why": "awesome-selfhosted removes unmaintained and archived projects, so older apps that people still name are no longer in the current data.",
+   "answers": [
+    {
+     "name": "Subsonic",
+     "aliases": []
+    },
+    {
+     "name": "Madsonic",
+     "aliases": []
+    },
+    {
+     "name": "Libresonic",
+     "aliases": []
+    },
+    {
+     "name": "Airsonic",
+     "aliases": []
+    },
+    {
+     "name": "Searx",
+     "aliases": []
+    },
+    {
+     "name": "StatusNet",
+     "aliases": []
+    },
+    {
+     "name": "Tiny Tiny RSS",
+     "aliases": [
+      "tt-rss",
+      "ttrss"
+     ]
+    },
+    {
+     "name": "Sandstorm",
+     "aliases": [
+      "Sandstorm.io"
+     ]
+    },
+    {
+     "name": "Piwik",
+     "aliases": []
+    },
+    {
+     "name": "Cozy Cloud",
+     "aliases": [
+      "Cozy"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Free software web applications",
+     "path": "",
+     "why": "Keeps historical web apps that are no longer maintained"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Streaming media systems",
+     "path": "",
+     "why": "Lists the Subsonic family of music servers"
+    }
+   ]
+  },
+  {
+   "kind": "Self-hosted LLM chat and AI front-ends",
+   "why": "This kind appeared after 2023 and is thinly covered by awesome-selfhosted and by the Wikipedia categories that were chosen.",
+   "answers": [
+    {
+     "name": "Open WebUI",
+     "aliases": [
+      "Ollama WebUI"
+     ]
+    },
+    {
+     "name": "LibreChat",
+     "aliases": []
+    },
+    {
+     "name": "AnythingLLM",
+     "aliases": []
+    },
+    {
+     "name": "LobeChat",
+     "aliases": [
+      "Lobe Chat"
+     ]
+    },
+    {
+     "name": "Perplexica",
+     "aliases": []
+    },
+    {
+     "name": "SillyTavern",
+     "aliases": []
+    },
+    {
+     "name": "Khoj",
+     "aliases": []
+    },
+    {
+     "name": "NextChat",
+     "aliases": [
+      "ChatGPT-Next-Web"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "janhq/awesome-local-ai",
+     "path": "README.md",
+     "why": "Enumerates local and self-hosted AI apps"
+    },
+    {
+     "kind": "url",
+     "ref": "https://selfh.st/apps/",
+     "path": "",
+     "why": "Has an AI category"
+    }
+   ]
+  },
+  {
+   "kind": "Commercial home-media and camera/NVR servers",
+   "why": "awesome-selfhosted favours free software and lists proprietary apps only partially, and Wikipedia has no category for home camera or DVR servers.",
+   "answers": [
+    {
+     "name": "Roon Server",
+     "aliases": [
+      "Roon",
+      "Roon Core"
+     ]
+    },
+    {
+     "name": "Channels DVR",
+     "aliases": []
+    },
+    {
+     "name": "Blue Iris",
+     "aliases": []
+    },
+    {
+     "name": "Agent DVR",
+     "aliases": [
+      "iSpy Agent DVR"
+     ]
+    },
+    {
+     "name": "Scrypted",
+     "aliases": []
+    },
+    {
+     "name": "Frigate",
+     "aliases": [
+      "Frigate NVR"
+     ]
+    },
+    {
+     "name": "Shinobi",
+     "aliases": []
+    },
+    {
+     "name": "Homebridge",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "awesome-selfhosted/awesome-selfhosted",
+     "path": "non-free.md",
+     "why": "The proprietary self-hosted list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://selfh.st/apps/",
+     "path": "",
+     "why": "Includes commercial and NVR apps"
+    }
+   ]
+  },
+  {
+   "kind": "Chinese-ecosystem self-hosted apps",
+   "why": "Apps documented mainly in Chinese rarely reach the English awesome list or English Wikipedia categories.",
+   "answers": [
+    {
+     "name": "AList",
+     "aliases": [
+      "Alist"
+     ]
+    },
+    {
+     "name": "Cloudreve",
+     "aliases": []
+    },
+    {
+     "name": "Halo",
+     "aliases": [
+      "Halo CMS"
+     ]
+    },
+    {
+     "name": "Lsky Pro",
+     "aliases": [
+      "Lsky"
+     ]
+    },
+    {
+     "name": "KodExplorer",
+     "aliases": [
+      "Kodbox",
+      "KodCloud"
+     ]
+    },
+    {
+     "name": "Qinglong",
+     "aliases": [
+      "青龙"
+     ]
+    },
+    {
+     "name": "Reader",
+     "aliases": [
+      "阅读"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/self-hosted?l=chinese",
+     "path": "",
+     "why": "Self-hosted repos written in Chinese"
+    },
+    {
+     "kind": "url",
+     "ref": "https://selfh.st/apps/",
+     "path": "",
+     "why": "Includes AList and Cloudreve"
+    }
+   ]
+  },
+  {
+   "kind": "Fediverse server forks",
+   "why": "awesome-selfhosted and Wikipedia list the parent projects but seldom the forks, such as the Misskey and Pleroma descendants.",
+   "answers": [
+    {
+     "name": "Sharkey",
+     "aliases": []
+    },
+    {
+     "name": "Iceshrimp",
+     "aliases": []
+    },
+    {
+     "name": "Akkoma",
+     "aliases": []
+    },
+    {
+     "name": "Firefish",
+     "aliases": [
+      "Calckey"
+     ]
+    },
+    {
+     "name": "GoToSocial",
+     "aliases": []
+    },
+    {
+     "name": "Mbin",
+     "aliases": []
+    },
+    {
+     "name": "Kbin",
+     "aliases": []
+    },
+    {
+     "name": "Glitch-soc",
+     "aliases": [
+      "glitch-soc"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "emilebosch/awesome-fediverse",
+     "path": "README.md",
+     "why": "Enumerates fediverse server software"
+    },
+    {
+     "kind": "url",
+     "ref": "https://fediverse.party/en/miscellaneous/",
+     "path": "",
+     "why": "Catalogue of fediverse projects and forks"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Fediverse",
+     "path": "",
+     "why": "Wikipedia fediverse software"
+    }
+   ]
+  }
+ ]
+}

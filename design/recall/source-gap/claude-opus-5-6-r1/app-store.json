@@ -1,0 +1,625 @@
+{
+ "cid": "app-store",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Chinese and other Asian Android stores",
+   "why": "English Wikipedia categories need an English article per store, and most Chinese vendor and portal stores have none or are covered only inside the parent company's article.",
+   "answers": [
+    {
+     "name": "Tencent MyApp",
+     "aliases": [
+      "MyApp",
+      "Yingyongbao",
+      "Tencent App Store",
+      "应用宝"
+     ]
+    },
+    {
+     "name": "Wandoujia",
+     "aliases": [
+      "SnapPea",
+      "豌豆荚"
+     ]
+    },
+    {
+     "name": "360 Mobile Assistant",
+     "aliases": [
+      "Qihoo 360 app store",
+      "360 Market"
+     ]
+    },
+    {
+     "name": "Baidu Mobile Assistant",
+     "aliases": [
+      "Baidu App Store",
+      "Baidu Shouji Zhushou"
+     ]
+    },
+    {
+     "name": "OPPO App Market",
+     "aliases": [
+      "OPPO Software Store",
+      "HeyTap App Market"
+     ]
+    },
+    {
+     "name": "vivo App Store",
+     "aliases": [
+      "V-Appstore",
+      "vivo Store"
+     ]
+    },
+    {
+     "name": "TapTap",
+     "aliases": [
+      "TapTap.io"
+     ]
+    },
+    {
+     "name": "HiMarket",
+     "aliases": [
+      "Hiapk",
+      "91 HiMarket"
+     ]
+    },
+    {
+     "name": "Anzhi Market",
+     "aliases": [
+      "Anzhi",
+      "安智市场"
+     ]
+    },
+    {
+     "name": "ONE Store",
+     "aliases": [
+      "OneStore",
+      "T Store"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Android_app_stores",
+     "path": "",
+     "why": "lists Android stores, including Chinese ones"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_mobile_app_distribution_platforms",
+     "path": "",
+     "why": "comparison tables of mobile stores by vendor"
+    }
+   ]
+  },
+  {
+   "kind": "PC game key shops and regional digital retailers",
+   "why": "The retailer category holds only shops with their own Wikipedia article, while most authorised key sellers have none.",
+   "answers": [
+    {
+     "name": "Fanatical",
+     "aliases": [
+      "Bundle Stars"
+     ]
+    },
+    {
+     "name": "GamersGate",
+     "aliases": [
+      "Gamers Gate"
+     ]
+    },
+    {
+     "name": "Gamesplanet",
+     "aliases": [
+      "Games Planet"
+     ]
+    },
+    {
+     "name": "IndieGala",
+     "aliases": [
+      "Indie Gala"
+     ]
+    },
+    {
+     "name": "WinGameStore",
+     "aliases": [
+      "Win Game Store"
+     ]
+    },
+    {
+     "name": "GameBillet",
+     "aliases": [
+      "Game Billet"
+     ]
+    },
+    {
+     "name": "Nuuvem",
+     "aliases": []
+    },
+    {
+     "name": "DLGamer",
+     "aliases": [
+      "DL Gamer"
+     ]
+    },
+    {
+     "name": "Voidu",
+     "aliases": []
+    },
+    {
+     "name": "2Game",
+     "aliases": [
+      "2game.com"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.cheapshark.com/api/1.0/stores",
+     "path": "",
+     "why": "JSON list of tracked PC game stores"
+    },
+    {
+     "kind": "url",
+     "ref": "https://api.isthereanydeal.com/service/shops/v1",
+     "path": "",
+     "why": "JSON list of shops covered by IsThereAnyDeal"
+    }
+   ]
+  },
+  {
+   "kind": "TV, VR and wearable stores",
+   "why": "The sources centre on phones and PCs, and device stores are usually sections of the device's article rather than categorised pages.",
+   "answers": [
+    {
+     "name": "Meta Horizon Store",
+     "aliases": [
+      "Oculus Store",
+      "Meta Quest Store",
+      "Quest Store"
+     ]
+    },
+    {
+     "name": "SideQuest",
+     "aliases": [
+      "SideQuest VR"
+     ]
+    },
+    {
+     "name": "Viveport",
+     "aliases": [
+      "HTC Viveport"
+     ]
+    },
+    {
+     "name": "Pico Store",
+     "aliases": [
+      "PICO VR store"
+     ]
+    },
+    {
+     "name": "Roku Channel Store",
+     "aliases": [
+      "Roku Store"
+     ]
+    },
+    {
+     "name": "LG Content Store",
+     "aliases": [
+      "LG Apps",
+      "LG Smart World"
+     ]
+    },
+    {
+     "name": "Connect IQ Store",
+     "aliases": [
+      "Garmin Connect IQ Store",
+      "Garmin app store"
+     ]
+    },
+    {
+     "name": "Pebble appstore",
+     "aliases": [
+      "Pebble App Store",
+      "Rebble appstore"
+     ]
+    },
+    {
+     "name": "Fitbit App Gallery",
+     "aliases": [
+      "Fitbit app store"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Smart TV",
+     "path": "",
+     "why": "TV platforms and their stores"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_mobile_app_distribution_platforms",
+     "path": "",
+     "why": "covers some device-specific stores"
+    }
+   ]
+  },
+  {
+   "kind": "Jailbreak and console homebrew stores",
+   "why": "These are community projects documented on scene wikis and GitHub, so they rarely have Wikipedia articles.",
+   "answers": [
+    {
+     "name": "Sileo",
+     "aliases": [
+      "Sileo app store"
+     ]
+    },
+    {
+     "name": "Zebra",
+     "aliases": [
+      "Zebra package manager"
+     ]
+    },
+    {
+     "name": "Installer.app",
+     "aliases": [
+      "Installer",
+      "AppTapp Installer"
+     ]
+    },
+    {
+     "name": "Icy",
+     "aliases": [
+      "Icy Project"
+     ]
+    },
+    {
+     "name": "Homebrew Browser",
+     "aliases": [
+      "Wii Homebrew Browser"
+     ]
+    },
+    {
+     "name": "Open Shop Channel",
+     "aliases": [
+      "OSC"
+     ]
+    },
+    {
+     "name": "Homebrew App Store",
+     "aliases": [
+      "hb-appstore",
+      "HB App Store",
+      "Switch Homebrew App Store"
+     ]
+    },
+    {
+     "name": "Universal-Updater",
+     "aliases": [
+      "Universal Updater"
+     ]
+    },
+    {
+     "name": "VitaDB",
+     "aliases": [
+      "VitaDB Downloader"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/IOS_jailbreaking",
+     "path": "",
+     "why": "names the jailbreak installers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiibrew.org/wiki/Homebrew_Browser",
+     "path": "",
+     "why": "Wii homebrew store page"
+    },
+    {
+     "kind": "github",
+     "ref": "fortheusers/hb-appstore",
+     "path": "README.md",
+     "why": "Switch and Wii U homebrew store"
+    }
+   ]
+  },
+  {
+   "kind": "Casual, indie, doujin and adult game stores",
+   "why": "They are filed under publishers, web portals or Japanese companies instead of software distribution categories.",
+   "answers": [
+    {
+     "name": "DLsite",
+     "aliases": [
+      "DL site"
+     ]
+    },
+    {
+     "name": "DMM Games",
+     "aliases": [
+      "DMM GAMES store",
+      "FANZA Games"
+     ]
+    },
+    {
+     "name": "Big Fish Games",
+     "aliases": [
+      "Big Fish"
+     ]
+    },
+    {
+     "name": "WildTangent Games",
+     "aliases": [
+      "WildTangent"
+     ]
+    },
+    {
+     "name": "Reflexive Arcade",
+     "aliases": [
+      "Reflexive"
+     ]
+    },
+    {
+     "name": "Game Jolt",
+     "aliases": [
+      "GameJolt"
+     ]
+    },
+    {
+     "name": "Playism",
+     "aliases": []
+    },
+    {
+     "name": "MangaGamer",
+     "aliases": [
+      "Manga Gamer"
+     ]
+    },
+    {
+     "name": "JAST USA",
+     "aliases": [
+      "JAST",
+      "JAST Store"
+     ]
+    },
+    {
+     "name": "Nutaku",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://api.vndb.org/kana/schema",
+     "path": "",
+     "why": "enumerates external store links, including Japanese and adult shops"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Browser-based game websites",
+     "path": "",
+     "why": "casual and indie game portals"
+    }
+   ]
+  },
+  {
+   "kind": "Carrier, PDA and feature-phone stores",
+   "why": "Most closed before or soon after the iPhone era and survive only as mentions in carrier or handset maker articles.",
+   "answers": [
+    {
+     "name": "Handango",
+     "aliases": [
+      "Handango InHand"
+     ]
+    },
+    {
+     "name": "PocketGear",
+     "aliases": [
+      "Pocket Gear"
+     ]
+    },
+    {
+     "name": "MobiHand",
+     "aliases": [
+      "Mobihand"
+     ]
+    },
+    {
+     "name": "V CAST Apps",
+     "aliases": [
+      "Verizon Apps",
+      "Verizon V CAST Apps"
+     ]
+    },
+    {
+     "name": "Get It Now",
+     "aliases": [
+      "Verizon Get It Now"
+     ]
+    },
+    {
+     "name": "PlayNow",
+     "aliases": [
+      "PlayNow Arena",
+      "Sony Ericsson PlayNow"
+     ]
+    },
+    {
+     "name": "KaiStore",
+     "aliases": [
+      "KaiOS Store"
+     ]
+    },
+    {
+     "name": "JioStore",
+     "aliases": [
+      "Jio Store"
+     ]
+    },
+    {
+     "name": "Nokia Download!",
+     "aliases": [
+      "Nokia Download"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_mobile_app_distribution_platforms",
+     "path": "",
+     "why": "includes carrier and discontinued stores"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile content",
+     "path": "",
+     "why": "older mobile download services"
+    }
+   ]
+  },
+  {
+   "kind": "Recent iOS marketplaces and privacy-focused Android stores",
+   "why": "They appeared recently, many after the EU Digital Markets Act opened iOS in 2024, so articles and categories lag.",
+   "answers": [
+    {
+     "name": "AltStore",
+     "aliases": [
+      "AltStore PAL",
+      "Alt Store"
+     ]
+    },
+    {
+     "name": "Setapp Mobile",
+     "aliases": [
+      "Setapp"
+     ]
+    },
+    {
+     "name": "Onside",
+     "aliases": [
+      "Onside marketplace"
+     ]
+    },
+    {
+     "name": "Skich",
+     "aliases": [
+      "Skich Store"
+     ]
+    },
+    {
+     "name": "Mobivention App Marketplace",
+     "aliases": [
+      "Mobivention"
+     ]
+    },
+    {
+     "name": "Accrescent",
+     "aliases": []
+    },
+    {
+     "name": "BuildStore",
+     "aliases": [
+      "Build Store"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/App_store",
+     "path": "",
+     "why": "discusses alternative marketplaces"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/AltStore",
+     "path": "",
+     "why": "covers AltStore and the EU marketplace context"
+    }
+   ]
+  },
+  {
+   "kind": "Independent and distro-branded desktop app stores",
+   "why": "Linux and niche OS storefronts are categorised as package management front ends or described inside the distribution's article.",
+   "answers": [
+    {
+     "name": "elementary AppCenter",
+     "aliases": [
+      "AppCenter",
+      "elementary OS AppCenter"
+     ]
+    },
+    {
+     "name": "Ubuntu Software Center",
+     "aliases": [
+      "Ubuntu Software Centre",
+      "Ubuntu Software"
+     ]
+    },
+    {
+     "name": "CNR",
+     "aliases": [
+      "Click'N'Run",
+      "Click and Run",
+      "CNR.com"
+     ]
+    },
+    {
+     "name": "AppImageHub",
+     "aliases": [
+      "AppImage Hub"
+     ]
+    },
+    {
+     "name": "Pling",
+     "aliases": [
+      "Pling Store",
+      "OpenDesktop.org"
+     ]
+    },
+    {
+     "name": "HaikuDepot",
+     "aliases": [
+      "Haiku Depot"
+     ]
+    },
+    {
+     "name": "Deepin App Store",
+     "aliases": [
+      "Deepin Store"
+     ]
+    },
+    {
+     "name": "Intel AppUp",
+     "aliases": [
+      "AppUp",
+      "Intel AppUp Center"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Linux package management-related software",
+     "path": "",
+     "why": "holds Linux software centre articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/App_store",
+     "path": "",
+     "why": "history section names early desktop stores"
+    }
+   ]
+  }
+ ]
+}

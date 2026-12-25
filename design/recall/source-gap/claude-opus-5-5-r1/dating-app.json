@@ -1,0 +1,422 @@
+{
+ "cid": "dating-app",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "non-English regional services (Asia)",
+   "why": "The categories are mostly US or global, and big Chinese, Japanese, Korean and Indian services have their own wikis or only local-language articles.",
+   "answers": [
+    {
+     "name": "Jiayuan",
+     "aliases": [
+      "jiayuan.com",
+      "世纪佳缘"
+     ]
+    },
+    {
+     "name": "Baihe",
+     "aliases": [
+      "baihe.com",
+      "百合网"
+     ]
+    },
+    {
+     "name": "Zhenai",
+     "aliases": [
+      "zhenai.com",
+      "珍爱网"
+     ]
+    },
+    {
+     "name": "Tantan",
+     "aliases": [
+      "探探"
+     ]
+    },
+    {
+     "name": "Pairs",
+     "aliases": [
+      "Pairs Japan"
+     ]
+    },
+    {
+     "name": "Omiai",
+     "aliases": []
+    },
+    {
+     "name": "Tapple",
+     "aliases": [
+      "tapple"
+     ]
+    },
+    {
+     "name": "TrulyMadly",
+     "aliases": [
+      "truly madly"
+     ]
+    },
+    {
+     "name": "Aisle",
+     "aliases": []
+    },
+    {
+     "name": "QuackQuack",
+     "aliases": [
+      "quack quack"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_online_dating_services",
+     "path": "",
+     "why": "table includes non-US services"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Chinese social networking websites",
+     "path": "",
+     "why": "Chinese dating sites filed as social sites"
+    }
+   ]
+  },
+  {
+   "kind": "European and other regional services",
+   "why": "The scrape has no category for European, Russian or Latin American dating services, so market leaders outside the US are missed.",
+   "answers": [
+    {
+     "name": "Meetic",
+     "aliases": [
+      "meetic.fr"
+     ]
+    },
+    {
+     "name": "Parship",
+     "aliases": []
+    },
+    {
+     "name": "ElitePartner",
+     "aliases": [
+      "elite partner"
+     ]
+    },
+    {
+     "name": "Lovoo",
+     "aliases": []
+    },
+    {
+     "name": "Mamba",
+     "aliases": [
+      "mamba.ru"
+     ]
+    },
+    {
+     "name": "Once",
+     "aliases": [
+      "Once app"
+     ]
+    },
+    {
+     "name": "Fruitz",
+     "aliases": []
+    },
+    {
+     "name": "Breeze",
+     "aliases": [
+      "Breeze app"
+     ]
+    },
+    {
+     "name": "Par Perfeito",
+     "aliases": [
+      "ParPerfeito"
+     ]
+    },
+    {
+     "name": "EliteSingles",
+     "aliases": [
+      "Elite Singles"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_online_dating_services",
+     "path": "",
+     "why": "lists European services"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Online dating services",
+     "path": "",
+     "why": "parent category with non-US members"
+    }
+   ]
+  },
+  {
+   "kind": "defunct pre-app web and computer dating",
+   "why": "The categories favour current companies, and the pre-2005 portals, personals and computer-matching services are spread across history articles.",
+   "answers": [
+    {
+     "name": "Operation Match",
+     "aliases": []
+    },
+    {
+     "name": "Lavalife",
+     "aliases": []
+    },
+    {
+     "name": "Kiss.com",
+     "aliases": [
+      "kiss"
+     ]
+    },
+    {
+     "name": "Yahoo! Personals",
+     "aliases": [
+      "Yahoo Personals"
+     ]
+    },
+    {
+     "name": "Hot or Not",
+     "aliases": [
+      "hotornot"
+     ]
+    },
+    {
+     "name": "Matchmaker.com",
+     "aliases": []
+    },
+    {
+     "name": "American Singles",
+     "aliases": [
+      "AmericanSingles"
+     ]
+    },
+    {
+     "name": "Project TACT",
+     "aliases": [
+      "TACT"
+     ]
+    },
+    {
+     "name": "Spring Street Networks",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Timeline_of_online_dating_services",
+     "path": "",
+     "why": "chronological list of early services"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Online_dating",
+     "path": "",
+     "why": "history section names early services"
+    }
+   ]
+  },
+  {
+   "kind": "faith, ethnic and age niche sites",
+   "why": "Many niche sites belong to portfolio companies like Spark Networks or People Media and have no category tag, or are only mentioned in their parent company's article.",
+   "answers": [
+    {
+     "name": "Muzz",
+     "aliases": [
+      "Muzmatch"
+     ]
+    },
+    {
+     "name": "Salams",
+     "aliases": [
+      "Minder"
+     ]
+    },
+    {
+     "name": "JSwipe",
+     "aliases": []
+    },
+    {
+     "name": "ChristianCafe",
+     "aliases": [
+      "Christian Cafe"
+     ]
+    },
+    {
+     "name": "BlackPeopleMeet",
+     "aliases": [
+      "black people meet"
+     ]
+    },
+    {
+     "name": "Dil Mil",
+     "aliases": [
+      "dilmil"
+     ]
+    },
+    {
+     "name": "OurTime",
+     "aliases": [
+      "Our Time"
+     ]
+    },
+    {
+     "name": "SilverSingles",
+     "aliases": [
+      "Silver Singles"
+     ]
+    },
+    {
+     "name": "FarmersOnly",
+     "aliases": [
+      "Farmers Only"
+     ]
+    },
+    {
+     "name": "EastMeetEast",
+     "aliases": [
+      "East Meet East"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Spark_Networks",
+     "path": "",
+     "why": "enumerates its niche sites"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Match_Group",
+     "path": "",
+     "why": "lists its brands, including the People Media sites"
+    }
+   ]
+  },
+  {
+   "kind": "recent and invite-only apps (2018+)",
+   "why": "Newer apps often have no Wikipedia article yet or haven't been categorised.",
+   "answers": [
+    {
+     "name": "Raya",
+     "aliases": []
+    },
+    {
+     "name": "Lox Club",
+     "aliases": []
+    },
+    {
+     "name": "Thursday",
+     "aliases": [
+      "Thursday app"
+     ]
+    },
+    {
+     "name": "Hily",
+     "aliases": []
+    },
+    {
+     "name": "Boo",
+     "aliases": [
+      "Boo app"
+     ]
+    },
+    {
+     "name": "S'More",
+     "aliases": [
+      "Smore"
+     ]
+    },
+    {
+     "name": "Snack",
+     "aliases": [
+      "Snack app"
+     ]
+    },
+    {
+     "name": "Facebook Dating",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_online_dating_services",
+     "path": "",
+     "why": "includes newer apps"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Online dating applications",
+     "path": "",
+     "why": "recheck for recent additions"
+    }
+   ]
+  },
+  {
+   "kind": "casual, affair and adult services",
+   "why": "Adult and affair services are kept out of the mainstream categories, so the scrape misses them.",
+   "answers": [
+    {
+     "name": "Ashley Madison",
+     "aliases": []
+    },
+    {
+     "name": "AdultFriendFinder",
+     "aliases": [
+      "Adult Friend Finder",
+      "AFF"
+     ]
+    },
+    {
+     "name": "Fling",
+     "aliases": [
+      "fling.com"
+     ]
+    },
+    {
+     "name": "Pure",
+     "aliases": [
+      "Pure app"
+     ]
+    },
+    {
+     "name": "Gleeden",
+     "aliases": []
+    },
+    {
+     "name": "Victoria Milan",
+     "aliases": []
+    },
+    {
+     "name": "Seeking",
+     "aliases": [
+      "SeekingArrangement",
+      "Seeking Arrangement"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/FriendFinder_Networks",
+     "path": "",
+     "why": "enumerates the FriendFinder sites"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Online_dating",
+     "path": "",
+     "why": "mentions affair and casual services"
+    }
+   ]
+  }
+ ]
+}
