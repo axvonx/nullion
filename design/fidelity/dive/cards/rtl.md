@@ -9,3 +9,5 @@ Key: one blue in four steps, as the room; the paper is its middle tone, the ink 
 Middle column: paper, crossed only by thin lines; the pen leans away from it, up and to the right.
 Differs from uarch (harbour at night, dark, wide) and from bus-fabric (a machine's wall with things rolling on it): here the wall is empty until the pen has been there. No roof, no shaft, no opening: the paper ends and the rock goes on.
 Dropped: a line of dominoes (microcode's way has blocks that tip each other over), a marble machine (the plates, the eight rounds).
+
+After approval: the line and the water run on in the room's own channel, on the wide picture through the gate into the basin; the approved version is in approved/.
