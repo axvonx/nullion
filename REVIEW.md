@@ -8,7 +8,7 @@ queue current").
 
 ## Waiting since 2026-12-25
 
-1. **Ways down, as they land** (`.lavish/fidelity/ways-landed-1.html`): eleven polished ones, before and after, and the two new Endless rooms. Browser and JIT compiler follow.
+1. **Ways down:** the polished daily ones are approved and in the game here, not online yet. For you to pick: the ways into memory management and the block layer (`.lavish/fidelity/ways-landed-2.html`).
 2. **Achievements:** the look (G2, your brightness) and an Error rarity, for the perfect day only, are settled. Still yours: the names and ticks on `REVIEW-achievements.md`.
 3. **The words** of the new Field Manual pages and the Endless sign are an agent's, for you to rewrite: `npm run writing:report -- --pages`.
 4. **Sounds for the 3D daily, round 2** (`.lavish/sound3d/index.html`): ten sounds rebuilt as quiet background details at the game's own level; judge each, the level itself, and whether the other ten follow.
