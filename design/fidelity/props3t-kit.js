@@ -158,7 +158,10 @@ P3.project = (vid, pts) => {
 };
 /** The game's wide picture: places that stood behind the answer box, or past the sides of a 16:10 window, moved sideways by so many of the picture's 300 pixels, and [.., back] so many metres away from the eye where there is no room beside them (owner, 2026-12-25: "keep signs and props clear
  * of the edges and the answer box"). dive/safecheck.mjs lists who still is. The workshop's pages keep the approved places. */
-const ASIDE = { libraries: { l3: [0, 1.7], r1: 20 }, runtime: { l4: [44, 1.3] }, userspace: { 'under-el': -16, r1: -14, r3: -8 }, kernel: { r2: -10 }, drivers: { r3: -14, rock: -14 }, firmware: { r1: [0, 1.1] }, 'ring-1': { l3: [-26, 4] }, 'ring-2': { l2: -28, pool: 9 }, 'ring-3': { l3: -30, r2: 24, east: -12 } };
+const ASIDE = { libraries: { l3: [0, 1.7], r1: 20 }, runtime: { l4: [44, 1.3] }, userspace: { 'under-el': -16, r1: -14, r3: -8 }, kernel: { r2: -10 }, drivers: { r3: -14, rock: -14 }, firmware: { r1: [0, 1.1] }, 'ring-1': { l3: [-26, 4] }, 'ring-2': { l2: -28, pool: 9 }, 'ring-3': { l3: -30, r2: 24, east: -12 },
+  // Endless
+  internet: { r3: 6 }, linker: { l3: -10, wall: -12 }, 'kernel-entry': { r1: 7 }, 'kernel-block': { r1: 7 }, 'kernel-sched': { r3: 10, l1: -16, l2: -20 }, 'bus-fabric': { r1: 4, l2: -8 }, ept: { l2: -16, r2: 14, 'step-east': 6, west: 4 }, smram: { l3: -20, l2: -13, r1: [13, 0.6] }, 'me-minix-user': { l3: -9 }, 'me-minix-kern': { r1: 10, l2: -13 }, microcode: { left: 4, r1: 11, l3: -13 }, uarch: { l3: -13, r1: 16 }, cmos: { l3: -15, right: -3 }, litho: { l3: -18, l2: -8, r1: 15, right: -4 }, bandgap: { edge: -6 }, landauer: { r3: -11, rock: -11, l2: -8, l4: -8, r2: -8, l1: -7, l3: -7, r1: -7, r4: -7 },
+};
 /** How far aside a place goes, in metres of the scene: [x, z], level, square to the line of sight. */
 P3.aside = (layer, id, at, camera, THREE) => {
   const to = window.SP_GAME && !globalThis.SP_PHONE && !window.SP_ASIDE_OFF ? ASIDE[layer]?.[id] : null; if (!to) return null; const [dx, far] = [to].flat().concat(0); const view = P3.view(), p = new THREE.Vector3(at[0], at[1], -at[2]).applyMatrix4(camera.matrixWorldInverse), m = (dx * -p.z) / (camera.projectionMatrix.elements[0] * (view.w / 2)), e = camera.matrixWorld.elements, l = Math.hypot(e[0], e[2]);
