@@ -41,6 +41,8 @@ To compare phone cameras, give `try.mjs` a file instead of `-`: `[{cam: {...}}, 
 
 8. **From kernel-arch, bus-fabric and vmm.** A prop's hue comes from its ramp, not from the colour you give it. Draw `days.png` again after the full check: clashes re-deal the days. A clash that covers under 25 % isn't caught, so look at neighbours. See whether the scene's group is offset from its camera (vmm's is, and critters land wrong: `vmm.play.js` shows the way round). Run `phone/try.mjs` early: `check.mjs` never paints, so it misses errors of the grade ("no materials for its grade": tell the coordinator, a shared fix is on its way). Two round holes side by side read as eyes.
 
+9. **From ept, smram and me-minix-user.** The game's own critter may take only one of the six spots; two crash the deal. `mkdir -p tools/props/work/L` before `ground.mjs`. Critters are deeper than props: on a shallow floor put the props there and the critters on open surfaces, or give the spot a `room` depth. After a change of the phone's lens, see that the title still reads. Bright brass burns out in a dark scene: start with fills near 0.17.
+
 ## What to skip
 
 - `readers.py`: only after the owner has approved the layer.
