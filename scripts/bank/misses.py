@@ -84,6 +84,9 @@ def parse_paste(text: str) -> dict[str, dict]:
     return cats
 
 
+REJECTED = REPO / "design" / "inbox-rejected"
+
+
 def bank_file(cid: str) -> pathlib.Path:
     try:
         return BE.bank_file(cid)
@@ -99,6 +102,15 @@ def known_keys(text: str) -> set[str]:
             body = re.sub(r"\s*\((?:auto|suggested: [a-z-]+)\)\s*$", "", line[2:])
             keys |= {norm(p.strip()) for p in body.split("|") if p.strip()}
     return keys
+
+
+def rejected_keys(cid: str) -> set[str]:
+    """Names the Inbox judges turned down (design/inbox-rejected/<id>.md). Rescuing one by hand moves its line back to the Inbox."""
+    f = REJECTED / f"{cid}.md"
+    if not f.exists():
+        return set()
+    names = re.findall(r"^- (.+?)(?: \(suggested: [\w-]+\))?(?: — .*)?$", f.read_text(), re.M)
+    return {norm(p) for n in names for p in n.split("|")} - {""}
 
 
 def playable_keys(text: str) -> set[str]:

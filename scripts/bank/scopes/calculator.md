@@ -1,4 +1,4 @@
-# Scope: Name a calculator
+# Scope: Name a calculator model (a physical one, not an app)
 id: calculator · by: claude (draft: the owner may veto any line)
 
 A named calculator model or product line, electronic or mechanical, current or historical: a device built to do arithmetic or higher mathematics, from slide rules and mechanical adders to pocket scientific, graphing, programmable, financial and printing models. The answer is the model or line (TI-84, HP-12C, Curta), not a maker alone, a calculator app, or a general-purpose computer.

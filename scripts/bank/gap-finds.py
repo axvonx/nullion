@@ -30,7 +30,6 @@ import provenance as PV  # noqa: E402  # pyright: ignore[reportMissingImports]
 import wikilocal as WL  # noqa: E402  # pyright: ignore[reportMissingImports]
 
 SP = P.load_module("sibling_pass", HERE / "sibling-pass.py")
-PT = P.load_module("probe_tail", HERE / "probe-tail.py")
 CHECKED = P.REPO / "design" / "recall" / "source-gap" / "checked.json"
 DA = P.load_module("discover_authorities", HERE / "discover-authorities.py")
 SA = P.load_module("source_audit", HERE / "source-audit.py")
@@ -157,7 +156,7 @@ def main() -> None:
         if not list(path.glob(f"*/{cid}.md")) or P.parse_bank(P.bank_path(cid))["status"] != "approved":
             closed.append(cid)
             continue
-        refused = PT.rejected_keys(cid)
+        refused = misses.rejected_keys(cid)
         res[cid] = {n: r for n, r in xs.items() if misses.norm(n) and misses.norm(n) not in refused}
         skipped += len(xs) - len(res[cid])
     print(f"{skipped} names left out: already rejected, or no key; {len(closed)} categories not approved: {', '.join(closed)}")

@@ -1,4 +1,4 @@
-# Scope: Name an electronic component
+# Scope: Name a component on a circuit board (e.g. a resistor), not PC hardware
 id: electronic-component · by: claude (draft: the owner may veto any line)
 
 A discrete electronic part that is bought, placed on a circuit and has one basic job: a passive or active component such as a resistor, capacitor, inductor, diode, transistor, relay, vacuum tube or Nixie tube. Subtypes of those families count as their own answers (MOSFET, Schottky diode, electrolytic capacitor), as do common single-function ICs sold as parts (op amp, 555 timer, voltage regulator). Complex chips, whole boards, PC hardware and abstract ideas do not count. Sources are chosen to cover every family below, including electromechanical and sensor parts.

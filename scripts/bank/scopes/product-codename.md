@@ -1,4 +1,4 @@
-# Scope: Name the internal codename of an operating system or game console (e.g. Longhorn, Revolution), not a chip architecture or public release name
+# Scope: Name the internal codename of a tech product before its release (e.g. Longhorn, Revolution), not a chip
 id: product-codename · by: claude (draft: the owner may veto any line)
 
 A name that a company or project used for a tech product while developing it, as distinct from the name it was sold or released under. Operating systems and game consoles are the core, and the existing category also takes other tech products, hardware or software. Cancelled products count, and so does a codename that stayed well known after launch.

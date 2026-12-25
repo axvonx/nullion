@@ -72,8 +72,10 @@ def one(role: str, writer: str, cid: str) -> dict:
 
     def ok(x: dict) -> bool:
         return bool(P.probe_keys(x["name"], x.get("aliases", []), subj, misses.norm) & playable)
-    head, how = HR.evidence_head(probe, subj)
+    refused = P.split_probe(probe, subj, playable, set(), misses.rejected_keys(cid), misses.norm)[3]  # as the gate counts
+    head, how = HR.evidence_head([x for x in probe if x not in refused], subj)
     res = {"cid": cid, "writer": writer, "prompt": b["prompt"], "probe_size": len(probe), "head_how": how,
+           "refused": [x["name"] for x in refused],
            "head": [x["name"] for x in head], "head_missing": [x["name"] for x in head if not ok(x)],
            "share": round(HR.share(head, ok), 3), "all_share": round(sum(map(ok, probe)) / len(probe), 3),
            "probe": probe}

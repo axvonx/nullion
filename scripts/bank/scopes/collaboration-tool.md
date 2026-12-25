@@ -1,4 +1,4 @@
-# Scope: Name a project management or team task-tracking tool (e.g. a task board, issue tracker or team workspace)
+# Scope: Name a team collaboration app (e.g. team chat, a task board, project tracker or shared workspace)
 id: collaboration-tool · by: claude (draft: the owner may veto any line)
 
 A named app or service, current or defunct, hosted or self-hosted, that teams use to plan and track work, chat as a team or share a work workspace. It covers project managers, task boards, issue trackers used to manage projects, team workspaces and team chat (Slack, Trello, Asana, Notion, Basecamp, Lotus Notes). It does not cover email clients, video-calling-only apps or general office suites.

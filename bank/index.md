@@ -86,7 +86,7 @@
 | chatbot | Name a chatbot or AI assistant | everyday-computing | approved | 199 | 196 | 0 |
 | cheat-code | Name a video game cheat code | everyday-computing | draft | 60 | 59 | 11 |
 | cloud-storage | Name a cloud storage or file sync service | everyday-computing | approved | 132 | 131 | 0 |
-| collaboration-tool | Name a project management or team task-tracking tool (e.g. a task board, issue tracker or team workspace) | everyday-computing | draft | 258 | 257 | 0 |
+| collaboration-tool | Name a team collaboration app (e.g. team chat, a task board, project tracker or shared workspace) | everyday-computing | draft | 258 | 257 | 0 |
 | common-password | Name a common password | everyday-computing | draft | 9366 | 9364 | 5 |
 | computer-component | Name a physical component or part found inside a desktop computer case | everyday-computing | draft | 222 | 221 | 63 |
 | computer-film | Name a film or TV series about computers or hackers | everyday-computing | draft | 202 | 201 | 20 |
@@ -144,7 +144,7 @@
 | pda | Name a PDA or handheld computer | everyday-computing | approved | 181 | 180 | 0 |
 | portable-media-player | Name a portable media player | everyday-computing | approved | 117 | 115 | 3 |
 | pre-web-online-service | Name a pre-web online service or network | everyday-computing | draft | 112 | 111 | 7 |
-| product-codename | Name the internal codename of an operating system or game console (e.g. Longhorn, Revolution), not a chip architecture or public release name | everyday-computing | draft | 1290 | 1289 | 92 |
+| product-codename | Name the internal codename of a tech product before its release (e.g. Longhorn, Revolution), not a chip | everyday-computing | draft | 1290 | 1289 | 92 |
 | removable-storage | Name an optical disc or removable storage format | everyday-computing | approved | 175 | 173 | 2 |
 | screensaver | Name a screensaver | everyday-computing | approved | 198 | 197 | 2 |
 | search-engine | Name a search engine | everyday-computing | approved | 436 | 434 | 4 |
@@ -189,7 +189,7 @@
 | bluetooth-profile | Name a Bluetooth profile | hardware-security-history | approved | 91 | 90 | 1 |
 | bootloader | Name a bootloader | hardware-security-history | approved | 142 | 141 | 0 |
 | bus-standard | Name a computer bus or peripheral interface standard | hardware-security-history | approved | 345 | 343 | 14 |
-| calculator | Name a calculator | hardware-security-history | approved | 245 | 244 | 1 |
+| calculator | Name a calculator model (a physical one, not an app) | hardware-security-history | approved | 245 | 244 | 1 |
 | cartridge-chip | Name a cartridge enhancement chip or mapper | hardware-security-history | approved | 113 | 111 | 1 |
 | certificate-authority | Name a certificate authority | hardware-security-history | approved | 90 | 89 | 6 |
 | chess-engine | Name a chess engine | hardware-security-history | draft | 902 | 901 | 118 |
@@ -207,7 +207,7 @@
 | defunct-computer-company | Name a computer hardware company that no longer exists | hardware-security-history | approved | 878 | 876 | 13 |
 | device-jailbreak | Name a console or phone jailbreak exploit | hardware-security-history | draft | 107 | 106 | 51 |
 | disassembler | Name a disassembler or decompiler | hardware-security-history | approved | 158 | 157 | 1 |
-| electronic-component | Name an electronic component | hardware-security-history | approved | 384 | 383 | 0 |
+| electronic-component | Name a component on a circuit board (e.g. a resistor), not PC hardware | hardware-security-history | approved | 384 | 383 | 0 |
 | elliptic-curve | Name an elliptic curve | hardware-security-history | approved | 130 | 128 | 0 |
 | error-code | Name an error-detecting or error-correcting code | hardware-security-history | approved | 180 | 178 | 1 |
 | exploit-mitigation | Name an exploit mitigation | hardware-security-history | approved | 156 | 154 | 6 |
@@ -373,7 +373,7 @@
 | macos-command | Name a Mac-only Terminal command (one that ships with macOS and isn't standard on Linux) | os-systems | draft | 169 | 168 | 5 |
 | memory-allocator | Name a memory allocator | os-systems | approved | 141 | 140 | 1 |
 | memory-consistency-model | Name a memory consistency model | os-systems | approved | 95 | 94 | 0 |
-| microsoft-api | Name a Microsoft API or framework | os-systems | approved | 198 | 197 | 1 |
+| microsoft-api | Name a Windows or .NET API or framework | os-systems | approved | 198 | 197 | 1 |
 | monitoring-system | Name a monitoring system | os-systems | approved | 439 | 437 | 118 |
 | network-protocol | Name a network protocol | os-systems | approved | 1401 | 1399 | 23 |
 | nvme-command | Name an NVMe command | os-systems | retired | 0 | 0 | 7 |

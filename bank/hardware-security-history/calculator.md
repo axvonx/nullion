@@ -1,6 +1,7 @@
-# Name a calculator
+# Name a calculator model (a physical one, not an app)
 id: calculator · domain: hardware-security-history · status: approved
 > A named calculator model or line, electronic or mechanical, current or historical (TI-84, HP-12C, Casio fx-82, Curta, HP-35, Sinclair Executive), but not calculator software apps or general-purpose computers.
+strip: calculator
 
 ## Off-by-one
 - TI-84 Plus | TI-84 | TI-84 Plus series | TI-84 Plus Silver Edition | TI-84 Plus C Silver Edition (auto)

@@ -1,6 +1,7 @@
-# Name an electronic component
+# Name a component on a circuit board (e.g. a resistor), not PC hardware
 id: electronic-component · domain: hardware-security-history · status: approved
 > A type of discrete electronic component (resistor, capacitor, transistor, diode, relay, vacuum tube, Nixie tube), passive or active, but not generic words like chip, named integrated circuits like the 555, or whole circuit boards.
+strip: electronic component, component
 
 ## Off-by-one
 - transistor | trancitor | transistors (auto)

@@ -11,17 +11,17 @@ owner line (`owner: Bit Flip <contender>`, `owner: womm none`). Then tell Claude
 
 ## Needs you
 
-- [ ] **1. Name the internal codename of an operating system or game console (e.g. Longhorn, Revolution), not a chip architecture or public release name** · `product-codename` · 1290 answers
+- [ ] **1. Name the internal codename of a tech product before its release (e.g. Longhorn, Revolution), not a chip** · `product-codename` · 1290 answers
   - Bit Flip: Star Trek (why: first: Star Trek was Apple's 1992 project with Novell that got the classic Mac OS and Finder booting on Intel x86 PCs, more than a decade before Apple switched to Intel, and Apple cancelled it in 1993.) · Works on my machine: none (why: The familiar codenames such as Longhorn, Chicago and Copland are sincere answers, and the deeper cuts lack a strong enough reputation as the show-off move.)
   - Bit Flip contenders: Carl Sagan (other: Carl Sagan objected to Apple's codename for the Power Macintosh 7100 and sued, so Apple renamed it BHA ('Butt-Head Astronomer'), and after he sued again it is widely reported that engineers renamed it LAW ('Lawyers Are Wimps').)
   - Works on my machine contenders: Pink (insider: An Apple-history buff would type it to show they know the pink index cards of future features that led to Taligent.); Cairo (insider: A Windows veteran would type it as a knowing nod to Microsoft's famous never-shipped object-oriented OS.)
-  - needs you: the prompt reads narrower than its answers. It asks for an operating system or console, but the bank also takes computers, phones and other software (Pismo is a PowerBook, Whidbey is Visual Studio); all four simulated players objected. Claude recommends the reword "Name the internal codename of a tech product before its release (e.g. Longhorn, Revolution), not a chip"
+  - needs you: the prompt was reworded after simulated players misread it (owner, 2026-12-25); confirm the picks and approve
   - draft: `bank/drafts/everyday-computing/product-codename.md`
-- [ ] **2. Name a project management or team task-tracking tool (e.g. a task board, issue tracker or team workspace)** · `collaboration-tool` · 258 answers
+- [ ] **2. Name a team collaboration app (e.g. team chat, a task board, project tracker or shared workspace)** · `collaboration-tool` · 258 answers
   - Bit Flip: MacProject (why: first: MacProject was an early Macintosh application that Apple published in 1985; Debra Willrett wrote it, and it was later sold as Claris MacProject.) · Works on my machine: none (why: the sceptic dropped every proposed pick (below))
   - Bit Flip contenders: Stride (cautionary: Atlassian launched Stride in 2017 to compete with Slack, then shut it down in 2019 after selling the intellectual property of Stride and HipChat to Slack, its rival.)
   - Works on my machine contenders: Lotus Notes (joke: Veterans type it to get a groan, given its long reputation as software people loved to hate, though some would still enter it sincerely.); Phabricator (insider: Insiders type it to signal knowledge of Facebook-born engineering tooling, though its former users would also enter it sincerely.); Google Wave (dropped by the sceptic: Strongest case it is normal: almost nobody types it sincerely as a task tracker, and it was a communication/collaboration tool rather than a project tracker; but its reputation as a famous flop is real and recognised, yet as an answer to this category it is a stretch (a wink at best, not the field's known in-joke for task tracking), so I would not bet the owner agrees; dropped.)
-  - needs you: simulated players typed Bugzilla, GitLab, Mantis and Discord, which the scope turns away. Claude recommends the reword "Name a team collaboration app (e.g. team chat, a task board, project tracker or shared workspace)"
+  - needs you: the prompt was reworded after simulated players misread it (owner, 2026-12-25); confirm the picks and approve
   - draft: `bank/drafts/everyday-computing/collaboration-tool.md`
 - [ ] **3. Name an archive file format** · `archive-file-format` · 70 answers
   - Bit Flip: vimball (why: no note) · Works on my machine: none (why: none picked)

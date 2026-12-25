@@ -1,6 +1,7 @@
-# Name a Microsoft API or framework
+# Name a Windows or .NET API or framework
 id: microsoft-api · domain: os-systems · status: approved
 > A Microsoft API, framework or programming technology (DirectX, .NET, Win32, COM, MFC, WPF, ODBC), current or retired, but not individual Win32 functions, end-user apps, or programming languages like C#.
+strip: microsoft api, api, framework
 
 ## Off-by-one
 - .NET | dotnet | .NET Core (auto)

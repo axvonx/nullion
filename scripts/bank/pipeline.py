@@ -1697,6 +1697,19 @@ def probe_keys(name: str, aliases: list[str], subject: str, norm) -> set[str]:
     return {k for k in out if k}
 
 
+def split_probe(probe: list[dict], subject: str, playable: set[str], known: set[str], rejected: set[str], norm
+                ) -> tuple[list[dict], list[dict], list[dict], list[dict]]:
+    """(playable, only in the Inbox, unknown, already rejected). A rejected probe answer is not a miss (owner, 2026-12-25:
+    the recall judge put macos-command's natpmp back in the Inbox on every run and counted it again, so no rerun could
+    pass). Only the answer's own name counts as rejected, never an alias: a bad alias must not hide a missing answer."""
+    covered, inbox_only, unknown, refused = [], [], [], []
+    for x in probe:
+        ks = probe_keys(x["name"], x.get("aliases", []), subject, norm)
+        (covered if ks & playable else refused if norm(x["name"]) in rejected else
+         inbox_only if ks & known else unknown).append(x)
+    return covered, inbox_only, unknown, refused
+
+
 DEPTHS = ("off-by-one", "npe", "mid", "deep")  # the first two are the obvious answers
 
 
@@ -1861,10 +1874,7 @@ def stage_recall(run: Run) -> None:
     text = run.bank.read_text()
     playable, known = misses.playable_keys(text), misses.known_keys(text)
     subj = prompt_subject(b["prompt"])
-    covered, inbox_only, unknown = [], [], []
-    for x in probe:
-        ks = probe_keys(x["name"], x.get("aliases", []), subj, misses.norm)
-        (covered if ks & playable else inbox_only if ks & known else unknown).append(x)
+    covered, inbox_only, unknown, refused = split_probe(probe, subj, playable, known, misses.rejected_keys(run.cid), misses.norm)
     via = f"pipeline.py recall ({writer}'s probe)"
     report, added, aliased, unsure = misses.triage(run.cid, b["prompt"], [(x["name"], 1) for x in unknown], False,
                                            run.log("recall"), scope,
@@ -1876,7 +1886,7 @@ def stage_recall(run: Run) -> None:
     share_all = (len(covered) + aliased) / real if real else 0.0
     # Head by evidence (headrecall.py): the probe answers with real public attention, whatever depth the writer gave
     # them; measured before triage, exactly as calibrate-recall.py measures the approved banks the bar comes from.
-    head, head_how = HR.evidence_head(probe, prompt_subject(b["prompt"]))
+    head, head_how = HR.evidence_head([x for x in probe if x not in refused], prompt_subject(b["prompt"]))
     share = HR.share(head, lambda x: x in covered)
     head_ok = sum(1 for x in head if x in covered)
     try:
@@ -1895,13 +1905,16 @@ def stage_recall(run: Run) -> None:
         f"Inbox; {added} new ones added to the Inbox ({unsure} more the judge was unsure of, not counted); {not_members} probe answers judged not members (out of scope or not real).",
         "", "## Misses by sub-kind", *[f"- {k}: {', '.join(v)}" for k, v in sorted(by_kind.items())],
         "", "## Inbox only (rejected in play until promoted)", *[f"- {x['name']}" for x in inbox_only],
+        "", "## Already rejected, not counted (a wrong one: move its line from design/inbox-rejected back to the Inbox)",
+        *[f"- {x['name']}" for x in refused],
         "", "## Judged", *report, "", "## Covered", *[f"- {x['name']}" for x in covered], ""]))
     run.state["recall"] = {"head_share": round(share, 3), "head_n": len(head), "bar": bar, "writer": writer, "playable": len(covered) + aliased, "real": real, "inbox_only": len(inbox_only),
-                           "added": added, "not_members": not_members, "report": str(out.relative_to(REPO))}
+                           "added": added, "not_members": not_members, "refused": [x["name"] for x in refused], "report": str(out.relative_to(REPO))}
     missed = [x["name"] for x in inbox_only + unknown if not any(x["name"] in l and ": not an answer:" in l for l in report)]
     detail = (f"head {head_ok}/{len(head)} well-known probe answers playable ({share:.0%}, bar {bar:.0%} for {writer}); "
               f"all depths {len(covered) + aliased}/{real} ({share_all:.0%}); "
-              f"{len(inbox_only)} Inbox-only, {added} added to the Inbox; misses: {', '.join(missed[:12])}"
+              f"{len(inbox_only)} Inbox-only, {added} added to the Inbox; "
+              f"{len(refused)} already rejected, not counted{': ' + ', '.join(x['name'] for x in refused) if refused else ''}; misses: {', '.join(missed[:12])}"
               f"{' ...' if len(missed) > 12 else ''} ({out.relative_to(REPO)})")
     run.gate("recall", "head recall", "pass" if share >= bar else "fail",
              detail + ("" if share >= bar else f": below {bar:.0%}; promote the Inbox lines into tiers "

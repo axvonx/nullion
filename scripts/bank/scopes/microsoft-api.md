@@ -1,4 +1,4 @@
-# Scope: Name a Microsoft API or framework
+# Scope: Name a Windows or .NET API or framework
 id: microsoft-api · by: claude (draft: the owner may veto any line)
 
 A named Microsoft API, framework or programming technology that developers build software against, current or retired: DirectX, .NET, Win32, COM, MFC, WPF, ODBC. The unit is the named technology or family, not a call inside it. Aliases and product versions count as the same answer (WinAPI = Win32, Direct3D 11 = Direct3D). "Framework" invites the .NET family and its libraries, but the category stays on Windows-platform programming technologies. It does not cover the wider Microsoft ecosystem of cloud services, SDK bundles, tools and languages.

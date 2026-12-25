@@ -2661,15 +2661,28 @@ class SourceImports(unittest.TestCase):
         self.assertIsNone(self.SA.page(page.format("ScreenSaverProc", "function", "None")))
 
 
-class ProbeTail(unittest.TestCase):
-    """GitHub #3, part A: the probes' rarer misses were computed and dropped (KernelCI)."""
-    PT = load("probe_tail", "scripts/bank/probe-tail.py")
+class RejectedNames(unittest.TestCase):
+    """The names the Inbox judges turned down: a sweep leaves them out (GitHub #3), and the recall gate does not count them
+    as misses (2026-12-25: macos-command's natpmp went back to the Inbox on every run and failed the gate again)."""
 
     def test_rejected_lines_are_recognised_with_their_reason(self):
-        with tempfile.TemporaryDirectory() as d, mock.patch.object(self.PT, "REJECTED", pathlib.Path(d)):
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(MS, "REJECTED", pathlib.Path(d)):
             (pathlib.Path(d) / "x.md").write_text(
                 "# Rejected\n\n- Buffer overflow | Buffer Overflow Attack (suggested: off-by-one) \u2014 Generic: not web.\n")
-            self.assertEqual(self.PT.rejected_keys("x"), {MS.norm("Buffer overflow"), MS.norm("Buffer Overflow Attack")})
+            self.assertEqual(MS.rejected_keys("x"), {MS.norm("Buffer overflow"), MS.norm("Buffer Overflow Attack")})
+            self.assertEqual(MS.rejected_keys("never-triaged"), set())
+
+    def test_a_rejected_probe_answer_is_not_a_miss_but_a_bad_alias_hides_nothing(self):
+        probe = [{"name": "caffeinate"}, {"name": "natpmp"}, {"name": "asystem"}, {"name": "newthing"},
+                 {"name": "sw_vers", "aliases": ["natpmp"]}, {"name": "say", "aliases": []}]
+        keys = lambda *ns: {MS.norm(n) for n in ns}
+        got = P.split_probe(probe, "command", keys("caffeinate", "say"), keys("caffeinate", "say", "natpmp", "asystem"),
+                            keys("natpmp", "say"), MS.norm)
+        covered, inbox_only, unknown, refused = [[x["name"] for x in g] for g in got]
+        self.assertEqual(covered, ["caffeinate", "say"])  # playable wins: a rescued name counts
+        self.assertEqual(refused, ["natpmp"])  # rejected, though the judge put it back in the Inbox
+        self.assertEqual(inbox_only, ["asystem", "sw_vers"])  # unsure lines, and an answer whose alias was rejected, still count
+        self.assertEqual(unknown, ["newthing"])
 
 
 if __name__ == "__main__":

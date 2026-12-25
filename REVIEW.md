@@ -20,8 +20,8 @@ less in it, a massive black hole); all sixteen critter ideas are a yes and being
 
 1. **`REVIEW-picks.md`: 29 built drafts (2026-12-25), 19 ticked to approve, 10 need you.** Each item is one draft with its
    pinned Bit Flip and Works on my machine. Ticked = approve as it stands; a swap goes in the item's owner line (`owner: Bit Flip
-   <contender>`). Two of the 10 need a reword first (`product-codename`, `collaboration-tool`: simulated players misread them);
-   the other 8 are left from the last sheet: a plan redraft cleared the pick record of 7, and computer-pre-1960's bank pick
+   <contender>`). Two of the 10 were reworded after simulated players misread them (`product-codename`, `collaboration-tool`): confirm
+   their picks. The other 8 are left from the last sheet: a plan redraft cleared the pick record of 7, and computer-pre-1960's bank pick
    differs from the pipeline's. The 82 you approved from that sheet are swept, audited and rescored.
 2. **`REVIEW-categories.md`: round 4, 166 new category proposals (2026-12-05), 99 ticked, 1 held.** Aimed at the repeat
    target (a 100-day gap, about 700 approved), the everyday-computing lane (52 of the 100) and the platform peers the
@@ -30,7 +30,7 @@ less in it, a massive black hole); all sixteen critter ideas are a yes and being
    from their proposal and were held. **All decided (owner, 2026-12-24):** 24 are released with a reword, 21 of them built
    (`tech-law`, `software-company` and `system-sound` with shorter wordings than the vet's). Only `emoticon` stays held,
    its reword approved, until a category can match symbols (`design/symbol-matching.md`). Three are not built:
-   `cs-book` and `macos-command` wait on the two questions below, `system-sound` on a source that lists its sounds.
+   `cs-book` and `macos-command` are rebuilding under your 2026-12-25 rulings, `system-sound` waits on a source that lists its sounds.
 3. **`REVIEW-prompts.md`: how players read the 222 approved prompts (2026-12-05).** A read-only pass
    (`scripts/bank/vet.py`): simulated players read each prompt cold, the game's matcher scored their guesses, each
    player saw the reveal, and Sonnet judged everything against the scope. Section 1 is the 40 highest-risk prompts,
@@ -78,25 +78,6 @@ less in it, a massive black hole); all sixteen critter ideas are a yes and being
    Condition, tier (an estimate) and reward for each, names and descriptions blank for you. The first 7 need you: new
    saved data (hearts per round, run length: a minor bump), the Void's waking, and the secret ones' definitions. Tick,
    name what you like, then tell Claude: it builds the ticked ones into `src/game/` in place of the lorem ipsum.
-
-## Two stopped drafts, one question each (2026-12-25)
-
-- **cs-book: do well-known books without their own Wikipedia article count?** Claude's draft scope requires one, so Learning
-  Python, Windows Internals and Tanenbaum's Computer Networks were rejected (58 in all) and well-known answers sit at 74%
-  of the 80% bar. Claude recommends yes: a real published book on the subject counts.
-- **macos-command: should a name the Inbox judge rejected stop counting as a miss in the head-recall check?** The check puts it
-  back in the Inbox and counts it again, so reruns cannot pass (71%; `natpmp` is no command on this Mac). The cost: a
-  wrong rejection no longer shows as a miss. Claude recommends yes, with those names listed in each report.
-
-## Three approved prompts players misread (2026-12-25)
-
-From the player reading of the 82 (`design/vet/2026-12-25-sweep-82`); the other 79 read as their scope. Claude recommends each reword:
-
-- **calculator:** players typed Windows Calculator, Desmos, WolframAlpha and bc, which the scope turns away. Reword: "Name a
-  calculator model (a physical one, not an app)".
-- **electronic-component:** players typed GPU, motherboard and logic gate. Reword: "Name a component on a circuit board (e.g. a
-  resistor), not PC hardware".
-- **microsoft-api:** players typed Graph API. Reword: "Name a Windows or .NET API or framework".
 
 ## Three drafts just under the recall bar (2026-12-07)
 

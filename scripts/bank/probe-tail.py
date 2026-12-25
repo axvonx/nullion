@@ -23,21 +23,12 @@ import provenance as PV  # noqa: E402  # pyright: ignore[reportMissingImports]
 
 SP = P.load_module("sibling_pass", HERE / "sibling-pass.py")
 CAL = P.REPO / "design" / "recall" / "calibration"
-REJECTED = P.REPO / "design" / "inbox-rejected"
-
-
-def rejected_keys(cid: str) -> set[str]:
-    f = REJECTED / f"{cid}.md"
-    if not f.exists():
-        return set()
-    names = re.findall(r"^- (.+?)(?: \(suggested: [\w-]+\))?(?: — .*)?$", f.read_text(), re.M)
-    return {misses.norm(p) for n in names for p in n.split("|")} - {""}
 
 
 def tail(cid: str) -> tuple[dict[str, list[dict]], int]:
     path = P.bank_path(cid)
     b = P.parse_bank(path)
-    known, refused = misses.known_keys(path.read_text()), rejected_keys(cid)
+    known, refused = misses.known_keys(path.read_text()), misses.rejected_keys(cid)
     out: dict[str, list[dict]] = {}
     seen: dict[str, str] = {}
     skipped, as_other = set(), set()
