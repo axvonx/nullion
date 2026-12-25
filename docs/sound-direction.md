@@ -54,6 +54,10 @@ an answer's tier reaction -20.
   differs is the material and the run before it, which keeps off C until then (loom C A G E D A, books A G E D C A, pipes E D A, plates
   A G E D C A G E, blocks E D C A G E D). On the next five: "yes to all five, no edits". Each last C is that way's own object (a crate set down,
   a frame springing open, a clay pot, a drop into a vessel, a struck root): asked for a clean C, five makers made nearly the same sine.
+- **Louder on phones** (owner, 2026-12-25: "yes"): at the approved level critters and props peak about 25 dB under an answer, too quiet for a
+  phone's speaker. When they go into the 3D game, phones get them somewhat louder: less than the +18 dB of the Application review page, still under
+  an answer, the amount approved by the owner's ear on their phone before it goes online. A web page can't tell reliably whether headphones are in, so
+  the boost has to be bearable on them too.
 - **Timing:** read event times off the film by decoding it straight through; `ffmpeg -ss` can land a frame late.
 
 ## How a layer gets its sound
