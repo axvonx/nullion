@@ -104,13 +104,31 @@ describe('the camera', () => {
           if (Math.abs((at % 1) - 0.75) > 1e-3) expect(layerIndexAt(depth + 1e-6, 'daily'), `${name}: layer at ${p}`).toBe(inView);
         }
         expect(way.depth(1), name).toBe(to);
-        go(d, to); // landed: the dive is over, and this frame opens the reveal
+        go(d, to, small); // landed: the dive is over, and this frame opens the reveal
         const rest = dive(() => to);
-        go(rest, to);
+        go(rest, to, small);
         expect(d.at, name).toBe(rest.at);
         expect(d.arrived, name).toBe(true);
       }
     }
+  });
+
+  it('starts building a room only while nothing plays, not even the one a fall ends in', async () => {
+    let goal = 0;
+    const asked: string[] = [];
+    const source = { ...PACKED, fetch: (id: string) => (asked.push(id), new Promise<void>(() => {})) };
+    const d = new Dive({ day: 1, goal: () => goal, source, quiet: async () => {}, stillOnly: false, onGiveUp: () => {} });
+    const draw = (depth: number, busy: boolean) => d.draw(ctx(), { W: 24, H: 15, depth, dt: 1 / 30, frozen: false, reduced: false, mode: 'daily', busy });
+    draw(0, true); // a reaction holds the camera still
+    expect(asked).toEqual([]);
+    goal = LAST;
+    draw(LAST, false); // the camera sets off
+    expect(d.arrived).toBe(false);
+    expect(asked).toEqual([]);
+    goal = 0;
+    d.park();
+    draw(0, false);
+    expect(asked).toEqual([DAILY[0]!.id]);
   });
 
   it('leaves the other modes to the drawn world', () => {

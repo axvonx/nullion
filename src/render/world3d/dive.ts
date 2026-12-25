@@ -58,6 +58,8 @@ const STILL_SHAPE = 390 / 624;
 /** Seconds in which the first screen's floor, below that picture, goes dark once the first fall begins. */
 const FLOOR_OUT = 0.4;
 const BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5].map((v) => (v + 0.5) / 16);
+/** The camera at the foot of a room. */
+const BOTTOM: Nudge = { x: 0, y: -MOVE.sink, z: MOVE.push };
 /** Rooms that stand at once: this one, those ahead, and as many behind as fit. Each costs memory. */
 const KEEP = { wide: 5, phone: 3 };
 const AHEAD = { wide: 3, phone: 1 };
@@ -136,8 +138,10 @@ export class Dive implements Backdrop {
   private failures = 0;
   private off: boolean;
   private busy = false;
-  /** The camera is on its way: rooms further on wait with their long steps until it stands. */
+  /** The camera is on its way. */
   private falling = false;
+  /** A reaction or a dive is playing, or the camera is on its way: rooms wait with their long steps until it is over. */
+  private moving = false;
   entering = false;
   /** Upright phones: how much of the screen below the picture still shows the room's floor (1 on the first screen, where no answer box covers it). */
   private floor = 1;
@@ -197,6 +201,25 @@ export class Dive implements Backdrop {
     return [...new Set([...this.pinned, ...ids.filter((i) => i >= 0 && i < n).map((i) => this.stack[i]!.id)])].slice(0, Math.max(KEEP[this.framing], this.pinned.length));
   }
 
+  /** What the next fall would otherwise stop for: the front one room gives way along, and the floor of the room it leaves. One a frame, at rest. */
+  private prepare(W: number, H: number) {
+    if (this.moving || this.at < 0) return;
+    if (front.w !== W || front.h !== H) {
+      frontFor(W, H);
+      return;
+    }
+    const i = Math.floor(this.at);
+    const old = this.place(i);
+    if (i === this.stack.length - 1 || !old.room?.warm || (this.framing === 'phone' && this.at === 0)) return; // that one shows its floor already, at a place of its own
+    const under = this.under(old);
+    if (old.room.belowFrom(this.wide, this.high) !== under) old.room.drawBelow(this.wide, this.high, under, BOTTOM);
+  }
+
+  /** The row a room's floor picture begins at, under its bottom view. */
+  private under(p: Place): number {
+    return Math.round((zoneOf(p.id) + PIC_H - LAP) * (this.high / PIC_H));
+  }
+
   /** Build the next room that is missing, one at a time, and let go of what is over the limit. */
   private tend() {
     // the stills a fall could pass through, on their way before it starts
@@ -208,6 +231,8 @@ export class Dive implements Backdrop {
     if (this.off) return;
     const slow = [...this.rooms.values()].find((r) => r.weighed && r.cost > TOO_SLOW_MS);
     if (slow) return this.giveUp(`${slow.id} takes ${Math.round(slow.cost)} ms a picture`, true);
+    // nothing is built or thrown away during a reaction or a fall, not even the room it ends in: its still picture is there, and the reveal covers the wait
+    if (this.moving) return;
     const next = want.find((id) => !this.places.get(id)?.live);
     const standing = [...this.places.values()].filter((p) => p.live);
     const spare = standing.filter((p) => !want.includes(p.id)).sort((a, b) => a.live!.used - b.live!.used);
@@ -216,11 +241,9 @@ export class Dive implements Backdrop {
       p.live!.close();
       p.live = undefined;
     }
-    // nothing is built during a fall but the room it ends in
-    const to = this.stack[Math.floor(this.spot(this.opts.goal()))]!.id;
-    if (!next || (this.falling && next !== to)) return;
+    if (!next) return;
     const p = this.place(this.stack.findIndex((l) => l.id === next));
-    const room = (p.live = new Room(next, this.opts.day, this.framing, { ...this.opts, quiet: () => this.quiet(next) }));
+    const room = (p.live = new Room(next, this.opts.day, this.framing, { ...this.opts, quiet: () => this.quiet() }));
     this.busy = true;
     room.open(() => ({ w: this.wide, h: this.high }))
       .catch((e: unknown) => {
@@ -229,9 +252,10 @@ export class Dive implements Backdrop {
       .finally(() => (this.busy = false));
   }
 
-  private async quiet(id: LayerId) {
+  /** A moment when a long step is not seen: nobody types and nothing plays. */
+  private async quiet() {
     await this.opts.quiet();
-    while (this.falling && id !== this.stack[Math.floor(this.spot(this.opts.goal()))]!.id && !this.off) await new Promise((r) => setTimeout(r, 60));
+    while (this.moving && !this.off) await new Promise((r) => setTimeout(r, 60));
   }
 
   /** A room could not be built, or its graphics went: its still stays, and after a few the stills are all there is. */
@@ -337,7 +361,7 @@ export class Dive implements Backdrop {
     return route;
   }
 
-  draw(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; mode: StackMode; react?: RoomReaction | undefined; dive?: { way: Passage; p: number } | undefined }): boolean {
+  draw(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; mode: StackMode; react?: RoomReaction | undefined; dive?: { way: Passage; p: number } | undefined; busy?: boolean }): boolean {
     if (f.mode !== 'daily') return false;
     const phone = upright(f.W, f.H);
     if ((phone ? 'phone' : 'wide') !== this.framing) {
@@ -349,6 +373,7 @@ export class Dive implements Backdrop {
     ctx.fillRect(0, 0, f.W, f.H);
     this.act(f.reduced ? undefined : f.react);
     this.paint(ctx, f, area);
+    this.moving = this.falling || f.busy === true;
     if (phone) {
       // the picture fills what is above the answer box and fades out behind it; at the top of the stack its floor goes on to the screen's edge
       if (this.at === 0) this.floor = this.ground ? 1 : 0;
@@ -359,6 +384,7 @@ export class Dive implements Backdrop {
       ctx.fillRect(0, end, f.W, f.H - end);
       for (let r = 0; r < fade; r++) for (let c = 0; c < f.W; c++) if (BAYER[(r & 3) * 4 + (c & 3)]! < (r + 1) / fade) ctx.fillRect(c, end - fade + r, 1, 1);
     }
+    this.prepare(f.W, area);
     this.tend();
     return true;
   }
@@ -465,7 +491,6 @@ export class Dive implements Backdrop {
       this.shown = main;
       if (main !== i || t === 0) this.place(main).room?.enter();
     }
-    const bottom: Nudge = { x: 0, y: -MOVE.sink, z: MOVE.push };
     const low = Math.round(zoneOf(old.id) * px);
     if (t <= 0) {
       const q = clamp01(local * 2);
@@ -480,8 +505,8 @@ export class Dive implements Backdrop {
     } else {
       const next = this.place(i + 1);
       const own = crossing && next.room?.warm ? { crossing, room: next.room } : undefined;
-      const under = Math.round((zoneOf(old.id) + PIC_H - LAP) * px);
-      if (old.room && old.room.belowFrom(w, h) !== under) old.room.drawBelow(w, h, under, bottom);
+      const under = this.under(old);
+      if (old.room && old.room.belowFrom(w, h) !== under) old.room.drawBelow(w, h, under, BOTTOM);
       if (own) {
         const { room } = own;
         room.way = own.crossing.pose(t).way;
@@ -489,7 +514,7 @@ export class Dive implements Backdrop {
         this.crossed = true;
         room.draw(w, h, STILL, 0, now, f.frozen, true);
         room.way = undefined;
-        if (old.room && old.room.picTop !== low) old.room.draw(w, h, bottom, low, now, false, true);
+        if (old.room && old.room.picTop !== low) old.room.draw(w, h, BOTTOM, low, now, false, true);
         // the old room rests on the one below: its floor ends where that one's top begins (in the picture as last drawn)
         const gone = Math.round((room.gone * h) / PIC_H);
         if (room.gone > 0) ctx.drawImage(room.pic, x, y);
@@ -590,8 +615,7 @@ export class Dive implements Backdrop {
     const back = (1 - smooth((t - 0.3) / 0.7)) * 0.75;
     const ga = ma.map((v, k) => 1 + (Math.min(2.2, Math.max(0.4, mb[k]! / v)) - 1) * turn);
     const gb = mb.map((v, k) => 1 + (Math.min(2.2, Math.max(0.4, ma[k]! / v)) - 1) * back);
-    if (this.front.length !== W * H) this.front = uneven(W, H);
-    const front = this.front;
+    const front = frontFor(W, H);
     const soft = 0.75;
     const late = 0.5; // the new room's lit things (its sign, its lamps) come once the place around them is there, never as ghosts on the old floor
     const p = smooth((t - 0.04) / 0.92) * (1 + soft + late);
@@ -609,8 +633,13 @@ export class Dive implements Backdrop {
     }
     ctx.putImageData(A, 0, 0);
   }
+}
 
-  private front: Float32Array = new Float32Array(0);
+/** The last front worked out: it depends on the size alone. */
+let front: { w: number; h: number; at: Float32Array } = { w: 0, h: 0, at: new Float32Array(0) };
+function frontFor(w: number, h: number): Float32Array {
+  if (front.w !== w || front.h !== h) front = { w, h, at: uneven(w, h) };
+  return front.at;
 }
 
 /** When each pixel turns, 0 to 1: the bottom first, in slow swells instead of a straight line. */

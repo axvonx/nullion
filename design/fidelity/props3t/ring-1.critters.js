@@ -109,6 +109,7 @@ function critterSpots(t) {
   return out;
 }
 (function checkPaths() {
+  if (new URLSearchParams(location.search).has('game')) return; // checked whenever the workshop builds it: 0.1 s the game would stand still for
   const fail = (m, t) => { throw new Error(`props3t/ring-1.critters: ${m} (t=${t.toFixed(2)} s)`); };
   for (let i = 0; i < 1440; i++) {
     const t = (i / 1440) * TP, spots = critterSpots(t);

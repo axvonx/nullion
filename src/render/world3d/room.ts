@@ -54,6 +54,8 @@ export interface RoomWindow extends Window {
   SP_GONE?: number;
   SP_FINE?: unknown;
   SP_ERRORS?: string[];
+  /** Resolves when its next building step may run (page.js, warm). */
+  SP_REST?: () => Promise<void>;
   SP_BUILD_ALL(): number;
   SP_FULL: { get(): Record<string, unknown> };
   SP_PLAYER: { showDay(n: number, move?: boolean): void; S: { out: Out[] }; L: { pairs: Record<string, unknown> } };
@@ -82,7 +84,7 @@ export interface RoomHooks {
   source: RoomSource;
   /** Another clock for its frame (debug: slow motion). */
   onWindow?(win: Window): void;
-  /** Resolves at a moment when a long step will not be felt (nobody is typing). */
+  /** Resolves at a moment when a long step will not be felt (nobody is typing, nothing plays). */
   quiet(): Promise<void>;
 }
 
@@ -152,6 +154,9 @@ export class Room {
     const win = (this.win = this.el.contentWindow as RoomWindow);
     this.watch(win);
     this.hooks.onWindow?.(win);
+    win.SP_REST = quiet;
+    await quiet();
+    if (this.closed) return;
     await source.build(this.id, win);
     const until = async (what: string, ok: () => unknown) => {
       for (let i = 0; !ok(); i++) {
@@ -210,8 +215,23 @@ export class Room {
       await quiet();
       if (this.closed) return;
       await ahead(way ? 0 : h / 3, way);
+      await quiet();
+      if (this.closed) return;
+      if (this.failed) throw this.failed;
+      this.rehearse(way ? 0 : Math.round(size().h / 3), way, size());
     }
     this.warm = true;
+  }
+
+  /** Draw one picture nobody sees: compiled is not yet drawn, and the first real one of a kind takes several times as long. */
+  private rehearse(top: number, way: Way | undefined, { w, h }: { w: number; h: number }) {
+    this.settle(w, h);
+    this.way = way;
+    try {
+      this.now(w, h, STILL, top, document.createElement('canvas'));
+    } finally {
+      this.way = undefined;
+    }
   }
 
   /** Whether the picture is of the room itself from row `top`. */

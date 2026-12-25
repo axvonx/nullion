@@ -18,6 +18,7 @@ player-facing release notes, when they exist, live in `writing/`.
 - In Kernel, Memory leak stacks real copies of every prop and critter until the reveal closes, and Bit Flip turns the whole room upside down. (minor)
 - Pointing at things, logging them and hints happen inside the 3D rooms: a rainbow sheen on what is new, brackets, shutter, a beam in the rarity's colour, a photo card, a shake of the head. (minor)
 - Fewer props and critters stand behind the answer box, and the Userspace and Drivers signs are whole on 16:10 screens. (patch)
+- Falls and reactions no longer stop and start: the next rooms are built only while nothing is moving, and what a way down needs is drawn once beforehand. (patch)
 
 ## 0.29.0-alpha — 2026-12-25
 
