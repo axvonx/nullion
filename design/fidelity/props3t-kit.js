@@ -136,15 +136,18 @@ function built(scene, vid, layer, kit) {
     (items[d.id] ??= { d, inst: [] }).inst.push({ pivot, tick: got?.isObject3D ? null : got.tick ?? null });
   } };
   for (const d of P3.of(layer)) if (!(window.SP_GAME && d.guest)) make(d); // in the game the critters come after, a few at a time (P3.fetch)
-  ud.p3 = { vid, items, make };
+  ud.p3 = { vid, items, make, past: new Set() }; // past: the critters built once already (P3.fetch)
   return ud.p3;
 }
 /** The game: builds the critters up to the last one out today, `most` at a time, always in the same order (two drawings may share a material, and it is the first one built that sets its colours).
- * Returns whether any is left to build. */
+ * Returns whether any is left to build. Then those that are not out are let go: a third of the memory a room's script holds.
+ * The game never changes the day of an open room; a page that does (?game in the workshop) gets a critter built anew, with its materials as they were set but without the motion it had. */
 P3.fetch = (layer, B, most = Infinity) => {
-  const want = new Set((window.P3C?.state[layer]?.out ?? []).map((e) => e.k).filter((k) => !B.items[k])); if (!want.size) return false;
-  for (const d of P3.of(layer)) { if (!B.items[d.id]) { if (most-- <= 0) return true; B.make(d); } want.delete(d.id); if (!want.size) return false; }
-  throw new Error(`props: ${layer} has no critter ${[...want]}`);
+  const out = new Set((window.P3C?.state[layer]?.out ?? []).map((e) => e.k)), want = new Set([...out].filter((k) => !B.items[k])); if (!want.size) return false;
+  for (const d of P3.of(layer)) { if (!B.items[d.id] && (want.has(d.id) || !B.past.has(d.id))) { if (most-- <= 0) return true; B.make(d); } want.delete(d.id); if (!want.size) break; }
+  if (want.size) throw new Error(`props: ${layer} has no critter ${[...want]}`);
+  for (const [id, it] of Object.entries(B.items)) { if (!it.d.guest) continue; B.past.add(id); if (out.has(id)) continue; for (const n of it.inst) n.pivot.removeFromParent(); delete B.items[id]; delete window.P3C.L[layer].live[id]; }
+  return false;
 };
 P3.sets = {}; // layer -> what was built for it
 const corner = [];

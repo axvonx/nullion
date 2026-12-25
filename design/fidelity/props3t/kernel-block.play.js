@@ -30,8 +30,6 @@ for (const s of P3.seats[VID]) { if (s.id === 'near') s.prefer = [...s.prefer, '
 for (const s of P3.seats[VID]) if (s.mount === 'roam') { s.scale = (s.scale ?? 1) * 0.72; const way = s.path;
   if (s.id === 'clerk0') s.path = (t) => { const p = way(t); return { ...p, at: [-7.3 + (p.at[0] + 6.4) * 0.66, 0, 7.85] }; };
   if (s.id === 'courier') s.path = (t) => { const p = way(t); return { ...p, at: [p.at[0], p.at[1], p.at[2] - 0.9] }; }; }
-// This scene keeps only its latest worlds, so the page's other shots can push the main one out, and it is built again. props3t-critters.js sizes the critters of the world that was built first: after that the ones in sight stood
-// there unsized, up to three times too large (3 of 12 openings, 2026-12-25). The critters of the world being drawn go to the front of the list. To be taken out once P3.choose looks for its own scene's.
-const choose = P3.choose, rootOf = (o) => { while (o.parent) o = o.parent; return o; };
-P3.choose = (a) => { if (a.vid === VID) for (const all of Object.values(P3C.L['kernel-block'].live)) { const i = all.findIndex((l) => rootOf(l.outer) === a.scene); if (i > 0) all.unshift(...all.splice(i, 1)); } const show = choose(a); for (const d of decks) d.visible = !globalThis.SP_PHONE; return show; }; // the upright shot has the bay floor for its stage: the staging would cut across its right edge
+const choose = P3.choose;
+P3.choose = (a) => { const show = choose(a); for (const d of decks) d.visible = !globalThis.SP_PHONE; return show; }; // the upright shot has the bay floor for its stage: the staging would cut across its right edge
 }

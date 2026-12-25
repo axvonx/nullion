@@ -758,13 +758,6 @@ function layerSection(host, layer, ids) {
   let visible = false;
   new IntersectionObserver((es) => { visible = es[0].isIntersecting; }).observe(viewer);
   const animating = () => visible && st.t === null && st.stage !== 'today' && STAGE[st.stage].flags.motion;
-  /** All colours drawn so far at a size, for the grade to snap back to (the list only grows; a bit for each colour there is). */
-  const newPal = () => ({ set: new Uint8Array(1 << 21), arr: [] });
-  function gather({ set, arr }, d) {
-    const px = new Uint32Array(d.buffer, d.byteOffset, d.length >> 2); let last = -1;
-    for (let i = 0; i < px.length; i++) { const q = px[i] & 0xffffff; if (q === last) continue; last = q; if (!(set[q >> 3] & (1 << (q & 7)))) { set[q >> 3] |= 1 << (q & 7); arr.push([q & 255, (q >> 8) & 255, q >> 16]); } }
-    return arr;
-  }
   const put = (r, k, d, w, h) => { const c = (r[k] ??= document.createElement('canvas')); if (c.width !== w || c.height !== h) { c.width = w; c.height = h; } c.getContext('2d', { willReadFrequently: true }).putImageData(new ImageData(d, w, h), 0, 0); return c; };
   /** The same picture as paint() for the props page, drawn w pixels wide (fullscreen, owner 2026-12-22): the scene is
    * rendered at that size, then graded, lit up and outlined there. Returns { canvas, fx (a canvas to lay over it, or null) }. */
@@ -785,10 +778,10 @@ function layerSection(host, layer, ids) {
       }
       visPreData(d, w * h, hi.prop, v);
       if (r.hiW !== w) { r.hiW = w; r.hiPal = null; }
-      if (!gradePlain(G)) { // a new list only when the size is new, so its lookup is kept
-        const arr = gather((r.hiPal ??= newPal()), d), mat = mats ? matFor(shot, { ramp: r.F.ramp, names: r.names }) : null; let ramp = null;
+      if (!gradePlain(G)) { // all colours drawn so far at this size, for the grade to snap back to (a new list only when the size is new, so its lookup is kept)
+        const colours = number((r.hiPal ??= newColours()), d), mat = mats ? matFor(shot, { ramp: r.F.ramp, names: r.names }) : null; let ramp = null;
         if (mat) { ramp = new Int16Array(w * h); for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) ramp[y * w + x] = mat.ramp[Math.floor((y * H) / h) * W + Math.floor((x * W) / w)]; }
-        gradeSize(w, h); try { gradeData(d, G, { t, mask: null, palette: arr, mat: mat && { ramp, names: mat.names } }); } finally { gradeSize(W, H); }
+        gradeSize(w, h); try { gradeData(d, G, { t, mask: null, palette: colours.arr, colours, mat: mat && { ramp, names: mat.names } }); } finally { gradeSize(W, H); }
       }
       if (hi.prop) visPostHi(d, w, h, hi.prop, v, o.outline, rim, hi.fx);
       const c = put(r, 'hiCv', d, w, h); P3FX.post(layer, c, hi.fx, moment); if (gone !== undefined) window.SP_GONE = gone;
@@ -801,13 +794,12 @@ function layerSection(host, layer, ids) {
   function phoneJob(t, w, h, o, later) {
     if (st.stage !== 'p3') throw new Error(`${st.id}: the phone's shot is of the props page only`);
     const r = R[st.id], shot = window.P3PHONE.shot(layer, w, h, o.view), G0 = gradeFor(layer, st.id), G = { ...G0, adj: { ...G0.adj, dim: 0 } }, v = visFor(layer), rim = rimFor(layer);
-    if (Object.values(G.fx).some((f) => f.region?.mode === 'mat')) throw new Error(`${st.id}: the phone's shot has no materials for its grade (${gradeText(G)})`);
     let job; window.SP_PHONE = shot; try { job = r.fine(r.sc.thumbs[st.shot], t, later, false); } finally { window.SP_PHONE = undefined; }
     const moment = P3FX.now(layer), gone = window.SP_GONE;
     return { ready: job.ready, finish() {
       const hi = job.finish(); if (!hi || hi.w !== w || hi.h !== h) throw new Error(`${st.id}: asked for ${w}x${h}, got ${hi?.w}x${hi?.h}`);
       const d = hi.data; visPreData(d, w * h, hi.prop, v);
-      if (!gradePlain(G)) { const arr = gather((r.phPal ??= newPal()), d); gradeSize(w, h, shot.grain); try { gradeData(d, G, { t, mask: null, palette: arr, mat: null }); } finally { gradeSize(W, H); } } // as the wide one
+      if (!gradePlain(G)) { const colours = number((r.phPal ??= newColours()), d); gradeSize(w, h, shot.grain); try { gradeData(d, G, { t, mask: null, palette: colours.arr, colours, mat: Object.values(G.fx).some((f) => f.region?.mode === 'mat') ? { ramp: hi.band, names: hi.bands } : null }); } finally { gradeSize(W, H); } } // as the wide one
       if (hi.prop) visPostHi(d, w, h, hi.prop, v, o.outline ?? 1, rim, hi.fx, Math.round(w / shot.grain), Math.round(h / shot.grain));
       const c = put(r, 'phCv', d, w, h); window.SP_PHONE = shot; try { P3FX.post(layer, c, hi.fx, moment); } finally { window.SP_PHONE = undefined; }
       if (gone !== undefined) window.SP_GONE = gone; r.phHi = hi; return { canvas: c, fx: null };

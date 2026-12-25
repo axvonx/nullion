@@ -199,6 +199,8 @@ function walkOn(e, L, S, live, camera, THREE, size, t) {
   e.px = { x: (q.x + 1) * (VW / 2) + m * (B[0] + B[1]) / 2, y: (1 - q.y) * (VH / 2) - m * Math.min(0, B[2]) * 0.5, w: m * (B[1] - B[0]), h: m * (B[3] - B[2]) };
   return { u: c.u, path: () => ({ at: [x, L.floor + 0.002, z], yaw: live.flat ? 0 : (a - (w.heading ?? 0)) * 180 / Math.PI }) };
 }
+/** The one built for the world being drawn: a scene that keeps only its latest worlds builds them again, and the first in the list may stand in one that is gone. */
+const ofScene = (all, scene) => all?.find((l) => { let o = l.outer; while (o && o !== scene) o = o.parent; return o; }) ?? all?.[0];
 P3.choose = ({ vid, layer, items, seats, camera, t, THREE, scene, kit }) => {
   const L = P3C.L[layer], S = P3C.state[layer]; if (!L || L.vid !== vid) return null;
   const show = {}, ph = globalThis.SP_PHONE ?? null; L.cur = {}; GH.value = ph ? ph.h / 2 / ph.grain : 85;
@@ -211,7 +213,7 @@ P3.choose = ({ vid, layer, items, seats, camera, t, THREE, scene, kit }) => {
     if (e.gone || (e.ev === 'arrive' && t < e.ev0)) continue;
     if (ph && !ph.takes(e, S, L)) continue; // the upright shot has fewer places: the rest of the day stays home there
     if (L.mine?.[e.k]) { const n = S.solo ? 9 : L.mine[e.k].day ?? 1, a = seats.filter((s) => s.mount === 'roam' && s.only?.includes(e.k)); show[e.k] = Array.isArray(n) ? a.filter((s) => n.includes(s.id)) : a.slice(0, Math.min(n, items[e.k].inst.length)); continue; } // the game's own keep their routes
-    const live0 = L.live[e.k]?.[0], live = (asModel(e.k) && live0?.alt) || live0; if (!live) throw new Error(`critters: ${e.k} is not built`);
+    const live0 = ofScene(L.live[e.k], scene), live = (asModel(e.k) && live0?.alt) || live0; if (!live) throw new Error(`critters: ${e.k} is not built`);
     if (live.walk) { if (e.form !== live) { e.form = live; e.walk_ = null; } const p = walkOn(e, L, S, live, camera, THREE, (e.big ?? 1) * (L.size?.[e.k] ?? 1), t); live.outer.scale.setScalar(p.u); L.cur[e.k] = e; show[e.k] = [{ id: e.lane, mount: 'roam', path: p.path }]; continue; }
     const spot = ph ? ph.spot(e) : L.own?.[e.k] ?? L.spots.find((s) => s.id === e.spot); if (!spot) throw new Error(`critters: no spot ${e.spot}`);
     if (e.form !== live) { e.form = live; e.at_ = null; }

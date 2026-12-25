@@ -382,13 +382,14 @@ void main() {
   bool dimmed = s2 > 0.5 && prop < 0.5 && isFx(p) < 0.5 && (s2map < 0.5 || b > 0.5); // rich: the sky keeps its colours (a ramp step turns its orange blue)
   if (dimmed && s2map > 0.5) q *= richDim;
   float row = b + (dimmed && s2map < 0.5 ? 32.0 : 0.0), best = 1e9; vec3 outc = vec3(1.0, 0.0, 1.0);
-  for (int i = 0; i < 128; i++) {
+  bool own = rawBand(p) > 191.5; // a critter in its own colours (userData.own)
+  if (!own) for (int i = 0; i < 128; i++) {
     vec4 e = texture2D(tPal, vec2((float(i) + 0.5) / 128.0, (row + 0.5) / 64.0));
-    if (e.a < 0.5) continue;
+    if (e.a < 0.5) break; // a band's colours fill its row from the left (palette())
     vec3 dd = q - e.rgb; float dist = dd.r * dd.r * 3.0 + dd.g * dd.g * 4.0 + dd.b * dd.b * 2.0;
     if (dist < best) { best = dist; outc = e.rgb; }
   }
-  if (rawBand(p) > 191.5) outc = floor(clamp(c, 0.0, 1.0) * 24.0 + 0.5) / 24.0; // a critter in its own colours (userData.own): the drawing's, lit by the scene, not matched to the palette
+  if (own) outc = floor(clamp(c, 0.0, 1.0) * 24.0 + 0.5) / 24.0; // the drawing's, lit by the scene, not matched to the palette
   if (exact > 0.5 && b < 0.5 && prop < 0.5) outc = c;
   gl_FragColor = vec4(outc, rawBand(p) / 255.0); // who is where goes along with the colour, so one reading fetches both (complete())
 }`;
@@ -548,7 +549,7 @@ export function frame(scene, camera, img, o) {
   if (!only) { r.setRenderTarget(S.rtOut); paint(S.postScene, S.postCam); }
   if (SHOT?.compile) { r.setRenderTarget(null); return 0; }
   const prop = meshes.some((m) => (Array.isArray(m.userData.mat) ? m.userData.mat : [m.userData.mat]).some((x) => x.userData.prop));
-  const job = { S, sw, sh, phone, mask: o.mask, prop, pal: U.tPal.value, s2: U.s2.value, T: phone ? null : TARGET, map: TARGET && !phone ? idsFor(o.pal, TARGET) : null, buf: null, pack: null };
+  const job = { S, sw, sh, phone, bands: o.pal.bands, mask: o.mask, prop, pal: U.tPal.value, s2: U.s2.value, T: phone ? null : TARGET, map: TARGET && !phone ? idsFor(o.pal, TARGET) : null, buf: null, pack: null };
   const rt = only ? S.rtId : S.rtOut; // the post pass writes who is where beside the colour: one reading
   if (SHOT?.later) job.pack = packed(r, rt, sw, sh); else { job.buf = SHOT?.jobs.length ? new Uint8Array(sw * sh * 4) : S.buf; r.readRenderTargetPixels(rt, 0, 0, sw, sh, job.buf); }
   r.setRenderTarget(null);
@@ -605,6 +606,7 @@ function complete(job, img) {
     for (let y = 0, i = 0; y < sh; y++) { let s = (sh - 1 - y) * sw; if (!prop) { for (const e = i + sw; i < e; i++, s++) out[i] = src[s] | 0xff000000; continue; }
       for (const e = i + sw; i < e; i++, s++) { const v = src[s], a = v >>> 24; out[i] = v | 0xff000000; if (a > 31) { prop[i] = PROPOF[a]; fx[i] = FXOF[a]; } } }
     HI = { w: sw, h: sh, data: new Uint8ClampedArray(out.buffer), prop, fx, lo: null };
+    if (phone) { const band = new Uint8Array(n); for (let y = 0, i = 0; y < sh; y++) for (let e = i + sw, s = (sh - 1 - y) * sw; i < e; i++, s++) band[i] = (src[s] >>> 24) & 31; HI.band = band; HI.bands = job.bands.map((b) => b.name); } // for a grade that works on materials
     if (phone) return; // its masks are the finer frame's: the game-size ones belong to the approved picture
     if (prop) FINE = { S, sw, prop: prop, fx };
   } else if (job.prop) { PROPMASK = new Uint8Array(W * H); FXMASK = new Uint8Array(W * H); for (let y = 0, i = 0; y < H; y++) for (let x = 0, s = (H - 1 - y) * W; x < W; x++, i++, s++) { const a = src[s] >>> 24; PROPMASK[i] = PROPOF[a]; FXMASK[i] = FXOF[a]; } }
