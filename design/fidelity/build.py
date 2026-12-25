@@ -94,6 +94,7 @@ js.append('await Promise.all([\n' + font_js + '\n].map(async ([fam, w, url]) => 
 js.append((d / 'titles-kit.js').read_text())  # the title lettering kit (window.TK), after the fonts, before the scenes
 js.append((d / 'props3t-kit.js').read_text())  # props as three.js objects on seats (window.P3); a scene's paint calls P3.furnish in props mode
 js.append((d / 'props3t-fx.js').read_text())  # the in-world indicators for props and critters (window.P3FX), after the kit
+js.append((d / 'props3t-react.js').read_text())  # tier reactions acted out by the room's props (window.P3R)
 if a.play: js.append((d / 'props3t-critters.js').read_text())
 for layer, vs in wanted.items():
     assets[layer] ={'now': uri(d / 'scenes' / layer / 'now.jpg', 900), 'versions': {}}

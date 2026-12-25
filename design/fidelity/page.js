@@ -266,7 +266,7 @@ function makeRenderer(id) {
     /** The props page's scene at a finer size (T3's scale or SP_PHONE, set by the caller), without the game-size frame: nothing drawn in the engine is seen under it.
      * later: do not wait for the graphics chip. Returns { ready(), finish() -> T3.lastHi() }, its `lo` and `md` set when the scene painted on its frame afterwards. */
     /** Build what this picture needs and hand its shaders to the driver; nothing is drawn. */
-    prime(P, t) { tune(); const fl = STAGE.p3.flags, ex = sc.render(F, fl, P, t); T3.compile(() => sc.postSnap.call(sc, { width: W, height: H, data: new Uint8ClampedArray(W * H * 4) }, fl, P, t, ex, sc)); },
+    prime(P, t, upTo) { tune(); const fl = STAGE.p3.flags, ex = sc.render(F, fl, P, t); T3.compile(() => sc.postSnap.call(sc, { width: W, height: H, data: new Uint8ClampedArray(W * H * 4) }, fl, P, t, ex, sc), upTo); },
     fine(P, t, later, mats) {
       tune();
       if (!id.endsWith('3t') || sc.post) throw new Error(`${id}: a finer frame is for a three.js scene`);
@@ -481,7 +481,7 @@ function layerSection(host, layer, ids) {
     for (const b of sec.querySelectorAll('.stages button')) b.classList.toggle('on', b.dataset.stage === st.stage);
     if (prevId !== st.id || !sec.querySelector('.shot')) { renderShots(); renderAbout(); if (prevId !== st.id) renderGrade(); }
     else for (const [k, f] of [...sec.querySelectorAll('.shot')].entries()) f.classList.toggle('on', k === st.shot);
-    if (window.SP_GAME) return R[st.id].prime(R[st.id].sc.thumbs[st.shot], st.t ?? 0); // the room is built and its shaders are on their way; nothing is drawn
+    if (window.SP_GAME) return R[st.id].prime(R[st.id].sc.thumbs[st.shot], st.t ?? 0, 'critters'); // the room and its props are built (who is out today is worked out from their sizes); warm() does the rest, a step at a time
     return paint(st.t ?? 0);
   }
   // the layer's grade for the in-game passes: a preset with sliders, effects each with an on switch and sliders (warps
@@ -759,6 +759,25 @@ function layerSection(host, layer, ids) {
   new IntersectionObserver((es) => { visible = es[0].isIntersecting; }).observe(viewer);
   const animating = () => visible && st.t === null && st.stage !== 'today' && STAGE[st.stage].flags.motion;
   const put = (r, k, d, w, h) => { const c = (r[k] ??= document.createElement('canvas')); if (c.width !== w || c.height !== h) { c.width = w; c.height = h; } c.getContext('2d', { willReadFrequently: true }).putImageData(new ImageData(d, w, h), 0, 0); return c; };
+  // ---- the finish on the graphics chip (kit.js): the same steps as below, once this size's colours are known. The first pictures of a size are finished here, which finds the colours;
+  // later ones are read back unfinished now and then, for colours not seen before. SP_CHIP = false keeps everything here (dive/finishcheck.mjs compares the two).
+  const CHIP_FX = ['bloom', 'scanlines', 'vignette'], CHIP_MS = 4, RAW_EVERY = 0.7;
+  /** What the next picture's finish is on the chip, or null: it is finished here. */
+  function chipFinish(r, pal, G, v, rim, outline, w, h, gs, gw, gh, later) {
+    const C = r[pal], plain = gradePlain(G); if (window.SP_CHIP === false || r.paints || !C?.arr.length || (pal === 'hiPal' && r.hiW !== w) || (pal === 'phPal' && C.w !== w)) return null;
+    for (const [k, f] of Object.entries(G.fx)) if (!CHIP_FX.includes(k) || f.over || (f.region && f.region.mode !== 'all')) return null;
+    if (!G.keep || G.adj.dim !== 0) return null;
+    C.lut ??= T3.paletteLut(); if (!C.lut.grow(C.arr, CHIP_MS) && !C.known) return null; C.known = true;
+    gradeSize(w, h, gs); let fx; try { fx = sizedFx(G.fx); } finally { gradeSize(W, H); }
+    const now_ = performance.now() / 1000, raw = later && !(C.rawAt > now_ - RAW_EVERY); if (raw) C.rawAt = now_;
+    return { w, h, lut: C.lut, vis: v, width: outline, rim: rim ?? 0, grid: [gw, gh], raw, ids: !!P3FX.active?.[layer], grade: plain ? null : { preset: G.preset, adj: G.adj, key: PAL_CACHE.get(C.arr)?.key ?? null, bloom: fx.bloom, scanlines: fx.scanlines, vignette: fx.vignette } };
+  }
+  function chipDone(r, k, hi, v, moment, gone, phone) {
+    window.SP_CHIPPED = (window.SP_CHIPPED ?? 0) + 1;
+    if (hi.raw) { const d = hi.raw, n = hi.w * hi.h, prop = new Uint8Array(n); for (let i = 0; i < n; i++) { const a = d[i * 4 + 3]; prop[i] = a >= 128 ? 2 : a >= 64 ? 1 : 0; } visPreData(d, n, prop, v); number(r[k + 'Pal'], d); }
+    const c = put(r, k + 'Cv', hi.data, hi.w, hi.h); if (moment && hi.fx) { window.SP_PHONE = phone; try { P3FX.post(layer, c, hi.fx, moment); } finally { window.SP_PHONE = undefined; } }
+    if (gone !== undefined) window.SP_GONE = gone; return { canvas: c, fx: null };
+  }
   /** The same picture as paint() for the props page, drawn w pixels wide (fullscreen, owner 2026-12-22): the scene is
    * rendered at that size, then graded, lit up and outlined there. Returns { canvas, fx (a canvas to lay over it, or null) }. */
   const paintHi = (t, w, o) => (w <= W ? smallHi(t) : hiJob(t, w, o, false).finish());
@@ -766,11 +785,11 @@ function layerSection(host, layer, ids) {
   function hiJob(t, w, o, later) {
     if (st.stage !== 'p3') throw new Error(`${st.id}: fullscreen draws the props page only`);
     const r = R[st.id], shot = st.shot, G0 = gradeFor(layer, st.id), G = { ...G0, adj: { ...G0.adj, dim: 0 } }, v = visFor(layer), rim = rimFor(layer), mats = Object.values(G.fx).some((f) => f.region?.mode === 'mat');
-    let job; T3.setScale(w / W); try { job = r.fine(r.sc.thumbs[shot], t, later, mats); } finally { T3.setScale(1); }
+    const chip = chipFinish(r, 'hiPal', G, v, rim, o.outline, w, pxHeight(w), w / W, W, H, later); let job; T3.setScale(w / W); T3.setFinish(chip); try { job = r.fine(r.sc.thumbs[shot], t, later, mats); } finally { T3.setScale(1); T3.setFinish(null); }
     const moment = P3FX.now(layer), gone = window.SP_GONE;
     return { ready: job.ready, finish() {
       const hi = job.finish(); if (!hi || hi.w !== w) throw new Error(`${st.id}: asked for a ${w}-wide frame, got ${hi?.w}`);
-      const { h } = hi, d = hi.data;
+      const { h } = hi, d = hi.data; if (hi.final) return chipDone(r, 'hi', hi, v, moment, gone);
       if (hi.md) { // what the scene painted over the game-size frame after the render, added to the finer one, smoothed
         const { md, lo } = hi, dl = new Float32Array(W * H * 3); let any = false;
         for (let i = 0; i < W * H; i++) for (let c = 0; c < 3; c++) { const q = md[i * 4 + c] - lo[i * 4 + c]; if (q) { dl[i * 3 + c] = q; any = true; } }
@@ -778,6 +797,7 @@ function layerSection(host, layer, ids) {
       }
       visPreData(d, w * h, hi.prop, v);
       if (r.hiW !== w) { r.hiW = w; r.hiPal = null; }
+      if (hi.md) r.paints = true; // a scene that paints on its finished frame: the finish stays here
       if (!gradePlain(G)) { // all colours drawn so far at this size, for the grade to snap back to (a new list only when the size is new, so its lookup is kept)
         const colours = number((r.hiPal ??= newColours()), d), mat = mats ? matFor(shot, { ramp: r.F.ramp, names: r.names }) : null; let ramp = null;
         if (mat) { ramp = new Int16Array(w * h); for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) ramp[y * w + x] = mat.ramp[Math.floor((y * H) / h) * W + Math.floor((x * W) / w)]; }
@@ -794,12 +814,12 @@ function layerSection(host, layer, ids) {
   function phoneJob(t, w, h, o, later) {
     if (st.stage !== 'p3') throw new Error(`${st.id}: the phone's shot is of the props page only`);
     const r = R[st.id], shot = window.P3PHONE.shot(layer, w, h, o.view), G0 = gradeFor(layer, st.id), G = { ...G0, adj: { ...G0.adj, dim: 0 } }, v = visFor(layer), rim = rimFor(layer);
-    let job; window.SP_PHONE = shot; try { job = r.fine(r.sc.thumbs[st.shot], t, later, false); } finally { window.SP_PHONE = undefined; }
+    const chip = chipFinish(r, 'phPal', G, v, rim, o.outline ?? 1, w, h, shot.grain, Math.round(w / shot.grain), Math.round(h / shot.grain), later); let job; window.SP_PHONE = shot; T3.setFinish(chip); try { job = r.fine(r.sc.thumbs[st.shot], t, later, false); } finally { window.SP_PHONE = undefined; T3.setFinish(null); }
     const moment = P3FX.now(layer), gone = window.SP_GONE;
     return { ready: job.ready, finish() {
       const hi = job.finish(); if (!hi || hi.w !== w || hi.h !== h) throw new Error(`${st.id}: asked for ${w}x${h}, got ${hi?.w}x${hi?.h}`);
-      const d = hi.data; visPreData(d, w * h, hi.prop, v);
-      if (!gradePlain(G)) { const colours = number((r.phPal ??= newColours()), d); gradeSize(w, h, shot.grain); try { gradeData(d, G, { t, mask: null, palette: colours.arr, colours, mat: Object.values(G.fx).some((f) => f.region?.mode === 'mat') ? { ramp: hi.band, names: hi.bands } : null }); } finally { gradeSize(W, H); } } // as the wide one
+      if (hi.final) { r.phHi = hi; return chipDone(r, 'ph', hi, v, moment, gone, shot); } const d = hi.data; visPreData(d, w * h, hi.prop, v);
+      if (!gradePlain(G)) { if (r.phPal?.w !== w) r.phPal = null; const colours = number((r.phPal ??= newColours()), d); colours.w = w; gradeSize(w, h, shot.grain); try { gradeData(d, G, { t, mask: null, palette: colours.arr, colours, mat: Object.values(G.fx).some((f) => f.region?.mode === 'mat') ? { ramp: hi.band, names: hi.bands } : null }); } finally { gradeSize(W, H); } } // as the wide one
       if (hi.prop) visPostHi(d, w, h, hi.prop, v, o.outline ?? 1, rim, hi.fx, Math.round(w / shot.grain), Math.round(h / shot.grain));
       const c = put(r, 'phCv', d, w, h); window.SP_PHONE = shot; try { P3FX.post(layer, c, hi.fx, moment); } finally { window.SP_PHONE = undefined; }
       if (gone !== undefined) window.SP_GONE = gone; r.phHi = hi; return { canvas: c, fx: null };
@@ -813,8 +833,10 @@ function layerSection(host, layer, ids) {
   async function warm(kind, t, w, h, o = {}) {
     if (kind !== 'hi' && kind !== 'phone') throw new Error(`warm: ${kind}, want hi or phone`);
     const ask = { SP_NUDGE: window.SP_NUDGE, SP_DOWN: window.SP_DOWN, SP_DESCENT: window.SP_DESCENT, SP_PHONE: kind === 'phone' ? window.P3PHONE.shot(layer, w, h, o.view) : undefined }, r = R[st.id], P = r.sc.thumbs[st.shot], rest = () => new Promise((k) => setTimeout(k, 0));
+    const build = (upTo) => { const had = Object.fromEntries([...Object.keys(ask), 'SP_GONE'].map((k) => [k, window[k]])); Object.assign(window, ask); T3.setScale(kind === 'hi' && w > W ? w / W : 1); try { r.prime(P, t, upTo); } finally { T3.setScale(1); Object.assign(window, had); } };
+    await rest(); build('critters');
     await rest(); if (P3.sets[layer]) while (P3.fetch(layer, P3.sets[layer], 1)) await rest();
-    const had = Object.fromEntries([...Object.keys(ask), 'SP_GONE'].map((k) => [k, window[k]])); Object.assign(window, ask); T3.setScale(kind === 'hi' && w > W ? w / W : 1); try { r.prime(P, t); } finally { T3.setScale(1); Object.assign(window, had); }
+    for (const upTo of ['way', 'shaders', null]) { await rest(); build(upTo); }
     await rest(); while (!T3.compiled()) await new Promise((k) => setTimeout(k, 10));
     for (let t0 = performance.now(); T3.settle();) if (performance.now() - t0 > 4) { await rest(); t0 = performance.now(); }
     await rest();

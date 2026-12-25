@@ -2,6 +2,7 @@
 import { existsSync } from 'node:fs';
 import { beforeAll, describe, expect, it, vi } from 'vitest';
 import { layerIndexAt, layersFor } from '../../core/modes';
+import type { Passage } from '../scene';
 import { CROSSINGS } from './crossings';
 import { Dive } from './dive';
 import { PACKED } from './files';
@@ -44,7 +45,7 @@ describe('the camera', () => {
   });
   const dive = (goal: () => number) => new Dive({ day: 1, goal, source: PACKED, quiet: async () => {}, stillOnly: true, onGiveUp: () => {} });
   const ctx = () => document.createElement('canvas').getContext('2d')!;
-  const go = (d: Dive, depth: number, o: { frozen?: boolean; reduced?: boolean } = {}) => d.draw(ctx(), { W: 96, H: 60, depth, dt: 1 / 30, frozen: false, reduced: false, mode: 'daily', ...o });
+  const go = (d: Dive, depth: number, o: { W?: number; H?: number; frozen?: boolean; reduced?: boolean; dive?: { way: Passage; p: number } } = {}) => d.draw(ctx(), { W: 96, H: 60, depth, dt: 1 / 30, frozen: false, reduced: false, mode: 'daily', ...o });
 
   it('stands in the right room at every depth, never between two, and never goes back up as depth grows', () => {
     let depth = 0;
@@ -76,6 +77,40 @@ describe('the camera', () => {
     goal = 15;
     go(d, goal, { reduced: true });
     expect(d.at).toBe(4);
+  });
+
+  it('arrives in the frame the cursor lands, from every depth and for every tier, and the layer changes as its room comes into view', () => {
+    for (let from = 0; from < LAST; from++) {
+      for (const frames of [1, 2, 3, 5, 8, 13]) {
+        const to = Math.min(LAST, from + frames);
+        const name = `${from} to ${to}`;
+        let depth = from;
+        const d = dive(() => to);
+        const small = { W: 24, H: 15 }; // thousands of frames
+        go(d, from, small);
+        const least = 650 + 330 * Math.sqrt(frames);
+        const way = d.plan(to, least);
+        expect(way.ms, name).toBeGreaterThanOrEqual(least);
+        expect(way.ms, name).toBeLessThan(4200);
+        let at = d.at;
+        for (let p = 0; p <= 1; p += 1 / 40) {
+          const now = way.depth(p);
+          expect(now, `${name}: depth at ${p}`).toBeGreaterThanOrEqual(depth - 1e-6);
+          depth = now;
+          go(d, depth, { ...small, dive: { way, p } });
+          expect(d.at, `${name}: camera at ${p}`).toBeGreaterThanOrEqual(at);
+          at = d.at;
+          const inView = Math.floor(at) + (at % 1 > 0.75 ? 1 : 0);
+          if (Math.abs((at % 1) - 0.75) > 1e-3) expect(layerIndexAt(depth + 1e-6, 'daily'), `${name}: layer at ${p}`).toBe(inView);
+        }
+        expect(way.depth(1), name).toBe(to);
+        go(d, to); // landed: the dive is over, and this frame opens the reveal
+        const rest = dive(() => to);
+        go(rest, to);
+        expect(d.at, name).toBe(rest.at);
+        expect(d.arrived, name).toBe(true);
+      }
+    }
   });
 
   it('leaves the other modes to the drawn world', () => {

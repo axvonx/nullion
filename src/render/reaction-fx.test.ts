@@ -1,12 +1,27 @@
 import { describe, expect, it } from 'vitest';
 import { TIER_IDS } from '../core/tiers';
-import { bufferBlock, CASCADE, LANDING_GRACE_MS, NULLION_BANNER, PAGE_FAULT, PAGE_FAULT_MS, REACTION_MS, pageCovers, LEAD_MS, WOMM, reactionAlive, reactionFrame } from './reaction-fx';
+import { bufferBlock, CASCADE, LANDING_GRACE_MS, NULLION_BANNER, PAGE_FAULT, PAGE_FAULT_MS, REACTION_MS, pageCovers, LEAD_MS, WOMM, reactionAlive, reactionFrame, roomReaction } from './reaction-fx';
 
 const timeline = (tier: (typeof TIER_IDS)[number], sustained: boolean, reduced: boolean, until = 6000) => {
   const out = [];
   for (let t = 0; t <= until; t += 10) out.push({ t, ...reactionFrame(tier, t, sustained, reduced) });
   return out;
 };
+
+describe('what a 3D room acts out', () => {
+  const told = (tier: (typeof TIER_IDS)[number]) => [0, CASCADE.leakAt, CASCADE.invert[0] - 1, CASCADE.invert[0], 60_000].map((t) => roomReaction(tier, t));
+  it('leaks all through a Memory leak, and in Bit Flip leaks first and turns over with the inversion', () => {
+    expect(told('leak')).toEqual(['leak', 'leak', 'leak', 'leak', 'leak']);
+    expect(told('bitflip')).toEqual([undefined, 'leak', 'leak', 'flip', 'flip']);
+  });
+  it('gives nothing away in Works on my machine: the same as Bit Flip until it freezes, never turned over', () => {
+    expect(told('womm')).toEqual([undefined, 'leak', 'leak', undefined, undefined]);
+  });
+  it('leaves the other tiers and no reaction to the flat versions', () => {
+    for (const tier of ['off-by-one', 'npe', 'race', 'heisenbug'] as const) expect(told(tier).every((r) => r === undefined)).toBe(true);
+    expect(roomReaction(undefined, 0)).toBeUndefined();
+  });
+});
 
 describe('reaction timelines', () => {
   it('Works on my machine mirrors Bit Flip right up to the high-note climax, then freezes mid-glitch, grays out, reveals hourglass, and drops', () => {

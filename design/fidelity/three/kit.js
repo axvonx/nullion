@@ -453,7 +453,7 @@ function sizedStage(scale, w, h) {
   const quad = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), post); quad.frustumCulled = false;
   const postScene = new THREE.Scene(); postScene.add(quad);
   const S = { r: base.r, rtColor, rtId, rtOut, post, postScene, postCam: base.postCam, idMat: base.idMat, buf: new Uint8Array(w * h * 4), w, h, scale };
-  for (const [k, o] of SCALED) if (SCALED.size > 1) { for (const t of [o.rtColor, o.rtId, o.rtOut]) { t.depthTexture?.dispose(); t.dispose(); } o.post.dispose(); SCALED.delete(k); } // fullscreen sizes are big: keep only the last two
+  for (const [k, o] of SCALED) if (SCALED.size > 1) { for (const t of [o.rtColor, o.rtId, o.rtOut]) { t.depthTexture?.dispose(); t.dispose(); } o.post.dispose(); finishGone(o); SCALED.delete(k); } // fullscreen sizes are big: keep only the last two
   SCALED.set(scale, S); return S;
 }
 // setScale(s): the page asks for finer frames (1 = the game's size, the default); lastHi() is the last finer frame
@@ -498,11 +498,126 @@ function idsFor(pal, T) {
   per.set(T.ids, out); return out;
 }
 
+// ---- the finish: the page's look on the graphics chip --------------------------------------------------------------------
+// (owner's pick, 2026-12-25: "Move the finish to the graphics chip first")
+// The same steps as page.js's visPreData, grade.js's gradeData and page.js's visPostHi, in the same order, on a finer frame that has not been read back:
+//   the props lifted -> the grade -> its bloom -> scanlines and vignette -> back to the scene's own colours, dithered -> the props' glow -> the outline.
+// Those stay the reference (dive/finishcheck.mjs compares the two). What it cannot do (another effect, a scene that paints on its finished frame) the page does as before.
+// Textures here have their first row at the top, but for the kit's own picture (tOut), whose rows run bottom-up.
+const FINBAYER = '(float(M[(p.y & 3) * 4 + (p.x & 3)]) + 0.5) / 16.0 - 0.5'; // engine.js's BAYER
+const FIN_COMMON = `precision highp float; precision highp int; precision highp sampler2D;
+uniform sampler2D tOut, tLut, tGlow, tBloom; uniform ivec2 size, grid; uniform vec4 vis; uniform vec3 key, adjA, adjB, bloomA; uniform int preset; uniform float gs;
+uniform vec4 vig; uniform vec2 scan; uniform vec4 glow, line; uniform vec3 lineC; uniform float rim; uniform int ids;
+out vec4 frag;
+int idAt(ivec2 p) { return int(texelFetch(tOut, ivec2(p.x, size.y - 1 - p.y), 0).a * 255.0 + 0.5); }
+int maskOf(int a) { return a >= 128 ? 2 : a >= 64 ? 1 : 0; }
+float lum(vec3 c) { return dot(c, vec3(0.2126, 0.7152, 0.0722)); }
+vec3 sv(vec3 c, float s, float v) { float mx = max(c.r, max(c.g, c.b)), mn = min(c.r, min(c.g, c.b)); if (mx <= 1e-6) return vec3(0.0); float s2 = clamp((mx - mn) / mx * s, 0.0, 1.0), v2 = clamp(mx * v, 0.0, 1.0), d = mx - mn; vec3 f = d > 1e-6 ? (c - mn) / d : vec3(0.0); return v2 * (1.0 - s2 + s2 * f); }
+vec3 curve(vec3 x, float k, float m) { return clamp((x - m) * k + m, 0.0, 1.0); }
+vec3 graded(vec3 c) { // gradePixel with none of the preset's own darkening (the props page dims in the kit), then adjPixel
+  vec3 o = c; float L;
+  if (preset == 1) o = sv(c, 1.3, 1.0);
+  else if (preset == 2) o = curve(sv(c, 1.55, 1.0), 1.12, 0.4);
+  else if (preset == 3) { o = sv(c, 1.1, 1.0); L = lum(o); float q = (1.0 - L) * (1.0 - L); o = o * vec3(1.12, 0.88, 0.66) + q * vec3(0.07, 0.01, 0.09); }
+  else if (preset == 4) { o = sv(c, 0.95, 1.0); L = lum(o); o = o * vec3(0.68, 0.86, 1.16) + vec3(L * L * 0.12, L * L * 0.1, (1.0 - L) * (1.0 - L) * 0.08); }
+  else if (preset == 5) { o = sv(c, 0.7, 1.0); L = lum(o); o = vec3(0.08 + o.r * 0.8 + L * 0.03, 0.11 + o.g * 0.76, 0.12 + o.b * 0.68); }
+  else if (preset == 6) { o = sv(c, 1.1, 1.0); L = lum(o) * 1.35; o = o * 0.45 + key * L * 0.55; }
+  else if (preset == 7) o = curve(sv(c, 1.2, 1.0), 1.5, 0.42);
+  if (adjA.z != 0.0) o = sv(o, 1.0 + adjA.z, 1.0);
+  o *= 1.0 + adjA.x; if (adjA.y != 0.0) o = (o - 0.45) * (1.0 + adjA.y) + 0.45;
+  if (adjB.x != 0.0) o *= vec3(1.0 + 0.18 * adjB.x, 1.0, 1.0 - 0.18 * adjB.x);
+  if (adjB.y != 0.0) o *= vec3(1.0 + 0.05 * adjB.y, 1.0 - 0.14 * adjB.y, 1.0 + 0.05 * adjB.y);
+  return o;
+}
+vec3 lifted(ivec2 p) { // visPreData: vis = lift, pop, mute
+  vec4 t = texelFetch(tOut, ivec2(p.x, size.y - 1 - p.y), 0); int m = maskOf(int(t.a * 255.0 + 0.5)); vec3 c = t.rgb * 255.0; float L = dot(c, vec3(0.3, 0.59, 0.11));
+  if (m > 0) { if (vis.x != 0.0 || vis.y != 0.0) c = min(vec3(255.0), (L + (c - L) * (1.0 + vis.y)) * (1.0 + vis.x)); } else if (vis.z != 0.0) c += (L - c) * vis.z;
+  return floor(clamp(c, 0.0, 255.0) + 0.5) / 255.0;
+}
+vec3 between(sampler2D t, vec2 at, ivec2 n) { at = clamp(at, vec2(0.0), vec2(n) - 1.001); ivec2 i = ivec2(at); vec2 f = at - vec2(i); return mix(mix(texelFetch(t, i, 0).rgb, texelFetch(t, i + ivec2(1, 0), 0).rgb, f.x), mix(texelFetch(t, i + ivec2(0, 1), 0).rgb, texelFetch(t, i + ivec2(1, 1), 0).rgb, f.x), f.y); }
+float bayer(ivec2 p) { int M[16] = int[16](0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5); return FIN_BAYER; }
+`;
+const FIN = {
+  low: `uniform vec3 pick; void main() { ivec2 b = ivec2(gl_FragCoord.xy); vec3 s = vec3(0.0); float n = 0.0; for (int y = 0; y < 4; y++) for (int x = 0; x < 4; x++) { ivec2 p = b * 4 + ivec2(x, y); if (p.x >= size.x || p.y >= size.y) continue; n += 1.0; if (pick.y > 0.5 && maskOf(idAt(p)) > 0) continue; vec3 c = graded(lifted(p)); float k = pick.x > 0.5 ? max(c.r, max(c.g, c.b)) : lum(c); s += c * clamp((k - bloomA.x) / max(0.05, 1.0 - bloomA.x), 0.0, 1.0); } frag = vec4(s / n, 1.0); }`,
+  box: `uniform sampler2D tSrc; uniform ivec2 dir; void main() { ivec2 p = ivec2(gl_FragCoord.xy), n = textureSize(tSrc, 0); vec3 s = vec3(0.0); float k = 0.0; for (int i = -2; i <= 2; i++) { ivec2 q = p + dir * i; if (any(lessThan(q, ivec2(0))) || any(greaterThanEqual(q, n))) continue; s += texelFetch(tSrc, q, 0).rgb; k += 1.0; } frag = vec4(s / k, 1.0); }`,
+  snap: `void main() { ivec2 p = ivec2(gl_FragCoord.xy); int id = idAt(p); vec3 c = lifted(p);
+    if (preset >= 0) { vec3 f = graded(c); if (bloomA.y > 0.0) f += between(tBloom, (vec2(p) + 0.5) / 4.0 - 0.5, textureSize(tBloom, 0)) * bloomA.y;
+      float m = 1.0; if (scan.x > 0.0 && p.y % int(scan.y) == int(scan.y) - 1) m *= 1.0 - scan.x;
+      if (vig.z > 0.0) { vec2 h = vec2(size) * 0.5; float u = clamp((length((vec2(p) + 0.5 - h) / h) - vig.x) / vig.y, 0.0, 1.0); m *= 1.0 - vig.z * u * u * (3.0 - 2.0 * u); }
+      ivec3 k = clamp(ivec3(floor((f * m + bayer(p) * 0.11) * 31.0 + 0.5)), 0, 31); c = texelFetch(tLut, ivec2(k.g * 32 + k.b, k.r), 0).rgb; }
+    frag = vec4(c, float(id) / 255.0); }`,
+  gather: `uniform sampler2D tSnap; void main() { ivec2 c = ivec2(gl_FragCoord.xy), a = (c * size + grid - 1) / grid, b = ((c + 1) * size + grid - 1) / grid; vec3 s = vec3(0.0); for (int y = a.y; y < b.y; y++) for (int x = a.x; x < b.x; x++) { vec4 t = texelFetch(tSnap, ivec2(x, y), 0); int m = maskOf(int(t.a * 255.0 + 0.5)); if (m > 0) s += t.rgb * (m == 2 ? glow.z : 1.0); } frag = vec4(s / float((b.x - a.x) * (b.y - a.y)), 1.0); }`,
+  gauss: `uniform sampler2D tSrc; uniform ivec2 dir; uniform float sigma; uniform int reach; void main() { ivec2 p = ivec2(gl_FragCoord.xy); vec3 s = vec3(0.0); float w = 0.0; for (int i = -reach; i <= reach; i++) { float k = exp(-float(i * i) / (2.0 * sigma * sigma)); w += k; ivec2 q = p + dir * i; if (any(lessThan(q, ivec2(0))) || any(greaterThanEqual(q, grid))) continue; s += texelFetch(tSrc, q, 0).rgb * k; } frag = vec4(s / w, 1.0); }`,
+  last: `uniform sampler2D tSnap; vec3 lit(ivec2 p, vec4 t, int m) { vec3 c = t.rgb * 255.0; if (glow.x > 0.0) c = min(vec3(255.0), c + between(tGlow, (vec2(p) + 0.5) * vec2(grid) / vec2(size) - 0.5, grid) * glow.x * 255.0 * (m > 0 ? 0.37 : 1.0)); return floor(c + 0.5); }
+    void main() { ivec2 p = ivec2(gl_FragCoord.xy); vec4 t = texelFetch(tSnap, p, 0); int id = int(t.a * 255.0 + 0.5), m = maskOf(id); vec3 c = lit(p, t, m);
+      if (m == 0 && line.x > 0.0) { int w = int(line.y); ivec2 n = ivec2(-1); int nid = 0;
+        for (int r = 1; r <= w && n.x < 0; r++) for (int k = 0; k < 4; k++) { ivec2 q = p + (k == 0 ? ivec2(r, 0) : k == 1 ? ivec2(-r, 0) : k == 2 ? ivec2(0, r) : ivec2(0, -r)); if (any(lessThan(q, ivec2(0))) || any(greaterThanEqual(q, size))) continue; int a = int(texelFetch(tSnap, q, 0).a * 255.0 + 0.5); if (maskOf(a) > 0) { n = q; nid = a; break; } }
+        if (n.x >= 0) { bool bright = rim > 0.0 && maskOf(nid) == 2 && (nid & 32) == 0; vec3 col = lineC; float k = line.x;
+          if (bright || line.z > 0.5) { vec3 o = lit(n, texelFetch(tSnap, n, 0), maskOf(nid)); col = o / max(1.0, max(o.r, max(o.g, o.b))) * 255.0; }
+          if (bright) { k = line.x + (0.85 - line.x) * rim; col = mix(vec3(10.0, 12.0, 18.0), col, rim); }
+          c += (col - c) * k; } }
+      frag = vec4(floor(c + 0.5) / 255.0, ids == 1 ? float(id) / 255.0 : 1.0); }`,
+};
+const FIN_PRESETS = { game: 0, keep: 1, vivid: 2, dusk: 3, night: 4, film: 5, tint: 6, contrast: 7 };
+let FINISH = null, FINMATS = null;
+/** What the next frames' finish is, or null: { w, h, grade: { preset, adj, key, bloom, scanlines, vignette } or null (plain), lut (paletteLut()), vis: { lift, pop, mute, bloom, radius, critter, outline, oc }, width, rim, grid: [w, h], ids, raw }.
+ * raw: the kit's own picture is read back too (the page learns new colours from it). */
+export function setFinish(f) { FINISH = f; }
+export const finishing = () => FINISH !== null;
+/** A palette's nearest colours, a texel for every 15-bit colour, as grade.js's nearestAt has them. It takes new colours in a few at a time: grow() works for `ms`, and says whether it is done. */
+export function paletteLut(bayer) {
+  const n = 32768, dist = new Float32Array(n).fill(Infinity), px = new Uint8Array(n * 4), t = new THREE.DataTexture(px, 1024, 32); t.minFilter = t.magFilter = THREE.NearestFilter; for (let i = 3; i < px.length; i += 4) px[i] = 255;
+  let at = 0;
+  return { tex: t, get size() { return at; }, grow(pal, ms) { const t0 = performance.now(), was = at;
+    while (at < pal.length && (performance.now() - t0 < ms)) { const [r, g, b] = pal[at++];
+      for (let R = 0, k = 0; R < 32; R++) { const dr = (r - (R * 255) / 31) ** 2 * 0.3; for (let G = 0; G < 32; G++) { const dg = dr + (g - (G * 255) / 31) ** 2 * 0.59; for (let B = 0; B < 32; B++, k++) { const d = dg + (b - (B * 255) / 31) ** 2 * 0.11; if (d < dist[k]) { dist[k] = d; const p = k * 4; px[p] = r; px[p + 1] = g; px[p + 2] = b; } } } } }
+    if (at !== was) t.needsUpdate = true; return at === pal.length; }, dispose() { t.dispose(); } };
+}
+function finMats() {
+  if (FINMATS) return FINMATS;
+  const u = { tOut: { value: null }, tLut: { value: null }, tGlow: { value: null }, tBloom: { value: null }, size: { value: new THREE.Vector2() }, grid: { value: new THREE.Vector2() }, vis: { value: new THREE.Vector4() }, key: { value: new THREE.Vector3(1, 1, 1) }, adjA: { value: new THREE.Vector3() }, adjB: { value: new THREE.Vector3() },
+    bloomA: { value: new THREE.Vector3() }, preset: { value: 0 }, vig: { value: new THREE.Vector4() }, scan: { value: new THREE.Vector2() }, glow: { value: new THREE.Vector4() }, line: { value: new THREE.Vector4() }, lineC: { value: new THREE.Vector3() }, rim: { value: 0 }, ids: { value: 0 }, gs: { value: 1 },
+    tSrc: { value: null }, tSnap: { value: null }, dir: { value: new THREE.Vector2() }, pick: { value: new THREE.Vector3() }, sigma: { value: 1 }, reach: { value: 1 } };
+  const m = Object.fromEntries(Object.entries(FIN).map(([k, fs]) => [k, new THREE.RawShaderMaterial({ glslVersion: THREE.GLSL3, uniforms: u, depthTest: false, depthWrite: false, blending: THREE.NoBlending, vertexShader: 'in vec3 position; void main() { gl_Position = vec4(position.xy, 0.0, 1.0); }', fragmentShader: FIN_COMMON.replace('FIN_BAYER', FINBAYER) + fs })]));
+  const quad = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), m.snap), scene = new THREE.Scene(); quad.frustumCulled = false; scene.add(quad);
+  return (FINMATS = { u, m, quad, scene });
+}
+/** The finish of S's picture; returns the target that holds it. */
+function finishOn(S, f, paint) {
+  const { r } = S, { w, h } = S, { u, m, quad, scene } = finMats(), near = { magFilter: THREE.NearestFilter, minFilter: THREE.NearestFilter, depthBuffer: false }, half = { ...near, type: THREE.HalfFloatType }, [gw, gh] = f.grid;
+  const F = (S.fin ??= { snap: new THREE.WebGLRenderTarget(w, h, near), last: new THREE.WebGLRenderTarget(w, h, near), low: [0, 1].map(() => new THREE.WebGLRenderTarget(Math.ceil(w / 4), Math.ceil(h / 4), half)), glow: [0, 1].map(() => new THREE.WebGLRenderTarget(gw, gh, half)) });
+  const run = (mat, to) => { quad.material = m[mat]; m[mat].uniformsNeedUpdate = true; r.setRenderTarget(to); paint(scene, S.postCam); }, g = f.grade, v = f.vis;
+  u.tOut.value = S.rtOut.texture; u.size.value.set(w, h); u.grid.value.set(gw, gh); u.vis.value.set(v.lift, v.pop, v.mute, 0); u.tLut.value = f.lut?.tex ?? null; u.ids.value = f.ids ? 1 : 0;
+  u.preset.value = g ? FIN_PRESETS[g.preset] : -1; const a = g?.adj ?? {}; u.adjA.value.set(a.bright ?? 0, a.contrast ?? 0, a.sat ?? 0); u.adjB.value.set(a.temp ?? 0, a.tint ?? 0, 0); if (g?.key) u.key.value.set(...g.key);
+  const b = g?.bloom; u.bloomA.value.set(b?.threshold ?? 0, b?.strength ?? 0, 0); u.pick.value.set(b?.hue ? 1 : 0, b?.noProps ? 1 : 0, 0);
+  u.scan.value.set(g?.scanlines?.opacity ?? 0, g?.scanlines?.spacing ?? 2); u.vig.value.set(g?.vignette?.radius ?? 0, g?.vignette?.softness ?? 1, g?.vignette?.strength ?? 0, 0);
+  u.glow.value.set(v.bloom, 0, v.critter, 0); u.line.value.set(v.outline, f.width, v.oc === 'own' ? 1 : 0, 0); u.lineC.value.set(...(v.oc === 'light' ? [242, 244, 248] : [10, 12, 18])); u.rim.value = f.rim ?? 0;
+  u.tBloom.value = u.tGlow.value = u.tSnap.value = u.tSrc.value = null;
+  if (b) { run('low', F.low[0]); for (let k = 0; k < b.radius; k++) for (const [d, x, y] of [[0, 1, 0], [1, 0, 1]]) { u.tSrc.value = F.low[d].texture; u.dir.value.set(x, y); run('box', F.low[1 - d]); } u.tSrc.value = null; u.tBloom.value = F.low[0].texture; }
+  run('snap', F.snap); u.tSnap.value = F.snap.texture;
+  if (v.bloom > 0) { run('gather', F.glow[0]); u.sigma.value = v.radius; u.reach.value = Math.ceil(v.radius * 3); for (const [d, x, y] of [[0, 1, 0], [1, 0, 1]]) { u.tSrc.value = F.glow[d].texture; u.dir.value.set(x, y); run('gauss', F.glow[1 - d]); } u.tSrc.value = null; u.tGlow.value = F.glow[0].texture; }
+  run('last', F.last); u.tSnap.value = u.tGlow.value = u.tBloom.value = null; return F.last;
+}
+function finishGone(S) { if (!S.fin) return; for (const t of [S.fin.snap, S.fin.last, ...S.fin.low, ...S.fin.glow]) t.dispose(); S.fin = null; }
+
+// ---- shadows kept between pictures ---------------------------------------------------------------------------------------
+// Drawing them again is a good part of a picture's time, and the camera's own moves never change them. Where the game asks (SP_SHADOW_EVERY, in seconds), they are drawn again only when something that casts one, or a lamp,
+// has moved, and then at most that often; at once when something came, went, or was hidden. Without it (the workshop) every picture draws them.
+const CAST = new WeakMap(); // scene -> { at, n, m: the places of all that matters }
+function shadowsDue(scene, meshes) {
+  const every = globalThis.SP_SHADOW_EVERY ?? 0; if (!every) return true;
+  scene.updateMatrixWorld(); const who = meshes.filter((m) => m.castShadow), lamps = (scene.userData.lamps ??= (() => { const l = []; scene.traverse((o) => { if (o.isLight) l.push(o); }); return l; })()), all = [...who, ...lamps, ...lamps.map((l) => l.target).filter(Boolean)];
+  const now = performance.now() / 1000, C = CAST.get(scene), M = new Float32Array(all.length * 16); all.forEach((o, i) => M.set(o.matrixWorld.elements, i * 16));
+  const other = !C || C.who.length !== all.length || all.some((o, i) => C.who[i] !== o); if (!other && (now - C.at < every || M.every((v, i) => v === C.m[i]))) return false;
+  CAST.set(scene, { at: now, who: all, m: M }); return true;
+}
+
 // frame(scene, camera, img, o): render, post-process, and write the pixels into img (an ImageData W × H).
 // o: { fl (pass flags), pal (from palette()), mask (Uint8Array W*H: 1 = leave that pixel alone), spread, grain, edge,
 //      crease, ao, s2 (override: true/false; default fl.s2) }. Returns the frame time in ms.
 export function frame(scene, camera, img, o) {
   if (SHOT?.again) { const job = SHOT.again.shift(); if (!job) throw new Error('three kit: the scene drew more frames the second time'); unpack(job); complete(job, img); return 0; }
+  if (SHOT?.upTo && SHOT.upTo !== 'shaders') return 0;
   // the phone's upright shot (phone.js): the same scene through another camera, at its own size. Only the finer frame (lastHi) is made; img stays as it is
   const phone = globalThis.SP_PHONE ?? null; if (phone) camera = phone.camera;
   const S = phone ? sizedStage(`${phone.w}x${phone.h}`, phone.w, phone.h) : stage(SCALE), { r, post } = S, fl = o.fl ?? {}, sw = S.w ?? W, sh = S.h ?? H;
@@ -513,6 +628,7 @@ export function frame(scene, camera, img, o) {
   // the dive's small camera move (metres: x right, y up, z ahead; owner, 2026-12-24: small moves only). Set by the game's trial alone; the layers page never asks for one
   // a way down into the room may stand in its scene and say where the eye is (dive/descents.js)
   const nudge = globalThis.SP_STAGE?.(scene, camera, o.pal) ?? globalThis.SP_NUDGE, at0 = nudge && camera.position.clone();
+  if (SHOT?.upTo) return 0;
   if (nudge) { camera.translateX(nudge.x); camera.translateY(nudge.y); camera.translateZ(-nudge.z); camera.updateMatrixWorld(); }
   // the room is taller than its approved picture (owner, 2026-12-24): the lens slides down by so many picture pixels, the eye stays put
   const down = globalThis.SP_DOWN || 0, vw = camera.view;
@@ -527,7 +643,7 @@ export function frame(scene, camera, img, o) {
   const only = !!globalThis.SP_MASK_ONLY && !o.mask; // a check that only asks where things are (blinkcheck.mjs): no colour, no light, no shadow
   // compile: nothing is drawn, only the shaders this picture will need are handed to the driver (shoot's 'compile')
   const paint = SHOT?.compile ? (sc, cam) => { r.compile({ traverse: (f) => (sc === scene ? meshes : sc.children).forEach(f), traverseVisible() {} }, cam, sc); } : (sc, cam) => r.render(sc, cam);
-    if (!only) { r.shadowMap.needsUpdate = true;
+    if (!only) { r.shadowMap.needsUpdate = !!SHOT?.compile || shadowsDue(scene, meshes);
   r.setRenderTarget(S.rtColor); r.setClearColor(0x000000, 1); paint(scene, camera); }
   const bandOf = (x) => { const b = x.userData.band; if (b === undefined) throw new Error('three kit: a material without a band'); return b + (x.userData.prop ? (x.userData.own ? 192 : x.userData.critter ? 128 : 64) : 0); };
   // a picture on a plane (userData.cut): only where it has something counts as the critter
@@ -547,10 +663,12 @@ export function frame(scene, camera, img, o) {
   const dim = typeof DIM === 'function' ? DIM() : 'game';
   U.s2.value = (o.s2 ?? !!fl.s2) && dim !== 'off' ? 1 : 0; U.s2map.value = S2STYLE === 'rich' ? 1 : 0; U.richDim.value = RICHDIM; U.exact.value = o.exact ? 1 : 0;
   if (!only) { r.setRenderTarget(S.rtOut); paint(S.postScene, S.postCam); }
-  if (SHOT?.compile) { r.setRenderTarget(null); return 0; }
+  const fin = !only && S.w && FINISH?.w === sw && FINISH.h === sh ? finishOn(S, FINISH, paint) : null; if (FINISH && !fin) throw new Error(`three kit: a finish for ${FINISH.w}x${FINISH.h}, the frame is ${sw}x${sh}`);
+  if (SHOT?.compile) { if (S.w && !fin) finishOn(S, { grade: { preset: 'keep', bloom: { threshold: 0.5, strength: 1, radius: 1 } }, vis: { lift: 0, pop: 0, mute: 0, bloom: 1, radius: 1, critter: 1, outline: 1, oc: 'dark' }, width: 1, grid: [phone ? Math.round(sw / phone.grain) : W, phone ? Math.round(sh / phone.grain) : H] }, paint); r.setRenderTarget(null); return 0; }
   const prop = meshes.some((m) => (Array.isArray(m.userData.mat) ? m.userData.mat : [m.userData.mat]).some((x) => x.userData.prop));
-  const job = { S, sw, sh, phone, bands: o.pal.bands, mask: o.mask, prop, pal: U.tPal.value, s2: U.s2.value, T: phone ? null : TARGET, map: TARGET && !phone ? idsFor(o.pal, TARGET) : null, buf: null, pack: null };
-  const rt = only ? S.rtId : S.rtOut; // the post pass writes who is where beside the colour: one reading
+  const job = { S, sw, sh, phone, bands: o.pal.bands, mask: o.mask, prop, pal: U.tPal.value, s2: U.s2.value, T: phone ? null : TARGET, map: TARGET && !phone ? idsFor(o.pal, TARGET) : null, buf: null, pack: null, fin: fin && { ids: FINISH.ids }, raw: null };
+  const rt = only ? S.rtId : fin ?? S.rtOut; // the post pass writes who is where beside the colour: one reading
+  if (fin && FINISH.raw) job.raw = packed(r, S.rtOut, sw, sh);
   if (SHOT?.later) job.pack = packed(r, rt, sw, sh); else { job.buf = SHOT?.jobs.length ? new Uint8Array(sw * sh * 4) : S.buf; r.readRenderTargetPixels(rt, 0, 0, sw, sh, job.buf); }
   r.setRenderTarget(null);
   if (SHOT) SHOT.jobs.push(job); else complete(job, img);
@@ -570,13 +688,16 @@ function packed(r, rt, w, h) {
   P.fence = gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE, 0); if (!P.fence) throw new Error('three kit: no fence (the graphics context is lost?)'); gl.flush(); return P;
 }
 function unpack(job) {
-  const P = job.pack; if (!P) return; const { gl } = P; job.pack = null; job.buf = job.S.buf;
-  gl.bindBuffer(gl.PIXEL_PACK_BUFFER, P.b); gl.getBufferSubData(gl.PIXEL_PACK_BUFFER, 0, job.buf); gl.bindBuffer(gl.PIXEL_PACK_BUFFER, null); gl.deleteSync(P.fence); P.fence = null;
+  const P = job.pack; if (!P) return; job.pack = null; job.buf = job.S.buf; unpackInto(P, job.buf);
+}
+function unpackInto(P, buf) {
+  const { gl } = P; gl.bindBuffer(gl.PIXEL_PACK_BUFFER, P.b); gl.getBufferSubData(gl.PIXEL_PACK_BUFFER, 0, buf); gl.bindBuffer(gl.PIXEL_PACK_BUFFER, null); gl.deleteSync(P.fence); P.fence = null;
   if (PACKS.length < 3) PACKS.push(P); else gl.deleteBuffer(P.b);
 }
 /** Hand a picture's shaders to the driver without drawing it: draw() is run, and frame() only compiles. The driver works beside the page where it can (KHR_parallel_shader_compile);
  * compiled() says when all are done. Then settle() takes one shader's list of inputs in, which is quick once it is done (false: nothing left): a picture drawn after that compiles nothing on the page's own time. */
-export function compile(draw) { if (SHOT) throw new Error('three kit: a picture inside a picture'); SHOT = { compile: true, jobs: [] }; try { draw(); } finally { SHOT = null; } }
+/** upTo: do only the building before it, for a task of its own: 'critters' (the world and its props), 'way' (and today's critters), 'shaders' (and what a way down stands in the scene). */
+export function compile(draw, upTo = null) { if (SHOT) throw new Error('three kit: a picture inside a picture'); SHOT = { compile: true, upTo, jobs: [] }; try { draw(); } finally { SHOT = null; } }
 const SEEN = new WeakSet();
 export const compiled = () => stage().r.info.programs.every((p) => p.isReady());
 export function settle() { const p = stage().r.info.programs.find((q) => !SEEN.has(q)); if (!p) return false; SEEN.add(p); p.getUniforms(); p.getAttributes(); return true; }
@@ -586,7 +707,7 @@ export function shoot(draw, later = false) {
   if (!jobs.length) throw new Error('three kit: the scene drew no frame');
   let done = false;
   return {
-    ready: () => jobs.every((j) => !j.pack || j.pack.gl.getSyncParameter(j.pack.fence, j.pack.gl.SYNC_STATUS) === j.pack.gl.SIGNALED),
+    ready: () => jobs.every((j) => [j.pack, j.raw].every((P) => !P || P.gl.getSyncParameter(P.fence, P.gl.SYNC_STATUS) === P.gl.SIGNALED)),
     finish(again = null) {
       if (done) throw new Error('three kit: this picture is finished already'); done = true;
       if (!again) { if (jobs.length > 1) throw new Error('three kit: a scene that draws several frames must be run again'); unpack(jobs[0]); complete(jobs[0], null); return HI; }
@@ -597,10 +718,17 @@ export function shoot(draw, later = false) {
 }
 /** Whether a scene is only being run again to paint on its finished frame (the props need not be furnished for it). */
 export const again = () => !!SHOT?.again;
+/** What a picture that is only being built stops before (compile's upTo), or null. */
+export const upTo = () => SHOT?.upTo ?? null;
 const PROPOF = Uint8Array.from({ length: 256 }, (_, a) => (a >= 128 ? 2 : a >= 64 ? 1 : 0)), FXOF = Uint8Array.from({ length: 256 }, (_, a) => (a & 32 ? (a >= 64 ? 1 : 2) : 0)); // 1 a prop, 2 a critter; fx: 1 a marked prop, 2 an indicator
 // the drawn pixels of a job, turned the right way up: lastHi(), the masks, and (img given) the game-size frame
 function complete(job, img) {
   const { S, sw, sh, phone, mask, T } = job, src = new Uint32Array(job.buf.buffer), CX = S.cx, CY = S.cy; HI = null; PROPMASK = FXMASK = FINE = null;
+  if (job.fin) { // finished already, its first row at the top: { w, h, data, final, fx (who is marked, if asked for), raw (the kit's own picture, if asked for: the kit's rows, bottom-up) }
+    if (img || T) throw new Error('three kit: a finished frame has no game-size one'); const n = sw * sh; let fx = null;
+    if (job.fin.ids) { fx = new Uint8Array(n); for (let i = 0; i < n; i++) { fx[i] = FXOF[src[i] >>> 24]; src[i] |= 0xff000000; } }
+    HI = { w: sw, h: sh, data: new Uint8ClampedArray(job.buf.buffer, 0, n * 4), prop: null, fx, lo: null, final: true, raw: null };
+    if (job.raw) { const b = new Uint8Array(n * 4); unpackInto(job.raw, b); job.raw = null; HI.raw = new Uint8ClampedArray(b.buffer); } return; }
   if (phone || sw !== W) {
     const n = sw * sh, out = new Uint32Array(n), prop = job.prop ? new Uint8Array(n) : null, fx = job.prop ? new Uint8Array(n) : null;
     for (let y = 0, i = 0; y < sh; y++) { let s = (sh - 1 - y) * sw; if (!prop) { for (const e = i + sw; i < e; i++, s++) out[i] = src[s] | 0xff000000; continue; }

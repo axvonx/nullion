@@ -29,8 +29,26 @@ Endless and True Endless still use the drawn 2D world (`docs/world.md`), which o
   down into the room's floor (`ZONE`). Whole depths always rest inside one room.
 - **The usual fall** (`blend`): both rooms slide up, their colours drift together, the new one comes through along a wide
   uneven front, its lit things last. **One-offs** play only as the last crossing of a fall, and only if the room below is warm.
+- **One clock** (`Dive.plan`): when the cursor sets off, the camera works out its whole way and how long it takes; the cursor's
+  depth, the layer's crossing sound, the landing and the reveal all follow it, so the reveal never opens before the room is
+  there (owner, 2026-12-25). `dive.test.ts` pins this from every depth for every tier.
 - **The camera never waits** for a stopped clock (Ring −2's, or a reaction's): a fall that stopped would leave two rooms
   half dissolved.
+- **The finish** (grade, glow, outline) runs on the graphics chip (the workshop's `three/kit.js` and `page.js`). The JavaScript one stays as the reference and still finishes a room's first pictures, which is how the scene's
+  colours are learned, and all of Ring −2, which paints its light shafts on the finished frame. After a change to either, run
+  `dive/finishcheck.mjs`: it compares the two.
+- **Shadows** are drawn again only when something that casts one has moved, and at most twelve times a second.
+- **Marks in the room** (`Backdrop.point`, `Backdrop.cheer`; the workshop's `props3t-fx.js`, settled by the owner 2026-12-22): what the
+  pointer is on gets a sheen until it is logged, then brackets; a first sighting plays shutter, beam in its rarity's colour and photo
+  card; a known thing new to the layer blinks; one logged already shakes its head; now and then a glint hints at something new. The one
+  flat thing is a known thing's name. Reduced motion keeps the flat versions. Its sound rings and sound icons are not in use: nothing
+  in these rooms makes a sound yet.
+- **Reactions acted out by the room** (`props3t-react.js`, `ACTS` in `dive.ts`): a Memory leak stacks copies of everything on itself
+  and frees them from the top down when the reveal closes; Bit Flip turns everything over, and back. Kernel only, until the owner has
+  judged them; elsewhere the flat versions act on the real props. `dive/reactshot.mjs` takes pictures of both.
+- **Clear of the edges:** a window narrower than the picture (16:10) cuts its sides, so rooms with their name near one lean that way
+  (`LEAN`); places that stood behind the answer box are moved aside in the game's wide picture only (`ASIDE` in the workshop's
+  `props3t-kit.js`). `dive/safecheck.mjs` lists what is still hidden.
 - **Upright phones** have their own shot of each room; the picture fills 74 % of the height and fades behind the answer box (the first screen has no box there: its floor goes on to the edge).
 - **Reduced motion** cuts straight to the new depth.
 
