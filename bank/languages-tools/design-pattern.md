@@ -16,8 +16,8 @@ id: design-pattern · domain: languages-tools · status: approved
 - Promise | Future | Deferred (auto)
 
 ## Works on my machine
-- curiously recurring template pattern | CRTP
-  note: a class inheriting from a template of itself, named by Jim Coplien in 1995. curious, recurring, and somehow still in your codebase.
+- God object
+  note: one class to rule them all.
 
 ## Null pointer exception
 - bridge | Bridge pattern | Bridge design pattern | Pimpl | Pimpl idiom | Design Pattern - Bridge (auto)
@@ -65,10 +65,10 @@ id: design-pattern · domain: languages-tools · status: approved
 - leader election | coordinator election (auto)
 - master-worker | Master-Slave (auto)
 - prototype | Prototype pattern | Prototype design pattern | Design Pattern - Prototype (auto)
-- reactor (auto)
+- reactor | Multireactor (auto)
 - saga | Saga pattern | Saga design pattern (auto)
 - data mapper | Data Mapper pattern (auto)
-- double buffer (auto)
+- double buffer | double buffering (auto)
 - event queue (auto)
 - gateway (auto)
 - pipeline | Pipeline programming (auto)
@@ -102,7 +102,7 @@ id: design-pattern · domain: languages-tools · status: approved
 - Mock Object | Mock (auto)
 - Module pattern (auto)
 - Readers–Writer Lock | Read-write lock | RWLock | readers–writer | push lock | MRSW lock | Read and write lock pattern | Readers-writers lock | Reader-writer lock | Multi-reader lock (auto)
-- Connection Pool (auto)
+- Connection Pool | connection pooling (auto)
 - Throttling (auto)
 - Sharding | Horizontal Partitioning (auto)
 - Mixin | Mixin class | Mixin classes (auto)
@@ -127,12 +127,13 @@ id: design-pattern · domain: languages-tools · status: approved
 - Hierarchical Model–View–Controller | HMVC (auto)
 - Target–Action | target-action mechanism (auto)
 - Federated Identity | Identity Federation (auto)
-- Copy-and-swap (auto)
+- Copy-and-swap | copy-swap idiom (auto)
 - Expression Templates (auto)
 - Policy-Based Design (auto)
 - Distributed Tracing | Microservices Distributed Tracing (auto)
 - Class Table Inheritance | CTI (auto)
 - Record Set (auto)
+- curiously recurring template pattern | CRTP (auto)
 
 ## Race condition
 - identity map (auto)
@@ -160,7 +161,7 @@ id: design-pattern · domain: languages-tools · status: approved
 - Event-Based Asynchronous Pattern | EAP (auto)
 - active object (auto)
 - transaction script (auto)
-- spatial partition (auto)
+- spatial partition | spatial partitioning (auto)
 - trampoline (auto)
 - virtual proxy (auto)
 - acyclic visitor (auto)
@@ -179,7 +180,7 @@ id: design-pattern · domain: languages-tools · status: approved
 - object mother (auto)
 - optimistic offline lock (auto)
 - separated interface (auto)
-- step builder (auto)
+- step builder | staged builder (auto)
 - subclass sandbox (auto)
 - table module (auto)
 - template view (auto)
@@ -219,7 +220,7 @@ id: design-pattern · domain: languages-tools · status: approved
 - Presentation-abstraction-control | PAC (auto)
 - Asynchronous Completion Token (auto)
 - Attorney-Client (auto)
-- Barton–Nackman trick (auto)
+- Barton–Nackman trick | restricted template expansion (auto)
 - Component Configurator (auto)
 - Deployment Stamps (auto)
 - Dummy Object (auto)
@@ -307,6 +308,3 @@ id: design-pattern · domain: languages-tools · status: approved
 ## Bit Flip
 - strangler fig | Strangler | Strangler Fig pattern | Strangler Application
   note: Martin Fowler named it in 2004 after the strangler fig vines he saw in Queensland's rainforest, which grow around a host tree until they replace it, as a metaphor for gradually replacing a legacy system.
-
-## Inbox
-- Higher-Order Component (suggested: npe)

@@ -1,0 +1,465 @@
+{
+ "cid": "microsoft-api",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Windows media, graphics and UI subsystems named without API/Framework head words",
+   "why": "The harvest keys on head nouns like API and Framework, so it misses technologies whose names are bare nouns, and wiki categories file many of them under products rather than API categories.",
+   "answers": [
+    {
+     "name": "Media Foundation",
+     "aliases": [
+      "Microsoft Media Foundation",
+      "MF"
+     ]
+    },
+    {
+     "name": "Windows Imaging Component",
+     "aliases": [
+      "WIC"
+     ]
+    },
+    {
+     "name": "DirectComposition",
+     "aliases": [
+      "DComp"
+     ]
+    },
+    {
+     "name": "DXGI",
+     "aliases": [
+      "DirectX Graphics Infrastructure"
+     ]
+    },
+    {
+     "name": "XAudio2",
+     "aliases": [
+      "XAudio"
+     ]
+    },
+    {
+     "name": "Core Audio",
+     "aliases": [
+      "Core Audio APIs",
+      "MMDevice API"
+     ]
+    },
+    {
+     "name": "UI Automation",
+     "aliases": [
+      "UIA",
+      "Microsoft UI Automation"
+     ]
+    },
+    {
+     "name": "Microsoft Active Accessibility",
+     "aliases": [
+      "MSAA"
+     ]
+    },
+    {
+     "name": "DirectStorage",
+     "aliases": []
+    },
+    {
+     "name": "DirectX Raytracing",
+     "aliases": [
+      "DXR"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/win32",
+     "path": "desktop-src",
+     "why": "one folder per Win32 desktop technology"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/windows/win32/apiindex/windows-api-list",
+     "path": "",
+     "why": "official list of Windows API technology areas"
+    }
+   ]
+  },
+  {
+   "kind": "Windows system, networking and security services APIs",
+   "why": "Their articles sit in security, networking or management categories outside the API categories listed, and their short acronym names lack the harvested heads.",
+   "answers": [
+    {
+     "name": "WMI",
+     "aliases": [
+      "Windows Management Instrumentation"
+     ]
+    },
+    {
+     "name": "ETW",
+     "aliases": [
+      "Event Tracing for Windows"
+     ]
+    },
+    {
+     "name": "CNG",
+     "aliases": [
+      "Cryptography Next Generation",
+      "Cryptography API: Next Generation"
+     ]
+    },
+    {
+     "name": "CryptoAPI",
+     "aliases": [
+      "CAPI",
+      "Microsoft CryptoAPI"
+     ]
+    },
+    {
+     "name": "DPAPI",
+     "aliases": [
+      "Data Protection API"
+     ]
+    },
+    {
+     "name": "SSPI",
+     "aliases": [
+      "Security Support Provider Interface"
+     ]
+    },
+    {
+     "name": "WinHTTP",
+     "aliases": [
+      "Windows HTTP Services"
+     ]
+    },
+    {
+     "name": "WinINet",
+     "aliases": [
+      "Windows Internet"
+     ]
+    },
+    {
+     "name": "BITS",
+     "aliases": [
+      "Background Intelligent Transfer Service"
+     ]
+    },
+    {
+     "name": "MSRPC",
+     "aliases": [
+      "Microsoft RPC",
+      "Windows RPC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/sdk-api",
+     "path": "sdk-api-src/content",
+     "why": "per-header folders of the Windows SDK API reference"
+    },
+    {
+     "kind": "local",
+     "ref": "src/win32",
+     "path": "desktop-src",
+     "why": "technology folders such as WmiSdk, ETW, SecCNG, WinHttp, Bits"
+    }
+   ]
+  },
+  {
+   "kind": "Driver models and class extensions named without head words",
+   "why": "The windows-driver-docs tree was filtered by head nouns, so named driver models and miniport or class-extension frameworks like NDIS or WDDM were dropped.",
+   "answers": [
+    {
+     "name": "NDIS",
+     "aliases": [
+      "Network Driver Interface Specification"
+     ]
+    },
+    {
+     "name": "WDDM",
+     "aliases": [
+      "Windows Display Driver Model"
+     ]
+    },
+    {
+     "name": "Storport",
+     "aliases": []
+    },
+    {
+     "name": "AVStream",
+     "aliases": []
+    },
+    {
+     "name": "Filter Manager",
+     "aliases": [
+      "minifilter",
+      "File System Minifilter"
+     ]
+    },
+    {
+     "name": "Windows Filtering Platform",
+     "aliases": [
+      "WFP"
+     ]
+    },
+    {
+     "name": "WIA",
+     "aliases": [
+      "Windows Image Acquisition"
+     ]
+    },
+    {
+     "name": "NetAdapterCx",
+     "aliases": [
+      "NetAdapter class extension"
+     ]
+    },
+    {
+     "name": "Kernel Streaming",
+     "aliases": [
+      "KS"
+     ]
+    },
+    {
+     "name": "UCX",
+     "aliases": [
+      "USB host controller extension"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/windows-driver-docs",
+     "path": "windows-driver-docs-pr",
+     "why": "one folder per driver technology"
+    }
+   ]
+  },
+  {
+   "kind": "Recent Windows and cross-platform app frameworks",
+   "why": "They appeared after the wiki category structure settled, live on GitHub and Microsoft Learn rather than in the API categories, and carry no head noun.",
+   "answers": [
+    {
+     "name": "WinUI",
+     "aliases": [
+      "WinUI 3",
+      "Windows UI Library"
+     ]
+    },
+    {
+     "name": "UWP",
+     "aliases": [
+      "Universal Windows Platform"
+     ]
+    },
+    {
+     "name": ".NET MAUI",
+     "aliases": [
+      "MAUI",
+      ".NET Multi-platform App UI"
+     ]
+    },
+    {
+     "name": "Xamarin",
+     "aliases": [
+      "Xamarin.iOS",
+      "Xamarin.Android"
+     ]
+    },
+    {
+     "name": "Xamarin.Forms",
+     "aliases": []
+    },
+    {
+     "name": "Win2D",
+     "aliases": []
+    },
+    {
+     "name": "C++/WinRT",
+     "aliases": [
+      "CppWinRT"
+     ]
+    },
+    {
+     "name": "React Native for Windows",
+     "aliases": [
+      "react-native-windows"
+     ]
+    },
+    {
+     "name": "Windows ML",
+     "aliases": [
+      "WinML",
+      "Windows Machine Learning"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/windows/apps/get-started/",
+     "path": "",
+     "why": "lists Windows app frameworks (WinUI, UWP, WPF, MAUI, RNW)"
+    },
+    {
+     "kind": "github",
+     "ref": "microsoft/microsoft-ui-xaml",
+     "path": "README.md",
+     "why": "WinUI and related projects"
+    }
+   ]
+  },
+  {
+   "kind": "COM-era enterprise, messaging and web server technologies",
+   "why": "These 1990s server and messaging technologies are filed under server products and messaging rather than API categories, and most are bare acronyms.",
+   "answers": [
+    {
+     "name": "COM+",
+     "aliases": [
+      "Component Services"
+     ]
+    },
+    {
+     "name": "MTS",
+     "aliases": [
+      "Microsoft Transaction Server"
+     ]
+    },
+    {
+     "name": "MSMQ",
+     "aliases": [
+      "Microsoft Message Queuing"
+     ]
+    },
+    {
+     "name": "MAPI",
+     "aliases": [
+      "Messaging Application Programming Interface",
+      "Extended MAPI"
+     ]
+    },
+    {
+     "name": "CDO",
+     "aliases": [
+      "Collaboration Data Objects"
+     ]
+    },
+    {
+     "name": "ISAPI",
+     "aliases": [
+      "Internet Server API"
+     ]
+    },
+    {
+     "name": "ADSI",
+     "aliases": [
+      "Active Directory Service Interfaces"
+     ]
+    },
+    {
+     "name": "Active Server Pages",
+     "aliases": [
+      "ASP",
+      "Classic ASP"
+     ]
+    },
+    {
+     "name": "Active Scripting",
+     "aliases": [
+      "ActiveX Scripting"
+     ]
+    },
+    {
+     "name": "OLE Automation",
+     "aliases": [
+      "Automation",
+      "IDispatch"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/win32",
+     "path": "desktop-src",
+     "why": "folders cossdk, msmq, adsi, automat"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/windows/win32/cossdk/component-services-portal",
+     "path": "",
+     "why": "COM+ technology reference"
+    }
+   ]
+  },
+  {
+   "kind": "Open-source .NET libraries without head nouns",
+   "why": "Newer .NET libraries are published as GitHub projects with brand names, so neither the .NET terminology category nor the head-noun filter catches them.",
+   "answers": [
+    {
+     "name": "SignalR",
+     "aliases": [
+      "ASP.NET SignalR",
+      "ASP.NET Core SignalR"
+     ]
+    },
+    {
+     "name": "ML.NET",
+     "aliases": []
+    },
+    {
+     "name": "Orleans",
+     "aliases": [
+      "Microsoft Orleans"
+     ]
+    },
+    {
+     "name": "Rx.NET",
+     "aliases": [
+      "Reactive Extensions",
+      "Rx"
+     ]
+    },
+    {
+     "name": "PLINQ",
+     "aliases": [
+      "Parallel LINQ"
+     ]
+    },
+    {
+     "name": "Roslyn",
+     "aliases": [
+      ".NET Compiler Platform"
+     ]
+    },
+    {
+     "name": "Semantic Kernel",
+     "aliases": []
+    },
+    {
+     "name": "YARP",
+     "aliases": [
+      "Yet Another Reverse Proxy"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "microsoft/dotnet",
+     "path": "README.md",
+     "why": "index of Microsoft open-source .NET projects"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/aspnetcore",
+     "path": "src",
+     "why": "subframework folders such as SignalR"
+    }
+   ]
+  }
+ ]
+}

@@ -204,6 +204,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:13 UTC",
    "why": "Napier is a real Kotlin Multiplatform logging library."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:21 UTC",
+   "why": "the precision check: I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject."
   }
  ],
  "Nim logging": [
@@ -287,6 +294,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:13 UTC",
    "why": "kean/Pulse is a published Swift logging framework with a log store"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:21 UTC",
+   "why": "the precision check: kean/Pulse is a Swift network/log inspection and viewing tool, not a leveled logging library; the alias is a URL, and the evidence is a topic page rather than a logging library list."
   }
  ],
  "Symfony MonologBundle": [
@@ -609,6 +623,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 19:13 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:21 UTC",
+   "why": "Ruby's logging gem is a separate library from Python's logging module."
   }
  ],
  "logxi": [
@@ -767,6 +788,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:13 UTC",
    "why": "Published slog-to-logrus bridge library; bridges are in scope"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:21 UTC",
+   "why": "the precision check: A slog-to-logrus adapter or bridge, a plain binding between two libraries rather than a named logging library of its own."
   }
  ],
  "slog-loki": [
@@ -808,6 +836,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:13 UTC",
    "why": "Published Go slog handler library for fanout and pipelines"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:21 UTC",
+   "why": "the precision check: A slog handler-composition helper (fanout, routing), not a logging library in its own right; it is a utility around slog."
   }
  ],
  "slog-sentry": [
@@ -870,6 +905,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:13 UTC",
    "why": "Published slog-to-zap bridge library; bridges are in scope"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:21 UTC",
+   "why": "the precision check: A slog handler that sends records to zap, a binding between two existing libraries and not a separate logging library."
   }
  ],
  "slog-zerolog": [
@@ -902,6 +944,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:13 UTC",
    "why": "Published slog-to-zerolog bridge library; bridges are in scope"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:21 UTC",
+   "why": "the precision check: A slog handler that sends records to zerolog, a binding between two existing libraries and not a separate logging library."
   }
  ],
  "spdlog-rs": [

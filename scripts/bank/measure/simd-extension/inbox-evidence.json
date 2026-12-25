@@ -37,14 +37,6 @@
    "when": "2026-12-21"
   }
  ],
- "DL Boost": [
-  {
-   "source": "https://en.wikipedia.org/wiki/DL_Boost",
-   "text": "Marketing name by Intel",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Double Hummer": [
   {
    "source": "model memory",
@@ -57,76 +49,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called PIE, Processor Instruction Extensions, Xtensa PIE",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "FEAT_DotProd": [
-  {
-   "source": "github:llvm/llvm-project llvm/lib/Target/AArch64/AArch64Features.td",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called ASIMDDP, Arm dot product extension, DotProd",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "FEAT_FCMA": [
-  {
-   "source": "github:llvm/llvm-project llvm/lib/Target/AArch64/AArch64Features.td",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Arm complex number extension, FCMA",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "FEAT_FHM": [
-  {
-   "source": "github:llvm/llvm-project llvm/lib/Target/AArch64/AArch64Features.td",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called ASIMDFHM, FP16FML",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "FEAT_RDM": [
-  {
-   "source": "github:llvm/llvm-project llvm/lib/Target/AArch64/AArch64Features.td",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called ASIMDRDM, RDMA, rounding double multiply accumulate",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "FEAT_SVE_AES": [
-  {
-   "source": "github:llvm/llvm-project llvm/lib/Target/AArch64/AArch64Features.td",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called SVE AES, SVE2-AES",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -177,14 +99,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called Helium floating point, MVE floating point",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "IBM 3090 Vector Facility": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called 3090 VF, S/370 vector facility, System/370 Vector Facility",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -348,6 +262,12 @@
    "under": "named by claude-opus-5-5-r1; also called IBM 3090 Vector Facility",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 3090 VF, S/370 vector facility, System/370 Vector Facility",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "VDSPv2": [
@@ -468,34 +388,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called zve64x",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Zvfbfwma": [
-  {
-   "source": "github:llvm/llvm-project llvm/lib/Target/RISCV/RISCVFeatures.td",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called vector BF16 widening multiply-add extension",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Zvfhmin": [
-  {
-   "source": "github:llvm/llvm-project llvm/lib/Target/RISCV/RISCVFeatures.td",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called minimal vector half-precision extension, zvfhmin",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }

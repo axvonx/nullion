@@ -144,3 +144,18 @@ Scripts propose, the owner applies (2026-12-14). Each line is an Inbox line a ju
 ## timekeeping-bug (2026-12-24)
 
 - Windows 95 49.7-day bug -> Windows NT 49.7-day rollover
+
+## string-similarity-measure (2026-12-25)
+
+- Normalized compression distance (arithmetic coding) -> normalized compression distance
+- Normalized compression distance (bzip2) -> normalized compression distance
+- Normalized compression distance (paq9a) -> normalized compression distance
+- Normalized compression distance (zlib) -> normalized compression distance
+
+## floating-point-format (2026-12-25)
+
+- binary80 -> x87 extended
+
+## lock (2026-12-25)
+
+- Byte-range lock -> record lock

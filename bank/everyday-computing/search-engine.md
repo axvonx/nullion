@@ -7,12 +7,11 @@ id: search-engine · domain: everyday-computing · status: approved
 - Bing | Microsoft Bing | bing.com (auto)
 
 ## Works on my machine
-- Archie
-  note: the first search engine, McGill, 1990: archive minus the v. it indexed FTP listings, because there was no web to search yet.
+- Ask Jeeves | Ask.com | Ask | Jeeves | Ask Search | Ask.com Search
+  note: he retired in 2006.
 
 ## Null pointer exception
 - Baidu | Baidu Search | Baidu.com (auto)
-- Ask Jeeves | Ask.com | Ask | Jeeves | Ask Search | Ask.com Search (auto)
 - DuckDuckGo | DDG | duckduckgo.com (auto)
 - Yahoo Search | Yahoo (auto)
 - Google Scholar | Scholar | Google Scholar Search (auto)
@@ -41,11 +40,11 @@ id: search-engine · domain: everyday-computing · status: approved
 - Brave Search (auto)
 - Ahmia | ahmia.fi (auto)
 - Semantic Scholar (auto)
-- Skyscanner (auto)
+- Skyscanner | skyscanner.ru (auto)
 - Google Shopping | Froogle (auto)
 - Phind (auto)
 - GoTo | GoTo.com (auto)
-- Dimensions (auto)
+- Dimensions | Dimensions AI (auto)
 - Scopus (auto)
 - Web of Science | WoS | ISI Web of Knowledge (auto)
 - BTDigg | Btdig (auto)
@@ -62,7 +61,7 @@ id: search-engine · domain: everyday-computing · status: approved
 
 ## Race condition
 - Searx (auto)
-- Sogou (auto)
+- Sogou | Sogou Search (auto)
 - Mojeek (auto)
 - You.com (auto)
 - YaCy (auto)
@@ -83,13 +82,14 @@ id: search-engine · domain: everyday-computing · status: approved
 - Tenor (auto)
 - Exa | Metaphor (auto)
 - Stract (auto)
-- Yahoo! JAPAN (auto)
+- Yahoo! JAPAN | Yahoo JP (auto)
 - Spokeo (auto)
 - Censys (auto)
 - Google Patents | Google Patent Search (auto)
 - Sesam (auto)
 - Wiby (auto)
 - SearchFox (auto)
+- Archie (auto)
 
 ## Heisenbug
 - Najdi.si | Najdi (auto)
@@ -324,7 +324,7 @@ id: search-engine · domain: everyday-computing · status: approved
 - Komo (auto)
 - Right Dao (auto)
 - SimplyHired (auto)
-- The Lens | Lens (auto)
+- The Lens | Lens | Lens.org (auto)
 - Torch (auto)
 - Walla! (auto)
 - iAsk (auto)
@@ -448,6 +448,7 @@ id: search-engine · domain: everyday-computing · status: approved
 - Secret Search Engine Labs (auto)
 - eTBLAST (auto)
 - SavvySearch (auto)
+- Mail.ru Search | go.mail.ru (auto)
 
 ## Bit Flip
 - Veronica
@@ -456,8 +457,5 @@ id: search-engine · domain: everyday-computing · status: approved
 ## Inbox
 - Plumbe.one (suggested: heisenbug)
 - Candle (suggested: race)
-- GreyNoise (suggested: race)
-- Lens.org (suggested: race)
 - Blog- search.com (suggested: race)
 - Cyberfind/find.tf (suggested: heisenbug)
-- Mail.ru Search | go.mail.ru (suggested: leak)

@@ -104,6 +104,16 @@
    "verdict": "unsure",
    "when": "2026-12-24 18:06 UTC",
    "why": "May be a garbled React Easy State; cannot confirm a distinct library"
+  },
+  {
+   "first_why": "Name looks like a description; unverified as a distinct library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "May be a garbled React Easy State; cannot confirm a distinct library"
   }
  ],
  "Elf": [
@@ -163,6 +173,13 @@
    "verdict": "accept",
    "when": "2026-12-24 18:06 UTC",
    "why": "Netflix Falcor: JSON Graph model with client cache, like Relay's store"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Netflix Falcor is a data-fetching library (virtual JSON graph) with no client state store; the Wikipedia hit is a namesake. Out as a data-fetching client."
   }
  ],
  "Finity": [
@@ -185,6 +202,13 @@
    "verdict": "accept",
    "when": "2026-12-24 18:06 UTC",
    "why": "Real JS finite state machine library; state machines sub-kind includes Robot"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Only suggested from a model's memory with no source, and I am not sure it exists as a state library, so I reject it."
   }
  ],
  "Fluxette": [
@@ -197,6 +221,13 @@
    "verdict": "accept",
    "when": "2026-12-24 18:06 UTC",
    "why": "Published minimalist Flux implementation, listed in Flux comparisons"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: The source lines read 'None' and the only other evidence is a model's memory. I cannot confirm it exists, so I reject it."
   }
  ],
  "Fluxor": [
@@ -213,6 +244,13 @@
    "verdict": "accept",
    "when": "2026-12-24 18:06 UTC",
    "why": "Fluxor is a Flux/Redux state library for Blazor."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Fluxor is a real Flux-style store, but for .NET Blazor, not a JS front-end framework; the scope lists frontend/client-side ecosystems, and the 'None' source lines show nothing. Borderline, and I'm unsure it fits."
   }
  ],
  "Fluxy": [
@@ -225,6 +263,13 @@
    "verdict": "accept",
    "when": "2026-12-24 18:06 UTC",
    "why": "Published Flux architecture implementation for JS"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Not confident a notable library named Fluxy exists as a state manager; no source line, memory only. Unsure, so false."
   }
  ],
  "Flyd": [
@@ -302,6 +347,13 @@
    "verdict": "accept",
    "when": "2026-12-24 18:06 UTC",
    "why": "Katana is a Redux-like state library for Swift."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: katana-swift is an iOS Swift state container, not a front-end web framework library. It is also outside the scope's client-side JS/Elm ecosystems and unsourced."
   }
  ],
  "Keechma": [
@@ -351,6 +403,13 @@
    "verdict": "accept",
    "when": "2026-12-24 18:06 UTC",
    "why": "MVIKotlin is a state management library for Kotlin multiplatform."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Real Kotlin Multiplatform MVI framework (Arkadii Ivanov), but it targets Kotlin/Android rather than the web front-end frameworks in scope. Source lines say 'None'."
   }
  ],
  "Machina.js": [
@@ -360,6 +419,13 @@
    "verdict": "accept",
    "when": "2026-12-24 18:06 UTC",
    "why": "machina.js is a JS finite state machine library, like Robot."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: machina.js is a real JavaScript finite state machine library, but it models behavior rather than app state held for components. It is not clearly a state management library. XState is the scope's example for state machines, so this is borderline and I say no."
   }
  ],
  "Maverick Signals": [
@@ -385,6 +451,13 @@
    "verdict": "accept",
    "when": "2026-12-24 18:06 UTC",
    "why": "Airbnb's Mavericks (MvRx) is an Android MVI state library."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Airbnb Mavericks (MvRx) is a real state library, but it is for Android, not a front-end web framework. The scope covers the React, Vue, Angular, Svelte, Elm and vanilla-JS worlds, so it is out."
   }
  ],
  "McFly": [
@@ -508,6 +581,13 @@
    "verdict": "accept",
    "when": "2026-12-24 18:06 UTC",
    "why": "Orbit MVI is a real Kotlin state management library."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Real Android/Kotlin MVI library, not a web front-end framework state library; out of the scope's front-end ecosystems."
   }
  ],
  "Orbit.js": [
@@ -520,6 +600,13 @@
    "verdict": "accept",
    "when": "2026-12-24 18:06 UTC",
    "why": "Client-side data store and orchestration library, used via ember-orbit"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Orbit.js is a real library for coordinating data between sources and keeping in-memory store in sync (used with Ember), but it is a data layer/sync framework with no source line and I am not sure it counts as a state management library; heisenbug tier is too deep to confirm."
   }
  ],
  "Pinia Colada": [
@@ -548,6 +635,13 @@
    "verdict": "accept",
    "when": "2026-12-24 18:06 UTC",
    "why": "Flutter's provider package is a widely used state management solution."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Flutter's provider package is a real state management library, but Flutter is not among the scope's ecosystems. The bare name 'Provider' is also too generic, and the source lines read 'None'."
   }
  ],
  "ReSwift": [
@@ -589,6 +683,13 @@
    "verdict": "accept",
    "when": "2026-12-24 18:06 UTC",
    "why": "ReactorKit is a reactive unidirectional state framework for Swift."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: ReactorKit is a real Swift/RxSwift iOS architecture framework, not a web front-end library, so it is out of scope."
   }
  ],
  "Redux Kotlin": [
@@ -959,6 +1060,16 @@
    "verdict": "unsure",
    "when": "2026-12-24 18:06 UTC",
    "why": "Unknown package; cannot tell whether it is a store library"
+  },
+  {
+   "first_why": "Context-based helper; unclear whether it is a store library.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Unknown package; cannot tell whether it is a store library"
   }
  ],
  "react-simplified": [
@@ -1013,6 +1124,13 @@
    "verdict": "accept",
    "when": "2026-12-24 18:06 UTC",
    "why": "Published library that shares a hook's state across components"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: A hook helper for making singleton hooks and sharing state, listed on libhunt; closer to a utility/helper than a state store library, borderline. Rejected as a helper."
   }
  ],
  "react-storage-context": [
@@ -1055,6 +1173,16 @@
    "verdict": "unsure",
    "when": "2026-12-24 18:06 UTC",
    "why": "Unknown package; may be persistence-only, which the scope excludes"
+  },
+  {
+   "first_why": "Storage-backed context; borderline on the persistence exclusion.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Unknown package; may be persistence-only, which the scope excludes"
   }
  ],
  "redux-bundler": [
@@ -1073,6 +1201,13 @@
    "verdict": "accept",
    "when": "2026-12-24 18:06 UTC",
    "why": "redux-query is a real library for managing server state in Redux."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: redux-query (amplitude) is a real Redux-based data-fetching/caching add-on, but it is a Redux middleware plugin rather than a standalone library, and no source names it. Unsure, so false."
   }
  ],
  "reim": [
@@ -1094,6 +1229,13 @@
    "verdict": "accept",
    "when": "2026-12-24 18:06 UTC",
    "why": "Published package providing Signal.State reactive state, like Preact Signals"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: It is a polyfill for the TC39 Signals proposal, not a state management library in its own right. It is more a primitive than a named kind."
   }
  ],
  "signals.dart": [

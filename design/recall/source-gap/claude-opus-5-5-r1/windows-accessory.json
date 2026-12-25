@@ -1,0 +1,515 @@
+{
+ "cid": "windows-accessory",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Store-era bundled apps of Windows 8, 10 and 11",
+   "why": "The ReactOS listings clone only classic Win32 accessories, and the wiki categories cover components and Windows 7 but have no category for the UWP and Store-delivered inbox apps.",
+   "answers": [
+    {
+     "name": "Alarms & Clock",
+     "aliases": [
+      "Windows Alarms",
+      "Clock",
+      "Windows Clock"
+     ]
+    },
+    {
+     "name": "Movies & TV",
+     "aliases": [
+      "Films & TV",
+      "Xbox Video"
+     ]
+    },
+    {
+     "name": "Groove Music",
+     "aliases": [
+      "Xbox Music",
+      "Groove"
+     ]
+    },
+    {
+     "name": "Phone Link",
+     "aliases": [
+      "Your Phone"
+     ]
+    },
+    {
+     "name": "Feedback Hub",
+     "aliases": []
+    },
+    {
+     "name": "Get Help",
+     "aliases": [
+      "Contact Support"
+     ]
+    },
+    {
+     "name": "Clipchamp",
+     "aliases": []
+    },
+    {
+     "name": "3D Viewer",
+     "aliases": [
+      "Mixed Reality Viewer",
+      "View 3D"
+     ]
+    },
+    {
+     "name": "Snip & Sketch",
+     "aliases": [
+      "Snip and Sketch",
+      "Screen Sketch"
+     ]
+    },
+    {
+     "name": "Tips",
+     "aliases": [
+      "Get Started"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Microsoft_Windows_components",
+     "path": "",
+     "why": "apps section lists the inbox Store apps"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Windows_10",
+     "path": "",
+     "why": "bundled apps of Windows 10"
+    }
+   ]
+  },
+  {
+   "kind": "Windows 1.0 to 3.x shell and accessories",
+   "why": "These programs predate the wiki categories' focus and have no ReactOS counterparts, so 16-bit era programs are missed.",
+   "answers": [
+    {
+     "name": "MS-DOS Executive",
+     "aliases": [
+      "MSDOS.EXE"
+     ]
+    },
+    {
+     "name": "Program Manager",
+     "aliases": [
+      "progman",
+      "progman.exe"
+     ]
+    },
+    {
+     "name": "File Manager",
+     "aliases": [
+      "winfile",
+      "winfile.exe"
+     ]
+    },
+    {
+     "name": "Print Manager",
+     "aliases": []
+    },
+    {
+     "name": "Cardfile",
+     "aliases": [
+      "cardfile.exe"
+     ]
+    },
+    {
+     "name": "Windows Write",
+     "aliases": [
+      "Write",
+      "Microsoft Write"
+     ]
+    },
+    {
+     "name": "Paintbrush",
+     "aliases": [
+      "Windows Paintbrush",
+      "pbrush"
+     ]
+    },
+    {
+     "name": "Recorder",
+     "aliases": [
+      "Macro Recorder"
+     ]
+    },
+    {
+     "name": "PIF Editor",
+     "aliases": [
+      "pifedit"
+     ]
+    },
+    {
+     "name": "Object Packager",
+     "aliases": [
+      "packager"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Windows_3.0",
+     "path": "",
+     "why": "lists bundled programs of 3.0"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Windows_1.0",
+     "path": "",
+     "why": "lists bundled programs of 1.0"
+    }
+   ]
+  },
+  {
+   "kind": "Bundled games of XP, Vista, 7, ME and Plus! packs",
+   "why": "Category:Microsoft games is dominated by retail titles, and the individual bundled casual and online games often have no articles of their own.",
+   "answers": [
+    {
+     "name": "Chess Titans",
+     "aliases": []
+    },
+    {
+     "name": "Mahjong Titans",
+     "aliases": []
+    },
+    {
+     "name": "Purble Place",
+     "aliases": []
+    },
+    {
+     "name": "InkBall",
+     "aliases": [
+      "Ink Ball"
+     ]
+    },
+    {
+     "name": "Hold 'Em",
+     "aliases": [
+      "Hold Em",
+      "Windows Hold Em"
+     ]
+    },
+    {
+     "name": "Internet Backgammon",
+     "aliases": []
+    },
+    {
+     "name": "Internet Checkers",
+     "aliases": []
+    },
+    {
+     "name": "Internet Spades",
+     "aliases": []
+    },
+    {
+     "name": "Spider Solitaire",
+     "aliases": [
+      "Spider"
+     ]
+    },
+    {
+     "name": "Tinker",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_games_included_with_Windows",
+     "path": "",
+     "why": "enumerates every bundled game by release"
+    }
+   ]
+  },
+  {
+   "kind": "Vista and 7 era accessories and Tablet PC tools",
+   "why": "Category:Windows 7 holds the OS's articles rather than its small accessories, and Vista and the tablet editions have no category in the plan.",
+   "answers": [
+    {
+     "name": "Windows Journal",
+     "aliases": [
+      "Journal"
+     ]
+    },
+    {
+     "name": "Tablet PC Input Panel",
+     "aliases": [
+      "Input Panel",
+      "TabTip"
+     ]
+    },
+    {
+     "name": "Math Input Panel",
+     "aliases": []
+    },
+    {
+     "name": "Windows Mobility Center",
+     "aliases": [
+      "Mobility Center"
+     ]
+    },
+    {
+     "name": "Windows DVD Maker",
+     "aliases": [
+      "DVD Maker"
+     ]
+    },
+    {
+     "name": "Windows Sidebar",
+     "aliases": [
+      "Desktop Gadgets",
+      "Sidebar"
+     ]
+    },
+    {
+     "name": "Windows Meeting Space",
+     "aliases": [
+      "Meeting Space"
+     ]
+    },
+    {
+     "name": "Steps Recorder",
+     "aliases": [
+      "Problem Steps Recorder",
+      "psr"
+     ]
+    },
+    {
+     "name": "XPS Viewer",
+     "aliases": []
+    },
+    {
+     "name": "Windows Fax and Scan",
+     "aliases": [
+      "Fax and Scan"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Features_new_to_Windows_Vista",
+     "path": "",
+     "why": "names the new Vista programs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Features_new_to_Windows_7",
+     "path": "",
+     "why": "names the new Windows 7 programs"
+    }
+   ]
+  },
+  {
+   "kind": "Removed 9x and XP communication tools",
+   "why": "These are discontinued tools with thin articles, outside both the Windows Live and Internet Explorer categories and the ReactOS network directory.",
+   "answers": [
+    {
+     "name": "Phone Dialer",
+     "aliases": [
+      "dialer.exe"
+     ]
+    },
+    {
+     "name": "Chat",
+     "aliases": [
+      "WinChat",
+      "winchat.exe"
+     ]
+    },
+    {
+     "name": "Windows Address Book",
+     "aliases": [
+      "Address Book",
+      "wab.exe"
+     ]
+    },
+    {
+     "name": "Dial-Up Networking",
+     "aliases": [
+      "DUN"
+     ]
+    },
+    {
+     "name": "Briefcase",
+     "aliases": [
+      "My Briefcase",
+      "Windows Briefcase"
+     ]
+    },
+    {
+     "name": "Windows Messaging",
+     "aliases": [
+      "Microsoft Exchange client",
+      "Inbox"
+     ]
+    },
+    {
+     "name": "Microsoft Fax",
+     "aliases": [
+      "At Work Fax"
+     ]
+    },
+    {
+     "name": "Windows Contacts",
+     "aliases": []
+    },
+    {
+     "name": "Windows Mail",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Microsoft_Windows_components",
+     "path": "",
+     "why": "includes removed communication components"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Windows_95",
+     "path": "",
+     "why": "lists 95-era bundled tools"
+    }
+   ]
+  },
+  {
+   "kind": "Modern Windows-only command-line tools",
+   "why": "ReactOS cmdutils covers mostly classic DOS-like tools, and the wiki category misses newer NT and Windows 10/11 commands that have no articles.",
+   "answers": [
+    {
+     "name": "robocopy",
+     "aliases": [
+      "Robust File Copy"
+     ]
+    },
+    {
+     "name": "diskpart",
+     "aliases": []
+    },
+    {
+     "name": "netsh",
+     "aliases": []
+    },
+    {
+     "name": "sfc",
+     "aliases": [
+      "System File Checker"
+     ]
+    },
+    {
+     "name": "bcdedit",
+     "aliases": []
+    },
+    {
+     "name": "tasklist",
+     "aliases": []
+    },
+    {
+     "name": "taskkill",
+     "aliases": []
+    },
+    {
+     "name": "winget",
+     "aliases": [
+      "Windows Package Manager"
+     ]
+    },
+    {
+     "name": "icacls",
+     "aliases": []
+    },
+    {
+     "name": "schtasks",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/git/tldr",
+     "path": "pages/windows",
+     "why": "one page per Windows command"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/windows-commands",
+     "path": "",
+     "why": "Microsoft's A-Z command reference"
+    }
+   ]
+  },
+  {
+   "kind": "Ease of Access and speech tools",
+   "why": "The accessibility programs are not in the multimedia or component categories in the plan, and ReactOS lacks most of them.",
+   "answers": [
+    {
+     "name": "Narrator",
+     "aliases": [
+      "Windows Narrator"
+     ]
+    },
+    {
+     "name": "Magnifier",
+     "aliases": [
+      "Windows Magnifier",
+      "magnify.exe"
+     ]
+    },
+    {
+     "name": "On-Screen Keyboard",
+     "aliases": [
+      "osk",
+      "osk.exe"
+     ]
+    },
+    {
+     "name": "Windows Speech Recognition",
+     "aliases": [
+      "Speech Recognition"
+     ]
+    },
+    {
+     "name": "Utility Manager",
+     "aliases": []
+    },
+    {
+     "name": "Voice Access",
+     "aliases": []
+    },
+    {
+     "name": "Live Captions",
+     "aliases": []
+    },
+    {
+     "name": "Voice Typing",
+     "aliases": [
+      "Windows Voice Typing"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Microsoft_Windows_components",
+     "path": "",
+     "why": "Ease of Access section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://support.microsoft.com/en-us/windows/windows-accessibility-features",
+     "path": "",
+     "why": "current accessibility tools"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,674 @@
+{
+ "cid": "tech-business-person",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Hired CEOs of major US tech firms",
+   "why": "The sources are founder, pioneer, city and Indian/Chinese executive categories, with no category for American technology chief executives or for IBM, HP, Intel or Yahoo people.",
+   "answers": [
+    {
+     "name": "Ginni Rometty",
+     "aliases": [
+      "Virginia Rometty",
+      "Rometty"
+     ]
+    },
+    {
+     "name": "Carly Fiorina",
+     "aliases": [
+      "Fiorina"
+     ]
+    },
+    {
+     "name": "Meg Whitman",
+     "aliases": [
+      "Margaret Whitman"
+     ]
+    },
+    {
+     "name": "John Sculley",
+     "aliases": [
+      "Sculley"
+     ]
+    },
+    {
+     "name": "Gil Amelio",
+     "aliases": [
+      "Gilbert Amelio",
+      "Amelio"
+     ]
+    },
+    {
+     "name": "Marissa Mayer",
+     "aliases": []
+    },
+    {
+     "name": "John Chambers",
+     "aliases": [
+      "John T. Chambers"
+     ]
+    },
+    {
+     "name": "Safra Catz",
+     "aliases": [
+      "Catz"
+     ]
+    },
+    {
+     "name": "Pat Gelsinger",
+     "aliases": [
+      "Patrick Gelsinger",
+      "Gelsinger"
+     ]
+    },
+    {
+     "name": "Chuck Robbins",
+     "aliases": [
+      "Charles Robbins"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:American technology chief executives",
+     "path": "",
+     "why": "direct category for this kind"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_chief_executive_officers",
+     "path": "",
+     "why": "lists current CEOs of major companies"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Hewlett-Packard people",
+     "path": "",
+     "why": "covers HP chief executives"
+    }
+   ]
+  },
+  {
+   "kind": "Web, app and cloud startup founders (2000s onward)",
+   "why": "The internet source is about early pioneers and the software source is a broad parent category, so founders filed under American technology company founders are missed.",
+   "answers": [
+    {
+     "name": "Brian Chesky",
+     "aliases": [
+      "Chesky"
+     ]
+    },
+    {
+     "name": "Patrick Collison",
+     "aliases": []
+    },
+    {
+     "name": "Drew Houston",
+     "aliases": []
+    },
+    {
+     "name": "Evan Spiegel",
+     "aliases": [
+      "Spiegel"
+     ]
+    },
+    {
+     "name": "Travis Kalanick",
+     "aliases": [
+      "Kalanick"
+     ]
+    },
+    {
+     "name": "Stewart Butterfield",
+     "aliases": [
+      "Butterfield"
+     ]
+    },
+    {
+     "name": "Kevin Systrom",
+     "aliases": [
+      "Systrom"
+     ]
+    },
+    {
+     "name": "Jan Koum",
+     "aliases": [
+      "Koum"
+     ]
+    },
+    {
+     "name": "Matthew Prince",
+     "aliases": []
+    },
+    {
+     "name": "Dylan Field",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:American technology company founders",
+     "path": "",
+     "why": "direct category for US founders"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Y Combinator people",
+     "path": "",
+     "why": "covers many startup founders"
+    }
+   ]
+  },
+  {
+   "kind": "AI company founders and CEOs",
+   "why": "The sources have no AI category, and these people became known recently, often filed as AI researchers rather than businesspeople.",
+   "answers": [
+    {
+     "name": "Sam Altman",
+     "aliases": [
+      "Samuel Altman",
+      "Altman"
+     ]
+    },
+    {
+     "name": "Dario Amodei",
+     "aliases": []
+    },
+    {
+     "name": "Demis Hassabis",
+     "aliases": [
+      "Hassabis"
+     ]
+    },
+    {
+     "name": "Mustafa Suleyman",
+     "aliases": [
+      "Suleyman"
+     ]
+    },
+    {
+     "name": "Aravind Srinivas",
+     "aliases": []
+    },
+    {
+     "name": "Alexandr Wang",
+     "aliases": [
+      "Alex Wang"
+     ]
+    },
+    {
+     "name": "Arthur Mensch",
+     "aliases": [
+      "Mensch"
+     ]
+    },
+    {
+     "name": "Liang Wenfeng",
+     "aliases": [
+      "Wenfeng Liang"
+     ]
+    },
+    {
+     "name": "Aidan Gomez",
+     "aliases": []
+    },
+    {
+     "name": "Clément Delangue",
+     "aliases": [
+      "Clement Delangue",
+      "Clem Delangue"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:OpenAI people",
+     "path": "",
+     "why": "covers OpenAI founders and leaders"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Time_100_AI",
+     "path": "",
+     "why": "lists leading AI figures, including many CEOs"
+    }
+   ]
+  },
+  {
+   "kind": "Japanese, Korean and Taiwanese electronics founders and CEOs",
+   "why": "The country-specific sources cover only India, China and Australia, so East Asian electronics leaders outside China are missed.",
+   "answers": [
+    {
+     "name": "Akio Morita",
+     "aliases": [
+      "Morita"
+     ]
+    },
+    {
+     "name": "Masaru Ibuka",
+     "aliases": [
+      "Ibuka"
+     ]
+    },
+    {
+     "name": "Konosuke Matsushita",
+     "aliases": [
+      "Kōnosuke Matsushita"
+     ]
+    },
+    {
+     "name": "Terry Gou",
+     "aliases": [
+      "Gou Tai-ming",
+      "Guo Taiming"
+     ]
+    },
+    {
+     "name": "Stan Shih",
+     "aliases": [
+      "Shih Chen-jung"
+     ]
+    },
+    {
+     "name": "Cher Wang",
+     "aliases": [
+      "Wang Xuehong"
+     ]
+    },
+    {
+     "name": "Kazuo Hirai",
+     "aliases": [
+      "Kaz Hirai"
+     ]
+    },
+    {
+     "name": "Lee Hae-jin",
+     "aliases": [
+      "Hae-jin Lee"
+     ]
+    },
+    {
+     "name": "Kim Beom-soo",
+     "aliases": [
+      "Brian Kim",
+      "Beom-soo Kim"
+     ]
+    },
+    {
+     "name": "C. C. Wei",
+     "aliases": [
+      "CC Wei",
+      "Wei Zhejia"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Sony people",
+     "path": "",
+     "why": "covers Sony founders and presidents"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Samsung people",
+     "path": "",
+     "why": "covers Samsung founders and executives"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Taiwanese company founders",
+     "path": "",
+     "why": "covers Taiwanese hardware founders"
+    }
+   ]
+  },
+  {
+   "kind": "European and Israeli tech founders and CEOs",
+   "why": "No source is a European or Israeli nationality category, so founders filed only by country are missed.",
+   "answers": [
+    {
+     "name": "Daniel Ek",
+     "aliases": [
+      "Ek"
+     ]
+    },
+    {
+     "name": "Niklas Zennström",
+     "aliases": [
+      "Niklas Zennstrom",
+      "Zennstrom"
+     ]
+    },
+    {
+     "name": "Hasso Plattner",
+     "aliases": [
+      "Plattner"
+     ]
+    },
+    {
+     "name": "Dietmar Hopp",
+     "aliases": [
+      "Hopp"
+     ]
+    },
+    {
+     "name": "Pavel Durov",
+     "aliases": [
+      "Durov"
+     ]
+    },
+    {
+     "name": "Arkady Volozh",
+     "aliases": [
+      "Volozh"
+     ]
+    },
+    {
+     "name": "Eugene Kaspersky",
+     "aliases": [
+      "Yevgeny Kaspersky",
+      "Kaspersky"
+     ]
+    },
+    {
+     "name": "Xavier Niel",
+     "aliases": [
+      "Niel"
+     ]
+    },
+    {
+     "name": "Gil Shwed",
+     "aliases": [
+      "Shwed"
+     ]
+    },
+    {
+     "name": "Amnon Shashua",
+     "aliases": [
+      "Shashua"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Technology company founders",
+     "path": "",
+     "why": "parent category with nationality subcategories"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:SAP people",
+     "path": "",
+     "why": "covers SAP founders and CEOs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Israeli company founders",
+     "path": "",
+     "why": "covers Israeli tech founders"
+    }
+   ]
+  },
+  {
+   "kind": "Semiconductor and fabless chip founders and CEOs",
+   "why": "The only chip-specific source is the Shockley laboratory staff, which stops at the 1950s generation.",
+   "answers": [
+    {
+     "name": "Jerry Sanders",
+     "aliases": [
+      "W. Jerry Sanders",
+      "Walter Jeremiah Sanders"
+     ]
+    },
+    {
+     "name": "Hector Ruiz",
+     "aliases": [
+      "Héctor Ruiz"
+     ]
+    },
+    {
+     "name": "T. J. Rodgers",
+     "aliases": [
+      "TJ Rodgers",
+      "Thurman John Rodgers"
+     ]
+    },
+    {
+     "name": "Henry Samueli",
+     "aliases": [
+      "Samueli"
+     ]
+    },
+    {
+     "name": "Henry Nicholas",
+     "aliases": [
+      "Henry T. Nicholas III"
+     ]
+    },
+    {
+     "name": "Hock Tan",
+     "aliases": [
+      "Hock E. Tan"
+     ]
+    },
+    {
+     "name": "Sehat Sutardja",
+     "aliases": [
+      "Sutardja"
+     ]
+    },
+    {
+     "name": "Wilfred Corrigan",
+     "aliases": [
+      "Wilf Corrigan"
+     ]
+    },
+    {
+     "name": "Cristiano Amon",
+     "aliases": [
+      "Amon"
+     ]
+    },
+    {
+     "name": "Brian Krzanich",
+     "aliases": [
+      "Krzanich"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Intel people",
+     "path": "",
+     "why": "covers Intel chief executives"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:AMD people",
+     "path": "",
+     "why": "covers AMD founders and CEOs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Robert_N._Noyce_Award",
+     "path": "",
+     "why": "lists chip industry leaders by year"
+    }
+   ]
+  },
+  {
+   "kind": "Mainframe, minicomputer and home-computer era company founders",
+   "why": "The computer-designer and personal-computing sources favour engineers and products, not the business founders of defunct or British makers.",
+   "answers": [
+    {
+     "name": "Thomas J. Watson Jr.",
+     "aliases": [
+      "Thomas Watson Jr",
+      "Tom Watson Jr"
+     ]
+    },
+    {
+     "name": "William Norris",
+     "aliases": [
+      "William C. Norris",
+      "Bill Norris"
+     ]
+    },
+    {
+     "name": "An Wang",
+     "aliases": [
+      "Wang An"
+     ]
+    },
+    {
+     "name": "Edson de Castro",
+     "aliases": [
+      "Ed de Castro"
+     ]
+    },
+    {
+     "name": "Clive Sinclair",
+     "aliases": [
+      "Sir Clive Sinclair"
+     ]
+    },
+    {
+     "name": "Alan Sugar",
+     "aliases": [
+      "Lord Sugar"
+     ]
+    },
+    {
+     "name": "Hermann Hauser",
+     "aliases": [
+      "Hauser"
+     ]
+    },
+    {
+     "name": "Rod Canion",
+     "aliases": [
+      "Joseph Rodney Canion",
+      "Canion"
+     ]
+    },
+    {
+     "name": "Adam Osborne",
+     "aliases": []
+    },
+    {
+     "name": "Heinz Nixdorf",
+     "aliases": [
+      "Nixdorf"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:American computer businesspeople",
+     "path": "",
+     "why": "covers US computer company founders"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:IBM employees",
+     "path": "",
+     "why": "covers the Watsons and later IBM CEOs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Computer_History_Museum_fellows",
+     "path": "",
+     "why": "may list era founders among its fellows"
+    }
+   ]
+  },
+  {
+   "kind": "Latin American, Southeast Asian, African and Canadian tech founders and CEOs",
+   "why": "None of the country sources covers these regions, so their platform and hardware leaders appear only by chance.",
+   "answers": [
+    {
+     "name": "Marcos Galperin",
+     "aliases": [
+      "Galperin"
+     ]
+    },
+    {
+     "name": "Anthony Tan",
+     "aliases": []
+    },
+    {
+     "name": "Nadiem Makarim",
+     "aliases": [
+      "Makarim"
+     ]
+    },
+    {
+     "name": "Forrest Li",
+     "aliases": [
+      "Li Xiaodong"
+     ]
+    },
+    {
+     "name": "Sim Wong Hoo",
+     "aliases": []
+    },
+    {
+     "name": "Tobias Lütke",
+     "aliases": [
+      "Tobi Lutke",
+      "Tobi Lütke",
+      "Tobias Lutke"
+     ]
+    },
+    {
+     "name": "Mike Lazaridis",
+     "aliases": [
+      "Mihalis Lazaridis",
+      "Lazaridis"
+     ]
+    },
+    {
+     "name": "Jim Balsillie",
+     "aliases": [
+      "James Balsillie",
+      "Balsillie"
+     ]
+    },
+    {
+     "name": "Olugbenga Agboola",
+     "aliases": [
+      "GB Agboola"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Canadian technology company founders",
+     "path": "",
+     "why": "covers Canadian founders"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Singaporean company founders",
+     "path": "",
+     "why": "covers Singapore-based founders"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:BlackBerry Limited people",
+     "path": "",
+     "why": "covers BlackBerry founders and CEOs"
+    }
+   ]
+  }
+ ]
+}

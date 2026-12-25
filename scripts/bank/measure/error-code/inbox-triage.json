@@ -580,6 +580,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:05 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:16 UTC",
+   "why": ""
   }
  ],
  "STAR code": [
@@ -643,6 +650,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:05 UTC",
    "why": "Snake-in-the-box codes (Kautz) are named single-error-detecting codes."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "the precision check: Snake-in-the-box is a graph theory/coding concept (longest induced path in a hypercube), related to Gray-code-like error-detecting codes in its article, but it is a combinatorial problem and not a named error-detecting scheme used as such; the article resolves to Gray code, which is out of scope."
   }
  ],
  "Summation check": [

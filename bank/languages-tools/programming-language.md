@@ -16,8 +16,10 @@ id: programming-language · domain: languages-tools · status: approved
 - Py (auto)
 
 ## Works on my machine
+- HTML
+  note: it's markup, dude
 - Brainfuck | bf
-  note: The 8-command Turing tarpit everyone types to be clever.
+  note: eight characters. zero mercy.
 
 ## Null pointer exception
 - Go | golang
@@ -56,8 +58,8 @@ id: programming-language · domain: languages-tools · status: approved
 - Mathematica | mma | Wolfram Mathematica | Wolfram's Mathematica (auto)
 - XSLT | Extensible Stylesheet Language Transformations | XSL Transformations (auto)
 - Visual Basic Script | VBS | Microsoft Visual Basic Scripting Edition | VBScript | VBScript Programming | Visual Basic Scripting | Visual Basic Script Edition | Visual Basic Scripting Edition (auto)
-- Clojure (auto)
-- Common Lisp (auto)
+- Clojure | Clj (auto)
+- Common Lisp | ANSI Common Lisp standard (auto)
 - SPARQL | Simple Protocol RDF Query Language | SPARQL Protocol and RDF Query Language | SPARQL Query Language (auto)
 - Julia | Julia programming language | JuliaLang | The Julia Language (auto)
 - ABAP | ABAP/4 | Advanced Business Application Programming | Allgemeiner Berichts Aufbereitungs Prozessor (ABAP) | Allgemeiner Berichts Aufbereitungs Prozessor | SAP ABAP (auto)
@@ -303,7 +305,7 @@ id: programming-language · domain: languages-tools · status: approved
 - Ada | Ada programming language (auto)
 - PowerBuilder | Sybase PowerBuilder (auto)
 - B (auto)
-- dBase (auto)
+- dBase | Vulcan (auto)
 - Eiffel | ECMA-367 | ISO/IEC 25436 (auto)
 - Scheme | Scheme 48 | LispMe (auto)
 - Promela | Process Meta Language | Protocol Meta Language (auto)
@@ -343,13 +345,14 @@ id: programming-language · domain: languages-tools · status: approved
 - ACSL | Advanced Continuous Simulation Language (auto)
 - miniKanren (auto)
 - Business Rules! (auto)
+- Elm | Elmlang (auto)
 
 ## Race condition
 - APL
 - Forth
 - Simula
 - SCUMM | Script Creation Utility for Maniac Mansion (auto)
-- Apache Groovy (auto)
+- Apache Groovy | JSR 241 (auto)
 - ChucK (auto)
 - Gambas | Gambas Almost Means Basic (auto)
 - KTurtle (auto)
@@ -377,7 +380,6 @@ id: programming-language · domain: languages-tools · status: approved
 - DataFlex (auto)
 - TTCN | Testing and Test Control Notation (auto)
 - Maple | Maple computer algebra system (auto)
-- Elm (auto)
 - GNU Guile | Guile | GNU Extension Language | GNU Ubiquitous Intelligent Language for Extensions (auto)
 - Curl | Curl Contents Language (auto)
 - GAP | Groups, Algorithms and Programming (auto)
@@ -791,7 +793,7 @@ id: programming-language · domain: languages-tools · status: approved
 - Concurrent Euclid | ConEuc (auto)
 - DASL | Datapoint's Advanced Systems Language | Distributed Application Specification Language (auto)
 - Enterprise Mashup Markup Language | EMML (auto)
-- Unified Expression Language (auto)
+- Unified Expression Language | Unified EL (auto)
 - Pic Micro Pascal | PMP (auto)
 - Program Composition Notation | PCN (auto)
 - RPAL | Right-reference Pedagogic Algorithmic Language (auto)
@@ -855,7 +857,7 @@ id: programming-language · domain: languages-tools · status: approved
 - BlooP and FlooP | FlooP (auto)
 - Cayenne (auto)
 - Church (auto)
-- Ciao (auto)
+- Ciao | Ciao Prolog (auto)
 - Concurrent Pascal (auto)
 - Dartmouth ALGOL 30 (auto)
 - EasyLanguage (auto)
@@ -897,7 +899,7 @@ id: programming-language · domain: languages-tools · status: approved
 - POP-2 (auto)
 - Pipeline Pilot (auto)
 - Plus | UBC PLUS (auto)
-- Poplog (auto)
+- Poplog | Poplog programming environment (auto)
 - Ptolemy Project (auto)
 - RTL/2 (auto)
 - rank (auto)
@@ -925,7 +927,7 @@ id: programming-language · domain: languages-tools · status: approved
 - Hopscotch (auto)
 - Visual Logic (auto)
 - OMeta (auto)
-- Niki – der Roboter (auto)
+- Niki – der Roboter | Niki (auto)
 - Citrine (auto)
 - EarSketch (auto)
 - SpiderBasic (auto)
@@ -1443,7 +1445,7 @@ id: programming-language · domain: languages-tools · status: approved
 - Sequentielle Formelübersetzung | Sequentielle Formeluebersetzung (auto)
 - RPG/400 (auto)
 - Turbo Pascal OOP (auto)
-- RPG IV (auto)
+- RPG IV | ILE RPG (auto)
 - Analytical Engine order code (auto)
 - Computest (auto)
 - MIDAS (auto)
@@ -1612,7 +1614,7 @@ id: programming-language · domain: languages-tools · status: approved
 - Portlet (auto)
 - CLIPS | C Language Integrated Production System (auto)
 - Paradox | Borland Paradox | Corel Paradox | Corel Paradox 8 | Paradox 8 | Paradox Database 8 (auto)
-- Self (auto)
+- Self | Self computer language | Selflang (auto)
 - BETA (auto)
 - Arc (auto)
 - Close to Metal | CTM | Close-to-the-Metal | Data Parallel Virtual Machine | THIN | Thin Hardware INterface (auto)
@@ -1622,7 +1624,7 @@ id: programming-language · domain: languages-tools · status: approved
 - Ballerina (auto)
 - PLEX | Programming Language for EXchanges (auto)
 - Lucid (auto)
-- JADE (auto)
+- JADE | JADE development environment (auto)
 - PIC | Pic language (auto)
 - Accent (auto)
 - Noop (auto)
@@ -1631,7 +1633,7 @@ id: programming-language · domain: languages-tools · status: approved
 - Orc (auto)
 - Data Access Language | DAL (auto)
 - FACT | Fully Automated Compiling Technique (auto)
-- Dexterity (auto)
+- Dexterity | Microsoft Dexterity (auto)
 - FOCUS (auto)
 - UNITY (auto)
 - Installer (auto)
@@ -1995,7 +1997,7 @@ id: programming-language · domain: languages-tools · status: approved
 - Velato (auto)
 - Vyxal (auto)
 - AMTRAN (auto)
-- Action Code Script (auto)
+- Action Code Script | ACS (auto)
 - BitBitJump (auto)
 - COLASL (auto)
 - Trefunge (auto)
@@ -2030,7 +2032,6 @@ id: programming-language · domain: languages-tools · status: approved
   note: Konrad Zuse, 1942–45: the first high-level language, implemented decades later.
 
 ## Inbox
-- SPL (suggested: leak)
 - LETA (AI assistant) | Leta CAI Technology | LETA legal AI (suggested: heisenbug)
 - ARTEMIS (pentest platform) | ARTEMIS CAI | ARTEMIS Hunt Reveal Strike | Scanope (suggested: heisenbug)
 - AEGIS (SIEM platform) | AEGIS CAI | AEGIS SOC (suggested: heisenbug)
@@ -2038,4 +2039,3 @@ id: programming-language · domain: languages-tools · status: approved
 - IRIS (AI orchestrator) | IRIS CAI (suggested: heisenbug)
 - JANUS (AI control threshold) | CAI JANUS | JANUS CAI | JANUS prompt firewall (suggested: heisenbug)
 - FOR TRANSIT (suggested: heisenbug)
-- PEBL (suggested: heisenbug)

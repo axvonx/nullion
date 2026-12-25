@@ -159,6 +159,7 @@ id: web-framework · domain: languages-tools · status: approved
 - Web Dynpro | Dynpro (auto)
 - Apache Wink | Wink toolkit (auto)
 - WCF Data Services | ADO.NET Data Services | Astoria (auto)
+- Analog (auto)
 
 ## Race condition
 - Knockback.js | knockback (auto)
@@ -221,7 +222,7 @@ id: web-framework · domain: languages-tools · status: approved
 - Aurelia (auto)
 - Polymer | Google Polymer (auto)
 - Jersey | Eclipse Jersey (auto)
-- Tornado (auto)
+- Tornado | Tornado HTTP Server (auto)
 - Eve (auto)
 - Blade (auto)
 - Reagent (auto)
@@ -301,10 +302,3 @@ id: web-framework · domain: languages-tools · status: approved
 ## Bit Flip
 - Seaside
   note: Seaside is a Smalltalk web framework built on continuations, so a multi-page web flow is written as ordinary sequential code that 'calls' a page and waits for its answer; Avi Bryant co-created it and later built DabbleDB with it.
-
-## Inbox
-- ASP.NET AJAX (suggested: leak)
-- Microsoft Silverlight (suggested: race)
-- OpenSilver (suggested: heisenbug)
-- Analog (suggested: race)
-- Gorilla (suggested: leak)

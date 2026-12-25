@@ -11,8 +11,8 @@ id: x86-instruction · domain: hardware-security-history · status: approved
 - OR | bitwise or (auto)
 
 ## Works on my machine
-- LOADALL
-  note: undocumented, it loaded the entire 286 CPU state in one go, and HIMEM.SYS used it to reach memory above 1 MB anyway.
+- HCF
+  note: halt and catch fire. undocumented, sadly.
 
 ## Null pointer exception
 - AND | bitwise and (auto)
@@ -1084,6 +1084,7 @@ id: x86-instruction · domain: hardware-security-history · status: approved
 - CLZERO | CLZERO Zero out full cache line (auto)
 - MCOMMIT | MCOMMIT Commit Stores To Memory (auto)
 - MONITORX | MONITORX Monitor a memory location for writes in user mode (auto)
+- LOADALL (auto)
 
 ## Bit Flip
 - XSUSLDTRK

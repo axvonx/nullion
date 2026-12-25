@@ -63,3 +63,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Practical near neighbor search via group testing (suggested: heisenbug) — Paper title; the method's name is FLINNG
 - Residual Quantization with Implicit Neural Codebooks (suggested: heisenbug) — Paper title; the method's name is QINCo
 - Scalable Nearest Neighbor Search with Compact Codes (suggested: race) — Paper title, not a named index; a sentence-like title.
+
+## 2026-12-25
+
+- RAFT (suggested: race) — the precision check: No source line; the only Wikipedia match is a chemistry namesake. RAFT is a consensus protocol (Raft), and I don't know of an ANN index by that name.

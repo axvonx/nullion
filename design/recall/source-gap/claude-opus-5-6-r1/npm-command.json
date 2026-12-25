@@ -1,0 +1,365 @@
+{
+ "cid": "npm-command",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "commands removed in later major versions",
+   "why": "The listing is lib/commands on the current branch, so files deleted in earlier or recent majors no longer appear.",
+   "answers": [
+    {
+     "name": "bin",
+     "aliases": [
+      "npm bin"
+     ]
+    },
+    {
+     "name": "set-script",
+     "aliases": [
+      "npm set-script"
+     ]
+    },
+    {
+     "name": "hook",
+     "aliases": [
+      "npm hook"
+     ]
+    },
+    {
+     "name": "birthday",
+     "aliases": [
+      "npm birthday"
+     ]
+    },
+    {
+     "name": "tag",
+     "aliases": [
+      "npm tag"
+     ]
+    },
+    {
+     "name": "faq",
+     "aliases": [
+      "npm faq"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://raw.githubusercontent.com/npm/cli/v8.19.4/lib/utils/cmd-list.js",
+     "path": "",
+     "why": "npm 8 command list, before the v9 and v11 removals"
+    },
+    {
+     "kind": "url",
+     "ref": "https://raw.githubusercontent.com/npm/cli/v6.14.18/lib/config/cmd-list.js",
+     "path": "",
+     "why": "npm 6 command list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://raw.githubusercontent.com/npm/npm/v1.4.28/lib/npm.js",
+     "path": "",
+     "why": "npm 1.x command list, with tag and faq"
+    }
+   ]
+  },
+  {
+   "kind": "early-era, plumbing and joke commands",
+   "why": "These date from npm 0.x to 6 and were internal or easter-egg commands, so neither the current directory nor the current docs list them.",
+   "answers": [
+    {
+     "name": "xmas",
+     "aliases": [
+      "npm xmas"
+     ]
+    },
+    {
+     "name": "substack",
+     "aliases": [
+      "npm substack"
+     ]
+    },
+    {
+     "name": "visnup",
+     "aliases": [
+      "npm visnup"
+     ]
+    },
+    {
+     "name": "submodule",
+     "aliases": [
+      "npm submodule"
+     ]
+    },
+    {
+     "name": "unbuild",
+     "aliases": [
+      "npm unbuild"
+     ]
+    },
+    {
+     "name": "activate",
+     "aliases": [
+      "npm activate"
+     ]
+    },
+    {
+     "name": "deactivate",
+     "aliases": [
+      "npm deactivate"
+     ]
+    },
+    {
+     "name": "bundle",
+     "aliases": [
+      "npm bundle"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://raw.githubusercontent.com/npm/npm/v1.4.28/lib/npm.js",
+     "path": "",
+     "why": "old command and plumbing arrays"
+    },
+    {
+     "kind": "url",
+     "ref": "https://raw.githubusercontent.com/npm/cli/v6.14.18/lib/config/cmd-list.js",
+     "path": "",
+     "why": "npm 6 plumbing and joke commands"
+    }
+   ]
+  },
+  {
+   "kind": "full-word synonym aliases",
+   "why": "Aliases are defined in a mapping file outside lib/commands, so a file-name listing gives only the canonical names.",
+   "answers": [
+    {
+     "name": "view",
+     "aliases": [
+      "info",
+      "show"
+     ]
+    },
+    {
+     "name": "init",
+     "aliases": [
+      "create"
+     ]
+    },
+    {
+     "name": "uninstall",
+     "aliases": [
+      "remove",
+      "unlink"
+     ]
+    },
+    {
+     "name": "update",
+     "aliases": [
+      "upgrade"
+     ]
+    },
+    {
+     "name": "docs",
+     "aliases": [
+      "home"
+     ]
+    },
+    {
+     "name": "bugs",
+     "aliases": [
+      "issues"
+     ]
+    },
+    {
+     "name": "owner",
+     "aliases": [
+      "author"
+     ]
+    },
+    {
+     "name": "search",
+     "aliases": [
+      "find"
+     ]
+    },
+    {
+     "name": "explain",
+     "aliases": [
+      "why"
+     ]
+    },
+    {
+     "name": "ci",
+     "aliases": [
+      "clean-install",
+      "install-clean"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "npm/cli",
+     "path": "lib/utils/cmd-list.js",
+     "why": "current alias map"
+    },
+    {
+     "kind": "github",
+     "ref": "npm/cli",
+     "path": "docs/lib/content/commands",
+     "why": "command doc pages"
+    }
+   ]
+  },
+  {
+   "kind": "short abbreviation aliases",
+   "why": "One- to three-letter shorthands have no command file of their own and exist only in the alias map.",
+   "answers": [
+    {
+     "name": "install",
+     "aliases": [
+      "i",
+      "in",
+      "ins",
+      "inst",
+      "add"
+     ]
+    },
+    {
+     "name": "uninstall",
+     "aliases": [
+      "rm",
+      "r",
+      "un"
+     ]
+    },
+    {
+     "name": "test",
+     "aliases": [
+      "t",
+      "tst"
+     ]
+    },
+    {
+     "name": "exec",
+     "aliases": [
+      "x"
+     ]
+    },
+    {
+     "name": "config",
+     "aliases": [
+      "c"
+     ]
+    },
+    {
+     "name": "link",
+     "aliases": [
+      "ln"
+     ]
+    },
+    {
+     "name": "rebuild",
+     "aliases": [
+      "rb"
+     ]
+    },
+    {
+     "name": "dedupe",
+     "aliases": [
+      "ddp"
+     ]
+    },
+    {
+     "name": "install-test",
+     "aliases": [
+      "it"
+     ]
+    },
+    {
+     "name": "install-ci-test",
+     "aliases": [
+      "cit",
+      "sit"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "npm/cli",
+     "path": "lib/utils/cmd-list.js",
+     "why": "shorthands and aliases"
+    }
+   ]
+  },
+  {
+   "kind": "built-in misspelling aliases",
+   "why": "npm deliberately accepts certain typos, but they are only entries in the alias map and never file names.",
+   "answers": [
+    {
+     "name": "install",
+     "aliases": [
+      "isntall"
+     ]
+    },
+    {
+     "name": "version",
+     "aliases": [
+      "verison"
+     ]
+    },
+    {
+     "name": "help",
+     "aliases": [
+      "hlep"
+     ]
+    },
+    {
+     "name": "update",
+     "aliases": [
+      "udpate"
+     ]
+    },
+    {
+     "name": "init",
+     "aliases": [
+      "innit"
+     ]
+    },
+    {
+     "name": "run",
+     "aliases": [
+      "rum",
+      "urn"
+     ]
+    },
+    {
+     "name": "org",
+     "aliases": [
+      "ogr"
+     ]
+    },
+    {
+     "name": "ci",
+     "aliases": [
+      "isntall-clean"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "npm/cli",
+     "path": "lib/utils/cmd-list.js",
+     "why": "typo aliases sit in the same map"
+    }
+   ]
+  }
+ ]
+}

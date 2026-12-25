@@ -41,3 +41,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Freeze-TCP (suggested: race) — Receiver zero-window flow-control trick; scope excludes the receive window.
 - Quick-Start (suggested: race) — Router-approved initial-rate signalling mechanism, like ECN, not a window algorithm.
+
+## 2026-12-25
+
+- Appropriate Byte Counting | RFC 3465 (suggested: heisenbug) — the precision check: ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.
+- Vegas-A [ 39 ] (suggested: heisenbug) — the precision check: Table citation fragment; 'Vegas-A' is a Vegas variant from the survey table, but the entry as listed includes the reference marker [ 39 ], so it is a prose fragment and not a clean name.
+- Vegas-V [ 40 ] (suggested: heisenbug) — the precision check: Source line is a table cell with a citation marker; 'Vegas-V' looks like a variant of TCP Vegas and is not a clearly established named algorithm, and the name as listed includes the reference number fragment.
+- BBR Tsunami (suggested: heisenbug) — the precision check: Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.

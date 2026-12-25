@@ -1,0 +1,641 @@
+{
+ "cid": "wearable",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Smart rings from recent startups and phone-accessory brands",
+   "why": "The wiki categories and lists centre on wrist devices, and Gadgetbridge lists only rings with a reverse-engineered protocol.",
+   "answers": [
+    {
+     "name": "Evie Ring",
+     "aliases": [
+      "Evie",
+      "Movano Evie"
+     ]
+    },
+    {
+     "name": "Circular Ring",
+     "aliases": [
+      "Circular",
+      "Circular Slim"
+     ]
+    },
+    {
+     "name": "Motiv Ring",
+     "aliases": [
+      "Motiv"
+     ]
+    },
+    {
+     "name": "Luna Ring",
+     "aliases": [
+      "Noise Luna Ring",
+      "Noise Luna"
+     ]
+    },
+    {
+     "name": "Amazfit Helio Ring",
+     "aliases": [
+      "Helio Ring"
+     ]
+    },
+    {
+     "name": "RingConn",
+     "aliases": [
+      "RingConn Smart Ring"
+     ]
+    },
+    {
+     "name": "Ultrahuman Ring",
+     "aliases": [
+      "Ultrahuman",
+      "Ultrahuman Ring Air"
+     ]
+    },
+    {
+     "name": "NFC Ring",
+     "aliases": [
+      "McLear Ring",
+      "McLear"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Smart_ring",
+     "path": "",
+     "why": "article naming smart ring products"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Smart rings",
+     "path": "",
+     "why": "ring category, if populated"
+    }
+   ]
+  },
+  {
+   "kind": "Children's smartwatches and tracker watches",
+   "why": "They are sold through carriers and toy makers with closed apps, so they rarely get Wikipedia articles or Gadgetbridge support.",
+   "answers": [
+    {
+     "name": "imoo Watch Phone",
+     "aliases": [
+      "imoo",
+      "Xiaotiancai",
+      "Little Genius"
+     ]
+    },
+    {
+     "name": "Xplora",
+     "aliases": [
+      "Xplora Watch",
+      "Xplora Kids Watch"
+     ]
+    },
+    {
+     "name": "VTech KidiZoom Smartwatch",
+     "aliases": [
+      "KidiZoom Smartwatch",
+      "KidiZoom",
+      "VTech KidiZoom"
+     ]
+    },
+    {
+     "name": "GizmoWatch",
+     "aliases": [
+      "Verizon GizmoWatch",
+      "Gizmo Watch"
+     ]
+    },
+    {
+     "name": "TickTalk",
+     "aliases": [
+      "TickTalk Watch"
+     ]
+    },
+    {
+     "name": "Gabb Watch",
+     "aliases": [
+      "Gabb"
+     ]
+    },
+    {
+     "name": "Spacetalk",
+     "aliases": [
+      "Spacetalk Watch",
+      "Spacetalk Adventurer"
+     ]
+    },
+    {
+     "name": "COSMO JrTrack",
+     "aliases": [
+      "JrTrack",
+      "COSMO Watch"
+     ]
+    },
+    {
+     "name": "Tobi Robot Smartwatch",
+     "aliases": [
+      "Little Tikes Tobi",
+      "Tobi"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.pcmag.com/picks/the-best-kids-smartwatches",
+     "path": "",
+     "why": "roundup of kids' watches"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.wareable.com/kids",
+     "path": "",
+     "why": "kids' wearable coverage"
+    }
+   ]
+  },
+  {
+   "kind": "Pre-2010 wrist computers, calculator and data watches",
+   "why": "They predate the word smartwatch, so many are filed under calculators, PDAs or their maker rather than smartwatch categories.",
+   "answers": [
+    {
+     "name": "Seiko RC-1000",
+     "aliases": [
+      "RC-1000",
+      "Seiko Wrist Terminal"
+     ]
+    },
+    {
+     "name": "Seiko UC-2000",
+     "aliases": [
+      "UC-2000"
+     ]
+    },
+    {
+     "name": "Epson RC-20",
+     "aliases": [
+      "RC-20",
+      "Seiko Epson RC-20"
+     ]
+    },
+    {
+     "name": "HP-01",
+     "aliases": [
+      "Hewlett-Packard HP-01",
+      "HP 01"
+     ]
+    },
+    {
+     "name": "Ruputer",
+     "aliases": [
+      "Seiko Ruputer",
+      "onHand PC",
+      "Matsucom onHand PC"
+     ]
+    },
+    {
+     "name": "Fossil Wrist PDA",
+     "aliases": [
+      "Wrist PDA",
+      "Abacus Wrist PDA"
+     ]
+    },
+    {
+     "name": "IBM WatchPad",
+     "aliases": [
+      "WatchPad"
+     ]
+    },
+    {
+     "name": "Seiko MessageWatch",
+     "aliases": [
+      "MessageWatch",
+      "Receptor MessageWatch"
+     ]
+    },
+    {
+     "name": "Zypad",
+     "aliases": [
+      "Eurotech Zypad",
+      "Zypad WL1000"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Calculator_watch",
+     "path": "",
+     "why": "history of calculator and data watches"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Wearable_computer",
+     "path": "",
+     "why": "history section names wrist computers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Wearable computers",
+     "path": "",
+     "why": "wearable computer articles"
+    }
+   ]
+  },
+  {
+   "kind": "Discontinued 2010s startup and crowdfunded trackers",
+   "why": "The products died with their companies, before Gadgetbridge support, and any article is often filed under the company.",
+   "answers": [
+    {
+     "name": "Misfit Shine",
+     "aliases": [
+      "Misfit",
+      "Misfit Ray",
+      "Misfit Flash"
+     ]
+    },
+    {
+     "name": "Basis Peak",
+     "aliases": [
+      "Basis",
+      "Basis B1",
+      "Basis Band"
+     ]
+    },
+    {
+     "name": "BodyMedia FIT",
+     "aliases": [
+      "BodyMedia",
+      "SenseWear"
+     ]
+    },
+    {
+     "name": "Striiv",
+     "aliases": [
+      "Striiv Fusion",
+      "Striiv Play"
+     ]
+    },
+    {
+     "name": "Amiigo",
+     "aliases": [
+      "Amiigo Band"
+     ]
+    },
+    {
+     "name": "Moov Now",
+     "aliases": [
+      "Moov"
+     ]
+    },
+    {
+     "name": "Healbe GoBe",
+     "aliases": [
+      "GoBe",
+      "Healbe"
+     ]
+    },
+    {
+     "name": "Bellabeat Leaf",
+     "aliases": [
+      "Bellabeat",
+      "Bellabeat Ivy"
+     ]
+    },
+    {
+     "name": "Fitbug Orb",
+     "aliases": [
+      "Fitbug"
+     ]
+    },
+    {
+     "name": "Atlas Wristband",
+     "aliases": [
+      "Atlas Wearables"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.wareable.com/fitness-trackers",
+     "path": "",
+     "why": "long-running tracker coverage"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.dcrainmaker.com/product-reviews",
+     "path": "",
+     "why": "index of tracker reviews across the 2010s"
+    }
+   ]
+  },
+  {
+   "kind": "Luxury and fashion-house connected watches",
+   "why": "Watch-brand categories list the maker, not its connected line, and the lines themselves seldom have their own article.",
+   "answers": [
+    {
+     "name": "TAG Heuer Connected",
+     "aliases": [
+      "TAG Connected",
+      "TAG Heuer Connected Modular"
+     ]
+    },
+    {
+     "name": "Montblanc Summit",
+     "aliases": [
+      "Summit"
+     ]
+    },
+    {
+     "name": "Louis Vuitton Tambour Horizon",
+     "aliases": [
+      "Tambour Horizon"
+     ]
+    },
+    {
+     "name": "Hublot Big Bang e",
+     "aliases": [
+      "Big Bang e"
+     ]
+    },
+    {
+     "name": "Michael Kors Access",
+     "aliases": [
+      "MK Access"
+     ]
+    },
+    {
+     "name": "Skagen Falster",
+     "aliases": [
+      "Falster"
+     ]
+    },
+    {
+     "name": "Breitling Exospace",
+     "aliases": [
+      "Exospace B55"
+     ]
+    },
+    {
+     "name": "Tissot T-Touch Connect",
+     "aliases": [
+      "T-Touch Connect",
+      "T-Touch Connect Solar"
+     ]
+    },
+    {
+     "name": "Kronaby",
+     "aliases": [
+      "Kronaby Hybrid Smartwatch"
+     ]
+    },
+    {
+     "name": "Diesel On",
+     "aliases": [
+      "Diesel On Full Guard",
+      "Diesel Full Guard"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Wear_OS",
+     "path": "",
+     "why": "names Wear OS hardware partners and devices"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.wareable.com/smartwatches",
+     "path": "",
+     "why": "covers luxury and hybrid smartwatches"
+    }
+   ]
+  },
+  {
+   "kind": "Budget Indian and Chinese smartwatch brands",
+   "why": "English Wikipedia has little on these high-volume brands, and Gadgetbridge covers only some, often under a chipset or app name.",
+   "answers": [
+    {
+     "name": "Noise ColorFit",
+     "aliases": [
+      "ColorFit",
+      "Noise"
+     ]
+    },
+    {
+     "name": "Fire-Boltt",
+     "aliases": [
+      "Fire Boltt",
+      "Fireboltt"
+     ]
+    },
+    {
+     "name": "boAt Storm",
+     "aliases": [
+      "boAt",
+      "boAt Watch",
+      "boAt Xtend"
+     ]
+    },
+    {
+     "name": "Fastrack Reflex",
+     "aliases": [
+      "Fastrack",
+      "Reflex"
+     ]
+    },
+    {
+     "name": "Zeblaze",
+     "aliases": [
+      "Zeblaze Thor",
+      "Zeblaze Vibe"
+     ]
+    },
+    {
+     "name": "KOSPET",
+     "aliases": [
+      "Kospet Tank"
+     ]
+    },
+    {
+     "name": "Mibro",
+     "aliases": [
+      "Mibro Watch"
+     ]
+    },
+    {
+     "name": "Kieslect",
+     "aliases": [
+      "Kieslect Watch"
+     ]
+    },
+    {
+     "name": "LEMFO",
+     "aliases": [
+      "Lemfo Watch"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.gadgets360.com/wearables",
+     "path": "",
+     "why": "Indian-market wearable listings by brand"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.smartprix.com/smartwatches",
+     "path": "",
+     "why": "Indian price catalogue with brand filter"
+    }
+   ]
+  },
+  {
+   "kind": "Wrist-worn dive computers",
+   "why": "They are classed as diving equipment, not smartwatches or activity trackers, so no current source reaches them.",
+   "answers": [
+    {
+     "name": "Shearwater Perdix",
+     "aliases": [
+      "Shearwater",
+      "Perdix"
+     ]
+    },
+    {
+     "name": "Shearwater Teric",
+     "aliases": [
+      "Teric"
+     ]
+    },
+    {
+     "name": "Scubapro Galileo",
+     "aliases": [
+      "Galileo",
+      "Uwatec Galileo"
+     ]
+    },
+    {
+     "name": "Mares Puck",
+     "aliases": [
+      "Mares Puck Pro",
+      "Puck Pro"
+     ]
+    },
+    {
+     "name": "Cressi Leonardo",
+     "aliases": [
+      "Leonardo"
+     ]
+    },
+    {
+     "name": "Oceanic Geo",
+     "aliases": [
+      "Oceanic Geo 2.0",
+      "Oceanic Geo 4.0"
+     ]
+    },
+    {
+     "name": "Heinrichs Weikamp OSTC",
+     "aliases": [
+      "OSTC",
+      "hwOSTC"
+     ]
+    },
+    {
+     "name": "Ratio iX3M",
+     "aliases": [
+      "iX3M"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "libdivecomputer/libdivecomputer",
+     "path": "src/descriptor.c",
+     "why": "table of supported dive computers by vendor and product"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Dive_computer",
+     "path": "",
+     "why": "article naming makers and models"
+    }
+   ]
+  },
+  {
+   "kind": "Hobbyist and developer-kit watches",
+   "why": "They live on GitHub, Hackaday and maker shops, below Wikipedia notability, and many run their own firmware without Gadgetbridge support.",
+   "answers": [
+    {
+     "name": "LilyGO T-Watch",
+     "aliases": [
+      "T-Watch",
+      "TTGO T-Watch"
+     ]
+    },
+    {
+     "name": "Watchy",
+     "aliases": [
+      "SQFMI Watchy"
+     ]
+    },
+    {
+     "name": "Sensor Watch",
+     "aliases": [
+      "Oddly Specific Objects Sensor Watch"
+     ]
+    },
+    {
+     "name": "ZSWatch",
+     "aliases": [
+      "ZS Watch"
+     ]
+    },
+    {
+     "name": "eZ430-Chronos",
+     "aliases": [
+      "TI Chronos",
+      "TI eZ430-Chronos",
+      "Chronos"
+     ]
+    },
+    {
+     "name": "GoodWatch",
+     "aliases": [
+      "Good Watch"
+     ]
+    },
+    {
+     "name": "DSTIKE Deauther Watch",
+     "aliases": [
+      "Deauther Watch",
+      "DSTIKE Watch"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://hackaday.com/tag/smartwatch/",
+     "path": "",
+     "why": "posts on DIY and open watches"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/smartwatch",
+     "path": "",
+     "why": "repositories for open watch hardware and firmware"
+    }
+   ]
+  }
+ ]
+}

@@ -8,10 +8,6 @@ id: graphics-api · domain: data-graphics-algorithms · status: approved
 - OpenGL ES | GLES | OpenGL ES 2.0 | GLES2 | opengles2 | OpenGL for Embedded Systems | OGLES (auto)
 - Canvas 2D API | HTML5 Canvas element | Canvas API (auto)
 
-## Works on my machine
-- Glide | 3dfx Glide | Glide API
-  note: 3dfx's Voodoo-only API. the card's in a drawer, the wrapper's in your emulator.
-
 ## Null pointer exception
 - Metal | Apple Metal | Metal 4 | Metal API (auto)
 - CUDA | NVIDIA CUDA | CUDA C | Compute Unified Device Architecture | Nvidia Compute Unified Device Architecture | Cuda nvidia | Nvidia cuda platform | Cuda platform | Cuda framework | Nvidia cuda framework | Cuda nvidia framework | Cuda nvidia platform (auto)
@@ -104,7 +100,7 @@ id: graphics-api · domain: data-graphics-algorithms · status: approved
 - Sokol (auto)
 - VTK | Visualization Toolkit (auto)
 - ANARI | Analytic Rendering Interface (auto)
-- ATI 3D CIF (auto)
+- ATI 3D CIF | ATI CIF (auto)
 - HIP RT (auto)
 - IGL (auto)
 - Intel 3DR (auto)
@@ -152,12 +148,8 @@ id: graphics-api · domain: data-graphics-algorithms · status: approved
 - Rendition Verite | Verite (auto)
 - M3G | Mobile 3D Graphics API | JSR-184 | Java Mobile 3D Graphics | Mobile 3D Graphics API for J2ME | Mobile 3D Graphics API for Java ME | Mobile 3D Graphics for J2ME (auto)
 - RenderMan Interface Specification | RISpec | RenderMan Interface (auto)
+- Glide | 3dfx Glide | Glide API (auto)
 
 ## Bit Flip
 - deko3d
   note: devkitPro's open-source low-level API for the Nintendo Switch GPU, written by homebrew developers.
-
-## Inbox
-- Direct Graphics Access (suggested: heisenbug)
-- ATI CIF (suggested: heisenbug)
-- Radeon Rays (suggested: race)

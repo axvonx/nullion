@@ -17,3 +17,8 @@ Lines inbox-triage.py judged not answers (Sonnet, then Opus on what Sonnet was u
 - TJFast (suggested: heisenbug) — XML twig pattern matching algorithm, not a relational join
 - Twig2Stack (suggested: heisenbug) — XML twig pattern matching algorithm, not a relational join
 - Star join (suggested: race) — Schema query pattern or optimizer transformation, not a join algorithm
+
+## 2026-12-25
+
+- AdaptJoin (suggested: race) — the precision check: No source and I can't confirm a named algorithm; unsure it exists as a join algorithm.
+- Lookup join (suggested: leak) — the precision check: Generic binding of an index/external lookup; the Spark evidence is class names (ExternalLookupJoinExec), which are plan nodes. It is essentially an index nested-loop join alias.

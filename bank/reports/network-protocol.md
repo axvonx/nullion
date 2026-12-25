@@ -459,3 +459,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/network-protocol.md: 33.
 - Left for you in the Inbox: 57 (39 unsure, 0 proposed aliases, 18 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-25 05:08 UTC (Sonnet; its 0 unsure to Opus, which answered 0; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (6): Q.710 -> Simplified Message Transfer Part (Q.710), Identification Protocol (ident) -> Ident protocol, ODMR (On-Demand Mail Relay) -> ODMR, COPS (Common Open Policy Service) -> COPS, Multicast DNS (mDNS) -> Multicast DNS, Q.932 ROS -> Q.932.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/network-protocol.md: 28.
+- Left for you in the Inbox: 23 (9 unsure, 0 proposed aliases, 14 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

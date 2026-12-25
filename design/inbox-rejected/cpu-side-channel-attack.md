@@ -198,3 +198,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-24, taken out of play by accepted-audit.py
 
 - AMD Prefetch Attacks through Power and Time | AMD Prefetch Attacks via Power and Time — Paper title describing attacks, not an attack name
+
+## 2026-12-25
+
+- DROWN of TLB (suggested: heisenbug) — the precision check: No known attack with this name; DROWN is a TLS attack. Unsure it exists, likely invented.
+- Leaky.page (suggested: race) — the precision check: Leaky.page is the website/PoC for browser Spectre exploit demonstration (Google), not a distinct attack name; the attack is Spectre.
+- Percival's hyper-threading cache attack (suggested: race) — the precision check: This is a descriptive label built from the author's name, not a name experts use. The paper is titled 'Cache Missing for Fun and Profit', so this reads as a prose description rather than a named attack.

@@ -69,6 +69,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:06 UTC",
    "why": ""
+  },
+  {
+   "of": "BFF",
+   "outcome": "aliased to BFF",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Basic Fuzzing Framework is the expansion of CERT's BFF."
   }
  ],
  "BFuzz": [
@@ -176,6 +184,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:06 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Eclipser combined with AFL++ is a hybrid setup, distinct from Eclipser alone."
   }
  ],
  "EvoMaster": [
@@ -277,6 +292,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:06 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:17 UTC",
+   "why": ""
   }
  ],
  "Fuzzolic (AFL++, fuzzy)": [
@@ -299,6 +321,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-23 02:06 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:17 UTC",
    "why": ""
   }
  ],
@@ -760,6 +789,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 02:06 UTC",
+   "why": "No source; cannot confirm a fuzzer by this name exists."
+  },
+  {
+   "first_why": "Can't confirm a real fuzzer called ref_fuzz; no source.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "No source; cannot confirm a fuzzer by this name exists."
   }
  ],

@@ -75,6 +75,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:16 UTC",
    "why": "Named noise type in Cinema 4D's noise shader."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it."
   }
  ],
  "Buya noise": [
@@ -87,6 +94,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:16 UTC",
    "why": "Buya is a named Cinema 4D noise type."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: No source and I cannot confirm that a noise named Buya exists; unsure, so reject."
   }
  ],
  "Chebyshev cellular noise": [
@@ -109,6 +123,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:16 UTC",
    "why": "Cannot confirm Cubist as a named noise type anywhere."
+  },
+  {
+   "first_why": "Cubist noise is possibly a Houdini type, which I can't confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Cannot confirm Cubist as a named noise type anywhere."
   }
  ],
  "Curly-Alligator noise": [
@@ -120,6 +144,16 @@
    "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:16 UTC",
+   "why": "Cannot confirm Curly-Alligator as a named noise type."
+  },
+  {
+   "first_why": "Curly-Alligator is possibly a Houdini type, which I can't confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
    "why": "Cannot confirm Curly-Alligator as a named noise type."
   }
  ],
@@ -155,6 +189,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:16 UTC",
    "why": "Named noise type in Cinema 4D's noise shader."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique."
   }
  ],
  "Divergence-free noise": [
@@ -165,6 +206,13 @@
    "verdict": "alias",
    "when": "2026-12-22 23:16 UTC",
    "why": "Divergence-free noise is Bridson's curl noise."
+  },
+  {
+   "outcome": "left: proposed as an alias of curl noise (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "Erosion noise": [
@@ -176,6 +224,16 @@
    "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:16 UTC",
+   "why": "Erosion noise shadertoy techniques exist; standard name unclear."
+  },
+  {
+   "first_why": "Erosion noise is a technique and not clearly a standard noise name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
    "why": "Erosion noise shadertoy techniques exist; standard name unclear."
   }
  ],
@@ -223,6 +281,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 23:16 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Gonzalez attribution may mark a distinct variant from generic gradient noise."
   }
  ],
  "Gradient noise with analytic derivatives": [
@@ -256,6 +321,16 @@
    "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:16 UTC",
+   "why": "Cannot confirm Hermite noise as a distinct named noise."
+  },
+  {
+   "first_why": "Hermite noise is possibly a Houdini type, which I can't confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
    "why": "Cannot confirm Hermite noise as a distinct named noise."
   }
  ],
@@ -363,6 +438,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:16 UTC",
    "why": "Luka is a named Cinema 4D noise type."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: Not sure it exists as a named noise. Only model memory supports it and I cannot verify it."
   }
  ],
  "Manhattan cellular noise": [
@@ -398,6 +480,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:16 UTC",
    "why": "Blender's Musgrave texture: named multifractal noise family."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias."
   }
  ],
  "Naki noise": [
@@ -410,6 +499,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:16 UTC",
    "why": "Naki is a named Cinema 4D noise type."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: Not sure it exists as a named noise. Source line is empty and only model memory supports it."
   }
  ],
  "Nutous noise": [
@@ -422,6 +518,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:16 UTC",
    "why": "Nutous is a named Cinema 4D noise type."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: Not sure it exists as a named noise. Only model memory supports it and I cannot verify it."
   }
  ],
  "OpenSimplex2F": [
@@ -464,6 +567,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:16 UTC",
    "why": "Scope explicitly includes PCG-based hash noise, like Jenkins hash noise"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: PCG is a PRNG/hash family; scope lists 'PCG-based hash' only when used as the named noise, but 'PCG hash noise' is not an established named noise kind, no source or article, and it is a hash/implementation choice rather than a noise algorithm."
   }
  ],
  "Perlin surflet noise": [
@@ -475,6 +585,16 @@
    "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:16 UTC",
+   "why": "Surflets underlie simplex noise; unclear as a standalone noise name."
+  },
+  {
+   "first_why": "Perlin surflets are a real primitive, but whether they count as noise is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
    "why": "Surflets underlie simplex noise; unclear as a standalone noise name."
   }
  ],
@@ -488,6 +608,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:16 UTC",
    "why": "No known source for polka dot noise."
+  },
+  {
+   "first_why": "Polka dot noise is possibly a sparse-convolution style noise; unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "No known source for polka dot noise."
   }
  ],
  "Simplex cellular noise": [
@@ -500,6 +630,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:16 UTC",
    "why": "Simplex-lattice cellular variants exist; name not clearly established."
+  },
+  {
+   "first_why": "Simplex cellular noise is not a clearly established name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Simplex-lattice cellular variants exist; name not clearly established."
   }
  ],
  "Simplex curl noise": [
@@ -510,6 +650,13 @@
    "verdict": "alias",
    "when": "2026-12-22 23:16 UTC",
    "why": "Simplex-based curl noise is an implementation variant of curl noise."
+  },
+  {
+   "outcome": "left: proposed as an alias of curl noise (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "Simplex flow noise": [
@@ -543,6 +690,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 23:16 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Bracket names another maker; may denote Gustavson's implementation, not Perlin's original."
   }
  ],
  "Sine-wave noise": [
@@ -588,6 +742,16 @@
    "run": "precision check 4/10, second sample 4/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Naki noise (Not sure it exists as a named noise. Source line is empty and only model memory supports it.); VL noise (Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it.); Displaced turbulence (I cannot confirm it exists as a named noise. Source line is empty and only model memory supports it. It reads like a description of a technique.); Blistered turbulence (I cannot confirm it exists as a published named noise. Source line is empty and only model memory supports it.); Luka noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Nutous noise (Not sure it exists as a named noise. Only model memory supports it and I cannot verify it.); Buya noise (No source and I cannot confirm that a noise named Buya exists; unsure, so reject.); Musgrave noise (Musgrave is a Blender texture node/author name for fBm/multifractal variants, not a distinct noise algorithm; the real kinds are ridged multifractal, hybrid multifractal and fBm, so this is an alias.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:16 UTC",
+   "why": "Possibly a Cinema 4D type; cannot confirm."
+  },
+  {
+   "first_why": "Stars noise is obscure and its status is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
    "why": "Possibly a Cinema 4D type; cannot confirm."
   }
  ],
@@ -667,6 +831,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:16 UTC",
    "why": "VL noise: Musgrave's variable-lacunarity distorted noise, also in Cinema 4D."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: Not sure it exists as a named noise. The name is too vague, the source line is empty and only model memory supports it."
   }
  ],
  "Value-Perlin noise": [

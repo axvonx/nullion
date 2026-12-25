@@ -1,0 +1,642 @@
+{
+ "cid": "apple-framework",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "App-service and system-UI kits without their own encyclopedia article",
+   "why": "Wikipedia categories only cover frameworks notable enough for an article, while most SDK frameworks exist only in Apple's own documentation index.",
+   "answers": [
+    {
+     "name": "EventKit",
+     "aliases": [
+      "Event Kit",
+      "EventKitUI"
+     ]
+    },
+    {
+     "name": "PassKit",
+     "aliases": [
+      "Pass Kit",
+      "Apple Pay and Wallet"
+     ]
+    },
+    {
+     "name": "PhotoKit",
+     "aliases": [
+      "Photos framework",
+      "Photos",
+      "PhotosUI"
+     ]
+    },
+    {
+     "name": "MessageUI",
+     "aliases": [
+      "Message UI"
+     ]
+    },
+    {
+     "name": "UserNotifications",
+     "aliases": [
+      "User Notifications"
+     ]
+    },
+    {
+     "name": "Contacts",
+     "aliases": [
+      "Contacts framework",
+      "ContactsUI"
+     ]
+    },
+    {
+     "name": "Core Spotlight",
+     "aliases": [
+      "CoreSpotlight"
+     ]
+    },
+    {
+     "name": "SafariServices",
+     "aliases": [
+      "Safari Services"
+     ]
+    },
+    {
+     "name": "QuickLook",
+     "aliases": [
+      "Quick Look"
+     ]
+    },
+    {
+     "name": "PencilKit",
+     "aliases": [
+      "Pencil Kit"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://developer.apple.com/tutorials/data/documentation/technologies.json",
+     "path": "",
+     "why": "data behind Apple's current technology index"
+    },
+    {
+     "kind": "github",
+     "ref": "madsmtm/objc2",
+     "path": "framework-crates",
+     "why": "one directory per Apple SDK framework"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/macios",
+     "path": "src",
+     "why": "bindings named per Apple framework"
+    }
+   ]
+  },
+  {
+   "kind": "Recent frameworks, about 2020 onward, often Swift-only",
+   "why": "Encyclopedia categories lag new SDK releases, and the source trees used are not Apple SDKs.",
+   "answers": [
+    {
+     "name": "WidgetKit",
+     "aliases": [
+      "Widget Kit"
+     ]
+    },
+    {
+     "name": "ActivityKit",
+     "aliases": [
+      "Activity Kit"
+     ]
+    },
+    {
+     "name": "App Intents",
+     "aliases": [
+      "AppIntents"
+     ]
+    },
+    {
+     "name": "Swift Charts",
+     "aliases": [
+      "Charts"
+     ]
+    },
+    {
+     "name": "TipKit",
+     "aliases": [
+      "Tip Kit"
+     ]
+    },
+    {
+     "name": "RoomPlan",
+     "aliases": [
+      "Room Plan"
+     ]
+    },
+    {
+     "name": "ShazamKit",
+     "aliases": [
+      "Shazam Kit"
+     ]
+    },
+    {
+     "name": "ScreenCaptureKit",
+     "aliases": [
+      "Screen Capture Kit"
+     ]
+    },
+    {
+     "name": "GroupActivities",
+     "aliases": [
+      "Group Activities",
+      "SharePlay"
+     ]
+    },
+    {
+     "name": "FamilyControls",
+     "aliases": [
+      "Family Controls"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://developer.apple.com/tutorials/data/documentation/technologies.json",
+     "path": "",
+     "why": "includes the newest and Swift-only frameworks"
+    }
+   ]
+  },
+  {
+   "kind": "Classic Mac OS Toolbox managers and APIs",
+   "why": "The categories centre on macOS and iOS, so pre-Mac OS X system APIs from the 1980s and 1990s are mostly filed elsewhere.",
+   "answers": [
+    {
+     "name": "QuickDraw 3D",
+     "aliases": [
+      "QD3D"
+     ]
+    },
+    {
+     "name": "QuickDraw GX",
+     "aliases": [
+      "QuickDrawGX"
+     ]
+    },
+    {
+     "name": "Open Transport",
+     "aliases": [
+      "OpenTransport"
+     ]
+    },
+    {
+     "name": "MacTCP",
+     "aliases": [
+      "Mac TCP"
+     ]
+    },
+    {
+     "name": "Sound Manager",
+     "aliases": [
+      "Macintosh Sound Manager"
+     ]
+    },
+    {
+     "name": "Game Sprockets",
+     "aliases": [
+      "GameSprockets",
+      "Apple Game Sprockets"
+     ]
+    },
+    {
+     "name": "Resource Manager",
+     "aliases": [
+      "Mac Resource Manager"
+     ]
+    },
+    {
+     "name": "Apple Event Manager",
+     "aliases": [
+      "Apple Events",
+      "AppleEvents"
+     ]
+    },
+    {
+     "name": "Speech Manager",
+     "aliases": [
+      "PlainTalk Speech Manager"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Classic Mac OS",
+     "path": "",
+     "why": "articles on classic system components"
+    },
+    {
+     "kind": "url",
+     "ref": "https://developer.apple.com/library/archive/navigation/library.json",
+     "path": "",
+     "why": "index of Apple's Documentation Archive"
+    }
+   ]
+  },
+  {
+   "kind": "Low-level media, audio, text and imaging frameworks",
+   "why": "Wikipedia folds these C-level layers into parent articles such as Core Audio or Quartz, so they get no category entry.",
+   "answers": [
+    {
+     "name": "Core Media",
+     "aliases": [
+      "CoreMedia"
+     ]
+    },
+    {
+     "name": "Core Video",
+     "aliases": [
+      "CoreVideo"
+     ]
+    },
+    {
+     "name": "VideoToolbox",
+     "aliases": [
+      "Video Toolbox"
+     ]
+    },
+    {
+     "name": "AudioToolbox",
+     "aliases": [
+      "Audio Toolbox"
+     ]
+    },
+    {
+     "name": "Core MIDI",
+     "aliases": [
+      "CoreMIDI"
+     ]
+    },
+    {
+     "name": "Image I/O",
+     "aliases": [
+      "ImageIO"
+     ]
+    },
+    {
+     "name": "PDFKit",
+     "aliases": [
+      "PDF Kit"
+     ]
+    },
+    {
+     "name": "AVKit",
+     "aliases": [
+      "AV Kit"
+     ]
+    },
+    {
+     "name": "MetalKit",
+     "aliases": [
+      "Metal Kit",
+      "MTKView framework"
+     ]
+    },
+    {
+     "name": "Metal Performance Shaders",
+     "aliases": [
+      "MPS",
+      "MetalPerformanceShaders"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "madsmtm/objc2",
+     "path": "framework-crates",
+     "why": "lists C-level media frameworks too"
+    },
+    {
+     "kind": "github",
+     "ref": "phracker/MacOSX-SDKs",
+     "path": "MacOSX11.3.sdk/System/Library/Frameworks",
+     "why": "SDK framework directory listing"
+    }
+   ]
+  },
+  {
+   "kind": "macOS system, driver, virtualization and security frameworks",
+   "why": "XNU holds kernel source rather than the user-space SDK list, and these admin-level frameworks rarely have articles.",
+   "answers": [
+    {
+     "name": "System Configuration",
+     "aliases": [
+      "SystemConfiguration"
+     ]
+    },
+    {
+     "name": "Disk Arbitration",
+     "aliases": [
+      "DiskArbitration"
+     ]
+    },
+    {
+     "name": "Endpoint Security",
+     "aliases": [
+      "EndpointSecurity"
+     ]
+    },
+    {
+     "name": "Hypervisor",
+     "aliases": [
+      "Hypervisor framework",
+      "Hypervisor.framework"
+     ]
+    },
+    {
+     "name": "Virtualization",
+     "aliases": [
+      "Virtualization framework",
+      "Virtualization.framework"
+     ]
+    },
+    {
+     "name": "DriverKit",
+     "aliases": [
+      "Driver Kit"
+     ]
+    },
+    {
+     "name": "System Extensions",
+     "aliases": [
+      "SystemExtensions"
+     ]
+    },
+    {
+     "name": "Network Extension",
+     "aliases": [
+      "NetworkExtension"
+     ]
+    },
+    {
+     "name": "Service Management",
+     "aliases": [
+      "ServiceManagement"
+     ]
+    },
+    {
+     "name": "XPC",
+     "aliases": [
+      "XPC Services",
+      "libxpc"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://developer.apple.com/tutorials/data/documentation/technologies.json",
+     "path": "",
+     "why": "index includes system-level technologies"
+    },
+    {
+     "kind": "github",
+     "ref": "phracker/MacOSX-SDKs",
+     "path": "MacOSX11.3.sdk/System/Library/Frameworks",
+     "why": "macOS-only frameworks by directory"
+    }
+   ]
+  },
+  {
+   "kind": "Deprecated or removed Mac OS X and early iOS frameworks",
+   "why": "They have dropped out of current lists and were usually too minor for an article, surviving only in old SDKs and archived documentation.",
+   "answers": [
+    {
+     "name": "QTKit",
+     "aliases": [
+      "QuickTime Kit"
+     ]
+    },
+    {
+     "name": "Address Book",
+     "aliases": [
+      "AddressBook",
+      "AddressBookUI"
+     ]
+    },
+    {
+     "name": "GLKit",
+     "aliases": [
+      "GL Kit"
+     ]
+    },
+    {
+     "name": "Assets Library",
+     "aliases": [
+      "AssetsLibrary",
+      "ALAssetsLibrary framework"
+     ]
+    },
+    {
+     "name": "Newsstand Kit",
+     "aliases": [
+      "NewsstandKit"
+     ]
+    },
+    {
+     "name": "Sync Services",
+     "aliases": [
+      "SyncServices"
+     ]
+    },
+    {
+     "name": "Calendar Store",
+     "aliases": [
+      "CalendarStore"
+     ]
+    },
+    {
+     "name": "Instant Message",
+     "aliases": [
+      "InstantMessage",
+      "Instant Message framework"
+     ]
+    },
+    {
+     "name": "Social",
+     "aliases": [
+      "Social framework",
+      "Social.framework"
+     ]
+    },
+    {
+     "name": "Accounts",
+     "aliases": [
+      "Accounts framework",
+      "Accounts.framework"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "phracker/MacOSX-SDKs",
+     "path": "MacOSX10.6.sdk/System/Library/Frameworks",
+     "why": "old SDK keeps the removed Mac frameworks"
+    },
+    {
+     "kind": "url",
+     "ref": "https://developer.apple.com/library/archive/navigation/library.json",
+     "path": "",
+     "why": "archived documentation by framework"
+    }
+   ]
+  },
+  {
+   "kind": "Device, sensor and accessory frameworks",
+   "why": "They are tied to particular hardware features, so Wikipedia describes the feature or device instead of listing the framework.",
+   "answers": [
+    {
+     "name": "Core NFC",
+     "aliases": [
+      "CoreNFC"
+     ]
+    },
+    {
+     "name": "Core Haptics",
+     "aliases": [
+      "CoreHaptics"
+     ]
+    },
+    {
+     "name": "Nearby Interaction",
+     "aliases": [
+      "NearbyInteraction"
+     ]
+    },
+    {
+     "name": "External Accessory",
+     "aliases": [
+      "ExternalAccessory"
+     ]
+    },
+    {
+     "name": "Game Controller",
+     "aliases": [
+      "GameController"
+     ]
+    },
+    {
+     "name": "SensorKit",
+     "aliases": [
+      "Sensor Kit"
+     ]
+    },
+    {
+     "name": "Watch Connectivity",
+     "aliases": [
+      "WatchConnectivity"
+     ]
+    },
+    {
+     "name": "CarPlay",
+     "aliases": [
+      "CarPlay framework"
+     ]
+    },
+    {
+     "name": "Core WLAN",
+     "aliases": [
+      "CoreWLAN"
+     ]
+    },
+    {
+     "name": "AccessorySetupKit",
+     "aliases": [
+      "Accessory Setup Kit"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://developer.apple.com/tutorials/data/documentation/technologies.json",
+     "path": "",
+     "why": "lists hardware-facing frameworks"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/macios",
+     "path": "src",
+     "why": "binding files named per framework"
+    }
+   ]
+  },
+  {
+   "kind": "Web, JavaScript and server-side Apple APIs",
+   "why": "They are not shipped as SDK framework bundles, so sources organised around macOS and iOS software pass over them.",
+   "answers": [
+    {
+     "name": "MapKit JS",
+     "aliases": [
+      "MapKitJS"
+     ]
+    },
+    {
+     "name": "CloudKit JS",
+     "aliases": [
+      "CloudKitJS"
+     ]
+    },
+    {
+     "name": "TVMLKit JS",
+     "aliases": [
+      "TVMLKitJS"
+     ]
+    },
+    {
+     "name": "TVML",
+     "aliases": [
+      "Apple TV Markup Language"
+     ]
+    },
+    {
+     "name": "Apple Music API",
+     "aliases": [
+      "AppleMusic API"
+     ]
+    },
+    {
+     "name": "App Store Server API",
+     "aliases": [
+      "AppStore Server API"
+     ]
+    },
+    {
+     "name": "App Store Connect API",
+     "aliases": [
+      "AppStore Connect API"
+     ]
+    },
+    {
+     "name": "Apple Pay on the Web",
+     "aliases": [
+      "Apple Pay JS",
+      "ApplePay JS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://developer.apple.com/tutorials/data/documentation/technologies.json",
+     "path": "",
+     "why": "index lists web and server APIs beside frameworks"
+    }
+   ]
+  }
+ ]
+}

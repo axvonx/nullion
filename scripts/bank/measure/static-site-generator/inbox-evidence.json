@@ -253,6 +253,12 @@
    "under": "named by claude-opus-5-6-r1; also called Muse",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Emacs Muse",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Emanote": [
@@ -641,14 +647,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called MT, MovableType",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Muse": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Emacs Muse",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -1109,9 +1107,7 @@
    "text": "StaticMatic",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "StaticMatic 2": [
+  },
   {
    "source": "https://github.com/pinceladasdaweb/Static-Site-Generators/README.md",
    "text": "StaticMatic 2",
@@ -1191,21 +1187,6 @@
   {
    "source": "https://github.com/pinceladasdaweb/Static-Site-Generators/README.md",
    "text": "Tempo",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Umi": [
-  {
-   "source": "batch-00.txt line 346",
-   "text": "umi",
-   "under": "jamstack/jamstack.org/src/site/generators (file names)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://github.com/pinceladasdaweb/Static-Site-Generators/README.md",
-   "text": "UmiJS",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -1594,6 +1575,12 @@
    "under": "named by claude-opus-5-6-r1; also called Org mode publishing, ox-publish",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Org publish, org-publish",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "org-static-blog": [
@@ -1613,14 +1600,6 @@
    "source": "https://orgmode.org/worg/org-blog-wiki.html",
    "text": "org-static-blog",
    "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "ox-publish": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Org publish, org-publish",
-   "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
  ],

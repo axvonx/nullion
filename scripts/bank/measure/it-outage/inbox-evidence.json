@@ -93,28 +93,12 @@
    "when": "2026-12-21"
   }
  ],
- "Atlanta ransomware attack (2018)": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Atlanta_government_ransomware_attack",
-   "text": "Ransomware attack on the Atlanta government",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Australian Census 2016": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "Bank of Queensland": [
-  {
-   "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
-   "text": "Bank of Queensland",
-   "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "Battle.net DDoS (2016)": [
@@ -211,26 +195,10 @@
    "when": "2026-12-21"
   }
  ],
- "Collins Aerospace": [
-  {
-   "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
-   "text": "Collins Aerospace",
-   "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Collins Aerospace cyberattack (2025)": [
   {
    "source": "https://en.wikipedia.org/wiki/Collins_Aerospace_cyberattack",
    "text": "Cyberattack against aviation software causing flight disruption",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Colonial Pipeline ransomware attack (2021)": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Colonial_Pipeline_ransomware_attack",
-   "text": "Ransomware attack on American oil pipeline system",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -353,9 +321,7 @@
    "under": "named by claude-opus-5-5-r1; also called 1998 pager outage, Galaxy IV failure",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Galaxy IV satellite failure (1998)": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called 1998 pager outage, Galaxy IV",
@@ -433,14 +399,6 @@
    "under": "named by claude-opus-5-6-r1; also called Iowa caucus app, Shadow app",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Jaguar Land Rover cyberattack (2025)": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Jaguar_Land_Rover_cyberattack",
-   "text": "2025 cyberattack targeting British manufacturer Jaguar Land Rover",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "KDDI outage (2022)": [
@@ -717,28 +675,18 @@
    "when": "2026-12-22"
   }
  ],
- "Ticketmaster Eras Tour presale (2022)": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Eras Tour Ticketmaster, Taylor Swift Ticketmaster crash",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Ticketmaster presale crash 2022": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Eras Tour presale, Ticketmaster 2022, Ticketmaster outage",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "United Airlines": [
+  },
   {
-   "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
-   "text": "United Airlines",
-   "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
-   "when": "2026-12-07"
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Eras Tour Ticketmaster, Taylor Swift Ticketmaster crash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Verizon BGP leak 2019": [
@@ -787,14 +735,6 @@
    "when": "2026-12-21"
   }
  ],
- "Wikipedia": [
-  {
-   "source": "https://learn.g2.com/biggest-it-outages-in-history",
-   "text": "Wikipedia",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
  "Wix": [
   {
    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
@@ -809,14 +749,6 @@
    "under": "named by claude-opus-5-6-r1; also called Warlords of Draenor launch, WoW launch outage",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "YouTube": [
-  {
-   "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
-   "text": "YouTube youtube",
-   "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "YouTube outage 2018": [

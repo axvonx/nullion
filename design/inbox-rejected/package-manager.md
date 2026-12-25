@@ -45,3 +45,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-22
 
 - #inqlude (suggested: heisenbug) — Inqlude is a Qt library archive, a registry; '#' is a markdown artifact
+
+## 2026-12-25
+
+- Zebra (suggested: race) — the precision check: Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.

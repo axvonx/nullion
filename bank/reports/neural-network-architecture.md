@@ -253,6 +253,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/neural-network-architecture.md: 23.
 - Left for you in the Inbox: 6 (4 unsure, 0 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-25 05:10 UTC (Sonnet; its 0 unsure to Opus, which answered 0; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): MViTv2.
+- Folded into an existing answer as an alias (2): DeepLabv3 -> DeepLab, EfficientFormerV2 -> EfficientFormer.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/neural-network-architecture.md: 1.
+- Left for you in the Inbox: 2 (0 unsure, 0 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## neural-network-architecture
 _Name a neural network architecture_
 

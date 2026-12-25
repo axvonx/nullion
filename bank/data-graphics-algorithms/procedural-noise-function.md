@@ -5,10 +5,6 @@ id: procedural-noise-function · domain: data-graphics-algorithms · status: app
 ## Off-by-one
 - Perlin noise | perlin | classic Perlin | improved Perlin | Original Perlin | Permutation-table hash noise | Perlin permutation-table noise | TYPE_PERLIN | Ken Perlin's noise | Perlin noise 3D | Gustavson classic noise | Improved Perlin noise | Tileable Perlin noise (auto)
 
-## Works on my machine
-- OpenSimplex | OpenSimplex noise
-  note: built to dodge Perlin's simplex-noise patent, which expired in 2022. still dodging, are we?
-
 ## Null pointer exception
 - fBm | fractal Brownian motion | fractal noise | fBm noise | fractional Brownian motion | Derivative fBm | Fractional Brownian surface (auto)
 - cellular noise | cellular | Cell Noise (auto)
@@ -18,6 +14,7 @@ id: procedural-noise-function · domain: data-graphics-algorithms · status: app
 - simplex noise | simplex | Ken Perlin simplex | webgl-noise | Ashima simplex noise | Simplex noise 4D | TYPE_SIMPLEX (auto)
 - Perlin-Worley noise (auto)
 - Inigo Quilez gradient noise | Inigo Quilez derivative noise (auto)
+- OpenSimplex | OpenSimplex noise (auto)
 
 ## Heisenbug
 - OpenSimplex2S (auto)
@@ -68,23 +65,14 @@ id: procedural-noise-function · domain: data-graphics-algorithms · status: app
 
 ## Inbox
 - Simplex noise (Gustavson) | Gustavson simplex noise (suggested: race)
-- PCG hash noise (suggested: heisenbug)
 - Gradient noise (Gonzalez) (suggested: leak)
-- Blistered turbulence (suggested: heisenbug)
-- Buya noise (suggested: heisenbug)
 - Cubist noise (suggested: heisenbug)
 - Curly-Alligator noise (suggested: heisenbug)
-- Displaced turbulence (suggested: heisenbug)
 - Divergence-free noise (suggested: leak)
 - Erosion noise (suggested: race)
 - Hermite noise (suggested: heisenbug)
-- Luka noise (suggested: heisenbug)
-- Musgrave noise (suggested: leak)
-- Naki noise (suggested: heisenbug)
-- Nutous noise (suggested: heisenbug)
 - Perlin surflet noise (suggested: race)
 - Polka dot noise (suggested: heisenbug)
 - Simplex cellular noise (suggested: race)
 - Simplex curl noise (suggested: leak)
 - Stars noise (suggested: heisenbug)
-- VL noise (suggested: heisenbug)

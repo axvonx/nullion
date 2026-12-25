@@ -1,0 +1,358 @@
+{
+ "cid": "emoji",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Country, region and subdivision flags",
+   "why": "Microsoft's fluentui-emoji assets ship no national or subdivision flag artwork (only pirate, rainbow, checkered and similar), so the listing misses most of the ~270 flag emoji.",
+   "answers": [
+    {
+     "name": "flag: France",
+     "aliases": [
+      "🇫🇷",
+      "french flag",
+      ":fr:"
+     ]
+    },
+    {
+     "name": "flag: Japan",
+     "aliases": [
+      "🇯🇵",
+      ":jp:"
+     ]
+    },
+    {
+     "name": "flag: United States",
+     "aliases": [
+      "🇺🇸",
+      ":us:",
+      "american flag"
+     ]
+    },
+    {
+     "name": "flag: Brazil",
+     "aliases": [
+      "🇧🇷",
+      ":brazil:"
+     ]
+    },
+    {
+     "name": "flag: Sark",
+     "aliases": [
+      "🇨🇶"
+     ]
+    },
+    {
+     "name": "flag: European Union",
+     "aliases": [
+      "🇪🇺",
+      ":eu:"
+     ]
+    },
+    {
+     "name": "flag: United Nations",
+     "aliases": [
+      "🇺🇳"
+     ]
+    },
+    {
+     "name": "flag: Antarctica",
+     "aliases": [
+      "🇦🇶"
+     ]
+    },
+    {
+     "name": "flag: Scotland",
+     "aliases": [
+      "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+      ":scotland:"
+     ]
+    },
+    {
+     "name": "flag: Wales",
+     "aliases": [
+      "🏴󠁧󠁢󠁷󠁬󠁳󠁿",
+      ":wales:"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://unicode.org/Public/emoji/latest/emoji-test.txt",
+     "path": "",
+     "why": "group: Flags lists every flag sequence with its CLDR name"
+    },
+    {
+     "kind": "github",
+     "ref": "github/gemoji",
+     "path": "db/emoji.json",
+     "why": "flags with names and shortcodes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Regional_indicator_symbol",
+     "path": "",
+     "why": "table of all valid flag pairs"
+    }
+   ]
+  },
+  {
+   "kind": "Emoji 16.0 additions (2024)",
+   "why": "The fluentui-emoji assets have not been updated past roughly Emoji 15, so characters released in 2024 have no folder.",
+   "answers": [
+    {
+     "name": "face with bags under eyes",
+     "aliases": [
+      "🫩",
+      "tired face bags"
+     ]
+    },
+    {
+     "name": "fingerprint",
+     "aliases": [
+      "🫆"
+     ]
+    },
+    {
+     "name": "leafless tree",
+     "aliases": [
+      "🪾",
+      "bare tree"
+     ]
+    },
+    {
+     "name": "root vegetable",
+     "aliases": [
+      "🫜",
+      "radish",
+      "beet"
+     ]
+    },
+    {
+     "name": "harp",
+     "aliases": [
+      "🪉"
+     ]
+    },
+    {
+     "name": "shovel",
+     "aliases": [
+      "🪏",
+      "spade"
+     ]
+    },
+    {
+     "name": "splatter",
+     "aliases": [
+      "🫟",
+      "paint splatter"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://unicode.org/Public/emoji/16.0/emoji-test.txt",
+     "path": "",
+     "why": "lines marked E16.0"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.unicode.org/emoji/charts-16.0/emoji-released.html",
+     "path": "",
+     "why": "chart of new 16.0 emoji"
+    }
+   ]
+  },
+  {
+   "kind": "Emoji 17.0 additions (2025)",
+   "why": "Released in late 2025, after the Fluent asset set and most wiki category pages were last filled in.",
+   "answers": [
+    {
+     "name": "distorted face",
+     "aliases": []
+    },
+    {
+     "name": "fight cloud",
+     "aliases": []
+    },
+    {
+     "name": "ballet dancers",
+     "aliases": []
+    },
+    {
+     "name": "hairy creature",
+     "aliases": [
+      "bigfoot",
+      "sasquatch"
+     ]
+    },
+    {
+     "name": "orca",
+     "aliases": [
+      "killer whale"
+     ]
+    },
+    {
+     "name": "trombone",
+     "aliases": []
+    },
+    {
+     "name": "landslide",
+     "aliases": []
+    },
+    {
+     "name": "apple core",
+     "aliases": []
+    },
+    {
+     "name": "treasure chest",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://unicode.org/Public/emoji/17.0/emoji-test.txt",
+     "path": "",
+     "why": "lines marked E17.0"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.unicode.org/emoji/charts-17.0/emoji-released.html",
+     "path": "",
+     "why": "chart of new 17.0 emoji"
+    }
+   ]
+  },
+  {
+   "kind": "Emoji 15.1 ZWJ newcomers",
+   "why": "These 2023 ZWJ sequences have their own CLDR names but came after the Fluent asset snapshot and are rarely given wiki pages.",
+   "answers": [
+    {
+     "name": "phoenix",
+     "aliases": [
+      "🐦‍🔥",
+      "fire bird"
+     ]
+    },
+    {
+     "name": "lime",
+     "aliases": [
+      "🍋‍🟩"
+     ]
+    },
+    {
+     "name": "brown mushroom",
+     "aliases": [
+      "🍄‍🟫"
+     ]
+    },
+    {
+     "name": "broken chain",
+     "aliases": [
+      "⛓️‍💥"
+     ]
+    },
+    {
+     "name": "head shaking horizontally",
+     "aliases": [
+      "🙂‍↔️",
+      "shaking head no"
+     ]
+    },
+    {
+     "name": "head shaking vertically",
+     "aliases": [
+      "🙂‍↕️",
+      "nodding head"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://unicode.org/Public/emoji/15.1/emoji-test.txt",
+     "path": "",
+     "why": "lines marked E15.1"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.unicode.org/emoji/charts-15.1/emoji-released.html",
+     "path": "",
+     "why": "chart of new 15.1 emoji"
+    }
+   ]
+  },
+  {
+   "kind": "Emoji components (skin tones, hair)",
+   "why": "Fluent folds tones and hair into person folders rather than listing the standalone component characters, which still carry their own CLDR names.",
+   "answers": [
+    {
+     "name": "light skin tone",
+     "aliases": [
+      "🏻"
+     ]
+    },
+    {
+     "name": "medium-light skin tone",
+     "aliases": [
+      "🏼"
+     ]
+    },
+    {
+     "name": "medium skin tone",
+     "aliases": [
+      "🏽"
+     ]
+    },
+    {
+     "name": "medium-dark skin tone",
+     "aliases": [
+      "🏾"
+     ]
+    },
+    {
+     "name": "dark skin tone",
+     "aliases": [
+      "🏿"
+     ]
+    },
+    {
+     "name": "red hair",
+     "aliases": [
+      "🦰"
+     ]
+    },
+    {
+     "name": "curly hair",
+     "aliases": [
+      "🦱"
+     ]
+    },
+    {
+     "name": "white hair",
+     "aliases": [
+      "🦳"
+     ]
+    },
+    {
+     "name": "bald",
+     "aliases": [
+      "🦲"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://unicode.org/Public/emoji/latest/emoji-test.txt",
+     "path": "",
+     "why": "group: Component lists tones and hair styles"
+    }
+   ]
+  }
+ ]
+}

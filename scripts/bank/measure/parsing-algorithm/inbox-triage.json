@@ -132,6 +132,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:14 UTC",
    "why": "Named NLP parsing method (Bod/Scha), builds parse trees from stored fragments"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: Data-oriented parsing (DOP) is a statistical natural-language parsing framework (Rens Bod) that learns tree fragments from a treebank, not a named algorithm for parsing token streams under the programming-language parsing scope. It is a model/framework for NLP, so it is out of scope for this category. Tier Heisenbug would be fine if it counted."
   }
  ],
  "DeRemer–Pennello algorithm": [
@@ -269,6 +276,14 @@
    "verdict": "not asked",
    "when": "2026-12-22 23:14 UTC",
    "why": ""
+  },
+  {
+   "of": "LALR parser",
+   "outcome": "aliased to LALR parser",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Bracket just expands LALR as look-ahead LR."
   }
  ],
  "LALR(k)": [
@@ -360,6 +375,16 @@
    "verdict": "alias",
    "when": "2026-12-22 23:14 UTC",
    "why": "Monadic parsing is the monadic style of parser combinators."
+  },
+  {
+   "first_why": "A parser-combinator style, not clearly a distinct algorithm; owner should decide.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Functional style of structuring parser combinators, not a specific algorithm; underlying algorithm is usually recursive descent."
   }
  ],
  "NQLALR": [
@@ -392,6 +417,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 23:14 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "PMCFG parsing": [
@@ -414,6 +446,16 @@
    "verdict": "alias",
    "when": "2026-12-22 23:14 UTC",
    "why": "Singular form of Parser combinators."
+  },
+  {
+   "first_why": "Named parsing technique, but arguably a construction style or library design.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Higher-order function for building parsers; a construction technique spanning several algorithms, not one algorithm."
   }
  ],
  "Parser combinators": [

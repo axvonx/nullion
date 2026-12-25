@@ -222,3 +222,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/css-framework.md: 5.
 - Left for you in the Inbox: 30 (28 unsure, 0 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-25 05:18 UTC (Sonnet; its 0 unsure to Opus, which answered 0; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (21): Clarity -> Clarity Design System, Fabric Core -> Office UI Fabric Core, WET-BOEW -> Web Experience Toolkit (WET), attri-bright-light-green -> attriCSS, attri-dark-fairy-pink -> attriCSS, attri-dark-forest-green -> attriCSS, attri-light-fairy-pink -> attriCSS, attri-midnight-green -> attriCSS, awsm.css (Bigstone) -> awsm.css, awsm.css (Black) -> awsm.css, Bootswatch Cerulean -> Bootswatch, Bootswatch Cosmo -> Bootswatch, Bootswatch Cyborg -> Bootswatch, Bootswatch Darkly -> Bootswatch, Bootswatch Flatly -> Bootswatch, Bootswatch Journal -> Bootswatch, Bootswatch Lumen -> Bootswatch, Bootswatch Paper -> Bootswatch, Bootswatch Readable -> Bootswatch, Bootswatch Sandstone -> Bootswatch, Bootswatch Slate -> Bootswatch.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/css-framework.md: 2.
+- Left for you in the Inbox: 7 (7 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

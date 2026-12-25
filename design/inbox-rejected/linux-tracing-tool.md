@@ -78,3 +78,16 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Kyanos (suggested: heisenbug) — Network request analyser, packet-analysis kind
 - qtap (suggested: heisenbug) — Traffic/API visibility agent, not execution tracing
 - vc5 (suggested: heisenbug) — vc5 is an XDP-based layer 4 load balancer, not a tracing tool
+
+## 2026-12-25
+
+- RV wip monitor | Monitor wip (suggested: heisenbug) — the precision check: Kernel runtime-verification monitor (wip = wakeup in preemptive) checks a model; not a tracing tool itself, a specific monitor instance.
+- CoreSight TPDA (suggested: heisenbug) — the precision check: A single CoreSight component (trace performance monitoring and diagnostics aggregator) driver, not a named tool; kept from memory only.
+- S390 Debug Feature (suggested: heisenbug) — the precision check: s390 kernel debug logging facility (s390dbf); not clearly an execution tracer, and no source evidence.
+- Hardware Trace Macro | HTM (Hardware Trace Macro) (suggested: heisenbug) — the precision check: IBM POWER hardware trace unit; a hardware block and not a Linux tracing tool, with no evidence.
+- CoreSight Embedded Cross Trigger (suggested: heisenbug) — the precision check: A CoreSight cross-trigger hardware mechanism for debug halting, not a tracing tool; listed in kernel docs but only a component of CoreSight.
+- SystemTap lwtools (suggested: heisenbug) — the precision check: systemtap-lwtools is a package of lightweight SystemTap helper scripts, a variant of SystemTap rather than its own tool; too obscure and an alias of SystemTap.
+- Last Branch Record (suggested: heisenbug) — the precision check: LBR is a CPU hardware register feature that holds recent branches, not a named tracing tool; perf uses it for sampling. A hardware feature, not a Linux tracing tool.
+- GFXReconstruct (suggested: heisenbug) — the precision check: GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.
+- VOGL (suggested: heisenbug) — the precision check: VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.
+- fentry (suggested: leak) — the precision check: fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.

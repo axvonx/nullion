@@ -7,8 +7,8 @@ id: window-manager · domain: os-systems · status: approved
 - Compiz | compiz wm | compiz fusion (auto)
 
 ## Works on my machine
-- ratpoison
-  note: a window manager named for killing the mouse. presumably you typed this without touching yours.
+- Windows
+  note: manages windows. technically.
 
 ## Null pointer exception
 - bspwm | bspwm wm | binary space partitioning window manager (auto)
@@ -52,6 +52,7 @@ id: window-manager · domain: os-systems · status: approved
 - LeftWM (auto)
 - Weston (auto)
 - sxwm (auto)
+- ratpoison | Rat poison wm (auto)
 
 ## Heisenbug
 - CTWM | Claude's Tab Window Manager (auto)
@@ -144,7 +145,7 @@ id: window-manager · domain: os-systems · status: approved
 - catwm (auto)
 - deepin-wm | Deepin Window Manager (auto)
 - Hildon Desktop (auto)
-- CLFSWM (auto)
+- CLFSWM | Common Lisp Full Screen Window Manager (auto)
 - Guile WM (auto)
 - mcwm (auto)
 - TinyWM (auto)
@@ -176,16 +177,3 @@ id: window-manager · domain: os-systems · status: approved
 ## Bit Flip
 - Scwm | Scheme Configurable Window Manager
   note: Scwm (Scheme Constraints Window Manager) used Greg Badros and Alan Borning's Cassowary linear-constraint solver to lay out windows, and Cassowary later became the basis of Apple's Auto Layout.
-
-## Inbox
-- GNOME Shell (suggested: leak)
-- ZWM: (suggested: heisenbug)
-- https://github.com/codic12/worm (suggested: heisenbug)
-- https://github.com/igalmarino/pila (suggested: heisenbug)
-- https://github.com/jcs/progman (suggested: heisenbug)
-- https://github.com/mangowm/mango (suggested: heisenbug)
-- UDE | https://udeproject.sourceforge.net/ (suggested: heisenbug)
-- HashTWM (suggested: heisenbug)
-- Vivarium (suggested: heisenbug)
-- Lipstick (suggested: heisenbug)
-- hpwm (suggested: heisenbug)

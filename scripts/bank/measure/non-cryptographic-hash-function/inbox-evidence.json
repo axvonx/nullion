@@ -736,26 +736,6 @@
    "when": "2026-12-22"
   }
  ],
- "TLSH": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Fuzzy_hashing",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Locality-sensitive_hashing",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Trend Micro Locality Sensitive Hash",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "UUHash": [
   {
    "source": "https://en.wikipedia.org/wiki/UUHash",
@@ -898,40 +878,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called rollsum, rsync weak checksum",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "ssdeep": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Fuzzy_hashing",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Locality-sensitive_hashing",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "wiki:Ssdeep",
-   "under": "its own article",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called CTPH, context triggered piecewise hashing",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "xfs_da_hashname": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called XFS directory hash, XFS name hash",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }

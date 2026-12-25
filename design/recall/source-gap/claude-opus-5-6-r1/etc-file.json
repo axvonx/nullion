@@ -1,0 +1,642 @@
+{
+ "cid": "etc-file",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Debian and Ubuntu base-system files",
+   "why": "The only directory listings are OpenBSD and NetBSD, so files that Debian core packages (base-files, adduser, debconf, dpkg, apt) install are never enumerated.",
+   "answers": [
+    {
+     "name": "debian_version",
+     "aliases": [
+      "/etc/debian_version"
+     ]
+    },
+    {
+     "name": "adduser.conf",
+     "aliases": [
+      "/etc/adduser.conf"
+     ]
+    },
+    {
+     "name": "deluser.conf",
+     "aliases": [
+      "/etc/deluser.conf"
+     ]
+    },
+    {
+     "name": "debconf.conf",
+     "aliases": [
+      "/etc/debconf.conf"
+     ]
+    },
+    {
+     "name": "lsb-release",
+     "aliases": [
+      "/etc/lsb-release"
+     ]
+    },
+    {
+     "name": "apt",
+     "aliases": [
+      "/etc/apt",
+      "apt directory"
+     ]
+    },
+    {
+     "name": "dpkg",
+     "aliases": [
+      "/etc/dpkg"
+     ]
+    },
+    {
+     "name": "alternatives",
+     "aliases": [
+      "/etc/alternatives"
+     ]
+    },
+    {
+     "name": "update-motd.d",
+     "aliases": [
+      "/etc/update-motd.d"
+     ]
+    },
+    {
+     "name": "ca-certificates.conf",
+     "aliases": [
+      "/etc/ca-certificates.conf"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://deb.debian.org/debian/dists/stable/main/Contents-all.gz",
+     "path": "",
+     "why": "every path in arch-independent packages; filter etc/"
+    },
+    {
+     "kind": "url",
+     "ref": "https://deb.debian.org/debian/dists/stable/main/Contents-amd64.gz",
+     "path": "",
+     "why": "every path in amd64 packages; filter etc/"
+    }
+   ]
+  },
+  {
+   "kind": "Red Hat, Fedora and CentOS base-system files",
+   "why": "No RPM-distribution file list is harvested, and the kernel and systemd trees name these files only in passing.",
+   "answers": [
+    {
+     "name": "redhat-release",
+     "aliases": [
+      "/etc/redhat-release"
+     ]
+    },
+    {
+     "name": "system-release",
+     "aliases": [
+      "/etc/system-release"
+     ]
+    },
+    {
+     "name": "fedora-release",
+     "aliases": [
+      "/etc/fedora-release"
+     ]
+    },
+    {
+     "name": "centos-release",
+     "aliases": [
+      "/etc/centos-release"
+     ]
+    },
+    {
+     "name": "sysconfig",
+     "aliases": [
+      "/etc/sysconfig"
+     ]
+    },
+    {
+     "name": "yum.conf",
+     "aliases": [
+      "/etc/yum.conf"
+     ]
+    },
+    {
+     "name": "yum.repos.d",
+     "aliases": [
+      "/etc/yum.repos.d"
+     ]
+    },
+    {
+     "name": "dnf",
+     "aliases": [
+      "/etc/dnf"
+     ]
+    },
+    {
+     "name": "selinux",
+     "aliases": [
+      "/etc/selinux"
+     ]
+    },
+    {
+     "name": "crypto-policies",
+     "aliases": [
+      "/etc/crypto-policies"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://src.fedoraproject.org/rpms/setup/raw/rawhide/f/setup.spec",
+     "path": "",
+     "why": "file list of Fedora's core /etc package"
+    },
+    {
+     "kind": "url",
+     "ref": "https://src.fedoraproject.org/rpms/fedora-release/raw/rawhide/f/fedora-release.spec",
+     "path": "",
+     "why": "lists the release files"
+    }
+   ]
+  },
+  {
+   "kind": "Linux C library, kernel-tool and core-utility config",
+   "why": "These files belong to separate upstream packages (glibc, kmod, shadow, procps, e2fsprogs), and no Linux manual-page or package file list is in the plan.",
+   "answers": [
+    {
+     "name": "gai.conf",
+     "aliases": [
+      "/etc/gai.conf"
+     ]
+    },
+    {
+     "name": "host.conf",
+     "aliases": [
+      "/etc/host.conf"
+     ]
+    },
+    {
+     "name": "ld.so.preload",
+     "aliases": [
+      "/etc/ld.so.preload"
+     ]
+    },
+    {
+     "name": "ld.so.cache",
+     "aliases": [
+      "/etc/ld.so.cache"
+     ]
+    },
+    {
+     "name": "subuid",
+     "aliases": [
+      "/etc/subuid"
+     ]
+    },
+    {
+     "name": "subgid",
+     "aliases": [
+      "/etc/subgid"
+     ]
+    },
+    {
+     "name": "adjtime",
+     "aliases": [
+      "/etc/adjtime"
+     ]
+    },
+    {
+     "name": "mke2fs.conf",
+     "aliases": [
+      "/etc/mke2fs.conf"
+     ]
+    },
+    {
+     "name": "modprobe.d",
+     "aliases": [
+      "/etc/modprobe.d"
+     ]
+    },
+    {
+     "name": "request-key.conf",
+     "aliases": [
+      "/etc/request-key.conf"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/git/man-pages",
+     "path": "",
+     "why": "file-format pages and FILES sections name /etc paths"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/man-pages-names.txt",
+     "path": "",
+     "why": "section 5 names are mostly config files"
+    },
+    {
+     "kind": "url",
+     "ref": "https://deb.debian.org/debian/dists/stable/main/Contents-amd64.gz",
+     "path": "",
+     "why": "covers the non-glibc packages; filter etc/"
+    }
+   ]
+  },
+  {
+   "kind": "Solaris and illumos system files",
+   "why": "The illumos tree is searched only around generic head words, so files with other names, installed through package manifests, are not listed.",
+   "answers": [
+    {
+     "name": "vfstab",
+     "aliases": [
+      "/etc/vfstab"
+     ]
+    },
+    {
+     "name": "system",
+     "aliases": [
+      "/etc/system"
+     ]
+    },
+    {
+     "name": "path_to_inst",
+     "aliases": [
+      "/etc/path_to_inst"
+     ]
+    },
+    {
+     "name": "name_to_major",
+     "aliases": [
+      "/etc/name_to_major"
+     ]
+    },
+    {
+     "name": "driver_aliases",
+     "aliases": [
+      "/etc/driver_aliases"
+     ]
+    },
+    {
+     "name": "minor_perm",
+     "aliases": [
+      "/etc/minor_perm"
+     ]
+    },
+    {
+     "name": "nodename",
+     "aliases": [
+      "/etc/nodename"
+     ]
+    },
+    {
+     "name": "user_attr",
+     "aliases": [
+      "/etc/user_attr"
+     ]
+    },
+    {
+     "name": "defaultrouter",
+     "aliases": [
+      "/etc/defaultrouter"
+     ]
+    },
+    {
+     "name": "dumpadm.conf",
+     "aliases": [
+      "/etc/dumpadm.conf"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/illumos-gate/usr/src/pkg/manifests",
+     "path": "",
+     "why": "path=etc/... entries for every shipped file"
+    },
+    {
+     "kind": "github",
+     "ref": "illumos/illumos-gate",
+     "path": "usr/src/pkg/manifests",
+     "why": "same manifests if the local copy is partial"
+    }
+   ]
+  },
+  {
+   "kind": "macOS-specific files",
+   "why": "No Apple userland listing is in the plan, and the BSD etc directories lack Apple's own additions.",
+   "answers": [
+    {
+     "name": "paths",
+     "aliases": [
+      "/etc/paths"
+     ]
+    },
+    {
+     "name": "paths.d",
+     "aliases": [
+      "/etc/paths.d"
+     ]
+    },
+    {
+     "name": "manpaths",
+     "aliases": [
+      "/etc/manpaths"
+     ]
+    },
+    {
+     "name": "manpaths.d",
+     "aliases": [
+      "/etc/manpaths.d"
+     ]
+    },
+    {
+     "name": "asl.conf",
+     "aliases": [
+      "/etc/asl.conf"
+     ]
+    },
+    {
+     "name": "autofs.conf",
+     "aliases": [
+      "/etc/autofs.conf"
+     ]
+    },
+    {
+     "name": "synthetic.conf",
+     "aliases": [
+      "/etc/synthetic.conf"
+     ]
+    },
+    {
+     "name": "launchd.conf",
+     "aliases": [
+      "/etc/launchd.conf"
+     ]
+    },
+    {
+     "name": "bashrc_Apple_Terminal",
+     "aliases": [
+      "/etc/bashrc_Apple_Terminal"
+     ]
+    },
+    {
+     "name": "zshrc_Apple_Terminal",
+     "aliases": [
+      "/etc/zshrc_Apple_Terminal"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "apple-oss-distributions/files",
+     "path": "private/etc",
+     "why": "Apple's base /etc files"
+    },
+    {
+     "kind": "github",
+     "ref": "apple-oss-distributions/bash",
+     "path": "",
+     "why": "Apple's bash startup files"
+    }
+   ]
+  },
+  {
+   "kind": "Arch, Gentoo, Alpine, Slackware and SUSE files",
+   "why": "Independent distributions have their own package managers, init setups and release files, and none of their base packages are listed.",
+   "answers": [
+    {
+     "name": "pacman.conf",
+     "aliases": [
+      "/etc/pacman.conf"
+     ]
+    },
+    {
+     "name": "pacman.d",
+     "aliases": [
+      "/etc/pacman.d"
+     ]
+    },
+    {
+     "name": "makepkg.conf",
+     "aliases": [
+      "/etc/makepkg.conf"
+     ]
+    },
+    {
+     "name": "mkinitcpio.conf",
+     "aliases": [
+      "/etc/mkinitcpio.conf"
+     ]
+    },
+    {
+     "name": "arch-release",
+     "aliases": [
+      "/etc/arch-release"
+     ]
+    },
+    {
+     "name": "gentoo-release",
+     "aliases": [
+      "/etc/gentoo-release"
+     ]
+    },
+    {
+     "name": "portage",
+     "aliases": [
+      "/etc/portage"
+     ]
+    },
+    {
+     "name": "alpine-release",
+     "aliases": [
+      "/etc/alpine-release"
+     ]
+    },
+    {
+     "name": "slackware-version",
+     "aliases": [
+      "/etc/slackware-version"
+     ]
+    },
+    {
+     "name": "SuSE-release",
+     "aliases": [
+      "/etc/SuSE-release"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "gentoo/baselayout",
+     "path": "",
+     "why": "Gentoo's base /etc files"
+    },
+    {
+     "kind": "url",
+     "ref": "https://gitlab.archlinux.org/archlinux/packaging/packages/filesystem/-/raw/main/PKGBUILD",
+     "path": "",
+     "why": "installs Arch's base /etc files"
+    },
+    {
+     "kind": "url",
+     "ref": "https://gitlab.alpinelinux.org/alpine/aports/-/raw/master/main/alpine-baselayout/APKBUILD",
+     "path": "",
+     "why": "installs Alpine's base /etc files"
+    }
+   ]
+  },
+  {
+   "kind": "FreeBSD-only files",
+   "why": "Only the OpenBSD and NetBSD etc directories are listed, and FreeBSD now keeps many /etc files beside the programs that use them.",
+   "answers": [
+    {
+     "name": "freebsd-update.conf",
+     "aliases": [
+      "/etc/freebsd-update.conf"
+     ]
+    },
+    {
+     "name": "portsnap.conf",
+     "aliases": [
+      "/etc/portsnap.conf"
+     ]
+    },
+    {
+     "name": "devd.conf",
+     "aliases": [
+      "/etc/devd.conf"
+     ]
+    },
+    {
+     "name": "devfs.conf",
+     "aliases": [
+      "/etc/devfs.conf"
+     ]
+    },
+    {
+     "name": "jail.conf",
+     "aliases": [
+      "/etc/jail.conf"
+     ]
+    },
+    {
+     "name": "nsmb.conf",
+     "aliases": [
+      "/etc/nsmb.conf"
+     ]
+    },
+    {
+     "name": "mac.conf",
+     "aliases": [
+      "/etc/mac.conf"
+     ]
+    },
+    {
+     "name": "regdomain.xml",
+     "aliases": [
+      "/etc/regdomain.xml"
+     ]
+    },
+    {
+     "name": "src.conf",
+     "aliases": [
+      "/etc/src.conf"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "freebsd/freebsd-src",
+     "path": "share/man/man5",
+     "why": "manual pages for FreeBSD config files"
+    },
+    {
+     "kind": "github",
+     "ref": "freebsd/freebsd-src",
+     "path": "etc/mtree/BSD.root.dist",
+     "why": "lists the base /etc directories"
+    },
+    {
+     "kind": "local",
+     "ref": "src/freebsd",
+     "path": "",
+     "why": "search for /etc/ paths in the tree"
+    }
+   ]
+  },
+  {
+   "kind": "AIX, HP-UX and Tru64 files",
+   "why": "These proprietary Unixes have no public source tree, so a plan built on open-source repositories cannot list them.",
+   "answers": [
+    {
+     "name": "filesystems",
+     "aliases": [
+      "/etc/filesystems"
+     ]
+    },
+    {
+     "name": "objrepos",
+     "aliases": [
+      "/etc/objrepos"
+     ]
+    },
+    {
+     "name": "qconfig",
+     "aliases": [
+      "/etc/qconfig"
+     ]
+    },
+    {
+     "name": "swapspaces",
+     "aliases": [
+      "/etc/swapspaces"
+     ]
+    },
+    {
+     "name": "rc.tcpip",
+     "aliases": [
+      "/etc/rc.tcpip"
+     ]
+    },
+    {
+     "name": "rc.config.d",
+     "aliases": [
+      "/etc/rc.config.d"
+     ]
+    },
+    {
+     "name": "lvmtab",
+     "aliases": [
+      "/etc/lvmtab"
+     ]
+    },
+    {
+     "name": "sysconfigtab",
+     "aliases": [
+      "/etc/sysconfigtab"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "http://bhami.com/rosetta.html",
+     "path": "",
+     "why": "Rosetta Stone for Unix: config files by task and vendor"
+    }
+   ]
+  }
+ ]
+}

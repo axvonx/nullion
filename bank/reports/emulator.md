@@ -297,3 +297,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/emulator.md: 91.
 - Left for you in the Inbox: 47 (45 unsure, 0 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-25 05:12 UTC (Sonnet; its 1 unsure to Opus, which answered 1; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Neko Project 21/W.
+- Folded into an existing answer as an alias (2): Qaop/JS -> Qaop/Java, SPC/AT Emulator -> SPC/AT.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/emulator.md: 1.
+- Left for you in the Inbox: 43 (41 unsure, 0 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

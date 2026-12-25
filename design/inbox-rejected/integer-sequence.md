@@ -1241,3 +1241,12 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Wieferich pairs | Wieferich pair (suggested: heisenbug) — Its members are pairs of primes, not a sequence of integers.
 - Wolstenholme (suggested: heisenbug) — Bare surname fragment, ambiguous between Wolstenholme primes and numbers.
 - class number (suggested: race) — Class number is a number-theoretic invariant, not a sequence.
+
+## 2026-12-25
+
+- Catalan pseudoprime (suggested: race) — the precision check: A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.
+- Fibonacci word (suggested: race) — the precision check: A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.
+- JPL sequence (suggested: heisenbug) — the precision check: A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.
+- Williams numbers | Williams (suggested: race) — the precision check: The source line 'Williams' resolves to a disambiguation page, so it is unclear which sense is meant; no article or evidence for a sequence called Williams numbers.
+- Prime quadruplets (suggested: race) — the precision check: Plural/inflection variant of Prime quadruplet, an alias not a new entry.
+- Prime triplets (suggested: leak) — the precision check: Duplicate: a plural, inflection-only variant of 'Prime triplet', which is already an entry.

@@ -106,3 +106,14 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - HiSLIP | High Speed LAN Instrument Protocol — A TCP/IP instrument-control network protocol
 - Channel I/O — Generic I/O architecture concept, not a named interface standard
 - SPI-3 | SCSI Parallel Interface 3 — Numbered revision of SCSI Parallel Interface
+
+## 2026-12-25
+
+- LVDS Display Interface (suggested: heisenbug) — the precision check: A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.
+- RSGMII-PLUS (suggested: heisenbug) — the precision check: Listed on a bit-rates table; it is an Ethernet media-independent interface variant (reduced SGMII), not a computer bus or peripheral interface standard. Obscure, but off-category and a variant of SGMII.
+- Advanced Interface Bus (suggested: race) — the precision check: No source line gives it; not sure it exists as a named standard (AIB is ambiguous). Unsure it exists, so reject.
+- Apple II bus (suggested: leak) — the precision check: Generic description of Apple II expansion slots, not a distinct named standard; no source.
+- MSX cartridge slot (suggested: leak) — the precision check: A slot or connector on one machine family, not a named bus standard; 'MSX bus' would be the name, and this is a descriptive form.
+- AMBA AXI5 | AXI5 (suggested: race) — the precision check: A version of AXI (Advanced eXtensible Interface) within AMBA; version variant of another answer, not a new entry.
+- AMBA AXI4 | Advanced Extensible Interface 4 (suggested: leak) — the precision check: Version of AXI (AMBA Advanced eXtensible Interface); a version variant of another answer, not a separate entry.
+- IPBus by IDT (suggested: heisenbug) — the precision check: Listed on the Wikipedia AMBA page only as a vendor-attributed bus in a list; the entry is a prose-like qualified label, not a clean standard name, and is unclear as a distinct standard.

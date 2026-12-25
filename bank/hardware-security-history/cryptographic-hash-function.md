@@ -9,6 +9,10 @@ id: cryptographic-hash-function · domain: hardware-security-history · status: 
 - SHA-2 | Secure Hash Algorithm 2 (auto)
 - Secure Hash Algorithms | SHA (auto)
 
+## Works on my machine
+- hash browns
+  note: salted, but not secure.
+
 ## Null pointer exception
 - SHA-512 | SHA2-512 (auto)
 - SHA-3 | Keccak | keccak1600 | Secure Hash Algorithm 3 | FIPS 202 (auto)
@@ -98,7 +102,7 @@ id: cryptographic-hash-function · domain: hardware-security-history · status: 
 - CHI (auto)
 - CRUNCH (auto)
 - CellHash (auto)
-- Charles–Goren–Lauter hash | CGL hash (auto)
+- Charles–Goren–Lauter hash | CGL hash | LPS hash (auto)
 - Chaum–van Heijst–Pfitzmann hash (auto)
 - Cheetah (auto)
 - DHA-256 (auto)
@@ -108,15 +112,15 @@ id: cryptographic-hash-function · domain: hardware-security-history · status: 
 - LAKE (auto)
 - LASH (auto)
 - Lesamnta-LW (auto)
-- MDC-4 (auto)
+- MDC-4 | Modification Detection Code 4 (auto)
 - Reinforced Concrete (auto)
 - SPONGENT (auto)
 - SWIFFTX (auto)
 - Subterranean 2.0 (auto)
-- TurboSHAKE (auto)
+- TurboSHAKE | TurboSHAKE128 | TurboSHAKE256 (auto)
 - Twister (auto)
 - Zémor–Tillich hash | Zémor-Tillich hash function | The Zémor-Tillich hash function (auto)
-- bash-hash (auto)
+- bash-hash | bash256 | bash384 | bash512 (auto)
 - Abacus | Abacus [ 4 ] [ 55 ] (auto)
 - Boole | Boole [ 56 ] [ 57 ] (auto)
 - DCH | DCH [ 4 ] [ 58 ] (auto)
@@ -145,30 +149,16 @@ id: cryptographic-hash-function · domain: hardware-security-history · status: 
 - KNOT-Hash (auto)
 - MiMC (auto)
 - Monolith (auto)
-- ParallelHash128 (auto)
+- ParallelHash128 | ParallelHash (auto)
 - Pedersen hash (auto)
 - Rescue (auto)
 - Rescue-Prime (auto)
 - Tip5 (auto)
-- TupleHash (auto)
+- TupleHash | TupleHash128 (auto)
 - Belt-Hash | STB 34.101.31 (auto)
-- cSHAKE | customizable SHAKE (auto)
+- cSHAKE | customizable SHAKE | cSHAKE128 (auto)
 - Edon-R (auto)
 
 ## Bit Flip
 - RadioGatun
   note: Bertoni, Daemen, Peeters and Van Assche's belt-and-mill sponge precursor to Keccak/SHA-3.
-
-## Inbox
-- LPS hash (suggested: heisenbug)
-- ParallelHash (suggested: race)
-- Poseidon2 (suggested: race)
-- TupleHash128 (suggested: race)
-- TurboSHAKE128 (suggested: heisenbug)
-- TurboSHAKE256 (suggested: heisenbug)
-- bash256 (suggested: heisenbug)
-- bash384 (suggested: heisenbug)
-- bash512 (suggested: heisenbug)
-- cSHAKE128 (suggested: race)
-- HASH 2X | HASH 2X [ citation needed ] (suggested: heisenbug)
-- Twister [ 50 ] [ 51 ] (suggested: heisenbug)

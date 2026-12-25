@@ -50,6 +50,17 @@
    "verdict": "alias",
    "when": "2026-12-23 02:00 UTC",
    "why": "Lite subset of the ACE protocol"
+  },
+  {
+   "first_why": "AMBA variant; separate counting unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "AXI Coherency Extensions",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Lite subset of the ACE protocol"
   }
  ],
  "AMBA AXI4": [
@@ -59,6 +70,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:00 UTC",
    "why": "Real named AMBA protocol"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: Version of AXI (AMBA Advanced eXtensible Interface); a version variant of another answer, not a separate entry."
   }
  ],
  "AMBA AXI5": [
@@ -68,6 +86,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:00 UTC",
    "why": "Real named AMBA protocol"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: A version of AXI (Advanced eXtensible Interface) within AMBA; version variant of another answer, not a new entry."
   }
  ],
  "AMBA Low Power Interface": [
@@ -149,6 +174,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:00 UTC",
    "why": "Intel's AIB chiplet die-to-die interface standard"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: No source line gives it; not sure it exists as a named standard (AIB is ambiguous). Unsure it exists, so reject."
   }
  ],
  "Advanced System Bus (ASB)": [
@@ -179,6 +211,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:00 UTC",
    "why": "Real Apple II expansion bus"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: Generic description of Apple II expansion slots, not a distinct named standard; no source."
   }
  ],
  "Apple II peripheral slot": [
@@ -189,6 +228,13 @@
    "verdict": "alias",
    "when": "2026-12-23 02:00 UTC",
    "why": "Same Apple II slot bus"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Real vendor-specific Apple II expansion bus with a documented slot interface."
   }
  ],
  "Avalon": [
@@ -225,6 +271,14 @@
    "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (13 more, 1 more flagged); flagged (stayed in the Inbox): AMBA AXI4 (Version of AXI (AMBA Advanced eXtensible Interface); a version variant of another answer, not a separate entry.); Apple II bus (Generic description of Apple II expansion slots, not a distinct named standard; no source.); Advanced Interface Bus (No source line gives it; not sure it exists as a named standard (AIB is ambiguous). Unsure it exists, so reject.); IPBus by IDT (Listed on the Wikipedia AMBA page only as a vendor-attributed bus in a list; the entry is a prose-like qualified label, not a clean standard name, and is unclear as a distinct standard.); AMBA AXI5 (A version of AXI (Advanced eXtensible Interface) within AMBA; version variant of another answer, not a new entry.); MSX cartridge slot (A slot or connector on one machine family, not a named bus standard; 'MSX bus' would be the name, and this is a descriptive form.)",
    "verdict": "alias",
    "when": "2026-12-23 02:00 UTC",
+   "why": "Same BBC Micro bus"
+  },
+  {
+   "of": "1 MHz bus",
+   "outcome": "aliased to 1 MHz bus",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Same BBC Micro bus"
   }
  ],
@@ -874,6 +928,17 @@
    "verdict": "alias",
    "when": "2026-12-23 02:00 UTC",
    "why": "Speed variant of HP GSC bus"
+  },
+  {
+   "first_why": "HP GSC is a real bus; speed-variant name 1X, unclear counted separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "HP GSC",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Speed variant of HP GSC bus"
   }
  ],
  "HP GSC-2X": [
@@ -908,6 +973,17 @@
    "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (13 more, 1 more flagged); flagged (stayed in the Inbox): AMBA AXI4 (Version of AXI (AMBA Advanced eXtensible Interface); a version variant of another answer, not a separate entry.); Apple II bus (Generic description of Apple II expansion slots, not a distinct named standard; no source.); Advanced Interface Bus (No source line gives it; not sure it exists as a named standard (AIB is ambiguous). Unsure it exists, so reject.); IPBus by IDT (Listed on the Wikipedia AMBA page only as a vendor-attributed bus in a list; the entry is a prose-like qualified label, not a clean standard name, and is unclear as a distinct standard.); AMBA AXI5 (A version of AXI (Advanced eXtensible Interface) within AMBA; version variant of another answer, not a new entry.); MSX cartridge slot (A slot or connector on one machine family, not a named bus standard; 'MSX bus' would be the name, and this is a descriptive form.)",
    "verdict": "alias",
    "when": "2026-12-23 02:00 UTC",
+   "why": "Speed variant of HP GSC bus"
+  },
+  {
+   "first_why": "HP GSC is a real bus; speed-variant name 2X, unclear counted separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "HP GSC",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Speed variant of HP GSC bus"
   }
  ],
@@ -982,6 +1058,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:00 UTC",
    "why": ""
+  },
+  {
+   "of": "FireWire",
+   "outcome": "aliased to FireWire",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "FireWire is the common name of IEEE 1394."
   }
  ],
  "IFSP": [
@@ -1012,6 +1096,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:00 UTC",
    "why": "IDT on-chip bus listed alongside AMBA"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: Listed on the Wikipedia AMBA page only as a vendor-attributed bus in a list; the entry is a prose-like qualified label, not a clean standard name, and is unclear as a distinct standard."
   }
  ],
  "ISZ": [
@@ -1114,6 +1205,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:00 UTC",
    "why": "Named National Semiconductor display interface standard (LDI)"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry."
   }
  ],
  "LocalTalk": [
@@ -1164,6 +1262,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:00 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Meter-Bus differs from other MBus buses, such as Sun's SPARC MBus."
   }
  ],
  "MADI": [
@@ -1199,6 +1304,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:00 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/1",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:15 UTC",
+   "why": ""
   }
  ],
  "MDDI (Mobile Display Digital Interface)": [
@@ -1221,6 +1333,13 @@
    "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (13 more, 1 more flagged); flagged (stayed in the Inbox): AMBA AXI4 (Version of AXI (AMBA Advanced eXtensible Interface); a version variant of another answer, not a separate entry.); Apple II bus (Generic description of Apple II expansion slots, not a distinct named standard; no source.); Advanced Interface Bus (No source line gives it; not sure it exists as a named standard (AIB is ambiguous). Unsure it exists, so reject.); IPBus by IDT (Listed on the Wikipedia AMBA page only as a vendor-attributed bus in a list; the entry is a prose-like qualified label, not a clean standard name, and is unclear as a distinct standard.); AMBA AXI5 (A version of AXI (Advanced eXtensible Interface) within AMBA; version variant of another answer, not a new entry.); MSX cartridge slot (A slot or connector on one machine family, not a named bus standard; 'MSX bus' would be the name, and this is a descriptive form.)",
    "verdict": "not asked",
    "when": "2026-12-23 02:00 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/1",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:15 UTC",
    "why": ""
   }
  ],
@@ -1245,6 +1364,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:00 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/1",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:15 UTC",
+   "why": ""
   }
  ],
  "MSX cartridge slot": [
@@ -1257,6 +1383,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:00 UTC",
    "why": "MSX expansion bus exposed through cartridge slots"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: A slot or connector on one machine family, not a named bus standard; 'MSX bus' would be the name, and this is a descriptive form."
   }
  ],
  "MTConnect": [
@@ -1288,6 +1421,13 @@
    "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (13 more, 1 more flagged); flagged (stayed in the Inbox): AMBA AXI4 (Version of AXI (AMBA Advanced eXtensible Interface); a version variant of another answer, not a separate entry.); Apple II bus (Generic description of Apple II expansion slots, not a distinct named standard; no source.); Advanced Interface Bus (No source line gives it; not sure it exists as a named standard (AIB is ambiguous). Unsure it exists, so reject.); IPBus by IDT (Listed on the Wikipedia AMBA page only as a vendor-attributed bus in a list; the entry is a prose-like qualified label, not a clean standard name, and is unclear as a distinct standard.); AMBA AXI5 (A version of AXI (Advanced eXtensible Interface) within AMBA; version variant of another answer, not a new entry.); MSX cartridge slot (A slot or connector on one machine family, not a named bus standard; 'MSX bus' would be the name, and this is a descriptive form.)",
    "verdict": "not asked",
    "when": "2026-12-23 02:00 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/1",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:15 UTC",
    "why": ""
   }
  ],
@@ -1369,6 +1509,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:00 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/1",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:15 UTC",
+   "why": ""
   }
  ],
  "Olivetti OPE": [
@@ -1380,6 +1527,16 @@
    "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (13 more, 1 more flagged); flagged (stayed in the Inbox): AMBA AXI4 (Version of AXI (AMBA Advanced eXtensible Interface); a version variant of another answer, not a separate entry.); Apple II bus (Generic description of Apple II expansion slots, not a distinct named standard; no source.); Advanced Interface Bus (No source line gives it; not sure it exists as a named standard (AIB is ambiguous). Unsure it exists, so reject.); IPBus by IDT (Listed on the Wikipedia AMBA page only as a vendor-attributed bus in a list; the entry is a prose-like qualified label, not a clean standard name, and is unclear as a distinct standard.); AMBA AXI5 (A version of AXI (Advanced eXtensible Interface) within AMBA; version variant of another answer, not a new entry.); MSX cartridge slot (A slot or connector on one machine family, not a named bus standard; 'MSX bus' would be the name, and this is a descriptive form.)",
    "verdict": "unsure",
    "when": "2026-12-23 02:00 UTC",
+   "why": "Cannot confirm a named Olivetti disk interface standard"
+  },
+  {
+   "first_why": "Obscure disk interface name; unclear whether it is a real standard.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Cannot confirm a named Olivetti disk interface standard"
   }
  ],
@@ -1542,6 +1699,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:00 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/1",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:15 UTC",
+   "why": ""
   }
  ],
  "PROFINET": [
@@ -1632,6 +1796,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:00 UTC",
    "why": "Cisco/Realtek chip-level Ethernet MAC-PHY interface variant; named peripheral interface standard"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: Listed on a bit-rates table; it is an Ethernet media-independent interface variant (reduced SGMII), not a computer bus or peripheral interface standard. Obscure, but off-category and a variant of SGMII."
   }
  ],
  "Reduced serial gigabit/s MII plus": [
@@ -1667,6 +1838,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:00 UTC",
    "why": "Expanded name of RSGMII-PLUS, an RSGMII variant"
+  },
+  {
+   "of": "RSGMII",
+   "outcome": "aliased to RSGMII",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Expanded name of RSGMII-PLUS, an RSGMII variant"
   }
  ],
  "SASI": [
@@ -1698,6 +1877,13 @@
    "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (13 more, 1 more flagged); flagged (stayed in the Inbox): AMBA AXI4 (Version of AXI (AMBA Advanced eXtensible Interface); a version variant of another answer, not a separate entry.); Apple II bus (Generic description of Apple II expansion slots, not a distinct named standard; no source.); Advanced Interface Bus (No source line gives it; not sure it exists as a named standard (AIB is ambiguous). Unsure it exists, so reject.); IPBus by IDT (Listed on the Wikipedia AMBA page only as a vendor-attributed bus in a list; the entry is a prose-like qualified label, not a clean standard name, and is unclear as a distinct standard.); AMBA AXI5 (A version of AXI (Advanced eXtensible Interface) within AMBA; version variant of another answer, not a new entry.); MSX cartridge slot (A slot or connector on one machine family, not a named bus standard; 'MSX bus' would be the name, and this is a descriptive form.)",
    "verdict": "not asked",
    "when": "2026-12-23 02:00 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/1",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:15 UTC",
    "why": ""
   }
  ],
@@ -1747,6 +1933,16 @@
    "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (13 more, 1 more flagged); flagged (stayed in the Inbox): AMBA AXI4 (Version of AXI (AMBA Advanced eXtensible Interface); a version variant of another answer, not a separate entry.); Apple II bus (Generic description of Apple II expansion slots, not a distinct named standard; no source.); Advanced Interface Bus (No source line gives it; not sure it exists as a named standard (AIB is ambiguous). Unsure it exists, so reject.); IPBus by IDT (Listed on the Wikipedia AMBA page only as a vendor-attributed bus in a list; the entry is a prose-like qualified label, not a clean standard name, and is unclear as a distinct standard.); AMBA AXI5 (A version of AXI (Advanced eXtensible Interface) within AMBA; version variant of another answer, not a new entry.); MSX cartridge slot (A slot or connector on one machine family, not a named bus standard; 'MSX bus' would be the name, and this is a descriptive form.)",
    "verdict": "unsure",
    "when": "2026-12-23 02:00 UTC",
+   "why": "Cannot confirm a disk interface named Sequel"
+  },
+  {
+   "first_why": "Ambiguous name; unclear whether it is a real disk interface.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Cannot confirm a disk interface named Sequel"
   }
  ],
@@ -1850,6 +2046,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:00 UTC",
    "why": "Short name for Acorn Tube"
+  },
+  {
+   "of": "Acorn Tube",
+   "outcome": "aliased to Acorn Tube",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Short name for Acorn Tube"
   }
  ],
  "Twistor": [
@@ -1928,6 +2132,16 @@
    "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (13 more, 1 more flagged); flagged (stayed in the Inbox): AMBA AXI4 (Version of AXI (AMBA Advanced eXtensible Interface); a version variant of another answer, not a separate entry.); Apple II bus (Generic description of Apple II expansion slots, not a distinct named standard; no source.); Advanced Interface Bus (No source line gives it; not sure it exists as a named standard (AIB is ambiguous). Unsure it exists, so reject.); IPBus by IDT (Listed on the Wikipedia AMBA page only as a vendor-attributed bus in a list; the entry is a prose-like qualified label, not a clean standard name, and is unclear as a distinct standard.); AMBA AXI5 (A version of AXI (Advanced eXtensible Interface) within AMBA; version variant of another answer, not a new entry.); MSX cartridge slot (A slot or connector on one machine family, not a named bus standard; 'MSX bus' would be the name, and this is a descriptive form.)",
    "verdict": "unsure",
    "when": "2026-12-23 02:00 UTC",
+   "why": "Wangco is a company; interface by that name unconfirmed"
+  },
+  {
+   "first_why": "Disk controller maker's interface; unclear whether it is a named standard.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Wangco is a company; interface by that name unconfirmed"
   }
  ],

@@ -7,6 +7,8 @@ id: monitoring-system · domain: os-systems · status: approved
 - Grafana | Grafana Labs (auto)
 
 ## Works on my machine
+- angry users
+  note: the most reliable alerting system ever deployed.
 
 ## Null pointer exception
 - Icinga | icinga2 | Icinga Web 2 (auto)
@@ -62,10 +64,10 @@ id: monitoring-system · domain: os-systems · status: approved
 - M3 (auto)
 - OpenObserve (auto)
 - ElastAlert (auto)
-- Hubble (auto)
+- Hubble | Cilium Hubble (auto)
 - Langfuse (auto)
 - Beszel (auto)
-- Aternity (auto)
+- Aternity | Riverbed Aternity (auto)
 - SolarWinds (auto)
 - Better Stack | Better Uptime (auto)
 - Bugsnag (auto)
@@ -123,7 +125,7 @@ id: monitoring-system · domain: os-systems · status: approved
 - Bluepill (auto)
 - Apteligent | Crittercism (auto)
 - BugSense | Splunk MINT (auto)
-- Stackify (auto)
+- Stackify | Retrace (auto)
 
 ## Race condition
 - Observium (auto)
@@ -258,7 +260,7 @@ id: monitoring-system · domain: os-systems · status: approved
 - SunNet Manager (auto)
 - Supermon (auto)
 - AppOptics (auto)
-- Arize Phoenix (auto)
+- Arize Phoenix | Phoenix (auto)
 - Aspecto (auto)
 - CoreDash (auto)
 - CronAlive (auto)
@@ -282,7 +284,7 @@ id: monitoring-system · domain: os-systems · status: approved
 - OpenLIT (auto)
 - Opik (auto)
 - Opstrace (auto)
-- coffeesaint (auto)
+- coffeesaint | coffeesaint github (auto)
 - exit1.dev (auto)
 - Nagdash | nagdash github (auto)
 - qryn (auto)
@@ -294,7 +296,7 @@ id: monitoring-system · domain: os-systems · status: approved
 - Netflix Vector (auto)
 - Alibaba Cloud CloudMonitor | Alibaba CloudMonitor (auto)
 - Amazon Managed Service for Prometheus | AMP | Amazon Managed Prometheus (auto)
-- BMC PATROL (auto)
+- BMC PATROL | PATROL (auto)
 - CA Unicenter | Unicenter (auto)
 - Chronosphere (auto)
 - Dapper (auto)
@@ -305,7 +307,7 @@ id: monitoring-system · domain: os-systems · status: approved
 - BetterDB Monitor (auto)
 - BlueWave Uptime (auto)
 - Cloudprober (auto)
-- ConSol OMD | OMD | Open Monitoring Distribution (auto)
+- ConSol OMD | OMD | Open Monitoring Distribution | OMD (Open Monitoring Distribution) | ConSol OMD git (auto)
 - ExplorViz (auto)
 - Grafterm (auto)
 - Guance (auto)
@@ -316,7 +318,7 @@ id: monitoring-system · domain: os-systems · status: approved
 - Scouter (auto)
 - Server Density (auto)
 - Stagemonitor (auto)
-- Tencent Cloud Log Service (auto)
+- Tencent Cloud Log Service | Tencent CLS (auto)
 - WhaTap (auto)
 - Nagstamon (auto)
 - RealOpInsight (auto)
@@ -415,7 +417,7 @@ id: monitoring-system · domain: os-systems · status: approved
 - groundcover (auto)
 - IPMonitor (auto)
 - Monitis (auto)
-- op5 Monitor (auto)
+- op5 Monitor | op5 (auto)
 - Adagios (auto)
 - Argus (auto)
 - Logit.io (auto)
@@ -456,7 +458,6 @@ id: monitoring-system · domain: os-systems · status: approved
   note: Xymon was originally called Hobbit, a Big Brother replacement by Henrik Størner, and was renamed around 2009 because of trademark concerns over Tolkien's 'Hobbit' name.
 
 ## Inbox
-- Capsa Free (suggested: heisenbug)
 - Flowtriq (suggested: race)
 - Monitoring Genie (suggested: heisenbug)
 - Sematext Logs (suggested: heisenbug)
@@ -491,7 +492,6 @@ id: monitoring-system · domain: os-systems · status: approved
 - BrowserTrace (suggested: race)
 - Caprock (suggested: race)
 - Cognipeer Observability (suggested: race)
-- OMD (Open Monitoring Distribution) | ConSol OMD git (suggested: race)
 - CrashPilot (suggested: heisenbug)
 - DeadBro (suggested: heisenbug)
 - Drumbeats (suggested: heisenbug)
@@ -557,7 +557,6 @@ id: monitoring-system · domain: os-systems · status: approved
 - agenttrace (suggested: heisenbug)
 - burn0 (suggested: heisenbug)
 - certfan (suggested: heisenbug)
-- coffeesaint github (suggested: heisenbug)
 - ctxflow.sh (suggested: heisenbug)
 - devalerts (suggested: heisenbug)
 - drainwatch (suggested: heisenbug)

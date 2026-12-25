@@ -72,6 +72,14 @@
    "verdict": "accept",
    "when": "2026-12-23 04:38 UTC",
    "why": "Real file region lock type"
+  },
+  {
+   "of": "record lock",
+   "outcome": "left: proposed as an alias of record lock (a confirmed line: the owner applies)",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "POSIX record locks are byte-range locks; same file-locking mechanism."
   }
  ],
  "C-BO-MCS lock": [
@@ -90,6 +98,14 @@
    "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
    "verdict": "alias",
    "when": "2026-12-23 04:38 UTC",
+   "why": "Chubby is the lock service; same answer as Chubby lock"
+  },
+  {
+   "of": "Chubby lock",
+   "outcome": "aliased to Chubby lock",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Chubby is the lock service; same answer as Chubby lock"
   }
  ],
@@ -124,6 +140,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:38 UTC",
    "why": "Named distributed lock built on Consul sessions"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock."
   }
  ],
  "Data Locking": [
@@ -146,6 +169,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:38 UTC",
    "why": "Named Solaris locking scheme: locks guard data structures rather than code"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: Generic granularity concept (lock data vs code) from Oracle docs; duplicates the idea of fine-grained locking rather than a named kind of lock."
   }
  ],
  "Distributed lock manager": [
@@ -303,6 +333,14 @@
    "verdict": "alias",
    "when": "2026-12-23 04:38 UTC",
    "why": "Same algorithm, different name"
+  },
+  {
+   "of": "Lamport's fast mutex",
+   "outcome": "aliased to Lamport's fast mutex",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Same algorithm, different name"
   }
  ],
  "Lockref": [
@@ -421,6 +459,13 @@
    "verdict": "alias",
    "when": "2026-12-23 04:38 UTC",
    "why": "Go's read-write mutex"
+  },
+  {
+   "outcome": "left: proposed as an alias of read-write lock (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:23 UTC",
+   "why": ""
   }
  ],
  "Redisson lock": [
@@ -433,6 +478,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:38 UTC",
    "why": "Redisson RLock, a named Redis-based distributed lock"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind."
   }
  ],
  "ReentrantReadWriteLock": [
@@ -538,6 +590,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:38 UTC",
    "why": "XNU lck_mtx is a named kernel mutex type."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex."
   }
  ],
  "lck_rw": [
@@ -617,6 +676,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:38 UTC",
    "why": "rename_lock is a named Linux VFS seqlock."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock."
   }
  ],
  "runqueue lock": [
@@ -626,6 +692,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:38 UTC",
    "why": "Runqueue lock is a named Linux scheduler lock."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock."
   }
  ],
  "schema stability lock": [
@@ -644,6 +717,14 @@
    "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): lck_mtx (XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.); runqueue lock (A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.); Consul lock (A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.); Redisson lock (A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.); zone lock (A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.); rename_lock (Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.)",
    "verdict": "alias",
    "when": "2026-12-23 04:38 UTC",
+   "why": "std::timed_mutex is the C++ implementation of a timed mutex."
+  },
+  {
+   "of": "timed mutex",
+   "outcome": "aliased to timed mutex",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
    "why": "std::timed_mutex is the C++ implementation of a timed mutex."
   }
  ],
@@ -690,6 +771,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:38 UTC",
    "why": "Linux zone lock is a named kernel memory-zone lock."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind."
   }
  ]
 }

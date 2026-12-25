@@ -1,0 +1,436 @@
+{
+ "cid": "keyboard-key",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "8-bit home computer keys",
+   "why": "The sources are X11, Linux, Windows and terminal-emulator key tables, which model PC and workstation keyboards and never list the keys of Sinclair, Commodore, Acorn, Atari or MSX machines.",
+   "answers": [
+    {
+     "name": "Symbol Shift",
+     "aliases": [
+      "SYMBOL SHIFT",
+      "Sym Shift"
+     ]
+    },
+    {
+     "name": "Caps Shift",
+     "aliases": [
+      "CAPS SHIFT"
+     ]
+    },
+    {
+     "name": "RUN/STOP",
+     "aliases": [
+      "Run Stop",
+      "RUN STOP"
+     ]
+    },
+    {
+     "name": "RESTORE",
+     "aliases": [
+      "Restore key"
+     ]
+    },
+    {
+     "name": "Commodore key",
+     "aliases": [
+      "C= key",
+      "Commodore logo key"
+     ]
+    },
+    {
+     "name": "CLR/HOME",
+     "aliases": [
+      "Clr Home"
+     ]
+    },
+    {
+     "name": "INST/DEL",
+     "aliases": [
+      "Inst Del"
+     ]
+    },
+    {
+     "name": "COPY",
+     "aliases": [
+      "Copy key"
+     ]
+    },
+    {
+     "name": "Atari key",
+     "aliases": [
+      "Inverse Video key",
+      "Inverse key"
+     ]
+    },
+    {
+     "name": "GRAPH",
+     "aliases": [
+      "Graph key"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame/sinclair",
+     "why": "Spectrum INPUT_PORTS key names"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame/commodore",
+     "why": "C64/VIC-20/PET keyboard port names"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Commodore_key",
+     "path": "",
+     "why": "Commodore keyboard keys"
+    }
+   ]
+  },
+  {
+   "kind": "Lisp machine and space-cadet keys",
+   "why": "The X11 keysym header keeps only the modifier bits (Meta, Super, Hyper) from MIT and Symbolics keyboards and drops their dedicated command keys.",
+   "answers": [
+    {
+     "name": "Rubout",
+     "aliases": [
+      "RUBOUT"
+     ]
+    },
+    {
+     "name": "Abort",
+     "aliases": [
+      "ABORT"
+     ]
+    },
+    {
+     "name": "Suspend",
+     "aliases": [
+      "SUSPEND"
+     ]
+    },
+    {
+     "name": "Resume",
+     "aliases": [
+      "RESUME"
+     ]
+    },
+    {
+     "name": "Network",
+     "aliases": [
+      "NETWORK key"
+     ]
+    },
+    {
+     "name": "Square",
+     "aliases": [
+      "Square key"
+     ]
+    },
+    {
+     "name": "Circle",
+     "aliases": [
+      "Circle key"
+     ]
+    },
+    {
+     "name": "Triangle",
+     "aliases": [
+      "Triangle key"
+     ]
+    },
+    {
+     "name": "Top",
+     "aliases": [
+      "Top key"
+     ]
+    },
+    {
+     "name": "Greek",
+     "aliases": [
+      "Greek key"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Space-cadet_keyboard",
+     "path": "",
+     "why": "lists space-cadet keys"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/jargon",
+     "path": "",
+     "why": "space-cadet keyboard and bucky bits entries"
+    }
+   ]
+  },
+  {
+   "kind": "DEC VT and LK201 terminal keys",
+   "why": "The terminal-emulator docs map escape sequences to PC key names, so the original DEC keycap names never appear as keys.",
+   "answers": [
+    {
+     "name": "Do",
+     "aliases": [
+      "Do key"
+     ]
+    },
+    {
+     "name": "Remove",
+     "aliases": [
+      "Remove key"
+     ]
+    },
+    {
+     "name": "Prev Screen",
+     "aliases": [
+      "Previous Screen"
+     ]
+    },
+    {
+     "name": "Next Screen",
+     "aliases": []
+    },
+    {
+     "name": "Hold Screen",
+     "aliases": []
+    },
+    {
+     "name": "No Scroll",
+     "aliases": [
+      "NO SCROLL"
+     ]
+    },
+    {
+     "name": "Set-Up",
+     "aliases": [
+      "Setup key",
+      "SET-UP"
+     ]
+    },
+    {
+     "name": "Gold key",
+     "aliases": [
+      "PF1 Gold"
+     ]
+    },
+    {
+     "name": "Compose Character",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://vt100.net/docs/vt220-rm/chapter2.html",
+     "path": "",
+     "why": "VT220/LK201 keyboard key names"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame/dec",
+     "why": "LK201 and VT keyboard port names"
+    }
+   ]
+  },
+  {
+   "kind": "IBM 5250 and 3270 mainframe keys",
+   "why": "The X11 3270 keysyms cover only part of the 3270 set, and no source covers the AS/400 5250 key set.",
+   "answers": [
+    {
+     "name": "Field Exit",
+     "aliases": [
+      "Field Exit key"
+     ]
+    },
+    {
+     "name": "Field Plus",
+     "aliases": [
+      "Field+"
+     ]
+    },
+    {
+     "name": "Field Minus",
+     "aliases": [
+      "Field-"
+     ]
+    },
+    {
+     "name": "Roll Up",
+     "aliases": []
+    },
+    {
+     "name": "Roll Down",
+     "aliases": []
+    },
+    {
+     "name": "Record Backspace",
+     "aliases": [
+      "Rec Bksp"
+     ]
+    },
+    {
+     "name": "Erase EOF",
+     "aliases": [
+      "Erase End of Field",
+      "EraseEOF"
+     ]
+    },
+    {
+     "name": "Erase Input",
+     "aliases": []
+    },
+    {
+     "name": "Field Mark",
+     "aliases": []
+    },
+    {
+     "name": "Dup",
+     "aliases": [
+      "Duplicate"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/IBM_5250",
+     "path": "",
+     "why": "5250 keyboard functions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/IBM_3270",
+     "path": "",
+     "why": "3270 keys"
+    }
+   ]
+  },
+  {
+   "kind": "Recent vendor-specific keys",
+   "why": "These keys appeared after the kernel and X11 tables were fixed, or they are sent as chords (Copilot is Shift+Win+F23), so no keycode or keysym names them.",
+   "answers": [
+    {
+     "name": "Copilot key",
+     "aliases": [
+      "Copilot"
+     ]
+    },
+    {
+     "name": "Office key",
+     "aliases": []
+    },
+    {
+     "name": "Globe key",
+     "aliases": [
+      "Globe",
+      "fn/Globe"
+     ]
+    },
+    {
+     "name": "Touch ID",
+     "aliases": [
+      "Touch ID key"
+     ]
+    },
+    {
+     "name": "Launcher key",
+     "aliases": [
+      "Search key"
+     ]
+    },
+    {
+     "name": "Everything key",
+     "aliases": []
+    },
+    {
+     "name": "Quick Insert key",
+     "aliases": [
+      "Quick Insert"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Windows_key",
+     "path": "",
+     "why": "Windows, Copilot and Office keys"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Chromebook",
+     "path": "",
+     "why": "Launcher, Everything and Quick Insert keys"
+    }
+   ]
+  },
+  {
+   "kind": "Apple II and classic Apple keys",
+   "why": "Apple keys appear in these tables only under generic names (Meta, Super, Power), so Apple's own keycap names are missing.",
+   "answers": [
+    {
+     "name": "Open Apple",
+     "aliases": [
+      "Open-Apple"
+     ]
+    },
+    {
+     "name": "Closed Apple",
+     "aliases": [
+      "Solid Apple"
+     ]
+    },
+    {
+     "name": "Power key",
+     "aliases": [
+      "Power"
+     ]
+    },
+    {
+     "name": "Reset",
+     "aliases": [
+      "RESET"
+     ]
+    },
+    {
+     "name": "Repeat",
+     "aliases": [
+      "REPT"
+     ]
+    },
+    {
+     "name": "Command",
+     "aliases": [
+      "Cmd",
+      "Apple key",
+      "Clover key"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Apple_keyboard",
+     "path": "",
+     "why": "Apple key names by era"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Command_key",
+     "path": "",
+     "why": "Open Apple and Command history"
+    }
+   ]
+  }
+ ]
+}

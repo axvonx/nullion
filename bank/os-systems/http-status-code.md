@@ -15,7 +15,7 @@ id: http-status-code · domain: os-systems · status: approved
 
 ## Works on my machine
 - 418 I'm a teapot | 418 | I'm a teapot
-  note: RFC 2324's April Fools' coffee-pot error — the #1 'clever' HTTP status code.
+  note: short and stout.
 
 ## Null pointer exception
 - 202 Accepted | 202 | Accepted (auto)

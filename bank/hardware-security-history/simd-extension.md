@@ -94,7 +94,7 @@ id: simd-extension · domain: hardware-security-history · status: approved
 - MIPS MDMX (auto)
 - MXU | Media Extension Unit (auto)
 - PA-RISC MAX (auto)
-- System/370 Vector Facility (auto)
+- System/370 Vector Facility | IBM 3090 Vector Facility (auto)
 - VDSPv2 (auto)
 - Vector-Enhancements Facility 3 | VXE3 (auto)
 - XCVsimd (auto)
@@ -128,13 +128,4 @@ id: simd-extension · domain: hardware-security-history · status: approved
   note: T-Head's XuanTie C910 implemented this pre-ratification RVV 0.7.1 vector extension. In 2024 CISPA researchers disclosed GhostWrite, a hardware bug in its vector store instructions that let unprivileged code write arbitrary physical memory. The fix was to disable the vector unit.
 
 ## Inbox
-- DL Boost (suggested: race)
 - 3DNow! Professional (suggested: leak)
-- FEAT_DotProd (suggested: race)
-- FEAT_FCMA (suggested: race)
-- FEAT_FHM (suggested: race)
-- FEAT_RDM (suggested: race)
-- FEAT_SVE_AES (suggested: race)
-- IBM 3090 Vector Facility (suggested: race)
-- Zvfbfwma (suggested: heisenbug)
-- Zvfhmin (suggested: heisenbug)

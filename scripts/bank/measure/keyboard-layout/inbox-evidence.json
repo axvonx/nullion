@@ -349,6 +349,12 @@
    "under": "named by claude-opus-5-6-r1; also called BEAKL 15",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://cyanophage.github.io/",
+   "text": "beakl19bis",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "BEAKL 15": [
@@ -363,14 +369,6 @@
   {
    "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
    "text": "beakl_19",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "BEAKL 19 bis": [
-  {
-   "source": "https://cyanophage.github.io/",
-   "text": "beakl19bis",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -689,9 +687,7 @@
    "text": "colemak_dhk",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Colemak-DHk ISO": [
+  },
   {
    "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
    "text": "colemak_dhk_iso",
@@ -785,9 +781,7 @@
    "text": "Diktor",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Diktor VoronovMod": [
+  },
   {
    "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
    "text": "Diktor_VoronovMod",
@@ -1143,28 +1137,28 @@
    "text": "gallium",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Gallium Angle": [
+  },
   {
    "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
    "text": "gallium_angle",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Gallium v2": [
+  },
   {
    "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
    "text": "gallium_v2",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Gallium-NL": [
+  },
   {
    "source": "https://getreuer.info/posts/keyboards/alt-layouts/index.html",
    "text": "Gallium-NL",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "gallium_v2_matrix",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -1199,9 +1193,7 @@
    "text": "Gralmak",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "GralmakS": [
+  },
   {
    "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
    "text": "GralmakS",
@@ -1251,12 +1243,28 @@
    "text": "graphite",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Graphite Angle": [
+  },
   {
    "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
    "text": "graphite_angle",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "graphite_angle_kp",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "graphite_angle_vc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "graphite_matrix",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -1363,6 +1371,12 @@
    "text": "handsdown-neu",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "handsdown_neu_inverted",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Hangul 390": [
@@ -1463,9 +1477,7 @@
    "text": "ISRT",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "ISRT_Angle": [
+  },
   {
    "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
    "text": "ISRT_Angle",
@@ -1667,9 +1679,7 @@
    "text": "Lithuanian",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Lithuanian IBM": [
+  },
   {
    "source": "https://learn.microsoft.com/en-us/globalization/windows-keyboard-layouts",
    "text": "Lithuanian IBM",
@@ -1855,14 +1865,6 @@
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Metropolis keyboard",
    "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Middlemak-NH": [
-  {
-   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
-   "text": "middlemak-nh",
-   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -2234,9 +2236,7 @@
    "text": "panini",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Panini Wide": [
+  },
   {
    "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
    "text": "panini_wide",
@@ -2282,17 +2282,13 @@
    "text": "pine",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Pine v1": [
+  },
   {
    "source": "https://cyanophage.github.io/",
    "text": "pine v1",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Pine v4": [
+  },
   {
    "source": "https://cyanophage.github.io/",
    "text": "pine v4",
@@ -2428,9 +2424,7 @@
    "text": "German",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "QWERTZ (German)": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/Keyboard_layout",
    "text": "QWERTZ German",
@@ -3396,9 +3390,7 @@
    "text": "vylet",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Vylet v4": [
+  },
   {
    "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
    "text": "vylet_v4",
@@ -3434,12 +3426,22 @@
    "text": "whorf",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Whorf 6": [
+  },
   {
    "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
    "text": "whorf6",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "whorfmax",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "whorfmax_ortho",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -3516,46 +3518,6 @@
    "when": "2026-12-22"
   }
  ],
- "gallium_v2_matrix": [
-  {
-   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
-   "text": "gallium_v2_matrix",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "graphite_angle_kp": [
-  {
-   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
-   "text": "graphite_angle_kp",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "graphite_angle_vc": [
-  {
-   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
-   "text": "graphite_angle_vc",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "graphite_matrix": [
-  {
-   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
-   "text": "graphite_matrix",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "handsdown_neu_inverted": [
-  {
-   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
-   "text": "handsdown_neu_inverted",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "haruka": [
   {
    "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
@@ -3596,18 +3558,16 @@
    "when": "2026-12-22"
   }
  ],
- "kuntem-jq": [
-  {
-   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
-   "text": "kuntem-jq",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "kuntum": [
   {
    "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
    "text": "kuntum",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "kuntem-jq",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -3624,6 +3584,12 @@
   {
    "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
    "text": "middlemak",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
+   "text": "middlemak-nh",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -3666,9 +3632,7 @@
    "text": "saiga",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "saiga-e": [
+  },
   {
    "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
    "text": "saiga-e",
@@ -3684,31 +3648,13 @@
    "when": "2026-12-22"
   }
  ],
- "whorfmax": [
-  {
-   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
-   "text": "whorfmax",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "whorfmax_ortho": [
-  {
-   "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
-   "text": "whorfmax_ortho",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "xenia": [
   {
    "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
    "text": "xenia",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "xenia_alt": [
+  },
   {
    "source": "https://github.com/monkeytypegame/monkeytype/frontend/static/layouts",
    "text": "xenia_alt",

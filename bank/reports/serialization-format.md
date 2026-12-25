@@ -131,3 +131,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/serialization-format.md: 5.
 - Left for you in the Inbox: 53 (10 unsure, 0 proposed aliases, 43 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-25 05:11 UTC (Sonnet; its 0 unsure to Opus, which answered 0; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (11): XMI (XML Metadata Interchange) -> XMI, JSON Web Key Set (JWK Set) -> JWK Set, Binary HTTP (bhttp) -> Binary HTTP, SensML (XML) -> SensML (JSON), SensML (EXI) -> SensML (JSON), SenML (Sensor Measurement Lists) -> SenML, PGN (Portable Game Notation) -> PGN, Godot binary resource (.res) -> Godot binary resource, RLP -> Recursive Length Prefix, SSZ -> Simple Serialize, VDF -> Valve KeyValues.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/serialization-format.md: 2.
+- Left for you in the Inbox: 40 (3 unsure, 0 proposed aliases, 37 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -34,3 +34,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-23, taken out of play by accepted-audit.py
 
 - Bufferization — MLIR lowering from tensors to buffers, not a code-improving optimization
+
+## 2026-12-25
+
+- Empty base optimization (suggested: leak) — the precision check: EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common.

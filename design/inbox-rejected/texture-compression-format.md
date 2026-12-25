@@ -129,3 +129,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Hap (suggested: race) — Vidvox video codec storing BC frames; a video codec, not texture format
 - NotchLC (suggested: heisenbug) — Notch GPU video codec, not a texture compression format
 - UBWC (suggested: race) — Qualcomm transparent bandwidth compression, not a texture compression format
+
+## 2026-12-25
+
+- VQ texture (suggested: race) — the precision check: No source line or article; 'VQ texture' is a generic technique description (vector quantization, used in Dreamcast VQ textures and S3TC predecessors) rather than a clearly named format, and I am unsure it counts as a distinct named format. Evidence is only model memory.
+- BTC (suggested: heisenbug) — the precision check: Block Truncation Coding is a general image compression algorithm and a precursor to S3TC, not a named GPU texture format. The Wikipedia hit is only a disambiguation page.
+- RGBD (suggested: heisenbug) — the precision check: RGBD is a color encoding (RGB plus a divisor/range in alpha) used to store HDR in LDR textures. It is not a GPU block compression format, and it is an encoding scheme rather than a named compression format. Out of scope.
+- RXGB (suggested: heisenbug) — the precision check: A Doom 3 channel-swizzle layout of DXT5 (red stored in alpha), not a distinct compression format. It is a variant of DXT5.
+- VQ (suggested: leak) — the precision check: Vector quantization is a generic technique, not a named texture format. The name is too short and generic.

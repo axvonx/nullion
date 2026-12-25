@@ -1,0 +1,619 @@
+{
+ "cid": "information-unit",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "higher SI and IEC bit multiples",
+   "why": "Source trees and data-size articles count large amounts in bytes, so bit multiples above giga appear mostly as rates or abbreviations.",
+   "answers": [
+    {
+     "name": "terabit",
+     "aliases": [
+      "Tb",
+      "Tbit"
+     ]
+    },
+    {
+     "name": "petabit",
+     "aliases": [
+      "Pb",
+      "Pbit"
+     ]
+    },
+    {
+     "name": "exabit",
+     "aliases": [
+      "Eb",
+      "Ebit"
+     ]
+    },
+    {
+     "name": "zettabit",
+     "aliases": [
+      "Zb",
+      "Zbit"
+     ]
+    },
+    {
+     "name": "yottabit",
+     "aliases": [
+      "Yb",
+      "Ybit"
+     ]
+    },
+    {
+     "name": "tebibit",
+     "aliases": [
+      "Tib",
+      "Tibit"
+     ]
+    },
+    {
+     "name": "pebibit",
+     "aliases": [
+      "Pib",
+      "Pibit"
+     ]
+    },
+    {
+     "name": "exbibit",
+     "aliases": [
+      "Eib",
+      "Eibit"
+     ]
+    },
+    {
+     "name": "zebibit",
+     "aliases": [
+      "Zib",
+      "Zibit"
+     ]
+    },
+    {
+     "name": "yobibit",
+     "aliases": [
+      "Yib",
+      "Yibit"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Template:Quantities_of_bits",
+     "path": "",
+     "why": "table of SI and IEC bit multiples"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Bit",
+     "path": "",
+     "why": "multiple-bit units table"
+    }
+   ]
+  },
+  {
+   "kind": "vendor and architecture word sizes",
+   "why": "The source trees are mostly x86-centred and the heads omit compound words, so VAX, IBM, ARM, MMIX and Cray unit names are missed.",
+   "answers": [
+    {
+     "name": "halfword",
+     "aliases": [
+      "half word",
+      "half-word",
+      "hword"
+     ]
+    },
+    {
+     "name": "longword",
+     "aliases": [
+      "long word",
+      "lword"
+     ]
+    },
+    {
+     "name": "octaword",
+     "aliases": [
+      "octword",
+      "octoword",
+      "oword"
+     ]
+    },
+    {
+     "name": "hexaword",
+     "aliases": [
+      "hexword"
+     ]
+    },
+    {
+     "name": "paragraph",
+     "aliases": [
+      "16-byte paragraph"
+     ]
+    },
+    {
+     "name": "parcel",
+     "aliases": [
+      "Cray parcel"
+     ]
+    },
+    {
+     "name": "wyde",
+     "aliases": []
+    },
+    {
+     "name": "tetrabyte",
+     "aliases": [
+      "tetra"
+     ]
+    },
+    {
+     "name": "octabyte",
+     "aliases": [
+      "octa"
+     ]
+    },
+    {
+     "name": "tword",
+     "aliases": [
+      "tbyte",
+      "ten-byte word"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Word_(computer_architecture)",
+     "path": "",
+     "why": "word sizes and names by architecture"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Units_of_information",
+     "path": "",
+     "why": "lists named multi-bit units"
+    },
+    {
+     "kind": "local",
+     "ref": "src/nasm",
+     "path": "",
+     "why": "x86 size keywords"
+    }
+   ]
+  },
+  {
+   "kind": "hacker-lore names for small bit groups",
+   "why": "These defined but playful sizes live in jargon dictionaries, not in code trees or as separate Wikipedia articles.",
+   "answers": [
+    {
+     "name": "crumb",
+     "aliases": [
+      "dibit",
+      "quarter nibble"
+     ]
+    },
+    {
+     "name": "tayste",
+     "aliases": [
+      "taste"
+     ]
+    },
+    {
+     "name": "tydbit",
+     "aliases": [
+      "tidbit"
+     ]
+    },
+    {
+     "name": "nickle",
+     "aliases": [
+      "nickel"
+     ]
+    },
+    {
+     "name": "deckle",
+     "aliases": []
+    },
+    {
+     "name": "playte",
+     "aliases": [
+      "plate"
+     ]
+    },
+    {
+     "name": "chawmp",
+     "aliases": [
+      "chomp"
+     ]
+    },
+    {
+     "name": "dynner",
+     "aliases": [
+      "dinner"
+     ]
+    },
+    {
+     "name": "gawble",
+     "aliases": [
+      "gobble"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "http://www.catb.org/jargon/html/N/nybble.html",
+     "path": "",
+     "why": "nybble entry lists the related sizes"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/jargon",
+     "path": "",
+     "why": "Jargon File entries"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Units_of_information",
+     "path": "",
+     "why": "obscure unit names by bit count"
+    }
+   ]
+  },
+  {
+   "kind": "quantum information units beyond the qubit",
+   "why": "Only the qubit is a head, and quantum units sit in physics articles rather than data-unit categories or systems code.",
+   "answers": [
+    {
+     "name": "qutrit",
+     "aliases": [
+      "quantum trit"
+     ]
+    },
+    {
+     "name": "qudit",
+     "aliases": [
+      "quantum dit"
+     ]
+    },
+    {
+     "name": "ququart",
+     "aliases": [
+      "quart"
+     ]
+    },
+    {
+     "name": "ebit",
+     "aliases": [
+      "entanglement bit",
+      "e-bit"
+     ]
+    },
+    {
+     "name": "cbit",
+     "aliases": [
+      "classical bit"
+     ]
+    },
+    {
+     "name": "cobit",
+     "aliases": [
+      "coherent bit"
+     ]
+    },
+    {
+     "name": "rebit",
+     "aliases": [
+      "real qubit"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Qubit",
+     "path": "",
+     "why": "covers qudits, qutrits and related units"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Qutrit",
+     "path": "",
+     "why": "qutrit and higher-level units"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Quantum information science",
+     "path": "",
+     "why": "quantum information articles"
+    }
+   ]
+  },
+  {
+   "kind": "non-binary digits and logarithmic information units",
+   "why": "Ternary computing and information-theory texts use these names, while the current sources assume binary storage.",
+   "answers": [
+    {
+     "name": "trit",
+     "aliases": [
+      "ternary digit"
+     ]
+    },
+    {
+     "name": "tryte",
+     "aliases": []
+    },
+    {
+     "name": "dit",
+     "aliases": [
+      "decit",
+      "decimal digit"
+     ]
+    },
+    {
+     "name": "deciban",
+     "aliases": [
+      "dB ban"
+     ]
+    },
+    {
+     "name": "centiban",
+     "aliases": []
+    },
+    {
+     "name": "nepit",
+     "aliases": [
+      "nit"
+     ]
+    },
+    {
+     "name": "binit",
+     "aliases": [
+      "binary information unit"
+     ]
+    },
+    {
+     "name": "millishannon",
+     "aliases": [
+      "mSh"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Hartley_(unit)",
+     "path": "",
+     "why": "ban, dit and deciban"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Ternary_numeral_system",
+     "path": "",
+     "why": "trit and tryte"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Units_of_information",
+     "path": "",
+     "why": "units by logarithm base"
+    }
+   ]
+  },
+  {
+   "kind": "octet multiples used in French and telecom standards",
+   "why": "The English-language sources name multiples of the byte, so the octet series standard in French is absent.",
+   "answers": [
+    {
+     "name": "kilooctet",
+     "aliases": [
+      "kilo-octet",
+      "ko"
+     ]
+    },
+    {
+     "name": "megaoctet",
+     "aliases": [
+      "mégaoctet",
+      "Mo"
+     ]
+    },
+    {
+     "name": "gigaoctet",
+     "aliases": [
+      "giga-octet",
+      "Go"
+     ]
+    },
+    {
+     "name": "teraoctet",
+     "aliases": [
+      "téraoctet",
+      "To"
+     ]
+    },
+    {
+     "name": "petaoctet",
+     "aliases": [
+      "pétaoctet",
+      "Po"
+     ]
+    },
+    {
+     "name": "exaoctet",
+     "aliases": [
+      "exa-octet",
+      "Eo"
+     ]
+    },
+    {
+     "name": "kibioctet",
+     "aliases": [
+      "Kio"
+     ]
+    },
+    {
+     "name": "mebioctet",
+     "aliases": [
+      "mébioctet",
+      "Mio"
+     ]
+    },
+    {
+     "name": "gibioctet",
+     "aliases": [
+      "Gio"
+     ]
+    },
+    {
+     "name": "tebioctet",
+     "aliases": [
+      "tébioctet",
+      "Tio"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://fr.wikipedia.org/wiki/Octet",
+     "path": "",
+     "why": "tables of decimal and binary octet multiples"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Octet_(computing)",
+     "path": "",
+     "why": "octet multiples in English"
+    }
+   ]
+  },
+  {
+   "kind": "units from the 2022 SI and 2025 IEC prefixes",
+   "why": "The prefixes are too recent and too large to appear in source trees or older unit lists.",
+   "answers": [
+    {
+     "name": "robibyte",
+     "aliases": [
+      "RiB"
+     ]
+    },
+    {
+     "name": "quebibyte",
+     "aliases": [
+      "QiB"
+     ]
+    },
+    {
+     "name": "robibit",
+     "aliases": [
+      "Rib",
+      "Ribit"
+     ]
+    },
+    {
+     "name": "quebibit",
+     "aliases": [
+      "Qib",
+      "Qibit"
+     ]
+    },
+    {
+     "name": "ronnabit",
+     "aliases": [
+      "Rb",
+      "Rbit"
+     ]
+    },
+    {
+     "name": "quettabit",
+     "aliases": [
+      "Qb",
+      "Qbit"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Binary_prefix",
+     "path": "",
+     "why": "includes robi and quebi"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Metric_prefix",
+     "path": "",
+     "why": "includes ronna and quetta"
+    }
+   ]
+  },
+  {
+   "kind": "bus and network standard byte groups, and prefixed words",
+   "why": "These names come from IEEE bus specs, IPv6 usage and supercomputer memory sizing, which the plan's heads and categories do not target.",
+   "answers": [
+    {
+     "name": "doublet",
+     "aliases": []
+    },
+    {
+     "name": "quadlet",
+     "aliases": []
+    },
+    {
+     "name": "octlet",
+     "aliases": []
+    },
+    {
+     "name": "hextet",
+     "aliases": [
+      "hexadectet"
+     ]
+    },
+    {
+     "name": "kiloword",
+     "aliases": [
+      "KW",
+      "kilo-word"
+     ]
+    },
+    {
+     "name": "megaword",
+     "aliases": [
+      "MW",
+      "mega-word"
+     ]
+    },
+    {
+     "name": "gigaword",
+     "aliases": [
+      "GW",
+      "giga-word"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Units_of_information",
+     "path": "",
+     "why": "lists doublet, quadlet and octlet style names"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "",
+     "why": "FireWire code and docs use quadlet"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Hextet",
+     "path": "",
+     "why": "16-bit group name"
+    }
+   ]
+  }
+ ]
+}

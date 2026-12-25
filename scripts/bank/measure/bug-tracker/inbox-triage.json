@@ -276,6 +276,14 @@
    "verdict": "alias",
    "when": "2026-12-23 03:34 UTC",
    "why": "Quality Center was renamed HP ALM from version 11."
+  },
+  {
+   "of": "HP Quality Center",
+   "outcome": "aliased to HP Quality Center",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Quality Center was renamed HP ALM from version 11."
   }
  ],
  "HP Quality Center": [
@@ -490,6 +498,14 @@
    "verdict": "alias",
    "when": "2026-12-23 03:34 UTC",
    "why": "Same product, renamed after the OpenText acquisition."
+  },
+  {
+   "of": "HP Quality Center",
+   "outcome": "aliased to HP Quality Center",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Same product, renamed after the OpenText acquisition."
   }
  ],
  "PTC Integrity": [
@@ -687,6 +703,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:34 UTC",
    "why": "Commercial agile tool with dedicated bug entities and tracking."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Agile project management tool (Targetprocess); mostly boards/planning, not a named bug tracker, and no source evidence; unsure it fits the category."
   }
  ],
  "TeamForge": [
@@ -736,6 +759,13 @@
    "verdict": "alias",
    "when": "2026-12-23 03:34 UTC",
    "why": "TicGit-ng is a fork/continuation of TicGit."
+  },
+  {
+   "outcome": "left: proposed as an alias of TicGit (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:18 UTC",
+   "why": ""
   }
  ],
  "Trello": [

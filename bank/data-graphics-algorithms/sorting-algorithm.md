@@ -11,9 +11,11 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 
 ## Works on my machine
 - bogosort | bogo sort | stupid sort | permutation sort | bozosort
-  note: The joke shuffle-until-sorted algorithm everyone thinks they're being cheeky by naming.
+  note: O(n!) on a good day. there is no bad day, there is only forever.
 - sleep sort
   note: sorts a million in about eleven days. correctly.
+- Stalin sort
+  note: O(n). elements out of order are eliminated.
 
 ## Null pointer exception
 - heapsort | heap sort
@@ -54,7 +56,6 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 - hybridsort (auto)
 - swapsort (auto)
 - pairwise sorting network (auto)
-- Stalin sort (auto)
 - Block sort | block merge sort | Wikisort (auto)
 - gnome sort (auto)
 - odd–even sort | brick sort | odd–even transposition sort | parity sort (auto)
@@ -110,7 +111,7 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 - address calculation sort (auto)
 - AA-sort (auto)
 - LearnedSort (auto)
-- ShiversSort (auto)
+- ShiversSort | adaptive ShiversSort (auto)
 - Glidesort (auto)
 - Radix exchange sort (auto)
 - Zig-zag sort (auto)
@@ -128,7 +129,6 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 - Cole's parallel merge sort (suggested: heisenbug)
 - LCP merge sort (suggested: heisenbug)
 - Onesweep (suggested: heisenbug)
-- adaptive ShiversSort (suggested: heisenbug)
 - balanced k-way merge sort (suggested: leak)
 - balanced merge sort (suggested: npe)
 - dual-pivot quicksort (suggested: npe)

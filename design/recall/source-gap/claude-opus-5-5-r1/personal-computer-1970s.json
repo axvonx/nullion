@@ -1,0 +1,449 @@
+{
+ "cid": "personal-computer-1970s",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "British hobbyist kits and micros",
+   "why": "The wiki categories are US-weighted, and the only file listing is MAME's apple directory, so UK machines such as kits and education micros are missed.",
+   "answers": [
+    {
+     "name": "Nascom 1",
+     "aliases": [
+      "Nascom-1",
+      "NASCOM 1"
+     ]
+    },
+    {
+     "name": "Nascom 2",
+     "aliases": [
+      "Nascom-2",
+      "NASCOM 2"
+     ]
+    },
+    {
+     "name": "Sinclair MK14",
+     "aliases": [
+      "MK14",
+      "Science of Cambridge MK14"
+     ]
+    },
+    {
+     "name": "Acorn System 1",
+     "aliases": [
+      "Acorn Microcomputer",
+      "Acorn System One"
+     ]
+    },
+    {
+     "name": "Tangerine Microtan 65",
+     "aliases": [
+      "Microtan 65",
+      "Microtan"
+     ]
+    },
+    {
+     "name": "Research Machines 380Z",
+     "aliases": [
+      "RM 380Z",
+      "380Z"
+     ]
+    },
+    {
+     "name": "Compukit UK101",
+     "aliases": [
+      "UK101",
+      "UK-101"
+     ]
+    },
+    {
+     "name": "Transam Triton",
+     "aliases": [
+      "Triton"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame/nascom",
+     "why": "MAME driver dir for Nascom machines"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame/acorn",
+     "why": "MAME Acorn drivers incl. System 1"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Early British computers",
+     "path": "",
+     "why": "enumerates UK early machines"
+    }
+   ]
+  },
+  {
+   "kind": "Japanese 1970s micros and trainer kits",
+   "why": "The English-language categories and the Apple-only MAME listing barely cover Japanese makers.",
+   "answers": [
+    {
+     "name": "NEC TK-80",
+     "aliases": [
+      "TK-80",
+      "TK80"
+     ]
+    },
+    {
+     "name": "NEC PC-8001",
+     "aliases": [
+      "PC-8001",
+      "PC8001"
+     ]
+    },
+    {
+     "name": "Sharp MZ-80K",
+     "aliases": [
+      "MZ-80K",
+      "MZ80K"
+     ]
+    },
+    {
+     "name": "Sharp MZ-40K",
+     "aliases": [
+      "MZ-40K"
+     ]
+    },
+    {
+     "name": "Hitachi Basic Master",
+     "aliases": [
+      "Basic Master MB-6880",
+      "MB-6880",
+      "Hitachi MB-6880"
+     ]
+    },
+    {
+     "name": "Sord M200",
+     "aliases": [
+      "M200",
+      "Sord M200 Smart Home Computer"
+     ]
+    },
+    {
+     "name": "Panafacom Lkit-16",
+     "aliases": [
+      "Lkit-16",
+      "L-kit 16"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame/nec",
+     "why": "MAME NEC drivers (tk80, pc8001)"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame/sharp",
+     "why": "MAME Sharp MZ drivers"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame/hitachi",
+     "why": "MAME Hitachi Basic Master drivers"
+    }
+   ]
+  },
+  {
+   "kind": "Single-board trainers and evaluation kits",
+   "why": "These boards are filed as development or trainer boards, not as personal or home computers, so the chosen categories skip them.",
+   "answers": [
+    {
+     "name": "SYM-1",
+     "aliases": [
+      "Synertek SYM-1",
+      "SYM1"
+     ]
+    },
+    {
+     "name": "AIM-65",
+     "aliases": [
+      "Rockwell AIM-65",
+      "AIM 65"
+     ]
+    },
+    {
+     "name": "Heathkit ET-3400",
+     "aliases": [
+      "ET-3400",
+      "ET3400"
+     ]
+    },
+    {
+     "name": "Motorola MEK6800D2",
+     "aliases": [
+      "MEK6800D2",
+      "MEK6800"
+     ]
+    },
+    {
+     "name": "Intel SDK-80",
+     "aliases": [
+      "SDK-80"
+     ]
+    },
+    {
+     "name": "Signetics Instructor 50",
+     "aliases": [
+      "Instructor 50"
+     ]
+    },
+    {
+     "name": "KIM-1",
+     "aliases": [
+      "MOS KIM-1",
+      "Commodore KIM-1"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame/rockwell",
+     "why": "MAME AIM-65 driver"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame/synertek",
+     "why": "MAME SYM-1 driver"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame/heathkit",
+     "why": "MAME ET-3400 and H8 drivers"
+    }
+   ]
+  },
+  {
+   "kind": "S-100 and small US vendor machines",
+   "why": "Small-vendor bus machines rarely carry home-computer or Z80 category tags, and the only MAME directory used is Apple's.",
+   "answers": [
+    {
+     "name": "Polymorphic Poly-88",
+     "aliases": [
+      "Poly-88",
+      "Poly 88"
+     ]
+    },
+    {
+     "name": "Vector Graphic Vector 1",
+     "aliases": [
+      "Vector 1",
+      "Vector Graphic"
+     ]
+    },
+    {
+     "name": "North Star Horizon",
+     "aliases": [
+      "Horizon",
+      "NorthStar Horizon"
+     ]
+    },
+    {
+     "name": "Cromemco Z-2",
+     "aliases": [
+      "Z-2",
+      "Cromemco Z2"
+     ]
+    },
+    {
+     "name": "MITS Altair 680",
+     "aliases": [
+      "Altair 680"
+     ]
+    },
+    {
+     "name": "Digital Group",
+     "aliases": [
+      "Digital Group Z80"
+     ]
+    },
+    {
+     "name": "Ohio Scientific Superboard II",
+     "aliases": [
+      "Superboard II",
+      "OSI Superboard"
+     ]
+    },
+    {
+     "name": "SWTPC 6800",
+     "aliases": [
+      "SWTPC 6800 Computer System",
+      "SWTPC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:S-100 machines",
+     "path": "",
+     "why": "enumerates S-100 bus systems"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame/osi",
+     "why": "MAME Ohio Scientific drivers"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame/swtpc",
+     "why": "MAME SWTPC drivers"
+    }
+   ]
+  },
+  {
+   "kind": "Magazine construction-project computers",
+   "why": "These were build-it-yourself designs published in magazines, so they sit in hobby-electronics categories rather than the computer-product lists.",
+   "answers": [
+    {
+     "name": "Mark-8",
+     "aliases": [
+      "Mark 8",
+      "Radio-Electronics Mark-8"
+     ]
+    },
+    {
+     "name": "Scelbi-8H",
+     "aliases": [
+      "Scelbi",
+      "Scelbi 8H"
+     ]
+    },
+    {
+     "name": "COSMAC Elf",
+     "aliases": [
+      "Elf",
+      "RCA COSMAC Elf"
+     ]
+    },
+    {
+     "name": "Netronics ELF II",
+     "aliases": [
+      "ELF II",
+      "Elf 2"
+     ]
+    },
+    {
+     "name": "Quest Super Elf",
+     "aliases": [
+      "Super Elf"
+     ]
+    },
+    {
+     "name": "COSMAC VIP",
+     "aliases": [
+      "RCA VIP",
+      "VIP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame/rca",
+     "why": "MAME RCA COSMAC drivers"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame/netronics",
+     "why": "MAME Netronics Elf II driver"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer-related introductions in 1976",
+     "path": "",
+     "why": "year category for Elf and kit-era machines"
+    }
+   ]
+  },
+  {
+   "kind": "Early non-US commercial firsts (France, Canada)",
+   "why": "These pre-1977 machines are known as historical firsts, not as home computers, so most of the current categories do not tag them.",
+   "answers": [
+    {
+     "name": "Micral N",
+     "aliases": [
+      "Micral",
+      "R2E Micral"
+     ]
+    },
+    {
+     "name": "MCM/70",
+     "aliases": [
+      "MCM 70",
+      "MCM70"
+     ]
+    },
+    {
+     "name": "Q1",
+     "aliases": [
+      "Q1 Lite",
+      "Q1 Corporation Q1"
+     ]
+    },
+    {
+     "name": "Sharp MZ-80C",
+     "aliases": [
+      "MZ-80C"
+     ]
+    },
+    {
+     "name": "Ohio Scientific Challenger 1P",
+     "aliases": [
+      "Challenger 1P",
+      "OSI C1P"
+     ]
+    },
+    {
+     "name": "Exidy Sorcerer",
+     "aliases": [
+      "Sorcerer"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer-related introductions in 1973",
+     "path": "",
+     "why": "year category covering Micral N"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer-related introductions in 1974",
+     "path": "",
+     "why": "year category covering MCM/70"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer-related introductions in 1979",
+     "path": "",
+     "why": "late-decade machines"
+    }
+   ]
+  }
+ ]
+}

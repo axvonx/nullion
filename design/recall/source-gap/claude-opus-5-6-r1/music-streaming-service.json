@@ -1,0 +1,555 @@
+{
+ "cid": "music-streaming-service",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "East Asian domestic services (Korea, Japan, China, Taiwan)",
+   "why": "The English Wikipedia category and comparison table favour services with international reach, so domestic apps documented mainly in Korean, Japanese or Chinese drop out.",
+   "answers": [
+    {
+     "name": "Genie Music",
+     "aliases": [
+      "Genie",
+      "KT Genie"
+     ]
+    },
+    {
+     "name": "Bugs!",
+     "aliases": [
+      "Bugs",
+      "Bugs Music"
+     ]
+    },
+    {
+     "name": "FLO",
+     "aliases": [
+      "FLO Music"
+     ]
+    },
+    {
+     "name": "Naver Vibe",
+     "aliases": [
+      "Vibe"
+     ]
+    },
+    {
+     "name": "AWA",
+     "aliases": [
+      "AWA Music"
+     ]
+    },
+    {
+     "name": "Line Music",
+     "aliases": []
+    },
+    {
+     "name": "Rakuten Music",
+     "aliases": []
+    },
+    {
+     "name": "Kuwo Music",
+     "aliases": [
+      "Kuwo"
+     ]
+    },
+    {
+     "name": "Migu Music",
+     "aliases": [
+      "Migu"
+     ]
+    },
+    {
+     "name": "Soda Music",
+     "aliases": [
+      "Qishui Yinyue",
+      "Qishui Music"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Circle_Digital_Chart",
+     "path": "",
+     "why": "names the Korean services that supply chart data"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ja.wikipedia.org/wiki/音楽配信",
+     "path": "",
+     "why": "Japanese overview of music distribution services"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.pro-music.org/legal-music-services.php",
+     "path": "",
+     "why": "licensed services listed by country"
+    }
+   ]
+  },
+  {
+   "kind": "Web 2.0 playlist and social streaming sites",
+   "why": "They were filed as social networks, websites or internet radio and mostly closed before on-demand comparison tables existed.",
+   "answers": [
+    {
+     "name": "imeem",
+     "aliases": []
+    },
+    {
+     "name": "Songza",
+     "aliases": []
+    },
+    {
+     "name": "8tracks",
+     "aliases": [
+      "8tracks.com"
+     ]
+    },
+    {
+     "name": "Playlist.com",
+     "aliases": [
+      "Project Playlist"
+     ]
+    },
+    {
+     "name": "Blip.fm",
+     "aliases": [
+      "Blip"
+     ]
+    },
+    {
+     "name": "Lala",
+     "aliases": [
+      "Lala.com"
+     ]
+    },
+    {
+     "name": "Jango",
+     "aliases": [
+      "Jango Radio"
+     ]
+    },
+    {
+     "name": "Musicovery",
+     "aliases": []
+    },
+    {
+     "name": "We7",
+     "aliases": []
+    },
+    {
+     "name": "This Is My Jam",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet radio",
+     "path": "",
+     "why": "personalised and playlist services are often filed here"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Defunct social networking services",
+     "path": "",
+     "why": "social music sites that closed"
+    }
+   ]
+  },
+  {
+   "kind": "Early 2000s PC and campus subscription services",
+   "why": "These label, portal and university services predate the streaming label and are catalogued as online music stores or company history.",
+   "answers": [
+    {
+     "name": "Pressplay",
+     "aliases": []
+    },
+    {
+     "name": "MusicNet",
+     "aliases": []
+    },
+    {
+     "name": "Yahoo! Music Unlimited",
+     "aliases": [
+      "Yahoo Music Unlimited"
+     ]
+    },
+    {
+     "name": "Urge",
+     "aliases": [
+      "MTV Urge"
+     ]
+    },
+    {
+     "name": "Ruckus",
+     "aliases": [
+      "Ruckus Network"
+     ]
+    },
+    {
+     "name": "Cdigix",
+     "aliases": []
+    },
+    {
+     "name": "Virgin Digital",
+     "aliases": []
+    },
+    {
+     "name": "SpiralFrog",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Online music stores",
+     "path": "",
+     "why": "early subscription services are filed as stores"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Defunct online companies of the United States",
+     "path": "",
+     "why": "covers closed US services"
+    }
+   ]
+  },
+  {
+   "kind": "Telecom and device-maker bundled services",
+   "why": "They were sold as a phone or tariff feature, so they are often covered only inside the operator's or manufacturer's article.",
+   "answers": [
+    {
+     "name": "Muve Music",
+     "aliases": [
+      "Cricket Muve Music"
+     ]
+    },
+    {
+     "name": "MixRadio",
+     "aliases": [
+      "Nokia MixRadio",
+      "Nokia Music"
+     ]
+    },
+    {
+     "name": "Samsung Milk Music",
+     "aliases": [
+      "Milk Music"
+     ]
+    },
+    {
+     "name": "Music Unlimited",
+     "aliases": [
+      "Sony Music Unlimited",
+      "Qriocity"
+     ]
+    },
+    {
+     "name": "Wynk Music",
+     "aliases": [
+      "Wynk",
+      "Airtel Wynk"
+     ]
+    },
+    {
+     "name": "Claro Música",
+     "aliases": [
+      "Claro Musica"
+     ]
+    },
+    {
+     "name": "BlackBerry Music",
+     "aliases": [
+      "BBM Music"
+     ]
+    },
+    {
+     "name": "HTC Listen",
+     "aliases": []
+    },
+    {
+     "name": "YouSee Musik",
+     "aliases": [
+      "TDC Play"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile software",
+     "path": "",
+     "why": "parent category for phone-bundled apps"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.pro-music.org/legal-music-services.php",
+     "path": "",
+     "why": "country lists include operator services"
+    }
+   ]
+  },
+  {
+   "kind": "African, Turkish and Iranian services",
+   "why": "Coverage of these markets on English Wikipedia is thin, and many local services have no article to categorise.",
+   "answers": [
+    {
+     "name": "Mdundo",
+     "aliases": [
+      "Mdundo.com"
+     ]
+    },
+    {
+     "name": "uduX",
+     "aliases": [
+      "Udux Music"
+     ]
+    },
+    {
+     "name": "Mziiki",
+     "aliases": []
+    },
+    {
+     "name": "Spinlet",
+     "aliases": []
+    },
+    {
+     "name": "Songa",
+     "aliases": [
+      "Songa by Safaricom"
+     ]
+    },
+    {
+     "name": "MusicTime!",
+     "aliases": [
+      "MTN MusicTime",
+      "MusicTime"
+     ]
+    },
+    {
+     "name": "Fizy",
+     "aliases": [
+      "Turkcell Fizy"
+     ]
+    },
+    {
+     "name": "Muud",
+     "aliases": [
+      "Türk Telekom Müzik"
+     ]
+    },
+    {
+     "name": "Radio Javan",
+     "aliases": [
+      "RJ"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.pro-music.org/legal-music-services.php",
+     "path": "",
+     "why": "lists services by country, including smaller markets"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.musicinafrica.net/magazine",
+     "path": "",
+     "why": "covers African streaming platforms"
+    }
+   ]
+  },
+  {
+   "kind": "Genre, live-concert and DJ specialist services",
+   "why": "They sit under classical music, live recording, hip-hop or DJ topics and are left out of general catalogue comparisons.",
+   "answers": [
+    {
+     "name": "Naxos Music Library",
+     "aliases": [
+      "NML"
+     ]
+    },
+    {
+     "name": "Classical Archives",
+     "aliases": []
+    },
+    {
+     "name": "nugs.net",
+     "aliases": [
+      "nugs",
+      "Nugs"
+     ]
+    },
+    {
+     "name": "Beatport Streaming",
+     "aliases": [
+      "Beatport Link"
+     ]
+    },
+    {
+     "name": "Beatsource",
+     "aliases": [
+      "Beatsource Link"
+     ]
+    },
+    {
+     "name": "DatPiff",
+     "aliases": []
+    },
+    {
+     "name": "Spinrilla",
+     "aliases": []
+    },
+    {
+     "name": "Digitally Imported",
+     "aliases": [
+      "DI.FM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_online_music_databases",
+     "path": "",
+     "why": "includes specialist and classical music sites"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:American music websites",
+     "path": "",
+     "why": "files mixtape and live-music sites"
+    }
+   ]
+  },
+  {
+   "kind": "Cooperative, decentralised and open-licence platforms",
+   "why": "They are recent or niche and are catalogued under blockchain, cooperatives, free software or Creative Commons.",
+   "answers": [
+    {
+     "name": "Audius",
+     "aliases": []
+    },
+    {
+     "name": "Resonate",
+     "aliases": [
+      "Resonate.is",
+      "Resonate Coop"
+     ]
+    },
+    {
+     "name": "Jamendo",
+     "aliases": [
+      "Jamendo Music"
+     ]
+    },
+    {
+     "name": "Funkwhale",
+     "aliases": []
+    },
+    {
+     "name": "Nina Protocol",
+     "aliases": [
+      "Nina"
+     ]
+    },
+    {
+     "name": "Sound.xyz",
+     "aliases": []
+    },
+    {
+     "name": "Mirlo",
+     "aliases": [
+      "Mirlo.space"
+     ]
+    },
+    {
+     "name": "Free Music Archive",
+     "aliases": [
+      "FMA"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Fediverse",
+     "path": "",
+     "why": "lists federated audio platforms"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Creative Commons-licensed websites",
+     "path": "",
+     "why": "covers open-licence music sites"
+    }
+   ]
+  },
+  {
+   "kind": "Functional, business and library music services",
+   "why": "They are sold as wellness, in-store or library products, so consumer streaming lists skip them.",
+   "answers": [
+    {
+     "name": "Brain.fm",
+     "aliases": [
+      "BrainFM"
+     ]
+    },
+    {
+     "name": "Endel",
+     "aliases": []
+    },
+    {
+     "name": "Focus@Will",
+     "aliases": [
+      "Focus at Will"
+     ]
+    },
+    {
+     "name": "Soundtrack Your Brand",
+     "aliases": [
+      "Soundtrack",
+      "Spotify Business"
+     ]
+    },
+    {
+     "name": "Rockbot",
+     "aliases": []
+    },
+    {
+     "name": "Cloud Cover Music",
+     "aliases": [
+      "Pandora CloudCover"
+     ]
+    },
+    {
+     "name": "Freegal Music",
+     "aliases": [
+      "Freegal"
+     ]
+    },
+    {
+     "name": "Calm Radio",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://alternativeto.net/software/brain-fm/",
+     "path": "",
+     "why": "lists comparable focus-music services"
+    },
+    {
+     "kind": "url",
+     "ref": "https://alternativeto.net/software/soundtrack-your-brand/",
+     "path": "",
+     "why": "lists comparable business music services"
+    }
+   ]
+  }
+ ]
+}

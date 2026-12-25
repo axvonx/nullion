@@ -19,6 +19,14 @@
    "verdict": "alias",
    "when": "2026-12-22 19:03 UTC",
    "why": "Same Intel 0-day kernel test robot system under another name."
+  },
+  {
+   "of": "0-day CI",
+   "outcome": "aliased to 0-day CI",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Same Intel 0-day kernel test robot system under another name."
   }
  ],
  "Alibaba Cloud Flow": [
@@ -383,6 +391,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-22 19:03 UTC",
+   "why": "PHPCI is the original project that PHP Censor forked from; treat as an alias."
+  },
+  {
+   "of": "PHP Censor",
+   "outcome": "aliased to PHP Censor",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
    "why": "PHPCI is the original project that PHP Censor forked from; treat as an alias."
   }
  ],

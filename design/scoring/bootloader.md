@@ -6,11 +6,11 @@
 |---|---|---|---|
 | off-by-one | 1 (1%) | 1 | 0 |
 | npe | 9 (6%) | 9 | 0 |
-| leak | 4 (3%) | 17 | 0 |
-| race | 5 (4%) | 30 | 0 |
-| heisenbug | 122 (87%) | 84 | 0 |
+| leak | 4 (3%) | 4 | 0 |
+| race | 5 (4%) | 5 | 0 |
+| heisenbug | 122 (87%) | 122 | 0 |
 
-Same tier as today: 101/141 (72%).
+Same tier as today: 141/141 (100%).
 
 ## Off-by-one (1)
 
@@ -30,7 +30,7 @@ GRUB4DOS 1.7 [0c 16q 3f 0s 3p], m1n1 1.4 [0c 0q 7f 4330s 23p], barebox 1.0 [146c
 
 ## Heisenbug (122)
 
-boot.efi 1.9 [0c 0q 0f 0s 0p], BootX 1.9 [0c 0q 0f 0s 0p], shim 1.8 [0c 0q 0f 0s 0p], OpenCore 1.8 [0c 0q 0f 0s 0p], Smart Boot Manager 1.8 [0c 0q 0f 0s 0p], aboot 1.7 [0c 0q 3f 16s 0p], FreeBSD loader 1.6 [0c 0q 0f 0s 0p], rEFInd 1.6 [1154c 0q 19f 0s 0p], PXELINUX 1.6 [0c 0q 0f 0s 0p], LOADLIN 1.6 [0c 0q 2f 0s 8p], boot2 1.6 [0c 0q 0f 0s 0p], Chameleon 1.5 [0c 0q 4f 0s 0p], BootMagic 1.4 [0c 0q 0f 0s 0p], Easyboot 1.4 [0c 0q 1f 0s 0p], pxegrub 1.4 [0c 0q 0f 0s 0p], HBOOT 1.3 [0c 0q 0f 0s 1p], boot0 1.3 [0c 0q 1f 0s 0p], boot1 1.3 [0c 0q 0f 0s 0p], System Commander 1.2 [0c 0q 0f 0s 0p], Etherboot 1.2 [0c 0q 1f 0s 2p], rEFIt 1.2 [88c 0q 1f 0s 0p], Quik 1.2 [13c 0q 0f 0s 0p], OpenBSD boot 1.2 [0c 0q 0f 0s 0p], MCUboot 1.2 [0c 0q 0f 0s 8p], Optiboot 1.2 [0c 0q 0f 0s 0p], ABL 1.1 [0c 0q 0f 0s 0p], GRUB stage 1.5 1.1 [0c 0q 0f 0s 0p], SILO 1.1 [0c 0q 0f 0s 0p], TILO 1.1 [0c 0q 0f 0s 0p], TinyUF2 1.1 [0c 0q 0f 0s 0p], Yaboot 1.1 [33c 0q 3f 0s 3p], FreeLoader 1.1 [0c 0q 0f 0s 0p], TrustedGRUB2 1.1 [0c 0q 1f 193s 0p], Little Kernel 1.1 [0c 0q 0f 0s 0p], towboot 1.0 [0c 0q 0f 0s 0p], Grub2Win 1.0 [0c 0q 1f 0s 0p], Petitboot 1.0 [0c 0q 3f 0s 0p], EFIDroid 1.0 [0c 0q 0f 0s 0p], efilinux 1.0* [0c 0q 2f 0s 1p], BootIt Next Generation 1.0 [0c 0q 0f 0s 0p], XBL 1.0 [0c 0q 0f 0s 0p], Hekate 1.0 [0c 0q 0f 0s 0p], BootMii 0.9 [0c 0q 0f 0s 0p], S-Boot 0.9 [0c 0q 0f 0s 0p], 9boot 0.9 [0c 0q 0f 0s 0p], Plop Boot Manager 0.9 [114c 0q 1f 0s 0p], winresume.exe 0.9 [0c 0q 0f 0s 0p], Gumboot 0.9 [0c 0q 0f 0s 0p], Acronis OS Selector 0.9 [0c 0q 0f 0s 1p], FSBL 0.9 [0c 0q 0f 0s 0p], MLO 0.9 [0c 0q 0f 0s 0p], fusée 0.9 [0c 0q 0f 0s 5p], OS/2 Boot Manager 0.9 [0c 0q 0f 0s 0p], EMILE 0.9 [0c 0q 1f 28s 0p], PMON 0.9 [0c 0q 0f 0s 0p], pygrub 0.9 [0c 0q 0f 0s 0p], U-Boot SPL 0.9 [0c 0q 0f 0s 3p], RedBoot 0.9 [132c 0q 0f 0s 0p], zipl 0.9 [0c 0q 0f 0s 0p], CoLo 0.9 [0c 0q 0f 0s 0p] ...
+boot.efi 1.9 [0c 0q 0f 0s 0p], BootX 1.9 [0c 0q 0f 0s 0p], shim 1.8 [0c 0q 0f 0s 0p], OpenCore 1.8 [0c 0q 0f 0s 0p], Smart Boot Manager 1.8 [0c 0q 0f 0s 0p], aboot 1.7 [0c 0q 3f 16s 0p], FreeBSD loader 1.6 [0c 0q 0f 0s 0p], rEFInd 1.6 [1154c 0q 19f 0s 0p], PXELINUX 1.6 [0c 0q 0f 0s 0p], LOADLIN 1.6 [0c 0q 2f 0s 8p], boot2 1.6 [0c 0q 0f 0s 0p], Chameleon 1.5 [0c 0q 4f 0s 0p], BootMagic 1.4 [0c 0q 0f 0s 0p], Easyboot 1.4 [0c 0q 1f 0s 0p], pxegrub 1.4 [0c 0q 0f 0s 0p], boot0 1.3 [0c 0q 1f 0s 0p], HBOOT 1.3 [0c 0q 0f 0s 1p], boot1 1.3 [0c 0q 0f 0s 0p], Etherboot 1.2 [0c 0q 1f 0s 2p], System Commander 1.2 [0c 0q 0f 0s 0p], rEFIt 1.2 [88c 0q 1f 0s 0p], Quik 1.2 [13c 0q 0f 0s 0p], OpenBSD boot 1.2 [0c 0q 0f 0s 0p], MCUboot 1.2 [0c 0q 0f 0s 8p], Optiboot 1.2 [0c 0q 0f 0s 0p], GRUB stage 1.5 1.1 [0c 0q 0f 0s 0p], SILO 1.1 [0c 0q 0f 0s 0p], TILO 1.1 [0c 0q 0f 0s 0p], ABL 1.1 [0c 0q 0f 0s 0p], TinyUF2 1.1 [0c 0q 0f 0s 0p], Yaboot 1.1 [33c 0q 3f 0s 3p], FreeLoader 1.1 [0c 0q 0f 0s 0p], TrustedGRUB2 1.1 [0c 0q 1f 193s 0p], Little Kernel 1.1 [0c 0q 0f 0s 0p], towboot 1.0 [0c 0q 0f 0s 0p], Grub2Win 1.0 [0c 0q 1f 0s 0p], Petitboot 1.0 [0c 0q 3f 0s 0p], EFIDroid 1.0 [0c 0q 0f 0s 0p], efilinux 1.0* [0c 0q 2f 0s 1p], BootIt Next Generation 1.0 [0c 0q 0f 0s 0p], XBL 1.0 [0c 0q 0f 0s 0p], Hekate 1.0 [0c 0q 0f 0s 0p], 9boot 0.9 [0c 0q 0f 0s 0p], BootMii 0.9 [0c 0q 0f 0s 0p], S-Boot 0.9 [0c 0q 0f 0s 0p], Plop Boot Manager 0.9 [114c 0q 1f 0s 0p], winresume.exe 0.9 [0c 0q 0f 0s 0p], Gumboot 0.9 [0c 0q 0f 0s 0p], FSBL 0.9 [0c 0q 0f 0s 0p], Acronis OS Selector 0.9 [0c 0q 0f 0s 1p], MLO 0.9 [0c 0q 0f 0s 0p], OS/2 Boot Manager 0.9 [0c 0q 0f 0s 0p], EMILE 0.9 [0c 0q 1f 28s 0p], PMON 0.9 [0c 0q 0f 0s 0p], fusée 0.9 [0c 0q 0f 0s 5p], pygrub 0.9 [0c 0q 0f 0s 0p], U-Boot SPL 0.9 [0c 0q 0f 0s 3p], RedBoot 0.9 [132c 0q 0f 0s 0p], CoLo 0.9 [0c 0q 0f 0s 0p], zipl 0.9 [0c 0q 0f 0s 0p] ...
 
 ## Recency: lifted one tier by a rise in the last two years
 

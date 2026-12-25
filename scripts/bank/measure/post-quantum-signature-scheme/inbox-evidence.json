@@ -31,20 +31,6 @@
    "when": "2026-12-22"
   }
  ],
- "BBQ": [
-  {
-   "source": "url:https://eprint.iacr.org/search?q=MPC-in-the-head+signature",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "BLISS": [
   {
    "source": "model memory",
@@ -59,20 +45,6 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "BiBa": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Hash-based_cryptography",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Bins and Balls signature",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "CFS": [
@@ -277,7 +249,7 @@
    "when": "2026-12-22"
   }
  ],
- "LMS (Leighton-Micali Signature)": [
+ "LMS": [
   {
    "source": "https://github.com/open-quantum-safe/liboqs",
    "text": "cisco/hash-sigs",
@@ -421,32 +393,6 @@
    "text": "PORS",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "PRISM": [
-  {
-   "source": "model memory",
-   "under": "calibration probe (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "url:https://sqisign.org/",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "wiki:PRISM",
-   "under": "its own article",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "PROV": [
@@ -696,14 +642,6 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Winternitz": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Hash-based_cryptography",
-   "text": "Winternitz scheme",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "Xifrat1-Sign.I": [

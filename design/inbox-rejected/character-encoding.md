@@ -279,3 +279,65 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Ukrainian Cyrillic (suggested: race) — Alphabet name, generic, not a named encoding.
 - Z-variant (suggested: heisenbug) — Unicode variant relation, not an encoding.
 - Base36 (suggested: race) — Numeral system for numbers, not character data.
+
+## 2026-12-25
+
+- 1012 (suggested: heisenbug) — the precision check: A bare number, not a name. The encoding would be 'Code page 1012' (an ISO 646 variant), so this is an abbreviation of another entry.
+- 1013 (suggested: heisenbug) — the precision check: A bare number, not a name. The real entry is 'Code page 1013' (an ISO 646 variant), so this is an abbreviation.
+- 1014 (suggested: heisenbug) — the precision check: A bare number, not a name. The real entry is 'Code page 1014', so this is an abbreviation.
+- 1015 (suggested: heisenbug) — the precision check: A bare number, not a name. The real entry is 'Code page 1015', so this is an abbreviation.
+- 1016 (suggested: heisenbug) — the precision check: A bare number, not a name. The real entry is 'Code page 1016', so this is an abbreviation.
+- 1017 (suggested: heisenbug) — the precision check: A bare number, not a name. The real entry is 'Code page 1017', so this is an abbreviation.
+- 1018 (suggested: heisenbug) — the precision check: A bare code page number, not a name experts use; the real encoding would be 'IBM code page 1018'.
+- 1019 (suggested: heisenbug) — the precision check: A bare number is not a name; the code page is IBM CP1019 and would be an alias of that entry.
+- 1020 (suggested: heisenbug) — the precision check: A bare number. The real entry is 'Code page 1020', which has its own Wikipedia article, so this is an abbreviation of it.
+- 1021 (suggested: heisenbug) — the precision check: A bare number. The real entry is 'Code page 1021', which has its own Wikipedia article, so this is an abbreviation of it.
+- 1023 (suggested: heisenbug) — the precision check: A bare number. The real entry is 'Code page 1023', which has its own Wikipedia article, so this is an abbreviation of it.
+- 1024 (suggested: heisenbug) — the precision check: Bare number; as listed it is an unqualified code page number with no name (IBM CP1024 is an EBCDIC page, but the answer as given is a bare number, and the Wikipedia article '1024' is the year/number namesake). Not a usable name.
+- 1027 (suggested: heisenbug) — the precision check: Bare number with no encoding name; Wikipedia article is a namesake (year). IBM CP1027 exists as Japanese Latin EBCDIC, but the bare number is not a name answer.
+- 1028 (suggested: heisenbug) — the precision check: Bare number; namesake article. Not a named encoding as written.
+- 1029 (suggested: heisenbug) — the precision check: Bare number; namesake article. Not a named encoding as written.
+- 1030 (suggested: heisenbug) — the precision check: A bare code page number, not a name; the real name would be 'IBM code page 1030'.
+- 310 (suggested: heisenbug) — the precision check: A bare number, not a name; it is an IBM code page number and an alias at best.
+- 320 (suggested: heisenbug) — the precision check: A bare code page number, not a name; the real name would be 'IBM code page 320'.
+- 354 (suggested: heisenbug) — the precision check: A bare number, not a name; it is an IBM code page number and an alias at best.
+- 355 (suggested: heisenbug) — the precision check: A bare code page number, not a name; the real name would be 'IBM code page 355'.
+- 360 (suggested: heisenbug) — the precision check: Bare number from the IBM code page list; the name would be 'CP360' or 'IBM code page 360', and '360' alone reads as IBM System/360.
+- 361 (suggested: heisenbug) — the precision check: Bare code page number, not a name an expert would give as an encoding; 'CP361' would be the form.
+- 363 (suggested: heisenbug) — the precision check: Bare code page number, not a name an expert would give as an encoding; 'CP363' would be the form.
+- 371 (suggested: heisenbug) — the precision check: Bare code page number, not a name an expert would give as an encoding; 'CP371' would be the form.
+- 382 (suggested: heisenbug) — the precision check: A bare code page number, not a name; the real name would be 'IBM code page 382'.
+- 383 (suggested: heisenbug) — the precision check: A bare number, not a name; it is an IBM code page number and an alias at best.
+- 384 (suggested: heisenbug) — the precision check: Bare code page number, not a name an expert would give as an encoding; 'CP384' would be the form.
+- 3843 (suggested: heisenbug) — the precision check: Bare IBM code page number from the Wikipedia code page list, not a named encoding on its own.
+- 3844 (suggested: heisenbug) — the precision check: Bare IBM code page number from the Wikipedia code page list, not a named encoding on its own.
+- 3845 (suggested: heisenbug) — the precision check: Bare IBM code page number from the Wikipedia code page list, not a named encoding on its own.
+- 3847 (suggested: heisenbug) — the precision check: Bare IBM code page number from the Wikipedia code page list, not a named encoding on its own.
+- 3848 (suggested: heisenbug) — the precision check: Bare IBM code page number from the Wikipedia code page list, not a named encoding on its own.
+- 385 (suggested: heisenbug) — the precision check: Bare number from the code page lists; the name would be 'CP385' or 'IBM 385', and the number alone is not a name of an encoding.
+- 386 (suggested: heisenbug) — the precision check: A bare code page number, not a name; the real name would be 'IBM code page 386'.
+- 387 (suggested: heisenbug) — the precision check: A bare number, not a name; it is an IBM code page number and an alias at best.
+- 388 (suggested: heisenbug) — the precision check: Bare IBM code page number, not a named encoding; it would need a 'CP' or 'IBM' prefix.
+- 389 (suggested: heisenbug) — the precision check: Bare IBM code page number, not a named encoding; it would need a 'CP' or 'IBM' prefix.
+- 390 (suggested: heisenbug) — the precision check: Bare IBM code page number, not a named encoding; it would need a 'CP' or 'IBM' prefix.
+- 391 (suggested: heisenbug) — the precision check: Bare IBM code page number, not a named encoding; it would need a 'CP' or 'IBM' prefix.
+- 392 (suggested: heisenbug) — the precision check: Bare IBM code page number, not a named encoding; it would need a 'CP' or 'IBM' prefix.
+- 393 (suggested: heisenbug) — the precision check: Bare IBM code page number, not a named encoding; it would need a 'CP' or 'IBM' prefix.
+- 394 (suggested: heisenbug) — the precision check: A bare number, not a name; it is an IBM code page number and an alias at best.
+- 395 (suggested: heisenbug) — the precision check: A bare code page number, not a name; the real name would be 'IBM code page 395'.
+- 396 (suggested: heisenbug) — the precision check: Bare IBM code page number, listed only on the Wikipedia code page article, and not a named encoding.
+- 410 (suggested: heisenbug) — the precision check: Bare IBM code page number, not a named encoding; it would need a 'CP' or 'IBM' prefix.
+- 421 (suggested: heisenbug) — the precision check: Bare IBM code page number, not a named encoding; it would need a 'CP' or 'IBM' prefix.
+- 425 (suggested: heisenbug) — the precision check: Bare number from the Code_page list. It is a fragment of IBM code page 425 (CP425), not a name experts use alone.
+- 927 (suggested: heisenbug) — the precision check: Bare number. The real named encoding is ELOT 927 (IBM CP927), so the bare form is an abbreviation or fragment.
+- 928 (suggested: heisenbug) — the precision check: Bare number from the Code_page list. The named form would be IBM CP928 (ELOT 928), so this is a fragment.
+- 929 (suggested: heisenbug) — the precision check: Bare number from the Code_page list. The named form would be IBM CP929, so this is a fragment.
+- 944 (suggested: heisenbug) — the precision check: A bare number, not a name; it is an IBM code page number and an alias at best.
+- 946 (suggested: heisenbug) — the precision check: A bare code page number, not a name; the real name would be 'IBM code page 946'.
+- 960 (suggested: heisenbug) — the precision check: Bare number. The real named encoding is SI 960 (IBM CP960), so the bare form is an abbreviation or fragment.
+- 961 (suggested: heisenbug) — the precision check: Bare number from the Code_page list. The named form would be IBM CP961, so this is a fragment.
+- 963 (suggested: heisenbug) — the precision check: Bare number from the Code_page list. The named form would be IBM CP963, so this is a fragment.
+- 965 (suggested: heisenbug) — the precision check: Bare number from the Code_page list. The named form would be IBM CP965, so this is a fragment.
+- 966 (suggested: heisenbug) — the precision check: Bare number from the Code_page list. The named form would be IBM CP966, so this is a fragment.
+- 971 (suggested: heisenbug) — the precision check: Bare number. The real named encoding is IBM CP971 (ibm-971, the ICU mapping for EUC-KR), so the bare form is a fragment.
+- 972 (suggested: heisenbug) — the precision check: Bare number from the Code page list, not a named encoding. The Wikipedia article '972' is the integer/year namesake. IBM CCSID/code page 972 is not a recognized named scheme, so this is a bare number with no encoding name. Also an ambiguous fragment, not 'CP972'.

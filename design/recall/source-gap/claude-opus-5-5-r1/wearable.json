@@ -1,0 +1,428 @@
+{
+ "cid": "wearable",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Indian and other regional budget smartwatch brands",
+   "why": "Gadgetbridge covers devices hackers reverse-engineer and English Wikipedia categories favour Western and big Chinese makers, so high-volume Indian and South-Asian market brands have neither drivers nor category pages.",
+   "answers": [
+    {
+     "name": "Noise ColorFit",
+     "aliases": [
+      "Noise",
+      "NoiseFit"
+     ]
+    },
+    {
+     "name": "boAt Wave",
+     "aliases": [
+      "boAt",
+      "boAt Xtend"
+     ]
+    },
+    {
+     "name": "Fire-Boltt",
+     "aliases": [
+      "Fire Boltt",
+      "Fireboltt"
+     ]
+    },
+    {
+     "name": "Fastrack Reflex",
+     "aliases": [
+      "Fastrack"
+     ]
+    },
+    {
+     "name": "Titan Smart",
+     "aliases": [
+      "Titan smartwatch"
+     ]
+    },
+    {
+     "name": "Realme Watch",
+     "aliases": [
+      "Realme Band"
+     ]
+    },
+    {
+     "name": "OnePlus Watch",
+     "aliases": [
+      "OnePlus Band"
+     ]
+    },
+    {
+     "name": "Redmi Watch",
+     "aliases": [
+      "Redmi Band"
+     ]
+    },
+    {
+     "name": "Honor Band",
+     "aliases": [
+      "Honor Watch"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.gsmarena.com/makers.php3",
+     "path": "",
+     "why": "per-maker device lists include watches and bands"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.smartprix.com/smartwatches",
+     "path": "",
+     "why": "Indian smartwatch catalogue by brand"
+    }
+   ]
+  },
+  {
+   "kind": "Luxury and fashion hybrid smartwatches",
+   "why": "Hybrid analog watches with hidden tracking rarely have Gadgetbridge support or a smartwatch category tag, and the Wear OS category misses non-Wear OS luxury lines.",
+   "answers": [
+    {
+     "name": "TAG Heuer Connected",
+     "aliases": [
+      "TAG Heuer Connected Watch"
+     ]
+    },
+    {
+     "name": "Montblanc Summit",
+     "aliases": []
+    },
+    {
+     "name": "Louis Vuitton Tambour Horizon",
+     "aliases": [
+      "Tambour Horizon"
+     ]
+    },
+    {
+     "name": "Kronaby",
+     "aliases": []
+    },
+    {
+     "name": "Frederique Constant Hybrid Manufacture",
+     "aliases": [
+      "Frederique Constant Horological Smartwatch"
+     ]
+    },
+    {
+     "name": "Michael Kors Access",
+     "aliases": []
+    },
+    {
+     "name": "Skagen Falster",
+     "aliases": []
+    },
+    {
+     "name": "Movado Connect",
+     "aliases": []
+    },
+    {
+     "name": "Withings Steel HR",
+     "aliases": [
+      "Nokia Steel HR"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Wear OS devices",
+     "path": "",
+     "why": "check coverage of luxury Wear OS lines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.wareable.com/smartwatches/best-hybrid-smartwatch",
+     "path": "",
+     "why": "enumerates hybrid smartwatch lines"
+    }
+   ]
+  },
+  {
+   "kind": "Recent smart rings and screenless health bands",
+   "why": "Lines launched in the last few years often lack Wikipedia articles and Gadgetbridge drivers.",
+   "answers": [
+    {
+     "name": "Whoop",
+     "aliases": [
+      "WHOOP Strap",
+      "Whoop band"
+     ]
+    },
+    {
+     "name": "RingConn",
+     "aliases": []
+    },
+    {
+     "name": "Ultrahuman Ring",
+     "aliases": [
+      "Ultrahuman",
+      "Ultrahuman Ring Air"
+     ]
+    },
+    {
+     "name": "Circular Ring",
+     "aliases": [
+      "Circular"
+     ]
+    },
+    {
+     "name": "Amazfit Helio Ring",
+     "aliases": [
+      "Helio Ring"
+     ]
+    },
+    {
+     "name": "Evie Ring",
+     "aliases": [
+      "Movano Evie"
+     ]
+    },
+    {
+     "name": "Motiv Ring",
+     "aliases": [
+      "Motiv"
+     ]
+    },
+    {
+     "name": "Polar Loop",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Smart_ring",
+     "path": "",
+     "why": "lists smart ring makers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Whoop_(company)",
+     "path": "",
+     "why": "Whoop band line"
+    }
+   ]
+  },
+  {
+   "kind": "Children's GPS and phone watches",
+   "why": "Kids' cellular watches are sold through carriers, are locked down so hobbyists do not support them, and rarely get smartwatch category tags.",
+   "answers": [
+    {
+     "name": "Xplora",
+     "aliases": [
+      "Xplora watch"
+     ]
+    },
+    {
+     "name": "imoo Watch Phone",
+     "aliases": [
+      "imoo"
+     ]
+    },
+    {
+     "name": "Spacetalk",
+     "aliases": []
+    },
+    {
+     "name": "GizmoWatch",
+     "aliases": [
+      "Verizon Gizmo",
+      "Gizmo Watch"
+     ]
+    },
+    {
+     "name": "TickTalk",
+     "aliases": []
+    },
+    {
+     "name": "Gabb Watch",
+     "aliases": []
+    },
+    {
+     "name": "Angel Watch",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.wareable.com/kids/best-smartwatches-for-kids",
+     "path": "",
+     "why": "kids smartwatch roundup by line"
+    }
+   ]
+  },
+  {
+   "kind": "Pre-smartphone wrist computers and data watches",
+   "why": "1980s–2000s wrist computers predate the smartwatch categories and have no Gadgetbridge drivers, so only the most famous few appear.",
+   "answers": [
+    {
+     "name": "Seiko Ruputer",
+     "aliases": [
+      "Ruputer",
+      "OnHand PC"
+     ]
+    },
+    {
+     "name": "Seiko UC-2000",
+     "aliases": [
+      "UC-2000"
+     ]
+    },
+    {
+     "name": "IBM WatchPad",
+     "aliases": [
+      "WatchPad"
+     ]
+    },
+    {
+     "name": "Fossil Wrist PDA",
+     "aliases": [
+      "Abacus Wrist PDA"
+     ]
+    },
+    {
+     "name": "Microsoft SPOT",
+     "aliases": [
+      "SPOT watch",
+      "Smart Personal Objects Technology"
+     ]
+    },
+    {
+     "name": "Sony Ericsson LiveView",
+     "aliases": [
+      "LiveView"
+     ]
+    },
+    {
+     "name": "Sony SmartWatch",
+     "aliases": []
+    },
+    {
+     "name": "Samsung SPH-WP10",
+     "aliases": [
+      "Samsung watch phone"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Calculator_watch",
+     "path": "",
+     "why": "lists early computing watches"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Smartwatch",
+     "path": "",
+     "why": "history section names early lines"
+    }
+   ]
+  },
+  {
+   "kind": "Open-hardware and DIY watch boards",
+   "why": "Gadgetbridge has drivers only for PineTime and Bangle.js, and most hobbyist boards have no Wikipedia article.",
+   "answers": [
+    {
+     "name": "Watchy",
+     "aliases": [
+      "SQFMI Watchy"
+     ]
+    },
+    {
+     "name": "LilyGO T-Watch",
+     "aliases": [
+      "T-Watch",
+      "TTGO T-Watch"
+     ]
+    },
+    {
+     "name": "ZSWatch",
+     "aliases": []
+    },
+    {
+     "name": "Sensor Watch",
+     "aliases": [
+      "Oddly Specific Objects Sensor Watch"
+     ]
+    },
+    {
+     "name": "Open Smartwatch",
+     "aliases": [
+      "OSW"
+     ]
+    },
+    {
+     "name": "Banglejs 2",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/smartwatch",
+     "path": "",
+     "why": "open-source watch hardware repos"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.asteroidos.org/index.php/Main_Page",
+     "path": "",
+     "why": "lists ported and hobby watches"
+    }
+   ]
+  },
+  {
+   "kind": "Golf GPS watches",
+   "why": "Niche sport-specific watch lines from golf brands are missing from both the general smartwatch categories and Gadgetbridge.",
+   "answers": [
+    {
+     "name": "Shot Scope",
+     "aliases": []
+    },
+    {
+     "name": "Bushnell iON",
+     "aliases": [
+      "Bushnell Golf watch"
+     ]
+    },
+    {
+     "name": "Voice Caddie",
+     "aliases": []
+    },
+    {
+     "name": "SkyCaddie LX",
+     "aliases": [
+      "SkyCaddie"
+     ]
+    },
+    {
+     "name": "GolfBuddy",
+     "aliases": [
+      "GolfBuddy aim"
+     ]
+    },
+    {
+     "name": "Izzo Swami",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.golfmonthly.com/buying-advice/best-golf-gps-watches",
+     "path": "",
+     "why": "golf GPS watch lines"
+    }
+   ]
+  }
+ ]
+}

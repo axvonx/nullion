@@ -103,6 +103,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:50 UTC",
    "why": ""
+  },
+  {
+   "of": "AV1",
+   "outcome": "aliased to AV1",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "libaom is AOMedia's reference implementation of AV1, so same codec."
   }
  ],
  "AVC1": [
@@ -232,6 +240,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "Gryphon's Anim Compressor, a real FFmpeg video codec"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry."
   }
  ],
  "AV_CODEC_ID_ARGO": [
@@ -254,6 +269,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "Argonaut Games video codec, decoded by FFmpeg"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count."
   }
  ],
  "AV_CODEC_ID_FMVC": [
@@ -276,6 +298,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "FM Screen Capture Codec, a real video codec"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC)."
   }
  ],
  "AV_CODEC_ID_FRWU": [
@@ -310,6 +339,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "MS Expression Encoder Screen codec, a real video codec"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2)."
   }
  ],
  "AV_CODEC_ID_MV30": [
@@ -332,6 +368,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "MidiVid 3.0, a real video codec; FFmpeg codec ID"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry."
   }
  ],
  "AV_CODEC_ID_MVDV": [
@@ -354,6 +397,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "MidiVid VQ, a real video codec; FFmpeg codec ID"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV)."
   }
  ],
  "AV_CODEC_ID_MVHA": [
@@ -376,6 +426,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "MidiVid Archive, a real lossless video codec; FFmpeg codec ID"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry."
   }
  ],
  "Apple Animation": [
@@ -466,6 +523,14 @@
    "verdict": "alias",
    "when": "2026-12-23 00:50 UTC",
    "why": "FORscene codec is the Blackbird codec family."
+  },
+  {
+   "of": "Blackbird",
+   "outcome": "aliased to Blackbird",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "FORscene codec is the Blackbird codec family."
   }
  ],
  "Blackmagic RAW": [
@@ -489,6 +554,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 00:50 UTC",
+   "why": "Obscure listed name; can't confirm codec versus encoder product."
+  },
+  {
+   "first_why": "Blu-code is an uncertain obscure codec name.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:12 UTC",
    "why": "Obscure listed name; can't confirm codec versus encoder product."
   }
  ],
@@ -562,6 +637,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 00:50 UTC",
    "why": "Ambiguous acronym; can't confirm which codec is meant."
+  },
+  {
+   "first_why": "CTW could be a codec; ambiguous.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Ambiguous acronym; can't confirm which codec is meant."
   }
  ],
  "CU-SeeMe": [
@@ -580,6 +665,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 00:50 UTC",
+   "why": "Same codec, longer name."
+  },
+  {
+   "of": "CU-SeeMe",
+   "outcome": "aliased to CU-SeeMe",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "Same codec, longer name."
   }
  ],
@@ -624,6 +717,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 00:50 UTC",
+   "why": "SP2 is a version of the same product."
+  },
+  {
+   "of": "Cinema Craft Encoder",
+   "outcome": "aliased to MPEG-2",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "SP2 is a version of the same product."
   }
  ],
@@ -797,6 +898,14 @@
    "verdict": "alias",
    "when": "2026-12-23 00:50 UTC",
    "why": "Firebird is the original FORscene codec, predecessor of Blackbird."
+  },
+  {
+   "of": "Blackbird",
+   "outcome": "aliased to Blackbird",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Firebird is the original FORscene codec, predecessor of Blackbird."
   }
  ],
  "Flash Video": [
@@ -941,6 +1050,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 00:50 UTC",
+   "why": "Higher-grade variant of HDCAM."
+  },
+  {
+   "of": "HDCAM",
+   "outcome": "aliased to HDCAM",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "Higher-grade variant of HDCAM."
   }
  ],
@@ -1089,6 +1206,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "Animated JPEG XL, implemented as a video codec in FFmpeg"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL."
   }
  ],
  "LJPEG": [
@@ -1168,6 +1292,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:50 UTC",
    "why": ""
+  },
+  {
+   "of": "MPEG-4 Part 2",
+   "outcome": "aliased to MPEG-4 Part 2",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "MPEG-4 Visual is the official name of MPEG-4 Part 2."
   }
  ],
  "MPEG-4 SStP": [
@@ -1432,6 +1564,17 @@
    "verdict": "alias",
    "when": "2026-12-23 00:50 UTC",
    "why": "Short name for Intel Quick Sync Video"
+  },
+  {
+   "first_why": "Hardware encoder tech, not strictly a codec",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Intel Quick Sync Video",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Short name for Intel Quick Sync Video"
   }
  ],
  "RAI": [
@@ -1462,6 +1605,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 00:50 UTC",
+   "why": "REDCODE RAW is the same codec as REDCODE."
+  },
+  {
+   "of": "REDCODE",
+   "outcome": "aliased to REDCODE",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "REDCODE RAW is the same codec as REDCODE."
   }
  ],
@@ -1750,6 +1901,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 00:50 UTC",
    "why": "Likely a commercial HEVC decoder product; cannot confirm"
+  },
+  {
+   "first_why": "UHDcode is Sony's UHD codec/decoder name; unclear if a codec standard.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Likely a commercial HEVC decoder product; cannot confirm"
   }
  ],
  "V-Nova LCEVC": [
@@ -1882,6 +2043,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 00:50 UTC",
    "why": "Unverified Sony naming with no source behind it."
+  },
+  {
+   "first_why": "X-H264UC is Sony's H.264 variant naming; unclear as distinct codec.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Unverified Sony naming with no source behind it."
   }
  ],
  "XDCAM": [
@@ -1903,6 +2074,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 00:50 UTC",
+   "why": "XDCAM HD422 is a profile variant of XDCAM."
+  },
+  {
+   "of": "XDCAM",
+   "outcome": "aliased to XDCAM",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "XDCAM HD422 is a profile variant of XDCAM."
   }
  ],

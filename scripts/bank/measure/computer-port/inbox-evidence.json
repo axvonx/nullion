@@ -1,12 +1,4 @@
 {
- "+12 V Power Connector": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Power_supply_unit_(computer)",
-   "text": "+12 V Power Connector",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "1 MHz bus": [
   {
    "source": "model memory",
@@ -87,14 +79,6 @@
    "when": "2026-12-22"
   }
  ],
- "6-pin / 8-pin PCIe power connector": [
-  {
-   "source": "https://en.wikipedia.org/wiki/ATX",
-   "text": "6- or 8-pin PCIe power connector",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "6.35 mm jack": [
   {
    "source": "model memory",
@@ -141,6 +125,12 @@
    "text": "AT power connector",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AT power connector, P8 and P9",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "ATX 24-pin": [
@@ -171,12 +161,24 @@
    "under": "named by claude-opus-5-6-r1; also called 4-pin CPU power, P4 connector",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Power_supply_unit_(computer)",
+   "text": "+12 V Power Connector",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ATX12V / EPS12V power connector": [
   {
    "source": "https://en.wikipedia.org/wiki/Power_supply_unit_(computer)",
    "text": "ATX12V power connector / 4-pin EPS12V connector",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Power_supply_unit_(computer)",
+   "text": "P4 connector",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -195,14 +197,6 @@
    "text": "AV Multi",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Amiga video port": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Amiga 23-pin video, Amiga RGB port, DB-23 video",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "Amphenol 50-pin": [
@@ -427,6 +421,12 @@
    "under": "named by claude-opus-5-5-r1; also called Amiga 23-pin, Amiga video port",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Amiga 23-pin video, Amiga RGB port, DB-23 video",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "DB-60": [
@@ -495,14 +495,6 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called C64 cassette port, Commodore cassette port",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Digital Control Bus": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Digital_Control_Bus",
-   "text": "Proprietary MIDI-like electronic port",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Digital Interface for Video and Audio": [
@@ -870,21 +862,6 @@
    "when": "2026-12-22"
   }
  ],
- "IDC": [
-  {
-   "source": "https://en.wikipedia.org/wiki/D-subminiature",
-   "text": "IDC",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 208",
-   "text": "IDC (electrical connector)",
-   "under": "Wikipedia Category:Electrical connectors (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "IDC connector": [
   {
    "source": "url:https://en.wikipedia.org/wiki/JST_connector",
@@ -1201,27 +1178,17 @@
    "when": "2026-12-06"
   }
  ],
- "P4 connector": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Power_supply_unit_(computer)",
-   "text": "P4 connector",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "P8/P9": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called AT power connector, P8 and P9",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "PCIe 8-pin power connector": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called 6+2 pin, 8-pin PCIe, PCI Express 8-pin, PCIe power connector",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/ATX",
+   "text": "6- or 8-pin PCIe power connector",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -1523,14 +1490,6 @@
    "when": "2026-12-22"
   }
  ],
- "Small Form-factor Pluggable (SFP)": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Small_Form-factor_Pluggable",
-   "text": "Modular communications interface",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Smart Connector": [
   {
    "source": "model memory",
@@ -1631,14 +1590,6 @@
    "when": "2026-12-06"
   }
  ],
- "Twinax": [
-  {
-   "source": "https://en.wikipedia.org/wiki/D-subminiature",
-   "text": "Twinax",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Unified Display Interface": [
   {
    "source": "https://en.wikipedia.org/wiki/Unified_Display_Interface",
@@ -1655,7 +1606,13 @@
    "when": "2026-12-07"
   }
  ],
- "VIVO": [
+ "Video-in video-out": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Video-in_video-out",
+   "text": "Bidirectional graphics port standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_video_connectors",
    "text": "VIVO",
@@ -1669,28 +1626,12 @@
    "when": "2026-12-06"
   }
  ],
- "Video-in video-out": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Video-in_video-out",
-   "text": "Bidirectional graphics port standard",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Wii Nunchuk connector": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Nunchuk port, Wii Remote expansion port",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "X2 transceiver": [
-  {
-   "source": "https://en.wikipedia.org/wiki/X2_transceiver",
-   "text": "10 gigabit per second modular fiber optic interface intended for use in routers",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "phone connector": [

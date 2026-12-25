@@ -1,32 +1,10 @@
 {
- "ALM": [
-  {
-   "source": "github:efficient/HOPE README.md",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called ALM compression, Antoshenkov-Lomet-Murray",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "AZ64": [
   {
    "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
    "text": "AZ64",
    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "BLOCKDICT_COMP": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called block dictionary compression",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "BUFF": [
@@ -44,14 +22,6 @@
   }
  ],
  "Bit-vector encoding": [
-  {
-   "source": "model memory",
-   "under": "claude-haiku-5-5",
-   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
-   "when": "2026-12-21"
-  }
- ],
- "Block dictionary": [
   {
    "source": "model memory",
    "under": "claude-haiku-5-5",
@@ -89,17 +59,7 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called common delta, common delta compression, commondelta",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Compressed common delta": [
-  {
-   "source": "model memory",
-   "under": "claude-haiku-5-5",
-   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
-   "when": "2026-12-21"
-  }
- ],
- "Compressed delta range": [
+  },
   {
    "source": "model memory",
    "under": "claude-haiku-5-5",
@@ -115,34 +75,18 @@
    "when": "2026-12-21"
   }
  ],
- "DELTA32K": [
-  {
-   "source": "url:https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called delta 32k",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "DELTARANGE_COMP": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called delta range, deltarange",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "DELTAVAL": [
+  },
   {
    "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called delta value encoding",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
+   "under": "claude-haiku-5-5",
+   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "DICT_FSST": [
@@ -223,77 +167,11 @@
    "when": "2026-12-21"
   }
  ],
- "Exponential-Golomb coding": [
-  {
-   "source": "local:refs/wikipedia-lists/List_of_algorithms.links.txt",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "wiki:Category:Entropy coding",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "wiki:Category:Lossless compression algorithms",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "wiki:Exponential-Golomb coding",
-   "under": "its own article",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Exp-Golomb, exponential Golomb",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Fibonacci coding": [
-  {
-   "source": "local:refs/wikipedia-lists/List_of_algorithms.links.txt",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "wiki:Category:Lossless compression algorithms",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "wiki:Fibonacci coding",
-   "under": "its own article",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Fibonacci code",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "FrequencyPartitionEncoding": [
   {
    "source": "https://github.com/facebookincubator/nimble/dwio/nimble/encodings",
    "text": "FrequencyPartitionEncoding",
    "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "GCDDELTA": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called GCD delta",
-   "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
  ],
@@ -325,14 +203,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Golomb, Golomb code",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Hu-Tucker coding": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Hu-Tucker, Hu–Tucker code",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -459,26 +329,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Quantities Multipliers and eXtractor",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "RLBE": [
-  {
-   "source": "github:apache/tsfile java/tsfile/src/main/java/org/apache/tsfile/encoding/encoder",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://iotdb.apache.org/UserGuide/latest/Technical-Insider/Encoding-and-Compression.html",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called run-length binary encoding",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -636,20 +486,6 @@
    "source": "https://github.com/facebookincubator/nimble/dwio/nimble/encodings",
    "text": "SimdForBitpackEncoding",
    "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "ndzip": [
-  {
-   "source": "github:hpdps-group/FCBench README.md",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called nd-zip",
-   "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
  ],

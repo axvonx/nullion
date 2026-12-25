@@ -5,12 +5,12 @@
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 2 (1%) | 2 | 0 |
-| npe | 22 (16%) | 18 | 0 |
-| leak | 16 (12%) | 25 | 0 |
-| race | 13 (10%) | 33 | 0 |
-| heisenbug | 81 (60%) | 56 | 0 |
+| npe | 22 (16%) | 22 | 0 |
+| leak | 16 (12%) | 16 | 0 |
+| race | 13 (10%) | 13 | 0 |
+| heisenbug | 81 (60%) | 81 | 0 |
 
-Same tier as today: 96/134 (72%).
+Same tier as today: 134/134 (100%).
 
 ## Off-by-one (2)
 
@@ -30,7 +30,7 @@ Debbugs 2.0 [0c 0q 1f 0s 54p], GLPI 1.8 [1058c 13q 8f 0s 6p], TestTrack 1.7 [0c 
 
 ## Heisenbug (81)
 
-TAPD 2.0 [0c 0q 0f 0s 0p], Backlog 1.9 [0c 0q 0f 0s 0p], Microsoft Connect 1.9 [0c 0q 0f 0s 0p], Google Code Issues 1.7 [0c 0q 0f 0s 0p], BugNet 1.6 [0c 0q 0f 0s 0p], Gitee issues 1.6 [0c 0q 0f 0s 0p], Taiga 1.6 [0c 0q 0f 0s 0p], BugTracker.NET 1.6 [0c 9q 0f 0s 0p], Flyspray 1.6 [0c 0q 6f 385s 0p], Zoho BugTracker 1.6 [0c 0q 0f 0s 0p], Rally 1.6 [0c 0q 1f 0s 0p], codebeamer 1.4 [0c 0q 0f 0s 0p], TeamForge 1.4 [0c 9q 0f 0s 1p], GNATS 1.4 [74c 0q 5f 0s 0p], PingCode 1.4 [0c 0q 0f 0s 0p], Savannah 1.4 [0c 0q 0f 0s 12p], Yandex Tracker 1.4 [0c 0q 0f 0s 0p], Assembla Tickets 1.4 [0c 0q 0f 0s 0p], TeamTrack 1.4 [0c 0q 0f 0s 0p], BugHerd 1.3 [0c 0q 0f 0s 3p], ZenTao 1.3 [0c 0q 0f 0s 0p], Roundup 1.3 [0c 0q 9f 0s 0p], Huly 1.2 [0c 0q 1f 0s 2p], Plane 1.2 [0c 0q 1f 0s 0p], git-issue 1.2 [0c 0q 1f 890s 0p], Axosoft 1.1 [0c 4q 0f 0s 0p], todo.sr.ht 1.1 [0c 0q 1f 0s 4p], Jitterbug 1.1 [0c 0q 0f 0s 0p], Pagure Issues 1.1 [0c 0q 0f 0s 16p], Hansoft 1.1 [0c 0q 0f 0s 0p], Codebase 1.1 [0c 0q 0f 0s 0p], Faveo Helpdesk 1.1 [0c 0q 0f 0s 0p], Gogs Issues 1.0 [0c 0q 0f 0s 0p], JTrac 1.0 [0c 0q 1f 0s 0p], ditz 1.0 [0c 0q 1f 0s 0p], Helix ALM 0.9 [199c 0q 0f 0s 0p], Sun Bug Database 0.9 [0c 0q 0f 0s 0p], Pagure 0.9 [0c 0q 5f 0s 16p], FusionForge 0.9 [0c 0q 2f 0s 1p], The Bug Genie 0.9 [0c 0q 0f 0s 0p], Apache Allura 0.9 [285c 0q 0f 0s 0p], WebIssues 0.8 [0c 0q 1f 0s 0p], Bontq 0.8 [0c 0q 0f 0s 0p], iTracker 0.8 [0c 0q 0f 0s 0p], Bugs Everywhere 0.8 [0c 0q 1f 0s 0p], Scarab 0.8 [0c 0q 0f 0s 0p], Forgejo issues 0.8 [0c 0q 0f 0s 12p], ClearDDTS 0.8 [0c 0q 0f 0s 0p], Shortcut 0.8 [0c 0q 2f 0s 0p], CMVC 0.8 [0c 0q 0f 0s 1p], Eventum 0.8 [0c 0q 0f 0s 0p], Sifter 0.7 [0c 0q 2f 0s 0p], Bugster 0.7 [0c 0q 0f 0s 0p], PVCS Tracker 0.7 [0c 0q 0f 0s 0p], Bugsted 0.7 [0c 0q 0f 0s 0p], phpBugTracker 0.7 [0c 0q 0f 0s 2p], Omnitracker 0.7 [0c 0q 0f 0s 0p], TrackerSuite.Net 0.7 [0c 0q 0f 0s 0p], Visual Intercept 0.7 [0c 0q 0f 0s 0p], Endeavour Software Project Management 0.6 [83c 0q 10f 0s 0p] ...
+TAPD 2.0 [0c 0q 0f 0s 0p], Backlog 1.9 [0c 0q 0f 0s 0p], Microsoft Connect 1.9 [0c 0q 0f 0s 0p], Google Code Issues 1.7 [0c 0q 0f 0s 0p], BugNet 1.6 [0c 0q 0f 0s 0p], Gitee issues 1.6 [0c 0q 0f 0s 0p], Taiga 1.6 [0c 0q 0f 0s 0p], BugTracker.NET 1.6 [0c 9q 0f 0s 0p], Flyspray 1.6 [0c 0q 6f 385s 0p], Zoho BugTracker 1.6 [0c 0q 0f 0s 0p], Rally 1.6 [0c 0q 1f 0s 0p], codebeamer 1.4 [0c 0q 0f 0s 0p], TeamForge 1.4 [0c 9q 0f 0s 1p], GNATS 1.4 [74c 0q 5f 0s 0p], PingCode 1.4 [0c 0q 0f 0s 0p], Savannah 1.4 [0c 0q 0f 0s 12p], Yandex Tracker 1.4 [0c 0q 0f 0s 0p], Assembla Tickets 1.4 [0c 0q 0f 0s 0p], TeamTrack 1.4 [0c 0q 0f 0s 0p], BugHerd 1.3 [0c 0q 0f 0s 3p], Roundup 1.3 [0c 0q 9f 0s 0p], ZenTao 1.3 [0c 0q 0f 0s 0p], Huly 1.2 [0c 0q 1f 0s 2p], Plane 1.2 [0c 0q 1f 0s 0p], git-issue 1.2 [0c 0q 1f 890s 0p], todo.sr.ht 1.1 [0c 0q 1f 0s 4p], Axosoft 1.1 [0c 4q 0f 0s 0p], Jitterbug 1.1 [0c 0q 0f 0s 0p], Hansoft 1.1 [0c 0q 0f 0s 0p], Codebase 1.1 [0c 0q 0f 0s 0p], Faveo Helpdesk 1.1 [0c 0q 0f 0s 0p], Pagure Issues 1.1 [0c 0q 0f 0s 16p], Gogs Issues 1.0 [0c 0q 0f 0s 0p], JTrac 1.0 [0c 0q 1f 0s 0p], ditz 1.0 [0c 0q 1f 0s 0p], Helix ALM 0.9 [199c 0q 0f 0s 0p], Sun Bug Database 0.9 [0c 0q 0f 0s 0p], Pagure 0.9 [0c 0q 5f 0s 16p], FusionForge 0.9 [0c 0q 2f 0s 1p], The Bug Genie 0.9 [0c 0q 0f 0s 0p], Apache Allura 0.9 [285c 0q 0f 0s 0p], WebIssues 0.8 [0c 0q 1f 0s 0p], Bontq 0.8 [0c 0q 0f 0s 0p], Bugs Everywhere 0.8 [0c 0q 1f 0s 0p], Scarab 0.8 [0c 0q 0f 0s 0p], iTracker 0.8 [0c 0q 0f 0s 0p], Forgejo issues 0.8 [0c 0q 0f 0s 12p], ClearDDTS 0.8 [0c 0q 0f 0s 0p], Shortcut 0.8 [0c 0q 2f 0s 0p], CMVC 0.8 [0c 0q 0f 0s 1p], Eventum 0.8 [0c 0q 0f 0s 0p], Sifter 0.7 [0c 0q 2f 0s 0p], Bugster 0.7 [0c 0q 0f 0s 0p], Bugsted 0.7 [0c 0q 0f 0s 0p], PVCS Tracker 0.7 [0c 0q 0f 0s 0p], phpBugTracker 0.7 [0c 0q 0f 0s 2p], Omnitracker 0.7 [0c 0q 0f 0s 0p], TrackerSuite.Net 0.7 [0c 0q 0f 0s 0p], Visual Intercept 0.7 [0c 0q 0f 0s 0p], Endeavour Software Project Management 0.6 [83c 0q 10f 0s 0p] ...
 
 ## Recency: lifted one tier by a rise in the last two years
 

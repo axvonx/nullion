@@ -336,14 +336,6 @@ id: cad-software · domain: data-graphics-algorithms · status: approved
 
 ## Inbox
 - CGM (Convergent Geometric Modeling) | CGM (suggested: heisenbug)
-- CLO3D (suggested: race)
-- Materialise Mimics (suggested: race)
-- Scan2CAD (suggested: race)
-- 3D Slash (suggested: heisenbug)
-- DriveWorks (suggested: race)
-- Gmsh (suggested: race)
-- STAAD (suggested: leak)
-- ATMOS (suggested: heisenbug)
 - Geopter (suggested: race)
 - KCM (suggested: heisenbug)
 - Overdrive (suggested: leak)

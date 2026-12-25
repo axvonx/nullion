@@ -77,3 +77,14 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Ravi Kannan (suggested: race) — Wikipedia classifies him only as an Indian mathematician
 - Robin Hunicke (suggested: race) — Not classified as Asian American or Pacific Islander
 - Yasuo Matsuyama (suggested: heisenbug) — Japanese researcher; not shown as Asian American.
+
+## 2026-12-25
+
+- Syed Jafar (suggested: heisenbug) — the precision check: The article is probably the wireless/information-theory EE professor, whose computing notability and AAPI classification on Wikipedia are doubtful. I am unsure, so false.
+- Prabhat Mishra (suggested: heisenbug) — the precision check: Prabhat Mishra is an Indian-American computer science professor (University of Florida), but I'm not sure he is classified as Asian American on Wikipedia; unsure, so rejected.
+- Subbarao Kambhampati (suggested: heisenbug) — the precision check: Real AI researcher (Arizona State, AAAI president), but there is no source line and I'm unsure Wikipedia classifies him as Asian American.
+- Ravi Sandhu (suggested: race) — the precision check: Real computer security researcher (RBAC, UTSA), but there is no source line and I'm unsure of the Asian American classification; unsure so rejected.
+- Guy Kawasaki (suggested: leak) — the precision check: Japanese American, but notable as an Apple evangelist and marketer, venture capitalist and author rather than for documented computing work of his own; borderline, rejected.
+- Crystal Lee (suggested: heisenbug) — the precision check: The name is on a Taiwanese Americans list, but I cannot confirm that this Crystal Lee is a computing pioneer. I am unsure, so false.
+- Divya Narendra (suggested: heisenbug) — the precision check: American businessman and co-founder of ConnectU, known for the Facebook lawsuit; notability is business and legal, not documented computing work, and the evidence shows no Asian American classification.
+- Jenova Chen (suggested: race) — the precision check: Chinese-born game designer (thatgamecompany) in the video game categories, but his notability is game design rather than computing pioneering. Wikipedia lists him as a video game designer, not as a computing figure.

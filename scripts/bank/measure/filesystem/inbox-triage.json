@@ -56,6 +56,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:34 UTC",
    "why": "Shared-disk filesystem implementation with Wikipedia article"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: Listed in List of file systems and has an article, but it is a clustered (distributed) file system for IBM mainframes/Blue Whale; out of scope as clustered."
   }
  ],
  "Captive NTFS": [
@@ -160,6 +167,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:34 UTC",
    "why": "Red Hat Global File System; shared-disk filesystem in Linux kernel (gfs2)"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: GFS (Global File System, Red Hat) is a clustered/shared-disk filesystem, out of scope as network/distributed. Evidence only shows BeeGFS lines, which is a distributed filesystem and a different name; disambiguation page only. Tier 'Memory leak' also doesn't fit."
   }
  ],
  "HFS0": [
@@ -324,6 +338,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:34 UTC",
    "why": "Shared-disk cluster filesystem implementation on comparison list; not a network filesystem"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: Listed in comparison, but PSFS is a clustered shared-disk file system; borderline distributed/cluster. Still, it is a local-disk shared-storage implementation... treated as cluster FS, out of scope."
   }
  ],
  "QDOS": [
@@ -365,6 +386,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:34 UTC",
    "why": "QNX filesystem (qnx4/qnx6), in Linux kernel and Wikipedia list"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: QNX is an operating system; the list entry refers to its filesystems (QNX4 fs, Power-Safe), not a filesystem name itself. It is a namesake/OS rather than a filesystem implementation, so it is not a valid answer."
   }
  ],
  "RFS": [
@@ -397,6 +425,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:34 UTC",
    "why": "Samsung Robust File System, a FAT-compatible flash filesystem used on phones"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: No source line; ambiguous name (Remote File Sharing is a network FS, out of scope; also Resident File System/others). Unsure it names an in-scope local filesystem."
   }
  ],
  "RPMsgFS": [
@@ -450,6 +485,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 04:34 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "SFS is ambiguous (e.g. Amiga Smart File System); this one is a network filesystem."
   }
  ],
  "SSDFS": [
@@ -551,6 +593,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:34 UTC",
    "why": "Quantum's shared-disk SAN filesystem; listed implementation, not network protocol"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: Listed in List of file systems, but StorNext (SNFS) is a SAN shared-disk clustered/distributed file system; out of scope as network/distributed."
   }
  ],
  "Strata": [
@@ -595,6 +644,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 04:34 UTC",
    "why": "Appears to be vendor name; cannot confirm it names a filesystem"
+  },
+  {
+   "first_why": "Swiss Vault is a vendor storage product, not clearly a filesystem name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Appears to be vendor name; cannot confirm it names a filesystem"
   }
  ],
  "SysV fs": [
@@ -622,6 +681,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:34 UTC",
    "why": "TRSDOS is the real TRS-80 disk operating system filesystem."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope."
   }
  ],
  "UCSD p-System filesystem": [
@@ -674,6 +740,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): TRSDOS (TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.)",
    "verdict": "unsure",
    "when": "2026-12-23 04:34 UTC",
+   "why": "Comparison-list entry; cannot verify what UniFS is or its scope"
+  },
+  {
+   "first_why": "UniFS listed in comparison; obscure, unclear if local fs",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Comparison-list entry; cannot verify what UniFS is or its scope"
   }
  ],

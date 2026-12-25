@@ -621,14 +621,6 @@
    "when": "2026-12-22"
   }
  ],
- "Eudex": [
-  {
-   "source": "https://github.com/chrislit/abydos/abydos/distance",
-   "text": "_eudex",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Eudex distance": [
   {
    "source": "model memory",
@@ -1286,32 +1278,6 @@
    "when": "2026-12-22"
   }
  ],
- "METEOR": [
-  {
-   "source": "github:huggingface/evaluate metrics",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "wiki:Category:Evaluation of machine translation",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "wiki:METEOR",
-   "under": "its own article",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called METEOR score, Metric for Evaluation of Translation with Explicit ORdering",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "MLIPNS": [
   {
    "source": "github:chrislit/abydos abydos/distance",
@@ -1664,9 +1630,7 @@
    "under": "named by claude-opus-5-5-r1; also called Rogers-Tanimoto similarity",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Rogers-Tanimoto similarity": [
+  },
   {
    "source": "github:chrislit/abydos abydos/distance/__init__.py",
    "under": "a list naming it",
@@ -1708,9 +1672,7 @@
    "under": "named by claude-opus-5-5-r1; also called Syllable Alignment Pattern Searching",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "SAPS (Syllable Alignment Pattern Searching)": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called SAPS, syllable alignment distance",
@@ -1980,22 +1942,6 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "_ozbay": [
-  {
-   "source": "https://github.com/chrislit/abydos/abydos/distance",
-   "text": "_ozbay",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "_shapira_storer_i": [
-  {
-   "source": "https://github.com/chrislit/abydos/abydos/distance",
-   "text": "_shapira_storer_i",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "chrF": [

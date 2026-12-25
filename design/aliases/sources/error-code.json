@@ -109,6 +109,57 @@
    "title": "Binary Golay code",
    "wikidata": []
   },
+  "Chipkill": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "lead": "<b>Chipkill</b> is IBM's trademark for a form of advanced error checking and correcting (ECC) computer memory technology that protects memory systems from single memory chip failures and multi-bit errors from any portion of a single memory chip.",
+   "missing": false,
+   "qid": "Q2963861",
+   "redirects": {
+    "Advanced ECC": [],
+    "Chipspare": [
+     "Redirects from related words"
+    ],
+    "ECC Chipkill": [],
+    "Extended ECC": [
+     "Redirects from related words"
+    ],
+    "Single device data correction": [
+     "Redirects from related words"
+    ]
+   },
+   "title": "Chipkill",
+   "wikidata": [
+    "Intel DDDC",
+    "Intel x8 SDDC"
+   ]
+  },
+  "Color code": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "lead": "A <b>color code</b> is a system for encoding and representing non-color information with colors to facilitate communication. This information tends to be categorical (representing unordered/qualitative categories) though may also be sequential (representing an ordered/quantitative variable).",
+   "missing": false,
+   "qid": "Q1738927",
+   "redirects": {
+    "Color coded": [],
+    "Color codes": [
+     "Redirects from plurals"
+    ],
+    "Color coding": [],
+    "Color-code": [],
+    "Color-coded": [],
+    "Colour code": [
+     "Redirects from British spelling"
+    ],
+    "Colour codes": [],
+    "Colour coding": [],
+    "Colour signal lights": []
+   },
+   "title": "Color code",
+   "wikidata": [
+    "color coding"
+   ]
+  },
   "Concatenated error correction code": {
    "disambiguation": false,
    "fetched": "2026-12-22",
@@ -1143,6 +1194,20 @@
    "redirect": true,
    "to": "Adler-32"
   },
+  "Advanced ECC": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chipkill"
+  },
+  "BB code": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "BBCode"
+  },
   "Bch error correcting codes": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1255,6 +1320,43 @@
    "redirect": false,
    "to": null
   },
+  "Color coded": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Color code"
+  },
+  "Colour code": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [
+    "Redirects from British spelling"
+   ],
+   "redirect": true,
+   "to": "Color code"
+  },
+  "Colour codes": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Color code"
+  },
+  "Colour coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Color code"
+  },
+  "Colour signal lights": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Color code"
+  },
   "Committee on Uniform Securities Identification Procedures check digit": {
    "disambiguation": false,
    "fetched": "2026-12-22",
@@ -1352,6 +1454,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Even code"
+  },
+  "ECC Chipkill": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Chipkill"
   },
   "FCS-32": {
    "disambiguation": false,
@@ -1495,6 +1604,20 @@
   "ISO/IEC 7064 MOD 97-10": {
    "disambiguation": false,
    "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Intel DDDC": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Intel x8 SDDC": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -1802,6 +1925,13 @@
    "redirect": true,
    "to": "Reed–Solomon error correction"
   },
+  "SITOR": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "SITOR"
+  },
   "SYSV sum": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1815,6 +1945,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Reed–Solomon error correction"
+  },
+  "TBCC": {
+   "disambiguation": true,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "TBCC"
   },
   "Trellis": {
    "disambiguation": false,
@@ -1959,6 +2096,13 @@
    ],
    "redirect": true,
    "to": "Code"
+  },
+  "color coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Color code"
   },
   "container number check digit": {
    "disambiguation": false,

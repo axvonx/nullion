@@ -7,10 +7,6 @@ id: home-computer-1980s · domain: hardware-security-history · status: approved
 - Apple II | apple2 | Apple ][ | Apple IIe | Apple II Plus | Apple IIc Plus | Apple //e | Apple II family | Apple // family | Apple II Computer | Apple Two | Apple II series (auto)
 - Macintosh Plus | Mac Plus (auto)
 
-## Works on my machine
-- Jupiter Ace
-  note: Forth instead of BASIC in 1982: a bold choice, and the market answered in reverse Polish.
-
 ## Null pointer exception
 - VIC-20 | vic10 | Commodore VIC-20 | VC-20 | VIC-1001 | Commodore VC-20 | Commodore VIC-1001 (auto)
 - Apple Macintosh 128K | mac128 | Mac 128K | Macintosh 128K | Macintosh | Apple Macintosh | Original Macintosh | Original Macintosh 128K | Original Apple Macintosh | First Macintosh (auto)
@@ -193,7 +189,7 @@ id: home-computer-1980s · domain: hardware-security-history · status: approved
 - MikroMikko (auto)
 - Pied Piper Communicator 1 (auto)
 - Actrix (auto)
-- D8000 | Dismac D-8000 (auto)
+- D8000 | Dismac D-8000 | Dismac D-8001 | Dismac D-8002 (auto)
 - Dimension 68000 (auto)
 - E'Lite (auto)
 - Gorenje Dialog (auto)
@@ -211,7 +207,7 @@ id: home-computer-1980s · domain: hardware-security-history · status: approved
 - NEC PC-6001mkIISR | NEC PC-6001 MK2 SR (auto)
 - NEC PC-6601 (auto)
 - NEC PC-8801mkIISR (auto)
-- Prológica CP 400 Color (auto)
+- Prológica CP 400 Color | Prológica CP 400 Color II (auto)
 - Sharp MZ-1200 | MZ-1200 (auto)
 - Sharp MZ-1500 | MZ-1500 (auto)
 - Sharp MZ-2200 | MZ-2200 (auto)
@@ -220,7 +216,7 @@ id: home-computer-1980s · domain: hardware-security-history · status: approved
 - Oric Telestrat | Telestrat (auto)
 - Primo (auto)
 - Panasonic FS-A1 (auto)
-- Sony HitBit (auto)
+- Sony HitBit | Sony HitBit HB-75 (auto)
 - Hitachi Basic Master Level 3 | MB-6880 (auto)
 - Olivetti Prodest PC1 | Prodest PC1 (auto)
 - Tandy Model 100 | TRS-80 Model 100 | Model 100 (auto)
@@ -334,16 +330,11 @@ id: home-computer-1980s · domain: hardware-security-history · status: approved
 - Amstrad CPC 6128 (auto)
 - Amstrad CPC 664 (auto)
 - Franklin Ace 1000 (auto)
+- Jupiter Ace (auto)
 
 ## Bit Flip
 - Elwro 800 Junior | elwro800
   note: A ZX Spectrum compatible built in Wrocław from 1986 for Polish school labs, networked to the teacher's machine over JUNET.
 
 ## Inbox
-- PCW (suggested: leak)
-- GEM 1000 / Charlemagne 999 (suggested: heisenbug)
-- Dismac D-8001 (suggested: heisenbug)
-- Dismac D-8002 (suggested: heisenbug)
-- Prológica CP 400 Color II (suggested: heisenbug)
 - Sharp MZ-100 (suggested: heisenbug)
-- Sony HitBit HB-75 (suggested: leak)

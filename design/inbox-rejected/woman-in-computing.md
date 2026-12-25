@@ -69,3 +69,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Theresa Duncan (suggested: race) — Filmmaker and artist; not computing
 - Tracy Fullerton (suggested: leak) — Game design academic; categories show no computing or computer science role
 - Whitney "Strix" Beltrán (suggested: heisenbug) — Tabletop and video game designer; not a computing role
+
+## 2026-12-25
+
+- Suki Lee (suggested: heisenbug) — the precision check: Listed only as a women video game designer category entry; unsure she is classified in computing/programming, and may be a namesake. Not confident.

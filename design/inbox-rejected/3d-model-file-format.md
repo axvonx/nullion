@@ -261,3 +261,16 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - tetgen — Mesh generator program name, not a format name
 - PERMAS — Finite element software name, not a format name
 - pbrt — Renderer program name, not a format name
+
+## 2026-12-25
+
+- ACIS (suggested: leak) — the precision check: ACIS is a geometric modeling kernel (library), though it uses .sat files; the name refers to the kernel, not a file format.
+- ANIM (suggested: heisenbug) — the precision check: No source line; the name is too generic and I can't confirm a 3D format with this name. Likely animation-related but unverified.
+- MRML (suggested: heisenbug) — the precision check: MRML is the Multimedia Retrieval Markup Language (image retrieval), and no source lists it as a 3D format. Wikipedia hit is a namesake.
+- PHY (suggested: race) — the precision check: Source Engine .phy is a collision model file, but the answer is a generic abbreviation with no evidence; unsure it counts as a named format.
+- GEO (suggested: leak) — the precision check: No evidence in sources; GEO is ambiguous (Houdini .geo exists but unconfirmed here); unsure, so reject. Memory leak tier too low-implausible.
+- MSH (suggested: race) — the precision check: No source line; generic mesh extension used by many programs (Gmsh, Ogre), not a single named format; unsure.
+- SKL (suggested: race) — the precision check: No source line; generic skeleton extension used by various tools, not a clear named 3D format.
+- ANIMSET_INGAME (suggested: race) — the precision check: Source engine animation set file extension from fileinfo listing; an obscure extension of a game tool, not a commonly named format; not clearly a model format.
+- ARPROJPKG (suggested: heisenbug) — the precision check: Apple AR project package (Reality Composer project bundle), a project container rather than a named geometry format; doubtful as an answer.
+- PLN (suggested: heisenbug) — the precision check: Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.

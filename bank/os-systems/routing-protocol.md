@@ -62,7 +62,7 @@ id: routing-protocol · domain: os-systems · status: approved
 - ZHLS | Zone-based Hierarchical Link State (auto)
 - IGRP | Interior Gateway Routing Protocol (auto)
 - AODV | Ad hoc On-Demand Distance Vector Routing | Ad hoc On-demand Distance Vector (auto)
-- DSDV | Destination-Sequenced Distance Vector routing | Destination-Sequenced Distance-Vector (auto)
+- DSDV | Destination-Sequenced Distance Vector routing | Destination-Sequenced Distance-Vector | DSDV (Destination-Sequenced Distance-Vector) | Destination Sequence Distance Vector (auto)
 - DSR | Dynamic Source Routing (auto)
 - RPL | IPv6 Routing Protocol for Low-Power and Lossy Networks | Routing Protocol for Low-Power and Lossy Networks (auto)
 - PIM-SM | PIM Sparse Mode | Protocol Independent Multicast Sparse Mode (auto)
@@ -159,8 +159,6 @@ id: routing-protocol · domain: os-systems · status: approved
 
 ## Inbox
 - DART (Dynamic Address RouTing) | DART (suggested: heisenbug)
-- DSDV (Destination-Sequenced Distance-Vector) | Destination Sequence Distance Vector (suggested: leak)
 - GSR (Global State Routing) | GSR (suggested: race)
 - HARP (Hybrid Ad-hoc Routing Protocol) | HARP (suggested: race)
-- MORE | MORE protocol (suggested: heisenbug)
 - BBN's ElevatorNet (suggested: heisenbug)

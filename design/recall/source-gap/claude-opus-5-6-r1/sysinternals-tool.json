@@ -1,0 +1,272 @@
+{
+ "cid": "sysinternals-tool",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "retired and merged system monitors",
+   "why": "The repo listing holds only tools that still have a download page, and the Wikipedia categories list articles, not tools that were merged into others or withdrawn before the Microsoft move.",
+   "answers": [
+    {
+     "name": "Filemon",
+     "aliases": [
+      "File Monitor",
+      "filemon.exe"
+     ]
+    },
+    {
+     "name": "Regmon",
+     "aliases": [
+      "Registry Monitor",
+      "regmon.exe"
+     ]
+    },
+    {
+     "name": "Tokenmon",
+     "aliases": [
+      "Token Monitor",
+      "Token Mon"
+     ]
+    },
+    {
+     "name": "TDIMon",
+     "aliases": [
+      "TDI Monitor",
+      "TDI Mon"
+     ]
+    },
+    {
+     "name": "PMon",
+     "aliases": [
+      "NTPMon",
+      "P Mon"
+     ]
+    },
+    {
+     "name": "VxDMon",
+     "aliases": [
+      "VxD Monitor",
+      "VxD Mon"
+     ]
+    },
+    {
+     "name": "CPUMon",
+     "aliases": [
+      "CPU Mon"
+     ]
+    },
+    {
+     "name": "HandleEx",
+     "aliases": [
+      "Handle Ex",
+      "NTHandleEx"
+     ]
+    },
+    {
+     "name": "DLLView",
+     "aliases": [
+      "DLL View"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://web.archive.org/web/2003/http://www.sysinternals.com/ntw2k/utilities.shtml",
+     "path": "",
+     "why": "archived NT/2000 utilities index"
+    },
+    {
+     "kind": "url",
+     "ref": "https://web.archive.org/web/2003/http://www.sysinternals.com/win9x/98utilities.shtml",
+     "path": "",
+     "why": "archived Windows 9x utilities index"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Sysinternals",
+     "path": "",
+     "why": "covers the site's history and retired tools"
+    }
+   ]
+  },
+  {
+   "kind": "file system drivers and disk tools for DOS, Windows 9x and NT 4",
+   "why": "These served platforms Microsoft no longer supports, so they have no page in the current docs repo.",
+   "answers": [
+    {
+     "name": "NTFSDOS",
+     "aliases": [
+      "NTFS DOS",
+      "NTFS for DOS"
+     ]
+    },
+    {
+     "name": "NTFS for Windows 98",
+     "aliases": [
+      "NTFS98",
+      "NTFS for Win98"
+     ]
+    },
+    {
+     "name": "FAT32 for Windows NT 4.0",
+     "aliases": [
+      "FAT32 for NT",
+      "FAT32 for Windows NT"
+     ]
+    },
+    {
+     "name": "NTFSCHK",
+     "aliases": [
+      "NTFS Chk"
+     ]
+    },
+    {
+     "name": "Fundelete",
+     "aliases": [
+      "File Undelete"
+     ]
+    },
+    {
+     "name": "Chkdskx",
+     "aliases": [
+      "Chkdsk X"
+     ]
+    },
+    {
+     "name": "Formatx",
+     "aliases": [
+      "Format X"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://web.archive.org/web/2006/http://www.sysinternals.com/FileAndDiskUtilities.html",
+     "path": "",
+     "why": "archived file and disk category page"
+    },
+    {
+     "kind": "url",
+     "ref": "https://web.archive.org/web/2003/http://www.sysinternals.com/win9x/98utilities.shtml",
+     "path": "",
+     "why": "archived Windows 9x utilities index"
+    },
+    {
+     "kind": "url",
+     "ref": "https://web.archive.org/web/2003/http://www.sysinternals.com/ntw2k/utilities.shtml",
+     "path": "",
+     "why": "archived NT/2000 utilities index"
+    }
+   ]
+  },
+  {
+   "kind": "NT-era tuning hacks and proof-of-concept demos",
+   "why": "These were small NT internals experiments on the original site, too obscure for Wikipedia articles and absent from the current docs listing.",
+   "answers": [
+    {
+     "name": "NTFrob",
+     "aliases": [
+      "NT Frob"
+     ]
+    },
+    {
+     "name": "CPUFrob",
+     "aliases": [
+      "CPU Frob"
+     ]
+    },
+    {
+     "name": "RegHide",
+     "aliases": [
+      "Reg Hide"
+     ]
+    },
+    {
+     "name": "NTCrash",
+     "aliases": [
+      "NT Crash"
+     ]
+    },
+    {
+     "name": "NTCrash2",
+     "aliases": [
+      "NT Crash 2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://web.archive.org/web/2003/http://www.sysinternals.com/ntw2k/utilities.shtml",
+     "path": "",
+     "why": "archived NT/2000 utilities index"
+    },
+    {
+     "kind": "url",
+     "ref": "https://web.archive.org/web/2006/http://www.sysinternals.com/Miscellaneous.html",
+     "path": "",
+     "why": "archived miscellaneous category page"
+    }
+   ]
+  },
+  {
+   "kind": "retired or renamed command-line and admin tools",
+   "why": "The docs repo lists only surviving names, so withdrawn utilities and the standalone predecessors of PsTools members drop out.",
+   "answers": [
+    {
+     "name": "NewSID",
+     "aliases": [
+      "New SID",
+      "newsid.exe"
+     ]
+    },
+    {
+     "name": "PsUptime",
+     "aliases": [
+      "Ps Uptime"
+     ]
+    },
+    {
+     "name": "Elogdump",
+     "aliases": [
+      "Elog Dump"
+     ]
+    },
+    {
+     "name": "GetSid",
+     "aliases": [
+      "Get SID"
+     ]
+    },
+    {
+     "name": "Netstatp",
+     "aliases": [
+      "Netstat P"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://web.archive.org/web/2003/http://www.sysinternals.com/ntw2k/utilities.shtml",
+     "path": "",
+     "why": "archived NT/2000 utilities index"
+    },
+    {
+     "kind": "url",
+     "ref": "https://web.archive.org/web/2006/http://www.sysinternals.com/SecurityUtilities.html",
+     "path": "",
+     "why": "archived security category page"
+    },
+    {
+     "kind": "url",
+     "ref": "https://web.archive.org/web/2006/http://www.sysinternals.com/NetworkingUtilities.html",
+     "path": "",
+     "why": "archived networking category page"
+    }
+   ]
+  }
+ ]
+}

@@ -58,6 +58,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:53 UTC",
    "why": "Bernstein's 1986 shift-add method for multiplying by integer constants; a named multiplication method."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Bernstein's constant-multiplication work is a vague name; 'Bernstein's algorithm' is ambiguous and not an established named multiplication method. No source."
   }
  ],
  "Bipartite modular multiplication": [
@@ -283,6 +290,14 @@
    "verdict": "alias",
    "when": "2026-12-24 17:53 UTC",
    "why": "Same algorithm, shortened name; Wikipedia lists it."
+  },
+  {
+   "of": "Harvey–van der Hoeven",
+   "outcome": "left: alias of 'Harvey–van der Hoeven', which is no tiered answer",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Shortened spelling of the Harvey–van der Hoeven multiplication algorithm."
   }
  ],
  "Harvey–van der Hoeven–Lecerf algorithm": [
@@ -399,6 +414,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Bernstein's algorithm (Bernstein's constant-multiplication work is a vague name; 'Bernstein's algorithm' is ambiguous and not an established named multiplication method. No source.)",
    "verdict": "alias",
    "when": "2026-12-24 17:53 UTC",
+   "why": "Same method, different spelling."
+  },
+  {
+   "of": "Log-antilog table multiplication",
+   "outcome": "aliased to Logarithm multiplication",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Same method, different spelling."
   }
  ],
@@ -709,6 +732,14 @@
    "verdict": "alias",
    "when": "2026-12-24 17:53 UTC",
    "why": "Consecutive operand caching is a variant of operand caching by Hutter and Wenger."
+  },
+  {
+   "of": "operand caching",
+   "outcome": "aliased to operand caching",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Consecutive operand caching is a variant of operand caching by Hutter and Wenger."
   }
  ],
  "hybrid multiplication": [
@@ -718,6 +749,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Bernstein's algorithm (Bernstein's constant-multiplication work is a vague name; 'Bernstein's algorithm' is ambiguous and not an established named multiplication method. No source.)",
    "verdict": "alias",
    "when": "2026-12-24 17:53 UTC",
+   "why": "Gura's hybrid multiplication is the hybrid scanning method."
+  },
+  {
+   "of": "Hybrid scanning multiplication",
+   "outcome": "aliased to Hybrid scanning multiplication",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Gura's hybrid multiplication is the hybrid scanning method."
   }
  ],

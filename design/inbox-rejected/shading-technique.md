@@ -35,3 +35,9 @@ Lines inbox-triage.py judged not answers (Sonnet, then Opus on what Sonnet was u
 
 - Scanline rendering | Scanline — Visible-surface rasterization algorithm, not a shading technique
 - Volume rendering | Volumetric rendering — Broad field of rendering volume data, not a shading technique
+
+## 2026-12-25
+
+- Hardware shadow mapping | Hardware Shadow Mapping [ link removed ] (suggested: leak) — the precision check: Listed on the Shadow mapping article, but it is an implementation of shadow mapping on GPU hardware, not a separate technique; an alias of shadow mapping.
+- Beer shadow maps (suggested: leak) — the precision check: Not sure this exists as a named technique; the name seems to be from the model's memory with no source. Beer's law is used in deep shadow maps and volume shadows, but 'Beer shadow maps' is not an established name.
+- Henyey-Greenstein phase function (suggested: race) — the precision check: A phase function (a scattering model component) rather than a shading technique; it is a function/model component used within volumetric rendering. Borderline, but closer to a function than a technique.

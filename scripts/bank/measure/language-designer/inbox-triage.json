@@ -28,6 +28,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:46 UTC",
    "why": "Esolang person listing; no designed language is evident"
+  },
+  {
+   "first_why": "Esolangs person listing; designed language unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "Esolang person listing; no designed language is evident"
   }
  ],
  "Acorn Computers": [
@@ -57,6 +67,16 @@
    "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bob Bemer (Bemer is known for ASCII escape, COBOL contributions and the backslash, not as the designer of a language. He is on the timeline list, but the scope excludes contributors who did not design the language, so I judge him out.); Yasmin Kafai (Kafai is an education researcher who worked on Scratch-related learning, not a language designer. She is on the timeline list, but the designer credit is not supported, so she is out of scope.); Marlyn Meltzer (Meltzer was an ENIAC programmer, not a language designer. Being on the timeline list does not make her a designer, so she is out of scope.)",
    "verdict": "unsure",
    "when": "2026-12-23 03:46 UTC",
+   "why": "Wikipedia match is a theatre manager; no language credit known."
+  },
+  {
+   "first_why": "Can't confirm which language, if any, he designed.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
    "why": "Wikipedia match is a theatre manager; no language credit known."
   }
  ],
@@ -133,6 +153,16 @@
    "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bob Bemer (Bemer is known for ASCII escape, COBOL contributions and the backslash, not as the designer of a language. He is on the timeline list, but the scope excludes contributors who did not design the language, so I judge him out.); Yasmin Kafai (Kafai is an education researcher who worked on Scratch-related learning, not a language designer. She is on the timeline list, but the designer credit is not supported, so she is out of scope.); Marlyn Meltzer (Meltzer was an ENIAC programmer, not a language designer. Being on the timeline list does not make her a designer, so she is out of scope.)",
    "verdict": "unsure",
    "when": "2026-12-23 03:46 UTC",
+   "why": "Esolangs handle; designed language unverified."
+  },
+  {
+   "first_why": "Esolangs handle; designed language unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
    "why": "Esolangs handle; designed language unverified."
   }
  ],
@@ -213,6 +243,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:46 UTC",
    "why": "Esolangs handle (Big Mess o' Wires); designed language unverified."
+  },
+  {
+   "first_why": "Esolangs handle; designed language unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "Esolangs handle (Big Mess o' Wires); designed language unverified."
   }
  ],
  "Barry Vercoe": [
@@ -274,6 +314,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:46 UTC",
    "why": "Esolangs person page; cannot confirm a designed language."
+  },
+  {
+   "first_why": "Esolangs person; designer credit unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "Esolangs person page; cannot confirm a designed language."
   }
  ],
  "Benjamin C. Pierce": [
@@ -332,6 +382,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:46 UTC",
    "why": "Credited with designing COMTRAN at IBM; listed in Timeline of programming languages."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "the precision check: Bemer is known for ASCII escape, COBOL contributions and the backslash, not as the designer of a language. He is on the timeline list, but the scope excludes contributors who did not design the language, so I judge him out."
   }
  ],
  "Bob Sproull": [
@@ -497,6 +554,16 @@
    "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bob Bemer (Bemer is known for ASCII escape, COBOL contributions and the backslash, not as the designer of a language. He is on the timeline list, but the scope excludes contributors who did not design the language, so I judge him out.); Yasmin Kafai (Kafai is an education researcher who worked on Scratch-related learning, not a language designer. She is on the timeline list, but the designer credit is not supported, so she is out of scope.); Marlyn Meltzer (Meltzer was an ENIAC programmer, not a language designer. Being on the timeline list does not make her a designer, so she is out of scope.)",
    "verdict": "unsure",
    "when": "2026-12-23 03:46 UTC",
+   "why": "Co-designed Coq's inductive calculus; unclear whether that counts as language design."
+  },
+  {
+   "first_why": "Coq researcher; not clearly credited as designer of a language itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
    "why": "Co-designed Coq's inductive calculus; unclear whether that counts as language design."
   }
  ],
@@ -691,6 +758,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:46 UTC",
    "why": "IFIP WG2.1 member; no clear language design credit known."
+  },
+  {
+   "first_why": "Japanese computer scientist; language design credit unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "IFIP WG2.1 member; no clear language design credit known."
   }
  ],
  "Elizabeth Rather": [
@@ -845,6 +922,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:46 UTC",
    "why": "Known for esolang implementations; design credit unverified."
+  },
+  {
+   "first_why": "Esolangs person; designer credit unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "Known for esolang implementations; design credit unverified."
   }
  ],
  "Ilya Sergey": [
@@ -879,6 +966,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:46 UTC",
    "why": "Esolangs handle; designed language unverified."
+  },
+  {
+   "first_why": "Esolangs username handle; real identity and designer credit unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "Esolangs handle; designed language unverified."
   }
  ],
  "J. J. Allaire": [
@@ -902,6 +999,16 @@
    "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bob Bemer (Bemer is known for ASCII escape, COBOL contributions and the backslash, not as the designer of a language. He is on the timeline list, but the scope excludes contributors who did not design the language, so I judge him out.); Yasmin Kafai (Kafai is an education researcher who worked on Scratch-related learning, not a language designer. She is on the timeline list, but the designer credit is not supported, so she is out of scope.); Marlyn Meltzer (Meltzer was an ENIAC programmer, not a language designer. Being on the timeline list does not make her a designer, so she is out of scope.)",
    "verdict": "unsure",
    "when": "2026-12-23 03:46 UTC",
+   "why": "No language credit known for this name."
+  },
+  {
+   "first_why": "Can't verify which language he designed.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
    "why": "No language credit known for this name."
   }
  ],
@@ -958,6 +1065,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 03:46 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:20 UTC",
+   "why": ""
   }
  ],
  "Jomy10": [
@@ -979,6 +1093,16 @@
    "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bob Bemer (Bemer is known for ASCII escape, COBOL contributions and the backslash, not as the designer of a language. He is on the timeline list, but the scope excludes contributors who did not design the language, so I judge him out.); Yasmin Kafai (Kafai is an education researcher who worked on Scratch-related learning, not a language designer. She is on the timeline list, but the designer credit is not supported, so she is out of scope.); Marlyn Meltzer (Meltzer was an ENIAC programmer, not a language designer. Being on the timeline list does not make her a designer, so she is out of scope.)",
    "verdict": "unsure",
    "when": "2026-12-23 03:46 UTC",
+   "why": "Esolangs handle; designed language unverified."
+  },
+  {
+   "first_why": "Esolangs username; unclear whether a public-spec language designer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
    "why": "Esolangs handle; designed language unverified."
   }
  ],
@@ -1088,6 +1212,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:46 UTC",
    "why": "No language credit known for this name."
+  },
+  {
+   "first_why": "No known language designed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "No language credit known for this name."
   }
  ],
  "Lee E. McMahon": [
@@ -1190,6 +1324,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:46 UTC",
    "why": "Credited on the Timeline for the ENIAC coding system."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "the precision check: Meltzer was an ENIAC programmer, not a language designer. Being on the timeline list does not make her a designer, so she is out of scope."
   }
  ],
  "Mary Kenneth Keller": [
@@ -1253,6 +1394,16 @@
    "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bob Bemer (Bemer is known for ASCII escape, COBOL contributions and the backslash, not as the designer of a language. He is on the timeline list, but the scope excludes contributors who did not design the language, so I judge him out.); Yasmin Kafai (Kafai is an education researcher who worked on Scratch-related learning, not a language designer. She is on the timeline list, but the designer credit is not supported, so she is out of scope.); Marlyn Meltzer (Meltzer was an ENIAC programmer, not a language designer. Being on the timeline list does not make her a designer, so she is out of scope.)",
    "verdict": "unsure",
    "when": "2026-12-23 03:46 UTC",
+   "why": "Esolangs handle; designed language unverified."
+  },
+  {
+   "first_why": "Esolangs username handle; designer status unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
    "why": "Esolangs handle; designed language unverified."
   }
  ],
@@ -1378,6 +1529,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:46 UTC",
    "why": "Esolangs handle; designed language unverified."
+  },
+  {
+   "first_why": "Esolangs username handle; designer status unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "Esolangs handle; designed language unverified."
   }
  ],
  "RAND": [
@@ -1436,6 +1597,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:46 UTC",
    "why": "Possibly designed the Mokum language; unverified."
+  },
+  {
+   "first_why": "Researcher; language design credit unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "Possibly designed the Mokum language; unverified."
   }
  ],
  "RemObjects Software": [
@@ -1466,6 +1637,16 @@
    "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bob Bemer (Bemer is known for ASCII escape, COBOL contributions and the backslash, not as the designer of a language. He is on the timeline list, but the scope excludes contributors who did not design the language, so I judge him out.); Yasmin Kafai (Kafai is an education researcher who worked on Scratch-related learning, not a language designer. She is on the timeline list, but the designer credit is not supported, so she is out of scope.); Marlyn Meltzer (Meltzer was an ENIAC programmer, not a language designer. Being on the timeline list does not make her a designer, so she is out of scope.)",
    "verdict": "unsure",
    "when": "2026-12-23 03:46 UTC",
+   "why": "Esolangs handle; designed language unverified."
+  },
+  {
+   "first_why": "Esolangs username handle; designer status unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
    "why": "Esolangs handle; designed language unverified."
   }
  ],
@@ -1500,6 +1681,16 @@
    "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bob Bemer (Bemer is known for ASCII escape, COBOL contributions and the backslash, not as the designer of a language. He is on the timeline list, but the scope excludes contributors who did not design the language, so I judge him out.); Yasmin Kafai (Kafai is an education researcher who worked on Scratch-related learning, not a language designer. She is on the timeline list, but the designer credit is not supported, so she is out of scope.); Marlyn Meltzer (Meltzer was an ENIAC programmer, not a language designer. Being on the timeline list does not make her a designer, so she is out of scope.)",
    "verdict": "unsure",
    "when": "2026-12-23 03:46 UTC",
+   "why": "Lookup is the actor; the researcher namesake is unidentified."
+  },
+  {
+   "first_why": "Ambiguous name; designer unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
    "why": "Lookup is the actor; the researcher namesake is unidentified."
   }
  ],
@@ -1604,6 +1795,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:46 UTC",
    "why": "Shade trees predate shading languages; RenderMan SL credited to Hanrahan and Lawson"
+  },
+  {
+   "first_why": "Shading language contributor; not clearly language designer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "Shade trees predate shading languages; RenderMan SL credited to Hanrahan and Lawson"
   }
  ],
  "Robert M. Graham": [
@@ -1634,6 +1835,16 @@
    "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bob Bemer (Bemer is known for ASCII escape, COBOL contributions and the backslash, not as the designer of a language. He is on the timeline list, but the scope excludes contributors who did not design the language, so I judge him out.); Yasmin Kafai (Kafai is an education researcher who worked on Scratch-related learning, not a language designer. She is on the timeline list, but the designer credit is not supported, so she is out of scope.); Marlyn Meltzer (Meltzer was an ENIAC programmer, not a language designer. Being on the timeline list does not make her a designer, so she is out of scope.)",
    "verdict": "unsure",
    "when": "2026-12-23 03:46 UTC",
+   "why": "Esolangs handle; designed language unverified."
+  },
+  {
+   "first_why": "Esolangs username handle; designer status unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
    "why": "Esolangs handle; designed language unverified."
   }
  ],
@@ -1710,6 +1921,16 @@
    "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bob Bemer (Bemer is known for ASCII escape, COBOL contributions and the backslash, not as the designer of a language. He is on the timeline list, but the scope excludes contributors who did not design the language, so I judge him out.); Yasmin Kafai (Kafai is an education researcher who worked on Scratch-related learning, not a language designer. She is on the timeline list, but the designer credit is not supported, so she is out of scope.); Marlyn Meltzer (Meltzer was an ENIAC programmer, not a language designer. Being on the timeline list does not make her a designer, so she is out of scope.)",
    "verdict": "unsure",
    "when": "2026-12-23 03:46 UTC",
+   "why": "Safalra (Stephen Morley); esolang design credit unverified."
+  },
+  {
+   "first_why": "Handle of Esolangs user; may have designed esolangs, unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
    "why": "Safalra (Stephen Morley); esolang design credit unverified."
   }
  ],
@@ -1887,6 +2108,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:46 UTC",
    "why": "Esolangs handle; Wikipedia match is a village namesake."
+  },
+  {
+   "first_why": "Esolangs username handle; Wikipedia match is a namesake.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "Esolangs handle; Wikipedia match is a village namesake."
   }
  ],
  "Viral Shah": [
@@ -1983,6 +2214,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:46 UTC",
    "why": "Credited on the Timeline among Scratch's developers."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "the precision check: Kafai is an education researcher who worked on Scratch-related learning, not a language designer. She is on the timeline list, but the designer credit is not supported, so she is out of scope."
   }
  ]
 }

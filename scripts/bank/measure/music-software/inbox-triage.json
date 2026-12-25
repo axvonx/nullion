@@ -213,6 +213,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:53 UTC",
    "why": "Named scorewriter for early-music notation, in the Scorewriters category"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:13 UTC",
+   "why": "the precision check: Generic description of a category of early scorewriters, not a named program."
   }
  ],
  "Electroplankton": [
@@ -321,6 +328,16 @@
    "verdict": "unsure",
    "when": "2026-12-24 17:53 UTC",
    "why": "Unknown name, no source; cannot confirm it is a real music program."
+  },
+  {
+   "first_why": "Jam2go is obscure; can't confirm it as a real music program.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:13 UTC",
+   "why": "Unknown name, no source; cannot confirm it is a real music program."
   }
  ],
  "JamKazam": [
@@ -353,6 +370,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:53 UTC",
    "why": "Music software for live online jamming and recording"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:13 UTC",
+   "why": "the precision check: Online platform for real-time jamming with others; it's a networked jam/recording app, borderline. Real software for playing and recording music, but tier is too high."
   }
  ],
  "Jamulus": [
@@ -474,6 +498,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-24 17:53 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:13 UTC",
    "why": ""
   }
  ],

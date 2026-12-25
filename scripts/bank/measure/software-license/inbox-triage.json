@@ -32,6 +32,17 @@
    "verdict": "alias",
    "when": "2026-12-23 03:53 UTC",
    "why": "GNU list anchor for the AT&T Public License"
+  },
+  {
+   "first_why": "A page anchor for the AT&T Public License; the name needs cleaning.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "AT&T Public License",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "GNU list anchor for the AT&T Public License"
   }
  ],
  "#dsl": [
@@ -132,6 +143,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:53 UTC",
    "why": "Real published joke license (ABRMS)."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Not sure it exists as a published license under this name; no source line, only model memory. Unverified."
   }
  ],
  "Apple Model License for Research": [
@@ -161,6 +179,16 @@
    "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
    "verdict": "unsure",
    "when": "2026-12-23 03:53 UTC",
+   "why": "Unknown license name, no source; cannot confirm it exists."
+  },
+  {
+   "first_why": "Atmosphere License uncertain; not clearly established.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
    "why": "Unknown license name, no source; cannot confirm it exists."
   }
  ],
@@ -194,6 +222,14 @@
    "verdict": "alias",
    "when": "2026-12-23 03:53 UTC",
    "why": "Version of BigCode OpenRAIL-M."
+  },
+  {
+   "of": "BigCode OpenRAIL-M",
+   "outcome": "aliased to BigCode OpenRAIL-M",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Version of BigCode OpenRAIL-M."
   }
  ],
  "BigScience BLOOM RAIL 1.0": [
@@ -203,6 +239,14 @@
    "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
    "verdict": "alias",
    "when": "2026-12-23 03:53 UTC",
+   "why": "Version name of BigScience BLOOM RAIL license."
+  },
+  {
+   "of": "BigScience RAIL License",
+   "outcome": "aliased to BigScience RAIL License",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:22 UTC",
    "why": "Version name of BigScience BLOOM RAIL license."
   }
  ],
@@ -245,6 +289,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:53 UTC",
    "why": "Published CERN-OHL v2 title; in SPDX; scope covers code or content"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: CERN-OHL-2.0 is a real family of licenses (S, W, P variants), but the bare 'Version 2' name is ambiguous. It is hardware-oriented and no source line backs the answer, so it should not stand in for a specific variant."
   }
  ],
  "Chicken Dance License": [
@@ -314,6 +365,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:53 UTC",
    "why": "Possibly a real ethical/co-op license; existence unverified, no source."
+  },
+  {
+   "first_why": "Cooperative Software License existence uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Possibly a real ethical/co-op license; existence unverified, no source."
   }
  ],
  "Creative Commons Attribution 2.0": [
@@ -370,6 +431,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:53 UTC",
    "why": "SPDX CC-BY-2.5-AU, a standalone SPDX entry; not the bare family name"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Creative Commons is ruled a family (2026-12-09): out until the redirect exists. This is a jurisdiction port of CC-BY, and no source line backs it."
   }
  ],
  "Creative Commons Attribution 3.0": [
@@ -414,6 +482,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:53 UTC",
    "why": "SPDX CC-BY-3.0-AU standalone entry"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Creative Commons is ruled a family, out until the redirect exists (2026-12-09 ruling). This is a jurisdiction port of CC-BY-3.0, and no source line names it."
   }
  ],
  "Creative Commons Attribution 3.0 Austria": [
@@ -446,6 +521,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:53 UTC",
    "why": "SPDX CC-BY-3.0-AT standalone entry"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-3.0 (SPDX CC-BY-3.0-AT exists), not its own entry."
   }
  ],
  "Creative Commons Attribution 3.0 Germany": [
@@ -478,6 +560,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:53 UTC",
    "why": "SPDX CC-BY-3.0-DE standalone entry"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-3.0 (SPDX CC-BY-3.0-DE exists), not its own entry."
   }
  ],
  "Creative Commons Attribution 3.0 IGO": [
@@ -510,6 +599,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:53 UTC",
    "why": "SPDX CC-BY-3.0-IGO standalone entry"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-3.0 (SPDX CC-BY-3.0-IGO exists), not its own entry."
   }
  ],
  "Creative Commons Attribution 3.0 Netherlands": [
@@ -542,6 +638,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:53 UTC",
    "why": "SPDX CC-BY-3.0-NL standalone entry"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Creative Commons is ruled a family, out until the redirect exists. This is a jurisdiction port variant of CC-BY-3.0, and no source line names it."
   }
  ],
  "Creative Commons Attribution 3.0 United States": [
@@ -574,6 +677,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:53 UTC",
    "why": "SPDX CC-BY-3.0-US standalone entry"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-3.0 (SPDX CC-BY-3.0-US exists). The Heisenbug tier would fit better than Race condition."
   }
  ],
  "Creative Commons Attribution No Derivatives 4.0": [
@@ -598,6 +708,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:53 UTC",
    "why": "CC-BY-NC-2.0 is a specific SPDX license."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists."
   }
  ],
  "Creative Commons Attribution Non Commercial 3.0": [
@@ -610,6 +727,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:53 UTC",
    "why": "CC-BY-NC-3.0 is a specific SPDX license."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license."
   }
  ],
  "Creative Commons Attribution Non Commercial 4.0": [
@@ -658,6 +782,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:53 UTC",
    "why": "CC-BY-NC-SA-4.0 is a specific SPDX license."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Creative Commons is a family (ruling 2026-12-09); out until the redirect exists."
   }
  ],
  "Creative Commons Attribution Share Alike 2.1 Japan": [
@@ -690,6 +821,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:53 UTC",
    "why": "SPDX CC-BY-SA-2.1-JP standalone entry"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Creative Commons is a family and out per the 2026-12-09 ruling. This is a jurisdiction port of CC-BY-SA (SPDX CC-BY-SA-2.1-JP exists), not its own entry."
   }
  ],
  "Creative Commons Attribution Share Alike 3.0": [
@@ -702,6 +840,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:53 UTC",
    "why": "CC-BY-SA-3.0 is a specific SPDX license."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry."
   }
  ],
  "Creative Commons Attribution-ShareAlike 3.0 IGO": [
@@ -734,6 +879,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:53 UTC",
    "why": "SPDX CC-BY-SA-3.0-IGO standalone entry"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Creative Commons is ruled a family, out until the redirect exists. Although it has an SPDX entry (CC-BY-SA-3.0-IGO), the ruling excludes CC entries for now."
   }
  ],
  "Creative Commons Share Alike 1.0 Generic": [
@@ -766,6 +918,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:53 UTC",
    "why": "SPDX CC-SA-1.0, the old Share Alike license"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Creative Commons is a family and out per the 2026-12-09 ruling. This is a version of CC-SA (SPDX CC-SA-1.0 exists), not its own entry."
   }
  ],
  "CreativeML OpenRAIL-M": [
@@ -935,6 +1094,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:53 UTC",
    "why": "GNU Verbatim Copying License, a published content license"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: The GNU license list page uses it as an anchor for a verbatim-copying permission notice on GNU documents, not a standalone software license. It is not an SPDX entry in this form."
   }
  ],
  "Gemma Terms of Use": [
@@ -1095,6 +1261,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:53 UTC",
    "why": "Published distribution license with its own text; versions count as separate answers"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes."
   }
  ],
  "Llama 4 Community License Agreement": [
@@ -1117,6 +1290,13 @@
    "verdict": "alias",
    "when": "2026-12-23 03:53 UTC",
    "why": "Name for SPDX HPND-Markus-Kuhn license."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "SPDX lists it as HPND-Markus-Kuhn, a standalone license entry."
   }
  ],
  "Microsoft Limited Reciprocal License": [
@@ -1191,6 +1371,17 @@
    "verdict": "alias",
    "when": "2026-12-23 03:53 UTC",
    "why": "GNU list anchor for this Microsoft shared source license"
+  },
+  {
+   "first_why": "Microsoft Shared Source; the name is obscure and ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Microsoft Shared Source CLI, C#, and JScript License",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "GNU list anchor for this Microsoft shared source license"
   }
  ],
  "NVIDIA Open Model License": [
@@ -1234,6 +1425,17 @@
    "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (32 more, 2 more flagged); flagged (stayed in the Inbox): Squeak License (The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified.); Creative Commons Attribution Non Commercial 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version of CC-BY-NC, not a standalone software license.); Anyone But Richard M Stallman License (Not sure it exists as a published license under this name; no source line, only model memory. Unverified.); Creative Commons Attribution Share Alike 3.0 (Creative Commons is ruled a family: out until the redirect exists. Also a version-pinned CC-BY-SA entry.); Creative Commons Attribution Non Commercial Share Alike 4.0 (Creative Commons is a family (ruling 2026-12-09); out until the redirect exists.); Creative Commons Attribution Non Commercial 2.0 (Creative Commons is a family (ruling 2026-12-09); a pinned-version CC variant is not a separate answer until redirect exists.); Tongyi Qianwen License Agreement (Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source.); Llama 3.3 Community License Agreement (A single company's license pinned to one model release, not in SPDX. It is a company agreement and a version tied to a project, which the scope excludes.)",
    "verdict": "alias",
    "when": "2026-12-23 03:53 UTC",
+   "why": "GNU list anchor for Netscape JavaScript License"
+  },
+  {
+   "first_why": "The Netscape JavaScript License is real, but the name is a page anchor.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Netscape JavaScript License",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:22 UTC",
    "why": "GNU list anchor for Netscape JavaScript License"
   }
  ],
@@ -1424,6 +1626,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:53 UTC",
    "why": "Squeak License is a real published license (SPDX Squeak-era, Apple)."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: The Squeak License (Apple Squeak License) is real but was replaced by MIT/Apache; I am unsure it has a standalone SPDX-style identity, and no source line supports it. Unverified."
   }
  ],
  "Star And Thank Author License": [
@@ -1468,6 +1677,17 @@
    "verdict": "alias",
    "when": "2026-12-23 03:53 UTC",
    "why": "GNU list anchor for this Sun license"
+  },
+  {
+   "first_why": "Real license, but the name is a page anchor.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Sun Solaris Source Code (Foundation Release) License",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "GNU list anchor for this Sun license"
   }
  ],
  "Sustainable Use License": [
@@ -1495,6 +1715,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:53 UTC",
    "why": "Tongyi Qianwen License Agreement is a real published license."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Alibaba's license for its own Qwen models, so it is project-specific and not an SPDX or standalone established license. Only a model's memory names it, with no source."
   }
  ],
  "Unicode License Agreement": [

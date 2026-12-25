@@ -1,0 +1,585 @@
+{
+ "cid": "self-hosted-app",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "media-automation and download companions (the *arr stack)",
+   "why": "The media sources centre on servers and players, and helper apps that request, fetch, transcode or tidy a library have no Wikipedia category and are only partly covered by awesome-selfhosted.",
+   "answers": [
+    {
+     "name": "Prowlarr",
+     "aliases": []
+    },
+    {
+     "name": "Readarr",
+     "aliases": []
+    },
+    {
+     "name": "Jellyseerr",
+     "aliases": [
+      "Seerr"
+     ]
+    },
+    {
+     "name": "Tautulli",
+     "aliases": [
+      "PlexPy"
+     ]
+    },
+    {
+     "name": "Tdarr",
+     "aliases": []
+    },
+    {
+     "name": "Whisparr",
+     "aliases": []
+    },
+    {
+     "name": "Jackett",
+     "aliases": []
+    },
+    {
+     "name": "SABnzbd",
+     "aliases": [
+      "SAB"
+     ]
+    },
+    {
+     "name": "Maintainerr",
+     "aliases": []
+    },
+    {
+     "name": "Kometa",
+     "aliases": [
+      "Plex Meta Manager",
+      "PMM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Ravencentric/awesome-arr",
+     "path": "README.md",
+     "why": "curated list of *arr apps and companions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.linuxserver.io/images/",
+     "path": "",
+     "why": "container image index with many media-automation apps"
+    }
+   ]
+  },
+  {
+   "kind": "monitoring, dashboard and homelab admin apps",
+   "why": "awesome-selfhosted hands system administration and monitoring tools to the separate awesome-sysadmin list, which is not harvested.",
+   "answers": [
+    {
+     "name": "Grafana",
+     "aliases": []
+    },
+    {
+     "name": "Zabbix",
+     "aliases": []
+    },
+    {
+     "name": "Netdata",
+     "aliases": []
+    },
+    {
+     "name": "Nagios",
+     "aliases": [
+      "Nagios Core"
+     ]
+    },
+    {
+     "name": "LibreNMS",
+     "aliases": []
+    },
+    {
+     "name": "Checkmk",
+     "aliases": [
+      "Check_MK"
+     ]
+    },
+    {
+     "name": "Beszel",
+     "aliases": []
+    },
+    {
+     "name": "Gatus",
+     "aliases": []
+    },
+    {
+     "name": "Webmin",
+     "aliases": []
+    },
+    {
+     "name": "Portainer",
+     "aliases": [
+      "Portainer CE"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "awesome-foss/awesome-sysadmin",
+     "path": "README.md",
+     "why": "sister list holding monitoring and admin apps"
+    },
+    {
+     "kind": "github",
+     "ref": "community-scripts/ProxmoxVE",
+     "path": "ct",
+     "why": "one install script per homelab app"
+    }
+   ]
+  },
+  {
+   "kind": "self-hosted AI chat, LLM and image-generation apps",
+   "why": "The kind mostly appeared from 2022 on, and none of the harvested Wikipedia categories covers AI front ends.",
+   "answers": [
+    {
+     "name": "Open WebUI",
+     "aliases": [
+      "Ollama WebUI"
+     ]
+    },
+    {
+     "name": "LibreChat",
+     "aliases": []
+    },
+    {
+     "name": "AnythingLLM",
+     "aliases": [
+      "Anything LLM"
+     ]
+    },
+    {
+     "name": "ComfyUI",
+     "aliases": [
+      "Comfy UI"
+     ]
+    },
+    {
+     "name": "Stable Diffusion web UI",
+     "aliases": [
+      "AUTOMATIC1111",
+      "A1111"
+     ]
+    },
+    {
+     "name": "LocalAI",
+     "aliases": [
+      "Local AI"
+     ]
+    },
+    {
+     "name": "Ollama",
+     "aliases": []
+    },
+    {
+     "name": "SillyTavern",
+     "aliases": [
+      "Silly Tavern"
+     ]
+    },
+    {
+     "name": "Khoj",
+     "aliases": []
+    },
+    {
+     "name": "InvokeAI",
+     "aliases": [
+      "Invoke AI",
+      "Invoke"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "janhq/awesome-local-ai",
+     "path": "README.md",
+     "why": "list of locally run AI engines and UIs"
+    },
+    {
+     "kind": "github",
+     "ref": "community-scripts/ProxmoxVE",
+     "path": "ct",
+     "why": "includes install scripts for AI apps"
+    }
+   ]
+  },
+  {
+   "kind": "smart-home bridges, companions and camera recorders (NVRs)",
+   "why": "The home-automation categories list notable hubs and platforms, not the bridges and video recorders run beside them.",
+   "answers": [
+    {
+     "name": "Frigate",
+     "aliases": [
+      "Frigate NVR"
+     ]
+    },
+    {
+     "name": "Zigbee2MQTT",
+     "aliases": [
+      "Z2M"
+     ]
+    },
+    {
+     "name": "Homebridge",
+     "aliases": []
+    },
+    {
+     "name": "Scrypted",
+     "aliases": []
+    },
+    {
+     "name": "ESPHome",
+     "aliases": []
+    },
+    {
+     "name": "Node-RED",
+     "aliases": [
+      "NodeRED"
+     ]
+    },
+    {
+     "name": "motionEye",
+     "aliases": []
+    },
+    {
+     "name": "ZoneMinder",
+     "aliases": []
+    },
+    {
+     "name": "Blue Iris",
+     "aliases": []
+    },
+    {
+     "name": "Shinobi",
+     "aliases": [
+      "Shinobi CCTV"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "frenck/awesome-home-assistant",
+     "path": "README.md",
+     "why": "lists companion apps and bridges"
+    },
+    {
+     "kind": "github",
+     "ref": "community-scripts/ProxmoxVE",
+     "path": "ct",
+     "why": "has smart-home and NVR install scripts"
+    }
+   ]
+  },
+  {
+   "kind": "early web-era PHP and Perl apps (portals, forums, galleries, webmail)",
+   "why": "awesome-selfhosted drops unmaintained projects, and the harvested Wikipedia categories omit blog, forum and CMS software.",
+   "answers": [
+    {
+     "name": "PHP-Nuke",
+     "aliases": [
+      "PHPNuke"
+     ]
+    },
+    {
+     "name": "PostNuke",
+     "aliases": [
+      "Post-Nuke"
+     ]
+    },
+    {
+     "name": "Movable Type",
+     "aliases": [
+      "MovableType"
+     ]
+    },
+    {
+     "name": "b2evolution",
+     "aliases": [
+      "b2evo"
+     ]
+    },
+    {
+     "name": "Mambo",
+     "aliases": [
+      "Mambo CMS"
+     ]
+    },
+    {
+     "name": "Coppermine Photo Gallery",
+     "aliases": [
+      "Coppermine"
+     ]
+    },
+    {
+     "name": "SquirrelMail",
+     "aliases": [
+      "Squirrel Mail"
+     ]
+    },
+    {
+     "name": "Geeklog",
+     "aliases": []
+    },
+    {
+     "name": "YaBB",
+     "aliases": [
+      "Yet another Bulletin Board"
+     ]
+    },
+    {
+     "name": "Slash",
+     "aliases": [
+      "Slashcode"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Blog software",
+     "path": "",
+     "why": "includes older self-installed blog engines"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet forum software",
+     "path": "",
+     "why": "includes legacy boards"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Free content management systems",
+     "path": "",
+     "why": "includes the old portal systems"
+    }
+   ]
+  },
+  {
+   "kind": "commercial and proprietary self-installed apps",
+   "why": "The sources lean heavily to free software, so paid-licence apps run on the buyer's own server are thinly listed.",
+   "answers": [
+    {
+     "name": "vBulletin",
+     "aliases": [
+      "vB"
+     ]
+    },
+    {
+     "name": "XenForo",
+     "aliases": []
+    },
+    {
+     "name": "Invision Community",
+     "aliases": [
+      "IP.Board",
+      "Invision Power Board",
+      "IPB"
+     ]
+    },
+    {
+     "name": "Craft CMS",
+     "aliases": [
+      "Craft"
+     ]
+    },
+    {
+     "name": "ExpressionEngine",
+     "aliases": []
+    },
+    {
+     "name": "Kirby",
+     "aliases": [
+      "Kirby CMS"
+     ]
+    },
+    {
+     "name": "Statamic",
+     "aliases": []
+    },
+    {
+     "name": "WHMCS",
+     "aliases": []
+    },
+    {
+     "name": "Channels DVR",
+     "aliases": [
+      "Channels DVR Server"
+     ]
+    },
+    {
+     "name": "Resilio Sync",
+     "aliases": [
+      "BitTorrent Sync"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_Internet_forum_software",
+     "path": "",
+     "why": "covers proprietary forum packages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_content_management_systems",
+     "path": "",
+     "why": "has proprietary CMS entries"
+    },
+    {
+     "kind": "github",
+     "ref": "awesome-selfhosted/awesome-selfhosted",
+     "path": "non-free.md",
+     "why": "the list's non-free page"
+    }
+   ]
+  },
+  {
+   "kind": "apps from the Chinese, Japanese and Korean self-hosting scenes",
+   "why": "The sources are English-language lists, which under-list apps documented and used mainly in East Asia.",
+   "answers": [
+    {
+     "name": "Discuz!",
+     "aliases": [
+      "Discuz"
+     ]
+    },
+    {
+     "name": "Typecho",
+     "aliases": []
+    },
+    {
+     "name": "Halo",
+     "aliases": [
+      "Halo CMS"
+     ]
+    },
+    {
+     "name": "AList",
+     "aliases": []
+    },
+    {
+     "name": "Cloudreve",
+     "aliases": []
+    },
+    {
+     "name": "KodBox",
+     "aliases": [
+      "KodExplorer",
+      "KodCloud"
+     ]
+    },
+    {
+     "name": "Z-BlogPHP",
+     "aliases": [
+      "Z-Blog"
+     ]
+    },
+    {
+     "name": "SiYuan",
+     "aliases": [
+      "SiYuan Note"
+     ]
+    },
+    {
+     "name": "EC-CUBE",
+     "aliases": [
+      "ECCUBE"
+     ]
+    },
+    {
+     "name": "Gnuboard",
+     "aliases": [
+      "Gnuboard5"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "1Panel-dev/appstore",
+     "path": "apps",
+     "why": "Chinese server panel's app store, one directory per app"
+    }
+   ]
+  },
+  {
+   "kind": "recent homelab apps (roughly 2023 onward)",
+   "why": "New projects lack Wikipedia articles and reach awesome-selfhosted late because it requires a project to have aged before listing.",
+   "answers": [
+    {
+     "name": "Karakeep",
+     "aliases": [
+      "Hoarder"
+     ]
+    },
+    {
+     "name": "Pocket ID",
+     "aliases": [
+      "PocketID"
+     ]
+    },
+    {
+     "name": "Dawarich",
+     "aliases": []
+    },
+    {
+     "name": "BookLore",
+     "aliases": []
+    },
+    {
+     "name": "Pinchflat",
+     "aliases": []
+    },
+    {
+     "name": "Pangolin",
+     "aliases": []
+    },
+    {
+     "name": "Glance",
+     "aliases": []
+    },
+    {
+     "name": "Dockge",
+     "aliases": []
+    },
+    {
+     "name": "Stirling PDF",
+     "aliases": [
+      "Stirling-PDF"
+     ]
+    },
+    {
+     "name": "Jellystat",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "community-scripts/ProxmoxVE",
+     "path": "ct",
+     "why": "adds new homelab apps quickly"
+    },
+    {
+     "kind": "github",
+     "ref": "selfhst/icons",
+     "path": "index.json",
+     "why": "icon index naming current self-hosted apps"
+    }
+   ]
+  }
+ ]
+}

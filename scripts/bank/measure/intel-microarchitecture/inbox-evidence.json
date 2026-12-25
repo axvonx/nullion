@@ -383,32 +383,6 @@
    "when": "2026-12-22"
   }
  ],
- "Cascades": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/List_of_Intel_codenames",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_codenames",
-   "text": "Cascades",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_Core_processors",
-   "text": "Cascades",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Cedar Cove": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_codenames",
@@ -581,38 +555,6 @@
    "when": "2026-12-06"
   }
  ],
- "Cloverview": [
-  {
-   "source": "github:torvalds/linux arch/x86/include/asm/intel-family.h",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://en.wikipedia.org/wiki/List_of_Intel_Atom_processors",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_codenames",
-   "text": "Cloverview",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_Core_processors",
-   "text": "Cloverview",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Coffee Lake": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_CPU_microarchitectures",
@@ -645,14 +587,6 @@
    "when": "2026-12-22"
   }
  ],
- "Cotulla": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_codenames",
-   "text": "Cotulla",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Cougar Cove": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_CPU_microarchitectures",
@@ -665,44 +599,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_codenames",
    "text": "Coupeville",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Covington": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/List_of_Intel_Celeron_processors",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://en.wikipedia.org/wiki/List_of_Intel_codenames",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://en.wikipedia.org/wiki/P6_(microarchitecture)",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_codenames",
-   "text": "Covington",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_Core_processors",
-   "text": "Covington",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -727,20 +623,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_codenames",
    "text": "Cranberry Lake",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Cranford": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_codenames",
-   "text": "Cranford",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_Core_processors",
-   "text": "Cranford",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -865,32 +747,6 @@
    "when": "2026-12-22"
   }
  ],
- "Deerfield": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Itanium",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://en.wikipedia.org/wiki/List_of_Intel_Itanium_processors",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_codenames",
-   "text": "Deerfield",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Dempsey": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_CPU_microarchitectures",
@@ -985,32 +841,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_codenames",
    "text": "Diamondville",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Dixon": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/List_of_Intel_codenames",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_codenames",
-   "text": "Dixon",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_Core_processors",
-   "text": "Dixon",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -1317,48 +1147,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_codenames",
    "text": "Hula Valley",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Intel Core": [
-  {
-   "source": "https://en.wikipedia.org/wiki/NetBurst",
-   "text": "Intel Core",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_codenames",
-   "text": "Intel Core",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_Core_processors",
-   "text": "Intel Core",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "wiki:Category:Intel microprocessors",
-   "text": "Intel Core",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Intel i860": [
-  {
-   "source": "wiki:Category:Intel microprocessors",
-   "text": "Intel i860",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Intel i960": [
-  {
-   "source": "wiki:Category:Intel microprocessors",
-   "text": "Intel i960",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -1951,14 +1739,6 @@
    "when": "2026-12-22"
   }
  ],
- "Montpelier": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_codenames",
-   "text": "Montpelier",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Montvale": [
   {
    "source": "url:https://en.wikipedia.org/wiki/Itanium",
@@ -2147,22 +1927,6 @@
    "when": "2026-12-06"
   }
  ],
- "Paxville DP": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_Core_processors",
-   "text": "Paxville DP",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Paxville MP": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_Core_processors",
-   "text": "Paxville MP",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Penryn": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_Core_processors",
@@ -2183,14 +1947,6 @@
    "when": "2026-12-22"
   }
  ],
- "Pentium": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_Core_processors",
-   "text": "Intel Pentium",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Pineview": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_codenames",
@@ -2201,20 +1957,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_Core_processors",
    "text": "Pineview",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Potomac": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_codenames",
-   "text": "Potomac",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_Core_processors",
-   "text": "Potomac",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }

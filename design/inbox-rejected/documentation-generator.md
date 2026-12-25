@@ -37,3 +37,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Docsify-This (suggested: heisenbug) — Docsify plugin/feature phrase, not a distinct generator; Docsify itself is the answer.
 - Dr.Explain (suggested: heisenbug) — Help-authoring tool for manuals written by hand, not generated from source or a docs tree
+
+## 2026-12-25
+
+- JDiff (suggested: heisenbug) — the precision check: Listed in Wikipedia's Documentation generators category, but JDiff only compares and reports differences between two Javadoc API versions; it does not build reference documentation from source comments. It is a diff tool, not a documentation generator in the scope's sense. Tier is plausible if it were kept.

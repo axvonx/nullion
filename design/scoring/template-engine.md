@@ -5,12 +5,12 @@
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 1 (1%) | 1 | 0 |
-| npe | 26 (16%) | 21 | 0 |
-| leak | 27 (16%) | 16 | 0 |
-| race | 16 (10%) | 51 | 0 |
-| heisenbug | 94 (57%) | 75 | 0 |
+| npe | 26 (16%) | 26 | 0 |
+| leak | 27 (16%) | 27 | 0 |
+| race | 16 (10%) | 16 | 0 |
+| heisenbug | 94 (57%) | 94 | 0 |
 
-Same tier as today: 113/164 (69%).
+Same tier as today: 164/164 (100%).
 
 ## Off-by-one (1)
 
@@ -22,7 +22,7 @@ Django templates 4.0* [0c 313021q 0f 327s 35p], Jinja 3.6 [2695c 9660q 1f 0s 107
 
 ## Memory leak (27)
 
-FreeMarker 2.0 [209c 3089q 10f 0s 2p], Template Toolkit 2.0 [39c 268q 0f 0s 1p], Nunjucks 1.9 [0c 516q 0f 0s 12p], Hogan 1.6 [0c 138q 0f 0s 0p], NVelocity 1.6 [0c 99q 0f 0s 0p], Rythm 1.5 [0c 61q 0f 0s 0p], Closure Templates 1.5 [0c 75q 0f 0s 1p], StringTemplate 1.4 [0c 264q 10f 0s 0p], Text::Template 1.3 [0c 43q 0f 0s 0p], doT 1.3 [0c 46q 0f 0s 0p], DotLiquid 1.3 [0c 124q 0f 0s 0p], Scalate 1.2 [0c 72q 0f 0s 1p], marko 1.1 [0c 64q 2f 0s 0p], Facelets 1.1 [0c 1816q 0f 0s 0p], JsRender 1.1 [0c 472q 1f 2662s 5p], Scriban 1.1 [0c 31q 0f 0s 3p], Enlive 1.1 [0c 89q 0f 0s 0p], Genshi 1.1 [0c 77q 2f 0s 3p], Spark View Engine 1.1 [0c 218q 0f 0s 0p], templ 1.0* [0c 0q 5f 10635s 0p], Jade4j 1.0 [0c 53q 0f 0s 0p], PHP Text Template 0.9 [0c 0q 5f 7418s 0p], PHPTAL 0.8 [0c 38q 0f 0s 0p], TinyButStrong 0.8 [0c 162q 0f 0s 0p], Emblem.js 0.7 [0c 61q 0f 0s 0p], Heist 0.4 [0c 47q 0f 0s 0p], Dwoo 0.4 [0c 32q 1f 0s 0p]
+FreeMarker 2.0 [209c 3089q 10f 0s 2p], Template Toolkit 2.0 [39c 268q 0f 0s 1p], Nunjucks 1.9 [0c 516q 0f 0s 12p], Hogan 1.6 [0c 138q 0f 0s 0p], NVelocity 1.6 [0c 99q 0f 0s 0p], Rythm 1.5 [0c 61q 0f 0s 0p], Closure Templates 1.5 [0c 75q 0f 0s 1p], StringTemplate 1.4 [0c 264q 10f 0s 0p], Text::Template 1.3 [0c 43q 0f 0s 0p], doT 1.3 [0c 46q 0f 0s 0p], DotLiquid 1.3 [0c 124q 0f 0s 0p], Scalate 1.2 [0c 72q 0f 0s 1p], marko 1.1 [0c 64q 2f 0s 0p], Facelets 1.1 [0c 1816q 0f 0s 0p], JsRender 1.1 [0c 472q 1f 2662s 5p], Enlive 1.1 [0c 89q 0f 0s 0p], Scriban 1.1 [0c 31q 0f 0s 3p], Genshi 1.1 [0c 77q 2f 0s 3p], Spark View Engine 1.1 [0c 218q 0f 0s 0p], templ 1.0* [0c 0q 5f 10635s 0p], Jade4j 1.0 [0c 53q 0f 0s 0p], PHP Text Template 0.9 [0c 0q 5f 7418s 0p], PHPTAL 0.8 [0c 38q 0f 0s 0p], TinyButStrong 0.8 [0c 162q 0f 0s 0p], Emblem.js 0.7 [0c 61q 0f 0s 0p], Heist 0.4 [0c 47q 0f 0s 0p], Dwoo 0.4 [0c 32q 1f 0s 0p]
 
 ## Race condition (16)
 
@@ -30,6 +30,6 @@ Jakarta Server Pages 1.9 [1770c 0q 5f 0s 1p], ctemplate 1.6 [0c 3q 24f 370s 0p],
 
 ## Heisenbug (94)
 
-Template Attribute Language 1.9 [50c 0q 0f 0s 0p], Pebble 1.8 [0c 0q 0f 0s 0p], Jet 1.7 [0c 0q 0f 0s 0p], Djula 1.7 [0c 0q 0f 0s 2p], EEx 1.6 [0c 0q 0f 0s 1p], mstch 1.6 [0c 0q 8f 600s 0p], GoRazor 1.6 [0c 0q 0f 0s 0p], JStachio 1.6 [0c 0q 0f 0s 1p], Leaf 1.6 [0c 0q 0f 0s 0p], Stencil 1.5 [0c 0q 2f 0s 0p], ErlyDTL 1.5 [0c 4q 0f 0s 0p], Slim 1.5 [0c 0q 0f 0s 0p], Tornado templates 1.5 [0c 0q 0f 0s 0p], Ace 1.4 [0c 0q 0f 0s 0p], hmpl 1.4 [0c 0q 0f 0s 0p], Eta 1.4 [0c 0q 0f 0s 0p], Groovy templates 1.4 [0c 0q 1f 0s 0p], HTML::Mason 1.4 [0c 0q 3f 0s 3p], Mako 1.4 [139c 0q 0f 0s 0p], Qute 1.4 [0c 0q 1f 0s 0p], Soy 1.3 [0c 0q 0f 0s 0p], Nustache 1.3 [0c 6q 0f 0s 0p], HTML::Template 1.3 [0c 0q 1f 0s 0p], Kid 1.3 [0c 0q 0f 0s 0p], Whisker 1.3 [0c 0q 1f 0s 0p], Antlers 1.2 [0c 0q 0f 0s 0p], bbmustache 1.2 [0c 0q 0f 0s 0p], CTPP 1.2 [0c 0q 0f 0s 1p], Beard 1.1 [0c 0q 3f 0s 0p], Text::Xslate 1.1 [0c 4q 0f 0s 0p], etlua 1.1 [0c 0q 0f 0s 2p], Hero 1.1 [0c 0q 1f 0s 0p], Tenjin 1.1 [0c 0q 0f 0s 0p], art-template 1.1 [0c 0q 0f 0s 0p], Fluid 1.1 [0c 0q 3f 0s 0p], Barber 1.1 [0c 0q 0f 0s 0p], JTE 1.1 [0c 0q 1f 0s 1p], Trimou 1.0 [0c 0q 0f 0s 0p], Erubi 1.0 [0c 0q 0f 0s 0p], Plates 1.0 [0c 8q 0f 0s 0p], Stubble 1.0 [0c 0q 2f 0s 0p], HEEx 1.0* [0c 1q 0f 0s 15p], Plush 1.0 [0c 0q 0f 0s 0p], Tera 1.0* [0c 0q 1f 0s 0p], XSP 1.0 [0c 0q 0f 0s 0p], Markaby 1.0 [0c 5q 0f 0s 1p], Consolidate.js 0.9 [0c 0q 0f 0s 0p], upon 0.9 [0c 0q 0f 0s 0p], Chunk Templates 0.9 [0c 7q 0f 0s 0p], Plim 0.9 [0c 0q 0f 0s 0p], Beetl 0.9 [0c 0q 0f 0s 0p], Fenom 0.8 [0c 0q 0f 0s 0p], Volt 0.8 [0c 0q 0f 0s 0p], rust-mustache 0.8 [0c 0q 2f 226s 0p], Ginger 0.8 [0c 0q 2f 0s 0p], Horrorshow 0.8 [0c 0q 0f 0s 0p], Petal 0.8 [0c 0q 2f 0s 0p], Chameleon 0.8 [0c 0q 4f 0s 0p], Maud 0.7 [0c 0q 0f 0s 0p], Twirl 0.7 [0c 0q 1f 0s 0p] ...
+Template Attribute Language 1.9 [50c 0q 0f 0s 0p], Pebble 1.8 [0c 0q 0f 0s 0p], Jet 1.7 [0c 0q 0f 0s 0p], Djula 1.7 [0c 0q 0f 0s 2p], EEx 1.6 [0c 0q 0f 0s 1p], mstch 1.6 [0c 0q 8f 600s 0p], GoRazor 1.6 [0c 0q 0f 0s 0p], JStachio 1.6 [0c 0q 0f 0s 1p], Leaf 1.6 [0c 0q 0f 0s 0p], ErlyDTL 1.5 [0c 4q 0f 0s 0p], Stencil 1.5 [0c 0q 2f 0s 0p], Slim 1.5 [0c 0q 0f 0s 0p], Tornado templates 1.5 [0c 0q 0f 0s 0p], hmpl 1.4 [0c 0q 0f 0s 0p], Eta 1.4 [0c 0q 0f 0s 0p], Ace 1.4 [0c 0q 0f 0s 0p], Groovy templates 1.4 [0c 0q 1f 0s 0p], HTML::Mason 1.4 [0c 0q 3f 0s 3p], Mako 1.4 [139c 0q 0f 0s 0p], Qute 1.4 [0c 0q 1f 0s 0p], Soy 1.3 [0c 0q 0f 0s 0p], Nustache 1.3 [0c 6q 0f 0s 0p], HTML::Template 1.3 [0c 0q 1f 0s 0p], Kid 1.3 [0c 0q 0f 0s 0p], Whisker 1.3 [0c 0q 1f 0s 0p], Antlers 1.2 [0c 0q 0f 0s 0p], bbmustache 1.2 [0c 0q 0f 0s 0p], CTPP 1.2 [0c 0q 0f 0s 1p], Beard 1.1 [0c 0q 3f 0s 0p], etlua 1.1 [0c 0q 0f 0s 2p], Text::Xslate 1.1 [0c 4q 0f 0s 0p], Hero 1.1 [0c 0q 1f 0s 0p], Tenjin 1.1 [0c 0q 0f 0s 0p], Fluid 1.1 [0c 0q 3f 0s 0p], Barber 1.1 [0c 0q 0f 0s 0p], art-template 1.1 [0c 0q 0f 0s 0p], JTE 1.1 [0c 0q 1f 0s 1p], Erubi 1.0 [0c 0q 0f 0s 0p], Plates 1.0 [0c 8q 0f 0s 0p], Stubble 1.0 [0c 0q 2f 0s 0p], Trimou 1.0 [0c 0q 0f 0s 0p], Plush 1.0 [0c 0q 0f 0s 0p], Tera 1.0* [0c 0q 1f 0s 0p], HEEx 1.0* [0c 1q 0f 0s 15p], XSP 1.0 [0c 0q 0f 0s 0p], Markaby 1.0 [0c 5q 0f 0s 1p], Consolidate.js 0.9 [0c 0q 0f 0s 0p], upon 0.9 [0c 0q 0f 0s 0p], Chunk Templates 0.9 [0c 7q 0f 0s 0p], Plim 0.9 [0c 0q 0f 0s 0p], Beetl 0.9 [0c 0q 0f 0s 0p], Fenom 0.8 [0c 0q 0f 0s 0p], Ginger 0.8 [0c 0q 2f 0s 0p], Volt 0.8 [0c 0q 0f 0s 0p], rust-mustache 0.8 [0c 0q 2f 226s 0p], Horrorshow 0.8 [0c 0q 0f 0s 0p], Petal 0.8 [0c 0q 2f 0s 0p], Chameleon 0.8 [0c 0q 4f 0s 0p], Maud 0.7 [0c 0q 0f 0s 0p], Twirl 0.7 [0c 0q 1f 0s 0p] ...
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars, Hacker News people]

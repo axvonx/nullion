@@ -9,6 +9,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:04 UTC",
    "why": "Unknown itch.io listing; cannot verify"
+  },
+  {
+   "first_why": "Obscure itch.io entry; unclear whether it is a runtime engine.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Unknown itch.io listing; cannot verify"
   }
  ],
  "Adventure Creator": [
@@ -77,6 +87,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:04 UTC",
+   "why": "Unknown engine name; no source behind it"
+  },
+  {
+   "first_why": "Bezel Engine is obscure; unsure it is a real named engine",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Unknown engine name; no source behind it"
   }
  ],
@@ -166,6 +186,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
    "verdict": "alias",
    "when": "2026-12-22 23:04 UTC",
+   "why": "Short name and site of DragonRuby Game Toolkit."
+  },
+  {
+   "of": "DragonRuby Game Toolkit",
+   "outcome": "aliased to DragonRuby Game Toolkit",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Short name and site of DragonRuby Game Toolkit."
   }
  ],
@@ -550,6 +578,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:04 UTC",
    "why": "Naughty Dog Game Engine is the public name for its Uncharted/Last of Us engine"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Generic studio-plus-engine description, not a public name; no official engine name."
   }
  ],
  "OGRE": [
@@ -570,6 +605,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:04 UTC",
+   "why": "May be confused with the Warriors Orochi games; Koei Tecmo uses Katana"
+  },
+  {
+   "first_why": "Orochi is Koei Tecmo's engine, but names vary and obscure",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "May be confused with the Warriors Orochi games; Koei Tecmo uses Katana"
   }
  ],
@@ -610,6 +655,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:04 UTC",
    "why": "Quest is a real text adventure engine by Alex Warren"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out."
   }
  ],
  "RealLive": [
@@ -651,6 +703,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:04 UTC",
    "why": "Urho3D fork that bills itself as a 2D/3D game engine."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Listed on two lists but named a framework; scope excludes libraries and frameworks."
   }
  ],
  "Recoil": [
@@ -781,6 +840,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:04 UTC",
+   "why": "Generic name; this list also includes libraries, so I can't confirm an engine."
+  },
+  {
+   "first_why": "Trinity listed on awesome list; unverified, namesake ambiguity.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Generic name; this list also includes libraries, so I can't confirm an engine."
   }
  ],
@@ -922,6 +991,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:04 UTC",
    "why": "jle is an open-source C++ game engine on two engine lists."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Listed on two lists, but at 3 letters it is an abbreviation of 'Jet Light Engine'-style name; bare lowercase abbreviation is too generic and not a recognised public name."
   }
  ],
  "libGDX": [
@@ -940,6 +1016,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Quest (Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.)",
    "verdict": "alias",
    "when": "2026-12-22 23:04 UTC",
+   "why": "URL of Flickgame."
+  },
+  {
+   "of": "Flickgame",
+   "outcome": "aliased to Flickgame",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
    "why": "URL of Flickgame."
   }
  ],

@@ -25,10 +25,6 @@ id: spreadsheet-function · domain: everyday-computing · status: approved
 - MIN (auto)
 - RIGHT (auto)
 
-## Works on my machine
-- DATEDIF
-  note: Excel's Lotus leftover: no autocomplete, docs warn the MD unit can be wrong, and still everyone's age calculator.
-
 ## Null pointer exception
 - NPV | net present value (auto)
 - RANK | RANK.EQ (auto)
@@ -532,6 +528,7 @@ id: spreadsheet-function · domain: everyday-computing · status: approved
 - FORECAST.ETS.STAT (auto)
 - MULTIPLE.OPERATIONS (auto)
 - NETWORKDAYS.INTL (auto)
+- DATEDIF (auto)
 
 ## Bit Flip
 - DOLLARFR

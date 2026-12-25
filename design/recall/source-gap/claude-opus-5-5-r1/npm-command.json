@@ -1,0 +1,312 @@
+{
+ "cid": "npm-command",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "commands removed in npm 7 to 9",
+   "why": "The plan lists only the current lib/commands directory, so any command file deleted in a later major release is absent.",
+   "answers": [
+    {
+     "name": "bin",
+     "aliases": [
+      "npm bin"
+     ]
+    },
+    {
+     "name": "set-script",
+     "aliases": [
+      "npm set-script"
+     ]
+    },
+    {
+     "name": "birthday",
+     "aliases": [
+      "npm birthday"
+     ]
+    },
+    {
+     "name": "build",
+     "aliases": [
+      "npm build"
+     ]
+    },
+    {
+     "name": "unbuild",
+     "aliases": [
+      "npm unbuild"
+     ]
+    },
+    {
+     "name": "hook",
+     "aliases": [
+      "npm hook"
+     ]
+    },
+    {
+     "name": "xmas",
+     "aliases": [
+      "npm xmas",
+      "christmas"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/npm/cli/tree/v6.14.18/lib",
+     "path": "",
+     "why": "npm 6 command files before the v7 rewrite"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/npm/cli/tree/v8.19.4/lib/commands",
+     "path": "",
+     "why": "npm 8 commands later dropped in v9"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/npm/cli/tree/v6.14.18/doc/cli",
+     "path": "",
+     "why": "npm 6 per-command docs"
+    }
+   ]
+  },
+  {
+   "kind": "early npm 1.x commands and easter eggs",
+   "why": "Commands from the pre-npm/cli era were kept in the old npm/npm repo and never existed in the current npm/cli tree.",
+   "answers": [
+    {
+     "name": "bundle",
+     "aliases": [
+      "npm bundle"
+     ]
+    },
+    {
+     "name": "submodule",
+     "aliases": [
+      "npm submodule"
+     ]
+    },
+    {
+     "name": "tag",
+     "aliases": [
+      "npm tag"
+     ]
+    },
+    {
+     "name": "substack",
+     "aliases": [
+      "npm substack"
+     ]
+    },
+    {
+     "name": "visnup",
+     "aliases": [
+      "npm visnup"
+     ]
+    },
+    {
+     "name": "xmas",
+     "aliases": [
+      "npm xmas"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/npm/npm/tree/v1.4.29/lib",
+     "path": "",
+     "why": "npm 1.x command files"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/npm/npm/tree/v1.1.71/lib",
+     "path": "",
+     "why": "older 1.x command set"
+    }
+   ]
+  },
+  {
+   "kind": "single-letter and abbreviation aliases",
+   "why": "Short aliases are defined in a map in cmd-list.js, not as files in lib/commands, so listing that directory misses them.",
+   "answers": [
+    {
+     "name": "install",
+     "aliases": [
+      "i",
+      "in",
+      "ins",
+      "inst",
+      "isntall",
+      "isnt"
+     ]
+    },
+    {
+     "name": "uninstall",
+     "aliases": [
+      "rm",
+      "r",
+      "un",
+      "unlink"
+     ]
+    },
+    {
+     "name": "list",
+     "aliases": [
+      "ls",
+      "la",
+      "ll"
+     ]
+    },
+    {
+     "name": "test",
+     "aliases": [
+      "t",
+      "tst"
+     ]
+    },
+    {
+     "name": "install-ci-test",
+     "aliases": [
+      "cit",
+      "clean-install-test",
+      "sit"
+     ]
+    },
+    {
+     "name": "install-test",
+     "aliases": [
+      "it"
+     ]
+    },
+    {
+     "name": "link",
+     "aliases": [
+      "ln"
+     ]
+    },
+    {
+     "name": "config",
+     "aliases": [
+      "c"
+     ]
+    },
+    {
+     "name": "exec",
+     "aliases": [
+      "x"
+     ]
+    },
+    {
+     "name": "dedupe",
+     "aliases": [
+      "ddp"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "npm/cli",
+     "path": "lib/utils/cmd-list.js",
+     "why": "aliases map for the current CLI"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/npm/cli/blob/v6.14.18/lib/config/cmd-list.js",
+     "path": "",
+     "why": "npm 6 shorthands, including typos"
+    }
+   ]
+  },
+  {
+   "kind": "word aliases for canonical commands",
+   "why": "Full-word synonyms such as add, upgrade and why exist only as alias entries, so a file listing never names them.",
+   "answers": [
+    {
+     "name": "install",
+     "aliases": [
+      "add"
+     ]
+    },
+    {
+     "name": "uninstall",
+     "aliases": [
+      "remove"
+     ]
+    },
+    {
+     "name": "update",
+     "aliases": [
+      "upgrade",
+      "up",
+      "udpate"
+     ]
+    },
+    {
+     "name": "search",
+     "aliases": [
+      "find",
+      "s",
+      "se"
+     ]
+    },
+    {
+     "name": "docs",
+     "aliases": [
+      "home"
+     ]
+    },
+    {
+     "name": "owner",
+     "aliases": [
+      "author"
+     ]
+    },
+    {
+     "name": "explain",
+     "aliases": [
+      "why"
+     ]
+    },
+    {
+     "name": "bugs",
+     "aliases": [
+      "issues"
+     ]
+    },
+    {
+     "name": "run",
+     "aliases": [
+      "run-script",
+      "rum",
+      "urn"
+     ]
+    },
+    {
+     "name": "login",
+     "aliases": [
+      "adduser",
+      "add-user"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "npm/cli",
+     "path": "lib/utils/cmd-list.js",
+     "why": "aliases and typo shortcuts"
+    },
+    {
+     "kind": "github",
+     "ref": "npm/cli",
+     "path": "docs/lib/content/commands",
+     "why": "per-command docs list aliases"
+    }
+   ]
+  }
+ ]
+}

@@ -352,6 +352,37 @@
    "title": "NaSHA",
    "wikidata": []
   },
+  "One-way compression function": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "lead": "In cryptography, a <b>one-way compression function</b> is a function that transforms two fixed-length inputs into a fixed-length output. The transformation is \"one-way\", meaning that it is difficult given a particular output to compute inputs which compress to that output. One-way compression functions are not related to conventional data compression algorithms, which instead can be inverted exactly (lossless compression) or approximately (lossy compression) to the original data.",
+   "missing": false,
+   "qid": "Q3075219",
+   "redirects": {
+    "Block-cipher-based hash function": [],
+    "Compression function": [],
+    "Davies-Meyer": [],
+    "Davies-Meyer construction": [],
+    "Davies-Meyer hash": [
+     "Redirects to sections"
+    ],
+    "Davies–Meyer": [],
+    "Davies–Meyer hash": [
+     "Redirects to sections"
+    ],
+    "Hash functions based on block ciphers": [],
+    "MDC-4": [],
+    "Matyas-Meyer-Oseas": [],
+    "Matyas-Meyer-Oseas hash": [],
+    "Matyas–Meyer–Oseas": [],
+    "Miyaguchi-Preneel": [],
+    "Miyaguchi-Preneel hash": [],
+    "Miyaguchi-Preneel scheme": [],
+    "Miyaguchi–Preneel": []
+   },
+   "title": "One-way compression function",
+   "wikidata": []
+  },
   "Panama (cryptography)": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1046,6 +1077,13 @@
   "Modification Detection Code 2": {
    "disambiguation": false,
    "fetched": "2026-12-19",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Modification Detection Code 4": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
    "rcats": [],
    "redirect": false,
    "to": null

@@ -58,7 +58,7 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 - HAWK (auto)
 - MEDS | Matrix Equivalence Digital Signature (auto)
 - Wave (auto)
-- LMS | Leighton-Micali Signature (auto)
+- LMS | Leighton-Micali Signature | LMS (Leighton-Micali Signature) | cisco/hash-sigs (auto)
 - Merkle signature scheme | MSS (auto)
 - GGH | GGH signature scheme | Goldreich-Goldwasser-Halevi | Goldreich-Goldwasser-Halevi (GGH) signature scheme (auto)
 - NTRUSign | NTRU Signature Algorithm (auto)
@@ -130,11 +130,6 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
   note: Short Quaternion and Isogeny Signature — tiny signatures built from supersingular elliptic curves.
 
 ## Inbox
-- PRISM (suggested: heisenbug)
-- LMS (Leighton-Micali Signature) | cisco/hash-sigs (suggested: race)
 - SQIsign2D-East (suggested: heisenbug)
 - SQIsign2D-West (suggested: heisenbug)
-- BBQ (suggested: heisenbug)
-- BiBa (suggested: heisenbug)
 - FIBS (suggested: heisenbug)
-- Winternitz | Winternitz scheme (suggested: race)

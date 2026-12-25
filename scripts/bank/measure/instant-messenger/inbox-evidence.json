@@ -511,14 +511,6 @@
    "when": "2026-12-07"
   }
  ],
- "Ferdium": [
-  {
-   "source": "model memory",
-   "under": "memory.json (?)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Fetion": [
   {
    "source": "https://en.wikipedia.org/wiki/Fetion",
@@ -1420,14 +1412,6 @@
    "when": "2026-12-07"
   }
  ],
- "Microsoft Live Communications Server 2005": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Instant_messaging",
-   "text": "LCS 2005",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Microsoft Messaging": [
   {
    "source": "https://en.wikipedia.org/wiki/Microsoft_Messaging",
@@ -1837,56 +1821,6 @@
    "under": "Wikipedia Category:IRC clients (article titles)",
    "via": "unsure-recheck",
    "when": "2026-12-06"
-  }
- ],
- "Snapchat": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_cross-platform_instant_messaging_clients",
-   "text": "Snapchat",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_instant_messaging_protocols",
-   "text": "Snapchat",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_user_features_of_messaging_platforms",
-   "text": "Snapchat",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_cross-platform_instant_messaging_clients",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_user_features_of_messaging_platforms",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "wiki:Snapchat",
-   "under": "its own article",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Snap",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Instant_messaging",
-   "text": "Snapchat",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "Snow": [
@@ -2310,14 +2244,6 @@
    "text": "Yaxim",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Yo": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Yo_%28app%29",
-   "text": "Smartphone app",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Zalo": [

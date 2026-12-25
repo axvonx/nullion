@@ -38,6 +38,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:00 UTC",
    "why": "ACC0 is a standard circuit class."
+  },
+  {
+   "outcome": "left: clashes with a tiered name",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "ACC^0 is a standard circuit complexity class in the Complexity Zoo."
   }
  ],
  "ACKERMANN": [
@@ -83,6 +90,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:00 UTC",
    "why": "Alternating exponential time with poly alternations, in Complexity Zoo."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it."
   }
  ],
  "AM^cc": [
@@ -249,6 +263,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 23:00 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "precision check 2/2",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "CL is Catalytic Logspace, a different class from C=L."
   }
  ],
  "CL#P": [
@@ -281,6 +302,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:00 UTC",
    "why": "Complexity Zoo class; bank already accepts counting classes such as #P."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Not recognizable as a Complexity Zoo class; no evidence, unsure it exists. #P-style counting class anyway."
   }
  ],
  "CLP": [
@@ -376,6 +404,17 @@
    "verdict": "alias",
    "when": "2026-12-22 23:00 UTC",
    "why": "Zoo lists D#P as another name for GapP."
+  },
+  {
+   "first_why": "Counting-related Zoo class; scope excludes counting classes.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "GapP",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 2/2",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Zoo lists D#P as another name for GapP."
   }
  ],
  "DMRC": [
@@ -417,6 +456,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:00 UTC",
    "why": "Complexity Zoo class: difference of #AC0 functions."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: No source line; DiffAC⁰ is a differentiable/circuit-related notion I can't confirm as a Zoo class. Unsure it exists, so reject."
   }
  ],
  "DynAC0": [
@@ -554,6 +600,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:00 UTC",
    "why": "Zoo class of problems reducible to graph isomorphism."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: GI is the Graph Isomorphism problem (or its class GI-complete), an individual problem, not a class name."
   }
  ],
  "GI-complete": [
@@ -586,6 +639,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:00 UTC",
    "why": "Named class of problems complete for GI, like NP-complete; listed among complexity classes."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: GI-complete is a set of problems complete for graph isomorphism, not a class defined by a resource bound or model; the class would be GI. Listed in the Wikipedia category, but it names completeness, not a class."
   }
  ],
  "GapAC0": [
@@ -618,6 +678,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:00 UTC",
    "why": "Complexity Zoo class GapAC0."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: GapAC0 is a function (Gap) class, not a decision class; no evidence it is listed as a decision class."
   }
  ],
  "Grzegorczyk hierarchy": [
@@ -668,6 +735,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:00 UTC",
    "why": "Interactive oracle proofs: unsure it is used as a class name."
+  },
+  {
+   "first_why": "Interactive oracle proofs is a proof system, not clearly a class.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 2/2",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Interactive oracle proofs: unsure it is used as a class name."
   }
  ],
  "L/poly": [
@@ -691,6 +768,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:00 UTC",
    "why": "Nonuniform logspace with advice; standard class."
+  },
+  {
+   "outcome": "left: clashes with a tiered name",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "L/poly is the standard nonuniform logspace class."
   }
  ],
  "LCL": [
@@ -753,6 +837,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:00 UTC",
    "why": "Cannot confirm a class named LogLog."
+  },
+  {
+   "first_why": "Unclear what class this names.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 2/2",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Cannot confirm a class named LogLog."
   }
  ],
  "Low": [
@@ -797,6 +891,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:00 UTC",
    "why": "Complexity Zoo class: majority of AC0."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: No evidence, and I cannot confirm MAC^0 as a standard named class; not sure it exists."
   }
  ],
  "MIP^co": [
@@ -868,6 +969,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:00 UTC",
    "why": "Complexity Zoo class MaxSNP."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: MaxSNP is a class of optimization problems (approximation), not decision problems; out of scope."
   }
  ],
  "MaxSNP_0": [
@@ -900,6 +1008,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:00 UTC",
    "why": "Complexity Zoo class MaxSNP0, the generating class of MaxSNP."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: MaxSNP0 is an optimization/approximation class, not a decision-problem class."
   }
  ],
  "ModP": [
@@ -932,6 +1047,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:00 UTC",
    "why": "Complexity Zoo modular counting class ModP."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: ModP is not a recognized Zoo class (Mod_kP exists); likely a variant of Mod_kP and unverified."
   }
  ],
  "NLD": [
@@ -982,6 +1104,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:00 UTC",
    "why": "Wikipedia complexity class; function classes are in per the 2026-12-09 ruling."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Listed on Wikipedia's Category:Complexity classes, but it is a descriptor for problems equivalent to NP-complete function problems, not a decision class with a resource bound."
   }
  ],
  "NP-intermediate": [
@@ -1076,6 +1205,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:00 UTC",
    "why": "Complexity Zoo distributed class P-LOCAL."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: PLS/local-search classes are search (function) classes, not decision classes; 'P-LOCAL' is not a confirmed Zoo name and no source line supports it."
   }
  ],
  "P-RLOCAL": [
@@ -1108,6 +1244,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:00 UTC",
    "why": "Complexity Zoo randomized distributed class P-RLOCAL."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: A distributed-computing (LOCAL model) class, not a decision-problem class in the Zoo sense; unverified."
   }
  ],
  "PAC^0": [
@@ -1140,6 +1283,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:00 UTC",
    "why": "Complexity Zoo class: probabilistic AC0."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: No evidence, and I cannot confirm PAC^0 as a standard complexity class name; not sure it exists."
   }
  ],
  "PCC": [
@@ -1171,6 +1321,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:00 UTC",
+   "why": "Ambiguous acronym; cannot confirm as a class."
+  },
+  {
+   "first_why": "Ambiguous acronym.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 2/2",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Ambiguous acronym; cannot confirm as a class."
   }
  ],
@@ -1241,6 +1401,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 23:00 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "precision check 2/2",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Bracket specifies a class of relational queries, not decision problems."
   }
  ],
  "PWPP": [
@@ -1322,6 +1489,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:00 UTC",
    "why": "Possibly quantum logspace; cannot confirm this name."
+  },
+  {
+   "first_why": "Possibly quantum logspace; ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 2/2",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Possibly quantum logspace; cannot confirm this name."
   }
  ],
  "SIZE": [
@@ -1352,6 +1529,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:00 UTC",
    "why": "SO-Horn is a descriptive class equal to P"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class."
   }
  ],
  "SO(Krom)": [
@@ -1433,6 +1617,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:00 UTC",
    "why": "VNP is Valiant's algebraic class"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes."
   }
  ],
  "VP": [
@@ -1573,6 +1764,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:00 UTC",
    "why": "Named state synthesis complexity class in the literature."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it."
   }
  ],
  "stateQIP": [
@@ -1682,6 +1880,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): statePSPACE (Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.); VNP (VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.); AEXP(poly) (Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.); SO(Horn) (Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:00 UTC",
+   "why": "May be a garbled Delta_2P; cannot confirm."
+  },
+  {
+   "first_why": "Garbled form of Delta_2P perhaps.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 2/2",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "May be a garbled Delta_2P; cannot confirm."
   }
  ]

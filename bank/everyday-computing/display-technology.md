@@ -5,16 +5,16 @@ id: display-technology · domain: everyday-computing · status: approved
 ## Off-by-one
 - liquid-crystal display | LCD | LED-backlit LCD | Liquid crystal | LCD screen | LCD panel | LC display | LCD panels | LCD screens | Liquid crystal (LC) display | Blue Phase (auto)
 - OLED | AMOLED | Organic LED | organic light-emitting diode | OLED display | Active-matrix OLED | Light-emitting polymer display | Super AMOLED | Flexible OLED | Flexible organic light-emitting diode | PLED | Dynamic AMOLED | MLA OLED | P-OLED | Flexible OLED (FOLED) | flexible organic light-emitting diodes (auto)
-- cathode ray tube | CRT | CRT display | FD Trinitron | FD Trinitron/WEGA | Braun tube | picture tube | CRT screen | Cathode ray tube display | Radar CRT | Radar CRTs (auto)
+- cathode ray tube | CRT | CRT display | FD Trinitron | FD Trinitron/WEGA | Braun tube | picture tube | CRT screen | Cathode ray tube display | Radar CRT | Radar CRTs | CRT (cathode ray tube) | A cathode ray tube from a small television (auto)
 - LED display | Light-emitting diode display (auto)
 - LED (auto)
 
 ## Works on my machine
-- Nixie tube | Nixie | nixie display
-  note: obsoleted by LEDs in the 1970s, yet still glowing on every maker's desk as a clock.
+- Retina
+  note: that's marketing.
 
 ## Null pointer exception
-- E Ink | Electronic paper | e-paper | Digital paper | Electronic ink | E Ink Carta | E Ink Gallery | E Ink Kaleido | E Ink Pearl | E Ink Spectra | E Ink Triton | Electric paper | Ink (auto)
+- E Ink | Electronic paper | e-paper | Digital paper | Electronic ink | E Ink Carta | E Ink Gallery | E Ink Kaleido | E Ink Pearl | E Ink Spectra | E Ink Triton | Electric paper | Ink | Electronic paper (e-paper) | Electronic paper technology (auto)
 - segment display | Seven-segment display | 7-segment display (auto)
 - LED video wall | LED wall | LED video display (auto)
 - QLED | Quantum dot LED | Neo QLED | QD-LCD | quantum dot LCDs (auto)
@@ -35,6 +35,7 @@ id: display-technology · domain: everyday-computing · status: approved
 - Hologram (auto)
 - Pepper's ghost (auto)
 - Magic lantern | lanterna magica (auto)
+- Nixie tube | Nixie | nixie display (auto)
 
 ## Race condition
 - split-flap display | Solari board | split-flap | flap display | Solari departure board | Flapper board | Flap display board | Flip Display | Pragotron | Split-flap sign (auto)
@@ -49,8 +50,8 @@ id: display-technology · domain: everyday-computing · status: approved
 - Transflective LCD (auto)
 - Electroluminescence (auto)
 - Tandem OLED (auto)
-- Neon lamp (auto)
-- Rear-projection display (auto)
+- Neon lamp | neon glow lamp | Neon bulb | Neon indicator (auto)
+- Rear-projection display | Rear-projection (auto)
 - Autostereoscopic display | Autostereoscopy | glasses-free 3D | glassesless 3D (auto)
 - Mechanical television | Mechanical TV | mechanical scan television | Electromechanical television (auto)
 - Vector display | Vector monitor (auto)
@@ -93,7 +94,7 @@ id: display-technology · domain: everyday-computing · status: approved
 - Eidophor | Theatre television (auto)
 - Heliodisplay (auto)
 - Grating light valve | GLV (auto)
-- interferometric modulator display | IMOD | mirasol | Mirasol display (auto)
+- interferometric modulator display | IMOD | mirasol | Mirasol display | IMOD (interferometric modulator display) | MEMS display IMoD (auto)
 - virtual retinal display | VRD | retinal scan display | RSD | Scanned retina beam monocle | Retinal display (auto)
 - Chromatron (auto)
 - beam-index tube | Apple tube | Zebra tube | Uniray | Indextron (auto)
@@ -101,7 +102,7 @@ id: display-technology · domain: everyday-computing · status: approved
 - Nimo tube | Nimo (auto)
 - magic eye tube | Magic eye | tuning indicator | electron-ray indicator tube | cat's eye | tuning eye | Cat eye tube | Tuning eye tube (auto)
 - phosphorescent organic light-emitting diode | PHOLED (auto)
-- Crystal LED (auto)
+- Crystal LED | Crystal LED display (auto)
 - WOLED | White OLED (auto)
 - D-ILA | Direct-drive image light amplifier (auto)
 - electrophoretic display | EPD (auto)
@@ -139,17 +140,17 @@ id: display-technology · domain: everyday-computing · status: approved
 - CromaClear (auto)
 - Lixie display (auto)
 - Quick Response Liquid Powder Display | QRLPD (auto)
-- Talaria projector (auto)
+- Talaria projector | Talaria (auto)
 - Telescopic pixel display (auto)
 - Trivision (auto)
-- Additron tube (auto)
+- Additron tube | Additron (auto)
 - Geer tube (auto)
 - Waveguide display (auto)
-- Micro-OLED (auto)
+- Micro-OLED | OLEDoS (auto)
 - NanoCell (auto)
 - Persistence of vision display | POV display (auto)
 - Triluminos (auto)
-- Eight-segment display | 8-segment display (auto)
+- Eight-segment display | 8-segment display | Nine-segment display (auto)
 - Diamondtron (auto)
 - Dual-cell LCD (auto)
 - Electrofluidic display (auto)
@@ -210,14 +211,3 @@ id: display-technology · domain: everyday-computing · status: approved
 ## Bit Flip
 - Charactron
   note: Its electron beam passed through a stencil of letter cutouts, stamping whole characters onto the screen, and it lit the SAGE air-defense consoles.
-
-## Inbox
-- Electronic paper (e-paper) | Electronic paper technology (suggested: npe)
-- LTPO (suggested: race)
-- OLEDoS (suggested: race)
-- Talaria (suggested: heisenbug)
-- CRT (cathode ray tube) | A cathode ray tube from a small television (suggested: off-by-one)
-- Additron (suggested: heisenbug)
-- IMOD (interferometric modulator display) | MEMS display IMoD (suggested: race)
-- Nine-segment display (suggested: race)
-- Rear-projection (suggested: npe)

@@ -11,8 +11,8 @@ id: top-level-domain · domain: everyday-computing · status: approved
 - .dev (auto)
 
 ## Works on my machine
-- su
-  note: the Soviet Union dissolved in 1991; its TLD never got the memo and still takes registrations. nice try, comrade.
+- .tv | tuvalu
+  note: Tuvalu thanks you.
 
 ## Null pointer exception
 - .ai | dot ai (auto)
@@ -29,7 +29,6 @@ id: top-level-domain · domain: everyday-computing · status: approved
 - .me | montenegro (auto)
 - .nl | netherlands (auto)
 - .ru | russia | dot ru (auto)
-- .tv | tuvalu (auto)
 - .info | dotinfo (auto)
 - .mil | military | dot mil (auto)
 - .mobi | dot mobi (auto)
@@ -332,6 +331,7 @@ id: top-level-domain · domain: everyday-computing · status: approved
 - .vista (auto)
 - .yandex (auto)
 - .zero (auto)
+- su (auto)
 
 ## Race condition
 - .arpa | Address and Routing Parameter Area (auto)

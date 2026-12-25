@@ -9,8 +9,8 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 - neural network | artificial neural network | ANN (auto)
 
 ## Works on my machine
-- goal-oriented action planning | GOAP
-  note: STRIPS with a shotgun: Jeff Orkin's planner for the soldiers of F.E.A.R., 2005. you have also watched the GDC talk.
+- cheating
+  note: the oldest game AI technique.
 
 ## Null pointer exception
 - minimax | min-max | saddle point | Maxmin | Minimax search (auto)
@@ -150,16 +150,16 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 - Ghost in the Minecraft (GITM) | Ghost in the Minecraft (auto)
 - MA-POCA | Multi-Agent Posthumous Credit Assignment (auto)
 - Neural Fictitious Self-Play (NFSP) | Neural Fictitious Self-Play (auto)
-- Policy-Space Response Oracles (PSRO) | PSRO (auto)
+- Policy-Space Response Oracles (PSRO) | PSRO | Policy-space response oracles (auto)
 - Root parallelization (auto)
-- Tactical Point System (auto)
+- Tactical Point System | Tactical position selection (auto)
 - Windowed hierarchical cooperative A* | WHCA* (auto)
 - Alibi Generation (auto)
 - Modular Tactical Influence Maps (auto)
 - Generative agents (auto)
 - RAVE | Rapid Action Value Estimation (auto)
 - History heuristic (auto)
-- AI level of detail (auto)
+- AI level of detail | AI LOD (auto)
 - Arrive (auto)
 - Evade (auto)
 - Futility pruning (auto)
@@ -173,7 +173,7 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 - Nested Monte Carlo search | NMCS (auto)
 - Progressive bias (auto)
 - Progressive widening (auto)
-- Reciprocal velocity obstacles (auto)
+- Reciprocal velocity obstacles | Hybrid reciprocal velocity obstacles (HRVO) | Hybrid reciprocal velocity obstacles (auto)
 - rtNEAT | real-time NEAT (auto)
 - Fringe search (auto)
 - NEAT | NeuroEvolution of Augmenting Topologies (auto)
@@ -207,7 +207,7 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 - Lemke-Howson algorithm (auto)
 - Lifelong Planning A* (auto)
 - Mass AI (auto)
-- Rainbow DQN (auto)
+- Rainbow DQN | Rainbow (auto)
 - Belief-Desire-Intention | BDI (auto)
 - Endgame solving (auto)
 - Fuzzy state machine (auto)
@@ -215,6 +215,7 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 - Narrative planning (auto)
 - Regret matching (auto)
 - Smart objects (auto)
+- goal-oriented action planning | GOAP (auto)
 
 ## Bit Flip
 - proof-number search | PNS
@@ -222,22 +223,7 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 
 ## Inbox
 - POMDP (partially observable Markov decision process) | POMDP (suggested: heisenbug)
-- Kynapse (suggested: heisenbug)
 - Flow fields / continuum crowds (suggested: race)
-- PID controller | Racing Vehicle Control Systems using PID Controllers (suggested: leak)
-- ELF (suggested: race)
-- General Video Game AI (suggested: race)
-- Malmo (suggested: race)
 - Hierarchical navigation mesh (suggested: race)
-- Seek and flee (suggested: npe)
 - Threat map (suggested: race)
 - Visibility map (suggested: race)
-- DEPS (suggested: heisenbug)
-- Flee (suggested: npe)
-- Goal-driven agent behaviour (suggested: race)
-- Hybrid reciprocal velocity obstacles (HRVO) | Hybrid reciprocal velocity obstacles (suggested: heisenbug)
-- Policy-space response oracles (suggested: heisenbug)
-- Tactical position selection (suggested: race)
-- Voyager (suggested: race)
-- Nested rollout policy adaptation (suggested: heisenbug)
-- Static evaluation function (suggested: race)

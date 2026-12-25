@@ -278,6 +278,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:04 UTC",
    "why": "Named submission to the SHA-3 competition."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "the precision check: Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker."
   }
  ],
  "Haraka": [
@@ -357,6 +364,14 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
    "verdict": "alias",
    "when": "2026-12-23 02:04 UTC",
+   "why": "LPS hash is the Lubotzky-Phillips-Sarnak hash that CGL builds on; related but separate."
+  },
+  {
+   "of": "Charles–Goren–Lauter hash",
+   "outcome": "aliased to Charles–Goren–Lauter hash",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:16 UTC",
    "why": "LPS hash is the Lubotzky-Phillips-Sarnak hash that CGL builds on; related but separate."
   }
  ],
@@ -492,6 +507,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:04 UTC",
    "why": "ParallelHash is the NIST SP 800-185 function; the variant is ParallelHash128."
+  },
+  {
+   "of": "ParallelHash128",
+   "outcome": "aliased to ParallelHash128",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "ParallelHash is the NIST SP 800-185 function; the variant is ParallelHash128."
   }
  ],
  "ParallelHash128": [
@@ -540,6 +563,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:04 UTC",
    "why": "Poseidon2: distinct published design with its own paper."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "the precision check: Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope."
   }
  ],
  "Reinforced Concrete": [
@@ -737,6 +767,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:04 UTC",
    "why": "Security-level variant of TupleHash."
+  },
+  {
+   "of": "TupleHash",
+   "outcome": "aliased to TupleHash",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "Security-level variant of TupleHash."
   }
  ],
  "TurboSHAKE": [
@@ -756,6 +794,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:04 UTC",
    "why": "Named parameter variant of TurboSHAKE."
+  },
+  {
+   "of": "TurboSHAKE",
+   "outcome": "aliased to TurboSHAKE",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "Named parameter variant of TurboSHAKE."
   }
  ],
  "TurboSHAKE256": [
@@ -765,6 +811,14 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
    "verdict": "alias",
    "when": "2026-12-23 02:04 UTC",
+   "why": "Named parameter variant of TurboSHAKE."
+  },
+  {
+   "of": "TurboSHAKE",
+   "outcome": "aliased to TurboSHAKE",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:16 UTC",
    "why": "Named parameter variant of TurboSHAKE."
   }
  ],
@@ -784,6 +838,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:04 UTC",
    "why": "Twister was a SHA-3 competition submission with published design."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "the precision check: Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'."
   }
  ],
  "Whirlpool-0": [
@@ -841,6 +902,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:04 UTC",
    "why": "Fixed-size variant of the bash standard."
+  },
+  {
+   "of": "bash-hash",
+   "outcome": "aliased to bash-hash",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "Fixed-size variant of the bash standard."
   }
  ],
  "bash384": [
@@ -851,6 +920,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:04 UTC",
    "why": "Fixed-size variant of the bash standard."
+  },
+  {
+   "of": "bash-hash",
+   "outcome": "aliased to bash-hash",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "Fixed-size variant of the bash standard."
   }
  ],
  "bash512": [
@@ -860,6 +937,14 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
    "verdict": "alias",
    "when": "2026-12-23 02:04 UTC",
+   "why": "Fixed-size variant of the bash standard."
+  },
+  {
+   "of": "bash-hash",
+   "outcome": "aliased to bash-hash",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:16 UTC",
    "why": "Fixed-size variant of the bash standard."
   }
  ],
@@ -903,6 +988,14 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): HASH 2X (Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.); Twister [ 50 ] [ 51 ] (Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.); Poseidon2 (Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.)",
    "verdict": "alias",
    "when": "2026-12-23 02:04 UTC",
+   "why": "128-bit variant of cSHAKE."
+  },
+  {
+   "of": "cSHAKE",
+   "outcome": "aliased to cSHAKE",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:16 UTC",
    "why": "128-bit variant of cSHAKE."
   }
  ],

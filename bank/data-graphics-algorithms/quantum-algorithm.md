@@ -7,6 +7,8 @@ id: quantum-algorithm · domain: data-graphics-algorithms · status: approved
 - Grover's algorithm | Grover | Grover's | Grover algorithm | Grover's search algorithm | quantum search algorithm | Grover database search algorithm | Grover search algorithm (auto)
 
 ## Works on my machine
+- quantum bogosort
+  note: destroy every universe where the list isn't sorted.
 
 ## Null pointer exception
 - quantum Fourier transform | QFT (auto)
@@ -106,10 +108,10 @@ id: quantum-algorithm · domain: data-graphics-algorithms · status: approved
 - Yamakawa-Zhandry algorithm (auto)
 - Quantum alternating operator ansatz (auto)
 - Quantum simulated annealing (auto)
-- Variational quantum classifier (auto)
+- Variational quantum classifier | VQC (auto)
 - Bayesian phase estimation (auto)
 - Brassard-Høyer-Tapp collision algorithm (auto)
-- Farhi–Goldstone–Gutmann NAND tree algorithm | NAND tree algorithm (auto)
+- Farhi–Goldstone–Gutmann NAND tree algorithm | NAND tree algorithm | NAND tree evaluation algorithm (auto)
 - Faster amplitude estimation (auto)
 - Grover's fixed-point search (auto)
 - Hallgren's algorithm (auto)
@@ -159,7 +161,4 @@ id: quantum-algorithm · domain: data-graphics-algorithms · status: approved
   note: Dorit Aharonov, Zeph Landau and Vaughan Jones himself (2006) approximate the Jones polynomial at roots of unity, a knot problem that at suitable roots is BQP-complete.
 
 ## Inbox
-- Qubitization / Quantum Signal Processing (suggested: heisenbug)
-- Abelian stabilizer problem algorithm (suggested: race)
-- NAND tree evaluation algorithm (suggested: race)
 - Quantum number field sieve (suggested: heisenbug)

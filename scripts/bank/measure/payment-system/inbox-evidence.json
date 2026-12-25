@@ -476,14 +476,6 @@
    "when": "2026-12-22"
   }
  ],
- "Bill.com": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Bill.com",
-   "text": "American technology company",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Bir ecosystem": [
   {
    "source": "batch-01.txt line 122",
@@ -1021,14 +1013,6 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "ECache": [
-  {
-   "source": "https://en.wikipedia.org/wiki/ECache",
-   "text": "Digital gold currency provider",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "EMVCo QR": [
@@ -2263,14 +2247,6 @@
    "when": "2026-12-22"
   }
  ],
- "Naranja X": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Naranja_X",
-   "text": "Argentine fintech company",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "National Common Mobility Card (NCMC)": [
   {
    "source": "wiki:Category:Contactless smart cards",
@@ -3234,20 +3210,6 @@
    "when": "2026-12-22"
   }
  ],
- "SIC": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Real-time_gross_settlement",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Swiss Interbank Clearing",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "SORBNET2": [
   {
    "source": "model memory",
@@ -3500,6 +3462,12 @@
    "source": "https://en.wikipedia.org/wiki/Real-time_gross_settlement",
    "text": "Swiss Interbank Clearing",
    "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Swiss Interbank Clearing",
+   "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
  ],

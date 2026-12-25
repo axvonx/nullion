@@ -45,6 +45,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 04:32 UTC",
    "why": "No known Ark VCS; the Wikipedia Ark (software) is KDE's archiver."
+  },
+  {
+   "first_why": "Ark VCS is unclear; the Wikipedia Ark is an archiver.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "No known Ark VCS; the Wikipedia Ark (software) is KDE's archiver."
   }
  ],
  "CS-RCS": [
@@ -140,6 +150,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:32 UTC",
    "why": "Got (Game of Trees), OpenBSD's Git-repository-compatible VCS by Stefan Sperling."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: I can't confirm a VCS called Got. Possibly confused with Game of Trees (got), an OpenBSD Git-compatible tool, and the evidence only shows a disambiguation page. Unsure, so rejected."
   }
  ],
  "Grace": [

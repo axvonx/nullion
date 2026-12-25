@@ -13,8 +13,8 @@ id: architectural-pattern · domain: languages-tools · status: approved
 - REST | Representational State Transfer | Restful | REST Architecture (auto)
 
 ## Works on my machine
-- strangler fig pattern | Strangler pattern | Strangler fig
-  note: Fowler named it in 2004 after vines he saw in Queensland's rainforests. your legacy monolith is the tree, and it is still standing.
+- big ball of mud
+  note: the most widely deployed architecture in the world.
 
 ## Null pointer exception
 - model–view–presenter | MVP (auto)
@@ -57,10 +57,10 @@ id: architectural-pattern · domain: languages-tools · status: approved
 - Sharding (auto)
 - Component-based architecture (auto)
 - Dataflow architecture (auto)
-- Active Record (auto)
+- Active Record | Active record design pattern (auto)
 - Single-page application | SPA (auto)
-- Message broker (auto)
-- App shell (auto)
+- Message broker | integration broker | interface engine (auto)
+- App shell | application shell (auto)
 - Hybrid kernel (auto)
 - Monolithic kernel (auto)
 - Retrieval-augmented generation | RAG (auto)
@@ -112,6 +112,7 @@ id: architectural-pattern · domain: languages-tools · status: approved
 - Multikernel (auto)
 - Hybrid transactional/analytical processing | HTAP (auto)
 - Naked Objects (auto)
+- strangler fig pattern | Strangler pattern | Strangler fig (auto)
 
 ## Heisenbug
 - space-based architecture | Space-based (auto)
@@ -165,7 +166,7 @@ id: architectural-pattern · domain: languages-tools · status: approved
 - Nanokernel (auto)
 - Table Module (auto)
 - Data fabric (auto)
-- Data warehouse bus architecture (auto)
+- Data warehouse bus architecture | Kimball bus architecture (auto)
 - Separation kernel (auto)
 - VIPER | View Interactor Presenter Entity Router (auto)
 - delta architecture (auto)
@@ -211,22 +212,3 @@ id: architectural-pattern · domain: languages-tools · status: approved
 ## Bit Flip
 - tuple space
   note: Tuple spaces were introduced in David Gelernter's Linda coordination language at Yale, and Gelernter was badly injured by a Unabomber mail bomb in 1993.
-
-## Inbox
-- MapReduce (suggested: npe)
-- Application Controller (suggested: race)
-- BLoC (suggested: leak)
-- Clean Swift (suggested: race)
-- Content-Based Router (suggested: race)
-- Data Mapper (suggested: leak)
-- Evaluator-optimizer (suggested: race)
-- Page Controller (suggested: race)
-- Prompt chaining (suggested: race)
-- Routing Slip (suggested: heisenbug)
-- Two Step View (suggested: heisenbug)
-- Canonical data model (suggested: race)
-- Consistent core (suggested: race)
-- Domain Model (suggested: npe)
-- Hub and spoke data warehouse (suggested: leak)
-- Point-to-point integration (suggested: leak)
-- Transaction Script (suggested: race)

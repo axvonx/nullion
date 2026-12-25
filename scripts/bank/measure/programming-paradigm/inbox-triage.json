@@ -7,6 +7,14 @@
    "verdict": "alias",
    "when": "2026-12-23 03:51 UTC",
    "why": "ACP is abbreviation of it"
+  },
+  {
+   "of": "Algebra of communicating processes",
+   "outcome": "aliased to Algebra of communicating processes",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "ACP is abbreviation of it"
   }
  ],
  "API Calculus": [
@@ -466,6 +474,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:51 UTC",
    "why": "Distributed programming is a recognised paradigm, listed among programming models"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: A field/system architecture, not a programming paradigm; listed on the parallel programming model page but is not a style of organising a program."
   }
  ],
  "Dualistic Petri nets": [
@@ -624,6 +639,14 @@
    "verdict": "alias",
    "when": "2026-12-23 03:51 UTC",
    "why": "Short form of Interactive programming"
+  },
+  {
+   "of": "Interactive programming",
+   "outcome": "aliased to Interactive programming",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Short form of Interactive programming"
   }
  ],
  "Interactive programming": [
@@ -695,6 +718,14 @@
    "verdict": "alias",
    "when": "2026-12-23 03:51 UTC",
    "why": "Linda is the tuple-space coordination model named in scope"
+  },
+  {
+   "of": "Tuple spaces",
+   "outcome": "aliased to Tuple spaces",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Linda is the originating tuple-space model; same answer as line 1."
   }
  ],
  "Linear bounded automaton": [
@@ -728,6 +759,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:51 UTC",
    "why": "String-rewriting model; basis of Refal, like term rewriting"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: A model of computation (string rewriting) in Wikipedia's Models of computation category, but not a programming paradigm; it is a formalism, not a style used to classify languages. Term rewriting covers the paradigm."
   }
  ],
  "Mealy machine": [
@@ -797,6 +835,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:51 UTC",
    "why": "Named Petri-net-based model of computation; Petri-net-based is in scope"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: A Petri net formalism variant, a modelling concept in Models of computation, not a recognised programming paradigm; a sub-variant of Petri net."
   }
  ],
  "Nondeterministic": [
@@ -999,6 +1044,14 @@
    "verdict": "alias",
    "when": "2026-12-23 03:51 UTC",
    "why": "Plural of Petri net"
+  },
+  {
+   "of": "Petri net",
+   "outcome": "aliased to Petri net",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Plural of Petri net"
   }
  ],
  "Petriscript": [
@@ -1107,6 +1160,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:51 UTC",
    "why": "Standard model of quantum computation; quantum models are in scope"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: A computation model for quantum hardware, not a programming paradigm; the paradigm is quantum programming. Alias-like variant of a hardware model."
   }
  ],
  "Quantum computing": [
@@ -1667,6 +1727,13 @@
    "verdict": "alias",
    "when": "2026-12-23 03:51 UTC",
    "why": "Tuple spaces is the same Linda model"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Tuple spaces are a recognised concurrent coordination model, listed in scope."
   }
  ],
  "Turing machine": [
@@ -1832,6 +1899,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:51 UTC",
    "why": "Classic model of computation, comparable to lambda calculus"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: A mathematical computability formalism, not a programming paradigm; the scope's functional entry lists lambda calculus but μ-recursion is not a style of programming."
   }
  ]
 }

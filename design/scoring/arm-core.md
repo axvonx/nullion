@@ -5,12 +5,12 @@
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 2 (1%) | 2 | 0 |
-| npe | 24 (13%) | 22 | 0 |
-| leak | 1 (1%) | 16 | 0 |
-| race | 4 (2%) | 55 | 0 |
-| heisenbug | 148 (83%) | 84 | 0 |
+| npe | 24 (13%) | 24 | 0 |
+| leak | 1 (1%) | 1 | 0 |
+| race | 4 (2%) | 4 | 0 |
+| heisenbug | 148 (83%) | 148 | 0 |
 
-Same tier as today: 111/179 (62%).
+Same tier as today: 179/179 (100%).
 
 ## Off-by-one (2)
 
@@ -30,6 +30,6 @@ Kryo 1.7 [1573c 0q 5f 0s 7p], XScale 1.7 [871c 25q 0f 0s 34p], A64FX 0.7 [0c 0q 
 
 ## Heisenbug (148)
 
-Cortex-X4 2.0 [0c 0q 0f 0s 6p], Cortex-M23 1.9 [0c 0q 0f 0s 2p], ARM7TDI 1.9 [0c 0q 0f 0s 0p], ARM7EJ-S 1.9 [0c 0q 0f 0s 0p], ARM920T 1.9 [0c 0q 0f 0s 0p], Cortex-A710 1.8 [0c 0q 0f 0s 1p], Cortex-A5 1.8 [0c 0q 0f 0s 2p], Krait 1.8 [0c 0q 0f 0s 0p], Cortex-A17 1.8 [251c 0q 0f 0s 0p], Cortex-A715 1.8 [0c 0q 0f 0s 2p], Cortex-A510 1.8 [0c 0q 0f 0s 2p], ARM Cortex-A12 1.8 [0c 0q 0f 0s 0p], Cortex-X3 1.7 [0c 0q 0f 0s 4p], Cortex-M1 1.7 [0c 0q 0f 0s 0p], ARM7DMI 1.6 [0c 0q 0f 0s 0p], ARM1156 1.6 [0c 0q 0f 0s 0p], Cortex-R4 1.6 [0c 0q 0f 0s 0p], Cortex-X925 1.6 [0c 0q 0f 0s 16p], Neoverse N1 1.6 [0c 0q 0f 0s 5p], ARM Cortex-A17 1.6 [0c 0q 0f 0s 0p], ARM926EJ-S 1.6 [0c 0q 0f 0s 2p], StrongARM 1.5 [715c 0q 0f 0s 0p], ARM922T 1.5 [0c 0q 0f 0s 0p], ARM7DI 1.5 [0c 0q 0f 0s 0p], ARM925T 1.5 [0c 0q 0f 0s 0p], Cortex-A78C 1.4 [0c 0q 0f 0s 4p], ARM8 1.4 [0c 0q 0f 0s 0p], Apple Mistral 1.4 [0c 0q 1f 0s 0p], Cortex-A725 1.4 [0c 0q 0f 0s 9p], Cortex-A32 1.4 [0c 0q 0f 0s 3p], Cortex-A34 1.4 [0c 0q 0f 0s 1p], ARM2 1.4 [0c 0q 0f 0s 0p], Cortex-R5 1.4 [0c 0q 0f 0s 4p], ARM9E-S 1.3 [0c 0q 0f 0s 0p], ARM9EJ-S 1.3 [0c 0q 0f 0s 1p], Cortex-M55 1.3 [0c 0q 0f 0s 2p], ARM11MPCore 1.3 [0c 0q 0f 0s 0p], Cortex-R7 1.3 [0c 0q 0f 0s 0p], ARM710T 1.2 [0c 0q 0f 0s 0p], Samsung M1 1.2 [0c 0q 0f 0s 0p], ARM720T 1.2 [0c 0q 0f 0s 0p], ARM710 1.2 [0c 0q 0f 0s 2p], Neoverse E1 1.2 [0c 0q 0f 0s 0p], Cortex-R52 1.2 [0c 0q 0f 0s 2p], Neoverse V2 1.2 [0c 0q 2f 0s 15p], Cortex-R8 1.2 [0c 0q 0f 0s 0p], ARM740T 1.1 [0c 0q 0f 0s 0p], ARM1176JZF-S 1.1 [0c 0q 0f 0s 1p], ARM1136JF-S 1.1 [0c 0q 0f 0s 0p], Qualcomm Scorpion 1.1 [170c 0q 0f 0s 0p], Exynos M1 1.1 [0c 0q 0f 0s 0p], Apple Typhoon 1.1 [0c 0q 2f 0s 0p], Neoverse N2 1.1 [0c 0q 0f 0s 11p], Cortex-A520 1.1 [0c 0q 0f 0s 2p], ARM700 1.1 [0c 0q 0f 0s 0p], Carmel 1.1 [0c 0q 1f 0s 0p], SC200 1.1 [0c 0q 0f 0s 0p], ARM946E-S 1.0 [0c 0q 0f 0s 2p], Cortex-X1C 1.0 [0c 0q 0f 0s 0p], Scorpion 1.0 [0c 0q 0f 0s 0p] ...
+Cortex-X4 2.0 [0c 0q 0f 0s 6p], Cortex-M23 1.9 [0c 0q 0f 0s 2p], ARM7TDI 1.9 [0c 0q 0f 0s 0p], ARM920T 1.9 [0c 0q 0f 0s 0p], ARM7EJ-S 1.9 [0c 0q 0f 0s 0p], Cortex-A710 1.8 [0c 0q 0f 0s 1p], Cortex-A5 1.8 [0c 0q 0f 0s 2p], Krait 1.8 [0c 0q 0f 0s 0p], Cortex-A17 1.8 [251c 0q 0f 0s 0p], Cortex-A715 1.8 [0c 0q 0f 0s 2p], Cortex-A510 1.8 [0c 0q 0f 0s 2p], ARM Cortex-A12 1.8 [0c 0q 0f 0s 0p], Cortex-X3 1.7 [0c 0q 0f 0s 4p], Cortex-M1 1.7 [0c 0q 0f 0s 0p], ARM7DMI 1.6 [0c 0q 0f 0s 0p], ARM1156 1.6 [0c 0q 0f 0s 0p], Cortex-R4 1.6 [0c 0q 0f 0s 0p], Cortex-X925 1.6 [0c 0q 0f 0s 16p], Neoverse N1 1.6 [0c 0q 0f 0s 5p], ARM Cortex-A17 1.6 [0c 0q 0f 0s 0p], ARM926EJ-S 1.6 [0c 0q 0f 0s 2p], StrongARM 1.5 [715c 0q 0f 0s 0p], ARM922T 1.5 [0c 0q 0f 0s 0p], ARM925T 1.5 [0c 0q 0f 0s 0p], ARM7DI 1.5 [0c 0q 0f 0s 0p], Cortex-A78C 1.4 [0c 0q 0f 0s 4p], ARM8 1.4 [0c 0q 0f 0s 0p], Apple Mistral 1.4 [0c 0q 1f 0s 0p], Cortex-A725 1.4 [0c 0q 0f 0s 9p], Cortex-A32 1.4 [0c 0q 0f 0s 3p], ARM2 1.4 [0c 0q 0f 0s 0p], Cortex-R5 1.4 [0c 0q 0f 0s 4p], Cortex-A34 1.4 [0c 0q 0f 0s 1p], ARM9E-S 1.3 [0c 0q 0f 0s 0p], ARM9EJ-S 1.3 [0c 0q 0f 0s 1p], Cortex-M55 1.3 [0c 0q 0f 0s 2p], Cortex-R7 1.3 [0c 0q 0f 0s 0p], ARM11MPCore 1.3 [0c 0q 0f 0s 0p], ARM710T 1.2 [0c 0q 0f 0s 0p], Samsung M1 1.2 [0c 0q 0f 0s 0p], ARM720T 1.2 [0c 0q 0f 0s 0p], ARM710 1.2 [0c 0q 0f 0s 2p], Neoverse E1 1.2 [0c 0q 0f 0s 0p], Cortex-R52 1.2 [0c 0q 0f 0s 2p], Neoverse V2 1.2 [0c 0q 2f 0s 15p], Cortex-R8 1.2 [0c 0q 0f 0s 0p], ARM740T 1.1 [0c 0q 0f 0s 0p], ARM1176JZF-S 1.1 [0c 0q 0f 0s 1p], ARM1136JF-S 1.1 [0c 0q 0f 0s 0p], Qualcomm Scorpion 1.1 [170c 0q 0f 0s 0p], Neoverse N2 1.1 [0c 0q 0f 0s 11p], Exynos M1 1.1 [0c 0q 0f 0s 0p], Apple Typhoon 1.1 [0c 0q 2f 0s 0p], Cortex-A520 1.1 [0c 0q 0f 0s 2p], Carmel 1.1 [0c 0q 1f 0s 0p], ARM700 1.1 [0c 0q 0f 0s 0p], SC200 1.1 [0c 0q 0f 0s 0p], ARM946E-S 1.0 [0c 0q 0f 0s 2p], Cortex-X1C 1.0 [0c 0q 0f 0s 0p], Exynos M3 1.0 [0c 0q 0f 0s 0p] ...
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars, Hacker News people]

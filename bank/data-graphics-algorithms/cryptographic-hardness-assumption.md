@@ -169,7 +169,4 @@ id: cryptographic-hardness-assumption · domain: data-graphics-algorithms · sta
 - General decoding problem (suggested: race)
 - Modular subset sum (suggested: race)
 - SIDH problem (suggested: race)
-- BASIS assumption (suggested: heisenbug)
-- Dual LPN (suggested: leak)
-- Order assumption (suggested: heisenbug)
 - Supersingular isogeny Diffie-Hellman problem (suggested: race)

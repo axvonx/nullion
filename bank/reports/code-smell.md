@@ -219,6 +219,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/code-smell.md: 4.
 - Left for you in the Inbox: 11 (11 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-25 05:18 UTC (Sonnet; its 0 unsure to Opus, which answered 0; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/code-smell.md: 1.
+- Left for you in the Inbox: 10 (10 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Precision sample
 
 18/20 sampled answers are members (90%); 13/20 also have an acceptable tier. Not members: Reinvent the Wheel (No source line names it. The only evidence is a Wikipedia article on the general idiom, which may be a namesake, so existence as a named smell is not confirmed.), Jaywalking (No source line names it. The only evidence is a Wikipedia article that may be a namesake, so existence as a code smell is not confirmed.).

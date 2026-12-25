@@ -99,6 +99,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:06 UTC",
    "why": "ASAM is a named sharpness-aware minimization optimizer variant."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Adaptive Sharpness-Aware Minimization is a SAM variant, a minimization procedure wrapping a base optimizer; source line is empty ('None') and the Wikipedia hit is only a disambiguation page, so not a clear gradient-based optimizer entry."
   }
  ],
  "AccSGD": [
@@ -327,6 +334,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:06 UTC",
    "why": "Named private first-order optimizer (Kairouz et al.), deployed for Gboard training."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Differentially private follow-the-regularized-leader is a private training algorithm built on FTRL, not clearly a gradient-based parameter-update optimizer in the library/paper sense; no source line found and unsure it counts here."
   }
  ],
  "Dai–Yuan conjugate gradient": [
@@ -339,6 +353,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:06 UTC",
    "why": "Named nonlinear conjugate gradient method; first-order, not quasi-Newton."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Nonlinear conjugate gradient is a gradient-based method, but Dai–Yuan is a beta-formula variant of CG, not a named optimizer in the ML sense; it sits close to the excluded Newton/quasi-Newton family and is not what players mean by optimizer. Wikipedia list entry shows it exists as a CG update formula, not a distinct optimizer."
   }
  ],
  "Dark": [
@@ -393,6 +414,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:06 UTC",
    "why": "Named distributed optimizer: inner AdamW, outer Nesterov momentum updates."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Distributed Low-Communication training is a distributed training scheme (it uses inner AdamW and outer Nesterov momentum), not an optimizer in its own right."
   }
  ],
  "Dion": [
@@ -537,6 +565,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:06 UTC",
    "why": "Named federated optimization algorithm built on local SGD steps."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Federated averaging is an aggregation/training scheme, not a gradient-based optimizer in the scope's sense (it averages client model weights after local SGD). Not in the listed sub-kinds."
   }
  ],
  "FedProx": [
@@ -549,6 +584,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:06 UTC",
    "why": "Named federated gradient optimizer with a proximal term."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: A federated learning framework that adds a proximal term to the local objective; it is a training method/objective modification, not a named optimizer."
   }
  ],
  "Finito": [
@@ -648,6 +690,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:06 UTC",
    "why": "Named lock-free parallel SGD variant."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Hogwild! is a lock-free parallel SGD scheme, a parallelization strategy rather than a distinct optimizer; it runs SGD asynchronously."
   }
  ],
  "IVON": [
@@ -765,6 +814,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:06 UTC",
    "why": "Named incremental first-order method (Mairal), SAG-like."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: MISO (incremental majorization-minimization, Mairal) is a real method, but it is not a gradient-based optimizer in the usual sense, and no source names it. Unsure it fits, so reject."
   }
  ],
  "MSVAG": [
@@ -828,6 +884,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:06 UTC",
    "why": "Noisy K-FAC is a named natural-gradient variational method."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Noisy K-FAC is from the 'Noisy Natural Gradient as Variational Inference' paper, but it is a variational-inference application of K-FAC rather than a standalone optimizer name, and it is near-duplicate of K-FAC. Not confident it counts as its own entry."
   }
  ],
  "Noisy SGD": [
@@ -860,6 +923,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:06 UTC",
    "why": "Named SGD variant adding gradient noise (Neelakantan et al.); its own name"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: No source line; optax.noisy_sgd is a gradient-transformation API symbol (noise-adding wrapper), not a named optimizer from a paper. Likely alias/API symbol."
   }
  ],
  "Optimistic Adam": [
@@ -898,6 +968,16 @@
    "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (84 more, 10 more flagged); flagged (stayed in the Inbox): Hogwild! (Hogwild! is a lock-free parallel SGD scheme, a parallelization strategy rather than a distinct optimizer; it runs SGD asynchronously.); SCAFFOLD (SCAFFOLD is a federated learning algorithm using control variates for client drift, not a general gradient optimizer in the bank's sense; it is a distributed training method.); Reduced gradient (The reduced gradient method is a constrained nonlinear programming technique (Wolfe), not a gradient-based ML parameter optimizer in this scope. It is listed on the nonlinear conjugate gradient page but is a different kind of method.); SSO (SSO in pytorch_optimizer refers to Spectral Sphere Optimizer, but 'SSO' is a short abbreviation of a longer name and is ambiguous with the disambiguation page (single sign-on, etc.). Too generic as an answer.); Noisy K-FAC (Noisy K-FAC is from the 'Noisy Natural Gradient as Variational Inference' paper, but it is a variational-inference application of K-FAC rather than a standalone optimizer name, and it is near-duplicate of K-FAC. Not confident it counts as its own entry.); ASAM (Adaptive Sharpness-Aware Minimization is a SAM variant, a minimization procedure wrapping a base optimizer; source line is empty ('None') and the Wikipedia hit is only a disambiguation page, so not a clear gradient-based optimizer entry.); DP-FTRL (Differentially private follow-the-regularized-leader is a private training algorithm built on FTRL, not clearly a gradient-based parameter-update optimizer in the library/paper sense; no source line found and unsure it counts here.); DiLoCo (Distributed Low-Communication training is a distributed training scheme (it uses inner AdamW and outer Nesterov momentum), not an optimizer in its own right.); Dai–Yuan conjugate gradient (Nonlinear conjugate gradient is a gradient-based method, but Dai–Yuan is a beta-formula variant of CG, not a named optimizer in the ML sense; it sits close to the excluded Newton/quasi-Newton family and is not what players mean by optimizer. Wikipedia list entry shows it exists as a CG update formula, not a distinct optimizer.); FedAvg (Federated averaging is an aggregation/training scheme, not a gradient-based optimizer in the scope's sense (it averages client model weights after local SGD). Not in the listed sub-kinds.); FedProx (A federated learning framework that adds a proximal term to the local objective; it is a training method/objective modification, not a named optimizer.); Polak–Ribière (Polak–Ribière is a conjugate-gradient beta formula, not a gradient-based parameter optimizer named in the scope; the Wikipedia article is about nonlinear conjugate gradient, a variant formula rather than an optimizer in the sub-kinds.); MISO (MISO (incremental majorization-minimization, Mairal) is a real method, but it is not a gradient-based optimizer in the usual sense, and no source names it. Unsure it fits, so reject.); TernGrad (TernGrad is a gradient ternarization/communication-compression scheme for distributed SGD, not an optimizer itself.); Scaled conjugate gradient (Møller's SCG is a conjugate-gradient method with a second-order scaling step, but conjugate gradient is not a first-order or preconditioned update in the scope spec, and it's closer to the excluded Newton/quasi-Newton family. No source line names it.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:06 UTC",
+   "why": "Gradient-projection wrapper around a base optimizer; scope is unclear."
+  },
+  {
+   "first_why": "OrthoGrad is a gradient projection method, borderline optimizer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Gradient-projection wrapper around a base optimizer; scope is unclear."
   }
  ],
@@ -956,6 +1036,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:06 UTC",
    "why": "Named nonlinear conjugate gradient method."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Polak–Ribière is a conjugate-gradient beta formula, not a gradient-based parameter optimizer named in the scope; the Wikipedia article is about nonlinear conjugate gradient, a variant formula rather than an optimizer in the sub-kinds."
   }
  ],
  "Polyak step size": [
@@ -1075,6 +1162,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:06 UTC",
    "why": "Named gradient method; Wikipedia lists it under Gradient methods"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Wikipedia article exists under Gradient methods, but it is a coordinate descent method that does not use gradient-based parameter updates as a named ML optimizer; it is a general optimization algorithm rather than a named gradient optimizer. Out of scope."
   }
  ],
  "Ranger21": [
@@ -1096,6 +1190,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:06 UTC",
    "why": "Wolfe's named reduced gradient method, a gradient-based optimizer."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: The reduced gradient method is a constrained nonlinear programming technique (Wolfe), not a gradient-based ML parameter optimizer in this scope. It is listed on the nonlinear conjugate gradient page but is a different kind of method."
   }
  ],
  "Regularized dual averaging": [
@@ -1174,6 +1275,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:06 UTC",
    "why": "Named federated optimizer using control variates on gradients."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: SCAFFOLD is a federated learning algorithm using control variates for client drift, not a general gradient optimizer in the bank's sense; it is a distributed training method."
   }
  ],
  "SDCA": [
@@ -1267,6 +1375,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:06 UTC",
    "why": "Spectral Sphere Optimizer, a named preconditioned-style optimizer."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: SSO in pytorch_optimizer refers to Spectral Sphere Optimizer, but 'SSO' is a short abbreviation of a longer name and is ambiguous with the disambiguation page (single sign-on, etc.). Too generic as an answer."
   }
  ],
  "STORM": [
@@ -1306,6 +1421,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:06 UTC",
    "why": "Møller's named conjugate gradient optimizer for neural networks."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Møller's SCG is a conjugate-gradient method with a second-order scaling step, but conjugate gradient is not a first-order or preconditioned update in the scope spec, and it's closer to the excluded Newton/quasi-Newton family. No source line names it."
   }
  ],
  "Scion": [
@@ -1385,6 +1507,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:06 UTC",
    "why": "Named ternary-gradient SGD variant."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: TernGrad is a gradient ternarization/communication-compression scheme for distributed SGD, not an optimizer itself."
   }
  ],
  "Truncated Newton": [
@@ -1436,6 +1565,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:06 UTC",
    "why": "Module name only; cannot confirm a distinct named method."
+  },
+  {
+   "first_why": "dual_adam is a library symbol; unclear named method.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Module name only; cannot confirm a distinct named method."
   }
  ],
  "exadam": [
@@ -1477,6 +1616,16 @@
    "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (84 more, 10 more flagged); flagged (stayed in the Inbox): Hogwild! (Hogwild! is a lock-free parallel SGD scheme, a parallelization strategy rather than a distinct optimizer; it runs SGD asynchronously.); SCAFFOLD (SCAFFOLD is a federated learning algorithm using control variates for client drift, not a general gradient optimizer in the bank's sense; it is a distributed training method.); Reduced gradient (The reduced gradient method is a constrained nonlinear programming technique (Wolfe), not a gradient-based ML parameter optimizer in this scope. It is listed on the nonlinear conjugate gradient page but is a different kind of method.); SSO (SSO in pytorch_optimizer refers to Spectral Sphere Optimizer, but 'SSO' is a short abbreviation of a longer name and is ambiguous with the disambiguation page (single sign-on, etc.). Too generic as an answer.); Noisy K-FAC (Noisy K-FAC is from the 'Noisy Natural Gradient as Variational Inference' paper, but it is a variational-inference application of K-FAC rather than a standalone optimizer name, and it is near-duplicate of K-FAC. Not confident it counts as its own entry.); ASAM (Adaptive Sharpness-Aware Minimization is a SAM variant, a minimization procedure wrapping a base optimizer; source line is empty ('None') and the Wikipedia hit is only a disambiguation page, so not a clear gradient-based optimizer entry.); DP-FTRL (Differentially private follow-the-regularized-leader is a private training algorithm built on FTRL, not clearly a gradient-based parameter-update optimizer in the library/paper sense; no source line found and unsure it counts here.); DiLoCo (Distributed Low-Communication training is a distributed training scheme (it uses inner AdamW and outer Nesterov momentum), not an optimizer in its own right.); Dai–Yuan conjugate gradient (Nonlinear conjugate gradient is a gradient-based method, but Dai–Yuan is a beta-formula variant of CG, not a named optimizer in the ML sense; it sits close to the excluded Newton/quasi-Newton family and is not what players mean by optimizer. Wikipedia list entry shows it exists as a CG update formula, not a distinct optimizer.); FedAvg (Federated averaging is an aggregation/training scheme, not a gradient-based optimizer in the scope's sense (it averages client model weights after local SGD). Not in the listed sub-kinds.); FedProx (A federated learning framework that adds a proximal term to the local objective; it is a training method/objective modification, not a named optimizer.); Polak–Ribière (Polak–Ribière is a conjugate-gradient beta formula, not a gradient-based parameter optimizer named in the scope; the Wikipedia article is about nonlinear conjugate gradient, a variant formula rather than an optimizer in the sub-kinds.); MISO (MISO (incremental majorization-minimization, Mairal) is a real method, but it is not a gradient-based optimizer in the usual sense, and no source names it. Unsure it fits, so reject.); TernGrad (TernGrad is a gradient ternarization/communication-compression scheme for distributed SGD, not an optimizer itself.); Scaled conjugate gradient (Møller's SCG is a conjugate-gradient method with a second-order scaling step, but conjugate gradient is not a first-order or preconditioned update in the scope spec, and it's closer to the excluded Newton/quasi-Newton family. No source line names it.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:06 UTC",
+   "why": "Gradient-filter wrapper around optimizers; owner should rule if it is in scope."
+  },
+  {
+   "first_why": "Grokfast is a gradient filter technique wrapped around optimizers.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Gradient-filter wrapper around optimizers; owner should rule if it is in scope."
   }
  ],

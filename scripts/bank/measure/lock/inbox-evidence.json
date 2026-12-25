@@ -87,18 +87,16 @@
    "when": "2026-12-22"
   }
  ],
- "Chubby": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Chubby lock service",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Chubby lock": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Chubby, Google Chubby",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Chubby lock service",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -107,22 +105,6 @@
   {
    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
    "text": "Code Locking",
-   "via": "authority-finds.py (lock.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Consul lock": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Data Locking": [
-  {
-   "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
-   "text": "Data Locking",
    "via": "authority-finds.py (lock.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -285,9 +267,7 @@
    "under": "named by claude-opus-5-6-r1; also called Lamport fast lock, Lamport's fast mutual exclusion algorithm",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Lamport's fast mutual exclusion": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called Lamport fast mutex",
@@ -429,20 +409,6 @@
    "when": "2026-12-22"
   }
  ],
- "Redisson lock": [
-  {
-   "source": "github:redisson/redisson redisson/src/main/java/org/redisson",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called RLock, RedissonLock",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "ReentrantReadWriteLock": [
   {
    "source": "github:openjdk/jdk src/java.base/share/classes/java/util/concurrent/locks",
@@ -551,14 +517,6 @@
    "text": "Lightweight PI-futexes",
    "via": "authority-finds.py (lock.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "lck_mtx": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called lck_mtx_t",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "lck_rw": [
@@ -677,28 +635,6 @@
    "when": "2026-12-22"
   }
  ],
- "rename_lock": [
-  {
-   "source": "github:torvalds/linux Documentation/filesystems/locking.rst",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called rename lock",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "runqueue lock": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called rq lock, rq->lock",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "schema stability lock": [
   {
    "source": "url:https://learn.microsoft.com/en-us/sql/relational-databases/sql-server-transaction-locking-and-row-versioning-guide",
@@ -721,14 +657,6 @@
    "when": "2026-12-06"
   }
  ],
- "std::timed_mutex": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called timed mutex, timed_mutex",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "tasklist_lock": [
   {
    "source": "github:torvalds/linux mm/rmap.c",
@@ -749,20 +677,18 @@
    "under": "named by claude-opus-5-5-r1; also called std::timed_mutex",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called timed mutex, timed_mutex",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "tournament lock": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Peterson tournament, Peterson tournament lock, tournament tree lock, tree lock",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "zone lock": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called zone->lock",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }

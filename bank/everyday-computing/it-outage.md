@@ -9,6 +9,10 @@ id: it-outage · domain: everyday-computing · status: approved
 - Dyn DDoS | 2016 Dyn DDoS | DDoS attacks on Dyn | Dyn | Dyn outage | Dyn DNS attack | Dyn cyberattack | 2016 Dyn attack | October 2016 Dyn cyberattack | 2016 Dyn cyberattack | DDoS attack on Dyn (auto)
 - Fail Whale | Twitter Fail Whale | Twitter outage | Twitter over capacity | X | X x (auto)
 
+## Works on my machine
+- Y2K
+  note: the outage that famously didn't happen.
+
 ## Null pointer exception
 - 2017 AWS S3 outage | AWS S3 outage | S3 outage | AWS outage | Amazon S3 outage | AWS S3 outage 2017 (auto)
 - Fastly outage | Fastly | Fastly 2021 | 2021 Fastly outage (auto)
@@ -29,7 +33,7 @@ id: it-outage · domain: everyday-computing · status: approved
 - British Airways outage 2017 | BA outage 2017 | British Airways IT failure (2017) | BA IT failure (2017) (auto)
 - BlackBerry outage 2011 | RIM outage 2011 (auto)
 - AWS EBS outage 2011 | Amazon EBS outage 2011 | AWS EBS outage (auto)
-- Ticketmaster presale crash 2022 | Ticketmaster Taylor Swift crash | Ticketmaster Eras Tour presale crash (2022) | Taylor Swift Ticketmaster crash (2022) (auto)
+- Ticketmaster presale crash 2022 | Ticketmaster Taylor Swift crash | Ticketmaster Eras Tour presale crash (2022) | Taylor Swift Ticketmaster crash (2022) | Ticketmaster Eras Tour presale (2022) (auto)
 - MobileMe launch 2008 | MobileMe outage (auto)
 - OVHcloud fire 2021 | OVHcloud fire | OVH fire (auto)
 - AWS DynamoDB DNS outage | AWS us-east-1 outage 2025 | 2025 AWS outage (auto)
@@ -63,15 +67,15 @@ id: it-outage · domain: everyday-computing · status: approved
 - Battle.net DDoS (2016) (auto)
 - IRS Tax Day outage (2018) (auto)
 - Iowa caucus app failure (2020) (auto)
-- Mafiaboy attacks (2000) (auto)
+- Mafiaboy attacks (2000) | Mafiaboy DDoS (auto)
 - Skype outage (2007) (auto)
-- World of Warcraft: Warlords of Draenor launch (2014) (auto)
+- World of Warcraft: Warlords of Draenor launch (2014) | WoW Warlords of Draenor launch (auto)
 - AT&T long-distance crash 1990 | AT&T crash 1990 (auto)
 - Australian Census 2016 | CensusFail (auto)
 - CenturyLink Level 3 outage 2020 | Level 3 outage 2020 | CenturyLink outage (2020) (auto)
 - Facebook outage 2019 | Facebook outage March 2019 (auto)
 - Google outage 2020 (auto)
-- Verizon BGP leak 2019 (auto)
+- Verizon BGP leak 2019 | Verizon route leak 2019 (auto)
 - Verizon outage 2024 | Verizon Wireless outage 2024 (auto)
 - Visa outage 2018 | Visa Europe outage (2018) (auto)
 - WhatsApp outage 2022 (auto)
@@ -136,7 +140,7 @@ id: it-outage · domain: everyday-computing · status: approved
 - FCC comment system outage (2017) | ECFS outage (2017) (auto)
 - Final Fantasy XIV DDoS (2023) | FFXIV DDoS (2023) (auto)
 - Final Fantasy XIV Error 2002 (2021) | FFXIV Error 2002 (2021) (auto)
-- Galaxy IV pager outage (1998) | Galaxy 4 pager outage (1998) (auto)
+- Galaxy IV pager outage (1998) | Galaxy 4 pager outage (1998) | Galaxy IV satellite failure (1998) (auto)
 - Heathrow Terminal 5 baggage failure (2008) (auto)
 - KDDI outage (2022) (auto)
 - Kakao outage (2022) (auto)
@@ -147,10 +151,10 @@ id: it-outage · domain: everyday-computing · status: approved
 - OpenAI outage (2024) | OpenAI outage (December 2024) (auto)
 - Robinhood outage (2020) (auto)
 - SoftBank outage (2018) (auto)
-- South Korea data center fire (2025) (auto)
+- South Korea data center fire (2025) | NIRS fire (auto)
 - Square outage (2023) (auto)
 - Target Missoni crash (2011) (auto)
-- FAA NOTAM outage 2023 (auto)
+- FAA NOTAM outage 2023 | FAA NOTAM system outage (auto)
 - Facebook outage 2010 (auto)
 - NATS flight plan failure 2023 | NATS outage (2023) | NATS air traffic failure (2023) (auto)
 - 2008 submarine cable disruption | 2008 Asian submarine cable disruption (auto)
@@ -159,21 +163,11 @@ id: it-outage · domain: everyday-computing · status: approved
 - Viasat hack (2022) | Viasat hack | KA-SAT attack (auto)
 - February 2010 Australian cyberattacks | Operation Titstorm | Titstorm (auto)
 - Disney+ launch (auto)
-- Rackspace Exchange outage 2022 (auto)
+- Rackspace Exchange outage 2022 | Rackspace ransomware outage (auto)
 
 ## Bit Flip
 - ARPANET routing collapse | ARPANET collapse | ARPANET collapse 1980 | 1980 ARPANET collapse
   note: On 27 October 1980, hardware bit errors spawned three self-superseding routing messages that looped forever and downed the whole ARPANET for about four hours (RFC 789).
 
 ## Inbox
-- Wikipedia (suggested: heisenbug)
-- Bank of Queensland (suggested: heisenbug)
-- Collins Aerospace (suggested: race)
-- United Airlines (suggested: leak)
 - Wix (suggested: race)
-- YouTube | YouTube youtube (suggested: npe)
-- Atlanta ransomware attack (2018) | Atlanta government ransomware attack (suggested: heisenbug)
-- Colonial Pipeline ransomware attack (2021) | Colonial Pipeline ransomware attack (suggested: race)
-- Jaguar Land Rover cyberattack (2025) | Jaguar Land Rover cyberattack (suggested: race)
-- Galaxy IV satellite failure (1998) (suggested: race)
-- Ticketmaster Eras Tour presale (2022) (suggested: npe)

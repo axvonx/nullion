@@ -8,6 +8,10 @@ id: unix-daemon · domain: os-systems · status: approved
 - httpd | apache | apache httpd | apache2 | apache2-bin | apache http server | Apache webserver | Apache server | Apache WWW Server | Apache http | A patchy server (auto)
 - nginx | nginx server | engine x (auto)
 
+## Works on my machine
+- Maxwell's demon
+  note: sorts molecules, not mail.
+
 ## Null pointer exception
 - nfsd | nfs daemon | nfs server | rpc.nfsd (auto)
 - tftpd | tftp daemon | in.tftpd | tftpd-hpa (auto)
@@ -247,7 +251,7 @@ id: unix-daemon · domain: os-systems · status: approved
 - bumblebeed | bumblebee (auto)
 - notify-osd (auto)
 - psad | Port Scan Attack Detector (auto)
-- prometheus-postgres-exporter (auto)
+- prometheus-postgres-exporter | postgres_exporter (auto)
 - jabberd | jabberd2 (auto)
 - inspircd (auto)
 - systemd-homed | homed (auto)
@@ -1053,7 +1057,7 @@ id: unix-daemon · domain: os-systems · status: approved
 - prometheus-nextcloud-exporter | nextcloud-exporter (auto)
 - ha_logd (auto)
 - logd (auto)
-- lrmd (auto)
+- lrmd | local resource manager daemon (auto)
 - usbguard-daemon | usbguard (auto)
 - osmo-bsc (auto)
 - osmo-hlr (auto)
@@ -1286,7 +1290,7 @@ id: unix-daemon · domain: os-systems · status: approved
 - mrouted (auto)
 - poold (auto)
 - rad (auto)
-- rcapd (auto)
+- rcapd | resource capping daemon (auto)
 - rmvolmgr (auto)
 - sac | service access controller (auto)
 - slpd | service location protocol daemon (auto)
@@ -1297,17 +1301,11 @@ id: unix-daemon · domain: os-systems · status: approved
 - wsmoused (auto)
 - hald (auto)
 - biod | biod [ 3 ] (auto)
-- devfsd (auto)
+- devfsd | devfs daemon (auto)
 - esound | Enlightened Sound Daemon (auto)
-- fcron (auto)
+- fcron | fcrond (auto)
 - spamd (auto)
 
 ## Bit Flip
 - endlessh
   note: Endlessh (Chris Wellons, 2019) is an SSH tarpit that sends an endless, randomly generated SSH banner very slowly, a line every 10 seconds by default, trapping automated SSH scanners for hours or days.
-
-## Inbox
-- DeviceKit (suggested: heisenbug)
-- Consul (suggested: leak)
-- healthd (suggested: race)
-- npfd (suggested: heisenbug)

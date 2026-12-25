@@ -15,26 +15,6 @@
    "when": "2026-12-24"
   }
  ],
- "Bali": [
-  {
-   "source": "github:CanadaHonk/test262.fyi README.md",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  },
-  {
-   "source": "url:https://test262.fyi/",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-fresh; also called Bali JS",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
  "Besen": [
   {
    "source": "https://gist.github.com/guest271314/bd292fc33e1b30dede0643a283fadc6a",
@@ -53,20 +33,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1, claude-opus-5-6-fresh, claude-opus-5-6-r1; also called brimstone js",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
- "Continuum": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
   }
@@ -301,34 +267,12 @@
    "when": "2026-12-24"
   }
  ],
- "NGS JavaScript Interpreter": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-fresh; also called NGS JS",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
  "PerryTS": [
   {
    "source": "https://gist.github.com/guest271314/bd292fc33e1b30dede0643a283fadc6a",
    "text": "https://perryts.com/",
    "via": "authority-finds.py (javascript-engine.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Photon": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Photon JS",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Photon JS",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
   }
  ],
  "Porffor": [

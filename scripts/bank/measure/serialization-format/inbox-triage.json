@@ -196,6 +196,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Text encoding is set apart from Ion's binary form."
   }
  ],
  "Amazon KF8 (MOBI 8)": [
@@ -218,6 +225,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
    "why": ""
   }
  ],
@@ -272,6 +286,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "JSON protocol is a specific Thrift encoding, distinct from others."
   }
  ],
  "Argument Interchange Format": [
@@ -503,6 +524,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
    "why": ""
+  },
+  {
+   "of": "Binary HTTP",
+   "outcome": "aliased to Binary HTTP",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "bhttp is the short name for Binary HTTP."
   }
  ],
  "Binary XML": [
@@ -693,6 +722,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
    "why": ""
   }
  ],
@@ -1215,6 +1251,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "Dhall": [
@@ -1286,6 +1329,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "EDHOC CID (CBOR sequence)": [
@@ -1308,6 +1358,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
    "why": ""
   }
  ],
@@ -1701,6 +1758,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Zipped packaging is a distinct media type from plain GEDCOM."
   }
  ],
  "GENDEX": [
@@ -1905,6 +1969,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:47 UTC",
    "why": "Named Parquet variant with its own spec, allowed under In rules."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format."
   }
  ],
  "Geobuf": [
@@ -1946,6 +2017,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
    "why": ""
+  },
+  {
+   "of": "Godot binary resource",
+   "outcome": "aliased to Godot binary resource",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Bracket only gives the file extension."
   }
  ],
  "Godot text resource (.tres)": [
@@ -1968,6 +2047,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
    "why": ""
   }
  ],
@@ -2166,6 +2252,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "IPTC G2 ConceptItem (NewsML-G2)": [
@@ -2188,6 +2281,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
    "why": ""
   }
  ],
@@ -2212,6 +2312,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "IPTC G2 NewsItem (NewsML-G2)": [
@@ -2234,6 +2341,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
    "why": ""
   }
  ],
@@ -2258,6 +2372,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "IPTC G2 PackageItem (NewsML-G2)": [
@@ -2281,6 +2402,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "IPTC G2 PlanningItem (NewsML-G2)": [
@@ -2303,6 +2431,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
    "why": ""
   }
  ],
@@ -2564,6 +2699,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
    "why": ""
+  },
+  {
+   "of": "JWK Set",
+   "outcome": "aliased to JWK Set",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Bracket abbreviates JSON Web Key Set."
   }
  ],
  "JSON Web Signature": [
@@ -2656,6 +2799,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "KDE Karbon (.karbon)": [
@@ -2678,6 +2828,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
    "why": ""
   }
  ],
@@ -3022,6 +3179,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "MS-NRBF": [
@@ -3161,6 +3325,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:47 UTC",
    "why": "WHATWG spec for embedding structured data in HTML; scope lists HTML-embedded data."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation."
   }
  ],
  "MoML": [
@@ -3376,6 +3547,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "OPC UA NodeSet": [
@@ -3531,6 +3709,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "PAGE XML": [
@@ -3605,6 +3790,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
    "why": ""
+  },
+  {
+   "of": "PGN",
+   "outcome": "aliased to PGN",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Bracket expands the acronym PGN."
   }
  ],
  "PIDF": [
@@ -3688,6 +3881,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "PKIX CRL (X.509 DER)": [
@@ -3711,6 +3911,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "PKIX certificate (X.509 DER)": [
@@ -3733,6 +3940,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
    "why": ""
   }
  ],
@@ -3823,6 +4037,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "Parasolid XT (text)": [
@@ -3845,6 +4066,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
    "why": ""
   }
  ],
@@ -3869,6 +4097,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "Parasolid transmit format (text X_T)": [
@@ -3891,6 +4126,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
    "why": ""
   }
  ],
@@ -3915,6 +4157,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Bracket singles out one specific protocol version."
   }
  ],
  "Postcard": [
@@ -3956,6 +4205,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "JSON mapping is a different encoding from the binary wire format."
   }
  ],
  "Protocol Buffers (proto2)": [
@@ -3979,6 +4235,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "proto2 is a specific language version."
   }
  ],
  "Protocol Buffers (proto3)": [
@@ -4002,6 +4265,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "proto3 is a specific language version."
   }
  ],
  "Protocol Buffers text format": [
@@ -4043,6 +4313,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
    "verdict": "unsure",
    "when": "2026-12-23 00:47 UTC",
+   "why": "Possibly a Python object notation format; no source confirms it"
+  },
+  {
+   "first_why": "Pyon is a JSON-based Python object notation; obscure, verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
    "why": "Possibly a Python object notation format; no source confirms it"
   }
  ],
@@ -4123,6 +4403,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "RIS": [
@@ -4144,6 +4431,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
    "verdict": "alias",
    "when": "2026-12-23 00:47 UTC",
+   "why": "RLP is the abbreviation of Recursive Length Prefix."
+  },
+  {
+   "of": "Recursive Length Prefix",
+   "outcome": "aliased to Recursive Length Prefix",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
    "why": "RLP is the abbreviation of Recursive Length Prefix."
   }
  ],
@@ -4438,6 +4733,17 @@
    "verdict": "alias",
    "when": "2026-12-23 00:47 UTC",
    "why": "Version of SOAP, listed on the serialization-format comparison page"
+  },
+  {
+   "first_why": "XML messaging protocol; listed in comparison page",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "SOAP",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Version of SOAP, listed on the serialization-format comparison page"
   }
  ],
  "SOAP 1.2": [
@@ -4472,6 +4778,17 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
    "verdict": "alias",
    "when": "2026-12-23 00:47 UTC",
+   "why": "Version of SOAP, listed on the serialization-format comparison page"
+  },
+  {
+   "first_why": "XML messaging protocol version; listed in comparison page",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "SOAP",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
    "why": "Version of SOAP, listed on the serialization-format comparison page"
   }
  ],
@@ -4516,6 +4833,14 @@
    "verdict": "alias",
    "when": "2026-12-23 00:47 UTC",
    "why": "SSZ is the abbreviation of Simple Serialize."
+  },
+  {
+   "of": "Simple Serialize",
+   "outcome": "aliased to Simple Serialize",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "SSZ is the abbreviation of Simple Serialize."
   }
  ],
  "STEP Part 21 (zipped)": [
@@ -4539,6 +4864,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Zipped packaging is a distinct media type from plain Part 21."
   }
  ],
  "STIX": [
@@ -4628,6 +4960,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
    "why": ""
+  },
+  {
+   "of": "SenML",
+   "outcome": "aliased to SenML",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Bracket expands the name SenML."
   }
  ],
  "SenML+CBOR": [
@@ -4736,6 +5076,14 @@
    "verdict": "alias",
    "when": "2026-12-23 00:47 UTC",
    "why": "EXI serialization of the same SensML format, defined in the same RFC."
+  },
+  {
+   "of": "SensML (JSON)",
+   "outcome": "aliased to SensML (JSON)",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "EXI serialization of the same SensML format, defined in the same RFC."
   }
  ],
  "SensML (JSON)": [
@@ -4787,6 +5135,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
    "verdict": "alias",
    "when": "2026-12-23 00:47 UTC",
+   "why": "XML serialization of the same SensML format, defined in the same RFC."
+  },
+  {
+   "of": "SensML (JSON)",
+   "outcome": "aliased to SensML (JSON)",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
    "why": "XML serialization of the same SensML format, defined in the same RFC."
   }
  ],
@@ -5230,6 +5586,14 @@
    "verdict": "alias",
    "when": "2026-12-23 00:47 UTC",
    "why": "VDF is Valve Data Format, same as KeyValues."
+  },
+  {
+   "of": "Valve KeyValues",
+   "outcome": "aliased to Valve KeyValues",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "VDF is Valve Data Format, same as KeyValues."
   }
  ],
  "Value Change Dump (VCD)": [
@@ -5357,6 +5721,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
    "why": ""
   }
  ],
@@ -5507,6 +5878,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "XMI (XML Metadata Interchange)": [
@@ -5530,6 +5908,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
    "why": ""
+  },
+  {
+   "of": "XMI",
+   "outcome": "aliased to XMI",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Bracket expands the acronym XMI."
   }
  ],
  "XML Data Container": [
@@ -5783,6 +6169,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): GeoParquet (A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.)",
    "verdict": "not asked",
    "when": "2026-12-23 00:47 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
    "why": ""
   }
  ],

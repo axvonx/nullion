@@ -99,3 +99,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (3): core leak -> memory leak, obi-wan error -> off-by-one, Stack exhaustion -> stack overflow.
 - Rejected to design/inbox-rejected/bug.md: 0.
 - Left for you in the Inbox: 19 (15 unsure, 4 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-25 05:18 UTC (Sonnet; its 0 unsure to Opus, which answered 0; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (1): Misaligned pointer -> Misaligned access.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/bug.md: 14.
+- Left for you in the Inbox: 4 (0 unsure, 4 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

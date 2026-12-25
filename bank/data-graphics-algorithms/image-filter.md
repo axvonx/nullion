@@ -8,6 +8,10 @@ id: image-filter · domain: data-graphics-algorithms · status: approved
 - pixelate (auto)
 - high-pass filter | high pass | HPF | low-cut filter | bass-cut filter | Hi pass filter (auto)
 
+## Works on my machine
+- Valencia
+  note: that's Instagram. we meant convolution.
+
 ## Null pointer exception
 - Gaussian blur | Gaussian filter | Gaussian smoothing | Gaussian blurring (auto)
 - median filter | median blur | median filtering | median smoothing | Rank filter | rank (auto)
@@ -17,7 +21,7 @@ id: image-filter · domain: data-graphics-algorithms · status: approved
 - mosaic (auto)
 - posterise | Posterize (auto)
 - gamma correction | Gamma compression | Gamma correct (auto)
-- Sobel operator | Sobel | Sobel filter | Sobel edge detection | Sobel edge detector | Sobel-Feldman operator | Sobel transform (auto)
+- Sobel operator | Sobel | Sobel filter | Sobel edge detection | Sobel edge detector | Sobel-Feldman operator | Sobel transform | Sobel (horizontal) | sobel_h | Sobel (vertical) | sobel_v (auto)
 - bilinear | Bilinear interpolation | Bilinear filtering | Bilinear sampling | Bilerp (auto)
 - bicubic | Bicubic interpolation | Bicubic resampling | Bicubic filtering (auto)
 - nearest-neighbour | Nearest neighbor | Nearest neighbor interpolation | proximal interpolation | Nearest neighbour interpolation (auto)
@@ -100,7 +104,7 @@ id: image-filter · domain: data-graphics-algorithms · status: approved
 - 2xSaI (auto)
 - Eagle (auto)
 - black hat transform | bottom-hat transform (auto)
-- Reinhard tone mapping (auto)
+- Reinhard tone mapping | Reinhard operator (auto)
 - wavelet denoising | wavelet shrinkage (auto)
 - Phase stretch transform | PST (auto)
 - Meijering filter | meijering (auto)
@@ -139,15 +143,15 @@ id: image-filter · domain: data-graphics-algorithms · status: approved
 - vectorscale (auto)
 - xSAL (auto)
 - xSoft (auto)
-- Blackman (auto)
+- Blackman | Blackman window (auto)
 - Contrast Adaptive Sharpening | CAS (auto)
 - Hann | Hanning (auto)
 - Kawase blur (auto)
-- Lee filter (auto)
+- Lee filter | Lee speckle filter (auto)
 - MLAA | morphological anti-aliasing (auto)
 - RotSprite (auto)
 - SMAA | subpixel morphological anti-aliasing (auto)
-- Sierra dithering (auto)
+- Sierra dithering | Sierra Lite (auto)
 - Spline36 (auto)
 - Deblocking filter | Deblocking (auto)
 - cleanEdge (auto)
@@ -156,11 +160,11 @@ id: image-filter · domain: data-graphics-algorithms · status: approved
 - feMorphology (auto)
 - Anime4K (auto)
 - Crystallize (auto)
-- Durand bilateral tone mapping (auto)
+- Durand bilateral tone mapping | Durand-Dorsey tone mapping (auto)
 - Fattal tone mapping (auto)
 - Frost filter (auto)
 - Kuan filter (auto)
-- L0 smoothing (auto)
+- L0 smoothing | L0 gradient minimization (auto)
 - Nevatia-Babu (auto)
 - Super Eagle (auto)
 - XDoG | extended difference of Gaussians (auto)
@@ -198,14 +202,3 @@ id: image-filter · domain: data-graphics-algorithms · status: approved
 ## Bit Flip
 - StackBlur
   note: Mario Klingemann wrote this fast Gaussian approximation in 2004, then became an AI artist whose Memories of Passersby I sold at Sotheby's in 2019.
-
-## Inbox
-- Interleaved gradient noise (suggested: heisenbug)
-- Farid horizontal | farid_h (suggested: heisenbug)
-- Sobel (horizontal) | sobel_h (suggested: leak)
-- Sobel (vertical) | sobel_v (suggested: leak)
-- Hysteresis thresholding (suggested: race)
-- Ridge filter | Ridge (suggested: leak)
-- Radial blur (suggested: npe)
-- Blackman window (suggested: leak)
-- Sierra Lite (suggested: race)

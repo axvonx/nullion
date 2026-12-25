@@ -30,6 +30,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 04:43 UTC",
    "why": "Can't confirm advsh as a real shell project without a source."
+  },
+  {
+   "first_why": "Real novelty text-adventure shell, but it's unclear whether it counts as a Unix shell.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Can't confirm advsh as a real shell project without a source."
   }
  ],
  "Akanga": [
@@ -42,6 +52,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 04:43 UTC",
    "why": "Possibly an rc-derived shell, but can't confirm without a source."
+  },
+  {
+   "first_why": "Can't confirm Akanga as a real, notable shell.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Possibly an rc-derived shell, but can't confirm without a source."
   }
  ],
  "Android shell (mksh)": [
@@ -50,6 +70,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-23 04:43 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:23 UTC",
    "why": ""
   }
  ],
@@ -91,6 +118,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-23 04:43 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:23 UTC",
    "why": ""
   }
  ],
@@ -158,6 +192,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 04:43 UTC",
    "why": ""
+  },
+  {
+   "of": "ksh",
+   "outcome": "aliased to ksh",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "ksh is KornShell's program name."
   }
  ],
  "KornShell 88 (ksh88)": [
@@ -166,6 +208,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-23 04:43 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:23 UTC",
    "why": ""
   }
  ],
@@ -176,6 +225,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 04:43 UTC",
    "why": ""
+  },
+  {
+   "of": "ksh93",
+   "outcome": "aliased to ksh93",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "KornShell 93 is the long form of ksh93."
   }
  ],
  "MKS Korn Shell": [
@@ -319,6 +376,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 04:43 UTC",
    "why": ""
+  },
+  {
+   "of": "ysh",
+   "outcome": "aliased to ysh",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Bracket only names the Oil project that YSH comes from."
   }
  ],
  "Zoidberg": [
@@ -381,6 +446,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 04:43 UTC",
    "why": ""
+  },
+  {
+   "of": "dgsh",
+   "outcome": "aliased to dgsh",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Bracket expands the abbreviation."
   }
  ],
  "dtksh": [
@@ -520,6 +593,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 04:43 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Bracket specifies Inferno's mash; the in-play Mash may be another."
   }
  ],
  "rash": [

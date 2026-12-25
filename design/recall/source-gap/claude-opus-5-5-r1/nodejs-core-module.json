@@ -1,0 +1,193 @@
+{
+ "cid": "nodejs-core-module",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "legacy underscore http and tls modules",
+   "why": "They have no doc/api page, and the plan's \"context\" filter probably drops these underscored lib/ files as private internals, even though require() still loads them and they appear in module.builtinModules.",
+   "answers": [
+    {
+     "name": "_http_agent",
+     "aliases": [
+      "node:_http_agent"
+     ]
+    },
+    {
+     "name": "_http_client",
+     "aliases": [
+      "node:_http_client"
+     ]
+    },
+    {
+     "name": "_http_common",
+     "aliases": [
+      "node:_http_common"
+     ]
+    },
+    {
+     "name": "_http_incoming",
+     "aliases": [
+      "node:_http_incoming"
+     ]
+    },
+    {
+     "name": "_http_outgoing",
+     "aliases": [
+      "node:_http_outgoing"
+     ]
+    },
+    {
+     "name": "_http_server",
+     "aliases": [
+      "node:_http_server"
+     ]
+    },
+    {
+     "name": "_tls_common",
+     "aliases": [
+      "node:_tls_common"
+     ]
+    },
+    {
+     "name": "_tls_wrap",
+     "aliases": [
+      "node:_tls_wrap"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "nodejs/node",
+     "path": "doc/api/deprecations.md",
+     "why": "deprecation entries name the _http_* and _tls_* modules"
+    },
+    {
+     "kind": "github",
+     "ref": "nodejs/node",
+     "path": "lib/internal/bootstrap/realm.js",
+     "why": "builds the user-loadable builtin module list"
+    }
+   ]
+  },
+  {
+   "kind": "legacy underscore stream modules",
+   "why": "These are pre-split stream shims with no doc page; only one of them appears in the scope examples, and lib/ filename harvesting with a context filter tends to drop the underscored set.",
+   "answers": [
+    {
+     "name": "_stream_duplex",
+     "aliases": [
+      "node:_stream_duplex"
+     ]
+    },
+    {
+     "name": "_stream_passthrough",
+     "aliases": [
+      "node:_stream_passthrough"
+     ]
+    },
+    {
+     "name": "_stream_readable",
+     "aliases": [
+      "node:_stream_readable"
+     ]
+    },
+    {
+     "name": "_stream_transform",
+     "aliases": [
+      "node:_stream_transform"
+     ]
+    },
+    {
+     "name": "_stream_wrap",
+     "aliases": [
+      "node:_stream_wrap"
+     ]
+    },
+    {
+     "name": "_stream_writable",
+     "aliases": [
+      "node:_stream_writable"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "nodejs/node",
+     "path": "doc/api/deprecations.md",
+     "why": "deprecation entries list the _stream_* modules"
+    },
+    {
+     "kind": "github",
+     "ref": "nodejs/node",
+     "path": "lib",
+     "why": "top-level _stream_*.js files"
+    }
+   ]
+  },
+  {
+   "kind": "plan-excluded, node:-only, experimental or undocumented alias modules",
+   "why": "The doc/api exclude regex removes module, wasi and sea outright, and sys and constants (deprecated aliases) plus quic (newest, flag-gated, node:-scheme-only) lack a page the doc listing keeps, leaving them to lib/ filename matching alone.",
+   "answers": [
+    {
+     "name": "module",
+     "aliases": [
+      "node:module"
+     ]
+    },
+    {
+     "name": "wasi",
+     "aliases": [
+      "node:wasi"
+     ]
+    },
+    {
+     "name": "node:sea",
+     "aliases": [
+      "sea"
+     ]
+    },
+    {
+     "name": "node:quic",
+     "aliases": [
+      "quic"
+     ]
+    },
+    {
+     "name": "sys",
+     "aliases": [
+      "node:sys"
+     ]
+    },
+    {
+     "name": "constants",
+     "aliases": [
+      "node:constants"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "nodejs/node",
+     "path": "lib/internal/bootstrap/realm.js",
+     "why": "builtin list and the scheme-only module set"
+    },
+    {
+     "kind": "github",
+     "ref": "nodejs/node",
+     "path": "doc/api/modules.md",
+     "why": "built-in modules section lists node:-only modules"
+    },
+    {
+     "kind": "github",
+     "ref": "nodejs/node",
+     "path": "doc/api/deprecations.md",
+     "why": "sys and constants deprecation entries"
+    }
+   ]
+  }
+ ]
+}

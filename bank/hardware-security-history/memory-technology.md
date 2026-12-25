@@ -13,8 +13,8 @@ id: memory-technology · domain: hardware-security-history · status: approved
 - cache memory | CPU cache | processor cache | Cache | L1 cache | L2 cache | central processing unit cache | Level 1 cache | Level 2 cache | CPU memory cache | L3 cache | Internal cache | First-level cache | Second-level cache | Secondary cache | Level 3 cache | L4 cache | On-chip cache (auto)
 
 ## Works on my machine
-- NVRAM | non-volatile RAM
-  note: a category, not a technology, and on Intel Macs the thing you reset by holding four keys at once.
+- download more RAM
+  note: downloadmoreram.com is still up.
 
 ## Null pointer exception
 - persistent memory | non-volatile memory
@@ -39,8 +39,9 @@ id: memory-technology · domain: hardware-security-history · status: approved
 - serial flash | SPI flash (auto)
 - LPDDR | low-power DDR | LPDDR4 | LPDDR5 | Low-Power Double Data Rate | Mobile DDR | Low-Power DDR SDRAM | low-power double data rate synchronous dynamic random-access memory | MDDR | LPDDR SDRAM (auto)
 - DIMM | dual in-line memory module | 184-pin DIMM | DIMM 184-pin | 240-pin DIMM | DIMM 240-pin | 288-pin DIMM | DIMM 288-pin | UDIMM | UDIMMs | unbuffered DIMM (auto)
-- 3D NAND (auto)
-- SO-DIMM | Small outline DIMM (auto)
+- 3D NAND | V-NAND (auto)
+- SO-DIMM | Small outline DIMM | MicroDIMM | DDR4 SO-DIMM | 260-pin used for SO-DIMM DDR4 SDRAM | DDR5 SO-DIMM | 262-pin used for SO-DIMM DDR5 SDRAM | DDR2 SO-DIMM | A 200-pin PC2-5300 DDR2 SO-DIMM | DDR3 SO-DIMM | A 204-pin PC3-10600 DDR3 SO-DIMM | 72-pin SO-DIMM | The original 72-pin SO-DIMM (auto)
+- NVRAM | non-volatile RAM (auto)
 
 ## Memory leak
 - High Bandwidth Memory | HBM | HBM2 | HBM3 | HBM ram (auto)
@@ -87,7 +88,7 @@ id: memory-technology · domain: hardware-security-history · status: approved
 - Computational RAM (auto)
 - Pipelined burst SRAM | Pipeline burst cache (auto)
 - Transfluxor (auto)
-- HyperCloud Memory (auto)
+- HyperCloud Memory | HyperCloud (auto)
 - CBRAM | Conductive-bridging RAM (auto)
 - Dekatron (auto)
 - Flying-spot store (auto)
@@ -109,7 +110,7 @@ id: memory-technology · domain: hardware-security-history · status: approved
 - SIPP memory (auto)
 - Transformer read-only storage | TROS (auto)
 - UniDIMM (auto)
-- NOMFET (auto)
+- NOMFET | nanoparticle organic memory field-effect transistor (auto)
 - Dimond ring (auto)
 - EOS memory (auto)
 - Serial Port Memory Technology (auto)
@@ -126,12 +127,12 @@ id: memory-technology · domain: hardware-security-history · status: approved
 - Multi-port Cache DRAM (auto)
 - Triple-level cell (TLC) | triple-level cell (auto)
 - BEDO DRAM | Burst EDO DRAM (auto)
-- FPM DRAM (auto)
+- FPM DRAM | fast page mode DRAM (auto)
 - GDDR6X (auto)
-- RIMM (auto)
+- RIMM | RIMM (184-pin) | RIMM (Rambus Inline Memory Module) | Rambus in-line memory module (auto)
 - Quad-level cell (QLC) | quad-level cell (auto)
 - 3D-RAM (auto)
-- Cached DRAM (auto)
+- Cached DRAM | CDRAM (auto)
 - LRDIMM | Load-reduced DIMM (auto)
 - SLDRAM | SyncLink DRAM (auto)
 - SOT-MRAM | Spin-orbit torque MRAM (auto)
@@ -161,7 +162,7 @@ id: memory-technology · domain: hardware-security-history · status: approved
 - FCRAM | fast cycle RAM (auto)
 - NRAM | Nano-RAM (auto)
 - 1T-SRAM (auto)
-- MCDRAM (auto)
+- MCDRAM | Multi-Channel DRAM (auto)
 - Diode matrix ROM (auto)
 - Trace cache | Execution trace cache (auto)
 - UltraRAM (auto)
@@ -172,7 +173,7 @@ id: memory-technology · domain: hardware-security-history · status: approved
 - EAROM | electrically alterable ROM (auto)
 - FeFET memory | FeFET | ferroelectric FET (auto)
 - SGRAM | synchronous graphics RAM (auto)
-- STT-RAM | STT-MRAM | spin-transfer torque MRAM | Spin-transfer torque RAM | Spin-transfer torque (auto)
+- STT-RAM | STT-MRAM | spin-transfer torque MRAM | Spin-transfer torque RAM | Spin-transfer torque | Spin-transfer torque magnetic RAM (auto)
 - Scratchpad memory | SPM (auto)
 - CAMM | Compression Attached Memory Module (auto)
 - Ferroelectric flash memory (auto)
@@ -185,25 +186,10 @@ id: memory-technology · domain: hardware-security-history · status: approved
 ## Inbox
 - DDR2 SDRAM | DDR2 (suggested: npe)
 - DDR3 SDRAM | DDR3 (suggested: npe)
-- Floating-gate MOSFET (suggested: leak)
 - BTDi (suggested: heisenbug)
-- CRAM (suggested: race)
-- Floating-gate MOS memory | MOS memory floating-gate (suggested: race)
-- Processor registers (suggested: npe)
-- Spin-transfer torque magnetic RAM (suggested: race)
 - DDR3L-RS (suggested: heisenbug)
-- MicroDIMM (suggested: heisenbug)
-- V-NAND (suggested: leak)
-- DDR4 SO-DIMM | 260-pin used for SO-DIMM DDR4 SDRAM (suggested: npe)
-- DDR5 SO-DIMM | 262-pin used for SO-DIMM DDR5 SDRAM (suggested: npe)
-- DDR2 SO-DIMM | A 200-pin PC2-5300 DDR2 SO-DIMM (suggested: npe)
-- DDR3 SO-DIMM | A 204-pin PC3-10600 DDR3 SO-DIMM (suggested: npe)
 - DDR2 DIMM | DDR2 DIMM Memory (suggested: npe)
 - DDR2-1066 (suggested: race)
 - DDR2-400 (suggested: race)
 - DDR2-533 (suggested: race)
 - PC2-5300 (suggested: leak)
-- RIMM (184-pin) (suggested: leak)
-- RIMM (Rambus Inline Memory Module) | Rambus in-line memory module (suggested: leak)
-- 72-pin SO-DIMM | The original 72-pin SO-DIMM (suggested: race)
-- Fast Page Mode DRAM (suggested: leak)

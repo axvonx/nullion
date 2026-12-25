@@ -742,6 +742,13 @@
    "verdict": "alias",
    "when": "2026-12-23 04:34 UTC",
    "why": "MIPS register info section; .reginfo is the same section's name variant"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "MIPS psABI section (SHT_MIPS_REGINFO), emitted and handled by binutils."
   }
  ],
  ".rel.text": [
@@ -799,6 +806,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 04:34 UTC",
    "why": "No known documented toolchain or kernel convention"
+  },
+  {
+   "first_why": "Likely a module signature section; not clearly documented as ELF section",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "No known documented toolchain or kernel convention"
   }
  ],
  ".sig_key": [
@@ -810,6 +827,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 04:34 UTC",
+   "why": "No known documented toolchain or kernel convention"
+  },
+  {
+   "first_why": "Possibly vendor-specific; no known documented convention",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
    "why": "No known documented toolchain or kernel convention"
   }
  ],
@@ -927,6 +954,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 04:34 UTC",
+   "why": "Origin unknown; no documented convention found"
+  },
+  {
+   "first_why": "Unclear origin; no known documented convention",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
    "why": "Origin unknown; no documented convention found"
   }
  ],

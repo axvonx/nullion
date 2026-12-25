@@ -6,10 +6,6 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 - Unity | Unity3D | Unity Engine | Unity (game engine) (auto)
 - Unreal Engine | Unreal | UE4 | UE5 | Unreal Engine 1 | Unreal Engine 2 | Unreal Engine 3 | Unreal Engine 4 | Unreal Engine 5 | Unreal 5 (auto)
 
-## Works on my machine
-- SCUMM
-  note: LucasArts' adventure engine from Maniac Mansion, the namesake of ScummVM.
-
 ## Null pointer exception
 - Cocos2d | Cocos2d-x | Cocos Creator | Cocos Engine (auto)
 - Godot | Godot Engine | Godot 4 | Godot (game engine) (auto)
@@ -99,7 +95,7 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 - Urho3D | Urho (auto)
 - melonJS (auto)
 - GZDoom (auto)
-- DragonRuby Game Toolkit (auto)
+- DragonRuby Game Toolkit | DragonRuby | dragonruby.org (auto)
 - PuzzleScript (auto)
 - V-Play | V-Play Game Engine (auto)
 - Ebitengine | Ebiten (auto)
@@ -108,6 +104,7 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 - HaxePunk (auto)
 - KorGE (auto)
 - Citrus Engine | Citrus (auto)
+- SCUMM (auto)
 
 ## Heisenbug
 - Groovie (auto)
@@ -300,7 +297,7 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 - Slipspace Engine (auto)
 - Swarm Engine (auto)
 - Tiger Engine (auto)
-- Flickgame (auto)
+- Flickgame | www.flickgame.org (auto)
 - Pixel Vision 8 (auto)
 - TyranoBuilder (auto)
 - X-Ray Engine (auto)
@@ -391,13 +388,7 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
   note: Ultimate Play the Game's Filmation engine powered Knight Lore (1984) on the ZX Spectrum, which popularised the isometric 3D flip-screen adventure that many games then copied.
 
 ## Inbox
-- Rebel Fork Framework (suggested: heisenbug)
-- jle (suggested: heisenbug)
 - Trinity (suggested: heisenbug)
-- Naughty Dog Engine (suggested: leak)
 - Bezel Engine (suggested: heisenbug)
 - Orochi (suggested: heisenbug)
-- Quest (suggested: race)
 - ADLENGINE (suggested: heisenbug)
-- DragonRuby | dragonruby.org (suggested: race)
-- www.flickgame.org (suggested: heisenbug)

@@ -1,0 +1,499 @@
+{
+ "cid": "smart-home",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Regional voice assistants and smart speakers (China, Korea, Russia)",
+   "why": "The integration and device-converter repos list local-network gear from Western and Chinese hardware vendors, not cloud voice ecosystems sold mainly outside English-language markets.",
+   "answers": [
+    {
+     "name": "Tmall Genie",
+     "aliases": [
+      "Tmall Genie",
+      "AliGenie",
+      "Tian Mao Jing Ling"
+     ]
+    },
+    {
+     "name": "Xiaodu",
+     "aliases": [
+      "Baidu Xiaodu",
+      "DuerOS"
+     ]
+    },
+    {
+     "name": "Xiao AI",
+     "aliases": [
+      "XiaoAi",
+      "Xiaomi Xiao AI",
+      "Xiaoai Speaker"
+     ]
+    },
+    {
+     "name": "Yandex Alice",
+     "aliases": [
+      "Alice",
+      "Yandex Station",
+      "Alisa"
+     ]
+    },
+    {
+     "name": "Clova",
+     "aliases": [
+      "Naver Clova",
+      "Line Clova"
+     ]
+    },
+    {
+     "name": "GiGA Genie",
+     "aliases": [
+      "KT GiGA Genie"
+     ]
+    },
+    {
+     "name": "NUGU",
+     "aliases": [
+      "SK Telecom NUGU"
+     ]
+    },
+    {
+     "name": "Marusia",
+     "aliases": [
+      "VK Capsule",
+      "Mail.ru Capsule"
+     ]
+    },
+    {
+     "name": "Mycroft",
+     "aliases": [
+      "Mycroft Mark II",
+      "Mycroft AI"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Virtual assistants",
+     "path": "",
+     "why": "enumerates voice assistants by vendor"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Smart speakers",
+     "path": "",
+     "why": "enumerates smart speaker lines"
+    }
+   ]
+  },
+  {
+   "kind": "Defunct consumer hubs and platforms",
+   "why": "The repo listings show only current integrations, so removed or never-supported dead products drop out, and the wiki categories catch only the few with articles.",
+   "answers": [
+    {
+     "name": "Wink",
+     "aliases": [
+      "Wink Hub",
+      "Quirky Wink"
+     ]
+    },
+    {
+     "name": "Iris by Lowe's",
+     "aliases": [
+      "Iris",
+      "Lowe's Iris"
+     ]
+    },
+    {
+     "name": "Revolv",
+     "aliases": [
+      "Revolv Hub"
+     ]
+    },
+    {
+     "name": "Staples Connect",
+     "aliases": []
+    },
+    {
+     "name": "Lagotek",
+     "aliases": []
+    },
+    {
+     "name": "Osram Lightify",
+     "aliases": [
+      "Lightify"
+     ]
+    },
+    {
+     "name": "Lockitron",
+     "aliases": []
+    },
+    {
+     "name": "Ninja Sphere",
+     "aliases": [
+      "Ninja Blocks"
+     ]
+    },
+    {
+     "name": "NEEO",
+     "aliases": [
+      "NEEO remote"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Discontinued products",
+     "path": "",
+     "why": "covers retired consumer device lines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Home_automation",
+     "path": "",
+     "why": "history section names defunct hubs"
+    }
+   ]
+  },
+  {
+   "kind": "Professional and custom-install control systems",
+   "why": "Dealer-installed systems with closed APIs rarely get open-source integrations or Wikipedia category membership.",
+   "answers": [
+    {
+     "name": "Savant",
+     "aliases": [
+      "Savant Systems"
+     ]
+    },
+    {
+     "name": "Vantage",
+     "aliases": [
+      "Vantage Controls",
+      "Legrand Vantage"
+     ]
+    },
+    {
+     "name": "ELAN",
+     "aliases": [
+      "ELAN Home Systems",
+      "Nice ELAN"
+     ]
+    },
+    {
+     "name": "URC",
+     "aliases": [
+      "Universal Remote Control",
+      "URC Total Control"
+     ]
+    },
+    {
+     "name": "RTI",
+     "aliases": [
+      "Remote Technologies Inc"
+     ]
+    },
+    {
+     "name": "AMX",
+     "aliases": [
+      "AMX by Harman"
+     ]
+    },
+    {
+     "name": "Josh.ai",
+     "aliases": [
+      "Josh"
+     ]
+    },
+    {
+     "name": "Loxone",
+     "aliases": [
+      "Loxone Miniserver"
+     ]
+    },
+    {
+     "name": "HomeLogic",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Home automation companies",
+     "path": "",
+     "why": "lists installer-market vendors"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.cedia.net/",
+     "path": "",
+     "why": "custom-install industry body naming these brands"
+    }
+   ]
+  },
+  {
+   "kind": "Non-HA/openHAB open-source home automation software",
+   "why": "The sources are Home Assistant and openHAB plus nix packaging, so rival or older open-source controllers are not enumerated.",
+   "answers": [
+    {
+     "name": "Jeedom",
+     "aliases": []
+    },
+    {
+     "name": "FHEM",
+     "aliases": []
+    },
+    {
+     "name": "ioBroker",
+     "aliases": []
+    },
+    {
+     "name": "Gladys Assistant",
+     "aliases": [
+      "Gladys"
+     ]
+    },
+    {
+     "name": "OpenRemote",
+     "aliases": []
+    },
+    {
+     "name": "Calaos",
+     "aliases": []
+    },
+    {
+     "name": "MisterHouse",
+     "aliases": [
+      "Mister House"
+     ]
+    },
+    {
+     "name": "Heyu",
+     "aliases": []
+    },
+    {
+     "name": "Pimatic",
+     "aliases": []
+    },
+    {
+     "name": "HomeGenie",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_home_automation_software",
+     "path": "",
+     "why": "enumerates home automation software"
+    },
+    {
+     "kind": "github",
+     "ref": "awesome-selfhosted/awesome-selfhosted",
+     "path": "README.md",
+     "why": "Home Automation section lists open-source controllers"
+    }
+   ]
+  },
+  {
+   "kind": "Pre-internet and legacy home-control protocols",
+   "why": "Wired and powerline standards from the 1980s to 2000s predate the GitHub integration era and sit outside the smart-home wiki categories.",
+   "answers": [
+    {
+     "name": "CEBus",
+     "aliases": [
+      "Consumer Electronics Bus"
+     ]
+    },
+    {
+     "name": "UPB",
+     "aliases": [
+      "Universal Powerline Bus"
+     ]
+    },
+    {
+     "name": "LonWorks",
+     "aliases": [
+      "LonTalk"
+     ]
+    },
+    {
+     "name": "HomePlug",
+     "aliases": []
+    },
+    {
+     "name": "Echonet Lite",
+     "aliases": [
+      "ECHONET"
+     ]
+    },
+    {
+     "name": "DECT ULE",
+     "aliases": [
+      "DECT Ultra Low Energy"
+     ]
+    },
+    {
+     "name": "io-homecontrol",
+     "aliases": []
+    },
+    {
+     "name": "Somfy RTS",
+     "aliases": [
+      "RTS"
+     ]
+    },
+    {
+     "name": "Clear Connect",
+     "aliases": [
+      "Lutron Clear Connect"
+     ]
+    },
+    {
+     "name": "HomeRF",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_automation_protocols",
+     "path": "",
+     "why": "has a home automation protocols section"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Lists_of_network_protocols.links.txt",
+     "path": "",
+     "why": "links to automation protocol lists"
+    }
+   ]
+  },
+  {
+   "kind": "Asian national appliance ecosystems",
+   "why": "Large Chinese and Japanese vendor clouds have few open integrations and few English Wikipedia category entries.",
+   "answers": [
+    {
+     "name": "Huawei HiLink",
+     "aliases": [
+      "HiLink",
+      "HarmonyOS Connect"
+     ]
+    },
+    {
+     "name": "Mi Home",
+     "aliases": [
+      "Mijia",
+      "Xiaomi Home"
+     ]
+    },
+    {
+     "name": "Haier U+",
+     "aliases": [
+      "Haier Smart Home",
+      "U+ Smart Life"
+     ]
+    },
+    {
+     "name": "Orvibo",
+     "aliases": []
+    },
+    {
+     "name": "Midea MSmartHome",
+     "aliases": [
+      "Midea Air",
+      "MSmartHome"
+     ]
+    },
+    {
+     "name": "LG ThinQ",
+     "aliases": [
+      "ThinQ",
+      "SmartThinQ"
+     ]
+    },
+    {
+     "name": "Panasonic AiSEG",
+     "aliases": [
+      "AiSEG"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Home automation companies",
+     "path": "",
+     "why": "includes Asian ecosystem vendors"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet of things companies",
+     "path": "",
+     "why": "lists IoT platform vendors by country"
+    }
+   ]
+  },
+  {
+   "kind": "Early consumer X10-era controllers and software",
+   "why": "1990s retail controller boxes and PC software predate both the repos and most wiki categorisation.",
+   "answers": [
+    {
+     "name": "ActiveHome",
+     "aliases": [
+      "X10 ActiveHome"
+     ]
+    },
+    {
+     "name": "Firecracker",
+     "aliases": [
+      "CM17A"
+     ]
+    },
+    {
+     "name": "JDS Stargate",
+     "aliases": [
+      "Stargate"
+     ]
+    },
+    {
+     "name": "HAL2000",
+     "aliases": [
+      "HAL"
+     ]
+    },
+    {
+     "name": "IBM Home Director",
+     "aliases": [
+      "Home Director"
+     ]
+    },
+    {
+     "name": "HomeSeer",
+     "aliases": []
+    },
+    {
+     "name": "Smarthome",
+     "aliases": [
+      "SmartHome Inc"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/X10_(industry_standard)",
+     "path": "",
+     "why": "names X10 controllers and software"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Home_automation",
+     "path": "",
+     "why": "history section names early systems"
+    }
+   ]
+  }
+ ]
+}

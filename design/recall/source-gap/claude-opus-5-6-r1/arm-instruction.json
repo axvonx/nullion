@@ -1,0 +1,560 @@
+{
+ "cid": "arm-instruction",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "SVE and SVE2 scalable-vector instructions",
+   "why": "The Go arm64 disassembler tables cover the base Armv8 A64 set and not the scalable vector extension.",
+   "answers": [
+    {
+     "name": "WHILELO",
+     "aliases": []
+    },
+    {
+     "name": "PTRUE",
+     "aliases": [
+      "PTRUES"
+     ]
+    },
+    {
+     "name": "MOVPRFX",
+     "aliases": []
+    },
+    {
+     "name": "LD1W",
+     "aliases": []
+    },
+    {
+     "name": "LDFF1B",
+     "aliases": []
+    },
+    {
+     "name": "COMPACT",
+     "aliases": []
+    },
+    {
+     "name": "SPLICE",
+     "aliases": []
+    },
+    {
+     "name": "FADDA",
+     "aliases": []
+    },
+    {
+     "name": "RDVL",
+     "aliases": []
+    },
+    {
+     "name": "HISTCNT",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/lib/Target/AArch64/AArch64SVEInstrInfo.td",
+     "why": "defines SVE and SVE2 instructions with mnemonic strings"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/test/MC/AArch64/SVE",
+     "why": "one assembler test file per mnemonic"
+    }
+   ]
+  },
+  {
+   "kind": "AArch32 NEON and VFP V-prefixed instructions",
+   "why": "The Go arm table has few VFP operations, mostly with dotted type suffixes that the regex excludes, and lacks Advanced SIMD.",
+   "answers": [
+    {
+     "name": "VADD",
+     "aliases": [
+      "VADD.F32"
+     ]
+    },
+    {
+     "name": "VMUL",
+     "aliases": [
+      "VMUL.F32"
+     ]
+    },
+    {
+     "name": "VMLA",
+     "aliases": [
+      "VMLA.F32"
+     ]
+    },
+    {
+     "name": "VLD1",
+     "aliases": [
+      "VLD1.8"
+     ]
+    },
+    {
+     "name": "VLDM",
+     "aliases": [
+      "VLDMIA"
+     ]
+    },
+    {
+     "name": "VPUSH",
+     "aliases": []
+    },
+    {
+     "name": "VDUP",
+     "aliases": [
+      "VDUP.32"
+     ]
+    },
+    {
+     "name": "VEXT",
+     "aliases": [
+      "VEXT.8"
+     ]
+    },
+    {
+     "name": "VTBL",
+     "aliases": [
+      "VTBL.8"
+     ]
+    },
+    {
+     "name": "VZIP",
+     "aliases": [
+      "VZIP.8"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/lib/Target/ARM/ARMInstrNEON.td",
+     "why": "defines AArch32 NEON mnemonics"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/lib/Target/ARM/ARMInstrVFP.td",
+     "why": "defines AArch32 floating-point mnemonics"
+    }
+   ]
+  },
+  {
+   "kind": "Armv8.1 LSE atomic memory operations",
+   "why": "The Go decoder tables are built around the original Armv8.0 set, before the Large System Extensions atomics.",
+   "answers": [
+    {
+     "name": "LDADD",
+     "aliases": [
+      "LDADDA",
+      "LDADDL",
+      "LDADDAL"
+     ]
+    },
+    {
+     "name": "CAS",
+     "aliases": [
+      "CASA",
+      "CASL",
+      "CASAL"
+     ]
+    },
+    {
+     "name": "CASP",
+     "aliases": [
+      "CASPA",
+      "CASPL",
+      "CASPAL"
+     ]
+    },
+    {
+     "name": "SWP",
+     "aliases": [
+      "SWPA",
+      "SWPL",
+      "SWPAL"
+     ]
+    },
+    {
+     "name": "LDSET",
+     "aliases": [
+      "LDSETA",
+      "LDSETL",
+      "LDSETAL"
+     ]
+    },
+    {
+     "name": "LDCLR",
+     "aliases": [
+      "LDCLRA",
+      "LDCLRL",
+      "LDCLRAL"
+     ]
+    },
+    {
+     "name": "LDEOR",
+     "aliases": [
+      "LDEORA",
+      "LDEORL",
+      "LDEORAL"
+     ]
+    },
+    {
+     "name": "LDSMAX",
+     "aliases": [
+      "LDSMAXA",
+      "LDSMAXL",
+      "LDSMAXAL"
+     ]
+    },
+    {
+     "name": "LDUMIN",
+     "aliases": [
+      "LDUMINA",
+      "LDUMINL",
+      "LDUMINAL"
+     ]
+    },
+    {
+     "name": "STADD",
+     "aliases": [
+      "STADDL"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/lib/Target/AArch64/AArch64InstrInfo.td",
+     "why": "defines the LSE atomics and their aliases"
+    },
+    {
+     "kind": "github",
+     "ref": "golang/go",
+     "path": "src/cmd/internal/obj/arm64/anames.go",
+     "why": "assembler opcode list, with size-suffixed atomics"
+    }
+   ]
+  },
+  {
+   "kind": "Thumb-only and AArch32 system or coprocessor instructions",
+   "why": "The Go arm table decodes only the A32 encoding and omits Thumb-only, coprocessor and most privileged instructions.",
+   "answers": [
+    {
+     "name": "IT",
+     "aliases": [
+      "ITE",
+      "ITT",
+      "ITTE"
+     ]
+    },
+    {
+     "name": "TBB",
+     "aliases": []
+    },
+    {
+     "name": "TBH",
+     "aliases": []
+    },
+    {
+     "name": "MCR",
+     "aliases": []
+    },
+    {
+     "name": "MRC",
+     "aliases": []
+    },
+    {
+     "name": "CDP",
+     "aliases": []
+    },
+    {
+     "name": "CPS",
+     "aliases": [
+      "CPSID",
+      "CPSIE"
+     ]
+    },
+    {
+     "name": "RFE",
+     "aliases": [
+      "RFEIA",
+      "RFEDB"
+     ]
+    },
+    {
+     "name": "SRS",
+     "aliases": [
+      "SRSIA",
+      "SRSDB"
+     ]
+    },
+    {
+     "name": "BXJ",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/lib/Target/ARM/ARMInstrThumb2.td",
+     "why": "defines Thumb-2 instructions, including IT and table branches"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/lib/Target/ARM/ARMInstrInfo.td",
+     "why": "defines A32 system and coprocessor instructions"
+    }
+   ]
+  },
+  {
+   "kind": "Pointer authentication, branch target and memory tagging instructions",
+   "why": "These security extensions arrived in Armv8.3 and Armv8.5, after the instruction set the Go tables describe.",
+   "answers": [
+    {
+     "name": "PACIASP",
+     "aliases": []
+    },
+    {
+     "name": "AUTIASP",
+     "aliases": []
+    },
+    {
+     "name": "PACIA",
+     "aliases": []
+    },
+    {
+     "name": "RETAA",
+     "aliases": []
+    },
+    {
+     "name": "BLRAA",
+     "aliases": []
+    },
+    {
+     "name": "XPACI",
+     "aliases": []
+    },
+    {
+     "name": "BTI",
+     "aliases": []
+    },
+    {
+     "name": "IRG",
+     "aliases": []
+    },
+    {
+     "name": "STG",
+     "aliases": []
+    },
+    {
+     "name": "LDG",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/lib/Target/AArch64/AArch64InstrInfo.td",
+     "why": "defines the PAC, BTI and MTE instructions"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/test/MC/AArch64",
+     "why": "assembler tests for the Armv8.3 and Armv8.5 extensions"
+    }
+   ]
+  },
+  {
+   "kind": "Later Armv8.x and Armv9 scalar, SIMD and crypto additions",
+   "why": "The Go tables largely stop at Armv8.0, so dot-product, matrix, newer crypto, memory-copy and flag instructions are absent.",
+   "answers": [
+    {
+     "name": "SDOT",
+     "aliases": []
+    },
+    {
+     "name": "UDOT",
+     "aliases": []
+    },
+    {
+     "name": "FCMLA",
+     "aliases": []
+    },
+    {
+     "name": "FJCVTZS",
+     "aliases": []
+    },
+    {
+     "name": "LDAPR",
+     "aliases": []
+    },
+    {
+     "name": "BFDOT",
+     "aliases": []
+    },
+    {
+     "name": "SMMLA",
+     "aliases": []
+    },
+    {
+     "name": "EOR3",
+     "aliases": []
+    },
+    {
+     "name": "CFINV",
+     "aliases": []
+    },
+    {
+     "name": "CPYP",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/lib/Target/AArch64/AArch64InstrInfo.td",
+     "why": "defines instructions grouped by feature predicate"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/test/MC/AArch64",
+     "why": "assembler tests per architecture extension"
+    }
+   ]
+  },
+  {
+   "kind": "SME matrix and streaming-mode instructions",
+   "why": "The Scalable Matrix Extension is an Armv9 addition that the Go decoder tables do not cover.",
+   "answers": [
+    {
+     "name": "SMSTART",
+     "aliases": []
+    },
+    {
+     "name": "SMSTOP",
+     "aliases": []
+    },
+    {
+     "name": "FMOPA",
+     "aliases": []
+    },
+    {
+     "name": "FMOPS",
+     "aliases": []
+    },
+    {
+     "name": "SMOPA",
+     "aliases": []
+    },
+    {
+     "name": "UMOPA",
+     "aliases": []
+    },
+    {
+     "name": "ADDHA",
+     "aliases": []
+    },
+    {
+     "name": "ADDVA",
+     "aliases": []
+    },
+    {
+     "name": "RDSVL",
+     "aliases": []
+    },
+    {
+     "name": "LUTI2",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/lib/Target/AArch64/AArch64SMEInstrInfo.td",
+     "why": "defines SME and SME2 instructions"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/test/MC/AArch64/SME",
+     "why": "one assembler test file per mnemonic"
+    }
+   ]
+  },
+  {
+   "kind": "Armv8-M and Armv8.1-M microcontroller instructions (TrustZone-M, Helium, low-overhead loops)",
+   "why": "The Go arm table targets application-class A32 code, so T32 instructions specific to the M profile never appear.",
+   "answers": [
+    {
+     "name": "SG",
+     "aliases": []
+    },
+    {
+     "name": "TT",
+     "aliases": []
+    },
+    {
+     "name": "BXNS",
+     "aliases": []
+    },
+    {
+     "name": "BLXNS",
+     "aliases": []
+    },
+    {
+     "name": "DLS",
+     "aliases": []
+    },
+    {
+     "name": "WLS",
+     "aliases": []
+    },
+    {
+     "name": "LETP",
+     "aliases": []
+    },
+    {
+     "name": "VCTP",
+     "aliases": [
+      "VCTP.32"
+     ]
+    },
+    {
+     "name": "VPST",
+     "aliases": []
+    },
+    {
+     "name": "VMLADAV",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/lib/Target/ARM/ARMInstrMVE.td",
+     "why": "defines Helium (MVE) instructions"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/lib/Target/ARM/ARMInstrThumb2.td",
+     "why": "defines Armv8-M security and loop instructions"
+    }
+   ]
+  }
+ ]
+}

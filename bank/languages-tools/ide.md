@@ -12,6 +12,8 @@ id: ide · domain: languages-tools · status: approved
 - Visual Studio Community | VS Community (auto)
 
 ## Works on my machine
+- Notepad
+  note: the IDE of last resort.
 
 ## Null pointer exception
 - NetBeans | Apache NetBeans (auto)
@@ -154,7 +156,7 @@ id: ide · domain: languages-tools · status: approved
 
 ## Race condition
 - Pyzo (auto)
-- Dolphin Smalltalk (auto)
+- Dolphin Smalltalk | Dolphin (auto)
 - Gambas (auto)
 - Komodo IDE (auto)
 - RustRover (auto)
@@ -186,7 +188,7 @@ id: ide · domain: languages-tools · status: approved
 - EiffelStudio | ISE Eiffel (auto)
 - Think C (auto)
 - Keil µVision | Keil uVision | uVision (auto)
-- IAR Embedded Workbench (auto)
+- IAR Embedded Workbench | IAR EW (auto)
 - Code Composer Studio | CCS | CCStudio (auto)
 - juCi++ | jucipp (auto)
 - Apple Dylan (auto)
@@ -328,7 +330,7 @@ id: ide · domain: languages-tools · status: approved
 - Microsoft Robotics Developer Studio | MRDS (auto)
 - IBM Rational Application Developer | Rational Application Developer (auto)
 - SAP NetWeaver Developer Studio | NWDS (auto)
-- Visual Studio Express for Windows Phone (auto)
+- Visual Studio Express for Windows Phone | VS Express for Windows Phone (auto)
 - ASP.NET Web Matrix (auto)
 - Macintosh Programmer's Workshop | MPW (auto)
 - Microsoft WebMatrix (auto)

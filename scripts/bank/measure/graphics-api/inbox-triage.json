@@ -34,6 +34,14 @@
    "verdict": "alias",
    "when": "2026-12-22 23:05 UTC",
    "why": "ATI CIF is the same ATI C Interface 3D API."
+  },
+  {
+   "of": "ATI 3D CIF",
+   "outcome": "aliased to ATI 3D CIF",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "ATI CIF is the same ATI C Interface 3D API."
   }
  ],
  "BrookGPU": [
@@ -92,6 +100,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:05 UTC",
    "why": "X11 extension API for direct graphics framebuffer access, like DirectDraw."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Direct Graphics Access is a Wikipedia article about a Windows-era/Atari-style direct framebuffer access technique, not a named API for issuing GPU commands; the evidence is only a page title match. Not a clear graphics API, so it's out of scope."
   }
  ],
  "GDI+": [
@@ -317,6 +332,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:05 UTC",
    "why": "Radeon Rays, AMD GPU ray tracing library/API."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope."
   }
  ],
  "Redline": [

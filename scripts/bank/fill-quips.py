@@ -8,7 +8,7 @@ Usage: python3 -I scripts/bank/fill-quips.py draft [<id>...] [--jobs J]   # appr
 
 draft: Opus writes one line per pick in batches. A Bit Flip's note is its story, from the Opus Bit Flip judge's
 `famous_for` (design/bitflip/<id>.json) or its pick record (mined/<id>/pins.json) where it has one; a Works on my machine note is a quip aimed at the player,
-taken verbatim from REVIEW-womm.md when that sheet already quips the same pick. Drafts go to design/quips/drafts.json
+taken verbatim from design/womm/krillion-repick-2026-12-08.md when that sheet already quips the same pick. Drafts go to design/quips/drafts.json
 (cid -> name -> {tier, note, from}).
 apply: writes each draft through bankedit (owner=True, noted=...), so only a pick that still has no note gains one.
 """
@@ -25,7 +25,7 @@ import llm  # noqa: E402
 import bankedit as BE  # noqa: E402  # pyright: ignore[reportMissingImports]
 
 OUT = REPO / "design" / "quips" / "drafts.json"
-WOMM_SHEET = REPO / "REVIEW-womm.md"
+WOMM_SHEET = REPO / "design/womm/krillion-repick-2026-12-08.md"
 PICKS = ("Bit Flip", "Works on my machine")
 MAX_LEN = 240
 BATCH = 20
@@ -51,7 +51,7 @@ answer's name followed by "is"; do not say "Bit Flip" or "Works on my machine".
 
 
 def womm_sheet_quips() -> dict[tuple[str, str], str]:
-    """(cid, pick) -> the quip REVIEW-womm.md gives it ("Works on my machine: <name> (why: “…”)")."""
+    """(cid, pick) -> the quip design/womm/krillion-repick-2026-12-08.md gives it ("Works on my machine: <name> (why: “…”)")."""
     out: dict[tuple[str, str], str] = {}
     if not WOMM_SHEET.exists():  # its quips would be redrafted unseen: say so, loudly
         raise SystemExit(f"{WOMM_SHEET.relative_to(REPO)} is missing; copy it in, or empty WOMM_SHEET once it is applied")
@@ -118,7 +118,7 @@ def draft(ids: list[str], jobs: int) -> None:
             if q and ("\n" in q or len(q) > MAX_LEN):
                 raise SystemExit(f"{p.stem}: the sheet's quip for {name!r} is not one line of at most {MAX_LEN} chars")
             if q:
-                drafts.setdefault(p.stem, {})[name] = {"tier": tier, "note": q, "from": "REVIEW-womm.md"}
+                drafts.setdefault(p.stem, {})[name] = {"tier": tier, "note": q, "from": "design/womm/krillion-repick-2026-12-08.md"}
                 continue
             asks.append({"cid": p.stem, "prompt": prompt, "accepts": accepts, "tier": tier, "name": name,
                          "aliases": names[1:], "story": judge_story(p.stem, name) if tier == "Bit Flip" else None})

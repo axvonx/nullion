@@ -373,14 +373,6 @@
    "when": "2026-12-06"
   }
  ],
- "Content ID": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Digital_rights_management",
-   "text": "Content ID",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "ContentArmor": [
   {
    "source": "unknown",
@@ -691,14 +683,6 @@
    "when": "2026-12-22"
   }
  ],
- "Games for Windows": [
-  {
-   "source": "https://www.pcgamingwiki.com/wiki/Digital_rights_management_(DRM)",
-   "text": "Games for Windows",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Games for Windows – Live": [
   {
    "source": "url:https://www.pcgamingwiki.com/wiki/Digital_rights_management_(DRM)",
@@ -716,6 +700,12 @@
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called GFWL, Games for Windows Live",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.pcgamingwiki.com/wiki/Digital_rights_management_(DRM)",
+   "text": "Games for Windows",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -1348,14 +1338,6 @@
    "when": "2026-12-06"
   }
  ],
- "Semantic Copyright": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Semantic_Copyright",
-   "text": "Digital Rights Management tool",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "SenseLock": [
   {
    "source": "model memory",
@@ -1438,6 +1420,12 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called SoftGuard SuperLok, SuperLok",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Softguard, Softguard SuperLok",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -1527,14 +1515,6 @@
    "when": "2026-12-22"
   }
  ],
- "SuperLok": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Softguard, Softguard SuperLok",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "System Locked Preinstallation": [
   {
    "source": "https://en.wikipedia.org/wiki/System_Locked_Pre-installation",
@@ -1594,6 +1574,12 @@
   {
    "source": "https://github.com/SabreTools/BinaryObjectScanner/BinaryObjectScanner/Protection",
    "text": "UnilocSoftAnchor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://www.pcgamingwiki.com/wiki/Digital_rights_management_(DRM)",
+   "text": "games using SoftAnchor DRM",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -1699,22 +1685,6 @@
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Steinberg Key, Syncrosoft",
    "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "games using SmarteSECURE DRM": [
-  {
-   "source": "https://www.pcgamingwiki.com/wiki/Digital_rights_management_(DRM)",
-   "text": "games using SmarteSECURE DRM",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "games using SoftAnchor DRM": [
-  {
-   "source": "https://www.pcgamingwiki.com/wiki/Digital_rights_management_(DRM)",
-   "text": "games using SoftAnchor DRM",
-   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],

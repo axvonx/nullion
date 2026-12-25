@@ -97,6 +97,14 @@
    "verdict": "alias",
    "when": "2026-12-22 21:43 UTC",
    "why": "CPU usage is another name for CPU utilization."
+  },
+  {
+   "of": "CPU utilization",
+   "outcome": "aliased to CPU utilization",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "CPU usage is another name for CPU utilization."
   }
  ],
  "CPU utilization": [
@@ -290,6 +298,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:43 UTC",
    "why": "Defined SRE reliability measure: allowed unreliability, 1 minus the SLO."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself."
   }
  ],
  "Error budget burn rate": [
@@ -646,6 +661,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:43 UTC",
    "why": "PF: MOOD Polymorphism Factor, an established abbreviation."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation."
   }
  ],
  "Parameter value coverage": [
@@ -726,6 +748,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:43 UTC",
    "why": "Named estimation model like COCOMO, which the estimation sub-kind includes."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics."
   }
  ],
  "Queries per second": [
@@ -784,6 +813,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:43 UTC",
    "why": "Defined SQALE measure behind the technical debt index."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own."
   }
  ],
  "Remediation effort": [
@@ -855,6 +891,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PF (PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.)",
    "verdict": "alias",
    "when": "2026-12-22 21:43 UTC",
+   "why": "SQALE rating is a grade derived from the SQALE index."
+  },
+  {
+   "of": "SQALE index",
+   "outcome": "aliased to SQALE",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:22 UTC",
    "why": "SQALE rating is a grade derived from the SQALE index."
   }
  ],

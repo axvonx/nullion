@@ -6,10 +6,6 @@ id: dns-record-type · domain: os-systems · status: approved
 - A | address | IPv4 address | IPv4 address record | address record | A record (auto)
 - CNAME | canonical name | alias | alias record | CNAME record | Canonical name record | Canonical domain name (auto)
 
-## Works on my machine
-- LOC | location | geo location | LOC record
-  note: RFC 1876's record for a host's latitude, longitude and altitude.
-
 ## Null pointer exception
 - SOA | start of authority | start of authority record | SOA record | SOA Resource Record (auto)
 - SRV | service | service locator | service record | SRV record | service locator record | SRV resource record (auto)
@@ -26,6 +22,7 @@ id: dns-record-type · domain: os-systems · status: approved
 - TLSA | TLS association | DANE | DNS-based Authentication of Named Entities (auto)
 - URI | uniform resource identifier | URI record (auto)
 - IPN (auto)
+- LOC | location | geo location | LOC record (auto)
 
 ## Race condition
 - CAA | certification authority authorization | CA authorization | CAA record | DNS Certification Authority Authorization | Certificate Authority Authorization | DNS CAA (auto)
@@ -114,8 +111,3 @@ id: dns-record-type · domain: os-systems · status: approved
 ## Bit Flip
 - NULL
   note: The experimental NULL record (type 10, RFC 1035) can carry arbitrary binary data up to 65535 bytes, so the iodine DNS-tunnelling tool uses it by default to smuggle IP traffic through DNS.
-
-## Inbox
-- AIDISCA (suggested: heisenbug)
-- AIINDEX (suggested: heisenbug)
-- NXNAME | NXNAME/nxname-completed-template (suggested: heisenbug)

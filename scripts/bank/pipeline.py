@@ -1133,30 +1133,25 @@ def stage_escalate(run: Run) -> None:
 # intent (said to seem smart), and none is the default (people categories almost always). The examples are the owner's
 # own picks, split into the two kinds a calibration on them showed (joke picks are what the web jokes about; insider
 # picks are not joked about at all, so no web count finds them: the rule and the sceptic below carry the judgement).
-WOMM_RULE = """Works on my machine = the answer a player types ON PURPOSE to seem smart: the move a show-off makes, which
-the category is known for. It must pass ALL THREE tests:
- 1. Intent. Typing it signals something; it is not just remembered. Only two kinds count:
-    - joke pick: the famous oddity or in-joke the crowd loves to bring up: TempleOS (operating system), bogosort and
-      sleep sort (sorting algorithm), 418 I'm a teapot (HTTP status code), Brainfuck (programming language), WTFPL
-      (software license), `this` (Python module), ENOTTY "Not a typewriter" (errno);
-    - insider pick: the deep cut that shows you know the field from the inside, not from a textbook: Plan 9
-      (operating system), rerere (git subcommand), RCU (lock), futex (system call), /dev/full (device node), SCUMM
-      (game engine), heisenbug (bug), yes (Unix command), Lynx (web browser).
- 2. A sincere answer for nobody. Picture an ordinary tech-literate player, someone who reads Hacker News or tech
-    news: would they type it sincerely, just as an answer they know? Then it fails. Popular, admired, fashionable or
-    "all the rage" answers fail however clever they feel (Nix for package manager, Rust for language, Arch for Linux
-    distribution): everyone in tech has heard of them, so typing them signals nothing. Being obscure or mid-depth
-    fails too (EOVERFLOW): nobody reaches for it, so it signals nothing either.
- 3. Known AS the clever answer, with a reputation you can name. The field itself treats it as the in-joke,
-    shibboleth or deep cut: people bring it up to signal, or tease each other about it, and you can say where that
-    reputation comes from (TempleOS: Terry Davis and the HolyC lore; ENOTTY: the "Not a typewriter" message every
-    Unix hacker has seen; rerere: git's famous deep cut, the subcommand blog posts reveal). Being what experts like,
-    use or recommend is not enough; being an obscure fact only specialists know is not enough. No nameable
-    reputation, no pick.
-NONE IS THE DEFAULT. Most categories have no answer that passes all three: say none rather than settle. People
-categories (pioneers, founders, figures) get none: naming a person shows knowledge, not a clever move. Usually one
-pick; more only when they are equally good (bogosort and sleep sort)."""
-WOMM_KINDS = ("joke", "insider")
+WOMM_RULE = """Works on my machine = the answer a player types TO BE CUTE, and the game answers back with a quip aimed at them.
+(Owner, 2026-12-08, from krillion's own picks: Jensen Huang, Human, Dr Pepper; 100 picks ticked 2026-12-24.) It must
+pass ALL THREE tests:
+ 1. Intent. The player types it with a grin. Only two kinds count:
+    - joke: a famous oddity, a meme or a gotcha: bogosort, sleep sort and Stalin sort (sorting algorithm), Microsoft
+      Excel (database), 418 I'm a teapot (HTTP status code), Papyrus (typeface), WTFPL (software license), IP over
+      Avian Carriers (network protocol), TempleOS (operating system), IA-64 (instruction set, "the Itanic");
+    - reach: the "obscure" or nostalgic pick everyone reaches for to look clever, so it isn't obscure at all: Dvorak
+      (keyboard layout), Brainfuck (programming language), Zune (portable media player), Winamp (media player).
+ 2. Not a reward for knowing the field. If typing it shows real knowledge, it fails, however much insiders love it:
+    futex (system call), rerere (git subcommand), RCU (lock), PAQ (compression), bhyve (hypervisor), SCUMM (game
+    engine). Those are rare answers, and their tier already pays for them. A plain, sincere answer fails too.
+ 3. The quip writes itself. You can say in one short line, aimed at the player, why the answer is funny ("and you've
+    told everyone you use it"). If the joke needs explaining, no pick.
+Most categories have nothing that passes: say none rather than settle. People categories (pioneers, founders, figures)
+get none, always. As many picks as are equally good (bogosort and sleep sort). Choose only from the answers given: a pun
+that is not an answer (HTML for "Name a programming language", padlock for "Name a type of lock") is the owner's to
+add, never yours."""
+WOMM_KINDS = ("joke", "reach")
 
 
 def womm_pick_ok(x, names: set[str]) -> bool:
@@ -1258,12 +1253,9 @@ A proposer chose these "Works on my machine" picks:
 
 {WOMM_RULE}
 
-Argue against each pick. First state the strongest case that it is just a normal answer: who would type it sincerely
-(an ordinary tech-literate player, test 2), or why it is merely popular, admired, fashionable or obscure rather than
-known as the clever answer (test 3). If that case holds, drop it. Then name its reputation as THE clever answer: the
-story, meme, lore or famous mention that makes people bring it up to signal. If you cannot name one that many people
-in the field would recognise, drop it: an obscure fact a specialist could cite is not a reputation. A person fails unless the person is themselves the
-in-joke. Keep a pick only if you would bet the owner of the game agrees; in doubt, drop it. Each "why" gives that
+Argue against each pick. First state the strongest case against it: that players type it sincerely, or that typing it
+shows real knowledge of the field (test 2). If that case holds, drop it. Then say what makes it funny to someone who
+has never worked in the field's internals, and what the quip would be (test 3): if you can't, drop it. A person fails. Keep a pick only if you would bet the owner of the game agrees; in doubt, drop it. Each "why" gives that
 strongest case and whether it held.
 Reply with ONLY JSON: {{"verdicts": [{{"name": "<name exactly as given>", "keep": true|false, "why": "one sentence"}}, ...]}}
 with one verdict per pick."""
@@ -1301,12 +1293,12 @@ Proposed Works on my machine: {picks.get('womm_candidates', [])}
 All candidate names: {sorted(names)}
 Choose exactly ONE bitflip and 0 or more womm (none is the default; more than one only when equally good: then say why in womm_none), plus 2-3 bitflip
 contenders: the runners-up the owner should weigh, and 0-3 womm contenders (only names that nearly pass both tests;
-usually empty). Every womm pick and contender has "kind": "joke" or "insider", and its "why" says who would type it to
+usually empty). Every womm pick and contender has "kind": "joke" or "reach", and its "why" says who would type it to
 seem clever and why. A sceptic reviews every womm pick next. Every name spelled exactly as in
 the candidate names; a name in at most one place. Each "why" is one short sentence on what makes it special for that
 role (the story, the oddity, why players would or would not reach for it).{scope_block(run.cid)}
-Reply with ONLY JSON: {{"bitflip": {{"name": "<name>", "why": "..."}}, "womm": [{{"name": "<name>", "kind": "joke|insider", "why": "..."}}, ...],
-"womm_none": "<why, only when womm is empty>", "contenders": {{"bitflip": [{{"name": "...", "why": "..."}}, ...], "womm": [{{"name": "...", "kind": "joke|insider", "why": "..."}}, ...]}}}}"""
+Reply with ONLY JSON: {{"bitflip": {{"name": "<name>", "why": "..."}}, "womm": [{{"name": "<name>", "kind": "joke|reach", "why": "..."}}, ...],
+"womm_none": "<why, only when womm is empty>", "contenders": {{"bitflip": [{{"name": "...", "why": "..."}}, ...], "womm": [{{"name": "...", "kind": "joke|reach", "why": "..."}}, ...]}}}}"""
 
     def pick(x) -> bool:
         return isinstance(x, dict) and x.get("name") in names and isinstance(x.get("why"), str) and x["why"].strip() != ""
@@ -1317,7 +1309,7 @@ Reply with ONLY JSON: {{"bitflip": {{"name": "<name>", "why": "..."}}, "womm": [
         womm, con = o.get("womm"), o.get("contenders")
         if not (isinstance(womm, list) and all(womm_pick_ok(w, names) for w in womm)
                 and len({w["name"] for w in womm}) == len(womm)):
-            raise ValueError('"womm" must be a list of distinct {name, kind (joke|insider), why} with candidate names')
+            raise ValueError('"womm" must be a list of distinct {name, kind (joke|reach), why} with candidate names')
         if not womm and not (isinstance(o.get("womm_none"), str) and o["womm_none"].strip()):
             raise ValueError('no womm pick: say why in "womm_none"')
         if womm and o.get("womm_none"):
@@ -1409,12 +1401,24 @@ def drop_promoted_inbox(path: pathlib.Path) -> list[str]:
 def drop_claimed_aliases(cands: list[dict]) -> list[str]:
     """No two candidates may claim one key (the game's normalize of a name or alias): a duplicate key within a category
     is a data bug that fails the bank index. An alias equal to another candidate's NAME goes (the name wins); an alias
-    two candidates both carry stays with the first. Returns what was dropped, as "alias (of X, kept by Y)"."""
+    two candidates both carry stays with the first. Two different NAMES with one key (Windows 1.0 and Windows 10, which
+    stopped killed-by-microsoft on 2026-12-24): the later takes its first alias no other candidate holds as its name (Windows 1),
+    and without one it leaves `cands`. Returns what was dropped, as "alias (of X, kept by Y)"."""
     misses = load_module("misses", HERE / "misses.py")
     owner: dict[str, str] = {}
-    for c in cands:
-        owner.setdefault(misses.norm(c["name"]), c["name"])
     dropped = []
+    for c in list(cands):
+        old, k = c["name"], misses.norm(c["name"])
+        if k in owner:
+            taken = {misses.norm(n) for x in cands if x is not c for n in [x["name"], *x.get("aliases", [])]}
+            free = next((a for a in c.get("aliases", []) if misses.norm(a) and misses.norm(a) not in taken | {k}), None)
+            dropped.append(f"{old} (a name the game reads as {owner[k]}; {'now ' + free if free else 'left out'})")
+            if free is None:
+                cands.remove(c)
+                continue
+            c["name"], c["aliases"] = free, [a for a in c["aliases"] if a != free]
+            k = misses.norm(free)
+        owner[k] = c["name"]
     for c in cands:
         keep = []
         for a in c.get("aliases", []):

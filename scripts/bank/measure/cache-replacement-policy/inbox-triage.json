@@ -504,6 +504,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:33 UTC",
    "why": "TOVA evicts the KV token with the lowest attention, a named policy"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs."
   }
  ],
  "UBM": [

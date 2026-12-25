@@ -1309,14 +1309,6 @@
    "when": "2026-12-22"
   }
  ],
- "GitGuardian": [
-  {
-   "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
-   "text": "GitGuardian",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "GitHub Advanced Security": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -2272,9 +2264,7 @@
    "text": "Php Inspections",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "PHP Inspections (EA Extended)": [
+  },
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
    "text": "Php Inspections (EA Extended)",
@@ -3857,9 +3847,7 @@
    "under": "named by claude-opus-5-6-r1; also called verible-verilog-lint",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Verible linter action": [
+  },
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis/README.md",
    "text": "verible-linter-action",
@@ -4385,14 +4373,6 @@
    "text": "cqc",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "cqmetrics ⚠️": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis",
-   "text": "cqmetrics ⚠️",
-   "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "cwe_checker": [
@@ -5635,14 +5615,6 @@
    "text": "statix",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "stc ⚠️": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis",
-   "text": "stc ⚠️",
-   "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "steady": [

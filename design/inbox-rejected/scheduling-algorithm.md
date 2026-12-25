@@ -29,3 +29,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Pilot job (suggested: race) — Names a grid placeholder job and technique, not a scheduling policy
 - Priority inheritance (suggested: leak) — Lock protocol against priority inversion, not a scheduling policy
 - Scheduler activations (suggested: heisenbug) — Kernel-to-user threading mechanism, not a scheduling policy
+
+## 2026-12-25
+
+- Best-fit bin packing (suggested: race) — the precision check: Generic bin-packing heuristic, not itself a scheduler; no source line names it. Cluster bin-packing is covered as a concept, but this is an OR/packing algorithm, not a named scheduling policy.
+- Bin-packing scheduling (suggested: race) — the precision check: Generic descriptive phrase, not a named algorithm or scheduler; no source evidence. The scope lists bin-packing (as in Borg) only as a sub-kind descriptor.

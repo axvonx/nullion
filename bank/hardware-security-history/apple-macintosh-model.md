@@ -9,10 +9,6 @@ id: apple-macintosh-model · domain: hardware-security-history · status: approv
 - Mac Pro | Apple Mac Pro | Cheese grater Mac | Cheese grater Mac Pro (auto)
 - MacBook (auto)
 
-## Works on my machine
-- Macintosh SE/30
-  note: everyone's favourite compact Mac, a 68030 in a 9-inch box since 1989; you and every retro collector on eBay.
-
 ## Null pointer exception
 - Macintosh SE | Mac SE (auto)
 - Macintosh Classic | Mac Classic | Apple Mac Classic (auto)
@@ -51,6 +47,7 @@ id: apple-macintosh-model · domain: hardware-security-history · status: approv
 - Macintosh Portable | macprtb | Mac Portable | Apple Macintosh Portable (auto)
 - Twentieth Anniversary Macintosh | 20th Anniversary Macintosh | Twentieth Anniversary Mac | 20th Anniversary Mac | TAM | Macintosh 20th Anniversary | 20th Anniversary (auto)
 - Mac mini Server (auto)
+- Macintosh SE/30 (auto)
 
 ## Heisenbug
 - Macintosh Color Classic II | Color Classic II | Mac Color Classic II (auto)
@@ -131,7 +128,7 @@ id: apple-macintosh-model · domain: hardware-security-history · status: approv
 - PowerBook G3 Pismo | Pismo | PowerBook FireWire (auto)
 - iMac DV (auto)
 - Power Mac G4 Mirrored Drive Doors | MDD | Power Mac G4 MDD (auto)
-- PowerBook G3 Wallstreet (auto)
+- PowerBook G3 Wallstreet | WallStreet PowerBook G3 (auto)
 - PowerBook G4 12-inch | 12-inch PowerBook G4 (auto)
 - Performa 520 (auto)
 - Performa 5260/120 (auto)
@@ -253,6 +250,8 @@ id: apple-macintosh-model · domain: hardware-security-history · status: approv
 - PowerBook 520c (auto)
 - iBook G3 Dual USB | iBook Dual USB (auto)
 - Macintosh NC | Mac NC (auto)
+- Performa 5400/160 (auto)
+- Performa 5400/180 (auto)
 
 ## Bit Flip
 - Macintosh XL
@@ -266,9 +265,6 @@ id: apple-macintosh-model · domain: hardware-security-history · status: approv
 - MacBook Pro (15-inch, Unibody) | MacBook Pro Unibody 15 (suggested: leak)
 - iMac (Aluminum) (suggested: leak)
 - iMac G3 (Slot Loading) (suggested: leak)
-- Performa 5400/160 (suggested: race)
-- Performa 5400/180 (suggested: race)
-- PowerBook G3 Series (suggested: leak)
 - PowerBook G3 (PDQ) (suggested: leak)
 - PowerBook G3 Wallstreet II | Wallstreet II/PDQ" PowerBook (suggested: race)
 - MacBook (black) | black MacBook (suggested: leak)

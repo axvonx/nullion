@@ -95,3 +95,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Blocklace (suggested: heisenbug) — Blocklace is a Byzantine-tolerant structure by Shapiro, not a named CRDT type itself.
 - Bloom filter CRDT (suggested: heisenbug) — Generic descriptive name, no named published CRDT design.
 - Matrix Event Graph (suggested: heisenbug) — Matrix event graph is a protocol structure, not a named CRDT type.
+
+## 2026-12-25
+
+- Continuous Sequence (suggested: leak) — the precision check: No source; I don't recognize 'Continuous Sequence' as a published CRDT name (could be confused with Logoot/LSEQ-style continuous-space identifiers). Not sure it exists.
+- HyperLogLog CRDT (suggested: heisenbug) — the precision check: HyperLogLog is a cardinality sketch that happens to merge by max; not a distinctly named CRDT design, and the entry is a descriptive pairing, with no source evidence.

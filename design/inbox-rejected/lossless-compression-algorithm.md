@@ -197,3 +197,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Group varint — Varint byte encoding; scope excludes varints as non-shrinking encodings
 - WebP — Image format that is mostly lossy; WebP lossless is the algorithm
+
+## 2026-12-25
+
+- Elias-Fano encoding (suggested: race) — the precision check: Elias-Fano is a quasi-succinct representation of monotone integer sequences, used for compressed inverted indexes. It does compress losslessly, but it's more a data structure/encoding than a named compression algorithm in the sources; borderline, rejected as not clearly a lossless compression algorithm.
+- sfArk (suggested: heisenbug) — the precision check: Source is a list of archive formats; sfArk is a program and format for SoundFont compression, not a distinctly named algorithm. Scope judges the algorithm, not the format.

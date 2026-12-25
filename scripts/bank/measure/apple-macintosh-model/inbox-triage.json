@@ -97,6 +97,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 01:13 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "precision check 2/2",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "12-inch Retina MacBook is a distinct model from other MacBooks."
   }
  ],
  "MacBook (13-inch)": [
@@ -120,6 +127,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 01:13 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "precision check 2/2",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Screen size sets apart a particular MacBook version."
   }
  ],
  "MacBook (black)": [
@@ -129,6 +143,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 01:13 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "precision check 2/2",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Black is a particular MacBook variant, not an expansion of the name."
   }
  ],
  "MacBook Air (M3)": [
@@ -204,6 +225,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 01:13 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "precision check 2/2",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Size and case design single out a specific MacBook Pro version."
   }
  ],
  "MacBook Pro (15-inch, Unibody)": [
@@ -227,6 +255,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 01:13 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "precision check 2/2",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "15-inch Unibody is a specific MacBook Pro version."
   }
  ],
  "MacBook Pro (17-inch, Aluminum)": [
@@ -250,6 +285,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 01:13 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "precision check 2/2",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "17-inch Aluminum is a specific MacBook Pro version."
   }
  ],
  "MacBook Pro (M4)": [
@@ -452,6 +494,13 @@
    "verdict": "alias",
    "when": "2026-12-23 01:13 UTC",
    "why": "CPU-speed configuration of Performa 5400"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Real Apple-named Performa model, sold as 5400/160."
   }
  ],
  "Performa 5400/180": [
@@ -462,6 +511,13 @@
    "verdict": "alias",
    "when": "2026-12-23 01:13 UTC",
    "why": "CPU-speed configuration of Performa 5400"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Real Apple-named Performa model, sold as 5400/180."
   }
  ],
  "Performa 5430": [
@@ -729,6 +785,17 @@
    "verdict": "alias",
    "when": "2026-12-23 01:13 UTC",
    "why": "PDQ is the Wallstreet II revision of the PowerBook G3 Series"
+  },
+  {
+   "first_why": "Real PowerBook G3 variant known by nickname PDQ",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "PowerBook G3 Series",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 2/2",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "PDQ is the Wallstreet II revision of the PowerBook G3 Series"
   }
  ],
  "PowerBook G3 Kanga": [
@@ -772,6 +839,13 @@
    "verdict": "accept",
    "when": "2026-12-23 01:13 UTC",
    "why": "Apple's official model name for the Wallstreet PowerBook G3"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: A series name covering several models, not a single model; out per scope (bare series names). Not a model answer."
   }
  ],
  "PowerBook G3 Wallstreet": [
@@ -793,6 +867,17 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PowerBook G3 Series (A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.)",
    "verdict": "alias",
    "when": "2026-12-23 01:13 UTC",
+   "why": "Wallstreet II is a PowerBook G3 Series revision"
+  },
+  {
+   "first_why": "Real PowerBook G3 model by nickname; Apple's name unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "PowerBook G3 Series",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 2/2",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Wallstreet II is a PowerBook G3 Series revision"
   }
  ],
@@ -902,6 +987,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 01:13 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "precision check 2/2",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Aluminum marks a particular iMac generation."
   }
  ],
  "iMac 24-inch (M3)": [
@@ -954,6 +1046,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 01:13 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "precision check 2/2",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Slot-loading is a distinct iMac G3 revision."
   }
  ],
  "iMac with Retina 5K display": [

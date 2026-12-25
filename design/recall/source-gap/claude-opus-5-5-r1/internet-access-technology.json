@@ -1,0 +1,523 @@
+{
+ "cid": "internet-access-technology",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Named cellular data standards and generation variants",
+   "why": "The plan's broad mobile and wireless categories mostly hold networks, phones and companies, while the specific radio-access standards sit in 3GPP/3GPP2 subcategories that the harvest never opens.",
+   "answers": [
+    {
+     "name": "EDGE",
+     "aliases": [
+      "EGPRS",
+      "Enhanced Data rates for GSM Evolution",
+      "2.75G"
+     ]
+    },
+    {
+     "name": "UMTS",
+     "aliases": [
+      "W-CDMA",
+      "WCDMA"
+     ]
+    },
+    {
+     "name": "HSDPA",
+     "aliases": [
+      "High-Speed Downlink Packet Access",
+      "3.5G"
+     ]
+    },
+    {
+     "name": "HSPA+",
+     "aliases": [
+      "Evolved HSPA",
+      "HSPA plus"
+     ]
+    },
+    {
+     "name": "EV-DO",
+     "aliases": [
+      "EVDO",
+      "CDMA2000 1xEV-DO",
+      "Evolution-Data Optimized"
+     ]
+    },
+    {
+     "name": "CDMA2000",
+     "aliases": [
+      "1xRTT",
+      "CDMA2000 1x"
+     ]
+    },
+    {
+     "name": "TD-SCDMA",
+     "aliases": []
+    },
+    {
+     "name": "LTE Advanced",
+     "aliases": [
+      "LTE-A",
+      "4G+",
+      "LTE-Advanced Pro"
+     ]
+    },
+    {
+     "name": "5G NR",
+     "aliases": [
+      "New Radio",
+      "5G New Radio"
+     ]
+    },
+    {
+     "name": "WiBro",
+     "aliases": [
+      "Mobile WiMAX"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile telecommunications standards",
+     "path": "",
+     "why": "Lists the GSM, UMTS, CDMA2000 and LTE family standards"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:3GPP standards",
+     "path": "",
+     "why": "EDGE, HSPA, HSPA+, LTE-A and NR"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_wireless_data_standards",
+     "path": "",
+     "why": "A table of cellular and wireless data standards"
+    }
+   ]
+  },
+  {
+   "kind": "Dial-up modem standards (ITU-T V series)",
+   "why": "The plan includes the ITU-T G Series (DSL and PON) but not the V Series, where every dial-up modem standard lives.",
+   "answers": [
+    {
+     "name": "V.90",
+     "aliases": [
+      "V90",
+      "56k V.90"
+     ]
+    },
+    {
+     "name": "V.92",
+     "aliases": [
+      "V92"
+     ]
+    },
+    {
+     "name": "V.34",
+     "aliases": [
+      "V34",
+      "28.8k"
+     ]
+    },
+    {
+     "name": "V.32bis",
+     "aliases": [
+      "V.32 bis",
+      "14.4k"
+     ]
+    },
+    {
+     "name": "V.32",
+     "aliases": [
+      "V32"
+     ]
+    },
+    {
+     "name": "V.22bis",
+     "aliases": [
+      "V.22 bis",
+      "2400 baud"
+     ]
+    },
+    {
+     "name": "X2",
+     "aliases": [
+      "US Robotics X2"
+     ]
+    },
+    {
+     "name": "K56flex",
+     "aliases": [
+      "K56 flex"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:ITU-T V Series Recommendations",
+     "path": "",
+     "why": "Enumerates the V.x modem standards"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_ITU-T_V-series_recommendations",
+     "path": "",
+     "why": "The full V-series list"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "Has entries for V.32bis, V.34, V.90 and X2"
+    }
+   ]
+  },
+  {
+   "kind": "Business leased-line and WAN access circuits",
+   "why": "Telephony and protocol categories file T-carrier, E-carrier and Frame Relay under transmission or WAN topics, not under internet access.",
+   "answers": [
+    {
+     "name": "Leased line",
+     "aliases": [
+      "dedicated line",
+      "private line"
+     ]
+    },
+    {
+     "name": "T1",
+     "aliases": [
+      "DS1",
+      "T-1"
+     ]
+    },
+    {
+     "name": "E1",
+     "aliases": [
+      "E-1"
+     ]
+    },
+    {
+     "name": "T3",
+     "aliases": [
+      "DS3",
+      "T-3"
+     ]
+    },
+    {
+     "name": "Frame Relay",
+     "aliases": [
+      "frame-relay"
+     ]
+    },
+    {
+     "name": "ISDN PRI",
+     "aliases": [
+      "Primary Rate Interface",
+      "PRI"
+     ]
+    },
+    {
+     "name": "X.25",
+     "aliases": [
+      "X25"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Internet_access",
+     "path": "",
+     "why": "Its wired-access section lists leased lines, T1/E1 and Frame Relay"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Wide area networks",
+     "path": "",
+     "why": "Frame Relay, X.25 and leased-line technologies"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "Entries for T1, E1, T3 and Frame Relay"
+    }
+   ]
+  },
+  {
+   "kind": "Satellite constellations and satellite access systems",
+   "why": "The satellite category is thin, and recent LEO constellations and maritime or terminal systems sit in spaceflight categories the plan does not harvest.",
+   "answers": [
+    {
+     "name": "Project Kuiper",
+     "aliases": [
+      "Amazon Kuiper",
+      "Kuiper"
+     ]
+    },
+    {
+     "name": "OneWeb",
+     "aliases": [
+      "Eutelsat OneWeb"
+     ]
+    },
+    {
+     "name": "Teledesic",
+     "aliases": []
+    },
+    {
+     "name": "Iridium Certus",
+     "aliases": [
+      "Iridium"
+     ]
+    },
+    {
+     "name": "BGAN",
+     "aliases": [
+      "Broadband Global Area Network",
+      "Inmarsat BGAN"
+     ]
+    },
+    {
+     "name": "VSAT",
+     "aliases": [
+      "very small aperture terminal"
+     ]
+    },
+    {
+     "name": "DVB-RCS",
+     "aliases": [
+      "DVB-RCS2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Satellite_internet_constellation",
+     "path": "",
+     "why": "Lists Starlink, Kuiper, OneWeb and Teledesic"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Satellite constellations",
+     "path": "",
+     "why": "The constellation articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Satellite_Internet_access",
+     "path": "",
+     "why": "Covers VSAT, BGAN and DVB-RCS"
+    }
+   ]
+  },
+  {
+   "kind": "Legacy and proprietary fixed or mobile wireless data networks",
+   "why": "Pre-LTE, vendor-specific or national systems are filed under defunct companies or radio categories, not under internet access.",
+   "answers": [
+    {
+     "name": "LMDS",
+     "aliases": [
+      "Local Multipoint Distribution Service"
+     ]
+    },
+    {
+     "name": "MMDS",
+     "aliases": [
+      "Multichannel Multipoint Distribution Service",
+      "wireless cable"
+     ]
+    },
+    {
+     "name": "iBurst",
+     "aliases": [
+      "HC-SDMA"
+     ]
+    },
+    {
+     "name": "Flash-OFDM",
+     "aliases": [
+      "FlashOFDM"
+     ]
+    },
+    {
+     "name": "Mobitex",
+     "aliases": []
+    },
+    {
+     "name": "DataTAC",
+     "aliases": [
+      "ARDIS"
+     ]
+    },
+    {
+     "name": "IEEE 802.20",
+     "aliases": [
+      "MBWA",
+      "Mobile Broadband Wireless Access"
+     ]
+    },
+    {
+     "name": "HiperMAN",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_wireless_data_standards",
+     "path": "",
+     "why": "Includes iBurst, Flash-OFDM and 802.20"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Wireless networking standards",
+     "path": "",
+     "why": "LMDS, MMDS and HiperMAN"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Packet radio",
+     "path": "",
+     "why": "Mobitex and DataTAC"
+    }
+   ]
+  },
+  {
+   "kind": "Alternative last-mile media (power line, optical wireless, white space)",
+   "why": "These use non-telecom media and are filed under power engineering, optics or experimental projects, outside the plan's categories.",
+   "answers": [
+    {
+     "name": "Broadband over power lines",
+     "aliases": [
+      "BPL",
+      "power line internet",
+      "PLC"
+     ]
+    },
+    {
+     "name": "Li-Fi",
+     "aliases": [
+      "LiFi"
+     ]
+    },
+    {
+     "name": "Free-space optical communication",
+     "aliases": [
+      "FSO",
+      "free-space optics"
+     ]
+    },
+    {
+     "name": "Project Taara",
+     "aliases": [
+      "Taara"
+     ]
+    },
+    {
+     "name": "IEEE 802.22",
+     "aliases": [
+      "TV white space",
+      "Super Wi-Fi",
+      "WRAN"
+     ]
+    },
+    {
+     "name": "Wireless mesh network",
+     "aliases": [
+      "mesh networking",
+      "community mesh"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Power-line_communication",
+     "path": "",
+     "why": "Covers BPL access"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Internet_access",
+     "path": "",
+     "why": "Lists power-line, Li-Fi and other access methods"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Free-space optical communication",
+     "path": "",
+     "why": "FSO, Li-Fi and Taara"
+    }
+   ]
+  },
+  {
+   "kind": "IEEE-named fibre and PON variants",
+   "why": "The ITU-T G Series covers GPON and XG-PON, but the Ethernet-family PONs and non-PON fibre schemes are IEEE or SCTE standards outside it.",
+   "answers": [
+    {
+     "name": "EPON",
+     "aliases": [
+      "Ethernet PON",
+      "GE-PON"
+     ]
+    },
+    {
+     "name": "10G-EPON",
+     "aliases": [
+      "10GE-PON"
+     ]
+    },
+    {
+     "name": "XGS-PON",
+     "aliases": []
+    },
+    {
+     "name": "NG-PON2",
+     "aliases": [
+      "TWDM-PON"
+     ]
+    },
+    {
+     "name": "BPON",
+     "aliases": [
+      "Broadband PON",
+      "APON"
+     ]
+    },
+    {
+     "name": "RFoG",
+     "aliases": [
+      "RF over glass"
+     ]
+    },
+    {
+     "name": "Active Ethernet",
+     "aliases": [
+      "active optical network",
+      "AON"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Passive_optical_network",
+     "path": "",
+     "why": "Lists BPON, GPON, EPON, 10G-EPON, XGS-PON and NG-PON2"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Fiber-optic communications",
+     "path": "",
+     "why": "RFoG and the active or passive optical network articles"
+    }
+   ]
+  }
+ ]
+}

@@ -19,6 +19,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 1012, ISO 646 Italian variant"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: A bare number, not a name. The encoding would be 'Code page 1012' (an ISO 646 variant), so this is an abbreviation of another entry."
   }
  ],
  "1013": [
@@ -41,6 +48,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 1013, ISO 646 UK variant"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: A bare number, not a name. The real entry is 'Code page 1013' (an ISO 646 variant), so this is an abbreviation."
   }
  ],
  "1014": [
@@ -63,6 +77,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 1014, ISO 646 Spanish variant"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: A bare number, not a name. The real entry is 'Code page 1014', so this is an abbreviation."
   }
  ],
  "1015": [
@@ -85,6 +106,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 1015, ISO 646 Portuguese variant"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: A bare number, not a name. The real entry is 'Code page 1015', so this is an abbreviation."
   }
  ],
  "1016": [
@@ -107,6 +135,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 1016, ISO 646 Norwegian variant"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: A bare number, not a name. The real entry is 'Code page 1016', so this is an abbreviation."
   }
  ],
  "1017": [
@@ -129,6 +164,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 1017, ISO 646 Danish variant"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: A bare number, not a name. The real entry is 'Code page 1017', so this is an abbreviation."
   }
  ],
  "1018": [
@@ -151,6 +193,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 1018, ISO 646 Finnish/Swedish variant"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: A bare code page number, not a name experts use; the real encoding would be 'IBM code page 1018'."
   }
  ],
  "1019": [
@@ -173,6 +222,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 1019, ISO 646 Dutch variant"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: A bare number is not a name; the code page is IBM CP1019 and would be an alias of that entry."
   }
  ],
  "1020": [
@@ -195,6 +251,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "Code page 1020, Canadian French 7-bit, has its own article"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: A bare number. The real entry is 'Code page 1020', which has its own Wikipedia article, so this is an abbreviation of it."
   }
  ],
  "1021": [
@@ -217,6 +280,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "Code page 1021, Swiss 7-bit, has its own article"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: A bare number. The real entry is 'Code page 1021', which has its own Wikipedia article, so this is an abbreviation of it."
   }
  ],
  "1023": [
@@ -239,6 +309,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "Code page 1023, Spanish 7-bit, has its own article"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: A bare number. The real entry is 'Code page 1023', which has its own Wikipedia article, so this is an abbreviation of it."
   }
  ],
  "1024": [
@@ -261,6 +338,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 1024, listed on Wikipedia's code page list"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare number; as listed it is an unqualified code page number with no name (IBM CP1024 is an EBCDIC page, but the answer as given is a bare number, and the Wikipedia article '1024' is the year/number namesake). Not a usable name."
   }
  ],
  "1027": [
@@ -283,6 +367,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 1027, Japanese Latin EBCDIC"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare number with no encoding name; Wikipedia article is a namesake (year). IBM CP1027 exists as Japanese Latin EBCDIC, but the bare number is not a name answer."
   }
  ],
  "1028": [
@@ -305,6 +396,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 1028, listed on Wikipedia's code page list"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare number; namesake article. Not a named encoding as written."
   }
  ],
  "1029": [
@@ -327,6 +425,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 1029, listed on Wikipedia's code page list"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare number; namesake article. Not a named encoding as written."
   }
  ],
  "103": [
@@ -348,6 +453,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 00:50 UTC",
+   "why": "Only on aivosto; cannot confirm a code page 103"
+  },
+  {
+   "first_why": "Only on aivosto; not in Wikipedia code page list; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:12 UTC",
    "why": "Only on aivosto; cannot confirm a code page 103"
   }
  ],
@@ -371,6 +486,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 1030, listed on Wikipedia's code page list"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: A bare code page number, not a name; the real name would be 'IBM code page 1030'."
   }
  ],
  "1031": [
@@ -1295,6 +1417,17 @@
    "verdict": "alias",
    "when": "2026-12-23 00:50 UTC",
    "why": "Bare number for a code page listed on Wikipedia's Code page article"
+  },
+  {
+   "first_why": "Bare IBM code page number; real encoding but name needs a CP prefix",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "CP1278",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Bare number for a code page listed on Wikipedia's Code page article"
   }
  ],
  "1363": [
@@ -1318,6 +1451,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 00:50 UTC",
+   "why": "IBM Korean Windows code page, ibm-1363 in ICU"
+  },
+  {
+   "first_why": "Bare IBM code page number (ibm-1363 in ICU); name form unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CP1363",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "IBM Korean Windows code page, ibm-1363 in ICU"
   }
  ],
@@ -1343,6 +1487,17 @@
    "verdict": "alias",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM Korean EBCDIC mixed code page, ibm-1364 in ICU"
+  },
+  {
+   "first_why": "Bare IBM code page number (ibm-1364 in ICU); name form unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CP1364",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "IBM Korean EBCDIC mixed code page, ibm-1364 in ICU"
   }
  ],
  "1370": [
@@ -1366,6 +1521,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 00:50 UTC",
+   "why": "IBM Traditional Chinese Big5 code page with euro"
+  },
+  {
+   "first_why": "Bare IBM code page number; real encoding but name needs a CP prefix",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CP1370",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "IBM Traditional Chinese Big5 code page with euro"
   }
  ],
@@ -1391,6 +1557,17 @@
    "verdict": "alias",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM Traditional Chinese Big5 code page"
+  },
+  {
+   "first_why": "Bare IBM code page number; real encoding but name needs a CP prefix",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CP1372",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "IBM Traditional Chinese Big5 code page"
   }
  ],
  "1373": [
@@ -1414,6 +1591,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 00:50 UTC",
+   "why": "IBM Traditional Chinese Windows page, ibm-1373 in ICU"
+  },
+  {
+   "first_why": "Bare IBM code page number (ibm-1373 in ICU); name form unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CP1373",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "IBM Traditional Chinese Windows page, ibm-1373 in ICU"
   }
  ],
@@ -1439,6 +1627,17 @@
    "verdict": "alias",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM Traditional Chinese DBCS code page"
+  },
+  {
+   "first_why": "Bare IBM code page number; real encoding but name needs a CP prefix",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CP1374",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "IBM Traditional Chinese DBCS code page"
   }
  ],
  "1375": [
@@ -1462,6 +1661,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 00:50 UTC",
+   "why": "IBM Big5-HKSCS code page, ibm-1375 in ICU"
+  },
+  {
+   "first_why": "Bare IBM code page number (ibm-1375 in ICU); name form unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CP1375",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "IBM Big5-HKSCS code page, ibm-1375 in ICU"
   }
  ],
@@ -1487,6 +1697,17 @@
    "verdict": "alias",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM HKSCS DBCS code page"
+  },
+  {
+   "first_why": "Bare IBM code page number; real encoding but name needs a CP prefix",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CP1376",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "IBM HKSCS DBCS code page"
   }
  ],
  "1377": [
@@ -1510,6 +1731,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 00:50 UTC",
+   "why": "IBM HKSCS mixed code page"
+  },
+  {
+   "first_why": "Bare IBM code page number; real encoding but name needs a CP prefix",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CP1377",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "IBM HKSCS mixed code page"
   }
  ],
@@ -1535,6 +1767,17 @@
    "verdict": "alias",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM Simplified Chinese GB PC DBCS code page"
+  },
+  {
+   "first_why": "Bare IBM code page number; real encoding but name needs a CP prefix",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CP1380",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "IBM Simplified Chinese GB PC DBCS code page"
   }
  ],
  "1381": [
@@ -1558,6 +1801,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 00:50 UTC",
+   "why": "IBM Simplified Chinese GB PC mixed code page"
+  },
+  {
+   "of": "CP1381",
+   "outcome": "aliased to IBM 1381",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "IBM Simplified Chinese GB PC mixed code page"
   }
  ],
@@ -1583,6 +1834,17 @@
    "verdict": "alias",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM EUC-CN code page, ibm-1383 in ICU"
+  },
+  {
+   "first_why": "Bare IBM code page number (ibm-1383 in ICU); name form unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CP1383",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "IBM EUC-CN code page, ibm-1383 in ICU"
   }
  ],
  "1385": [
@@ -1606,6 +1868,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 00:50 UTC",
+   "why": "IBM GBK DBCS code page"
+  },
+  {
+   "first_why": "Bare IBM code page number; real encoding but name needs a CP prefix",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CP1385",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "IBM GBK DBCS code page"
   }
  ],
@@ -1631,6 +1904,17 @@
    "verdict": "alias",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM Japanese EBCDIC mixed code page, ibm-1390 in ICU"
+  },
+  {
+   "first_why": "Bare IBM code page number (ibm-1390 in ICU); name form unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CP1390",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "IBM Japanese EBCDIC mixed code page, ibm-1390 in ICU"
   }
  ],
  "1391": [
@@ -1654,6 +1938,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 00:50 UTC",
+   "why": "IBM GB 18030 code page"
+  },
+  {
+   "first_why": "Bare IBM code page number; real encoding but name needs a CP prefix",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CP1391",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "IBM GB 18030 code page"
   }
  ],
@@ -1679,6 +1974,17 @@
    "verdict": "alias",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM GB 18030 mixed code page"
+  },
+  {
+   "first_why": "Bare IBM code page number; real encoding but name needs a CP prefix",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CP1392",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "IBM GB 18030 mixed code page"
   }
  ],
  "1393": [
@@ -1702,6 +2008,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 00:50 UTC",
+   "why": "IBM Japanese JIS X 0213 DBCS code page"
+  },
+  {
+   "first_why": "Bare IBM code page number; real encoding but name needs a CP prefix",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CP1393",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "IBM Japanese JIS X 0213 DBCS code page"
   }
  ],
@@ -1727,6 +2044,17 @@
    "verdict": "alias",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM Shift JIS X 0213 code page"
+  },
+  {
+   "first_why": "Bare IBM code page number; real encoding but name needs a CP prefix",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CP1394",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "IBM Shift JIS X 0213 code page"
   }
  ],
  "1399": [
@@ -1750,6 +2078,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 00:50 UTC",
+   "why": "IBM Japanese EBCDIC code page, ibm-1399 in ICU"
+  },
+  {
+   "first_why": "IBM CCSID 1399 is real, but a bare number is a weak typeable answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CP1399",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "IBM Japanese EBCDIC code page, ibm-1399 in ICU"
   }
  ],
@@ -1775,6 +2114,17 @@
    "verdict": "alias",
    "when": "2026-12-23 00:50 UTC",
    "why": "Bare number for a code page listed on Wikipedia's Code page article"
+  },
+  {
+   "first_why": "Bare number; IBM CCSID 1414 likely real, name unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CP1414",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Bare number for a code page listed on Wikipedia's Code page article"
   }
  ],
  "21027": [
@@ -1799,6 +2149,17 @@
    "verdict": "alias",
    "when": "2026-12-23 00:50 UTC",
    "why": "Windows code page identifier on Wikipedia's code page list"
+  },
+  {
+   "first_why": "Windows code page identifier, likely IBM EBCDIC Germany variant; bare number.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CP21027",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Windows code page identifier on Wikipedia's code page list"
   }
  ],
  "28600": [
@@ -1822,6 +2183,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 00:50 UTC",
+   "why": "Windows code page identifier for an ISO 8859 part"
+  },
+  {
+   "first_why": "Windows identifier for an ISO 8859 part; bare number, mapping unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CP28600",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "Windows code page identifier for an ISO 8859 part"
   }
  ],
@@ -1858,6 +2230,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 00:50 UTC",
    "why": "Listed number; ISO 8859-12 was abandoned, so its mapping is unclear."
+  },
+  {
+   "first_why": "Windows identifier for an ISO 8859 part; bare number, mapping unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Listed number; ISO 8859-12 was abandoned, so its mapping is unclear."
   }
  ],
  "310": [
@@ -1880,6 +2262,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 310, the APL graphics set."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: A bare number, not a name; it is an IBM code page number and an alias at best."
   }
  ],
  "320": [
@@ -1902,6 +2291,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page listed on Wikipedia's code page list."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: A bare code page number, not a name; the real name would be 'IBM code page 320'."
   }
  ],
  "321": [
@@ -2008,6 +2404,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page listed on Wikipedia's code page list."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: A bare number, not a name; it is an IBM code page number and an alias at best."
   }
  ],
  "355": [
@@ -2030,6 +2433,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM PTTC/BCD code page 355."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: A bare code page number, not a name; the real name would be 'IBM code page 355'."
   }
  ],
  "357": [
@@ -2088,6 +2498,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM PTTC/BCD code page 360."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare number from the IBM code page list; the name would be 'CP360' or 'IBM code page 360', and '360' alone reads as IBM System/360."
   }
  ],
  "361": [
@@ -2110,6 +2527,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM EBCDIC code page 361."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare code page number, not a name an expert would give as an encoding; 'CP361' would be the form."
   }
  ],
  "363": [
@@ -2132,6 +2556,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 363, listed on Wikipedia's code page list and Aivosto"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare code page number, not a name an expert would give as an encoding; 'CP363' would be the form."
   }
  ],
  "371": [
@@ -2154,6 +2585,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 371, listed on Wikipedia's code page list and Aivosto"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare code page number, not a name an expert would give as an encoding; 'CP371' would be the form."
   }
  ],
  "382": [
@@ -2176,6 +2614,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 382, EBCDIC national variant (Austria/Germany)"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: A bare code page number, not a name; the real name would be 'IBM code page 382'."
   }
  ],
  "383": [
@@ -2198,6 +2643,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 383, EBCDIC national variant (Belgium)"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: A bare number, not a name; it is an IBM code page number and an alias at best."
   }
  ],
  "384": [
@@ -2220,6 +2672,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 384, EBCDIC national variant (Brazil)"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare code page number, not a name an expert would give as an encoding; 'CP384' would be the form."
   }
  ],
  "3843": [
@@ -2242,6 +2701,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 3843, listed on Wikipedia's code page list"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare IBM code page number from the Wikipedia code page list, not a named encoding on its own."
   }
  ],
  "3844": [
@@ -2264,6 +2730,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 3844, listed on Wikipedia's code page list"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare IBM code page number from the Wikipedia code page list, not a named encoding on its own."
   }
  ],
  "3845": [
@@ -2286,6 +2759,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 3845, listed on Wikipedia's code page list"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare IBM code page number from the Wikipedia code page list, not a named encoding on its own."
   }
  ],
  "3847": [
@@ -2308,6 +2788,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 3847, listed on Wikipedia's code page list"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare IBM code page number from the Wikipedia code page list, not a named encoding on its own."
   }
  ],
  "3848": [
@@ -2330,6 +2817,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 3848, listed on Wikipedia's code page list"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare IBM code page number from the Wikipedia code page list, not a named encoding on its own."
   }
  ],
  "385": [
@@ -2352,6 +2846,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 385, EBCDIC national variant (Canadian French)"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare number from the code page lists; the name would be 'CP385' or 'IBM 385', and the number alone is not a name of an encoding."
   }
  ],
  "386": [
@@ -2374,6 +2875,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 386, EBCDIC national variant (Danish/Norwegian)"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: A bare code page number, not a name; the real name would be 'IBM code page 386'."
   }
  ],
  "387": [
@@ -2396,6 +2904,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 387, EBCDIC national variant (Finnish/Swedish)"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: A bare number, not a name; it is an IBM code page number and an alias at best."
   }
  ],
  "388": [
@@ -2418,6 +2933,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 388, EBCDIC national variant (French)"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare IBM code page number, not a named encoding; it would need a 'CP' or 'IBM' prefix."
   }
  ],
  "389": [
@@ -2440,6 +2962,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 389, EBCDIC national variant (Italian)"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare IBM code page number, not a named encoding; it would need a 'CP' or 'IBM' prefix."
   }
  ],
  "390": [
@@ -2462,6 +2991,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 390, EBCDIC national variant (Japanese)"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare IBM code page number, not a named encoding; it would need a 'CP' or 'IBM' prefix."
   }
  ],
  "391": [
@@ -2484,6 +3020,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 391, EBCDIC national variant (Portuguese)"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare IBM code page number, not a named encoding; it would need a 'CP' or 'IBM' prefix."
   }
  ],
  "392": [
@@ -2506,6 +3049,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 392, EBCDIC national variant (Spanish)"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare IBM code page number, not a named encoding; it would need a 'CP' or 'IBM' prefix."
   }
  ],
  "393": [
@@ -2528,6 +3078,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 393, EBCDIC national variant (Latin American Spanish)"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare IBM code page number, not a named encoding; it would need a 'CP' or 'IBM' prefix."
   }
  ],
  "394": [
@@ -2550,6 +3107,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 394, EBCDIC national variant (UK)"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: A bare number, not a name; it is an IBM code page number and an alias at best."
   }
  ],
  "395": [
@@ -2572,6 +3136,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 395, EBCDIC national variant, listed on Aivosto"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: A bare code page number, not a name; the real name would be 'IBM code page 395'."
   }
  ],
  "396": [
@@ -2594,6 +3165,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 396, listed on Wikipedia's code page list"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare IBM code page number, listed only on the Wikipedia code page article, and not a named encoding."
   }
  ],
  "410": [
@@ -2616,6 +3194,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 410, listed on Wikipedia's code page list and Aivosto"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare IBM code page number, not a named encoding; it would need a 'CP' or 'IBM' prefix."
   }
  ],
  "421": [
@@ -2638,6 +3223,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 421, listed on Wikipedia's code page list and Aivosto"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare IBM code page number, not a named encoding; it would need a 'CP' or 'IBM' prefix."
   }
  ],
  "425": [
@@ -2660,6 +3252,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 425, listed on Wikipedia's code page list and Aivosto"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare number from the Code_page list. It is a fragment of IBM code page 425 (CP425), not a name experts use alone."
   }
  ],
  "435": [
@@ -3306,6 +3905,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 927 (Traditional Chinese PC DBCS); also ELOT 927"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare number. The real named encoding is ELOT 927 (IBM CP927), so the bare form is an abbreviation or fragment."
   }
  ],
  "928": [
@@ -3328,6 +3934,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 928, a real listed code page"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare number from the Code_page list. The named form would be IBM CP928 (ELOT 928), so this is a fragment."
   }
  ],
  "929": [
@@ -3350,6 +3963,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 929, a real listed code page"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare number from the Code_page list. The named form would be IBM CP929, so this is a fragment."
   }
  ],
  "944": [
@@ -3372,6 +3992,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 944, Korean PC DBCS"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: A bare number, not a name; it is an IBM code page number and an alias at best."
   }
  ],
  "946": [
@@ -3394,6 +4021,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 946, a real listed code page"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: A bare code page number, not a name; the real name would be 'IBM code page 946'."
   }
  ],
  "960": [
@@ -3416,6 +4050,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 960 (CNS EUC); also SI 960"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare number. The real named encoding is SI 960 (IBM CP960), so the bare form is an abbreviation or fragment."
   }
  ],
  "961": [
@@ -3438,6 +4079,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 961, a real listed code page"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare number from the Code_page list. The named form would be IBM CP961, so this is a fragment."
   }
  ],
  "963": [
@@ -3460,6 +4108,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 963, a real listed code page"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare number from the Code_page list. The named form would be IBM CP963, so this is a fragment."
   }
  ],
  "965": [
@@ -3482,6 +4137,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 965, Traditional Chinese EUC"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare number from the Code_page list. The named form would be IBM CP965, so this is a fragment."
   }
  ],
  "966": [
@@ -3504,6 +4166,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 966, a real listed code page"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare number from the Code_page list. The named form would be IBM CP966, so this is a fragment."
   }
  ],
  "971": [
@@ -3526,6 +4195,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 971, Korean EUC; in ICU mappings"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare number. The real named encoding is IBM CP971 (ibm-971, the ICU mapping for EUC-KR), so the bare form is a fragment."
   }
  ],
  "972": [
@@ -3548,6 +4224,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "IBM code page 972, a real listed code page"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare number from the Code page list, not a named encoding. The Wikipedia article '972' is the integer/year namesake. IBM CCSID/code page 972 is not a recognized named scheme, so this is a bare number with no encoding name. Also an ambiguous fragment, not 'CP972'."
   }
  ],
  "ANSI": [
@@ -3680,6 +4363,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:50 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "CP950 is Microsoft's variant of Big5, not identical to it."
   }
  ],
  "CSX Indic": [
@@ -3811,6 +4501,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:50 UTC",
    "why": ""
+  },
+  {
+   "of": "EUC-JP",
+   "outcome": "aliased to EUC-JP",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Bracket only gives IBM's identifier number for EUC-JP."
   }
  ],
  "EUC-KR (IBM CCSID 970)": [
@@ -3827,6 +4525,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:50 UTC",
    "why": ""
+  },
+  {
+   "of": "EUC-KR",
+   "outcome": "aliased to EUC-KR",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Bracket only gives IBM's identifier number for EUC-KR."
   }
  ],
  "EUC-TW (IBM CCSID 964)": [
@@ -3843,6 +4549,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:50 UTC",
    "why": ""
+  },
+  {
+   "of": "EUC-TW",
+   "outcome": "aliased to EUC-TW",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Bracket only gives IBM's identifier number for EUC-TW."
   }
  ],
  "GEM": [
@@ -3923,6 +4637,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:50 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:12 UTC",
+   "why": ""
   }
  ],
  "IBM CCSID 838 (Thai)": [
@@ -3939,6 +4660,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:50 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:12 UTC",
+   "why": ""
   }
  ],
  "IBM CCSID 848 (Ukrainian)": [
@@ -3954,6 +4682,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-23 00:50 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:12 UTC",
    "why": ""
   }
  ],
@@ -4064,6 +4799,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:50 UTC",
    "why": ""
+  },
+  {
+   "of": "IBM00924",
+   "outcome": "aliased to IBM00924",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Bracket describes IBM00924, which is the EBCDIC Latin-9 code page."
   }
  ],
  "ICT": [
@@ -4101,6 +4844,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:50 UTC",
    "why": ""
+  },
+  {
+   "of": "ISO 8859-1",
+   "outcome": "aliased to ISO 8859-1",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Latin-1 is the common name of ISO 8859-1."
   }
  ],
  "ISO 8859-2 (Latin-2)": [
@@ -4117,6 +4868,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:50 UTC",
    "why": ""
+  },
+  {
+   "of": "ISO 8859-2",
+   "outcome": "aliased to ISO 8859-2",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Latin-2 is the common name of ISO 8859-2."
   }
  ],
  "ISO 8859-3 (Latin-3)": [
@@ -4133,6 +4892,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:50 UTC",
    "why": ""
+  },
+  {
+   "of": "ISO 8859-3",
+   "outcome": "aliased to ISO 8859-3",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Latin-3 is the common name of ISO 8859-3."
   }
  ],
  "ISO 8859-4 (Latin-4)": [
@@ -4149,6 +4916,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:50 UTC",
    "why": ""
+  },
+  {
+   "of": "ISO 8859-4",
+   "outcome": "aliased to ISO 8859-4",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Latin-4 is the common name of ISO 8859-4."
   }
  ],
  "ISO 8859-5 (Cyrillic)": [
@@ -4165,6 +4940,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:50 UTC",
    "why": ""
+  },
+  {
+   "of": "ISO 8859-5",
+   "outcome": "aliased to ISO 8859-5",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Bracket describes the script ISO 8859-5 covers."
   }
  ],
  "ISO 8859-6 (Arabic)": [
@@ -4181,6 +4964,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:50 UTC",
    "why": ""
+  },
+  {
+   "of": "ISO 8859-6",
+   "outcome": "aliased to ISO 8859-6",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Bracket describes the script ISO 8859-6 covers."
   }
  ],
  "ISO 8859-7 (Greek)": [
@@ -4197,6 +4988,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:50 UTC",
    "why": ""
+  },
+  {
+   "of": "ISO 8859-7",
+   "outcome": "aliased to ISO 8859-7",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Bracket describes the script ISO 8859-7 covers."
   }
  ],
  "ISO 8859-8 (Hebrew)": [
@@ -4213,6 +5012,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:50 UTC",
    "why": ""
+  },
+  {
+   "of": "ISO 8859-8",
+   "outcome": "aliased to ISO 8859-8",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Bracket describes the script ISO 8859-8 covers."
   }
  ],
  "ISO 8859-9 (Latin-5)": [
@@ -4229,6 +5036,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:50 UTC",
    "why": ""
+  },
+  {
+   "of": "ISO 8859-9",
+   "outcome": "aliased to ISO 8859-9",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Latin-5 is the common name of ISO 8859-9."
   }
  ],
  "ITA2 (International Telegraph Alphabet No. 2)": [
@@ -4238,6 +5053,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:50 UTC",
    "why": ""
+  },
+  {
+   "of": "Baudot code",
+   "outcome": "aliased to Baudot code",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Bracket only expands ITA2, which is already held by Baudot code."
   }
  ],
  "ITA3": [
@@ -4741,6 +5564,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 00:50 UTC",
+   "why": "1362 is an IBM Korean page; the Windows-1362 name looks invented"
+  },
+  {
+   "first_why": "Code page 1362 is an IBM Korean page; the Windows- prefix is doubtful",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:12 UTC",
    "why": "1362 is an IBM Korean page; the Windows-1362 name looks invented"
   }
  ],

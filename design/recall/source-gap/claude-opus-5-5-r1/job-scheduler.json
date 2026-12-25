@@ -1,0 +1,440 @@
+{
+ "cid": "job-scheduler",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Language-library job schedulers",
+   "why": "The sources are OS trees, kernel code, Wikipedia categories and distro packages, which do not list in-process scheduling libraries published on package registries.",
+   "answers": [
+    {
+     "name": "APScheduler",
+     "aliases": [
+      "Advanced Python Scheduler"
+     ]
+    },
+    {
+     "name": "Quartz.NET",
+     "aliases": [
+      "Quartz .NET"
+     ]
+    },
+    {
+     "name": "Hangfire",
+     "aliases": []
+    },
+    {
+     "name": "node-cron",
+     "aliases": [
+      "node cron"
+     ]
+    },
+    {
+     "name": "Agenda",
+     "aliases": [
+      "agenda.js",
+      "Agenda.js"
+     ]
+    },
+    {
+     "name": "Bree",
+     "aliases": [
+      "bree.js"
+     ]
+    },
+    {
+     "name": "rufus-scheduler",
+     "aliases": [
+      "rufus scheduler"
+     ]
+    },
+    {
+     "name": "sidekiq-cron",
+     "aliases": [
+      "sidekiq cron"
+     ]
+    },
+    {
+     "name": "JobRunr",
+     "aliases": []
+    },
+    {
+     "name": "db-scheduler",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "vinta/awesome-python",
+     "path": "README.md",
+     "why": "Job Scheduler section"
+    },
+    {
+     "kind": "github",
+     "ref": "akullpp/awesome-java",
+     "path": "README.md",
+     "why": "Job Scheduling section"
+    },
+    {
+     "kind": "github",
+     "ref": "quozd/awesome-dotnet",
+     "path": "README.md",
+     "why": "Scheduling section"
+    }
+   ]
+  },
+  {
+   "kind": "Recent data and workflow orchestrators",
+   "why": "Wikipedia categories and distro repos lag behind recent, GitHub-first orchestrators that run job graphs on schedules.",
+   "answers": [
+    {
+     "name": "Kestra",
+     "aliases": []
+    },
+    {
+     "name": "Mage",
+     "aliases": [
+      "Mage AI",
+      "mage-ai"
+     ]
+    },
+    {
+     "name": "Flyte",
+     "aliases": []
+    },
+    {
+     "name": "Apache DolphinScheduler",
+     "aliases": [
+      "DolphinScheduler"
+     ]
+    },
+    {
+     "name": "Argo Workflows",
+     "aliases": [
+      "Argo",
+      "Argo CronWorkflow"
+     ]
+    },
+    {
+     "name": "Windmill",
+     "aliases": []
+    },
+    {
+     "name": "Temporal",
+     "aliases": [
+      "Temporal Schedules"
+     ]
+    },
+    {
+     "name": "Kubeflow Pipelines",
+     "aliases": [
+      "KFP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "meirwah/awesome-workflow-engines",
+     "path": "README.md",
+     "why": "enumerates workflow engines"
+    },
+    {
+     "kind": "github",
+     "ref": "pditommaso/awesome-pipeline",
+     "path": "README.md",
+     "why": "lists pipeline and workflow tools"
+    }
+   ]
+  },
+  {
+   "kind": "Proprietary enterprise workload automation",
+   "why": "Commercial closed-source vendor suites appear in no source tree or distro repo and are thinly covered by Wikipedia categories.",
+   "answers": [
+    {
+     "name": "Automic",
+     "aliases": [
+      "UC4",
+      "Automic Workload Automation"
+     ]
+    },
+    {
+     "name": "ActiveBatch",
+     "aliases": []
+    },
+    {
+     "name": "Redwood RunMyJobs",
+     "aliases": [
+      "RunMyJobs",
+      "Redwood"
+     ]
+    },
+    {
+     "name": "Stonebranch",
+     "aliases": [
+      "Universal Automation Center",
+      "Stonebranch UAC"
+     ]
+    },
+    {
+     "name": "JAMS",
+     "aliases": [
+      "JAMS Scheduler"
+     ]
+    },
+    {
+     "name": "Tidal",
+     "aliases": [
+      "Tidal Workload Automation",
+      "Tidal Enterprise Scheduler"
+     ]
+    },
+    {
+     "name": "CA 7",
+     "aliases": [
+      "CA-7",
+      "CA7"
+     ]
+    },
+    {
+     "name": "OpCon",
+     "aliases": []
+    },
+    {
+     "name": "ESP Workload Automation",
+     "aliases": [
+      "CA ESP",
+      "dSeries"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_job_scheduler_software",
+     "path": "",
+     "why": "vendor scheduler table"
+    }
+   ]
+  },
+  {
+   "kind": "Kubernetes-native batch schedulers",
+   "why": "The single repology category and kernel or OS trees miss CNCF batch-scheduling projects that ship as Kubernetes add-ons.",
+   "answers": [
+    {
+     "name": "Volcano",
+     "aliases": []
+    },
+    {
+     "name": "Kueue",
+     "aliases": []
+    },
+    {
+     "name": "Apache YuniKorn",
+     "aliases": [
+      "YuniKorn"
+     ]
+    },
+    {
+     "name": "Armada",
+     "aliases": []
+    },
+    {
+     "name": "Koordinator",
+     "aliases": []
+    },
+    {
+     "name": "Slinky",
+     "aliases": [
+      "Slurm on Kubernetes"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "cncf/landscape",
+     "path": "landscape.yml",
+     "why": "Scheduling & Orchestration entries"
+    }
+   ]
+  },
+  {
+   "kind": "Chinese distributed job schedulers",
+   "why": "Projects documented mainly in Chinese and hosted on GitHub or Gitee are absent from English Wikipedia categories and openSUSE packages.",
+   "answers": [
+    {
+     "name": "XXL-JOB",
+     "aliases": [
+      "xxl-job",
+      "xxljob"
+     ]
+    },
+    {
+     "name": "ElasticJob",
+     "aliases": [
+      "Elastic-Job",
+      "Apache ShardingSphere ElasticJob"
+     ]
+    },
+    {
+     "name": "PowerJob",
+     "aliases": []
+    },
+    {
+     "name": "Saturn",
+     "aliases": [
+      "vipshop Saturn"
+     ]
+    },
+    {
+     "name": "SchedulerX",
+     "aliases": [
+      "Alibaba SchedulerX"
+     ]
+    },
+    {
+     "name": "Disjob",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "akullpp/awesome-java",
+     "path": "README.md",
+     "why": "Job Scheduling section"
+    },
+    {
+     "kind": "github",
+     "ref": "xuxueli/xxl-job",
+     "path": "README.md",
+     "why": "comparison table of distributed schedulers"
+    }
+   ]
+  },
+  {
+   "kind": "Lesser and legacy HPC batch systems",
+   "why": "Academic and retired HPC schedulers rarely ship in distro repos or OS trees, and the Wikipedia categories hold only a few of them.",
+   "answers": [
+    {
+     "name": "OAR",
+     "aliases": []
+    },
+    {
+     "name": "Flux",
+     "aliases": [
+      "Flux Framework",
+      "flux-core"
+     ]
+    },
+    {
+     "name": "Moab",
+     "aliases": [
+      "Moab Cluster Suite"
+     ]
+    },
+    {
+     "name": "LoadLeveler",
+     "aliases": [
+      "IBM LoadLeveler",
+      "Tivoli Workload Scheduler LoadLeveler"
+     ]
+    },
+    {
+     "name": "NQS",
+     "aliases": [
+      "Network Queuing System"
+     ]
+    },
+    {
+     "name": "OpenPBS",
+     "aliases": [
+      "PBS Pro",
+      "PBS Professional"
+     ]
+    },
+    {
+     "name": "Cobalt",
+     "aliases": []
+    },
+    {
+     "name": "Son of Grid Engine",
+     "aliases": [
+      "SGE",
+      "SoGE"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_cluster_software",
+     "path": "",
+     "why": "table of cluster schedulers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_job_scheduler_software",
+     "path": "",
+     "why": "batch schedulers list"
+    }
+   ]
+  },
+  {
+   "kind": "Managed cloud batch and scheduling services",
+   "why": "Hosted cloud services have no source tree or package and sit outside the harvested Wikipedia categories.",
+   "answers": [
+    {
+     "name": "Azure Batch",
+     "aliases": []
+    },
+    {
+     "name": "Google Cloud Batch",
+     "aliases": [
+      "Cloud Batch",
+      "GCP Batch"
+     ]
+    },
+    {
+     "name": "Google Cloud Scheduler",
+     "aliases": [
+      "Cloud Scheduler"
+     ]
+    },
+    {
+     "name": "Cloud Composer",
+     "aliases": [
+      "Google Cloud Composer"
+     ]
+    },
+    {
+     "name": "Amazon MWAA",
+     "aliases": [
+      "Managed Workflows for Apache Airflow",
+      "MWAA"
+     ]
+    },
+    {
+     "name": "Azure Data Factory",
+     "aliases": [
+      "ADF"
+     ]
+    },
+    {
+     "name": "Azure Automation",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_job_scheduler_software",
+     "path": "",
+     "why": "lists cloud schedulers"
+    }
+   ]
+  }
+ ]
+}

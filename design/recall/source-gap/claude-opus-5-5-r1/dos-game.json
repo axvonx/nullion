@@ -1,0 +1,510 @@
+{
+ "cid": "dos-game",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Strategy and management games",
+   "why": "The plan has no strategy, wargame or tycoon category, and the DOS/4GW and Apogee lists hold mostly action games, so turn-based and real-time strategy is barely reached.",
+   "answers": [
+    {
+     "name": "Civilization",
+     "aliases": [
+      "Sid Meier's Civilization",
+      "Civ"
+     ]
+    },
+    {
+     "name": "X-COM: UFO Defense",
+     "aliases": [
+      "UFO: Enemy Unknown",
+      "X-COM"
+     ]
+    },
+    {
+     "name": "Dune II",
+     "aliases": [
+      "Dune II: The Building of a Dynasty",
+      "Dune 2"
+     ]
+    },
+    {
+     "name": "Master of Orion",
+     "aliases": [
+      "MOO"
+     ]
+    },
+    {
+     "name": "Command & Conquer",
+     "aliases": [
+      "Command and Conquer",
+      "C&C"
+     ]
+    },
+    {
+     "name": "Warcraft: Orcs & Humans",
+     "aliases": [
+      "Warcraft",
+      "Warcraft 1"
+     ]
+    },
+    {
+     "name": "Warcraft II: Tides of Darkness",
+     "aliases": [
+      "Warcraft II",
+      "Warcraft 2"
+     ]
+    },
+    {
+     "name": "Transport Tycoon",
+     "aliases": []
+    },
+    {
+     "name": "Syndicate",
+     "aliases": []
+    },
+    {
+     "name": "Heroes of Might and Magic",
+     "aliases": [
+      "Heroes of Might and Magic: A Strategic Quest",
+      "HoMM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:DOS games",
+     "path": "",
+     "why": "the parent category of every DOS game, missing from the plan"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:MicroProse games",
+     "path": "",
+     "why": "Civilization, X-COM, Transport Tycoon"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Westwood Studios games",
+     "path": "",
+     "why": "Dune II, Command & Conquer"
+    }
+   ]
+  },
+  {
+   "kind": "Graphic adventure games (Sierra, LucasArts)",
+   "why": "No adventure or publisher category is in the plan, and the Apple II list catches only early Sierra titles, not the VGA-era DOS adventures.",
+   "answers": [
+    {
+     "name": "The Secret of Monkey Island",
+     "aliases": [
+      "Monkey Island"
+     ]
+    },
+    {
+     "name": "Day of the Tentacle",
+     "aliases": [
+      "Maniac Mansion: Day of the Tentacle",
+      "DOTT"
+     ]
+    },
+    {
+     "name": "Full Throttle",
+     "aliases": []
+    },
+    {
+     "name": "Sam & Max Hit the Road",
+     "aliases": [
+      "Sam and Max Hit the Road"
+     ]
+    },
+    {
+     "name": "Indiana Jones and the Fate of Atlantis",
+     "aliases": [
+      "Fate of Atlantis"
+     ]
+    },
+    {
+     "name": "Loom",
+     "aliases": []
+    },
+    {
+     "name": "Gabriel Knight: Sins of the Fathers",
+     "aliases": [
+      "Gabriel Knight"
+     ]
+    },
+    {
+     "name": "Quest for Glory",
+     "aliases": [
+      "Hero's Quest"
+     ]
+    },
+    {
+     "name": "Space Quest",
+     "aliases": []
+    },
+    {
+     "name": "The 7th Guest",
+     "aliases": [
+      "7th Guest"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:LucasArts games",
+     "path": "",
+     "why": "SCUMM adventures"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Sierra Entertainment games",
+     "path": "",
+     "why": "Quest series and Gabriel Knight"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Point-and-click adventure games",
+     "path": "",
+     "why": "the genre list"
+    }
+   ]
+  },
+  {
+   "kind": "Flight, space and vehicle simulators",
+   "why": "Only first-person shooters and platformers are listed by genre, so cockpit sims and racing games fall through.",
+   "answers": [
+    {
+     "name": "Wing Commander",
+     "aliases": []
+    },
+    {
+     "name": "Star Wars: X-Wing",
+     "aliases": [
+      "X-Wing"
+     ]
+    },
+    {
+     "name": "Star Wars: TIE Fighter",
+     "aliases": [
+      "TIE Fighter"
+     ]
+    },
+    {
+     "name": "Falcon 3.0",
+     "aliases": [
+      "Falcon 3"
+     ]
+    },
+    {
+     "name": "Comanche: Maximum Overkill",
+     "aliases": [
+      "Comanche"
+     ]
+    },
+    {
+     "name": "Stunts",
+     "aliases": [
+      "4D Sports Driving"
+     ]
+    },
+    {
+     "name": "The Need for Speed",
+     "aliases": [
+      "Need for Speed"
+     ]
+    },
+    {
+     "name": "Frontier: Elite II",
+     "aliases": [
+      "Elite II",
+      "Frontier"
+     ]
+    },
+    {
+     "name": "Gunship 2000",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Combat flight simulators",
+     "path": "",
+     "why": "military flight sims"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Space combat simulators",
+     "path": "",
+     "why": "Wing Commander and X-Wing"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Racing video games",
+     "path": "",
+     "why": "driving games"
+    }
+   ]
+  },
+  {
+   "kind": "Role-playing games beyond first-person crawlers",
+   "why": "The only RPG category is first-person party dungeon crawlers, so isometric, top-down and open-world DOS RPGs are missed.",
+   "answers": [
+    {
+     "name": "Fallout",
+     "aliases": []
+    },
+    {
+     "name": "Darklands",
+     "aliases": []
+    },
+    {
+     "name": "Betrayal at Krondor",
+     "aliases": []
+    },
+    {
+     "name": "Ultima VII: The Black Gate",
+     "aliases": [
+      "Ultima VII",
+      "Ultima 7"
+     ]
+    },
+    {
+     "name": "The Elder Scrolls II: Daggerfall",
+     "aliases": [
+      "Daggerfall"
+     ]
+    },
+    {
+     "name": "The Elder Scrolls: Arena",
+     "aliases": [
+      "Arena"
+     ]
+    },
+    {
+     "name": "Dark Sun: Shattered Lands",
+     "aliases": [
+      "Dark Sun"
+     ]
+    },
+    {
+     "name": "Ultima Underworld: The Stygian Abyss",
+     "aliases": [
+      "Ultima Underworld"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Role-playing video games",
+     "path": "",
+     "why": "the parent RPG genre"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Origin Systems games",
+     "path": "",
+     "why": "Ultima series"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Strategic Simulations games",
+     "path": "",
+     "why": "Gold Box and Dark Sun"
+    }
+   ]
+  },
+  {
+   "kind": "European and Amiga-origin ports",
+   "why": "The plan lists 8-bit British platforms but not the Amiga or Atari ST, where many DOS ports began.",
+   "answers": [
+    {
+     "name": "Lemmings",
+     "aliases": []
+    },
+    {
+     "name": "Another World",
+     "aliases": [
+      "Out of This World"
+     ]
+    },
+    {
+     "name": "Flashback",
+     "aliases": [
+      "Flashback: The Quest for Identity"
+     ]
+    },
+    {
+     "name": "Populous",
+     "aliases": []
+    },
+    {
+     "name": "Cannon Fodder",
+     "aliases": []
+    },
+    {
+     "name": "Worms",
+     "aliases": []
+    },
+    {
+     "name": "The Settlers",
+     "aliases": [
+      "Serf City: Life Is Feudal",
+      "Die Siedler"
+     ]
+    },
+    {
+     "name": "Alone in the Dark",
+     "aliases": []
+    },
+    {
+     "name": "Sensible World of Soccer",
+     "aliases": [
+      "SWOS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Amiga games",
+     "path": "",
+     "why": "Amiga titles with DOS ports"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Atari ST games",
+     "path": "",
+     "why": "ST-origin ports"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Psygnosis games",
+     "path": "",
+     "why": "Lemmings and other Psygnosis ports"
+    }
+   ]
+  },
+  {
+   "kind": "Sports games",
+   "why": "No sports category is in the plan, and sports games are rarely shareware or first-person.",
+   "answers": [
+    {
+     "name": "FIFA International Soccer",
+     "aliases": [
+      "FIFA 94"
+     ]
+    },
+    {
+     "name": "NBA Live 95",
+     "aliases": []
+    },
+    {
+     "name": "Links 386 Pro",
+     "aliases": [
+      "Links"
+     ]
+    },
+    {
+     "name": "4D Sports Boxing",
+     "aliases": []
+    },
+    {
+     "name": "Front Page Sports: Football",
+     "aliases": []
+    },
+    {
+     "name": "Indianapolis 500: The Simulation",
+     "aliases": [
+      "Indy 500"
+     ]
+    },
+    {
+     "name": "Earl Weaver Baseball",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Sports video games",
+     "path": "",
+     "why": "the parent sports genre"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:EA Sports games",
+     "path": "",
+     "why": "FIFA and NBA Live"
+    }
+   ]
+  },
+  {
+   "kind": "Educational and typing software",
+   "why": "Apple II covers early MECC titles, but later DOS edutainment from The Learning Company, Davidson and others is missed.",
+   "answers": [
+    {
+     "name": "Reader Rabbit",
+     "aliases": []
+    },
+    {
+     "name": "Math Blaster!",
+     "aliases": [
+      "Math Blaster"
+     ]
+    },
+    {
+     "name": "Mario Teaches Typing",
+     "aliases": []
+    },
+    {
+     "name": "Mavis Beacon Teaches Typing",
+     "aliases": [
+      "Mavis Beacon"
+     ]
+    },
+    {
+     "name": "Treasure Mountain!",
+     "aliases": [
+      "Treasure Mountain"
+     ]
+    },
+    {
+     "name": "Super Solvers: Midnight Rescue!",
+     "aliases": [
+      "Midnight Rescue"
+     ]
+    },
+    {
+     "name": "Word Munchers",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Children's educational video games",
+     "path": "",
+     "why": "edutainment titles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:The Learning Company games",
+     "path": "",
+     "why": "Reader Rabbit and Super Solvers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Typing video games",
+     "path": "",
+     "why": "typing tutors"
+    }
+   ]
+  }
+ ]
+}

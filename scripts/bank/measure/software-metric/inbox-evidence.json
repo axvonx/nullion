@@ -123,18 +123,16 @@
    "when": "2026-12-21"
   }
  ],
- "CPU usage": [
-  {
-   "source": "model memory",
-   "under": "a simulated player's guess, called a bank gap: Same as CPU utilization: an in-scope runtime performance measure missing from the bank.",
-   "via": "gap-finds.py vet",
-   "when": "2026-12-22"
-  }
- ],
  "CPU utilization": [
   {
    "source": "model memory",
    "under": "a simulated player's guess, called a bank gap: A standard named performance measure in scope under performance; bank lacks it.",
+   "via": "gap-finds.py vet",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "a simulated player's guess, called a bank gap: Same as CPU utilization: an in-scope runtime performance measure missing from the bank.",
    "via": "gap-finds.py vet",
    "when": "2026-12-22"
   }
@@ -437,20 +435,6 @@
    "text": "Duplicated lines and blocks",
    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Error budget": [
-  {
-   "source": "model memory",
-   "under": "claude-haiku-5-5",
-   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
-   "when": "2026-12-21"
-  },
-  {
-   "source": "model memory",
-   "under": "claude-opus-5-5",
-   "via": "probe-tail.py (claude-opus-5-5's recall probe)",
-   "when": "2026-12-21"
   }
  ],
  "Error budget burn rate": [
@@ -909,14 +893,6 @@
    "when": "2026-12-07"
   }
  ],
- "PF": [
-  {
-   "source": "https://www.aivosto.com/project/help/pm-oo-mood.html",
-   "text": "PF",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Parameter value coverage": [
   {
    "source": "url:https://en.wikipedia.org/wiki/Code_coverage",
@@ -953,14 +929,6 @@
    "under": "named by claude-opus-5-6-r1; also called PFD, POFOD",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Putnam model": [
-  {
-   "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
   }
  ],
  "Queries per second": [
@@ -1005,14 +973,6 @@
    "under": "named by claude-opus-5-5-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Remediation cost": [
-  {
-   "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
   }
  ],
  "Remediation effort": [
@@ -1085,14 +1045,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called SQALE",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "SQALE rating": [
-  {
-   "source": "github:SonarSource/sonar-plugin-api plugin-api/src/main/java/org/sonar/api/measures/CoreMetrics.java",
-   "under": "a list naming it",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   },

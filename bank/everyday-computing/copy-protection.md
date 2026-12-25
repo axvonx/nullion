@@ -7,10 +7,6 @@ id: copy-protection · domain: everyday-computing · status: approved
 - Steamworks | Steam/Steamworks (auto)
 - DVD region code | DVD regional code (auto)
 
-## Works on my machine
-- Lenslok
-  note: a plastic lens held up to your TV to unscramble a code, famously fussy about screen size. Elite players remember. nobody fondly.
-
 ## Null pointer exception
 - Advanced Access Content System | AACS (auto)
 - SafeDisc | Macrovision SafeDisc | SafeDisk (auto)
@@ -34,7 +30,7 @@ id: copy-protection · domain: everyday-computing · status: approved
 - Steam (auto)
 - Battle.net | games using Battle.net DRM (auto)
 - Microsoft Store | games using Microsoft Store DRM (auto)
-- Games for Windows – Live | GFWL (auto)
+- Games for Windows – Live | GFWL | Games for Windows (auto)
 - ProtectCD (auto)
 - DVDCrypt (auto)
 - Secure Digital Music Initiative (auto)
@@ -163,7 +159,7 @@ id: copy-protection · domain: everyday-computing · status: approved
 - Ring PROTECH (auto)
 - SmartE (auto)
 - SmartKey (auto)
-- SoftGuard (auto)
+- SoftGuard | SuperLok (auto)
 - Solidshield (auto)
 - WisePlay (auto)
 - AegiSoft (auto)
@@ -248,7 +244,7 @@ id: copy-protection · domain: everyday-computing · status: approved
 - SafeLock (auto)
 - SoftLock (auto)
 - Ubisoft Orbit (auto)
-- Uniloc SoftAnchor | SoftAnchor (auto)
+- Uniloc SoftAnchor | SoftAnchor | games using SoftAnchor DRM (auto)
 - Irdeto (auto)
 - PlaysForSure (auto)
 - iLok (auto)
@@ -264,6 +260,7 @@ id: copy-protection · domain: everyday-computing · status: approved
 - Sony ARccOS | Sony ARccOS Protection (auto)
 - Verimatrix (auto)
 - FinalCode | Fasoo FinalCode (auto)
+- Lenslok (auto)
 
 ## Bit Flip
 - Video Encoded Invisible Light | VEIL
@@ -271,16 +268,10 @@ id: copy-protection · domain: everyday-computing · status: approved
 
 ## Inbox
 - TraceMark (suggested: heisenbug)
-- Content ID (suggested: leak)
-- Semantic Copyright (suggested: heisenbug)
-- SuperLok (suggested: race)
 - CDX (suggested: race)
 - CEG (Custom Executable Generation) | CEG (suggested: leak)
 - Engine32 (suggested: heisenbug)
-- Games for Windows (suggested: leak)
 - IndyVCD (suggested: heisenbug)
 - MGIRegistration (suggested: heisenbug)
 - TZCopyProtection (suggested: heisenbug)
 - TheBongle (suggested: heisenbug)
-- games using SmarteSECURE DRM (suggested: heisenbug)
-- games using SoftAnchor DRM (suggested: heisenbug)

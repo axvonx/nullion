@@ -446,6 +446,13 @@
    "under": "D8000; no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/D8000",
+   "text": "the D-8001 and D-8002",
+   "under": "D8000; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "DAI Personal Computer": [
@@ -512,24 +519,6 @@
    "text": "Microcomputer introduced by the Micro Craft Corporation in 1983",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Dismac D-8001": [
-  {
-   "source": "https://en.wikipedia.org/wiki/D8000",
-   "text": "the D-8001 and D-8002",
-   "under": "D8000; no article of its own",
-   "via": "sibling-pass.py",
-   "when": "2026-12-21"
-  }
- ],
- "Dismac D-8002": [
-  {
-   "source": "https://en.wikipedia.org/wiki/D8000",
-   "text": "the D-8001 and D-8002",
-   "under": "D8000; no article of its own",
-   "via": "sibling-pass.py",
-   "when": "2026-12-21"
   }
  ],
  "Dragon 64": [
@@ -669,14 +658,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Category:Home_computers",
    "text": "GEM 1000",
-   "via": "authority-finds.py (home-computer-1980s.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "GEM 1000 / Charlemagne 999": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_home_computers_by_video_hardware",
-   "text": "GEM 1000 / Charlemagne 999",
    "via": "authority-finds.py (home-computer-1980s.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -1460,14 +1441,6 @@
    "when": "2026-12-06"
   }
  ],
- "PCW": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_home_computers",
-   "text": "PCW",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "PMD 85": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_home_computers",
@@ -1749,15 +1722,6 @@
   }
  ],
  "Prológica CP 400 Color": [
-  {
-   "source": "https://en.wikipedia.org/wiki/TRS-80_Color_Computer",
-   "text": "including the Prológica CP 400 Color and CP 400 Color II",
-   "under": "TRS-80 Color Computer; no article of its own",
-   "via": "sibling-pass.py",
-   "when": "2026-12-21"
-  }
- ],
- "Prológica CP 400 Color II": [
   {
    "source": "https://en.wikipedia.org/wiki/TRS-80_Color_Computer",
    "text": "including the Prológica CP 400 Color and CP 400 Color II",
@@ -2063,9 +2027,7 @@
    "under": "named by claude-opus-5-5-r1; also called HB-75, HB-F1XD, Hit Bit",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Sony HitBit HB-75": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called HB-75, HitBit, Sony HitBit",

@@ -39,3 +39,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-23, taken out of play by accepted-audit.py
 
 - Apple Network Server | Network Server — Bare series name covering Network Server 500 and 700
+
+## 2026-12-25
+
+- PowerBook G3 Series (suggested: leak) — the precision check: A series name covering several models, not a single model; out per scope (bare series names). Not a model answer.

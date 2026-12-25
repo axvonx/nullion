@@ -1,0 +1,362 @@
+{
+ "cid": "information-unit",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "assembler and ISA operand-size names",
+   "why": "The heads and trees reach generic byte/word words, but vendor assembler size keywords (MASM, Intel syntax) and RISC ISA width names live in assembler manuals and parser code, not in unit-of-information lists.",
+   "answers": [
+    {
+     "name": "halfword",
+     "aliases": [
+      "hword",
+      "half word"
+     ]
+    },
+    {
+     "name": "octaword",
+     "aliases": [
+      "oword"
+     ]
+    },
+    {
+     "name": "tbyte",
+     "aliases": [
+      "tword",
+      "ten-byte"
+     ]
+    },
+    {
+     "name": "fword",
+     "aliases": [
+      "far word"
+     ]
+    },
+    {
+     "name": "xmmword",
+     "aliases": []
+    },
+    {
+     "name": "ymmword",
+     "aliases": []
+    },
+    {
+     "name": "zmmword",
+     "aliases": []
+    },
+    {
+     "name": "double quadword",
+     "aliases": [
+      "dqword"
+     ]
+    },
+    {
+     "name": "paragraph",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/cpp-docs",
+     "path": "docs/assembler/masm",
+     "why": "MASM type and PTR operator docs list BYTE through ZMMWORD"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm",
+     "path": "lib/Target/X86/AsmParser/X86AsmParser.cpp",
+     "why": "Intel-syntax size keywords table"
+    }
+   ]
+  },
+  {
+   "kind": "high SI and IEC bit multiples",
+   "why": "Bit multiples above giga are written almost only as rates (Tbps), so the sources' size-oriented pages and code rarely name them as units.",
+   "answers": [
+    {
+     "name": "terabit",
+     "aliases": [
+      "Tb",
+      "Tbit"
+     ]
+    },
+    {
+     "name": "petabit",
+     "aliases": [
+      "Pb",
+      "Pbit"
+     ]
+    },
+    {
+     "name": "exabit",
+     "aliases": [
+      "Eb",
+      "Ebit"
+     ]
+    },
+    {
+     "name": "zettabit",
+     "aliases": [
+      "Zb",
+      "Zbit"
+     ]
+    },
+    {
+     "name": "yottabit",
+     "aliases": [
+      "Yb",
+      "Ybit"
+     ]
+    },
+    {
+     "name": "ronnabit",
+     "aliases": [
+      "Rb",
+      "Rbit"
+     ]
+    },
+    {
+     "name": "quettabit",
+     "aliases": [
+      "Qb",
+      "Qbit"
+     ]
+    },
+    {
+     "name": "tebibit",
+     "aliases": [
+      "Tib",
+      "Tibit"
+     ]
+    },
+    {
+     "name": "pebibit",
+     "aliases": [
+      "Pib",
+      "Pibit"
+     ]
+    },
+    {
+     "name": "exbibit",
+     "aliases": [
+      "Eib",
+      "Eibit"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Template:Quantities_of_bits",
+     "path": "",
+     "why": "navbox enumerating every SI and IEC bit multiple"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Bit#Multiple_bits",
+     "path": "",
+     "why": "table of bit multiples"
+    }
+   ]
+  },
+  {
+   "kind": "small and odd-width bit groupings",
+   "why": "Historical, machine-specific widths (2, 3, 6, 7, 10, 16 bits) appear in the Units of information article body and old-hardware lore, not as members of the category or the prefix pages.",
+   "answers": [
+    {
+     "name": "crumb",
+     "aliases": [
+      "quarter byte",
+      "dibit"
+     ]
+    },
+    {
+     "name": "tribit",
+     "aliases": [
+      "triad",
+      "triade"
+     ]
+    },
+    {
+     "name": "sextet",
+     "aliases": [
+      "hexad"
+     ]
+    },
+    {
+     "name": "septet",
+     "aliases": []
+    },
+    {
+     "name": "hextet",
+     "aliases": []
+    },
+    {
+     "name": "decle",
+     "aliases": []
+    },
+    {
+     "name": "syllable",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Units_of_information",
+     "path": "",
+     "why": "article lists crumb, triad, sextet, hextet, decle and others"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "defines crumb, tribit, hextet entries"
+    }
+   ]
+  },
+  {
+   "kind": "non-binary radix and quantum information units",
+   "why": "The sources are binary-computing code and byte-centric wiki lists, so ternary, decimal and quantum units beyond the qubit fall outside them.",
+   "answers": [
+    {
+     "name": "trit",
+     "aliases": [
+      "ternary digit"
+     ]
+    },
+    {
+     "name": "tryte",
+     "aliases": []
+    },
+    {
+     "name": "decit",
+     "aliases": [
+      "dit",
+      "decimal digit"
+     ]
+    },
+    {
+     "name": "deciban",
+     "aliases": [
+      "dB"
+     ]
+    },
+    {
+     "name": "qutrit",
+     "aliases": []
+    },
+    {
+     "name": "qudit",
+     "aliases": []
+    },
+    {
+     "name": "ebit",
+     "aliases": [
+      "entanglement bit"
+     ]
+    },
+    {
+     "name": "cbit",
+     "aliases": [
+      "classical bit"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Units_of_information",
+     "path": "",
+     "why": "lists trit, tryte, decit, deciban"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Qutrit",
+     "path": "",
+     "why": "qutrit and qudit"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Quantum_teleportation",
+     "path": "",
+     "why": "ebit and cbit as resource units"
+    }
+   ]
+  },
+  {
+   "kind": "octet multiples (French and IEC 80000-13 naming)",
+   "why": "The sources are English-language and byte-named, so the octet-based multiples standard in French and IEC 80000-13 are absent.",
+   "answers": [
+    {
+     "name": "kilooctet",
+     "aliases": [
+      "ko"
+     ]
+    },
+    {
+     "name": "mégaoctet",
+     "aliases": [
+      "megaoctet",
+      "Mo"
+     ]
+    },
+    {
+     "name": "gigaoctet",
+     "aliases": [
+      "Go"
+     ]
+    },
+    {
+     "name": "téraoctet",
+     "aliases": [
+      "teraoctet",
+      "To"
+     ]
+    },
+    {
+     "name": "kibioctet",
+     "aliases": [
+      "Kio"
+     ]
+    },
+    {
+     "name": "mébioctet",
+     "aliases": [
+      "mebioctet",
+      "Mio"
+     ]
+    },
+    {
+     "name": "gibioctet",
+     "aliases": [
+      "Gio"
+     ]
+    },
+    {
+     "name": "tébioctet",
+     "aliases": [
+      "tebioctet",
+      "Tio"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://fr.wikipedia.org/wiki/Octet",
+     "path": "",
+     "why": "table of SI and binary octet multiples"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Octet_(computing)",
+     "path": "",
+     "why": "notes octet multiples and symbols"
+    }
+   ]
+  }
+ ]
+}

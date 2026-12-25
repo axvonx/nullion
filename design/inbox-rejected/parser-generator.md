@@ -52,3 +52,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Compiler-Compiler | The compiler-compiler (suggested: leak) — Generic term; scope treats compiler-compiler as alias of the category, not an answer.
 - gelex (suggested: heisenbug) — Gobo Eiffel lexer generator; lexers are out of scope
 - olex (suggested: heisenbug) — Lexer generator; lexers are out of scope
+
+## 2026-12-25
+
+- Camlp4 (suggested: race) — the precision check: Camlp4 is a preprocessor and pretty-printing system for OCaml. It includes extensible grammar (stream parser) facilities, but the evidence line only says 'Programming software system', which does not show it is a parser generator. Not a clear member under the scope.
+- JBurg (suggested: heisenbug) — the precision check: JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.

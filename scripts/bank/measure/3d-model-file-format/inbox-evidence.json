@@ -1,12 +1,4 @@
 {
- "3D Studio (3DS)": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
-   "text": "legacy 3D Studio",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "3D Tiles": [
   {
    "source": "url:https://www.ogc.org/standards/",
@@ -51,6 +43,14 @@
    "when": "2026-12-22"
   }
  ],
+ "3DS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
+   "text": "legacy 3D Studio",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
  "3DV": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
@@ -63,14 +63,6 @@
   {
    "source": "model memory",
    "under": "memory.json (?)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "ACIS": [
-  {
-   "source": "model memory",
-   "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -99,33 +91,10 @@
    "when": "2026-12-22"
   }
  ],
- "ANIM": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "ANIMSET_INGAME": [
-  {
-   "source": "https://fileinfo.com/filetypes/3d_image",
-   "text": "ANIMSET_INGAME",
-   "via": "authority-finds.py (3d-model-file-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "AREXPORT": [
   {
    "source": "https://fileinfo.com/filetypes/3d_image",
    "text": "AREXPORT",
-   "via": "authority-finds.py (3d-model-file-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "ARPROJPKG": [
-  {
-   "source": "https://fileinfo.com/filetypes/3d_image",
-   "text": "ARPROJPKG",
    "via": "authority-finds.py (3d-model-file-format.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -864,13 +833,6 @@
    "when": "2026-12-22"
   }
  ],
- "GEO": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "GLM": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
@@ -1094,6 +1056,12 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ASPRS LAS, LASer",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called LASzip",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "LAWRENCE": [
@@ -1107,14 +1075,6 @@
    "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
    "text": "LAWRENCE",
    "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "LAZ": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called LASzip",
-   "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
  ],
@@ -1342,20 +1302,6 @@
    "when": "2026-12-22"
   }
  ],
- "MRML": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "MSH": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Medit": [
   {
    "source": "github:nschloe/meshio README.md",
@@ -1475,7 +1421,7 @@
    "when": "2026-12-06"
   }
  ],
- "OFF (Object File Format)": [
+ "OFF": [
   {
    "source": "model memory",
    "under": "memory.json (?)",
@@ -1582,21 +1528,6 @@
    "when": "2026-12-22"
   }
  ],
- "PHY": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "PLN": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_file_formats",
-   "text": "PLN",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "PLOT3D": [
   {
    "source": "https://en.wikipedia.org/wiki/PLOT3D_file_format",
@@ -1627,9 +1558,7 @@
    "text": "PRIMITIVES",
    "via": "authority-finds.py (3d-model-file-format.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "PRIMITIVES_PROCESSED": [
+  },
   {
    "source": "https://fileinfo.com/filetypes/3d_image",
    "text": "PRIMITIVES_PROCESSED",
@@ -1933,13 +1862,6 @@
    "text": "SHAPR",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "SKL": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "SKP": [

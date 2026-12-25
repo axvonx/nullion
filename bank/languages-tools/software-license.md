@@ -10,7 +10,9 @@ id: software-license · domain: languages-tools · status: approved
 
 ## Works on my machine
 - WTFPL | Do What The Fuck You Want To Public License
-  note: The permissive joke license everyone reaches for after MIT and GPL.
+  note: do what the f*** you want.
+- Beerware | Beerware License
+  note: if you meet them some day, you owe them a beer.
 
 ## Null pointer exception
 - CC BY | CC-BY-1.0 | CC-BY-2.0 | CC-BY-2.5 | CC-BY-3.0 | CC-BY-4.0 | Creative Commons Attribution 4.0 (auto)
@@ -25,7 +27,6 @@ id: software-license · domain: languages-tools · status: approved
 - BSD 3-Clause | New BSD | Modified BSD | BSD-3-Clause-Clear | BSD-3-Clause-Attribution | BSD-3-Clause-LBNL | BSD-3-Clause-HP | BSD-3-Clause-Sun | BSD 3-Clause "New" or "Revised" License | BSD 3-Clause Sun Microsystems | BSD with attribution | BSD License (auto)
 - LGPL | GNU Lesser General Public License | LGPL-2.0 | LGPL-2.1 | LGPL-3.0 | LGPL-2.1-only | LGPL-2.1-or-later | LGPL-3.0-only | LGPL-3.0-or-later | GNU LGPLv3 | LGPLv3 | GNU LGPLv2.1 | LGPLv2.1 | GNU Lesser General Public License v2.0 | GNU Lesser GPL 2.0 | GNU Lesser General Public License v2.1 only | GNU Lesser General Public License v2.1 or later | GNU Lesser General Public License v3.0 only | GNU Lesser General Public License v3.0 or later | GNU Lesser General Public License v2.1 | GNU Lesser General Public License version 2.1 | GNU Lesser General Public License v3.0 | GNU Lesser General Public License version 3 | GNU Library General Public License v2 only | GNU Library General Public License v2 or later | GNU Library General Public License v2 | GNU Library General Public License version 2 | GNU LGPL (auto)
 - AGPL | GNU Affero General Public License | AGPL-1.0 | AGPL-3.0 | AGPL-3.0-only | AGPL-3.0-or-later | GNU AGPLv3 | AGPLv3 | GNU Affero General Public License v3.0 only | GNU Affero General Public License v3.0 or later | GNU AGPL | Affero General Public License v1.0 or later | Affero General Public License | Affero GPL | GNU Affero GPL | Affero General Public Licence | Affero License | Affero GNU Public License (auto)
-- Beerware | Beerware License (auto)
 - CC BY-NC | CC-BY-NC-1.0 | CC-BY-NC-2.0 | CC-BY-NC-2.5 | CC-BY-NC-3.0 | CC-BY-NC-4.0 (auto)
 - CC BY-SA | CC-BY-SA-1.0 | CC-BY-SA-2.0 | CC-BY-SA-2.5 | CC-BY-SA-3.0 | CC-BY-SA-4.0 | Creative Commons Attribution-ShareAlike 4.0 (auto)
 - OpenSSL License | OpenSSL | OpenSSL-standalone (auto)
@@ -172,7 +173,7 @@ id: software-license · domain: languages-tools · status: approved
 - Computational Use of Data Agreement | C-UDA-1.0 (auto)
 - CAPEC-tou (auto)
 - CC-PDDC (auto)
-- CC-PDM-1.0 (auto)
+- CC-PDM-1.0 | Public Domain Mark (auto)
 - CC-SA-1.0 (auto)
 - Common Documentation License | CDL-1.0 (auto)
 - CDLA-Permissive | CDLA-Permissive-1.0 | CDLA-Permissive-2.0 (auto)
@@ -785,11 +786,11 @@ id: software-license · domain: languages-tools · status: approved
 - Apple Model License for Research (auto)
 - Open RAIL++-M License (auto)
 - Apple Sample Code License (auto)
-- Don't Be a Dick Public License (auto)
+- Don't Be a Dick Public License | DBAD (auto)
 - Llama 2 Community License | Llama 2 License (auto)
 - Llama 3 Community License | Llama 3 License (auto)
-- BigCode OpenRAIL-M (auto)
-- BigScience RAIL License (auto)
+- BigCode OpenRAIL-M | BigCode OpenRAIL-M v1 (auto)
+- BigScience RAIL License | BigScience BLOOM RAIL 1.0 (auto)
 - CockroachDB Community License (auto)
 - Coffeeware (auto)
 - Cooperative Non-Violent Public License | CNPL (auto)
@@ -1005,38 +1006,16 @@ id: software-license · domain: languages-tools · status: approved
 - Licence Ouverte | Licence Ouverte / Open Licence (auto)
 - Against DRM license | Against DRM 2.0 (auto)
 - PolyForm Shield License 1.0.0 | PolyForm-Shield-1.0.0 (auto)
+- Markus Kuhn License | HPND-Markus-Kuhn (auto)
 
 ## Bit Flip
 - GLWTPL | Good Luck With That Public License | GLWTS | GLWTS License
   note: Good Luck With That Public License — a wryly minimal disclaimer-only license.
 
 ## Inbox
-- Creative Commons Attribution 2.5 Australia (suggested: heisenbug)
-- Creative Commons Attribution 3.0 Austria (suggested: heisenbug)
-- Creative Commons Attribution 3.0 Australia (suggested: heisenbug)
-- Creative Commons Attribution 3.0 Germany (suggested: heisenbug)
-- Creative Commons Attribution 3.0 IGO (suggested: heisenbug)
-- Creative Commons Attribution 3.0 Netherlands (suggested: heisenbug)
-- Creative Commons Attribution 3.0 United States (suggested: race)
-- Creative Commons Attribution Share Alike 2.1 Japan (suggested: heisenbug)
-- Creative Commons Attribution-ShareAlike 3.0 IGO (suggested: heisenbug)
-- Creative Commons Share Alike 1.0 Generic (suggested: heisenbug)
-- CERN Open Hardware Licence Version 2 (suggested: race)
 - #ATTPublicLicense (suggested: heisenbug)
-- GNU Verbatim | #GNUVerbatim (suggested: heisenbug)
 - Ms-SS | #Ms-SS (suggested: race)
 - NetscapeJavaScript | #NetscapeJavaScript (suggested: race)
 - Sun Solaris Source Code | #SunSolarisSourceCode (suggested: heisenbug)
-- Anyone But Richard M Stallman License (suggested: heisenbug)
 - Atmosphere License (suggested: race)
 - Cooperative Software License (suggested: race)
-- Markus Kuhn License (suggested: heisenbug)
-- Squeak License (suggested: heisenbug)
-- Tongyi Qianwen License Agreement (suggested: heisenbug)
-- BigCode OpenRAIL-M v1 (suggested: heisenbug)
-- BigScience BLOOM RAIL 1.0 (suggested: heisenbug)
-- Creative Commons Attribution Non Commercial 2.0 (suggested: race)
-- Creative Commons Attribution Non Commercial 3.0 (suggested: race)
-- Creative Commons Attribution Non Commercial Share Alike 4.0 (suggested: npe)
-- Creative Commons Attribution Share Alike 3.0 (suggested: race)
-- Llama 3.3 Community License Agreement (suggested: race)

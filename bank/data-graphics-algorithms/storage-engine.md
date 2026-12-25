@@ -41,7 +41,7 @@ id: storage-engine · domain: data-graphics-algorithms · status: approved
 - Infobright (auto)
 - InfiniDB (auto)
 - VSAM | Virtual Storage Access Method (auto)
-- c-tree (auto)
+- c-tree | FairCom DB | FairCom DB [ 5 ] (auto)
 - Xodus | JetBrains Xodus (auto)
 - DuckDB (auto)
 - NDB Cluster | ndb | MySQL Cluster (auto)
@@ -177,19 +177,3 @@ id: storage-engine · domain: data-graphics-algorithms · status: approved
 ## Bit Flip
 - OQGRAPH
   note: A MariaDB storage engine where a SELECT with latch='dijkstras' hands you back a shortest path as rows.
-
-## Inbox
-- whippet-db (suggested: heisenbug)
-- Hydra | Hydra columnar (suggested: heisenbug)
-- InfluxDB IOx | IOx (suggested: race)
-- Nitro (suggested: race)
-- RRDtool (suggested: leak)
-- AOCO (suggested: race)
-- HashKV (suggested: race)
-- Hypercore (suggested: race)
-- TinyCDB (suggested: race)
-- cstore_fdw (suggested: heisenbug)
-- ndbm (suggested: leak)
-- FairCom DB | FairCom DB [ 5 ] (suggested: race)
-- freecdb (suggested: race)
-- pblIsam GPL implementation written in C [ 11 ] (suggested: heisenbug)

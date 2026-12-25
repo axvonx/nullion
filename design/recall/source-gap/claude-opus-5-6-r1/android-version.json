@@ -1,0 +1,490 @@
+{
+ "cid": "android-version",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Internal codenames of publicly named releases",
+   "why": "The sources title or list each release by its marketed dessert, leaving the different AOSP-internal dessert in a side column or in prose.",
+   "answers": [
+    {
+     "name": "Key Lime Pie",
+     "aliases": [
+      "Android Key Lime Pie",
+      "KLP"
+     ]
+    },
+    {
+     "name": "Lemon Meringue Pie",
+     "aliases": [
+      "Android Lemon Meringue Pie",
+      "LMP"
+     ]
+    },
+    {
+     "name": "Macadamia Nut Cookie",
+     "aliases": [
+      "Android Macadamia Nut Cookie",
+      "MNC"
+     ]
+    },
+    {
+     "name": "New York Cheesecake",
+     "aliases": [
+      "Android New York Cheesecake",
+      "NYC"
+     ]
+    },
+    {
+     "name": "Oatmeal Cookie",
+     "aliases": [
+      "Android Oatmeal Cookie",
+      "OC"
+     ]
+    },
+    {
+     "name": "Pistachio Ice Cream",
+     "aliases": [
+      "Android Pistachio Ice Cream",
+      "PI"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Android_version_history",
+     "path": "",
+     "why": "overview table has an internal codename column"
+    },
+    {
+     "kind": "url",
+     "ref": "https://source.android.com/docs/setup/reference/build-numbers",
+     "path": "",
+     "why": "official codename and version list, a cross-check"
+    }
+   ]
+  },
+  {
+   "kind": "Maintenance-release (MR) variants",
+   "why": "Encyclopedic sources fold MR releases into the parent dessert, while platform code treats them as distinct versions.",
+   "answers": [
+    {
+     "name": "Honeycomb MR1",
+     "aliases": [
+      "Android 3.1",
+      "3.1"
+     ]
+    },
+    {
+     "name": "Honeycomb MR2",
+     "aliases": [
+      "Android 3.2",
+      "3.2"
+     ]
+    },
+    {
+     "name": "Ice Cream Sandwich MR1",
+     "aliases": [
+      "Android 4.0.3",
+      "4.0.3",
+      "ICS MR1"
+     ]
+    },
+    {
+     "name": "Jelly Bean MR1",
+     "aliases": [
+      "Android 4.2",
+      "4.2"
+     ]
+    },
+    {
+     "name": "Jelly Bean MR2",
+     "aliases": [
+      "Android 4.3",
+      "4.3"
+     ]
+    },
+    {
+     "name": "Lollipop MR1",
+     "aliases": [
+      "Android 5.1",
+      "5.1"
+     ]
+    },
+    {
+     "name": "Nougat MR1",
+     "aliases": [
+      "Android 7.1",
+      "7.1"
+     ]
+    },
+    {
+     "name": "Oreo MR1",
+     "aliases": [
+      "Android 8.1",
+      "8.1"
+     ]
+    },
+    {
+     "name": "Gingerbread MR1",
+     "aliases": [
+      "Android 2.3.3",
+      "2.3.3"
+     ]
+    },
+    {
+     "name": "KitKat Watch",
+     "aliases": [
+      "Android 4.4W",
+      "4.4W",
+      "KitKat for watches"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://developer.android.com/reference/android/os/Build.VERSION_CODES",
+     "path": "",
+     "why": "lists every MR release as a constant"
+    },
+    {
+     "kind": "github",
+     "ref": "aosp-mirror/platform_frameworks_base",
+     "path": "core/java/android/os/Build.java",
+     "why": "VERSION_CODES definitions with comments"
+    }
+   ]
+  },
+  {
+   "kind": "Recent releases and their internal codenames",
+   "why": "Since Android 10 releases are marketed by number, so article titles omit the dessert, and the newest entries may postdate the harvest.",
+   "answers": [
+    {
+     "name": "Cinnamon Bun",
+     "aliases": [
+      "Android 17",
+      "Android Cinnamon Bun"
+     ]
+    },
+    {
+     "name": "Baklava",
+     "aliases": [
+      "Android 16",
+      "Android Baklava"
+     ]
+    },
+    {
+     "name": "Vanilla Ice Cream",
+     "aliases": [
+      "Android 15",
+      "Android V"
+     ]
+    },
+    {
+     "name": "Upside Down Cake",
+     "aliases": [
+      "Android 14",
+      "Android U"
+     ]
+    },
+    {
+     "name": "Tiramisu",
+     "aliases": [
+      "Android 13",
+      "Android T"
+     ]
+    },
+    {
+     "name": "Snow Cone v2",
+     "aliases": [
+      "Android 12L",
+      "12L",
+      "Snow Cone V2"
+     ]
+    },
+    {
+     "name": "Red Velvet Cake",
+     "aliases": [
+      "Android 11",
+      "Android R"
+     ]
+    },
+    {
+     "name": "Quince Tart",
+     "aliases": [
+      "Android 10",
+      "Android Q",
+      "Queen Cake"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://developer.android.com/reference/android/os/Build.VERSION_CODES",
+     "path": "",
+     "why": "updated with each new release"
+    },
+    {
+     "kind": "github",
+     "ref": "endoflife-date/endoflife.date",
+     "path": "products/android.md",
+     "why": "maintained release list with codenames"
+    },
+    {
+     "kind": "url",
+     "ref": "https://apilevels.com",
+     "path": "",
+     "why": "version, API level and codename table"
+    }
+   ]
+  },
+  {
+   "kind": "Major version numbers of the dessert era",
+   "why": "The sources name these releases by dessert, so the bare number that players type may not be harvested as an alias.",
+   "answers": [
+    {
+     "name": "Android 1.5",
+     "aliases": [
+      "1.5",
+      "Cupcake"
+     ]
+    },
+    {
+     "name": "Android 1.6",
+     "aliases": [
+      "1.6",
+      "Donut"
+     ]
+    },
+    {
+     "name": "Android 2.2",
+     "aliases": [
+      "2.2",
+      "Froyo",
+      "Frozen Yogurt"
+     ]
+    },
+    {
+     "name": "Android 2.3",
+     "aliases": [
+      "2.3",
+      "Gingerbread"
+     ]
+    },
+    {
+     "name": "Android 4.4",
+     "aliases": [
+      "4.4",
+      "KitKat"
+     ]
+    },
+    {
+     "name": "Android 5.0",
+     "aliases": [
+      "Android 5",
+      "5.0",
+      "Lollipop"
+     ]
+    },
+    {
+     "name": "Android 6.0",
+     "aliases": [
+      "Android 6",
+      "6.0",
+      "Marshmallow"
+     ]
+    },
+    {
+     "name": "Android 7.0",
+     "aliases": [
+      "Android 7",
+      "7.0",
+      "Nougat"
+     ]
+    },
+    {
+     "name": "Android 8.0",
+     "aliases": [
+      "Android 8",
+      "8.0",
+      "Oreo"
+     ]
+    },
+    {
+     "name": "Android 9",
+     "aliases": [
+      "9.0",
+      "Android 9.0",
+      "Pie"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://source.android.com/docs/setup/reference/build-numbers",
+     "path": "",
+     "why": "official codename to version mapping"
+    },
+    {
+     "kind": "github",
+     "ref": "endoflife-date/endoflife.date",
+     "path": "products/android.md",
+     "why": "one entry per version number"
+    }
+   ]
+  },
+  {
+   "kind": "Patch-level point releases",
+   "why": "Third-digit releases appear only as rows inside a parent version's table, never as separate articles or list items.",
+   "answers": [
+    {
+     "name": "Android 2.3.7",
+     "aliases": [
+      "2.3.7"
+     ]
+    },
+    {
+     "name": "Android 4.0.4",
+     "aliases": [
+      "4.0.4"
+     ]
+    },
+    {
+     "name": "Android 4.1.2",
+     "aliases": [
+      "4.1.2"
+     ]
+    },
+    {
+     "name": "Android 4.2.2",
+     "aliases": [
+      "4.2.2"
+     ]
+    },
+    {
+     "name": "Android 4.4.2",
+     "aliases": [
+      "4.4.2"
+     ]
+    },
+    {
+     "name": "Android 4.4.4",
+     "aliases": [
+      "4.4.4"
+     ]
+    },
+    {
+     "name": "Android 5.0.2",
+     "aliases": [
+      "5.0.2"
+     ]
+    },
+    {
+     "name": "Android 5.1.1",
+     "aliases": [
+      "5.1.1"
+     ]
+    },
+    {
+     "name": "Android 6.0.1",
+     "aliases": [
+      "6.0.1"
+     ]
+    },
+    {
+     "name": "Android 7.1.2",
+     "aliases": [
+      "7.1.2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://source.android.com/docs/setup/reference/build-numbers",
+     "path": "",
+     "why": "build table maps tags to point releases"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Android_version_history",
+     "path": "",
+     "why": "per-release tables list point releases"
+    }
+   ]
+  },
+  {
+   "kind": "Earliest releases, before and around the first desserts",
+   "why": "The first releases had no public dessert name and share one article section, so name-based harvesting skips them.",
+   "answers": [
+    {
+     "name": "Android 1.0",
+     "aliases": [
+      "1.0",
+      "Android 1"
+     ]
+    },
+    {
+     "name": "Petit Four",
+     "aliases": [
+      "Android 1.1",
+      "1.1"
+     ]
+    },
+    {
+     "name": "Android 1.5",
+     "aliases": [
+      "1.5",
+      "Cupcake"
+     ]
+    },
+    {
+     "name": "Android 1.6",
+     "aliases": [
+      "1.6",
+      "Donut"
+     ]
+    },
+    {
+     "name": "Android 2.0",
+     "aliases": [
+      "2.0",
+      "Eclair"
+     ]
+    },
+    {
+     "name": "Android 2.0.1",
+     "aliases": [
+      "2.0.1",
+      "Eclair 0.1"
+     ]
+    },
+    {
+     "name": "Android 2.1",
+     "aliases": [
+      "2.1",
+      "Eclair MR1"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://developer.android.com/reference/android/os/Build.VERSION_CODES",
+     "path": "",
+     "why": "BASE, BASE_1_1 and the Eclair variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Android_version_history",
+     "path": "",
+     "why": "covers 1.0 and 1.1 with Petit Four"
+    }
+   ]
+  }
+ ]
+}

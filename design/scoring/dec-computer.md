@@ -5,12 +5,12 @@
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 2 (0%) | 2 | 0 |
-| npe | 34 (8%) | 25 | 0 |
-| leak | 0 (0%) | 52 | 0 |
-| race | 1 (0%) | 198 | 0 |
-| heisenbug | 389 (91%) | 149 | 0 |
+| npe | 34 (8%) | 34 | 0 |
+| leak | 0 (0%) | 0 | 0 |
+| race | 1 (0%) | 1 | 0 |
+| heisenbug | 389 (91%) | 389 | 0 |
 
-Same tier as today: 172/426 (40%).
+Same tier as today: 426/426 (100%).
 
 ## Off-by-one (2)
 
@@ -30,6 +30,6 @@ PDP-6 1.6 [399c 0q 1f 68s 23p]
 
 ## Heisenbug (389)
 
-PDP-11/10 2.0 [0c 0q 0f 0s 3p], VAX 8300 2.0 [0c 0q 0f 0s 0p], VAX 8500 2.0 [0c 0q 0f 0s 0p], VAX 7000/10000 1.9 [147c 0q 0f 0s 1p], VAX-11/782 1.9 [0c 0q 0f 0s 1p], VAX-11/751 1.9 [0c 0q 0f 0s 0p], PDP-11/23 1.9 [0c 0q 0f 0s 1p], VAX 10000 1.9 [0c 0q 0f 0s 1p], VAX 8840 1.9 [0c 0q 0f 0s 0p], PDP-11/15 1.9 [0c 0q 0f 0s 0p], PDP-9 1.9 [339c 0q 0f 0s 5p], VAX-11/784 1.9 [0c 0q 0f 0s 0p], Digital Starion 1.9 [0c 0q 0f 0s 0p], VAX-11/730 1.9 [0c 0q 0f 0s 1p], PDP-11/50 1.9 [0c 0q 0f 0s 0p], PDP-8/L 1.9 [0c 0q 0f 0s 1p], VAX 8600 1.9 [0c 0q 0f 0s 1p], PDP-11/35 1.9 [0c 0q 0f 0s 0p], VAX 9000 1.9 [0c 0q 0f 0s 15p], VAX 8830 1.9 [0c 0q 0f 0s 0p], VAXstation I 1.9 [0c 0q 0f 0s 0p], VAXstation 2000 1.9 [0c 0q 0f 0s 0p], MicroVAX 3300 1.9 [0c 0q 0f 0s 0p], DEC Professional 1.8 [0c 0q 0f 0s 5p], DECSYSTEM-2020 1.8 [0c 0q 0f 0s 0p], VAXstation 3100 1.8 [0c 0q 0f 0s 3p], PDP-8/F 1.8 [0c 0q 0f 0s 1p], MicroVAX I 1.8 [0c 0q 0f 0s 0p], VAX 8842 1.8 [0c 0q 0f 0s 0p], PDP-11/03 1.8 [0c 0q 0f 0s 2p], PDP-4 1.8 [464c 0q 0f 0s 4p], VAXstation II 1.8 [0c 0q 0f 0s 1p], VAXserver 3000 1.8 [0c 0q 0f 0s 1p], PDP-8/M 1.8 [0c 0q 0f 0s 1p], VAX-11/725 1.8 [0c 0q 0f 0s 0p], VAX 7620 1.8 [0c 0q 0f 0s 0p], Digital Personal Workstation 1.8 [64c 0q 0f 0s 0p], VAX 6320 1.8 [0c 0q 0f 0s 0p], VAX 8820 1.8 [0c 0q 0f 0s 0p], PDP-11/60 1.8 [0c 0q 0f 0s 0p], VAX 7610 1.8 [0c 0q 0f 0s 0p], PDP-11/45 1.8 [0c 0q 0f 0s 8p], MicroVAX 3800 1.8 [0c 0q 0f 0s 0p], PDP-11/74 1.7 [0c 0q 0f 0s 0p], VAX 8350 1.7 [0c 0q 0f 0s 0p], VAX 8530 1.7 [0c 0q 0f 0s 0p], VAXstation 3200/3500 1.7 [0c 0q 0f 0s 1p], VAXserver 3300 1.7 [0c 0q 0f 0s 0p], DEC 2100 1.7 [0c 0q 0f 0s 0p], PDP-11/05 1.7 [0c 0q 0f 0s 2p], VAX 8810 1.7 [0c 0q 0f 0s 0p], LSI-11 1.7 [0c 0q 0f 0s 14p], VAX 6360 1.7 [0c 0q 0f 0s 0p], VAXserver 3400 1.7 [0c 0q 0f 0s 0p], VAX 8250 1.7 [0c 0q 0f 0s 0p], AlphaStation 1.7 [0c 0q 0f 0s 10p], DECSYSTEM-2040 1.7 [0c 0q 0f 0s 0p], MicroVAX 3600 1.7 [0c 0q 0f 0s 0p], VAX 8500 and VAX 8550 1.6 [0c 0q 0f 0s 0p], VAX 6240 1.6 [0c 0q 0f 0s 0p] ...
+PDP-11/10 2.0 [0c 0q 0f 0s 3p], VAX 8300 2.0 [0c 0q 0f 0s 0p], VAX 8500 2.0 [0c 0q 0f 0s 0p], VAX 7000/10000 1.9 [147c 0q 0f 0s 1p], VAX-11/751 1.9 [0c 0q 0f 0s 0p], VAX-11/782 1.9 [0c 0q 0f 0s 1p], PDP-11/23 1.9 [0c 0q 0f 0s 1p], VAX 8840 1.9 [0c 0q 0f 0s 0p], PDP-11/15 1.9 [0c 0q 0f 0s 0p], VAX 10000 1.9 [0c 0q 0f 0s 1p], PDP-9 1.9 [339c 0q 0f 0s 5p], VAX-11/730 1.9 [0c 0q 0f 0s 1p], Digital Starion 1.9 [0c 0q 0f 0s 0p], VAX-11/784 1.9 [0c 0q 0f 0s 0p], PDP-8/L 1.9 [0c 0q 0f 0s 1p], VAX 8600 1.9 [0c 0q 0f 0s 1p], PDP-11/50 1.9 [0c 0q 0f 0s 0p], VAX 9000 1.9 [0c 0q 0f 0s 15p], VAX 8830 1.9 [0c 0q 0f 0s 0p], PDP-11/35 1.9 [0c 0q 0f 0s 0p], VAXstation I 1.9 [0c 0q 0f 0s 0p], VAXstation 2000 1.9 [0c 0q 0f 0s 0p], MicroVAX 3300 1.9 [0c 0q 0f 0s 0p], DEC Professional 1.8 [0c 0q 0f 0s 5p], DECSYSTEM-2020 1.8 [0c 0q 0f 0s 0p], VAX 8842 1.8 [0c 0q 0f 0s 0p], PDP-8/F 1.8 [0c 0q 0f 0s 1p], VAXstation 3100 1.8 [0c 0q 0f 0s 3p], MicroVAX I 1.8 [0c 0q 0f 0s 0p], PDP-11/03 1.8 [0c 0q 0f 0s 2p], PDP-4 1.8 [464c 0q 0f 0s 4p], VAXstation II 1.8 [0c 0q 0f 0s 1p], VAXserver 3000 1.8 [0c 0q 0f 0s 1p], VAX 7620 1.8 [0c 0q 0f 0s 0p], PDP-8/M 1.8 [0c 0q 0f 0s 1p], VAX-11/725 1.8 [0c 0q 0f 0s 0p], Digital Personal Workstation 1.8 [64c 0q 0f 0s 0p], PDP-11/60 1.8 [0c 0q 0f 0s 0p], VAX 7610 1.8 [0c 0q 0f 0s 0p], VAX 6320 1.8 [0c 0q 0f 0s 0p], VAX 8820 1.8 [0c 0q 0f 0s 0p], PDP-11/45 1.8 [0c 0q 0f 0s 8p], MicroVAX 3800 1.8 [0c 0q 0f 0s 0p], VAXstation 3200/3500 1.7 [0c 0q 0f 0s 1p], PDP-11/74 1.7 [0c 0q 0f 0s 0p], VAX 8350 1.7 [0c 0q 0f 0s 0p], VAX 8530 1.7 [0c 0q 0f 0s 0p], VAXserver 3300 1.7 [0c 0q 0f 0s 0p], DEC 2100 1.7 [0c 0q 0f 0s 0p], PDP-11/05 1.7 [0c 0q 0f 0s 2p], LSI-11 1.7 [0c 0q 0f 0s 14p], VAX 8810 1.7 [0c 0q 0f 0s 0p], VAXserver 3400 1.7 [0c 0q 0f 0s 0p], VAX 6360 1.7 [0c 0q 0f 0s 0p], AlphaStation 1.7 [0c 0q 0f 0s 10p], VAX 8250 1.7 [0c 0q 0f 0s 0p], MicroVAX 3600 1.7 [0c 0q 0f 0s 0p], DECSYSTEM-2040 1.7 [0c 0q 0f 0s 0p], VAXstation 4000 1.6 [0c 0q 0f 0s 3p], PDP-11/04 1.6 [0c 0q 0f 0s 1p] ...
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars, Hacker News people]

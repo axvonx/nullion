@@ -1283,6 +1283,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:03 UTC",
    "why": "DEC's PDP-11-based nuclear medicine imaging system, sold under the DEC name"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "the precision check: GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine."
   }
  ],
  "Itsy Pocket Computer": [

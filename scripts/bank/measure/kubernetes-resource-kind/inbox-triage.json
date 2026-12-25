@@ -54,6 +54,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:35 UTC",
    "why": "Built-in admissionregistration alpha kind, removed in 1.9."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: Evidence is only 'None' plus a model's memory. It was an early alpha kind (v1alpha1, renamed ValidatingWebhookConfiguration before 1.9) and is not served by kubectl api-resources, so it is not in scope."
   }
  ],
  "ExternalMetricValue": [
@@ -96,6 +103,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:35 UTC",
    "why": "Standard metrics.k8s.io kind from a Kubernetes project, not a third-party CRD."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: metrics.k8s.io is served by metrics-server via aggregation, not a built-in kind in a standard API group of the apiserver."
   }
  ],
  "PetSet": [
@@ -139,6 +153,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:35 UTC",
    "why": "Standard metrics.k8s.io kind from a Kubernetes project, not a third-party CRD."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: metrics.k8s.io is served by metrics-server via aggregation, not a built-in kind in a standard API group of the apiserver."
   }
  ],
  "PodPortForwardOptions": [
@@ -160,6 +181,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:35 UTC",
    "why": "Built-in settings.k8s.io alpha kind, removed in 1.20."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: Evidence shows only 'None' lines and memory. PodPreset was an alpha kind (settings.k8s.io/v1alpha1) removed in Kubernetes 1.20, so current kubectl api-resources does not list it."
   }
  ],
  "PodScheduling": [
@@ -172,6 +200,14 @@
    "run": "precision check 8/10, second sample 0/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PodMetrics (metrics.k8s.io is served by metrics-server via aggregation, not a built-in kind in a standard API group of the apiserver.); NodeMetrics (metrics.k8s.io is served by metrics-server via aggregation, not a built-in kind in a standard API group of the apiserver.); ResourceClass (Evidence shows only 'None' lines and memory. ResourceClass was an alpha dynamic resource allocation kind (resource.k8s.io/v1alpha1) that was replaced by DeviceClass, so it is not a served kind now.); PodPreset (Evidence shows only 'None' lines and memory. PodPreset was an alpha kind (settings.k8s.io/v1alpha1) removed in Kubernetes 1.20, so current kubectl api-resources does not list it.); ExternalAdmissionHookConfiguration (Evidence is only 'None' plus a model's memory. It was an early alpha kind (v1alpha1, renamed ValidatingWebhookConfiguration before 1.9) and is not served by kubectl api-resources, so it is not in scope.)",
    "verdict": "alias",
    "when": "2026-12-23 04:35 UTC",
+   "why": "resource.k8s.io v1alpha1 name, renamed PodSchedulingContext in 1.27."
+  },
+  {
+   "of": "PodSchedulingContext",
+   "outcome": "aliased to PodSchedulingContext",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
    "why": "resource.k8s.io v1alpha1 name, renamed PodSchedulingContext in 1.27."
   }
  ],
@@ -221,6 +257,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:35 UTC",
    "why": "Built-in resource.k8s.io DRA alpha kind, replaced by DeviceClass."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: Evidence shows only 'None' lines and memory. ResourceClass was an alpha dynamic resource allocation kind (resource.k8s.io/v1alpha1) that was replaced by DeviceClass, so it is not a served kind now."
   }
  ],
  "ResourceClassParameters": [

@@ -5,12 +5,12 @@
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 1 (0%) | 1 | 0 |
-| npe | 5 (2%) | 4 | 0 |
-| leak | 18 (6%) | 36 | 0 |
-| race | 23 (7%) | 109 | 0 |
-| heisenbug | 271 (85%) | 168 | 0 |
+| npe | 5 (2%) | 5 | 0 |
+| leak | 18 (6%) | 18 | 0 |
+| race | 23 (7%) | 23 | 0 |
+| heisenbug | 271 (85%) | 271 | 0 |
 
-Same tier as today: 198/318 (62%).
+Same tier as today: 318/318 (100%).
 
 ## Off-by-one (1)
 
@@ -30,6 +30,6 @@ Fritzing 1.6 [486c 0q 22f 0s 16p], Revit 1.6 [3364c 4q 2f 0s 66p], EasyEDA 1.3 [
 
 ## Heisenbug (271)
 
-Eagle 1.6 [1306c 2q 0f 0s 1p], TurboCAD 1.3 [219c 0q 0f 0s 1p], DraftSight 1.3 [0c 0q 3f 0s 2p], Creo 1.2 [1401c 3q 0f 0s 0p], Solid Edge 1.2 [1313c 0q 0f 0s 0p], ArchiCAD 1.2 [1231c 7q 0f 0s 9p], AutoCAD Mechanical 1.2 [0c 0q 0f 0s 1p], OrCAD 1.2 [1122c 4q 0f 0s 11p], Grasshopper 3D 1.2 [1491c 0q 1f 0s 0p], Autodesk 123D 1.1 [245c 0q 0f 0s 1p], Civil 3D 1.1 [0c 0q 0f 0s 3p], AutoCAD Architecture 1.1 [256c 0q 0f 0s 1p], Alias 1.1 [484c 0q 0f 0s 1p], DesignSpark PCB 1.0 [95c 0q 1f 0s 1p], AutoCAD Electrical 1.0 [0c 0q 0f 0s 0p], 3D Home Architect 1.0 [0c 0q 0f 0s 0p], CircuitMaker 1.0 [261c 0q 0f 0s 2p], DipTrace 1.0 [238c 0q 0f 0s 1p], NI Multisim 1.0 [1020c 5q 0f 0s 4p], Mastercam 1.0 [810c 0q 0f 0s 8p], Revit Structure 1.0 [0c 0q 0f 0s 0p], T-Square 1.0 [28c 0q 0f 0s 0p], Cadence Innovus 1.0 [0c 0q 0f 0s 1p], LEGO Digital Designer 1.0 [955c 0q 0f 0s 1p], CAD Overlay 1.0 [13c 0q 0f 0s 0p], AutoSketch 0.9 [228c 0q 0f 0s 2p], Vectorworks 0.9 [493c 3q 0f 0s 7p], SpaceClaim 0.9 [268c 0q 0f 0s 1p], Protel 0.9 [82c 0q 0f 0s 0p], BrickLink Studio 0.9 [1176c 0q 2f 0s 3p], KOMPAS-3D 0.9 [0c 0q 0f 0s 0p], Chief Architect 0.9 [0c 0q 0f 0s 0p], CorelCAD 0.9 [160c 0q 0f 0s 0p], CADWorx 0.9 [0c 0q 0f 0s 0p], Proteus Design Suite 0.9 [605c 0q 3f 0s 0p], Euclid 0.9 [0c 0q 0f 0s 0p], Sweet Home 3D 0.9 [683c 6q 17f 0s 5p], NI Ultiboard 0.9 [124c 0q 0f 0s 1p], Manifold 0.9 [0c 0q 0f 0s 0p], Alibre Design 0.9 [275c 0q 0f 0s 6p], PowerMill 0.9 [0c 0q 0f 0s 1p], AutoCAD Map 3D 0.9 [0c 0q 0f 0s 0p], NI Ultiboard and Multisim 0.9 [0c 0q 0f 0s 1p], Xschem 0.9 [0c 0q 9f 0s 1p], IntelliCAD 0.9 [230c 0q 0f 0s 0p], GstarCAD 0.8 [270c 0q 1f 0s 0p], CADKEY 0.8 [210c 0q 0f 0s 1p], FreePCB 0.8 [84c 0q 0f 0s 0p], Live Home 3D 0.8 [28c 0q 1f 0s 0p], CAXA 0.8 [0c 0q 0f 0s 0p], SelfCAD 0.8 [0c 0q 0f 0s 1p], SOLIDWORKS Electrical 0.8 [0c 0q 0f 0s 0p], CoCreate 0.8 [0c 0q 0f 0s 0p], AutoCAD Plant 3D 0.8 [0c 0q 0f 0s 0p], Zoo Design Studio 0.8 [0c 0q 2f 0s 5p], 123D Circuits 0.8 [0c 0q 0f 0s 0p], Modelur 0.8 [0c 0q 0f 0s 0p], XCircuit 0.8 [112c 0q 13f 0s 0p], LibrePCB 0.8 [0c 0q 15f 0s 11p], 3DEXPERIENCE 0.8 [0c 0q 0f 0s 8p] ...
+Eagle 1.6 [1306c 2q 0f 0s 1p], TurboCAD 1.3 [219c 0q 0f 0s 1p], DraftSight 1.3 [0c 0q 3f 0s 2p], Creo 1.2 [1401c 3q 0f 0s 0p], Solid Edge 1.2 [1313c 0q 0f 0s 0p], ArchiCAD 1.2 [1231c 7q 0f 0s 9p], AutoCAD Mechanical 1.2 [0c 0q 0f 0s 1p], OrCAD 1.2 [1122c 4q 0f 0s 11p], Grasshopper 3D 1.2 [1491c 0q 1f 0s 0p], Autodesk 123D 1.1 [245c 0q 0f 0s 1p], Civil 3D 1.1 [0c 0q 0f 0s 3p], AutoCAD Architecture 1.1 [256c 0q 0f 0s 1p], Alias 1.1 [484c 0q 0f 0s 1p], DesignSpark PCB 1.0 [95c 0q 1f 0s 1p], AutoCAD Electrical 1.0 [0c 0q 0f 0s 0p], 3D Home Architect 1.0 [0c 0q 0f 0s 0p], CircuitMaker 1.0 [261c 0q 0f 0s 2p], DipTrace 1.0 [238c 0q 0f 0s 1p], NI Multisim 1.0 [1020c 5q 0f 0s 4p], Mastercam 1.0 [810c 0q 0f 0s 8p], Revit Structure 1.0 [0c 0q 0f 0s 0p], T-Square 1.0 [28c 0q 0f 0s 0p], Cadence Innovus 1.0 [0c 0q 0f 0s 1p], LEGO Digital Designer 1.0 [955c 0q 0f 0s 1p], CAD Overlay 1.0 [13c 0q 0f 0s 0p], AutoSketch 0.9 [228c 0q 0f 0s 2p], Vectorworks 0.9 [493c 3q 0f 0s 7p], SpaceClaim 0.9 [268c 0q 0f 0s 1p], Protel 0.9 [82c 0q 0f 0s 0p], BrickLink Studio 0.9 [1176c 0q 2f 0s 3p], Chief Architect 0.9 [0c 0q 0f 0s 0p], KOMPAS-3D 0.9 [0c 0q 0f 0s 0p], CorelCAD 0.9 [160c 0q 0f 0s 0p], CADWorx 0.9 [0c 0q 0f 0s 0p], Proteus Design Suite 0.9 [605c 0q 3f 0s 0p], Euclid 0.9 [0c 0q 0f 0s 0p], Sweet Home 3D 0.9 [683c 6q 17f 0s 5p], NI Ultiboard 0.9 [124c 0q 0f 0s 1p], Manifold 0.9 [0c 0q 0f 0s 0p], Alibre Design 0.9 [275c 0q 0f 0s 6p], Xschem 0.9 [0c 0q 9f 0s 1p], PowerMill 0.9 [0c 0q 0f 0s 1p], AutoCAD Map 3D 0.9 [0c 0q 0f 0s 0p], NI Ultiboard and Multisim 0.9 [0c 0q 0f 0s 1p], IntelliCAD 0.9 [230c 0q 0f 0s 0p], GstarCAD 0.8 [270c 0q 1f 0s 0p], CADKEY 0.8 [210c 0q 0f 0s 1p], FreePCB 0.8 [84c 0q 0f 0s 0p], Live Home 3D 0.8 [28c 0q 1f 0s 0p], CAXA 0.8 [0c 0q 0f 0s 0p], SelfCAD 0.8 [0c 0q 0f 0s 1p], Zoo Design Studio 0.8 [0c 0q 2f 0s 5p], SOLIDWORKS Electrical 0.8 [0c 0q 0f 0s 0p], CoCreate 0.8 [0c 0q 0f 0s 0p], AutoCAD Plant 3D 0.8 [0c 0q 0f 0s 0p], Modelur 0.8 [0c 0q 0f 0s 0p], 123D Circuits 0.8 [0c 0q 0f 0s 0p], XCircuit 0.8 [112c 0q 13f 0s 0p], 3DEXPERIENCE 0.8 [0c 0q 0f 0s 8p], LibrePCB 0.8 [0c 0q 15f 0s 11p] ...
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars, Hacker News people]

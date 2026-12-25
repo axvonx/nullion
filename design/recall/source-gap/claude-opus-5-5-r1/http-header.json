@@ -1,0 +1,371 @@
+{
+ "cid": "http-header",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "IANA-registered WebDAV, CalDAV and other extension headers",
+   "why": "MDN documents browser-facing headers, and the Wikipedia list skips most protocol-extension fields that exist only in the IANA registry.",
+   "answers": [
+    {
+     "name": "Depth",
+     "aliases": []
+    },
+    {
+     "name": "Destination",
+     "aliases": []
+    },
+    {
+     "name": "Overwrite",
+     "aliases": []
+    },
+    {
+     "name": "Lock-Token",
+     "aliases": [
+      "Lock Token"
+     ]
+    },
+    {
+     "name": "Timeout",
+     "aliases": []
+    },
+    {
+     "name": "If",
+     "aliases": []
+    },
+    {
+     "name": "DAV",
+     "aliases": []
+    },
+    {
+     "name": "Schedule-Tag",
+     "aliases": []
+    },
+    {
+     "name": "If-Schedule-Tag-Match",
+     "aliases": []
+    },
+    {
+     "name": "Ordering-Type",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/assignments/http-fields/field-names.csv",
+     "path": "",
+     "why": "full IANA field-name registry"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/rfc-index.xml",
+     "path": "",
+     "why": "WebDAV/CalDAV RFC entries"
+    }
+   ]
+  },
+  {
+   "kind": "Recent HTTPWG RFC headers for caching, integrity and signatures",
+   "why": "Recent RFCs register fields faster than MDN and Wikipedia add pages for them.",
+   "answers": [
+    {
+     "name": "Cache-Status",
+     "aliases": []
+    },
+    {
+     "name": "Proxy-Status",
+     "aliases": []
+    },
+    {
+     "name": "CDN-Cache-Control",
+     "aliases": []
+    },
+    {
+     "name": "Content-Digest",
+     "aliases": []
+    },
+    {
+     "name": "Repr-Digest",
+     "aliases": []
+    },
+    {
+     "name": "Want-Content-Digest",
+     "aliases": []
+    },
+    {
+     "name": "Signature",
+     "aliases": []
+    },
+    {
+     "name": "Signature-Input",
+     "aliases": []
+    },
+    {
+     "name": "Client-Cert",
+     "aliases": []
+    },
+    {
+     "name": "Client-Cert-Chain",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/assignments/http-fields/field-names.csv",
+     "path": "",
+     "why": "registry lists RFC 9211/9209/9213/9530/9421/9440 fields"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/rfc-index.xml",
+     "path": "",
+     "why": "RFC titles name these fields"
+    }
+   ]
+  },
+  {
+   "kind": "API lifecycle, preference and auth extension headers",
+   "why": "The sources focus on browser web headers and miss fields used by API and authentication RFCs.",
+   "answers": [
+    {
+     "name": "Sunset",
+     "aliases": []
+    },
+    {
+     "name": "Deprecation",
+     "aliases": []
+    },
+    {
+     "name": "Prefer",
+     "aliases": []
+    },
+    {
+     "name": "Preference-Applied",
+     "aliases": []
+    },
+    {
+     "name": "DPoP",
+     "aliases": []
+    },
+    {
+     "name": "DPoP-Nonce",
+     "aliases": []
+    },
+    {
+     "name": "Authentication-Info",
+     "aliases": []
+    },
+    {
+     "name": "Proxy-Authentication-Info",
+     "aliases": []
+    },
+    {
+     "name": "Slug",
+     "aliases": [
+      "SLUG"
+     ]
+    },
+    {
+     "name": "Link-Template",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/assignments/http-fields/field-names.csv",
+     "path": "",
+     "why": "permanent and provisional registrations"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/rfc-index.xml",
+     "path": "",
+     "why": "RFC 8594, 7240, 9449, 7615, 5023 titles"
+    }
+   ]
+  },
+  {
+   "kind": "Obsolete and removed legacy headers",
+   "why": "MDN drops pages for removed headers, while the IANA registry keeps them as obsoleted or deprecated.",
+   "answers": [
+    {
+     "name": "Content-MD5",
+     "aliases": []
+    },
+    {
+     "name": "Expect-CT",
+     "aliases": []
+    },
+    {
+     "name": "Large-Allocation",
+     "aliases": []
+    },
+    {
+     "name": "P3P",
+     "aliases": []
+    },
+    {
+     "name": "Public-Key-Pins-Report-Only",
+     "aliases": []
+    },
+    {
+     "name": "Content-Base",
+     "aliases": []
+    },
+    {
+     "name": "Content-Version",
+     "aliases": []
+    },
+    {
+     "name": "Derived-From",
+     "aliases": []
+    },
+    {
+     "name": "Alternates",
+     "aliases": []
+    },
+    {
+     "name": "Negotiate",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/assignments/http-fields/field-names.csv",
+     "path": "",
+     "why": "obsoleted entries keep their status"
+    },
+    {
+     "kind": "github",
+     "ref": "mdn/browser-compat-data",
+     "path": "http/headers",
+     "why": "deprecated header compat entries"
+    }
+   ]
+  },
+  {
+   "kind": "New browser-platform headers (WICG/Chromium features)",
+   "why": "Headers from features that are still incubating, such as speculation, storage access and Privacy Sandbox, often have no MDN page or Wikipedia row yet.",
+   "answers": [
+    {
+     "name": "Speculation-Rules",
+     "aliases": []
+    },
+    {
+     "name": "No-Vary-Search",
+     "aliases": []
+    },
+    {
+     "name": "Sec-Purpose",
+     "aliases": []
+    },
+    {
+     "name": "Sec-Browsing-Topics",
+     "aliases": []
+    },
+    {
+     "name": "Observe-Browsing-Topics",
+     "aliases": []
+    },
+    {
+     "name": "Activate-Storage-Access",
+     "aliases": []
+    },
+    {
+     "name": "Sec-Fetch-Storage-Access",
+     "aliases": []
+    },
+    {
+     "name": "Attribution-Reporting-Register-Source",
+     "aliases": []
+    },
+    {
+     "name": "Sec-Private-State-Token",
+     "aliases": []
+    },
+    {
+     "name": "Supports-Loading-Mode",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mdn/browser-compat-data",
+     "path": "http/headers",
+     "why": "compat entries precede docs pages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/assignments/http-fields/field-names.csv",
+     "path": "",
+     "why": "provisional registrations"
+    }
+   ]
+  },
+  {
+   "kind": "User-Agent Client Hints family",
+   "why": "The Wikipedia sources list only a few client hints, and the newer Sec-CH-* variants arrive in MDN slowly.",
+   "answers": [
+    {
+     "name": "Sec-CH-UA-Full-Version-List",
+     "aliases": []
+    },
+    {
+     "name": "Sec-CH-UA-WoW64",
+     "aliases": []
+    },
+    {
+     "name": "Sec-CH-UA-Form-Factors",
+     "aliases": []
+    },
+    {
+     "name": "Sec-CH-UA-Bitness",
+     "aliases": []
+    },
+    {
+     "name": "Sec-CH-UA-Arch",
+     "aliases": []
+    },
+    {
+     "name": "Sec-CH-UA-Model",
+     "aliases": []
+    },
+    {
+     "name": "Sec-CH-Prefers-Reduced-Motion",
+     "aliases": []
+    },
+    {
+     "name": "Sec-CH-Prefers-Reduced-Transparency",
+     "aliases": []
+    },
+    {
+     "name": "Critical-CH",
+     "aliases": []
+    },
+    {
+     "name": "Sec-CH-Viewport-Height",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mdn/browser-compat-data",
+     "path": "http/headers",
+     "why": "one entry per Sec-CH header"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wicg.github.io/ua-client-hints/",
+     "path": "",
+     "why": "spec enumerates UA-CH fields"
+    }
+   ]
+  }
+ ]
+}

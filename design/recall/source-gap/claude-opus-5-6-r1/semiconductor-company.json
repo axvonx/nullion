@@ -1,0 +1,622 @@
+{
+ "cid": "semiconductor-company",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Analog, power and discrete chipmakers",
+   "why": "Device trees are filed by SoC vendor and the wiki categories cover fabless firms and foundries, so makers of regulators, MOSFETs and diodes slip through.",
+   "answers": [
+    {
+     "name": "Vishay",
+     "aliases": [
+      "Vishay Intertechnology",
+      "Vishay Siliconix"
+     ]
+    },
+    {
+     "name": "Diodes Incorporated",
+     "aliases": [
+      "Diodes Inc",
+      "Diodes"
+     ]
+    },
+    {
+     "name": "Monolithic Power Systems",
+     "aliases": [
+      "MPS"
+     ]
+    },
+    {
+     "name": "Power Integrations",
+     "aliases": [
+      "PI"
+     ]
+    },
+    {
+     "name": "Nexperia",
+     "aliases": []
+    },
+    {
+     "name": "Alpha and Omega Semiconductor",
+     "aliases": [
+      "AOS",
+      "Alpha & Omega Semiconductor"
+     ]
+    },
+    {
+     "name": "Littelfuse",
+     "aliases": [
+      "Littelfuse Inc"
+     ]
+    },
+    {
+     "name": "Navitas Semiconductor",
+     "aliases": [
+      "Navitas"
+     ]
+    },
+    {
+     "name": "Efficient Power Conversion",
+     "aliases": [
+      "EPC",
+      "EPC Corporation"
+     ]
+    },
+    {
+     "name": "Richtek",
+     "aliases": [
+      "Richtek Technology"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "Documentation/devicetree/bindings/vendor-prefixes.yaml",
+     "why": "vendor names for every device tree part, not only SoCs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Semiconductor companies of the United States",
+     "path": "",
+     "why": "country list covering all business models"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/regulator/Kconfig",
+     "why": "names power chip vendors"
+    }
+   ]
+  },
+  {
+   "kind": "AI accelerator chip companies",
+   "why": "They are recent, mostly private firms whose datacentre or edge parts are not Arm Linux SoCs and are thinly categorised.",
+   "answers": [
+    {
+     "name": "Cerebras",
+     "aliases": [
+      "Cerebras Systems"
+     ]
+    },
+    {
+     "name": "Groq",
+     "aliases": [
+      "Groq Inc"
+     ]
+    },
+    {
+     "name": "Tenstorrent",
+     "aliases": []
+    },
+    {
+     "name": "SambaNova",
+     "aliases": [
+      "SambaNova Systems"
+     ]
+    },
+    {
+     "name": "Graphcore",
+     "aliases": []
+    },
+    {
+     "name": "Hailo",
+     "aliases": [
+      "Hailo Technologies"
+     ]
+    },
+    {
+     "name": "Etched",
+     "aliases": [
+      "Etched.ai"
+     ]
+    },
+    {
+     "name": "d-Matrix",
+     "aliases": [
+      "dMatrix"
+     ]
+    },
+    {
+     "name": "Axelera AI",
+     "aliases": [
+      "Axelera"
+     ]
+    },
+    {
+     "name": "Rebellions",
+     "aliases": [
+      "Rebellions Inc"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Neural_processing_unit",
+     "path": "",
+     "why": "article naming AI accelerator vendors"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:AI accelerators",
+     "path": "",
+     "why": "AI chips and their makers"
+    }
+   ]
+  },
+  {
+   "kind": "Sensor, MEMS and imaging chipmakers",
+   "why": "Sensors appear as peripheral nodes inside board files, never as vendor directories, and many makers are not tagged fabless or foundry.",
+   "answers": [
+    {
+     "name": "Bosch Sensortec",
+     "aliases": [
+      "Bosch"
+     ]
+    },
+    {
+     "name": "OmniVision",
+     "aliases": [
+      "OmniVision Technologies",
+      "Omnivision Integrated Circuits"
+     ]
+    },
+    {
+     "name": "ams OSRAM",
+     "aliases": [
+      "ams",
+      "ams AG",
+      "austriamicrosystems"
+     ]
+    },
+    {
+     "name": "Melexis",
+     "aliases": []
+    },
+    {
+     "name": "Sensirion",
+     "aliases": []
+    },
+    {
+     "name": "InvenSense",
+     "aliases": [
+      "TDK InvenSense"
+     ]
+    },
+    {
+     "name": "Allegro MicroSystems",
+     "aliases": [
+      "Allegro"
+     ]
+    },
+    {
+     "name": "Goodix",
+     "aliases": [
+      "Goodix Technology"
+     ]
+    },
+    {
+     "name": "MEMSIC",
+     "aliases": [
+      "Memsic Inc"
+     ]
+    },
+    {
+     "name": "PixArt Imaging",
+     "aliases": [
+      "PixArt"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/iio",
+     "why": "sensor drivers whose Kconfig files name the vendors"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "Documentation/devicetree/bindings/vendor-prefixes.yaml",
+     "why": "includes sensor and touch vendors"
+    }
+   ]
+  },
+  {
+   "kind": "Chinese MCU, CPU and GPU makers",
+   "why": "Their parts are mostly bare-metal microcontrollers, x86, LoongArch or GPUs rather than Arm Linux SoCs, and English Wikipedia covers many of them poorly.",
+   "answers": [
+    {
+     "name": "WCH",
+     "aliases": [
+      "Nanjing Qinheng Microelectronics",
+      "WinChipHead",
+      "Qinheng"
+     ]
+    },
+    {
+     "name": "Loongson",
+     "aliases": [
+      "Loongson Technology"
+     ]
+    },
+    {
+     "name": "Moore Threads",
+     "aliases": []
+    },
+    {
+     "name": "Biren Technology",
+     "aliases": [
+      "Biren"
+     ]
+    },
+    {
+     "name": "Hygon",
+     "aliases": [
+      "Hygon Information Technology"
+     ]
+    },
+    {
+     "name": "Cambricon",
+     "aliases": [
+      "Cambricon Technologies"
+     ]
+    },
+    {
+     "name": "Artery Technology",
+     "aliases": [
+      "Artery",
+      "ArteryTek"
+     ]
+    },
+    {
+     "name": "Puya Semiconductor",
+     "aliases": [
+      "Puya"
+     ]
+    },
+    {
+     "name": "Bouffalo Lab",
+     "aliases": [
+      "Bouffalo"
+     ]
+    },
+    {
+     "name": "Telink",
+     "aliases": [
+      "Telink Semiconductor"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Semiconductor companies of China",
+     "path": "",
+     "why": "country list of chip firms"
+    },
+    {
+     "kind": "github",
+     "ref": "zephyrproject-rtos/zephyr",
+     "path": "dts/bindings/vendor-prefixes.txt",
+     "why": "vendor list including MCU makers"
+    }
+   ]
+  },
+  {
+   "kind": "Japanese and European integrated chipmakers",
+   "why": "They are neither fabless nor pure foundries, and the only national category used is Taiwanese.",
+   "answers": [
+    {
+     "name": "Rohm",
+     "aliases": [
+      "ROHM Semiconductor",
+      "Rohm Co"
+     ]
+    },
+    {
+     "name": "Mitsubishi Electric",
+     "aliases": []
+    },
+    {
+     "name": "Fuji Electric",
+     "aliases": []
+    },
+    {
+     "name": "Sanken Electric",
+     "aliases": [
+      "Sanken"
+     ]
+    },
+    {
+     "name": "Nisshinbo Micro Devices",
+     "aliases": [
+      "Nisshinbo",
+      "New Japan Radio",
+      "NJR"
+     ]
+    },
+    {
+     "name": "Asahi Kasei Microdevices",
+     "aliases": [
+      "AKM"
+     ]
+    },
+    {
+     "name": "Elmos Semiconductor",
+     "aliases": [
+      "Elmos"
+     ]
+    },
+    {
+     "name": "Semikron Danfoss",
+     "aliases": [
+      "Semikron"
+     ]
+    },
+    {
+     "name": "EM Microelectronic",
+     "aliases": [
+      "EM Microelectronic-Marin"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Semiconductor companies of Japan",
+     "path": "",
+     "why": "country list of chip firms"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Semiconductor companies of Germany",
+     "path": "",
+     "why": "country list of chip firms"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Semiconductor companies by country",
+     "path": "",
+     "why": "parent of the national lists"
+    }
+   ]
+  },
+  {
+   "kind": "RF, wireless, audio and data-link chipmakers",
+   "why": "Their radios, codecs and interconnect chips sit beside a host processor, so they get no SoC directory, and category tagging is patchy.",
+   "answers": [
+    {
+     "name": "MACOM",
+     "aliases": [
+      "MACOM Technology Solutions",
+      "M/A-COM"
+     ]
+    },
+    {
+     "name": "Semtech",
+     "aliases": []
+    },
+    {
+     "name": "Nordic Semiconductor",
+     "aliases": [
+      "Nordic"
+     ]
+    },
+    {
+     "name": "Cirrus Logic",
+     "aliases": [
+      "Cirrus"
+     ]
+    },
+    {
+     "name": "ESS Technology",
+     "aliases": [
+      "ESS"
+     ]
+    },
+    {
+     "name": "MaxLinear",
+     "aliases": []
+    },
+    {
+     "name": "Credo",
+     "aliases": [
+      "Credo Technology",
+      "Credo Semiconductor"
+     ]
+    },
+    {
+     "name": "Astera Labs",
+     "aliases": [
+      "Astera"
+     ]
+    },
+    {
+     "name": "Synaptics",
+     "aliases": []
+    },
+    {
+     "name": "Morse Micro",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "sound/soc/codecs/Kconfig",
+     "why": "names audio chip vendors"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/net/wireless",
+     "why": "directories by wireless vendor"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "Documentation/devicetree/bindings/vendor-prefixes.yaml",
+     "why": "includes RF and audio vendors"
+    }
+   ]
+  },
+  {
+   "kind": "FPGA and programmable logic vendors",
+   "why": "FPGAs rarely boot Arm Linux themselves, so only the largest vendors with Arm SoC FPGAs appear in the device trees.",
+   "answers": [
+    {
+     "name": "Lattice Semiconductor",
+     "aliases": [
+      "Lattice"
+     ]
+    },
+    {
+     "name": "Achronix",
+     "aliases": [
+      "Achronix Semiconductor"
+     ]
+    },
+    {
+     "name": "Efinix",
+     "aliases": []
+    },
+    {
+     "name": "Gowin Semiconductor",
+     "aliases": [
+      "Gowin",
+      "GOWIN"
+     ]
+    },
+    {
+     "name": "QuickLogic",
+     "aliases": []
+    },
+    {
+     "name": "Anlogic",
+     "aliases": [
+      "Anlogic Infotech"
+     ]
+    },
+    {
+     "name": "Cologne Chip",
+     "aliases": [
+      "Cologne Chip AG"
+     ]
+    },
+    {
+     "name": "NanoXplore",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "trabucayre/openFPGALoader",
+     "path": "doc/FPGAs.yml",
+     "why": "supported FPGAs grouped by vendor"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Field-programmable_gate_array",
+     "path": "",
+     "why": "names FPGA manufacturers"
+    }
+   ]
+  },
+  {
+   "kind": "Niche microcontroller and processor makers",
+   "why": "Their 8-bit, 16-bit or unusual cores cannot run Arm Linux, and the firms are too small for reliable category tagging.",
+   "answers": [
+    {
+     "name": "Western Design Center",
+     "aliases": [
+      "WDC",
+      "The Western Design Center"
+     ]
+    },
+    {
+     "name": "XMOS",
+     "aliases": []
+    },
+    {
+     "name": "Parallax",
+     "aliases": [
+      "Parallax Inc"
+     ]
+    },
+    {
+     "name": "GreenArrays",
+     "aliases": [
+      "GreenArrays Inc"
+     ]
+    },
+    {
+     "name": "Holtek",
+     "aliases": [
+      "Holtek Semiconductor"
+     ]
+    },
+    {
+     "name": "Ambiq",
+     "aliases": [
+      "Ambiq Micro"
+     ]
+    },
+    {
+     "name": "Frontgrade Gaisler",
+     "aliases": [
+      "Gaisler",
+      "Cobham Gaisler"
+     ]
+    },
+    {
+     "name": "ELAN Microelectronics",
+     "aliases": [
+      "ELAN",
+      "EMC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+     "path": "",
+     "why": "microcontrollers grouped by manufacturer"
+    },
+    {
+     "kind": "github",
+     "ref": "zephyrproject-rtos/zephyr",
+     "path": "dts/bindings/vendor-prefixes.txt",
+     "why": "vendor list for embedded parts"
+    }
+   ]
+  }
+ ]
+}

@@ -53,3 +53,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-22
 
 - Forward filtering backward sampling (suggested: leak) — Exact block sampler, not itself a Markov chain; only a Gibbs step
+
+## 2026-12-25
+
+- Generalized Gibbs sampler (suggested: race) — the precision check: A generic descriptive name rather than a standard named method; unsure it is a distinct kind, and the closer fit is Gibbs variants like the generalized Gibbs of Liu & Sabatti, which is obscure.

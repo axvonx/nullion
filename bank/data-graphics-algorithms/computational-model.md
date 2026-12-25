@@ -6,8 +6,8 @@ id: computational-model · domain: data-graphics-algorithms · status: approved
 - Turing machine | Turing machines | TM model | Deterministic Turing machine | TM (auto)
 
 ## Works on my machine
-- Langton's ant
-  note: about 10,000 steps of chaos, then it starts building a highway. relatable.
+- PowerPoint
+  note: Turing-complete. sadly.
 
 ## Null pointer exception
 - finite automaton | finite-state machine | deterministic finite automaton | finite automata | finite state automaton | FSM | DFA | deterministic finite automata (auto)
@@ -47,6 +47,7 @@ id: computational-model · domain: data-graphics-algorithms · status: approved
 - sorting network | comparator network | Sort network | Comparison network | Sorting net (auto)
 - combinatory logic (auto)
 - CoDi (auto)
+- Langton's ant | Langton ant (auto)
 
 ## Race condition
 - communicating sequential processes | CSP (auto)
@@ -263,7 +264,7 @@ id: computational-model · domain: data-graphics-algorithms · status: approved
 - Interactive proof system (auto)
 - Pregel model (auto)
 - Abstract tile assembly model | aTAM (auto)
-- Algebraic computation tree (auto)
+- Algebraic computation tree | Algebraic decision tree (auto)
 - Beeping model (auto)
 - CESK machine (auto)
 - CONGEST model (auto)
@@ -331,16 +332,4 @@ id: computational-model · domain: data-graphics-algorithms · status: approved
   note: Hao Wang's 1957 machine can write marks but never erase them, and it is still Turing-complete.
 
 ## Inbox
-- Formal grammar (suggested: npe)
-- Context-sensitive grammar | Context-sensitive (suggested: leak)
-- Tree-adjoining grammar | Tree-adjoining (suggested: race)
-- Type-0 grammar | Type-0 (suggested: leak)
 - Type-1 grammar | Type-1 (suggested: leak)
-- Growing context-sensitive grammar (suggested: heisenbug)
-- Indexed grammar (suggested: heisenbug)
-- Linear graph grammar (suggested: heisenbug)
-- Matrix grammar (suggested: race)
-- Quantum walk (suggested: race)
-- Algebraic decision tree (suggested: race)
-- Span program (suggested: heisenbug)
-- ZINC abstract machine (suggested: heisenbug)

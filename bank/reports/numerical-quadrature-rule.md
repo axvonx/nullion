@@ -202,3 +202,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/numerical-quadrature-rule.md: 3.
 - Left for you in the Inbox: 6 (6 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-25 05:11 UTC (Sonnet; its 0 unsure to Opus, which answered 0; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Stroud's cube rules.
+- Folded into an existing answer as an alias (3): Gauss-Jacobi mechanical quadrature -> Gaussian quadrature, Chebyshev–Gauss -> Gauss–Chebyshev quadrature, Ooura–Mori method -> Ooura–Mori quadrature.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/numerical-quadrature-rule.md: 1.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

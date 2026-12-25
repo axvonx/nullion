@@ -184,20 +184,12 @@ id: aapi-computing-pioneer · domain: hardware-security-history · status: appro
   note: He devised the discrete cosine transform behind JPEG, MPEG and MP3 after the NSF turned down his 1972 proposal as too simple; the 1974 paper with Natarajan and Rao followed.
 
 ## Inbox
-- Syed Jafar (suggested: heisenbug)
-- Prabhat Mishra (suggested: heisenbug)
-- Subbarao Kambhampati (suggested: heisenbug)
 - Ming-Hsuan Yang (suggested: heisenbug)
-- Ravi Sandhu (suggested: race)
-- Guy Kawasaki (suggested: leak)
-- Crystal Lee (suggested: heisenbug)
 - Irene Mei Zhi Shum (suggested: heisenbug)
 - Jack Hsu (suggested: heisenbug)
-- Divya Narendra (suggested: heisenbug)
 - Kai Hwang (suggested: race)
 - Niki Parmar (suggested: race)
 - Jason Wei (suggested: race)
-- Jenova Chen (suggested: race)
 - Qi Lu (suggested: race)
 - Ravi Sethi (suggested: leak)
 - Yejin Choi (suggested: race)

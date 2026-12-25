@@ -264,6 +264,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:41 UTC",
    "why": "Winsock AF_RESERVED_36."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: Placeholder reserved slot in socket.h, not a named family kind."
   }
  ],
  "AF_RIF": [
@@ -357,6 +364,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:41 UTC",
    "why": "Darwin AF_UTUN."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: utun is an Apple kernel control interface (PF_SYSTEM/SYSPROTO_CONTROL), not an AF_ socket family; AF_UTUN is not defined in headers."
   }
  ]
 }

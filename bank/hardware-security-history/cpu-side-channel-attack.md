@@ -14,7 +14,7 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 - power analysis | DPA | differential power analysis | SPA | Simple Power Analysis | High-order differential power analysis (auto)
 - ZombieLoad | ZombieLoad (CVE-2018-12130) | CVE-2018-12130 (auto)
 - Spectre v1 (auto)
-- Spectre v2 (auto)
+- Spectre v2 | Spectre-BTB (auto)
 - Kocher timing attack | Kocher (auto)
 - MDS attacks (auto)
 
@@ -153,7 +153,7 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 - CacheBleed (auto)
 - Collide+Probe (auto)
 - DRAMA (auto)
-- Half&Half (auto)
+- Half&Half | Half and Half (auto)
 - Hot Pixels (auto)
 - Jump Over ASLR (auto)
 - MemJam (auto)
@@ -161,6 +161,7 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 - Prime+Scope (auto)
 - Reload+Refresh (auto)
 - SpectreRewind (auto)
+- Spectre v3a | __[CVE-2018-3640 (auto)
 
 ## Bit Flip
 - NetSpectre
@@ -169,10 +170,5 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 ## Inbox
 - LoongLeak (suggested: heisenbug)
 - RSA-PAD (suggested: heisenbug)
-- Spectre v3a | __[CVE-2018-3640 (suggested: race)
 - Haruspex (suggested: heisenbug)
-- DROWN of TLB (suggested: heisenbug)
-- Leaky.page (suggested: race)
-- Percival's hyper-threading cache attack (suggested: race)
-- Spectre-BTB (suggested: leak)
 - ThermalBleed (suggested: heisenbug)

@@ -15,14 +15,6 @@
    "when": "2026-12-06"
   }
  ],
- "ASP.NET AJAX": [
-  {
-   "source": "https://en.wikipedia.org/wiki/ASP.NET_AJAX",
-   "text": "Set of ASP.NET extensions",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "ASP.NET Dynamic Data": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_server-side_web_frameworks",
@@ -579,20 +571,6 @@
    "when": "2026-12-22"
   }
  ],
- "Gorilla": [
-  {
-   "source": "github:avelino/awesome-go README.md",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Gorilla toolkit, gorilla/mux",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Grape": [
   {
    "source": "github:TechEmpower/FrameworkBenchmarks frameworks/Ruby",
@@ -827,14 +805,6 @@
    "when": "2026-12-07"
   }
  ],
- "Microsoft Silverlight": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Microsoft_Silverlight",
-   "text": "Application framework for rich Internet applications",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Mojito": [
   {
    "source": "https://en.wikipedia.org/wiki/Mojito_%28framework%29",
@@ -970,14 +940,6 @@
    "text": "OpenLaszlo",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "OpenSilver": [
-  {
-   "source": "https://en.wikipedia.org/wiki/OpenSilver",
-   "text": "Open-source framework software",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "OpenUI5": [

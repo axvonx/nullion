@@ -19,3 +19,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-23
 
 - FCMOV (suggested: race) — Instruction covered by the cmov/fpu bits; it has no CPUID bit of its own.
+
+## 2026-12-25
+
+- CQM MBM total (suggested: heisenbug) — the precision check: A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.
+- Intel Turbo Boost (suggested: npe) — the precision check: Turbo Boost is a marketing name for dynamic frequency scaling, not a CPUID feature flag or /proc/cpuinfo flag. The CPUID Wikipedia page mentions it (the related CPUID bit is IDA, Intel Dynamic Acceleration, or 'turbo'/'ida' in cpuinfo), but the brand name itself is not the flag. Out as a brand/marketing name.

@@ -6,7 +6,7 @@ Usage: python3 -I scripts/bank/repick-womm.py --all | --drafts | <id>... [--dry-
                                               [--out FILE] [--jobs J]
 
 Sonnet sees every answer of the category by tier (Bit Flip excluded; blind: not the current picks) and proposes 0 or more picks,
-each with its kind (joke or insider) and who would type it; the Sonnet sceptic then argues against each and drops the
+each with its kind (joke or reach) and who would type it; the Sonnet sceptic then argues against each and drops the
 weak ones. A draft is edited:
   - a kept pick moves to ## Works on my machine, its `(auto)` dropped (picks are never auto);
   - a previous pick not kept goes back to ## Null pointer exception as `(auto)`, and score.py places it.
@@ -46,7 +46,7 @@ Accepted answers: {b['accepts'] or 'every named kind'}.
 Every answer in the category, by its current tier (choose from these names, spelled exactly):
 {by_tier}
 
-Reply with ONLY JSON: {{"womm": [{{"name": "<name>", "kind": "joke|insider", "why": "who types it to seem clever, and the reputation that makes it the clever answer"}}],
+Reply with ONLY JSON: {{"womm": [{{"name": "<name>", "kind": "joke|reach", "why": "who types it to be cute, and the quip that answers them"}}],
 "none": "<only when womm is empty: one sentence on why nothing passes>"}}. "womm" usually has 0 or 1 picks; more only when
 they are equally good."""
 
@@ -54,7 +54,7 @@ they are equally good."""
         w = o.get("womm") if isinstance(o, dict) else None
         if not (isinstance(w, list) and all(pipeline.womm_pick_ok(x, names) for x in w)
                 and len({x["name"] for x in w}) == len(w)):
-            raise ValueError('need "womm": distinct {name (an answer name exactly as listed), kind (joke|insider), why}')
+            raise ValueError('need "womm": distinct {name (an answer name exactly as listed), kind (joke|reach), why}')
         if not w and not (isinstance(o.get("none"), str) and o["none"].strip()):
             raise ValueError('no pick: say why in "none"')
 

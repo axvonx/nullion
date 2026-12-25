@@ -48,3 +48,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-23
 
 - biquinary coded decimal (suggested: heisenbug) — Number representation with self-checking property, not a named error code; encoding.
+
+## 2026-12-25
+
+- Snake-in-the-box code | Snake-in-the-box (suggested: heisenbug) — the precision check: Snake-in-the-box is a graph theory/coding concept (longest induced path in a hypercube), related to Gray-code-like error-detecting codes in its article, but it is a combinatorial problem and not a named error-detecting scheme used as such; the article resolves to Gray code, which is out of scope.

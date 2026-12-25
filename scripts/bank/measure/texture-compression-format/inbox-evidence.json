@@ -239,20 +239,6 @@
    "when": "2026-12-22"
   }
  ],
- "BTC": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Texture_compression",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Block Truncation Coding",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Block Truncation Coding": [
   {
    "source": "model memory",
@@ -539,28 +525,6 @@
    "when": "2026-12-22"
   }
  ],
- "RGBD": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called RGBD encoding",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "RXGB": [
-  {
-   "source": "github:FFmpeg/FFmpeg libavcodec/dds.c",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Doom 3 RXGB",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "TREC": [
   {
    "source": "model memory",
@@ -591,22 +555,6 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "VQ": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called vector quantization texture compression",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "VQ texture": [
-  {
-   "source": "model memory",
-   "under": "probe.json",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "VTC": [

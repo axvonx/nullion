@@ -5,10 +5,6 @@ id: combinatorial-optimization-heuristic · domain: data-graphics-algorithms · 
 ## Off-by-one
 - greedy algorithm | greedy heuristic (auto)
 
-## Works on my machine
-- firefly algorithm
-  note: fireflies flashing at each other until they find the optimum. the metaheuristic zoo always has room for one more animal.
-
 ## Null pointer exception
 - hill climbing | Hill-climbing optimization (auto)
 - simulated annealing (auto)
@@ -164,7 +160,7 @@ id: combinatorial-optimization-heuristic · domain: data-graphics-algorithms · 
 - Coefficient diving (auto)
 - Distance induced neighborhood search | DINS (auto)
 - Feasibility jump (auto)
-- Fisher-Jaikumar algorithm (auto)
+- Fisher-Jaikumar algorithm | Fisher-Jaikumar heuristic (auto)
 - Guided diving (auto)
 - Guillotine algorithm (auto)
 - Hierarchical Bayesian optimization algorithm | hBOA (auto)
@@ -210,7 +206,7 @@ id: combinatorial-optimization-heuristic · domain: data-graphics-algorithms · 
 - Smallest-last ordering | Smallest last (auto)
 - TabuCol (auto)
 - Welsh–Powell algorithm (auto)
-- Bacterial foraging optimization | BFO (auto)
+- Bacterial foraging optimization | BFO | Compact Bacterial Foraging Optimization (auto)
 - Convex hull insertion (auto)
 - Cross-exchange (auto)
 - Gravitational search algorithm | GSA (auto)
@@ -282,18 +278,11 @@ id: combinatorial-optimization-heuristic · domain: data-graphics-algorithms · 
 - Nearest insertion (auto)
 - Parallel tempering | replica exchange (auto)
 - Sweep algorithm (auto)
+- firefly algorithm (auto)
 
 ## Bit Flip
 - min-conflicts heuristic
   note: Minton, Johnston, Philips and Laird (1990) derived it from the neural network used to schedule Hubble Space Telescope observations and showed it solving the million-queens problem in minutes.
 
 ## Inbox
-- Espresso heuristic | Espresso heuristic logic minimizer (suggested: heisenbug)
-- Iterated conditional modes (suggested: heisenbug)
-- Feasibility pump (suggested: leak)
-- Fisher-Jaikumar heuristic (suggested: heisenbug)
-- Louvain method (suggested: race)
-- Relaxation enforced neighborhood search (suggested: heisenbug)
-- Critical ratio rule (suggested: heisenbug)
 - Path cheapest arc (suggested: heisenbug)
-- Compact Bacterial Foraging Optimization (suggested: heisenbug)

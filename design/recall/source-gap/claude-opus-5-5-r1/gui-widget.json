@@ -1,0 +1,591 @@
+{
+ "cid": "gui-widget",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Windows and classic desktop native controls",
+   "why": "The sources are web, Flutter and Android component libraries plus two Wikipedia categories, so Win32 common-control names and old desktop window parts never show up as listings.",
+   "answers": [
+    {
+     "name": "rebar",
+     "aliases": [
+      "rebar control",
+      "coolbar"
+     ]
+    },
+    {
+     "name": "pager control",
+     "aliases": [
+      "pager"
+     ]
+    },
+    {
+     "name": "hot key control",
+     "aliases": [
+      "hotkey control",
+      "hotkey field"
+     ]
+    },
+    {
+     "name": "IP address control",
+     "aliases": [
+      "IP address field"
+     ]
+    },
+    {
+     "name": "property sheet",
+     "aliases": [
+      "properties dialog"
+     ]
+    },
+    {
+     "name": "header control",
+     "aliases": [
+      "column header"
+     ]
+    },
+    {
+     "name": "month calendar",
+     "aliases": [
+      "month calendar control",
+      "calendar control"
+     ]
+    },
+    {
+     "name": "size grip",
+     "aliases": [
+      "size box",
+      "gripper",
+      "resize grip"
+     ]
+    },
+    {
+     "name": "up-down control",
+     "aliases": [
+      "updown control",
+      "spin button"
+     ]
+    },
+    {
+     "name": "animation control",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/win32",
+     "path": "desktop-src/Controls",
+     "why": "Win32 common controls index"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/win32",
+     "path": "desktop-src/Controls",
+     "why": "same docs upstream"
+    }
+   ]
+  },
+  {
+   "kind": "Apple AppKit and HIG controls",
+   "why": "No Apple source is listed, and the Flutter Cupertino folder covers only a small iOS subset, so AppKit names are missed.",
+   "answers": [
+    {
+     "name": "disclosure triangle",
+     "aliases": [
+      "disclosure control",
+      "twisty"
+     ]
+    },
+    {
+     "name": "path control",
+     "aliases": [
+      "path bar"
+     ]
+    },
+    {
+     "name": "token field",
+     "aliases": [
+      "token input"
+     ]
+    },
+    {
+     "name": "color well",
+     "aliases": []
+    },
+    {
+     "name": "level indicator",
+     "aliases": []
+    },
+    {
+     "name": "pop-up button",
+     "aliases": [
+      "popup button",
+      "pop-up menu button"
+     ]
+    },
+    {
+     "name": "pull-down button",
+     "aliases": [
+      "pull-down menu"
+     ]
+    },
+    {
+     "name": "source list",
+     "aliases": []
+    },
+    {
+     "name": "image well",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://developer.apple.com/design/human-interface-guidelines/components",
+     "path": "",
+     "why": "HIG component index"
+    },
+    {
+     "kind": "url",
+     "ref": "https://developer.apple.com/documentation/appkit/views-and-controls",
+     "path": "",
+     "why": "AppKit control list"
+    }
+   ]
+  },
+  {
+   "kind": "X11 toolkit widget names (GTK, Tk, Motif)",
+   "why": "Toolkit trees are not among the listing sources, so the names these toolkits give their widgets go unharvested.",
+   "answers": [
+    {
+     "name": "expander",
+     "aliases": []
+    },
+    {
+     "name": "info bar",
+     "aliases": [
+      "infobar"
+     ]
+    },
+    {
+     "name": "header bar",
+     "aliases": [
+      "headerbar"
+     ]
+    },
+    {
+     "name": "level bar",
+     "aliases": [
+      "levelbar"
+     ]
+    },
+    {
+     "name": "notebook",
+     "aliases": [
+      "notebook widget"
+     ]
+    },
+    {
+     "name": "paned window",
+     "aliases": [
+      "panedwindow",
+      "paned"
+     ]
+    },
+    {
+     "name": "tear-off menu",
+     "aliases": [
+      "tearoff menu"
+     ]
+    },
+    {
+     "name": "option menu",
+     "aliases": [
+      "optionmenu"
+     ]
+    },
+    {
+     "name": "scrolled window",
+     "aliases": []
+    },
+    {
+     "name": "scale",
+     "aliases": [
+      "scale widget"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "GNOME/gtk",
+     "path": "gtk",
+     "why": "gtk*.c files per widget"
+    },
+    {
+     "kind": "github",
+     "ref": "tcltk/tk",
+     "path": "doc",
+     "why": "Tk/ttk widget man pages"
+    }
+   ]
+  },
+  {
+   "kind": "Web accessibility and site patterns",
+   "why": "The component libraries ship only generic primitives, so web-page patterns named by ARIA and pattern galleries are absent.",
+   "answers": [
+    {
+     "name": "treegrid",
+     "aliases": [
+      "tree grid"
+     ]
+    },
+    {
+     "name": "meter",
+     "aliases": []
+    },
+    {
+     "name": "feed",
+     "aliases": []
+    },
+    {
+     "name": "disclosure widget",
+     "aliases": [
+      "disclosure",
+      "show/hide"
+     ]
+    },
+    {
+     "name": "window splitter",
+     "aliases": []
+    },
+    {
+     "name": "lightbox",
+     "aliases": []
+    },
+    {
+     "name": "mega menu",
+     "aliases": [
+      "megamenu"
+     ]
+    },
+    {
+     "name": "toggletip",
+     "aliases": []
+    },
+    {
+     "name": "skip link",
+     "aliases": [
+      "skip navigation link"
+     ]
+    },
+    {
+     "name": "back-to-top button",
+     "aliases": [
+      "scroll to top button"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "w3c/aria-practices",
+     "path": "content/patterns",
+     "why": "ARIA pattern dirs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://component.gallery/components/",
+     "path": "",
+     "why": "cross-system pattern index"
+    }
+   ]
+  },
+  {
+   "kind": "Enterprise and dashboard data widgets",
+   "why": "The free open-source libraries leave out commercial suites' data-heavy widgets.",
+   "answers": [
+    {
+     "name": "Gantt chart",
+     "aliases": [
+      "Gantt"
+     ]
+    },
+    {
+     "name": "pivot grid",
+     "aliases": [
+      "pivot table"
+     ]
+    },
+    {
+     "name": "kanban board",
+     "aliases": [
+      "kanban"
+     ]
+    },
+    {
+     "name": "treemap",
+     "aliases": [
+      "tree map"
+     ]
+    },
+    {
+     "name": "sparkline",
+     "aliases": []
+    },
+    {
+     "name": "gauge",
+     "aliases": [
+      "dial gauge",
+      "radial gauge"
+     ]
+    },
+    {
+     "name": "scheduler",
+     "aliases": [
+      "event calendar"
+     ]
+    },
+    {
+     "name": "query builder",
+     "aliases": [
+      "filter builder"
+     ]
+    },
+    {
+     "name": "org chart",
+     "aliases": [
+      "organization chart"
+     ]
+    },
+    {
+     "name": "heat map",
+     "aliases": [
+      "heatmap"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://js.devexpress.com/jQuery/Demos/WidgetsGallery/",
+     "path": "",
+     "why": "DevExtreme widget gallery"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.telerik.com/kendo-jquery-ui",
+     "path": "",
+     "why": "Kendo UI component list"
+    }
+   ]
+  },
+  {
+   "kind": "Game HUD elements",
+   "why": "The scope accepts game HUDs, but the sources contain no game medium at all.",
+   "answers": [
+    {
+     "name": "health bar",
+     "aliases": [
+      "HP bar",
+      "life bar"
+     ]
+    },
+    {
+     "name": "minimap",
+     "aliases": [
+      "mini-map",
+      "radar"
+     ]
+    },
+    {
+     "name": "crosshair",
+     "aliases": [
+      "reticle"
+     ]
+    },
+    {
+     "name": "hotbar",
+     "aliases": [
+      "action bar",
+      "skill bar"
+     ]
+    },
+    {
+     "name": "compass bar",
+     "aliases": [
+      "compass strip"
+     ]
+    },
+    {
+     "name": "quest tracker",
+     "aliases": [
+      "objective tracker"
+     ]
+    },
+    {
+     "name": "ammo counter",
+     "aliases": []
+    },
+    {
+     "name": "cooldown indicator",
+     "aliases": [
+      "cooldown timer"
+     ]
+    },
+    {
+     "name": "floating combat text",
+     "aliases": [
+      "damage numbers"
+     ]
+    },
+    {
+     "name": "dialogue wheel",
+     "aliases": [
+      "conversation wheel"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/HUD_(video_games)",
+     "path": "",
+     "why": "lists HUD elements"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.gameuidatabase.com/",
+     "path": "",
+     "why": "game UI element taxonomy"
+    }
+   ]
+  },
+  {
+   "kind": "Research and HCI-paper menus and widgets",
+   "why": "Widgets named in HCI papers never reach toolkits or Wikipedia categories.",
+   "answers": [
+    {
+     "name": "marking menu",
+     "aliases": []
+    },
+    {
+     "name": "toolglass",
+     "aliases": []
+    },
+    {
+     "name": "magic lens",
+     "aliases": []
+    },
+    {
+     "name": "fisheye menu",
+     "aliases": []
+    },
+    {
+     "name": "flow menu",
+     "aliases": [
+      "FlowMenu"
+     ]
+    },
+    {
+     "name": "hotbox",
+     "aliases": []
+    },
+    {
+     "name": "control menu",
+     "aliases": []
+    },
+    {
+     "name": "split menu",
+     "aliases": []
+    },
+    {
+     "name": "wave menu",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Pie_menu",
+     "path": "",
+     "why": "cites marking/flow menus"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/dblp-venues.tsv",
+     "path": "",
+     "why": "CHI/UIST venues to search"
+    }
+   ]
+  },
+  {
+   "kind": "Terminal UI widgets",
+   "why": "The scope accepts terminal UIs, but no curses or TUI library is among the listing sources.",
+   "answers": [
+    {
+     "name": "status line",
+     "aliases": [
+      "statusline"
+     ]
+    },
+    {
+     "name": "function key bar",
+     "aliases": [
+      "key bar"
+     ]
+    },
+    {
+     "name": "checklist box",
+     "aliases": [
+      "checklist"
+     ]
+    },
+    {
+     "name": "radio list",
+     "aliases": [
+      "radiolist"
+     ]
+    },
+    {
+     "name": "message box",
+     "aliases": [
+      "msgbox"
+     ]
+    },
+    {
+     "name": "input box",
+     "aliases": [
+      "inputbox"
+     ]
+    },
+    {
+     "name": "directory tree",
+     "aliases": []
+    },
+    {
+     "name": "loading indicator",
+     "aliases": [
+      "throbber"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Textualize/textual",
+     "path": "src/textual/widgets",
+     "why": "TUI widget modules"
+    },
+    {
+     "kind": "github",
+     "ref": "ratatui/ratatui",
+     "path": "ratatui-widgets/src",
+     "why": "ratatui widget list"
+    }
+   ]
+  }
+ ]
+}

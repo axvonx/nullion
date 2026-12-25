@@ -26,3 +26,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Test Refactorings (suggested: race) — Category heading in xUnit Patterns, not a pattern.
 - Value Patterns (suggested: heisenbug) — xUnit Patterns category heading, not an individual pattern.
 - Domain-driven design (suggested: leak) — Design methodology/approach, not a reusable OO design pattern.
+
+## 2026-12-25
+
+- Higher-Order Component (suggested: npe) — the precision check: A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence.

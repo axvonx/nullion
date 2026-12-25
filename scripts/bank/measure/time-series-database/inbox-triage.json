@@ -27,6 +27,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:46 UTC",
    "why": "Man Group's ArcticDB is a store built for financial time-series and tick data."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: ArcticDB (Man Group) is a DataFrame store, often used for time series, but it is not primarily a time-series database; unsure it counts. Rejected."
   }
  ],
  "Argus": [
@@ -156,6 +163,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:46 UTC",
    "why": "Heracles is a VLDB 2021 storage model for monitoring time series, not the mythological namesake."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: I can't confirm a time-series database called Heracles. The Wikipedia hit is the mythological hero. Unsure it exists as a TSDB."
   }
  ],
  "Hosted Graphite": [
@@ -165,6 +179,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:46 UTC",
    "why": "Hosted Graphite is a managed Graphite time-series service, cited by name."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Hosted Graphite is a commercial hosting service for Graphite, not a distinct store. Graphite already covers it, so it is an alias or variant."
   }
  ],
  "Hydrolix": [
@@ -395,6 +416,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:46 UTC",
    "why": "TimeUnion is a time-series store from a research paper."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: TimeUnion is a research paper design (LSM-based time-series store for cloud), but I'm not sure it's cited as a named store; unsure it exists as a distinct named system."
   }
  ],
  "Timescale Cloud": [
@@ -486,6 +514,14 @@
    "verdict": "alias",
    "when": "2026-12-22 21:46 UTC",
    "why": "Repo URL of Mixer's μts project"
+  },
+  {
+   "of": "μts",
+   "outcome": "aliased to μts",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Repo URL of Mixer's μts project"
   }
  ],
  "https://github.com/pinusdb/pinusdb": [
@@ -537,6 +573,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:46 UTC",
    "why": "Richard Artoul's experimental TSDB built on FoundationDB, named project"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: A bare URL, not a name. The project is tsdb-layer, a prototype, and the URL form is not an answer."
   }
  ],
  "https://github.com/traildb/traildb": [

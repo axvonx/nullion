@@ -77,14 +77,6 @@
    "when": "2026-12-22"
   }
  ],
- "Box2DWeb": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called box2dweb",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "CryPhysics": [
   {
    "source": "https://en.wikipedia.org/wiki/Physics_engine",
@@ -149,9 +141,7 @@
    "under": "named by claude-opus-5-5-r1; also called Fisix Engine",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Fisix Engine": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Fisix",

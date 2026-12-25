@@ -73,22 +73,6 @@
    "when": "2026-12-22"
   }
  ],
- "Best-fit bin packing": [
-  {
-   "source": "model memory",
-   "under": "memory.json (?)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Bin-packing scheduling": [
-  {
-   "source": "model memory",
-   "under": "calibration probe (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Blind Equal Throughput": [
   {
    "source": "url:https://www.nsnam.org/docs/models/html/lte-design.html",
@@ -407,14 +391,6 @@
    "when": "2026-12-22"
   }
  ],
- "Fixed_PEDF": [
-  {
-   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
-   "text": "Fixed_PEDF",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "FlashFQ": [
   {
    "source": "model memory",
@@ -445,9 +421,7 @@
    "text": "G_FL",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "G_FL_ZL": [
+  },
   {
    "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
    "text": "G_FL_ZL",
@@ -561,14 +535,6 @@
    "when": "2026-12-22"
   }
  ],
- "LB_P_EDF": [
-  {
-   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
-   "text": "LB_P_EDF",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "LLREF": [
   {
    "source": "github:MaximeCheramy/simso simso/schedulers",
@@ -587,9 +553,7 @@
    "text": "LLREF",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "LLREF2": [
+  },
   {
    "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
    "text": "LLREF2",
@@ -704,14 +668,6 @@
    "when": "2026-12-22"
   }
  ],
- "P-EDF-WF": [
-  {
-   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
-   "text": "P_EDF_WF",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "PARDA": [
   {
    "source": "model memory",
@@ -754,14 +710,6 @@
    "when": "2026-12-22"
   }
  ],
- "P_EDF2": [
-  {
-   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
-   "text": "P_EDF2",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Parallel depth-first scheduling": [
   {
    "source": "model memory",
@@ -788,6 +736,30 @@
   {
    "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
    "text": "P_EDF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "Fixed_PEDF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "LB_P_EDF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "P_EDF_WF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "P_EDF2",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -896,6 +868,12 @@
   {
    "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
    "text": "RUN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "WC_RUN",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -1169,6 +1147,12 @@
    "text": "U_EDF",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
+   "text": "WC_U_EDF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Virtual Token Counter": [
@@ -1176,22 +1160,6 @@
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called VTC",
    "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "WC-RUN": [
-  {
-   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
-   "text": "WC_RUN",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "WC-U-EDF": [
-  {
-   "source": "https://github.com/MaximeCheramy/simso/simso/schedulers",
-   "text": "WC_U_EDF",
-   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],

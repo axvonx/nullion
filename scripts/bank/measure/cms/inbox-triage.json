@@ -703,6 +703,16 @@
    "verdict": "unsure",
    "when": "2026-12-24 17:33 UTC",
    "why": "Unknown product; only a bare W3Techs listing."
+  },
+  {
+   "first_why": "CLUB View is obscure; unclear product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Unknown product; only a bare W3Techs listing."
   }
  ],
  "CM News": [
@@ -1947,6 +1957,16 @@
    "verdict": "unsure",
    "when": "2026-12-24 17:33 UTC",
    "why": "Flok seems to be a loyalty-app company; its product's CMS status is unclear."
+  },
+  {
+   "first_why": "Flok is a company; unclear whether product is a CMS.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Flok seems to be a loyalty-app company; its product's CMS status is unclear."
   }
  ],
  "Flotiq": [
@@ -2510,6 +2530,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:33 UTC",
    "why": "Helpjuice publishes hosted knowledge-base sites; the knowledge-base publisher sub-kind covers it."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Knowledge-base SaaS, not a CMS or site builder; no source line supports it."
   }
  ],
  "Hero Foodie": [
@@ -3390,6 +3417,16 @@
    "verdict": "unsure",
    "when": "2026-12-24 17:33 UTC",
    "why": "Possibly a gambling-site platform; cannot confirm it is a CMS."
+  },
+  {
+   "first_why": "Obscure; can't identify the product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Possibly a gambling-site platform; cannot confirm it is a CMS."
   }
  ],
  "Maakum": [
@@ -3653,6 +3690,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:33 UTC",
    "why": "Hosted documentation publishing platform; W3Techs lists it as a CMS."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Mintlify is a documentation platform (docs hosting/generator), listed by w3techs, but scope puts documentation generators out; though knowledge-base publishers like GitBook are listed as sub-kind, so borderline. Real product, hosted docs builder with web editor; accept as knowledge-base publisher."
   }
  ],
  "Mobirise": [
@@ -4319,6 +4363,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:33 UTC",
    "why": "Pika (pika.page) is a hosted blogging platform and simple website builder."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Unsure pika.page exists as a site builder; the Wikipedia Pika is an animal, and the name is ambiguous with Pika AI video. Not confident it is real."
   }
  ],
  "Pinegrow": [
@@ -4711,6 +4762,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:33 UTC",
    "why": "ReadMe (readme.com) is a hosted developer documentation publisher, an in-scope sub-kind."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: No evidence it exists as a CMS; ReadMe (readme.com) is an API documentation platform, and the Wikipedia hit is README the file. Out as a documentation publisher/generic term."
   }
  ],
  "Ready Pro": [
@@ -5048,6 +5106,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Pika (Unsure pika.page exists as a site builder; the Wikipedia Pika is an animal, and the name is ambiguous with Pika AI video. Not confident it is real.)",
    "verdict": "unsure",
    "when": "2026-12-24 17:33 UTC",
+   "why": "Only mentioned on a talk page; cannot verify the product."
+  },
+  {
+   "first_why": "Shaoshiva is a Java CMS mentioned only on a talk page; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Only mentioned on a talk page; cannot verify the product."
   }
  ],

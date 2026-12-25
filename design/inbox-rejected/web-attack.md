@@ -42,3 +42,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Capturing other users' requests (suggested: npe) — Section heading describing a smuggling use, not a named attack.
 - HTTP/2 downgrading (suggested: race) — Proxy translation mechanism enabling smuggling, not itself an attack.
 - Web LLM attacks (suggested: race) — LLM attacks are not web protocol attacks; mis-scraped from nav link.
+
+## 2026-12-25
+
+- Access token injection (suggested: race) — the precision check: Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.
+- Filejacking (suggested: heisenbug) — the precision check: Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.
+- Frame counting (suggested: leak) — the precision check: Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.

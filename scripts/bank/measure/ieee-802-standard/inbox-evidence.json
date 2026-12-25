@@ -7,22 +7,6 @@
    "when": "2026-12-06"
   }
  ],
- "100BASE-T1L": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
-   "text": "100BASE-T1L",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "10BASE-T1M": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
-   "text": "10BASE-T1M",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "802.11": [
   {
    "source": "https://en.wikipedia.org/wiki/IEEE_802.11",
@@ -221,6 +205,14 @@
    "text": "bd",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  }
+ ],
+ "802.11be": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.11",
+   "text": "Extremely High Throughput</span>\"}]]}'>EHT -OFDMA",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "802.11bf": [
@@ -841,9 +833,7 @@
    "text": "IEEE 802.1DP-2025 / SAE AS 6675",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "802.1DP [ edit ]": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/IEEE_802.1",
    "text": "802.1DP [ edit ]",
@@ -1413,6 +1403,14 @@
    "when": "2026-12-07"
   }
  ],
+ "802.21": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802",
+   "text": "media-independent handover",
+   "via": "authority-finds.py (ieee-802-standard.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
  "802.22a": [
   {
    "source": "model memory",
@@ -1501,6 +1499,12 @@
    "text": "802.3-2022",
    "via": "numeric recheck 2026-12-07",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
+   "text": "Ethernet standard",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "802.3ac": [
@@ -2119,15 +2123,13 @@
    "when": "2026-12-22"
   }
  ],
- "Ethernet (IEEE 802.3)": [
+ "Ethernet in the first mile": [
   {
    "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
-   "text": "Ethernet standard",
+   "text": "EPON",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Ethernet in the First Mile (IEEE 802.3ah)": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
    "text": "First mile",
@@ -2139,14 +2141,6 @@
    "text": "First mile",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Ethernet in the first mile": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
-   "text": "EPON",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "Fast Ethernet": [
@@ -2529,14 +2523,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/IEEE_802.11",
    "text": "IEEE 802.11bc",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "IEEE 802.11be (Extremely High Throughput)": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.11",
-   "text": "Extremely High Throughput</span>\"}]]}'>EHT -OFDMA",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -3278,14 +3264,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called IEEE 802.19.1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "IEEE 802.19.3": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called IEEE 802.19.3",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -4092,14 +4070,6 @@
    "when": "2026-12-06"
   }
  ],
- "IEEE 802.1Qcy-2019": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
-   "text": "IEEE 802.1Qcy-2019",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "IEEE 802.1Qdd": [
   {
    "source": "url:https://en.wikipedia.org/wiki/Time-Sensitive_Networking",
@@ -4182,14 +4152,6 @@
    "under": "Wikipedia Category:IEEE standards (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "IEEE 802.21 (Media Independent Handover)": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802",
-   "text": "media-independent handover",
-   "via": "authority-finds.py (ieee-802-standard.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "IEEE 802.21.1": [
@@ -4436,6 +4398,12 @@
    "text": "802.3da",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
+   "text": "10BASE-T1M",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "IEEE 802.3db": [
@@ -4510,6 +4478,12 @@
   {
    "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
    "text": "802.3dg",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
+   "text": "100BASE-T1L",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }

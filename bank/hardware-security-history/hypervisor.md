@@ -5,10 +5,6 @@ id: hypervisor · domain: hardware-security-history · status: approved
 ## Off-by-one
 - VirtualBox | vbox | Oracle VirtualBox | Oracle VM VirtualBox | Sun VirtualBox | Sun xVM VirtualBox | InnoTek VirtualBox | VM VirtualBox (auto)
 
-## Works on my machine
-- bhyve | FreeBSD bhyve
-  note: the FreeBSD answer. bonus point if you said it 'beehive' out loud.
-
 ## Null pointer exception
 - Parallels Desktop | Parallels | Parallels Desktop for Mac (auto)
 - VMware Workstation | VMware Workstation Pro | Workstation Pro | VMware Workstation 5.5 | VMware Workstation 6.0 | VMware Workstation 7.0 and 8.0 | VMware (auto)
@@ -140,7 +136,7 @@ id: hypervisor · domain: hardware-security-history · status: approved
 - PHYP | Power Hypervisor (auto)
 - VxWorks Hypervisor (auto)
 - mythril (auto)
-- Amdahl Multiple Domain Facility (auto)
+- Amdahl Multiple Domain Facility | Multiple Domain Facility (auto)
 - Bao (auto)
 - CertiKOS (auto)
 - Huawei FusionCompute | FusionCompute (auto)
@@ -175,15 +171,13 @@ id: hypervisor · domain: hardware-security-history · status: approved
 - EmbeddedXEN (auto)
 - UTM (auto)
 - BitVisor (auto)
+- bhyve | FreeBSD bhyve (auto)
 
 ## Bit Flip
 - Denali
   note: Whitaker, Shaw and Gribble's OSDI 2002 paper is credited as the first use of 'paravirtualization' in the literature, a year before Xen made it famous.
 
 ## Inbox
-- Merge (suggested: race)
-- Win4Lin (suggested: race)
-- Multiple Domain Facility (suggested: race)
 - HOSS (suggested: heisenbug)
 - go-microvm (suggested: race)
 - vbh (suggested: heisenbug)

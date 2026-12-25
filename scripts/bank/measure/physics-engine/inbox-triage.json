@@ -85,6 +85,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:15 UTC",
    "why": "Box2DWeb is a named JavaScript port of Box2D, like Planck.js."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry."
   }
  ],
  "Drake": [
@@ -143,6 +150,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Box2DWeb (Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry.)",
    "verdict": "alias",
    "when": "2026-12-22 23:15 UTC",
+   "why": "Same engine as Fisix, just with Engine appended."
+  },
+  {
+   "of": "Fisix",
+   "outcome": "aliased to Fisix",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
    "why": "Same engine as Fisix, just with Engine appended."
   }
  ],

@@ -1358,3 +1358,34 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - SGP.32 (suggested: heisenbug) — GSMA specification number, not a protocol name.
 - TETRA (suggested: race) — Trunked radio system standard suite, not a single protocol.
 - wlancertextn (suggested: heisenbug) — wlancertextn is an ASN.1 module name, not a protocol.
+
+## 2026-12-25
+
+- OTN (suggested: race) — the precision check: No source line; OTN (Optical Transport Network, ITU-T G.709) is a transport network standard/hierarchy, not clearly a communication protocol; unsure. Tier label also not a valid tier.
+- NSP | NSP Network Service Part (suggested: heisenbug) — the precision check: Ambiguous: only a disambiguation page, no source line. Could be Network Service Part (an OSI concept) or XNS/DECnet NSP; unsure it is a distinct protocol name. Judged from memory, unsure.
+- E-carrier (suggested: race) — the precision check: E-carrier is a physical/digital telecom transmission hierarchy (E1 etc.), listed on the OSI protocols page, but it is a carrier system standard (ITU G.703/G.704), not a communication protocol in the usual sense. Borderline; rejecting.
+- DSP (suggested: heisenbug) — the precision check: Ambiguous; Wireshark dissector name for Directory System Protocol (X.500 DSP) is only inferred, and the evidence lists only a bare file/service name with a disambiguation page. Unsure it stands as a name; also the tier is far too deep for a bare acronym.
+- MPM (suggested: heisenbug) — the precision check: IANA port entry (Message Processing Module); the Wikipedia page is only a disambiguation. Names a module, not a clearly documented protocol.
+- Privacy-Enhanced Mail (PEM) | RFC 1421 (suggested: race) — the precision check: RFC 1421 specifies message encryption and authentication procedures and a format for email, not a communication protocol; it is also a message/encoding format.
+- One-Time Password System (OTP) | RFC 1938 (suggested: leak) — the precision check: RFC 1938 (S/KEY-style OTP) is an authentication mechanism listed in the RFC index; it is a system for authentication, not clearly a communication protocol. Unsure; lean reject.
+- SLAAC | RFC 2462 (suggested: race) — the precision check: Alias of IPv6 Stateless Address Autoconfiguration (RFC 4862), which is the same thing; duplicate entry, so SLAAC is the abbreviation form.
+- Routing Policy System Replication | RFC 2769 (suggested: heisenbug) — the precision check: RFC 2769 describes a replication procedure for routing policy databases (RPSL/IRR), not a distinctly named protocol; a descriptive title.
+- ALTS (suggested: heisenbug) — the precision check: Google's Application Layer Transport Security is an authentication and encryption system, but it is a transport security handshake protocol used by Google; the Wikipedia description is 'Authentication and encryption system'. Borderline; rejected as not a clearly named network protocol.
+- Certificate Transparency (suggested: race) — the precision check: A system of public logs/framework (RFC 6962), not a communication protocol by name; out of scope.
+- Dedicated short-range communications (suggested: race) — the precision check: A general type of wireless communication, not a single named protocol; the protocol stack is WAVE/IEEE 802.11p.
+- DKIM | DomainKeys Identified Mail (suggested: race) — the precision check: DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope.
+- GPRS (suggested: npe) — the precision check: A mobile data service/network technology, not itself a named protocol; its protocols are GTP and LLC. Wikipedia describes it as a service, so it is out of scope.
+- GSM (suggested: npe) — the precision check: A cellular network standard rather than a single protocol; the evidence describes it as a telephone network standard. Out of scope for a protocol answer.
+- H.235 (suggested: heisenbug) — the precision check: H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number.
+- H.241 (suggested: heisenbug) — the precision check: H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name.
+- H.460 (suggested: heisenbug) — the precision check: H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name.
+- Military Message Handling System (suggested: heisenbug) — the precision check: MMHS is a messaging system/standard (STANAG 4406) rather than a clearly named protocol; the article describes a system, not a protocol per se.
+- MulteFire (suggested: heisenbug) — the precision check: An LTE-based wireless technology/networking standard for unlicensed spectrum, not a named communication protocol; source line is a description.
+- WaveLAN (suggested: heisenbug) — the precision check: WaveLAN is a family of proprietary wireless networking hardware/products by NCR/AT&T, not a named protocol; it is a product line.
+- WebRTC (suggested: race) — the precision check: The source describes WebRTC as an API for browser-to-browser communication, and APIs are Out under the scope spec. It is a framework that bundles several protocols, not a protocol itself.
+- HELLO (suggested: race) — the precision check: HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type.
+- MOST (suggested: race) — the precision check: MOST (Media Oriented Systems Transport) is a vehicle bus, not a network protocol under the scope; the source line is 'None'. Disambiguation page only.
+- H1 (suggested: heisenbug) — the precision check: Ambiguous bare name; the Vehicle_bus list entry refers to a fieldbus (Foundation Fieldbus H1) but 'H1' alone is not the protocol's name, and Wireshark packet-h1 is a Siemens H1 protocol; too ambiguous/generic as a name.
+- HSE (suggested: race) — the precision check: Bare 'HSE' is a disambiguation page; the vehicle-bus list entry is unclear and likely refers to Foundation Fieldbus High Speed Ethernet, but the bare acronym is not reliably identified. Unsure, so reject.
+- charging_ase (suggested: heisenbug) — the precision check: A Wireshark dissector file name (packet-charging_ase), with underscore; it is not the protocol's own name. The protocol is the Charging Application Service Element, and this is a file-name alias.
+- p772 (suggested: heisenbug) — the precision check: A Wireshark dissector file name for STANAG 4406/ITU-T P772 military messaging; it is a file-name alias, not the protocol's own name form.

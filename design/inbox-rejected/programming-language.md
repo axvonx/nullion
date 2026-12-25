@@ -33,3 +33,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-22
 
 - ASSIST (suggested: heisenbug) — ASSIST is an IBM 370 assembler/interpreter program for students, not a language.
+
+## 2026-12-25
+
+- SPL (suggested: leak) — the precision check: No source line; ambiguous disambiguation page. SPL (Stack Programming Language / Spiral/Shakespeare variants) cannot be confirmed as one specific language, so unsure.
+- PEBL (suggested: heisenbug) — the precision check: The found line refers to PEBL the open source software program (psychology experiment battery); the Wikipedia article is software, though it has a PEBL scripting language; the listed item is software, not a language.

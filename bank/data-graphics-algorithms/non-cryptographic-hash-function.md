@@ -7,6 +7,10 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - MurmurHash | MurmurHash1 | MurmurHash2 | MurmurHash3 | PMurHash | Murmur | Murmur3 | Murmur2 | MurmurHash2_160 | PMurHash32 | MurmurHash64A | MurmurHash64B (auto)
   note: Austin Appleby's fast hash — the first non-crypto name almost every engineer thinks of.
 
+## Works on my machine
+- hashtag
+  note: a hash, yes. a function, no.
+
 ## Null pointer exception
 - CRC64 (auto)
 - Rabin-Karp rolling hash | rolling hash | polynomial rolling hash | Rabin-Karp hash | Rolling hashing (auto)
@@ -132,17 +136,17 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - ntHash (auto)
 - r5 hash (auto)
 - CRC-16/ARC (auto)
-- CRC-16/MODBUS (auto)
-- CRC-16/XMODEM (auto)
+- CRC-16/MODBUS | Modbus CRC (auto)
+- CRC-16/XMODEM | XMODEM CRC (auto)
 - Fletcher-2 (auto)
 - jhash (auto)
 - AP hash | Arash Partow hash (auto)
-- CRC-15/CAN (auto)
+- CRC-15/CAN | CAN CRC (auto)
 - CRC-16/KERMIT (auto)
 - CRC-64/ISO (auto)
 - CRC-64/XZ (auto)
 - CRC-8/MAXIM-DOW | Dallas CRC-8 (auto)
-- CRC-T10DIF (auto)
+- CRC-T10DIF | T10-DIF CRC (auto)
 - ChibiHash (auto)
 - DEK hash (auto)
 - GNU hash (auto)
@@ -182,6 +186,3 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - T1HA2 (atonce 128-bit) | t1ha2_atonce128 (suggested: heisenbug)
 - T1HA2 (stream) (suggested: heisenbug)
 - T1HA2 (stream 128-bit) | t1ha2_stream128 (suggested: heisenbug)
-- TLSH (suggested: heisenbug)
-- ssdeep (suggested: race)
-- xfs_da_hashname (suggested: heisenbug)

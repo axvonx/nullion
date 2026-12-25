@@ -1,0 +1,477 @@
+{
+ "cid": "browser-extension",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "web developer and code-host helper extensions",
+   "why": "Wikipedia's extension and software categories have articles for almost no small dev tools, so framework devtools, inspectors and GitHub enhancers stay unlisted.",
+   "answers": [
+    {
+     "name": "Vue.js devtools",
+     "aliases": [
+      "Vue Devtools",
+      "Vue DevTools"
+     ]
+    },
+    {
+     "name": "Angular DevTools",
+     "aliases": [
+      "Augury"
+     ]
+    },
+    {
+     "name": "Apollo Client Devtools",
+     "aliases": [
+      "Apollo DevTools"
+     ]
+    },
+    {
+     "name": "ColorZilla",
+     "aliases": []
+    },
+    {
+     "name": "JSONView",
+     "aliases": [
+      "JSON View"
+     ]
+    },
+    {
+     "name": "WhatFont",
+     "aliases": []
+    },
+    {
+     "name": "EditThisCookie",
+     "aliases": [
+      "Edit This Cookie"
+     ]
+    },
+    {
+     "name": "ModHeader",
+     "aliases": []
+    },
+    {
+     "name": "Octotree",
+     "aliases": []
+    },
+    {
+     "name": "Refined GitHub",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/awesome-vue",
+     "path": "README.md",
+     "why": "lists Vue devtools extensions"
+    },
+    {
+     "kind": "github",
+     "ref": "stefanbuck/awesome-browser-extensions-for-github",
+     "path": "README.md",
+     "why": "enumerates GitHub-enhancing extensions"
+    },
+    {
+     "kind": "local",
+     "ref": "src/awesome-javascript",
+     "path": "README.md",
+     "why": "debugging and devtools sections"
+    }
+   ]
+  },
+  {
+   "kind": "streaming, social and gaming site enhancers",
+   "why": "Fan-made enhancers for Twitch, Reddit, Steam and video sites rarely get Wikipedia articles, so the category sources miss them.",
+   "answers": [
+    {
+     "name": "BetterTTV",
+     "aliases": [
+      "BTTV",
+      "Better Twitch TV"
+     ]
+    },
+    {
+     "name": "FrankerFaceZ",
+     "aliases": [
+      "FFZ"
+     ]
+    },
+    {
+     "name": "7TV",
+     "aliases": []
+    },
+    {
+     "name": "Reddit Enhancement Suite",
+     "aliases": [
+      "RES"
+     ]
+    },
+    {
+     "name": "Video Speed Controller",
+     "aliases": []
+    },
+    {
+     "name": "Teleparty",
+     "aliases": [
+      "Netflix Party"
+     ]
+    },
+    {
+     "name": "Augmented Steam",
+     "aliases": [
+      "Enhanced Steam"
+     ]
+    },
+    {
+     "name": "DeArrow",
+     "aliases": []
+    },
+    {
+     "name": "Unhook",
+     "aliases": []
+    },
+    {
+     "name": "Social Fixer",
+     "aliases": [
+      "Social Fixer for Facebook"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://addons.mozilla.org/en-US/firefox/search/?promoted=recommended&sort=users&type=extension",
+     "path": "",
+     "why": "AMO recommended extensions by users"
+    },
+    {
+     "kind": "url",
+     "ref": "https://chromewebstore.google.com/category/extensions/lifestyle/entertainment",
+     "path": "",
+     "why": "Chrome store entertainment category"
+    }
+   ]
+  },
+  {
+   "kind": "legacy Firefox XUL add-ons and IE-era toolbars",
+   "why": "Pre-2017 XUL add-ons and old toolbars were removed from the galleries, and the current Wikipedia categories focus on WebExtensions.",
+   "answers": [
+    {
+     "name": "DownThemAll!",
+     "aliases": [
+      "DownThemAll",
+      "DTA"
+     ]
+    },
+    {
+     "name": "FlashGot",
+     "aliases": []
+    },
+    {
+     "name": "Tab Mix Plus",
+     "aliases": []
+    },
+    {
+     "name": "ScrapBook",
+     "aliases": []
+    },
+    {
+     "name": "Xmarks",
+     "aliases": [
+      "Foxmarks"
+     ]
+    },
+    {
+     "name": "Video DownloadHelper",
+     "aliases": []
+    },
+    {
+     "name": "Stylish",
+     "aliases": []
+    },
+    {
+     "name": "StumbleUpon Toolbar",
+     "aliases": [
+      "StumbleUpon"
+     ]
+    },
+    {
+     "name": "Google Toolbar",
+     "aliases": []
+    },
+    {
+     "name": "FireFTP",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://web.archive.org/web/2012/https://addons.mozilla.org/en-US/firefox/extensions/?sort=users",
+     "path": "",
+     "why": "archived AMO most-users list of the XUL era"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet Explorer add-ons",
+     "path": "",
+     "why": "toolbars of the IE era"
+    }
+   ]
+  },
+  {
+   "kind": "shopping, coupon and price trackers",
+   "why": "Commercial cashback and price tools appear under shopping or company articles, not in the extension categories.",
+   "answers": [
+    {
+     "name": "Keepa",
+     "aliases": [
+      "Keepa - Amazon Price Tracker"
+     ]
+    },
+    {
+     "name": "The Camelizer",
+     "aliases": [
+      "camelcamelcamel",
+      "Camelizer"
+     ]
+    },
+    {
+     "name": "Rakuten Cashback",
+     "aliases": [
+      "Rakuten",
+      "Ebates"
+     ]
+    },
+    {
+     "name": "Capital One Shopping",
+     "aliases": [
+      "Wikibuy"
+     ]
+    },
+    {
+     "name": "Karma",
+     "aliases": [
+      "Karma Shopping"
+     ]
+    },
+    {
+     "name": "Avast SafePrice",
+     "aliases": [
+      "SafePrice"
+     ]
+    },
+    {
+     "name": "InvisibleHand",
+     "aliases": []
+    },
+    {
+     "name": "RetailMeNot Deal Finder",
+     "aliases": [
+      "RetailMeNot"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://chromewebstore.google.com/category/extensions/lifestyle/shopping",
+     "path": "",
+     "why": "Chrome store shopping category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://addons.mozilla.org/en-US/firefox/extensions/category/shopping/",
+     "path": "",
+     "why": "AMO shopping category"
+    }
+   ]
+  },
+  {
+   "kind": "AI assistant extensions (2023 onward)",
+   "why": "These appeared after 2022 and have few Wikipedia articles, so the categories have not caught them.",
+   "answers": [
+    {
+     "name": "Merlin",
+     "aliases": [
+      "Merlin AI"
+     ]
+    },
+    {
+     "name": "Monica",
+     "aliases": [
+      "Monica AI"
+     ]
+    },
+    {
+     "name": "Sider",
+     "aliases": [
+      "Sider AI"
+     ]
+    },
+    {
+     "name": "HARPA AI",
+     "aliases": [
+      "HARPA"
+     ]
+    },
+    {
+     "name": "MaxAI",
+     "aliases": [
+      "MaxAI.me"
+     ]
+    },
+    {
+     "name": "WebChatGPT",
+     "aliases": []
+    },
+    {
+     "name": "ChatGPT for Google",
+     "aliases": []
+    },
+    {
+     "name": "AIPRM",
+     "aliases": [
+      "AIPRM for ChatGPT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "humanloop/awesome-chatgpt",
+     "path": "README.md",
+     "why": "browser extensions section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://chromewebstore.google.com/category/extensions/productivity/tools",
+     "path": "",
+     "why": "Chrome store tools category"
+    }
+   ]
+  },
+  {
+   "kind": "translation and language-learning extensions",
+   "why": "Language tools, many from non-US vendors, are filed under linguistics or the vendor and not under browser extensions.",
+   "answers": [
+    {
+     "name": "Google Translate",
+     "aliases": [
+      "Google Translate extension"
+     ]
+    },
+    {
+     "name": "DeepL",
+     "aliases": [
+      "DeepL Translate"
+     ]
+    },
+    {
+     "name": "Immersive Translate",
+     "aliases": []
+    },
+    {
+     "name": "Mate Translate",
+     "aliases": []
+    },
+    {
+     "name": "ImTranslator",
+     "aliases": []
+    },
+    {
+     "name": "Language Reactor",
+     "aliases": [
+      "Language Learning with Netflix"
+     ]
+    },
+    {
+     "name": "Rikaikun",
+     "aliases": [
+      "Rikaichamp",
+      "10ten Japanese Reader"
+     ]
+    },
+    {
+     "name": "Yomichan",
+     "aliases": [
+      "Yomitan"
+     ]
+    },
+    {
+     "name": "Toucan",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://addons.mozilla.org/en-US/firefox/extensions/category/language-support/",
+     "path": "",
+     "why": "AMO language support category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://chromewebstore.google.com/category/extensions/productivity/education",
+     "path": "",
+     "why": "Chrome store education category"
+    }
+   ]
+  },
+  {
+   "kind": "screenshot and screen-recording extensions",
+   "why": "Capture tools are listed as products of their vendors, so the extension and privacy categories never reach them.",
+   "answers": [
+    {
+     "name": "Awesome Screenshot",
+     "aliases": []
+    },
+    {
+     "name": "GoFullPage",
+     "aliases": [
+      "Full Page Screen Capture"
+     ]
+    },
+    {
+     "name": "Nimbus Screenshot",
+     "aliases": [
+      "Nimbus Screenshot & Screen Video Recorder"
+     ]
+    },
+    {
+     "name": "Lightshot",
+     "aliases": []
+    },
+    {
+     "name": "Loom",
+     "aliases": [
+      "Loom for Chrome"
+     ]
+    },
+    {
+     "name": "Screencastify",
+     "aliases": []
+    },
+    {
+     "name": "FireShot",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://chromewebstore.google.com/category/extensions/productivity/tools",
+     "path": "",
+     "why": "Chrome store tools category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://addons.mozilla.org/en-US/firefox/extensions/category/photos-music-videos/",
+     "path": "",
+     "why": "AMO photos and media category"
+    }
+   ]
+  }
+ ]
+}

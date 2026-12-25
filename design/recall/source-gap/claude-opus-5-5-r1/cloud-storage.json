@@ -1,0 +1,408 @@
+{
+ "cid": "cloud-storage",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Chinese, Russian and Korean regional drives",
+   "why": "The harvested categories and comparison lists are English Wikipedia pages, and they cover few services that are big only in China, Russia or Korea.",
+   "answers": [
+    {
+     "name": "Aliyun Drive",
+     "aliases": [
+      "Alibaba Cloud Drive",
+      "Alipan",
+      "阿里云盘"
+     ]
+    },
+    {
+     "name": "Quark Drive",
+     "aliases": [
+      "Quark Cloud Drive",
+      "夸克网盘"
+     ]
+    },
+    {
+     "name": "Tencent Weiyun",
+     "aliases": [
+      "Weiyun",
+      "微云"
+     ]
+    },
+    {
+     "name": "115 Cloud",
+     "aliases": [
+      "115网盘",
+      "115.com"
+     ]
+    },
+    {
+     "name": "123pan",
+     "aliases": [
+      "123云盘"
+     ]
+    },
+    {
+     "name": "Nutstore",
+     "aliases": [
+      "Jianguoyun",
+      "坚果云"
+     ]
+    },
+    {
+     "name": "TeraBox",
+     "aliases": [
+      "Dubox"
+     ]
+    },
+    {
+     "name": "Cloud Mail.ru",
+     "aliases": [
+      "Mail.ru Cloud",
+      "Облако Mail.ru"
+     ]
+    },
+    {
+     "name": "Naver MYBOX",
+     "aliases": [
+      "N Drive",
+      "Naver N Drive"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://zh.wikipedia.org/wiki/网络硬盘",
+     "path": "",
+     "why": "Chinese article listing domestic netdisk services"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ru.wikipedia.org/wiki/Облачное_хранилище_данных",
+     "path": "",
+     "why": "Russian article listing Russian cloud drives"
+    }
+   ]
+  },
+  {
+   "kind": "Phone-maker and store ecosystem drives",
+   "why": "Device-bundled clouds are filed under their vendor's pages, not under the cloud storage categories.",
+   "answers": [
+    {
+     "name": "Huawei Cloud",
+     "aliases": [
+      "Huawei Mobile Cloud"
+     ]
+    },
+    {
+     "name": "Xiaomi Cloud",
+     "aliases": [
+      "Mi Cloud"
+     ]
+    },
+    {
+     "name": "Amazon Photos",
+     "aliases": [
+      "Prime Photos"
+     ]
+    },
+    {
+     "name": "Amazon Drive",
+     "aliases": [
+      "Amazon Cloud Drive"
+     ]
+    },
+    {
+     "name": "HeyTap Cloud",
+     "aliases": [
+      "OPPO Cloud"
+     ]
+    },
+    {
+     "name": "vivo Cloud",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Amazon (company)",
+     "path": "",
+     "why": "lists Amazon Drive and Amazon Photos"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Amazon_Drive",
+     "path": "",
+     "why": "covers the Amazon Cloud Drive and Amazon Photos lineage"
+    }
+   ]
+  },
+  {
+   "kind": "Telecom, ISP and webmail drives (mostly European)",
+   "why": "Storage bundled with phone, ISP or webmail accounts sits on the telecom's own pages, and it is rarely in the English file hosting categories.",
+   "answers": [
+    {
+     "name": "MagentaCLOUD",
+     "aliases": [
+      "Telekom Mediencenter",
+      "Telekom Cloud"
+     ]
+    },
+    {
+     "name": "HiDrive",
+     "aliases": [
+      "Strato HiDrive",
+      "IONOS HiDrive"
+     ]
+    },
+    {
+     "name": "GMX Cloud",
+     "aliases": [
+      "GMX MediaCenter"
+     ]
+    },
+    {
+     "name": "WEB.DE Online-Speicher",
+     "aliases": [
+      "WEB.DE Cloud"
+     ]
+    },
+    {
+     "name": "Swisscom myCloud",
+     "aliases": [
+      "myCloud"
+     ]
+    },
+    {
+     "name": "Verizon Cloud",
+     "aliases": []
+    },
+    {
+     "name": "Le Cloud d'Orange",
+     "aliases": [
+      "Orange Cloud"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://de.wikipedia.org/wiki/Filehosting",
+     "path": "",
+     "why": "German article listing German online storage services"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Deutsche Telekom",
+     "path": "",
+     "why": "includes MagentaCLOUD"
+    }
+   ]
+  },
+  {
+   "kind": "NAS-vendor sync software",
+   "why": "Sync apps that ship with network-attached storage boxes are classed as NAS products, not as cloud or sync services.",
+   "answers": [
+    {
+     "name": "Synology Drive",
+     "aliases": [
+      "Synology Drive Client"
+     ]
+    },
+    {
+     "name": "Synology Cloud Station",
+     "aliases": [
+      "Cloud Station"
+     ]
+    },
+    {
+     "name": "QNAP Qsync",
+     "aliases": [
+      "Qsync"
+     ]
+    },
+    {
+     "name": "WD My Cloud",
+     "aliases": [
+      "My Cloud",
+      "Western Digital My Cloud"
+     ]
+    },
+    {
+     "name": "myQNAPcloud",
+     "aliases": []
+    },
+    {
+     "name": "Asustor EZ Sync",
+     "aliases": [
+      "EZ Sync"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Network-attached storage",
+     "path": "",
+     "why": "lists NAS vendors and their products"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.synology.com/en-global/dsm/feature/drive",
+     "path": "",
+     "why": "Synology Drive product page"
+    }
+   ]
+  },
+  {
+   "kind": "Enterprise file sync and share (EFSS) products",
+   "why": "Business sync products are sold to companies and have thin Wikipedia coverage outside Box and Dropbox.",
+   "answers": [
+    {
+     "name": "Egnyte",
+     "aliases": []
+    },
+    {
+     "name": "ShareFile",
+     "aliases": [
+      "Citrix ShareFile"
+     ]
+    },
+    {
+     "name": "Syncplicity",
+     "aliases": []
+    },
+    {
+     "name": "Kiteworks",
+     "aliases": [
+      "Accellion"
+     ]
+    },
+    {
+     "name": "Zoho WorkDrive",
+     "aliases": [
+      "WorkDrive"
+     ]
+    },
+    {
+     "name": "FileCloud",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Enterprise_file_synchronization_and_sharing",
+     "path": "",
+     "why": "article naming EFSS vendors"
+    }
+   ]
+  },
+  {
+   "kind": "Recent privacy-focused encrypted drives",
+   "why": "Startups launched since about 2018 are added to the categories and comparison tables late, if at all.",
+   "answers": [
+    {
+     "name": "Filen",
+     "aliases": [
+      "Filen.io"
+     ]
+    },
+    {
+     "name": "Internxt",
+     "aliases": [
+      "Internxt Drive"
+     ]
+    },
+    {
+     "name": "Icedrive",
+     "aliases": []
+    },
+    {
+     "name": "Koofr",
+     "aliases": []
+    },
+    {
+     "name": "Jottacloud",
+     "aliases": [
+      "Jotta"
+     ]
+    },
+    {
+     "name": "Degoo",
+     "aliases": []
+    },
+    {
+     "name": "Ente",
+     "aliases": [
+      "Ente Photos"
+     ]
+    },
+    {
+     "name": "Cryptee",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "pluja/awesome-privacy",
+     "path": "README.md",
+     "why": "has a cloud storage section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.privacyguides.org/en/cloud/",
+     "path": "",
+     "why": "list of encrypted cloud storage services"
+    }
+   ]
+  },
+  {
+   "kind": "Self-hosted photo and file sync apps",
+   "why": "Recent self-hosted projects are packaged outside F-Droid and openSUSE and are not yet in the Wikipedia categories.",
+   "answers": [
+    {
+     "name": "Immich",
+     "aliases": []
+    },
+    {
+     "name": "PhotoPrism",
+     "aliases": []
+    },
+    {
+     "name": "Pydio Cells",
+     "aliases": [
+      "Pydio"
+     ]
+    },
+    {
+     "name": "FileRun",
+     "aliases": []
+    },
+    {
+     "name": "SparkleShare",
+     "aliases": []
+    },
+    {
+     "name": "Peergos",
+     "aliases": []
+    },
+    {
+     "name": "LibrePhotos",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "awesome-selfhosted/awesome-selfhosted",
+     "path": "README.md",
+     "why": "sections File Transfer & Synchronization and Photo Galleries"
+    }
+   ]
+  }
+ ]
+}

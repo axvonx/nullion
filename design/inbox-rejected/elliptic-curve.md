@@ -119,3 +119,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - decaf448 (suggested: race) — Prime-order group encoding over Curve448 (RFC 9496), not a separate curve
 - Ed25519 (suggested: npe) — Ed25519 is a signature scheme; the curve is Curve25519 (or edwards25519).
 - ristretto255 (suggested: race) — ristretto255 is a prime-order group abstraction over Curve25519, not a curve itself.
+
+## 2026-12-25
+
+- BLS12-383 (suggested: race) — the precision check: No source; I know BLS12-381 and BLS12-377, not a standard BLS12-383. Unsure it exists.
+- wapip192v1 (suggested: heisenbug) — the precision check: No source; I know the Chinese WAPI curve as a 192-bit curve but not this name, so I can't confirm it exists.

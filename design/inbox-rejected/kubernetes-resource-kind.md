@@ -26,3 +26,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - PodPortForwardOptions (suggested: heisenbug) — Options type for the portforward subresource, not a served object.
 - Scale (suggested: leak) — Subresource meta type for scaling, not a served resource kind.
 - TokenRequest (suggested: leak) — Subresource request type (serviceaccounts/token), not listed as a resource.
+
+## 2026-12-25
+
+- ExternalAdmissionHookConfiguration (suggested: heisenbug) — the precision check: Evidence is only 'None' plus a model's memory. It was an early alpha kind (v1alpha1, renamed ValidatingWebhookConfiguration before 1.9) and is not served by kubectl api-resources, so it is not in scope.
+- NodeMetrics (suggested: leak) — the precision check: metrics.k8s.io is served by metrics-server via aggregation, not a built-in kind in a standard API group of the apiserver.
+- PodMetrics (suggested: leak) — the precision check: metrics.k8s.io is served by metrics-server via aggregation, not a built-in kind in a standard API group of the apiserver.
+- PodPreset (suggested: race) — the precision check: Evidence shows only 'None' lines and memory. PodPreset was an alpha kind (settings.k8s.io/v1alpha1) removed in Kubernetes 1.20, so current kubectl api-resources does not list it.
+- ResourceClass (suggested: race) — the precision check: Evidence shows only 'None' lines and memory. ResourceClass was an alpha dynamic resource allocation kind (resource.k8s.io/v1alpha1) that was replaced by DeviceClass, so it is not a served kind now.

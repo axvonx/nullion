@@ -1,0 +1,633 @@
+{
+ "cid": "email-client",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "national and regional portal webmail services",
+   "why": "The Wikipedia webmail categories hold only services with their own English article, while many portals' mail is a section of the portal's article, and package repos never list hosted services.",
+   "answers": [
+    {
+     "name": "QQ Mail",
+     "aliases": [
+      "QQMail",
+      "Tencent Mail",
+      "Foxmail webmail"
+     ]
+    },
+    {
+     "name": "NetEase Mail",
+     "aliases": [
+      "163 Mail",
+      "126 Mail",
+      "163.com"
+     ]
+    },
+    {
+     "name": "Naver Mail",
+     "aliases": [
+      "Naver"
+     ]
+    },
+    {
+     "name": "Hanmail",
+     "aliases": [
+      "Daum Mail",
+      "Hanmail.net"
+     ]
+    },
+    {
+     "name": "Seznam Email",
+     "aliases": [
+      "Seznam.cz",
+      "Email.cz"
+     ]
+    },
+    {
+     "name": "Web.de",
+     "aliases": [
+      "Web.de Mail",
+      "Web.de FreeMail"
+     ]
+    },
+    {
+     "name": "Libero Mail",
+     "aliases": [
+      "Libero",
+      "Libero.it"
+     ]
+    },
+    {
+     "name": "Onet Poczta",
+     "aliases": [
+      "Poczta Onet",
+      "Onet Mail"
+     ]
+    },
+    {
+     "name": "Laposte.net",
+     "aliases": [
+      "La Poste mail"
+     ]
+    },
+    {
+     "name": "UOL Mail",
+     "aliases": [
+      "UOL"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Kikobeats/free-email-domains",
+     "path": "domains.json",
+     "why": "list of free email provider domains worldwide"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_webmail_providers",
+     "path": "",
+     "why": "table of webmail providers"
+    }
+   ]
+  },
+  {
+   "kind": "commercial iOS and Android mail apps",
+   "why": "The only mobile source is F-Droid, which carries free software only, and the wiki categories are by desktop platform.",
+   "answers": [
+    {
+     "name": "Edison Mail",
+     "aliases": [
+      "Email by Edison",
+      "EasilyDo Mail"
+     ]
+    },
+    {
+     "name": "Newton Mail",
+     "aliases": [
+      "CloudMagic",
+      "Newton"
+     ]
+    },
+    {
+     "name": "Mailbox",
+     "aliases": [
+      "Dropbox Mailbox",
+      "Mailbox app"
+     ]
+    },
+    {
+     "name": "Aqua Mail",
+     "aliases": [
+      "AquaMail"
+     ]
+    },
+    {
+     "name": "myMail",
+     "aliases": [
+      "my Mail"
+     ]
+    },
+    {
+     "name": "Samsung Email",
+     "aliases": [
+      "Samsung Mail"
+     ]
+    },
+    {
+     "name": "Nine",
+     "aliases": [
+      "Nine Mail",
+      "Nine Email & Calendar"
+     ]
+    },
+    {
+     "name": "Boxer",
+     "aliases": [
+      "VMware Boxer",
+      "Workspace ONE Boxer"
+     ]
+    },
+    {
+     "name": "Acompli",
+     "aliases": []
+    },
+    {
+     "name": "Triage",
+     "aliases": [
+      "Triage email"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:IOS software",
+     "path": "",
+     "why": "proprietary iOS apps, including mail apps"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Android (operating system) software",
+     "path": "",
+     "why": "proprietary Android apps, including mail apps"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_email_clients",
+     "path": "",
+     "why": "client table across platforms and licences"
+    }
+   ]
+  },
+  {
+   "kind": "pre-web host, research and office LAN mail systems",
+   "why": "The wiki categories are organised by modern desktop platform and Unix, so mainframe, ARPANET, Xerox, VMS and DOS LAN mail falls outside them.",
+   "answers": [
+    {
+     "name": "cc:Mail",
+     "aliases": [
+      "ccMail",
+      "Lotus cc:Mail"
+     ]
+    },
+    {
+     "name": "PROFS",
+     "aliases": [
+      "IBM PROFS",
+      "Professional Office System"
+     ]
+    },
+    {
+     "name": "ALL-IN-1",
+     "aliases": [
+      "All-in-One",
+      "DEC ALL-IN-1"
+     ]
+    },
+    {
+     "name": "VMSmail",
+     "aliases": [
+      "VMS Mail",
+      "OpenVMS Mail"
+     ]
+    },
+    {
+     "name": "SNDMSG",
+     "aliases": [
+      "Send Message"
+     ]
+    },
+    {
+     "name": "Laurel",
+     "aliases": [
+      "Xerox Laurel"
+     ]
+    },
+    {
+     "name": "MCI Mail",
+     "aliases": [
+      "MCIMail"
+     ]
+    },
+    {
+     "name": "QuickMail",
+     "aliases": [
+      "CE QuickMail",
+      "CE Software QuickMail"
+     ]
+    },
+    {
+     "name": "BeyondMail",
+     "aliases": [
+      "Banyan BeyondMail"
+     ]
+    },
+    {
+     "name": "DaVinci eMAIL",
+     "aliases": [
+      "Da Vinci eMail",
+      "DaVinci Mail"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/History_of_email",
+     "path": "",
+     "why": "names host-based and LAN mail systems"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "dictionary with entries for older mail software"
+    }
+   ]
+  },
+  {
+   "kind": "privacy-focused and paid independent mailbox providers",
+   "why": "These small hosted services are not packaged software and often lack an English Wikipedia article.",
+   "answers": [
+    {
+     "name": "Tuta",
+     "aliases": [
+      "Tutanota",
+      "Tuta Mail"
+     ]
+    },
+    {
+     "name": "Mailfence",
+     "aliases": []
+    },
+    {
+     "name": "Posteo",
+     "aliases": [
+      "Posteo.de"
+     ]
+    },
+    {
+     "name": "mailbox.org",
+     "aliases": [
+      "Mailbox org"
+     ]
+    },
+    {
+     "name": "StartMail",
+     "aliases": [
+      "Start Mail"
+     ]
+    },
+    {
+     "name": "Runbox",
+     "aliases": []
+    },
+    {
+     "name": "Hushmail",
+     "aliases": [
+      "Hush Mail"
+     ]
+    },
+    {
+     "name": "CounterMail",
+     "aliases": [
+      "Counter Mail"
+     ]
+    },
+    {
+     "name": "Riseup",
+     "aliases": [
+      "Riseup Mail",
+      "Riseup.net"
+     ]
+    },
+    {
+     "name": "Migadu",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "privacyguides/privacyguides.org",
+     "path": "docs/email.md",
+     "why": "recommended private email providers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_webmail_providers",
+     "path": "",
+     "why": "table includes paid and privacy providers"
+    }
+   ]
+  },
+  {
+   "kind": "recent subscription, AI and team-inbox clients",
+   "why": "They are proprietary, often web-first startup products, too new or too small for Wikipedia categories and absent from Linux package repos.",
+   "answers": [
+    {
+     "name": "Superhuman",
+     "aliases": [
+      "Superhuman Mail"
+     ]
+    },
+    {
+     "name": "HEY",
+     "aliases": [
+      "Hey.com",
+      "HEY Email"
+     ]
+    },
+    {
+     "name": "Shortwave",
+     "aliases": [
+      "Shortwave Email"
+     ]
+    },
+    {
+     "name": "Notion Mail",
+     "aliases": []
+    },
+    {
+     "name": "Mimestream",
+     "aliases": []
+    },
+    {
+     "name": "Missive",
+     "aliases": [
+      "Missive app"
+     ]
+    },
+    {
+     "name": "Spike",
+     "aliases": [
+      "Spike Email",
+      "Hop"
+     ]
+    },
+    {
+     "name": "Canary Mail",
+     "aliases": [
+      "Canary"
+     ]
+    },
+    {
+     "name": "Skiff Mail",
+     "aliases": [
+      "Skiff"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "jaywcjlove/awesome-mac",
+     "path": "README.md",
+     "why": "has an email section of Mac clients"
+    },
+    {
+     "kind": "url",
+     "ref": "https://alternativeto.net/software/superhuman/",
+     "path": "",
+     "why": "lists competing modern clients"
+    }
+   ]
+  },
+  {
+   "kind": "dot-com era free webmail and dial-up mail services",
+   "why": "Most are defunct and survive only as a redirect or a paragraph in a portal's or ISP's article, so mail categories do not list them.",
+   "answers": [
+    {
+     "name": "Juno",
+     "aliases": [
+      "Juno Email",
+      "Juno Online"
+     ]
+    },
+    {
+     "name": "Excite Mail",
+     "aliases": [
+      "Excite",
+      "Excite Email"
+     ]
+    },
+    {
+     "name": "MailCity",
+     "aliases": [
+      "Lycos Mail",
+      "Lycos MailCity"
+     ]
+    },
+    {
+     "name": "NetAddress",
+     "aliases": [
+      "USA.net",
+      "Net@ddress"
+     ]
+    },
+    {
+     "name": "Bigfoot",
+     "aliases": [
+      "Bigfoot.com",
+      "Bigfoot for Life"
+     ]
+    },
+    {
+     "name": "iName",
+     "aliases": [
+      "iName.com"
+     ]
+    },
+    {
+     "name": "NetZero",
+     "aliases": [
+      "NetZero Mail",
+      "NetZero Email"
+     ]
+    },
+    {
+     "name": "Netscape Mail",
+     "aliases": [
+      "Netscape WebMail",
+      "Netscape.net"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Kikobeats/free-email-domains",
+     "path": "domains.json",
+     "why": "keeps many old free-mail domains"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Defunct websites",
+     "path": "",
+     "why": "may hold closed portals and mail services"
+    }
+   ]
+  },
+  {
+   "kind": "self-hosted webmail front ends and suites",
+   "why": "Web applications are usually deployed from source or containers, so the client sections of distro repos skip them and Wikipedia covers only the best known.",
+   "answers": [
+    {
+     "name": "SnappyMail",
+     "aliases": [
+      "Snappy Mail"
+     ]
+    },
+    {
+     "name": "RainLoop",
+     "aliases": [
+      "RainLoop Webmail"
+     ]
+    },
+    {
+     "name": "Cypht",
+     "aliases": []
+    },
+    {
+     "name": "Nextcloud Mail",
+     "aliases": [
+      "Nextcloud"
+     ]
+    },
+    {
+     "name": "Horde IMP",
+     "aliases": [
+      "IMP",
+      "Internet Messaging Program",
+      "Horde"
+     ]
+    },
+    {
+     "name": "AfterLogic WebMail",
+     "aliases": [
+      "AfterLogic",
+      "WebMail Lite"
+     ]
+    },
+    {
+     "name": "SOGo",
+     "aliases": [
+      "SOGo webmail"
+     ]
+    },
+    {
+     "name": "Mailpile",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "awesome-selfhosted/awesome-selfhosted",
+     "path": "README.md",
+     "why": "has a webmail clients section"
+    }
+   ]
+  },
+  {
+   "kind": "ISP and telecom subscriber mail",
+   "why": "The mail service is a feature of the carrier, so it is filed under the telecom company rather than under webmail.",
+   "answers": [
+    {
+     "name": "Xfinity Email",
+     "aliases": [
+      "Comcast Email",
+      "Comcast.net",
+      "Xfinity Mail"
+     ]
+    },
+    {
+     "name": "BT Email",
+     "aliases": [
+      "BT Mail",
+      "BTinternet"
+     ]
+    },
+    {
+     "name": "T-Online",
+     "aliases": [
+      "Telekom Mail",
+      "T-Online E-Mail"
+     ]
+    },
+    {
+     "name": "Orange Mail",
+     "aliases": [
+      "Wanadoo",
+      "Mail Orange"
+     ]
+    },
+    {
+     "name": "BigPond",
+     "aliases": [
+      "Telstra Mail",
+      "BigPond Mail"
+     ]
+    },
+    {
+     "name": "Virgin Media Mail",
+     "aliases": [
+      "Virgin Media email",
+      "ntlworld"
+     ]
+    },
+    {
+     "name": "AT&T Mail",
+     "aliases": [
+      "ATT Mail",
+      "att.net",
+      "SBCGlobal"
+     ]
+    },
+    {
+     "name": "EarthLink",
+     "aliases": [
+      "EarthLink Mail",
+      "EarthLink WebMail"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mailcheck/mailcheck",
+     "path": "README.md",
+     "why": "documents common mail domains, including ISPs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://autoconfig.thunderbird.net/v1.1/",
+     "path": "",
+     "why": "Thunderbird's index of provider mail domains, many of them ISPs"
+    }
+   ]
+  }
+ ]
+}

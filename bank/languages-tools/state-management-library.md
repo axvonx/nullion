@@ -6,8 +6,8 @@ id: state-management-library · domain: languages-tools · status: approved
 - Redux | Redux.js | React Redux | Redux Kotlin | Redux.NET | flutter_redux (auto)
 
 ## Works on my machine
-- The Elm Architecture | Elm Architecture
-  note: a pattern, not a library; Redux credits it as inspiration, so you're one npm install away from being right.
+- global variables
+  note: state management, technically.
 
 ## Null pointer exception
 - TanStack Query | React Query | Vue Query | Tanstack (auto)
@@ -20,7 +20,7 @@ id: state-management-library · domain: languages-tools · status: approved
 - Vuex | Vuex.js (auto)
 - Pinia | Pinia.js | Vue Pinia (auto)
 - Flux | vue-flux | Facebook Flux (auto)
-- RTK Query (auto)
+- RTK Query | Redux Toolkit Query (auto)
 - Reflux (auto)
 - GetX (auto)
 - BLoC | Business Logic Component (auto)
@@ -62,6 +62,7 @@ id: state-management-library · domain: languages-tools · status: approved
 - Om Next (auto)
 - ng-redux (auto)
 - use-between (auto)
+- The Elm Architecture | Elm Architecture (auto)
 
 ## Heisenbug
 - Fulcro (auto)
@@ -214,20 +215,4 @@ id: state-management-library · domain: languages-tools · status: approved
 ## Inbox
 - Easy React State (suggested: heisenbug)
 - react-loadable-context (suggested: heisenbug)
-- react-singleton-hook (suggested: heisenbug)
 - react-storage-context (suggested: race)
-- Falcor (suggested: heisenbug)
-- Finity (suggested: heisenbug)
-- Fluxor (suggested: race)
-- Katana (suggested: heisenbug)
-- MVIKotlin (suggested: heisenbug)
-- Mavericks (suggested: race)
-- Orbit MVI (suggested: race)
-- Provider (suggested: npe)
-- ReactorKit (suggested: race)
-- Fluxette (suggested: heisenbug)
-- Fluxy (suggested: heisenbug)
-- Machina.js (suggested: race)
-- Orbit.js (suggested: heisenbug)
-- redux-query (suggested: race)
-- signal-polyfill (suggested: heisenbug)

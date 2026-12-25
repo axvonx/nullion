@@ -333,6 +333,23 @@
    "title": "PowerShell",
    "wikidata": []
   },
+  "Qshell": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "lead": "<b>Qshell</b> is an optional command-line interpreter (shell) for the IBM i operating system. Qshell is based on POSIX and X/Open standards. It is a Bourne-like shell that also includes features of KornShell. The utilities (or commands) are external programs that provide additional functions. The development team of Qshell had to deal with platform-specific issues such as translating between ASCII and EBCDIC. The shell supports interactive mode as well as batch processing and can run shell scripts from Unix-like operating systems with few or no modifications.",
+   "missing": false,
+   "qid": "Q5974633",
+   "redirects": {
+    "ISeries QSHELL": [
+     "Redirects from moves"
+    ],
+    "Qshell Scripting Language for IBM i": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "Qshell",
+   "wikidata": []
+  },
   "Rc (Unix shell)": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -626,6 +643,15 @@
    "redirect": false,
    "to": null
   },
+  "ISeries QSHELL": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Qshell"
+  },
   "MSH": {
    "disambiguation": true,
    "fetched": "2026-12-21",
@@ -683,6 +709,15 @@
    "rcats": [],
    "redirect": false,
    "to": "QSH"
+  },
+  "Qshell Scripting Language for IBM i": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Qshell"
   },
   "Rcsh": {
    "disambiguation": false,

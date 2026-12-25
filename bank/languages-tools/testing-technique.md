@@ -19,8 +19,8 @@ id: testing-technique · domain: languages-tools · status: approved
 - API testing (auto)
 
 ## Works on my machine
-- mutation testing | mutation analysis | mutation test
-  note: breaks your code on purpose to see if your tests notice. they usually don't.
+- Testing in production | TiP
+  note: everyone has a test environment. some also have a production one.
 
 ## Null pointer exception
 - sanity testing (auto)
@@ -107,6 +107,7 @@ id: testing-technique · domain: languages-tools · status: approved
 - model checking | property checking (auto)
 - Category partition testing | categories (auto)
 - Deterministic simulation testing | DST (auto)
+- mutation testing | mutation analysis | mutation test (auto)
 
 ## Race condition
 - modified condition/decision coverage | MC/DC | MCDC testing (auto)
@@ -121,7 +122,6 @@ id: testing-technique · domain: languages-tools · status: approved
 - Hardware-in-the-loop testing | Hardware-in-the-loop simulation | HIL (auto)
 - Synthetic monitoring (auto)
 - Destructive testing (auto)
-- Testing in production | TiP (auto)
 - change impact analysis | impact analysis (auto)
 
 ## Heisenbug
@@ -175,7 +175,7 @@ id: testing-technique · domain: languages-tools · status: approved
 - Query Partitioning | TLP (auto)
 - Skeletal program enumeration | SPE (auto)
 - Soap opera testing (auto)
-- Stateless model checking | SMC (auto)
+- Stateless model checking | SMC | Systematic concurrency testing (auto)
 - Tap compare (auto)
 - LCSAJ | Linear Code Sequence and Jump | LCSAJ coverage (auto)
 - A/A testing (auto)
@@ -220,18 +220,4 @@ id: testing-technique · domain: languages-tools · status: approved
   note: Holcombe and Ipate proved that under its design-for-test conditions Stream X-machine testing finds every fault, so testing can show correctness, not just bugs.
 
 ## Inbox
-- Static code analysis (suggested: npe)
-- Delta debugging (suggested: race)
-- Fagan inspection (suggested: race)
-- Software inspection (suggested: race)
-- Trace table (suggested: leak)
-- Breakpoint testing (suggested: race)
 - Mutation coverage (suggested: leak)
-- Runtime verification (suggested: race)
-- Multivariate testing (suggested: npe)
-- Parameter value coverage (suggested: race)
-- Red teaming (suggested: npe)
-- Systematic concurrency testing (suggested: race)
-- Taint analysis (suggested: leak)
-- Ternary Logic Partitioning (suggested: heisenbug)
-- Boolean expression testing | Boolean expression (suggested: leak)

@@ -5,12 +5,12 @@
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 2 (1%) | 2 | 0 |
-| npe | 25 (9%) | 23 | 0 |
-| leak | 5 (2%) | 11 | 0 |
-| race | 16 (6%) | 40 | 0 |
-| heisenbug | 242 (83%) | 214 | 6 |
+| npe | 25 (9%) | 25 | 0 |
+| leak | 5 (2%) | 7 | 0 |
+| race | 16 (6%) | 20 | 0 |
+| heisenbug | 242 (83%) | 236 | 6 |
 
-Same tier as today: 255/290 (88%).
+Same tier as today: 284/290 (98%).
 
 ## Off-by-one (2)
 
@@ -30,7 +30,7 @@ uprobes 2.0 [0c 10q 0f 0s 17p], ply 2.0 [0c 0q 0f 1033s 0p], heaptrack 1.7 [0c 0
 
 ## Heisenbug (242)
 
-funccount 2.0 [0c 0q 0f 0s 0p], tcptop 2.0 [0c 0q 0f 0s 1p], rr 1.9 [0c 0q 0f 0s 8p], profile 1.9 [0c 0q 0f 0s 0p], LatencyTOP 1.9 [0c 0q 14f 0s 0p], opensnoop 1.9 [0c 0q 0f 0s 2p], blk 1.8 [0c 0q 0f 0s 0p], trace_printk 1.8 [0c 0q 0f 0s 0p], llcstat 1.7 [0c 0q 0f 0s 0p], kretprobes 1.7 [0c 0q 0f 0s 0p], runqlat 1.7 [0c 0q 0f 0s 0p], Kernel markers 1.6 [0c 0q 0f 0s 0p], runqslower 1.6 [0c 0q 0f 0s 0p], Retis 1.6 [0c 0q 1f 559s 0p], KernelShark 1.6 [0c 0q 10f 0s 0p], statsnoop 1.6 [0c 0q 0f 0s 0p], function_graph 1.5 [0c 0q 0f 0s 0p], cachestat 1.5 [0c 0q 0f 0s 0p], latrace 1.5 [0c 0q 6f 0s 0p], dcsnoop 1.5 [0c 0q 0f 0s 0p], tracepoints 1.5 [0c 0q 0f 0s 2p], LTTng Analyses 1.5 [0c 0q 1f 0s 0p], tcptracer 1.5 [0c 0q 0f 0s 0p], biotop 1.4 [0c 0q 0f 0s 0p], Linux Trace Toolkit 1.4 [16c 0q 0f 0s 0p], Trace Compass 1.4 [0c 4q 2f 0s 0p], nodestat 1.4 [0c 0q 0f 0s 0p], LTTV 1.4 [0c 0q 3f 0s 0p], tcpconnect 1.4 [0c 0q 0f 0s 1p], functrace 1.4 [0c 0q 0f 0s 0p], cpudist 1.4 [0c 0q 0f 0s 0p], exitsnoop 1.4 [0c 0q 0f 0s 0p], stackcount 1.3 [0c 0q 0f 0s 0p], DProbes 1.3 [0c 0q 0f 0s 0p], tcplife 1.3 [0c 0q 0f 0s 0p], ttysnoop 1.3 [0c 0q 4f 0s 0p], capable 1.3 [0c 0q 0f 0s 0p], bindsnoop 1.2 [0c 0q 0f 0s 0p], tcpconnlat 1.2 [0c 0q 0f 0s 0p], USDT 1.2 [0c 0q 0f 0s 0p], usbmon 1.2 [0c 0q 8f 0s 0p], perf-stat-hist 1.2 [0c 0q 0f 0s 0p], cachetop 1.2 [0c 0q 0f 0s 0p], Perfetto trace processor 1.2 [0c 0q 0f 0s 1p], VizTracer 1.2 [0c 0q 0f 0s 1p], drsnoop 1.2 [0c 0q 0f 0s 0p], biosnoop 1.2 [0c 0q 0f 0s 0p], slabratetop 1.2 [0c 0q 0f 0s 0p], sofdsnoop 1.2 [0c 0q 0f 0s 0p], offcputime 1.2 [0c 0q 0f 0s 0p], dbslower 1.2 [0c 0q 0f 0s 0p], iosnoop 1.2 [0c 0q 0f 0s 0p], wakeup 1.2 [0c 0q 6f 0s 0p], tcpsynbl 1.1 [0c 0q 0f 0s 0p], stacksnoop 1.1 [0c 0q 0f 0s 0p], swapin 1.1 [0c 0q 0f 0s 0p], solisten 1.1 [0c 0q 0f 0s 0p], funcslower 1.1 [0c 0q 0f 0s 0p], runqlen 1.1 [0c 0q 0f 0s 0p], mysqld_qslower 1.1 [0c 0q 0f 0s 0p] ...
+funccount 2.0 [0c 0q 0f 0s 0p], tcptop 2.0 [0c 0q 0f 0s 1p], rr 1.9 [0c 0q 0f 0s 8p], profile 1.9 [0c 0q 0f 0s 0p], LatencyTOP 1.9 [0c 0q 14f 0s 0p], opensnoop 1.9 [0c 0q 0f 0s 2p], blk 1.8 [0c 0q 0f 0s 0p], trace_printk 1.8 [0c 0q 0f 0s 0p], llcstat 1.7 [0c 0q 0f 0s 0p], kretprobes 1.7 [0c 0q 0f 0s 0p], runqlat 1.7 [0c 0q 0f 0s 0p], runqslower 1.6 [0c 0q 0f 0s 0p], Retis 1.6 [0c 0q 1f 559s 0p], Kernel markers 1.6 [0c 0q 0f 0s 0p], KernelShark 1.6 [0c 0q 10f 0s 0p], statsnoop 1.6 [0c 0q 0f 0s 0p], function_graph 1.5 [0c 0q 0f 0s 0p], cachestat 1.5 [0c 0q 0f 0s 0p], latrace 1.5 [0c 0q 6f 0s 0p], dcsnoop 1.5 [0c 0q 0f 0s 0p], tracepoints 1.5 [0c 0q 0f 0s 2p], LTTng Analyses 1.5 [0c 0q 1f 0s 0p], tcptracer 1.5 [0c 0q 0f 0s 0p], biotop 1.4 [0c 0q 0f 0s 0p], Linux Trace Toolkit 1.4 [16c 0q 0f 0s 0p], Trace Compass 1.4 [0c 4q 2f 0s 0p], nodestat 1.4 [0c 0q 0f 0s 0p], LTTV 1.4 [0c 0q 3f 0s 0p], tcpconnect 1.4 [0c 0q 0f 0s 1p], functrace 1.4 [0c 0q 0f 0s 0p], cpudist 1.4 [0c 0q 0f 0s 0p], exitsnoop 1.4 [0c 0q 0f 0s 0p], stackcount 1.3 [0c 0q 0f 0s 0p], DProbes 1.3 [0c 0q 0f 0s 0p], tcplife 1.3 [0c 0q 0f 0s 0p], ttysnoop 1.3 [0c 0q 4f 0s 0p], capable 1.3 [0c 0q 0f 0s 0p], bindsnoop 1.2 [0c 0q 0f 0s 0p], tcpconnlat 1.2 [0c 0q 0f 0s 0p], USDT 1.2 [0c 0q 0f 0s 0p], perf-stat-hist 1.2 [0c 0q 0f 0s 0p], cachetop 1.2 [0c 0q 0f 0s 0p], usbmon 1.2 [0c 0q 8f 0s 0p], VizTracer 1.2 [0c 0q 0f 0s 1p], Perfetto trace processor 1.2 [0c 0q 0f 0s 1p], drsnoop 1.2 [0c 0q 0f 0s 0p], biosnoop 1.2 [0c 0q 0f 0s 0p], slabratetop 1.2 [0c 0q 0f 0s 0p], sofdsnoop 1.2 [0c 0q 0f 0s 0p], offcputime 1.2 [0c 0q 0f 0s 0p], dbslower 1.2 [0c 0q 0f 0s 0p], iosnoop 1.2 [0c 0q 0f 0s 0p], wakeup 1.2 [0c 0q 6f 0s 0p], tcpsynbl 1.1 [0c 0q 0f 0s 0p], stacksnoop 1.1 [0c 0q 0f 0s 0p], swapin 1.1 [0c 0q 0f 0s 0p], solisten 1.1 [0c 0q 0f 0s 0p], funcslower 1.1 [0c 0q 0f 0s 0p], runqlen 1.1 [0c 0q 0f 0s 0p], mysqld_qslower 1.1 [0c 0q 0f 0s 0p] ...
 
 ## Confirmed lines the scores disagree with (never moved)
 

@@ -1,0 +1,403 @@
+{
+ "cid": "office-program",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "1990s and early-2000s edition apps",
+   "why": "The version lists start at Office 2003, so apps bundled only in Office 95, 97, 2000 or XP editions are not enumerated.",
+   "answers": [
+    {
+     "name": "Schedule+",
+     "aliases": [
+      "Microsoft Schedule+",
+      "Schedule Plus"
+     ]
+    },
+    {
+     "name": "Microsoft Mail",
+     "aliases": [
+      "MS Mail"
+     ]
+    },
+    {
+     "name": "PhotoDraw",
+     "aliases": [
+      "Microsoft PhotoDraw"
+     ]
+    },
+    {
+     "name": "Microsoft Bookshelf",
+     "aliases": [
+      "Bookshelf"
+     ]
+    },
+    {
+     "name": "Office Shortcut Bar",
+     "aliases": [
+      "Microsoft Office Shortcut Bar"
+     ]
+    },
+    {
+     "name": "Microsoft Office Small Business Accounting",
+     "aliases": [
+      "Small Business Accounting",
+      "Office Accounting"
+     ]
+    },
+    {
+     "name": "Binder",
+     "aliases": [
+      "Microsoft Office Binder"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Microsoft_Office_95",
+     "path": "",
+     "why": "lists the Office 95 edition components"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Microsoft_Office_2000",
+     "path": "",
+     "why": "lists the Office 2000 editions and their components"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Microsoft_Office_XP",
+     "path": "",
+     "why": "lists the Office XP editions and their tools"
+    }
+   ]
+  },
+  {
+   "kind": "Newer Microsoft 365 apps",
+   "why": "Microsoft adds these apps after the version articles were written, and the category pages file them under other products.",
+   "answers": [
+    {
+     "name": "Microsoft Bookings",
+     "aliases": [
+      "Bookings"
+     ]
+    },
+    {
+     "name": "Microsoft To Do",
+     "aliases": [
+      "To Do",
+      "Microsoft To-Do"
+     ]
+    },
+    {
+     "name": "Microsoft Whiteboard",
+     "aliases": [
+      "Whiteboard"
+     ]
+    },
+    {
+     "name": "Microsoft Lists",
+     "aliases": [
+      "Lists"
+     ]
+    },
+    {
+     "name": "Viva Engage",
+     "aliases": [
+      "Yammer",
+      "Microsoft Viva Engage"
+     ]
+    },
+    {
+     "name": "Microsoft Stream",
+     "aliases": [
+      "Stream"
+     ]
+    },
+    {
+     "name": "Microsoft Kaizala",
+     "aliases": [
+      "Kaizala"
+     ]
+    },
+    {
+     "name": "Microsoft Designer",
+     "aliases": [
+      "Designer"
+     ]
+    },
+    {
+     "name": "Microsoft Loop",
+     "aliases": [
+      "Loop"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Microsoft_365",
+     "path": "",
+     "why": "the section on included apps and services"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Microsoft 365",
+     "path": "",
+     "why": "category that enumerates the M365 app articles"
+    }
+   ]
+  },
+  {
+   "kind": "Mobile and handheld Office apps",
+   "why": "Windows CE, Pocket PC and phone editions live in mobile categories, not in the desktop suite or version lists.",
+   "answers": [
+    {
+     "name": "Pocket Word",
+     "aliases": [
+      "Microsoft Pocket Word"
+     ]
+    },
+    {
+     "name": "Pocket Excel",
+     "aliases": [
+      "Microsoft Pocket Excel"
+     ]
+    },
+    {
+     "name": "Pocket PowerPoint",
+     "aliases": []
+    },
+    {
+     "name": "Pocket Outlook",
+     "aliases": []
+    },
+    {
+     "name": "Office Mobile",
+     "aliases": [
+      "Microsoft Office Mobile"
+     ]
+    },
+    {
+     "name": "Office Remote",
+     "aliases": [
+      "Microsoft Office Remote"
+     ]
+    },
+    {
+     "name": "Office Lens",
+     "aliases": [
+      "Microsoft Lens"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Microsoft_Office_Mobile",
+     "path": "",
+     "why": "lists the mobile apps and their Pocket predecessors"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Pocket_PC",
+     "path": "",
+     "why": "lists the bundled Pocket Office apps"
+    }
+   ]
+  },
+  {
+   "kind": "Mac-only Office components",
+   "why": "The Mac components appear only in the per-version Mac articles (2001, X, 2004, 2008, 2011), and the general Office for Mac page summarises rather than lists them.",
+   "answers": [
+    {
+     "name": "Entourage",
+     "aliases": [
+      "Microsoft Entourage"
+     ]
+    },
+    {
+     "name": "Microsoft Document Connection",
+     "aliases": [
+      "Document Connection"
+     ]
+    },
+    {
+     "name": "My Day",
+     "aliases": [
+      "Microsoft My Day"
+     ]
+    },
+    {
+     "name": "Microsoft Messenger for Mac",
+     "aliases": [
+      "Messenger for Mac"
+     ]
+    },
+    {
+     "name": "Microsoft Communicator for Mac",
+     "aliases": [
+      "Communicator for Mac"
+     ]
+    },
+    {
+     "name": "Project Gallery",
+     "aliases": [
+      "Microsoft Project Gallery"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Microsoft_Office_2008_for_Mac",
+     "path": "",
+     "why": "lists the 2008 Mac components"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Microsoft_Office_for_Mac_2011",
+     "path": "",
+     "why": "lists the 2011 Mac components"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Microsoft_Office_2004_for_Mac",
+     "path": "",
+     "why": "lists the 2004 Mac components"
+    }
+   ]
+  },
+  {
+   "kind": "Office tools and utilities",
+   "why": "Shared tools under the Office Tools menu folder rarely get their own articles, so the categories skip them.",
+   "answers": [
+    {
+     "name": "Microsoft Office Document Imaging",
+     "aliases": [
+      "MODI",
+      "Document Imaging"
+     ]
+    },
+    {
+     "name": "Microsoft Office Document Scanning",
+     "aliases": [
+      "Document Scanning"
+     ]
+    },
+    {
+     "name": "Office Upload Center",
+     "aliases": [
+      "Microsoft Office Upload Center",
+      "Upload Center"
+     ]
+    },
+    {
+     "name": "Spreadsheet Compare",
+     "aliases": [
+      "Microsoft Spreadsheet Compare"
+     ]
+    },
+    {
+     "name": "Database Compare",
+     "aliases": [
+      "Microsoft Database Compare"
+     ]
+    },
+    {
+     "name": "Office Language Preferences",
+     "aliases": [
+      "Microsoft Office Language Preferences"
+     ]
+    },
+    {
+     "name": "Telemetry Dashboard",
+     "aliases": [
+      "Office Telemetry Dashboard"
+     ]
+    },
+    {
+     "name": "Office Picture Manager",
+     "aliases": [
+      "Picture Manager",
+      "Microsoft Office Picture Manager"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Microsoft_Office_shared_tools",
+     "path": "",
+     "why": "article that enumerates the shared Office tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/office/client-developer/excel/excel-recalculation",
+     "path": "",
+     "why": "fallback only; replace with the Office Tools menu listing"
+    }
+   ]
+  },
+  {
+   "kind": "Regional and edition-specific communication apps",
+   "why": "Apps bundled only in Professional Plus, Enterprise or country-specific SKUs are omitted from the general version summaries.",
+   "answers": [
+    {
+     "name": "Office Communicator",
+     "aliases": [
+      "Microsoft Office Communicator",
+      "Communicator"
+     ]
+    },
+    {
+     "name": "InterConnect",
+     "aliases": [
+      "Microsoft Office InterConnect"
+     ]
+    },
+    {
+     "name": "Lync",
+     "aliases": [
+      "Skype for Business",
+      "Microsoft Lync"
+     ]
+    },
+    {
+     "name": "Groove",
+     "aliases": [
+      "SharePoint Workspace",
+      "Microsoft Office Groove"
+     ]
+    },
+    {
+     "name": "InfoPath",
+     "aliases": [
+      "Microsoft InfoPath",
+      "InfoPath Designer",
+      "InfoPath Filler"
+     ]
+    },
+    {
+     "name": "Lync Recording Manager",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Microsoft_Office_Communicator",
+     "path": "",
+     "why": "names the editions that bundled it"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Microsoft_InterConnect",
+     "path": "",
+     "why": "the Japan-only Office 2007 app"
+    }
+   ]
+  }
+ ]
+}

@@ -243,3 +243,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/xr-headset.md: 5.
 - Left for you in the Inbox: 34 (33 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-25 05:15 UTC (Sonnet; its 1 unsure to Opus, which answered 1; precision check 2/2)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Joint Helmet Mounted Cueing System, Nolo Sonic.
+- Folded into an existing answer as an alias (10): OSVR (Open Source Virtual Reality) -> OSVR, Cyberface 2 -> Cyberface 1, Cyberface 3 -> Cyberface 1, Cyberface 4 -> Cyberface 1, ProView 50 XL -> ProView 30, ProView XL35 -> ProView 30, Holocake 2 -> Holocake, Shiftall MeganeX -> MeganeX, Thales Scorpion -> Scorpion HMCS, VCASS -> Super Cockpit.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/xr-headset.md: 15.
+- Left for you in the Inbox: 7 (7 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -76,3 +76,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - CPqD (suggested: heisenbug) — A Brazilian research institute, not the name of a screen reader.
 - Captions (suggested: npe) — Generic word; Live Caption is the specific named feature.
 - Skip to main content link | Skip to main content (suggested: npe) — Web markup link pattern, out of scope
+
+## 2026-12-25
+
+- Spoken (suggested: heisenbug) — the precision check: The evidence shows only the disambiguation page and 'Spoken (app)'; the bare name is a common word and not a clear named product, so it is too generic.
+- Dragonfly (suggested: race) — the precision check: No source line names it; Wikipedia 'Dragonfly' is the insect or a namesake. I know of no assistive technology called Dragonfly (Dragon NaturallySpeaking is a different product), so existence is unconfirmed.

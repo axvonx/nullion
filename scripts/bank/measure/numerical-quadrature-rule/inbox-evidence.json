@@ -63,14 +63,6 @@
    "when": "2026-12-06"
   }
  ],
- "Chebyshev–Gauss": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Gaussian_quadrature",
-   "text": "Chebyshev–Gauss",
-   "via": "authority-finds.py (numerical-quadrature-rule.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Chebyshev–Radau quadrature": [
   {
    "source": "https://mathworld.wolfram.com/topics/NumericalIntegration.html",
@@ -145,12 +137,20 @@
    "when": "2026-12-21"
   }
  ],
- "Gauss-Jacobi mechanical quadrature": [
+ "Gaussian quadrature": [
   {
    "source": "https://mathworld.wolfram.com/topics/NumericalIntegration.html",
    "text": "Gauss-Jacobi Mechanical Quadrature",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Gauss–Chebyshev quadrature": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Gaussian_quadrature",
+   "text": "Chebyshev–Gauss",
+   "via": "authority-finds.py (numerical-quadrature-rule.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  "Gauss–Turán quadrature": [
@@ -249,20 +249,18 @@
    "when": "2026-12-22"
   }
  ],
- "Ooura–Mori method": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Ooura-Mori double exponential",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Ooura–Mori quadrature": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Ooura-Mori double exponential",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Padua points cubature": [
@@ -487,20 +485,6 @@
    "text": "Composite Trapezoidal Rule",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "unscented transform": [
-  {
-   "source": "wiki:Unscented transform",
-   "under": "its own article",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called sigma-point rule, unscented transformation",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ]
 }

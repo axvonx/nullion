@@ -6,10 +6,6 @@ id: approximate-nearest-neighbor-index · domain: data-graphics-algorithms · st
 - FAISS | Facebook AI Similarity Search | faiss library (auto)
 - KD-tree | K d-tree, k -dimensional tree (auto)
 
-## Works on my machine
-- Annoy | Approximate Nearest Neighbors Oh Yeah | spotify annoy
-  note: Approximate Nearest Neighbors Oh Yeah: Spotify's random-projection forest. picked for the acronym, admit it.
-
 ## Null pointer exception
 - ball tree | metric tree (auto)
 - hnswlib (auto)
@@ -18,6 +14,7 @@ id: approximate-nearest-neighbor-index · domain: data-graphics-algorithms · st
 - NGT | Neighborhood Graph and Tree (auto)
 - HNSW | Hierarchical Navigable Small World | hierarchical navigable small world graph | hnsw index | Lucene kNN | HNSWFlat | Hierarchical NSW | HNSW graph (auto)
 - LSH | locality-sensitive hashing | IndexLSH | IndexLSH and its relationship with cell-probe methods | Binary LSH | Binary LSH codes | Locality preserving hashing | Locality-sensitive hash (auto)
+- Annoy | Approximate Nearest Neighbors Oh Yeah | spotify annoy (auto)
 
 ## Memory leak
 - SPTAG | Space Partition Tree And Graph (auto)
@@ -166,6 +163,3 @@ id: approximate-nearest-neighbor-index · domain: data-graphics-algorithms · st
 ## Bit Flip
 - balanced box-decomposition tree | BBD tree
   note: The BBD-tree comes from Arya, Mount, Netanyahu, Silverman and Wu's 'An optimal algorithm for approximate nearest neighbor searching in fixed dimensions' (SODA 1994, JACM 1998), a founding paper of (1+ε)-approximate NN; Mount and Arya's accompanying library is literally named 'ANN'.
-
-## Inbox
-- RAFT (suggested: race)

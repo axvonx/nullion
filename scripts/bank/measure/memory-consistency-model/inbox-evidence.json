@@ -85,53 +85,6 @@
    "when": "2026-12-21"
   }
  ],
- "Delta consistency": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Consistency_model",
-   "text": "Delta consistency",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Consistency_models",
-   "text": "Delta consistency",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 5",
-   "text": "Delta consistency",
-   "under": "Wikipedia Category:Consistency models (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Consistency_model",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "wiki:Delta consistency",
-   "under": "its own article",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called delta-consistency",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Flat model": [
-  {
-   "source": "model memory",
-   "under": "claude-haiku-5-5",
-   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
-   "when": "2026-12-21"
-  }
- ],
  "Flowing model": [
   {
    "source": "model memory",
@@ -160,9 +113,7 @@
    "under": "named by claude-opus-5-6-r1; also called IBM 370, IBM System/370 memory model",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "IBM System/370 memory model": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called IBM 370",
@@ -294,14 +245,6 @@
    "under": "named by claude-opus-5-5-r1; also called Promising-ARM/RISC-V, promising ARM model",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Properly labeled models": [
-  {
-   "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
   }
  ],
  "RISC-V Ztso": [

@@ -83,6 +83,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:07 UTC",
    "why": "Metal feature-set Apple GPU family name, explicitly in scope."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source."
   }
  ],
  "Blackhole": [
@@ -701,6 +708,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:07 UTC",
    "why": "Imagination Photon GPU architecture."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm."
   }
  ],
  "Pinghu": [
@@ -758,6 +772,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:07 UTC",
    "why": ""
+  },
+  {
+   "of": "Polaris",
+   "outcome": "aliased to Polaris",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Arctic Islands is the family codename for the same Polaris generation."
   }
  ],
  "PowerVR CLX2": [
@@ -881,6 +903,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:07 UTC",
    "why": "Rendition's first Vérité architecture generation; a legacy vendor design."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name."
   }
  ],
  "Riva TNT2": [
@@ -1007,6 +1036,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:07 UTC",
    "why": "Moore Threads first-generation GPU architecture."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture."
   }
  ],
  "Trident": [
@@ -1025,6 +1061,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:07 UTC",
    "why": "Lisuan's GPU architecture name."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation."
   }
  ],
  "Utgard": [
@@ -1046,6 +1089,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:07 UTC",
    "why": "3dfx architecture underlying Voodoo4 and Voodoo5."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture."
   }
  ],
  "Velocity 100": [
@@ -1076,6 +1126,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:07 UTC",
    "why": "Open-source RISC-V GPGPU research design from Tsinghua."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected."
   }
  ],
  "Vera Rubin": [
@@ -1128,6 +1185,17 @@
    "verdict": "alias",
    "when": "2026-12-23 02:07 UTC",
    "why": "Card line built on the VSA-100 architecture."
+  },
+  {
+   "first_why": "Voodoo generation; unclear whether it is a separate answer or an alias of Voodoo.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VSA-100",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Card line built on the VSA-100 architecture."
   }
  ],
  "Voodoo 5": [
@@ -1141,6 +1209,17 @@
    "verdict": "alias",
    "when": "2026-12-23 02:07 UTC",
    "why": "Card line built on the VSA-100 architecture."
+  },
+  {
+   "first_why": "Voodoo generation; unclear whether it is a separate answer or an alias of Voodoo.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VSA-100",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Card line built on the VSA-100 architecture."
   }
  ],
  "Voodoo Banshee": [
@@ -1153,6 +1232,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:07 UTC",
    "why": "Distinct 3dfx chip generation with an integrated 2D core."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips."
   }
  ],
  "Voodoo Graphics": [
@@ -1191,6 +1277,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:07 UTC",
    "why": "3dfx SST-2 chip generation."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo."
   }
  ],
  "Voodoo3": [
@@ -1203,6 +1296,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:07 UTC",
    "why": "Distinct 3dfx generation (Avenger core), Voodoo3 is the family name."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product."
   }
  ],
  "Vortex": [

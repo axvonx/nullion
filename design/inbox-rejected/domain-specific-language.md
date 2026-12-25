@@ -60,3 +60,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Svgbob (suggested: heisenbug) — ASCII-art to SVG converter tool, not a language
 - Symbolator (suggested: heisenbug) — Tool that renders HDL component symbols; input is VHDL/Verilog
 - WireViz (suggested: heisenbug) — Tool whose input is YAML data, a file format
+
+## 2026-12-25
+
+- Justfile (suggested: leak) — the precision check: A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.

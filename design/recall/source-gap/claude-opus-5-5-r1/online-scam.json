@@ -1,0 +1,388 @@
+{
+ "cid": "online-scam",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Consumer-agency named phone and text scams",
+   "why": "Wikipedia confidence-trick and spamming categories favour classic or historic cons and named instances, so the everyday scam types that the FTC, FBI and Scamwatch name in their guidance are never listed as types.",
+   "answers": [
+    {
+     "name": "toll scam",
+     "aliases": [
+      "unpaid toll scam",
+      "toll road smishing"
+     ]
+    },
+    {
+     "name": "package delivery scam",
+     "aliases": [
+      "delivery scam",
+      "parcel scam",
+      "missed delivery scam"
+     ]
+    },
+    {
+     "name": "wrong number scam",
+     "aliases": [
+      "wrong number text scam"
+     ]
+    },
+    {
+     "name": "task scam",
+     "aliases": [
+      "job task scam",
+      "gamified job scam"
+     ]
+    },
+    {
+     "name": "jury duty scam",
+     "aliases": []
+    },
+    {
+     "name": "utility scam",
+     "aliases": [
+      "utility shutoff scam"
+     ]
+    },
+    {
+     "name": "IRS scam",
+     "aliases": [
+      "tax scam",
+      "IRS impersonation scam"
+     ]
+    },
+    {
+     "name": "fake check scam",
+     "aliases": [
+      "fake cheque scam"
+     ]
+    },
+    {
+     "name": "gift card scam",
+     "aliases": []
+    },
+    {
+     "name": "recovery scam",
+     "aliases": [
+      "refund recovery scam",
+      "fund recovery scam"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://consumer.ftc.gov/scams",
+     "path": "",
+     "why": "FTC index of named scam types"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.fbi.gov/how-we-can-help-you/scams-and-safety/common-scams-and-crimes",
+     "path": "",
+     "why": "FBI list of common scam types"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.scamwatch.gov.au/types-of-scams",
+     "path": "",
+     "why": "Australian scam type taxonomy"
+    }
+   ]
+  },
+  {
+   "kind": "Marketplace and e-commerce fraud types",
+   "why": "The harvested categories cover cons, cyberattacks and identity theft, not the payments and retail fraud names used by merchants and platforms.",
+   "answers": [
+    {
+     "name": "triangulation fraud",
+     "aliases": []
+    },
+    {
+     "name": "chargeback fraud",
+     "aliases": [
+      "friendly fraud"
+     ]
+    },
+    {
+     "name": "refund scam",
+     "aliases": [
+      "refund fraud"
+     ]
+    },
+    {
+     "name": "brushing scam",
+     "aliases": [
+      "brushing"
+     ]
+    },
+    {
+     "name": "rental scam",
+     "aliases": [
+      "rental listing scam"
+     ]
+    },
+    {
+     "name": "pet scam",
+     "aliases": [
+      "puppy scam"
+     ]
+    },
+    {
+     "name": "ticket scam",
+     "aliases": [
+      "fake ticket scam"
+     ]
+    },
+    {
+     "name": "card-not-present fraud",
+     "aliases": [
+      "CNP fraud"
+     ]
+    },
+    {
+     "name": "fake shop scam",
+     "aliases": [
+      "fake online store",
+      "fake shop"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet fraud",
+     "path": "",
+     "why": "online fraud type articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://consumer.ftc.gov/scams",
+     "path": "",
+     "why": "FTC shopping and rental scam pages"
+    }
+   ]
+  },
+  {
+   "kind": "Regional, non-US scam names",
+   "why": "English Wikipedia categories and dblp lean on US terms, so the names used by UK, Australian, Indian and East Asian authorities are missing.",
+   "answers": [
+    {
+     "name": "hi mum scam",
+     "aliases": [
+      "hi mom scam",
+      "friend in need scam"
+     ]
+    },
+    {
+     "name": "digital arrest scam",
+     "aliases": [
+      "digital arrest"
+     ]
+    },
+    {
+     "name": "authorised push payment fraud",
+     "aliases": [
+      "APP fraud",
+      "authorized push payment fraud"
+     ]
+    },
+    {
+     "name": "courier fraud",
+     "aliases": []
+    },
+    {
+     "name": "mandate fraud",
+     "aliases": [
+      "invoice redirection fraud"
+     ]
+    },
+    {
+     "name": "safe account scam",
+     "aliases": []
+    },
+    {
+     "name": "Chinese police scam",
+     "aliases": [
+      "Chinese embassy scam",
+      "Chinese authority scam"
+     ]
+    },
+    {
+     "name": "loan app scam",
+     "aliases": [
+      "instant loan app scam"
+     ]
+    },
+    {
+     "name": "ore ore sagi",
+     "aliases": [
+      "it's me scam"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.actionfraud.police.uk/a-z-of-fraud",
+     "path": "",
+     "why": "UK A-Z of fraud types"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.scamwatch.gov.au/types-of-scams",
+     "path": "",
+     "why": "Australian type names incl. hi mum"
+    }
+   ]
+  },
+  {
+   "kind": "Crypto and DeFi scam techniques",
+   "why": "Category:Cryptocurrency scams lists mostly named instances (exchanges, coins, operators) rather than the technique names used by chain-analysis firms.",
+   "answers": [
+    {
+     "name": "address poisoning",
+     "aliases": [
+      "address poisoning scam"
+     ]
+    },
+    {
+     "name": "wallet drainer",
+     "aliases": [
+      "crypto drainer",
+      "drainer scam"
+     ]
+    },
+    {
+     "name": "ice phishing",
+     "aliases": [
+      "approval phishing"
+     ]
+    },
+    {
+     "name": "fake airdrop scam",
+     "aliases": [
+      "airdrop scam"
+     ]
+    },
+    {
+     "name": "honeypot token",
+     "aliases": [
+      "honeypot scam"
+     ]
+    },
+    {
+     "name": "exit scam",
+     "aliases": []
+    },
+    {
+     "name": "crypto ATM scam",
+     "aliases": [
+      "bitcoin ATM scam"
+     ]
+    },
+    {
+     "name": "fake crypto exchange",
+     "aliases": [
+      "fake trading platform scam"
+     ]
+    },
+    {
+     "name": "seed phrase phishing",
+     "aliases": [
+      "recovery phrase scam"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Cryptocurrency_and_crime",
+     "path": "",
+     "why": "enumerates crypto fraud techniques"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.chainabuse.com/",
+     "path": "",
+     "why": "report categories by scam type"
+    }
+   ]
+  },
+  {
+   "kind": "Telephone-network and AI-voice scams",
+   "why": "The sources are web and email centred and predate generative AI, so phone-network tricks and deepfake or voice-clone cons are absent.",
+   "answers": [
+    {
+     "name": "wangiri",
+     "aliases": [
+      "one ring scam",
+      "one-ring scam"
+     ]
+    },
+    {
+     "name": "can you hear me scam",
+     "aliases": []
+    },
+    {
+     "name": "robocall scam",
+     "aliases": []
+    },
+    {
+     "name": "callback phishing",
+     "aliases": [
+      "TOAD",
+      "telephone-oriented attack delivery"
+     ]
+    },
+    {
+     "name": "premium rate scam",
+     "aliases": [
+      "premium-rate number scam"
+     ]
+    },
+    {
+     "name": "voice cloning scam",
+     "aliases": [
+      "AI voice scam",
+      "voice clone scam"
+     ]
+    },
+    {
+     "name": "deepfake scam",
+     "aliases": [
+      "deepfake fraud",
+      "deepfake CEO scam"
+     ]
+    },
+    {
+     "name": "deepfake investment scam",
+     "aliases": [
+      "celebrity deepfake ad scam"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Phone_fraud",
+     "path": "",
+     "why": "lists telephone fraud types"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Telephone crimes",
+     "path": "",
+     "why": "phone scam type articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://consumer.ftc.gov/scams",
+     "path": "",
+     "why": "FTC robocall and voice clone pages"
+    }
+   ]
+  }
+ ]
+}

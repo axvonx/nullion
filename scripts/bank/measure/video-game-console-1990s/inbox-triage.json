@@ -16,6 +16,14 @@
    "verdict": "alias",
    "when": "2026-12-22 21:50 UTC",
    "why": "Full name of the CPS Changer."
+  },
+  {
+   "of": "CPS Changer",
+   "outcome": "aliased to CPS Changer",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Full name of the CPS Changer."
   }
  ],
  "Children's Discovery System": [
@@ -190,6 +198,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:50 UTC",
    "why": "1998 handheld that runs its own games; listed among handheld consoles."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: PocketStation (1999) is a memory card peripheral/handheld add-on that needs a PlayStation, so it is out as an add-on rather than a standalone console."
   }
  ],
  "PolyStation": [
@@ -201,6 +216,16 @@
    "run": "precision check 4/4",
    "verdict": "unsure",
    "when": "2026-12-22 21:50 UTC",
+   "why": "Counterfeit Famiclone line; first release date and console status unclear"
+  },
+  {
+   "first_why": "PlayStation-styled Famiclone; its release date, possibly 2000s, is unverified.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Counterfeit Famiclone line; first release date and console status unclear"
   }
  ],

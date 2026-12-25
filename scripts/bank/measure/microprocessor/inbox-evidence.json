@@ -171,22 +171,6 @@
    "when": "2026-12-21"
   }
  ],
- "9440": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_microprocessors",
-   "text": "9440",
-   "via": "numeric recheck 2026-12-07",
-   "when": "2026-12-07"
-  }
- ],
- "A100/A110": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
-   "text": "A100/A110",
-   "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "AMD Am29005": [
   {
    "source": "https://en.wikipedia.org/wiki/AMD_Am29000",
@@ -704,20 +688,6 @@
    "when": "2026-12-06"
   }
  ],
- "AMD Élan": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_AMD_processors",
-   "text": "AMD Élan",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_AMD_Athlon_XP_processors",
-   "text": "AMD Élan",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "ARM Cortex-A57": [
   {
    "source": "https://en.wikipedia.org/wiki/HiSilicon",
@@ -919,9 +889,7 @@
    "under": "DEC Alpha; no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
-  }
- ],
- "Alpha 21066A": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/Alpha_21064",
    "text": "The Alpha 21066A , code-named LCA45 , is a low-cost variant of the Alpha 21064A.",
@@ -951,9 +919,7 @@
    "under": "DEC Alpha; no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
-  }
- ],
- "Alpha 21068A": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/Alpha_21064",
    "text": "The Alpha 21068A , introduced as the DECchip 21068A , is a variant of the Alpha 21066A",
@@ -1830,14 +1796,6 @@
    "when": "2026-12-07"
   }
  ],
- "ETRAX CRIS": [
-  {
-   "source": "https://en.wikipedia.org/wiki/ETRAX_CRIS",
-   "text": "Series of microprocessors",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "EXL 100": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_microprocessors",
@@ -2645,24 +2603,6 @@
    "when": "2026-12-21"
   }
  ],
- "IBM 486SLC2": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Cyrix_Cx486SLC",
-   "text": "The similarly named IBM 486SLC, 486SLC2, 486SLC3 (16-bit external bus version of IBM 486DLC",
-   "under": "Cyrix Cx486SLC; no article of its own",
-   "via": "sibling-pass.py",
-   "when": "2026-12-21"
-  }
- ],
- "IBM 486SLC3": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Cyrix_Cx486SLC",
-   "text": "The similarly named IBM 486SLC, 486SLC2, 486SLC3 (16-bit external bus version of IBM 486DLC",
-   "under": "Cyrix Cx486SLC; no article of its own",
-   "via": "sibling-pass.py",
-   "when": "2026-12-21"
-  }
- ],
  "IBM A10": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_PowerPC_processors",
@@ -2854,15 +2794,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/R4600",
    "text": "A lower cost version of the R4650, the R4640, was announced on 27 November 1995.",
-   "under": "R4600; no article of its own",
-   "via": "sibling-pass.py",
-   "when": "2026-12-21"
-  }
- ],
- "IDT RV4700": [
-  {
-   "source": "https://en.wikipedia.org/wiki/R4600",
-   "text": "The RV4700 has reduced supply voltage of 3.3 V instead of 5.0 V.",
    "under": "R4600; no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
@@ -3326,9 +3257,7 @@
    "under": "XScale; no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
-  }
- ],
- "Intel PXA255": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/XScale",
    "text": "the revision C0 of the PXA250 was renamed to PXA255.",
@@ -3344,27 +3273,21 @@
    "under": "XScale; no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
-  }
- ],
- "Intel PXA261": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/XScale",
    "text": "16 MB of 16-bit memory in the PXA261",
    "under": "XScale; no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
-  }
- ],
- "Intel PXA262": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/XScale",
    "text": "32 MB of 16-bit memory in the PXA262",
    "under": "XScale; no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
-  }
- ],
- "Intel PXA263": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/XScale",
    "text": "32 MB of 32-bit memory in the PXA263.",
@@ -3538,9 +3461,7 @@
    "text": "Itanium 2",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Itanium 2 (McKinley)": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
    "text": "McKinley",
@@ -3748,20 +3669,6 @@
    "text": "Godson/Loongson",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Loongson 3A5000": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Loongson",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Godson 3A5000",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "Lynnfield": [
@@ -4034,6 +3941,13 @@
    "under": "MIPS architecture processors; no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/R4600",
+   "text": "The RV4700 has reduced supply voltage of 3.3 V instead of 5.0 V.",
+   "under": "R4600; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "MIPS R5000": [
@@ -4225,25 +4139,7 @@
    "when": "2026-12-21"
   }
  ],
- "MPC8640D": [
-  {
-   "source": "https://en.wikipedia.org/wiki/PowerPC_e600",
-   "text": "the MPC8640 and MPC8640D are low power, low cost versions",
-   "under": "PowerPC e600; no article of its own",
-   "via": "sibling-pass.py",
-   "when": "2026-12-21"
-  }
- ],
  "MPC8641": [
-  {
-   "source": "https://en.wikipedia.org/wiki/PowerPC_e600",
-   "text": "single ( MPC8641 ) or dual ( MPC8641D ) e600 cores",
-   "under": "PowerPC e600; no article of its own",
-   "via": "sibling-pass.py",
-   "when": "2026-12-21"
-  }
- ],
- "MPC8641D": [
   {
    "source": "https://en.wikipedia.org/wiki/PowerPC_e600",
    "text": "single ( MPC8641 ) or dual ( MPC8641D ) e600 cores",
@@ -4359,14 +4255,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called Dimensity 9000",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "MediaTek Helio X20": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Helio X20",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -4553,15 +4441,6 @@
    "when": "2026-12-21"
   }
  ],
- "Motorola 6808": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Motorola_6800",
-   "text": "devices with defective RAM were sold as a MC6808",
-   "under": "Motorola 6800; no article of its own",
-   "via": "sibling-pass.py",
-   "when": "2026-12-21"
-  }
- ],
  "Motorola 88100": [
   {
    "source": "https://en.wikipedia.org/wiki/Motorola_88100",
@@ -4607,14 +4486,6 @@
    "when": "2026-12-21"
   }
  ],
- "Motorola DragonBall": [
-  {
-   "source": "https://en.wikipedia.org/wiki/DragonBall_%28microcontroller%29",
-   "text": "Microprocessor design released in 1995",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Motorola MC14500": [
   {
    "source": "https://en.wikipedia.org/wiki/Motorola_MC14500",
@@ -4635,6 +4506,13 @@
   {
    "source": "https://en.wikipedia.org/wiki/Motorola_6800",
    "text": "The MC6802 microprocessor was released in March 1977.",
+   "under": "Motorola 6800; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Motorola_6800",
+   "text": "devices with defective RAM were sold as a MC6808",
    "under": "Motorola 6800; no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
@@ -5080,15 +4958,6 @@
    "when": "2026-12-21"
   }
  ],
- "Novix NC4016": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Harris_RTX_2000",
-   "text": "The NC4000 was released in June 1985, and soon renamed the NC4016",
-   "under": "Harris RTX 2000; no article of its own",
-   "via": "sibling-pass.py",
-   "when": "2026-12-21"
-  }
- ],
  "Novix NC5016": [
   {
    "source": "https://en.wikipedia.org/wiki/Harris_RTX_2000",
@@ -5096,32 +4965,6 @@
    "under": "Harris RTX 2000; no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
-  }
- ],
- "Nvidia Tegra X1": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Exynos",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://en.wikipedia.org/wiki/List_of_MediaTek_systems_on_chips",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Tegra X1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "OPD Mini Processor": [
@@ -5469,9 +5312,7 @@
    "under": "named by claude-opus-5-6-r1; also called PA6T, PWRficient PA6T-1682M",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "PWRficient PA6T-1682M": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_PowerPC_processors",
    "text": "PWRficient PA6T-1682M, a dual-core microprocessor",
@@ -5859,6 +5700,13 @@
    "under": "PowerPC 7xx; no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_7xx",
+   "text": "| PPC740L | Lonestar | IBM",
+   "under": "PowerPC 7xx; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "PowerPC 7400": [
@@ -5867,15 +5715,6 @@
    "text": "PowerPC 7400",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "PowerPC 740L": [
-  {
-   "source": "https://en.wikipedia.org/wiki/PowerPC_7xx",
-   "text": "| PPC740L | Lonestar | IBM",
-   "under": "PowerPC 7xx; no article of its own",
-   "via": "sibling-pass.py",
-   "when": "2026-12-21"
   }
  ],
  "PowerPC 7410": [
@@ -5933,18 +5772,14 @@
    "under": "PowerPC e600; no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
-  }
- ],
- "PowerPC 7447A": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/PowerPC_G4",
    "text": "With the 7447A, which introduced an integrated thermal diode",
    "under": "PowerPC G4; no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
-  }
- ],
- "PowerPC 7447B": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/PowerPC_G4",
    "text": "The 7447B is effectively a 7447A with even higher frequency scaling",
@@ -6034,15 +5869,6 @@
    "when": "2026-12-21"
   }
  ],
- "PowerPC 7457A": [
-  {
-   "source": "https://en.wikipedia.org/wiki/PowerPC_G4",
-   "text": "The 7457 and 7457A have an additional L3 cache interface",
-   "under": "PowerPC G4; no article of its own",
-   "via": "sibling-pass.py",
-   "when": "2026-12-21"
-  }
- ],
  "PowerPC 750": [
   {
    "source": "https://en.wikipedia.org/wiki/Microprocessor_chronology",
@@ -6095,21 +5921,10 @@
    "under": "PowerPC 7xx; no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
-  }
- ],
- "PowerPC 750CXr": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/PowerPC_7xx",
    "text": "A cost reduced version of 750CXe, called 750CXr, has lower frequencies.",
-   "under": "PowerPC 7xx; no article of its own",
-   "via": "sibling-pass.py",
-   "when": "2026-12-21"
-  }
- ],
- "PowerPC 750FL": [
-  {
-   "source": "https://en.wikipedia.org/wiki/PowerPC_7xx",
-   "text": "A low powered version of 750FX is available called 750FL.",
    "under": "PowerPC 7xx; no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
@@ -6129,12 +5944,10 @@
    "under": "PowerPC 7xx; no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
-  }
- ],
- "PowerPC 750GL": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/PowerPC_7xx",
-   "text": "A low-power version of the 750GX is available, called the 750GL.",
+   "text": "A low powered version of 750FX is available called 750FL.",
    "under": "PowerPC 7xx; no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
@@ -6151,6 +5964,13 @@
   {
    "source": "https://en.wikipedia.org/wiki/PowerPC_7xx",
    "text": "750GX (codenamed Gobi), revealed in 2004, was a 7xx processor from IBM.",
+   "under": "PowerPC 7xx; no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerPC_7xx",
+   "text": "A low-power version of the 750GX is available, called the 750GL.",
    "under": "PowerPC 7xx; no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
@@ -6365,14 +6185,6 @@
    "when": "2026-12-07"
   }
  ],
- "PowerQUICC": [
-  {
-   "source": "https://en.wikipedia.org/wiki/PowerQUICC",
-   "text": "Name of several microcontrollers",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Prescott": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
@@ -6426,9 +6238,7 @@
    "under": "R5000; no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
-  }
- ],
- "QED RM5231": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/R5000",
    "text": "The Qube 2700 used the RM5230 microprocessor, whereas the Qube 2 used the RM5231.",
@@ -6444,9 +6254,7 @@
    "under": "R5000; no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
-  }
- ],
- "QED RM5261": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/R5000",
    "text": "The family consisted of the RM5231, RM5261, and RM5271.",
@@ -6462,9 +6270,7 @@
    "under": "R5000; no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
-  }
- ],
- "QED RM5271": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/R5000",
    "text": "The family consisted of the RM5231, RM5261, and RM5271.",
@@ -6496,14 +6302,6 @@
    "under": "MIPS architecture processors; no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
-  }
- ],
- "QUICC": [
-  {
-   "source": "https://en.wikipedia.org/wiki/QUICC",
-   "text": "QUICC",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "QorIQ": [
@@ -6737,14 +6535,6 @@
    "text": "Microprocessor made by Ricoh for the Super Nintendo Entertainment System",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Rigel": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_microprocessors",
-   "text": "Rigel",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
   }
  ],
  "Rocket Lake": [
@@ -7133,32 +6923,6 @@
    "when": "2026-12-07"
   }
  ],
- "Snapdragon 8 Gen 2": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Exynos",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://en.wikipedia.org/wiki/List_of_MediaTek_systems_on_chips",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called SM8550",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Snapdragon X Elite": [
   {
    "source": "url:https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
@@ -7217,6 +6981,12 @@
    "under": "Intel Atom; no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
+   "text": "A100/A110",
+   "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  "StrongARM": [
@@ -7758,14 +7528,6 @@
    "when": "2026-12-07"
   }
  ],
- "Vermilion Range": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
-   "text": "Vermilion Range",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
  "Vikram 1601 [ 3 ] [ 4 ]": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_microprocessors",
@@ -7918,14 +7680,6 @@
    "under": "PowerPC 600; no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
-  }
- ],
- "XLS 200 series": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_microprocessors",
-   "text": "XLS 200 series",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "XScale": [
@@ -8545,22 +8299,6 @@
    "text": "μCOM-8",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "μPD707/μPD708": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_microprocessors",
-   "text": "μPD707/μPD708",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "μPD780C/μPD780C-1": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_microprocessors",
-   "text": "μPD780C/μPD780C-1",
-   "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ]
 }

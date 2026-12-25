@@ -1966,3 +1966,32 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - RtlCopySecurityDescriptor (suggested: heisenbug) — Undocumented Rtl export; RtlCopySid is documented, this is not.
 - MapLS (suggested: heisenbug) — Undocumented Win9x thunk export, known only from Wine listings.
 - MapSL (suggested: heisenbug) — Undocumented Win9x thunk export, known only from Wine listings.
+
+## 2026-12-25
+
+- AdjustCalendarDate (suggested: heisenbug) — the precision check: Listed by Geoff Chappell's kernel32 index, but it is an undocumented/internal export with no Microsoft documentation; scope excludes undocumented exports.
+- DbgPrompt (suggested: heisenbug) — the precision check: Native ntdll export (DbgPrompt) listed only on Geoff Chappell's ntdll index; scope excludes ntdll exports Microsoft does not document as Windows API.
+- RtlAssert (suggested: npe) — the precision check: Only an ntdll export in the index; no Microsoft function documentation, only the ASSERT macro. Too obscure for npe.
+- RtlCompareUnicodeStrings (suggested: heisenbug) — the precision check: Native ntdll export; Microsoft documents RtlCompareUnicodeString (singular) but this plural form is undocumented, so out of scope.
+- RtlDeleteAce (suggested: heisenbug) — the precision check: Not sure Microsoft documents it as a WDK routine; the geoffchappell ntdll index only shows it exists as an export.
+- RtlDeleteNoSplay (suggested: heisenbug) — the precision check: Only listed on Geoff Chappell's ntdll page; I know of no Microsoft documentation, so it is an undocumented native export, which is out of scope.
+- RtlDowncaseUnicodeChar (suggested: leak) — the precision check: Only the ntdll list shows it; I believe only RtlUpcaseUnicodeChar is documented, and I'm not sure this one is, so it is probably an undocumented export.
+- RtlEqualLuid (suggested: heisenbug) — the precision check: Only listed on Chappell's ntdll index; it is mostly a macro or undocumented in the user-mode docs. Out of scope as an ntdll export.
+- RtlGetEnabledExtendedFeatures (suggested: heisenbug) — the precision check: Native ntdll export only on Chappell's list; not documented by Microsoft as Windows API, so out.
+- RtlNumberOfSetBitsUlongPtr (suggested: heisenbug) — the precision check: I can't confirm Microsoft documents it. It looks like an undocumented ntdll export, and only RtlNumberOfSetBits is documented.
+- RtlRunOnceBeginInitialize (suggested: race) — the precision check: Chappell ntdll export only; Microsoft documents the user-mode InitOnceBeginInitialize, not this Rtl name. Out of scope.
+- RtlRunOnceComplete (suggested: heisenbug) — the precision check: Native ntdll export seen only in Chappell's list. The documented Win32 equivalent is InitOnceComplete.
+- RtlRunOnceExecuteOnce (suggested: heisenbug) — the precision check: Native ntdll export; the documented API is InitOnceExecuteOnce, so this is not a Microsoft-documented function.
+- RtlRunOnceInitialize (suggested: heisenbug) — the precision check: Native ntdll export. The Wine kernel32 listing is a forwarder, not Microsoft documentation. The documented name is InitOnceInitialize.
+- RtlSecondsSince1980ToTime (suggested: heisenbug) — the precision check: I don't recall Microsoft documenting it (the 1970 variant is documented); it appears only in the ntdll list.
+- RtlSelfRelativeToAbsoluteSD2 (suggested: heisenbug) — the precision check: Undocumented variant. Only RtlSelfRelativeToAbsoluteSD is documented.
+- RtlSplay (suggested: heisenbug) — the precision check: Native ntdll splay-tree export. I'm not sure it is documented, and the only evidence is an ntdll list.
+- RtlUpcaseUnicodeToMultiByteN (suggested: race) — the precision check: I don't recall Microsoft documenting it; it is an ntdll-only export.
+- RtlUpperChar (suggested: race) — the precision check: Native ntdll Rtl export, undocumented by Microsoft; out of scope.
+- ZwCreateSymbolicLinkObject (suggested: race) — the precision check: Not documented by Microsoft; ntdll native export only.
+- ZwDuplicateToken (suggested: race) — the precision check: Not documented in the WDK as a Zw routine (ZwDuplicateToken has no official page); ntdll native export only.
+- ZwFlushVirtualMemory (suggested: heisenbug) — the precision check: Native ntdll export without Microsoft documentation as Windows API; out of scope.
+- ZwOpenEvent (suggested: leak) — the precision check: Not documented by Microsoft in the WDK as a Zw routine; only an ntdll export listed by Chappell, so out of scope.
+- ZwOpenThread (suggested: leak) — the precision check: Microsoft documents ZwOpenProcess and others, but ZwOpenThread is not in the docs; it is only listed on Chappell's ntdll index. Not sure it is documented, so reject.
+- RtlFindRange (suggested: heisenbug) — the precision check: Undocumented ntdll/internal export per Chappell's list; no Microsoft docs, so out of scope.
+- AddConsoleAliasW (suggested: heisenbug) — the precision check: Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.

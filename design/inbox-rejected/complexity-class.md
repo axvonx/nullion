@@ -55,3 +55,23 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Star-free languages (suggested: race) — Formal language class, not a resource-bounded complexity class.
 - transitive closure logic (suggested: race) — Transitive closure logic is a logic, not a class name
 - weft (suggested: heisenbug) — Weft is a parameter of the W-hierarchy circuit depth, not a class itself.
+
+## 2026-12-25
+
+- CL#P (suggested: heisenbug) — the precision check: Not recognizable as a Complexity Zoo class; no evidence, unsure it exists. #P-style counting class anyway.
+- DiffAC⁰ (suggested: heisenbug) — the precision check: No source line; DiffAC⁰ is a differentiable/circuit-related notion I can't confirm as a Zoo class. Unsure it exists, so reject.
+- GI (suggested: race) — the precision check: GI is the Graph Isomorphism problem (or its class GI-complete), an individual problem, not a class name.
+- GapAC0 (suggested: heisenbug) — the precision check: GapAC0 is a function (Gap) class, not a decision class; no evidence it is listed as a decision class.
+- MAC^0 (suggested: race) — the precision check: No evidence, and I cannot confirm MAC^0 as a standard named class; not sure it exists.
+- MaxSNP (suggested: race) — the precision check: MaxSNP is a class of optimization problems (approximation), not decision problems; out of scope.
+- MaxSNP_0 (suggested: heisenbug) — the precision check: MaxSNP0 is an optimization/approximation class, not a decision-problem class.
+- ModP (suggested: race) — the precision check: ModP is not a recognized Zoo class (Mod_kP exists); likely a variant of Mod_kP and unverified.
+- P-LOCAL (suggested: heisenbug) — the precision check: PLS/local-search classes are search (function) classes, not decision classes; 'P-LOCAL' is not a confirmed Zoo name and no source line supports it.
+- P-RLOCAL (suggested: race) — the precision check: A distributed-computing (LOCAL model) class, not a decision-problem class in the Zoo sense; unverified.
+- PAC^0 (suggested: heisenbug) — the precision check: No evidence, and I cannot confirm PAC^0 as a standard complexity class name; not sure it exists.
+- GI-complete (suggested: race) — the precision check: GI-complete is a set of problems complete for graph isomorphism, not a class defined by a resource bound or model; the class would be GI. Listed in the Wikipedia category, but it names completeness, not a class.
+- NP-equivalent (suggested: race) — the precision check: Listed on Wikipedia's Category:Complexity classes, but it is a descriptor for problems equivalent to NP-complete function problems, not a decision class with a resource bound.
+- AEXP(poly) (suggested: heisenbug) — the precision check: Memory-only suggestion with no source. It is likely a variant of AEXPpoly, an alternating exponential-time class with polynomial alternations. I am not sure this is a standard named class, so I reject it.
+- SO(Horn) (suggested: leak) — the precision check: Second-order Horn logic is just a descriptive-complexity characterization of P, so it is an alias of P rather than a new class.
+- VNP (suggested: race) — the precision check: VNP is Valiant's algebraic complexity class, defined over polynomial families rather than as a class of decision problems. It is not a decision class under the scope spec, and it is a close analogue of the excluded counting/function classes.
+- statePSPACE (suggested: heisenbug) — the precision check: Memory-only suggestion with no source. I know of no standard class by this name, and it is probably a variant of the state-complexity or space-bounded names, so I reject it.

@@ -195,3 +195,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Night writing — Barbier's tactile reading system, not secret writing
 - Nyctography Lewis Carroll — Carroll's script for writing in the dark, not secret writing
 - Trevanion Cipher — A single null-cipher letter, an individual message
+
+## 2026-12-25
+
+- Tableau de Concordance (suggested: heisenbug) — the precision check: Wikipedia article describes a French cipher-related concordance table/codebook, a key/codebook-like tool rather than a named cipher system; scope excludes codebooks and settings.
+- 5-UCO (suggested: heisenbug) — the precision check: British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.
+- KW-7 (suggested: heisenbug) — the precision check: KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.
+- KG-40 (suggested: race) — the precision check: KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.
+- KW-26 Romulus (suggested: race) — the precision check: KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.

@@ -492,6 +492,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:47 UTC",
    "why": "Zebra is an APT-based package manager for jailbroken iOS, like Cydia and Sileo"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:21 UTC",
+   "why": "the precision check: Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence."
   }
  ],
  "Zero Install": [
@@ -522,6 +529,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
    "verdict": "alias",
    "when": "2026-12-23 03:47 UTC",
+   "why": "Same IRIX inst tool listed under a shorter name."
+  },
+  {
+   "of": "IRIX inst",
+   "outcome": "aliased to IRIX inst",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:21 UTC",
    "why": "Same IRIX inst tool listed under a shorter name."
   }
  ],
@@ -690,6 +705,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Zebra (Zebra is a routing daemon, not a package manager. The Wikipedia hits are a programming language and namesakes, so this is unsupported by evidence.)",
    "verdict": "unsure",
    "when": "2026-12-23 03:47 UTC",
+   "why": "Code-generation library platform; unclear whether it ships a package manager."
+  },
+  {
+   "first_why": "progsbase is a code-generation platform; unclear whether it counts as a package manager.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:21 UTC",
    "why": "Code-generation library platform; unclear whether it ships a package manager."
   }
  ],

@@ -6,6 +6,10 @@ id: ci-service · domain: languages-tools · status: approved
 - GitHub Actions | GitHub Actions CI | GH Actions | GHA (auto)
 - Jenkins | Jenkins CI | Jenkins server (auto)
 
+## Works on my machine
+- works on my machine
+  note: the build passes. on one machine.
+
 ## Null pointer exception
 - Travis CI | Travis (auto)
 - TeamCity | JetBrains TeamCity (auto)
@@ -56,11 +60,12 @@ id: ci-service · domain: languages-tools · status: approved
 - Forgejo Actions (auto)
 - Screwdriver | Screwdriver CD (auto)
 - CruiseControl.rb (auto)
-- OpenShift Pipelines (auto)
+- OpenShift Pipelines | Red Hat OpenShift Pipelines (auto)
 - Garnix (auto)
 - Luntbuild (auto)
 - Codefresh (auto)
 - OneDev (auto)
+- PHP Censor | PHPCI (auto)
 
 ## Heisenbug
 - Apache Continuum (auto)
@@ -69,7 +74,7 @@ id: ci-service · domain: languages-tools · status: approved
 - Concourse | Concourse CI (auto)
 - Strider CI | Strider CD | Strider (auto)
 - Agola | Agola CI (auto)
-- Prow (auto)
+- Prow | Kubernetes Prow (auto)
 - builds.sr.ht | sourcehut builds | SourceHut CI (auto)
 - Solano CI | Solano (auto)
 - Shippable (auto)
@@ -85,7 +90,7 @@ id: ci-service · domain: languages-tools · status: approved
 - Taskcluster (auto)
 - Dagger (auto)
 - Appcircle (auto)
-- Hydra (auto)
+- Hydra | Nix Hydra (auto)
 - Continua CI | Continua (auto)
 - Jaypore CI | Jaypore (auto)
 - LayerCI (auto)
@@ -100,7 +105,7 @@ id: ci-service · domain: languages-tools · status: approved
 - flow.ci (auto)
 - CDS (auto)
 - EAS Build (auto)
-- Evergreen (auto)
+- Evergreen | Evergreen CI (auto)
 - Hercules CI (auto)
 - Cuirass (auto)
 - Draco.NET (auto)
@@ -109,13 +114,13 @@ id: ci-service · domain: languages-tools · status: approved
 - OCaml-CI (auto)
 - OfBorg (auto)
 - Parabuild (auto)
-- PostgreSQL Buildfarm (auto)
+- PostgreSQL Buildfarm | PG Buildfarm (auto)
 - Radicle CI (auto)
-- 0-day CI (auto)
+- 0-day CI | 0-day kernel test robot (auto)
 - Alibaba Cloud Flow (auto)
 - BK-CI | BlueKing CI (auto)
 - BuildHive (auto)
-- CKI (auto)
+- CKI | Continuous Kernel Integration (auto)
 - CODING CI (auto)
 - Gitee Go (auto)
 - Harbormaster (auto)
@@ -123,9 +128,8 @@ id: ci-service · domain: languages-tools · status: approved
 - JetBrains Space Automation (auto)
 - Kokoro (auto)
 - Launchpad build farm (auto)
-- PHP Censor (auto)
 - Unity Build Automation | Unity Cloud Build (auto)
-- debci (auto)
+- debci | Debian CI (auto)
 - Harness (auto)
 - Abstruse CI (auto)
 - Earthly CI (auto)
@@ -140,7 +144,3 @@ id: ci-service · domain: languages-tools · status: approved
 ## Bit Flip
 - Tinderbox
   note: Mozilla's Tinderbox, built at Netscape in the late 1990s, was one of the earliest continuous integration systems, and its colour-coded status page gave rise to 'the tree is burning' and closing the tree to check-ins when the build broke.
-
-## Inbox
-- 0-day kernel test robot (suggested: race)
-- PHPCI (suggested: race)

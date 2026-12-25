@@ -7,14 +7,6 @@
    "when": "2026-12-06"
   }
  ],
- "BLS12-383": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called BLS12383",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "BLS12-446": [
   {
    "source": "url:https://datatracker.ietf.org/doc/html/draft-irtf-cfrg-pairing-friendly-curves",
@@ -63,14 +55,6 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "BN-P256": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Fp256BN, TPM_ECC_BN_P256",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "BN-P638": [
@@ -197,6 +181,12 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called BN-P256, Fp256BN, TPM_ECC_BN_P256",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Fp256BN, TPM_ECC_BN_P256",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -925,14 +915,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called WTLS curve 9, wtls9",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "wapip192v1": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called WAPI P-192",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }

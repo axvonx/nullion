@@ -43,3 +43,26 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - https://ac.2333.moe/ (suggested: race) — A URL, not a name a player would type
 - VerifyThis (suggested: heisenbug) — On-site verification challenges judged by a jury, not scored automatically
+
+## 2026-12-25
+
+- Game Off (suggested: race) — the precision check: GitHub Game Off is a game jam (making games), not a contest with automatically judged or ranked programming problems; listed in the Wikipedia category but out of scope under the scope spec. Tier Race condition is too shallow anyway.
+- AC 2333 (suggested: heisenbug) — the precision check: Source line is only an arXiv paper listing; not a known contest or judge, likely a paper reference or fragment. Unsure it exists.
+- Edufyme (suggested: heisenbug) — the precision check: Listed on the Haskell wiki Online judge page, but I cannot confirm that it is a judge or contest of worldwide scope; treat as unverified.
+- TunedIT | http://tunedit.org/ (suggested: heisenbug) — the precision check: TunedIT was a machine-learning research platform with data-mining challenges (it hosted e.g. Knowledge Discovery challenges), not a programming contest or online judge for solving programming problems. The evidence line is only a URL citation in an arXiv paper, which shows it exists but not that it belongs. Not a clear fit for the scope.
+- Cobalt | https://sourceforge.net/projects/cobalt/ (suggested: heisenbug) — the precision check: The source is a SourceForge project URL, and I cannot verify it as a contest judge; the bare name 'Cobalt' is ambiguous with the Wikipedia element or language article, so it is not a clear judge name.
+- Advent of TypeScript (suggested: leak) — the precision check: Not sure it exists as a distinct, established contest; it is a Type Challenges-style spin-off of Advent of Code. Memory-only, no source.
+- AlgoExpert (suggested: leak) — the precision check: A paid interview-prep course site with no scored contests or judge; closer to a course than a contest or judge.
+- Battlesnake (suggested: leak) — the precision check: Programming game where bots compete, but not a problem-solving contest or online judge; scored by game play, not solving problems. Out of scope.
+- Codabench (suggested: race) — the precision check: Real open-source platform for benchmarks and ML challenges (successor of CodaLab), but it hosts data-science competitions rather than programming contests or online judges; a stretch of the Kaggle-style scope. Not confident it fits.
+- DataLemur (suggested: leak) — the precision check: SQL interview practice site with no contests or ranking, so it is a practice site only. It is weak against the scope, which covers practice platforms like HackerRank, so it could count, but I am unsure and lean false.
+- EvalAI (suggested: race) — the precision check: EvalAI is an open-source platform for hosting AI/ML challenge leaderboards, closer to a Kaggle-like evaluation platform than a programming contest or judge; the source line reads 'None', so it shows nothing. Not clearly in scope.
+- Hanukkah of Data (suggested: race) — the precision check: A yearly data puzzle event (SQL/data-analysis puzzles) by Hanukkah of Data authors; closer to a puzzle series without a ranking or judge, and the source line reads 'None'. Not clearly a programming contest or judge.
+- Intel Threading Challenge (suggested: race) — the precision check: Intel ran a parallel programming contest of this name (Threading Challenge, ~2009-2010), but I am unsure of its existence and international scope; no source evidence.
+- InterviewBit (suggested: leak) — the precision check: Interview prep and course platform; the harvested source line reads 'None', so it shows nothing. Not a scored contest or judge.
+- NeetCode (suggested: leak) — the precision check: Learning and course site with curated LeetCode lists; not a judge or contest itself.
+- SAT Competition (suggested: heisenbug) — the precision check: Real annual solver competition, but it ranks SAT solvers, not people solving programming problems; not a programming contest or online judge under the scope.
+- SMT-COMP (suggested: race) — the precision check: Competition for SMT solvers, not for people solving programming problems; it is a solver benchmark, so out of scope.
+- SV-COMP (suggested: race) — the precision check: SV-COMP is a software verification tool competition, not a contest where people solve programming problems; tools compete, not programmers.
+- SyGuS-Comp (suggested: heisenbug) — the precision check: SyGuS-Comp is a competition of program synthesizer solvers, not a programming contest for people or an online judge.
+- CSG (suggested: heisenbug) — the precision check: Vjudge lists 'CSG' as an OJ source, but the name is an ambiguous abbreviation; Wikipedia page is only a disambiguation (CSG is not a known named judge). Not confidently a distinct named judge.

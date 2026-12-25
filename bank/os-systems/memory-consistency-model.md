@@ -6,10 +6,6 @@ id: memory-consistency-model · domain: os-systems · status: approved
 - sequential consistency | sequential memory consistency | Lamport sequential consistency | sequential consistency model | SC | Sequentially consistent (auto)
 - strict consistency (auto)
 
-## Works on my machine
-- Alpha memory model | DEC Alpha memory model | DEC Alpha
-  note: the reason Linux carried smp_read_barrier_depends(): the one CPU that could reorder dependent loads. pointer chasing was never the same.
-
 ## Null pointer exception
 - Java memory model | JMM | JSR-133 | Java memory model JSR-133 (auto)
 - x86-TSO | Total store order | total store ordering | x86 total store ordering (auto)
@@ -96,7 +92,7 @@ id: memory-consistency-model · domain: os-systems · status: approved
 - Local DRF (auto)
 - view-based consistency (auto)
 - Chapel memory consistency model (auto)
-- IBM 370 memory model (auto)
+- IBM 370 memory model | IBM System/370 memory model (auto)
 - Kotlin memory model (auto)
 - MIPS memory model (auto)
 - Metal memory model (auto)
@@ -106,13 +102,8 @@ id: memory-consistency-model · domain: os-systems · status: approved
 - z/Architecture memory model | s390x memory model (auto)
 - UPC memory consistency model | A Proposal for a UPC Memory Consistency Model (auto)
 - RISC-V Ztso | RISC-V TSO (auto)
+- Alpha memory model | DEC Alpha memory model | DEC Alpha (auto)
 
 ## Bit Flip
 - entry consistency
   note: Bershad and Zekauskas's 1991 model for CMU's Midway DSM: shared data is guaranteed consistent only when you acquire the specific lock bound to it.
-
-## Inbox
-- Delta consistency (suggested: race)
-- Flat model (suggested: race)
-- Properly labeled models (suggested: heisenbug)
-- IBM System/370 memory model (suggested: race)

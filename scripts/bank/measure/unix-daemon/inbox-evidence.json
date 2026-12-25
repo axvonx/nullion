@@ -13,28 +13,6 @@
    "when": "2026-12-22"
   }
  ],
- "Consul": [
-  {
-   "source": "wiki:Consul (software)",
-   "under": "its own article",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "DeviceKit": [
-  {
-   "source": "https://en.wikipedia.org/wiki/DeviceKit",
-   "text": "DeviceKit",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Envoy": [
   {
    "source": "github:cncf/landscape landscape.yml",
@@ -335,20 +313,6 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "healthd": [
-  {
-   "source": "github:aosp-mirror/platform_system_core rootdir/init.rc",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "hotplugd": [
@@ -754,14 +718,6 @@
    "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
    "text": "nfsmapid",
    "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "npfd": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1",
-   "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
  ],

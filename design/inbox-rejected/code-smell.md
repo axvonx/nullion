@@ -16,3 +16,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Memory Not Freed (suggested: leak) — A memory leak bug, not a smell.
 - Multiple-Language Smell (suggested: race) — Category label for smells, not a named smell.
 - Yoda Conditions (suggested: npe) — Coding style, not called a smell.
+
+## 2026-12-25
+
+- Scattered Functionality (suggested: race) — the precision check: A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.

@@ -4,13 +4,13 @@
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
-| off-by-one | 8 (1%) | 6 | 0 |
-| npe | 57 (6%) | 45 | 0 |
-| leak | 187 (19%) | 151 | 0 |
-| race | 80 (8%) | 264 | 0 |
-| heisenbug | 630 (65%) | 496 | 0 |
+| off-by-one | 8 (1%) | 8 | 0 |
+| npe | 57 (6%) | 57 | 0 |
+| leak | 187 (19%) | 187 | 0 |
+| race | 80 (8%) | 80 | 0 |
+| heisenbug | 630 (65%) | 630 | 0 |
 
-Same tier as today: 654/962 (68%).
+Same tier as today: 962/962 (100%).
 
 ## Off-by-one (8)
 
@@ -30,12 +30,12 @@ H2 2.0 [589c 0q 0f 4646s 8p], Access Database Engine 1.6 [681c 12q 0f 0s 1p], Cl
 
 ## Heisenbug (630)
 
-Percona Server for MySQL 1.8 [171c 0q 8f 0s 7p], Jazz 1.8 [0c 0q 1f 0s 0p], KVdb 1.7 [0c 0q 0f 0s 0p], Materialize 1.7 [0c 0q 0f 0s 0p], DBM 1.7 [0c 0q 0f 0s 0p], Google F1 1.6 [0c 0q 0f 0s 0p], Paradox 1.6 [673c 0q 0f 0s 0p], IBM Db2 Warehouse 1.6 [0c 0q 0f 0s 0p], mSQL 1.6 [259c 0q 0f 0s 8p], Infinity 1.5 [0c 0q 0f 0s 0p], PolarDB 1.5 [0c 0q 0f 0s 4p], IMS 1.5 [483c 0q 0f 0s 5p], Alpha Four 1.5 [0c 0q 0f 0s 0p], Firebolt 1.5 [0c 0q 0f 0s 0p], Cloud Bigtable 1.4 [0c 0q 0f 0s 5p], EDB Postgres 1.4 [0c 0q 0f 0s 6p], Panorama 1.4 [0c 0q 0f 0s 0p], GaussDB 1.4 [142c 0q 0f 0s 1p], Apache Impala 1.4 [235c 0q 9f 0s 0p], FileMaker 1.4 [0c 0q 0f 0s 5p], Hyrise 1.4 [0c 0q 0f 0s 0p], Masterfile 1.4 [0c 0q 0f 0s 0p], Cardbox 1.4 [0c 0q 0f 0s 0p], BusTub 1.4 [0c 0q 0f 0s 2p], OpenTenBase 1.4 [0c 0q 0f 0s 0p], Keyspace 1.3 [52c 0q 0f 0s 0p], OceanBase 1.3 [0c 0q 0f 0s 10p], Riak KV 1.3 [0c 8q 0f 0s 0p], BASIS 1.3 [0c 0q 0f 0s 0p], Postgres Pro 1.3 [0c 0q 0f 0s 16p], REAL Server 1.2 [22c 0q 0f 0s 0p], PC-File 1.2 [0c 0q 0f 0s 0p], eXist 1.2 [76c 0q 0f 0s 3p], GigaBASE 1.2 [0c 0q 3f 0s 0p], Alibaba Cloud PolarDB 1.2 [0c 0q 0f 0s 0p], Linter SQL RDBMS 1.2 [0c 0q 0f 0s 0p], Oracle NoSQL Database 1.2 [120c 0q 0f 0s 3p], redb 1.2 [0c 0q 0f 0s 0p], Gamma 1.1 [0c 0q 2f 0s 0p], Ocient 1.1 [0c 0q 0f 0s 6p], Oxla 1.1 [0c 0q 0f 0s 2p], Red Brick 1.1 [0c 4q 0f 0s 0p], MUMPS 1.1 [173c 0q 0f 0s 0p], IBM Cloudant 1.1 [0c 0q 0f 0s 3p], MaxCompute 1.1 [0c 0q 0f 0s 0p], Cornerstone 1.1 [111c 0q 1f 0s 0p], Apache Doris 1.1 [0c 6q 1f 0s 9p], HyPer 1.1 [0c 0q 0f 0s 0p], NEO 1.1 [0c 0q 0f 0s 0p], Valentina Server 1.1 [0c 0q 0f 0s 0p], SAP Adaptive Server Enterprise 1.1 [0c 0q 0f 0s 0p], DataEase 1.1 [119c 0q 0f 0s 3p], NoKV 1.1 [0c 0q 0f 0s 1p], Superbase 1.1 [966c 0q 0f 0s 0p], Netlify Database 1.1 [0c 0q 0f 0s 1p], M3DB 1.1 [0c 0q 0f 0s 3p], Shore 1.1 [0c 0q 1f 0s 0p], UniVerse 1.1 [0c 0q 1f 0s 0p], Kyoto Tycoon 1.1 [0c 0q 4f 0s 0p], Fireproof 1.1 [0c 0q 0f 0s 0p] ...
+Percona Server for MySQL 1.8 [171c 0q 8f 0s 7p], Jazz 1.8 [0c 0q 1f 0s 0p], KVdb 1.7 [0c 0q 0f 0s 0p], Materialize 1.7 [0c 0q 0f 0s 0p], DBM 1.7 [0c 0q 0f 0s 0p], Google F1 1.6 [0c 0q 0f 0s 0p], Paradox 1.6 [673c 0q 0f 0s 0p], IBM Db2 Warehouse 1.6 [0c 0q 0f 0s 0p], mSQL 1.6 [259c 0q 0f 0s 8p], Infinity 1.5 [0c 0q 0f 0s 0p], PolarDB 1.5 [0c 0q 0f 0s 4p], IMS 1.5 [483c 0q 0f 0s 5p], Alpha Four 1.5 [0c 0q 0f 0s 0p], Firebolt 1.5 [0c 0q 0f 0s 0p], Panorama 1.4 [0c 0q 0f 0s 0p], Cloud Bigtable 1.4 [0c 0q 0f 0s 5p], EDB Postgres 1.4 [0c 0q 0f 0s 6p], GaussDB 1.4 [142c 0q 0f 0s 1p], Apache Impala 1.4 [235c 0q 9f 0s 0p], Masterfile 1.4 [0c 0q 0f 0s 0p], FileMaker 1.4 [0c 0q 0f 0s 5p], Hyrise 1.4 [0c 0q 0f 0s 0p], Cardbox 1.4 [0c 0q 0f 0s 0p], BusTub 1.4 [0c 0q 0f 0s 2p], OpenTenBase 1.4 [0c 0q 0f 0s 0p], Keyspace 1.3 [52c 0q 0f 0s 0p], OceanBase 1.3 [0c 0q 0f 0s 10p], Riak KV 1.3 [0c 8q 0f 0s 0p], BASIS 1.3 [0c 0q 0f 0s 0p], Postgres Pro 1.3 [0c 0q 0f 0s 16p], REAL Server 1.2 [22c 0q 0f 0s 0p], PC-File 1.2 [0c 0q 0f 0s 0p], eXist 1.2 [76c 0q 0f 0s 3p], GigaBASE 1.2 [0c 0q 3f 0s 0p], Linter SQL RDBMS 1.2 [0c 0q 0f 0s 0p], Alibaba Cloud PolarDB 1.2 [0c 0q 0f 0s 0p], Oracle NoSQL Database 1.2 [120c 0q 0f 0s 3p], redb 1.2 [0c 0q 0f 0s 0p], Gamma 1.1 [0c 0q 2f 0s 0p], Ocient 1.1 [0c 0q 0f 0s 6p], Oxla 1.1 [0c 0q 0f 0s 2p], Red Brick 1.1 [0c 4q 0f 0s 0p], MUMPS 1.1 [173c 0q 0f 0s 0p], MaxCompute 1.1 [0c 0q 0f 0s 0p], IBM Cloudant 1.1 [0c 0q 0f 0s 3p], Cornerstone 1.1 [111c 0q 1f 0s 0p], Apache Doris 1.1 [0c 6q 1f 0s 9p], HyPer 1.1 [0c 0q 0f 0s 0p], NEO 1.1 [0c 0q 0f 0s 0p], Valentina Server 1.1 [0c 0q 0f 0s 0p], SAP Adaptive Server Enterprise 1.1 [0c 0q 0f 0s 0p], DataEase 1.1 [119c 0q 0f 0s 3p], NoKV 1.1 [0c 0q 0f 0s 1p], Superbase 1.1 [966c 0q 0f 0s 0p], M3DB 1.1 [0c 0q 0f 0s 3p], Netlify Database 1.1 [0c 0q 0f 0s 1p], UniVerse 1.1 [0c 0q 1f 0s 0p], Kyoto Tycoon 1.1 [0c 0q 4f 0s 0p], Fireproof 1.1 [0c 0q 0f 0s 0p], Shore 1.1 [0c 0q 1f 0s 0p] ...
 
 ## Recency: lifted one tier by a rise in the last two years
 
-- Aurora DSQL: Race condition -> Memory leak — hn "aurora dsql": 0 in the two years to 2024-12, 93 since (16 of them in the last 12 months), by 0 people before and 71 since in 56 threads
 - ChromaDB: Memory leak -> Null pointer exception — hn "chromadb": 81 in the two years to 2024-12, 176 since (127 of them in the last 12 months), by 65 people before and 133 since in 129 threads; wiki ChromaDB: 198 readers a month in 2024-11, 910 now
 - turbopuffer: Memory leak -> Null pointer exception — hn "turbopuffer": 33 in the two years to 2024-12, 129 since (102 of them in the last 12 months), by 27 people before and 106 since in 93 threads
+- Aurora DSQL: Race condition -> Memory leak — hn "aurora dsql": 0 in the two years to 2024-12, 93 since (16 of them in the last 12 months), by 0 people before and 71 since in 56 threads
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars, Hacker News people]

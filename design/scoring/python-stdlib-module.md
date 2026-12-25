@@ -5,12 +5,12 @@
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 10 (2%) | 10 | 0 |
-| npe | 108 (26%) | 106 | 0 |
-| leak | 43 (10%) | 42 | 0 |
-| race | 9 (2%) | 35 | 0 |
-| heisenbug | 246 (59%) | 223 | 0 |
+| npe | 108 (26%) | 108 | 0 |
+| leak | 43 (10%) | 43 | 0 |
+| race | 9 (2%) | 9 | 0 |
+| heisenbug | 246 (59%) | 246 | 0 |
 
-Same tier as today: 380/416 (91%).
+Same tier as today: 416/416 (100%).
 
 ## Off-by-one (10)
 
@@ -30,6 +30,6 @@ weakref 1.9 [0c 0q 0f 0s 23p], sched 1.5 [0c 12q 0f 0s 0p], tkinter.scrolledtext
 
 ## Heisenbug (246)
 
-urllib.error 2.0 [0c 0q 0f 0s 1p], tkinter.ttk 2.0 [0c 0q 0f 0s 0p], html.parser 2.0 [0c 0q 0f 0s 3p], crypt 1.9 [0c 0q 3f 0s 0p], selectors 1.9 [0c 0q 0f 0s 0p], site 1.9 [0c 0q 0f 0s 0p], bisect 1.9 [0c 0q 1f 0s 0p], imp 1.8 [0c 0q 0f 0s 0p], abc 1.8 [0c 0q 0f 0s 0p], email.message 1.8 [0c 0q 0f 0s 2p], trace 1.8 [0c 0q 1f 0s 0p], nis 1.8 [0c 0q 0f 0s 0p], urllib.response 1.8 [0c 0q 0f 0s 0p], gc 1.8 [0c 0q 0f 0s 6p], fileinput 1.8 [0c 0q 0f 0s 2p], numbers 1.7 [0c 0q 0f 0s 6p], email.mime 1.7 [0c 0q 0f 0s 0p], collections.abc 1.7 [0c 0q 0f 0s 12p], shelve 1.7 [0c 0q 0f 0s 0p], user 1.7 [0c 0q 0f 0s 0p], importlib.metadata 1.7 [0c 0q 1f 144s 5p], cgi 1.7 [0c 0q 0f 0s 0p], tomllib 1.6 [0c 0q 0f 0s 6p], tty 1.6 [0c 0q 0f 0s 0p], textwrap 1.6 [0c 0q 0f 0s 6p], distutils.core 1.6 [0c 0q 0f 0s 0p], wsgiref.simple_server 1.6 [0c 0q 0f 0s 0p], tkinter.simpledialog 1.5 [0c 0q 0f 0s 0p], dis 1.5 [0c 0q 0f 0s 0p], pty 1.5 [0c 0q 0f 0s 0p], email.mime.text 1.5 [0c 0q 0f 0s 0p], importlib.resources 1.5 [0c 0q 2f 76s 1p], email.utils 1.5 [0c 0q 0f 0s 1p], plistlib 1.5 [0c 9q 0f 0s 2p], importlib.util 1.4 [0c 0q 0f 0s 3p], email.mime.message 1.4 [0c 0q 0f 0s 0p], xml.sax 1.4 [0c 0q 0f 0s 0p], htmllib 1.4 [0c 0q 0f 0s 0p], xml.etree.ElementInclude 1.4 [0c 0q 0f 0s 0p], contextvars 1.4 [0c 0q 0f 0s 13p], marshal 1.4 [0c 0q 0f 0s 0p], sysconfig 1.4 [0c 0q 3f 0s 4p], email.parser 1.4 [0c 0q 0f 0s 0p], tkinter.colorchooser 1.4 [0c 0q 0f 0s 0p], grp 1.4 [0c 0q 0f 0s 0p], nntplib 1.4 [0c 0q 0f 0s 0p], filecmp 1.3 [0c 0q 0f 0s 1p], concurrent.interpreters 1.3 [0c 0q 0f 0s 0p], macostools 1.3 [0c 0q 0f 0s 0p], py_compile 1.3 [0c 0q 1f 0s 2p], pkgutil 1.3 [0c 0q 0f 0s 2p], wave 1.3 [0c 0q 3f 0s 0p], dbm 1.3 [0c 0q 0f 0s 0p], multiprocessing.shared_memory 1.2 [0c 0q 0f 0s 5p], multiprocessing.managers 1.2 [0c 0q 0f 0s 0p], tkinter.font 1.2 [0c 0q 2f 0s 0p], email.mime.multipart 1.2 [0c 0q 0f 0s 0p], colorsys 1.2 [0c 1q 0f 0s 1p], compileall 1.2 [0c 0q 0f 0s 3p], cgitb 1.2 [0c 7q 0f 0s 2p] ...
+urllib.error 2.0 [0c 0q 0f 0s 1p], tkinter.ttk 2.0 [0c 0q 0f 0s 0p], html.parser 2.0 [0c 0q 0f 0s 3p], crypt 1.9 [0c 0q 3f 0s 0p], selectors 1.9 [0c 0q 0f 0s 0p], site 1.9 [0c 0q 0f 0s 0p], bisect 1.9 [0c 0q 1f 0s 0p], imp 1.8 [0c 0q 0f 0s 0p], abc 1.8 [0c 0q 0f 0s 0p], email.message 1.8 [0c 0q 0f 0s 2p], trace 1.8 [0c 0q 1f 0s 0p], nis 1.8 [0c 0q 0f 0s 0p], urllib.response 1.8 [0c 0q 0f 0s 0p], gc 1.8 [0c 0q 0f 0s 6p], fileinput 1.8 [0c 0q 0f 0s 2p], numbers 1.7 [0c 0q 0f 0s 6p], email.mime 1.7 [0c 0q 0f 0s 0p], collections.abc 1.7 [0c 0q 0f 0s 12p], shelve 1.7 [0c 0q 0f 0s 0p], user 1.7 [0c 0q 0f 0s 0p], importlib.metadata 1.7 [0c 0q 1f 144s 5p], cgi 1.7 [0c 0q 0f 0s 0p], tomllib 1.6 [0c 0q 0f 0s 6p], tty 1.6 [0c 0q 0f 0s 0p], textwrap 1.6 [0c 0q 0f 0s 6p], distutils.core 1.6 [0c 0q 0f 0s 0p], wsgiref.simple_server 1.6 [0c 0q 0f 0s 0p], tkinter.simpledialog 1.5 [0c 0q 0f 0s 0p], dis 1.5 [0c 0q 0f 0s 0p], pty 1.5 [0c 0q 0f 0s 0p], email.mime.text 1.5 [0c 0q 0f 0s 0p], importlib.resources 1.5 [0c 0q 2f 76s 1p], email.utils 1.5 [0c 0q 0f 0s 1p], plistlib 1.5 [0c 9q 0f 0s 2p], importlib.util 1.4 [0c 0q 0f 0s 3p], email.mime.message 1.4 [0c 0q 0f 0s 0p], xml.sax 1.4 [0c 0q 0f 0s 0p], htmllib 1.4 [0c 0q 0f 0s 0p], xml.etree.ElementInclude 1.4 [0c 0q 0f 0s 0p], contextvars 1.4 [0c 0q 0f 0s 13p], marshal 1.4 [0c 0q 0f 0s 0p], sysconfig 1.4 [0c 0q 3f 0s 4p], email.parser 1.4 [0c 0q 0f 0s 0p], tkinter.colorchooser 1.4 [0c 0q 0f 0s 0p], grp 1.4 [0c 0q 0f 0s 0p], nntplib 1.4 [0c 0q 0f 0s 0p], filecmp 1.3 [0c 0q 0f 0s 1p], concurrent.interpreters 1.3 [0c 0q 0f 0s 0p], py_compile 1.3 [0c 0q 1f 0s 2p], macostools 1.3 [0c 0q 0f 0s 0p], pkgutil 1.3 [0c 0q 0f 0s 2p], wave 1.3 [0c 0q 3f 0s 0p], dbm 1.3 [0c 0q 0f 0s 0p], multiprocessing.shared_memory 1.2 [0c 0q 0f 0s 5p], multiprocessing.managers 1.2 [0c 0q 0f 0s 0p], tkinter.font 1.2 [0c 0q 2f 0s 0p], email.mime.multipart 1.2 [0c 0q 0f 0s 0p], colorsys 1.2 [0c 1q 0f 0s 1p], compileall 1.2 [0c 0q 0f 0s 3p], cgitb 1.2 [0c 7q 0f 0s 2p] ...
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars, Hacker News people]

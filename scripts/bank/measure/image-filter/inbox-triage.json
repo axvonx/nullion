@@ -100,6 +100,14 @@
    "verdict": "alias",
    "when": "2026-12-22 23:06 UTC",
    "why": "Same as Blackman; window name variant."
+  },
+  {
+   "of": "Blackman",
+   "outcome": "aliased to Blackman",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Same as Blackman; window name variant."
   }
  ],
  "Bloom": [
@@ -253,6 +261,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:06 UTC",
    "why": "Farid horizontal derivative filter, named in scikit-image; edge detector kernel from literature."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry."
   }
  ],
  "Farid vertical": [
@@ -422,6 +437,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:06 UTC",
    "why": "Named thresholding step from Canny, listed in skimage.filters"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Thresholding step of Canny, a thresholding technique rather than a convolution, edge-preserving or edge-detecting filter; scikit-image lists it as an API function."
   }
  ],
  "Ideal low-pass filter": [
@@ -463,6 +485,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:06 UTC",
    "why": "Jimenez's named dither noise pattern; dithering is an in-scope sub-kind."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: A noise function (Jimenez) used for dithering/sampling in real-time rendering, not an image filter itself; no source evidence."
   }
  ],
  "Jinc": [
@@ -690,6 +719,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:06 UTC",
    "why": "Named blur filter in Photoshop and GIMP"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Generic blur description (Photoshop effect), no named algorithm; falls under the generic blur exclusion."
   }
  ],
  "Rank filter": [
@@ -752,6 +788,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:06 UTC",
    "why": "Ridge kernel/ridge filters (Frangi, Sato) are named image-processing filters."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Listed on Kernel (image processing) as a ridge/edge-detection kernel, but that is a generic kernel description. Ridge detection is a generic task, not a distinct named algorithm. Also the evidence is only a namesake Wikipedia article."
   }
  ],
  "Ridge operator": [
@@ -872,6 +915,14 @@
    "verdict": "alias",
    "when": "2026-12-22 23:06 UTC",
    "why": "Sierra Lite is a variant of Sierra dithering."
+  },
+  {
+   "of": "Sierra dithering",
+   "outcome": "aliased to Sierra dithering",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Sierra Lite is a variant of Sierra dithering."
   }
  ],
  "Sierra dithering": [
@@ -913,6 +964,14 @@
    "verdict": "not asked",
    "when": "2026-12-22 23:06 UTC",
    "why": ""
+  },
+  {
+   "of": "Sobel operator",
+   "outcome": "aliased to Sobel operator",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Horizontal direction of the same Sobel operator, not a separate filter."
   }
  ],
  "Sobel (vertical)": [
@@ -936,6 +995,14 @@
    "verdict": "not asked",
    "when": "2026-12-22 23:06 UTC",
    "why": ""
+  },
+  {
+   "of": "Sobel operator",
+   "outcome": "aliased to Sobel operator",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Vertical direction of the same Sobel operator, not a separate filter."
   }
  ],
  "Spline36": [

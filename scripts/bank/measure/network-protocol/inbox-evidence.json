@@ -157,14 +157,6 @@
    "when": "2026-12-07"
   }
  ],
- "ALTS": [
-  {
-   "source": "https://en.wikipedia.org/wiki/ALTS",
-   "text": "Authentication and encryption system",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "AMIS": [
   {
    "source": "https://en.wikipedia.org/wiki/Audio_Messaging_Interchange_Specification",
@@ -769,7 +761,7 @@
    "when": "2026-12-07"
   }
  ],
- "COPS (Common Open Policy Service)": [
+ "COPS": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 2748",
@@ -893,14 +885,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Cell_Broadcast",
    "text": "Method of sending messages to multiple mobile phone users",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Certificate Transparency": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Certificate_Transparency",
-   "text": "System of public logs of digital certificates",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -1097,14 +1081,6 @@
    "when": "2026-12-07"
   }
  ],
- "DKIM": [
-  {
-   "source": "https://en.wikipedia.org/wiki/DomainKeys_Identified_Mail",
-   "text": "Email authentication method designed to associate a domain with a message stream",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "DLMS/IEC 62056": [
   {
    "source": "https://en.wikipedia.org/wiki/Vehicle_bus",
@@ -1185,20 +1161,6 @@
    "when": "2026-12-07"
   }
  ],
- "DSP": [
-  {
-   "source": "https://www.iana.org/assignments/service-names-port-numbers",
-   "text": "dsp",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
-   "text": "dsp",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "DSS2": [
   {
    "source": "https://en.wikipedia.org/wiki/Digital_Subscriber_System_No._2",
@@ -1251,14 +1213,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Datagram_Delivery_Protocol",
    "text": "Datagram Delivery Protocol",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Dedicated short-range communications": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Dedicated_short-range_communications",
-   "text": "Type of wireless communication",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -1357,14 +1311,6 @@
    "text": "Communications network and communications protocol",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "E-carrier": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_network_protocols_(OSI_model)",
-   "text": "E-carrier",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "EAP-AKA": [
@@ -1857,26 +1803,10 @@
    "when": "2026-12-07"
   }
  ],
- "GPRS": [
-  {
-   "source": "https://en.wikipedia.org/wiki/GPRS",
-   "text": "Packet-oriented mobile data service for 2G and 3G networks",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "GSE": [
   {
    "source": "https://en.wikipedia.org/wiki/Generic_Stream_Encapsulation",
    "text": "Networking protocol",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "GSM": [
-  {
-   "source": "https://en.wikipedia.org/wiki/GSM",
-   "text": "Cellular telephone network standard since 1991",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -1977,26 +1907,10 @@
    "when": "2026-12-07"
   }
  ],
- "H.235": [
-  {
-   "source": "https://en.wikipedia.org/wiki/H.235",
-   "text": "ITU-T Recommendation",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "H.239": [
   {
    "source": "https://en.wikipedia.org/wiki/H.239",
    "text": "H.239",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "H.241": [
-  {
-   "source": "https://en.wikipedia.org/wiki/H.241",
-   "text": "H.241",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -2049,26 +1963,10 @@
    "when": "2026-12-07"
   }
  ],
- "H.460": [
-  {
-   "source": "https://en.wikipedia.org/wiki/H.460",
-   "text": "H.460",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "H.501": [
   {
    "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
    "text": "h501",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "H1": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Vehicle_bus",
-   "text": "H1",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -2095,14 +1993,6 @@
    "text": "High-bit-rate digital subscriber line 2",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "HELLO": [
-  {
-   "source": "model memory",
-   "under": "claude-haiku-5-5",
-   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
-   "when": "2026-12-21"
   }
  ],
  "HEMS": [
@@ -2134,14 +2024,6 @@
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called HSLink",
    "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "HSE": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Vehicle_bus",
-   "text": "HSE",
-   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -2688,7 +2570,7 @@
    "when": "2026-12-07"
   }
  ],
- "Identification Protocol (ident)": [
+ "Ident protocol": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 1413",
@@ -3355,40 +3237,12 @@
    "when": "2026-12-07"
   }
  ],
- "MOST": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Vehicle_bus",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Media Oriented Systems Transport",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Vehicle_bus",
-   "text": "MOST",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "MPEG Media Transport": [
   {
    "source": "https://en.wikipedia.org/wiki/MPEG_media_transport",
    "text": "Digital container standard",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "MPM": [
-  {
-   "source": "https://www.iana.org/assignments/service-names-port-numbers",
-   "text": "mpm",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "MPM-SND": [
@@ -3669,14 +3523,6 @@
    "when": "2026-12-07"
   }
  ],
- "Military Message Handling System": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Military_Message_Handling_System",
-   "text": "Military Message Handling System",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Minger": [
   {
    "source": "https://en.wikipedia.org/wiki/Minger_Email_Address_Verification_Protocol",
@@ -3741,14 +3587,6 @@
    "when": "2026-12-07"
   }
  ],
- "MulteFire": [
-  {
-   "source": "https://en.wikipedia.org/wiki/MulteFire",
-   "text": "Extension of LTE technology into unlicensed bands",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Multi-Drop Bus": [
   {
    "source": "https://en.wikipedia.org/wiki/Multi-Drop_Bus_/_Internal_Communication_Protocol",
@@ -3771,9 +3609,7 @@
    "text": "Service discovery protocol",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Multicast DNS (mDNS)": [
+  },
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 6762",
@@ -4075,13 +3911,6 @@
    "when": "2026-12-07"
   }
  ],
- "NSP": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "NSW-FE": [
   {
    "source": "https://www.iana.org/assignments/service-names-port-numbers",
@@ -4270,9 +4099,7 @@
    "text": "SMTP extension standardized in RFC 2645",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "ODMR (On-Demand Mail Relay)": [
+  },
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 2645",
@@ -4360,13 +4187,6 @@
    "when": "2026-12-07"
   }
  ],
- "OTN": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "OWAMP": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
@@ -4420,14 +4240,6 @@
    "source": "https://en.wikipedia.org/wiki/On_Demand_Routing",
    "text": "Enhancement to Cisco Discovery Protocol",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "One-Time Password System (OTP)": [
-  {
-   "source": "https://www.rfc-editor.org/rfc-index.html",
-   "text": "RFC 1938",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -4805,14 +4617,6 @@
    "when": "2026-12-07"
   }
  ],
- "Privacy-Enhanced Mail (PEM)": [
-  {
-   "source": "https://www.rfc-editor.org/rfc-index.html",
-   "text": "RFC 1421",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Procedure Call Protocol": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
@@ -4845,14 +4649,6 @@
    "when": "2026-12-07"
   }
  ],
- "Q.710": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_network_protocols_(OSI_model)",
-   "text": "Q.710",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Q.931": [
   {
    "source": "https://en.wikipedia.org/wiki/Q.931",
@@ -4867,9 +4663,7 @@
    "text": "q932",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Q.932 ROS": [
+  },
   {
    "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
    "text": "q932-ros",
@@ -5271,14 +5065,6 @@
    "when": "2026-12-06"
   }
  ],
- "Routing Policy System Replication": [
-  {
-   "source": "https://www.rfc-editor.org/rfc-index.html",
-   "text": "RFC 2769",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "RuBee": [
   {
    "source": "https://en.wikipedia.org/wiki/RuBee",
@@ -5544,14 +5330,6 @@
    "source": "https://en.wikipedia.org/wiki/SITOR",
    "text": "System for transmitting text messages",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "SLAAC": [
-  {
-   "source": "https://www.rfc-editor.org/rfc-index.html",
-   "text": "RFC 2462",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -6062,6 +5840,12 @@
  "Simplified Message Transfer Part (Q.710)": [
   {
    "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_network_protocols_(OSI_model)",
+   "text": "Q.710",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -6772,14 +6556,6 @@
    "when": "2026-12-07"
   }
  ],
- "WaveLAN": [
-  {
-   "source": "https://en.wikipedia.org/wiki/WaveLAN",
-   "text": "Family of wireless networking technology",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Weave": [
   {
    "source": "https://en.wikipedia.org/wiki/Weave_%28protocol%29",
@@ -6840,14 +6616,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Web_Single_Sign-On_Metadata_Exchange_Protocol",
    "text": "Web Single Sign-On Metadata Exchange Protocol",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "WebRTC": [
-  {
-   "source": "https://en.wikipedia.org/wiki/WebRTC",
-   "text": "API that supports browser-to-browser communication",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -7155,14 +6923,6 @@
    "when": "2026-12-07"
   }
  ],
- "charging_ase": [
-  {
-   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
-   "text": "charging_ase",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "disp": [
   {
    "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
@@ -7223,14 +6983,6 @@
   {
    "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
    "text": "p22",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "p772": [
-  {
-   "source": "https://github.com/wireshark/wireshark/epan/dissectors/asn1",
-   "text": "p772",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }

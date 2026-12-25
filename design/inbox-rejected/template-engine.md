@@ -28,3 +28,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-23
 
 - Tilt (suggested: race) — Tilt is a generic Ruby interface wrapping other template engines, not an engine.
+
+## 2026-12-25
+
+- ECR (suggested: race) — the precision check: No source; I know of no template engine named ECR. Crystal has ECR (Embedded Crystal), but the evidence is only an unrelated disambiguation page and a model guess. Crystal's ECR is real, though, so it is a real embedded-code engine.

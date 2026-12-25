@@ -1,0 +1,575 @@
+{
+ "cid": "dos-game",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Multiplatform 1990s strategy and management games",
+   "why": "The harvest uses DOS-only games plus 8-bit platform categories, so 16/32-bit era games on DOS and also Amiga, Mac, Windows or consoles fall between them.",
+   "answers": [
+    {
+     "name": "Warcraft: Orcs & Humans",
+     "aliases": [
+      "Warcraft",
+      "Warcraft 1"
+     ]
+    },
+    {
+     "name": "Warcraft II: Tides of Darkness",
+     "aliases": [
+      "Warcraft II",
+      "Warcraft 2"
+     ]
+    },
+    {
+     "name": "Command & Conquer",
+     "aliases": [
+      "Command and Conquer",
+      "C&C",
+      "Tiberian Dawn"
+     ]
+    },
+    {
+     "name": "Theme Park",
+     "aliases": []
+    },
+    {
+     "name": "Theme Hospital",
+     "aliases": []
+    },
+    {
+     "name": "Syndicate",
+     "aliases": []
+    },
+    {
+     "name": "Master of Orion",
+     "aliases": [
+      "MOO"
+     ]
+    },
+    {
+     "name": "Transport Tycoon",
+     "aliases": [
+      "Transport Tycoon Deluxe",
+      "TTD"
+     ]
+    },
+    {
+     "name": "The Settlers",
+     "aliases": [
+      "Serf City",
+      "Serf City: Life Is Feudal"
+     ]
+    },
+    {
+     "name": "Heroes of Might and Magic",
+     "aliases": [
+      "Heroes of Might and Magic: A Strategic Quest",
+      "HoMM"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:DOS games",
+     "path": "",
+     "why": "the full multiplatform DOS category"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Real-time strategy video games",
+     "path": "",
+     "why": "genre list including DOS-era titles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Business simulation games",
+     "path": "",
+     "why": "tycoon and management games"
+    }
+   ]
+  },
+  {
+   "kind": "Point-and-click and graphic adventures",
+   "why": "No adventure genre or studio category is harvested, and most of these also shipped on Amiga, Mac or Windows, so DOS-only misses them.",
+   "answers": [
+    {
+     "name": "Day of the Tentacle",
+     "aliases": [
+      "Maniac Mansion: Day of the Tentacle",
+      "DOTT"
+     ]
+    },
+    {
+     "name": "Sam & Max Hit the Road",
+     "aliases": [
+      "Sam and Max",
+      "Sam and Max Hit the Road"
+     ]
+    },
+    {
+     "name": "Full Throttle",
+     "aliases": []
+    },
+    {
+     "name": "Indiana Jones and the Fate of Atlantis",
+     "aliases": [
+      "Fate of Atlantis"
+     ]
+    },
+    {
+     "name": "Loom",
+     "aliases": []
+    },
+    {
+     "name": "Gabriel Knight: Sins of the Fathers",
+     "aliases": [
+      "Gabriel Knight"
+     ]
+    },
+    {
+     "name": "Beneath a Steel Sky",
+     "aliases": []
+    },
+    {
+     "name": "Broken Sword: The Shadow of the Templars",
+     "aliases": [
+      "Broken Sword",
+      "Circle of Blood"
+     ]
+    },
+    {
+     "name": "Simon the Sorcerer",
+     "aliases": []
+    },
+    {
+     "name": "The Legend of Kyrandia",
+     "aliases": [
+      "Kyrandia",
+      "Legend of Kyrandia"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Point-and-click adventure games",
+     "path": "",
+     "why": "enumerates the genre"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:LucasArts games",
+     "path": "",
+     "why": "studio list"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:ScummVM-supported games",
+     "path": "",
+     "why": "mostly DOS-era adventures"
+    }
+   ]
+  },
+  {
+   "kind": "Flight, space and vehicle simulators",
+   "why": "No simulator category is harvested, and the sources' genres are limited to shooters, platformers and dungeon crawlers.",
+   "answers": [
+    {
+     "name": "Wing Commander",
+     "aliases": [
+      "Wing Commander 1"
+     ]
+    },
+    {
+     "name": "Star Wars: X-Wing",
+     "aliases": [
+      "X-Wing"
+     ]
+    },
+    {
+     "name": "Star Wars: TIE Fighter",
+     "aliases": [
+      "TIE Fighter"
+     ]
+    },
+    {
+     "name": "Falcon 3.0",
+     "aliases": [
+      "Falcon 3"
+     ]
+    },
+    {
+     "name": "Red Baron",
+     "aliases": []
+    },
+    {
+     "name": "Aces of the Pacific",
+     "aliases": []
+    },
+    {
+     "name": "Comanche: Maximum Overkill",
+     "aliases": [
+      "Comanche"
+     ]
+    },
+    {
+     "name": "MechWarrior 2: 31st Century Combat",
+     "aliases": [
+      "MechWarrior 2"
+     ]
+    },
+    {
+     "name": "Descent",
+     "aliases": []
+    },
+    {
+     "name": "Frontier: Elite II",
+     "aliases": [
+      "Elite II",
+      "Frontier"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Combat flight simulators",
+     "path": "",
+     "why": "enumerates flight sims"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Space combat simulators",
+     "path": "",
+     "why": "enumerates space sims"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:DOS games",
+     "path": "",
+     "why": "platform-wide list"
+    }
+   ]
+  },
+  {
+   "kind": "Racing, sports and fighting games",
+   "why": "These genres have no source category, and the titles usually shared releases with consoles or the Amiga.",
+   "answers": [
+    {
+     "name": "The Need for Speed",
+     "aliases": [
+      "Need for Speed"
+     ]
+    },
+    {
+     "name": "Stunts",
+     "aliases": [
+      "4D Sports Driving"
+     ]
+    },
+    {
+     "name": "Test Drive III: The Passion",
+     "aliases": [
+      "Test Drive 3",
+      "Test Drive III"
+     ]
+    },
+    {
+     "name": "IndyCar Racing",
+     "aliases": []
+    },
+    {
+     "name": "Screamer",
+     "aliases": []
+    },
+    {
+     "name": "Destruction Derby",
+     "aliases": []
+    },
+    {
+     "name": "Sensible World of Soccer",
+     "aliases": [
+      "SWOS"
+     ]
+    },
+    {
+     "name": "FIFA International Soccer",
+     "aliases": [
+      "FIFA",
+      "FIFA Soccer"
+     ]
+    },
+    {
+     "name": "Mortal Kombat",
+     "aliases": [
+      "MK1"
+     ]
+    },
+    {
+     "name": "NBA Jam",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Racing video games",
+     "path": "",
+     "why": "enumerates racing games"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:DOS games",
+     "path": "",
+     "why": "platform-wide list"
+    }
+   ]
+  },
+  {
+   "kind": "1990s role-playing and action-adventure games",
+   "why": "The only RPG source covers first-person party-based crawlers, leaving out isometric, top-down, solo and action RPGs.",
+   "answers": [
+    {
+     "name": "Fallout",
+     "aliases": [
+      "Fallout 1"
+     ]
+    },
+    {
+     "name": "The Elder Scrolls: Arena",
+     "aliases": [
+      "Arena",
+      "TES Arena"
+     ]
+    },
+    {
+     "name": "The Elder Scrolls II: Daggerfall",
+     "aliases": [
+      "Daggerfall"
+     ]
+    },
+    {
+     "name": "System Shock",
+     "aliases": []
+    },
+    {
+     "name": "Betrayal at Krondor",
+     "aliases": []
+    },
+    {
+     "name": "Dark Sun: Shattered Lands",
+     "aliases": [
+      "Dark Sun"
+     ]
+    },
+    {
+     "name": "Alone in the Dark",
+     "aliases": []
+    },
+    {
+     "name": "Little Big Adventure",
+     "aliases": [
+      "LBA",
+      "Relentless",
+      "Relentless: Twinsen's Adventure"
+     ]
+    },
+    {
+     "name": "Tomb Raider",
+     "aliases": [
+      "Tomb Raider 1"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:DOS games",
+     "path": "",
+     "why": "platform-wide list"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Role-playing video games",
+     "path": "",
+     "why": "genre list"
+    }
+   ]
+  },
+  {
+   "kind": "Roguelikes and freeware hobbyist games",
+   "why": "These were ported from Unix or spread as freeware, so they sit under roguelike or freeware categories rather than DOS-only, Apogee or shareware ones.",
+   "answers": [
+    {
+     "name": "NetHack",
+     "aliases": []
+    },
+    {
+     "name": "Angband",
+     "aliases": []
+    },
+    {
+     "name": "Moria",
+     "aliases": [
+      "Umoria"
+     ]
+    },
+    {
+     "name": "Ancient Domains of Mystery",
+     "aliases": [
+      "ADOM"
+     ]
+    },
+    {
+     "name": "Hack",
+     "aliases": [
+      "PC Hack"
+     ]
+    },
+    {
+     "name": "Larn",
+     "aliases": []
+    },
+    {
+     "name": "Omega",
+     "aliases": []
+    },
+    {
+     "name": "Liero",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Roguelike video games",
+     "path": "",
+     "why": "enumerates roguelikes"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Freeware games",
+     "path": "",
+     "why": "enumerates freeware games"
+    }
+   ]
+  },
+  {
+   "kind": "BBS door games",
+   "why": "They ran on DOS bulletin boards and are filed as BBS software or online games, which none of the sources cover.",
+   "answers": [
+    {
+     "name": "Legend of the Red Dragon",
+     "aliases": [
+      "LORD"
+     ]
+    },
+    {
+     "name": "TradeWars 2002",
+     "aliases": [
+      "Trade Wars 2002",
+      "Trade Wars",
+      "TW2002"
+     ]
+    },
+    {
+     "name": "Barren Realms Elite",
+     "aliases": [
+      "BRE"
+     ]
+    },
+    {
+     "name": "Solar Realms Elite",
+     "aliases": [
+      "SRE"
+     ]
+    },
+    {
+     "name": "Usurper",
+     "aliases": []
+    },
+    {
+     "name": "Operation Overkill II",
+     "aliases": [
+      "Operation Overkill",
+      "Operation: Overkill II"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/BBS_door",
+     "path": "",
+     "why": "article names well-known door games"
+    },
+    {
+     "kind": "url",
+     "ref": "https://breakintochat.com/wiki/",
+     "path": "",
+     "why": "wiki devoted to BBS door games"
+    }
+   ]
+  },
+  {
+   "kind": "East Asian DOS games",
+   "why": "The sources lean on Western publishers and home computers, so Taiwanese and Korean PC games are thinly covered.",
+   "answers": [
+    {
+     "name": "The Legend of Sword and Fairy",
+     "aliases": [
+      "Chinese Paladin",
+      "Sword and Fairy",
+      "Xianjian Qixia Zhuan",
+      "PAL"
+     ]
+    },
+    {
+     "name": "Xuan-Yuan Sword",
+     "aliases": [
+      "Xuanyuan Sword",
+      "Xuan Yuan Jian"
+     ]
+    },
+    {
+     "name": "Richman",
+     "aliases": [
+      "Da Fu Weng"
+     ]
+    },
+    {
+     "name": "Heroes of Jin Yong",
+     "aliases": [
+      "Jin Yong Qun Xia Zhuan"
+     ]
+    },
+    {
+     "name": "Flame Dragon",
+     "aliases": [
+      "Yan Long Qi Shi Tuan"
+     ]
+    },
+    {
+     "name": "Astonishia Story",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Video games developed in Taiwan",
+     "path": "",
+     "why": "enumerates Taiwanese games"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Video games developed in South Korea",
+     "path": "",
+     "why": "enumerates Korean games"
+    }
+   ]
+  }
+ ]
+}

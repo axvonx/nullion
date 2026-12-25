@@ -127,3 +127,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/instruction-set-architecture.md: 136.
 - Left for you in the Inbox: 67 (67 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-25 05:17 UTC (Sonnet; its 0 unsure to Opus, which answered 0; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (8): CEVA-TeakLite-4 -> CEVA-TeakLite, ICL 1900 -> ICT 1900, Ural -> Ural-1, ICL Series 39 -> ICL 2900 Series, Xerox 500 series -> SDS Sigma series, Xerox Sigma 9 -> SDS Sigma series, TMS320C33 -> TMS320C3x, PPS-4/1 -> PPS-4.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/instruction-set-architecture.md: 40.
+- Left for you in the Inbox: 19 (19 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

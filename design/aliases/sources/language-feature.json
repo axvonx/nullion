@@ -2186,6 +2186,13 @@
    "redirect": true,
    "to": "Tuple"
   },
+  "Empty statement": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Empty tuple": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2344,6 +2351,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Anonymous function"
+  },
+  "Functor": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "Functor"
   },
   "GOTO Considered Harmful": {
    "disambiguation": false,
@@ -2630,6 +2644,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Goto"
+  },
+  "Layout rule": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Off-side rule"
   },
   "Lazily evaluated language": {
    "disambiguation": false,
@@ -3859,6 +3880,13 @@
    "redirect": false,
    "to": null
   },
+  "direct definition": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "discriminated union": {
    "disambiguation": true,
    "fetched": "2026-12-22",
@@ -3973,6 +4001,13 @@
    "redirect": false,
    "to": null
   },
+  "fixpoint combinator": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Fixed-point combinator"
+  },
   "full specialization": {
    "disambiguation": false,
    "fetched": "2026-12-22",
@@ -4053,6 +4088,13 @@
    "redirect": true,
    "to": "Hygienic macro"
   },
+  "image persistence": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "Image persistence"
+  },
   "import static": {
    "disambiguation": false,
    "fetched": "2026-12-22",
@@ -4073,6 +4115,13 @@
    "rcats": [],
    "redirect": false,
    "to": "Information hiding"
+  },
+  "inline asm": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "inline if": {
    "disambiguation": false,
@@ -4115,6 +4164,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Off-side rule"
+  },
+  "leading axis": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "left shift": {
    "disambiguation": true,
@@ -4336,6 +4392,13 @@
    "redirect": false,
    "to": null
   },
+  "read macro": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Lisp reader"
+  },
   "record I/O": {
    "disambiguation": false,
    "fetched": "2026-12-22",
@@ -4381,6 +4444,13 @@
    "redirect": true,
    "to": "Switch statement"
   },
+  "select statement": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Switch statement"
+  },
   "setcomp": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -4405,6 +4475,13 @@
   "sibling calls": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "slice expression": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
    "rcats": [],
    "redirect": false,
    "to": null

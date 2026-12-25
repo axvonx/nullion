@@ -5,10 +5,6 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 ## Off-by-one
 - long multiplication | column multiplication | grade-school multiplication | Schoolbook long multiplication | Schoolbook multiplication (auto)
 
-## Works on my machine
-- Harvey-van der Hoeven algorithm
-  note: O(n log n), as conjectured. it pays off somewhere past 2^(1729^12) bits, so do tell us about your inputs.
-
 ## Null pointer exception
 - Karatsuba | Karatsuba algorithm | Karatsuba multiplication | Karatsuba method | Polynomial Karatsuba | Karatsuba-Ofman algorithm | Karatsuba–Ofman multiplication over GF(2) (auto)
 - Shift-and-add multiplication | shift-add multiplication (auto)
@@ -94,13 +90,13 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 - Overturned-stairs tree (auto)
 - López-Dahab multiplication (auto)
 - Fermat number transform multiplication (auto)
-- Hybrid scanning multiplication (auto)
+- Hybrid scanning multiplication | hybrid multiplication (auto)
 - Odd-even Karatsuba (auto)
 - Reduced-area multiplier (auto)
-- operand caching (auto)
+- operand caching | consecutive operand caching (auto)
 - Truncated multiplication (auto)
 - Japanese stick multiplication | Line multiplication (auto)
-- Logarithm multiplication | Log-antilog table multiplication (auto)
+- Logarithm multiplication | Log-antilog table multiplication | Logarithm table multiplication | log table multiplication (auto)
 - Nikhilam method | Nikhilam Navatashcaramam Dashatah | Nikhilam sutra (auto)
 - Vedic multiplier (auto)
 - Operand scanning (auto)
@@ -117,6 +113,7 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 - Preparata–Sarwate algorithm (auto)
 - Blakley's algorithm | Blakley's method (auto)
 - Braun multiplier | Braun array multiplier (auto)
+- Harvey-van der Hoeven algorithm (auto)
 
 ## Bit Flip
 - Genaille–Lucas rulers
@@ -124,7 +121,3 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 
 ## Inbox
 - Harvey–Hoeven algorithm (suggested: heisenbug)
-- Bernstein's algorithm (suggested: race)
-- consecutive operand caching (suggested: heisenbug)
-- hybrid multiplication (suggested: heisenbug)
-- Logarithm table multiplication | log table multiplication (suggested: leak)

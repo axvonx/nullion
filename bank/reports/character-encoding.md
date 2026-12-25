@@ -695,3 +695,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/character-encoding.md: 26.
 - Left for you in the Inbox: 103 (85 unsure, 0 proposed aliases, 18 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-25 05:12 UTC (Sonnet; its 0 unsure to Opus, which answered 0; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (15): 1381 -> IBM 1381, IBM00924 (EBCDIC Latin-9) -> IBM00924, ISO 8859-1 (Latin-1) -> ISO 8859-1, ISO 8859-2 (Latin-2) -> ISO 8859-2, ISO 8859-3 (Latin-3) -> ISO 8859-3, ISO 8859-4 (Latin-4) -> ISO 8859-4, ISO 8859-5 (Cyrillic) -> ISO 8859-5, ISO 8859-6 (Arabic) -> ISO 8859-6, ISO 8859-7 (Greek) -> ISO 8859-7, ISO 8859-8 (Hebrew) -> ISO 8859-8, ISO 8859-9 (Latin-5) -> ISO 8859-9, EUC-JP (IBM CCSID 954) -> EUC-JP, EUC-TW (IBM CCSID 964) -> EUC-TW, EUC-KR (IBM CCSID 970) -> EUC-KR, ITA2 (International Telegraph Alphabet No. 2) -> Baudot code.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/character-encoding.md: 59.
+- Left for you in the Inbox: 29 (25 unsure, 0 proposed aliases, 4 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

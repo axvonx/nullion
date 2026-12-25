@@ -350,3 +350,20 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-23, taken out of play by accepted-audit.py
 
 - IPAex — Collection name covering IPAex Gothic and IPAex Mincho, not one family
+
+## 2026-12-25
+
+- Fairwater Script Bold (suggested: heisenbug) — Individual weight; the family is Fairwater Script.
+- Fairwater Script Light (suggested: heisenbug) — Individual weight; the family is Fairwater Script.
+- Fairwater Script Regular (suggested: heisenbug) — Individual weight; the family is Fairwater Script.
+- Mr Gabe Regular (suggested: heisenbug) — Weight-specific name; the family is Mr Gabe.
+- Nordique Inline Regular (suggested: race) — Weight-specific name; the family is Nordique Inline.
+- Wandohope Bold (suggested: heisenbug) — Individual weight; the family is Wandohope.
+- Wandohope Regular (suggested: heisenbug) — Individual weight; the family is Wandohope.
+- IBM MDA (suggested: heisenbug) — the precision check: IBM MDA is a display adapter (the Wikipedia article is about the hardware), though the list of monospaced typefaces names the font of its text mode. As a font name it is hardware-derived and not a typeface people call by that name, so it does not count.
+- October | October Compressed Telugu Hairline 18.0d1e2 (suggested: heisenbug) — the precision check: The source line is a specific style (October Compressed Telugu Hairline), not a family; the bare name 'October' is a common word and the Wikipedia article is a namesake. Not supported as a typeface name.
+- Textura (suggested: heisenbug) — the precision check: Textura is a style of blackletter, a category of type, not a single named family; no source names it as a typeface.
+- 28 Days Later (suggested: race) — the precision check: A film title, not a typeface; no source lists it as a font.
+- Abbie QT [OTF or TTF only] (suggested: heisenbug) — the precision check: Listed on TUG FontCatalogue, but the name carries a file-format annotation; a malformed variant of 'Abbie QT', which should be the entry.
+- Venturis ADF Old [OTF or TTF available] (suggested: heisenbug) — the precision check: Listed on TUG FontCatalogue, but the name carries a file-format annotation; a malformed variant of 'Venturis ADF Old', which should be the entry.
+- Venturis ADF Sans [OTF or TTF available] (suggested: heisenbug) — the precision check: The catalogue shows the family is real, but this entry name carries a format-availability note; it should be re-entered as 'Venturis ADF Sans'.

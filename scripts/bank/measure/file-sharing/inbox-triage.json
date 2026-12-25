@@ -65,6 +65,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:55 UTC",
    "why": "AirDrop is a named proprietary peer-to-peer file sharing protocol and program."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Apple's device-to-device sharing feature, not a P2P network, protocol or client of the file-sharing kind in the spec; also tier label is nonsense."
   }
  ],
  "Alliance": [
@@ -245,6 +252,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:55 UTC",
    "why": "Phone app for sharing files between devices"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Discontinued phone-bump file sharing app; a generic common English word and not a P2P network/protocol; out of scope."
   }
  ],
  "Cabos": [
@@ -263,6 +277,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:55 UTC",
    "why": "Carracho is a real eDonkey network client."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Carracho is a real eDonkey-network client, but I am not sure enough of it, and no source names it; the filter kept it from memory only."
   }
  ],
  "Chomikuj": [
@@ -438,6 +459,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 00:55 UTC",
    "why": "Unknown storage entry under a generic title; no source identifies it."
+  },
+  {
+   "first_why": "Drop is a Wikipedia entry of unclear fit; likely a research project.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Unknown storage entry under a generic title; no source identifies it."
   }
  ],
  "Emerald Program": [
@@ -601,6 +632,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:55 UTC",
    "why": "Halite is a real BitTorrent client for Windows."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: No evidence it's a file-sharing program; Wikipedia 'Halite' is the mineral (rock salt). Unsure it exists as P2P software."
   }
  ],
  "HeXHub": [
@@ -685,6 +723,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:55 UTC",
    "why": "KDX is a real Japanese P2P file-sharing program."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Wikipedia only has a disambiguation page; I can't confirm a KDX file-sharing program (a Korean P2P name is vague). Unsure it exists."
   }
  ],
  "Kademlia": [
@@ -796,6 +841,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:55 UTC",
    "why": "LibreTorrent is a real BitTorrent client for Android."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: No source names it and I am unsure it exists as a distinct client; it may be a generic or invented name. It could be confused with LibreTorrent the Android client, but I can't verify that."
   }
  ],
  "LocalSend": [
@@ -951,6 +1003,17 @@
    "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (58 more, 5 more flagged); flagged (stayed in the Inbox): Snapdrop (Browser-based local-network file transfer tool (WebRTC), not a named P2P network or client of the file-sharing kind in the spec; not clearly in scope.); AirDrop (Apple's device-to-device sharing feature, not a P2P network, protocol or client of the file-sharing kind in the spec; also tier label is nonsense.); Poisoned (Scraped HTML fragment from the Gnutella page; describes an attack, not a network or program.); Carracho (Carracho is a real eDonkey-network client, but I am not sure enough of it, and no source names it; the filter kept it from memory only.); LibreTorrent (No source names it and I am unsure it exists as a distinct client; it may be a generic or invented name. It could be confused with LibreTorrent the Android client, but I can't verify that.); ShareDrop (ShareDrop is a browser-based WebRTC local file transfer tool, an AirDrop-like service rather than a named P2P file-sharing network. The source line is empty ('None') and shows nothing.); Halite (No evidence it's a file-sharing program; Wikipedia 'Halite' is the mineral (rock salt). Unsure it exists as P2P software.); KDX (Wikipedia only has a disambiguation page; I can't confirm a KDX file-sharing program (a Korean P2P name is vague). Unsure it exists.); Share (Bare 'Share' is a generic word/disambiguation; the Japanese P2P 'Share' is real but the name is too generic and ambiguous (also matches gnome-user-share), so reject.); Tuotu (Only evidence is a distributed data storage category listing; no basis that it is a file-sharing network or client. Unsure it fits.); Tahoe-LAFS (Distributed encrypted storage filesystem, a cloud storage-like system, not a file-sharing network/client in the P2P sense.)",
    "verdict": "alias",
    "when": "2026-12-23 00:55 UTC",
+   "why": "Former name of Google's Quick Share"
+  },
+  {
+   "first_why": "Device-to-device proximity sharing, not a P2P network in classic sense.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Quick Share",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "Former name of Google's Quick Share"
   }
  ],
@@ -1175,6 +1238,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:55 UTC",
    "why": "Poisoned is a real Gnutella client for Mac."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Scraped HTML fragment from the Gnutella page; describes an attack, not a network or program."
   }
  ],
  "PtokaX": [
@@ -1255,6 +1325,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:55 UTC",
    "why": "P2P music file-sharing software"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Qtrax was an ad-supported legal music download service built on P2P tech, but it is a music store/service rather than a file-sharing network or client."
   }
  ],
  "Quick Share": [
@@ -1287,6 +1364,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:55 UTC",
    "why": "Samsung/Google peer-to-peer device file-sharing program"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Samsung/Google nearby device-to-device transfer program (like AirDrop), not a P2P file-sharing network or protocol of the kind the category names; closer to a local data transfer tool."
   }
  ],
  "RARBG": [
@@ -1393,6 +1477,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:55 UTC",
    "why": "Share is a Japanese P2P file sharing program."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare 'Share' is a generic word/disambiguation; the Japanese P2P 'Share' is real but the name is too generic and ambiguous (also matches gnome-user-share), so reject."
   }
  ],
  "ShareDrop": [
@@ -1402,6 +1493,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:55 UTC",
    "why": "ShareDrop is a real peer-to-peer file sharing web app."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: ShareDrop is a browser-based WebRTC local file transfer tool, an AirDrop-like service rather than a named P2P file-sharing network. The source line is empty ('None') and shows nothing."
   }
  ],
  "Snapdrop": [
@@ -1411,6 +1509,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:55 UTC",
    "why": "Snapdrop is a real peer-to-peer local file transfer web app."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Browser-based local-network file transfer tool (WebRTC), not a named P2P network or client of the file-sharing kind in the spec; not clearly in scope."
   }
  ],
  "Spots": [
@@ -1450,6 +1555,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:55 UTC",
    "why": "Decentralized P2P storage/sharing system; Wikipedia lists it as free file sharing software."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Distributed encrypted storage filesystem, a cloud storage-like system, not a file-sharing network/client in the P2P sense."
   }
  ],
  "Tapestry": [
@@ -1492,6 +1604,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:55 UTC",
    "why": "Chinese P2P file-sharing program with its own Wikipedia article."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Only evidence is a distributed data storage category listing; no basis that it is a file-sharing network or client. Unsure it fits."
   }
  ],
  "UFOHub": [
@@ -1727,6 +1846,16 @@
    "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (58 more, 5 more flagged); flagged (stayed in the Inbox): Snapdrop (Browser-based local-network file transfer tool (WebRTC), not a named P2P network or client of the file-sharing kind in the spec; not clearly in scope.); AirDrop (Apple's device-to-device sharing feature, not a P2P network, protocol or client of the file-sharing kind in the spec; also tier label is nonsense.); Poisoned (Scraped HTML fragment from the Gnutella page; describes an attack, not a network or program.); Carracho (Carracho is a real eDonkey-network client, but I am not sure enough of it, and no source names it; the filter kept it from memory only.); LibreTorrent (No source names it and I am unsure it exists as a distinct client; it may be a generic or invented name. It could be confused with LibreTorrent the Android client, but I can't verify that.); ShareDrop (ShareDrop is a browser-based WebRTC local file transfer tool, an AirDrop-like service rather than a named P2P file-sharing network. The source line is empty ('None') and shows nothing.); Halite (No evidence it's a file-sharing program; Wikipedia 'Halite' is the mineral (rock salt). Unsure it exists as P2P software.); KDX (Wikipedia only has a disambiguation page; I can't confirm a KDX file-sharing program (a Korean P2P name is vague). Unsure it exists.); Share (Bare 'Share' is a generic word/disambiguation; the Japanese P2P 'Share' is real but the name is too generic and ambiguous (also matches gnome-user-share), so reject.); Tuotu (Only evidence is a distributed data storage category listing; no basis that it is a file-sharing network or client. Unsure it fits.); Tahoe-LAFS (Distributed encrypted storage filesystem, a cloud storage-like system, not a file-sharing network/client in the P2P sense.)",
    "verdict": "unsure",
    "when": "2026-12-23 00:55 UTC",
+   "why": "Unknown name on P2P protocol list; cannot verify what it is"
+  },
+  {
+   "first_why": "Obscure name in P2P protocol list; unclear what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:12 UTC",
    "why": "Unknown name on P2P protocol list; cannot verify what it is"
   }
  ],

@@ -6,6 +6,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:11 UTC",
    "why": "British teleprinter one-time-tape cipher machine, mid-20th century"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member."
   }
  ],
  "ACA SWAG": [
@@ -15,6 +22,14 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "alias",
    "when": "2026-12-22 19:11 UTC",
+   "why": "ACA's SWAG is the Swagman cipher"
+  },
+  {
+   "of": "Swagman",
+   "outcome": "aliased to Swagman",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
    "why": "ACA's SWAG is the Swagman cipher"
   }
  ],
@@ -66,6 +81,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "US designation; device and era unknown"
+  },
+  {
+   "first_why": "US Navy equipment designation; era and scope uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "US designation; device and era unknown"
   }
  ],
  "AT&T STU-III": [
@@ -86,6 +111,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "dcode-only entry; origin and historical status unknown"
+  },
+  {
+   "first_why": "Obscure dcode entry; unclear if historical",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "dcode-only entry; origin and historical status unknown"
   }
  ],
@@ -131,6 +166,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "dcode-only entry; cannot identify origin or kind"
+  },
+  {
+   "first_why": "Obscure dcode tool entry; unclear if historical",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "dcode-only entry; cannot identify origin or kind"
   }
  ],
@@ -186,6 +231,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "UK BID designation; device and era unknown"
+  },
+  {
+   "first_why": "UK BID designation; unclear which device and era.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "UK BID designation; device and era unknown"
   }
  ],
  "BID/2510/16": [
@@ -218,6 +273,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "UK BID variant; device and era unknown"
+  },
+  {
+   "first_why": "UK BID designation variant; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "UK BID variant; device and era unknown"
   }
  ],
  "Ballet Alphabet": [
@@ -229,6 +294,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "dcode symbol alphabet; historical status unknown"
+  },
+  {
+   "first_why": "Symbol substitution alphabet; historical status unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "dcode symbol alphabet; historical status unknown"
   }
  ],
@@ -299,6 +374,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "Unclear which cipher dcode means by Blossom"
+  },
+  {
+   "first_why": "Unclear which cipher is meant",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Unclear which cipher dcode means by Blossom"
   }
  ],
  "C 3": [
@@ -331,6 +416,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "Short designation; device unidentified"
+  },
+  {
+   "first_why": "Ambiguous short name; unclear device.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Short designation; device unidentified"
   }
  ],
  "CC Disk": [
@@ -342,6 +437,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "Cryptomuseum cipher disk listing; device unidentified"
+  },
+  {
+   "first_why": "Cipher disk listing; unclear which historical device",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Cryptomuseum cipher disk listing; device unidentified"
   }
  ],
@@ -375,6 +480,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "Designation unknown; era uncertain"
+  },
+  {
+   "first_why": "Equipment designation; era uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Designation unknown; era uncertain"
   }
  ],
  "CDS-501": [
@@ -387,6 +502,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "Cryptomuseum listing; device era and kind unknown"
+  },
+  {
+   "first_why": "CDS-501 unidentified; Cryptomuseum device of unclear era",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Cryptomuseum listing; device era and kind unknown"
   }
  ],
  "CK-42": [
@@ -398,6 +523,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "Cryptomuseum listing; device era and kind unknown"
+  },
+  {
+   "first_why": "CK-42 unidentified; era and kind unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Cryptomuseum listing; device era and kind unknown"
   }
  ],
@@ -449,6 +584,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "Unknown device; era and design unverified"
+  },
+  {
+   "first_why": "Obscure name; era and design unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Unknown device; era and design unverified"
   }
  ],
  "CSP-1600": [
@@ -481,6 +626,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "US Navy CSP number; device and era not identified"
+  },
+  {
+   "first_why": "Equipment designation; era uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "US Navy CSP number; device and era not identified"
   }
  ],
  "CSP-1700": [
@@ -512,6 +667,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "US Navy CSP number; device and era not identified"
+  },
+  {
+   "first_why": "Equipment designation; era uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "US Navy CSP number; device and era not identified"
   }
  ],
@@ -558,6 +723,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "Cryptomuseum listing; cannot identify the device, era or kind"
+  },
+  {
+   "first_why": "CVAS III unidentified; Cryptomuseum listing but era and kind unclear",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Cryptomuseum listing; cannot identify the device, era or kind"
   }
  ],
  "CX-52/30": [
@@ -592,6 +767,17 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "alias",
    "when": "2026-12-22 19:11 UTC",
+   "why": "Sub-model number of the CX-52 machine"
+  },
+  {
+   "first_why": "Hagelin CX-52 variant; may be a separate system or alias of CX-52.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Hagelin CX-52",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Sub-model number of the CX-52 machine"
   }
  ],
@@ -685,6 +871,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "Surname label; cipher device unconfirmed"
+  },
+  {
+   "first_why": "Name is ambiguous; may be a person or company rather than a cipher.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Surname label; cipher device unconfirmed"
   }
  ],
@@ -835,6 +1031,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "Unknown device; the Wikipedia match is a namesake"
+  },
+  {
+   "first_why": "Obscure cryptomuseum device; era unknown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Unknown device; the Wikipedia match is a namesake"
   }
  ],
  "Collon Cipher": [
@@ -879,6 +1085,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "Unknown device; era not established"
+  },
+  {
+   "first_why": "Likely a later electronic device, post-1970.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Unknown device; era not established"
   }
  ],
  "Condenser PBJ": [
@@ -910,6 +1126,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "Unknown device; era not established"
+  },
+  {
+   "first_why": "Obscure device; era unknown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Unknown device; era not established"
   }
  ],
@@ -974,6 +1200,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "Unknown device; era unverified"
+  },
+  {
+   "first_why": "Obscure device; era and scope unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Unknown device; era unverified"
   }
  ],
  "Crypset 100": [
@@ -1005,6 +1241,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "Unknown device; era not established"
+  },
+  {
+   "first_why": "Likely later electronic device; era uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Unknown device; era not established"
   }
  ],
@@ -1038,6 +1284,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "Unknown device; era unverified"
+  },
+  {
+   "first_why": "Obscure cipher device; era unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Unknown device; era unverified"
   }
  ],
  "Cryptograph-CR": [
@@ -1070,6 +1326,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "Unknown device; era unverified"
+  },
+  {
+   "first_why": "Obscure cipher device; era unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Unknown device; era unverified"
   }
  ],
  "Cryptrol": [
@@ -1101,6 +1367,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "Possibly electronic; era unverified"
+  },
+  {
+   "first_why": "Possibly a later electronic device; era unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Possibly electronic; era unverified"
   }
  ],
@@ -1154,6 +1430,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "Unknown designation; era unverified"
+  },
+  {
+   "first_why": "Obscure machine designation; era unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Unknown designation; era unverified"
   }
  ],
@@ -1245,6 +1531,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "Unknown designation; era unverified"
+  },
+  {
+   "first_why": "Obscure machine designation; era unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Unknown designation; era unverified"
   }
  ],
  "ELCRO-family": [
@@ -1277,6 +1573,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "Family label; likely electronic, era unverified"
+  },
+  {
+   "first_why": "Family label, not a single named system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Family label; likely electronic, era unverified"
   }
  ],
  "EX 1-4D": [
@@ -1308,6 +1614,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "Unknown designation; era and type unverified."
+  },
+  {
+   "first_why": "Obscure designation; era unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Unknown designation; era and type unverified."
   }
  ],
@@ -1467,6 +1783,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "Era and design not known without a source"
+  },
+  {
+   "first_why": "Real device on cryptomuseum, but date and scope uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Era and design not known without a source"
   }
  ],
@@ -1721,6 +2047,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:11 UTC",
    "why": "1960s NSA cipher machine, within roughly-1970 era"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope."
   }
  ],
  "KG-81": [
@@ -1843,6 +2176,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "Possibly early cipher device; cannot verify."
+  },
+  {
+   "first_why": "Possibly an early-20th-century cipher device; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Possibly early cipher device; cannot verify."
   }
  ],
  "KRISTALL": [
@@ -1875,6 +2218,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "Unknown device; era and type unverified."
+  },
+  {
+   "first_why": "Obscure cipher device; era unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Unknown device; era and type unverified."
   }
  ],
  "KRYAPP-301": [
@@ -1906,6 +2259,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "Unknown designation; likely modern but unverified."
+  },
+  {
+   "first_why": "Likely a modern electronic device; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Unknown designation; likely modern but unverified."
   }
  ],
@@ -1949,6 +2312,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:11 UTC",
    "why": "1957 NSA teleprinter cipher machine"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope."
   }
  ],
  "KW-7": [
@@ -1961,6 +2331,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:11 UTC",
    "why": "NSA teleprinter encryptor, 1960s; fits teleprinter systems sub-kind"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical."
   }
  ],
  "KW-7 Orestes": [
@@ -2006,6 +2383,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "Electronic voice encryptor; scope says secret writing, owner policy needed"
+  },
+  {
+   "first_why": "KY-28 is an electronic voice encryptor, 1960s; scope borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Electronic voice encryptor; scope says secret writing, owner policy needed"
   }
  ],
  "KY-3": [
@@ -2030,6 +2417,14 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "alias",
    "when": "2026-12-22 19:11 UTC",
+   "why": "Codename form of KY-3"
+  },
+  {
+   "of": "KY-3",
+   "outcome": "aliased to KY-3",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Codename form of KY-3"
   }
  ],
@@ -2088,6 +2483,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "NESTOR electronic voice encryptor; voice systems' scope needs owner policy"
+  },
+  {
+   "first_why": "KY-8 (NESTOR) is an electronic voice encryptor; scope borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "NESTOR electronic voice encryptor; voice systems' scope needs owner policy"
   }
  ],
  "KY-9": [
@@ -2099,6 +2504,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "Electronic secure voice system; scope covers secret writing, policy unclear"
+  },
+  {
+   "first_why": "KY-9 is an electronic voice encryptor, 1960s; scope borderline",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Electronic secure voice system; scope covers secret writing, policy unclear"
   }
  ],
@@ -2180,6 +2595,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "Possibly voice scrambler; type and era unclear."
+  },
+  {
+   "first_why": "Probably a secure telephone device; unclear scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Possibly voice scrambler; type and era unclear."
   }
  ],
  "Kryptowählfernschreiber": [
@@ -2211,6 +2636,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "German crypto teleprinter; era and identity unclear"
+  },
+  {
+   "first_why": "Real German teleprinter crypto device, but era uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "German crypto teleprinter; era and identity unclear"
   }
  ],
@@ -2244,6 +2679,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "Postwar German device; date relative to 1970 unclear"
+  },
+  {
+   "first_why": "Postwar German device; era uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Postwar German device; date relative to 1970 unclear"
   }
  ],
  "KzU-64": [
@@ -2275,6 +2720,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "Postwar German device; date relative to 1970 unclear"
+  },
+  {
+   "first_why": "Postwar German device; era uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Postwar German device; date relative to 1970 unclear"
   }
  ],
@@ -2308,6 +2763,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "Disambiguation name; cryptomuseum subject unknown."
+  },
+  {
+   "first_why": "Disambiguation name; unclear if a cipher.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Disambiguation name; cryptomuseum subject unknown."
   }
  ],
  "Le Sphinx": [
@@ -2340,6 +2805,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "Wikipedia match is a brothel; the device's identity is unclear"
+  },
+  {
+   "first_why": "Possibly the same as Sphinx machine; alias unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Wikipedia match is a brothel; the device's identity is unclear"
   }
  ],
  "Lorenz SZ40 (Tunny)": [
@@ -2363,6 +2838,14 @@
    "verdict": "not asked",
    "when": "2026-12-22 19:11 UTC",
    "why": ""
+  },
+  {
+   "of": "Lorenz cipher",
+   "outcome": "aliased to Lorenz cipher",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Tunny is the British codename for the Lorenz SZ40 machine."
   }
  ],
  "Lunar Alphabet": [
@@ -2436,6 +2919,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "Cannot confirm a historical cipher by this name"
+  },
+  {
+   "first_why": "Obscure; historical status unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Cannot confirm a historical cipher by this name"
   }
  ],
  "Mexican Army Cipher Wheel": [
@@ -2486,6 +2979,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "Wikipedia article is a namesake; device era unknown."
+  },
+  {
+   "first_why": "Name may belong to a different subject; era unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Wikipedia article is a namesake; device era unknown."
   }
  ],
  "Monklish Alphabet": [
@@ -2513,6 +3016,14 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "alias",
    "when": "2026-12-22 19:11 UTC",
+   "why": "Same cipher, different spelling"
+  },
+  {
+   "of": "Monome-Dinome",
+   "outcome": "aliased to Monome-Dinome",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Same cipher, different spelling"
   }
  ],
@@ -2600,6 +3111,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "Unknown designation; era unverified."
+  },
+  {
+   "first_why": "Obscure designation; era unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Unknown designation; era unverified."
   }
  ],
@@ -2797,6 +3318,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "Unknown designation; era unverified."
+  },
+  {
+   "first_why": "Obscure designation; era unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Unknown designation; era unverified."
   }
  ],
  "PGEb-96-2": [
@@ -2828,6 +3359,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "Unknown designation; era unverified."
+  },
+  {
+   "first_why": "Obscure designation; era unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Unknown designation; era unverified."
   }
  ],
@@ -2870,6 +3411,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "Unknown designation; likely later electronic, unverified."
+  },
+  {
+   "first_why": "Obscure designation; likely a later electronic unit.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Unknown designation; likely later electronic, unverified."
   }
  ],
  "PRM-4735": [
@@ -2901,6 +3452,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "Unknown designation; likely later electronic, unverified."
+  },
+  {
+   "first_why": "Obscure designation; likely a later electronic unit.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Unknown designation; likely later electronic, unverified."
   }
  ],
@@ -2978,6 +3539,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "Unknown device; era unverified."
+  },
+  {
+   "first_why": "Likely a later electronic device; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Unknown device; era unverified."
   }
  ],
@@ -3085,6 +3656,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "Era and kind of the device unknown"
+  },
+  {
+   "first_why": "Railman U-AXM is a US cipher device; era unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Era and kind of the device unknown"
   }
  ],
  "REDEFENCE": [
@@ -3115,6 +3696,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "Era and kind of the device unknown"
+  },
+  {
+   "first_why": "RS-804 is a US crypto device; era and type unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Era and kind of the device unknown"
   }
  ],
@@ -3197,6 +3788,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "Unknown designation; era unverified."
+  },
+  {
+   "first_why": "Obscure designation; era unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Unknown designation; era unverified."
   }
  ],
  "SA 5063/0": [
@@ -3228,6 +3829,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "Unknown designation; variant status unclear."
+  },
+  {
+   "first_why": "Obscure designation; may be a variant of another answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Unknown designation; variant status unclear."
   }
  ],
@@ -3261,6 +3872,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "Unknown designation; variant status unclear."
+  },
+  {
+   "first_why": "Obscure designation; may be a variant of another answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Unknown designation; variant status unclear."
   }
  ],
  "SAUTERNE": [
@@ -3292,6 +3913,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "Unknown codename; era unverified."
+  },
+  {
+   "first_why": "Possibly a later NSA system; era unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Unknown codename; era unverified."
   }
  ],
@@ -3325,6 +3956,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "Possibly later voice scrambler; unverified."
+  },
+  {
+   "first_why": "Possibly a later electronic system; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Possibly later voice scrambler; unverified."
   }
  ],
  "SIGABA (ECM Mark II)": [
@@ -3334,6 +3975,14 @@
    "verdict": "not asked",
    "when": "2026-12-22 19:11 UTC",
    "why": ""
+  },
+  {
+   "of": "SIGABA",
+   "outcome": "aliased to SIGABA",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "ECM Mark II is the US Navy designation for SIGABA."
   }
  ],
  "SIGJINGS": [
@@ -3365,6 +4014,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "SIG-prefix suggests WWII US equipment; specifics unverified."
+  },
+  {
+   "first_why": "Likely a later NSA program name; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "SIG-prefix suggests WWII US equipment; specifics unverified."
   }
  ],
@@ -3416,6 +4075,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "Unknown device; era unverified."
+  },
+  {
+   "first_why": "Likely a later electronic device; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Unknown device; era unverified."
   }
  ],
  "Scherbius machine": [
@@ -3459,6 +4128,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "Unknown device; era unverified."
+  },
+  {
+   "first_why": "Likely a later electronic device; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Unknown device; era unverified."
   }
  ],
@@ -3520,6 +4199,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 19:11 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:17 UTC",
+   "why": ""
   }
  ],
  "Silver disk cipher": [
@@ -3563,6 +4249,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "Unknown device; era not established"
+  },
+  {
+   "first_why": "Obscure device; era unknown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Unknown device; era not established"
   }
  ],
@@ -3641,6 +4337,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "Unknown device; era not established"
+  },
+  {
+   "first_why": "Probably later electronic device; era uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Unknown device; era not established"
   }
  ],
@@ -3722,6 +4428,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "Cryptomuseum device unclear; pycipher hit is Sphinx docs tool"
+  },
+  {
+   "first_why": "Possibly French rotor machine Sphinx; ambiguous name.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Cryptomuseum device unclear; pycipher hit is Sphinx docs tool"
   }
  ],
  "Spiral Cipher": [
@@ -3771,6 +4487,14 @@
    "verdict": "alias",
    "when": "2026-12-22 19:11 UTC",
    "why": "Same cipher with the word 'cipher' added"
+  },
+  {
+   "of": "Swagman",
+   "outcome": "aliased to Swagman",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Same cipher with the word 'cipher' added"
   }
  ],
  "Syllabary Foreign Charts": [
@@ -3815,6 +4539,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "Unknown designation; era and design not determinable without a source"
+  },
+  {
+   "first_why": "Obscure designation; era unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Unknown designation; era and design not determinable without a source"
   }
  ],
  "T-2000/II": [
@@ -3846,6 +4580,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "Era and mechanism unknown; cannot place before or after the 1970 cutoff"
+  },
+  {
+   "first_why": "Siemens teleprinter-era designation; may be past the cutoff.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Era and mechanism unknown; cannot place before or after the 1970 cutoff"
   }
  ],
@@ -3879,6 +4623,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "Era and mechanism unknown; cannot place before or after the 1970 cutoff"
+  },
+  {
+   "first_why": "Siemens teleprinter-era designation; may be past the cutoff.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Era and mechanism unknown; cannot place before or after the 1970 cutoff"
   }
  ],
  "TCE-621/B": [
@@ -3910,6 +4664,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "Unknown device; era and mechanism unverified"
+  },
+  {
+   "first_why": "Obscure designation; era unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Unknown device; era and mechanism unverified"
   }
  ],
@@ -3943,6 +4707,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "Unknown device; era and mechanism unverified"
+  },
+  {
+   "first_why": "Late electronic crypto device; date and scope unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Unknown device; era and mechanism unverified"
   }
  ],
  "TDS-2003": [
@@ -3974,6 +4748,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "Era unknown; possibly a post-1970 electronic device"
+  },
+  {
+   "first_why": "Model designation, probably post-1970 electronic; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Era unknown; possibly a post-1970 electronic device"
   }
  ],
@@ -4007,6 +4791,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "Era unknown; possibly a post-1970 electronic device"
+  },
+  {
+   "first_why": "Model designation, probably post-1970 electronic; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Era unknown; possibly a post-1970 electronic device"
   }
  ],
  "TDS-2004M": [
@@ -4038,6 +4832,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "Era unknown; possibly a post-1970 electronic device"
+  },
+  {
+   "first_why": "Model designation, probably post-1970 electronic; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Era unknown; possibly a post-1970 electronic device"
   }
  ],
@@ -4071,6 +4875,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "Era unknown; possibly a post-1970 electronic device"
+  },
+  {
+   "first_why": "Model designation, probably post-1970 electronic; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Era unknown; possibly a post-1970 electronic device"
   }
  ],
  "TP-845-A": [
@@ -4102,6 +4916,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "Unknown designation; era and design unverified"
+  },
+  {
+   "first_why": "Model designation; era and scope unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Unknown designation; era and design unverified"
   }
  ],
@@ -4143,6 +4967,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "Unknown device; era and function unverified"
+  },
+  {
+   "first_why": "Named device; era and design unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Unknown device; era and function unverified"
   }
  ],
@@ -4308,6 +5142,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "Era unknown; possibly a post-1970 electronic voice encryptor"
+  },
+  {
+   "first_why": "Model designation, probably post-1970 electronic; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Era unknown; possibly a post-1970 electronic voice encryptor"
   }
  ],
  "TVC-9001": [
@@ -4339,6 +5183,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "Era unknown; possibly a post-1970 electronic voice encryptor"
+  },
+  {
+   "first_why": "Model designation, probably post-1970 electronic; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Era unknown; possibly a post-1970 electronic voice encryptor"
   }
  ],
@@ -4372,6 +5226,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "Era unknown; possibly a post-1970 electronic voice encryptor"
+  },
+  {
+   "first_why": "Model designation, probably post-1970 electronic; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Era unknown; possibly a post-1970 electronic voice encryptor"
   }
  ],
  "TVC-9004": [
@@ -4403,6 +5267,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "Unknown model designation; era and type cannot be verified"
+  },
+  {
+   "first_why": "Model designation, probably post-1970 electronic; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Unknown model designation; era and type cannot be verified"
   }
  ],
@@ -4436,6 +5310,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "Unknown model designation; era and type cannot be verified"
+  },
+  {
+   "first_why": "Model designation; era and scope unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Unknown model designation; era and type cannot be verified"
   }
  ],
  "Tableau de Concordance": [
@@ -4468,6 +5352,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:11 UTC",
    "why": "Named French WWI front-line cipher system"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: Wikipedia article describes a French cipher-related concordance table/codebook, a key/codebook-like tool rather than a named cipher system; scope excludes codebooks and settings."
   }
  ],
  "Telegraph Cipher Mixer": [
@@ -4489,6 +5380,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "Device name unrecognised, with no source or lookup behind it."
+  },
+  {
+   "first_why": "Name unclear; unverifiable device.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Device name unrecognised, with no source or lookup behind it."
   }
  ],
@@ -4553,6 +5454,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
    "why": "Unknown device; no lookup or source details to confirm"
+  },
+  {
+   "first_why": "Cryptograph device, possibly 19th century; obscure, unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Unknown device; no lookup or source details to confirm"
   }
  ],
  "Three-Square Cipher": [
@@ -4564,6 +5475,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "Playfair-family variant; historical status unverified"
+  },
+  {
+   "first_why": "Three-square cipher is a Playfair-like cipher; historical status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Playfair-family variant; historical status unverified"
   }
  ],
@@ -4608,6 +5529,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "Unknown device name; cannot confirm it is a cipher system"
+  },
+  {
+   "first_why": "Early transposition device; plausible member, unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Unknown device name; cannot confirm it is a cipher system"
   }
  ],
@@ -4705,6 +5636,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 19:11 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:17 UTC",
+   "why": ""
   }
  ],
  "Typex Mark 22": [
@@ -4765,6 +5703,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:11 UTC",
+   "why": "Unknown device; cannot confirm design or era"
+  },
+  {
+   "first_why": "Typewriter-based code machine; plausible but unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Unknown device; cannot confirm design or era"
   }
  ],
@@ -4885,6 +5833,14 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): 5-UCO (British 5-UCO is a one-time-pad-style teleprinter encryption device used in the 1940s-50s. It is a rotor/electromechanical-era cipher machine (Wikipedia, Encryption devices category) and fits pre-modern-computing devices; but it is a rotor-based cipher machine from the 1940s, so it fits. Correction: counts as member.); KW-7 (KW-7 Orestes is a 1950s-60s electronic (transistor/ digital) NSA online cipher machine, not a classical or mechanical cipher; later than the scope's roughly-1970 boundary is borderline but it is electronic, not mechanical or electromechanical.); KW-26 Romulus (KW-26 is a 1950s electronic (vacuum tube/ transistor) NSA teleprinter encryptor, not classical or mechanical; listed at cryptomuseum but outside the pre-modern-computing scope.); KG-40 (KG-40 is a US NSA-era link encryption device from the cryptomuseum list, but it is a modern electronic crypto device (post-1970), outside the pre-modern scope.)",
    "verdict": "alias",
    "when": "2026-12-22 19:11 UTC",
+   "why": "Bell Labs X System is another name for SIGSALY"
+  },
+  {
+   "of": "SIGSALY",
+   "outcome": "aliased to SIGSALY",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Bell Labs X System is another name for SIGSALY"
   }
  ],

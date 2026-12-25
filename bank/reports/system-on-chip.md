@@ -645,6 +645,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/system-on-chip.md: 57.
 - Left for you in the Inbox: 51 (49 unsure, 0 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-25 05:18 UTC (Sonnet; its 0 unsure to Opus, which answered 0; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (19): MT6763T -> MediaTek Helio P23, SM7635 [ 179 ] -> Snapdragon 7s Gen 3, Kirin 9006C -> HiSilicon Kirin 9000E, Kirin 9030S -> Kirin 9030, i.MX21S -> i.MX21, i.MX27L -> i.MX27, i.MX31L -> i.MX31, CR16C -> CR16, FR -> Fujitsu FR, FR Family -> Fujitsu FR, HT48FXX Flash I/O type series -> HT48FXX, HT48RXX I/O type series -> HT48RXX, MELPS 740 -> Mitsubishi 740, MN1030 -> MN103, MPC500 -> MPC5xx, PIC16x84 -> PIC16F84, PIC24/dsPIC -> PIC24, Stellaris and Tiva families -> Stellaris, XC2000 family -> XE166.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/system-on-chip.md: 5.
+- Left for you in the Inbox: 27 (25 unsure, 0 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 17/20 also have an acceptable tier. Not members: none.

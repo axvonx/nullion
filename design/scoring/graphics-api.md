@@ -1,16 +1,16 @@
 # Scoring: graphics-api (Name a graphics API)
 
-137 answers (Bit Flip and Works on my machine left out); 3 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families); Hacker News people {'strong': 99, 'some': 18}.
+138 answers (Bit Flip and Works on my machine left out); 3 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families); Hacker News people {'strong': 99, 'some': 18}.
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
-| off-by-one | 4 (3%) | 3 | 0 |
-| npe | 12 (9%) | 10 | 0 |
-| leak | 29 (21%) | 28 | 0 |
-| race | 10 (7%) | 45 | 0 |
-| heisenbug | 82 (60%) | 51 | 0 |
+| off-by-one | 4 (3%) | 4 | 0 |
+| npe | 12 (9%) | 13 | 0 |
+| leak | 29 (21%) | 29 | 0 |
+| race | 10 (7%) | 10 | 0 |
+| heisenbug | 83 (60%) | 82 | 0 |
 
-Same tier as today: 83/137 (61%).
+Same tier as today: 137/138 (99%).
 
 ## Off-by-one (4)
 
@@ -28,8 +28,8 @@ GDI+ 1.9 [0c 2923q 0f 0s 18p], Direct2D 1.9 [509c 752q 0f 0s 35p], Cairo 1.8 [11
 
 RenderMan 1.0 [0c 15q 1f 0s 32p], QuickDraw 0.9 [619c 26q 0f 0s 73p], Pathfinder 0.8 [0c 0q 4f 3900s 0p], Open Inventor 0.6 [309c 25q 1f 140s 0p], Diligent Engine 0.6 [0c 0q 2f 4558s 0p], SDL_gpu 0.5 [0c 0q 2f 1238s 12p], OpenVG 0.5 [233c 29q 0f 0s 3p], Coin3D 0.5 [135c 18q 35f 385s 0p], LLGL 0.3 [0c 0q 3f 2659s 0p], ThorVG 0.2 [0c 0q 10f 1973s 15p]
 
-## Heisenbug (82)
+## Heisenbug (83)
 
-WPF 1.9 [0c 0q 0f 0s 6p], Quartz 1.7 [0c 0q 5f 0s 0p], DirectX Raytracing 1.6 [725c 0q 0f 0s 4p], IGL 1.4 [0c 0q 0f 0s 0p], Direct Rendering Infrastructure 1.4 [754c 0q 0f 0s 1p], Dawn 1.4 [0c 0q 0f 0s 0p], EGL 1.4 [977c 0q 0f 0s 0p], ANGLE 1.3 [963c 0q 0f 0s 0p], Computer Graphics Interface 1.2 [0c 0q 0f 0s 0p], XNA Framework 1.2 [0c 0q 0f 0s 1p], O3D 1.1 [0c 0q 0f 0s 0p], WGL 1.1 [134c 0q 0f 0s 0p], Mantle 1.1 [1149c 0q 1f 0s 0p], SDL_Renderer 1.1 [0c 0q 0f 0s 5p], HIP 1.0 [0c 0q 1f 0s 0p], Magnum 1.0 [0c 0q 0f 0s 0p], VTK 0.9 [407c 0q 0f 0s 5p], Level Zero 0.9 [0c 0q 18f 0s 0p], WPF 3D 0.9 [0c 0q 0f 0s 0p], GNMX 0.8 [0c 0q 0f 0s 4p], WebCL 0.8 [72c 8q 0f 0s 1p], OpenRT 0.8 [0c 0q 0f 0s 0p], Sokol 0.7 [0c 0q 5f 0s 2p], NanoVG 0.7 [0c 0q 7f 0s 5p], Borland Graphics Interface 0.7 [279c 0q 0f 0s 1p], BRender 0.6 [0c 0q 0f 0s 2p], DispmanX 0.6 [0c 0q 0f 0s 1p], Warp3D 0.6 [49c 0q 0f 0s 0p], RAMSES 0.6 [0c 0q 1f 384s 0p], HOOPS 3D Graphics System 0.6 [72c 0q 0f 0s 0p], Veldrid 0.6 [0c 0q 0f 0s 0p], GX 0.5 [0c 0q 0f 0s 0p], QuickDraw 3D 0.5 [143c 0q 0f 0s 2p], OpenGL Performer 0.5 [35c 0q 0f 0s 0p], RenderMan Interface Specification 0.5 [423c 0q 0f 0s 0p], PSGL 0.5 [219c 0q 0f 0s 1p], GKS 0.5 [0c 0q 0f 0s 0p], Zink 0.5 [0c 0q 0f 0s 0p], Rendition Verite 0.5 [0c 0q 0f 0s 0p], MiniGL 0.4 [213c 0q 1f 0s 7p], AGC 0.4 [0c 0q 0f 0s 0p], IRIS GL 0.4 [165c 0q 0f 0s 4p], QuickDraw GX 0.4 [83c 0q 0f 0s 5p], GX2 0.4 [0c 0q 0f 0s 0p], LibGCM 0.4 [0c 0q 0f 0s 0p], HIP RT 0.4 [0c 0q 4f 0s 1p], gsKit 0.4 [0c 0q 0f 0s 0p], Vulkan SC 0.4 [0c 0q 0f 0s 1p], Vello 0.4 [0c 0q 0f 0s 0p], NVN 0.4 [0c 0q 0f 0s 0p], BrookGPU 0.4 [378c 0q 5f 0s 5p], Utah GLX 0.4 [40c 0q 0f 0s 0p], OpenGL++ 0.4 [0c 0q 0f 0s 0p], Intel 3DR 0.4 [0c 0q 0f 0s 0p], PowerVR SGL 0.3 [0c 0q 0f 0s 0p], NVRHI 0.3 [0c 0q 1f 0s 8p], Redline 0.3 [0c 0q 0f 0s 0p], PHIGS 0.3 [220c 0q 0f 0s 2p], Speedy3D 0.3 [0c 0q 0f 0s 0p], Mascot Capsule 0.3 [0c 0q 0f 0s 0p] ...
+WPF 1.9 [0c 0q 0f 0s 6p], Quartz 1.7 [0c 0q 5f 0s 0p], DirectX Raytracing 1.6 [725c 0q 0f 0s 4p], IGL 1.4 [0c 0q 0f 0s 0p], Direct Rendering Infrastructure 1.4 [754c 0q 0f 0s 1p], Dawn 1.4 [0c 0q 0f 0s 0p], EGL 1.4 [977c 0q 0f 0s 0p], ANGLE 1.3 [963c 0q 0f 0s 0p], Computer Graphics Interface 1.2 [0c 0q 0f 0s 0p], XNA Framework 1.2 [0c 0q 0f 0s 1p], O3D 1.1 [0c 0q 0f 0s 0p], WGL 1.1 [134c 0q 0f 0s 0p], Mantle 1.1 [1149c 0q 1f 0s 0p], SDL_Renderer 1.1 [0c 0q 0f 0s 5p], HIP 1.0 [0c 0q 1f 0s 0p], Glide 1.0 [952c 0q 0f 0s 0p], Magnum 1.0 [0c 0q 0f 0s 0p], VTK 0.9 [407c 0q 0f 0s 5p], Level Zero 0.9 [0c 0q 18f 0s 0p], WPF 3D 0.9 [0c 0q 0f 0s 0p], GNMX 0.8 [0c 0q 0f 0s 4p], WebCL 0.8 [72c 8q 0f 0s 1p], OpenRT 0.8 [0c 0q 0f 0s 0p], Sokol 0.7 [0c 0q 5f 0s 2p], NanoVG 0.7 [0c 0q 7f 0s 5p], Borland Graphics Interface 0.7 [279c 0q 0f 0s 1p], DispmanX 0.6 [0c 0q 0f 0s 1p], BRender 0.6 [0c 0q 0f 0s 2p], Warp3D 0.6 [49c 0q 0f 0s 0p], RAMSES 0.6 [0c 0q 1f 384s 0p], HOOPS 3D Graphics System 0.6 [72c 0q 0f 0s 0p], Veldrid 0.6 [0c 0q 0f 0s 0p], GX 0.5 [0c 0q 0f 0s 0p], QuickDraw 3D 0.5 [143c 0q 0f 0s 2p], OpenGL Performer 0.5 [35c 0q 0f 0s 0p], RenderMan Interface Specification 0.5 [423c 0q 0f 0s 0p], PSGL 0.5 [219c 0q 0f 0s 1p], GKS 0.5 [0c 0q 0f 0s 0p], Zink 0.5 [0c 0q 0f 0s 0p], Rendition Verite 0.5 [0c 0q 0f 0s 0p], MiniGL 0.4 [213c 0q 1f 0s 7p], AGC 0.4 [0c 0q 0f 0s 0p], IRIS GL 0.4 [165c 0q 0f 0s 4p], QuickDraw GX 0.4 [83c 0q 0f 0s 5p], GX2 0.4 [0c 0q 0f 0s 0p], LibGCM 0.4 [0c 0q 0f 0s 0p], HIP RT 0.4 [0c 0q 4f 0s 1p], gsKit 0.4 [0c 0q 0f 0s 0p], Vulkan SC 0.4 [0c 0q 0f 0s 1p], NVN 0.4 [0c 0q 0f 0s 0p], Vello 0.4 [0c 0q 0f 0s 0p], BrookGPU 0.4 [378c 0q 5f 0s 5p], Utah GLX 0.4 [40c 0q 0f 0s 0p], OpenGL++ 0.4 [0c 0q 0f 0s 0p], Intel 3DR 0.4 [0c 0q 0f 0s 0p], NVRHI 0.3 [0c 0q 1f 0s 8p], Redline 0.3 [0c 0q 0f 0s 0p], PowerVR SGL 0.3 [0c 0q 0f 0s 0p], PHIGS 0.3 [220c 0q 0f 0s 2p], Mascot Capsule 0.3 [0c 0q 0f 0s 0p] ...
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars, Hacker News people]

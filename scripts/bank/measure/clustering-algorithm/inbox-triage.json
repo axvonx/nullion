@@ -82,6 +82,13 @@
    "verdict": "alias",
    "when": "2026-12-22 22:56 UTC",
    "why": "Extracts leaf clusters of BIRCH's CF-tree."
+  },
+  {
+   "outcome": "left: proposed as an alias of BIRCH (a confirmed line: the owner applies); not asked again",
+   "run": "precision check 1/1",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:08 UTC",
+   "why": ""
   }
  ],
  "BIRCH k-Means": [
@@ -95,6 +102,13 @@
    "verdict": "alias",
    "when": "2026-12-22 22:56 UTC",
    "why": "BIRCH CF-tree leaves clustered with k-means; a BIRCH variant"
+  },
+  {
+   "outcome": "left: proposed as an alias of BIRCH (a confirmed line: the owner applies); not asked again",
+   "run": "precision check 1/1",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:08 UTC",
+   "why": ""
   }
  ],
  "BLASTClust": [
@@ -179,6 +193,14 @@
    "verdict": "not asked",
    "when": "2026-12-22 22:56 UTC",
    "why": ""
+  },
+  {
+   "of": "density peaks clustering",
+   "outcome": "aliased to density peaks clustering",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "CFSFDP is Rodriguez and Laio's density peaks algorithm; bracket just describes it."
   }
  ],
  "CLICK": [
@@ -442,6 +464,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:56 UTC",
    "why": "Caliński–Harabasz 1974 MST-based clustering method, a real named algorithm"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "the precision check: No source line and no article; I can't confirm it exists as a named clustering algorithm, so it is rejected as unverified."
   }
  ],
  "DependencyDerivator": [
@@ -478,6 +507,13 @@
    "verdict": "alias",
    "when": "2026-12-22 22:56 UTC",
    "why": "Same as the Dirichlet process mixture model named in scope."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "Scope names Dirichlet process mixtures under model-based clustering."
   }
  ],
  "EMOutlier": [
@@ -638,6 +674,14 @@
    "verdict": "alias",
    "when": "2026-12-22 22:56 UTC",
    "why": "FastPAM1 is a variant of FastPAM."
+  },
+  {
+   "of": "FastPAM",
+   "outcome": "aliased to FastPAM",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "FastPAM1 is a variant of FastPAM."
   }
  ],
  "FasterCLARA": [
@@ -726,6 +770,14 @@
    "verdict": "alias",
    "when": "2026-12-22 22:56 UTC",
    "why": "Same as GMM fit by EM."
+  },
+  {
+   "of": "Gaussian mixture models",
+   "outcome": "left: alias of 'Gaussian mixture models', which is no tiered answer",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "Same Gaussian mixture clustering, naming its EM fitting procedure."
   }
  ],
  "GaussianModel": [
@@ -1102,6 +1154,14 @@
    "verdict": "alias",
    "when": "2026-12-22 22:56 UTC",
    "why": "Acceleration implementation of minimax linkage"
+  },
+  {
+   "of": "Minimax clustering",
+   "outcome": "aliased to Minimax clustering",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "Acceleration implementation of minimax linkage"
   }
  ],
  "MiniMax with NN-Chain": [
@@ -1111,6 +1171,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-22 22:56 UTC",
+   "why": "NN-chain implementation of minimax linkage"
+  },
+  {
+   "of": "Minimax clustering",
+   "outcome": "aliased to Minimax clustering",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:08 UTC",
    "why": "NN-chain implementation of minimax linkage"
   }
  ],

@@ -267,14 +267,6 @@
    "when": "2026-12-06"
   }
  ],
- "entropy_avail": [
-  {
-   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
-   "text": "entropy_avail",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "extfrag_threshold": [
   {
    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
@@ -865,6 +857,12 @@
    "under": "named by claude-opus-5-6-r1; also called entropy_avail",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "entropy_avail",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "kernel.random.uuid": [

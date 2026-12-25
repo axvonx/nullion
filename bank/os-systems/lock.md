@@ -8,8 +8,10 @@ id: lock · domain: os-systems · status: approved
 - semaphore | struct semaphore | unnamed semaphore | Semaphore (programming)
 
 ## Works on my machine
-- RCU | read-copy-update
-  note: Not technically a lock, which is why everyone says it.
+- deadlock
+  note: two locks walk into a bar. neither leaves.
+- padlock
+  note: wrong kind of lock.
 
 ## Null pointer exception
 - read-write lock | rwlock | readers-writer lock | reader-writer lock | shared-exclusive lock | std::shared_mutex | rw_lock | struct rwlock | Read/write lock pattern | rwlock_t
@@ -136,7 +138,7 @@ id: lock · domain: os-systems · status: approved
 - Naimi–Trehel algorithm (auto)
 - Szymański's algorithm (auto)
 - Raymond's algorithm (auto)
-- Lamport's distributed mutual exclusion algorithm (auto)
+- Lamport's distributed mutual exclusion algorithm | Lamport's mutual exclusion algorithm (auto)
 - multiple granularity locking | MGL (auto)
 - room synchronization | room sync (auto)
 - fissile lock (auto)
@@ -165,44 +167,35 @@ id: lock · domain: os-systems · status: approved
 - tournament lock (auto)
 - mtx_pool (auto)
 - Burns-Lamport algorithm (auto)
-- Chubby lock (auto)
+- Chubby lock | Chubby (auto)
 - MicroLock (auto)
 - reader-writer spinlock (auto)
-- timed mutex (auto)
+- timed mutex | std::timed_mutex (auto)
 - BRAVO lock (auto)
-- Lamport's fast mutex (auto)
+- Lamport's fast mutex | Lamport's fast mutual exclusion (auto)
 - OSSpinLock (auto)
 - RTNL lock (auto)
 - Yang-Anderson lock (auto)
 - etcd lock (auto)
 - Fenced lock (auto)
 - File lease (auto)
-- Metadata lock (auto)
+- Metadata lock | MDL (auto)
 - mmap_lock | mmap_sem (auto)
 - Opportunistic lock (auto)
-- os_unfair_lock (auto)
-- per-VMA lock (auto)
+- os_unfair_lock | unfair lock (auto)
+- per-VMA lock | VMA lock (auto)
 - tasklist_lock (auto)
 - Funnel (auto)
 - Index locking | Index lock (auto)
 - Ricart–Agrawala algorithm (auto)
 - Code locking (auto)
 - Wound-Wait | Wound/Wait Deadlock-Proof Mutex Design (auto)
+- RCU | read-copy-update (auto)
 
 ## Bit Flip
 - Malthusian lock
   note: Dave Dice's 2017 lock, named after Thomas Malthus: when too many threads wait, it deliberately puts the surplus to sleep, and the smaller crowd that keeps competing gets more work done.
 
 ## Inbox
-- Data Locking (suggested: race)
-- Chubby (suggested: race)
-- Consul lock (suggested: race)
-- Lamport's fast mutual exclusion (suggested: race)
 - RWMutex (suggested: leak)
-- Redisson lock (suggested: race)
-- lck_mtx (suggested: heisenbug)
-- rename_lock (suggested: heisenbug)
-- runqueue lock (suggested: race)
-- std::timed_mutex (suggested: leak)
-- zone lock (suggested: race)
 - Byte-range lock (suggested: race)

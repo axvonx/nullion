@@ -57,6 +57,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:44 UTC",
    "why": "Ambiguous name; cannot identify the host or its git support"
+  },
+  {
+   "first_why": "Vague name; unclear whether it hosts git.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "Ambiguous name; cannot identify the host or its git support"
   }
  ],
  "BerliOS": [
@@ -80,6 +90,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
    "verdict": "unsure",
    "when": "2026-12-23 03:44 UTC",
+   "why": "Real Vodafone forge; git support unconfirmed"
+  },
+  {
+   "first_why": "Vodafone developer forge; git hosting unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
    "why": "Real Vodafone forge; git support unconfirmed"
   }
  ],
@@ -189,6 +209,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:44 UTC",
    "why": "Peer-to-peer git hosting system pitched as decentralised GitHub"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "the precision check: GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service."
   }
  ],
  "GitVerse": [
@@ -219,6 +246,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:44 UTC",
    "why": "Possible public Gitea host; cannot confirm it existed or its scope"
+  },
+  {
+   "first_why": "Public Gitea instance; instance names may be out of scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "Possible public Gitea host; cannot confirm it existed or its scope"
   }
  ],
  "Gitopia": [
@@ -247,6 +284,14 @@
    "verdict": "alias",
    "when": "2026-12-23 03:44 UTC",
    "why": "Same forge, alternate spelling."
+  },
+  {
+   "of": "Gna!",
+   "outcome": "aliased to Gna!",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "Same forge, alternate spelling."
   }
  ],
  "Huawei Cloud CodeArts Repo": [
@@ -265,6 +310,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
    "verdict": "alias",
    "when": "2026-12-23 03:44 UTC",
+   "why": "Same Huawei service, shorter name."
+  },
+  {
+   "of": "Huawei Cloud CodeArts Repo",
+   "outcome": "aliased to Huawei Cloud CodeArts Repo",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:20 UTC",
    "why": "Same Huawei service, shorter name."
   }
  ],
@@ -300,6 +353,14 @@
    "verdict": "alias",
    "when": "2026-12-23 03:44 UTC",
    "why": "JiHu GitLab is the same China-hosted GitLab service."
+  },
+  {
+   "of": "JihuLab",
+   "outcome": "aliased to JihuLab",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "JiHu GitLab is the same China-hosted GitLab service."
   }
  ],
  "JihuLab": [
@@ -321,6 +382,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:44 UTC",
    "why": "EU forge platform; git hosting unconfirmed"
+  },
+  {
+   "first_why": "EU collaboration platform; git hosting role unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "EU forge platform; git hosting unconfirmed"
   }
  ],
  "KDE Invent": [
@@ -341,6 +412,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
    "verdict": "unsure",
    "when": "2026-12-23 03:44 UTC",
+   "why": "Lookup is the fruit; no known Mango git host"
+  },
+  {
+   "first_why": "Mango software; git hosting role unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
    "why": "Lookup is the fruit; no known Mango git host"
   }
  ],
@@ -423,6 +504,14 @@
    "verdict": "alias",
    "when": "2026-12-23 03:44 UTC",
    "why": "Code repositories are a part of OCI DevOps."
+  },
+  {
+   "of": "OCI DevOps",
+   "outcome": "aliased to OCI DevOps",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "Code repositories are a part of OCI DevOps."
   }
  ],
  "OpenDev": [
@@ -480,6 +569,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
    "verdict": "alias",
    "when": "2026-12-23 03:44 UTC",
+   "why": "Company name for the same product as Perforce."
+  },
+  {
+   "of": "Perforce",
+   "outcome": "aliased to Perforce Helix",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:20 UTC",
    "why": "Company name for the same product as Perforce."
   }
  ],
@@ -552,6 +649,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:44 UTC",
    "why": "Real Linux hosting site; cannot confirm it ever served git"
+  },
+  {
+   "first_why": "Linux community hosting site; git role unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "Real Linux hosting site; cannot confirm it ever served git"
   }
  ],
  "SEUL.org": [
@@ -564,6 +671,17 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): GitTorrent (GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.)",
    "verdict": "alias",
    "when": "2026-12-23 03:44 UTC",
+   "why": "Domain form of SEUL"
+  },
+  {
+   "first_why": "SEUL.org is a Linux education hosting site; git hosting unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "SEUL",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:20 UTC",
    "why": "Domain form of SEUL"
   }
  ],

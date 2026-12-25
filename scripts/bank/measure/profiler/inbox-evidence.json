@@ -231,14 +231,6 @@
    "when": "2026-12-22"
   }
  ],
- "Cpuusage": [
-  {
-   "source": "https://github.com/adriannovegil/awesome-profiling",
-   "text": "Cpuusage",
-   "via": "authority-finds.py (profiler.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "DCPI": [
   {
    "source": "model memory",
@@ -307,6 +299,12 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called Prodfiler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Elastic Universal Profiling, Universal Profiling",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -730,14 +728,6 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "Prodfiler": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Elastic Universal Profiling, Universal Profiling",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "PyCharm Profiler": [

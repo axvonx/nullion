@@ -59,6 +59,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:46 UTC",
    "why": "Historical Research Unix speak(1) command for Votrax speech synthesis"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: The source is a disambiguation page, and 'Speak (Unix)' is described only as a 'Unix utility', which is too vague to confirm. I am unsure that a standard speak command exists in a POSIX, GNU, util-linux or BSD toolset, so it is rejected."
   }
  ],
  "Uutry": [
@@ -1081,6 +1088,14 @@
    "verdict": "alias",
    "when": "2026-12-23 04:46 UTC",
    "why": "NFS-specific backend of dfmounts"
+  },
+  {
+   "of": "dfmounts",
+   "outcome": "aliased to dfmounts",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "NFS-specific backend of dfmounts"
   }
  ],
  "dfshares": [
@@ -1102,6 +1117,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): mail.local (An MDA invoked by the mail transfer agent (sendmail) to deliver mail, not a command a user runs from a shell. Treated as part of the mail daemon machinery, which the spec places out of scope.)",
    "verdict": "alias",
    "when": "2026-12-23 04:46 UTC",
+   "why": "NFS-specific backend of dfshares"
+  },
+  {
+   "of": "dfshares",
+   "outcome": "aliased to dfshares",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
    "why": "NFS-specific backend of dfshares"
   }
  ],
@@ -1533,6 +1556,14 @@
    "verdict": "alias",
    "when": "2026-12-23 04:46 UTC",
    "why": "ff_ufs is the UFS-specific backend of ff"
+  },
+  {
+   "of": "ff",
+   "outcome": "aliased to ff",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "ff_ufs is the UFS-specific backend of ff"
   }
  ],
  "ffsinfo": [
@@ -1601,6 +1632,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): mail.local (An MDA invoked by the mail transfer agent (sendmail) to deliver mail, not a command a user runs from a shell. Treated as part of the mail daemon machinery, which the spec places out of scope.)",
    "verdict": "unsure",
    "when": "2026-12-23 04:46 UTC",
+   "why": "Cannot identify which fm the osx tldr page documents."
+  },
+  {
+   "first_why": "fm in tldr osx; unclear whether a standard command",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Cannot identify which fm the osx tldr page documents."
   }
  ],
@@ -1750,6 +1791,14 @@
    "verdict": "alias",
    "when": "2026-12-23 04:46 UTC",
    "why": "UDF-specific backend of fsdb"
+  },
+  {
+   "of": "fsdb",
+   "outcome": "aliased to fsdb",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "UDF-specific backend of fsdb"
   }
  ],
  "fsdb_ufs": [
@@ -1759,6 +1808,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): mail.local (An MDA invoked by the mail transfer agent (sendmail) to deliver mail, not a command a user runs from a shell. Treated as part of the mail daemon machinery, which the spec places out of scope.)",
    "verdict": "alias",
    "when": "2026-12-23 04:46 UTC",
+   "why": "UFS-specific backend of fsdb"
+  },
+  {
+   "of": "fsdb",
+   "outcome": "aliased to fsdb",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
    "why": "UFS-specific backend of fsdb"
   }
  ],
@@ -1796,6 +1853,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): mail.local (An MDA invoked by the mail transfer agent (sendmail) to deliver mail, not a command a user runs from a shell. Treated as part of the mail daemon machinery, which the spec places out of scope.)",
    "verdict": "alias",
    "when": "2026-12-23 04:46 UTC",
+   "why": "UFS-specific backend of fssnap"
+  },
+  {
+   "of": "fssnap",
+   "outcome": "aliased to fssnap",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
    "why": "UFS-specific backend of fssnap"
   }
  ],
@@ -1864,6 +1929,14 @@
    "verdict": "alias",
    "when": "2026-12-23 04:46 UTC",
    "why": "Homebrew g-prefixed GNU coreutils name for [."
+  },
+  {
+   "of": "[",
+   "outcome": "left: alias of '[', which is no tiered answer",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "GNU coreutils [ installed with Homebrew's g prefix on macOS."
   }
  ],
  "gb2sum": [
@@ -2097,6 +2170,17 @@
    "verdict": "alias",
    "when": "2026-12-23 04:46 UTC",
    "why": "g-prefixed GNU inetutils name for dnsdomainname on macOS."
+  },
+  {
+   "first_why": "g-prefixed dnsdomainname; unclear whether dnsdomainname itself is in the category.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "dnsdomainname",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "g-prefixed GNU inetutils name for dnsdomainname on macOS."
   }
  ],
  "gecho": [
@@ -2127,6 +2211,14 @@
    "verdict": "alias",
    "when": "2026-12-23 04:46 UTC",
    "why": "g-prefixed GNU name for egrep."
+  },
+  {
+   "of": "egrep",
+   "outcome": "left: alias of 'egrep', which is no tiered answer",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "GNU egrep installed with Homebrew's g prefix on macOS."
   }
  ],
  "genv": [
@@ -2801,6 +2893,14 @@
    "verdict": "alias",
    "when": "2026-12-23 04:46 UTC",
    "why": "g-prefixed GNU findutils name"
+  },
+  {
+   "of": "updatedb",
+   "outcome": "left: alias of 'updatedb', which is no tiered answer",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "GNU findutils updatedb installed with Homebrew's g prefix on macOS."
   }
  ],
  "guptime": [
@@ -2901,6 +3001,13 @@
    "verdict": "alias",
    "when": "2026-12-23 04:46 UTC",
    "why": "g-prefixed GNU coreutils name"
+  },
+  {
+   "outcome": "left: proposed as an alias of yes (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:23 UTC",
+   "why": ""
   }
  ],
  "halt": [
@@ -2949,6 +3056,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): mail.local (An MDA invoked by the mail transfer agent (sendmail) to deliver mail, not a command a user runs from a shell. Treated as part of the mail daemon machinery, which the spec places out of scope.)",
    "verdict": "alias",
    "when": "2026-12-23 04:46 UTC",
+   "why": "macOS hdid is attach-mode hdiutil helper"
+  },
+  {
+   "of": "hdiutil",
+   "outcome": "aliased to hdiutil",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
    "why": "macOS hdid is attach-mode hdiutil helper"
   }
  ],
@@ -3905,6 +4020,14 @@
    "verdict": "alias",
    "when": "2026-12-23 04:46 UTC",
    "why": "Filesystem-specific variant of labelit for HSFS."
+  },
+  {
+   "of": "labelit",
+   "outcome": "aliased to labelit",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Filesystem-specific variant of labelit for HSFS."
   }
  ],
  "labelit_udfs": [
@@ -3918,6 +4041,14 @@
    "verdict": "alias",
    "when": "2026-12-23 04:46 UTC",
    "why": "Filesystem-specific variant of labelit."
+  },
+  {
+   "of": "labelit",
+   "outcome": "aliased to labelit",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Filesystem-specific variant of labelit."
   }
  ],
  "labelit_ufs": [
@@ -3930,6 +4061,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): mail.local (An MDA invoked by the mail transfer agent (sendmail) to deliver mail, not a command a user runs from a shell. Treated as part of the mail daemon machinery, which the spec places out of scope.)",
    "verdict": "alias",
    "when": "2026-12-23 04:46 UTC",
+   "why": "Filesystem-specific variant of labelit."
+  },
+  {
+   "of": "labelit",
+   "outcome": "aliased to labelit",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Filesystem-specific variant of labelit."
   }
  ],
@@ -4081,6 +4220,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): mail.local (An MDA invoked by the mail transfer agent (sendmail) to deliver mail, not a command a user runs from a shell. Treated as part of the mail daemon machinery, which the spec places out of scope.)",
    "verdict": "alias",
    "when": "2026-12-23 04:46 UTC",
+   "why": "LLVM reimplementation of lipo."
+  },
+  {
+   "of": "lipo",
+   "outcome": "aliased to lipo",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
    "why": "LLVM reimplementation of lipo."
   }
  ],
@@ -4334,6 +4481,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:46 UTC",
    "why": "Real mail delivery program with man page."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: An MDA invoked by the mail transfer agent (sendmail) to deliver mail, not a command a user runs from a shell. Treated as part of the mail daemon machinery, which the spec places out of scope."
   }
  ],
  "mailwrapper": [
@@ -4472,6 +4626,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): mail.local (An MDA invoked by the mail transfer agent (sendmail) to deliver mail, not a command a user runs from a shell. Treated as part of the mail daemon machinery, which the spec places out of scope.)",
    "verdict": "alias",
    "when": "2026-12-23 04:46 UTC",
+   "why": "Hurd-specific build variant of mke2fs"
+  },
+  {
+   "of": "mke2fs",
+   "outcome": "aliased to mke2fs",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Hurd-specific build variant of mke2fs"
   }
  ],
@@ -5841,6 +6003,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 04:46 UTC",
    "why": "Unknown FreeBSD sbin helper; may be an rc-internal tool"
+  },
+  {
+   "first_why": "obscure FreeBSD reroot helper; unclear if a user command",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown FreeBSD sbin helper; may be an rc-internal tool"
   }
  ],
  "resize2fs": [
@@ -6800,6 +6972,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): mail.local (An MDA invoked by the mail transfer agent (sendmail) to deliver mail, not a command a user runs from a shell. Treated as part of the mail daemon machinery, which the spec places out of scope.)",
    "verdict": "unsure",
    "when": "2026-12-23 04:46 UTC",
+   "why": "Cannot confirm this illumos Trusted Extensions command"
+  },
+  {
+   "first_why": "th_manage is obscure illumos trusted-extensions tool, unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Cannot confirm this illumos Trusted Extensions command"
   }
  ],

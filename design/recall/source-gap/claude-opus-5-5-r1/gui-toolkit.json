@@ -1,0 +1,466 @@
+{
+ "cid": "gui-toolkit",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Rust, Go and other GitHub-era native toolkits",
+   "why": "They are recent and live on GitHub or crates.io/pkg.go.dev, so they are rarely in FreeBSD x11-toolkits, OS source trees or older Wikipedia categories.",
+   "answers": [
+    {
+     "name": "iced",
+     "aliases": [
+      "iced-rs"
+     ]
+    },
+    {
+     "name": "egui",
+     "aliases": [
+      "eframe"
+     ]
+    },
+    {
+     "name": "Slint",
+     "aliases": [
+      "SixtyFPS"
+     ]
+    },
+    {
+     "name": "Druid",
+     "aliases": [
+      "druid-rs"
+     ]
+    },
+    {
+     "name": "Xilem",
+     "aliases": []
+    },
+    {
+     "name": "Makepad",
+     "aliases": []
+    },
+    {
+     "name": "GPUI",
+     "aliases": [
+      "gpui"
+     ]
+    },
+    {
+     "name": "Floem",
+     "aliases": []
+    },
+    {
+     "name": "Fyne",
+     "aliases": [
+      "fyne.io"
+     ]
+    },
+    {
+     "name": "Gio",
+     "aliases": [
+      "Gio UI",
+      "gioui"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://areweguiyet.com",
+     "path": "",
+     "why": "enumerates Rust GUI crates"
+    },
+    {
+     "kind": "github",
+     "ref": "rust-unofficial/awesome-rust",
+     "path": "README.md",
+     "why": "GUI section"
+    },
+    {
+     "kind": "github",
+     "ref": "avelino/awesome-go",
+     "path": "README.md",
+     "why": "GUI section lists Fyne, Gio, Walk"
+    }
+   ]
+  },
+  {
+   "kind": "Immediate-mode and game-dev GUI libraries",
+   "why": "They are header-only or vendored libraries used inside games and tools, so distro ports and OS API categories seldom list them.",
+   "answers": [
+    {
+     "name": "Dear ImGui",
+     "aliases": [
+      "ImGui",
+      "imgui"
+     ]
+    },
+    {
+     "name": "Nuklear",
+     "aliases": []
+    },
+    {
+     "name": "raygui",
+     "aliases": []
+    },
+    {
+     "name": "microui",
+     "aliases": []
+    },
+    {
+     "name": "NanoGUI",
+     "aliases": [
+      "nanogui"
+     ]
+    },
+    {
+     "name": "GWEN",
+     "aliases": [
+      "Gwen",
+      "GWEN GUI"
+     ]
+    },
+    {
+     "name": "CEGUI",
+     "aliases": [
+      "Crazy Eddie's GUI"
+     ]
+    },
+    {
+     "name": "MyGUI",
+     "aliases": []
+    },
+    {
+     "name": "Turbo Badger",
+     "aliases": [
+      "TurboBadger"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "fffaraz/awesome-cpp",
+     "path": "README.md",
+     "why": "GUI section lists immediate-mode and game UI libs"
+    }
+   ]
+  },
+  {
+   "kind": "Retro toolkits of non-Unix home and PC platforms",
+   "why": "The sources are Unix, Windows NT, Java and Python trees, so Amiga, Atari, RISC OS, OS/2 and classic Mac toolkits do not appear.",
+   "answers": [
+    {
+     "name": "Intuition",
+     "aliases": [
+      "AmigaOS Intuition"
+     ]
+    },
+    {
+     "name": "MUI",
+     "aliases": [
+      "Magic User Interface"
+     ]
+    },
+    {
+     "name": "ReAction",
+     "aliases": [
+      "ClassAct"
+     ]
+    },
+    {
+     "name": "GEM",
+     "aliases": [
+      "GEM AES",
+      "Graphics Environment Manager"
+     ]
+    },
+    {
+     "name": "Presentation Manager",
+     "aliases": [
+      "OS/2 Presentation Manager",
+      "PM"
+     ]
+    },
+    {
+     "name": "RISC OS Toolbox",
+     "aliases": [
+      "RISC OS WIMP",
+      "Toolbox"
+     ]
+    },
+    {
+     "name": "Macintosh Toolbox",
+     "aliases": [
+      "Mac Toolbox",
+      "Toolbox"
+     ]
+    },
+    {
+     "name": "MacApp",
+     "aliases": []
+    },
+    {
+     "name": "PowerPlant",
+     "aliases": [
+      "Metrowerks PowerPlant"
+     ]
+    },
+    {
+     "name": "GEOS",
+     "aliases": [
+      "GeoWorks Ensemble"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_widget_toolkits",
+     "path": "",
+     "why": "lists toolkits by platform, including Amiga, Atari, OS/2, Mac"
+    }
+   ]
+  },
+  {
+   "kind": "Embedded GUI toolkits with desktop simulators",
+   "why": "They target microcontrollers and are vendor-distributed, so desktop ports and OS trees do not carry them.",
+   "answers": [
+    {
+     "name": "LVGL",
+     "aliases": [
+      "LittlevGL",
+      "Light and Versatile Graphics Library"
+     ]
+    },
+    {
+     "name": "emWin",
+     "aliases": [
+      "SEGGER emWin",
+      "STemWin"
+     ]
+    },
+    {
+     "name": "TouchGFX",
+     "aliases": []
+    },
+    {
+     "name": "µGFX",
+     "aliases": [
+      "uGFX",
+      "ugfx"
+     ]
+    },
+    {
+     "name": "Qt for MCUs",
+     "aliases": []
+    },
+    {
+     "name": "Embedded Wizard",
+     "aliases": []
+    },
+    {
+     "name": "GUIslice",
+     "aliases": []
+    },
+    {
+     "name": "GUIX",
+     "aliases": [
+      "Azure RTOS GUIX",
+      "Eclipse ThreadX GUIX"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "nhivp/Awesome-Embedded",
+     "path": "README.md",
+     "why": "graphics/GUI section"
+    }
+   ]
+  },
+  {
+   "kind": "Commercial and RAD-IDE frameworks (Pascal, C++)",
+   "why": "They are proprietary or tied to an IDE (Delphi, Lazarus, C++ vendors), so open-source ports and OS trees miss them.",
+   "answers": [
+    {
+     "name": "VCL",
+     "aliases": [
+      "Visual Component Library",
+      "Delphi VCL"
+     ]
+    },
+    {
+     "name": "FireMonkey",
+     "aliases": [
+      "FMX"
+     ]
+    },
+    {
+     "name": "LCL",
+     "aliases": [
+      "Lazarus Component Library"
+     ]
+    },
+    {
+     "name": "CLX",
+     "aliases": [
+      "Kylix CLX"
+     ]
+    },
+    {
+     "name": "OWL",
+     "aliases": [
+      "Object Windows Library",
+      "Borland OWL"
+     ]
+    },
+    {
+     "name": "JUCE",
+     "aliases": []
+    },
+    {
+     "name": "Ultimate++",
+     "aliases": [
+      "U++",
+      "CtrlLib"
+     ]
+    },
+    {
+     "name": "XVT",
+     "aliases": []
+    },
+    {
+     "name": "Zinc Application Framework",
+     "aliases": [
+      "Zinc"
+     ]
+    },
+    {
+     "name": "StarView",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Fr0sT-Brutal/awesome-pascal",
+     "path": "README.md",
+     "why": "GUI section lists VCL, FMX, LCL"
+    },
+    {
+     "kind": "github",
+     "ref": "fffaraz/awesome-cpp",
+     "path": "README.md",
+     "why": "GUI section lists JUCE, U++"
+    }
+   ]
+  },
+  {
+   "kind": ".NET desktop UI frameworks",
+   "why": "They ship through NuGet and Microsoft or community repos, not the Win32 SDK tree or FreeBSD ports.",
+   "answers": [
+    {
+     "name": "Avalonia",
+     "aliases": [
+      "Avalonia UI",
+      "AvaloniaUI"
+     ]
+    },
+    {
+     "name": "Uno Platform",
+     "aliases": [
+      "Uno"
+     ]
+    },
+    {
+     "name": ".NET MAUI",
+     "aliases": [
+      "MAUI"
+     ]
+    },
+    {
+     "name": "Eto.Forms",
+     "aliases": [
+      "Eto"
+     ]
+    },
+    {
+     "name": "WinUI",
+     "aliases": [
+      "WinUI 3"
+     ]
+    },
+    {
+     "name": "Xwt",
+     "aliases": []
+    },
+    {
+     "name": "Gtk#",
+     "aliases": [
+      "GtkSharp",
+      "Gtk Sharp"
+     ]
+    },
+    {
+     "name": "Xamarin.Mac",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "quozd/awesome-dotnet",
+     "path": "README.md",
+     "why": "GUI section"
+    }
+   ]
+  },
+  {
+   "kind": "Mobile-origin cross-platform frameworks that run on desktop",
+   "why": "They grew up on phones and are distributed as SDKs or pip packages, so the desktop and OS sources do not list them.",
+   "answers": [
+    {
+     "name": "Flutter",
+     "aliases": []
+    },
+    {
+     "name": "Compose Multiplatform",
+     "aliases": [
+      "Compose for Desktop",
+      "JetBrains Compose"
+     ]
+    },
+    {
+     "name": "SwiftUI",
+     "aliases": []
+    },
+    {
+     "name": "Mac Catalyst",
+     "aliases": [
+      "Catalyst"
+     ]
+    },
+    {
+     "name": "Toga",
+     "aliases": [
+      "BeeWare Toga"
+     ]
+    },
+    {
+     "name": "Kivy",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "vinta/awesome-python",
+     "path": "README.md",
+     "why": "GUI Development section lists Toga, Kivy"
+    }
+   ]
+  }
+ ]
+}

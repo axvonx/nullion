@@ -71,9 +71,7 @@
    "under": "named by claude-opus-5-5-r1; also called algebraic decision tree",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Algebraic decision tree": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called algebraic decision tree model",
@@ -294,14 +292,6 @@
    "when": "2026-12-22"
   }
  ],
- "Context-sensitive grammar": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Automata_theory",
-   "text": "Context-sensitive",
-   "via": "authority-finds.py (computational-model.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Continuous automaton": [
   {
    "source": "https://en.wikipedia.org/wiki/Continuous_automaton",
@@ -439,34 +429,6 @@
    "when": "2026-12-07"
   }
  ],
- "Formal grammar": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Automata_(computation)",
-   "text": "Formal grammar",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Automata_theory",
-   "text": "Formal grammar",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 177",
-   "text": "Formal grammar",
-   "under": "Wikipedia Category:Models of computation (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 609",
-   "text": "Formal grammar",
-   "under": "Wikipedia Category:Automata (computation) (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "General purpose analog computer": [
   {
    "source": "https://en.wikipedia.org/wiki/General_purpose_analog_computer",
@@ -529,14 +491,6 @@
    "when": "2026-12-07"
   }
  ],
- "Growing context-sensitive grammar": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Growing_context-sensitive_grammar",
-   "text": "Growing context-sensitive grammar",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "HBJ model": [
   {
    "source": "https://en.wikipedia.org/wiki/HBJ_model",
@@ -565,14 +519,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Highlife_%28cellular_automaton%29",
    "text": "2D cellular automaton similar to Conway's Game of Life",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Indexed grammar": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Indexed_grammar",
-   "text": "Language theory",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -688,14 +634,6 @@
    "when": "2026-12-06"
   }
  ],
- "Linear graph grammar": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Linear_graph_grammar",
-   "text": "Linear graph grammar",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Linear optical quantum computing": [
   {
    "source": "url:https://en.wikipedia.org/wiki/Quantum_computing",
@@ -722,14 +660,6 @@
    "under": "named by claude-opus-5-5-r1; also called Malament–Hogarth machine",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Matrix grammar": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Matrix_grammar",
-   "text": "Matrix grammar",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "McCarthy formalism": [
@@ -989,32 +919,6 @@
    "when": "2026-12-22"
   }
  ],
- "Quantum walk": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Quantum_walk",
-   "text": "Quantum variations of random walks",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "wiki:Category:Quantum computing",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "wiki:Quantum walk",
-   "under": "its own article",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called quantum random walk",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Rabin automaton": [
   {
    "source": "https://en.wikipedia.org/wiki/Automata_theory",
@@ -1122,14 +1026,6 @@
    "text": "Graph rewriting framework",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Span program": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called monotone span program",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "Splicing system": [
@@ -1248,28 +1144,12 @@
    "when": "2026-12-06"
   }
  ],
- "Tree-adjoining grammar": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Automata_theory",
-   "text": "Tree-adjoining",
-   "via": "authority-finds.py (computational-model.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Turing machine": [
   {
    "source": "https://en.wikipedia.org/wiki/Automata_theory",
    "text": "Deterministic Turing Machine",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Type-0 grammar": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Automata_theory",
-   "text": "Type-0",
-   "via": "authority-finds.py (computational-model.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "Type-1 grammar": [
@@ -1380,14 +1260,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called work-span model",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "ZINC abstract machine": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called ZAM, ZINC machine",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }

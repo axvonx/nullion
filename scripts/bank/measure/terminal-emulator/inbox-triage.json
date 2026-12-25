@@ -38,6 +38,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:59 UTC",
    "why": "Unknown name; no source confirms it is a terminal emulator"
+  },
+  {
+   "first_why": "Unknown name; possibly an AI agent terminal app; cannot confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Unknown name; no source confirms it is a terminal emulator"
   }
  ],
  "AlphaCom": [
@@ -86,6 +96,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:59 UTC",
    "why": "Windows SSH client with built-in xterm/vt100 terminal emulation, like PuTTY."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence."
   }
  ],
  "BlueZone": [
@@ -186,6 +203,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
    "verdict": "unsure",
    "when": "2026-12-23 03:59 UTC",
+   "why": "Unknown name; no source confirms it is a terminal emulator"
+  },
+  {
+   "first_why": "Unknown; cannot confirm it is a terminal emulator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
    "why": "Unknown name; no source confirms it is a terminal emulator"
   }
  ],
@@ -375,6 +402,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:59 UTC",
    "why": "Unknown project; no source confirms it is a terminal emulator"
+  },
+  {
+   "first_why": "Odytty unknown; cannot confirm it is an emulator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Unknown project; no source confirms it is a terminal emulator"
   }
  ],
  "OnePilot": [
@@ -407,6 +444,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:59 UTC",
    "why": "Server-management app; unclear whether it is a terminal emulator"
+  },
+  {
+   "first_why": "OnePilot is an iOS app for managing servers/agents; not clearly an emulator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Server-management app; unclear whether it is a terminal emulator"
   }
  ],
  "ProComm": [
@@ -416,6 +463,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
    "verdict": "alias",
    "when": "2026-12-23 03:59 UTC",
+   "why": "ProComm and ProComm Plus are the same product line."
+  },
+  {
+   "of": "ProComm Plus",
+   "outcome": "aliased to ProComm Plus",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:22 UTC",
    "why": "ProComm and ProComm Plus are the same product line."
   }
  ],
@@ -475,6 +530,14 @@
    "verdict": "alias",
    "when": "2026-12-23 03:59 UTC",
    "why": "Reflection is the short name of Attachmate Reflection."
+  },
+  {
+   "of": "Attachmate Reflection",
+   "outcome": "aliased to Attachmate Reflection",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Reflection is the short name of Attachmate Reflection."
   }
  ],
  "Seyon": [
@@ -529,6 +592,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
    "verdict": "alias",
    "when": "2026-12-23 03:59 UTC",
+   "why": "Same app as Android Terminal Emulator."
+  },
+  {
+   "of": "Android Terminal Emulator",
+   "outcome": "aliased to Android Terminal Emulator",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:22 UTC",
    "why": "Same app as Android Terminal Emulator."
   }
  ],
@@ -712,6 +783,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:59 UTC",
    "why": "Unknown project; no source confirms it is a terminal emulator"
+  },
+  {
+   "first_why": "Vanitty is a terminal-related project, but its nature is unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Unknown project; no source confirms it is a terminal emulator"
   }
  ],
  "https://wess.io/sinclair/": [
@@ -743,6 +824,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Bitvise SSH Client (Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.)",
    "verdict": "unsure",
    "when": "2026-12-23 03:59 UTC",
+   "why": "Unknown project; no source confirms it is a terminal emulator"
+  },
+  {
+   "first_why": "Sinclair is a terminal-like project by wess; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
    "why": "Unknown project; no source confirms it is a terminal emulator"
   }
  ],

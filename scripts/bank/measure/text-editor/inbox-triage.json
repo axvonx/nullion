@@ -29,6 +29,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:33 UTC",
    "why": "ACE (editor), a collaborative plain-text editor, has a Wikipedia article."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: ACE (editor) is listed in Wikipedia text editor categories, but 'Ace' is the name of the well-known editor component/library (Ace, Cloud9), which the scope excludes; the bare name is ambiguous and likely to be read as the library."
   }
  ],
  "Acode": [
@@ -50,6 +57,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:33 UTC",
    "why": "Real Korean Windows programmer's text editor"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Not sure it exists; no source, from memory only. Unable to confirm a text editor named AcroEdit."
   }
  ],
  "Annotate": [
@@ -62,6 +76,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:33 UTC",
    "why": "Amiga text editor distributed via Aminet"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Not a recognizable text editor; Wikipedia 'Annotation' is a namesake. Source lines say None. Unsure it exists as a plain-text editor."
   }
  ],
  "Atari Assembler Editor": [
@@ -83,6 +104,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:33 UTC",
    "why": "AuroraEditor, open-source macOS code editor"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: The Wikipedia article is about a protocol. 'Aurora Editor' from model memory is unverified, and I am unsure it exists as a plain text editor. The source line reads 'None'."
   }
  ],
  "BlacksEditor": [
@@ -95,6 +123,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 04:33 UTC",
    "why": "Cannot identify BlacksEditor; no source behind it"
+  },
+  {
+   "first_why": "Obscure; can't verify BlacksEditor is a real editor.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Cannot identify BlacksEditor; no source behind it"
   }
  ],
  "Boxer": [
@@ -104,6 +142,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:33 UTC",
    "why": "Boxer is a real Windows text editor."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Boxer Text Editor is not clearly established; only a model memory and a disambiguation page, no source. Unsure it exists as a plain text editor."
   }
  ],
  "CANDE": [
@@ -128,6 +173,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:33 UTC",
    "why": "Chime, macOS code editor by ChimeHQ"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: No evidence of a text editor named Chime; only disambiguation page and empty source lines."
   }
  ],
  "Chocolat": [
@@ -169,6 +221,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 04:33 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:22 UTC",
+   "why": ""
   }
  ],
  "EDGAR": [
@@ -201,6 +260,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 04:33 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "EDT names both DEC's and Univac's editors; bracket marks a different maker's."
   }
  ],
  "Edwood": [
@@ -263,6 +329,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 04:33 UTC",
    "why": "No known text editor named Everest"
+  },
+  {
+   "first_why": "No clear editor named Everest verified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "No known text editor named Everest"
   }
  ],
  "Flow Control": [
@@ -275,6 +351,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:33 UTC",
    "why": "Flow Control, terminal programmer's editor written in Zig"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Only model memory; 'Flow Control' is a generic networking term and no editor by this name is confirmed."
   }
  ],
  "Fraise": [
@@ -362,6 +445,14 @@
    "verdict": "alias",
    "when": "2026-12-23 04:33 UTC",
    "why": "Jota+ is the successor variant of Jota."
+  },
+  {
+   "of": "Jota Text Editor",
+   "outcome": "aliased to Jota Text Editor",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Jota+ is the successor variant of Jota."
   }
  ],
  "JotterPad": [
@@ -394,6 +485,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:33 UTC",
    "why": "Plain-text and Markdown writing app, categorized under text editors."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Writing app for authors (Markdown/screenwriting, Android); more a word processor/writing app than a plain text editor. Listed in Wikipedia Category:Text editors, so existence is fine, but it's out of scope as a writing/note-style app."
   }
  ],
  "K2Editor": [
@@ -406,6 +504,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:33 UTC",
    "why": "Japanese Windows text editor"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: The source lines read 'None' and the name comes only from model memory. I am not sure it exists as a text editor, so it is rejected."
   }
  ],
  "KED": [
@@ -418,6 +523,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:33 UTC",
    "why": "DEC keypad editor on RSX-11 and RT-11"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Keypad Editor (KED) is only from model memory, no article or source line; unsure it is a real standalone named editor."
   }
  ],
  "Ki": [
@@ -427,6 +539,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:33 UTC",
    "why": "Ki Editor is a real structural code editor written in Rust."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Ki Editor is a structural/AST-based code editor I'm not sure of; the source line says only 'None' and the model suggestion has no article. Unsure it exists as a notable named editor."
   }
  ],
  "Kile": [
@@ -448,6 +567,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:33 UTC",
    "why": "Koder, Haiku's code editor"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: No source names it; Koder for Haiku is not something I can confirm. The Wikipedia hit (Kodair) is a different subject. Unsure it exists."
   }
  ],
  "Kodex": [
@@ -459,6 +585,16 @@
    "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (31 more, 8 more flagged); flagged (stayed in the Inbox): KED (Keypad Editor (KED) is only from model memory, no article or source line; unsure it is a real standalone named editor.); Flow Control (Only model memory; 'Flow Control' is a generic networking term and no editor by this name is confirmed.); Boxer (Boxer Text Editor is not clearly established; only a model memory and a disambiguation page, no source. Unsure it exists as a plain text editor.); Aurora (The Wikipedia article is about a protocol. 'Aurora Editor' from model memory is unverified, and I am unsure it exists as a plain text editor. The source line reads 'None'.); K2Editor (The source lines read 'None' and the name comes only from model memory. I am not sure it exists as a text editor, so it is rejected.); TurboText (I am unsure of this name. There is a TurboText for the Amiga, but that is a different program from the one suggested and nothing confirms it, so it is rejected.); iota (A Rust terminal editor named iota exists, but it is a tiny project that I cannot confirm. The only evidence is model memory, and the name is a generic word, so it is rejected.); Chime (No evidence of a text editor named Chime; only disambiguation page and empty source lines.); AcroEdit (Not sure it exists; no source, from memory only. Unable to confirm a text editor named AcroEdit.); Annotate (Not a recognizable text editor; Wikipedia 'Annotation' is a namesake. Source lines say None. Unsure it exists as a plain-text editor.); QuickEdit (Generic name with no source and no article. QuickEdit is a real Android text editor app, but I can't verify it as a notable named editor. Unsure.); Ki (Ki Editor is a structural/AST-based code editor I'm not sure of; the source line says only 'None' and the model suggestion has no article. Unsure it exists as a notable named editor.); Pepper (The Pepper editor cannot be confirmed; the source line says only 'None' and the Wikipedia page is a disambiguation. Unsure it exists.); Koder (No source names it; Koder for Haiku is not something I can confirm. The Wikipedia hit (Kodair) is a different subject. Unsure it exists.); SKEdit (No source line or article names it; it came only from a model's memory. I can't confirm a plain-text editor called SKEdit exists, so I'm rejecting it as unverified.)",
    "verdict": "unsure",
    "when": "2026-12-23 04:33 UTC",
+   "why": "Cannot identify a Kodex text editor"
+  },
+  {
+   "first_why": "Kodex editor not verifiable.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
    "why": "Cannot identify a Kodex text editor"
   }
  ],
@@ -556,6 +692,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:33 UTC",
    "why": "Pepper, Hekkelman's programmer's editor for Mac and BeOS"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: The Pepper editor cannot be confirmed; the source line says only 'None' and the Wikipedia page is a disambiguation. Unsure it exists."
   }
  ],
  "PimNote": [
@@ -588,6 +731,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 04:33 UTC",
    "why": "Only a SourceForge listing; cannot tell if editor or note app."
+  },
+  {
+   "first_why": "PimNote is a note app likely; unclear if plain text editor.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Only a SourceForge listing; cannot tell if editor or note app."
   }
  ],
  "QuickEdit": [
@@ -600,6 +753,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:33 UTC",
    "why": "QuickEdit, popular Android text and code editor"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Generic name with no source and no article. QuickEdit is a real Android text editor app, but I can't verify it as a notable named editor. Unsure."
   }
  ],
  "RPED": [
@@ -645,6 +805,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:33 UTC",
    "why": "SKEdit, macOS web and text editor"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: No source line or article names it; it came only from a model's memory. I can't confirm a plain-text editor called SKEdit exists, so I'm rejecting it as unverified."
   }
  ],
  "SPMOL-II": [
@@ -676,6 +843,16 @@
    "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (31 more, 8 more flagged); flagged (stayed in the Inbox): KED (Keypad Editor (KED) is only from model memory, no article or source line; unsure it is a real standalone named editor.); Flow Control (Only model memory; 'Flow Control' is a generic networking term and no editor by this name is confirmed.); Boxer (Boxer Text Editor is not clearly established; only a model memory and a disambiguation page, no source. Unsure it exists as a plain text editor.); Aurora (The Wikipedia article is about a protocol. 'Aurora Editor' from model memory is unverified, and I am unsure it exists as a plain text editor. The source line reads 'None'.); K2Editor (The source lines read 'None' and the name comes only from model memory. I am not sure it exists as a text editor, so it is rejected.); TurboText (I am unsure of this name. There is a TurboText for the Amiga, but that is a different program from the one suggested and nothing confirms it, so it is rejected.); iota (A Rust terminal editor named iota exists, but it is a tiny project that I cannot confirm. The only evidence is model memory, and the name is a generic word, so it is rejected.); Chime (No evidence of a text editor named Chime; only disambiguation page and empty source lines.); AcroEdit (Not sure it exists; no source, from memory only. Unable to confirm a text editor named AcroEdit.); Annotate (Not a recognizable text editor; Wikipedia 'Annotation' is a namesake. Source lines say None. Unsure it exists as a plain-text editor.); QuickEdit (Generic name with no source and no article. QuickEdit is a real Android text editor app, but I can't verify it as a notable named editor. Unsure.); Ki (Ki Editor is a structural/AST-based code editor I'm not sure of; the source line says only 'None' and the model suggestion has no article. Unsure it exists as a notable named editor.); Pepper (The Pepper editor cannot be confirmed; the source line says only 'None' and the Wikipedia page is a disambiguation. Unsure it exists.); Koder (No source names it; Koder for Haiku is not something I can confirm. The Wikipedia hit (Kodair) is a different subject. Unsure it exists.); SKEdit (No source line or article names it; it came only from a model's memory. I can't confirm a plain-text editor called SKEdit exists, so I'm rejecting it as unverified.)",
    "verdict": "unsure",
    "when": "2026-12-23 04:33 UTC",
+   "why": "Unknown name; that list also holds non-editors like S5-DOS/MT."
+  },
+  {
+   "first_why": "SPMOL-II is listed as an editor but obscure; can't verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
    "why": "Unknown name; that list also holds non-editors like S5-DOS/MT."
   }
  ],
@@ -778,6 +955,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:33 UTC",
    "why": "TeX source editor; categorized as a macOS text editor."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Described as a LaTeX development environment with typesetting/preview; out as an IDE-like tool rather than a plain text editor."
   }
  ],
  "TeXnicCenter": [
@@ -819,6 +1003,16 @@
    "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (31 more, 8 more flagged); flagged (stayed in the Inbox): KED (Keypad Editor (KED) is only from model memory, no article or source line; unsure it is a real standalone named editor.); Flow Control (Only model memory; 'Flow Control' is a generic networking term and no editor by this name is confirmed.); Boxer (Boxer Text Editor is not clearly established; only a model memory and a disambiguation page, no source. Unsure it exists as a plain text editor.); Aurora (The Wikipedia article is about a protocol. 'Aurora Editor' from model memory is unverified, and I am unsure it exists as a plain text editor. The source line reads 'None'.); K2Editor (The source lines read 'None' and the name comes only from model memory. I am not sure it exists as a text editor, so it is rejected.); TurboText (I am unsure of this name. There is a TurboText for the Amiga, but that is a different program from the one suggested and nothing confirms it, so it is rejected.); iota (A Rust terminal editor named iota exists, but it is a tiny project that I cannot confirm. The only evidence is model memory, and the name is a generic word, so it is rejected.); Chime (No evidence of a text editor named Chime; only disambiguation page and empty source lines.); AcroEdit (Not sure it exists; no source, from memory only. Unable to confirm a text editor named AcroEdit.); Annotate (Not a recognizable text editor; Wikipedia 'Annotation' is a namesake. Source lines say None. Unsure it exists as a plain-text editor.); QuickEdit (Generic name with no source and no article. QuickEdit is a real Android text editor app, but I can't verify it as a notable named editor. Unsure.); Ki (Ki Editor is a structural/AST-based code editor I'm not sure of; the source line says only 'None' and the model suggestion has no article. Unsure it exists as a notable named editor.); Pepper (The Pepper editor cannot be confirmed; the source line says only 'None' and the Wikipedia page is a disambiguation. Unsure it exists.); Koder (No source names it; Koder for Haiku is not something I can confirm. The Wikipedia hit (Kodair) is a different subject. Unsure it exists.); SKEdit (No source line or article names it; it came only from a model's memory. I can't confirm a plain-text editor called SKEdit exists, so I'm rejecting it as unverified.)",
    "verdict": "unsure",
    "when": "2026-12-23 04:33 UTC",
+   "why": "Cannot identify a Tempus text editor"
+  },
+  {
+   "first_why": "Tempus editor not verifiable.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
    "why": "Cannot identify a Tempus text editor"
   }
  ],
@@ -886,6 +1080,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:33 UTC",
    "why": "TurboText, Oxxi's Amiga programmer's editor"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: I am unsure of this name. There is a TurboText for the Amiga, but that is a different program from the one suggested and nothing confirms it, so it is rejected."
   }
  ],
  "WZ Editor": [
@@ -990,6 +1191,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:33 UTC",
    "why": "Listed in Terminal Trove's curated text-editors category."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Listed on Terminal Trove text editors, but I can't confirm it's a real, named editor from memory and there is no Wikipedia article. Unsure it exists, so reject."
   }
  ],
  "hecto": [
@@ -1020,6 +1228,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:33 UTC",
    "why": "iota, terminal text editor written in Rust"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: A Rust terminal editor named iota exists, but it is a tiny project that I cannot confirm. The only evidence is model memory, and the name is a generic word, so it is rejected."
   }
  ],
  "mi": [

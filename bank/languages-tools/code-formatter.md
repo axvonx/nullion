@@ -298,11 +298,3 @@ id: code-formatter · domain: languages-tools · status: approved
 ## Bit Flip
 - fourmolu
   note: Fourmolu is a fork of the Haskell formatter Ormolu, which deliberately offers almost no configuration; the fork exists to add configuration options, and its name puns on its default of four-space indentation.
-
-## Inbox
-- rumdl (suggested: heisenbug)
-- XML Indent (suggested: heisenbug)
-- @prettier/plugin-php (suggested: leak)
-- dotnet format (suggested: leak)
-- prettier-plugin-solidity (suggested: heisenbug)
-- SQL Pretty Printer (suggested: leak)

@@ -234,14 +234,6 @@
    "when": "2026-12-07"
   }
  ],
- "GerdaOS": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Gerda, Gerda OS",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "H5OS": [
   {
    "source": "url:https://en.wikipedia.org/wiki/Firefox_OS",
@@ -298,14 +290,6 @@
    "text": "Kin",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Kupfer": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Kupfer Linux",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "Kylin Mobile": [
@@ -474,46 +458,12 @@
    "when": "2026-12-06"
   }
  ],
- "PalmDOS": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Symbian",
-   "text": "PalmDOS",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Plasma Mobile": [
   {
    "source": "https://en.wikipedia.org/wiki/Mobile_operating_system",
    "text": "KDE Plasma Mobile",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "PureOS": [
-  {
-   "source": "wiki:Category:Mobile Linux",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "wiki:PureOS",
-   "under": "its own article",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Pure OS",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Symbian",
-   "text": "PureOS",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "QtMoko": [

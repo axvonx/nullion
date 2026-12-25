@@ -381,3 +381,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/copy-protection.md: 3.
 - Left for you in the Inbox: 14 (13 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-25 05:12 UTC (Sonnet; its 1 unsure to Opus, which answered 1; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (3): SuperLok -> SoftGuard, Games for Windows -> Games for Windows – Live, games using SoftAnchor DRM -> Uniloc SoftAnchor.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/copy-protection.md: 3.
+- Left for you in the Inbox: 8 (7 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

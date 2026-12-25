@@ -89,7 +89,7 @@ id: kubernetes-resource-kind · domain: os-systems · status: approved
 - InitializerConfiguration (auto)
 - AuditSink (auto)
 - ClusterCIDR (auto)
-- PodSchedulingContext (auto)
+- PodSchedulingContext | PodScheduling (auto)
 - ResourceClaimParameters (auto)
 - ResourceClassParameters (auto)
 - ThirdPartyResource | TPR (auto)
@@ -101,11 +101,3 @@ id: kubernetes-resource-kind · domain: os-systems · status: approved
 ## Bit Flip
 - ComponentStatus | component-status-v1
   note: ComponentStatus (kubectl get cs) has been deprecated since v1.19 because its health checks assumed the scheduler and controller-manager were reachable on localhost insecure ports. Many healthy clusters therefore reported them as Unhealthy.
-
-## Inbox
-- ExternalAdmissionHookConfiguration (suggested: heisenbug)
-- NodeMetrics (suggested: leak)
-- PodMetrics (suggested: leak)
-- PodPreset (suggested: race)
-- PodScheduling (suggested: race)
-- ResourceClass (suggested: race)

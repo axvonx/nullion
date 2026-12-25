@@ -5,9 +5,7 @@
    "under": "named by claude-opus-5-6-r1; also called 4PCS, four-point congruent sets",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "4PCS": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called 4-points congruent sets, Super4PCS",
@@ -609,14 +607,6 @@
    "when": "2026-12-22"
   }
  ],
- "Local convex hull": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Local_convex_hull",
-   "text": "Local convex hull",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Loop subdivision": [
   {
    "source": "https://en.wikipedia.org/wiki/Loop_subdivision_surface",
@@ -681,14 +671,6 @@
    "when": "2026-12-22"
   }
  ],
- "Megiddo's algorithm": [
-  {
-   "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
-  }
- ],
  "Monotone polygon triangulation": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Geometric_algorithms",
@@ -702,14 +684,6 @@
    "under": "Wikipedia Category:Computational geometry (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Mulmuley's segment intersection": [
-  {
-   "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
   }
  ],
  "Möller triangle–triangle test": [
@@ -869,14 +843,6 @@
    "when": "2026-12-21"
   }
  ],
- "RANSAC": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_algorithms#Computational_geometry",
-   "text": "RANSAC",
-   "via": "authority-finds.py (computational-geometry-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Ray casting": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_combinatorial_computational_geometry_topics",
@@ -946,14 +912,6 @@
    "under": "named by claude-opus-5-5-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Sloan's algorithm": [
-  {
-   "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
   }
  ],
  "Snap Rounding": [
@@ -1081,18 +1039,16 @@
    "when": "2026-12-06"
   }
  ],
- "Watertight ray-triangle intersection": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Woop–Benthin–Wald",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Woop's watertight ray-triangle intersection": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Woop–Benthin–Wald, watertight ray-triangle intersection",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Woop–Benthin–Wald",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }

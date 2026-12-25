@@ -53,3 +53,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Convex C2 (suggested: race) — Minisupercomputer line, not called a supercomputer
 - Multiflow TRACE (suggested: race) — VLIW minisupercomputer, outside supercomputer scope
 - SCS-40 (suggested: heisenbug) — Cray-compatible minisupercomputer, not a supercomputer
+
+## 2026-12-25
+
+- Origin 2000 (suggested: leak) — the precision check: SGI Origin 2000 (1996) is a scalable ccNUMA server line, not usually called a supercomputer in the sense of fastest-available machine; ASCI Blue Mountain was built from it but that is a separate installation. Listed on the Cray page only as a Cray-related product.
+- SGI Origin 2000 (suggested: leak) — the precision check: Origin 2000 is a ccNUMA server line (1996), listed on the Cray page as a product; not generally called a supercomputer by design. Borderline, but a server family; out as server.
+- STARAN (suggested: race) — the precision check: STARAN (Goodyear, 1972) is an associative array processor, not usually called a supercomputer; the evidence line only names it without that classification.
+- CDC 6400 (suggested: race) — the precision check: CDC 6400 was a general-purpose member of the CDC 6000 series, not a machine called a supercomputer; only the 6600 (and 7600) was. Wikipedia covers it under CDC 6000 series. No source line names it.

@@ -10,8 +10,8 @@ id: unix-signal · domain: os-systems · status: approved
 - SIGABRT | ABRT | SIGIOT | IOT (auto)
 
 ## Works on my machine
-- SIGSTKFLT | STKFLT
-  note: stack fault on coprocessor: defined, documented, and listed as unused in signal(7). a signal nobody sends, from a player who clearly reads man pages for fun.
+- smoke signal
+  note: unreliable delivery.
 
 ## Null pointer exception
 - SIGALRM | ALRM (auto)
@@ -79,34 +79,20 @@ id: unix-signal · domain: os-systems · status: approved
 - SIGSHUTDN (auto)
 - SIGWINDOW (auto)
 - SIGSELECT (auto)
+- SIGSTKFLT | STKFLT (auto)
 
 ## Bit Flip
 - SIGDANGER
   note: On AIX, the kernel sends SIGDANGER to warn processes that paging space is running low, before it starts killing processes with SIGKILL to free memory.
 
 ## Inbox
-- SIGABND (suggested: heisenbug)
 - SIGAPOLLO (suggested: heisenbug)
 - SIGBUFIO (suggested: heisenbug)
-- SIGCPULIM (suggested: heisenbug)
-- SIGDCE (suggested: heisenbug)
 - SIGDEADLK (suggested: heisenbug)
-- SIGDUMP (suggested: heisenbug)
-- SIGERR (suggested: heisenbug)
-- SIGGFAULT (suggested: heisenbug)
-- SIGIOERR (suggested: heisenbug)
 - SIGK32 (suggested: heisenbug)
-- SIGKMEM (suggested: heisenbug)
-- SIGKMESS (suggested: heisenbug)
-- SIGKSIG (suggested: heisenbug)
-- SIGKSIGSM (suggested: heisenbug)
 - SIGMTKILL (suggested: heisenbug)
-- SIGORE (suggested: heisenbug)
-- SIGPHONE (suggested: heisenbug)
-- SIGRECOVERY (suggested: heisenbug)
 - SIGSNDELAY (suggested: heisenbug)
 - SIGTHCONT (suggested: heisenbug)
 - SIGTHSTOP (suggested: heisenbug)
 - SIGTRACE (suggested: race)
 - SIGUME (suggested: heisenbug)
-- SIGWIND (suggested: heisenbug)

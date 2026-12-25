@@ -46,3 +46,12 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-23, taken out of play by accepted-audit.py
 
 - Log-structured merge tree | LSM tree — Storage engine design of sorted runs, not a tree graph
+
+## 2026-12-25
+
+- Alternating decision tree (suggested: race) — the precision check: A machine-learning classifier model stored as a tree, not a graph kind in the graph-theory sense; neighbouring-domain concept.
+- HAT-trie (suggested: race) — the precision check: A cache-conscious hybrid data structure for string storage; an implementation, not a graph kind. Plain trie is the graph answer.
+- Order statistic tree (suggested: leak) — the precision check: An augmented balanced search tree data structure, not a named graph kind; variant of the generic tree.
+- Range query tree (suggested: race) — the precision check: A data structure for range queries, not a graph kind in its own right; variant of the generic tree.
+- Ternary search tree (suggested: leak) — the precision check: A trie-like data structure for string storage, not a named graph kind; variant of the generic tree.
+- Zip tree (suggested: heisenbug) — the precision check: A randomized balanced BST data structure, not a graph kind; variant of the generic tree.

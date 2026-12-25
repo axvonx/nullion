@@ -1,0 +1,301 @@
+{
+ "cid": "barcode-symbology",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "proprietary mobile, color and high-density 2D codes",
+   "why": "Open-source encoder libraries (zint, Okapi, ZXing) implement only open, standardized symbologies, so vendor-locked 2000s mobile-marketing tags and color codes never appear as backend files.",
+   "answers": [
+    {
+     "name": "High Capacity Color Barcode",
+     "aliases": [
+      "HCCB",
+      "Microsoft Tag"
+     ]
+    },
+    {
+     "name": "ShotCode",
+     "aliases": [
+      "Shot Code"
+     ]
+    },
+    {
+     "name": "BeeTagg",
+     "aliases": []
+    },
+    {
+     "name": "EZcode",
+     "aliases": [
+      "EZ code",
+      "Scanbuy EZcode"
+     ]
+    },
+    {
+     "name": "CyberCode",
+     "aliases": [
+      "Sony CyberCode"
+     ]
+    },
+    {
+     "name": "ColorCode",
+     "aliases": [
+      "Color Code"
+     ]
+    },
+    {
+     "name": "SPARQCode",
+     "aliases": [
+      "SPARQ code"
+     ]
+    },
+    {
+     "name": "DataGlyphs",
+     "aliases": [
+      "Xerox DataGlyphs"
+     ]
+    },
+    {
+     "name": "Snowflake Code",
+     "aliases": []
+    },
+    {
+     "name": "VOICEYE",
+     "aliases": [
+      "Voiceye code"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Barcode#Matrix_(2D)_barcodes",
+     "path": "",
+     "why": "matrix symbology table lists vendor and color codes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/High_Capacity_Color_Barcode",
+     "path": "",
+     "why": "Microsoft Tag/HCCB article"
+    }
+   ]
+  },
+  {
+   "kind": "fiducial and AR marker codes",
+   "why": "Barcode libraries and barcode categories exclude the computer-vision and robotics marker families, which are documented in CV toolkits instead.",
+   "answers": [
+    {
+     "name": "AprilTag",
+     "aliases": [
+      "April Tag",
+      "tag36h11"
+     ]
+    },
+    {
+     "name": "ArUco",
+     "aliases": [
+      "ArUco marker"
+     ]
+    },
+    {
+     "name": "ARTag",
+     "aliases": [
+      "AR Tag"
+     ]
+    },
+    {
+     "name": "ARToolKit marker",
+     "aliases": [
+      "ARToolKit"
+     ]
+    },
+    {
+     "name": "ChArUco",
+     "aliases": [
+      "ChArUco board"
+     ]
+    },
+    {
+     "name": "CCTag",
+     "aliases": []
+    },
+    {
+     "name": "STag",
+     "aliases": []
+    },
+    {
+     "name": "RUNE-Tag",
+     "aliases": [
+      "RUNETag"
+     ]
+    },
+    {
+     "name": "TopoTag",
+     "aliases": []
+    },
+    {
+     "name": "reacTIVision fiducial",
+     "aliases": [
+      "amoeba fiducial",
+      "reacTIVision"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "opencv/opencv",
+     "path": "modules/objdetect/include/opencv2/objdetect/aruco_dictionary.hpp",
+     "why": "enumerates ArUco and AprilTag dictionaries"
+    },
+    {
+     "kind": "github",
+     "ref": "AprilRobotics/apriltag",
+     "path": "",
+     "why": "AprilTag families"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Fiducial_marker",
+     "path": "",
+     "why": "lists marker systems"
+    }
+   ]
+  },
+  {
+   "kind": "scanner-vendor and niche industrial linear codes",
+   "why": "zint, Okapi and ZXing cover common linear codes but skip semiconductor, logistics-sorting and regional 2-of-5 variants that scanner firmware and BWIPP support.",
+   "answers": [
+    {
+     "name": "BC412",
+     "aliases": [
+      "SEMI BC412"
+     ]
+    },
+    {
+     "name": "Flattermarken",
+     "aliases": []
+    },
+    {
+     "name": "DAFT code",
+     "aliases": [
+      "DAFT"
+     ]
+    },
+    {
+     "name": "Trioptic Code 39",
+     "aliases": [
+      "Trioptic"
+     ]
+    },
+    {
+     "name": "Korean 3 of 5",
+     "aliases": [
+      "Korean Postal 3 of 5"
+     ]
+    },
+    {
+     "name": "NEC 2 of 5",
+     "aliases": [
+      "NEC 2/5"
+     ]
+    },
+    {
+     "name": "Chinese 2 of 5",
+     "aliases": [
+      "China Post 2 of 5",
+      "Hong Kong 2 of 5"
+     ]
+    },
+    {
+     "name": "COOP 2 of 5",
+     "aliases": [
+      "Code 2 of 5 COOP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "bwipp/postscriptbarcode",
+     "path": "src",
+     "why": "one file per symbology, ~100 encoders"
+    }
+   ]
+  },
+  {
+   "kind": "historical and paper-data codes",
+   "why": "Code libraries implement only symbologies in current use, so obsolete codes and pre-QR paper software-distribution strips are missing.",
+   "answers": [
+    {
+     "name": "KarTrak ACI",
+     "aliases": [
+      "KarTrak"
+     ]
+    },
+    {
+     "name": "Bull's-eye barcode",
+     "aliases": [
+      "bullseye code",
+      "Woodland-Silver code"
+     ]
+    },
+    {
+     "name": "Cauzin Softstrip",
+     "aliases": [
+      "Softstrip"
+     ]
+    },
+    {
+     "name": "PaperByte",
+     "aliases": [
+      "Paperbyte"
+     ]
+    },
+    {
+     "name": "Kodak Patch Code",
+     "aliases": [
+      "Patch Code"
+     ]
+    },
+    {
+     "name": "Nintendo e-Reader Dot Code",
+     "aliases": [
+      "e-Reader dot code"
+     ]
+    },
+    {
+     "name": "Datastrip Code",
+     "aliases": [
+      "2D-Superscript"
+     ]
+    },
+    {
+     "name": "Optar",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/KarTrak",
+     "path": "",
+     "why": "railroad ACI code"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Cauzin_Softstrip",
+     "path": "",
+     "why": "paper software strips, links PaperByte"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Barcode#History",
+     "path": "",
+     "why": "bull's-eye and early codes"
+    }
+   ]
+  }
+ ]
+}

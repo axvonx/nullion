@@ -6,8 +6,8 @@ id: wiki · domain: everyday-computing · status: approved
 - Wikipedia | en.wikipedia | Wikipedia.org | English Wikipedia | Chinese Wikipedia | on the Chinese Wikipedia | Bambara Wikipedia | Bhojpuri Wikipedia | Gujarati Wikipedia | Russian Wikipedia | Wikipedia, the free encyclopedia | The free encyclopedia | Wikipedia, the free encyclopedia that anyone can edit | The free encyclopedia that anyone can edit | Wikipedia, the free encyclopaedia | Free encyclopedia that anyone can edit (auto)
 
 ## Works on my machine
-- WikiWikiWeb | c2.com | Ward's Wiki | c2 wiki | the original wiki | Ward Cunningham's wiki
-  note: Ward Cunningham, 1995, named after the Wiki Wiki shuttle at Honolulu airport. you and every wiki's About page.
+- WikiLeaks
+  note: not that kind of wiki.
 
 ## Null pointer exception
 - Fandom | Wikia | Fandom wikis (auto)
@@ -15,7 +15,7 @@ id: wiki · domain: everyday-computing · status: approved
 - Obsidian | Obsidian.md (auto)
 - Wiktionary | Wikitionary | Wiktionary, the free dictionary | Wikt (auto)
 - wikiHow (auto)
-- Wikidata (auto)
+- Wikidata | datawiki (auto)
 - GitHub Wiki | GitHub Wikis (auto)
 - Wikiquote | Vikisöz | Vikisoez (auto)
 - MediaWiki | MediaWiki software | Wikipedia PHP script (auto)
@@ -37,6 +37,7 @@ id: wiki · domain: everyday-computing · status: approved
 - ArchWiki (auto)
 - Rosetta Code (auto)
 - Trilium Notes | Trilium (auto)
+- Athens Research | Athens (auto)
 
 ## Memory leak
 - Wikivoyage | English Wikivoyage | Wikioyage (auto)
@@ -69,7 +70,7 @@ id: wiki · domain: everyday-computing · status: approved
 - Roam Research | Roam (auto)
 - Miraheze (auto)
 - Wikidot (auto)
-- Everything2 (auto)
+- Everything2 | Everything1 (auto)
 - Wiki.gg (auto)
 - Ballotpedia | Lucy Burns Institute | Wikiballot (auto)
 - MindTouch | Deki Wiki (auto)
@@ -78,7 +79,7 @@ id: wiki · domain: everyday-computing · status: approved
 - International Music Score Library Project | IMSLP | Petrucci Music Library | International Music Score Library | IMSLP Petrucci Music Library (auto)
 - ICANNWiki (auto)
 - Monoskop (auto)
-- nLab (auto)
+- nLab | Ncatlab (auto)
 - The Cutting Room Floor | TCRF (auto)
 - Anytype (auto)
 - OSDev Wiki (auto)
@@ -93,6 +94,7 @@ id: wiki · domain: everyday-computing · status: approved
 - SKYbrary (auto)
 - Bloodhound | Apache Bloodhound (auto)
 - WikiShia (auto)
+- WikiWikiWeb | c2.com | Ward's Wiki | c2 wiki | the original wiki | Ward Cunningham's wiki (auto)
 
 ## Heisenbug
 - Citizendium (auto)
@@ -161,7 +163,6 @@ id: wiki · domain: everyday-computing · status: approved
 - Otter Wiki (auto)
 - MojoMojo (auto)
 - WikidPad (auto)
-- Athens Research | Athens (auto)
 - Referata (auto)
 - WikiTide (auto)
 - WikiFoundry (auto)
@@ -202,7 +203,7 @@ id: wiki · domain: everyday-computing · status: approved
 - ProWiki (auto)
 - Raneto (auto)
 - VeryQuickWiki (auto)
-- WakkaWiki (auto)
+- WakkaWiki | Wakka (auto)
 - WikiZnanie (auto)
 - Wikitech (auto)
 - Wikmd (auto)
@@ -231,7 +232,7 @@ id: wiki · domain: everyday-computing · status: approved
 - WikiDocs (auto)
 - Wikiversity (auto)
 - Wikispecies | specieswiki (auto)
-- WikiAnswers (auto)
+- WikiAnswers | FAQ Farm (auto)
 - Encyclopedia of Mathematics | EOM | Encyclopaedia of Mathematics | Encyclopædia of Mathematics | Matematicheskaya entsiklopediya (auto)
 - Central Desktop (auto)
 - Hackpad (auto)
@@ -263,7 +264,7 @@ id: wiki · domain: everyday-computing · status: approved
 - JurisPedia (auto)
 - Marefa (auto)
 - Math Images Project (auto)
-- VroniPlag Wiki (auto)
+- VroniPlag Wiki | Vroniplag.fandom.com/de | Vroniplag.wikia.org/de (auto)
 - WeRelate (auto)
 - Coda (auto)
 - Enlace Hacktivista (auto)

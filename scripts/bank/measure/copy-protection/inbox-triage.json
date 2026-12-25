@@ -187,6 +187,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 00:52 UTC",
    "why": "Ambiguous scanner label; cannot confirm which protection it is."
+  },
+  {
+   "first_why": "CDX is ambiguous; the scheme is obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Ambiguous scanner label; cannot confirm which protection it is."
   }
  ],
  "CEG (Custom Executable Generation)": [
@@ -195,6 +205,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-23 00:52 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:12 UTC",
    "why": ""
   }
  ],
@@ -266,6 +283,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:52 UTC",
    "why": "YouTube's named fingerprint system for enforcing rights; listed under Wikipedia's DRM category."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: YouTube's Content ID is a content-matching system that detects and claims copyrighted uploads. It is listed in the DRM category on Wikipedia, but it does not technically restrict copying or use by licence holders. It is closer to a policy and enforcement tool than a copy-protection scheme."
   }
  ],
  "Copy Control Information": [
@@ -434,6 +458,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 00:52 UTC",
    "why": "Obscure scanner label; cannot confirm it is a named scheme."
+  },
+  {
+   "first_why": "Engine32 is obscure; unclear whether it is a named DRM.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Obscure scanner label; cannot confirm it is a named scheme."
   }
  ],
  "Enigma Protector": [
@@ -513,6 +547,14 @@
    "verdict": "alias",
    "when": "2026-12-23 00:52 UTC",
    "why": "Brand name for the GFWL DRM platform."
+  },
+  {
+   "of": "Games for Windows – Live",
+   "outcome": "aliased to Games for Windows – Live",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Brand name for the GFWL DRM platform."
   }
  ],
  "Games for Windows – Live": [
@@ -569,6 +611,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 00:52 UTC",
+   "why": "Obscure VCD-related label; nature unclear."
+  },
+  {
+   "first_why": "IndyVCD is obscure; may be a VCD tool or protection.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:12 UTC",
    "why": "Obscure VCD-related label; nature unclear."
   }
  ],
@@ -668,6 +720,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 00:52 UTC",
+   "why": "MGI vendor registration check; unclear whether it is a scheme or vendor-only."
+  },
+  {
+   "first_why": "MGI Registration is a software registration check; unclear if a named scheme.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:12 UTC",
    "why": "MGI vendor registration check; unclear whether it is a scheme or vendor-only."
   }
  ],
@@ -1022,6 +1084,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:52 UTC",
    "why": "A named DRM tool with its own Wikipedia article; obscure but real."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: It is a proposed framework for expressing copyright terms in machine-readable form, not a technical scheme that restricts copying. The source line only calls it a 'Digital Rights Management tool', which is a vague description."
   }
  ],
  "SenseLock": [
@@ -1120,6 +1189,14 @@
    "verdict": "alias",
    "when": "2026-12-23 00:52 UTC",
    "why": "SuperLok is the SoftGuard protection product's name."
+  },
+  {
+   "of": "SoftGuard",
+   "outcome": "aliased to SoftGuard",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "SuperLok is the SoftGuard protection product's name."
   }
  ],
  "TZCopyProtection": [
@@ -1132,6 +1209,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 00:52 UTC",
    "why": "Obscure scanner label; could be a single-title protection."
+  },
+  {
+   "first_why": "TZCopyProtection may be a single-title protection; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Obscure scanner label; could be a single-title protection."
   }
  ],
  "TheBongle": [
@@ -1143,6 +1230,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 00:52 UTC",
+   "why": "Obscure scanner label; identity unknown."
+  },
+  {
+   "first_why": "TheBongle is obscure; may be a one-off protection.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:12 UTC",
    "why": "Obscure scanner label; identity unknown."
   }
  ],
@@ -1174,6 +1271,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 00:52 UTC",
+   "why": "No source, and I cannot verify a DRM or watermark product by this name."
+  },
+  {
+   "first_why": "No source; TraceMark could be a watermark system but unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:12 UTC",
    "why": "No source, and I cannot verify a DRM or watermark product by this name."
   }
  ],
@@ -1251,6 +1358,16 @@
    "verdict": "alias",
    "when": "2026-12-23 00:52 UTC",
    "why": "Line is a listing phrase for SmarteSECURE DRM."
+  },
+  {
+   "first_why": "Line is a list phrase; SmarteSECURE itself may merit adding under that name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "List-page phrase, not a name; SmarteSECURE itself should be added separately under that name."
   }
  ],
  "games using SoftAnchor DRM": [
@@ -1260,6 +1377,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 00:52 UTC",
+   "why": "Listing phrase for SoftAnchor DRM."
+  },
+  {
+   "of": "Uniloc SoftAnchor",
+   "outcome": "aliased to Uniloc SoftAnchor",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "Listing phrase for SoftAnchor DRM."
   }
  ]

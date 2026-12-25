@@ -44,3 +44,19 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - QSAM (suggested: leak) — IBM sequential access method, not a named storage engine.
 - XDAP (suggested: heisenbug) — Mainframe access method, not a storage engine.
 - sdbm.bun (suggested: heisenbug) — An archive filename for sdbm, not a name players use.
+
+## 2026-12-25
+
+- whippet-db (suggested: heisenbug) — the precision check: Found only on an awesome-db list; I can't confirm it's a real, named storage engine. Unsure it exists, so rejected.
+- Hydra | Hydra columnar (suggested: heisenbug) — the precision check: Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence.
+- InfluxDB IOx | IOx (suggested: race) — the precision check: IOx is InfluxDB's whole database server/engine rewrite built on Arrow/DataFusion, not a standalone storage engine; the engine under InfluxDB is TSM. Product, not a library.
+- Nitro (suggested: race) — the precision check: Couchbase's Nitro storage engine exists but the bare name is ambiguous (disambiguation page); not reliably identifiable as an engine.
+- RRDtool (suggested: leak) — the precision check: RRDtool is a data logging and graphing tool with a round-robin file format, not a storage engine library.
+- AOCO (suggested: race) — the precision check: Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line.
+- HashKV (suggested: race) — the precision check: HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure.
+- Hypercore (suggested: race) — the precision check: TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line.
+- TinyCDB (suggested: race) — the precision check: TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine.
+- cstore_fdw (suggested: heisenbug) — the precision check: A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine.
+- ndbm (suggested: leak) — the precision check: Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank.
+- freecdb (suggested: race) — the precision check: freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb.
+- pblIsam GPL implementation written in C [ 11 ] (suggested: heisenbug) — the precision check: Prose fragment: the answer includes a description and citation marker copied from the Wikipedia ISAM list. The underlying library, pblIsam, would qualify and should be re-added under that name alone.

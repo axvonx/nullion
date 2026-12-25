@@ -7,6 +7,8 @@ id: logging-library · domain: languages-tools · status: approved
 - Python logging module | logging module | python logging | logging (auto)
 
 ## Works on my machine
+- Lincoln Logs
+  note: made of wood. no CVE yet.
 
 ## Null pointer exception
 - Monolog (auto)
@@ -64,7 +66,7 @@ id: logging-library · domain: languages-tools · status: approved
 - log4c (auto)
 - XCGLogger (auto)
 - Kermit (auto)
-- Logging Application Block (auto)
+- Logging Application Block | Enterprise Library Logging Application Block (auto)
 - NSLogger (auto)
 - fmtlog (auto)
 - log.c (auto)
@@ -175,10 +177,4 @@ id: logging-library · domain: languages-tools · status: approved
   note: Stanford's NanoLog, by Stephen Yang, Seo Jin Park and John Ousterhout and presented at USENIX ATC 2018, logs with a median latency of about 7 nanoseconds by extracting static log text at compile time and formatting messages later, offline.
 
 ## Inbox
-- Pulse | https://github.com/kean/Pulse (suggested: race)
-- slog-logrus (suggested: race)
-- slog-multi (suggested: heisenbug)
-- slog-zap (suggested: race)
-- slog-zerolog (suggested: race)
 - logging (Ruby gem) | logging gem (suggested: leak)
-- Napier (suggested: heisenbug)

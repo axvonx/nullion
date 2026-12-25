@@ -1,0 +1,681 @@
+{
+ "cid": "e-reader",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Named sub-lines within big brands",
+   "why": "Wikipedia categories and comparison tables work at brand or article level, so sub-line names sit inside brand articles instead of being listed as entries.",
+   "answers": [
+    {
+     "name": "Kobo Aura",
+     "aliases": [
+      "Aura",
+      "Kobo Aura One",
+      "Kobo Aura H2O"
+     ]
+    },
+    {
+     "name": "Kobo Elipsa",
+     "aliases": [
+      "Elipsa"
+     ]
+    },
+    {
+     "name": "Kobo Sage",
+     "aliases": [
+      "Sage"
+     ]
+    },
+    {
+     "name": "Kobo Nia",
+     "aliases": [
+      "Nia"
+     ]
+    },
+    {
+     "name": "Kindle Voyage",
+     "aliases": [
+      "Voyage"
+     ]
+    },
+    {
+     "name": "Kindle Colorsoft",
+     "aliases": [
+      "Colorsoft"
+     ]
+    },
+    {
+     "name": "Nook GlowLight",
+     "aliases": [
+      "GlowLight",
+      "Nook Simple Touch with GlowLight"
+     ]
+    },
+    {
+     "name": "PocketBook InkPad",
+     "aliases": [
+      "InkPad"
+     ]
+    },
+    {
+     "name": "PocketBook Era",
+     "aliases": [
+      "Era"
+     ]
+    },
+    {
+     "name": "Tolino Shine",
+     "aliases": [
+      "Shine"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "koreader/koreader",
+     "path": "frontend/device",
+     "why": "per-brand device files name supported models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Kobo_eReader",
+     "path": "",
+     "why": "lists Kobo models by name"
+    },
+    {
+     "kind": "url",
+     "ref": "https://de.wikipedia.org/wiki/Tolino",
+     "path": "",
+     "why": "lists Tolino models"
+    }
+   ]
+  },
+  {
+   "kind": "Recent e-paper notetakers",
+   "why": "The e-reader lists focus on book reading and lag behind the pen-based e-paper devices of the 2020s, many of which have no Wikipedia article.",
+   "answers": [
+    {
+     "name": "Fujitsu Quaderno",
+     "aliases": [
+      "Quaderno"
+     ]
+    },
+    {
+     "name": "Sony Digital Paper",
+     "aliases": [
+      "Digital Paper",
+      "Sony DPT",
+      "DPT-RP1",
+      "DPT-S1"
+     ]
+    },
+    {
+     "name": "Lenovo Smart Paper",
+     "aliases": [
+      "Smart Paper"
+     ]
+    },
+    {
+     "name": "Huawei MatePad Paper",
+     "aliases": [
+      "MatePad Paper"
+     ]
+    },
+    {
+     "name": "Viwoods AiPaper",
+     "aliases": [
+      "AiPaper",
+      "Viwoods"
+     ]
+    },
+    {
+     "name": "Bigme inkNote",
+     "aliases": [
+      "inkNote",
+      "Bigme"
+     ]
+    },
+    {
+     "name": "iFlytek AINote",
+     "aliases": [
+      "AINote",
+      "iFlytek AINote Air"
+     ]
+    },
+    {
+     "name": "MobiScribe",
+     "aliases": [
+      "MobiScribe Wave",
+      "MobiScribe Origin"
+     ]
+    },
+    {
+     "name": "Penstar eNote",
+     "aliases": [
+      "Penstar"
+     ]
+    },
+    {
+     "name": "reMarkable Paper Pro",
+     "aliases": [
+      "Paper Pro",
+      "reMarkable Paper Pro Move"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ewritable.net/",
+     "path": "",
+     "why": "reviews and compares e-ink writing tablets"
+    },
+    {
+     "kind": "url",
+     "ref": "https://goodereader.com/blog/",
+     "path": "",
+     "why": "covers new e-notes from many vendors"
+    }
+   ]
+  },
+  {
+   "kind": "Chinese-market e-readers",
+   "why": "English Wikipedia and F-Droid barely cover devices sold mainly in China, even from large vendors.",
+   "answers": [
+    {
+     "name": "iReader",
+     "aliases": [
+      "Zhangyue iReader",
+      "iReader Ocean",
+      "iReader Smart"
+     ]
+    },
+    {
+     "name": "Xiaomi Mi Reader",
+     "aliases": [
+      "Mi Reader",
+      "Xiaomi eBook Reader",
+      "Mi EBook Reader"
+     ]
+    },
+    {
+     "name": "Moaan inkPalm",
+     "aliases": [
+      "inkPalm",
+      "inkPalm 5",
+      "Xiaomi inkPalm"
+     ]
+    },
+    {
+     "name": "Boyue Likebook",
+     "aliases": [
+      "Likebook",
+      "Boyue",
+      "Likebook Mars"
+     ]
+    },
+    {
+     "name": "Meebook",
+     "aliases": [
+      "Meebook M6",
+      "Meebook P78"
+     ]
+    },
+    {
+     "name": "Bambook",
+     "aliases": [
+      "Shanda Bambook",
+      "Snda Bambook"
+     ]
+    },
+    {
+     "name": "Hanvon e-reader",
+     "aliases": [
+      "Hanvon",
+      "Hanvon WISEreader",
+      "WISEreader"
+     ]
+    },
+    {
+     "name": "Hanlin eReader",
+     "aliases": [
+      "Hanlin",
+      "Hanlin V3",
+      "Jinke Hanlin"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "koreader/android-luajit-launcher",
+     "path": "app/src/main/java/org/koreader/launcher/device",
+     "why": "device detection for Android e-ink brands"
+    },
+    {
+     "kind": "github",
+     "ref": "kovidgoyal/calibre",
+     "path": "src/calibre/devices",
+     "why": "USB drivers name Hanlin, Hanvon, Bambook and others"
+    },
+    {
+     "kind": "url",
+     "ref": "https://zh.wikipedia.org/wiki/电子书阅读器",
+     "path": "",
+     "why": "Chinese-language article on e-readers"
+    }
+   ]
+  },
+  {
+   "kind": "European bookseller and regional brands",
+   "why": "These were sold through national book chains and local electronics firms, so they are documented mostly in non-English sources.",
+   "answers": [
+    {
+     "name": "BeBook",
+     "aliases": [
+      "BeBook Neo",
+      "Endless Ideas BeBook"
+     ]
+    },
+    {
+     "name": "bq Cervantes",
+     "aliases": [
+      "Cervantes",
+      "bq Cervantes Touch"
+     ]
+    },
+    {
+     "name": "inkBOOK",
+     "aliases": [
+      "inkBOOK Prime",
+      "inkBOOK Calypso"
+     ]
+    },
+    {
+     "name": "Icarus Illumina",
+     "aliases": [
+      "Illumina",
+      "Icarus"
+     ]
+    },
+    {
+     "name": "TrekStor Pyrus",
+     "aliases": [
+      "Pyrus",
+      "Pyrus Mini"
+     ]
+    },
+    {
+     "name": "Oyo",
+     "aliases": [
+      "Thalia Oyo",
+      "Oyo eReader"
+     ]
+    },
+    {
+     "name": "txtr beagle",
+     "aliases": [
+      "beagle"
+     ]
+    },
+    {
+     "name": "Papyre",
+     "aliases": [
+      "Grammata Papyre",
+      "Papyre 6.1"
+     ]
+    },
+    {
+     "name": "Vivlio",
+     "aliases": [
+      "Vivlio Touch Lux",
+      "Vivlio InkPad"
+     ]
+    },
+    {
+     "name": "Tagus",
+     "aliases": [
+      "Tagus Lux",
+      "Casa del Libro Tagus"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://wiki.mobileread.com/wiki/E-book_Reader_Matrix",
+     "path": "",
+     "why": "broad matrix including regional readers"
+    },
+    {
+     "kind": "github",
+     "ref": "kovidgoyal/calibre",
+     "path": "src/calibre/devices",
+     "why": "drivers cover many European readers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://de.wikipedia.org/wiki/E-Book-Reader",
+     "path": "",
+     "why": "German-language coverage of the market"
+    }
+   ]
+  },
+  {
+   "kind": "Short-lived brands of the 2009-2011 boom",
+   "why": "Many entrants vanished within a year or two, were cancelled, or were rebadged, so current comparisons and categories drop them.",
+   "answers": [
+    {
+     "name": "Plastic Logic QUE",
+     "aliases": [
+      "QUE",
+      "QUE proReader"
+     ]
+    },
+    {
+     "name": "Skiff Reader",
+     "aliases": [
+      "Skiff"
+     ]
+    },
+    {
+     "name": "enTourage eDGe",
+     "aliases": [
+      "eDGe",
+      "enTourage Pocket eDGe"
+     ]
+    },
+    {
+     "name": "COOL-ER",
+     "aliases": [
+      "Cool-er",
+      "Interead COOL-ER"
+     ]
+    },
+    {
+     "name": "Alex eReader",
+     "aliases": [
+      "Spring Design Alex",
+      "Alex"
+     ]
+    },
+    {
+     "name": "Foxit eSlick",
+     "aliases": [
+      "eSlick"
+     ]
+    },
+    {
+     "name": "Ectaco jetBook",
+     "aliases": [
+      "jetBook",
+      "jetBook Color",
+      "jetBook Lite"
+     ]
+    },
+    {
+     "name": "Aluratek Libre",
+     "aliases": [
+      "Libre eBook Reader",
+      "Aluratek Libre Pro"
+     ]
+    },
+    {
+     "name": "Astak EZ Reader",
+     "aliases": [
+      "EZ Reader",
+      "EZReader Pocket Pro"
+     ]
+    },
+    {
+     "name": "Kogan eBook Reader",
+     "aliases": [
+      "Kogan eReader"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://wiki.mobileread.com/wiki/E-book_Reader_Matrix",
+     "path": "",
+     "why": "keeps discontinued readers"
+    },
+    {
+     "kind": "github",
+     "ref": "kovidgoyal/calibre",
+     "path": "src/calibre/devices",
+     "why": "drivers written during the boom"
+    }
+   ]
+  },
+  {
+   "kind": "Japanese, Korean, Taiwanese and Indian readers",
+   "why": "These were tied to domestic bookstores and local-language content, which English lists and Western app catalogues rarely cover.",
+   "answers": [
+    {
+     "name": "Crema",
+     "aliases": [
+      "Crema Touch",
+      "Crema Carta",
+      "Crema Grande",
+      "Yes24 Crema"
+     ]
+    },
+    {
+     "name": "Ridibooks Paper",
+     "aliases": [
+      "RIDI Paper",
+      "Ridi Paper Pro"
+     ]
+    },
+    {
+     "name": "iriver Story",
+     "aliases": [
+      "Story HD",
+      "iriver Story HD"
+     ]
+    },
+    {
+     "name": "Kyobo eReader",
+     "aliases": [
+      "Kyobo Mirasol eReader"
+     ]
+    },
+    {
+     "name": "mooInk",
+     "aliases": [
+      "Readmoo mooInk",
+      "mooInk Plus"
+     ]
+    },
+    {
+     "name": "Panasonic Words Gear",
+     "aliases": [
+      "Words Gear"
+     ]
+    },
+    {
+     "name": "Panasonic Sigma Book",
+     "aliases": [
+      "Sigma Book",
+      "ΣBook"
+     ]
+    },
+    {
+     "name": "Infibeam Pi",
+     "aliases": [
+      "Pi eReader",
+      "Infibeam Pi2"
+     ]
+    },
+    {
+     "name": "BenQ nReader",
+     "aliases": [
+      "nReader",
+      "nReader K60"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ja.wikipedia.org/wiki/電子ブックリーダー",
+     "path": "",
+     "why": "Japanese-language article on readers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ko.wikipedia.org/wiki/전자책_단말기",
+     "path": "",
+     "why": "Korean-language article on readers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.mobileread.com/wiki/E-book_Reader_Matrix",
+     "path": "",
+     "why": "includes some Asian readers"
+    }
+   ]
+  },
+  {
+   "kind": "Pre-e-ink dedicated readers",
+   "why": "The sources centre on the e-paper era, so LCD and disc-based readers of the 1990s and early 2000s are thinly covered.",
+   "answers": [
+    {
+     "name": "Sony Data Discman",
+     "aliases": [
+      "Data Discman",
+      "Electronic Book Player"
+     ]
+    },
+    {
+     "name": "Franklin eBookMan",
+     "aliases": [
+      "eBookMan"
+     ]
+    },
+    {
+     "name": "Franklin Bookman",
+     "aliases": [
+      "Bookman"
+     ]
+    },
+    {
+     "name": "EveryBook Dedicated Reader",
+     "aliases": [
+      "EveryBook",
+      "EB Dedicated Reader"
+     ]
+    },
+    {
+     "name": "RCA REB 1100",
+     "aliases": [
+      "REB 1100",
+      "REB1100",
+      "RCA eBook"
+     ]
+    },
+    {
+     "name": "eBookwise-1150",
+     "aliases": [
+      "eBookwise",
+      "eBookwise 1150"
+     ]
+    },
+    {
+     "name": "hiebook",
+     "aliases": [
+      "hieBook",
+      "Korea eBook hiebook"
+     ]
+    },
+    {
+     "name": "goReader",
+     "aliases": [
+      "goReader eBook"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://wiki.mobileread.com/wiki/E-book_Reader_Matrix",
+     "path": "",
+     "why": "includes older LCD devices"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/E-book",
+     "path": "",
+     "why": "history section and timeline name early readers"
+    }
+   ]
+  },
+  {
+   "kind": "Pocket-size and open-hardware readers",
+   "why": "They are recent, crowdfunded or hobbyist products that are documented on GitHub and vendor pages before reaching encyclopedic lists.",
+   "answers": [
+    {
+     "name": "Xteink X4",
+     "aliases": [
+      "Xteink",
+      "X4"
+     ]
+    },
+    {
+     "name": "Boox Palma",
+     "aliases": [
+      "Palma",
+      "Onyx Boox Palma"
+     ]
+    },
+    {
+     "name": "PineNote",
+     "aliases": [
+      "Pine64 PineNote"
+     ]
+    },
+    {
+     "name": "The Open Book",
+     "aliases": [
+      "Open Book",
+      "Open Book Project"
+     ]
+    },
+    {
+     "name": "Kobo Mini",
+     "aliases": []
+    },
+    {
+     "name": "PocketBook Mini",
+     "aliases": [
+      "PocketBook 515"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "joeycastillo/The-Open-Book",
+     "path": "README.md",
+     "why": "primary source for the open-hardware reader"
+    },
+    {
+     "kind": "url",
+     "ref": "https://pine64.org/devices/",
+     "path": "",
+     "why": "lists Pine64 devices including PineNote"
+    },
+    {
+     "kind": "github",
+     "ref": "koreader/koreader",
+     "path": "frontend/device",
+     "why": "names small Kobo and PocketBook models"
+    }
+   ]
+  }
+ ]
+}

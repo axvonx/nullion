@@ -48,6 +48,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 04:39 UTC",
    "why": "Unclear whether ElevatorNet is a routing protocol or a DTN testbed."
+  },
+  {
+   "first_why": "ElevatorNet is an obscure DTN routing scheme, unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unclear whether ElevatorNet is a routing protocol or a DTN testbed."
   }
  ],
  "BGP EVPN": [
@@ -168,6 +178,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 04:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:23 UTC",
+   "why": ""
   }
  ],
  "DGP": [
@@ -203,6 +220,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 04:39 UTC",
    "why": ""
+  },
+  {
+   "of": "DSDV",
+   "outcome": "aliased to DSDV",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Bracket is just the expansion of the DSDV acronym."
   }
  ],
  "ES-IS": [
@@ -283,6 +308,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 04:39 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:23 UTC",
+   "why": ""
   }
  ],
  "GyTAR": [
@@ -314,6 +346,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-23 04:39 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:23 UTC",
    "why": ""
   }
  ],
@@ -419,6 +458,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:39 UTC",
    "why": "MORE: MIT's opportunistic routing protocol for wireless mesh networks"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: MORE protocol on Wikipedia is MAC-independent Opportunistic Routing & Encoding, which is a network-coding-based opportunistic routing scheme for wireless mesh networks. Yet the listed name 'MORE' is ambiguous and the evidence page is a disambiguation. It is closer to a forwarding/coding scheme than a protocol exchanging routing info to build forwarding tables."
   }
  ],
  "MaxProp": [

@@ -89,14 +89,6 @@
    "when": "2026-12-24"
   }
  ],
- "2024 leap day bug": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Feb 29 2024 payment outage, New Zealand fuel pump leap day",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "9/9/99 problem": [
   {
    "source": "model memory",
@@ -183,9 +175,7 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DECsystem-10 12-bit date bug, TOPS-10 DATE75 bug, TOPS-10 date overflow, Year 1975 problem",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
-  }
- ],
- "DATE75 bug": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-fresh, claude-opus-5-6-fresh; also called DATE-75, DATE75, DECsystem-10 1975 date bug, TOPS-10 1975 bug, TOPS-10 date overflow",
@@ -211,20 +201,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-fresh; also called Apollo Domain date bug, November 2 1997 Apollo bug",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
- "Domain/OS 1997 date bug": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Apollo Domain clock overflow, Year 1997 problem",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Apollo Domain clock overflow, Year 1997 problem",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
   }
@@ -311,14 +287,6 @@
    "when": "2026-12-22"
   }
  ],
- "Heisei problem": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-fresh; also called 1989 era change",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
  "Honda clock 2022 bug": [
   {
    "source": "model memory",
@@ -359,6 +327,18 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-fresh; also called 2019 era change, Heisei 31 problem, Reiwa problem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called 1989 era change",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Japan's Y2K, Japanese era bug, Reiwa bug",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
   }
@@ -423,22 +403,6 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "Reiwa era change problem": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-fresh; also called Japan's Y2K, Japanese era bug, Reiwa bug",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
- "S1G bug": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-fresh; also called Unix billennium bug, billion seconds bug",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
   }
  ],
  "Showa 100 problem": [
@@ -513,9 +477,13 @@
    "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1; also called 2001 billennium bug, S1G, Unix time 1 billion seconds, billennium, time_t 1 billion",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
-  }
- ],
- "Unix billennium bug": [
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Unix billennium bug, billion seconds bug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called S1G, September 2001 time_t rollover, billionth second bug",

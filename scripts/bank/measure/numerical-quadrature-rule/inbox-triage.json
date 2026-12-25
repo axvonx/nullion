@@ -62,6 +62,14 @@
    "verdict": "alias",
    "when": "2026-12-22 23:11 UTC",
    "why": "Chebyshev–Gauss is same rule as Gauss–Chebyshev."
+  },
+  {
+   "of": "Gauss–Chebyshev quadrature",
+   "outcome": "aliased to Gauss–Chebyshev quadrature",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Reversed-order name of Gauss–Chebyshev quadrature."
   }
  ],
  "Corrected trapezoidal rule": [
@@ -160,6 +168,14 @@
    "verdict": "alias",
    "when": "2026-12-22 23:11 UTC",
    "why": "Mechanical quadrature is old name for Gauss–Jacobi quadrature."
+  },
+  {
+   "of": "Gaussian quadrature",
+   "outcome": "aliased to Gaussian quadrature",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "MathWorld's entry states the general Gaussian quadrature theorem, not Jacobi-weight specifically."
   }
  ],
  "Gauss–Turán quadrature": [
@@ -256,6 +272,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): unscented transform (A method for propagating mean and covariance through nonlinear maps (Kalman filtering). Related to Gaussian quadrature but not named as an integral rule for definite integrals; the scope is quadrature rules, so it's a neighbouring concept.)",
    "verdict": "alias",
    "when": "2026-12-22 23:11 UTC",
+   "why": "Same Ooura–Mori double exponential method."
+  },
+  {
+   "of": "Ooura–Mori quadrature",
+   "outcome": "aliased to Ooura–Mori quadrature",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
    "why": "Same Ooura–Mori double exponential method."
   }
  ],
@@ -355,6 +379,13 @@
    "verdict": "alias",
    "when": "2026-12-22 23:11 UTC",
    "why": "Duplicate of scope's Stroud cube rules; same answer."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Stroud's cubature rules for cubes; scope lists them explicitly."
   }
  ],
  "T-Integration": [
@@ -386,6 +417,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): unscented transform (A method for propagating mean and covariance through nonlinear maps (Kalman filtering). Related to Gaussian quadrature but not named as an integral rule for definite integrals; the scope is quadrature rules, so it's a neighbouring concept.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:11 UTC",
+   "why": "MathWorld-listed, but I cannot confirm what rule this names."
+  },
+  {
+   "first_why": "MathWorld-listed T-Integration; I can't verify it as a quadrature rule.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
    "why": "MathWorld-listed, but I cannot confirm what rule this names."
   }
  ],
@@ -483,6 +524,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:11 UTC",
    "why": "Its sigma-point rule is a weighted-node cubature for Gaussian expectations"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: A method for propagating mean and covariance through nonlinear maps (Kalman filtering). Related to Gaussian quadrature but not named as an integral rule for definite integrals; the scope is quadrature rules, so it's a neighbouring concept."
   }
  ]
 }

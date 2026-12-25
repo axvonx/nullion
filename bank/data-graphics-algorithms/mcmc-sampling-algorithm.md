@@ -88,7 +88,7 @@ id: mcmc-sampling-algorithm · domain: data-graphics-algorithms · status: appro
 - Transition path sampling | TPS (auto)
 - hit-and-run sampler | Hit and run (auto)
 - Particle Markov chain Monte Carlo | Particle MCMC | PMCMC (auto)
-- Laplace HMC | blackjax.mcmc.laplace_hmc (auto)
+- Laplace HMC | blackjax.mcmc.laplace_hmc | Laplace Dynamic HMC | blackjax.mcmc.laplace_dynamic_hmc (auto)
 - Marginal Latent Gaussian | blackjax.mcmc.marginal_latent_gaussian (auto)
 - ChEES-HMC (auto)
 - Directed loop algorithm (auto)
@@ -192,9 +192,7 @@ id: mcmc-sampling-algorithm · domain: data-graphics-algorithms · status: appro
   note: Propp and Wilson's 1996 coupling from the past runs coupled Markov chains backwards in time until they coalesce, giving perfectly exact samples from the stationary distribution, which they demonstrated on the Ising model at its critical temperature.
 
 ## Inbox
-- Laplace Dynamic HMC | blackjax.mcmc.laplace_dynamic_hmc (suggested: heisenbug)
 - NUTS (BlackJAX) | pymc.sampling.jax.sample_blackjax_nuts (suggested: heisenbug)
 - NUTS (NumPyro) | pymc.sampling.jax.sample_numpyro_nuts (suggested: race)
 - Differential Evolution Metropolis (DEMetropolis) | pymc.step_methods.DEMetropolis (suggested: race)
-- Generalized Gibbs sampler (suggested: race)
 - Refractive Sampler (suggested: heisenbug)

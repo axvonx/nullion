@@ -1,0 +1,700 @@
+{
+ "cid": "audio-format",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Chiptune and console/computer sound-chip log formats",
+   "why": "FFmpeg hands these to an external library (libgme) and the Wikipedia codec categories cover sampled audio, so register-log and ripped-driver formats never appear as files or titles.",
+   "answers": [
+    {
+     "name": "NSF",
+     "aliases": [
+      "NES Sound Format",
+      "Nintendo Sound Format",
+      "NSFe"
+     ]
+    },
+    {
+     "name": "SPC",
+     "aliases": [
+      "SPC700",
+      "SNES SPC",
+      "SPC700 sound file"
+     ]
+    },
+    {
+     "name": "VGM",
+     "aliases": [
+      "Video Game Music",
+      "VGZ",
+      "Video Game Music format"
+     ]
+    },
+    {
+     "name": "GBS",
+     "aliases": [
+      "Game Boy Sound",
+      "Game Boy Sound System"
+     ]
+    },
+    {
+     "name": "PSF",
+     "aliases": [
+      "Portable Sound Format",
+      "PlayStation Sound Format"
+     ]
+    },
+    {
+     "name": "HES",
+     "aliases": [
+      "Hudson Entertainment System",
+      "PC Engine HES"
+     ]
+    },
+    {
+     "name": "KSS",
+     "aliases": [
+      "MSX KSS"
+     ]
+    },
+    {
+     "name": "GYM",
+     "aliases": [
+      "Genesis YM2612",
+      "Genecyst GYM"
+     ]
+    },
+    {
+     "name": "AY",
+     "aliases": [
+      "ZXAYEMUL",
+      "AY-3-8910 file"
+     ]
+    },
+    {
+     "name": "SAP",
+     "aliases": [
+      "Slight Atari Player",
+      "Atari SAP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "libgme/game-music-emu",
+     "path": "gme",
+     "why": "one emulator source file per format"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game music file formats",
+     "path": "",
+     "why": "category of game music formats, if present"
+    },
+    {
+     "kind": "url",
+     "ref": "http://fileformats.archiveteam.org/wiki/Audio_and_Music",
+     "path": "",
+     "why": "broad list including chiptune formats"
+    }
+   ]
+  },
+  {
+   "kind": "Tracker module formats beyond the big four",
+   "why": "FFmpeg and libsndfile do not implement trackers by format, and the os4depot tracker section lists programs rather than the formats they save.",
+   "answers": [
+    {
+     "name": "MPTM",
+     "aliases": [
+      "OpenMPT module",
+      "OpenMPT format"
+     ]
+    },
+    {
+     "name": "MED",
+     "aliases": [
+      "OctaMED",
+      "MMD",
+      "OctaMED module"
+     ]
+    },
+    {
+     "name": "STM",
+     "aliases": [
+      "Scream Tracker 2 module",
+      "Scream Tracker Module"
+     ]
+    },
+    {
+     "name": "669",
+     "aliases": [
+      "Composer 669",
+      "669 module"
+     ]
+    },
+    {
+     "name": "MTM",
+     "aliases": [
+      "MultiTracker module",
+      "MultiTracker"
+     ]
+    },
+    {
+     "name": "ULT",
+     "aliases": [
+      "UltraTracker module",
+      "Ultra Tracker"
+     ]
+    },
+    {
+     "name": "AHX",
+     "aliases": [
+      "Abyss' Highest eXperience",
+      "AHX module"
+     ]
+    },
+    {
+     "name": "OKT",
+     "aliases": [
+      "Oktalyzer",
+      "Oktalyzer module"
+     ]
+    },
+    {
+     "name": "DBM",
+     "aliases": [
+      "DigiBooster Pro module",
+      "DigiBooster Pro"
+     ]
+    },
+    {
+     "name": "PTM",
+     "aliases": [
+      "PolyTracker module",
+      "PolyTracker"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "OpenMPT/openmpt",
+     "path": "soundlib",
+     "why": "one Load_*.cpp loader per module format"
+    },
+    {
+     "kind": "github",
+     "ref": "libxmp/libxmp",
+     "path": "src/loaders",
+     "why": "one loader file per module format"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Module file formats",
+     "path": "",
+     "why": "module format articles, if present"
+    }
+   ]
+  },
+  {
+   "kind": "Neural audio codecs",
+   "why": "They are recent research releases published as papers and model repositories, so FFmpeg, OS trees and older encyclopedia lists mostly lack them.",
+   "answers": [
+    {
+     "name": "SoundStream",
+     "aliases": [
+      "Google SoundStream"
+     ]
+    },
+    {
+     "name": "EnCodec",
+     "aliases": [
+      "Meta EnCodec",
+      "Facebook EnCodec"
+     ]
+    },
+    {
+     "name": "Lyra",
+     "aliases": [
+      "Google Lyra",
+      "Lyra V2"
+     ]
+    },
+    {
+     "name": "Descript Audio Codec",
+     "aliases": [
+      "DAC",
+      "Descript DAC"
+     ]
+    },
+    {
+     "name": "Mimi",
+     "aliases": [
+      "Kyutai Mimi",
+      "Mimi codec"
+     ]
+    },
+    {
+     "name": "SNAC",
+     "aliases": [
+      "Multi-Scale Neural Audio Codec"
+     ]
+    },
+    {
+     "name": "HiFi-Codec",
+     "aliases": [
+      "HiFiCodec"
+     ]
+    },
+    {
+     "name": "WavTokenizer",
+     "aliases": [
+      "Wav Tokenizer"
+     ]
+    },
+    {
+     "name": "FunCodec",
+     "aliases": [
+      "Fun Codec"
+     ]
+    },
+    {
+     "name": "SpeechTokenizer",
+     "aliases": [
+      "Speech Tokenizer"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ga642381/speech-trident",
+     "path": "README.md",
+     "why": "tables of neural codec and speech tokenizer models"
+    },
+    {
+     "kind": "github",
+     "ref": "huggingface/transformers",
+     "path": "src/transformers/models",
+     "why": "directories for encodec, dac, mimi"
+    }
+   ]
+  },
+  {
+   "kind": "Telecom, cellular and military speech codecs",
+   "why": "They are specified by 3GPP, 3GPP2, ITU-T, ETSI and NATO, and many are patented or hardware-only, so open-source codec directories hold only a few.",
+   "answers": [
+    {
+     "name": "EVS",
+     "aliases": [
+      "Enhanced Voice Services"
+     ]
+    },
+    {
+     "name": "IVAS",
+     "aliases": [
+      "Immersive Voice and Audio Services"
+     ]
+    },
+    {
+     "name": "MELPe",
+     "aliases": [
+      "MELP",
+      "Mixed-excitation linear prediction",
+      "STANAG 4591"
+     ]
+    },
+    {
+     "name": "AMBE",
+     "aliases": [
+      "AMBE+2",
+      "Advanced Multi-Band Excitation"
+     ]
+    },
+    {
+     "name": "IMBE",
+     "aliases": [
+      "Improved Multi-Band Excitation"
+     ]
+    },
+    {
+     "name": "VMR-WB",
+     "aliases": [
+      "Variable-Rate Multimode Wideband"
+     ]
+    },
+    {
+     "name": "FS-1015",
+     "aliases": [
+      "LPC-10",
+      "LPC10",
+      "LPC-10e"
+     ]
+    },
+    {
+     "name": "FS-1016",
+     "aliases": [
+      "FS-1016 CELP",
+      "FS1016"
+     ]
+    },
+    {
+     "name": "GSM-HR",
+     "aliases": [
+      "GSM Half Rate",
+      "Half Rate",
+      "GSM 06.20"
+     ]
+    },
+    {
+     "name": "G.711.1",
+     "aliases": [
+      "G711.1",
+      "PCMA-WB",
+      "PCMU-WB"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Speech codecs",
+     "path": "",
+     "why": "dedicated speech codec category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/assignments/rtp-parameters/rtp-parameters.xhtml",
+     "path": "",
+     "why": "registered RTP audio payload names"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/rfc-index.xml",
+     "path": "",
+     "why": "RTP payload format RFC titles name the codecs"
+    }
+   ]
+  },
+  {
+   "kind": "Video game middleware and console stream formats",
+   "why": "They are proprietary engine or console formats, and FFmpeg shows only some of them under terse decoder or demuxer filenames.",
+   "answers": [
+    {
+     "name": "FSB",
+     "aliases": [
+      "FMOD Sample Bank",
+      "FMOD FSB"
+     ]
+    },
+    {
+     "name": "WEM",
+     "aliases": [
+      "Wwise Encoded Media",
+      "Wwise WEM"
+     ]
+    },
+    {
+     "name": "XMA",
+     "aliases": [
+      "XMA2",
+      "Xbox Media Audio"
+     ]
+    },
+    {
+     "name": "HCA",
+     "aliases": [
+      "High Compression Audio",
+      "CRI HCA"
+     ]
+    },
+    {
+     "name": "ADX",
+     "aliases": [
+      "CRI ADX"
+     ]
+    },
+    {
+     "name": "BRSTM",
+     "aliases": [
+      "Wii BRSTM"
+     ]
+    },
+    {
+     "name": "BCSTM",
+     "aliases": [
+      "3DS BCSTM"
+     ]
+    },
+    {
+     "name": "XWB",
+     "aliases": [
+      "XACT Wave Bank",
+      "Xbox Wave Bank"
+     ]
+    },
+    {
+     "name": "VAG",
+     "aliases": [
+      "PlayStation VAG",
+      "PS-ADPCM"
+     ]
+    },
+    {
+     "name": "Bink Audio",
+     "aliases": [
+      "BINKA"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "vgmstream/vgmstream",
+     "path": "src/meta",
+     "why": "one parser file per game audio format"
+    },
+    {
+     "kind": "github",
+     "ref": "vgmstream/vgmstream",
+     "path": "doc/FORMATS.md",
+     "why": "documented format list"
+    }
+   ]
+  },
+  {
+   "kind": "Immersive, object-based and broadcast audio formats",
+   "why": "They are named as standards or cinema and broadcast brands, often as extensions of a base codec, so codec source files hide them under the parent name.",
+   "answers": [
+    {
+     "name": "MPEG-H 3D Audio",
+     "aliases": [
+      "MPEG-H",
+      "MPEG-H Audio"
+     ]
+    },
+    {
+     "name": "Dolby AC-4",
+     "aliases": [
+      "AC-4",
+      "AC4"
+     ]
+    },
+    {
+     "name": "Dolby Atmos",
+     "aliases": [
+      "Atmos"
+     ]
+    },
+    {
+     "name": "DTS:X",
+     "aliases": [
+      "DTS X",
+      "DTSX"
+     ]
+    },
+    {
+     "name": "Dolby E",
+     "aliases": [
+      "DolbyE"
+     ]
+    },
+    {
+     "name": "IAMF",
+     "aliases": [
+      "Immersive Audio Model and Formats",
+      "Eclipsa Audio"
+     ]
+    },
+    {
+     "name": "Auro-3D",
+     "aliases": [
+      "Auro 3D"
+     ]
+    },
+    {
+     "name": "Sony 360 Reality Audio",
+     "aliases": [
+      "360 Reality Audio",
+      "360RA"
+     ]
+    },
+    {
+     "name": "SDDS",
+     "aliases": [
+      "Sony Dynamic Digital Sound"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Dolby Laboratories",
+     "path": "",
+     "why": "Dolby format articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Surround sound",
+     "path": "",
+     "why": "surround and immersive formats"
+    },
+    {
+     "kind": "url",
+     "ref": "https://mp4ra.org/registered-types/codecs",
+     "path": "",
+     "why": "registered MP4 codec identifiers"
+    }
+   ]
+  },
+  {
+   "kind": "Sampler, soundfont and music-production file formats",
+   "why": "They belong to instruments and music software rather than playback libraries, so codec directories and audio codec categories skip them.",
+   "answers": [
+    {
+     "name": "SoundFont",
+     "aliases": [
+      "SF2",
+      "SoundFont 2"
+     ]
+    },
+    {
+     "name": "DLS",
+     "aliases": [
+      "Downloadable Sounds",
+      "DLS Level 2"
+     ]
+    },
+    {
+     "name": "SFZ",
+     "aliases": [
+      "SFZ format"
+     ]
+    },
+    {
+     "name": "REX",
+     "aliases": [
+      "REX2",
+      "RX2",
+      "ReCycle REX"
+     ]
+    },
+    {
+     "name": "RMID",
+     "aliases": [
+      "RIFF MIDI",
+      "RMI"
+     ]
+    },
+    {
+     "name": "XMF",
+     "aliases": [
+      "Extensible Music Format",
+      "Mobile XMF"
+     ]
+    },
+    {
+     "name": "GUS patch",
+     "aliases": [
+      "Gravis Ultrasound patch",
+      "GUS PAT"
+     ]
+    },
+    {
+     "name": "Acidized WAV",
+     "aliases": [
+      "ACID loop",
+      "ACID WAV"
+     ]
+    },
+    {
+     "name": "Apple Loops",
+     "aliases": [
+      "Apple Loop"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "http://fileformats.archiveteam.org/wiki/Audio_and_Music",
+     "path": "",
+     "why": "lists instrument and sample formats"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/DROID_SignatureFile_V125.xml",
+     "path": "",
+     "why": "PRONOM format names include music formats"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_file_formats.json",
+     "path": "",
+     "why": "sound and music section"
+    }
+   ]
+  },
+  {
+   "kind": "Phone ringtone and mobile music formats",
+   "why": "They were handset-vendor formats of the late 1990s and 2000s, which desktop codec libraries and OS trees rarely supported.",
+   "answers": [
+    {
+     "name": "RTTTL",
+     "aliases": [
+      "Ring Tone Text Transfer Language",
+      "Nokring"
+     ]
+    },
+    {
+     "name": "RTX",
+     "aliases": [
+      "RTTTL Extended"
+     ]
+    },
+    {
+     "name": "SMAF",
+     "aliases": [
+      "MMF",
+      "Synthetic Music Mobile Application Format",
+      "Yamaha SMAF"
+     ]
+    },
+    {
+     "name": "iMelody",
+     "aliases": [
+      "IMY"
+     ]
+    },
+    {
+     "name": "SP-MIDI",
+     "aliases": [
+      "Scalable Polyphony MIDI"
+     ]
+    },
+    {
+     "name": "M4R",
+     "aliases": [
+      "iPhone ringtone"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Ringtones",
+     "path": "",
+     "why": "ringtone format articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Ringtone",
+     "path": "",
+     "why": "has a section listing ringtone encoding formats"
+    }
+   ]
+  }
+ ]
+}

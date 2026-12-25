@@ -181,3 +181,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - MOS memory | metal–oxide–semiconductor (suggested: race) — Broad family covering DRAM, SRAM, flash; not one technology
 - Parity memory | parity (suggested: race) — Error-detection scheme, not a memory technology; parity alone is ambiguous.
 - Semiconductor memory (suggested: npe) — Broad family, not a specific technology per scope subtitle.
+
+## 2026-12-25
+
+- Floating-gate MOSFET (suggested: leak) — the precision check: A transistor device type, not a named memory technology itself; it is the cell underlying flash/EEPROM, which are the proper entries.
+- CRAM (suggested: race) — the precision check: Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.
+- Floating-gate MOS memory | MOS memory floating-gate (suggested: race) — the precision check: Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.
+- Processor registers (suggested: npe) — the precision check: Registers are CPU architectural storage, not a named memory technology; also plural inflection of an architecture concept outside the listed sub-kinds.
+- Fast Page Mode DRAM (suggested: leak) — the precision check: Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.

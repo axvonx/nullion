@@ -534,3 +534,13 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - VRT (suggested: leak) — VRT is a GDAL virtual XML descriptor, not a picture file.
 - packJPG (suggested: heisenbug) — JPEG recompression tool; out of scope as a compressor.
 - packPNM (suggested: heisenbug) — PNM recompression tool; out of scope as a compressor.
+
+## 2026-12-25
+
+- USGS ASCII DEM | USGSDEM -- USGS ASCII DEM (suggested: leak) — Stores terrain elevation grids, not a picture; geospatial data format outside scope.
+- DICONDE (suggested: heisenbug) — the precision check: DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.
+- ImmerVision IVP | application/vnd.immervision-ivp (suggested: heisenbug) — the precision check: IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.
+- KDE Karbon | application/vnd.kde.karbon (suggested: heisenbug) — the precision check: Karbon is KDE's vector drawing application; the IANA media type names a program's document type, not a distinct named image format. Evidence shows only the MIME type, not a format name.
+- vnd.drawoble.drawing+zip (suggested: heisenbug) — the precision check: Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.
+- OpenDocument Image | vnd.oasis.opendocument.image (suggested: race) — the precision check: vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.
+- ANSI Art (suggested: race) — the precision check: ANSI art is an art style/text-mode art stored in plain text files, not a named image file format; listed on archiveteam but it's a genre.

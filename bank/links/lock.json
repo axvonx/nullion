@@ -45,6 +45,7 @@
   "mutex": "https://en.wikipedia.org/wiki/Mutual_exclusion",
   "named mutex": "https://learn.microsoft.com/en-us/windows/win32/sync/mutex-objects",
   "optimistic lock": "https://en.wikipedia.org/wiki/Optimistic_concurrency_control",
+  "padlock": "https://en.wikipedia.org/wiki/Padlock",
   "percpu rwsem": "https://docs.kernel.org/locking/locktypes.html",
   "predicate lock": "https://www.postgresql.org/docs/current/transaction-iso.html#XACT-SERIALIZABLE",
   "qrwlock": "https://docs.kernel.org/locking/locktypes.html",

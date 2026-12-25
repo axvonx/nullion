@@ -1,16 +1,16 @@
 # Scoring: debugger (Name a debugger)
 
-159 answers (Bit Flip and Works on my machine left out); 14 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families); Hacker News people {'strong': 99, 'some': 18}.
+160 answers (Bit Flip and Works on my machine left out); 14 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families); Hacker News people {'strong': 99, 'some': 18}.
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 1 (1%) | 1 | 0 |
-| npe | 20 (13%) | 14 | 0 |
-| leak | 24 (15%) | 28 | 0 |
-| race | 16 (10%) | 36 | 0 |
-| heisenbug | 98 (62%) | 80 | 0 |
+| npe | 20 (12%) | 21 | 0 |
+| leak | 24 (15%) | 24 | 0 |
+| race | 16 (10%) | 16 | 0 |
+| heisenbug | 99 (62%) | 98 | 0 |
 
-Same tier as today: 122/159 (77%).
+Same tier as today: 159/160 (99%).
 
 ## Off-by-one (1)
 
@@ -28,8 +28,8 @@ gdbserver 2.0 [260c 426q 0f 0s 7p], Xdebug 1.9 [61c 3608q 19f 3420s 8p], radare2
 
 debugpy 1.6 [0c 20q 1f 2496s 8p], rdebug 1.5 [0c 22q 0f 0s 0p], EDB 1.3 [0c 0q 8f 3010s 1p], Time Travel Debugging (TTD) 1.3 [0c 0q 0f 0s 66p], TotalView 1.3 [0c 27q 1f 0s 3p], Mono Debugger 1.2 [2452c 0q 36f 0s 1p], KDbg 1.2 [0c 25q 14f 115s 2p], phpdbg 1.1 [0c 26q 0f 0s 1p], netcoredbg 1.1 [0c 0q 4f 1388s 6p], drgn 1.0* [0c 0q 10f 2136s 1p], PyDbg 1.0 [0c 20q 0f 0s 0p], Opera Dragonfly 0.9 [40c 28q 1f 0s 0p], CodeXL 0.7 [0c 14q 1f 0s 1p], BugStalker 0.7 [0c 0q 3f 1432s 2p], VOGL 0.6 [0c 0q 1f 1433s 0p], gdlv 0.0* [0c 0q 3f 1426s 0p]
 
-## Heisenbug (98)
+## Heisenbug (99)
 
-dbx 2.0 [83c 0q 0f 0s 0p], Turbo Debugger 1.9 [0c 0q 0f 0s 7p], xdb 1.9 [0c 0q 0f 0s 0p], jdb 1.8 [0c 0q 0f 0s 0p], CDB 1.8 [0c 0q 0f 0s 1p], Xpediter 1.8 [0c 0q 0f 0s 0p], KD 1.8 [0c 0q 0f 0s 1p], xxgdb 1.7 [0c 0q 9f 0s 0p], Immunity Debugger 1.7 [0c 0q 0f 0s 0p], mdb 1.6 [0c 0q 0f 0s 0p], BGB 1.5 [0c 0q 0f 0s 0p], Nemiver 1.5 [0c 0q 8f 0s 0p], Periscope 1.5 [0c 0q 3f 0s 0p], PEDA 1.5 [0c 0q 4f 0s 0p], kdb 1.5 [0c 0q 0f 0s 0p], C-SPY 1.5 [0c 0q 0f 0s 0p], pdb++ 1.5 [0c 0q 0f 0s 1p], Venkman 1.4 [0c 1q 1f 0s 4p], rr 1.4 [100c 0q 0f 0s 0p], pry-byebug 1.4 [0c 0q 0f 0s 1p], Intel Debugger 1.4 [0c 0q 0f 0s 0p], Sourcer 1.4 [0c 0q 0f 0s 0p], Edebug 1.4 [0c 0q 0f 0s 6p], DDD 1.3 [165c 0q 0f 0s 0p], IBM Debug Tool 1.3 [0c 0q 0f 0s 0p], kadb 1.3 [0c 0q 0f 0s 1p], wdb 1.3 [0c 0q 0f 0s 0p], DDT 1.2 [78c 0q 0f 0s 0p], Syser 1.2 [0c 0q 0f 0s 0p], xmon 1.2 [0c 0q 3f 0s 0p], bashdb 1.2 [0c 3q 11f 100s 4p], Micromon 1.2 [0c 0q 0f 0s 0p], SADE 1.2 [0c 0q 0f 0s 0p], WinAppDbg 1.2 [0c 0q 0f 0s 0p], PIX 1.1 [0c 0q 0f 0s 2p], CA InterTest 1.1 [0c 0q 0f 0s 0p], Devel::ptkdb 1.1 [0c 0q 0f 0s 0p], SOS 1.1 [0c 0q 0f 0s 1p], RemedyBG 1.1 [0c 0q 0f 0s 8p], Intel Distribution for GDB 1.1 [0c 2q 0f 0s 1p], SYMDEB 1.1 [0c 0q 0f 0s 0p], GDBtk 1.0 [0c 0q 0f 0s 0p], QIRA 1.0 [0c 0q 0f 0s 0p], Arm DDT 1.0 [41c 0q 0f 0s 1p], gf 1.0* [0c 0q 0f 0s 0p], Insight 1.0* [0c 0q 2f 0s 0p], DDB 1.0* [0c 0q 0f 0s 0p], SID 1.0* [0c 0q 0f 0s 0p], Seer 1.0 [0c 0q 0f 0s 0p], TMON 1.0 [0c 0q 0f 0s 0p], NTSD 0.9 [0c 0q 0f 0s 0p], Pernosco 0.9 [0c 0q 0f 0s 8p], Black Magic Probe 0.9 [0c 0q 0f 0s 0p], ugdb 0.9 [0c 0q 4f 0s 0p], kmdb 0.9 [0c 0q 0f 0s 0p], Omniscient Debugger 0.9 [1095c 0q 0f 0s 1p], MULTI 0.9 [0c 0q 1f 0s 0p], probe-rs 0.9 [0c 0q 0f 0s 16p], CrossView Pro 0.9 [0c 0q 0f 0s 0p], MacsBug 0.8 [107c 0q 0f 0s 4p] ...
+dbx 2.0 [83c 0q 0f 0s 0p], Turbo Debugger 1.9 [0c 0q 0f 0s 7p], xdb 1.9 [0c 0q 0f 0s 0p], SoftICE 1.9 [429c 0q 0f 0s 0p], jdb 1.8 [0c 0q 0f 0s 0p], Xpediter 1.8 [0c 0q 0f 0s 0p], CDB 1.8 [0c 0q 0f 0s 1p], KD 1.8 [0c 0q 0f 0s 1p], xxgdb 1.7 [0c 0q 9f 0s 0p], Immunity Debugger 1.7 [0c 0q 0f 0s 0p], mdb 1.6 [0c 0q 0f 0s 0p], Nemiver 1.5 [0c 0q 8f 0s 0p], Periscope 1.5 [0c 0q 3f 0s 0p], BGB 1.5 [0c 0q 0f 0s 0p], PEDA 1.5 [0c 0q 4f 0s 0p], kdb 1.5 [0c 0q 0f 0s 0p], C-SPY 1.5 [0c 0q 0f 0s 0p], pdb++ 1.5 [0c 0q 0f 0s 1p], Venkman 1.4 [0c 1q 1f 0s 4p], rr 1.4 [100c 0q 0f 0s 0p], pry-byebug 1.4 [0c 0q 0f 0s 1p], Intel Debugger 1.4 [0c 0q 0f 0s 0p], Sourcer 1.4 [0c 0q 0f 0s 0p], Edebug 1.4 [0c 0q 0f 0s 6p], DDD 1.3 [165c 0q 0f 0s 0p], IBM Debug Tool 1.3 [0c 0q 0f 0s 0p], kadb 1.3 [0c 0q 0f 0s 1p], wdb 1.3 [0c 0q 0f 0s 0p], DDT 1.2 [78c 0q 0f 0s 0p], Syser 1.2 [0c 0q 0f 0s 0p], xmon 1.2 [0c 0q 3f 0s 0p], bashdb 1.2 [0c 3q 11f 100s 4p], Micromon 1.2 [0c 0q 0f 0s 0p], SADE 1.2 [0c 0q 0f 0s 0p], WinAppDbg 1.2 [0c 0q 0f 0s 0p], CA InterTest 1.1 [0c 0q 0f 0s 0p], Devel::ptkdb 1.1 [0c 0q 0f 0s 0p], PIX 1.1 [0c 0q 0f 0s 2p], SOS 1.1 [0c 0q 0f 0s 1p], RemedyBG 1.1 [0c 0q 0f 0s 8p], SYMDEB 1.1 [0c 0q 0f 0s 0p], Intel Distribution for GDB 1.1 [0c 2q 0f 0s 1p], GDBtk 1.0 [0c 0q 0f 0s 0p], QIRA 1.0 [0c 0q 0f 0s 0p], Arm DDT 1.0 [41c 0q 0f 0s 1p], gf 1.0* [0c 0q 0f 0s 0p], Insight 1.0* [0c 0q 2f 0s 0p], DDB 1.0* [0c 0q 0f 0s 0p], SID 1.0* [0c 0q 0f 0s 0p], Seer 1.0 [0c 0q 0f 0s 0p], TMON 1.0 [0c 0q 0f 0s 0p], Pernosco 0.9 [0c 0q 0f 0s 8p], NTSD 0.9 [0c 0q 0f 0s 0p], Black Magic Probe 0.9 [0c 0q 0f 0s 0p], ugdb 0.9 [0c 0q 4f 0s 0p], kmdb 0.9 [0c 0q 0f 0s 0p], Omniscient Debugger 0.9 [1095c 0q 0f 0s 1p], MULTI 0.9 [0c 0q 1f 0s 0p], probe-rs 0.9 [0c 0q 0f 0s 16p], CrossView Pro 0.9 [0c 0q 0f 0s 0p] ...
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars, Hacker News people]

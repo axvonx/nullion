@@ -6,8 +6,8 @@ id: version-control-system · domain: languages-tools · status: approved
 - git | Git SCM | the stupid content tracker (auto)
 
 ## Works on my machine
-- Darcs
-  note: a theory of patches so elegant it once took exponential time to merge them.
+- final_final_v2
+  note: the most widely used version control system on earth.
 
 ## Null pointer exception
 - CVS | Concurrent Versions System | Concurrent Versioning System (auto)
@@ -34,6 +34,7 @@ id: version-control-system · domain: languages-tools · status: approved
 - lakeFS (auto)
 - IBM Rational Team Concert | Rational Team Concert | RTC (auto)
 - OSTree | libostree (auto)
+- Darcs | Darcs Advanced Revision Control System | David's Advanced Revision Control System (auto)
 
 ## Race condition
 - Surround SCM | Seapine Surround (auto)
@@ -127,5 +128,4 @@ id: version-control-system · domain: languages-tools · status: approved
   note: DEC SRC's Vesta fused version control with fully repeatable, cached builds, and was used to develop Alpha microprocessors at Compaq and Intel.
 
 ## Inbox
-- Got (suggested: heisenbug)
 - Ark (suggested: heisenbug)

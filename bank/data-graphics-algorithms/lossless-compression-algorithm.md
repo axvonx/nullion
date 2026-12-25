@@ -5,10 +5,6 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
 ## Off-by-one
 - Huffman coding | Huffman (auto)
 
-## Works on my machine
-- PAQ | PAQ8
-  note: Matt Mahoney's context mixer: top of the ratio leaderboards, decompression measured in coffee breaks.
-
 ## Null pointer exception
 - Burrows-Wheeler transform | bwt | block-sorting compression | Burrows-wheeler | BW transform | BWT transform | BSLDCA | Block-sorting Lossless Data Compression Algorithm (auto)
 - Lempel-Ziv (auto)
@@ -153,10 +149,10 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
 - NRV2E | ucl_nrv2e 1.03 -1 (auto)
 - WebP lossless | VP8L (auto)
 - LZSSE2 | lzsse2 2019-04-18 -1 (auto)
-- LZSSE4 | lzsse4 2019-04-18 -1 (auto)
+- LZSSE4 | lzsse4 2019-04-18 -1 | LZSSE4-Fast | lzsse4fast 2019-04-18 (auto)
 - LZSSE8 | lzsse8 2019-04-18 -1 (auto)
 - MemLZ | memlz 0.5 beta (auto)
-- misa77 | misa77 0.6.0 --1 (auto)
+- misa77 | misa77 0.6.0 --1 | misa77 0.9.0 (auto)
 - wflz 2015-09-16 (auto)
 - yappy 2014-03-22 (auto)
 - Zling | zling 2018-10-12 (auto)
@@ -177,7 +173,7 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
 - Binary interpolative coding | BIC (auto)
 - BioCompress (auto)
 - Chimp (auto)
-- CorePNG (auto)
+- CorePNG | CorePNG [ de ] (auto)
 - DCLZ (auto)
 - DNACompress (auto)
 - DSRC (auto)
@@ -241,7 +237,7 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
 - PPMVC (auto)
 - Kraken | Oodle Kraken (auto)
 - Flash Screen Video (auto)
-- LZH (LHA) | LHA/LZH (auto)
+- LZH (LHA) | LHA/LZH | LHA (auto)
 - ALDC | Adaptive Lossless Data Compression (auto)
 - ALP (auto)
 - Elf (auto)
@@ -259,7 +255,7 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
 - SIMD-BP128 (auto)
 - Shrinkler (auto)
 - Simple-16 (auto)
-- TAK | Tom's lossless Audio Kompressor (auto)
+- TAK | Tom's lossless Audio Kompressor | TAK (Tom's lossless Audio Kompressor) | Tom's verlustfreier Audiokompressor (auto)
 - V.42bis (auto)
 - Xpress | LZ Xpress (auto)
 - ZX0 (auto)
@@ -301,6 +297,7 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
 - packJPG (auto)
 - Simple-8b (auto)
 - Simple-9 (auto)
+- PAQ | PAQ8 (auto)
 
 ## Bit Flip
 - LZS | LZS (Lempel-Ziv-Stac) | Lempel-Ziv-Stac
@@ -308,24 +305,18 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
 
 ## Inbox
 - gpucompact 1.1 (suggested: heisenbug)
-- LZSSE4-Fast | lzsse4fast 2019-04-18 (suggested: heisenbug)
-- misa77 0.9.0 (suggested: heisenbug)
 - mzstd 0.2.15 (suggested: heisenbug)
 - zxc | zxc 0.14.1 -1 (suggested: heisenbug)
-- Elias-Fano encoding (suggested: race)
 - PAQ8L (suggested: heisenbug)
 - PAQ8PX (suggested: heisenbug)
 - PAQ6 (suggested: heisenbug)
-- sfArk (suggested: heisenbug)
 - NRV | BBN NRV (suggested: race)
 - CAI Format (suggested: heisenbug)
 - CRI P256 (suggested: heisenbug)
-- CorePNG [ de ] (suggested: heisenbug)
 - Enhanced G-PCC (suggested: heisenbug)
 - FastCodec (suggested: heisenbug)
 - IgCodec (suggested: heisenbug)
 - LAR (suggested: heisenbug)
-- LHA (suggested: leak)
 - LLAC (suggested: heisenbug)
 - LPEC (suggested: heisenbug)
 - MT9 (suggested: heisenbug)
@@ -336,7 +327,6 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
 - PAQ9A (suggested: heisenbug)
 - Sony LPEC (suggested: race)
 - PAQ1 | The PAQ1 Data Compression Program (suggested: heisenbug)
-- TAK (Tom's lossless Audio Kompressor) | Tom's verlustfreier Audiokompressor (suggested: heisenbug)
 - UHDcode (suggested: heisenbug)
 - WLPC (suggested: heisenbug)
 - XEB (suggested: heisenbug)

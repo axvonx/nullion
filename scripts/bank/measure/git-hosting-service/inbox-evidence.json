@@ -237,14 +237,6 @@
    "when": "2026-12-22"
   }
  ],
- "GitTorrent": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Git Torrent",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "GitVerse": [
   {
    "source": "model memory",
@@ -307,9 +299,7 @@
    "text": "Gna!",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Gna.org": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/Forge_(software)",
    "text": "Gna.org",
@@ -323,9 +313,7 @@
    "under": "named by claude-opus-5-6-r1; also called CodeArts Repo, Huawei CodeHub",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Huawei CodeArts Repo": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called codearts repo, codehub, huawei codehub",
@@ -357,18 +345,16 @@
    "when": "2026-12-22"
   }
  ],
- "JiHu GitLab": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called gitlab china, jihulab, 极狐",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "JihuLab": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called JiHu GitLab, jihulab.com",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called gitlab china, jihulab, 极狐",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -437,9 +423,7 @@
    "under": "named by claude-opus-5-6-r1; also called OCI Code Repositories, Oracle Cloud DevOps",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "OCI DevOps Code Repositories": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called oracle cloud code repositories",
@@ -499,9 +483,7 @@
    "text": "Perforce",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Perforce Software": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_source-code-hosting_facilities",
    "text": "Perforce Software",

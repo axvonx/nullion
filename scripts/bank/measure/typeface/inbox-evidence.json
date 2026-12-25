@@ -1,12 +1,4 @@
 {
- "28 Days Later": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "A Picture Alphabet": [
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
@@ -37,20 +29,10 @@
    "text": "Abadi",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Abadi MT": [
+  },
   {
    "source": "https://learn.microsoft.com/en-us/typography/font-list/",
    "text": "Abadi MT",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Abbie QT [OTF or TTF only]": [
-  {
-   "source": "https://tug.org/FontCatalogue/allfonts.html",
-   "text": "Abbie QT [OTF or TTF only]",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -501,6 +483,18 @@
    "text": "Aptos Narrow",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
+   "text": "Bierstadt Display Bold",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
+   "text": "Bierstadt Display Regular",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Aptos Mono": [
@@ -739,9 +733,7 @@
    "text": "Auncial",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Auncial-new": [
+  },
   {
    "source": "https://ctan.org/topic/font",
    "text": "Auncial-new",
@@ -1248,22 +1240,6 @@
    "when": "2026-12-22"
   }
  ],
- "Bierstadt Display Bold": [
-  {
-   "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
-   "text": "Bierstadt Display Bold",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Bierstadt Display Regular": [
-  {
-   "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
-   "text": "Bierstadt Display Regular",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Big Caslon": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_typefaces_included_with_macOS",
@@ -1746,9 +1722,7 @@
    "text": "Carolmin",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Carolmin-t1": [
+  },
   {
    "source": "https://ctan.org/topic/font",
    "text": "Carolmin-t1",
@@ -2103,6 +2077,72 @@
   {
    "source": "https://ctan.org/topic/font",
    "text": "LH",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://tug.org/FontCatalogue/allfonts.html",
+   "text": "Eurpopean Computer Modern",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://tug.org/FontCatalogue/allfonts.html",
+   "text": "European Computer Modern Dunhill Roman",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://tug.org/FontCatalogue/allfonts.html",
+   "text": "European Computer Modern Funny Roman",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://tug.org/FontCatalogue/allfonts.html",
+   "text": "European Computer Modern Sans Serif",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://tug.org/FontCatalogue/allfonts.html",
+   "text": "European Computer Modern Sans Serif Quotation",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://tug.org/FontCatalogue/allfonts.html",
+   "text": "European Computer Modern Teletype",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://tug.org/FontCatalogue/allfonts.html",
+   "text": "European Computer Modern Teletype Quotation",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://tug.org/FontCatalogue/allfonts.html",
+   "text": "European Computer Modern Typewriter Proportional",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://tug.org/FontCatalogue/allfonts.html",
+   "text": "New Computer Modern Roman [OTF or TTF only]",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://tug.org/FontCatalogue/allfonts.html",
+   "text": "New Computer Modern Sans Serif [OTF or TTF only]",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://tug.org/FontCatalogue/allfonts.html",
+   "text": "New Computer Modern Typewriter [OTF or TTF only]",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -2643,25 +2683,19 @@
    "text": "Duerer",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Dürer Informal": [
+  },
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
    "text": "Dürer Informal",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Dürer Sans Serif": [
+  },
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
    "text": "Dürer Sans Serif",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Dürer Typewriter": [
+  },
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
    "text": "Dürer Typewriter",
@@ -2771,25 +2805,19 @@
    "text": "Eiad",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Eiad Concrete": [
+  },
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
    "text": "Eiad Concrete",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Eiad Sans Serif": [
+  },
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
    "text": "Eiad Sans Serif",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Eiad Typewriter": [
+  },
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
    "text": "Eiad Typewriter",
@@ -2895,9 +2923,7 @@
    "text": "Erewhon",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Erewhon Math": [
+  },
   {
    "source": "https://ctan.org/topic/font",
    "text": "Erewhon-Math",
@@ -2955,94 +2981,6 @@
    "text": "Euphemia UCAS",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "European Computer Modern": [
-  {
-   "source": "https://tug.org/FontCatalogue/allfonts.html",
-   "text": "Eurpopean Computer Modern",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "European Computer Modern Dunhill Roman": [
-  {
-   "source": "https://tug.org/FontCatalogue/allfonts.html",
-   "text": "European Computer Modern Dunhill Roman",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "European Computer Modern Funny Roman": [
-  {
-   "source": "https://tug.org/FontCatalogue/allfonts.html",
-   "text": "European Computer Modern Funny Roman",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "European Computer Modern Sans Serif": [
-  {
-   "source": "https://tug.org/FontCatalogue/allfonts.html",
-   "text": "European Computer Modern Sans Serif",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "European Computer Modern Sans Serif Quotation": [
-  {
-   "source": "https://tug.org/FontCatalogue/allfonts.html",
-   "text": "European Computer Modern Sans Serif Quotation",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "European Computer Modern Teletype": [
-  {
-   "source": "https://tug.org/FontCatalogue/allfonts.html",
-   "text": "European Computer Modern Teletype",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "European Computer Modern Teletype Quotation": [
-  {
-   "source": "https://tug.org/FontCatalogue/allfonts.html",
-   "text": "European Computer Modern Teletype Quotation",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "European Computer Modern Typewriter Proportional": [
-  {
-   "source": "https://tug.org/FontCatalogue/allfonts.html",
-   "text": "European Computer Modern Typewriter Proportional",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Fairwater Script Bold": [
-  {
-   "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
-   "text": "Fairwater Script Bold",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Fairwater Script Light": [
-  {
-   "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
-   "text": "Fairwater Script Light",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Fairwater Script Regular": [
-  {
-   "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
-   "text": "Fairwater Script Regular",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "Fakt Slab Stencil Pro": [
@@ -3151,18 +3089,16 @@
    "when": "2026-12-22"
   }
  ],
- "Fira Math": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Fira Math",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Fira Sans Math": [
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
    "text": "Fira Sans Math [OTF or TTF only]",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://ctan.org/topic/font",
+   "text": "Fira Math",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -3283,9 +3219,7 @@
    "text": "Fourier",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "FourierNC": [
+  },
   {
    "source": "https://ctan.org/topic/font",
    "text": "FourierNC",
@@ -3349,6 +3283,12 @@
    "text": "Frcursive",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://tug.org/FontCatalogue/allfonts.html",
+   "text": "French Cursive",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Frederika2016": [
@@ -3403,14 +3343,6 @@
    "text": "Freight",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "French Cursive": [
-  {
-   "source": "https://tug.org/FontCatalogue/allfonts.html",
-   "text": "French Cursive",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "French Script": [
@@ -3561,26 +3493,34 @@
    "when": "2026-12-22"
   }
  ],
- "Garamond Expert with Math Design": [
+ "Garamond Libre": [
+  {
+   "source": "https://ctan.org/topic/font",
+   "text": "Garamond Libre",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
    "text": "Garamond Expert with Math Design",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Garamond Expert with NewTX Math": [
+  },
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
    "text": "Garamond Expert with NewTX Math",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Garamond Libre": [
+  },
   {
    "source": "https://ctan.org/topic/font",
-   "text": "Garamond Libre",
+   "text": "Garamond-Math",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://ctan.org/topic/font",
+   "text": "Garamondx",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -3589,22 +3529,6 @@
   {
    "source": "https://learn.microsoft.com/en-us/typography/font-list/",
    "text": "Garamond MT",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Garamond-Math": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Garamond-Math",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Garamondx": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Garamondx",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -3763,9 +3687,7 @@
    "text": "Gloucester",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Gloucester MT Extra Condensed": [
+  },
   {
    "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
    "text": "Gloucester MT Extra Condensed",
@@ -3779,9 +3701,7 @@
    "text": "Gofonts",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "GoSans": [
+  },
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
    "text": "GoSans",
@@ -4003,6 +3923,18 @@
    "text": "HGGothicE",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
+   "text": "HGPGothicE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
+   "text": "HGSGothicE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "HG Maru Gothic M-PRO": [
@@ -4025,6 +3957,18 @@
    "text": "HGMinchoE",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
+   "text": "HGPMinchoE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
+   "text": "HGSMinchoE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "HG Soei Kakugothic UB": [
@@ -4039,49 +3983,13 @@
    "text": "HGSoeiKakugothicUB",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "HGP Gothic E": [
-  {
-   "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
-   "text": "HGPGothicE",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "HGP Mincho E": [
-  {
-   "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
-   "text": "HGPMinchoE",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "HGP Soei Kakugothic UB": [
+  },
   {
    "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
    "text": "HGPSoeiKakugothicUB",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "HGS Gothic E": [
-  {
-   "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
-   "text": "HGSGothicE",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "HGS Mincho E": [
-  {
-   "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
-   "text": "HGSMinchoE",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "HGS Soei Kakugothic UB": [
+  },
   {
    "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
    "text": "HGSSoeiKakugothicUB",
@@ -4363,14 +4271,6 @@
    "text": "Hwkatakana",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "IBM MDA": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_monospaced_typefaces",
-   "text": "IBM MDA",
-   "via": "authority-finds.py (typeface.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "IM Fell Flowers": [
@@ -4683,30 +4583,6 @@
   {
    "source": "https://ctan.org/topic/font",
    "text": "KIXfont",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "KP Monospaced [OTF or TTF available]": [
-  {
-   "source": "https://tug.org/FontCatalogue/allfonts.html",
-   "text": "KP Monospaced [OTF or TTF available]",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "KP Sans-Serif [OTF or TTF available]": [
-  {
-   "source": "https://tug.org/FontCatalogue/allfonts.html",
-   "text": "KP Sans-Serif [OTF or TTF available]",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "KP Serif [OTF or TTF available]": [
-  {
-   "source": "https://tug.org/FontCatalogue/allfonts.html",
-   "text": "KP Serif [OTF or TTF available]",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -6241,17 +6117,13 @@
    "text": "Modern Love",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Modern Love Caps": [
+  },
   {
    "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
    "text": "Modern Love Caps",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Modern Love Grunge": [
+  },
   {
    "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
    "text": "Modern Love Grunge",
@@ -6369,14 +6241,6 @@
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
    "text": "Movieola",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Mr Gabe Regular": [
-  {
-   "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
-   "text": "Mr Gabe Regular",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -6527,30 +6391,6 @@
    "when": "2026-12-22"
   }
  ],
- "New Computer Modern Roman": [
-  {
-   "source": "https://tug.org/FontCatalogue/allfonts.html",
-   "text": "New Computer Modern Roman [OTF or TTF only]",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "New Computer Modern Sans Serif": [
-  {
-   "source": "https://tug.org/FontCatalogue/allfonts.html",
-   "text": "New Computer Modern Sans Serif [OTF or TTF only]",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "New Computer Modern Typewriter": [
-  {
-   "source": "https://tug.org/FontCatalogue/allfonts.html",
-   "text": "New Computer Modern Typewriter [OTF or TTF only]",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "New PX": [
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
@@ -6661,9 +6501,7 @@
    "text": "Niceframe",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Niceframe-type1": [
+  },
   {
    "source": "https://ctan.org/topic/font",
    "text": "Niceframe-type1",
@@ -6717,14 +6555,6 @@
    "text": "Nom Na Tong 21.0d1e1",
    "via": "authority-finds.py (typeface.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Nordique Inline Regular": [
-  {
-   "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
-   "text": "Nordique Inline Regular",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "Noteworthy": [
@@ -6811,14 +6641,6 @@
    "text": "Oca",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "October": [
-  {
-   "source": "https://support.apple.com/122869",
-   "text": "October Compressed Telugu Hairline 18.0d1e2",
-   "via": "authority-finds.py (typeface.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "October Compressed": [
@@ -6949,9 +6771,7 @@
    "text": "PMingLiU",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "PMingLiU-ExtB": [
+  },
   {
    "source": "https://learn.microsoft.com/en-us/typography/font-list/",
    "text": "PMingLiU-ExtB",
@@ -7037,25 +6857,19 @@
    "text": "Pandora",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Pandora Sans Serif": [
+  },
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
    "text": "Pandora Sans Serif",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Pandora Single Pitch": [
+  },
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
    "text": "Pandora Single Pitch",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Pandora-type1": [
+  },
   {
    "source": "https://ctan.org/topic/font",
    "text": "Pandora-type1",
@@ -7197,17 +7011,13 @@
    "under": "named by claude-opus-5-5-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Phosphate Inline": [
+  },
   {
    "source": "https://support.apple.com/122869",
    "text": "Phosphate Inline 13.0d1e2",
    "via": "authority-finds.py (typeface.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Phosphate Solid": [
+  },
   {
    "source": "https://support.apple.com/122869",
    "text": "Phosphate Solid 13.0d1e2",
@@ -8261,9 +8071,7 @@
    "text": "Rockwell Condensed",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Rockwell Nova Condensed": [
+  },
   {
    "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
    "text": "Rockwell Nova Cond",
@@ -8431,9 +8239,7 @@
    "text": "STEP",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "STEP Greek": [
+  },
   {
    "source": "https://ctan.org/topic/font",
    "text": "STEP Greek",
@@ -9019,49 +8825,37 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Seaford Bold": [
+  },
   {
    "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
    "text": "Seaford Bold",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Seaford Bold Italic": [
+  },
   {
    "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
    "text": "Seaford Bold Italic",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Seaford Display": [
+  },
   {
    "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
    "text": "Seaford Display",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Seaford Display Italic": [
+  },
   {
    "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
    "text": "Seaford Display Italic",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Seaford Italic": [
+  },
   {
    "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
    "text": "Seaford Italic",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Seaford Regular": [
+  },
   {
    "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
    "text": "Seaford Regular",
@@ -9491,9 +9285,7 @@
    "text": "Skak",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "SkakNew": [
+  },
   {
    "source": "https://ctan.org/topic/font",
    "text": "SkakNew",
@@ -9519,9 +9311,7 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Skeena Display": [
+  },
   {
    "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
    "text": "Skeena Display",
@@ -9535,17 +9325,13 @@
    "text": "Skeena Indigenous",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Skeena Italic": [
+  },
   {
    "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
    "text": "Skeena Italic",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Skeena Regular": [
+  },
   {
    "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
    "text": "Skeena Regular",
@@ -9671,18 +9457,16 @@
    "when": "2026-12-07"
   }
  ],
- "Sqrcaps": [
-  {
-   "source": "https://ctan.org/topic/font",
-   "text": "Sqrcaps",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Square Capitals": [
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
    "text": "Square Capitals",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://ctan.org/topic/font",
+   "text": "Sqrcaps",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -10015,14 +9799,6 @@
    "when": "2026-12-22"
   }
  ],
- "Textura": [
-  {
-   "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
-  }
- ],
  "Tgothic": [
   {
    "source": "https://ctan.org/topic/font",
@@ -10203,9 +9979,7 @@
    "text": "Trade Gothic Next",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Trade Gothic Next Rounded": [
+  },
   {
    "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
    "text": "Trade Gothic Next Rounded",
@@ -10489,28 +10263,10 @@
    "under": "named by claude-opus-5-6-r1; also called Venturis",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Venturis ADF No2 [OTF or TTF available]": [
+  },
   {
    "source": "https://tug.org/FontCatalogue/allfonts.html",
    "text": "Venturis ADF No2 [OTF or TTF available]",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Venturis ADF Old [OTF or TTF available]": [
-  {
-   "source": "https://tug.org/FontCatalogue/allfonts.html",
-   "text": "Venturis ADF Old [OTF or TTF available]",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Venturis ADF Sans [OTF or TTF available]": [
-  {
-   "source": "https://tug.org/FontCatalogue/allfonts.html",
-   "text": "Venturis ADF Sans [OTF or TTF available]",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -10724,22 +10480,6 @@
    "source": "model memory",
    "under": "named by claude-opus-5-5-r2, claude-opus-5-6-r1; also called Walt Disney font",
    "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Wandohope Bold": [
-  {
-   "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
-   "text": "Wandohope Bold",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Wandohope Regular": [
-  {
-   "source": "https://support.microsoft.com/en-us/office/cloud-fonts-in-office-f7b009fe-037f-45ed-a556-b5fe6ede6adb",
-   "text": "Wandohope Regular",
-   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -11033,6 +10773,24 @@
   {
    "source": "https://ctan.org/topic/font",
    "text": "Kpfonts",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://tug.org/FontCatalogue/allfonts.html",
+   "text": "KP Monospaced [OTF or TTF available]",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://tug.org/FontCatalogue/allfonts.html",
+   "text": "KP Sans-Serif [OTF or TTF available]",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://tug.org/FontCatalogue/allfonts.html",
+   "text": "KP Serif [OTF or TTF available]",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }

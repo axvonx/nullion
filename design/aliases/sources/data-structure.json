@@ -2951,6 +2951,16 @@
    "title": "Scene graph",
    "wikidata": []
   },
+  "Sea of nodes": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "lead": "A <b>sea of nodes</b> is a graph representation of single-static assignment (SSA) representation of a program that combines data flow and control flow, and relaxes the control flow from a total order to a partial order, keeping only the orderings required by data flow. It is similar to a value dependency graph (VDG).",
+   "missing": false,
+   "qid": "Q123965170",
+   "redirects": {},
+   "title": "Sea of nodes",
+   "wikidata": []
+  },
   "Self-balancing binary search tree": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -4128,6 +4138,20 @@
    "redirect": false,
    "to": "GOT"
   },
+  "GPT": {
+   "disambiguation": true,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "GPT"
+  },
+  "GUID Partition Table": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "GUID Partition Table"
+  },
   "Gaifman graph": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -4258,6 +4282,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Kinetic sorted list"
+  },
+  "LCRS tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Left-child right-sibling binary tree"
   },
   "LCT": {
    "disambiguation": true,
@@ -4428,6 +4459,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Parse tree"
+  },
+  "OPMPH": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Oriented incidence matrix": {
    "disambiguation": false,
@@ -4905,6 +4943,13 @@
    "redirect": true,
    "to": "Ctrie"
   },
+  "conflict graph": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "conflict-free replicated data structure": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -4934,6 +4979,13 @@
    ],
    "redirect": true,
    "to": "Parse tree"
+  },
+  "directed tree": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Polytree"
   },
   "double-ended heap": {
    "disambiguation": false,
@@ -5113,6 +5165,13 @@
    "redirect": true,
    "to": "Mergeable heap"
   },
+  "memory table": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "min-wise independent permutations": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -5213,6 +5272,13 @@
    "redirect": false,
    "to": null
   },
+  "profile matrix": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "quantile digest": {
    "disambiguation": false,
    "fetched": "2026-12-22",
@@ -5262,6 +5328,13 @@
   "run-length FM-index": {
    "disambiguation": false,
    "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "segmented LRU": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -5418,6 +5491,13 @@
   "weak AVL tree": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "working set structure": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
    "rcats": [],
    "redirect": false,
    "to": null

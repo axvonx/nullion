@@ -6,6 +6,10 @@ id: fuzzer · domain: hardware-security-history · status: approved
 - libFuzzer | llvm fuzzer | LLVM libFuzzer (auto)
 - AFL | afl-fuzz | American Fuzzy Lop | AFL-QEMU | afl_random_favored | AFL-abiondo (auto)
 
+## Works on my machine
+- a cat on the keyboard
+  note: the original random input generator.
+
 ## Null pointer exception
 - AFL++ | aflplusplus | AFLplusplus Frida mode | aflplusplus_frida | AFLplusplus QEMU mode | aflplusplus_qemu | aflplusplus_um_parallel | aflplusplus_um_prioritize | aflplusplus_um_prioritize_75 | aflplusplus_um_random | aflplusplus_um_random_75 | aflpp_random_default | aflpp_random_no_favs | aflpp_random_wrs | aflpp_random_wrs_rf | aflpp_random_wrs_rf_rp | aflpp_random_wrs_rp (auto)
 - syzkaller | syzkaller fuzzer (auto)
@@ -178,7 +182,7 @@ id: fuzzer · domain: hardware-security-history · status: approved
 - JBroFuzz (auto)
 - malybuzz (auto)
 - spiderpig-pdffuzzer (auto)
-- taof (auto)
+- taof | The Art of Fuzzing (auto)
 - tftp-fuzz (auto)
 - uniofuzz (auto)
 - WSFuzzer (auto)
@@ -263,7 +267,7 @@ id: fuzzer · domain: hardware-security-history · status: approved
 - Kelinci | AFL-based Fuzzing for Java with Kelinci (auto)
 - autofz (auto)
 - Shellphish Fuzzer (auto)
-- BFF | Basic Fuzzing Framework | CERT BFF (auto)
+- BFF | Basic Fuzzing Framework | CERT BFF | BFF (Basic Fuzzing Framework) | BFF from CERT (auto)
 - HALucinator (auto)
 - Moonshine (auto)
 
@@ -272,7 +276,6 @@ id: fuzzer · domain: hardware-security-history · status: approved
   note: Csmith's random C programs found over 325 previously unknown bugs in GCC, LLVM and other compilers, yet it found no wrong-code bugs in the formally verified middle-end of CompCert (PLDI 2011, 'Finding and Understanding Bugs in C Compilers').
 
 ## Inbox
-- BFF (Basic Fuzzing Framework) | BFF from CERT (suggested: heisenbug)
 - Eclipser (with AFL++) | eclipser_aflplusplus (suggested: heisenbug)
 - Fuzzolic (AFL++, fuzzy) (suggested: heisenbug)
 - Fuzzolic (AFL++, Z3) (suggested: heisenbug)

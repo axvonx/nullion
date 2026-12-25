@@ -6,10 +6,6 @@ id: complexity-class · domain: data-graphics-algorithms · status: approved
 - P | polynomial time | PTIME | P-complete | polynomial complexity class | Complexity class P (auto)
 - NP | non-deterministic polynomial time | NP-complete | nondeterministic polynomial | nondeterministic polynomial complexity class | Class NP | Complexity class NP (auto)
 
-## Works on my machine
-- MIP* | MIP with quantum provers
-  note: Multi-prover interactive proofs with entangled provers, shown in 2020 to equal RE.
-
 ## Null pointer exception
 - coNP | coNP-complete (auto)
 - PSPACE | polynomial space | PSPACE-complete (auto)
@@ -494,6 +490,7 @@ id: complexity-class · domain: data-graphics-algorithms · status: approved
 - ⊕SAC^1 | parity SAC1 (auto)
 - FO (auto)
 - MaxNP (auto)
+- MIP* | MIP with quantum provers (auto)
 
 ## Bit Flip
 - BQP_CTC
@@ -501,29 +498,12 @@ id: complexity-class · domain: data-graphics-algorithms · status: approved
 
 ## Inbox
 - ACC^0 (suggested: leak)
-- CL#P (suggested: heisenbug)
 - D#P (suggested: heisenbug)
-- DiffAC⁰ (suggested: heisenbug)
 - L/poly (suggested: race)
-- GI (suggested: race)
-- GapAC0 (suggested: heisenbug)
 - IOP (suggested: race)
 - LogLog (suggested: heisenbug)
-- MAC^0 (suggested: race)
-- MaxSNP (suggested: race)
-- MaxSNP_0 (suggested: heisenbug)
-- ModP (suggested: race)
-- P-LOCAL (suggested: heisenbug)
-- P-RLOCAL (suggested: race)
 - QL (suggested: heisenbug)
 - Φ2P (suggested: race)
 - CL (Catalytic Logspace) | Catalytic computing (suggested: race)
 - PCC (suggested: race)
-- PAC^0 (suggested: heisenbug)
-- GI-complete (suggested: race)
-- NP-equivalent (suggested: race)
-- AEXP(poly) (suggested: heisenbug)
-- SO(Horn) (suggested: leak)
-- VNP (suggested: race)
-- statePSPACE (suggested: heisenbug)
 - PTIME (relational queries) | Relational queries computable in polynomial time (suggested: race)

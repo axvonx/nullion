@@ -1,0 +1,422 @@
+{
+ "cid": "screensaver",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "After Dark and Berkeley Systems modules",
+   "why": "The sources are Unix, kernel and Amiga trees plus one wiki category, so commercial classic Mac and Windows 3.x saver collections and their individual modules are not covered.",
+   "answers": [
+    {
+     "name": "Flying Toasters",
+     "aliases": [
+      "After Dark Flying Toasters",
+      "Toasters"
+     ]
+    },
+    {
+     "name": "Fish!",
+     "aliases": [
+      "Fish",
+      "After Dark Fish"
+     ]
+    },
+    {
+     "name": "Starry Night",
+     "aliases": [
+      "After Dark Starry Night"
+     ]
+    },
+    {
+     "name": "Warp!",
+     "aliases": [
+      "Warp"
+     ]
+    },
+    {
+     "name": "Boris",
+     "aliases": [
+      "Boris the cat"
+     ]
+    },
+    {
+     "name": "Mowin' Man",
+     "aliases": [
+      "Mowing Man",
+      "Lawnmower Man"
+     ]
+    },
+    {
+     "name": "Rainstorm",
+     "aliases": []
+    },
+    {
+     "name": "Lunatic Fringe",
+     "aliases": []
+    },
+    {
+     "name": "Bad Dog",
+     "aliases": []
+    },
+    {
+     "name": "Messages",
+     "aliases": [
+      "After Dark Messages"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/After_Dark_(software)",
+     "path": "",
+     "why": "lists After Dark modules and versions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Berkeley_Systems",
+     "path": "",
+     "why": "Berkeley Systems saver products"
+    }
+   ]
+  },
+  {
+   "kind": "Licensed character savers of the 1990s",
+   "why": "Boxed savers built around TV, film or comic franchises were sold as retail products and do not appear in source trees or Unix package listings.",
+   "answers": [
+    {
+     "name": "Johnny Castaway",
+     "aliases": [
+      "Screen Antics: Johnny Castaway"
+     ]
+    },
+    {
+     "name": "Star Trek: The Screen Saver",
+     "aliases": [
+      "Star Trek After Dark"
+     ]
+    },
+    {
+     "name": "The Simpsons Screen Saver",
+     "aliases": [
+      "Simpsons After Dark"
+     ]
+    },
+    {
+     "name": "Opus 'n Bill Brain Saver",
+     "aliases": [
+      "Opus n Bill"
+     ]
+    },
+    {
+     "name": "Looney Tunes Screen Saver",
+     "aliases": []
+    },
+    {
+     "name": "Disney Collection Screen Saver",
+     "aliases": [
+      "Disney screensaver"
+     ]
+    },
+    {
+     "name": "Marine Aquarium",
+     "aliases": [
+      "SereneScreen Marine Aquarium"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Johnny_Castaway",
+     "path": "",
+     "why": "Sierra Screen Antics series"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/After_Dark_(software)",
+     "path": "",
+     "why": "licensed After Dark editions"
+    }
+   ]
+  },
+  {
+   "kind": "macOS bundled savers",
+   "why": "The xnu tree is the kernel only, so the savers that ship in macOS's userland bundles are never listed.",
+   "answers": [
+    {
+     "name": "Flurry",
+     "aliases": []
+    },
+    {
+     "name": "Arabesque",
+     "aliases": []
+    },
+    {
+     "name": "Shell",
+     "aliases": []
+    },
+    {
+     "name": "Drift",
+     "aliases": []
+    },
+    {
+     "name": "Hello",
+     "aliases": [
+      "Hello screen saver"
+     ]
+    },
+    {
+     "name": "Monterey",
+     "aliases": []
+    },
+    {
+     "name": "Word of the Day",
+     "aliases": []
+    },
+    {
+     "name": "Album Artwork",
+     "aliases": []
+    },
+    {
+     "name": "Ken Burns",
+     "aliases": []
+    },
+    {
+     "name": "Vintage Prints",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Screensaver",
+     "path": "",
+     "why": "names the bundled macOS savers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Flurry_(screensaver)",
+     "path": "",
+     "why": "Apple saver history"
+    }
+   ]
+  },
+  {
+   "kind": "Microsoft Plus! pack savers",
+   "why": "Savers sold in Plus! add-on packs are not in the Windows source or the API docs, which cover only the base OS.",
+   "answers": [
+    {
+     "name": "Aquarium",
+     "aliases": [
+      "Plus! Aquarium"
+     ]
+    },
+    {
+     "name": "Robot Circus",
+     "aliases": []
+    },
+    {
+     "name": "Sand Pendulum",
+     "aliases": []
+    },
+    {
+     "name": "Da Vinci",
+     "aliases": []
+    },
+    {
+     "name": "Mercury Pool",
+     "aliases": []
+    },
+    {
+     "name": "Space",
+     "aliases": [
+      "Plus! Space"
+     ]
+    },
+    {
+     "name": "Nature",
+     "aliases": [
+      "Plus! Nature"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Microsoft_Plus!",
+     "path": "",
+     "why": "lists the Plus! pack contents"
+    }
+   ]
+  },
+  {
+   "kind": "Really Slick Screensavers modules",
+   "why": "This OpenGL collection by Terence Welsh is distributed separately from XScreenSaver, as rss-glx, so the hacks/config listing omits it.",
+   "answers": [
+    {
+     "name": "Euphoria",
+     "aliases": []
+    },
+    {
+     "name": "Flux",
+     "aliases": []
+    },
+    {
+     "name": "Helios",
+     "aliases": []
+    },
+    {
+     "name": "Hyperspace",
+     "aliases": []
+    },
+    {
+     "name": "Lattice",
+     "aliases": []
+    },
+    {
+     "name": "Microcosm",
+     "aliases": []
+    },
+    {
+     "name": "Skyrocket",
+     "aliases": []
+    },
+    {
+     "name": "Solar Winds",
+     "aliases": [
+      "Solarwinds"
+     ]
+    },
+    {
+     "name": "Field Lines",
+     "aliases": [
+      "Fieldlines"
+     ]
+    },
+    {
+     "name": "Cyclone",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.reallyslick.com/screensavers/",
+     "path": "",
+     "why": "official list of the collection"
+    },
+    {
+     "kind": "url",
+     "ref": "https://packages.debian.org/sid/rss-glx",
+     "path": "",
+     "why": "rss-glx package of the hacks"
+    }
+   ]
+  },
+  {
+   "kind": "Modern third-party macOS savers",
+   "why": "Recent open-source .saver bundles on GitHub post-date the wiki category and sit outside every listed tree.",
+   "answers": [
+    {
+     "name": "Aerial",
+     "aliases": [
+      "Aerial for Mac"
+     ]
+    },
+    {
+     "name": "Brooklyn",
+     "aliases": []
+    },
+    {
+     "name": "Padbury Clock",
+     "aliases": []
+    },
+    {
+     "name": "Word Clock",
+     "aliases": []
+    },
+    {
+     "name": "WebViewScreenSaver",
+     "aliases": [
+      "WebView Screen Saver"
+     ]
+    },
+    {
+     "name": "SaveHollywood",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "agarrharr/awesome-macos-screensavers",
+     "path": "README.md",
+     "why": "curated list of macOS savers"
+    }
+   ]
+  },
+  {
+   "kind": "TV and mobile ambient savers",
+   "why": "Ambient modes on phones, TVs and set-top boxes are platform features, not Unix or Windows programs, so no listed source enumerates them.",
+   "answers": [
+    {
+     "name": "Apple TV Aerial",
+     "aliases": [
+      "Aerial screensaver"
+     ]
+    },
+    {
+     "name": "Chromecast Ambient Mode",
+     "aliases": [
+      "Ambient Mode"
+     ]
+    },
+    {
+     "name": "Samsung Ambient Mode",
+     "aliases": []
+    },
+    {
+     "name": "Fire TV Ambient Experience",
+     "aliases": []
+    },
+    {
+     "name": "Photo Table",
+     "aliases": [
+      "Android Photo Table"
+     ]
+    },
+    {
+     "name": "Photo Frame",
+     "aliases": [
+      "Android Photo Frame"
+     ]
+    },
+    {
+     "name": "Colors",
+     "aliases": [
+      "Android Colors daydream"
+     ]
+    },
+    {
+     "name": "Windows Spotlight",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Screensaver",
+     "path": "",
+     "why": "mentions ambient and mobile savers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Android_Jelly_Bean",
+     "path": "",
+     "why": "Daydream saver modules"
+    }
+   ]
+  }
+ ]
+}

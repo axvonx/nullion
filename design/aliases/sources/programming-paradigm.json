@@ -955,6 +955,21 @@
    "title": "Linda (coordination language)",
    "wikidata": []
   },
+  "Literate programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "lead": "<b>Literate programming</b> (<b>LP</b>) is a programming paradigm introduced in 1984 by Donald Knuth in which a computer program is given as an explanation of how it works in a natural language, such as English, interspersed (embedded) with snippets of macros and traditional source code, from which compilable source code can be generated. The approach is used in scientific computing and in data science routinely for reproducible research and open access purposes. Literate programming tools are used by millions of programmers today.",
+   "missing": false,
+   "qid": "Q607703",
+   "redirects": {
+    "Literate Program": [],
+    "Literate Programming": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Literate programming",
+   "wikidata": []
+  },
   "Logic programming": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1538,6 +1553,26 @@
    "redirects": {},
    "title": "Reactive programming",
    "wikidata": []
+  },
+  "Relational model": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "lead": "The <b>relational model</b> (<b>RM</b>) is an approach to managing data using a structure and language consistent with first-order predicate logic, first described in 1969 by English computer scientist Edgar F. Codd, where all data are represented in terms of tuples, grouped into relations. A database organized in terms of the relational model is a relational database.",
+   "missing": false,
+   "qid": "Q755662",
+   "redirects": {
+    "Relational Model": [
+     "Redirects from other capitalisations"
+    ],
+    "Relational attribute": [],
+    "Relational data model": [],
+    "Relational database model": [],
+    "Relational model of database management": []
+   },
+   "title": "Relational model",
+   "wikidata": [
+    "RM"
+   ]
   },
   "Reversible computing": {
    "disambiguation": false,
@@ -2680,6 +2715,13 @@
    "redirect": true,
    "to": "Prototype-based programming"
   },
+  "Literate Program": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Literate programming"
+  },
   "Logic program": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3054,6 +3096,34 @@
    "redirect": false,
    "to": "Quipper"
   },
+  "Relational attribute": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Relational model"
+  },
+  "Relational data model": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Relational model"
+  },
+  "Relational database model": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Relational model"
+  },
+  "Relational model of database management": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Relational model"
+  },
   "Reversible Circuit": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3116,6 +3186,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Combinatory logic"
+  },
+  "SKI calculus": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "SKI combinator calculus"
   },
   "Service Package Interpreter": {
    "disambiguation": false,
@@ -3270,6 +3347,13 @@
    "redirect": false,
    "to": "Unit"
   },
+  "VPL": {
+   "disambiguation": true,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "VPL"
+  },
   "Value-level": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3292,6 +3376,13 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "block coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Visual programming language"
   },
   "chemical abstract machine": {
    "disambiguation": false,

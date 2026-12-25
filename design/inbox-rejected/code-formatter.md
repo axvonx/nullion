@@ -103,3 +103,12 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-24
 
 - Tidy.pl (suggested: heisenbug) — Garbled name: AutoIt's formatter is Tidy.exe, not Tidy.pl.
+
+## 2026-12-25
+
+- rumdl (suggested: heisenbug) — the precision check: rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.
+- XML Indent (suggested: heisenbug) — the precision check: 'XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.
+- @prettier/plugin-php (suggested: leak) — the precision check: A plugin for Prettier (PHP support), not a standalone formatter; an alias/binding of Prettier. Evidence is only a model's memory.
+- dotnet format (suggested: leak) — the precision check: A subcommand of the dotnet CLI, which the scope spec excludes (like cargo fmt, go fmt).
+- prettier-plugin-solidity (suggested: heisenbug) — the precision check: A Prettier plugin adding Solidity support; it runs inside Prettier, so it is a binding of Prettier rather than its own kind. No source evidence.
+- SQL Pretty Printer (suggested: leak) — the precision check: Generic descriptive phrase for many tools; it is not a single named formatter. The 'sqlpp' alias is not confirmed. The source line is empty ('None').

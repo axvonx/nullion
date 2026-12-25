@@ -1,0 +1,466 @@
+{
+ "cid": "volunteer-computing",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Small or independent BOINC projects without Wikipedia articles",
+   "why": "The Wikipedia categories and list keep only projects notable enough for an article, so many active hobbyist and university BOINC projects are never enumerated there.",
+   "answers": [
+    {
+     "name": "yoyo@home",
+     "aliases": [
+      "yoyo",
+      "yoyo@home"
+     ]
+    },
+    {
+     "name": "SRBase",
+     "aliases": [
+      "SRBase@home"
+     ]
+    },
+    {
+     "name": "NumberFields@home",
+     "aliases": [
+      "NumberFields"
+     ]
+    },
+    {
+     "name": "Collatz Conjecture",
+     "aliases": [
+      "Collatz@home",
+      "Collatz"
+     ]
+    },
+    {
+     "name": "Amicable Numbers",
+     "aliases": [
+      "Amicable Numbers@home"
+     ]
+    },
+    {
+     "name": "WUProp@home",
+     "aliases": [
+      "WUProp"
+     ]
+    },
+    {
+     "name": "Universe@Home",
+     "aliases": [
+      "Universe@home"
+     ]
+    },
+    {
+     "name": "Goofyxgrid@home",
+     "aliases": [
+      "GoofyxGrid"
+     ]
+    },
+    {
+     "name": "Radioactive@home",
+     "aliases": [
+      "Radioactive@Home"
+     ]
+    },
+    {
+     "name": "Enigma@home",
+     "aliases": [
+      "Enigma@Home"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://boinc.berkeley.edu/projects.php",
+     "path": "",
+     "why": "official list of current BOINC projects"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.boincstats.com/stats/-1/project/detail",
+     "path": "",
+     "why": "stats site listing all tracked BOINC projects, including small ones"
+    }
+   ]
+  },
+  {
+   "kind": "Russian and other non-English BOINC projects",
+   "why": "The sources are English Wikipedia, which under-covers projects run from Russian, Chinese and other non-English institutions.",
+   "answers": [
+    {
+     "name": "Gerasim@Home",
+     "aliases": [
+      "Gerasim"
+     ]
+    },
+    {
+     "name": "SAT@home",
+     "aliases": [
+      "SAT@Home"
+     ]
+    },
+    {
+     "name": "Optima@home",
+     "aliases": [
+      "Optima@Home"
+     ]
+    },
+    {
+     "name": "Acoustics@home",
+     "aliases": [
+      "Acoustics@Home"
+     ]
+    },
+    {
+     "name": "XANSONS for COD",
+     "aliases": [
+      "XANSONS"
+     ]
+    },
+    {
+     "name": "ODLK1",
+     "aliases": [
+      "ODLK"
+     ]
+    },
+    {
+     "name": "SiDock@home",
+     "aliases": [
+      "SiDock"
+     ]
+    },
+    {
+     "name": "CAS@home",
+     "aliases": [
+      "CAS@Home"
+     ]
+    },
+    {
+     "name": "Rake Search",
+     "aliases": [
+      "RakeSearch"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ru.wikipedia.org/wiki/Категория:Проекты_добровольных_вычислений",
+     "path": "",
+     "why": "Russian Wikipedia category of volunteer computing projects"
+    },
+    {
+     "kind": "url",
+     "ref": "https://boinc.ru/",
+     "path": "",
+     "why": "Russian BOINC community site listing Russian projects"
+    }
+   ]
+  },
+  {
+   "kind": "Pre-BOINC era standalone and corporate-grid projects (1997–2007)",
+   "why": "Short-lived early projects and those run on commercial grids (United Devices, Entropia, Parabon) rarely got articles and have dropped out of the maintained lists.",
+   "answers": [
+    {
+     "name": "Muon1",
+     "aliases": [
+      "Muon1 Distributed Particle Accelerator Design",
+      "Stephen Brooks Muon1"
+     ]
+    },
+    {
+     "name": "ZetaGrid",
+     "aliases": []
+    },
+    {
+     "name": "Grid.org",
+     "aliases": [
+      "United Devices Cancer Research Project",
+      "UD Cancer Research"
+     ]
+    },
+    {
+     "name": "Find-a-Drug",
+     "aliases": [
+      "Find a Drug"
+     ]
+    },
+    {
+     "name": "Compute Against Cancer",
+     "aliases": [
+      "Parabon Compute Against Cancer"
+     ]
+    },
+    {
+     "name": "Genome@home",
+     "aliases": [
+      "Genome@Home"
+     ]
+    },
+    {
+     "name": "Evolution@home",
+     "aliases": [
+      "Evolution@Home"
+     ]
+    },
+    {
+     "name": "ChessBrain",
+     "aliases": [
+      "Chess Brain"
+     ]
+    },
+    {
+     "name": "MD5CRK",
+     "aliases": []
+    },
+    {
+     "name": "Majestic-12",
+     "aliases": [
+      "Majestic 12",
+      "MJ12"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "http://www.aspenleaf.com/distributed/",
+     "path": "",
+     "why": "long-running directory of active and retired distributed computing projects"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.distributedcomputing.info/",
+     "path": "",
+     "why": "historic catalogue of projects by field"
+    }
+   ]
+  },
+  {
+   "kind": "Standalone prime and number-theory searches",
+   "why": "Mersenne-forum-style prime searches use their own clients and servers and are documented on prime-hunting sites rather than in Wikipedia's computing categories.",
+   "answers": [
+    {
+     "name": "Seventeen or Bust",
+     "aliases": [
+      "SoB",
+      "17orBust"
+     ]
+    },
+    {
+     "name": "Riesel Sieve",
+     "aliases": []
+    },
+    {
+     "name": "Prime Sierpinski Problem",
+     "aliases": [
+      "PSP"
+     ]
+    },
+    {
+     "name": "Twin Prime Search",
+     "aliases": [
+      "TPS"
+     ]
+    },
+    {
+     "name": "Conjectures 'R Us",
+     "aliases": [
+      "CRUS",
+      "Conjectures R Us"
+     ]
+    },
+    {
+     "name": "ElevenSmooth",
+     "aliases": []
+    },
+    {
+     "name": "Operation Billion Digits",
+     "aliases": [
+      "OBD"
+     ]
+    },
+    {
+     "name": "Generalized Fermat Prime Search",
+     "aliases": [
+      "GFN search"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://t5k.org/bios/top20.php",
+     "path": "",
+     "why": "Prime Pages credits projects and programs behind record primes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.mersenneforum.org/",
+     "path": "",
+     "why": "subforums enumerate the distributed prime-search projects"
+    }
+   ]
+  },
+  {
+   "kind": "Mobile, console and branded-device programs",
+   "why": "Smartphone apps and console or vendor-branded clients are listed as products or charity campaigns, not in the computing-project categories.",
+   "answers": [
+    {
+     "name": "DreamLab",
+     "aliases": [
+      "Vodafone DreamLab"
+     ]
+    },
+    {
+     "name": "Life with PlayStation",
+     "aliases": [
+      "Folding@home PS3"
+     ]
+    },
+    {
+     "name": "HTC Power To Give",
+     "aliases": [
+      "Power To Give"
+     ]
+    },
+    {
+     "name": "Samsung Power Sleep",
+     "aliases": [
+      "Power Sleep"
+     ]
+    },
+    {
+     "name": "Charity Engine",
+     "aliases": []
+    },
+    {
+     "name": "Intel Philanthropic Peer-to-Peer Program",
+     "aliases": [
+      "Intel Philanthropic"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Volunteer_computing",
+     "path": "",
+     "why": "article mentions mobile and console efforts"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/DreamLab",
+     "path": "",
+     "why": "smartphone volunteer computing app"
+    }
+   ]
+  },
+  {
+   "kind": "Recent projects (2019 onward)",
+   "why": "Projects launched in the last few years often lack Wikipedia articles and have not reached the harvested lists.",
+   "answers": [
+    {
+     "name": "Minecraft@Home",
+     "aliases": [
+      "Minecraft@home"
+     ]
+    },
+    {
+     "name": "MLC@Home",
+     "aliases": [
+      "MLC@home"
+     ]
+    },
+    {
+     "name": "Ramanujan Machine",
+     "aliases": [
+      "Ramanujan Machine@home"
+     ]
+    },
+    {
+     "name": "QuChemPedIA@home",
+     "aliases": [
+      "QuChemPedIA"
+     ]
+    },
+    {
+     "name": "iThena",
+     "aliases": [
+      "iThena.Computational",
+      "iThena.Measurements"
+     ]
+    },
+    {
+     "name": "Science United",
+     "aliases": []
+    },
+    {
+     "name": "LODA",
+     "aliases": [
+      "LODA miner"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://boinc.berkeley.edu/projects.php",
+     "path": "",
+     "why": "includes newly approved BOINC projects"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.boincstats.com/stats/-1/project/detail",
+     "path": "",
+     "why": "lists new projects as they are added"
+    }
+   ]
+  },
+  {
+   "kind": "BOINC account managers and front-end platforms",
+   "why": "Account managers and portals are not science projects, so the project categories leave them out, yet they are the platform answers players type.",
+   "answers": [
+    {
+     "name": "GridRepublic",
+     "aliases": [
+      "Grid Republic"
+     ]
+    },
+    {
+     "name": "BOINCStats BAM!",
+     "aliases": [
+      "BAM!",
+      "BOINC Account Manager"
+     ]
+    },
+    {
+     "name": "Science United",
+     "aliases": []
+    },
+    {
+     "name": "Charity Engine",
+     "aliases": []
+    },
+    {
+     "name": "Progress Thru Processors",
+     "aliases": []
+    },
+    {
+     "name": "BOINC Central",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://boinc.berkeley.edu/wiki/Account_managers",
+     "path": "",
+     "why": "BOINC wiki list of account managers"
+    }
+   ]
+  }
+ ]
+}

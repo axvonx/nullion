@@ -171,7 +171,7 @@ id: compiler-optimization · domain: languages-tools · status: approved
 - type specialization (auto)
 - Array contraction (auto)
 - Autobox elimination (auto)
-- Constructor specialization (auto)
+- Constructor specialization | Call-pattern specialization (auto)
 - Diamond tiling (auto)
 - Guarded devirtualization (auto)
 - Live range splitting (auto)
@@ -210,7 +210,3 @@ id: compiler-optimization · domain: languages-tools · status: approved
 ## Bit Flip
 - DFA jump threading
   note: Uses a finite automaton over control-flow paths to thread redundant conditional branches.
-
-## Inbox
-- Call-pattern specialization (suggested: race)
-- Empty base optimization (suggested: leak)

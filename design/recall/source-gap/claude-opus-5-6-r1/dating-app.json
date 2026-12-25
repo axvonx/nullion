@@ -1,0 +1,589 @@
+{
+ "cid": "dating-app",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "East and Southeast Asian dating apps",
+   "why": "The English Wikipedia categories are US-centred and need an English article, which most Japanese, Korean and Chinese services lack.",
+   "answers": [
+    {
+     "name": "Pairs",
+     "aliases": [
+      "pairs.lv",
+      "ペアーズ"
+     ]
+    },
+    {
+     "name": "Tapple",
+     "aliases": [
+      "tapple tanjo",
+      "タップル"
+     ]
+    },
+    {
+     "name": "Omiai",
+     "aliases": [
+      "omiai app"
+     ]
+    },
+    {
+     "name": "with",
+     "aliases": [
+      "with app",
+      "ウィズ"
+     ]
+    },
+    {
+     "name": "Youbride",
+     "aliases": [
+      "you bride"
+     ]
+    },
+    {
+     "name": "Zexy Enmusubi",
+     "aliases": [
+      "zexy",
+      "ゼクシィ縁結び"
+     ]
+    },
+    {
+     "name": "Amanda",
+     "aliases": [
+      "amanda app",
+      "아만다"
+     ]
+    },
+    {
+     "name": "Noondate",
+     "aliases": [
+      "noon date",
+      "정오의 데이트"
+     ]
+    },
+    {
+     "name": "Jiayuan",
+     "aliases": [
+      "jiayuan.com",
+      "世纪佳缘"
+     ]
+    },
+    {
+     "name": "Zhenai",
+     "aliases": [
+      "zhenai.com",
+      "珍爱网"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ja.wikipedia.org/wiki/マッチングアプリ",
+     "path": "",
+     "why": "Japanese article on matching apps"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_online_dating_services",
+     "path": "",
+     "why": "table covering services worldwide"
+    }
+   ]
+  },
+  {
+   "kind": "European national dating sites",
+   "why": "The only country category harvested is the United States, so sites known mainly in one European market are missed.",
+   "answers": [
+    {
+     "name": "Parship",
+     "aliases": [
+      "parship.de"
+     ]
+    },
+    {
+     "name": "ElitePartner",
+     "aliases": [
+      "elite partner"
+     ]
+    },
+    {
+     "name": "LoveScout24",
+     "aliases": [
+      "friendscout24",
+      "love scout"
+     ]
+    },
+    {
+     "name": "Meetic",
+     "aliases": [
+      "meetic.fr"
+     ]
+    },
+    {
+     "name": "AdopteUnMec",
+     "aliases": [
+      "adopte",
+      "adopte un mec"
+     ]
+    },
+    {
+     "name": "Lexa",
+     "aliases": [
+      "lexa.nl"
+     ]
+    },
+    {
+     "name": "Mamba",
+     "aliases": [
+      "mamba.ru"
+     ]
+    },
+    {
+     "name": "Sympatia",
+     "aliases": [
+      "sympatia.pl"
+     ]
+    },
+    {
+     "name": "Fruitz",
+     "aliases": [
+      "fruitz app"
+     ]
+    },
+    {
+     "name": "Once",
+     "aliases": [
+      "once dating"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://de.wikipedia.org/wiki/Singlebörse",
+     "path": "",
+     "why": "German article on dating sites"
+    },
+    {
+     "kind": "url",
+     "ref": "https://fr.wikipedia.org/wiki/Site_de_rencontres",
+     "path": "",
+     "why": "French article on dating sites"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_online_dating_services",
+     "path": "",
+     "why": "table covering services worldwide"
+    }
+   ]
+  },
+  {
+   "kind": "South Asian matrimonial and dating services",
+   "why": "Matrimonial sites are usually categorised as Indian companies or matrimonial websites, not under the harvested US, LGBTQ or app categories.",
+   "answers": [
+    {
+     "name": "Shaadi.com",
+     "aliases": [
+      "shaadi"
+     ]
+    },
+    {
+     "name": "BharatMatrimony",
+     "aliases": [
+      "bharat matrimony"
+     ]
+    },
+    {
+     "name": "Jeevansathi",
+     "aliases": [
+      "jeevansathi.com",
+      "jeevan sathi"
+     ]
+    },
+    {
+     "name": "SimplyMarry",
+     "aliases": [
+      "simply marry"
+     ]
+    },
+    {
+     "name": "QuackQuack",
+     "aliases": [
+      "quack quack"
+     ]
+    },
+    {
+     "name": "Woo",
+     "aliases": [
+      "woo dating"
+     ]
+    },
+    {
+     "name": "Dil Mil",
+     "aliases": [
+      "dilmil"
+     ]
+    },
+    {
+     "name": "Betterhalf",
+     "aliases": [
+      "betterhalf.ai",
+      "better half"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Matrimonial_website",
+     "path": "",
+     "why": "article on matrimonial websites"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Matrimonial websites",
+     "path": "",
+     "why": "likely category for this kind"
+    }
+   ]
+  },
+  {
+   "kind": "Niche sites run by dating-network operators",
+   "why": "Operators run many white-label or audience-specific sites that rarely have their own Wikipedia article.",
+   "answers": [
+    {
+     "name": "OurTime",
+     "aliases": [
+      "ourtime.com",
+      "our time"
+     ]
+    },
+    {
+     "name": "SilverSingles",
+     "aliases": [
+      "silver singles"
+     ]
+    },
+    {
+     "name": "EliteSingles",
+     "aliases": [
+      "elite singles"
+     ]
+    },
+    {
+     "name": "BlackPeopleMeet",
+     "aliases": [
+      "black people meet",
+      "bpm"
+     ]
+    },
+    {
+     "name": "SeniorPeopleMeet",
+     "aliases": [
+      "senior people meet"
+     ]
+    },
+    {
+     "name": "LatinAmericanCupid",
+     "aliases": [
+      "latin american cupid"
+     ]
+    },
+    {
+     "name": "FilipinoCupid",
+     "aliases": [
+      "filipino cupid"
+     ]
+    },
+    {
+     "name": "ThaiCupid",
+     "aliases": [
+      "thai cupid"
+     ]
+    },
+    {
+     "name": "AsianDating",
+     "aliases": [
+      "asiandating.com"
+     ]
+    },
+    {
+     "name": "CatholicMatch",
+     "aliases": [
+      "catholic match"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.cupidmedia.com/",
+     "path": "",
+     "why": "operator of the Cupid sites"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Match_Group",
+     "path": "",
+     "why": "lists owned dating brands"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Spark_Networks",
+     "path": "",
+     "why": "lists owned dating brands"
+    }
+   ]
+  },
+  {
+   "kind": "Hookup, sugar, affair and kink services",
+   "why": "Adult services are often filed under adult or casual-sex topics, or have no article at all, so the dating categories skip them.",
+   "answers": [
+    {
+     "name": "Seeking",
+     "aliases": [
+      "seekingarrangement",
+      "seeking arrangement",
+      "seeking.com"
+     ]
+    },
+    {
+     "name": "Pure",
+     "aliases": [
+      "pure app"
+     ]
+    },
+    {
+     "name": "Down",
+     "aliases": [
+      "bang with friends",
+      "down dating"
+     ]
+    },
+    {
+     "name": "SugarDaddyMeet",
+     "aliases": [
+      "sugar daddy meet"
+     ]
+    },
+    {
+     "name": "Secret Benefits",
+     "aliases": [
+      "secretbenefits"
+     ]
+    },
+    {
+     "name": "Gleeden",
+     "aliases": [
+      "gleeden.com"
+     ]
+    },
+    {
+     "name": "Victoria Milan",
+     "aliases": [
+      "victoriamilan"
+     ]
+    },
+    {
+     "name": "Illicit Encounters",
+     "aliases": [
+      "illicitencounters"
+     ]
+    },
+    {
+     "name": "Alt.com",
+     "aliases": [
+      "alt"
+     ]
+    },
+    {
+     "name": "JOYclub",
+     "aliases": [
+      "joy club",
+      "joyclub.de"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_online_dating_services",
+     "path": "",
+     "why": "table includes adult services"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Sugar_dating",
+     "path": "",
+     "why": "article on sugar dating"
+    }
+   ]
+  },
+  {
+   "kind": "Newer and startup dating apps",
+   "why": "Recent or small apps are known from app stores and press coverage before anyone writes an encyclopedia article.",
+   "answers": [
+    {
+     "name": "Thursday",
+     "aliases": [
+      "thursday dating"
+     ]
+    },
+    {
+     "name": "Boo",
+     "aliases": [
+      "boo app",
+      "boo.world"
+     ]
+    },
+    {
+     "name": "Iris",
+     "aliases": [
+      "iris dating"
+     ]
+    },
+    {
+     "name": "Snack",
+     "aliases": [
+      "snack dating"
+     ]
+    },
+    {
+     "name": "Lox Club",
+     "aliases": [
+      "the lox club"
+     ]
+    },
+    {
+     "name": "Pear",
+     "aliases": [
+      "pear dating"
+     ]
+    },
+    {
+     "name": "Sitch",
+     "aliases": [
+      "sitch app"
+     ]
+    },
+    {
+     "name": "Kippo",
+     "aliases": [
+      "kippo app"
+     ]
+    },
+    {
+     "name": "Breeze",
+     "aliases": [
+      "breeze dating"
+     ]
+    },
+    {
+     "name": "Birdy",
+     "aliases": [
+      "birdy dating"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://techcrunch.com/tag/dating-apps/",
+     "path": "",
+     "why": "press coverage of new apps"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.datingsitesreviews.com/",
+     "path": "",
+     "why": "directory and news of dating services"
+    }
+   ]
+  },
+  {
+   "kind": "Defunct services and early computer dating",
+   "why": "Pre-web and dot-com services predate the app categories and tend to survive only as mentions in history articles.",
+   "answers": [
+    {
+     "name": "Dateline",
+     "aliases": [
+      "dateline computer dating"
+     ]
+    },
+    {
+     "name": "Contact",
+     "aliases": [
+      "contact inc"
+     ]
+    },
+    {
+     "name": "Matchmaker.com",
+     "aliases": [
+      "matchmaker",
+      "matchmaker bbs"
+     ]
+    },
+    {
+     "name": "Kiss.com",
+     "aliases": [
+      "kiss"
+     ]
+    },
+    {
+     "name": "Udate",
+     "aliases": [
+      "udate.com"
+     ]
+    },
+    {
+     "name": "Yahoo! Personals",
+     "aliases": [
+      "yahoo personals"
+     ]
+    },
+    {
+     "name": "True.com",
+     "aliases": [
+      "true"
+     ]
+    },
+    {
+     "name": "PerfectMatch.com",
+     "aliases": [
+      "perfectmatch",
+      "perfect match"
+     ]
+    },
+    {
+     "name": "Nerve Personals",
+     "aliases": [
+      "nerve",
+      "nerve.com"
+     ]
+    },
+    {
+     "name": "HowAboutWe",
+     "aliases": [
+      "how about we"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Timeline_of_online_dating_services",
+     "path": "",
+     "why": "chronological list from the computer era on"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Online_dating",
+     "path": "",
+     "why": "history of the field"
+    }
+   ]
+  }
+ ]
+}

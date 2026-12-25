@@ -339,9 +339,9 @@ class Pins(unittest.TestCase):
 
     GOOD = {"bitflip": {"name": "A", "why": "exotic"}, "womm": [{"name": "B", "kind": "joke", "why": "the clever pick"}],
             "contenders": {"bitflip": [{"name": "C", "why": "c"}, {"name": "D", "why": "d"}],
-                           "womm": [{"name": "E", "kind": "insider", "why": "e"}, {"name": "F", "kind": "joke", "why": "f"}]}}
+                           "womm": [{"name": "E", "kind": "reach", "why": "e"}, {"name": "F", "kind": "joke", "why": "f"}]}}
 
-    def test_womm_pick_needs_a_kind(self):  # 2026-11-30: a pick names why a show-off says it (joke or insider)
+    def test_womm_pick_needs_a_kind(self):  # 2026-11-30: a pick names why a show-off says it (joke or reach)
         bad = json.loads(json.dumps(self.GOOD))
         del bad["womm"][0]["kind"]
         with self.assertRaisesRegex(ValueError, "kind"):
@@ -715,6 +715,21 @@ class BankEdit(unittest.TestCase):
         with self.assertRaisesRegex(BE.BankEditError, "only add the notes"):  # owner=True unlocks nothing more
             BE.check(t, add.replace("- Swift (auto)\n", ""), p, owner=True, noted=frozenset({"Flip"}))
 
+    def test_an_owner_quip_replaces_a_picks_note_and_nothing_else(self):
+        """2026-12-24: 26 ticked picks on REVIEW-womm.md kept their answer with a new quip, and the gate had no way to take
+        one. `quipped` names the picks that may; without it, or without owner, a pick's note is still fixed."""
+        t, p = BANK.format(cid="thing"), pathlib.Path("thing.md")
+        old = t.replace("- Flip\n", "- Flip\n  note: why it flips\n", 1)
+        new, flip = old.replace("why it flips", "a better quip"), frozenset({"Flip"})
+        BE.check(old, new, p, owner=True, quipped=flip)
+        for kw in (dict(owner=True), dict(quipped=flip), dict(owner=True, quipped=flip | {"Swift"})):
+            with self.assertRaises(BE.BankEditError):
+                BE.check(old, new, p, **kw)
+        with self.assertRaises(BE.BankEditError):  # not a licence to rename the pick, or to drop another line
+            BE.check(old, new.replace("- Flip\n", "- Flop\n"), p, owner=True, quipped=frozenset({"Flop"}))
+        with self.assertRaises(BE.BankEditError):
+            BE.check(old, new.replace("- Alpha | alpha-alias\n", ""), p, owner=True, quipped=flip)
+
     def test_refuses_a_name_containing_the_alias_bar(self):
         """2026-12-05: vim-command harvested "CTRL-W |"; the loader threw on it, so every later category's final
         check failed (15 in a row). bankedit refuses it at write, failing only the category that has it."""
@@ -1085,7 +1100,7 @@ class HeldDrafts(unittest.TestCase):
 
     def test_the_real_list_parses(self):
         BD = load("bank_build", "scripts/bank/build.py")
-        self.assertIn("system-sound", BD.held())
+        self.assertIn("vim-command", BD.held())
 
 
 class CrossCategoryOverlap(unittest.TestCase):
@@ -3386,6 +3401,51 @@ class MissesRereadBeforeWrite(unittest.TestCase):
         self.assertIn("Zorbulon", inbox)
 
 
+AW = load("apply_womm_sheet", "scripts/bank/apply-womm-sheet.py")
+
+
+class WommSheet(unittest.TestCase):
+    """2026-12-24: the owner's Works on my machine re-pick, applied from its sheet. A pick may be a non-member (a pun), an
+    answer from any tier, or one already picked with a new quip; the pick it replaces goes back to the scored tiers."""
+
+    def test_the_section_becomes_the_sheets_picks(self):
+        t = BANK.format(cid="thing").replace("## Bit Flip", "## Works on my machine\n- Old\n  note: old\n- Keep\n  note: stale\n\n## Bit Flip")
+        b = BE.Bank(pathlib.Path("thing.md"), t)
+        said, q = AW.repick(b, [("Keep", "fresh"), ("swift", "taylor's version"), ("hash browns", "salted")])
+        after = b.render()
+        BE.check(t, after, b.path, owner=True, quipped=q)
+        self.assertIn("## Works on my machine\n- Keep\n  note: fresh\n- Swift\n  note: taylor's version\n- hash browns\n  note: salted\n", after)
+        self.assertIn("## Null pointer exception\n- Old (auto)\n", after)
+        self.assertNotIn("note: old", after)
+        again = BE.Bank(b.path, after)
+        AW.repick(again, [("Keep", "fresh"), ("swift", "taylor's version"), ("hash browns", "salted")])
+        self.assertEqual(again.render(), after)
+        with self.assertRaisesRegex(BE.BankEditError, "alias of 'Alpha'"):  # a confirmed line keeps its aliases
+            AW.repick(BE.Bank(b.path, t), [("alpha-alias", "x")])
+
+    def test_the_sheet_reads_whole(self):
+        sheet = ("- [x] **1. Name a lock** · `lock` · 2 picks\n  - Bit Flip: none · Works on my machine: deadlock (why: “a (b)”) · "
+                 "Works on my machine: padlock (why: “c”)\n- [ ] **2. Name a wiki** · `wiki` · x\n  - Bit Flip: none · Works on my "
+                 "machine: W (why: “d”)\n\n**Drops today's pick (2):** `a` (MIP*); `b-c` (S (x)).\n")
+        self.assertEqual(AW.read_sheet(sheet), ({"lock": [("deadlock", "a (b)"), ("padlock", "c")]}, {"a": "MIP*", "b-c": "S (x)"}))
+        with self.assertRaises(SystemExit):
+            AW.read_sheet(sheet.replace("(2):", "(3):"))
+
+
+class MergeNamesSharingAKey(unittest.TestCase):
+    """2026-12-24: killed-by-microsoft harvested Windows 1.0 and Windows 10. The game drops punctuation, so both are
+    "windows10"; only alias clashes were settled at merge, and the build stopped at its bank write."""
+
+    def test_the_later_name_takes_a_free_alias_or_leaves(self):
+        cands = [{"name": "Windows 10", "aliases": ["Win10"]}, {"name": "Windows 1.0", "aliases": ["Win 1.0", "Windows 1", "Windows 1.01"]},
+                 {"name": "Windows 1-0", "aliases": []}]
+        said = P.drop_claimed_aliases(cands)
+        self.assertEqual([c["name"] for c in cands], ["Windows 10", "Windows 1"])
+        self.assertEqual(cands[1]["aliases"], ["Windows 1.01"])
+        self.assertEqual(cands[0]["aliases"], ["Win10"])  # "Win 1.0" reads as win10, which stays Windows 10's
+        self.assertTrue(any("left out" in x for x in said), said)
+
+
 class TriageUnkeyable(unittest.TestCase):
     """2026-12-07: Sonnet accepted "::" (IPv6 unspecified address); the game's matcher keys it as empty, the bank write
     refused it, and well-known-ip-address lost its whole triage. Such a line stays in the Inbox, named in the report."""
@@ -3512,7 +3572,7 @@ class SettledReopensOnASweepsFind(unittest.TestCase):
 
 class SettledCoversEveryLeftOutcome(unittest.TestCase):
     """Review of f64a9609: only an Opus "unsure" was settled, so an Opus accept the precision guard flagged went back to
-    both judges on every drain. Any line Opus saw that stayed in the Inbox is settled until new evidence."""
+    both judges on every drain. A line Opus saw is not asked again without new evidence."""
 
     def test_a_flagged_opus_accept_is_not_reasked(self):
         asked = []
@@ -3536,8 +3596,9 @@ class SettledCoversEveryLeftOutcome(unittest.TestCase):
             TR.triage("thing", False)
             d = json.loads((sb.root / "measure" / "thing" / TR.LOG).read_text())
         self.assertEqual(asked, [])
-        self.assertEqual(d["Zeta"][0]["outcome"], "left: the precision guard flagged it (flagged)")
-        self.assertEqual(d["Zeta"][1]["outcome"], "left: both judges saw it (accept); not asked again until it has new evidence")
+        # Since 2026-12-24 it is rejected with the guard's reason, so the second run has no line to skip.
+        self.assertEqual([r["outcome"] for r in d["Zeta"]], ["rejected"])
+        self.assertEqual(d["Zeta"][0]["why"], "the precision check: flagged")
 
 
 SK = load("source_kinds", "scripts/bank/source-kinds.py")
@@ -3688,7 +3749,7 @@ class SweepsDrain(unittest.TestCase):
 class TriagePrecisionPerLine(unittest.TestCase):
     """GitHub #3 (2026-12-07): display-technology's precision sample failed, so all 52 accepted lines stayed in the
     Inbox, Perovskite LED among them, over a few bad ones. Below the bar twice, every accepted line is now reviewed
-    and only the flagged ones stay."""
+    and only the flagged ones are kept out (rejected with the reason since 2026-12-24)."""
 
     def test_a_failed_sample_reviews_every_line_and_keeps_the_good_ones(self):
         names = [f"Good{k}" for k in range(20)] + [f"Bad{k}" for k in range(5)]
@@ -3710,13 +3771,90 @@ class TriagePrecisionPerLine(unittest.TestCase):
                 BE.edit("thing", lambda b, n=n: b.add_inbox([n], "race", [PV.record("https://e.org", "test", text=n)]))
             got = TR.triage("thing", False)
             text = sb.bank.read_text()
+            rejected = (sb.root / "design" / "inbox-rejected" / "thing.md").read_text()
         good = [n for n in names if n.startswith("Good") and int(n[4:]) % 3 != 1]
         self.assertEqual(sorted(reviewed), sorted(names))  # every accepted line, each once
         self.assertIn(f"accepted {len(good)}", got)
         self.assertIn("every accepted line reviewed", got)
-        tiers, inbox = text.split("## Inbox", 1)
         for n in names:
-            self.assertIn(f"- {n}", tiers if n in good else inbox)
+            self.assertIn(f"- {n} (", text if n in good else rejected)
+            self.assertNotIn(f"- {n} (", rejected if n in good else text)
+        self.assertIn("- Bad1 (suggested: race) — the precision check: r", rejected)
+
+
+class TriageUnsticksLines(unittest.TestCase):
+    """2026-12-24: the Inbox doubled in a sweep, and much of it was not undecided. 469 lines were aliases of answers in
+    play (the target was accepted in the same run, after aliases were matched, or later), 524 had been turned down by the
+    precision guard, and 179 were a played name plus a bracket."""
+
+    def run_triage(self, inbox: dict[str, tuple], log: dict | None = None, bad: tuple = ()):
+        """inbox: name -> its verdict (v, of?). Returns (bank text, last outcomes, rejected text, names asked)."""
+        asked = []
+
+        def fake_call(model, prompt, check, **kw):
+            if "Lines:\n" not in prompt:
+                got = re.findall(r"^- (.+?) \(aliases:", prompt, re.M)
+                return check({x: {"member": x not in bad, "tier_ok": True, "why": "not one"} for x in got})
+            lines = re.findall(r"^(\d+)\. (.+?)(?: \(aliases:.*)?$", prompt.split("Lines:\n", 1)[1], re.M)
+            asked.extend(name for _, name in lines)
+            return check({"verdicts": [{"n": int(n), "v": inbox[name][0], "why": "w",
+                                        **({"of": inbox[name][1]} if inbox[name][0] == "alias" else {})} for n, name in lines]})
+        with Sandbox() as sb, mock.patch.object(P, "precision_evidence", lambda run, s, rec=frozenset(): {x["name"]: [] for x in s}), \
+                mock.patch.object(TR.llm, "call", fake_call), mock.patch.object(P.llm, "call", fake_call), \
+                mock.patch.object(P, "run_stages", lambda *a, **k: None):
+            sb.bank.write_text(sb.bank.read_text().replace("- Zeta (suggested: race)\n", ""))
+            for n in inbox:
+                BE.edit("thing", lambda b, n=n: b.add_inbox([n], "race", [PV.record("https://e.org", "test", text=n)]))
+            if log:
+                (sb.root / "measure" / "thing" / TR.LOG).write_text(json.dumps(log))
+            TR.triage("thing", False)
+            d = json.loads((sb.root / "measure" / "thing" / TR.LOG).read_text())
+            rf = sb.root / "design" / "inbox-rejected" / "thing.md"
+            return sb.bank.read_text(), {k: v[-1]["outcome"] for k, v in d.items()}, rf.read_text() if rf.exists() else "", asked
+
+    def test_an_alias_of_a_line_this_run_accepts_folds_into_it(self):
+        text, out, _, _ = self.run_triage({"FastPAM1": ("alias", "FastPAM"), "FastPAM": ("accept",)})
+        self.assertIn("- FastPAM | FastPAM1 (auto)", text)
+        self.assertEqual(out["FastPAM1"], "aliased to FastPAM")
+
+    def test_an_alias_of_a_line_the_guard_turns_down_stays(self):
+        text, out, rejected, _ = self.run_triage({"FastPAM1": ("alias", "FastPAM"), "FastPAM": ("accept",)}, bad=("FastPAM",))
+        self.assertIn("- FastPAM1 (suggested: race)", text)
+        self.assertEqual(out["FastPAM1"], "left: alias of 'FastPAM', which is no tiered answer")
+        self.assertIn("- FastPAM (suggested: race) — the precision check: not one", rejected)
+
+    def rec(self, verdict, outcome, **kw):
+        return {"when": "2026-12-22", "verdict": verdict, "why": "w", "outcome": outcome, "run": "r", **kw}
+
+    def test_an_earlier_alias_verdict_applies_once_its_target_is_in_play(self):
+        log = {"Swift 1": [self.rec("alias", "left: alias of 'Swift', which is no tiered answer", of="Swift")],
+               "Nope 1": [self.rec("alias", "left: alias of 'Nope', which is no tiered answer", of="Nope")]}
+        text, out, _, asked = self.run_triage({"Swift 1": ("unsure",), "Nope 1": ("unsure",)}, log)
+        self.assertIn("- Swift | Swift 1 (auto)", text)
+        self.assertNotIn("Swift 1", asked)
+        self.assertIn("- Nope 1 (suggested", text)
+
+    def test_what_the_guard_turned_down_before_is_rejected_unless_something_new_was_found(self):
+        g = "left: the precision guard flagged it (an API (Out), not a protocol)"
+        s = "left: both judges saw it (accept); not asked again until it has new evidence"
+        log = {"Old": [self.rec("accept", g, judge="opus", first_why="f", found_n=1), self.rec("accept", s, judge="opus", first_why="f", found_n=1)],
+               "New": [self.rec("accept", g, judge="opus", first_why="f", found_n=0)]}
+        text, out, rejected, asked = self.run_triage({"Old": ("unsure",), "New": ("unsure",)}, log)
+        self.assertIn("- Old (suggested: race) — the precision check: an API (Out), not a protocol", rejected)
+        self.assertNotIn("- Old", text)
+        self.assertNotIn("Old", asked)
+        self.assertIn("New", asked)  # it has evidence the guard never saw
+        self.assertIn("- New (suggested", text)
+
+    def test_a_bracketed_title_is_asked_once_and_only_when_its_bare_name_is_in_play(self):
+        names = {"Swift (SWFT)": ("alias", "Swift"), "Swift (Taylor)": ("unsure",), "Gone (x)": ("alias", "Gone")}
+        text, out, _, asked = self.run_triage(names)
+        self.assertIn("- Swift | Swift (SWFT) (auto)", text)
+        self.assertEqual(sorted(asked), ["Swift (SWFT)", "Swift (Taylor)"])
+        self.assertEqual(out["Swift (Taylor)"], "left: a title for the owner to name")
+        self.assertEqual(out["Gone (x)"], "left: a title for the owner to name (not asked)")
+        log = {"Swift (Taylor)": [self.rec("unsure", "left: a title for the owner to name")]}
+        self.assertEqual(self.run_triage({"Swift (Taylor)": ("unsure",)}, log)[3], [])
 
 
 class TriageRecordsEveryLine(unittest.TestCase):

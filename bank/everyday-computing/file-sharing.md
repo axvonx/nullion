@@ -8,8 +8,8 @@ id: file-sharing · domain: everyday-computing · status: approved
 - µTorrent | uTorrent | Micro Torrent | MuTorrent (auto)
 
 ## Works on my machine
-- Freenet | Hyphanet | Freenet project
-  note: renamed Hyphanet in 2023, so even the name went underground.
+- sneakernet
+  note: never underestimate a station wagon full of tapes.
 
 ## Null pointer exception
 - Gnutella | Gnutella network | Gnutella protocol (auto)
@@ -44,6 +44,7 @@ id: file-sharing · domain: everyday-computing · status: approved
 - MLDonkey | Mlnet (auto)
 - libtorrent | libtorrent-rasterbar (auto)
 - MonoTorrent (auto)
+- ANts P2P | ANts (auto)
 
 ## Race condition
 - Perfect Dark | Perfect Dark (P2P) | パーフェクトダーク (auto)
@@ -57,6 +58,7 @@ id: file-sharing · domain: everyday-computing · status: approved
 - sendme (auto)
 - PtokaX (auto)
 - Magic Wormhole (auto)
+- Freenet | Hyphanet | Freenet project (auto)
 
 ## Heisenbug
 - GnucDNA (auto)
@@ -131,12 +133,12 @@ id: file-sharing · domain: everyday-computing · status: approved
 - Peer Distributed Transfer Protocol | PDTP (auto)
 - Spots (auto)
 - The Circle (auto)
-- Alliance (auto)
+- Alliance | Alliance P2P (auto)
 - Cabos (auto)
 - Flud (auto)
 - Grouper (auto)
 - ShakesPeer (auto)
-- ncdc (auto)
+- ncdc | NCurses Direct Connect (auto)
 - BearFlix | #F4E3FF</span>"}]]}'> BearFlix (auto)
 - Kiwi Alpha | #F4E3FF</span>"}]]}'> Kiwi Alpha (auto)
 - Zultrax | #F4E3FF</span>"}]]}'> Zultrax (auto)
@@ -147,14 +149,14 @@ id: file-sharing · domain: everyday-computing · status: approved
 - DC-hublink (auto)
 - DCDM++ (auto)
 - DCTC (auto)
-- DDCH DevDirect Connect Hub (auto)
+- DDCH DevDirect Connect Hub | DDCH | DevDirect Connect Hub (auto)
 - Eximius (auto)
 - FilePipe (auto)
 - FlowLib (auto)
 - Hub-Link (auto)
 - LamaHub (auto)
 - Net::DirectConnect (auto)
-- OFFSystem (auto)
+- OFFSystem | Owner-Free File System | OFFS | Owner free filing system | The Owner-Free Filesystem (auto)
 - Open Media Network (auto)
 - PTDCH (auto)
 - Publius (auto)
@@ -167,9 +169,8 @@ id: file-sharing · domain: everyday-computing · status: approved
 - giFTwin32 (auto)
 - openDCd (auto)
 - ABC (auto)
-- Ethereum Swarm (auto)
+- Ethereum Swarm | Swarm (auto)
 - NeoModus Direct Connect (auto)
-- ANts P2P (auto)
 - Acquisition (auto)
 - BitSpirit (auto)
 - BitTornado (auto)
@@ -228,19 +229,5 @@ id: file-sharing · domain: everyday-computing · status: approved
 
 ## Inbox
 - iphex (suggested: heisenbug)
-- AirDrop (suggested: npe)
-- Bump (suggested: race)
 - Nearby Share (suggested: race)
-- Qtrax (suggested: race)
-- Quick Share (suggested: leak)
-- Carracho (suggested: heisenbug)
-- Halite (suggested: heisenbug)
-- KDX (suggested: heisenbug)
-- LibreTorrent (suggested: leak)
-- ShareDrop (suggested: race)
-- Snapdrop (suggested: race)
-- Poisoned | #F4E3FF</span>"}]]}'> Poisoned (suggested: heisenbug)
 - Drop (suggested: npe)
-- Share (suggested: race)
-- Tahoe-LAFS (suggested: heisenbug)
-- Tuotu (suggested: heisenbug)

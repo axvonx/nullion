@@ -16,7 +16,9 @@ id: python-stdlib-module · domain: languages-tools · status: approved
 
 ## Works on my machine
 - this
-  note: Imports the Zen of Python — the Easter egg module everyone remembers.
+  note: Beautiful is better than ugly.
+- antigravity
+  note: import antigravity. you're flying!
 
 ## Null pointer exception
 - collections | _collectionsmodule (auto)
@@ -437,10 +439,4 @@ id: python-stdlib-module · domain: languages-tools · status: approved
   note: Python's built-in indentation checker that flags ambiguous mixed tabs and spaces.
 
 ## Inbox
-- EasyDialogs (suggested: heisenbug)
-- imgfile (suggested: heisenbug)
-- urllib2 (suggested: leak)
 - Dialog (suggested: race)
-- cl | cl Documented as obsolete since Python 2.0 or earlier (suggested: heisenbug)
-- compiler (suggested: race)
-- hotshot (suggested: heisenbug)

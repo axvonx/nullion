@@ -8,15 +8,7 @@ queue current").
 
 ## Review sheets, most important first
 
-1. **`REVIEW-womm.md`: Works on my machine re-picked krillion-style across all 222 approved categories (2026-12-08).**
-   From krillion's real Too Clever picks (Jensen Huang, Human, Dr Pepper; `docs/research/krillion-internals.md` §7.4):
-   a pick is what players type to be cute, always with a quip at the player, as many as are equally good (bogosort
-   and sleep sort). 115 categories have picks, 12 of them several (128 picks: 30 keep today's with a quip, 13 promote
-   a bank answer, 84 not in the bank: puns and gotchas such as HTML, Clippy, hash browns); 107 have none on purpose,
-   31 of them dropping today's pick (listed at the end). Untick what isn't clever (drop one of several in the owner
-   line), then tell Claude:
-   it rewrites `WOMM_RULE`, applies the ticked picks and specs how non-member picks enter the bank.
-2. **`REVIEW-picks.md`: 91 built drafts from rounds 2 and 4 (2026-12-06), 83 ticked to approve, 8 need you.** Each
+1. **`REVIEW-picks.md`: 91 built drafts from rounds 2 and 4 (2026-12-06), 83 ticked to approve, 8 need you.** Each
    item is one draft with its pinned Bit Flip (Opus judge) and Works on my machine (none by default). Ticked = approve
    as it stands; a swap goes in the item's owner line (`owner: Bit Flip <contender>`). The 8 that need you: 7 whose
    pick record a plan redraft cleared (the bank's picks stand, no runners-up shown) and computer-pre-1960, whose bank
@@ -25,14 +17,14 @@ queue current").
    borderlines fair (`design/bitflip/membership-drafts-2026-12-06.json`). Tell Claude when done: it applies swaps and
    flips the ticked ones to approved. **Not on it:** 15 drafts below the head-recall bar and 10 with plan or
    obvious-list failures (stopped drafts; Claude's question in the session).
-3. **`REVIEW-categories.md`: round 4, 166 new category proposals (2026-12-05), 99 ticked, 1 held.** Aimed at the repeat
+2. **`REVIEW-categories.md`: round 4, 166 new category proposals (2026-12-05), 99 ticked, 1 held.** Aimed at the repeat
    target (a 100-day gap, about 700 approved), the everyday-computing lane (52 of the 100) and the platform peers the
    Linux/x86 trenches lack. Tick, then tell Claude: it builds the ticked ones. Round 2's 45 and the 77 unheld
    round-4 drafts are built or stopped (2026-12-06: their picks are sheet 1). **Prompt vet (2026-12-05):** 25 of the 100 ticked prompts read differently
    from their proposal and were held. **All decided (owner, 2026-12-24):** 24 are released with a reword and building
    (`tech-law`, `software-company` and `system-sound` with shorter wordings than the vet's). Only `emoticon` stays held,
    its reword approved, until a category can match symbols (`design/symbol-matching.md`). Nothing here waits on you.
-4. **`REVIEW-prompts.md`: how players read the 222 approved prompts (2026-12-05).** A read-only pass
+3. **`REVIEW-prompts.md`: how players read the 222 approved prompts (2026-12-05).** A read-only pass
    (`scripts/bank/vet.py`): simulated players read each prompt cold, the game's matcher scored their guesses, each
    player saw the reveal, and Sonnet judged everything against the scope. Section 1 is the 40 highest-risk prompts,
    each with a recommended fix from Opus (32 rewords, 6 trims, 2 widens), topped by 3 your playtest misread
@@ -40,7 +32,7 @@ queue current").
    includes but the scope turns away: `microprocessor` rejects Ryzen and M1, `file-sharing` rejects Dropbox,
    `image-filter` rejects blur. Section 3 lists near-repeats and topic clusters (the clusters now space the schedule:
    `bank/clusters.md`, edit freely). Tick the fixes you accept; nothing is applied yet.
-5. **`REVIEW-chips.md`: the scope as at most four in/out chips under every approved prompt (2026-12-14), 207
+4. **`REVIEW-chips.md`: the scope as at most four in/out chips under every approved prompt (2026-12-14), 207
    ticked.** Your call in the Lavish `friendlier-prompt` session: the subtitle, the two-miss hint and the
    sources line become one row (✓ what counts, ✗ what doesn't, then a globe badge); the full scope sentence stays a
    tap away behind the book, and misses no longer open anything. Sonnet drafted each from the prompt, its shipped
@@ -53,7 +45,7 @@ queue current").
    accepted answers: Bootstrap under "✗ CSS-only frameworks", Sway under "✗ compositors"); 9 now have none
    and show their subtitle if they have one. **`REVIEW-chip-clashes.md` needs you:** a Sonnet pass found 89 ✗ chips that still seem
    to rule out accepted answers ("✗ shell builtins" vs cd and echo, both Off-by-one). Tick to drop a chip.
-6. **`REVIEW-subtitles.md`: a subtitle under every approved prompt, shown from the start (2026-12-07), 157 ticked,
+5. **`REVIEW-subtitles.md`: a subtitle under every approved prompt, shown from the start (2026-12-07), 157 ticked,
    all shipped but the retired `refactoring`; 65 open.** Your call: spending two guesses to unlock the hint is a toll, so the scope goes up front (GitHub #6,
    #12 through-line 6). Sonnet drafted them from each scope, the vet's turned-away guesses and your playtest misses,
    with a sample of accepted answers it may not name or contradict. 8 prompts got none (judged clear). The 22 that
@@ -65,17 +57,17 @@ queue current").
    you, and 7 name an accepted answer. **Shipped 2026-12-14 (owner: "(1) agreed"):** the 157 ticked ones are in the
    game (`bank/subtitles.json`). Tick more, then tell Claude to rerun `scripts/bank/ship-subtitles.py`; it rewrites
    the file from your ticks, so unticking one removes it.
-7. **`REVIEW-notes.md`: 72 answer notes the game no longer shows (2026-12-07), all ticked to drop.** The reveal shows
+6. **`REVIEW-notes.md`: 72 answer notes the game no longer shows (2026-12-07), all ticked to drop.** The reveal shows
    a bank note only on a Bit Flip or Works on my machine answer; these sit on other tiers, mostly old picks a re-pick
    moved down with their note (ZGC). Untick to keep one (`owner: womm` makes that answer the pick, `owner: keep`
    leaves it), then tell Claude: it drops the ticked notes and makes a note outside the picks a load-time error.
 
-8. **`REVIEW-short-forms.md`: 53 one-word aliases that are dictionary words (2026-12-14), 9 recommended drops.**
+7. **`REVIEW-short-forms.md`: 53 one-word aliases that are dictionary words (2026-12-14), 9 recommended drops.**
    The short-forms pass added them to `(auto)` lines, and a player who types the plain word scores that answer
    ("tutor" scores the Tomy Tutor). Claude recommends dropping 9 (Tutor, Trial, Tach, Che, Chopper, Slingshot, Valley,
    Poly, Retire) and keeping 44 that are the names people use (Impala, Geode, Seam). Those reads are guessed, not
    sourced. A tick keeps and an untick drops; then tell Claude, and it drops them through bankedit.
-9. **`REVIEW-achievements.md`: the mechanics of the real achievements list (2026-12-17), 34 items, 25 ticked.**
+8. **`REVIEW-achievements.md`: the mechanics of the real achievements list (2026-12-17), 34 items, 25 ticked.**
    Condition, tier (an estimate) and reward for each, names and descriptions blank for you. The first 7 need you: new
    saved data (hearts per round, run length: a minor bump), the Void's waking, and the secret ones' definitions. Tick,
    name what you like, then tell Claude: it builds the ticked ones into `src/game/` in place of the lorem ipsum.

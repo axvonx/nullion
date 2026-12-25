@@ -185,6 +185,14 @@
    "verdict": "alias",
    "when": "2026-12-22 19:12 UTC",
    "why": "Docs list this leaf name for the kernel.random.entropy_avail key; it is unambiguous."
+  },
+  {
+   "of": "kernel.random.entropy_avail",
+   "outcome": "aliased to kernel.random.entropy_avail",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Docs list this leaf name for the kernel.random.entropy_avail key; it is unambiguous."
   }
  ],
  "fs.aio-nr": [
@@ -431,6 +439,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:12 UTC",
+   "why": "Real kernel key; unsure whether current kernels still define it after EEVDF"
+  },
+  {
+   "first_why": "Removed from sysctl in recent kernels (EEVDF); may no longer exist.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Real kernel key; unsure whether current kernels still define it after EEVDF"
   }
  ],
@@ -1141,6 +1159,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-22 19:12 UTC",
+   "why": "Docs list this leaf name for the kernel.random.poolsize key; it is unambiguous."
+  },
+  {
+   "first_why": "Real as kernel.random.poolsize, but bare name is a fragment; owner decides on prefix.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "kernel.random.poolsize",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Docs list this leaf name for the kernel.random.poolsize key; it is unambiguous."
   }
  ],

@@ -1,0 +1,652 @@
+{
+ "cid": "job-scheduler",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Modern open-source workflow orchestrators",
+   "why": "Wikipedia categories and OS source trees rarely cover GitHub-era data and workflow projects that lack their own article.",
+   "answers": [
+    {
+     "name": "Argo Workflows",
+     "aliases": [
+      "Argo",
+      "Argo Cron Workflows"
+     ]
+    },
+    {
+     "name": "Apache DolphinScheduler",
+     "aliases": [
+      "DolphinScheduler",
+      "Dolphin Scheduler"
+     ]
+    },
+    {
+     "name": "Kestra",
+     "aliases": [
+      "Kestra.io"
+     ]
+    },
+    {
+     "name": "Flyte",
+     "aliases": [
+      "Flyte.org"
+     ]
+    },
+    {
+     "name": "Digdag",
+     "aliases": []
+    },
+    {
+     "name": "Mage",
+     "aliases": [
+      "Mage AI",
+      "mage-ai"
+     ]
+    },
+    {
+     "name": "Windmill",
+     "aliases": [
+      "Windmill.dev"
+     ]
+    },
+    {
+     "name": "Temporal",
+     "aliases": [
+      "Temporal Schedules",
+      "Temporal.io"
+     ]
+    },
+    {
+     "name": "Cylc",
+     "aliases": [
+      "Cylc Workflow Engine"
+     ]
+    },
+    {
+     "name": "Pinball",
+     "aliases": [
+      "Pinterest Pinball"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "meirwah/awesome-workflow-engines",
+     "path": "README.md",
+     "why": "curated list of workflow engines"
+    },
+    {
+     "kind": "github",
+     "ref": "pditommaso/awesome-pipeline",
+     "path": "README.md",
+     "why": "curated list of pipeline frameworks"
+    }
+   ]
+  },
+  {
+   "kind": "Language library and in-app schedulers",
+   "why": "These ship as npm, PyPI, NuGet, Maven, gem or Go packages, which neither the OS trees nor the Wikipedia categories list.",
+   "answers": [
+    {
+     "name": "APScheduler",
+     "aliases": [
+      "Advanced Python Scheduler"
+     ]
+    },
+    {
+     "name": "Hangfire",
+     "aliases": [
+      "Hangfire.io"
+     ]
+    },
+    {
+     "name": "Quartz.NET",
+     "aliases": [
+      "Quartz NET"
+     ]
+    },
+    {
+     "name": "node-cron",
+     "aliases": [
+      "node cron"
+     ]
+    },
+    {
+     "name": "Agenda",
+     "aliases": [
+      "Agenda.js",
+      "agendajs"
+     ]
+    },
+    {
+     "name": "rufus-scheduler",
+     "aliases": [
+      "rufus scheduler"
+     ]
+    },
+    {
+     "name": "sidekiq-cron",
+     "aliases": [
+      "sidekiq cron"
+     ]
+    },
+    {
+     "name": "JobRunr",
+     "aliases": [
+      "Job Runr"
+     ]
+    },
+    {
+     "name": "db-scheduler",
+     "aliases": [
+      "db scheduler"
+     ]
+    },
+    {
+     "name": "gocron",
+     "aliases": [
+      "go-co-op/gocron"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "vinta/awesome-python",
+     "path": "README.md",
+     "why": "Python job scheduler section"
+    },
+    {
+     "kind": "github",
+     "ref": "quozd/awesome-dotnet",
+     "path": "README.md",
+     "why": ".NET scheduling libraries"
+    },
+    {
+     "kind": "github",
+     "ref": "markets/awesome-ruby",
+     "path": "README.md",
+     "why": "Ruby scheduling gems"
+    }
+   ]
+  },
+  {
+   "kind": "Commercial enterprise workload automation",
+   "why": "Proprietary products are absent from source trees and open-source package repositories, and many have no categorised Wikipedia article.",
+   "answers": [
+    {
+     "name": "ActiveBatch",
+     "aliases": [
+      "Active Batch",
+      "ActiveBatch Workload Automation"
+     ]
+    },
+    {
+     "name": "JAMS",
+     "aliases": [
+      "JAMS Scheduler",
+      "JAMS Enterprise Job Scheduler"
+     ]
+    },
+    {
+     "name": "Tidal Workload Automation",
+     "aliases": [
+      "Tidal",
+      "Tidal Enterprise Scheduler",
+      "Cisco Tidal Enterprise Scheduler"
+     ]
+    },
+    {
+     "name": "Stonebranch Universal Automation Center",
+     "aliases": [
+      "Stonebranch",
+      "Stonebranch UAC"
+     ]
+    },
+    {
+     "name": "RunMyJobs",
+     "aliases": [
+      "Redwood RunMyJobs",
+      "Redwood"
+     ]
+    },
+    {
+     "name": "Automic Workload Automation",
+     "aliases": [
+      "Automic",
+      "UC4",
+      "Automic Automation"
+     ]
+    },
+    {
+     "name": "CA 7",
+     "aliases": [
+      "CA-7",
+      "CA7",
+      "CA Workload Automation CA 7"
+     ]
+    },
+    {
+     "name": "VisualCron",
+     "aliases": [
+      "Visual Cron"
+     ]
+    },
+    {
+     "name": "ESP Workload Automation",
+     "aliases": [
+      "CA Workload Automation ESP",
+      "ESP Workload Manager"
+     ]
+    },
+    {
+     "name": "JS7 JobScheduler",
+     "aliases": [
+      "JS7",
+      "SOS JobScheduler"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_job_scheduler_software",
+     "path": "",
+     "why": "list includes commercial schedulers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.gartner.com/reviews/market/service-orchestration-and-automation-platforms",
+     "path": "",
+     "why": "vendor market listing"
+    }
+   ]
+  },
+  {
+   "kind": "Managed cloud batch, schedule and orchestration services",
+   "why": "Provider services are hosted products documented in vendor catalogues, not packaged software or source trees.",
+   "answers": [
+    {
+     "name": "Google Cloud Scheduler",
+     "aliases": [
+      "Cloud Scheduler",
+      "GCP Cloud Scheduler"
+     ]
+    },
+    {
+     "name": "Azure Batch",
+     "aliases": [
+      "Microsoft Azure Batch"
+     ]
+    },
+    {
+     "name": "Google Cloud Batch",
+     "aliases": [
+      "GCP Batch"
+     ]
+    },
+    {
+     "name": "Google Cloud Composer",
+     "aliases": [
+      "Cloud Composer"
+     ]
+    },
+    {
+     "name": "Amazon MWAA",
+     "aliases": [
+      "MWAA",
+      "Amazon Managed Workflows for Apache Airflow"
+     ]
+    },
+    {
+     "name": "Azure Data Factory",
+     "aliases": [
+      "ADF",
+      "Data Factory"
+     ]
+    },
+    {
+     "name": "Azure Logic Apps",
+     "aliases": [
+      "Logic Apps"
+     ]
+    },
+    {
+     "name": "Cloudflare Cron Triggers",
+     "aliases": [
+      "Cron Triggers",
+      "Workers Cron Triggers"
+     ]
+    },
+    {
+     "name": "Alibaba Cloud SchedulerX",
+     "aliases": [
+      "SchedulerX"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://cloud.google.com/products",
+     "path": "",
+     "why": "Google Cloud product catalogue"
+    },
+    {
+     "kind": "url",
+     "ref": "https://azure.microsoft.com/en-us/products",
+     "path": "",
+     "why": "Azure product catalogue"
+    }
+   ]
+  },
+  {
+   "kind": "HPC site-built, vendor and historical batch systems",
+   "why": "Lab, vendor and pre-Linux batch systems are often described only in HPC documentation or inside other articles.",
+   "answers": [
+    {
+     "name": "Flux",
+     "aliases": [
+      "Flux Framework",
+      "flux-core",
+      "flux-sched"
+     ]
+    },
+    {
+     "name": "OAR",
+     "aliases": [
+      "OAR scheduler"
+     ]
+    },
+    {
+     "name": "LoadLeveler",
+     "aliases": [
+      "IBM LoadLeveler",
+      "Tivoli Workload Scheduler LoadLeveler"
+     ]
+    },
+    {
+     "name": "Cobalt",
+     "aliases": [
+      "Cobalt scheduler"
+     ]
+    },
+    {
+     "name": "Moab",
+     "aliases": [
+      "Moab Cluster Suite",
+      "Moab HPC Suite",
+      "Moab Workload Manager"
+     ]
+    },
+    {
+     "name": "OpenLava",
+     "aliases": [
+      "Open Lava"
+     ]
+    },
+    {
+     "name": "NQS",
+     "aliases": [
+      "Network Queueing System",
+      "Network Queuing System"
+     ]
+    },
+    {
+     "name": "NQSV",
+     "aliases": [
+      "NEC NQSV"
+     ]
+    },
+    {
+     "name": "HyperQueue",
+     "aliases": [
+      "Hyper Queue"
+     ]
+    },
+    {
+     "name": "Univa Grid Engine",
+     "aliases": [
+      "UGE",
+      "Altair Grid Engine"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_cluster_software",
+     "path": "",
+     "why": "table of cluster batch systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://slurm.schedmd.com/rosetta.html",
+     "path": "",
+     "why": "compares major batch systems"
+    }
+   ]
+  },
+  {
+   "kind": "Cron implementations, replacements and distributed crons",
+   "why": "The OS trees expose only their own cron, and the openSUSE System/Management category misses other distributions' variants and self-hosted tools.",
+   "answers": [
+    {
+     "name": "cronie",
+     "aliases": []
+    },
+    {
+     "name": "Vixie cron",
+     "aliases": [
+      "vixie-cron",
+      "ISC cron"
+     ]
+    },
+    {
+     "name": "dcron",
+     "aliases": [
+      "Dillon's cron",
+      "Dillon cron"
+     ]
+    },
+    {
+     "name": "bcron",
+     "aliases": []
+    },
+    {
+     "name": "mcron",
+     "aliases": [
+      "GNU mcron"
+     ]
+    },
+    {
+     "name": "systemd-cron",
+     "aliases": [
+      "systemd cron"
+     ]
+    },
+    {
+     "name": "Supercronic",
+     "aliases": []
+    },
+    {
+     "name": "Ofelia",
+     "aliases": [
+      "mcuadros/ofelia"
+     ]
+    },
+    {
+     "name": "Dkron",
+     "aliases": []
+    },
+    {
+     "name": "Cronicle",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://wiki.archlinux.org/title/Cron",
+     "path": "",
+     "why": "lists cron implementations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.gentoo.org/wiki/Cron",
+     "path": "",
+     "why": "compares cron daemons"
+    },
+    {
+     "kind": "github",
+     "ref": "awesome-foss/awesome-sysadmin",
+     "path": "README.md",
+     "why": "self-hosted admin and scheduling tools"
+    }
+   ]
+  },
+  {
+   "kind": "Kubernetes-native batch and AI workload schedulers",
+   "why": "These recent cloud-native projects postdate most of the category coverage and live as cluster add-ons outside OS packages.",
+   "answers": [
+    {
+     "name": "Volcano",
+     "aliases": [
+      "Volcano scheduler",
+      "volcano.sh"
+     ]
+    },
+    {
+     "name": "Kueue",
+     "aliases": [
+      "Kubernetes Kueue"
+     ]
+    },
+    {
+     "name": "Apache YuniKorn",
+     "aliases": [
+      "YuniKorn"
+     ]
+    },
+    {
+     "name": "Armada",
+     "aliases": [
+      "Armada scheduler"
+     ]
+    },
+    {
+     "name": "KAI Scheduler",
+     "aliases": [
+      "KAI",
+      "NVIDIA KAI Scheduler"
+     ]
+    },
+    {
+     "name": "Run:ai",
+     "aliases": [
+      "RunAI",
+      "NVIDIA Run:ai"
+     ]
+    },
+    {
+     "name": "Koordinator",
+     "aliases": []
+    },
+    {
+     "name": "kube-batch",
+     "aliases": [
+      "kube batch"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "cncf/landscape",
+     "path": "landscape.yml",
+     "why": "scheduling and orchestration section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://landscape.cncf.io/",
+     "path": "",
+     "why": "browsable cloud-native project list"
+    }
+   ]
+  },
+  {
+   "kind": "Database-embedded job schedulers",
+   "why": "They are features or extensions of database products, a naming level that scheduler categories and OS packages overlook.",
+   "answers": [
+    {
+     "name": "SQL Server Agent",
+     "aliases": [
+      "Microsoft SQL Server Agent",
+      "SQL Agent"
+     ]
+    },
+    {
+     "name": "pg_cron",
+     "aliases": [
+      "pgcron",
+      "pg cron"
+     ]
+    },
+    {
+     "name": "pgAgent",
+     "aliases": [
+      "pg agent"
+     ]
+    },
+    {
+     "name": "pg_timetable",
+     "aliases": [
+      "pg timetable"
+     ]
+    },
+    {
+     "name": "Oracle Scheduler",
+     "aliases": [
+      "DBMS_SCHEDULER",
+      "Oracle Database Scheduler"
+     ]
+    },
+    {
+     "name": "MySQL Event Scheduler",
+     "aliases": [
+      "MySQL Events",
+      "Event Scheduler"
+     ]
+    },
+    {
+     "name": "Snowflake Tasks",
+     "aliases": [
+      "Snowflake Task"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "dhamaniasad/awesome-postgres",
+     "path": "README.md",
+     "why": "lists PostgreSQL extensions and job tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dev.mysql.com/doc/refman/8.0/en/event-scheduler.html",
+     "path": "",
+     "why": "MySQL scheduler reference"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/sql/ssms/agent/sql-server-agent",
+     "path": "",
+     "why": "SQL Server Agent reference"
+    }
+   ]
+  }
+ ]
+}

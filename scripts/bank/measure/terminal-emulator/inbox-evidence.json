@@ -59,6 +59,12 @@
    "under": "named by claude-opus-5-5-r1; also called Jack Palevich Terminal Emulator",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Android Terminal Emulator, Jack Palevich's Terminal Emulator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Anyterm": [
@@ -89,18 +95,10 @@
    "under": "named by claude-opus-5-6-r1; also called Reflection, WRQ Reflection",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Bitvise SSH Client": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_SSH_clients",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   },
   {
    "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Bitvise, Tunnelier",
+   "under": "named by claude-opus-5-5-r1; also called Attachmate Reflection, Reflection for Windows",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -566,14 +564,6 @@
    "when": "2026-12-06"
   }
  ],
- "ProComm": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called ProComm Plus, Procomm Plus",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "ProComm Plus": [
   {
    "source": "local:refs/foldoc-Dictionary.txt",
@@ -584,6 +574,12 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called ProComm, Procomm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ProComm Plus, Procomm Plus",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -682,14 +678,6 @@
    "text": "Red Ryder",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Reflection": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Attachmate Reflection, Reflection for Windows",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "Relay Gold": [
@@ -803,14 +791,6 @@
    "source": "wiki:Category:Terminal emulators",
    "text": "Telix",
    "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Terminal Emulator for Android": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Android Terminal Emulator, Jack Palevich's Terminal Emulator",
-   "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
  ],

@@ -1,0 +1,452 @@
+{
+ "cid": "wireless-technology",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "land mobile and amateur packet radio data systems",
+   "why": "The harvested categories cover consumer and IT wireless networking, not professional two-way radio or ham radio digital modes, which sit under radio and public-safety trees.",
+   "answers": [
+    {
+     "name": "TETRA",
+     "aliases": [
+      "Terrestrial Trunked Radio"
+     ]
+    },
+    {
+     "name": "APCO Project 25",
+     "aliases": [
+      "P25",
+      "APCO-25",
+      "Project 25"
+     ]
+    },
+    {
+     "name": "DMR",
+     "aliases": [
+      "Digital Mobile Radio"
+     ]
+    },
+    {
+     "name": "NXDN",
+     "aliases": []
+    },
+    {
+     "name": "D-STAR",
+     "aliases": [
+      "DSTAR"
+     ]
+    },
+    {
+     "name": "dPMR",
+     "aliases": [
+      "digital PMR"
+     ]
+    },
+    {
+     "name": "AX.25",
+     "aliases": [
+      "AX25"
+     ]
+    },
+    {
+     "name": "APRS",
+     "aliases": [
+      "Automatic Packet Reporting System"
+     ]
+    },
+    {
+     "name": "NET/ROM",
+     "aliases": [
+      "NETROM"
+     ]
+    },
+    {
+     "name": "ROSE",
+     "aliases": [
+      "ROSE packet radio"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Packet radio",
+     "path": "",
+     "why": "enumerates AX.25, APRS, NET/ROM and similar"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Trunked radio systems",
+     "path": "",
+     "why": "lists TETRA, P25, DMR, NXDN"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "net",
+     "why": "net/ax25, net/netrom and net/rose are the kernel's packet-radio stacks"
+    }
+   ]
+  },
+  {
+   "kind": "newer LPWAN and industrial IoT radio protocols",
+   "why": "Recent or niche IoT protocols are often uncategorised or filed under vendor and IEEE 802.15 pages rather than the general wireless categories.",
+   "answers": [
+    {
+     "name": "DASH7",
+     "aliases": [
+      "DASH7 Alliance Protocol",
+      "D7A"
+     ]
+    },
+    {
+     "name": "mioty",
+     "aliases": []
+    },
+    {
+     "name": "Wize",
+     "aliases": []
+    },
+    {
+     "name": "RPMA",
+     "aliases": [
+      "Random Phase Multiple Access",
+      "Ingenu"
+     ]
+    },
+    {
+     "name": "Wireless M-Bus",
+     "aliases": [
+      "wM-Bus",
+      "WMBus"
+     ]
+    },
+    {
+     "name": "Wi-Fi HaLow",
+     "aliases": [
+      "802.11ah",
+      "HaLow"
+     ]
+    },
+    {
+     "name": "MiWi",
+     "aliases": []
+    },
+    {
+     "name": "6LoWPAN",
+     "aliases": [
+      "6LoWPAN"
+     ]
+    },
+    {
+     "name": "ISA100.11a",
+     "aliases": [
+      "ISA100",
+      "ISA 100.11a"
+     ]
+    },
+    {
+     "name": "Insteon",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Low-power_wide-area_network",
+     "path": "",
+     "why": "lists the LPWAN technologies"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:IEEE 802.15",
+     "path": "",
+     "why": "802.15.4-based protocols such as 6LoWPAN, MiWi and ISA100.11a"
+    }
+   ]
+  },
+  {
+   "kind": "contactless card and RFID air-interface standards",
+   "why": "ISO numbered standards and card families are filed under smart cards and identification, not under wireless networking.",
+   "answers": [
+    {
+     "name": "ISO/IEC 14443",
+     "aliases": [
+      "ISO 14443"
+     ]
+    },
+    {
+     "name": "ISO/IEC 15693",
+     "aliases": [
+      "ISO 15693",
+      "vicinity card"
+     ]
+    },
+    {
+     "name": "ISO/IEC 18000",
+     "aliases": [
+      "ISO 18000"
+     ]
+    },
+    {
+     "name": "MIFARE",
+     "aliases": [
+      "Mifare"
+     ]
+    },
+    {
+     "name": "Calypso",
+     "aliases": []
+    },
+    {
+     "name": "TransferJet",
+     "aliases": []
+    },
+    {
+     "name": "FeliCa",
+     "aliases": []
+    },
+    {
+     "name": "EPC Gen2",
+     "aliases": [
+      "UHF Gen2",
+      "ISO 18000-63"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Radio-frequency identification",
+     "path": "",
+     "why": "RFID standards and families"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Contactless smart cards",
+     "path": "",
+     "why": "MIFARE, Calypso, FeliCa"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "include/uapi/linux/nfc.h",
+     "why": "enumerates the NFC and RFID protocols the kernel supports"
+    }
+   ]
+  },
+  {
+   "kind": "consumer infrared remote-control protocols",
+   "why": "IR remote protocols are documented in electronics and kernel sources, not in the wireless-networking categories.",
+   "answers": [
+    {
+     "name": "RC-5",
+     "aliases": [
+      "RC5",
+      "Philips RC-5"
+     ]
+    },
+    {
+     "name": "RC-6",
+     "aliases": [
+      "RC6"
+     ]
+    },
+    {
+     "name": "NEC infrared protocol",
+     "aliases": [
+      "NEC IR",
+      "NEC protocol"
+     ]
+    },
+    {
+     "name": "SIRC",
+     "aliases": [
+      "SIRCS",
+      "Sony IR"
+     ]
+    },
+    {
+     "name": "Consumer IR",
+     "aliases": [
+      "CIR",
+      "consumer infrared"
+     ]
+    },
+    {
+     "name": "RC-MM",
+     "aliases": [
+      "RCMM"
+     ]
+    },
+    {
+     "name": "XMP",
+     "aliases": [
+      "XMP IR"
+     ]
+    },
+    {
+     "name": "RONJA",
+     "aliases": [
+      "Ronja"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux",
+     "path": "drivers/media/rc",
+     "why": "ir-*-decoder.c files name each IR protocol"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Consumer_IR",
+     "path": "",
+     "why": "lists IR remote protocols"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Free-space optical communication",
+     "path": "",
+     "why": "RONJA and other optical links"
+    }
+   ]
+  },
+  {
+   "kind": "defunct and wireless audio/video links",
+   "why": "Abandoned standards and AV cable-replacement links fall outside the current networking categories or have dropped out of them.",
+   "answers": [
+    {
+     "name": "HomeRF",
+     "aliases": [
+      "Home RF"
+     ]
+    },
+    {
+     "name": "WaveLAN",
+     "aliases": []
+    },
+    {
+     "name": "HiperLAN/2",
+     "aliases": [
+      "HIPERLAN 2"
+     ]
+    },
+    {
+     "name": "WirelessHD",
+     "aliases": [
+      "UltraGig"
+     ]
+    },
+    {
+     "name": "WHDI",
+     "aliases": [
+      "Wireless Home Digital Interface"
+     ]
+    },
+    {
+     "name": "Wireless USB",
+     "aliases": [
+      "WUSB",
+      "Certified Wireless USB"
+     ]
+    },
+    {
+     "name": "Kleer",
+     "aliases": []
+    },
+    {
+     "name": "WiSA",
+     "aliases": [
+      "Wireless Speaker and Audio"
+     ]
+    },
+    {
+     "name": "SKAA",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Wireless_HDMI",
+     "path": "",
+     "why": "lists WirelessHD, WHDI and WiGig"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "older wireless LAN names such as HomeRF and WaveLAN"
+    }
+   ]
+  },
+  {
+   "kind": "wireless power standards",
+   "why": "Wireless charging sits under power and energy-transfer categories, not wireless communication.",
+   "answers": [
+    {
+     "name": "Qi",
+     "aliases": [
+      "Qi charging"
+     ]
+    },
+    {
+     "name": "PMA",
+     "aliases": [
+      "Powermat",
+      "Power Matters Alliance"
+     ]
+    },
+    {
+     "name": "AirFuel",
+     "aliases": [
+      "AirFuel Resonant",
+      "AirFuel RF"
+     ]
+    },
+    {
+     "name": "Rezence",
+     "aliases": [
+      "A4WP"
+     ]
+    },
+    {
+     "name": "Ki",
+     "aliases": [
+      "Ki Cordless Kitchen"
+     ]
+    },
+    {
+     "name": "NFC Wireless Charging",
+     "aliases": [
+      "NFC WLC",
+      "WLC"
+     ]
+    },
+    {
+     "name": "Cota",
+     "aliases": [
+      "Ossia Cota"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Wireless energy transfer",
+     "path": "",
+     "why": "lists the wireless power standards"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Inductive_charging",
+     "path": "",
+     "why": "covers Qi, PMA and AirFuel"
+    }
+   ]
+  }
+ ]
+}

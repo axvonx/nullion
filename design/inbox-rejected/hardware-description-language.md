@@ -50,3 +50,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-23, taken out of play by accepted-audit.py
 
 - Flow to HDL — Describes a Flow-to-VHDL/Verilog converter tool, not a language name
+
+## 2026-12-25
+
+- Julia-Verilog (suggested: heisenbug) — the precision check: A Julia package for parsing/generating Verilog, not a language itself; a tool/binding rather than a named HDL.
+- Lucid (suggested: race) — the precision check: Lucid is a dataflow programming language, not an HDL; not sure it is used as one, so reject.
+- PDL (suggested: heisenbug) — the precision check: Ambiguous bare name; PDL as pipeline description language is unclear and I am not sure it exists as a named HDL; unverified, too generic.

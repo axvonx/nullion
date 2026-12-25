@@ -51,3 +51,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Golden China (suggested: heisenbug) — Taiwanese Famiclone maker or brand with many models, not one console
 - Konami Picno (suggested: race) — Konami's educational console released in Japan in 2000, outside the decade
 - Subor (suggested: leak) — Chinese company or brand, not a single named console
+
+## 2026-12-25
+
+- PocketStation (suggested: race) — the precision check: PocketStation (1999) is a memory card peripheral/handheld add-on that needs a PlayStation, so it is out as an add-on rather than a standalone console.

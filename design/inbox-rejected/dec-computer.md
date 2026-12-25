@@ -106,3 +106,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - CID 201 (suggested: heisenbug) — Third-party PDP-8 clone, not DEC.
 - COMBIOMED (suggested: heisenbug) — Likely a Cuban PDP-8-based machine, not made by DEC.
 - Yale LUX (suggested: heisenbug) — Yale-built PDP-8 system, not a DEC-made or DEC-sold machine.
+
+## 2026-12-25
+
+- GAMMA-11 (suggested: heisenbug) — the precision check: GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.

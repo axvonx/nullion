@@ -1,0 +1,552 @@
+{
+ "cid": "hacker-group",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Chinese state-sponsored APT clusters",
+   "why": "The only per-country APT category harvested is the Russian one, so Chinese groups known mainly by vendor and tracker names are reached only through the general lists.",
+   "answers": [
+    {
+     "name": "APT10",
+     "aliases": [
+      "Stone Panda",
+      "menuPass",
+      "Cicada",
+      "Potassium"
+     ]
+    },
+    {
+     "name": "APT3",
+     "aliases": [
+      "Gothic Panda",
+      "UPS Team",
+      "Buckeye"
+     ]
+    },
+    {
+     "name": "APT40",
+     "aliases": [
+      "Leviathan",
+      "TEMP.Periscope",
+      "Kryptonite Panda",
+      "Gingham Typhoon"
+     ]
+    },
+    {
+     "name": "APT31",
+     "aliases": [
+      "Zirconium",
+      "Judgment Panda",
+      "Violet Typhoon"
+     ]
+    },
+    {
+     "name": "Mustang Panda",
+     "aliases": [
+      "Bronze President",
+      "TA416",
+      "RedDelta"
+     ]
+    },
+    {
+     "name": "Hafnium",
+     "aliases": [
+      "Silk Typhoon"
+     ]
+    },
+    {
+     "name": "Salt Typhoon",
+     "aliases": [
+      "GhostEmperor",
+      "FamousSparrow",
+      "Earth Estries"
+     ]
+    },
+    {
+     "name": "Winnti Group",
+     "aliases": [
+      "Winnti",
+      "Blackfly"
+     ]
+    },
+    {
+     "name": "APT41",
+     "aliases": [
+      "Double Dragon",
+      "Wicked Panda",
+      "Barium",
+      "Brass Typhoon"
+     ]
+    },
+    {
+     "name": "Volt Typhoon",
+     "aliases": [
+      "Bronze Silhouette",
+      "Vanguard Panda"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/attack-enterprise.json",
+     "path": "",
+     "why": "MITRE ATT&CK intrusion-set objects with aliases"
+    },
+    {
+     "kind": "url",
+     "ref": "https://attack.mitre.org/groups/",
+     "path": "",
+     "why": "full ATT&CK group index"
+    }
+   ]
+  },
+  {
+   "kind": "Iranian state-linked threat actors",
+   "why": "No Iranian APT category was harvested, and vendor names like OilRig or MuddyWater rarely get their own Wikipedia pages.",
+   "answers": [
+    {
+     "name": "APT33",
+     "aliases": [
+      "Elfin",
+      "Refined Kitten",
+      "Holmium",
+      "Peach Sandstorm"
+     ]
+    },
+    {
+     "name": "OilRig",
+     "aliases": [
+      "APT34",
+      "Helix Kitten",
+      "Hazel Sandstorm"
+     ]
+    },
+    {
+     "name": "MuddyWater",
+     "aliases": [
+      "Seedworm",
+      "Static Kitten",
+      "Mango Sandstorm"
+     ]
+    },
+    {
+     "name": "Fox Kitten",
+     "aliases": [
+      "Pioneer Kitten",
+      "Parisite",
+      "UNC757"
+     ]
+    },
+    {
+     "name": "Agrius",
+     "aliases": [
+      "Pink Sandstorm",
+      "BlackShadow"
+     ]
+    },
+    {
+     "name": "Tortoiseshell",
+     "aliases": [
+      "Imperial Kitten",
+      "Crimson Sandstorm"
+     ]
+    },
+    {
+     "name": "CyberAv3ngers",
+     "aliases": [
+      "Cyber Avengers"
+     ]
+    },
+    {
+     "name": "Moses Staff",
+     "aliases": [
+      "Cobalt Sapling"
+     ]
+    },
+    {
+     "name": "Charming Kitten",
+     "aliases": [
+      "APT35",
+      "Phosphorus",
+      "Mint Sandstorm",
+      "Newscaster"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/attack-enterprise.json",
+     "path": "",
+     "why": "ATT&CK groups with alias lists"
+    },
+    {
+     "kind": "url",
+     "ref": "https://attack.mitre.org/groups/",
+     "path": "",
+     "why": "group index"
+    }
+   ]
+  },
+  {
+   "kind": "North Korean APT sub-clusters",
+   "why": "The sources stop at Lazarus Group and miss its tracked sub-units and sibling clusters, which go by vendor names.",
+   "answers": [
+    {
+     "name": "Kimsuky",
+     "aliases": [
+      "Velvet Chollima",
+      "Thallium",
+      "Emerald Sleet",
+      "APT43"
+     ]
+    },
+    {
+     "name": "APT37",
+     "aliases": [
+      "ScarCruft",
+      "Reaper",
+      "Group123",
+      "Ricochet Chollima"
+     ]
+    },
+    {
+     "name": "APT38",
+     "aliases": [
+      "BlueNoroff",
+      "Stardust Chollima",
+      "Sapphire Sleet"
+     ]
+    },
+    {
+     "name": "Andariel",
+     "aliases": [
+      "Silent Chollima",
+      "Onyx Sleet"
+     ]
+    },
+    {
+     "name": "TraderTraitor",
+     "aliases": [
+      "Jade Sleet",
+      "UNC4899"
+     ]
+    },
+    {
+     "name": "Moonstone Sleet",
+     "aliases": []
+    },
+    {
+     "name": "Konni",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/attack-enterprise.json",
+     "path": "",
+     "why": "ATT&CK intrusion sets"
+    },
+    {
+     "kind": "url",
+     "ref": "https://attack.mitre.org/groups/",
+     "path": "",
+     "why": "group index"
+    }
+   ]
+  },
+  {
+   "kind": "Ransomware gangs as named crews",
+   "why": "The categories cover hacker groups and cyberwarfare but not ransomware-as-a-service operators, which Wikipedia usually files under the malware.",
+   "answers": [
+    {
+     "name": "Conti",
+     "aliases": [
+      "Wizard Spider"
+     ]
+    },
+    {
+     "name": "REvil",
+     "aliases": [
+      "Sodinokibi",
+      "Gold Southfield"
+     ]
+    },
+    {
+     "name": "DarkSide",
+     "aliases": [
+      "Carbon Spider"
+     ]
+    },
+    {
+     "name": "LockBit",
+     "aliases": [
+      "LockBit gang"
+     ]
+    },
+    {
+     "name": "ALPHV",
+     "aliases": [
+      "BlackCat"
+     ]
+    },
+    {
+     "name": "Cl0p",
+     "aliases": [
+      "Clop"
+     ]
+    },
+    {
+     "name": "Black Basta",
+     "aliases": []
+    },
+    {
+     "name": "Hive",
+     "aliases": []
+    },
+    {
+     "name": "Akira",
+     "aliases": []
+    },
+    {
+     "name": "Rhysida",
+     "aliases": [
+      "Vice Society"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.ransomware.live/groups",
+     "path": "",
+     "why": "enumerates ransomware groups"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/attack-enterprise.json",
+     "path": "",
+     "why": "some gangs are ATT&CK groups"
+    }
+   ]
+  },
+  {
+   "kind": "Financially motivated criminal crews",
+   "why": "Only the banking-attacks category touches cybercrime, so FIN and TA designations and e-crime crews outside banking are missed.",
+   "answers": [
+    {
+     "name": "FIN7",
+     "aliases": [
+      "Carbon Spider",
+      "Sangria Tempest"
+     ]
+    },
+    {
+     "name": "FIN6",
+     "aliases": [
+      "Skeleton Spider",
+      "ITG08"
+     ]
+    },
+    {
+     "name": "FIN8",
+     "aliases": [
+      "Syssphinx"
+     ]
+    },
+    {
+     "name": "FIN11",
+     "aliases": []
+    },
+    {
+     "name": "TA505",
+     "aliases": [
+      "Hive0065",
+      "Lace Tempest"
+     ]
+    },
+    {
+     "name": "Evil Corp",
+     "aliases": [
+      "Indrik Spider",
+      "Manatee Tempest"
+     ]
+    },
+    {
+     "name": "Scattered Spider",
+     "aliases": [
+      "Octo Tempest",
+      "UNC3944",
+      "0ktapus"
+     ]
+    },
+    {
+     "name": "Magecart",
+     "aliases": []
+    },
+    {
+     "name": "Cobalt Group",
+     "aliases": [
+      "Cobalt Gang",
+      "GOLD KINGSWOOD"
+     ]
+    },
+    {
+     "name": "Silence",
+     "aliases": [
+      "Whisper Spider"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/attack-enterprise.json",
+     "path": "",
+     "why": "ATT&CK lists FIN/TA groups"
+    },
+    {
+     "kind": "url",
+     "ref": "https://attack.mitre.org/groups/",
+     "path": "",
+     "why": "group index"
+    }
+   ]
+  },
+  {
+   "kind": "Post-2022 hacktivist and state-aligned DDoS crews",
+   "why": "These groups formed recently, often outside the Russo-Ukrainian war, and many have no stable Wikipedia category entry yet.",
+   "answers": [
+    {
+     "name": "NoName057(16)",
+     "aliases": [
+      "NoName057"
+     ]
+    },
+    {
+     "name": "Anonymous Sudan",
+     "aliases": [
+      "Storm-1359"
+     ]
+    },
+    {
+     "name": "Cyber Army of Russia Reborn",
+     "aliases": [
+      "CARR"
+     ]
+    },
+    {
+     "name": "Predatory Sparrow",
+     "aliases": [
+      "Gonjeshke Darande"
+     ]
+    },
+    {
+     "name": "GhostSec",
+     "aliases": []
+    },
+    {
+     "name": "SiegedSec",
+     "aliases": []
+    },
+    {
+     "name": "Handala",
+     "aliases": []
+    },
+    {
+     "name": "Cyber Partisans",
+     "aliases": [
+      "Belarusian Cyber Partisans"
+     ]
+    },
+    {
+     "name": "XakNet",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Hacktivism",
+     "path": "",
+     "why": "hacktivist groups category"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Hacker groups",
+     "path": "",
+     "why": "recheck for subcategories"
+    }
+   ]
+  },
+  {
+   "kind": "1990s security and exploit crews",
+   "why": "The 2000s and 2010s categories and the hacker-group list miss 1990s exploit-writing crews that are known from zines and mailing lists rather than news.",
+   "answers": [
+    {
+     "name": "w00w00",
+     "aliases": []
+    },
+    {
+     "name": "TESO",
+     "aliases": []
+    },
+    {
+     "name": "ADM",
+     "aliases": [
+      "Association De Malfaiteurs"
+     ]
+    },
+    {
+     "name": "Global Hell",
+     "aliases": [
+      "gH"
+     ]
+    },
+    {
+     "name": "Milw0rm",
+     "aliases": []
+    },
+    {
+     "name": "Level Seven",
+     "aliases": [
+      "Level Seven Crew"
+     ]
+    },
+    {
+     "name": "Hacking for Girliez",
+     "aliases": [
+      "HFG"
+     ]
+    },
+    {
+     "name": "Phone Losers of America",
+     "aliases": [
+      "PLA"
+     ]
+    },
+    {
+     "name": "Goatse Security",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Hacker groups",
+     "path": "",
+     "why": "check member pages"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/jargon",
+     "path": "",
+     "why": "jargon file mentions some crews"
+    }
+   ]
+  }
+ ]
+}

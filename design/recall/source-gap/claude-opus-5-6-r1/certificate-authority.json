@@ -1,0 +1,636 @@
+{
+ "cid": "certificate-authority",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "European regional and eIDAS trust service providers",
+   "why": "Wikipedia categories only hold CAs with their own articles, and most national European providers appear only as organization names inside root-store certificate data.",
+   "answers": [
+    {
+     "name": "HARICA",
+     "aliases": [
+      "Hellenic Academic and Research Institutions CA",
+      "Hellenic Academic and Research Institutions Certification Authority"
+     ]
+    },
+    {
+     "name": "D-Trust",
+     "aliases": [
+      "D-TRUST GmbH",
+      "Bundesdruckerei"
+     ]
+    },
+    {
+     "name": "Microsec",
+     "aliases": [
+      "Microsec e-Szigno",
+      "e-Szigno"
+     ]
+    },
+    {
+     "name": "NetLock",
+     "aliases": [
+      "NetLock Kft.",
+      "NETLOCK"
+     ]
+    },
+    {
+     "name": "Disig",
+     "aliases": [
+      "CA Disig",
+      "Disig a.s."
+     ]
+    },
+    {
+     "name": "certSIGN",
+     "aliases": [
+      "certSIGN Romania"
+     ]
+    },
+    {
+     "name": "Certigna",
+     "aliases": [
+      "Dhimyotis",
+      "Tessi"
+     ]
+    },
+    {
+     "name": "Izenpe",
+     "aliases": [
+      "Izenpe S.A."
+     ]
+    },
+    {
+     "name": "Firmaprofesional",
+     "aliases": [
+      "Autoridad de Certificacion Firmaprofesional"
+     ]
+    },
+    {
+     "name": "Krajowa Izba Rozliczeniowa",
+     "aliases": [
+      "KIR",
+      "Szafir"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ccadb.my.salesforce-sites.com/mozilla/IncludedCACertificateReport",
+     "path": "",
+     "why": "Mozilla included roots with owner names"
+    },
+    {
+     "kind": "github",
+     "ref": "certifi/python-certifi",
+     "path": "certifi/cacert.pem",
+     "why": "Mozilla bundle with issuer and label comments"
+    }
+   ]
+  },
+  {
+   "kind": "Asian commercial and regional public CAs",
+   "why": "The sources lean on English-language articles, while these CAs mainly serve domestic markets and are often listed only by legal name or acronym in root stores.",
+   "answers": [
+    {
+     "name": "SECOM Trust Systems",
+     "aliases": [
+      "SECOM",
+      "SECOM Trust",
+      "Security Communication"
+     ]
+    },
+    {
+     "name": "Cybertrust Japan",
+     "aliases": [
+      "JCSI",
+      "SecureSign"
+     ]
+    },
+    {
+     "name": "TWCA",
+     "aliases": [
+      "Taiwan-CA",
+      "TAIWAN-CA Inc."
+     ]
+    },
+    {
+     "name": "Hongkong Post",
+     "aliases": [
+      "Hongkong Post Certification Authority",
+      "Hongkong Post e-Cert",
+      "Hong Kong Post"
+     ]
+    },
+    {
+     "name": "CFCA",
+     "aliases": [
+      "China Financial Certification Authority"
+     ]
+    },
+    {
+     "name": "GDCA",
+     "aliases": [
+      "Global Digital Cybersecurity Authority",
+      "Guang Dong Certificate Authority",
+      "TrustAUTH"
+     ]
+    },
+    {
+     "name": "SHECA",
+     "aliases": [
+      "Shanghai Electronic Certification Authority",
+      "UniTrust",
+      "UCA"
+     ]
+    },
+    {
+     "name": "iTrusChina",
+     "aliases": [
+      "vTrus"
+     ]
+    },
+    {
+     "name": "eMudhra",
+     "aliases": [
+      "emSign"
+     ]
+    },
+    {
+     "name": "NAVER Cloud Trust Services",
+     "aliases": [
+      "NAVER",
+      "NAVER Cloud",
+      "NAVER Business Platform"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ccadb.my.salesforce-sites.com/mozilla/IncludedCACertificateReport",
+     "path": "",
+     "why": "Included roots with owner names"
+    },
+    {
+     "kind": "github",
+     "ref": "certifi/python-certifi",
+     "path": "certifi/cacert.pem",
+     "why": "Bundle labels name these roots"
+    }
+   ]
+  },
+  {
+   "kind": "1990s-2000s CA companies and legacy root brands",
+   "why": "Current source trees drop expired and removed roots, and merged companies are usually described under their successor or a non-CA article category.",
+   "answers": [
+    {
+     "name": "Equifax Secure",
+     "aliases": [
+      "Equifax",
+      "Equifax Secure Certificate Authority"
+     ]
+    },
+    {
+     "name": "GTE CyberTrust",
+     "aliases": [
+      "GTE",
+      "GTE CyberTrust Global Root"
+     ]
+    },
+    {
+     "name": "Baltimore Technologies",
+     "aliases": [
+      "Baltimore",
+      "Baltimore CyberTrust"
+     ]
+    },
+    {
+     "name": "ValiCert",
+     "aliases": [
+      "ValiCert Inc."
+     ]
+    },
+    {
+     "name": "beTRUSTed",
+     "aliases": [
+      "Betrusted"
+     ]
+    },
+    {
+     "name": "TC TrustCenter",
+     "aliases": [
+      "TrustCenter",
+      "TC TrustCenter GmbH"
+     ]
+    },
+    {
+     "name": "USERTrust",
+     "aliases": [
+      "The USERTRUST Network",
+      "UTN-USERFirst"
+     ]
+    },
+    {
+     "name": "AddTrust",
+     "aliases": [
+      "AddTrust AB",
+      "AddTrust External CA Root"
+     ]
+    },
+    {
+     "name": "Digital Signature Trust",
+     "aliases": [
+      "DST",
+      "Digital Signature Trust Co.",
+      "DST Root CA X3"
+     ]
+    },
+    {
+     "name": "XRamp",
+     "aliases": [
+      "XRamp Security Services"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ccadb.my.salesforce-sites.com/mozilla/RemovedCACertificateReport",
+     "path": "",
+     "why": "Lists roots removed from Mozilla"
+    },
+    {
+     "kind": "url",
+     "ref": "https://raw.githubusercontent.com/certifi/python-certifi/2015.04.28/certifi/cacert.pem",
+     "path": "",
+     "why": "Older bundle that still has legacy roots"
+    }
+   ]
+  },
+  {
+   "kind": "Removed or distrusted regional CAs",
+   "why": "Removed roots vanish from current source trees, and only the most famous distrust cases have Wikipedia articles.",
+   "answers": [
+    {
+     "name": "TurkTrust",
+     "aliases": [
+      "TÜRKTRUST"
+     ]
+    },
+    {
+     "name": "E-Tugra",
+     "aliases": [
+      "E-Tuğra",
+      "E-Tugra EBG"
+     ]
+    },
+    {
+     "name": "Camerfirma",
+     "aliases": [
+      "AC Camerfirma",
+      "Chambers of Commerce Root"
+     ]
+    },
+    {
+     "name": "Certinomis",
+     "aliases": [
+      "Certinomis - Root CA"
+     ]
+    },
+    {
+     "name": "PROCERT",
+     "aliases": [
+      "PSCProcert"
+     ]
+    },
+    {
+     "name": "GLOBALTRUST",
+     "aliases": [
+      "e-commerce monitoring GmbH",
+      "e-commerce monitoring"
+     ]
+    },
+    {
+     "name": "ComSign",
+     "aliases": [
+      "ComSign Israel",
+      "ComSign CA"
+     ]
+    },
+    {
+     "name": "Certicámara",
+     "aliases": [
+      "Certicamara"
+     ]
+    },
+    {
+     "name": "E-Güven",
+     "aliases": [
+      "E-Guven",
+      "EBG Elektronik Bilgi Güvenliği"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ccadb.my.salesforce-sites.com/mozilla/RemovedCACertificateReport",
+     "path": "",
+     "why": "Removed roots with owner names"
+    },
+    {
+     "kind": "url",
+     "ref": "https://raw.githubusercontent.com/certifi/python-certifi/2015.04.28/certifi/cacert.pem",
+     "path": "",
+     "why": "Snapshot from before several removals"
+    }
+   ]
+  },
+  {
+   "kind": "Government and public-agency CAs",
+   "why": "They are arms of a state body, so encyclopedic sources describe the agency rather than a CA, and root stores use native-language names.",
+   "answers": [
+    {
+     "name": "Staat der Nederlanden",
+     "aliases": [
+      "PKIoverheid",
+      "Logius",
+      "Government of the Netherlands"
+     ]
+    },
+    {
+     "name": "ANSSI",
+     "aliases": [
+      "IGC/A",
+      "Government of France",
+      "DCSSI"
+     ]
+    },
+    {
+     "name": "Kamu SM",
+     "aliases": [
+      "TUBITAK Kamu SM",
+      "TÜBİTAK",
+      "Government of Turkey"
+     ]
+    },
+    {
+     "name": "ACCV",
+     "aliases": [
+      "Agencia de Tecnología y Certificación Electrónica",
+      "Autoritat de Certificació de la Comunitat Valenciana"
+     ]
+    },
+    {
+     "name": "Consorci AOC",
+     "aliases": [
+      "CATCert",
+      "EC-ACC",
+      "Agència Catalana de Certificació"
+     ]
+    },
+    {
+     "name": "TunTrust",
+     "aliases": [
+      "Agence Nationale de Certification Electronique",
+      "ANCE",
+      "Government of Tunisia"
+     ]
+    },
+    {
+     "name": "Japanese Government PKI",
+     "aliases": [
+      "GPKI",
+      "ApplicationCA",
+      "Government of Japan"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ccadb.my.salesforce-sites.com/mozilla/IncludedCACertificateReport",
+     "path": "",
+     "why": "Current government root owners"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ccadb.my.salesforce-sites.com/mozilla/RemovedCACertificateReport",
+     "path": "",
+     "why": "Former government root owners"
+    }
+   ]
+  },
+  {
+   "kind": "Telecoms, banks and IT firms that ran public roots",
+   "why": "Their articles are categorized as telecom, finance or IT companies, so certificate-authority categories do not reach them.",
+   "answers": [
+    {
+     "name": "Deutsche Telekom",
+     "aliases": [
+      "T-Systems",
+      "T-TeleSec",
+      "Telekom Security",
+      "Deutsche Telekom Security"
+     ]
+    },
+    {
+     "name": "Telia",
+     "aliases": [
+      "TeliaSonera",
+      "Sonera",
+      "Telia Company"
+     ]
+    },
+    {
+     "name": "Swisscom",
+     "aliases": [
+      "Swisscom Root CA"
+     ]
+    },
+    {
+     "name": "Visa",
+     "aliases": [
+      "Visa eCommerce Root"
+     ]
+    },
+    {
+     "name": "Wells Fargo",
+     "aliases": [
+      "Wells Fargo Root CA",
+      "WellsSecure"
+     ]
+    },
+    {
+     "name": "AOL",
+     "aliases": [
+      "America Online",
+      "America Online Root Certification Authority"
+     ]
+    },
+    {
+     "name": "Atos",
+     "aliases": [
+      "Atos TrustedRoot"
+     ]
+    },
+    {
+     "name": "RSA Security",
+     "aliases": [
+      "RSA",
+      "RSA Security 2048"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ccadb.my.salesforce-sites.com/mozilla/RemovedCACertificateReport",
+     "path": "",
+     "why": "Former corporate roots"
+    },
+    {
+     "kind": "url",
+     "ref": "https://raw.githubusercontent.com/certifi/python-certifi/2015.04.28/certifi/cacert.pem",
+     "path": "",
+     "why": "Older bundle with corporate roots"
+    },
+    {
+     "kind": "github",
+     "ref": "certifi/python-certifi",
+     "path": "certifi/cacert.pem",
+     "why": "Current corporate roots"
+    }
+   ]
+  },
+  {
+   "kind": "Recently included or newly branded CAs",
+   "why": "Their roots or brands are recent, so older source snapshots and slowly updated Wikipedia lists lag behind the root programs.",
+   "answers": [
+    {
+     "name": "Certainly",
+     "aliases": [
+      "Fastly",
+      "Certainly LLC"
+     ]
+    },
+    {
+     "name": "SSL.com",
+     "aliases": [
+      "SSL Corporation",
+      "SSL Corp"
+     ]
+    },
+    {
+     "name": "VikingCloud",
+     "aliases": [
+      "Viking Cloud",
+      "Trustwave",
+      "SecureTrust"
+     ]
+    },
+    {
+     "name": "TrustAsia",
+     "aliases": [
+      "TrustAsia Technologies"
+     ]
+    },
+    {
+     "name": "BJCA",
+     "aliases": [
+      "Beijing Certificate Authority",
+      "Beijing CA"
+     ]
+    },
+    {
+     "name": "CommScope",
+     "aliases": [
+      "CommScope Public Trust"
+     ]
+    },
+    {
+     "name": "OISTE",
+     "aliases": [
+      "WISeKey",
+      "OISTE Foundation",
+      "OISTE WISeKey"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ccadb.my.salesforce-sites.com/mozilla/IncludedCACertificateReport",
+     "path": "",
+     "why": "Live list including recent additions"
+    },
+    {
+     "kind": "github",
+     "ref": "golang/crypto",
+     "path": "x509roots/fallback/bundle.go",
+     "why": "Regularly updated Mozilla root bundle"
+    }
+   ]
+  },
+  {
+   "kind": "Retail certificate brands of included CAs",
+   "why": "The sources list operators and roots, whereas these are product or storefront names that chain to a parent CA's root.",
+   "answers": [
+    {
+     "name": "ZeroSSL",
+     "aliases": [
+      "Zero SSL"
+     ]
+    },
+    {
+     "name": "PositiveSSL",
+     "aliases": [
+      "Positive SSL",
+      "Comodo PositiveSSL"
+     ]
+    },
+    {
+     "name": "InstantSSL",
+     "aliases": [
+      "Instant SSL"
+     ]
+    },
+    {
+     "name": "EssentialSSL",
+     "aliases": [
+      "Essential SSL"
+     ]
+    },
+    {
+     "name": "AlphaSSL",
+     "aliases": [
+      "Alpha SSL"
+     ]
+    },
+    {
+     "name": "Starfield Technologies",
+     "aliases": [
+      "Starfield"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_SSL_certificates_for_web_servers",
+     "path": "",
+     "why": "May compare retail certificate brands"
+    },
+    {
+     "kind": "github",
+     "ref": "acmesh-official/acme.sh",
+     "path": "acme.sh",
+     "why": "Names built-in ACME CAs such as ZeroSSL"
+    }
+   ]
+  }
+ ]
+}

@@ -7,6 +7,8 @@ id: documentation-generator · domain: languages-tools · status: approved
 - Javadoc | javadocs | Maven Javadoc Plugin (auto)
 
 ## Works on my machine
+- the source code
+  note: self-documenting, allegedly.
 
 ## Null pointer exception
 - Sphinx | sphinx documentation generator | sphinx-doc (auto)
@@ -49,7 +51,7 @@ id: documentation-generator · domain: languages-tools · status: approved
 - Jupyter Book (auto)
 - roxygen2 (auto)
 - pkgdown (auto)
-- React Styleguidist (auto)
+- React Styleguidist | styleguidist (auto)
 - Zensical (auto)
 - NSwag (auto)
 - drf-yasg | Yet Another Swagger Generator (auto)
@@ -146,9 +148,9 @@ id: documentation-generator · domain: languages-tools · status: approved
 - API Documenter (auto)
 - Sphinx-Gallery (auto)
 - Dgeni (auto)
-- DocFlex/Javadoc (auto)
+- DocFlex/Javadoc | DocFlex (auto)
 - Docz (auto)
-- Literate.jl (auto)
+- Literate.jl | Literate (auto)
 - SassDoc (auto)
 - dumi (auto)
 - Handsdown (auto)
@@ -176,7 +178,6 @@ id: documentation-generator · domain: languages-tools · status: approved
   note: TestDox began as Chris Stevenson's agiledox, which turned JUnit test method names into readable sentences, and Dan North credits it in 'Introducing BDD' as a seed of Behaviour-Driven Development.
 
 ## Inbox
-- JDiff (suggested: heisenbug)
 - Flexible REST API Visualizer (suggested: heisenbug)
 - OST (suggested: race)
 - Notabene (suggested: race)

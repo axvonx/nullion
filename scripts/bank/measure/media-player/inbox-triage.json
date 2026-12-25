@@ -111,6 +111,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:59 UTC",
    "why": "Colibri is a native macOS lossless audio player; the bird article is a namesake."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject."
   }
  ],
  "DVD Player": [
@@ -465,6 +472,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 00:59 UTC",
    "why": "Possibly a Mac media player; cannot verify."
+  },
+  {
+   "first_why": "Pine Player unclear; could be obscure or made up.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Possibly a Mac media player; cannot verify."
   }
  ],
  "PlayerPro": [
@@ -514,6 +531,13 @@
    "verdict": "alias",
    "when": "2026-12-23 00:59 UTC",
    "why": "Pulsar is short name for Pulsar Music Player."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Pulsar Music Player is a real Android audio player by Rhythm Software."
   }
  ],
  "Pulsar Music Player": [
@@ -523,6 +547,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:59 UTC",
    "why": "Pulsar Music Player is a real Android music player."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation."
   }
  ],
  "QLab": [
@@ -646,6 +677,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:59 UTC",
    "why": "Software audio player that renders streams itself, not a remote-control front-end"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: A headless software client emulating a Squeezebox player for Logitech Media Server; a client for a server with no player UI, out per scope (server client front-ends)."
   }
  ],
  "Style Jukebox": [
@@ -733,6 +771,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:59 UTC",
    "why": "XMMS is a classic Linux audio player; XMMS2 is its successor."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name."
   }
  ],
  "Xawtv": [

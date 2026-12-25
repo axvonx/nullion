@@ -44,6 +44,16 @@
    "verdict": "unsure",
    "when": "2026-12-24 17:41 UTC",
    "why": "Unknown name, no source."
+  },
+  {
+   "first_why": "Unverified; possibly agentic or ML smell.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Unknown name, no source."
   }
  ],
  "Ambiguous Interface": [
@@ -185,6 +195,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
    "verdict": "unsure",
    "when": "2026-12-24 17:41 UTC",
+   "why": "Cannot confirm a published source."
+  },
+  {
+   "first_why": "Possibly SQL or ML smell; unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Cannot confirm a published source."
   }
  ],
@@ -343,6 +363,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
    "verdict": "unsure",
    "when": "2026-12-24 17:41 UTC",
+   "why": "Unclear source."
+  },
+  {
+   "first_why": "Unclear source; may be a database or model smell.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Unclear source."
   }
  ],
@@ -638,6 +668,16 @@
    "verdict": "unsure",
    "when": "2026-12-24 17:41 UTC",
    "why": "Unknown name, no source."
+  },
+  {
+   "first_why": "Obscure; can't confirm as a published smell.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Unknown name, no source."
   }
  ],
  "Hyperparameter Not Explicitly Set": [
@@ -733,6 +773,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
    "verdict": "unsure",
    "when": "2026-12-24 17:41 UTC",
+   "why": "Cannot place in a published smell list."
+  },
+  {
+   "first_why": "Generic name, source unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Cannot place in a published smell list."
   }
  ],
@@ -915,6 +965,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
    "verdict": "unsure",
    "when": "2026-12-24 17:41 UTC",
+   "why": "Unverified; may echo Misplaced Class."
+  },
+  {
+   "first_why": "Possibly linguistic or arch smell; unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Unverified; may echo Misplaced Class."
   }
  ],
@@ -1135,6 +1195,16 @@
    "verdict": "unsure",
    "when": "2026-12-24 17:41 UTC",
    "why": "Unverified published name."
+  },
+  {
+   "first_why": "Unclear whether a published smell name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Unverified published name."
   }
  ],
  "Pokémon Exception Handling": [
@@ -1299,6 +1369,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:41 UTC",
    "why": "Designite architecture smell; Garcia's Scattered Parasitic Functionality."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry."
   }
  ],
  "Set Method Returns": [
@@ -1383,6 +1460,16 @@
    "verdict": "unsure",
    "when": "2026-12-24 17:41 UTC",
    "why": "Not a smell I recognize from AntiPatterns books; no source given."
+  },
+  {
+   "first_why": "Solution Sprawl is an enterprise-architecture anti-pattern, not clearly a code smell.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Not a smell I recognize from AntiPatterns books; no source given."
   }
  ],
  "Specificity Wars": [
@@ -1440,6 +1527,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
    "verdict": "unsure",
    "when": "2026-12-24 17:41 UTC",
+   "why": "Unclear whether a named smell in any list."
+  },
+  {
+   "first_why": "A performance concern, not clearly a named smell.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Unclear whether a named smell in any list."
   }
  ],
@@ -1559,6 +1656,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
    "verdict": "unsure",
    "when": "2026-12-24 17:41 UTC",
+   "why": "Unverified concurrency smell."
+  },
+  {
+   "first_why": "Possibly a concurrency smell; source unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Unverified concurrency smell."
   }
  ],

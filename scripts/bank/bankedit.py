@@ -334,7 +334,7 @@ def split(body: str) -> list[str]:
 
 def check(before: str, after: str, path: pathlib.Path, owner: bool = False, approved: frozenset[str] = frozenset(),
           released: frozenset[str] = frozenset(), recased: dict[str, str] | None = None,
-          noted: frozenset[str] = frozenset()) -> None:
+          noted: frozenset[str] = frozenset(), quipped: frozenset[str] = frozenset()) -> None:
     """The invariants write() enforces (raises BankEditError). Exposed for tests and dry runs.
 
     Every confirmed line (tier line without " (auto)"; the owner's picks are confirmed lines) keeps its names, in
@@ -349,7 +349,9 @@ def check(before: str, after: str, path: pathlib.Path, owner: bool = False, appr
     first name may change in case and in nothing else; every other rule still holds for the line.
     `noted`: picks the owner asked to get their missing quip (owner, 2026-12-14: every pick has one): with owner=True,
     each named line in Bit Flip or Works on my machine that had no note may gain exactly one, directly under it; a
-    `noted` edit is nothing but those note lines (removed, it is the file as it was)."""
+    `noted` edit is nothing but those note lines (removed, it is the file as it was).
+    `quipped`: answers the owner gave a new quip (design/womm/krillion-repick-2026-12-08.md, 2026-12-24): with owner=True, each named line, a pick
+    after the edit, carries exactly one note, whatever it had before; everything else about the line is still held."""
     b, a = Bank(path, before), Bank(path, after)
     recased = recased or {}
     known = {e.name for _, e in b.tiered() if not e.auto}
@@ -378,6 +380,11 @@ def check(before: str, after: str, path: pathlib.Path, owner: bool = False, appr
         stripped = "\n".join(l for l in after.split("\n") if l not in new_notes)
         if stripped != before:
             raise BankEditError(f"{path.name}: a noted edit may only add the notes, nothing else")
+    if quipped:
+        one = {e.name for s in OWNER for e in a.sections.get(s, []) if sum(bool(NOTE.match(x)) for x in e.notes) == 1}
+        if not owner or noted or not quipped <= one:
+            raise BankEditError(f"{path.name}: quipped names {sorted(quipped - one)} are not picks with one note, or "
+                                f"owner=False, or mixed with noted")
     tier_keys = {norm(n) for _, e in a.tiered() for n in e.names}
     for s, e in b.tiered():
         if e.name in released and e.name not in after_by_name:
@@ -407,6 +414,8 @@ def check(before: str, after: str, path: pathlib.Path, owner: bool = False, appr
         notes = [x for x in e.notes if not NOTE.match(x)] if demoted else e.notes
         if e.name in noted and s2 == s and len(e2.notes) == len(e.notes) + 1 and NOTE.match(e2.notes[0]):
             notes = [e2.notes[0], *e.notes]  # the one note it was asked to gain, directly under it
+        if e.name in quipped:  # its note is the owner's new quip; its other comment lines stay
+            notes = [x for x in e2.notes if NOTE.match(x)] + [x for x in e.notes if not NOTE.match(x)]
         if demoted and e2.notes != notes and e2.notes == e.notes:
             raise BankEditError(f"{path.name}: pick {e.name!r} left {s} with its note: a note outside Bit Flip and "
                                 f"Works on my machine is never shown, so it goes with the pick")
@@ -762,7 +771,7 @@ def write(path: pathlib.Path, before: str, after: str, *, renames: dict[str, str
           owner: bool = False, index: bool = True, held: bool = False, approved: frozenset[str] = frozenset(),
           released: frozenset[str] = frozenset(), recased: dict[str, str] | None = None,
           evidence: dict[str, list[dict]] | None = None, inbox_renames: dict[str, str] | None = None,
-          noted: frozenset[str] = frozenset()) -> list[str]:
+          noted: frozenset[str] = frozenset(), quipped: frozenset[str] = frozenset()) -> list[str]:
     """Check and write one bank file edit, then keep bank/links and bank/search keyed to its tiers and
     measure/<id>/inbox-evidence.json to its lines. `before` is the text the edit was made from (a different file on
     disk is a stale edit). `evidence`: where the lines this edit puts in the Inbox were found (bank.evidence); every
@@ -774,7 +783,7 @@ def write(path: pathlib.Path, before: str, after: str, *, renames: dict[str, str
     with (contextlib.nullcontext() if held else bank_lock()):
         if path.read_text() != before:
             raise BankEditError(f"{path.name}: the file changed since it was read: redo the edit on the new file")
-        check(before, after, path, owner, approved, released, recased, noted)
+        check(before, after, path, owner, approved, released, recased, noted, quipped)
         old = {e.name for _, e in Bank(path, before).tiered()}
         new = {e.name for _, e in Bank(path, after).tiered()}
         for o, n in renames.items():

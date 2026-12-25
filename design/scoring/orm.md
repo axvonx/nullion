@@ -6,11 +6,11 @@
 |---|---|---|---|
 | off-by-one | 1 (1%) | 1 | 0 |
 | npe | 21 (13%) | 21 | 0 |
-| leak | 53 (32%) | 40 | 0 |
-| race | 12 (7%) | 42 | 0 |
-| heisenbug | 79 (48%) | 62 | 0 |
+| leak | 53 (32%) | 53 | 0 |
+| race | 12 (7%) | 12 | 0 |
+| heisenbug | 79 (48%) | 79 | 0 |
 
-Same tier as today: 106/166 (64%).
+Same tier as today: 166/166 (100%).
 
 ## Off-by-one (1)
 
@@ -30,6 +30,6 @@ Class::DBI 1.3 [0c 15q 0f 0s 0p], SQLBoiler 1.2 [0c 26q 3f 0s 0p], Ormar 1.2 [0c
 
 ## Heisenbug (79)
 
-Yii ActiveRecord 1.9 [0c 0q 0f 0s 0p], CakePHP ORM 1.9 [0c 0q 0f 0s 0p], Beam 1.9 [0c 0q 1f 0s 0p], Sequel 1.8 [0c 0q 1f 0s 0p], Peewee 1.7 [0c 0q 1f 0s 0p], Ent 1.6 [0c 0q 1f 0s 2p], Pop 1.6 [0c 0q 0f 0s 0p], Squeal 1.6 [0c 0q 0f 0s 0p], Slick 1.5 [0c 0q 0f 0s 0p], Waterline 1.5 [0c 0q 1f 0s 0p], Objectify 1.5 [0c 0q 0f 0s 0p], Odoo ORM 1.4 [0c 1q 0f 0s 0p], DataMapper 1.4 [232c 0q 0f 0s 0p], Bookshelf 1.4 [0c 0q 1f 0s 0p], Drift 1.3 [0c 0q 5f 0s 0p], Persistent 1.3 [0c 0q 0f 0s 0p], Exposed 1.3 [0c 0q 0f 0s 1p], Beego ORM 1.2 [0c 0q 0f 0s 0p], SubSonic 1.2 [0c 0q 5f 0s 0p], RedBeanPHP 1.2 [0c 0q 0f 0s 1p], Lucid 1.2 [0c 0q 1f 0s 0p], Piccolo 1.1 [0c 0q 2f 0s 0p], xUtils3 1.1 [0c 0q 0f 0s 0p], RepoDb 1.1 [0c 8q 0f 0s 0p], DevExpress XPO 1.1 [0c 0q 0f 0s 0p], SqlSugar 1.1 [0c 0q 0f 0s 0p], Prisma Client Go 1.1 [0c 0q 0f 0s 0p], Beanie 1.0 [0c 0q 1f 0s 0p], XORM 1.0* [0c 0q 0f 0s 1p], FreeSql 1.0 [0c 0q 0f 0s 2p], Morphia 1.0 [0c 0q 1f 0s 0p], ODB 1.0 [0c 0q 0f 0s 0p], sqlite_orm 0.9 [0c 0q 5f 0s 0p], Bun 0.9 [0c 0q 0f 0s 0p], upper/db 0.9 [0c 0q 0f 0s 0p], Castor 0.8 [11c 0q 0f 0s 0p], Requery 0.8 [0c 0q 0f 0s 0p], Cycle ORM 0.8 [0c 0q 0f 0s 0p], Analogue 0.8 [0c 0q 0f 0s 0p], Enterprise Objects Framework 0.8 [0c 0q 0f 0s 1p], rbatis 0.8 [0c 0q 0f 0s 0p], Mito 0.8 [0c 0q 0f 0s 0p], Ktorm 0.7 [0c 9q 0f 0s 0p], Orator 0.7 [0c 0q 0f 0s 0p], Floor 0.7 [0c 0q 0f 0s 0p], Atlas.Orm 0.6 [0c 0q 0f 0s 0p], TMS Aurelius 0.6 [0c 0q 0f 0s 0p], GLORP 0.6 [0c 0q 0f 0s 7p], DBvolution 0.6 [0c 0q 0f 0s 0p], InstantObjects 0.6 [0c 7q 0f 0s 0p], QxOrm 0.5 [0c 9q 2f 0s 0p], Spot2 0.5 [0c 0q 0f 0s 0p], qbs 0.5 [0c 0q 0f 0s 0p], Apache OJB 0.5 [49c 0q 0f 0s 0p], OpenRecord 0.5 [0c 0q 0f 0s 0p], CocoBase 0.5 [0c 0q 0f 0s 0p], Orange ORM 0.5 [0c 0q 0f 0s 1p], minidb 0.5 [0c 0q 2f 0s 0p], Toucan 0.5 [0c 0q 0f 0s 0p], Apache Empire-db 0.5 [0c 0q 0f 0s 0p] ...
+Yii ActiveRecord 1.9 [0c 0q 0f 0s 0p], CakePHP ORM 1.9 [0c 0q 0f 0s 0p], Beam 1.9 [0c 0q 1f 0s 0p], Sequel 1.8 [0c 0q 1f 0s 0p], Peewee 1.7 [0c 0q 1f 0s 0p], Ent 1.6 [0c 0q 1f 0s 2p], Pop 1.6 [0c 0q 0f 0s 0p], Squeal 1.6 [0c 0q 0f 0s 0p], Slick 1.5 [0c 0q 0f 0s 0p], Waterline 1.5 [0c 0q 1f 0s 0p], Objectify 1.5 [0c 0q 0f 0s 0p], Odoo ORM 1.4 [0c 1q 0f 0s 0p], DataMapper 1.4 [232c 0q 0f 0s 0p], Bookshelf 1.4 [0c 0q 1f 0s 0p], Drift 1.3 [0c 0q 5f 0s 0p], Persistent 1.3 [0c 0q 0f 0s 0p], Exposed 1.3 [0c 0q 0f 0s 1p], Beego ORM 1.2 [0c 0q 0f 0s 0p], SubSonic 1.2 [0c 0q 5f 0s 0p], Lucid 1.2 [0c 0q 1f 0s 0p], RedBeanPHP 1.2 [0c 0q 0f 0s 1p], Piccolo 1.1 [0c 0q 2f 0s 0p], xUtils3 1.1 [0c 0q 0f 0s 0p], RepoDb 1.1 [0c 8q 0f 0s 0p], DevExpress XPO 1.1 [0c 0q 0f 0s 0p], SqlSugar 1.1 [0c 0q 0f 0s 0p], Prisma Client Go 1.1 [0c 0q 0f 0s 0p], XORM 1.0* [0c 0q 0f 0s 1p], FreeSql 1.0 [0c 0q 0f 0s 2p], Beanie 1.0 [0c 0q 1f 0s 0p], Morphia 1.0 [0c 0q 1f 0s 0p], ODB 1.0 [0c 0q 0f 0s 0p], sqlite_orm 0.9 [0c 0q 5f 0s 0p], Bun 0.9 [0c 0q 0f 0s 0p], upper/db 0.9 [0c 0q 0f 0s 0p], Castor 0.8 [11c 0q 0f 0s 0p], Requery 0.8 [0c 0q 0f 0s 0p], Analogue 0.8 [0c 0q 0f 0s 0p], Cycle ORM 0.8 [0c 0q 0f 0s 0p], Enterprise Objects Framework 0.8 [0c 0q 0f 0s 1p], rbatis 0.8 [0c 0q 0f 0s 0p], Mito 0.8 [0c 0q 0f 0s 0p], Orator 0.7 [0c 0q 0f 0s 0p], Ktorm 0.7 [0c 9q 0f 0s 0p], Floor 0.7 [0c 0q 0f 0s 0p], Atlas.Orm 0.6 [0c 0q 0f 0s 0p], GLORP 0.6 [0c 0q 0f 0s 7p], TMS Aurelius 0.6 [0c 0q 0f 0s 0p], DBvolution 0.6 [0c 0q 0f 0s 0p], InstantObjects 0.6 [0c 7q 0f 0s 0p], Spot2 0.5 [0c 0q 0f 0s 0p], QxOrm 0.5 [0c 9q 2f 0s 0p], qbs 0.5 [0c 0q 0f 0s 0p], Apache OJB 0.5 [49c 0q 0f 0s 0p], OpenRecord 0.5 [0c 0q 0f 0s 0p], CocoBase 0.5 [0c 0q 0f 0s 0p], minidb 0.5 [0c 0q 2f 0s 0p], Orange ORM 0.5 [0c 0q 0f 0s 1p], Toucan 0.5 [0c 0q 0f 0s 0p], go-queryset 0.5 [0c 0q 0f 0s 0p] ...
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars, Hacker News people]

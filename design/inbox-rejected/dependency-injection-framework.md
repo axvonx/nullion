@@ -29,3 +29,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Effect | https://github.com/effect-ts/effect (suggested: race) — Effect-system library; its DI is one secondary feature
 - https://github.com/go-masonry/mortar (suggested: heisenbug) — URL only; a Go framework built on Uber fx
 - Iris | https://github.com/kataras/iris (suggested: race) — Go web framework; its DI is a built-in handler feature
+
+## 2026-12-25
+
+- Deepkit (suggested: heisenbug) — the precision check: Deepkit is a general TypeScript framework; the source line does not name it as a DI framework, and its DI is built in without a separate name.
+- Frint | https://github.com/frintjs/frint (suggested: heisenbug) — the precision check: Frint is a modular JavaScript framework. The source line does not describe it as DI, and it is not primarily known as a DI container.
+- CDI (suggested: leak) — the precision check: CDI (Contexts and Dependency Injection for Java) is a specification, not a named framework or container; the scope accepts standards-based containers by their implementation (Weld for CDI), and the bank already has Weld. It is also an abbreviation or alias of the standard that Weld implements. Evidence is only model memory plus a disambiguation page. If it were kept, the leak tier would be too deep, since many Java developers know CDI.

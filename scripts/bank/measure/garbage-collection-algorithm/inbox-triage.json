@@ -29,6 +29,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:43 UTC",
    "why": "Runtime's named generational mark-compact collector, documented by Microsoft."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "the precision check: A runtime's own collector as a product, not a named algorithm; it is a generational mark-compact design, so it is covered by those kinds."
   }
  ],
  "ART Concurrent Copying": [
@@ -276,6 +283,14 @@
    "verdict": "alias",
    "when": "2026-12-23 03:43 UTC",
    "why": "Java RMI's distributed GC is the canonical lease-based distributed collector implementation."
+  },
+  {
+   "of": "Lease-based garbage collection",
+   "outcome": "aliased to Lease-based garbage collection",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "Java RMI's distributed GC is the canonical lease-based distributed collector implementation."
   }
  ],
  "Jonkers compaction": [
@@ -392,6 +407,13 @@
    "verdict": "alias",
    "when": "2026-12-23 03:43 UTC",
    "why": "Same as Morris sliding compaction listed in scope."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "Morris's 1978 threaded compaction algorithm; scope names it explicitly."
   }
  ],
  "Mostly parallel collection": [

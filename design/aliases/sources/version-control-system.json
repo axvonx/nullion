@@ -213,6 +213,25 @@
     "Concurrent Versioning System"
    ]
   },
+  "Darcs": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "lead": "<b>Darcs</b> is a distributed version control system created by David Roundy. Key features include the ability to choose which changes to accept from other repositories, interaction with either other local (on-disk) repositories or remote repositories via SSH, HTTP, or email, and an unusually interactive interface. The developers also emphasize the use of advanced software tools for verifying correctness: the expressive type system of the functional programming language Haskell enforces some properties, and randomized testing via QuickCheck verifies many others.  The name is a recursive acronym for <b>Darcs Advanced Revision Control System</b>.",
+   "missing": false,
+   "qid": "Q204377",
+   "redirects": {
+    "DARCS": [
+     "Redirects from other capitalisations"
+    ],
+    "David's Advanced Revision Control System": [],
+    "Patch theory": [],
+    "Theory of patches": []
+   },
+   "title": "Darcs",
+   "wikidata": [
+    "Darcs Advanced Revision Control System"
+   ]
+  },
   "Data version control": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -862,12 +881,26 @@
    "redirect": true,
    "to": "CVSNT"
   },
+  "Darcs Advanced Revision Control System": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Data versioning": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "Data version control"
+  },
+  "David's Advanced Revision Control System": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Darcs"
   },
   "ENVY": {
    "disambiguation": false,
@@ -980,6 +1013,13 @@
    "redirect": true,
    "to": "IBM DevOps Code ClearCase"
   },
+  "IBM Synergy": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Ident": {
    "disambiguation": true,
    "fetched": "2026-12-21",
@@ -1002,6 +1042,13 @@
    ],
    "redirect": true,
    "to": "Git"
+  },
+  "Librarian": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "Librarian"
   },
   "Lifecycle Manager": {
    "disambiguation": false,
@@ -1100,6 +1147,13 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "Patch theory": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Darcs"
   },
   "Perforce Software": {
    "disambiguation": false,
@@ -1252,6 +1306,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Apache Subversion"
+  },
+  "Theory of patches": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Darcs"
   },
   "Tom Lord's Arch": {
    "disambiguation": false,

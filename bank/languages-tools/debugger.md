@@ -6,8 +6,10 @@ id: debugger · domain: languages-tools · status: approved
 - gdb | gdb-multiarch | GNU Debugger (auto)
 
 ## Works on my machine
-- SoftICE
-  note: the kernel debugger of choice for people whose bug was the license check.
+- printf
+  note: the debugger everyone actually uses.
+- rubber duck
+  note: quack.
 
 ## Null pointer exception
 - Firebug | firefox-firebug (auto)
@@ -22,7 +24,7 @@ id: debugger · domain: languages-tools · status: approved
 - DEBUG | DEBUG.EXE | Dos debug (auto)
 - CodeView | Microsoft CodeView | MS CodeView (auto)
 - ADB (auto)
-- crash (auto)
+- crash | Linux crash utility (auto)
 - Chrome DevTools | Chrome Developer Tools (auto)
 - Firefox Developer Tools | Firefox DevTools (auto)
 - Cheat Engine (auto)
@@ -156,11 +158,11 @@ id: debugger · domain: languages-tools · status: approved
 - BGB (auto)
 - C-SPY | IAR C-SPY (auto)
 - Cortex-Debug (auto)
-- IBM Debug Tool (auto)
+- IBM Debug Tool | IBM Debug for z/OS | IBM z/OS Debugger (auto)
 - MULTI | Green Hills MULTI (auto)
 - OpenVMS Debugger | VMS Debugger (auto)
 - PIX | PIX for Windows (auto)
-- SOS (auto)
+- SOS | Son of Strike (auto)
 - No$GBA (auto)
 - ProDG (auto)
 - RemedyBG (auto)
@@ -174,15 +176,11 @@ id: debugger · domain: languages-tools · status: approved
 - CDB | Microsoft Console Debugger (auto)
 - Intel Distribution for GDB | Intel GDB (auto)
 - NTSD | NT Symbolic Debugger (auto)
+- SoftICE | NuMega SoftICE (auto)
 
 ## Bit Flip
 - acid
   note: Acid, Phil Winterbottom's debugger for Plan 9 from Bell Labs, is itself a programming language: users debug by writing programs in the Acid language, and the stack traces and breakpoints are library functions written in Acid.
 
 ## Inbox
-- Bochs (suggested: race)
-- Script Debugger (suggested: race)
 - AFD (suggested: heisenbug)
-- IBM Debug for z/OS (suggested: heisenbug)
-- IBM z/OS Debugger (suggested: race)
-- NVIDIA Nsight (suggested: heisenbug)

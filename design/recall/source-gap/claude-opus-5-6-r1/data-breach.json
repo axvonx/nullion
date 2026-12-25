@@ -1,0 +1,597 @@
+{
+ "cid": "data-breach",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Consumer websites, apps, games and forums with dumped user databases",
+   "why": "Wikipedia lists and categories favour incidents with news coverage or their own article, while most site-level account dumps are only catalogued by breach-notification services.",
+   "answers": [
+    {
+     "name": "Canva",
+     "aliases": [
+      "Canva 2019"
+     ]
+    },
+    {
+     "name": "MyFitnessPal",
+     "aliases": [
+      "Under Armour",
+      "MyFitnessPal 2018"
+     ]
+    },
+    {
+     "name": "Dubsmash",
+     "aliases": []
+    },
+    {
+     "name": "Zynga",
+     "aliases": [
+      "Words With Friends"
+     ]
+    },
+    {
+     "name": "Neopets",
+     "aliases": []
+    },
+    {
+     "name": "Last.fm",
+     "aliases": [
+      "Lastfm"
+     ]
+    },
+    {
+     "name": "Disqus",
+     "aliases": []
+    },
+    {
+     "name": "Wattpad",
+     "aliases": []
+    },
+    {
+     "name": "Bitly",
+     "aliases": [
+      "bit.ly"
+     ]
+    },
+    {
+     "name": "Kickstarter",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://haveibeenpwned.com/api/v3/breaches",
+     "path": "",
+     "why": "full JSON list of breached sites"
+    },
+    {
+     "kind": "url",
+     "ref": "https://haveibeenpwned.com/PwnedWebsites",
+     "path": "",
+     "why": "same list as a readable page"
+    }
+   ]
+  },
+  {
+   "kind": "Credential compilations, combolists and stealer-log dumps",
+   "why": "These have no victim organization, so lists organized by hacked entity mostly leave them out.",
+   "answers": [
+    {
+     "name": "Exploit.in",
+     "aliases": [
+      "Exploit.In combolist"
+     ]
+    },
+    {
+     "name": "Anti Public",
+     "aliases": [
+      "Anti Public Combo List"
+     ]
+    },
+    {
+     "name": "Naz.API",
+     "aliases": [
+      "Naz API"
+     ]
+    },
+    {
+     "name": "Compilation of Many Breaches",
+     "aliases": [
+      "COMB"
+     ]
+    },
+    {
+     "name": "Mother of All Breaches",
+     "aliases": [
+      "MOAB"
+     ]
+    },
+    {
+     "name": "RockYou2024",
+     "aliases": [
+      "RockYou 2024"
+     ]
+    },
+    {
+     "name": "Onliner Spambot",
+     "aliases": [
+      "Onliner"
+     ]
+    },
+    {
+     "name": "ALIEN TXTBASE",
+     "aliases": [
+      "Alien Txtbase stealer logs"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://haveibeenpwned.com/api/v3/breaches",
+     "path": "",
+     "why": "includes combolists, spam lists and stealer logs"
+    },
+    {
+     "kind": "local",
+     "ref": "src/seclists/Passwords/Leaked-Databases",
+     "path": "",
+     "why": "password lists named after their leaks"
+    }
+   ]
+  },
+  {
+   "kind": "Exposed databases and buckets at data brokers and data-processing firms",
+   "why": "Accidental exposures are found by researchers rather than attackers, so hacking and cyberattack lists skip them and the firms are often obscure.",
+   "answers": [
+    {
+     "name": "Exactis",
+     "aliases": []
+    },
+    {
+     "name": "Verifications.io",
+     "aliases": [
+      "Verifications IO"
+     ]
+    },
+    {
+     "name": "People Data Labs",
+     "aliases": [
+      "PDL"
+     ]
+    },
+    {
+     "name": "Apollo",
+     "aliases": [
+      "Apollo.io"
+     ]
+    },
+    {
+     "name": "Deep Root Analytics",
+     "aliases": [
+      "RNC voter data leak"
+     ]
+    },
+    {
+     "name": "First American Financial",
+     "aliases": [
+      "First American"
+     ]
+    },
+    {
+     "name": "BlueKai",
+     "aliases": [
+      "Oracle BlueKai"
+     ]
+    },
+    {
+     "name": "Novaestrat",
+     "aliases": [
+      "Ecuador data leak"
+     ]
+    },
+    {
+     "name": "Microsoft Power Apps",
+     "aliases": [
+      "Power Apps leak"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.upguard.com/breaches",
+     "path": "",
+     "why": "index of researcher-found exposures"
+    },
+    {
+     "kind": "url",
+     "ref": "https://haveibeenpwned.com/api/v3/breaches",
+     "path": "",
+     "why": "covers broker and aggregator exposures"
+    },
+    {
+     "kind": "url",
+     "ref": "https://informationisbeautiful.net/visualizations/worlds-biggest-data-breaches-hacks/",
+     "path": "",
+     "why": "large breaches, including accidental exposures"
+    }
+   ]
+  },
+  {
+   "kind": "Healthcare providers, insurers and medical vendors",
+   "why": "US health breaches are enumerated in a regulator's portal and trade press, and only the largest reach general Wikipedia lists.",
+   "answers": [
+    {
+     "name": "Excellus BlueCross BlueShield",
+     "aliases": [
+      "Excellus"
+     ]
+    },
+    {
+     "name": "Community Health Systems",
+     "aliases": [
+      "CHS"
+     ]
+    },
+    {
+     "name": "Banner Health",
+     "aliases": []
+    },
+    {
+     "name": "HCA Healthcare",
+     "aliases": [
+      "HCA"
+     ]
+    },
+    {
+     "name": "American Medical Collection Agency",
+     "aliases": [
+      "AMCA"
+     ]
+    },
+    {
+     "name": "Medical Informatics Engineering",
+     "aliases": [
+      "MIE"
+     ]
+    },
+    {
+     "name": "PharMerica",
+     "aliases": []
+    },
+    {
+     "name": "Welltok",
+     "aliases": []
+    },
+    {
+     "name": "Advocate Health Care",
+     "aliases": [
+      "Advocate Medical Group"
+     ]
+    },
+    {
+     "name": "Kaiser Permanente",
+     "aliases": [
+      "Kaiser"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf",
+     "path": "",
+     "why": "official US health breach register"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.hipaajournal.com/healthcare-data-breach-statistics/",
+     "path": "",
+     "why": "tables of the largest healthcare breaches"
+    }
+   ]
+  },
+  {
+   "kind": "Cloud, SaaS and developer-tool vendor breaches",
+   "why": "These are recorded in security-industry catalogues of supply-chain compromises, while general lists name the downstream victims or omit them.",
+   "answers": [
+    {
+     "name": "LastPass",
+     "aliases": [
+      "LastPass 2022"
+     ]
+    },
+    {
+     "name": "Codecov",
+     "aliases": [
+      "Codecov Bash Uploader"
+     ]
+    },
+    {
+     "name": "CircleCI",
+     "aliases": [
+      "Circle CI"
+     ]
+    },
+    {
+     "name": "Twilio",
+     "aliases": [
+      "0ktapus Twilio breach"
+     ]
+    },
+    {
+     "name": "Mailchimp",
+     "aliases": [
+      "MailChimp"
+     ]
+    },
+    {
+     "name": "Snowflake",
+     "aliases": [
+      "Snowflake customer breaches"
+     ]
+    },
+    {
+     "name": "Salesloft Drift",
+     "aliases": [
+      "Salesloft",
+      "Drift"
+     ]
+    },
+    {
+     "name": "GoAnywhere",
+     "aliases": [
+      "GoAnywhere MFT",
+      "Fortra"
+     ]
+    },
+    {
+     "name": "Cleo",
+     "aliases": [
+      "Cleo Harmony"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "cncf/tag-security",
+     "path": "community/catalog/compromises",
+     "why": "catalogue of supply-chain compromises"
+    },
+    {
+     "kind": "github",
+     "ref": "ramimac/aws-customer-security-incidents",
+     "path": "README.md",
+     "why": "lists cloud customer incidents"
+    }
+   ]
+  },
+  {
+   "kind": "National and regional breaches outside the US",
+   "why": "English-language lists lean toward US companies, so victims known mainly in Asia-Pacific or continental Europe are thinly covered.",
+   "answers": [
+    {
+     "name": "Optus",
+     "aliases": [
+      "Optus 2022"
+     ]
+    },
+    {
+     "name": "Medibank",
+     "aliases": [
+      "Medibank Private"
+     ]
+    },
+    {
+     "name": "Latitude Financial",
+     "aliases": [
+      "Latitude"
+     ]
+    },
+    {
+     "name": "Vastaamo",
+     "aliases": [
+      "Psychotherapy Center Vastaamo"
+     ]
+    },
+    {
+     "name": "SingHealth",
+     "aliases": [
+      "SingHealth 2018"
+     ]
+    },
+    {
+     "name": "Tokopedia",
+     "aliases": []
+    },
+    {
+     "name": "BigBasket",
+     "aliases": [
+      "Big Basket"
+     ]
+    },
+    {
+     "name": "SK Telecom",
+     "aliases": [
+      "SKT"
+     ]
+    },
+    {
+     "name": "Coupang",
+     "aliases": []
+    },
+    {
+     "name": "Bulgarian National Revenue Agency",
+     "aliases": [
+      "Bulgarian NRA",
+      "NAP leak"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.webberinsurance.com.au/data-breaches-list",
+     "path": "",
+     "why": "running list of Australian breaches"
+    },
+    {
+     "kind": "url",
+     "ref": "https://haveibeenpwned.com/api/v3/breaches",
+     "path": "",
+     "why": "international coverage of leaked sites"
+    }
+   ]
+  },
+  {
+   "kind": "Journalistic and whistleblower document leaks",
+   "why": "These are filed as news leaks or journalism projects rather than data breaches or hacking incidents.",
+   "answers": [
+    {
+     "name": "Paradise Papers",
+     "aliases": []
+    },
+    {
+     "name": "Pandora Papers",
+     "aliases": []
+    },
+    {
+     "name": "LuxLeaks",
+     "aliases": [
+      "Luxembourg Leaks",
+      "Lux Leaks"
+     ]
+    },
+    {
+     "name": "Swiss Leaks",
+     "aliases": [
+      "SwissLeaks",
+      "HSBC leak"
+     ]
+    },
+    {
+     "name": "Offshore Leaks",
+     "aliases": []
+    },
+    {
+     "name": "Football Leaks",
+     "aliases": []
+    },
+    {
+     "name": "BlueLeaks",
+     "aliases": [
+      "Blue Leaks"
+     ]
+    },
+    {
+     "name": "Vault 7",
+     "aliases": [
+      "CIA Vault 7"
+     ]
+    },
+    {
+     "name": "FinCEN Files",
+     "aliases": []
+    },
+    {
+     "name": "Suisse Secrets",
+     "aliases": [
+      "Credit Suisse leak"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:News leaks",
+     "path": "",
+     "why": "named leaks with articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/International_Consortium_of_Investigative_Journalists",
+     "path": "",
+     "why": "names the major ICIJ leak projects"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Distributed_Denial_of_Secrets",
+     "path": "",
+     "why": "describes many published datasets"
+    }
+   ]
+  },
+  {
+   "kind": "Payment-card breaches at shops, restaurants and hotels",
+   "why": "Point-of-sale and web-skimming thefts were mostly reported by security journalists and breach registers, and few have their own articles.",
+   "answers": [
+    {
+     "name": "Neiman Marcus",
+     "aliases": []
+    },
+    {
+     "name": "Michaels",
+     "aliases": [
+      "Michaels Stores"
+     ]
+    },
+    {
+     "name": "P.F. Chang's",
+     "aliases": [
+      "PF Changs"
+     ]
+    },
+    {
+     "name": "Hannaford",
+     "aliases": [
+      "Hannaford Brothers"
+     ]
+    },
+    {
+     "name": "Wawa",
+     "aliases": []
+    },
+    {
+     "name": "Sally Beauty",
+     "aliases": []
+    },
+    {
+     "name": "Wendy's",
+     "aliases": [
+      "Wendys"
+     ]
+    },
+    {
+     "name": "Chipotle",
+     "aliases": [
+      "Chipotle Mexican Grill"
+     ]
+    },
+    {
+     "name": "Hyatt",
+     "aliases": [
+      "Hyatt Hotels"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://krebsonsecurity.com/category/data-breaches/",
+     "path": "",
+     "why": "archive that broke many card breaches"
+    },
+    {
+     "kind": "url",
+     "ref": "https://privacyrights.org/data-breaches",
+     "path": "",
+     "why": "US breach chronology covering retail"
+    }
+   ]
+  }
+ ]
+}

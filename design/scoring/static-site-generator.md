@@ -6,11 +6,11 @@
 |---|---|---|---|
 | off-by-one | 1 (0%) | 1 | 0 |
 | npe | 14 (3%) | 14 | 0 |
-| leak | 23 (4%) | 26 | 0 |
-| race | 17 (3%) | 65 | 0 |
-| heisenbug | 482 (90%) | 431 | 0 |
+| leak | 23 (4%) | 23 | 0 |
+| race | 17 (3%) | 17 | 0 |
+| heisenbug | 482 (90%) | 482 | 0 |
 
-Same tier as today: 478/537 (89%).
+Same tier as today: 537/537 (100%).
 
 ## Off-by-one (1)
 
@@ -30,6 +30,6 @@ mdBook 1.8 [0c 3q 33f 0s 35p], Nikola 1.8 [0c 15q 10f 2747s 0p], Antora 1.5 [0c 
 
 ## Heisenbug (482)
 
-Maren 1.9 [0c 0q 0f 0s 0p], Nextra 1.9 [0c 5q 0f 0s 6p], Quartz 1.8 [0c 0q 5f 0s 0p], iles 1.8 [0c 0q 0f 0s 9p], Hepek 1.7 [0c 0q 0f 0s 0p], Antwar 1.6 [0c 0q 0f 0s 0p], Drupan 1.6 [0c 0q 0f 0s 0p], Blo 1.6 [0c 0q 0f 0s 0p], Jus 1.6 [0c 0q 0f 0s 0p], Quarto 1.6 [694c 0q 8f 0s 0p], entu-ssg 1.5 [0c 0q 0f 0s 0p], wb 1.5 [0c 0q 0f 0s 0p], Madoko 1.5 [0c 0q 0f 0s 0p], igal 1.5 [0c 0q 7f 5s 0p], onessg 1.5 [0c 0q 0f 0s 0p], Firn 1.5 [0c 0q 1f 332s 0p], Minimal 1.4 [0c 0q 0f 0s 0p], Slate 1.4 [0c 0q 3f 0s 0p], Gridea 1.3 [0c 0q 3f 0s 0p], Sapper 1.3 [0c 0q 0f 0s 0p], Docpress 1.3 [0c 0q 0f 0s 0p], React Static Site 1.3 [0c 0q 0f 0s 0p], node-jekyll 1.3 [0c 0q 0f 0s 0p], bookdown 1.3 [0c 0q 0f 0s 9p], org-publish 1.2 [0c 0q 0f 0s 10p], Qgoda 1.2 [0c 1q 0f 0s 0p], Lume 1.2 [0c 6q 3f 0s 0p], Bolt 1.2 [0c 0q 0f 0s 0p], 20ful 1.2 [0c 0q 0f 0s 0p], dssg 1.2 [0c 0q 0f 0s 0p], org-static-blog 1.2 [0c 0q 0f 0s 1p], Ago 1.2 [0c 0q 0f 0s 0p], Elsa 1.2 [0c 0q 0f 0s 0p], picossg 1.2 [0c 0q 0f 0s 1p], Poet 1.2 [0c 0q 1f 0s 0p], sessg 1.1 [0c 0q 0f 0s 0p], Bestatic 1.1 [0c 0q 0f 0s 0p], gssg 1.1 [0c 0q 2f 0s 0p], idlisite 1.1 [0c 0q 0f 0s 0p], Zine 1.1 [0c 0q 0f 0s 0p], Nico 1.1 [0c 0q 0f 0s 0p], Hasclunk 1.1 [0c 0q 0f 0s 0p], Waffel 1.1 [0c 0q 0f 0s 0p], Cactus 1.1 [0c 0q 0f 0s 0p], Bridgetown 1.1 [0c 0q 0f 0s 0p], Statue 1.1 [0c 0q 0f 0s 0p], Brunch 1.1 [0c 0q 0f 0s 0p], Yass 1.1 [15c 0q 0f 0s 0p], rawk 1.1 [0c 0q 0f 0s 0p], Pamflet 1.1 [0c 0q 0f 0s 1p], Mangony 1.1 [0c 0q 0f 0s 0p], Nog 1.0 [0c 0q 0f 0s 0p], pagen 1.0 [0c 0q 1f 2s 0p], Greenwood 1.0 [0c 0q 0f 0s 0p], Grow 1.0 [0c 0q 0f 0s 0p], Distill 1.0 [0c 0q 0f 0s 0p], Blatter 1.0 [0c 0q 0f 0s 0p], Ruhoh 1.0 [0c 3q 0f 0s 0p], wmk 1.0 [0c 0q 0f 0s 0p], Sitefi 1.0 [0c 0q 0f 0s 0p] ...
+Maren 1.9 [0c 0q 0f 0s 0p], Nextra 1.9 [0c 5q 0f 0s 6p], Quartz 1.8 [0c 0q 5f 0s 0p], iles 1.8 [0c 0q 0f 0s 9p], Hepek 1.7 [0c 0q 0f 0s 0p], Antwar 1.6 [0c 0q 0f 0s 0p], Drupan 1.6 [0c 0q 0f 0s 0p], Blo 1.6 [0c 0q 0f 0s 0p], Jus 1.6 [0c 0q 0f 0s 0p], Quarto 1.6 [694c 0q 8f 0s 0p], entu-ssg 1.5 [0c 0q 0f 0s 0p], wb 1.5 [0c 0q 0f 0s 0p], Madoko 1.5 [0c 0q 0f 0s 0p], igal 1.5 [0c 0q 7f 5s 0p], onessg 1.5 [0c 0q 0f 0s 0p], Firn 1.5 [0c 0q 1f 332s 0p], Minimal 1.4 [0c 0q 0f 0s 0p], Slate 1.4 [0c 0q 3f 0s 0p], Gridea 1.3 [0c 0q 3f 0s 0p], Sapper 1.3 [0c 0q 0f 0s 0p], Docpress 1.3 [0c 0q 0f 0s 0p], React Static Site 1.3 [0c 0q 0f 0s 0p], node-jekyll 1.3 [0c 0q 0f 0s 0p], bookdown 1.3 [0c 0q 0f 0s 9p], Qgoda 1.2 [0c 1q 0f 0s 0p], org-publish 1.2 [0c 0q 0f 0s 10p], Lume 1.2 [0c 6q 3f 0s 0p], Bolt 1.2 [0c 0q 0f 0s 0p], 20ful 1.2 [0c 0q 0f 0s 0p], dssg 1.2 [0c 0q 0f 0s 0p], org-static-blog 1.2 [0c 0q 0f 0s 1p], Ago 1.2 [0c 0q 0f 0s 0p], Elsa 1.2 [0c 0q 0f 0s 0p], picossg 1.2 [0c 0q 0f 0s 1p], Poet 1.2 [0c 0q 1f 0s 0p], sessg 1.1 [0c 0q 0f 0s 0p], Bestatic 1.1 [0c 0q 0f 0s 0p], gssg 1.1 [0c 0q 2f 0s 0p], idlisite 1.1 [0c 0q 0f 0s 0p], Nico 1.1 [0c 0q 0f 0s 0p], Zine 1.1 [0c 0q 0f 0s 0p], Hasclunk 1.1 [0c 0q 0f 0s 0p], Waffel 1.1 [0c 0q 0f 0s 0p], Cactus 1.1 [0c 0q 0f 0s 0p], Bridgetown 1.1 [0c 0q 0f 0s 0p], Statue 1.1 [0c 0q 0f 0s 0p], Brunch 1.1 [0c 0q 0f 0s 0p], Yass 1.1 [15c 0q 0f 0s 0p], rawk 1.1 [0c 0q 0f 0s 0p], Pamflet 1.1 [0c 0q 0f 0s 1p], Mangony 1.1 [0c 0q 0f 0s 0p], Nog 1.0 [0c 0q 0f 0s 0p], Greenwood 1.0 [0c 0q 0f 0s 0p], Grow 1.0 [0c 0q 0f 0s 0p], pagen 1.0 [0c 0q 1f 2s 0p], Ruhoh 1.0 [0c 3q 0f 0s 0p], wmk 1.0 [0c 0q 0f 0s 0p], Distill 1.0 [0c 0q 0f 0s 0p], Blatter 1.0 [0c 0q 0f 0s 0p], Sitefi 1.0 [0c 0q 0f 0s 0p] ...
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars, Hacker News people]

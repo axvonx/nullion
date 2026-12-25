@@ -1,0 +1,565 @@
+{
+ "cid": "ibm-computer",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Pre-2005 IBM ThinkPad models",
+   "why": "The categories list the ThinkPad line as one article, not the individual IBM-era model numbers players type.",
+   "answers": [
+    {
+     "name": "ThinkPad 700C",
+     "aliases": [
+      "700C"
+     ]
+    },
+    {
+     "name": "ThinkPad 701C",
+     "aliases": [
+      "Butterfly",
+      "ThinkPad Butterfly",
+      "701C"
+     ]
+    },
+    {
+     "name": "ThinkPad 755C",
+     "aliases": [
+      "755C"
+     ]
+    },
+    {
+     "name": "ThinkPad 560",
+     "aliases": []
+    },
+    {
+     "name": "ThinkPad 600",
+     "aliases": []
+    },
+    {
+     "name": "ThinkPad 770",
+     "aliases": []
+    },
+    {
+     "name": "ThinkPad T20",
+     "aliases": [
+      "T20"
+     ]
+    },
+    {
+     "name": "ThinkPad T40",
+     "aliases": [
+      "T40"
+     ]
+    },
+    {
+     "name": "ThinkPad X31",
+     "aliases": [
+      "X31"
+     ]
+    },
+    {
+     "name": "ThinkPad A31",
+     "aliases": [
+      "A31"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_ThinkPad_models",
+     "path": "",
+     "why": "enumerates every ThinkPad model with release years"
+    }
+   ]
+  },
+  {
+   "kind": "Mainframe processor models by number, 1970s-2000s",
+   "why": "The family articles are in the categories, but the numbered processor complexes between System/370 and zSeries mostly sit as sections, not category members.",
+   "answers": [
+    {
+     "name": "IBM 3033",
+     "aliases": [
+      "3033"
+     ]
+    },
+    {
+     "name": "IBM 3081",
+     "aliases": [
+      "3081"
+     ]
+    },
+    {
+     "name": "IBM 3083",
+     "aliases": [
+      "3083"
+     ]
+    },
+    {
+     "name": "IBM 3084",
+     "aliases": [
+      "3084"
+     ]
+    },
+    {
+     "name": "IBM 4341",
+     "aliases": [
+      "4341"
+     ]
+    },
+    {
+     "name": "IBM 4381",
+     "aliases": [
+      "4381"
+     ]
+    },
+    {
+     "name": "IBM 9370",
+     "aliases": [
+      "9370"
+     ]
+    },
+    {
+     "name": "ES/9000",
+     "aliases": [
+      "IBM ES/9000",
+      "Enterprise System/9000"
+     ]
+    },
+    {
+     "name": "IBM z900",
+     "aliases": [
+      "zSeries 900",
+      "z900"
+     ]
+    },
+    {
+     "name": "IBM z990",
+     "aliases": [
+      "zSeries 990",
+      "z990"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/IBM_System/370",
+     "path": "",
+     "why": "lists the 370-architecture processor models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/IBM_Z",
+     "path": "",
+     "why": "table of every z model"
+    }
+   ]
+  },
+  {
+   "kind": "Recent IBM Z and LinuxONE machines",
+   "why": "Recent model-level names (2010s-2025) are rarely given their own category pages and appeared after many list snapshots.",
+   "answers": [
+    {
+     "name": "IBM z196",
+     "aliases": [
+      "zEnterprise 196",
+      "z196"
+     ]
+    },
+    {
+     "name": "IBM zEC12",
+     "aliases": [
+      "zEnterprise EC12",
+      "zEC12"
+     ]
+    },
+    {
+     "name": "IBM z13",
+     "aliases": [
+      "z13"
+     ]
+    },
+    {
+     "name": "IBM z14",
+     "aliases": [
+      "z14"
+     ]
+    },
+    {
+     "name": "IBM z17",
+     "aliases": [
+      "z17"
+     ]
+    },
+    {
+     "name": "IBM z10",
+     "aliases": [
+      "System z10",
+      "z10"
+     ]
+    },
+    {
+     "name": "IBM z9",
+     "aliases": [
+      "System z9",
+      "z9"
+     ]
+    },
+    {
+     "name": "LinuxONE",
+     "aliases": [
+      "IBM LinuxONE",
+      "LinuxONE Emperor",
+      "LinuxONE Rockhopper"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/IBM_Z",
+     "path": "",
+     "why": "model timeline from z900 to z17"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/IBM_LinuxONE",
+     "path": "",
+     "why": "LinuxONE models"
+    }
+   ]
+  },
+  {
+   "kind": "Power Systems server models by number",
+   "why": "The categories hold the Power Systems line article, not the E/S-numbered servers that are named only in tables.",
+   "answers": [
+    {
+     "name": "Power E1080",
+     "aliases": [
+      "IBM Power E1080",
+      "E1080"
+     ]
+    },
+    {
+     "name": "Power E980",
+     "aliases": [
+      "IBM Power E980",
+      "E980"
+     ]
+    },
+    {
+     "name": "Power S922",
+     "aliases": [
+      "S922"
+     ]
+    },
+    {
+     "name": "Power S924",
+     "aliases": [
+      "S924"
+     ]
+    },
+    {
+     "name": "Power S1022",
+     "aliases": [
+      "S1022"
+     ]
+    },
+    {
+     "name": "Power E1050",
+     "aliases": [
+      "E1050"
+     ]
+    },
+    {
+     "name": "Power 750",
+     "aliases": [
+      "IBM Power 750"
+     ]
+    },
+    {
+     "name": "Power 795",
+     "aliases": [
+      "IBM Power 795"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/IBM_Power_Systems",
+     "path": "",
+     "why": "server model tables per POWER generation"
+    }
+   ]
+  },
+  {
+   "kind": "PC and PS/2 machine-type and model numbers",
+   "why": "PCs are listed by marketing name, so the 5150-style type numbers and PS/2 model numbers are missing.",
+   "answers": [
+    {
+     "name": "IBM 5150",
+     "aliases": [
+      "5150"
+     ]
+    },
+    {
+     "name": "IBM 5160",
+     "aliases": [
+      "5160"
+     ]
+    },
+    {
+     "name": "IBM 5170",
+     "aliases": [
+      "5170"
+     ]
+    },
+    {
+     "name": "IBM 5155",
+     "aliases": [
+      "5155"
+     ]
+    },
+    {
+     "name": "IBM PC Convertible",
+     "aliases": [
+      "IBM 5140",
+      "PC Convertible"
+     ]
+    },
+    {
+     "name": "PS/2 Model 30",
+     "aliases": [
+      "Model 30"
+     ]
+    },
+    {
+     "name": "PS/2 Model 50",
+     "aliases": [
+      "Model 50"
+     ]
+    },
+    {
+     "name": "PS/2 Model 70",
+     "aliases": [
+      "Model 70"
+     ]
+    },
+    {
+     "name": "PS/2 Model 80",
+     "aliases": [
+      "Model 80"
+     ]
+    },
+    {
+     "name": "PS/ValuePoint",
+     "aliases": [
+      "ValuePoint"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_IBM_PS/2_models",
+     "path": "",
+     "why": "enumerates every PS/2 model"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame/ibm",
+     "why": "MAME drivers name PC machine types"
+    }
+   ]
+  },
+  {
+   "kind": "Late-1990s and 2000s desktop, workstation and x86 server lines",
+   "why": "IBM's late x86 and workstation brands are split across Lenovo-era and server categories that the harvested ones do not cover.",
+   "answers": [
+    {
+     "name": "NetVista",
+     "aliases": [
+      "IBM NetVista"
+     ]
+    },
+    {
+     "name": "ThinkCentre",
+     "aliases": [
+      "IBM ThinkCentre"
+     ]
+    },
+    {
+     "name": "IntelliStation",
+     "aliases": [
+      "IBM IntelliStation"
+     ]
+    },
+    {
+     "name": "Netfinity",
+     "aliases": [
+      "IBM Netfinity"
+     ]
+    },
+    {
+     "name": "BladeCenter",
+     "aliases": [
+      "IBM BladeCenter"
+     ]
+    },
+    {
+     "name": "IBM PC Server",
+     "aliases": [
+      "PC Server"
+     ]
+    },
+    {
+     "name": "IBM Network Station",
+     "aliases": [
+      "Network Station"
+     ]
+    },
+    {
+     "name": "IBM PC 300",
+     "aliases": [
+      "PC 300"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_IBM_products",
+     "path": "",
+     "why": "mentions these brands in its hardware sections"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/IBM_Personal_Computer",
+     "path": "",
+     "why": "successor-lines section"
+    }
+   ]
+  },
+  {
+   "kind": "Japan-market IBM personal computers",
+   "why": "The sources are English-language categories, while these regional lines are documented mainly in Japanese sources.",
+   "answers": [
+    {
+     "name": "IBM JX",
+     "aliases": [
+      "JX"
+     ]
+    },
+    {
+     "name": "IBM 5550",
+     "aliases": [
+      "Multistation 5550",
+      "5550"
+     ]
+    },
+    {
+     "name": "PS/55",
+     "aliases": [
+      "IBM PS/55",
+      "Personal System/55"
+     ]
+    },
+    {
+     "name": "PS/55note",
+     "aliases": [
+      "PS/55 note"
+     ]
+    },
+    {
+     "name": "IBM 5510",
+     "aliases": [
+      "5510"
+     ]
+    },
+    {
+     "name": "IBM 5540",
+     "aliases": [
+      "5540"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ja.wikipedia.org/wiki/IBM_PS/55",
+     "path": "",
+     "why": "PS/55 models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ja.wikipedia.org/wiki/IBM_5550",
+     "path": "",
+     "why": "Multistation 5550 family"
+    }
+   ]
+  },
+  {
+   "kind": "IBM-built supercomputer installations at other sites",
+   "why": "Named installations at labs and universities are often filed under the host site rather than in the IBM categories.",
+   "answers": [
+    {
+     "name": "Sequoia",
+     "aliases": [
+      "IBM Sequoia"
+     ]
+    },
+    {
+     "name": "Mira",
+     "aliases": [
+      "Mira (supercomputer)"
+     ]
+    },
+    {
+     "name": "JUQUEEN",
+     "aliases": []
+    },
+    {
+     "name": "ASCI Purple",
+     "aliases": []
+    },
+    {
+     "name": "ASCI Blue Pacific",
+     "aliases": [
+      "Blue Pacific"
+     ]
+    },
+    {
+     "name": "MareNostrum",
+     "aliases": []
+    },
+    {
+     "name": "Vulcan",
+     "aliases": [
+      "Vulcan (supercomputer)"
+     ]
+    },
+    {
+     "name": "JUGENE",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Blue_Gene",
+     "path": "",
+     "why": "lists Blue Gene installations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/TOP500",
+     "path": "",
+     "why": "historical top systems by vendor"
+    }
+   ]
+  }
+ ]
+}

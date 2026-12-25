@@ -10,8 +10,8 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 - Bootstrap | Twitter Bootstrap | Bootstrap CSS (auto)
 
 ## Works on my machine
-- MooTools
-  note: it extended Array.prototype so thoroughly that TC39 had to rename flatten to flat. smooshgate, 2018.
+- Vanilla JS
+  note: 0 bytes, and still the fastest framework.
 
 ## Null pointer exception
 - AngularJS | Angular.js | Angular | Angular 2 | Angular 17 | Angular 1 | AngularJS 1 (auto)
@@ -95,7 +95,7 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 - Ant Design Vue | Antd Vue | antdv (auto)
 - Headless UI (auto)
 - Flowbite | Flowbite Design System (auto)
-- Hotwire (auto)
+- Hotwire | Hotwire Turbo (auto)
 - PrimeNG (auto)
 - PrimeVue (auto)
 - BootstrapVue (auto)
@@ -132,6 +132,7 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 - Materialize | Materialize CSS (auto)
 - Lightbox (auto)
 - Cappuccino (auto)
+- MooTools (auto)
 
 ## Race condition
 - Inferno | Inferno.js (auto)
@@ -211,7 +212,7 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 - Rambler (auto)
 - Ray by WeWork | Ray (auto)
 - Reshaped (auto)
-- SAP Fundamental (auto)
+- SAP Fundamental | Fundamental Styles (auto)
 - Scania Digital Design System (auto)
 - Semrush Intergalactic Design System | Intergalactic (auto)
 - Singapore Government Design System | SGDS (auto)
@@ -228,7 +229,7 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 - GOV.UK Design System (auto)
 - NG-ZORRO (auto)
 - Naive UI (auto)
-- Primer | Primer CSS | GitHub Primer (auto)
+- Primer | Primer CSS | GitHub Primer | Primer React (auto)
 - Arco Design | ByteDance Arco Design (auto)
 - Coinbase Design System (auto)
 - Système de design de l'État (DSFR) | French Government Design System (auto)
@@ -240,7 +241,7 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 - Fresh | Deno Fresh (auto)
 - GOV.UK Frontend (auto)
 - Grommet (auto)
-- React Spectrum (auto)
+- React Spectrum | Adobe Spectrum (auto)
 - Turbo (auto)
 - Vant | Vant UI (auto)
 - AWS Cloudscape Design System | Cloudscape (auto)
@@ -282,12 +283,8 @@ id: frontend-ui-library · domain: languages-tools · status: approved
   note: Hyperapp shipped a complete view layer with a virtual DOM and state management in about 1 kB of minified, gzipped JavaScript.
 
 ## Inbox
-- Blockly (suggested: heisenbug)
-- Raphaël (suggested: heisenbug)
-- Primer React (suggested: leak)
 - AT UIKIT (suggested: heisenbug)
 - Adjust Atlas (suggested: heisenbug)
-- Adobe Spectrum (suggested: race)
 - Appear Here Styleguide (suggested: heisenbug)
 - Arena by Dravensoft (suggested: heisenbug)
 - Aurora (Government of Canada) (suggested: heisenbug)
@@ -300,7 +297,6 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 - FutureLearn Pattern Library (suggested: heisenbug)
 - Pajamas (GitLab UI) | GitLab Design System - Pajamas (suggested: leak)
 - GoodBarber Design System (suggested: heisenbug)
-- Hotwire Turbo (suggested: race)
 - IBM Northstar (suggested: heisenbug)
 - Intuit Harmony (suggested: race)
 - JB Design System (suggested: heisenbug)

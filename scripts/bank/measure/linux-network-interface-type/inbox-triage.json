@@ -21,6 +21,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:37 UTC",
    "why": "nl80211 AP interface type, created via iw; a kernel wireless interface type."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: Wi-Fi access point is an nl80211 interface mode, not an ip link type; the source line 'ap interface' is just a mode. Not a kind of device type."
   }
  ],
  "AP/VLAN": [
@@ -45,6 +52,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:37 UTC",
    "why": "Out-of-tree WireGuard fork with its own amneziawg link type, widely used."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: A WireGuard fork/VPN project; its out-of-tree module uses the amneziawg link type but it is not a commonly named kernel type and no source confirms it."
   }
  ],
  "BPQ Ethernet": [
@@ -57,6 +71,14 @@
    "run": "precision check 4/10, second sample 3/10; below 90%: every accepted line reviewed (5 more, 3 more flagged); flagged (stayed in the Inbox): AmneziaWG (A WireGuard fork/VPN project; its out-of-tree module uses the amneziawg link type but it is not a commonly named kernel type and no source confirms it.); KISS (KISS is a TNC framing protocol used via mkiss/line discipline, not a distinct ip link type; Wikipedia article is a namesake (algorithm).); NAN (Wi-Fi Aware NAN is a wireless interface mode/nl80211 iftype, not an ip link type; source lines are just nan data interface fragments.); Fibre Channel (Fibre Channel is a hardware/storage standard; IP over FC exists (fcnet) but it is not an ip link type; out of scope as bus/hardware standard.); WDS (Wireless Distribution System is a wireless operating mode (4-address mode), not a distinct interface type.); KNI (DPDK's Kernel NIC Interface is a DPDK out-of-tree module (rte_kni), deprecated and removed; not a commonly named Linux link type and no source.); LocalTalk (LocalTalk is a real link type (ltalk device, COPS driver) and a Wikipedia article exists, but it is a hardware standard, not a named ip link type in current kernel/iproute2. Under 'physical link types' it could count, but the evidence is weak.); IBSS (IBSS (ad-hoc) is a wireless interface mode in nl80211, not a device type; the source line is a mode.); CIPE (CIPE (cipcb) was an out-of-tree VPN driver, obsolete and not commonly named as an interface type; no source and the Wikipedia hit is a namesake.); IMQ (IMQ was an out-of-tree patch, not mainline, and is largely obsolete; from memory only. Not ip link type, so reject when unsure.); AP (Wi-Fi access point is an nl80211 interface mode, not an ip link type; the source line 'ap interface' is just a mode. Not a kind of device type.); Classical IP over ATM (A protocol/encapsulation (atmarp, clip0 device) from memory only, with no source; not an ip link type and not commonly named.); LANE (ATM LAN Emulation is a protocol layered on ATM; from memory only, no source, and not a named ip link type.); DLCI (A Frame Relay connection identifier is an instance identifier, not an interface type. The interface type is the 'dlci' device in the old frame relay driver, but DLCI itself names an ID/field. Reject.); OCB (OCB is a mac80211 wireless mode (Outside the Context of a BSS), an operating mode of a wlan interface rather than a distinct interface type; no source names it.); KLIPS (KLIPS is Openswan's IPsec stack (out-of-tree) that created ipsec0 devices; it's a stack/implementation, not a link type named by ip link. Unsure it counts and no source line.)",
    "verdict": "alias",
    "when": "2026-12-23 04:37 UTC",
+   "why": "Spoken name of the bpqether device."
+  },
+  {
+   "of": "bpqether",
+   "outcome": "aliased to bpqether",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Spoken name of the bpqether device."
   }
  ],
@@ -82,6 +104,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:37 UTC",
    "why": "Real out-of-tree Crypto IP Encapsulation device type (cipcb)."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: CIPE (cipcb) was an out-of-tree VPN driver, obsolete and not commonly named as an interface type; no source and the Wikipedia hit is a namesake."
   }
  ],
  "CSLIP": [
@@ -116,6 +145,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:37 UTC",
    "why": "Kernel ATM CLIP interface type (atm0)."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: A protocol/encapsulation (atmarp, clip0 device) from memory only, with no source; not an ip link type and not commonly named."
   }
  ],
  "DLCI": [
@@ -128,6 +164,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:37 UTC",
    "why": "Kernel Frame Relay DLCI device, ARPHRD_DLCI link type."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: A Frame Relay connection identifier is an instance identifier, not an interface type. The interface type is the 'dlci' device in the old frame relay driver, but DLCI itself names an ID/field. Reject."
   }
  ],
  "Fibre Channel": [
@@ -140,6 +183,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:37 UTC",
    "why": "Kernel had IP over Fibre Channel link layer and device type."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: Fibre Channel is a hardware/storage standard; IP over FC exists (fcnet) but it is not an ip link type; out of scope as bus/hardware standard."
   }
  ],
  "HIPPI": [
@@ -164,6 +214,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:37 UTC",
    "why": "nl80211 IBSS ad-hoc interface type."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: IBSS (ad-hoc) is a wireless interface mode in nl80211, not a device type; the source line is a mode."
   }
  ],
  "IEEE 1394": [
@@ -188,6 +245,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:37 UTC",
    "why": "Well-known out-of-tree intermediate queueing device type."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: IMQ was an out-of-tree patch, not mainline, and is largely obsolete; from memory only. Not ip link type, so reject when unsure."
   }
  ],
  "IrDA": [
@@ -212,6 +276,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:37 UTC",
    "why": "mkiss KISS protocol creates its own AX.25 devices, like slip."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: KISS is a TNC framing protocol used via mkiss/line discipline, not a distinct ip link type; Wikipedia article is a namesake (algorithm)."
   }
  ],
  "KLIPS": [
@@ -224,6 +295,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:37 UTC",
    "why": "Openswan KLIPS ipsec virtual interface type, out-of-tree."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: KLIPS is Openswan's IPsec stack (out-of-tree) that created ipsec0 devices; it's a stack/implementation, not a link type named by ip link. Unsure it counts and no source line."
   }
  ],
  "KNI": [
@@ -236,6 +314,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:37 UTC",
    "why": "DPDK Kernel NIC Interface creates its own netdev type."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: DPDK's Kernel NIC Interface is a DPDK out-of-tree module (rte_kni), deprecated and removed; not a commonly named Linux link type and no source."
   }
  ],
  "LANE": [
@@ -248,6 +333,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:37 UTC",
    "why": "Kernel ATM LAN Emulation lec interface type."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: ATM LAN Emulation is a protocol layered on ATM; from memory only, no source, and not a named ip link type."
   }
  ],
  "LocalTalk": [
@@ -260,6 +352,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:37 UTC",
    "why": "Kernel ltalk devices, ARPHRD_LOCALTLK link type."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: LocalTalk is a real link type (ltalk device, COPS driver) and a Wikipedia article exists, but it is a hardware standard, not a named ip link type in current kernel/iproute2. Under 'physical link types' it could count, but the evidence is weak."
   }
  ],
  "NAN": [
@@ -272,6 +371,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:37 UTC",
    "why": "nl80211 NAN interface type."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: Wi-Fi Aware NAN is a wireless interface mode/nl80211 iftype, not an ip link type; source lines are just nan data interface fragments."
   }
  ],
  "OCB": [
@@ -284,6 +390,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:37 UTC",
    "why": "nl80211 OCB interface type."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: OCB is a mac80211 wireless mode (Outside the Context of a BSS), an operating mode of a wlan interface rather than a distinct interface type; no source names it."
   }
  ],
  "P2P-device": [
@@ -318,6 +431,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:37 UTC",
    "why": "nl80211 WDS interface type."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: Wireless Distribution System is a wireless operating mode (4-address mode), not a distinct interface type."
   }
  ],
  "bnep": [

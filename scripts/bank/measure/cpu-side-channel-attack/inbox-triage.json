@@ -274,6 +274,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:44 UTC",
    "why": "DrK/DrOWN... DrOWN of TLB is real: Gras et al. 'TLB;DR'? uncertain naming."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "the precision check: No known attack with this name; DROWN is a TLS attack. Unsure it exists, likely invented."
   }
  ],
  "Data Bounce": [
@@ -420,6 +427,16 @@
    "verdict": "unsure",
    "when": "2026-12-24 17:44 UTC",
    "why": "Cannot tell whether Haruspex is a named attack or an analysis tool."
+  },
+  {
+   "first_why": "Haruspex is a 2023 tool/technique for finding Spectre gadgets; may be a tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "Cannot tell whether Haruspex is a named attack or an analysis tool."
   }
  ],
  "High-order differential power analysis": [
@@ -523,6 +540,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:44 UTC",
    "why": "Leaky.page: real 2021 Google Spectre browser proof-of-concept."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "the precision check: Leaky.page is the website/PoC for browser Spectre exploit demonstration (Google), not a distinct attack name; the attack is Spectre."
   }
  ],
  "Load+Reload": [
@@ -573,6 +597,16 @@
    "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Leaky.page (Leaky.page is the website/PoC for browser Spectre exploit demonstration (Google), not a distinct attack name; the attack is Spectre.); DROWN of TLB (No known attack with this name; DROWN is a TLS attack. Unsure it exists, likely invented.); Percival's hyper-threading cache attack (This is a descriptive label built from the author's name, not a name experts use. The paper is titled 'Cache Missing for Fun and Profit', so this reads as a prose description rather than a named attack.)",
    "verdict": "unsure",
    "when": "2026-12-24 17:44 UTC",
+   "why": "Unknown name with no source or lookup to verify"
+  },
+  {
+   "first_why": "Unknown name; possibly a LoongArch attack, can't verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:16 UTC",
    "why": "Unknown name with no source or lookup to verify"
   }
  ],
@@ -735,6 +769,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:44 UTC",
    "why": "Real 2005 cache attack; named like the scope's Bernstein's AES cache-timing example."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "the precision check: This is a descriptive label built from the author's name, not a name experts use. The paper is titled 'Cache Missing for Fun and Profit', so this reads as a prose description rather than a named attack."
   }
  ],
  "Post-Barrier Spectre": [
@@ -831,6 +872,16 @@
    "verdict": "unsure",
    "when": "2026-12-24 17:44 UTC",
    "why": "Possibly a benchmark target label in the paper, not an attack"
+  },
+  {
+   "first_why": "RSA-PAD unclear; possibly a padding oracle attack, which is out of scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "Possibly a benchmark target label in the paper, not an attack"
   }
  ],
  "Reload+Refresh": [
@@ -912,6 +963,13 @@
    "verdict": "alias",
    "when": "2026-12-24 17:44 UTC",
    "why": "Rogue System Register Read; CVE-2018-3640 line is a markdown fragment, name Spectre v3a."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "Disclosed transient-execution variant, Rogue System Register Read (CVE-2018-3640)."
   }
  ],
  "Spectre variant 2": [
@@ -940,6 +998,14 @@
    "verdict": "alias",
    "when": "2026-12-24 17:44 UTC",
    "why": "Spectre-BTB is Canella et al.'s name for Spectre v2."
+  },
+  {
+   "of": "Spectre v2",
+   "outcome": "aliased to Spectre v2",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "Canella et al.'s systematic name for Branch Target Injection."
   }
  ],
  "Spectre-BTB-SA-IP and Spectre-BTB-SA-OP": [
@@ -1143,6 +1209,16 @@
    "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Leaky.page (Leaky.page is the website/PoC for browser Spectre exploit demonstration (Google), not a distinct attack name; the attack is Spectre.); DROWN of TLB (No known attack with this name; DROWN is a TLS attack. Unsure it exists, likely invented.); Percival's hyper-threading cache attack (This is a descriptive label built from the author's name, not a name experts use. The paper is titled 'Cache Missing for Fun and Profit', so this reads as a prose description rather than a named attack.)",
    "verdict": "unsure",
    "when": "2026-12-24 17:44 UTC",
+   "why": "Unknown named attack; no source; thermal CPU channels exist but name unverified."
+  },
+  {
+   "first_why": "ThermalBleed: uncertain whether a real named attack; thermal side-channels exist.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:16 UTC",
    "why": "Unknown named attack; no source; thermal CPU channels exist but name unverified."
   }
  ],

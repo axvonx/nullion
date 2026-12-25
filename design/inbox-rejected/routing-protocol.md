@@ -27,3 +27,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-23, taken out of play by accepted-audit.py
 
 - batman-adv | B.A.T.M.A.N. Advanced — Linux kernel implementation of B.A.T.M.A.N., i.e. routing software, not a protocol
+
+## 2026-12-25
+
+- MORE | MORE protocol (suggested: heisenbug) — the precision check: MORE protocol on Wikipedia is MAC-independent Opportunistic Routing & Encoding, which is a network-coding-based opportunistic routing scheme for wireless mesh networks. Yet the listed name 'MORE' is ambiguous and the evidence page is a disambiguation. It is closer to a forwarding/coding scheme than a protocol exchanging routing info to build forwarding tables.

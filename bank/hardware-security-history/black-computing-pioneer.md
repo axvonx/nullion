@@ -83,7 +83,7 @@ id: black-computing-pioneer · domain: hardware-security-history · status: appr
 - Bryan Liles (auto)
 - Catt Small (auto)
 - Clarisse Iribagiza (auto)
-- Deborah Raji (auto)
+- Deborah Raji | Inioluwa Deborah Raji (auto)
 - Erica Baker (auto)
 - Ethel Cofie (auto)
 - Ire Aderinokun (auto)
@@ -116,11 +116,4 @@ id: black-computing-pioneer · domain: hardware-security-history · status: appr
   note: Clarence 'Skip' Ellis was the first African American to earn a PhD in computer science (University of Illinois, 1969), and he co-developed operational transformation (GROVE, 1989), the technique behind real-time collaborative editors like Google Docs.
 
 ## Inbox
-- Felecia Davis (suggested: heisenbug)
 - Ola B. Watford (suggested: heisenbug)
-- Ulrica Wilson (suggested: heisenbug)
-- Otis Boykin (suggested: leak)
-- Inioluwa Deborah Raji (suggested: race)
-- John Stanley Ford (suggested: heisenbug)
-- Shakir Mohamed (suggested: race)
-- Xalavier Nelson Jr. (suggested: heisenbug)

@@ -200,6 +200,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/keyboard-layout.md: 24.
 - Left for you in the Inbox: 47 (35 unsure, 0 proposed aliases, 12 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-25 05:12 UTC (Sonnet; its 2 unsure to Opus, which answered 2; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (27): Lithuanian IBM -> Lithuanian, Diktor VoronovMod -> Diktor, Gallium-NL -> Gallium, GralmakS -> Gralmak, ISRT_Angle -> ISRT, QWERTZ (German) -> QWERTZ, BEAKL 19 bis -> BEAKL, Colemak-DHk ISO -> Colemak-DHk, Gallium Angle -> Gallium, Gallium v2 -> Gallium, gallium_v2_matrix -> Gallium, Graphite Angle -> Graphite, graphite_angle_kp -> Graphite, graphite_angle_vc -> Graphite, graphite_matrix -> Graphite, handsdown_neu_inverted -> Handsdown Neu, kuntem-jq -> kuntum, Middlemak-NH -> middlemak, Panini Wide -> Panini, Pine v1 -> Pine, Pine v4 -> Pine, saiga-e -> saiga, Vylet v4 -> Vylet, Whorf 6 -> Whorf, whorfmax -> Whorf, whorfmax_ortho -> Whorf, xenia_alt -> xenia.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/keyboard-layout.md: 0.
+- Left for you in the Inbox: 20 (9 unsure, 0 proposed aliases, 11 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## keyboard-layout
 _Name a keyboard layout_
 

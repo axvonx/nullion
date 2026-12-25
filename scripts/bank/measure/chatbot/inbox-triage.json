@@ -26,6 +26,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:02 UTC",
    "why": "Google's named conversational AI chat mode in Search, multi-turn dialogue product"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Google Search AI feature, not a named chatbot product; a search feature rather than a conversational agent with its own name."
   }
  ],
  "Aider": [
@@ -87,6 +94,14 @@
    "verdict": "alias",
    "when": "2026-12-22 19:02 UTC",
    "why": "Another name for IKEA's Anna."
+  },
+  {
+   "of": "Anna",
+   "outcome": "aliased to Anna",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Another name for IKEA's Anna."
   }
  ],
  "Ask Jenn": [
@@ -96,6 +111,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
    "verdict": "alias",
    "when": "2026-12-22 19:02 UTC",
+   "why": "Alaska Airlines' Jenn, also called Ask Jenn."
+  },
+  {
+   "of": "Jenn",
+   "outcome": "aliased to Jenn",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "Alaska Airlines' Jenn, also called Ask Jenn."
   }
  ],
@@ -189,6 +212,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:02 UTC",
    "why": "Anthropic's conversational coding agent, a distinct product; listed on Wikipedia's chatbot list"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry."
   }
  ],
  "Cline": [
@@ -233,6 +263,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:02 UTC",
    "why": "Cluely is a named real-time AI assistant product"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Wikipedia describes Cluely as a company; its product is a cheating/meeting assistant overlay, not clearly a conversational chatbot. Line is a company description."
   }
  ],
  "Converse": [
@@ -427,6 +464,13 @@
    "verdict": "alias",
    "when": "2026-12-22 19:02 UTC",
    "why": "Model name; Z.ai chat product, GLM only a model. Unsure whether Z.ai is in category."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "GLM 5.2 is a versioned model name; Z.ai's chat product is Z.ai."
   }
  ],
  "Gemini Code Assist": [
@@ -460,6 +504,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Claude Code (Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.)",
    "verdict": "alias",
    "when": "2026-12-22 19:02 UTC",
+   "why": "Chat feature of GitHub Copilot."
+  },
+  {
+   "of": "GitHub Copilot",
+   "outcome": "aliased to GitHub Copilot",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "Chat feature of GitHub Copilot."
   }
  ],
@@ -526,6 +578,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:02 UTC",
    "why": "Listed in German Wikipedia's list of chatbots; Internxt's AI chat assistant"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Only evidence is a German list line with no article. Unsure it is a distinct named chatbot rather than a feature of the Internxt storage service, so reject."
   }
  ],
  "JUPITER": [
@@ -688,6 +747,14 @@
    "verdict": "alias",
    "when": "2026-12-22 19:02 UTC",
    "why": "Variant in Meta's Muse family; listed among chatbots"
+  },
+  {
+   "of": "Muse",
+   "outcome": "aliased to Muse",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Variant in Meta's Muse family; listed among chatbots"
   }
  ],
  "Musio": [
@@ -762,6 +829,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:02 UTC",
    "why": "Clinicians ask OpenEvidence questions conversationally; it is an LLM assistant"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Described as a medical information platform; it is a search/answer tool for clinicians, and the evidence does not show it is presented as a chatbot or assistant."
   }
  ],
  "PC Therapist": [
@@ -983,6 +1057,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:02 UTC",
    "why": "Talkie is also MiniMax's AI companion chat app"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Talkie is a language model of pre-1931 English, a model rather than a chat product; the Wikipedia article match is a namesake, so it is not a clear assistant."
   }
  ],
  "Tess": [

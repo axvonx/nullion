@@ -1,0 +1,431 @@
+{
+ "cid": "e-reader",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Sub-lines below the brand article",
+   "why": "Category and list sources enumerate brand-level articles, but most sub-lines have no article of their own and appear only inside the brand page or a device table.",
+   "answers": [
+    {
+     "name": "Kindle Voyage",
+     "aliases": [
+      "Voyage"
+     ]
+    },
+    {
+     "name": "Kindle Touch",
+     "aliases": []
+    },
+    {
+     "name": "Kindle DX",
+     "aliases": []
+    },
+    {
+     "name": "Kindle Keyboard",
+     "aliases": []
+    },
+    {
+     "name": "Kobo Aura",
+     "aliases": [
+      "Aura"
+     ]
+    },
+    {
+     "name": "Kobo Glo",
+     "aliases": []
+    },
+    {
+     "name": "Kobo Elipsa",
+     "aliases": [
+      "Elipsa"
+     ]
+    },
+    {
+     "name": "Kobo Sage",
+     "aliases": []
+    },
+    {
+     "name": "Nook GlowLight",
+     "aliases": [
+      "GlowLight"
+     ]
+    },
+    {
+     "name": "PocketBook InkPad",
+     "aliases": [
+      "InkPad"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "koreader/koreader",
+     "path": "frontend/device/kindle/device.lua",
+     "why": "per-model Kindle table"
+    },
+    {
+     "kind": "github",
+     "ref": "koreader/koreader",
+     "path": "frontend/device/kobo/device.lua",
+     "why": "per-model Kobo table"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Amazon_Kindle",
+     "path": "",
+     "why": "generations and sub-lines"
+    }
+   ]
+  },
+  {
+   "kind": "Chinese and East Asian domestic readers",
+   "why": "The sources are English Wikipedia categories, which rarely cover lines sold mainly in China, Korea or Japan.",
+   "answers": [
+    {
+     "name": "Hanvon",
+     "aliases": [
+      "Hanvon eReader",
+      "汉王"
+     ]
+    },
+    {
+     "name": "iReader",
+     "aliases": [
+      "掌阅 iReader"
+     ]
+    },
+    {
+     "name": "Likebook",
+     "aliases": [
+      "Boyue Likebook",
+      "Boyue"
+     ]
+    },
+    {
+     "name": "Bigme",
+     "aliases": []
+    },
+    {
+     "name": "Meebook",
+     "aliases": []
+    },
+    {
+     "name": "RIDIPAPER",
+     "aliases": [
+      "RIDI Paper",
+      "Ridibooks Paper"
+     ]
+    },
+    {
+     "name": "crema",
+     "aliases": [
+      "Yes24 crema"
+     ]
+    },
+    {
+     "name": "Kyobo SAM",
+     "aliases": [
+      "SAM"
+     ]
+    },
+    {
+     "name": "Xiaomi Moaan",
+     "aliases": [
+      "Moaan",
+      "InkPalm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://wiki.mobileread.com/wiki/E-book_Reader_Matrix",
+     "path": "",
+     "why": "device matrix across regions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://zh.wikipedia.org/wiki/电子书阅读器",
+     "path": "",
+     "why": "Chinese reader brands"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ko.wikipedia.org/wiki/전자책_단말기",
+     "path": "",
+     "why": "Korean reader lines"
+    }
+   ]
+  },
+  {
+   "kind": "European retailer and regional lines",
+   "why": "Lines sold by national bookstores or small EU makers often lack English articles and category tags.",
+   "answers": [
+    {
+     "name": "bq Cervantes",
+     "aliases": [
+      "Cervantes"
+     ]
+    },
+    {
+     "name": "Vivlio",
+     "aliases": []
+    },
+    {
+     "name": "Icarus",
+     "aliases": [
+      "Icarus eReader"
+     ]
+    },
+    {
+     "name": "Tagus",
+     "aliases": []
+    },
+    {
+     "name": "Txtr Beagle",
+     "aliases": [
+      "Beagle"
+     ]
+    },
+    {
+     "name": "Oyo",
+     "aliases": [
+      "Thalia Oyo"
+     ]
+    },
+    {
+     "name": "TrekStor Pyrus",
+     "aliases": [
+      "Pyrus"
+     ]
+    },
+    {
+     "name": "Energy Sistem eReader",
+     "aliases": [
+      "Energy eReader"
+     ]
+    },
+    {
+     "name": "Tolino Vision",
+     "aliases": []
+    },
+    {
+     "name": "Tolino Shine",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "koreader/koreader",
+     "path": "frontend/device/cervantes/device.lua",
+     "why": "bq Cervantes models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.mobileread.com/wiki/E-book_Reader_Matrix",
+     "path": "",
+     "why": "European lines listed"
+    },
+    {
+     "kind": "url",
+     "ref": "https://de.wikipedia.org/wiki/Tolino",
+     "path": "",
+     "why": "Tolino sub-lines"
+    }
+   ]
+  },
+  {
+   "kind": "Late-2000s boom-era readers",
+   "why": "Short-lived 2008–2011 devices from small or defunct firms are seldom tagged in current Wikipedia categories.",
+   "answers": [
+    {
+     "name": "Cool-er",
+     "aliases": [
+      "Interead Cool-er"
+     ]
+    },
+    {
+     "name": "Plastic Logic Que",
+     "aliases": [
+      "Que proReader",
+      "Que"
+     ]
+    },
+    {
+     "name": "Entourage eDGe",
+     "aliases": [
+      "eDGe"
+     ]
+    },
+    {
+     "name": "Spring Design Alex",
+     "aliases": [
+      "Alex"
+     ]
+    },
+    {
+     "name": "jetBook",
+     "aliases": [
+      "Ectaco jetBook"
+     ]
+    },
+    {
+     "name": "Hanlin eReader",
+     "aliases": [
+      "Jinke Hanlin"
+     ]
+    },
+    {
+     "name": "Astak EZ Reader",
+     "aliases": [
+      "EZ Reader"
+     ]
+    },
+    {
+     "name": "iriver Story",
+     "aliases": [
+      "Story"
+     ]
+    },
+    {
+     "name": "Samsung Papyrus",
+     "aliases": [
+      "SNE-60"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://wiki.mobileread.com/wiki/E-book_Reader_Matrix",
+     "path": "",
+     "why": "historical device list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_e-book_readers",
+     "path": "",
+     "why": "check discontinued rows"
+    }
+   ]
+  },
+  {
+   "kind": "Recent and corporate e-paper notetakers",
+   "why": "Notetakers from 2017 on, and office lines from non-reader makers, sit in tablet or company categories rather than e-reader ones.",
+   "answers": [
+    {
+     "name": "Sony Digital Paper",
+     "aliases": [
+      "DPT-RP1",
+      "Sony DPT"
+     ]
+    },
+    {
+     "name": "Fujitsu Quaderno",
+     "aliases": [
+      "Quaderno"
+     ]
+    },
+    {
+     "name": "Lenovo Smart Paper",
+     "aliases": []
+    },
+    {
+     "name": "Huawei MatePad Paper",
+     "aliases": [
+      "MatePad Paper"
+     ]
+    },
+    {
+     "name": "reMarkable Paper Pro",
+     "aliases": [
+      "Paper Pro"
+     ]
+    },
+    {
+     "name": "Boox Tab Ultra",
+     "aliases": [
+      "Tab Ultra"
+     ]
+    },
+    {
+     "name": "Boox Go",
+     "aliases": []
+    },
+    {
+     "name": "PocketBook InkPad Color",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://wiki.mobileread.com/wiki/E-book_Reader_Matrix",
+     "path": "",
+     "why": "includes notetakers"
+    },
+    {
+     "kind": "github",
+     "ref": "koreader/koreader",
+     "path": "frontend/device/remarkable/device.lua",
+     "why": "reMarkable lines"
+    }
+   ]
+  },
+  {
+   "kind": "Open-hardware e-paper readers",
+   "why": "Hobbyist and open-hardware devices have no commercial category and appear only in maker repos or blogs.",
+   "answers": [
+    {
+     "name": "PineNote",
+     "aliases": [
+      "Pine64 PineNote"
+     ]
+    },
+    {
+     "name": "The Open Book",
+     "aliases": [
+      "Open Book"
+     ]
+    },
+    {
+     "name": "Inkplate",
+     "aliases": []
+    },
+    {
+     "name": "Papyrix",
+     "aliases": []
+    },
+    {
+     "name": "Xteink X4",
+     "aliases": [
+      "Xteink"
+     ]
+    },
+    {
+     "name": "Kobo Libra Colour",
+     "aliases": [
+      "Libra Colour"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "joeycastillo/The-Open-Book",
+     "path": "README.md",
+     "why": "open-hardware reader"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.pine64.org/wiki/PineNote",
+     "path": "",
+     "why": "PineNote"
+    }
+   ]
+  }
+ ]
+}

@@ -6,7 +6,11 @@ id: media-player · domain: everyday-computing · status: approved
 - VLC | VLC media player | VideoLAN Client (auto)
 - iTunes | Apple iTunes | itunes app | Apple's Itunes (auto)
 - Windows Media Player | Windows Media Player (2022) | WMP | Media Player Windows | Windows Media Player Legacy | Microsoft Windows Media Player | wmplayer | wmplayer.exe | Microsoft Media Player (auto)
-- CD Player (auto)
+- CD Player | Compact Disc player | Compact disc players (auto)
+
+## Works on my machine
+- Winamp | Nullsoft Winamp | Winamp Lite | Winamp Pro
+  note: it really whips the llama's ass.
 
 ## Null pointer exception
 - MPlayer | MPlayer movie player | MPlayer - The Movie Player for Linux | MPlayer - The Movie Player (auto)
@@ -14,7 +18,6 @@ id: media-player · domain: everyday-computing · status: approved
 - Amarok | Amarok (software) | amarok player | Amarok 2 (auto)
 - Totem | GNOME Videos | totem player | GNOME Totem | Videos app | GNOME Video Player | Totem Video Player (auto)
 - macOS Music | Music app | Apple Music app (auto)
-- Winamp | Nullsoft Winamp | Winamp Lite | Winamp Pro (auto)
 - foobar2000 | foobar | foo2k | fb2k | f2k (auto)
 - QuickTime Player | QuickTime | Apple QuickTime Player | Quicktime player by apple (auto)
 - Kodi | Kodi (software) | XBMC | Kodi media center | XBMC media center | Xbox Media Center | Kodi Entertainment Center (auto)
@@ -42,9 +45,10 @@ id: media-player · domain: everyday-computing · status: approved
 - Zune software | Zune (auto)
 - Stremio (auto)
 - MythTV | Nuppelvideo | NuppleVideo (auto)
-- Nuclear (auto)
+- Nuclear | Nuclear Music Player (auto)
 - Gramophone | record player | Talking machine | The Phonograph | Vinyl player (auto)
 - MacAmp | Macast | MacCast (auto)
+- Pulsar (auto)
 
 ## Race condition
 - DeaDBeeF (auto)
@@ -60,11 +64,11 @@ id: media-player · domain: everyday-computing · status: approved
 - Groove Music | Xbox Music | Microsoft Groove | Groove | Zune Music (auto)
 - Tauon | Tauon Music Box (auto)
 - Strawberry (auto)
-- Elisa (auto)
+- Elisa | Elisa Music Player (auto)
 - Fooyin (auto)
 - Celluloid | celluloid player | GNOME Celluloid (auto)
 - Parole (auto)
-- Haruna (auto)
+- Haruna | Haruna Video Player (auto)
 - MPC-Qt | Media Player Classic Qute Theater (auto)
 - GNOME Music (auto)
 - Audacious | Audacious (software) | audacious player | Audacious media player (auto)
@@ -214,7 +218,7 @@ id: media-player · domain: everyday-computing · status: approved
 - Baofeng Storm | Baofeng (auto)
 - BlackPlayer (auto)
 - Leawo Blu-ray Player (auto)
-- Neutron Music Player (auto)
+- Neutron Music Player | Neutron (auto)
 - PlayerPro (auto)
 - QQPlayer (auto)
 - Rocket Player (auto)
@@ -247,9 +251,4 @@ id: media-player · domain: everyday-computing · status: approved
   note: Apple bought SoundJam MP from Casady & Greene's developers in 2000 and turned it into iTunes 1.0, released in January 2001.
 
 ## Inbox
-- Squeezelite (suggested: heisenbug)
-- Colibri (suggested: heisenbug)
 - Pine Player (suggested: heisenbug)
-- Pulsar (suggested: race)
-- Pulsar Music Player (suggested: race)
-- XMMS / XMMS2 | XMMS and XMMS2 (suggested: race)

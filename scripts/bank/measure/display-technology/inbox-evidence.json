@@ -67,14 +67,6 @@
    "when": "2026-12-07"
   }
  ],
- "Additron": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Cathode-ray_tube",
-   "text": "Additron",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Additron tube": [
   {
    "source": "https://en.wikipedia.org/wiki/Quantum_dot_display",
@@ -91,6 +83,12 @@
   {
    "source": "https://en.wikipedia.org/wiki/OLED",
    "text": "Additron tube",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Cathode-ray_tube",
+   "text": "Additron",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -168,14 +166,6 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "CRT (cathode ray tube)": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Cathode-ray_tube",
-   "text": "A cathode ray tube from a small television",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "CRT projector": [
@@ -391,6 +381,12 @@
    "text": "Ink",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Display_technology",
+   "text": "Electronic paper technology",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "Eight-segment display": [
@@ -421,6 +417,36 @@
   {
    "source": "https://en.wikipedia.org/wiki/E_Ink",
    "text": "Eight-segment display",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Electronic_paper",
+   "text": "Nine-segment display",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Quantum_dot_display",
+   "text": "Nine-segment display",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Cathode-ray_tube",
+   "text": "Nine-segment display",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/OLED",
+   "text": "Nine-segment display",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/E_Ink",
+   "text": "Nine-segment display",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -463,14 +489,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_display_technology",
    "text": "Electroluminescent Quantum Dots",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Electronic paper (e-paper)": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Display_technology",
-   "text": "Electronic paper technology",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -585,38 +603,6 @@
    "when": "2026-12-06"
   }
  ],
- "IMOD (interferometric modulator display)": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Electronic_paper",
-   "text": "MEMS display IMoD",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Quantum_dot_display",
-   "text": "MEMS display IMoD",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Cathode-ray_tube",
-   "text": "MEMS display IMoD",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/OLED",
-   "text": "MEMS display IMoD",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/E_Ink",
-   "text": "MEMS display IMoD",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "IZ3D": [
   {
    "source": "https://en.wikipedia.org/wiki/IZ3D",
@@ -692,26 +678,6 @@
    "text": "LED film",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "LTPO": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/OLED",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called LTPO OLED, low-temperature polycrystalline oxide",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/OLED",
-   "text": "LTPO",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "Laser Phosphor Display": [
@@ -920,6 +886,12 @@
    "under": "named by claude-opus-5-5-r1; also called OLED-on-silicon, OLEDoS",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OLED on silicon, micro-OLED",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "MicroTiles": [
@@ -989,38 +961,6 @@
    "when": "2026-12-22"
   }
  ],
- "Nine-segment display": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Electronic_paper",
-   "text": "Nine-segment display",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Quantum_dot_display",
-   "text": "Nine-segment display",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Cathode-ray_tube",
-   "text": "Nine-segment display",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/OLED",
-   "text": "Nine-segment display",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/E_Ink",
-   "text": "Nine-segment display",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Nipkow disk": [
   {
    "source": "model memory",
@@ -1084,14 +1024,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called pOLED, plastic OLED",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "OLEDoS": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called OLED on silicon, micro-OLED",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -1308,26 +1240,6 @@
    "when": "2026-12-07"
   }
  ],
- "Rear-projection": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Quantum_dot_display",
-   "text": "Rear-projection",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Cathode-ray_tube",
-   "text": "Rear-projection",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/OLED",
-   "text": "Rear-projection",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Rear-projection display": [
   {
    "source": "https://en.wikipedia.org/wiki/Electronic_paper",
@@ -1356,6 +1268,24 @@
   {
    "source": "https://en.wikipedia.org/wiki/E_Ink",
    "text": "Rear-projection display",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Quantum_dot_display",
+   "text": "Rear-projection",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Cathode-ray_tube",
+   "text": "Rear-projection",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/OLED",
+   "text": "Rear-projection",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -1548,20 +1478,6 @@
    "when": "2026-12-07"
   }
  ],
- "Talaria": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Video_projector",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called GE Talaria, General Electric light valve",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Talaria projector": [
   {
    "source": "wiki:Talaria projector",
@@ -1579,6 +1495,18 @@
    "source": "https://en.wikipedia.org/wiki/Cathode-ray_tube",
    "text": "Talaria projector",
    "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Video_projector",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GE Talaria, General Electric light valve",
+   "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
  ],
@@ -1733,6 +1661,12 @@
    "text": "Radar CRTs",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Cathode-ray_tube",
+   "text": "A cathode ray tube from a small television",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "electroluminescent display": [
@@ -1817,6 +1751,38 @@
    "text": "TFT IPS",
    "via": "authority-finds.py (display-technology.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "interferometric modulator display": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Electronic_paper",
+   "text": "MEMS display IMoD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Quantum_dot_display",
+   "text": "MEMS display IMoD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Cathode-ray_tube",
+   "text": "MEMS display IMoD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/OLED",
+   "text": "MEMS display IMoD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/E_Ink",
+   "text": "MEMS display IMoD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "liquid-crystal display": [

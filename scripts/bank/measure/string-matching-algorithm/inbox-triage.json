@@ -135,6 +135,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:48 UTC",
    "why": "Real indexed dictionary matching with errors method (k-errata tree), named after its authors"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: Cole-Gottlieb-Lewenstein is a 2004 paper on dictionary matching and indexing with errors (k-mismatch/edit distance), a data structure/technique, not a commonly named string matching algorithm. No source line; memory only, and unsure it is a named algorithm."
   }
  ],
  "DFC": [
@@ -165,6 +172,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Karp-Miller-Rosenberg (KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence.)",
    "verdict": "alias",
    "when": "2026-12-23 00:48 UTC",
+   "why": "Expansion of EPSM."
+  },
+  {
+   "of": "EPSM",
+   "outcome": "aliased to EPSM",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
    "why": "Expansion of EPSM."
   }
  ],
@@ -272,6 +287,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:48 UTC",
    "why": "KMR naming technique is a textbook pattern-matching method (Crochemore-Rytter)."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: KMR is a substring-naming/labeling technique (1972) used for repeats and indexing, not a pattern search algorithm itself; only memory evidence."
   }
  ],
  "LZ-index": [
@@ -453,6 +475,14 @@
    "verdict": "alias",
    "when": "2026-12-23 00:48 UTC",
    "why": "Same Ukkonen cut-off method."
+  },
+  {
+   "of": "Ukkonen cut-off",
+   "outcome": "aliased to Ukkonen cut-off",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Same Ukkonen cut-off method."
   }
  ],
  "Ukkonen's cutoff": [
@@ -475,6 +505,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:48 UTC",
    "why": "Named approximate pattern search speedup (Ukkonen 1985 k-differences cutoff heuristic)."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: Ukkonen's cutoff is an optimization of the edit-distance DP, not a pattern-search algorithm in itself; it is a distance method modification, out of scope."
   }
  ],
  "Vishkin's algorithm": [

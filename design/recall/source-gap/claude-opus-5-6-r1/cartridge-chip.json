@@ -1,0 +1,616 @@
+{
+ "cid": "cartridge-chip",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Third-party Famicom mapper ASICs (Konami, Namco, Bandai, Irem, Jaleco, Sunsoft, Taito, Tengen)",
+   "why": "The Mesen2 listing is limited to the Nintendo folder, and the MMC/VRC heads do not match other vendors' part names.",
+   "answers": [
+    {
+     "name": "Irem G-101",
+     "aliases": [
+      "G-101",
+      "G101"
+     ]
+    },
+    {
+     "name": "Irem H3001",
+     "aliases": [
+      "H3001",
+      "H-3001"
+     ]
+    },
+    {
+     "name": "Jaleco SS88006",
+     "aliases": [
+      "SS88006",
+      "SS 88006"
+     ]
+    },
+    {
+     "name": "Bandai FCG",
+     "aliases": [
+      "FCG-1",
+      "FCG-2",
+      "Bandai FCG-1"
+     ]
+    },
+    {
+     "name": "Bandai LZ93D50",
+     "aliases": [
+      "LZ93D50"
+     ]
+    },
+    {
+     "name": "Namco 108",
+     "aliases": [
+      "Namcot 108",
+      "N108",
+      "DxROM",
+      "Namcot 118"
+     ]
+    },
+    {
+     "name": "Taito X1-005",
+     "aliases": [
+      "X1-005"
+     ]
+    },
+    {
+     "name": "Taito X1-017",
+     "aliases": [
+      "X1-017"
+     ]
+    },
+    {
+     "name": "Tengen RAMBO-1",
+     "aliases": [
+      "RAMBO-1",
+      "RAMBO 1"
+     ]
+    },
+    {
+     "name": "Sunsoft-4",
+     "aliases": [
+      "Sunsoft 4"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "SourMesen/Mesen2",
+     "path": "Core/NES/Mappers",
+     "why": "one subfolder per vendor"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.nesdev.org/wiki/List_of_mappers",
+     "path": "",
+     "why": "names chips by mapper"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame/src/devices/bus/nes",
+     "path": "",
+     "why": "per-vendor cartridge board files"
+    }
+   ]
+  },
+  {
+   "kind": "Atari 2600 bankswitching schemes and cartridge chips",
+   "why": "The listings and wiki pages cover Nintendo hardware, and Atari schemes have short hex-style names that no head matches.",
+   "answers": [
+    {
+     "name": "F8",
+     "aliases": [
+      "F8 bankswitching",
+      "Atari F8"
+     ]
+    },
+    {
+     "name": "F6",
+     "aliases": [
+      "F6 bankswitching",
+      "Atari F6"
+     ]
+    },
+    {
+     "name": "F4",
+     "aliases": [
+      "F4 bankswitching",
+      "Atari F4"
+     ]
+    },
+    {
+     "name": "FE",
+     "aliases": [
+      "FE bankswitching",
+      "Activision FE"
+     ]
+    },
+    {
+     "name": "E0",
+     "aliases": [
+      "E0 bankswitching",
+      "Parker Bros E0"
+     ]
+    },
+    {
+     "name": "E7",
+     "aliases": [
+      "E7 bankswitching",
+      "M-Network E7"
+     ]
+    },
+    {
+     "name": "3F",
+     "aliases": [
+      "3F bankswitching",
+      "Tigervision 3F"
+     ]
+    },
+    {
+     "name": "CBS RAM Plus",
+     "aliases": [
+      "RAM Plus",
+      "FA",
+      "FA bankswitching"
+     ]
+    },
+    {
+     "name": "Superchip",
+     "aliases": [
+      "Super Chip",
+      "SARA",
+      "Atari SARA"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "stella-emu/stella",
+     "path": "src/emucore",
+     "why": "one Cart file per scheme"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame/src/devices/bus/vcs",
+     "path": "",
+     "why": "2600 cartridge devices"
+    },
+    {
+     "kind": "url",
+     "ref": "https://problemkaputt.de/2k6specs.htm",
+     "path": "",
+     "why": "2600 specs with a cartridge bankswitching section"
+    }
+   ]
+  },
+  {
+   "kind": "Unlicensed and pirate Famicom/NES mappers",
+   "why": "The sources favour licensed Nintendo hardware, while these boards come from Taiwanese, Chinese and Western unlicensed makers.",
+   "answers": [
+    {
+     "name": "Color Dreams",
+     "aliases": [
+      "Color Dreams mapper"
+     ]
+    },
+    {
+     "name": "Camerica BF9093",
+     "aliases": [
+      "BF9093",
+      "Codemasters BF9093"
+     ]
+    },
+    {
+     "name": "Camerica BF9097",
+     "aliases": [
+      "BF9097",
+      "Codemasters BF9097"
+     ]
+    },
+    {
+     "name": "NINA-001",
+     "aliases": [
+      "AVE NINA-001",
+      "NINA-01"
+     ]
+    },
+    {
+     "name": "NINA-003",
+     "aliases": [
+      "NINA-006",
+      "NINA-003-006",
+      "AVE NINA-003"
+     ]
+    },
+    {
+     "name": "J.Y. Company ASIC",
+     "aliases": [
+      "JY Company",
+      "J.Y. ASIC",
+      "JY ASIC"
+     ]
+    },
+    {
+     "name": "Sachen 8259",
+     "aliases": [
+      "Sachen 8259A",
+      "SA8259A"
+     ]
+    },
+    {
+     "name": "Kaiser KS202",
+     "aliases": [
+      "KS202",
+      "KS 202"
+     ]
+    },
+    {
+     "name": "FK23C",
+     "aliases": [
+      "BMC-FK23C"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "SourMesen/Mesen2",
+     "path": "Core/NES/Mappers",
+     "why": "has unlicensed vendor subfolders"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame/src/devices/bus/nes",
+     "path": "",
+     "why": "pirate and unlicensed board files"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.nesdev.org/wiki/List_of_mappers",
+     "path": "",
+     "why": "includes unlicensed boards"
+    }
+   ]
+  },
+  {
+   "kind": "Neo Geo cartridge banking and protection chips",
+   "why": "Neo Geo is absent from the plan's context words, and its NEO- and PRO- part names match none of the heads.",
+   "answers": [
+    {
+     "name": "NEO-ZMC",
+     "aliases": [
+      "ZMC"
+     ]
+    },
+    {
+     "name": "NEO-ZMC2",
+     "aliases": [
+      "ZMC2"
+     ]
+    },
+    {
+     "name": "NEO-SMA",
+     "aliases": [
+      "SMA"
+     ]
+    },
+    {
+     "name": "NEO-PVC",
+     "aliases": [
+      "PVC"
+     ]
+    },
+    {
+     "name": "NEO-CMC",
+     "aliases": [
+      "CMC",
+      "NEO-CMC 042",
+      "NEO-CMC 050"
+     ]
+    },
+    {
+     "name": "PRO-CT0",
+     "aliases": [
+      "ALPHA-8921",
+      "CT0"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/mame/src/devices/bus/neogeo",
+     "path": "",
+     "why": "Neo Geo cartridge and protection devices"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.neogeodev.org/index.php?title=Category:Chips",
+     "path": "",
+     "why": "Neo Geo chip index"
+    }
+   ]
+  },
+  {
+   "kind": "Sega 8-bit and Mega Drive cartridge mappers",
+   "why": "The listings and wiki lists are Nintendo-only, and Sega mappers are known by 315- part numbers or publisher names.",
+   "answers": [
+    {
+     "name": "Sega 315-5235",
+     "aliases": [
+      "315-5235",
+      "Sega mapper",
+      "Master System mapper"
+     ]
+    },
+    {
+     "name": "Sega 315-5208",
+     "aliases": [
+      "315-5208"
+     ]
+    },
+    {
+     "name": "Sega 315-5709",
+     "aliases": [
+      "315-5709",
+      "SSF2 mapper",
+      "Super Street Fighter II mapper"
+     ]
+    },
+    {
+     "name": "Codemasters mapper",
+     "aliases": [
+      "Codemasters Sega mapper"
+     ]
+    },
+    {
+     "name": "Korean mapper",
+     "aliases": [
+      "Korean Master System mapper"
+     ]
+    },
+    {
+     "name": "Janggun mapper",
+     "aliases": [
+      "Janggun-ui Adeul mapper"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/mame/src/devices/bus/sega8",
+     "path": "",
+     "why": "Master System and Game Gear cartridges"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame/src/devices/bus/megadrive",
+     "path": "",
+     "why": "Mega Drive cartridge types"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.smspower.org/Development/Mappers",
+     "path": "",
+     "why": "Sega 8-bit mapper index"
+    }
+   ]
+  },
+  {
+   "kind": "Third-party and unlicensed Game Boy mappers",
+   "why": "The MBC head finds only Nintendo-style names, and no Game Boy emulator directory is listed.",
+   "answers": [
+    {
+     "name": "TAMA5",
+     "aliases": [
+      "Bandai TAMA5",
+      "TAMA 5"
+     ]
+    },
+    {
+     "name": "Wisdom Tree",
+     "aliases": [
+      "Wisdom Tree mapper"
+     ]
+    },
+    {
+     "name": "M161",
+     "aliases": [
+      "Mani M161"
+     ]
+    },
+    {
+     "name": "Sachen MMC1",
+     "aliases": [
+      "Sachen Game Boy MMC1"
+     ]
+    },
+    {
+     "name": "Sachen MMC2",
+     "aliases": [
+      "Sachen Game Boy MMC2"
+     ]
+    },
+    {
+     "name": "BBD",
+     "aliases": [
+      "BBD mapper"
+     ]
+    },
+    {
+     "name": "Hitek",
+     "aliases": [
+      "Hitek mapper"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mgba-emu/mgba",
+     "path": "src/gb",
+     "why": "licensed and unlicensed mapper code"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame/src/devices/bus/gameboy",
+     "path": "",
+     "why": "Game Boy cartridge devices"
+    },
+    {
+     "kind": "github",
+     "ref": "gbdev/pandocs",
+     "path": "src",
+     "why": "mapper documentation pages"
+    }
+   ]
+  },
+  {
+   "kind": "Modern homebrew and flash-cart mappers and coprocessors",
+   "why": "The sources centre on original commercial cartridges, so recent community designs are left out.",
+   "answers": [
+    {
+     "name": "DPC+",
+     "aliases": [
+      "DPC Plus",
+      "DPCplus"
+     ]
+    },
+    {
+     "name": "CDFJ",
+     "aliases": [
+      "CDF",
+      "CDFJ+"
+     ]
+    },
+    {
+     "name": "MSU-1",
+     "aliases": [
+      "MSU1",
+      "MSU 1"
+     ]
+    },
+    {
+     "name": "UNROM 512",
+     "aliases": [
+      "UNROM-512",
+      "UNROM512"
+     ]
+    },
+    {
+     "name": "GTROM",
+     "aliases": [
+      "Cheapocabra"
+     ]
+    },
+    {
+     "name": "Action 53",
+     "aliases": [
+      "Action 53 mapper"
+     ]
+    },
+    {
+     "name": "Rainbow",
+     "aliases": [
+      "Rainbow mapper",
+      "Rainbow NES mapper"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "SourMesen/Mesen2",
+     "path": "Core/NES/Mappers/Homebrew",
+     "why": "NES homebrew mappers"
+    },
+    {
+     "kind": "github",
+     "ref": "stella-emu/stella",
+     "path": "src/emucore",
+     "why": "DPC+ and CDF cartridge files"
+    },
+    {
+     "kind": "github",
+     "ref": "ares-emulator/ares",
+     "path": "ares/sfc/coprocessor",
+     "why": "includes MSU-1; check its harvest"
+    }
+   ]
+  },
+  {
+   "kind": "SNES address decoders and memory-map schemes",
+   "why": "The SNES sources list coprocessors, not the plain decoder chips and mapping layouts used by ordinary cartridges.",
+   "answers": [
+    {
+     "name": "MAD-1",
+     "aliases": [
+      "MAD1",
+      "Memory Address Decoder"
+     ]
+    },
+    {
+     "name": "LoROM",
+     "aliases": [
+      "Lo-ROM",
+      "Mode 20"
+     ]
+    },
+    {
+     "name": "HiROM",
+     "aliases": [
+      "Hi-ROM",
+      "Mode 21"
+     ]
+    },
+    {
+     "name": "ExHiROM",
+     "aliases": [
+      "Extended HiROM",
+      "Mode 25"
+     ]
+    },
+    {
+     "name": "ExLoROM",
+     "aliases": [
+      "Extended LoROM"
+     ]
+    },
+    {
+     "name": "MX15001",
+     "aliases": [
+      "MX15001TFC",
+      "Nintendo Power mapper"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://snes.nesdev.org/wiki/Memory_map",
+     "path": "",
+     "why": "SNES mapping layouts"
+    },
+    {
+     "kind": "url",
+     "ref": "https://problemkaputt.de/fullsnes.htm",
+     "path": "",
+     "why": "SNES cartridge hardware reference"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame/src/devices/bus/snes",
+     "path": "",
+     "why": "SNES cartridge devices"
+    }
+   ]
+  }
+ ]
+}

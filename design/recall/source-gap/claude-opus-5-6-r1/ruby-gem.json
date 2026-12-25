@@ -1,0 +1,605 @@
+{
+ "cid": "ruby-gem",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Cloud provider SDK sub-gems (AWS, Google Cloud, Azure)",
+   "why": "Distro repositories package few of the hundreds of per-service SDK gems, which are generated and released upstream almost daily.",
+   "answers": [
+    {
+     "name": "aws-sdk-s3",
+     "aliases": [
+      "aws sdk s3"
+     ]
+    },
+    {
+     "name": "aws-sdk-kms",
+     "aliases": [
+      "aws sdk kms"
+     ]
+    },
+    {
+     "name": "aws-partitions",
+     "aliases": [
+      "aws partitions"
+     ]
+    },
+    {
+     "name": "aws-sigv4",
+     "aliases": [
+      "aws sigv4"
+     ]
+    },
+    {
+     "name": "aws-eventstream",
+     "aliases": [
+      "aws eventstream"
+     ]
+    },
+    {
+     "name": "aws-sdk-sqs",
+     "aliases": [
+      "aws sdk sqs"
+     ]
+    },
+    {
+     "name": "aws-sdk-ec2",
+     "aliases": [
+      "aws sdk ec2"
+     ]
+    },
+    {
+     "name": "google-cloud-storage",
+     "aliases": [
+      "google cloud storage"
+     ]
+    },
+    {
+     "name": "google-cloud-core",
+     "aliases": [
+      "google cloud core"
+     ]
+    },
+    {
+     "name": "google-cloud-env",
+     "aliases": [
+      "google cloud env"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "aws/aws-sdk-ruby",
+     "path": "gems",
+     "why": "one directory per AWS gem"
+    },
+    {
+     "kind": "github",
+     "ref": "googleapis/google-cloud-ruby",
+     "path": "",
+     "why": "one top-level directory per Google Cloud gem"
+    },
+    {
+     "kind": "url",
+     "ref": "https://bestgems.org/total",
+     "path": "",
+     "why": "gems ranked by total downloads"
+    }
+   ]
+  },
+  {
+   "kind": "Default and bundled gems extracted from the Ruby standard library",
+   "why": "Distros ship these inside the main ruby package, so they rarely appear as separate ruby packages.",
+   "answers": [
+    {
+     "name": "net-smtp",
+     "aliases": [
+      "net smtp"
+     ]
+    },
+    {
+     "name": "net-imap",
+     "aliases": [
+      "net imap"
+     ]
+    },
+    {
+     "name": "net-pop",
+     "aliases": [
+      "net pop"
+     ]
+    },
+    {
+     "name": "net-protocol",
+     "aliases": [
+      "net protocol"
+     ]
+    },
+    {
+     "name": "io-console",
+     "aliases": [
+      "io console"
+     ]
+    },
+    {
+     "name": "strscan",
+     "aliases": [
+      "stringscanner"
+     ]
+    },
+    {
+     "name": "stringio",
+     "aliases": []
+    },
+    {
+     "name": "timeout",
+     "aliases": []
+    },
+    {
+     "name": "reline",
+     "aliases": []
+    },
+    {
+     "name": "securerandom",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://stdgems.org/",
+     "path": "",
+     "why": "lists default and bundled gems"
+    },
+    {
+     "kind": "github",
+     "ref": "ruby/ruby",
+     "path": "gems/bundled_gems",
+     "why": "official bundled gem list"
+    }
+   ]
+  },
+  {
+   "kind": "Commercial service API clients and monitoring agents",
+   "why": "Vendor-published clients are installed by application developers through Bundler, so distro packagers seldom carry them.",
+   "answers": [
+    {
+     "name": "newrelic_rpm",
+     "aliases": [
+      "new relic",
+      "newrelic"
+     ]
+    },
+    {
+     "name": "stripe",
+     "aliases": []
+    },
+    {
+     "name": "twilio-ruby",
+     "aliases": [
+      "twilio"
+     ]
+    },
+    {
+     "name": "sentry-ruby",
+     "aliases": [
+      "sentry"
+     ]
+    },
+    {
+     "name": "sentry-raven",
+     "aliases": [
+      "raven"
+     ]
+    },
+    {
+     "name": "ddtrace",
+     "aliases": [
+      "datadog tracing"
+     ]
+    },
+    {
+     "name": "bugsnag",
+     "aliases": []
+    },
+    {
+     "name": "honeybadger",
+     "aliases": []
+    },
+    {
+     "name": "rollbar",
+     "aliases": []
+    },
+    {
+     "name": "dogstatsd-ruby",
+     "aliases": [
+      "dogstatsd"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "markets/awesome-ruby",
+     "path": "README.md",
+     "why": "has third-party API and error monitoring sections"
+    },
+    {
+     "kind": "url",
+     "ref": "https://bestgems.org/total",
+     "path": "",
+     "why": "gems ranked by total downloads"
+    }
+   ]
+  },
+  {
+   "kind": "iOS and mobile build tooling gems",
+   "why": "These serve macOS and Xcode developers, while most of the sources are Linux distro repositories.",
+   "answers": [
+    {
+     "name": "fastlane",
+     "aliases": []
+    },
+    {
+     "name": "cocoapods",
+     "aliases": [
+      "cocoa pods"
+     ]
+    },
+    {
+     "name": "cocoapods-core",
+     "aliases": [
+      "cocoapods core"
+     ]
+    },
+    {
+     "name": "cocoapods-downloader",
+     "aliases": [
+      "cocoapods downloader"
+     ]
+    },
+    {
+     "name": "cocoapods-trunk",
+     "aliases": [
+      "cocoapods trunk"
+     ]
+    },
+    {
+     "name": "xcodeproj",
+     "aliases": []
+    },
+    {
+     "name": "xcpretty",
+     "aliases": []
+    },
+    {
+     "name": "molinillo",
+     "aliases": []
+    },
+    {
+     "name": "nanaimo",
+     "aliases": []
+    },
+    {
+     "name": "CFPropertyList",
+     "aliases": [
+      "cfpropertylist"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "CocoaPods/CocoaPods",
+     "path": "Gemfile.lock",
+     "why": "lists the CocoaPods gem family"
+    },
+    {
+     "kind": "github",
+     "ref": "fastlane/fastlane",
+     "path": "fastlane.gemspec",
+     "why": "lists fastlane's mobile tooling dependencies"
+    }
+   ]
+  },
+  {
+   "kind": "Rails front-end and asset pipeline gems",
+   "why": "Distros package mostly what their own applications need, so wrappers for JavaScript and CSS and the newer Hotwire-era gems are patchy.",
+   "answers": [
+    {
+     "name": "turbo-rails",
+     "aliases": [
+      "turbo rails"
+     ]
+    },
+    {
+     "name": "stimulus-rails",
+     "aliases": [
+      "stimulus rails"
+     ]
+    },
+    {
+     "name": "importmap-rails",
+     "aliases": [
+      "importmap rails",
+      "importmap"
+     ]
+    },
+    {
+     "name": "jsbundling-rails",
+     "aliases": [
+      "jsbundling"
+     ]
+    },
+    {
+     "name": "cssbundling-rails",
+     "aliases": [
+      "cssbundling"
+     ]
+    },
+    {
+     "name": "propshaft",
+     "aliases": []
+    },
+    {
+     "name": "webpacker",
+     "aliases": []
+    },
+    {
+     "name": "jquery-ui-rails",
+     "aliases": [
+      "jquery ui rails"
+     ]
+    },
+    {
+     "name": "bootstrap-sass",
+     "aliases": [
+      "bootstrap sass"
+     ]
+    },
+    {
+     "name": "font-awesome-rails",
+     "aliases": [
+      "font awesome rails"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rails/rails",
+     "path": "Gemfile.lock",
+     "why": "lists the current Rails front-end gems"
+    },
+    {
+     "kind": "github",
+     "ref": "markets/awesome-ruby",
+     "path": "README.md",
+     "why": "has an assets section"
+    }
+   ]
+  },
+  {
+   "kind": "Linter plugins and code-quality extensions",
+   "why": "Distros usually strip lint steps from package builds, so these development-only gems have little reason to be packaged.",
+   "answers": [
+    {
+     "name": "rubocop-rails",
+     "aliases": [
+      "rubocop rails"
+     ]
+    },
+    {
+     "name": "rubocop-rspec",
+     "aliases": [
+      "rubocop rspec"
+     ]
+    },
+    {
+     "name": "rubocop-performance",
+     "aliases": [
+      "rubocop performance"
+     ]
+    },
+    {
+     "name": "rubocop-ast",
+     "aliases": [
+      "rubocop ast"
+     ]
+    },
+    {
+     "name": "rubocop-rake",
+     "aliases": [
+      "rubocop rake"
+     ]
+    },
+    {
+     "name": "rubocop-minitest",
+     "aliases": [
+      "rubocop minitest"
+     ]
+    },
+    {
+     "name": "standard",
+     "aliases": [
+      "standardrb",
+      "standard ruby"
+     ]
+    },
+    {
+     "name": "reek",
+     "aliases": []
+    },
+    {
+     "name": "brakeman",
+     "aliases": []
+    },
+    {
+     "name": "bundler-audit",
+     "aliases": [
+      "bundle audit",
+      "bundler audit"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rubocop/rubocop",
+     "path": "docs/modules/ROOT/pages/extensions.adoc",
+     "why": "enumerates RuboCop extensions"
+    },
+    {
+     "kind": "github",
+     "ref": "markets/awesome-ruby",
+     "path": "README.md",
+     "why": "has a code analysis section"
+    }
+   ]
+  },
+  {
+   "kind": "Superseded gems with large historical downloads",
+   "why": "The sources are mostly current repository snapshots, which drop gems once they are deprecated, renamed or incompatible with new Ruby versions.",
+   "answers": [
+    {
+     "name": "factory_girl",
+     "aliases": [
+      "factory girl"
+     ]
+    },
+    {
+     "name": "factory_girl_rails",
+     "aliases": [
+      "factory girl rails"
+     ]
+    },
+    {
+     "name": "paperclip",
+     "aliases": []
+    },
+    {
+     "name": "therubyracer",
+     "aliases": [
+      "the ruby racer"
+     ]
+    },
+    {
+     "name": "libv8",
+     "aliases": []
+    },
+    {
+     "name": "poltergeist",
+     "aliases": []
+    },
+    {
+     "name": "protected_attributes",
+     "aliases": [
+      "protected attributes"
+     ]
+    },
+    {
+     "name": "quiet_assets",
+     "aliases": [
+      "quiet assets"
+     ]
+    },
+    {
+     "name": "cancan",
+     "aliases": []
+    },
+    {
+     "name": "chromedriver-helper",
+     "aliases": [
+      "chromedriver helper"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://bestgems.org/total",
+     "path": "",
+     "why": "all-time ranking keeps deprecated gems"
+    }
+   ]
+  },
+  {
+   "kind": "Chef and infrastructure automation component gems",
+   "why": "Chef's gems are mainly distributed through the vendor's own omnibus installers, so distro repositories list few of the components.",
+   "answers": [
+    {
+     "name": "ohai",
+     "aliases": []
+    },
+    {
+     "name": "chef-config",
+     "aliases": [
+      "chef config"
+     ]
+    },
+    {
+     "name": "chef-utils",
+     "aliases": [
+      "chef utils"
+     ]
+    },
+    {
+     "name": "chef-zero",
+     "aliases": [
+      "chef zero"
+     ]
+    },
+    {
+     "name": "mixlib-shellout",
+     "aliases": [
+      "mixlib shellout"
+     ]
+    },
+    {
+     "name": "mixlib-config",
+     "aliases": [
+      "mixlib config"
+     ]
+    },
+    {
+     "name": "mixlib-log",
+     "aliases": [
+      "mixlib log"
+     ]
+    },
+    {
+     "name": "mixlib-cli",
+     "aliases": [
+      "mixlib cli"
+     ]
+    },
+    {
+     "name": "test-kitchen",
+     "aliases": [
+      "test kitchen"
+     ]
+    },
+    {
+     "name": "berkshelf",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "chef/chef",
+     "path": "Gemfile.lock",
+     "why": "lists the Chef component gems"
+    },
+    {
+     "kind": "github",
+     "ref": "chef/chef-workstation",
+     "path": "components/gems/Gemfile.lock",
+     "why": "lists the Chef workstation tool gems"
+    }
+   ]
+  }
+ ]
+}

@@ -34,3 +34,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - DualSPHysics (suggested: heisenbug) — Engineering SPH CFD solver: a scientific simulator rather than a physics engine.
 - Libbulletjme (suggested: heisenbug) — Java/JNI wrapper around Bullet; wrappers are out.
+
+## 2026-12-25
+
+- Box2DWeb (suggested: leak) — the precision check: Box2DWeb is a JavaScript port of Box2D (Box2DFlash port). Box2D ports have their own names (Planck.js), but this is a plain port name, so it is treated as an alias or binding of Box2D. Not a distinct entry.

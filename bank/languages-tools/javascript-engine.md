@@ -5,6 +5,10 @@ id: javascript-engine · domain: languages-tools · status: approved
 ## Off-by-one
 - V8 | V8 JavaScript engine | Google V8 | v8 engine | Chrome V8 | V8 js (auto)
 
+## Works on my machine
+- Java
+  note: Java is to JavaScript as car is to carpet.
+
 ## Null pointer exception
 - SpiderMonkey | Mozilla SpiderMonkey | Firefox SpiderMonkey (auto)
 - JavaScriptCore | JSCore | JSC | WebKit JavaScriptCore | Safari JSC | SquirrelFish (auto)
@@ -13,7 +17,7 @@ id: javascript-engine · domain: languages-tools · status: approved
 - QuickJS | QuickJS engine | QuickJS-WASI (auto)
 - JScript | JScript .NET | Windows Script Host | Microsoft JScript (auto)
 - JerryScript (auto)
-- QtScript (auto)
+- QtScript | Qt Script for Applications (auto)
 - ChakraCore (auto)
 - GraalJS | GraalVM JavaScript | Truffle/JS (auto)
 - Jint (auto)
@@ -25,7 +29,7 @@ id: javascript-engine · domain: languages-tools · status: approved
 - Espruino (auto)
 - QuickJS-NG (auto)
 - MuJS (auto)
-- V7 (auto)
+- V7 | Cesanta V7 (auto)
 - njs | NGINX JavaScript (auto)
 - Jurassic (auto)
 - Rhino | Rhino JavaScript engine | Mozilla Rhino (auto)
@@ -37,8 +41,8 @@ id: javascript-engine · domain: languages-tools · status: approved
 ## Heisenbug
 - Tamarin | Tamarin Tracing (auto)
 - River Trail | River Trail JavaScript engine (auto)
-- mJS (auto)
-- Elk (auto)
+- mJS | Cesanta mJS (auto)
+- Elk | Cesanta Elk (auto)
 - TIScript (auto)
 - QV4 | Qt V4 (auto)
 - TinyJS (auto)
@@ -50,7 +54,7 @@ id: javascript-engine · domain: languages-tools · status: approved
 - Kiesel (auto)
 - JS-Interpreter (auto)
 - Hermes | Static Hermes (auto)
-- KJS (auto)
+- KJS | KDE JavaScript (auto)
 - Carakan | Opera Carakan (auto)
 - Futhark (auto)
 - XS | Moddable XS (auto)
@@ -94,6 +98,7 @@ id: javascript-engine · domain: languages-tools · status: approved
 - Escargot | Samsung Escargot (auto)
 - DynJS (auto)
 - Ejscript (auto)
+- NGS JavaScript (auto)
 
 ## Bit Flip
 - Nashorn | Nashorn JavaScript engine
@@ -105,11 +110,6 @@ id: javascript-engine · domain: languages-tools · status: approved
 - mtjs | https://github.com/akakist/mtjs (suggested: heisenbug)
 - PerryTS | https://perryts.com/ (suggested: heisenbug)
 - ScriptC | https://scriptc.dev (suggested: heisenbug)
-- Continuum (suggested: heisenbug)
-- Photon (suggested: heisenbug)
 - SableJS (suggested: race)
 - Echo (suggested: heisenbug)
-- Bali (suggested: heisenbug)
-- NGS JavaScript (suggested: heisenbug)
-- NGS JavaScript Interpreter (suggested: heisenbug)
 - Rhino-ng (suggested: race)

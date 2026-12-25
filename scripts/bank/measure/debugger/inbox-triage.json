@@ -9,6 +9,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:39 UTC",
    "why": "Cannot confirm an IBM debugger named AFD."
+  },
+  {
+   "first_why": "Likely IBM VM Advanced Full-screen Debugger, but unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Cannot confirm an IBM debugger named AFD."
   }
  ],
  "ARM Development Studio 5": [
@@ -93,6 +103,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:39 UTC",
    "why": "Described as a portable emulator and PC debugger; built-in debugger widely used."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: An x86 emulator. Its built-in debugger is a feature, and the source line calls it 'Portable emulator and PC debugger', but the product is primarily an emulator, not a debugger by name."
   }
  ],
  "C-SPY": [
@@ -286,6 +303,14 @@
    "verdict": "alias",
    "when": "2026-12-23 03:39 UTC",
    "why": "Renamed version of the same product line."
+  },
+  {
+   "of": "IBM Debug Tool",
+   "outcome": "aliased to IBM Debug Tool",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Renamed version of the same product line."
   }
  ],
  "IBM z/OS Debugger": [
@@ -295,6 +320,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): NVIDIA Nsight (Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.)",
    "verdict": "alias",
    "when": "2026-12-23 03:39 UTC",
+   "why": "Later name of IBM Debug Tool."
+  },
+  {
+   "of": "IBM Debug Tool",
+   "outcome": "aliased to IBM Debug Tool",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Later name of IBM Debug Tool."
   }
  ],
@@ -404,6 +437,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:39 UTC",
    "why": "NVIDIA's CUDA and graphics debugger suite."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products."
   }
  ],
  "Nexus": [
@@ -655,6 +695,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:39 UTC",
    "why": "Late Night Software's AppleScript editor has breakpoints, stepping and variable inspection."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: The Wikipedia article 'Script Debugger' is a Macintosh AppleScript source-code editor, a namesake. The debugger in the category is Microsoft Script Debugger, a different name, so this entry does not match."
   }
  ],
  "Simics": [

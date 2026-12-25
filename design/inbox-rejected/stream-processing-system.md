@@ -33,3 +33,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Apache MiNiFi (suggested: race) — MiNiFi is an edge data collection agent, not a stream processor.
 - Kinetic Rule Language (suggested: heisenbug) — Kinetic Rule Language is a rule language, not a processing system.
 - TIBCO BusinessEvents & StreamBase (suggested: race) — Combined entry naming two products; not a single answer.
+
+## 2026-12-25
+
+- psi (suggested: heisenbug) — the precision check: The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.

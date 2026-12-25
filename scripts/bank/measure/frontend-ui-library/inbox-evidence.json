@@ -45,14 +45,6 @@
    "when": "2026-12-22"
   }
  ],
- "Adobe Spectrum": [
-  {
-   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
-   "text": "Adobe Spectrum",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Alpine AJAX": [
   {
    "source": "https://htmx.org/essays/alternatives/",
@@ -235,14 +227,6 @@
    "text": "Blaze",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Blockly": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Blockly",
-   "text": "JavaScript library",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Blueprint.js": [
@@ -751,9 +735,7 @@
    "text": "Hotwire",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Hotwire Turbo": [
+  },
   {
    "source": "https://htmx.org/essays/alternatives/",
    "text": "Hotwire Turbo",
@@ -1307,9 +1289,7 @@
    "under": "named by claude-opus-5-6-r1; also called GitHub Primer, Primer CSS",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Primer React": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called Primer",
@@ -1349,14 +1329,6 @@
    "when": "2026-12-22"
   }
  ],
- "Raphaël": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Rapha%C3%ABl_%28JavaScript_library%29",
-   "text": "Cross-browser vector graphics JavaScript library",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Ray by WeWork": [
   {
    "source": "https://github.com/alexpate/awesome-design-systems/README.md",
@@ -1376,6 +1348,12 @@
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called Adobe Spectrum, Spectrum",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/alexpate/awesome-design-systems/README.md",
+   "text": "Adobe Spectrum",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],

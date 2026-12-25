@@ -1,0 +1,622 @@
+{
+ "cid": "graphics-pioneer",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Algorithm and shading-model eponyms known from papers",
+   "why": "Wikipedia people categories list only those with biographies filed there, while many textbook eponyms have no article or appear only on the technique's page.",
+   "answers": [
+    {
+     "name": "Christophe Schlick",
+     "aliases": [
+      "Schlick"
+     ]
+    },
+    {
+     "name": "Eric Veach",
+     "aliases": [
+      "Veach"
+     ]
+    },
+    {
+     "name": "Lance Williams",
+     "aliases": [
+      "Lance J. Williams"
+     ]
+    },
+    {
+     "name": "Frank Crow",
+     "aliases": [
+      "Franklin C. Crow",
+      "Frank C. Crow"
+     ]
+    },
+    {
+     "name": "William Lorensen",
+     "aliases": [
+      "Bill Lorensen",
+      "William E. Lorensen"
+     ]
+    },
+    {
+     "name": "Harvey Cline",
+     "aliases": [
+      "Harvey E. Cline"
+     ]
+    },
+    {
+     "name": "Kenneth Torrance",
+     "aliases": [
+      "Ken Torrance",
+      "Kenneth E. Torrance"
+     ]
+    },
+    {
+     "name": "Michael Oren",
+     "aliases": [
+      "Oren"
+     ]
+    },
+    {
+     "name": "Greg Ward",
+     "aliases": [
+      "Gregory Ward",
+      "Greg Ward Larson"
+     ]
+    },
+    {
+     "name": "Xiaolin Wu",
+     "aliases": [
+      "Wu Xiaolin"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Rendering_(computer_graphics)",
+     "path": "",
+     "why": "chronology of rendering papers with authors"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_common_shading_algorithms",
+     "path": "",
+     "why": "shading models named after people"
+    }
+   ]
+  },
+  {
+   "kind": "Real-time and game graphics engineers",
+   "why": "Game programmers are filed under video game categories or have no article, and rarely hold academic fellowships or film awards.",
+   "answers": [
+    {
+     "name": "John Carmack",
+     "aliases": [
+      "Carmack",
+      "John D. Carmack"
+     ]
+    },
+    {
+     "name": "Michael Abrash",
+     "aliases": [
+      "Abrash"
+     ]
+    },
+    {
+     "name": "Tim Sweeney",
+     "aliases": [
+      "Timothy Sweeney"
+     ]
+    },
+    {
+     "name": "Ken Silverman",
+     "aliases": [
+      "Kenneth Silverman"
+     ]
+    },
+    {
+     "name": "Brian Karis",
+     "aliases": [
+      "Karis"
+     ]
+    },
+    {
+     "name": "Inigo Quilez",
+     "aliases": [
+      "Íñigo Quílez",
+      "iq"
+     ]
+    },
+    {
+     "name": "Timothy Lottes",
+     "aliases": [
+      "Lottes"
+     ]
+    },
+    {
+     "name": "Natalya Tatarchuk",
+     "aliases": [
+      "Natasha Tatarchuk"
+     ]
+    },
+    {
+     "name": "Morgan McGuire",
+     "aliases": [
+      "McGuire"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://advances.realtimerendering.com/",
+     "path": "",
+     "why": "SIGGRAPH real-time rendering course speakers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game programmers",
+     "path": "",
+     "why": "engine programmers with articles; needs filtering"
+    }
+   ]
+  },
+  {
+   "kind": "Algorithmic and computer art pioneers",
+   "why": "These people are categorised as artists, not as graphics researchers, engineers or ACM fellows.",
+   "answers": [
+    {
+     "name": "Vera Molnár",
+     "aliases": [
+      "Vera Molnar"
+     ]
+    },
+    {
+     "name": "Frieder Nake",
+     "aliases": [
+      "Nake"
+     ]
+    },
+    {
+     "name": "Georg Nees",
+     "aliases": [
+      "Nees"
+     ]
+    },
+    {
+     "name": "A. Michael Noll",
+     "aliases": [
+      "Michael Noll"
+     ]
+    },
+    {
+     "name": "Manfred Mohr",
+     "aliases": [
+      "Mohr"
+     ]
+    },
+    {
+     "name": "Harold Cohen",
+     "aliases": []
+    },
+    {
+     "name": "Herbert W. Franke",
+     "aliases": [
+      "Herbert Franke"
+     ]
+    },
+    {
+     "name": "Hiroshi Kawano",
+     "aliases": [
+      "Kawano Hiroshi"
+     ]
+    },
+    {
+     "name": "Lillian Schwartz",
+     "aliases": [
+      "Lillian F. Schwartz"
+     ]
+    },
+    {
+     "name": "Ken Knowlton",
+     "aliases": [
+      "Kenneth Knowlton",
+      "Kenneth C. Knowlton"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Digital artists",
+     "path": "",
+     "why": "artist biographies; needs filtering"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Computer_art",
+     "path": "",
+     "why": "history section names the pioneers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Algorithmic_art",
+     "path": "",
+     "why": "names algorithmic artists"
+    }
+   ]
+  },
+  {
+   "kind": "Curve, surface and geometric modelling mathematicians",
+   "why": "They are filed as mathematicians, numerical analysts or car and aircraft industry engineers, not as graphics people.",
+   "answers": [
+    {
+     "name": "Paul de Casteljau",
+     "aliases": [
+      "de Casteljau"
+     ]
+    },
+    {
+     "name": "Carl de Boor",
+     "aliases": [
+      "de Boor",
+      "Carl-Wilhelm de Boor"
+     ]
+    },
+    {
+     "name": "Steven Coons",
+     "aliases": [
+      "Steven A. Coons",
+      "Coons"
+     ]
+    },
+    {
+     "name": "Malcolm Sabin",
+     "aliases": [
+      "Sabin"
+     ]
+    },
+    {
+     "name": "Charles Loop",
+     "aliases": [
+      "Loop"
+     ]
+    },
+    {
+     "name": "Gerald Farin",
+     "aliases": [
+      "Farin"
+     ]
+    },
+    {
+     "name": "Richard Riesenfeld",
+     "aliases": [
+      "Rich Riesenfeld",
+      "Richard F. Riesenfeld"
+     ]
+    },
+    {
+     "name": "Elaine Cohen",
+     "aliases": []
+    },
+    {
+     "name": "Ken Versprille",
+     "aliases": [
+      "Kenneth Versprille",
+      "Kenneth J. Versprille"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "http://solidmodeling.org/awards/bezier-award/",
+     "path": "",
+     "why": "Bézier Award recipients"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Non-uniform_rational_B-spline",
+     "path": "",
+     "why": "history names spline pioneers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Subdivision_surface",
+     "path": "",
+     "why": "names subdivision scheme authors"
+    }
+   ]
+  },
+  {
+   "kind": "Graphics chip, GPU and display hardware designers",
+   "why": "Hardware engineers are filed under company or electrical engineering categories, and many are credited only on product pages.",
+   "answers": [
+    {
+     "name": "Kurt Akeley",
+     "aliases": [
+      "Akeley"
+     ]
+    },
+    {
+     "name": "Curtis Priem",
+     "aliases": [
+      "Priem"
+     ]
+    },
+    {
+     "name": "David Kirk",
+     "aliases": [
+      "David B. Kirk"
+     ]
+    },
+    {
+     "name": "Marc Hannah",
+     "aliases": [
+      "Marc Regis Hannah"
+     ]
+    },
+    {
+     "name": "Jay Miner",
+     "aliases": [
+      "Jay Glenn Miner"
+     ]
+    },
+    {
+     "name": "Gary Tarolli",
+     "aliases": [
+      "Tarolli"
+     ]
+    },
+    {
+     "name": "John Poulton",
+     "aliases": [
+      "John W. Poulton"
+     ]
+    },
+    {
+     "name": "Erik Lindholm",
+     "aliases": [
+      "John Erik Lindholm"
+     ]
+    },
+    {
+     "name": "Richard Shoup",
+     "aliases": [
+      "Dick Shoup"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Silicon Graphics people",
+     "path": "",
+     "why": "SGI engineers, if categorised"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Nvidia people",
+     "path": "",
+     "why": "GPU architects; drop pure executives"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/3dfx_Interactive",
+     "path": "",
+     "why": "names the Voodoo designers"
+    }
+   ]
+  },
+  {
+   "kind": "Early computer animation and CGI makers",
+   "why": "They are filed as animators, filmmakers or physicists, and their work predates or falls outside the technical Academy Awards.",
+   "answers": [
+    {
+     "name": "John Whitney",
+     "aliases": [
+      "John Whitney Sr."
+     ]
+    },
+    {
+     "name": "Larry Cuba",
+     "aliases": [
+      "Cuba"
+     ]
+    },
+    {
+     "name": "Edward Zajac",
+     "aliases": [
+      "Edward E. Zajac",
+      "E. E. Zajac"
+     ]
+    },
+    {
+     "name": "Nikolai Konstantinov",
+     "aliases": [
+      "Nikolay Konstantinov"
+     ]
+    },
+    {
+     "name": "Frederic Parke",
+     "aliases": [
+      "Fred Parke",
+      "Frederic I. Parke"
+     ]
+    },
+    {
+     "name": "Nelson Max",
+     "aliases": [
+      "Nelson L. Max"
+     ]
+    },
+    {
+     "name": "Gary Demos",
+     "aliases": [
+      "Demos"
+     ]
+    },
+    {
+     "name": "Yoichiro Kawaguchi",
+     "aliases": [
+      "Kawaguchi Yoichiro"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ohiostate.pressbooks.pub/graphicshistory/",
+     "path": "",
+     "why": "Wayne Carlson's history of computer graphics"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/History_of_computer_animation",
+     "path": "",
+     "why": "names early makers by decade"
+    }
+   ]
+  },
+  {
+   "kind": "Neural rendering and radiance field researchers",
+   "why": "Their landmark work dates from about 2020 onward, before most have biographies, fellowships or awards.",
+   "answers": [
+    {
+     "name": "Ben Mildenhall",
+     "aliases": [
+      "Mildenhall"
+     ]
+    },
+    {
+     "name": "Matthew Tancik",
+     "aliases": [
+      "Matt Tancik"
+     ]
+    },
+    {
+     "name": "Pratul Srinivasan",
+     "aliases": [
+      "Pratul P. Srinivasan"
+     ]
+    },
+    {
+     "name": "Jonathan Barron",
+     "aliases": [
+      "Jon Barron",
+      "Jonathan T. Barron"
+     ]
+    },
+    {
+     "name": "Bernhard Kerbl",
+     "aliases": [
+      "Kerbl"
+     ]
+    },
+    {
+     "name": "Georgios Kopanas",
+     "aliases": [
+      "George Kopanas"
+     ]
+    },
+    {
+     "name": "George Drettakis",
+     "aliases": [
+      "Drettakis"
+     ]
+    },
+    {
+     "name": "Thomas Müller",
+     "aliases": [
+      "Thomas Mueller"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "awesome-NeRF/awesome-NeRF",
+     "path": "README.md",
+     "why": "NeRF papers with authors"
+    },
+    {
+     "kind": "github",
+     "ref": "MrNeRF/awesome-3D-gaussian-splatting",
+     "path": "README.md",
+     "why": "Gaussian splatting papers with authors"
+    }
+   ]
+  },
+  {
+   "kind": "European and Japanese graphics researchers",
+   "why": "The fellowship and award sources lean American, so researchers honoured mainly by Eurographics or national bodies are under-listed.",
+   "answers": [
+    {
+     "name": "Tomoyuki Nishita",
+     "aliases": [
+      "Nishita"
+     ]
+    },
+    {
+     "name": "José Luis Encarnação",
+     "aliases": [
+      "Jose Encarnacao",
+      "José Encarnação"
+     ]
+    },
+    {
+     "name": "Nadia Magnenat Thalmann",
+     "aliases": [
+      "Nadia Thalmann",
+      "Nadia Magnenat-Thalmann"
+     ]
+    },
+    {
+     "name": "Daniel Thalmann",
+     "aliases": []
+    },
+    {
+     "name": "Hans-Peter Seidel",
+     "aliases": [
+      "Seidel"
+     ]
+    },
+    {
+     "name": "Tosiyasu Kunii",
+     "aliases": [
+      "Toshiyasu Kunii",
+      "Tosiyasu L. Kunii"
+     ]
+    },
+    {
+     "name": "Markus Gross",
+     "aliases": [
+      "Markus H. Gross"
+     ]
+    },
+    {
+     "name": "Henrik Wann Jensen",
+     "aliases": [
+      "Henrik Jensen"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.eg.org/wp/eurographics-awards-programme/",
+     "path": "",
+     "why": "Eurographics award programme and recipients"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/ACM_SIGGRAPH",
+     "path": "",
+     "why": "lists SIGGRAPH award winners"
+    }
+   ]
+  }
+ ]
+}

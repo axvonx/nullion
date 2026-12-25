@@ -4,7 +4,7 @@
  "SIGTERM": "SIGTERM Unix signal terminate",
  "SIGKILL": "SIGKILL Unix signal kill",
  "SIGABRT": "SIGABRT Unix signal abort",
- "SIGSTKFLT": "SIGSTKFLT Unix signal Linux coprocessor stack fault",
+ "smoke signal": "smoke signal",
  "SIGALRM": "SIGALRM Unix signal alarm clock",
  "SIGCHLD": "SIGCHLD Unix signal child process status",
  "SIGFPE": "SIGFPE Unix signal floating-point exception",
@@ -20,8 +20,8 @@
  "SIGCONT": "SIGCONT Unix signal continue",
  "SIGSTOP": "SIGSTOP Unix signal stop process",
  "SIGTRAP": "SIGTRAP Unix signal trace trap",
+ "SIGSTKFLT": "SIGSTKFLT Unix signal Linux coprocessor stack fault",
  "SIGLIBRT": "SIGLIBRT Unix signal librt Solaris",
- "SIGSELECT": "SIGSELECT Unix signal",
  "SIGTHR": "SIGTHR Unix signal thread library FreeBSD",
  "SIGWAITING": "SIGWAITING Unix signal Solaris threads",
  "SIGCANCEL": "SIGCANCEL Unix signal Solaris thread cancellation",
@@ -66,5 +66,6 @@
  "SIGRECONFIG": "SIGRECONFIG Unix signal",
  "SIGSHUTDN": "SIGSHUTDN Unix signal",
  "SIGWINDOW": "SIGWINDOW Unix signal",
+ "SIGSELECT": "SIGSELECT Unix signal",
  "SIGDANGER": "SIGDANGER Unix signal AIX paging space"
 }

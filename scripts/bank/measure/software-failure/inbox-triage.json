@@ -358,6 +358,14 @@
    "verdict": "alias",
    "when": "2026-12-23 01:03 UTC",
    "why": "Same level 256 glitch."
+  },
+  {
+   "of": "Pac-Man kill screen",
+   "outcome": "aliased to Pac-Man kill screen",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:14 UTC",
+   "why": "Same level 256 glitch."
   }
  ],
  "Panama radiation therapy overdoses": [
@@ -623,6 +631,14 @@
    "verdict": "alias",
    "when": "2026-12-23 01:03 UTC",
    "why": "Short name for the same bug."
+  },
+  {
+   "of": "Microsoft Exchange Y2K22 bug",
+   "outcome": "aliased to Y2K22 Exchange bug",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:14 UTC",
+   "why": "Short name for the same bug."
   }
  ],
  "Zenbleed": [
@@ -653,6 +669,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 01:03 UTC",
+   "why": "Same Zune December 31, 2008 bug."
+  },
+  {
+   "of": "Zune 30 leap year bug",
+   "outcome": "aliased to Zune 30GB leap year bug",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:14 UTC",
    "why": "Same Zune December 31, 2008 bug."
   }
  ],

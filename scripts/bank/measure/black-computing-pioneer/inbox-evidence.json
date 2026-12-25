@@ -145,6 +145,12 @@
    "under": "named by claude-opus-5-6-r1; also called Deb Raji, Inioluwa Deborah Raji",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Deb Raji, Deborah Raji",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Ed Smith": [
@@ -183,14 +189,6 @@
    "when": "2026-12-22"
   }
  ],
- "Felecia Davis": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_African-American_women_in_STEM_fields",
-   "text": "Felecia Davis",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
  "Frank Greene": [
   {
    "source": "model memory",
@@ -223,14 +221,6 @@
    "when": "2026-12-06"
   }
  ],
- "Inioluwa Deborah Raji": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Deb Raji, Deborah Raji",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Ire Aderinokun": [
   {
    "source": "model memory",
@@ -261,14 +251,6 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "John Stanley Ford": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called John Ford",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "Joseph Saulter": [
@@ -521,14 +503,6 @@
    "when": "2026-12-06"
   }
  ],
- "Otis Boykin": [
-  {
-   "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
-  }
- ],
  "Prosper Otemuyiwa": [
   {
    "source": "model memory",
@@ -563,14 +537,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Shakir Mohamed": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -625,14 +591,6 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "Ulrica Wilson": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_African-American_women_in_STEM_fields",
-   "text": "Ulrica Wilson",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
   }
  ],
  "Valencia Koomson": [
@@ -698,20 +656,6 @@
    "text": "Wendy Okolo",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Xalavier Nelson Jr.": [
-  {
-   "source": "wiki:Category:American video game designers",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Xalavier Nelson",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "Yeshimabeit Milner": [

@@ -10,6 +10,10 @@ id: timekeeping-bug · domain: everyday-computing · status: approved
 - Year 2000 leap year problem (auto)
 - Year 1000 problem | Y1K bug (auto)
 
+## Works on my machine
+- daylight saving time
+  note: not a bug. a policy. somehow worse.
+
 ## Null pointer exception
 - Excel 1900 leap year bug | Excel 1900 date bug | Excel leap year bug (auto)
 - GPS week number rollover | GPS week rollover | 1999 GPS week rollover | 2019 GPS week rollover | GPS rollover | GPS WNRO | Global Positioning System week number rollover | WNRO | Garmin GPS week rollover | iPhone 5 GPS rollover bug (auto)
@@ -19,11 +23,11 @@ id: timekeeping-bug · domain: everyday-computing · status: approved
 - Zune leap-year freeze | Zune bug | Zune 30 bug | Zune leap year bug | Zune freeze | Zune 30 leap-year freeze | Zune 30 (auto)
 - 2106 problem | Y2106 | Y2106 problem (auto)
 - Year 2020 problem (auto)
-- Patriot missile failure (auto)
+- Patriot missile failure | Dhahran Patriot missile bug (auto)
 - iOS New Year's alarm bug | iPhone New Year alarm bug (auto)
-- Unix billennium (auto)
+- Unix billennium | Unix billennium bug | S1G bug (auto)
 - Linux 208-day bug (auto)
-- Year 0 problem (auto)
+- Year 0 problem | Year zero problem (auto)
 - Year 1900 problem | Y1.9K (auto)
 - 9/9/99 problem (auto)
 - Azure leap day outage | Azure leap day outage 2012 (auto)
@@ -59,8 +63,8 @@ id: timekeeping-bug · domain: everyday-computing · status: approved
 - EA Sports WRC leap day bug (auto)
 - Motorola Oncore leap second bug (auto)
 - Theatrhythm Final Bar Line leap day bug (auto)
-- AMD EPYC Rome 1044-day bug (auto)
-- DATE75 (auto)
+- AMD EPYC Rome 1044-day bug | AMD Zen 2 1044-day bug (auto)
+- DATE75 | DATE75 bug (auto)
 - Honda clock bug (auto)
 - Year 292,277,026,596 problem (auto)
 - 2004 Los Angeles air traffic control outage | 2004 Los Angeles air traffic control shutdown (auto)
@@ -82,24 +86,17 @@ id: timekeeping-bug · domain: everyday-computing · status: approved
 - PlayStation 3 leap year bug | PS3 leap year bug (auto)
 - ISO week-year bug (auto)
 - jiffies wraparound | Linux 497-day jiffies wraparound (auto)
-- Japanese calendar era bug | Japanese era change problem (auto)
+- Japanese calendar era bug | Japanese era change problem | Heisei problem | Reiwa era change problem (auto)
 - Year 2011 problem | Y1C problem (auto)
 - HFS 2040 problem (auto)
-- Qantas Amadeus leap second outage (auto)
+- Qantas Amadeus leap second outage | Qantas leap second outage (auto)
+- Domain/OS 1997 clock rollover (auto)
 
 ## Bit Flip
 - Windows NT 49.7-day rollover
   note: A 32-bit millisecond tick count wraps after 49.7 days; Windows 95 and 98 hung when it did, unnoticed until 1999 because almost no machine stayed up that long.
 
 ## Inbox
-- 2024 leap day bug (suggested: heisenbug)
-- Domain/OS 1997 date bug (suggested: heisenbug)
 - Gran Turismo 7 leap day bug (suggested: heisenbug)
-- Unix billennium bug (suggested: race)
 - Windows 95 49.7-day bug (suggested: race)
-- DATE75 bug (suggested: heisenbug)
-- Domain/OS 1997 clock rollover (suggested: heisenbug)
-- Heisei problem (suggested: race)
-- Reiwa era change problem (suggested: leak)
-- S1G bug (suggested: heisenbug)
 - Year 2028 problem (suggested: race)

@@ -106,14 +106,6 @@
    "when": "2026-12-21"
   }
  ],
- "Boolean expression testing": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Code_coverage",
-   "text": "Boolean expression",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Bottom-up integration testing": [
   {
    "source": "model memory",
@@ -128,14 +120,6 @@
    "under": "named by claude-opus-5-6-r1; also called small scope testing",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Breakpoint testing": [
-  {
-   "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
   }
  ],
  "Bug bash": [
@@ -273,14 +257,6 @@
    "when": "2026-12-07"
   }
  ],
- "Delta debugging": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Delta_debugging",
-   "text": "Delta debugging",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Destructive testing": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Software_testing",
@@ -359,14 +335,6 @@
    "under": "named by claude-opus-5-6-r1; also called EMI, EMI testing",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Fagan inspection": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Fagan_inspection",
-   "text": "Process of trying to find defects in documents",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Fault-based testing": [
@@ -546,14 +514,6 @@
    "when": "2026-12-21"
   }
  ],
- "Multivariate testing": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called MVT",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Mutation coverage": [
   {
    "source": "model memory",
@@ -598,20 +558,6 @@
    "text": "object-oriented",
    "via": "authority-finds.py (testing-technique.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Parameter value coverage": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Code_coverage",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called PVC",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "Pivoted Query Synthesis": [
@@ -668,20 +614,6 @@
    "when": "2026-12-22"
   }
  ],
- "Red teaming": [
-  {
-   "source": "github:enaqx/awesome-pentest README.md",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called red team exercise, red team testing",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Regression test selection": [
   {
    "source": "model memory",
@@ -711,14 +643,6 @@
    "under": "Wikipedia Category:Software testing (article titles)",
    "via": "unsure-recheck",
    "when": "2026-12-06"
-  }
- ],
- "Runtime verification": [
-  {
-   "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
   }
  ],
  "Schedule fuzzing": [
@@ -769,14 +693,6 @@
    "when": "2026-12-22"
   }
  ],
- "Software inspection": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Software_inspection",
-   "text": "Peer review by trained individuals",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Stateful fuzzing": [
   {
    "source": "model memory",
@@ -797,6 +713,12 @@
    "under": "named by claude-opus-5-6-r1; also called systematic concurrency testing",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called stateless model checking",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Static application security testing": [
@@ -805,14 +727,6 @@
    "text": "Software securing application",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Static code analysis": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Software_testing_tactics",
-   "text": "static code analysis",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "Static testing": [
@@ -859,46 +773,10 @@
    "when": "2026-12-22"
   }
  ],
- "Systematic concurrency testing": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called stateless model checking",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Taint analysis": [
-  {
-   "source": "github:secfigo/Awesome-Fuzzing README.md",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called dynamic taint analysis",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Tap compare": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called tap-compare testing",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Ternary Logic Partitioning": [
-  {
-   "source": "github:sqlancer/sqlancer README.md",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called TLP",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -962,14 +840,6 @@
    "under": "named by claude-opus-5-6-r1; also called exploratory testing tours, testing tours",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Trace table": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Trace_table",
-   "text": "Software testing technique",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Traffic replay testing": [

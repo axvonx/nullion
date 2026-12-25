@@ -240,3 +240,18 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Game tree search | game tree (suggested: npe) — A data structure and a family of search methods, not one technique
 - Heuristic (suggested: off-by-one) — Generic word, not a specific technique; heuristic search is out.
 - k-nearest neighbors algorithm (suggested: leak) — General machine-learning algorithm, excluded by scope.
+
+## 2026-12-25
+
+- Kynapse (suggested: heisenbug) — the precision check: Kynapse is a commercial game AI middleware product (Kynogon/Autodesk), not a technique; the scope excludes tools as products, and only named features count.
+- PID controller | Racing Vehicle Control Systems using PID Controllers (suggested: leak) — the precision check: General control-theory method; not a game-AI-named technique per scope (only listed via a GameAIPro chapter on racing vehicle control). Tier also too deep for a common name.
+- ELF (suggested: race) — the precision check: Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source.
+- General Video Game AI (suggested: race) — the precision check: GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark.
+- Malmo (suggested: race) — the precision check: Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence.
+- Seek and flee (suggested: npe) — the precision check: Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique.
+- DEPS (suggested: heisenbug) — the precision check: DEPS (describe, explain, plan, select) is an LLM Minecraft agent prompting method, not established as a game-AI technique; unsure it counts, also an unclear name.
+- Flee (suggested: npe) — the precision check: A single steering behaviour, generic and an alias-level part of steering behaviours; no article; not a distinct technique name.
+- Goal-driven agent behaviour (suggested: race) — the precision check: Generic description, not a named technique; GOAP or hierarchical goals cover the idea.
+- Voyager (suggested: race) — the precision check: A specific LLM agent system for Minecraft rather than a kind of technique; a single product/system, and the source evidence is empty.
+- Nested rollout policy adaptation (suggested: heisenbug) — the precision check: NRPA is a real Monte Carlo search algorithm (Rosin 2011), but it is a general search method not named as a game-AI technique in the scope spec, and the only evidence is a model's memory with no source line. Unsure it counts as a game-AI technique.
+- Static evaluation function (suggested: race) — the precision check: A generic concept (a heuristic scoring function) rather than a named technique; the Wikipedia article is titled Evaluation function and it is a general component of search.

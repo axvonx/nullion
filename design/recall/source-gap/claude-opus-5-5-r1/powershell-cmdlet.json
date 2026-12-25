@@ -1,0 +1,477 @@
+{
+ "cid": "powershell-cmdlet",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "in-box networking module cmdlets (NetTCPIP, NetAdapter, DnsClient, NetSecurity)",
+   "why": "The listings only cover the Microsoft.PowerShell.* and WSMan reference folders, and the Windows networking modules are documented in a separate docs repo.",
+   "answers": [
+    {
+     "name": "Test-NetConnection",
+     "aliases": [
+      "tnc"
+     ]
+    },
+    {
+     "name": "Get-NetIPAddress",
+     "aliases": []
+    },
+    {
+     "name": "Get-NetAdapter",
+     "aliases": []
+    },
+    {
+     "name": "Resolve-DnsName",
+     "aliases": []
+    },
+    {
+     "name": "Get-NetTCPConnection",
+     "aliases": []
+    },
+    {
+     "name": "New-NetFirewallRule",
+     "aliases": []
+    },
+    {
+     "name": "Get-NetFirewallRule",
+     "aliases": []
+    },
+    {
+     "name": "Get-NetRoute",
+     "aliases": []
+    },
+    {
+     "name": "Clear-DnsClientCache",
+     "aliases": []
+    },
+    {
+     "name": "Get-DnsClientServerAddress",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windows-powershell-docs",
+     "path": "docset/winserver2022-ps/nettcpip",
+     "why": "NetTCPIP cmdlet pages"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windows-powershell-docs",
+     "path": "docset/winserver2022-ps/netsecurity",
+     "why": "firewall cmdlet pages"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windows-powershell-docs",
+     "path": "docset/winserver2022-ps/dnsclient",
+     "why": "DnsClient cmdlet pages"
+    }
+   ]
+  },
+  {
+   "kind": "in-box Storage module cmdlets",
+   "why": "The Storage module is a Windows module documented outside PowerShell-Docs, so the listed folders never include it.",
+   "answers": [
+    {
+     "name": "Get-Disk",
+     "aliases": []
+    },
+    {
+     "name": "Get-Volume",
+     "aliases": []
+    },
+    {
+     "name": "Get-Partition",
+     "aliases": []
+    },
+    {
+     "name": "Initialize-Disk",
+     "aliases": []
+    },
+    {
+     "name": "New-Partition",
+     "aliases": []
+    },
+    {
+     "name": "Format-Volume",
+     "aliases": []
+    },
+    {
+     "name": "Get-PhysicalDisk",
+     "aliases": []
+    },
+    {
+     "name": "Optimize-Volume",
+     "aliases": []
+    },
+    {
+     "name": "Repair-Volume",
+     "aliases": []
+    },
+    {
+     "name": "Resize-Partition",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windows-powershell-docs",
+     "path": "docset/winserver2022-ps/storage",
+     "why": "Storage cmdlet pages"
+    }
+   ]
+  },
+  {
+   "kind": "Appx and DISM package/feature cmdlets",
+   "why": "The app-package and Windows-image modules ship with Windows, not with the PowerShell engine, so the engine docs folders omit them.",
+   "answers": [
+    {
+     "name": "Get-AppxPackage",
+     "aliases": []
+    },
+    {
+     "name": "Remove-AppxPackage",
+     "aliases": []
+    },
+    {
+     "name": "Add-AppxPackage",
+     "aliases": []
+    },
+    {
+     "name": "Get-AppxProvisionedPackage",
+     "aliases": []
+    },
+    {
+     "name": "Get-WindowsOptionalFeature",
+     "aliases": []
+    },
+    {
+     "name": "Enable-WindowsOptionalFeature",
+     "aliases": []
+    },
+    {
+     "name": "Disable-WindowsOptionalFeature",
+     "aliases": []
+    },
+    {
+     "name": "Repair-WindowsImage",
+     "aliases": []
+    },
+    {
+     "name": "Mount-WindowsImage",
+     "aliases": []
+    },
+    {
+     "name": "Get-WindowsCapability",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windows-powershell-docs",
+     "path": "docset/winserver2022-ps/appx",
+     "why": "Appx cmdlet pages"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windows-powershell-docs",
+     "path": "docset/winserver2022-ps/dism",
+     "why": "DISM cmdlet pages"
+    }
+   ]
+  },
+  {
+   "kind": "Defender, ScheduledTasks and PnpDevice system-admin cmdlets",
+   "why": "These Windows feature modules are documented per Windows component, outside the PowerShell reference tree the plan lists.",
+   "answers": [
+    {
+     "name": "Get-MpComputerStatus",
+     "aliases": []
+    },
+    {
+     "name": "Set-MpPreference",
+     "aliases": []
+    },
+    {
+     "name": "Start-MpScan",
+     "aliases": []
+    },
+    {
+     "name": "Update-MpSignature",
+     "aliases": []
+    },
+    {
+     "name": "Get-MpThreatDetection",
+     "aliases": []
+    },
+    {
+     "name": "Get-ScheduledTask",
+     "aliases": []
+    },
+    {
+     "name": "Register-ScheduledTask",
+     "aliases": []
+    },
+    {
+     "name": "New-ScheduledTaskAction",
+     "aliases": []
+    },
+    {
+     "name": "Start-ScheduledTask",
+     "aliases": []
+    },
+    {
+     "name": "Get-PnpDevice",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windows-powershell-docs",
+     "path": "docset/winserver2022-ps/defender",
+     "why": "Defender cmdlet pages"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windows-powershell-docs",
+     "path": "docset/winserver2022-ps/scheduledtasks",
+     "why": "ScheduledTasks cmdlet pages"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windows-powershell-docs",
+     "path": "docset/winserver2022-ps/pnpdevice",
+     "why": "PnpDevice cmdlet pages"
+    }
+   ]
+  },
+  {
+   "kind": "Diagnostics, Archive and Host module cmdlets",
+   "why": "The plan lists only Management, Utility, Core, Security, WSMan and LocalAccounts, so the shipped Microsoft.PowerShell.Diagnostics, Archive and Host folders are skipped.",
+   "answers": [
+    {
+     "name": "Get-WinEvent",
+     "aliases": []
+    },
+    {
+     "name": "Get-Counter",
+     "aliases": []
+    },
+    {
+     "name": "New-WinEvent",
+     "aliases": []
+    },
+    {
+     "name": "Import-Counter",
+     "aliases": []
+    },
+    {
+     "name": "Export-Counter",
+     "aliases": []
+    },
+    {
+     "name": "Compress-Archive",
+     "aliases": []
+    },
+    {
+     "name": "Expand-Archive",
+     "aliases": []
+    },
+    {
+     "name": "Start-Transcript",
+     "aliases": []
+    },
+    {
+     "name": "Stop-Transcript",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/PowerShell-Docs",
+     "path": "reference/5.1/Microsoft.PowerShell.Diagnostics",
+     "why": "Diagnostics cmdlet pages"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/PowerShell-Docs",
+     "path": "reference/5.1/Microsoft.PowerShell.Archive",
+     "why": "Archive cmdlet pages"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/PowerShell-Docs",
+     "path": "reference/5.1/Microsoft.PowerShell.Host",
+     "why": "transcript cmdlets"
+    }
+   ]
+  },
+  {
+   "kind": "bundled PackageManagement, PSReadLine and ThreadJob cmdlets",
+   "why": "These modules ship in the box but live in their own non-Microsoft.PowerShell.* reference folders that the plan never lists.",
+   "answers": [
+    {
+     "name": "Get-Package",
+     "aliases": []
+    },
+    {
+     "name": "Find-Package",
+     "aliases": []
+    },
+    {
+     "name": "Install-Package",
+     "aliases": []
+    },
+    {
+     "name": "Get-PackageProvider",
+     "aliases": []
+    },
+    {
+     "name": "Register-PackageSource",
+     "aliases": []
+    },
+    {
+     "name": "Get-PSReadLineOption",
+     "aliases": []
+    },
+    {
+     "name": "Set-PSReadLineOption",
+     "aliases": []
+    },
+    {
+     "name": "Set-PSReadLineKeyHandler",
+     "aliases": []
+    },
+    {
+     "name": "Get-PSReadLineKeyHandler",
+     "aliases": []
+    },
+    {
+     "name": "Start-ThreadJob",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/PowerShell-Docs",
+     "path": "reference/5.1/PackageManagement",
+     "why": "PackageManagement cmdlet pages"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/PowerShell-Docs",
+     "path": "reference/7.4/PSReadLine",
+     "why": "PSReadLine cmdlet pages"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/PowerShell-Docs",
+     "path": "reference/7.4/ThreadJob",
+     "why": "Start-ThreadJob page"
+    }
+   ]
+  },
+  {
+   "kind": "built-in aliases mapped to cmdlets",
+   "why": "The file listings yield only Verb-Noun page names, so the short built-in aliases that players type are never harvested.",
+   "answers": [
+    {
+     "name": "Get-ChildItem",
+     "aliases": [
+      "gci",
+      "ls",
+      "dir"
+     ]
+    },
+    {
+     "name": "Get-Content",
+     "aliases": [
+      "gc",
+      "cat",
+      "type"
+     ]
+    },
+    {
+     "name": "Get-Process",
+     "aliases": [
+      "gps",
+      "ps"
+     ]
+    },
+    {
+     "name": "Invoke-WebRequest",
+     "aliases": [
+      "iwr"
+     ]
+    },
+    {
+     "name": "Invoke-RestMethod",
+     "aliases": [
+      "irm"
+     ]
+    },
+    {
+     "name": "Select-String",
+     "aliases": [
+      "sls"
+     ]
+    },
+    {
+     "name": "ForEach-Object",
+     "aliases": [
+      "%",
+      "foreach"
+     ]
+    },
+    {
+     "name": "Where-Object",
+     "aliases": [
+      "?",
+      "where"
+     ]
+    },
+    {
+     "name": "Set-Location",
+     "aliases": [
+      "cd",
+      "sl",
+      "chdir"
+     ]
+    },
+    {
+     "name": "Remove-Item",
+     "aliases": [
+      "rm",
+      "del",
+      "ri",
+      "rd",
+      "rmdir",
+      "erase"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/PowerShell-Docs",
+     "path": "reference/docs-conceptual/learn/shell/using-aliases.md",
+     "why": "alias-to-cmdlet tables"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/PowerShell-Docs",
+     "path": "reference/7.4/Microsoft.PowerShell.Utility/Get-Alias.md",
+     "why": "default alias examples"
+    }
+   ]
+  }
+ ]
+}

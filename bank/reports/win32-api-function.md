@@ -209,6 +209,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/win32-api-function.md: 0.
 - Left for you in the Inbox: 93 (93 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-25 05:18 UTC (Sonnet; its 0 unsure to Opus, which answered 0; precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.))
+
+- Accepted into their suggested tiers as (auto), no source names them (1): AddConsoleAliasA.
+- Folded into an existing answer as an alias (3): AddLocalAlternateComputerNameW -> AddLocalAlternateComputerNameA, NtCreateEvent -> ZwCreateEvent, NtDuplicateObject -> ZwDuplicateObject.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/win32-api-function.md: 26.
+- Left for you in the Inbox: 63 (63 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Pipeline report
 
 Generated 2026-12-22 04:58 UTC by scripts/bank/pipeline.py (stages built by pipeline none). Status stays `approved`: approval is the owner's call.

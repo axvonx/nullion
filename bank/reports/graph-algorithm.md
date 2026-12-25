@@ -125,3 +125,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/graph-algorithm.md: 13.
 - Left for you in the Inbox: 26 (14 unsure, 0 proposed aliases, 12 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-25 05:10 UTC (Sonnet; its 0 unsure to Opus, which answered 0; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (5): Chazelle's minimum spanning tree algorithm -> Chazelle's algorithm, Havlak's loop nesting algorithm -> Havlak's algorithm, Binary lifting (LCA) -> Binary lifting, MPM algorithm (Malhotra–Pramodh Kumar–Maheshwari) -> Malhotra-Kumar-Maheshwari blocking flow algorithm, Kruskal's algorithm (with DSU) -> Kruskal's algorithm.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/graph-algorithm.md: 8.
+- Left for you in the Inbox: 13 (3 unsure, 0 proposed aliases, 10 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

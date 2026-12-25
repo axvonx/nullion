@@ -1,0 +1,710 @@
+{
+ "cid": "email-standard",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "SMTP service extensions",
+   "why": "Wikipedia categories list whole protocols with their own articles, while SMTP extensions sit in RFCs and the IANA registry and are at most sections of the ESMTP article.",
+   "answers": [
+    {
+     "name": "8BITMIME",
+     "aliases": [
+      "8-bit MIME",
+      "8BIT-MIMEtransport",
+      "RFC 6152"
+     ]
+    },
+    {
+     "name": "SMTPUTF8",
+     "aliases": [
+      "SMTP UTF-8",
+      "Internationalized Email",
+      "EAI",
+      "RFC 6531"
+     ]
+    },
+    {
+     "name": "SMTP AUTH",
+     "aliases": [
+      "SMTP Authentication",
+      "RFC 4954"
+     ]
+    },
+    {
+     "name": "PIPELINING",
+     "aliases": [
+      "SMTP pipelining",
+      "Command Pipelining",
+      "RFC 2920"
+     ]
+    },
+    {
+     "name": "CHUNKING",
+     "aliases": [
+      "BDAT",
+      "SMTP chunking",
+      "RFC 3030"
+     ]
+    },
+    {
+     "name": "ETRN",
+     "aliases": [
+      "Extended Turn",
+      "Remote Message Queue Starting",
+      "RFC 1985"
+     ]
+    },
+    {
+     "name": "REQUIRETLS",
+     "aliases": [
+      "SMTP Require TLS",
+      "RFC 8689"
+     ]
+    },
+    {
+     "name": "Delivery Status Notification",
+     "aliases": [
+      "DSN",
+      "RFC 3461",
+      "RFC 3464"
+     ]
+    },
+    {
+     "name": "DELIVERBY",
+     "aliases": [
+      "Deliver By",
+      "RFC 2852"
+     ]
+    },
+    {
+     "name": "BURL",
+     "aliases": [
+      "Message Submission BURL",
+      "RFC 4468"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/assignments/mail-parameters/mail-parameters.xhtml",
+     "path": "",
+     "why": "IANA registry of SMTP service extensions"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/rfc-index.xml",
+     "path": "",
+     "why": "titles containing SMTP Service Extension"
+    }
+   ]
+  },
+  {
+   "kind": "IMAP and POP3 extensions",
+   "why": "Extensions of retrieval protocols are named by capability keywords in RFCs, and few have a Wikipedia article for a category to list.",
+   "answers": [
+    {
+     "name": "IMAP IDLE",
+     "aliases": [
+      "IDLE",
+      "RFC 2177"
+     ]
+    },
+    {
+     "name": "CONDSTORE",
+     "aliases": [
+      "IMAP CONDSTORE",
+      "Conditional STORE"
+     ]
+    },
+    {
+     "name": "QRESYNC",
+     "aliases": [
+      "IMAP QRESYNC",
+      "Quick Mailbox Resynchronization"
+     ]
+    },
+    {
+     "name": "IMAP NOTIFY",
+     "aliases": [
+      "NOTIFY",
+      "RFC 5465"
+     ]
+    },
+    {
+     "name": "IMAP MOVE",
+     "aliases": [
+      "MOVE",
+      "RFC 6851"
+     ]
+    },
+    {
+     "name": "IMAP NAMESPACE",
+     "aliases": [
+      "NAMESPACE",
+      "RFC 2342"
+     ]
+    },
+    {
+     "name": "IMAP METADATA",
+     "aliases": [
+      "METADATA",
+      "RFC 5464"
+     ]
+    },
+    {
+     "name": "UIDPLUS",
+     "aliases": [
+      "IMAP UIDPLUS",
+      "RFC 4315"
+     ]
+    },
+    {
+     "name": "APOP",
+     "aliases": [
+      "Authenticated Post Office Protocol",
+      "POP3 APOP"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/assignments/imap-capabilities/imap-capabilities.xhtml",
+     "path": "",
+     "why": "IANA registry of IMAP capabilities"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/rfc-index.xml",
+     "path": "",
+     "why": "IMAP and POP3 extension RFC titles"
+    }
+   ]
+  },
+  {
+   "kind": "Failed, superseded and draft sender-authentication and anti-spam proposals",
+   "why": "The categories favour schemes that were deployed and have articles, not expired drafts or proposals from the 2003-2006 anti-spam effort.",
+   "answers": [
+    {
+     "name": "Reverse MX",
+     "aliases": [
+      "RMX"
+     ]
+    },
+    {
+     "name": "Designated Mailers Protocol",
+     "aliases": [
+      "DMP"
+     ]
+    },
+    {
+     "name": "Certified Server Validation",
+     "aliases": [
+      "CSV",
+      "Client SMTP Validation"
+     ]
+    },
+    {
+     "name": "Author Domain Signing Practices",
+     "aliases": [
+      "ADSP",
+      "RFC 5617"
+     ]
+    },
+    {
+     "name": "Bounce Address Tag Validation",
+     "aliases": [
+      "BATV"
+     ]
+    },
+    {
+     "name": "Vouch by Reference",
+     "aliases": [
+      "VBR",
+      "RFC 5518"
+     ]
+    },
+    {
+     "name": "Caller ID for E-mail",
+     "aliases": [
+      "Microsoft Caller ID for E-mail"
+     ]
+    },
+    {
+     "name": "Identified Internet Mail",
+     "aliases": [
+      "IIM",
+      "Cisco Identified Internet Mail"
+     ]
+    },
+    {
+     "name": "DKIM2",
+     "aliases": [
+      "DomainKeys Identified Mail 2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Email_authentication",
+     "path": "",
+     "why": "covers historical and lesser-used methods"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/rfc-index.xml",
+     "path": "",
+     "why": "ADSP, VBR and related RFCs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://datatracker.ietf.org/wg/dkim/documents/",
+     "path": "",
+     "why": "current DKIM2 drafts"
+    }
+   ]
+  },
+  {
+   "kind": "Operational server-side anti-spam techniques",
+   "why": "Mail administrators' techniques are often sections of one overview article or settings in server documentation, not separate category members.",
+   "answers": [
+    {
+     "name": "Nolisting",
+     "aliases": [
+      "fake primary MX"
+     ]
+    },
+    {
+     "name": "Tarpitting",
+     "aliases": [
+      "SMTP tarpit",
+      "teergrube"
+     ]
+    },
+    {
+     "name": "Greet delay",
+     "aliases": [
+      "greet pause",
+      "banner delay",
+      "early talker detection"
+     ]
+    },
+    {
+     "name": "Callback verification",
+     "aliases": [
+      "sender address verification",
+      "SAV",
+      "callout verification"
+     ]
+    },
+    {
+     "name": "Forward-confirmed reverse DNS",
+     "aliases": [
+      "FCrDNS",
+      "iprev"
+     ]
+    },
+    {
+     "name": "URI DNSBL",
+     "aliases": [
+      "URIBL",
+      "URI blocklist"
+     ]
+    },
+    {
+     "name": "RHSBL",
+     "aliases": [
+      "Right-Hand Side Blacklist",
+      "domain blocklist"
+     ]
+    },
+    {
+     "name": "DNSWL",
+     "aliases": [
+      "DNS whitelist",
+      "DNS allowlist"
+     ]
+    },
+    {
+     "name": "Spamtrap",
+     "aliases": [
+      "spam trap",
+      "honeypot address"
+     ]
+    },
+    {
+     "name": "Challenge-response spam filtering",
+     "aliases": [
+      "challenge-response",
+      "C/R"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Anti-spam_techniques",
+     "path": "",
+     "why": "overview enumerating techniques"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.postfix.org/postconf.5.html",
+     "path": "",
+     "why": "documents DNSBL, RHSBL, DNSWL, greet and verification checks"
+    },
+    {
+     "kind": "github",
+     "ref": "rspamd/rspamd",
+     "path": "src/plugins/lua",
+     "why": "one plugin per filtering technique"
+    }
+   ]
+  },
+  {
+   "kind": "Pre-SMTP, early Internet and alternative mail protocols",
+   "why": "ARPANET-era and niche transfer protocols survive mainly as old RFCs or author pages, which article categories seldom cover.",
+   "answers": [
+    {
+     "name": "Mail Transfer Protocol",
+     "aliases": [
+      "MTP",
+      "RFC 772",
+      "RFC 780"
+     ]
+    },
+    {
+     "name": "Mail Box Protocol",
+     "aliases": [
+      "RFC 196"
+     ]
+    },
+    {
+     "name": "RFC 733",
+     "aliases": [
+      "Standard for the Format of ARPA Network Text Messages"
+     ]
+    },
+    {
+     "name": "POP2",
+     "aliases": [
+      "Post Office Protocol version 2",
+      "RFC 937"
+     ]
+    },
+    {
+     "name": "IMAP2",
+     "aliases": [
+      "Interactive Mail Access Protocol",
+      "RFC 1176"
+     ]
+    },
+    {
+     "name": "DMSP",
+     "aliases": [
+      "Distributed Mail System Protocol",
+      "PCMAIL"
+     ]
+    },
+    {
+     "name": "Batch SMTP",
+     "aliases": [
+      "BSMTP",
+      "RFC 2442"
+     ]
+    },
+    {
+     "name": "QMTP",
+     "aliases": [
+      "Quick Mail Transfer Protocol"
+     ]
+    },
+    {
+     "name": "QMQP",
+     "aliases": [
+      "Quick Mail Queuing Protocol"
+     ]
+    },
+    {
+     "name": "Internet Mail 2000",
+     "aliases": [
+      "IM2000"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/rfc-index.xml",
+     "path": "",
+     "why": "lists obsolete and historic mail RFCs"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/iana-service-names-port-numbers.csv",
+     "path": "",
+     "why": "registered ports for pop2, qmtp, qmqp"
+    },
+    {
+     "kind": "url",
+     "ref": "https://cr.yp.to/proto.html",
+     "path": "",
+     "why": "Bernstein's protocol index with QMTP and QMQP"
+    }
+   ]
+  },
+  {
+   "kind": "Mailbox storage and vendor message formats",
+   "why": "File formats are filed under format or vendor categories, not under the protocol and anti-spam categories harvested.",
+   "answers": [
+    {
+     "name": "EML",
+     "aliases": [
+      ".eml",
+      "EML format"
+     ]
+    },
+    {
+     "name": "MSG",
+     "aliases": [
+      ".msg",
+      "Outlook MSG format",
+      "MS-OXMSG"
+     ]
+    },
+    {
+     "name": "PST",
+     "aliases": [
+      ".pst",
+      "Personal Storage Table",
+      "MS-PST"
+     ]
+    },
+    {
+     "name": "TNEF",
+     "aliases": [
+      "Transport Neutral Encapsulation Format",
+      "winmail.dat"
+     ]
+    },
+    {
+     "name": "MMDF",
+     "aliases": [
+      "MMDF mailbox format"
+     ]
+    },
+    {
+     "name": "MH",
+     "aliases": [
+      "MH mailbox format",
+      "MH folder format"
+     ]
+    },
+    {
+     "name": "Maildir++",
+     "aliases": [
+      "Maildir plus plus"
+     ]
+    },
+    {
+     "name": "EMLX",
+     "aliases": [
+      ".emlx",
+      "Apple Mail EMLX"
+     ]
+    },
+    {
+     "name": "Babyl",
+     "aliases": [
+      "Babyl format",
+      "Rmail Babyl"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/cpython/Doc/library/mailbox.rst",
+     "path": "",
+     "why": "documents Maildir, mbox, MH, Babyl and MMDF"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/DROID_SignatureFile_V125.xml",
+     "path": "",
+     "why": "file format registry with email formats"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_file_formats",
+     "path": "",
+     "why": "includes email file extensions"
+    }
+   ]
+  },
+  {
+   "kind": "OSI, military and government messaging standards",
+   "why": "ITU, NATO and national standards are catalogued under telecom or defence topics, and the X.400 parts are usually folded into one article.",
+   "answers": [
+    {
+     "name": "X.420",
+     "aliases": [
+      "Interpersonal Messaging System",
+      "IPMS"
+     ]
+    },
+    {
+     "name": "X.411",
+     "aliases": [
+      "Message Transfer System",
+      "MTS abstract service"
+     ]
+    },
+    {
+     "name": "X.413",
+     "aliases": [
+      "Message Store",
+      "MS abstract service"
+     ]
+    },
+    {
+     "name": "X.435",
+     "aliases": [
+      "EDI Messaging System",
+      "EDIMS"
+     ]
+    },
+    {
+     "name": "STANAG 4406",
+     "aliases": [
+      "Military Message Handling System",
+      "MMHS"
+     ]
+    },
+    {
+     "name": "ACP 123",
+     "aliases": [
+      "Allied Communication Publication 123"
+     ]
+    },
+    {
+     "name": "MIXER",
+     "aliases": [
+      "MIME Internet X.400 Enhanced Relay",
+      "RFC 2156"
+     ]
+    },
+    {
+     "name": "De-Mail",
+     "aliases": [
+      "DE-Mail"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/X.400",
+     "path": "",
+     "why": "covers the X.400 series and military use"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.itu.int/rec/T-REC-X/en",
+     "path": "",
+     "why": "ITU-T X-series list"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/rfc-index.xml",
+     "path": "",
+     "why": "X.400 gatewaying and MMHS RFCs"
+    }
+   ]
+  },
+  {
+   "kind": "Mail filtering, reporting and client-configuration standards",
+   "why": "These standards support mail handling around delivery, so they fall outside the transport, authentication and cryptography groupings.",
+   "answers": [
+    {
+     "name": "Sieve",
+     "aliases": [
+      "Sieve mail filtering language",
+      "RFC 5228"
+     ]
+    },
+    {
+     "name": "ManageSieve",
+     "aliases": [
+      "RFC 5804"
+     ]
+    },
+    {
+     "name": "Abuse Reporting Format",
+     "aliases": [
+      "ARF",
+      "RFC 5965"
+     ]
+    },
+    {
+     "name": "Message Disposition Notification",
+     "aliases": [
+      "MDN",
+      "read receipt standard",
+      "RFC 8098"
+     ]
+    },
+    {
+     "name": "One-Click Unsubscribe",
+     "aliases": [
+      "RFC 8058",
+      "List-Unsubscribe-Post"
+     ]
+    },
+    {
+     "name": "Autocrypt",
+     "aliases": [
+      "Autocrypt Level 1"
+     ]
+    },
+    {
+     "name": "Web Key Directory",
+     "aliases": [
+      "WKD",
+      "OpenPGP Web Key Directory"
+     ]
+    },
+    {
+     "name": "Format=Flowed",
+     "aliases": [
+      "format flowed",
+      "RFC 3676"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/rfc-index.xml",
+     "path": "",
+     "why": "Sieve, ARF, MDN and unsubscribe RFC titles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/assignments/sieve-extensions/sieve-extensions.xhtml",
+     "path": "",
+     "why": "Sieve extension registry"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.autocrypt.org/level1.html",
+     "path": "",
+     "why": "Autocrypt specification"
+    }
+   ]
+  }
+ ]
+}

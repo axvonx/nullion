@@ -113,6 +113,14 @@
    "verdict": "alias",
    "when": "2026-12-23 03:35 UTC",
    "why": "emake is ElectricAccelerator's make implementation; same product."
+  },
+  {
+   "of": "ElectricAccelerator",
+   "outcome": "aliased to ElectricAccelerator",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "emake is ElectricAccelerator's make implementation; same product."
   }
  ],
  "ElectricAccelerator": [
@@ -166,6 +174,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-23 03:35 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:18 UTC",
    "why": ""
   }
  ],
@@ -481,6 +496,14 @@
    "verdict": "alias",
    "when": "2026-12-23 03:35 UTC",
    "why": "Visual Build Professional is the pro edition of Visual Build."
+  },
+  {
+   "of": "Visual Build",
+   "outcome": "aliased to Visual Build",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Visual Build Professional is the pro edition of Visual Build."
   }
  ],
  "Yocto Project": [
@@ -513,6 +536,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:35 UTC",
    "why": "Embedded Linux build system that runs recipe-driven builds via BitBake/Poky"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Yocto Project is an umbrella project for building embedded Linux distributions, not a single build tool; its build engine is BitBake (the actual build tool), so Yocto is not a named program that drives builds. Listed in Wikipedia's Build automation category, but that shows existence, not scope fit. If kept, tier would be race or heisenbug, not leak."
   }
  ],
  "catkin": [

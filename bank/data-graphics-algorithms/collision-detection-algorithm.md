@@ -94,7 +94,7 @@ id: collision-detection-algorithm · domain: data-graphics-algorithms · status:
 - Bernstein sign classification (auto)
 - HPCCD | Hybrid Parallel Continuous Collision Detection (auto)
 - Image-space collision detection (auto)
-- Interval root finder (auto)
+- Interval root finder | Interval root finder CCD (auto)
 - Multi box pruning (auto)
 - RSS tree | Rectangle swept sphere tree (auto)
 - openGJK (auto)
@@ -115,4 +115,3 @@ id: collision-detection-algorithm · domain: data-graphics-algorithms · status:
 
 ## Inbox
 - Nesterov-accelerated GJK (suggested: race)
-- Interval root finder CCD (suggested: race)

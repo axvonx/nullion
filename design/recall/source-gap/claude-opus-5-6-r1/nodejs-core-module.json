@@ -1,0 +1,462 @@
+{
+ "cid": "nodejs-core-module",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Modules removed between io.js/0.12 and modern Node.js",
+   "why": "Both listings read only the current nodejs/node tree, so modules deleted from lib and doc/api in past major versions never appear.",
+   "answers": [
+    {
+     "name": "freelist",
+     "aliases": [
+      "node freelist"
+     ]
+    },
+    {
+     "name": "smalloc",
+     "aliases": [
+      "node smalloc"
+     ]
+    },
+    {
+     "name": "_linklist",
+     "aliases": [
+      "linklist"
+     ]
+    },
+    {
+     "name": "_debugger",
+     "aliases": [
+      "node _debugger"
+     ]
+    },
+    {
+     "name": "_debug_agent",
+     "aliases": [
+      "debug_agent"
+     ]
+    },
+    {
+     "name": "_tls_legacy",
+     "aliases": [
+      "tls_legacy"
+     ]
+    },
+    {
+     "name": "evals",
+     "aliases": [
+      "node evals"
+     ]
+    },
+    {
+     "name": "buffer_ieee754",
+     "aliases": [
+      "ieee754"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "inspect-js/is-core-module",
+     "path": "core.json",
+     "why": "core modules with the version ranges they existed in"
+    },
+    {
+     "kind": "url",
+     "ref": "https://api.github.com/repos/nodejs/node/contents/lib?ref=v0.12.0",
+     "path": "",
+     "why": "lib listing at 0.12"
+    },
+    {
+     "kind": "url",
+     "ref": "https://api.github.com/repos/nodejs/node/contents/lib?ref=v0.6.0",
+     "path": "",
+     "why": "lib listing at 0.6"
+    }
+   ]
+  },
+  {
+   "kind": "Earliest-era modules (2009 to early 2010)",
+   "why": "They were renamed, merged or dropped before 0.2, so neither the current docs nor the current lib directory names them.",
+   "answers": [
+    {
+     "name": "posix",
+     "aliases": [
+      "posix.js"
+     ]
+    },
+    {
+     "name": "tcp",
+     "aliases": [
+      "tcp.js"
+     ]
+    },
+    {
+     "name": "file",
+     "aliases": [
+      "file.js"
+     ]
+    },
+    {
+     "name": "multipart",
+     "aliases": [
+      "multipart.js"
+     ]
+    },
+    {
+     "name": "uri",
+     "aliases": [
+      "uri.js"
+     ]
+    },
+    {
+     "name": "utils",
+     "aliases": [
+      "utils.js"
+     ]
+    },
+    {
+     "name": "ini",
+     "aliases": [
+      "ini.js"
+     ]
+    },
+    {
+     "name": "mjsunit",
+     "aliases": [
+      "mjsunit.js"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://api.github.com/repos/nodejs/node/contents/lib?ref=v0.1.14",
+     "path": "",
+     "why": "very early lib listing"
+    },
+    {
+     "kind": "url",
+     "ref": "https://api.github.com/repos/nodejs/node/contents/lib?ref=v0.1.30",
+     "path": "",
+     "why": "lib listing after the first renames"
+    },
+    {
+     "kind": "github",
+     "ref": "nodejs/node",
+     "path": "doc/changelogs/CHANGELOG_ARCHIVE.md",
+     "why": "early release notes covering renames and removals"
+    }
+   ]
+  },
+  {
+   "kind": "Transitional legacy/libuv twin modules (0.5 era)",
+   "why": "These parallel backends lived in lib only during the move to libuv and are absent from the current tree.",
+   "answers": [
+    {
+     "name": "net_legacy",
+     "aliases": []
+    },
+    {
+     "name": "net_uv",
+     "aliases": []
+    },
+    {
+     "name": "timers_legacy",
+     "aliases": []
+    },
+    {
+     "name": "timers_uv",
+     "aliases": []
+    },
+    {
+     "name": "dgram_legacy",
+     "aliases": []
+    },
+    {
+     "name": "dgram_uv",
+     "aliases": []
+    },
+    {
+     "name": "child_process_legacy",
+     "aliases": []
+    },
+    {
+     "name": "child_process_uv",
+     "aliases": []
+    },
+    {
+     "name": "tty_legacy",
+     "aliases": []
+    },
+    {
+     "name": "tty_posix",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://api.github.com/repos/nodejs/node/contents/lib?ref=v0.5.5",
+     "path": "",
+     "why": "lib listing during the libuv transition"
+    },
+    {
+     "kind": "url",
+     "ref": "https://api.github.com/repos/nodejs/node/contents/lib?ref=v0.5.3",
+     "path": "",
+     "why": "neighbouring release, catches files dropped by 0.5.5"
+    }
+   ]
+  },
+  {
+   "kind": "Submodule paths, as aliases of their parent",
+   "why": "They sit in subdirectories of lib and inside the parent's doc page, while both listings take only top-level file names.",
+   "answers": [
+    {
+     "name": "fs",
+     "aliases": [
+      "fs/promises",
+      "node:fs/promises"
+     ]
+    },
+    {
+     "name": "stream",
+     "aliases": [
+      "stream/web",
+      "stream/promises",
+      "stream/consumers"
+     ]
+    },
+    {
+     "name": "path",
+     "aliases": [
+      "path/posix",
+      "path/win32"
+     ]
+    },
+    {
+     "name": "timers",
+     "aliases": [
+      "timers/promises",
+      "node:timers/promises"
+     ]
+    },
+    {
+     "name": "dns",
+     "aliases": [
+      "dns/promises",
+      "node:dns/promises"
+     ]
+    },
+    {
+     "name": "readline",
+     "aliases": [
+      "readline/promises",
+      "node:readline/promises"
+     ]
+    },
+    {
+     "name": "util",
+     "aliases": [
+      "util/types",
+      "node:util/types"
+     ]
+    },
+    {
+     "name": "assert",
+     "aliases": [
+      "assert/strict",
+      "node:assert/strict"
+     ]
+    },
+    {
+     "name": "inspector",
+     "aliases": [
+      "inspector/promises",
+      "node:inspector/promises"
+     ]
+    },
+    {
+     "name": "node:test",
+     "aliases": [
+      "test/reporters",
+      "node:test/reporters"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "sindresorhus/builtin-modules",
+     "path": "builtin-modules.json",
+     "why": "flat list including subpaths"
+    },
+    {
+     "kind": "github",
+     "ref": "inspect-js/is-core-module",
+     "path": "core.json",
+     "why": "lists subpaths and node: forms"
+    },
+    {
+     "kind": "github",
+     "ref": "DefinitelyTyped/DefinitelyTyped",
+     "path": "types/node",
+     "why": "type files per module, with subpath folders"
+    }
+   ]
+  },
+  {
+   "kind": "Underscore-prefixed legacy modules",
+   "why": "They have no doc/api page of their own, so they depend wholly on the current lib listing and vanish once deprecated files are removed.",
+   "answers": [
+    {
+     "name": "_stream_wrap",
+     "aliases": [
+      "stream_wrap"
+     ]
+    },
+    {
+     "name": "_stream_readable",
+     "aliases": [
+      "stream_readable"
+     ]
+    },
+    {
+     "name": "_stream_writable",
+     "aliases": [
+      "stream_writable"
+     ]
+    },
+    {
+     "name": "_stream_duplex",
+     "aliases": [
+      "stream_duplex"
+     ]
+    },
+    {
+     "name": "_stream_transform",
+     "aliases": [
+      "stream_transform"
+     ]
+    },
+    {
+     "name": "_stream_passthrough",
+     "aliases": [
+      "stream_passthrough"
+     ]
+    },
+    {
+     "name": "_http_agent",
+     "aliases": [
+      "http_agent"
+     ]
+    },
+    {
+     "name": "_http_incoming",
+     "aliases": [
+      "http_incoming"
+     ]
+    },
+    {
+     "name": "_tls_common",
+     "aliases": [
+      "tls_common"
+     ]
+    },
+    {
+     "name": "_tls_wrap",
+     "aliases": [
+      "tls_wrap"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "inspect-js/is-core-module",
+     "path": "core.json",
+     "why": "lists underscore modules with version ranges"
+    },
+    {
+     "kind": "url",
+     "ref": "https://api.github.com/repos/nodejs/node/contents/lib?ref=v20.0.0",
+     "path": "",
+     "why": "lib listing with these files present"
+    },
+    {
+     "kind": "github",
+     "ref": "nodejs/node",
+     "path": "doc/api/deprecations.md",
+     "why": "names deprecated underscore modules"
+    }
+   ]
+  },
+  {
+   "kind": "Filtered-out, node:-only and flag-gated modules",
+   "why": "The docs exclude pattern drops the module, wasi and sea pages, and bare file names lose the required node: prefix or hide that a module is experimental.",
+   "answers": [
+    {
+     "name": "module",
+     "aliases": [
+      "node:module"
+     ]
+    },
+    {
+     "name": "wasi",
+     "aliases": [
+      "node:wasi"
+     ]
+    },
+    {
+     "name": "node:sea",
+     "aliases": [
+      "sea",
+      "single executable applications"
+     ]
+    },
+    {
+     "name": "node:quic",
+     "aliases": [
+      "quic"
+     ]
+    },
+    {
+     "name": "node:sqlite",
+     "aliases": [
+      "sqlite"
+     ]
+    },
+    {
+     "name": "node:test",
+     "aliases": [
+      "test",
+      "test runner"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "nodejs/node",
+     "path": "lib/internal/bootstrap/realm.js",
+     "why": "defines the node:-only and experimental module sets"
+    },
+    {
+     "kind": "url",
+     "ref": "https://nodejs.org/api/modules.html",
+     "path": "",
+     "why": "lists built-in modules with a mandatory node: prefix"
+    },
+    {
+     "kind": "github",
+     "ref": "DefinitelyTyped/DefinitelyTyped",
+     "path": "types/node",
+     "why": "one type file per module, including wasi, sea and module"
+    }
+   ]
+  }
+ ]
+}

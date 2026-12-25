@@ -35,3 +35,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Mononoke (suggested: heisenbug) — Server backend component of Sapling, not a separate system.
 - Project Nessie (suggested: heisenbug) — Transactional data-lake catalog service, not a file-history VCS.
+
+## 2026-12-25
+
+- Got (suggested: heisenbug) — the precision check: I can't confirm a VCS called Got. Possibly confused with Game of Trees (got), an OpenBSD Git-compatible tool, and the evidence only shows a disambiguation page. Unsure, so rejected.

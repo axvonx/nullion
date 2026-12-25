@@ -83,6 +83,13 @@
    "verdict": "accept",
    "when": "2026-12-24 18:07 UTC",
    "why": "Named event of leap-day failures, like the 2012 leap second"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:14 UTC",
+   "why": "the precision check: Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label."
   }
  ],
  "9/9/99 problem": [
@@ -238,6 +245,14 @@
    "verdict": "alias",
    "when": "2026-12-24 18:07 UTC",
    "why": "Same TOPS-10 date bug with 'bug' added."
+  },
+  {
+   "of": "DATE75",
+   "outcome": "aliased to DATE75",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:14 UTC",
+   "why": "Same TOPS-10 date bug with 'bug' added."
   }
  ],
  "Deep Impact spacecraft time overflow": [
@@ -266,6 +281,13 @@
    "verdict": "alias",
    "when": "2026-12-24 18:07 UTC",
    "why": "Same Apollo Domain/OS 1997 rollover."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-25 05:14 UTC",
+   "why": "Real Apollo Domain/OS clock overflow on 2 November 1997, counting from 1980."
   }
  ],
  "Domain/OS 1997 date bug": [
@@ -285,6 +307,13 @@
    "verdict": "accept",
    "when": "2026-12-24 18:07 UTC",
    "why": "Apollo Domain/OS clock overflow, listed among time bugs, November 1997."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:14 UTC",
+   "why": "the precision check: Not sure it exists as a named bug; Apollo Domain/OS 'year 1997' clock overflow is not something I can confirm. Memory-only evidence."
   }
  ],
  "EA Sports WRC leap day bug": [
@@ -341,6 +370,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Domain/OS 1997 date bug (Not sure it exists as a named bug; Apollo Domain/OS 'year 1997' clock overflow is not something I can confirm. Memory-only evidence.)",
    "verdict": "unsure",
    "when": "2026-12-24 18:07 UTC",
+   "why": "Cannot recall a documented GT7 leap-day failure."
+  },
+  {
+   "first_why": "Not sure a GT7 leap day bug really occurred.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:14 UTC",
    "why": "Cannot recall a documented GT7 leap-day failure."
   }
  ],
@@ -408,6 +447,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Domain/OS 1997 date bug (Not sure it exists as a named bug; Apollo Domain/OS 'year 1997' clock overflow is not something I can confirm. Memory-only evidence.)",
    "verdict": "alias",
    "when": "2026-12-24 18:07 UTC",
+   "why": "Occurrence of the Japanese era-change bug family."
+  },
+  {
+   "of": "Japanese era change problem",
+   "outcome": "aliased to Japanese calendar era bug",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:14 UTC",
    "why": "Occurrence of the Japanese era-change bug family."
   }
  ],
@@ -685,6 +732,14 @@
    "verdict": "alias",
    "when": "2026-12-24 18:07 UTC",
    "why": "Same 2019 Reiwa era-change problem."
+  },
+  {
+   "of": "Japanese era change problem",
+   "outcome": "aliased to Japanese calendar era bug",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:14 UTC",
+   "why": "Same 2019 Reiwa era-change problem."
   }
  ],
  "S1G bug": [
@@ -694,6 +749,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Domain/OS 1997 date bug (Not sure it exists as a named bug; Apollo Domain/OS 'year 1997' clock overflow is not something I can confirm. Memory-only evidence.)",
    "verdict": "alias",
    "when": "2026-12-24 18:07 UTC",
+   "why": "S1G is another name for the Unix billennium."
+  },
+  {
+   "of": "Unix billennium",
+   "outcome": "aliased to Unix billennium",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:14 UTC",
    "why": "S1G is another name for the Unix billennium."
   }
  ],
@@ -818,6 +881,14 @@
    "verdict": "alias",
    "when": "2026-12-24 18:07 UTC",
    "why": "Same event with 'bug' added."
+  },
+  {
+   "of": "Unix billennium",
+   "outcome": "aliased to Unix billennium",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:14 UTC",
+   "why": "Same event with 'bug' added."
   }
  ],
  "WWE 2K20 New Year bug": [
@@ -844,6 +915,13 @@
    "verdict": "alias",
    "when": "2026-12-24 18:07 UTC",
    "why": "Same 49.7-day tick counter rollover in the Windows family."
+  },
+  {
+   "outcome": "left: proposed as an alias of Windows NT 49.7-day rollover (a confirmed line: the owner applies); not asked again",
+   "run": "precision check 1/1",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:14 UTC",
+   "why": ""
   }
  ],
  "Windows Mobile 2016 SMS bug": [
@@ -894,6 +972,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Domain/OS 1997 date bug (Not sure it exists as a named bug; Apollo Domain/OS 'year 1997' clock overflow is not something I can confirm. Memory-only evidence.)",
    "verdict": "unsure",
    "when": "2026-12-24 18:07 UTC",
+   "why": "Possible two-digit year windowing issue; not verifiable."
+  },
+  {
+   "first_why": "Y2028 exists in some systems, but it is obscure and unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:14 UTC",
    "why": "Possible two-digit year windowing issue; not verifiable."
   }
  ],

@@ -115,6 +115,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:15 UTC",
    "why": "Named shared-memory model (Beehive, Singla et al.); Wikipedia lists it under consistency models."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: Wikipedia lists it under consistency models, but it is a replicated-service/distributed-systems time-bounded consistency level (eventual consistency variant), out of scope per spec's replicated-database consistency levels."
   }
  ],
  "Flat model": [
@@ -137,6 +144,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:15 UTC",
    "why": "Flat: named operational ARMv8 concurrency model (Pulte et al. 2018)."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: Generic phrase, not a recognized memory consistency model name; no evidence it exists as one."
   }
  ],
  "Flowing model": [
@@ -195,6 +209,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Delta consistency (Wikipedia lists it under consistency models, but it is a replicated-service/distributed-systems time-bounded consistency level (eventual consistency variant), out of scope per spec's replicated-database consistency levels.)",
    "verdict": "alias",
    "when": "2026-12-22 19:15 UTC",
+   "why": "Same model, alternate spelling of IBM 370 memory model."
+  },
+  {
+   "of": "IBM 370 memory model",
+   "outcome": "aliased to IBM 370 memory model",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Same model, alternate spelling of IBM 370 memory model."
   }
  ],
@@ -359,6 +381,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:15 UTC",
    "why": "Gharachorloo's PL/PLpc programmer-centric memory models, analogous to DRF."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: Properly-labeled (PL) programs are a class of programs in Gharachorloo's work on release consistency, not a distinct named model; generic plural description."
   }
  ],
  "Quiescent consistency": [

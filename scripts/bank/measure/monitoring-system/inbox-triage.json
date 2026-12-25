@@ -42,6 +42,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Ambiguous name; cannot identify the observability product"
+  },
+  {
+   "first_why": "Aether observability product unclear; ambiguous name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Ambiguous name; cannot identify the observability product"
   }
  ],
  "Agenta": [
@@ -53,6 +63,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "LLMOps platform; observability is only one feature"
+  },
+  {
+   "first_why": "Agenta is LLM ops/observability platform; borderline scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "LLMOps platform; observability is only one feature"
   }
  ],
@@ -78,6 +98,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "AI-agent analytics; cannot verify it is a monitoring system"
+  },
+  {
+   "first_why": "Agnost AI is AI analytics; unclear if monitoring system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "AI-agent analytics; cannot verify it is a monitoring system"
   }
  ],
  "Airbrake": [
@@ -98,6 +128,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Obscure AI ops tool; cannot verify"
+  },
+  {
+   "first_why": "Akmatori obscure AI ops tool; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Obscure AI ops tool; cannot verify"
   }
  ],
@@ -149,6 +189,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; cannot verify"
+  },
+  {
+   "first_why": "Ambera Forge unknown; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown name; cannot verify"
   }
  ],
@@ -318,6 +368,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Unknown name; cannot verify"
+  },
+  {
+   "first_why": "BrowserTrace obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown name; cannot verify"
   }
  ],
  "CA Unicenter": [
@@ -359,6 +419,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown tool; Wikipedia hit is geology"
+  },
+  {
+   "first_why": "Caprock obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown tool; Wikipedia hit is geology"
   }
  ],
@@ -412,6 +482,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:19 UTC",
    "why": "Colasoft Capsa: network analyzer with real-time monitoring and alarms; free edition."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope."
   }
  ],
  "Cedexis Radar": [
@@ -529,6 +606,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Unknown name; cannot verify"
+  },
+  {
+   "first_why": "Cognipeer Observability obscure LLM tool; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown name; cannot verify"
   }
  ],
  "Collectl": [
@@ -591,6 +678,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; cannot verify"
+  },
+  {
+   "first_why": "CrashPilot obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown name; cannot verify"
   }
  ],
@@ -673,6 +770,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Unknown name; cannot verify"
+  },
+  {
+   "first_why": "DeadBro obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown name; cannot verify"
   }
  ],
  "DeepFlow": [
@@ -694,6 +801,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Possibly a cron and heartbeat monitor; not verified"
+  },
+  {
+   "first_why": "Drumbeats obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Possibly a cron and heartbeat monitor; not verified"
   }
  ],
  "Edge Stream Hub": [
@@ -705,6 +822,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; cannot verify"
+  },
+  {
+   "first_why": "Edge Stream Hub obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown name; cannot verify"
   }
  ],
@@ -769,6 +896,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Unknown observability tool; Wikipedia hit is a surname namesake."
+  },
+  {
+   "first_why": "Epure obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown observability tool; Wikipedia hit is a surname namesake."
   }
  ],
  "Errbit": [
@@ -832,6 +969,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Cannot confirm what Fettle does or whether it is a system."
+  },
+  {
+   "first_why": "Fettle is an obscure health-check tool; unclear if it counts as a system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Cannot confirm what Fettle does or whether it is a system."
   }
  ],
  "Firebase Crashlytics": [
@@ -861,6 +1008,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; no source confirms what it is."
+  },
+  {
+   "first_why": "Unknown name; cannot verify it is real.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown name; no source confirms what it is."
   }
  ],
@@ -915,6 +1072,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown product; may be DDoS detection, which is out of scope"
+  },
+  {
+   "first_why": "Flowtriq is obscure; likely DDoS detection, unclear scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown product; may be DDoS detection, which is out of scope"
   }
  ],
@@ -976,6 +1143,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Unknown product with a generic-sounding name"
+  },
+  {
+   "first_why": "GEM Network Monitoring is a generic descriptive name; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown product with a generic-sounding name"
   }
  ],
  "GMS Live Expert": [
@@ -1018,6 +1195,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Cannot identify product or vendor"
+  },
+  {
+   "first_why": "GMS Live Expert is a Gigamon/network analysis tool; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Cannot identify product or vendor"
   }
  ],
  "GenClass Runtime": [
@@ -1029,6 +1216,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; no source confirms what it is."
+  },
+  {
+   "first_why": "Unknown name; cannot verify it is real.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown name; no source confirms what it is."
   }
  ],
@@ -1174,6 +1371,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Generic descriptive name; cannot identify the specific product."
+  },
+  {
+   "first_why": "Descriptive name; unclear which product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Generic descriptive name; cannot identify the specific product."
   }
  ],
  "Graphios": [
@@ -1230,6 +1437,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-22 19:19 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:23 UTC",
    "why": ""
   }
  ],
@@ -1294,6 +1508,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Listed on a monitoring list but cannot identify; Wikipedia hit is the eagle"
+  },
+  {
+   "first_why": "Harpia listed on awesome-monitoring but I can't identify it confidently",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Listed on a monitoring list but cannot identify; Wikipedia hit is the eagle"
   }
  ],
  "HauntOps": [
@@ -1305,6 +1529,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; no source confirms what it is."
+  },
+  {
+   "first_why": "Unknown name; cannot verify it is real.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown name; no source confirms what it is."
   }
  ],
@@ -1429,6 +1663,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Packet capture appliance; unclear if it monitors and alerts"
+  },
+  {
+   "first_why": "IPCopper is a network traffic monitoring product; obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Packet capture appliance; unclear if it monitors and alerts"
   }
  ],
  "IR Collaborate": [
@@ -1482,6 +1726,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "ISDN line tool; cannot confirm monitoring with alerts"
+  },
+  {
+   "first_why": "ISDN line monitor tool; obscure, can't confirm it's a monitoring system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "ISDN line tool; cannot confirm monitoring with alerts"
   }
  ],
@@ -1613,6 +1867,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Unknown name; no source confirms what it is."
+  },
+  {
+   "first_why": "Unknown name; cannot verify it is real.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown name; no source confirms what it is."
   }
  ],
  "KittyTrace": [
@@ -1624,6 +1888,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; no source confirms what it is."
+  },
+  {
+   "first_why": "Unknown name; cannot verify it is real.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown name; no source confirms what it is."
   }
  ],
@@ -1682,6 +1956,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Unknown name; no source confirms what it is."
+  },
+  {
+   "first_why": "Unknown name; cannot verify it is real.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown name; no source confirms what it is."
   }
  ],
  "Laminar": [
@@ -1729,6 +2013,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; no source confirms what it is."
+  },
+  {
+   "first_why": "Unknown name; cannot verify it is real.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown name; no source confirms what it is."
   }
  ],
@@ -1802,6 +2096,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Unknown tool with a descriptive name; cannot verify."
+  },
+  {
+   "first_why": "Link Quality at a Glance descriptive name; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown tool with a descriptive name; cannot verify."
   }
  ],
  "LogBrew": [
@@ -1814,6 +2118,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Unknown name; no source confirms what it is."
+  },
+  {
+   "first_why": "Unknown name; cannot verify it is real.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown name; no source confirms what it is."
   }
  ],
  "LogCompress": [
@@ -1825,6 +2139,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown; possibly a log processing tool, cannot verify."
+  },
+  {
+   "first_why": "Unknown name; likely a log processing tool, not a monitoring system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown; possibly a log processing tool, cannot verify."
   }
  ],
@@ -1847,6 +2171,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Unknown; possibly a log processing tool, cannot verify."
+  },
+  {
+   "first_why": "Unknown name; likely a log processing tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown; possibly a log processing tool, cannot verify."
   }
  ],
  "LogReducer": [
@@ -1858,6 +2192,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown; possibly a log processing tool, cannot verify."
+  },
+  {
+   "first_why": "Unknown name; likely a log processing tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown; possibly a log processing tool, cannot verify."
   }
  ],
@@ -1880,6 +2224,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Unknown name; no source shows what it does."
+  },
+  {
+   "first_why": "Unknown name; cannot verify it is real.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown name; no source shows what it does."
   }
  ],
  "LynxDB": [
@@ -1891,6 +2245,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown log database; may be a storage engine only."
+  },
+  {
+   "first_why": "Unknown log database; cannot verify and borderline as a database.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown log database; may be a storage engine only."
   }
  ],
@@ -1925,6 +2289,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Unknown stack; cannot verify."
+  },
+  {
+   "first_why": "Obscure; can't verify it is a monitoring system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown stack; cannot verify."
   }
  ],
  "MCPOp": [
@@ -1936,6 +2310,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown; cannot verify."
+  },
+  {
+   "first_why": "Unknown; can't verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown; cannot verify."
   }
  ],
@@ -1969,6 +2353,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown; cannot verify."
+  },
+  {
+   "first_why": "Unknown; can't verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown; cannot verify."
   }
  ],
@@ -2035,6 +2429,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Possibly Mist.io cloud management; monitoring role unclear."
+  },
+  {
+   "first_why": "Ambiguous name; can't verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Possibly Mist.io cloud management; monitoring role unclear."
   }
  ],
@@ -2114,6 +2518,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Cannot identify this product"
+  },
+  {
+   "first_why": "Monitoring Genie is obscure; cannot confirm what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Cannot identify this product"
   }
  ],
  "Monitoring Plugins": [
@@ -2164,6 +2578,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown entry on a monitoring list; can't confirm it is a system"
+  },
+  {
+   "first_why": "Moon on awesome-monitoring list; likely a real monitor but unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown entry on a monitoring list; can't confirm it is a system"
   }
  ],
@@ -2474,6 +2898,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Unknown; cannot verify."
+  },
+  {
+   "first_why": "Obscure; can't verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown; cannot verify."
   }
  ],
  "NetFlow Auditor": [
@@ -2603,6 +3037,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Likely a network diagnostic tool; monitoring role unclear."
+  },
+  {
+   "first_why": "Network Performance Advisor is a SolarWinds-style product name; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Likely a network diagnostic tool; monitoring role unclear."
   }
  ],
  "Network Performance Daily": [
@@ -2645,6 +3089,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Unknown; possibly a report rather than a system."
+  },
+  {
+   "first_why": "Network Performance Daily is likely a report tool; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown; possibly a report rather than a system."
   }
  ],
  "Network UPS Tools": [
@@ -2681,6 +3135,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Unknown; cannot verify."
+  },
+  {
+   "first_why": "Unknown; can't verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown; cannot verify."
   }
  ],
  "Nika": [
@@ -2692,6 +3156,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown; disambiguation page is namesakes."
+  },
+  {
+   "first_why": "Unknown; can't verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown; disambiguation page is namesakes."
   }
  ],
@@ -2735,6 +3209,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Unknown; cannot verify it is a monitoring system."
+  },
+  {
+   "first_why": "Unknown; can't verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown; cannot verify it is a monitoring system."
   }
  ],
  "Nuberio": [
@@ -2746,6 +3230,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown; cannot verify."
+  },
+  {
+   "first_why": "Unknown; can't verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown; cannot verify."
   }
  ],
@@ -2765,6 +3259,14 @@
    "verdict": "not asked",
    "when": "2026-12-22 19:19 UTC",
    "why": ""
+  },
+  {
+   "of": "ConSol OMD",
+   "outcome": "aliased to ConSol OMD",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Bracket only expands OMD, which ConSol OMD already holds."
   }
  ],
  "OPNET Panorama": [
@@ -2815,6 +3317,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Possibly a bundle of other systems; unverified."
+  },
+  {
+   "first_why": "Observability stack bundle; unverified as a system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Possibly a bundle of other systems; unverified."
   }
  ],
  "Observatorium": [
@@ -2863,6 +3375,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Wikipedia hit is the god; tool unknown."
+  },
+  {
+   "first_why": "Odin monitoring tool unclear; possibly a namesake or obscure project",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Wikipedia hit is the god; tool unknown."
   }
  ],
  "Open-Falcon": [
@@ -2895,6 +3417,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown; may be fault injection, not monitoring."
+  },
+  {
+   "first_why": "OpenFault obscure; unclear if a monitoring system",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown; may be fault injection, not monitoring."
   }
  ],
@@ -2946,6 +3478,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown project; cannot verify what it is"
+  },
+  {
+   "first_why": "OpenSpans unclear; obscure tracing project",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown project; cannot verify what it is"
   }
  ],
@@ -3019,6 +3561,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Possibly a vendor name rather than a product; cannot verify."
+  },
+  {
+   "first_why": "OpenXtra was a network monitoring product; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Possibly a vendor name rather than a product; cannot verify."
   }
  ],
  "Opik": [
@@ -3082,6 +3634,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Unknown product; cannot verify"
+  },
+  {
+   "first_why": "Opservo listed on awesome-monitoring but I can't verify what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown product; cannot verify"
   }
  ],
  "Opstrace": [
@@ -3124,6 +3686,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Unknown; possibly session replay, unverified"
+  },
+  {
+   "first_why": "OrcaReplay appears to be session replay; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown; possibly session replay, unverified"
   }
  ],
  "Orion IP SLA Monitor": [
@@ -3161,6 +3733,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown project; cannot verify"
+  },
+  {
+   "first_why": "Oxynote obscure; unclear what it is",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown project; cannot verify"
   }
  ],
@@ -3221,6 +3803,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown product; cannot verify"
+  },
+  {
+   "first_why": "PSentry is a server/process monitor I vaguely recall; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown product; cannot verify"
   }
  ],
@@ -3294,6 +3886,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Unknown; possibly uptime monitor, unverified"
+  },
+  {
+   "first_why": "Pingstack obscure; likely uptime monitor but unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown; possibly uptime monitor, unverified"
   }
  ],
  "Pixie": [
@@ -3345,6 +3947,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Unknown network management product; cannot verify."
+  },
+  {
+   "first_why": "Plenet is a network management product; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown network management product; cannot verify."
   }
  ],
  "Preflight": [
@@ -3357,6 +3969,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Generic name; cannot identify the project"
+  },
+  {
+   "first_why": "Preflight too generic; unclear which project",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Generic name; cannot identify the project"
   }
  ],
  "Prismix": [
@@ -3368,6 +3990,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown project; cannot verify"
+  },
+  {
+   "first_why": "Prismix obscure; unclear if a monitoring system",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown project; cannot verify"
   }
  ],
@@ -3393,6 +4025,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Unknown Prometheus helper; cannot verify"
+  },
+  {
+   "first_why": "PromPilot obscure Prometheus helper; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown Prometheus helper; cannot verify"
   }
  ],
  "PromViz": [
@@ -3404,6 +4046,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown Prometheus visualiser; cannot verify"
+  },
+  {
+   "first_why": "PromViz obscure Prometheus visualiser; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown Prometheus visualiser; cannot verify"
   }
  ],
@@ -3522,6 +4174,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Unknown; possibly session replay, unverified"
+  },
+  {
+   "first_why": "Replayowl obscure session replay; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown; possibly session replay, unverified"
   }
  ],
  "Respan": [
@@ -3533,6 +4195,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown project; cannot verify"
+  },
+  {
+   "first_why": "Respan obscure; unclear what it is",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown project; cannot verify"
   }
  ],
@@ -3576,6 +4248,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Possibly a vendor rather than a named system; unverified."
+  },
+  {
+   "first_why": "ResponseNetworks was a performance monitoring vendor; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Possibly a vendor rather than a named system; unverified."
   }
  ],
  "Rius": [
@@ -3588,6 +4270,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Unknown project; Wikipedia hit is a cartoonist"
+  },
+  {
+   "first_why": "Rius obscure; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown project; Wikipedia hit is a cartoonist"
   }
  ],
  "Rivana": [
@@ -3599,6 +4291,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown project; cannot verify"
+  },
+  {
+   "first_why": "Rivana obscure; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown project; cannot verify"
   }
  ],
@@ -3641,6 +4343,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown SLO tool; cannot verify"
+  },
+  {
+   "first_why": "SLO-Tracker obscure; SLO tool, unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown SLO tool; cannot verify"
   }
  ],
@@ -3714,6 +4426,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Cannot confirm what the product did"
+  },
+  {
+   "first_why": "ScriptLogic Perspective was a Windows monitoring tool; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Cannot confirm what the product did"
   }
  ],
  "Scuba": [
@@ -3737,6 +4459,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown project; cannot verify"
+  },
+  {
+   "first_why": "Seerlens obscure; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown project; cannot verify"
   }
  ],
@@ -3795,6 +4527,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Logs component of Sematext Cloud"
+  },
+  {
+   "first_why": "Sematext Logs is a component of Sematext Cloud.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Sematext",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Logs component of Sematext Cloud"
   }
  ],
@@ -3920,6 +4663,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Unknown tool with a descriptive name; cannot verify."
+  },
+  {
+   "first_why": "Simple Infrastructure Capacity Monitor unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown tool with a descriptive name; cannot verify."
   }
  ],
  "Site24x7": [
@@ -3949,6 +4702,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Generic name; cannot identify the project"
+  },
+  {
+   "first_why": "SiteWatcher generic name; unclear which project",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Generic name; cannot identify the project"
   }
  ],
@@ -3995,6 +4758,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Unknown name; no source confirms it is a monitoring product."
+  },
+  {
+   "first_why": "Unknown company; cannot verify it is a monitoring product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown name; no source confirms it is a monitoring product."
   }
  ],
  "Soda SQL": [
@@ -4018,6 +4791,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; cannot verify what it is."
+  },
+  {
+   "first_why": "Unknown; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown name; cannot verify what it is."
   }
  ],
@@ -4069,6 +4852,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; cannot verify what it is."
+  },
+  {
+   "first_why": "Obscure; cannot verify it is a monitoring system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown name; cannot verify what it is."
   }
  ],
@@ -4166,6 +4959,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Possibly a tracing library; cannot verify."
+  },
+  {
+   "first_why": "Traccia is a tracing library; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Possibly a tracing library; cannot verify."
   }
  ],
  "TraceKit": [
@@ -4177,6 +4980,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Likely the JS stack-trace library; cannot confirm this entry."
+  },
+  {
+   "first_why": "Unknown; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Likely the JS stack-trace library; cannot confirm this entry."
   }
  ],
@@ -4211,6 +5024,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Unknown name; cannot verify what it is."
+  },
+  {
+   "first_why": "Unknown; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown name; cannot verify what it is."
   }
  ],
  "Uptrack": [
@@ -4222,6 +5045,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Possibly an uptime monitor; namesake Ksplice Uptrack is a kernel patcher."
+  },
+  {
+   "first_why": "Uptrack appears to be an uptime monitor, but cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Possibly an uptime monitor; namesake Ksplice Uptrack is a kernel patcher."
   }
  ],
@@ -4255,6 +5088,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Ambiguous name; cannot verify what it is."
+  },
+  {
+   "first_why": "Ambiguous name; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Ambiguous name; cannot verify what it is."
   }
  ],
@@ -4310,6 +5153,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Unknown product; cannot verify"
+  },
+  {
+   "first_why": "Vigilix is a remote monitoring product, unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown product; cannot verify"
   }
  ],
  "Visual Performance Manager": [
@@ -4333,6 +5186,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Possibly a website monitoring service; cannot verify."
+  },
+  {
+   "first_why": "Cannot verify it is a monitoring system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Possibly a website monitoring service; cannot verify."
   }
  ],
@@ -4358,6 +5221,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Ambiguous name; cannot verify what it is."
+  },
+  {
+   "first_why": "Ambiguous name; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Ambiguous name; cannot verify what it is."
   }
  ],
  "Vizceral": [
@@ -4381,6 +5254,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; cannot verify what it is."
+  },
+  {
+   "first_why": "Unknown; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown name; cannot verify what it is."
   }
  ],
@@ -4430,6 +5313,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Unknown name; cannot verify what it is."
+  },
+  {
+   "first_why": "Unknown; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown name; cannot verify what it is."
   }
  ],
  "WatchFor": [
@@ -4441,6 +5334,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; cannot verify what it is."
+  },
+  {
+   "first_why": "Unknown; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown name; cannot verify what it is."
   }
  ],
@@ -4496,6 +5399,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Generic name; several unrelated tools share it"
+  },
+  {
+   "first_why": "WebMon generic name; unclear which product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Generic name; several unrelated tools share it"
   }
  ],
  "WebPerform": [
@@ -4537,6 +5450,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Cannot identify the product"
+  },
+  {
+   "first_why": "WebPerform web performance tool; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Cannot identify the product"
   }
  ],
@@ -4580,6 +5503,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Obscure versioned site checker; unclear name"
+  },
+  {
+   "first_why": "Website up or down checker; versioned title, unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Obscure versioned site checker; unclear name"
   }
  ],
  "WebWalk": [
@@ -4613,6 +5546,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Unknown name; cannot verify what it is."
+  },
+  {
+   "first_why": "Unknown; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown name; cannot verify what it is."
   }
  ],
  "X-Pack": [
@@ -4637,6 +5580,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Possibly synthetic monitoring; Wikipedia match is the cricket term."
+  },
+  {
+   "first_why": "Yorker appears to be a synthetic monitoring product, but cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Possibly synthetic monitoring; Wikipedia match is the cricket term."
   }
  ],
  "Zenoss Enterprise": [
@@ -4659,6 +5612,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Obscure tool; cannot verify what it is."
+  },
+  {
+   "first_why": "Obscure tool; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Obscure tool; cannot verify what it is."
   }
  ],
  "agenttrace": [
@@ -4670,6 +5633,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Obscure tool; cannot verify what it is."
+  },
+  {
+   "first_why": "Obscure tool; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Obscure tool; cannot verify what it is."
   }
  ],
@@ -4725,6 +5698,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Unknown name; cannot verify what it is."
+  },
+  {
+   "first_why": "Unknown; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown name; cannot verify what it is."
   }
  ],
  "cAdvisor": [
@@ -4757,6 +5740,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; no source says what certfan does."
+  },
+  {
+   "first_why": "Unknown; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown name; no source says what certfan does."
   }
  ],
@@ -4987,6 +5980,14 @@
    "verdict": "alias",
    "when": "2026-12-22 19:19 UTC",
    "why": "Search-phrase variant of coffeesaint."
+  },
+  {
+   "of": "coffeesaint",
+   "outcome": "aliased to coffeesaint",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Search-phrase variant of coffeesaint."
   }
  ],
  "contextpropagation.io": [
@@ -5017,6 +6018,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Unknown project; cannot tell what it is."
+  },
+  {
+   "first_why": "Obscure; unclear what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown project; cannot tell what it is."
   }
  ],
  "devalerts": [
@@ -5028,6 +6039,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown project; no evidence of what it does."
+  },
+  {
+   "first_why": "Obscure; unclear whether a monitoring system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown project; no evidence of what it does."
   }
  ],
@@ -5071,6 +6092,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Unknown entry on a monitoring list; the D-pad article is a namesake"
+  },
+  {
+   "first_why": "Unknown tool on awesome list; Wikipedia D-pad is a namesake.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown entry on a monitoring list; the D-pad article is a namesake"
   }
  ],
  "drainwatch": [
@@ -5082,6 +6113,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown project; cannot verify."
+  },
+  {
+   "first_why": "Obscure tool; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown project; cannot verify."
   }
  ],
@@ -5124,6 +6165,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Possibly a Grafana stack template rather than a system; unverified."
+  },
+  {
+   "first_why": "Obscure Grafana-related project; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Possibly a Grafana stack template rather than a system; unverified."
   }
  ],
@@ -5170,6 +6221,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Wikipedia hit is a town; the project itself is unverified."
+  },
+  {
+   "first_why": "Obscure; unclear what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Wikipedia hit is a town; the project itself is unverified."
   }
  ],
  "kibbr": [
@@ -5181,6 +6242,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown project; cannot tell what it is."
+  },
+  {
+   "first_why": "Obscure; unclear what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown project; cannot tell what it is."
   }
  ],
@@ -5238,6 +6309,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown project; cannot tell what it is."
+  },
+  {
+   "first_why": "Obscure; unclear what logden is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown project; cannot tell what it is."
   }
  ],
@@ -5371,6 +6452,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Unknown project; cannot verify."
+  },
+  {
+   "first_why": "Obscure tool; unclear whether it is a monitoring system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown project; cannot verify."
   }
  ],
  "op5 Merlin": [
@@ -5422,6 +6513,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Unknown project; cannot tell what it is."
+  },
+  {
+   "first_why": "Obscure; unclear what piqc is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown project; cannot tell what it is."
   }
  ],
  "pktvisor": [
@@ -5467,6 +6568,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Unknown project; cannot verify."
+  },
+  {
+   "first_why": "Obscure name; cannot confirm it is a real monitoring system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown project; cannot verify."
   }
  ],
  "ros2_pulse": [
@@ -5478,6 +6589,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown ROS 2 tool; scope unclear."
+  },
+  {
+   "first_why": "Obscure ROS 2 tool; unclear whether it is a monitoring system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown ROS 2 tool; scope unclear."
   }
  ],
@@ -5503,6 +6624,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Unknown; the name suggests a log-to-test tool, unverified."
+  },
+  {
+   "first_why": "Obscure; seems a log-to-test tool, not clearly monitoring.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown; the name suggests a log-to-test tool, unverified."
   }
  ],
  "server-spy": [
@@ -5514,6 +6645,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown project; cannot verify."
+  },
+  {
+   "first_why": "Obscure name; cannot verify what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown project; cannot verify."
   }
  ],
@@ -5578,6 +6719,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Unknown project; cannot verify."
+  },
+  {
+   "first_why": "Obscure; cannot verify it is a real monitoring system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown project; cannot verify."
   }
  ],
  "sunwatch": [
@@ -5590,6 +6741,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Unknown name; cannot verify what sunwatch is."
+  },
+  {
+   "first_why": "Obscure name; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown name; cannot verify what sunwatch is."
   }
  ],
  "super-devops": [
@@ -5601,6 +6762,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Likely the list author's own repo; unclear whether it is a monitoring system."
+  },
+  {
+   "first_why": "Obscure; unclear whether it is a monitoring system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Likely the list author's own repo; unclear whether it is a monitoring system."
   }
  ],
@@ -5631,6 +6802,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Cannot verify what telemetry.dev offers."
+  },
+  {
+   "first_why": "Obscure; cannot verify what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Cannot verify what telemetry.dev offers."
   }
  ],
@@ -5680,6 +6861,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Unknown name; cannot verify."
+  },
+  {
+   "first_why": "Obscure name; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown name; cannot verify."
   }
  ],
  "zeroreads": [
@@ -5691,6 +6882,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Unknown name; cannot verify."
+  },
+  {
+   "first_why": "Obscure name; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown name; cannot verify."
   }
  ]

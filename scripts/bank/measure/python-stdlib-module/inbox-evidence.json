@@ -29,32 +29,6 @@
    "when": "2026-12-22"
   }
  ],
- "EasyDialogs": [
-  {
-   "source": "url:https://docs.python.org/2.7/library/mac.html",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://docs.python.org/2.7/py-modindex.html",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://docs.python.org/2.7/py-modindex.html",
-   "text": "EasyDialogs",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "FrameWork": [
   {
    "source": "url:https://docs.python.org/2.7/library/mac.html",
@@ -303,14 +277,6 @@
    "when": "2026-12-22"
   }
  ],
- "cl": [
-  {
-   "source": "https://peps.python.org/pep-3108/",
-   "text": "cl Documented as obsolete since Python 2.0 or earlier",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "commands": [
   {
    "source": "url:https://docs.python.org/2.7/py-modindex.html",
@@ -333,14 +299,6 @@
   {
    "source": "https://docs.python.org/3/whatsnew/3.14.html",
    "text": "commands",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "compiler": [
-  {
-   "source": "https://docs.python.org/2.7/py-modindex.html",
-   "text": "compiler",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -1600,14 +1558,6 @@
    "when": "2026-12-22"
   }
  ],
- "hotshot": [
-  {
-   "source": "https://docs.python.org/2.7/py-modindex.html",
-   "text": "hotshot",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "hotshot.stats": [
   {
    "source": "https://docs.python.org/2.7/py-modindex.html",
@@ -1620,32 +1570,6 @@
   {
    "source": "https://docs.python.org/2.7/py-modindex.html",
    "text": "htmllib",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "imgfile": [
-  {
-   "source": "url:https://docs.python.org/2.7/library/sgi.html",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://docs.python.org/2.7/py-modindex.html",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://docs.python.org/2.7/py-modindex.html",
-   "text": "imgfile",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -2059,44 +1983,6 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "urllib2": [
-  {
-   "source": "url:https://docs.python.org/2.7/library/index.html",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://docs.python.org/2.7/py-modindex.html",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://peps.python.org/pep-3108/",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://docs.python.org/2.7/py-modindex.html",
-   "text": "urllib2",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://peps.python.org/pep-3108/",
-   "text": "urllib2",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "user": [

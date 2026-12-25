@@ -293,14 +293,6 @@
    "when": "2026-12-22"
   }
  ],
- "LinuxBoot": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_bootloaders",
-   "text": "LinuxBoot",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Little Kernel": [
   {
    "source": "model memory",
@@ -351,14 +343,6 @@
    "under": "named by claude-opus-5-6-r1; also called micronucleus bootloader",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "NetBSD boot": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-fresh; also called NetBSD bootxx",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
   }
  ],
  "OS2LDR": [
@@ -459,14 +443,6 @@
    "when": "2026-12-24"
   }
  ],
- "SYSBOOT": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called SYSBOOT.EXE",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
  "Simpleboot": [
   {
    "source": "model memory",
@@ -551,26 +527,6 @@
    "when": "2026-12-22"
   }
  ],
- "Ventoy": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_bootloaders",
-   "text": "Ventoy",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "wiki:Ventoy",
-   "under": "its own article",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-fresh",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
  "XBL": [
   {
    "source": "model memory",
@@ -609,28 +565,12 @@
    "when": "2026-12-24"
   }
  ],
- "arm9loaderhax": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-fresh; also called a9lh",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
  "boot-132": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "boot9strap": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-fresh; also called b9s",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
   }
  ],
  "fusée": [

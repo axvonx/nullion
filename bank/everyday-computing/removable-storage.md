@@ -14,8 +14,8 @@ id: removable-storage · domain: everyday-computing · status: approved
 - DVD+R (auto)
 
 ## Works on my machine
-- Flexplay
-  note: the DVD that went unreadable 48 hours after you opened the bag. removable storage that removed itself.
+- the save icon
+  note: a 3.5-inch floppy, to anyone under 30.
 
 ## Null pointer exception
 - DVD+RW (auto)
@@ -53,7 +53,7 @@ id: removable-storage · domain: everyday-computing · status: approved
 - Universal Media Disc | UMD | Universal Media Disk | Uni media disc | ECMA-365 (auto)
 - VideoNow (auto)
 - DIVX | DIVX disc | Digital Video Express (auto)
-- BD-XL (auto)
+- BD-XL | Blu-ray XL (auto)
 - WORM | Write Once Read Many (auto)
 - Nintendo optical discs (auto)
 
@@ -67,7 +67,7 @@ id: removable-storage · domain: everyday-computing · status: approved
 - IBM Extended Density Format | XDF | Extended Density Format | IBM XDF (auto)
 - BD-R LTH (auto)
 - DVD-VR | DVD Video Recording Format (auto)
-- CD-MO (auto)
+- CD-MO | CD magneto-optical (auto)
 - MO disc | Magneto-optical disc | Magneto-optical disk | 5.25-inch magneto-optical disk | 5.25-inch magneto-optical disc (auto)
 - Jaz | Iomega Jaz | Jaz disk | Jaz drive (auto)
 - SyQuest EZ135 | EZ135 (auto)
@@ -105,8 +105,8 @@ id: removable-storage · domain: everyday-computing · status: approved
 - 8-inch floppy disk | 8in floppy (auto)
 - Bernoulli Box | Bernoulli | Bernoulli drive | Iomega Bernoulli Box | Bernoulli disk (auto)
 - SyQuest SparQ | SparQ (auto)
-- Iomega REV (auto)
-- Castlewood Orb (auto)
+- Iomega REV | REV (auto)
+- Castlewood Orb | Orb (auto)
 - SyQuest SyJet | SyJet (auto)
 - Quick Disk (auto)
 - Stacked Volumetric Optical Disc | SVOD | Stacked Volumetric Optical Disk (auto)
@@ -132,23 +132,23 @@ id: removable-storage · domain: everyday-computing · status: approved
 - IBM 2315 cartridge | IBM 2315 (auto)
 - IBM 2316 disk pack | IBM 2316 (auto)
 - IBM 3336 disk pack | IBM 3336 (auto)
-- IBM 3348 data module (auto)
+- IBM 3348 data module | IBM 3348 (auto)
 - IBM 5440 (auto)
 - IBM DemiDiskette (auto)
 - RL02K (auto)
 - XGD3 (auto)
 - DVD card (auto)
 - IBM 2310 disk cartridge | IBM 2310 (auto)
-- Iomega Peerless (auto)
+- Iomega Peerless | Peerless (auto)
 - SyQuest EZFlyer | EZFlyer (auto)
 - VHD | Video High Density (auto)
 - High-Definition Versatile Multilayer Disc | HD VMD (auto)
 - 2-inch floppy disk | 2-inch floppy (auto)
-- Compact Floppy (auto)
-- GameCube game disc (auto)
+- Compact Floppy | 3-inch floppy disk | Amdisk (auto)
+- GameCube game disc | GameCube mini DVD (auto)
 - LD-ROM (auto)
 - Mini Blu-ray Disc (auto)
-- SyQuest SQ400 (auto)
+- SyQuest SQ400 | SQ400 (auto)
 - SyQuest | SyQuest cartridge (auto)
 - Wii optical disc (auto)
 - Wii U optical disc (auto)
@@ -182,11 +182,12 @@ id: removable-storage · domain: everyday-computing · status: approved
 - DVD-D | DVD-disposable (auto)
 - Hybrid disc (auto)
 - LV-ROM (auto)
-- RDX (auto)
+- RDX | RDX QuikStor (auto)
 - Versatile Multilayer Disc (auto)
 - Shaped compact disc | Shaped CD (auto)
-- Amstrad 3-inch disk (auto)
+- Amstrad 3-inch disk | CF-2 (auto)
 - GIGAMO (auto)
+- Flexplay | eZ-D (auto)
 
 ## Bit Flip
 - DiscoVision
@@ -194,6 +195,4 @@ id: removable-storage · domain: everyday-computing · status: approved
 
 ## Inbox
 - MGT (SAM Coupé) (suggested: race)
-- 3-inch floppy disk (suggested: leak)
-- Amdisk (suggested: heisenbug)
 - DDS (Digital Data Storage) | Digital Data Storage (suggested: race)

@@ -107,3 +107,23 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Transform View (suggested: race) — Fowler web presentation pattern, class-level, not an architectural style.
 - Unit of Work (suggested: leak) — Fowler object-level persistence pattern, not a system architecture.
 - Wire Tap (suggested: race) — EIP system-management pattern for message inspection, component-level, not an architectural style.
+
+## 2026-12-25
+
+- MapReduce (suggested: npe) — the precision check: A programming model and framework (Google/Hadoop) for data processing, not an architectural style. Out as a product/technique.
+- Application Controller (suggested: race) — the precision check: Listed in Fowler's PoEAA catalogue, but it is a web-presentation pattern at the component level (routing screens and actions), not a whole-system architecture. Out as a class-level design pattern.
+- BLoC (suggested: leak) — the precision check: A Flutter state-management pattern/library convention, not a catalogued architectural pattern. No source line; closer to a framework-specific tool.
+- Clean Swift (suggested: race) — the precision check: An iOS-specific VIP template that applies Clean Architecture. It is a variant or implementation of clean architecture, not its own pattern. No source.
+- Content-Based Router (suggested: race) — the precision check: Enterprise Integration Pattern at message-routing level, not a whole-system architectural style; closer to a component-level integration pattern.
+- Data Mapper (suggested: leak) — the precision check: A Fowler PoEAA object-relational mapping pattern at the class/persistence layer. The Wikipedia category lists it, but it is not whole-system shape, so it falls under the class-level exclusion.
+- Evaluator-optimizer (suggested: race) — the precision check: It is an LLM agent workflow pattern from Anthropic's agent guidance, not a software architecture pattern in the catalogues. It is a recent term with no architecture-literature standing.
+- Page Controller (suggested: race) — the precision check: Fowler PEAA web presentation pattern, but it is a class-level/presentation pattern, not a whole-system shape; same tier as Front Controller would be code-level.
+- Prompt chaining (suggested: race) — the precision check: It is an LLM workflow technique, not an architectural pattern from the architecture literature. It is closer to a coding technique.
+- Routing Slip (suggested: heisenbug) — the precision check: Enterprise Integration Pattern for message routing within a flow; a messaging design pattern, not a system architecture style.
+- Two Step View (suggested: heisenbug) — the precision check: Fowler PoEAA web presentation pattern, but it's a class-level pattern for rendering, not a whole-system shape.
+- Canonical data model (suggested: race) — the precision check: EIP integration pattern about message formats, not a whole-system structure; a data design pattern.
+- Consistent core (suggested: race) — the precision check: Not sure it is an established named architecture; the term is obscure and unsourced, so unverified.
+- Domain Model (suggested: npe) — the precision check: Fowler PEAA domain logic pattern: how objects model business logic inside an application, not the system's overall shape.
+- Hub and spoke data warehouse (suggested: leak) — the precision check: Data warehouse design (Inmon's corporate information factory) is a data-warehouse architecture, not a software system architectural pattern in the catalogues; no source line, from memory only. Unsure it counts.
+- Point-to-point integration (suggested: leak) — the precision check: Generic integration approach/antipattern, no source line, only from memory; 'point-to-point' is a generic description of direct connections rather than a catalogued architectural pattern.
+- Transaction Script (suggested: race) — the precision check: Fowler PoEAA domain-logic pattern organizing code inside the business layer, not whole-system shape; code-level pattern.

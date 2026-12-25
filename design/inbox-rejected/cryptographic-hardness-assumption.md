@@ -28,3 +28,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-24
 
 - Learning with errors with rounding over fields (suggested: heisenbug) — Descriptive phrase, not an established assumption name; LWR is the answer
+
+## 2026-12-25
+
+- BASIS assumption (suggested: heisenbug) — the precision check: Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory.
+- Dual LPN (suggested: leak) — the precision check: Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise.
+- Order assumption (suggested: heisenbug) — the precision check: This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it.

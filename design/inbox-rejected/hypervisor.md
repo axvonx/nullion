@@ -24,3 +24,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - ViDeZZo (suggested: heisenbug) — ViDeZZo is a virtual device fuzzer, not a hypervisor.
 - WeSee (suggested: heisenbug) — WeSee is an attack on SEV-SNP confidential VMs, not a hypervisor.
 - awesome-sandbox (suggested: heisenbug) — awesome-sandbox is a curated list, not a hypervisor.
+
+## 2026-12-25
+
+- Merge (suggested: race) — the precision check: Merge (software) is a Windows-on-Unix compatibility layer (Locus Merge), not a hypervisor; it is a disambiguation page and the name is a generic English word.
+- Win4Lin (suggested: race) — the precision check: Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.

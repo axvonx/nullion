@@ -65,6 +65,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 04:39 UTC",
    "why": ""
+  },
+  {
+   "of": "BCC",
+   "outcome": "aliased to BCC",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Bracket just expands BCC, the BPF Compiler Collection."
   }
  ],
  "Babeltrace": [
@@ -127,6 +135,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:39 UTC",
    "why": "CoreSight cross-trigger part of the kernel trace documentation."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: A CoreSight cross-trigger hardware mechanism for debug halting, not a tracing tool; listed in kernel docs but only a component of CoreSight."
   }
  ],
  "CoreSight System Configuration Manager": [
@@ -171,6 +186,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:39 UTC",
    "why": "Named CoreSight trace aggregator hardware with a Linux driver."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: A single CoreSight component (trace performance monitoring and diagnostics aggregator) driver, not a named tool; kept from memory only."
   }
  ],
  "Coresight CPU Debug Module": [
@@ -318,6 +340,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:39 UTC",
    "why": "Vulkan API call capture tool, comparable to apitrace, which is in scope."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope."
   }
  ],
  "GPUVis": [
@@ -401,6 +430,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:39 UTC",
    "why": "POWER hardware tracing exposed on Linux."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: IBM POWER hardware trace unit; a hardware block and not a Linux tracing tool, with no evidence."
   }
  ],
  "HiSilicon PCIe Tune and Trace": [
@@ -570,6 +606,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:39 UTC",
    "why": "Intel LBR hardware branch recording, exposed through perf on Linux"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: LBR is a CPU hardware register feature that holds recent branches, not a named tracing tool; perf uses it for sampling. A hardware feature, not a Linux tracing tool."
   }
  ],
  "NVIDIA Nsight Systems": [
@@ -677,6 +720,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 04:39 UTC",
    "why": "Unknown eBPF pod tool; scope of tracing unverifiable"
+  },
+  {
+   "first_why": "eBPF Kubernetes pod tracer; plausibly tracing, obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown eBPF pod tool; scope of tracing unverifiable"
   }
  ],
  "Pyroscope": [
@@ -727,6 +780,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:39 UTC",
    "why": "Named kernel RV monitor that analyses traces of kernel events."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: Kernel runtime-verification monitor (wip = wakeup in preemptive) checks a model; not a tracing tool itself, a specific monitor instance."
   }
  ],
  "RV wwnr monitor": [
@@ -804,6 +864,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:39 UTC",
    "why": "s390dbf: kernel facility recording debug traces into ring buffers."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: s390 kernel debug logging facility (s390dbf); not clearly an execution tracer, and no source evidence."
   }
  ],
  "Sysinternals Sysmon for Linux": [
@@ -854,6 +921,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:39 UTC",
    "why": "Brendan Gregg's named SystemTap tracing script collection for Linux"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: systemtap-lwtools is a package of lightweight SystemTap helper scripts, a variant of SystemTap rather than its own tool; too obscure and an alias of SystemTap."
   }
  ],
  "Systrace": [
@@ -950,6 +1024,14 @@
    "verdict": "alias",
    "when": "2026-12-23 04:39 UTC",
    "why": "Same component as line 4, different capitalisation."
+  },
+  {
+   "of": "Trace Performance Monitoring and Diagnostics Monitor (TPDM)",
+   "outcome": "aliased to Trace Performance Monitoring and Diagnostics Monitor (TPDM)",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Same component as line 4, different capitalisation."
   }
  ],
  "Traceshark": [
@@ -1001,6 +1083,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:39 UTC",
    "why": "OpenGL call trace capture and replay, like apitrace"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing."
   }
  ],
  "VampirTrace": [
@@ -1088,6 +1177,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:39 UTC",
    "why": "BPF trampoline probe mechanism, like fprobe"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point."
   }
  ],
  "ftrace histogram triggers": [
@@ -1288,6 +1384,14 @@
    "verdict": "alias",
    "when": "2026-12-23 04:39 UTC",
    "why": "rocprofiler-systems is the renamed Omnitrace."
+  },
+  {
+   "of": "Omnitrace",
+   "outcome": "aliased to Omnitrace",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "rocprofiler-systems is the renamed Omnitrace."
   }
  ],
  "rv-mon": [
@@ -1323,6 +1427,14 @@
    "verdict": "alias",
    "when": "2026-12-23 04:39 UTC",
    "why": "Monitor subcommand of the rv tool for kernel runtime verification."
+  },
+  {
+   "of": "Runtime Verification",
+   "outcome": "aliased to Runtime Verification",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Monitor subcommand of the rv tool for kernel runtime verification."
   }
  ],
  "schedkit": [
@@ -1335,6 +1447,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 04:39 UTC",
    "why": "Unknown scheduler tool; purpose unverifiable"
+  },
+  {
+   "first_why": "Scheduler toolkit; may trace scheduling, unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown scheduler tool; purpose unverifiable"
   }
  ],
  "shirudo": [
@@ -1346,6 +1468,16 @@
    "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): VOGL (VOGL is Valve's OpenGL debugger and tracer, and the Wikipedia article confirms it exists. It captures OpenGL API call traces and works as a graphics debugger, so it is out of scope for execution tracing.); fentry (fentry is a BPF program attach type (BPF trampoline) rather than a standalone tracing tool. The scope names probe mechanisms such as kprobes and fprobe, but fentry is a BPF hook mechanism. It is better treated as an alias or part of eBPF and counts as an API-level attach point.); GFXReconstruct (GFXReconstruct captures and replays Vulkan API calls for graphics debugging. It records API traces rather than kernel or user-space execution traces, so it is a neighbouring domain and out of scope.)",
    "verdict": "unsure",
    "when": "2026-12-23 04:39 UTC",
+   "why": "Unknown eBPF tool; purpose unverifiable"
+  },
+  {
+   "first_why": "Obscure eBPF tool, purpose unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Unknown eBPF tool; purpose unverifiable"
   }
  ],

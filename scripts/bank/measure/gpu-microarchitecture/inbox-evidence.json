@@ -53,14 +53,6 @@
    "when": "2026-12-22"
   }
  ],
- "Apple9": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Apple GPU family 9, Apple family 9",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Arctic Islands": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units",
@@ -564,14 +556,6 @@
    "when": "2026-12-22"
   }
  ],
- "Photon": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called PowerVR Photon",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Pinghu": [
   {
    "source": "model memory",
@@ -596,7 +580,7 @@
    "when": "2026-12-22"
   }
  ],
- "Polaris (Arctic Islands)": [
+ "Polaris": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units",
    "text": "Arctic Islands / Polaris",
@@ -766,14 +750,6 @@
    "when": "2026-12-07"
   }
  ],
- "Rendition Vérité V1000": [
-  {
-   "source": "https://en.wikipedia.org/wiki/3dfx",
-   "text": "Vérité V1000",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Riva 128": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units",
@@ -836,14 +812,6 @@
    "when": "2026-12-22"
   }
  ],
- "Sudi": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Moore Threads Sudi, Su Di",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "TeraScale": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units",
@@ -864,14 +832,6 @@
    "when": "2026-12-06"
   }
  ],
- "TrueGPU": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Lisuan TrueGPU",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "UDNA": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units",
@@ -887,28 +847,6 @@
    "under": "Mali (processor); it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
-  }
- ],
- "VSA-100": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/3dfx",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called 3dfx VSA-100, Napalm",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Ventus": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Ventus GPGPU",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "VideoCore": [
@@ -973,48 +911,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/3dfx",
    "text": "Voodoo 5",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Voodoo Banshee": [
-  {
-   "source": "https://en.wikipedia.org/wiki/3dfx",
-   "text": "Voodoo Banshee",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Voodoo2": [
-  {
-   "source": "wiki:Category:Graphics cards",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "wiki:Voodoo2",
-   "under": "its own article",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called SST-2",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/3dfx",
-   "text": "Voodoo2",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Voodoo3": [
-  {
-   "source": "https://en.wikipedia.org/wiki/3dfx",
-   "text": "Voodoo3",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }

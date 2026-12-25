@@ -57,3 +57,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - ANN — Generic term for neural networks overall, not a named architecture
 - Physics-informed neural networks | PINN — Training approach using a PDE-residual loss, not an architecture
+
+## 2026-12-25
+
+- FiLM (suggested: race) — the precision check: In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.

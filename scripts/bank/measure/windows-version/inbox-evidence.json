@@ -7,26 +7,6 @@
    "when": "2026-12-06"
   }
  ],
- "Apollo": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/List_of_Microsoft_codenames",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Windows Phone 8 codename, Windows Phone Apollo",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Microsoft_codenames",
-   "text": "Apollo",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Aris": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Microsoft_codenames",
@@ -63,14 +43,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Windows_Mobile",
    "text": "Auckland",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Aurora": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Microsoft_codenames",
-   "text": "Aurora",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -447,14 +419,6 @@
    "when": "2026-12-22"
   }
  ],
- "Microsoft Hyper-V Server 2008": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Hyper-V Server, Hyper-V Server 2008",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Modular Windows": [
   {
    "source": "url:https://en.wikipedia.org/wiki/Windows_3.1",
@@ -693,14 +657,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Microsoft_codenames",
    "text": "Snowball",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Sparta": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Microsoft_codenames",
-   "text": "Sparta",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -973,9 +929,7 @@
    "text": "Windows 10 IoT",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Windows 10 IoT Core": [
+  },
   {
    "source": "model memory",
    "under": "calibration probe (claude-sonnet-5-5)",
@@ -1319,20 +1273,6 @@
    "text": "Windows Compute Cluster Server 2003",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Windows Core OS": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/List_of_Microsoft_Windows_versions",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Core OS, WCOS",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "Windows Embedded 8": [
@@ -1943,32 +1883,10 @@
    "when": "2026-12-06"
   }
  ],
- "Windows Small Business Server 2011": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/List_of_Microsoft_Windows_versions",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called SBS 2011, Small Business Server 2011",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Windows Small Business Server 2011 Essentials": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Microsoft_Windows_versions",
    "text": "Windows Small Business Server 2011 Essentials",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Windows Small Business Server 2011 Standard": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Microsoft_Windows_versions",
-   "text": "Windows Small Business Server 2011 Standard",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }

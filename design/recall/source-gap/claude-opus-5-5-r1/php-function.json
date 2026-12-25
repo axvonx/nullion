@@ -1,0 +1,431 @@
+{
+ "cid": "php-function",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "database extension functions",
+   "why": "No listing covers a database extension (mysqli, the removed mysql, pgsql, odbc), so these common procedural functions are missing entirely.",
+   "answers": [
+    {
+     "name": "mysqli_query",
+     "aliases": [
+      "mysqli_query()"
+     ]
+    },
+    {
+     "name": "mysqli_connect",
+     "aliases": []
+    },
+    {
+     "name": "mysqli_fetch_assoc",
+     "aliases": []
+    },
+    {
+     "name": "mysqli_real_escape_string",
+     "aliases": [
+      "mysqli_escape_string"
+     ]
+    },
+    {
+     "name": "mysql_query",
+     "aliases": []
+    },
+    {
+     "name": "mysql_connect",
+     "aliases": []
+    },
+    {
+     "name": "mysql_fetch_array",
+     "aliases": []
+    },
+    {
+     "name": "pg_connect",
+     "aliases": []
+    },
+    {
+     "name": "pg_query",
+     "aliases": []
+    },
+    {
+     "name": "odbc_exec",
+     "aliases": [
+      "odbc_do"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/mysqli",
+     "why": "mysqli procedural functions"
+    },
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/mysql/functions",
+     "why": "removed mysql_* functions"
+    },
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/pgsql/functions",
+     "why": "pg_* functions"
+    }
+   ]
+  },
+  {
+   "kind": "cryptography, hashing and password functions",
+   "why": "The hash, openssl, sodium, password and random extensions are not among the harvested listings.",
+   "answers": [
+    {
+     "name": "hash",
+     "aliases": []
+    },
+    {
+     "name": "hash_hmac",
+     "aliases": []
+    },
+    {
+     "name": "hash_equals",
+     "aliases": []
+    },
+    {
+     "name": "password_hash",
+     "aliases": []
+    },
+    {
+     "name": "password_verify",
+     "aliases": []
+    },
+    {
+     "name": "openssl_encrypt",
+     "aliases": []
+    },
+    {
+     "name": "openssl_random_pseudo_bytes",
+     "aliases": []
+    },
+    {
+     "name": "sodium_crypto_secretbox",
+     "aliases": []
+    },
+    {
+     "name": "random_bytes",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/hash/functions",
+     "why": "hash_* functions"
+    },
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/openssl/functions",
+     "why": "openssl_* functions"
+    },
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/password/functions",
+     "why": "password_* functions"
+    }
+   ]
+  },
+  {
+   "kind": "program execution and process control",
+   "why": "The exec, posix and pcntl references are not harvested, so the shell and process functions are missing.",
+   "answers": [
+    {
+     "name": "exec",
+     "aliases": []
+    },
+    {
+     "name": "shell_exec",
+     "aliases": []
+    },
+    {
+     "name": "system",
+     "aliases": []
+    },
+    {
+     "name": "passthru",
+     "aliases": []
+    },
+    {
+     "name": "proc_open",
+     "aliases": []
+    },
+    {
+     "name": "escapeshellarg",
+     "aliases": []
+    },
+    {
+     "name": "posix_getpid",
+     "aliases": []
+    },
+    {
+     "name": "pcntl_fork",
+     "aliases": []
+    },
+    {
+     "name": "pcntl_signal",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/exec/functions",
+     "why": "exec, system, proc_open"
+    },
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/posix/functions",
+     "why": "posix_* functions"
+    },
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/pcntl/functions",
+     "why": "pcntl_* functions"
+    }
+   ]
+  },
+  {
+   "kind": "error handling and SPL runtime functions",
+   "why": "The errorfunc and spl references sit outside the harvested listings, although they are core.",
+   "answers": [
+    {
+     "name": "error_reporting",
+     "aliases": []
+    },
+    {
+     "name": "set_error_handler",
+     "aliases": []
+    },
+    {
+     "name": "trigger_error",
+     "aliases": [
+      "user_error"
+     ]
+    },
+    {
+     "name": "error_log",
+     "aliases": []
+    },
+    {
+     "name": "set_exception_handler",
+     "aliases": []
+    },
+    {
+     "name": "debug_backtrace",
+     "aliases": []
+    },
+    {
+     "name": "spl_autoload_register",
+     "aliases": []
+    },
+    {
+     "name": "iterator_to_array",
+     "aliases": []
+    },
+    {
+     "name": "spl_object_hash",
+     "aliases": []
+    },
+    {
+     "name": "class_implements",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/errorfunc/functions",
+     "why": "error functions"
+    },
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/spl/functions",
+     "why": "spl_* and iterator functions"
+    }
+   ]
+  },
+  {
+   "kind": "data format functions (JSON, XML, compression)",
+   "why": "The json, libxml, xml, simplexml and zlib references are not harvested, even though json_encode is a scope example.",
+   "answers": [
+    {
+     "name": "json_encode",
+     "aliases": []
+    },
+    {
+     "name": "json_decode",
+     "aliases": []
+    },
+    {
+     "name": "json_last_error",
+     "aliases": []
+    },
+    {
+     "name": "simplexml_load_string",
+     "aliases": []
+    },
+    {
+     "name": "libxml_use_internal_errors",
+     "aliases": []
+    },
+    {
+     "name": "xml_parser_create",
+     "aliases": []
+    },
+    {
+     "name": "utf8_encode",
+     "aliases": []
+    },
+    {
+     "name": "gzcompress",
+     "aliases": []
+    },
+    {
+     "name": "gzencode",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/json/functions",
+     "why": "json_* functions"
+    },
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/zlib/functions",
+     "why": "gz* functions"
+    },
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/xml/functions",
+     "why": "xml_* and utf8_* functions"
+    }
+   ]
+  },
+  {
+   "kind": "network protocol extension functions",
+   "why": "Only the generic network listing is harvested; the sockets, ftp, ldap and mail references are absent.",
+   "answers": [
+    {
+     "name": "socket_create",
+     "aliases": []
+    },
+    {
+     "name": "socket_bind",
+     "aliases": []
+    },
+    {
+     "name": "socket_select",
+     "aliases": []
+    },
+    {
+     "name": "ftp_connect",
+     "aliases": []
+    },
+    {
+     "name": "ftp_get",
+     "aliases": []
+    },
+    {
+     "name": "ldap_bind",
+     "aliases": []
+    },
+    {
+     "name": "ldap_search",
+     "aliases": []
+    },
+    {
+     "name": "mail",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/sockets/functions",
+     "why": "socket_* functions"
+    },
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/ftp/functions",
+     "why": "ftp_* functions"
+    },
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/ldap/functions",
+     "why": "ldap_* functions"
+    }
+   ]
+  },
+  {
+   "kind": "intl procedural functions",
+   "why": "intl documents its procedural forms on class pages under reference/intl, which none of the listings read.",
+   "answers": [
+    {
+     "name": "grapheme_strlen",
+     "aliases": []
+    },
+    {
+     "name": "normalizer_normalize",
+     "aliases": []
+    },
+    {
+     "name": "numfmt_format",
+     "aliases": []
+    },
+    {
+     "name": "idn_to_ascii",
+     "aliases": []
+    },
+    {
+     "name": "transliterator_transliterate",
+     "aliases": []
+    },
+    {
+     "name": "locale_get_default",
+     "aliases": []
+    },
+    {
+     "name": "collator_compare",
+     "aliases": []
+    },
+    {
+     "name": "msgfmt_format_message",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/intl",
+     "why": "intl pages with procedural names"
+    }
+   ]
+  }
+ ]
+}

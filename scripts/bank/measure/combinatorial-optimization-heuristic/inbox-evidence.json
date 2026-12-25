@@ -127,6 +127,12 @@
    "under": "named by claude-opus-5-5-r1; also called BFO, BFOA",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Estimation_of_distribution_algorithm",
+   "text": "Compact Bacterial Foraging Optimization",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "Bat Algorithm": [
@@ -301,14 +307,6 @@
    "when": "2026-12-06"
   }
  ],
- "Compact Bacterial Foraging Optimization": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Estimation_of_distribution_algorithm",
-   "text": "Compact Bacterial Foraging Optimization",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Compact genetic algorithm": [
   {
    "source": "url:https://en.wikipedia.org/wiki/Estimation_of_distribution_algorithm",
@@ -359,14 +357,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called critical ratio rule",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Critical ratio rule": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called critical ratio",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -547,14 +537,6 @@
    "when": "2026-12-06"
   }
  ],
- "Espresso heuristic": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Espresso_heuristic_logic_minimizer",
-   "text": "Computer program for complexity reduction of digital logic circuits",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Evolution strategies": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_metaphor-based_metaheuristics",
@@ -589,20 +571,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called FJ",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Feasibility pump": [
-  {
-   "source": "url:https://www.scipopt.org/doc/html/group__PRIMALHEURISTICS.php",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called feaspump",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -645,9 +613,7 @@
    "under": "named by claude-opus-5-6-r1; also called Fisher and Jaikumar, generalized assignment heuristic",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Fisher-Jaikumar heuristic": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called generalized assignment heuristic",
@@ -863,14 +829,6 @@
    "when": "2026-12-06"
   }
  ],
- "Iterated conditional modes": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Iterated_conditional_modes",
-   "text": "Iterated conditional modes",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Jaguar Algorithm": [
   {
    "source": "https://en.wikipedia.org/wiki/Table_of_metaheuristics",
@@ -979,38 +937,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called LPT rule",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Louvain method": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Community_structure",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Graph_partition",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "wiki:Category:Network theory",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "wiki:Louvain method",
-   "under": "its own article",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Louvain algorithm",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -1281,14 +1207,6 @@
    "text": "Red Deer Algorithm",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Relaxation enforced neighborhood search": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called RENS",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "Relaxation induced neighborhood search": [

@@ -58,6 +58,16 @@
    "verdict": "unsure",
    "when": "2026-12-24 17:45 UTC",
    "why": "Company name; product (A2DB) unconfirmed as the answer name"
+  },
+  {
+   "first_why": "Algebraix Data: algebraic data platform; DBMS status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "Company name; product (A2DB) unconfirmed as the answer name"
   }
  ],
  "Alpha Four": [
@@ -109,6 +119,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:45 UTC",
    "why": "SQL data warehouse system over Hadoop; widely listed as DBMS"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "the precision check: Hive is a data warehouse layer/query engine over Hadoop; not a standalone DBMS storing data itself. Though Wikipedia lists it as a data warehouse system, it is commonly treated as a SQL-on-Hadoop engine. Borderline; excluded as a query layer, no source line."
   }
  ],
  "Artade": [
@@ -169,6 +186,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:45 UTC",
    "why": "BagelDB was a named vector database product from Bagel."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "the precision check: No source line, no article. I am unsure it exists as a DBMS; it may be a small hosted no-code backend service rather than a named database."
   }
  ],
  "Bank Street Filer": [
@@ -472,6 +496,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:45 UTC",
    "why": "GNU plain-text database system with query, insert and join tools"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "the precision check: A toolset for working with plain-text record files (rec format); the evidence calls it a toolset, which falls under tools/format rather than a named DBMS. Though it describes itself as a human-editable text database, it is borderline; rejected as a toolset."
   }
  ],
  "HailDB": [
@@ -532,6 +563,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:45 UTC",
    "why": "Named time-series database built on Cassandra, listed on dbdb"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "the precision check: No source line; Hawkular Metrics is a time-series metrics storage service (part of Hawkular monitoring), not clearly a DBMS; unsure."
   }
  ],
  "HaystackDB": [
@@ -586,6 +624,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:45 UTC",
    "why": "Spotify's named time-series database"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "the precision check: Heroic is Spotify's time-series monitoring system built on Bigtable/Elasticsearch, not clearly a DBMS; the only evidence is a disambiguation page. Reject."
   }
  ],
  "Heurist": [
@@ -800,6 +845,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-24 17:45 UTC",
+   "why": "Version 10 of the Linter RDBMS"
+  },
+  {
+   "of": "Linter",
+   "outcome": "aliased to Linter SQL RDBMS",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:08 UTC",
    "why": "Version 10 of the Linter RDBMS"
   }
  ],
@@ -1191,6 +1244,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:45 UTC",
    "why": "RDF triple store, predecessor of RDF4J"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "the precision check: Sesame (OpenRDF Sesame) is an RDF triple store framework; listed on dbdb.io but the evidence is ambiguous with a namesake. Treated as a framework rather than a DBMS. If kept, heisenbug."
   }
  ],
  "ShardingSphere": [
@@ -1308,6 +1368,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:45 UTC",
    "why": "Facebook's named distributed graph data store"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "the precision check: The evidence is the Wikipedia page TAO (software), which is Facebook's TAO graph data store but is a data-access/caching layer over MySQL, i.e. a component, not a standalone DBMS; also the found line is a disambiguation namesake."
   }
  ],
  "Tera": [
@@ -1350,6 +1417,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:45 UTC",
    "why": "Baidu's Bigtable-like distributed table store"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "the precision check: Bare 'Tera' is a generic/ambiguous name (disambiguation page); too generic and likely a variant of another entry (Terark/TeraData). Not reliably a distinct DBMS."
   }
  ],
  "Tesora": [
@@ -1534,6 +1608,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:45 UTC",
    "why": "VictoriaMetrics log database with its own query language, LogsQL."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "the precision check: A log-storage and search product from VictoriaMetrics, so it is closer to a log search engine than a general DBMS. No evidence for it in the sources, and it is out of scope as a search engine."
   }
  ],
  "WatermelonDB": [

@@ -12,6 +12,8 @@ id: text-editor · domain: languages-tools · status: approved
 - vi | Visual editor | vi editor | 2bsd-vi | Vi (text editor) (auto)
 
 ## Works on my machine
+- Microsoft Word
+  note: close enough. no it isn't.
 - ed | GNU ed | Ed (text editor)
   note: ed is the standard text editor.
 
@@ -68,7 +70,7 @@ id: text-editor · domain: languages-tools · status: approved
 - xi-editor (auto)
 - TeXstudio | TexmakerX (auto)
 - Texmaker (auto)
-- Write! (auto)
+- Write! | Write! App (auto)
 
 ## Race condition
 - NEdit | Nirvana Editor (auto)
@@ -236,7 +238,7 @@ id: text-editor · domain: languages-tools · status: approved
 - RPED (auto)
 - ttt-editor (auto)
 - CANDE (auto)
-- Enter TeX (auto)
+- Enter TeX | LaTeXila | GNOME-LaTeX (auto)
 - MIFES (auto)
 - Mery (auto)
 - Runestone (auto)
@@ -259,7 +261,7 @@ id: text-editor · domain: languages-tools · status: approved
 - DroidEdit (auto)
 - Fraise (auto)
 - Hidemaru Editor | Hidemaru (auto)
-- Jota Text Editor (auto)
+- Jota Text Editor | Jota+ (auto)
 - Markor (auto)
 - StrongED (auto)
 - StyledEdit (auto)
@@ -270,7 +272,7 @@ id: text-editor · domain: languages-tools · status: approved
 - hecto (auto)
 - Macromedia HomeSite | HomeSite | Allaire HomeSite | Adobe HomeSite (auto)
 - Leo | Literate Editor with Outlines (auto)
-- Atari Assembler Editor (auto)
+- Atari Assembler Editor | Assembler Editor (auto)
 - Sysedit | System Configuration Editor | Sysedit.exe (auto)
 - Edwood (auto)
 - Lem (auto)
@@ -282,29 +284,9 @@ id: text-editor · domain: languages-tools · status: approved
 ## Inbox
 - E (PC DOS) (suggested: heisenbug)
 - EDT (Univac) (suggested: heisenbug)
-- Ace (suggested: race)
-- JotterPad (suggested: race)
 - PimNote (suggested: heisenbug)
 - SPMOL-II (suggested: heisenbug)
-- emeraldian (suggested: heisenbug)
-- TeXShop (suggested: race)
-- AcroEdit (suggested: heisenbug)
-- Annotate (suggested: heisenbug)
-- Aurora (suggested: heisenbug)
 - BlacksEditor (suggested: heisenbug)
-- Boxer (suggested: heisenbug)
-- Chime (suggested: heisenbug)
 - Everest (suggested: heisenbug)
-- Flow Control (suggested: heisenbug)
-- Jota+ (suggested: race)
-- K2Editor (suggested: heisenbug)
-- KED (suggested: heisenbug)
-- Ki (suggested: heisenbug)
-- Koder (suggested: heisenbug)
 - Kodex (suggested: heisenbug)
-- Pepper (suggested: heisenbug)
-- QuickEdit (suggested: race)
 - Tempus (suggested: heisenbug)
-- TurboText (suggested: heisenbug)
-- iota (suggested: heisenbug)
-- SKEdit (suggested: race)

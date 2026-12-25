@@ -38,3 +38,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - BFE (suggested: heisenbug) — Baidu's layer 7 load balancer; scope rules out pure load balancers.
 - Jetzig (suggested: heisenbug) — Zig web framework, not a named server.
+
+## 2026-12-25
+
+- Twisted (suggested: race) — the precision check: Twisted is a Python networking framework, not a named web server. The only evidence is a disambiguation page, and the comparison-page listing does not make it a server by name.
+- Copyparty (suggested: race) — the precision check: Copyparty is a file-sharing server, and the evidence only says 'File sharing software'. It is not recorded in any web server category, so web server membership is not shown.
+- Falcon (suggested: race) — the precision check: Falcon (Ruby) is an async HTTP server for Ruby, but the bare name 'Falcon' is ambiguous with Falcon Python framework (not a server). Source lines show nothing. Unsure it is recognised as a named web server, so reject.

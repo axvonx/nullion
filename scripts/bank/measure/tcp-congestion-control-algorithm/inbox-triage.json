@@ -74,6 +74,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:42 UTC",
    "why": "RFC 3465 named rule changing how cwnd grows per acked byte."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm."
   }
  ],
  "Astraea": [
@@ -113,6 +120,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:42 UTC",
    "why": "Real community BBR fork module tcp_tsunami with its own name."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented."
   }
  ],
  "BBR nanqinlang": [
@@ -354,6 +368,14 @@
    "verdict": "alias",
    "when": "2026-12-23 04:42 UTC",
    "why": "MPTCP LIA is the Linked Increases Algorithm from RFC 6356."
+  },
+  {
+   "of": "LIA",
+   "outcome": "aliased to LIA",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "MPTCP LIA is the Linked Increases Algorithm from RFC 6356."
   }
  ],
  "NF-TCP": [
@@ -493,6 +515,13 @@
    "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
    "verdict": "not asked",
    "when": "2026-12-23 04:42 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:23 UTC",
    "why": ""
   }
  ],
@@ -745,6 +774,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:42 UTC",
    "why": "TCP Vegas-A, adaptive Vegas variant (Srijith et al.), own named algorithm"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: Table citation fragment; 'Vegas-A' is a Vegas variant from the survey table, but the entry as listed includes the reference marker [ 39 ], so it is a prose fragment and not a clean name."
   }
  ],
  "Vegas-V [ 40 ]": [
@@ -774,6 +810,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:42 UTC",
    "why": "Vegas-V, named Vegas variant from a research paper; counts separately"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: Source line is a table cell with a citation marker; 'Vegas-V' looks like a variant of TCP Vegas and is not a clearly established named algorithm, and the name as listed includes the reference number fragment."
   }
  ],
  "XMP": [
@@ -821,6 +864,17 @@
    "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): BBR Tsunami (Memory-only; I can't confirm a real algorithm named this (tcp_tsunami is not a known Linux module). Likely invented.); Appropriate Byte Counting (ABC (RFC 3465) is a window-increase modification counting bytes acked, not a distinctly named congestion control algorithm in the scope; it's a mechanism/RFC tweak applied to Reno. Evidence line is 'None'. Rejected as not a standalone algorithm.)",
    "verdict": "alias",
    "when": "2026-12-23 04:42 UTC",
+   "why": "Linux module filename of the ROCCET algorithm."
+  },
+  {
+   "first_why": "Filename of the ROCCET Linux module; the name to accept would be ROCCET.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "ROCCET",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Linux module filename of the ROCCET algorithm."
   }
  ],

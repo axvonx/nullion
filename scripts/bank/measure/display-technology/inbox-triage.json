@@ -64,6 +64,14 @@
    "verdict": "alias",
    "when": "2026-12-23 00:52 UTC",
    "why": "Same device, shorter name"
+  },
+  {
+   "of": "Additron tube",
+   "outcome": "aliased to Additron tube",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Same device, shorter name"
   }
  ],
  "Additron tube": [
@@ -161,6 +169,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:52 UTC",
    "why": ""
+  },
+  {
+   "of": "cathode ray tube",
+   "outcome": "aliased to cathode ray tube",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Bracket expands CRT."
   }
  ],
  "CSTN": [
@@ -491,6 +507,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:52 UTC",
    "why": ""
+  },
+  {
+   "of": "E Ink",
+   "outcome": "aliased to E Ink",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Scope treats \"electronic paper\" as a name for E Ink; bracket abbreviates."
   }
  ],
  "Electronics on Plastic by Laser Release": [
@@ -638,6 +662,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:52 UTC",
    "why": ""
+  },
+  {
+   "of": "interferometric modulator display",
+   "outcome": "aliased to interferometric modulator display",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Bracket expands the IMOD acronym."
   }
  ],
  "ITFET": [
@@ -777,6 +809,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:52 UTC",
    "why": "Display backplane technology, comparable to the TFT in TFT-LCD"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept."
   }
  ],
  "Laser beam scanning": [
@@ -1057,6 +1096,14 @@
    "verdict": "alias",
    "when": "2026-12-23 00:52 UTC",
    "why": "Segment display variant."
+  },
+  {
+   "of": "Eight-segment display",
+   "outcome": "aliased to Eight-segment display",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Segment display variant."
   }
  ],
  "Nipkow disk": [
@@ -1084,6 +1131,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
    "verdict": "alias",
    "when": "2026-12-23 00:52 UTC",
+   "why": "OLED on silicon is the same technology as Micro-OLED"
+  },
+  {
+   "of": "Micro-OLED",
+   "outcome": "aliased to Micro-OLED",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "OLED on silicon is the same technology as Micro-OLED"
   }
  ],
@@ -1410,6 +1465,14 @@
    "verdict": "alias",
    "when": "2026-12-23 00:52 UTC",
    "why": "Same concept, shorter name."
+  },
+  {
+   "of": "Rear-projection display",
+   "outcome": "aliased to Rear-projection display",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Same concept, shorter name."
   }
  ],
  "Rear-projection display": [
@@ -1586,6 +1649,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): LTPO (LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.)",
    "verdict": "alias",
    "when": "2026-12-23 00:52 UTC",
+   "why": "Talaria is the same light-valve projector"
+  },
+  {
+   "of": "Talaria projector",
+   "outcome": "aliased to Talaria projector",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "Talaria is the same light-valve projector"
   }
  ],

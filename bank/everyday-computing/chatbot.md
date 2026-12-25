@@ -11,12 +11,14 @@ id: chatbot · domain: everyday-computing · status: approved
 - Google Assistant | Ok Google | Google Voice Assistant | Hey google (auto)
 - Cortana | Microsoft Cortana | Windows Cortana (auto)
 - Google Gemini | Gemini (language model) | Gemini | Gemini AI | Bard | LaMDA | Bard chatbot | Gemini chatbot | Gemini llm | Google Duet (auto)
-- GitHub Copilot (auto)
+- GitHub Copilot | GitHub Copilot Chat (auto)
 - JARVIS | Just A Rather Very Intelligent System (auto)
 
 ## Works on my machine
-- Tay | Tay (chatbot)
-  note: Microsoft pulled it within a day in 2016. you've remembered it longer than it lasted.
+- Clippy
+  note: It looks like you're trying to name a chatbot.
+- SmarterChild | SmarterChild bot
+  note: still waiting on your reply.
 
 ## Null pointer exception
 - Cleverbot (auto)
@@ -45,18 +47,18 @@ id: chatbot · domain: everyday-computing · status: approved
 - Aider (auto)
 - Duck.ai | DuckDuckGo AI Chat (auto)
 - Gemini Code Assist (auto)
-- Chai (auto)
 - Qwen | Qwen Chat (auto)
 - Devin AI | Devin (auto)
 - ChatGLM | GLM | General Language Model (auto)
 - Kagi Assistant (auto)
 - Lumo | Proton Lumo (auto)
 - Vicuna (auto)
-- Alice AI | Yandex Alice | Алиса | Alice Neural Network | Alisa | Alisa by Yandex | Alice by Yandex (auto)
 - OpenAI Codex | Codex (auto)
 - OpenClaw | Clawdbot | Moltbot | Clawd (auto)
 - Muse Spark (auto)
 - Claude Cowork | Cowork (auto)
+- Tay | Tay (chatbot) (auto)
+- Evi (auto)
 
 ## Memory leak
 - Chai AI | Chai Research (auto)
@@ -70,7 +72,6 @@ id: chatbot · domain: everyday-computing · status: approved
 - Genspark | Genspark AI (auto)
 
 ## Race condition
-- SmarterChild | SmarterChild bot (auto)
 - GigaChat (auto)
 - Brave Leo | Leo AI (auto)
 - Pi | Inflection Pi (auto)
@@ -85,6 +86,7 @@ id: chatbot · domain: everyday-computing · status: approved
 - Rabbit R1 (auto)
 - Lenny (auto)
 - OpenCode (auto)
+- Alice AI | Yandex Alice | Алиса | Alice Neural Network | Alisa | Alisa by Yandex | Alice by Yandex (auto)
 
 ## Heisenbug
 - PARRY (auto)
@@ -140,7 +142,7 @@ id: chatbot · domain: everyday-computing · status: approved
 - Xiaowei (auto)
 - ElliQ (auto)
 - Fred (auto)
-- Muse (auto)
+- Muse | Muse Glimmer (auto)
 - Musio (auto)
 - Prody Parrot (auto)
 - Eno | Capital One Eno (auto)
@@ -156,7 +158,7 @@ id: chatbot · domain: everyday-computing · status: approved
 - Emma (auto)
 - GitLab Duo Chat | Duo Chat (auto)
 - JUPITER (auto)
-- SUSI.AI (auto)
+- SUSI.AI | SUSI (auto)
 - Suzette (auto)
 - Tess (auto)
 - Youper (auto)
@@ -164,12 +166,12 @@ id: chatbot · domain: everyday-computing · status: approved
 - Do-Much-More (auto)
 - HeX (auto)
 - Rufus (auto)
-- Anna (auto)
+- Anna | Ask Anna (auto)
 - Aria | Opera Aria (auto)
 - Aura (auto)
 - Ellie (auto)
 - Fargo (auto)
-- Jenn (auto)
+- Jenn | Ask Jenn (auto)
 - Joule | SAP Joule (auto)
 - Julie (auto)
 - Kindroid (auto)
@@ -190,7 +192,6 @@ id: chatbot · domain: everyday-computing · status: approved
 - BlackBerry Assistant (auto)
 - BuddhaBot (auto)
 - Duer | Baidu Duer | DuerOS (auto)
-- Evi (auto)
 - Jasper Chat (auto)
 - Mya (auto)
 - Negobot | Lolita | Lolita chatbot (auto)
@@ -211,20 +212,8 @@ id: chatbot · domain: everyday-computing · status: approved
 - Nomi | Nomi AI (auto)
 - Rinna (auto)
 - Wysa | Wysa AI (auto)
+- Chai (auto)
 
 ## Bit Flip
 - Robot Monk Xian'er
   note: Beijing's Longquan Monastery unveiled Xian'er in 2015, a robot monk that answers questions about Buddhism in conversation.
-
-## Inbox
-- Claude Code (suggested: leak)
-- Internxt AI (suggested: heisenbug)
-- Muse Glimmer (suggested: heisenbug)
-- GLM 5.2 (suggested: race)
-- AI Mode (suggested: leak)
-- Cluely (suggested: race)
-- OpenEvidence (suggested: race)
-- Talkie (suggested: race)
-- Ask Anna (suggested: heisenbug)
-- Ask Jenn (suggested: heisenbug)
-- GitHub Copilot Chat (suggested: race)

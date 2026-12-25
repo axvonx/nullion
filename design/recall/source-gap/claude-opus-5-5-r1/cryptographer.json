@@ -1,0 +1,524 @@
+{
+ "cid": "cryptographer",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "WWII Bletchley Park codebreakers",
+   "why": "The harvested categories are flat and miss the nationality and organisation subcategories (British, English, Bletchley) where most WWII breakers are filed.",
+   "answers": [
+    {
+     "name": "Bill Tutte",
+     "aliases": [
+      "W. T. Tutte",
+      "William Tutte"
+     ]
+    },
+    {
+     "name": "Gordon Welchman",
+     "aliases": [
+      "Welchman"
+     ]
+    },
+    {
+     "name": "Dilly Knox",
+     "aliases": [
+      "Alfred Dillwyn Knox"
+     ]
+    },
+    {
+     "name": "Mavis Batey",
+     "aliases": [
+      "Mavis Lever"
+     ]
+    },
+    {
+     "name": "John Tiltman",
+     "aliases": [
+      "Tiltman"
+     ]
+    },
+    {
+     "name": "Hugh Alexander",
+     "aliases": [
+      "C. H. O'D. Alexander",
+      "Conel Hugh O'Donel Alexander"
+     ]
+    },
+    {
+     "name": "Jerry Roberts",
+     "aliases": [
+      "Raymond Roberts"
+     ]
+    },
+    {
+     "name": "Margaret Rock",
+     "aliases": []
+    },
+    {
+     "name": "Alastair Denniston",
+     "aliases": []
+    },
+    {
+     "name": "John Herivel",
+     "aliases": [
+      "Herivel"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Bletchley Park people",
+     "path": "",
+     "why": "enumerates Bletchley staff"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:English cryptographers",
+     "path": "",
+     "why": "nationality subcategory not harvested"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:British cryptographers",
+     "path": "",
+     "why": "nationality subcategory not harvested"
+    }
+   ]
+  },
+  {
+   "kind": "US Signal Intelligence Service, Navy and NSA codebreakers",
+   "why": "American interwar and WWII breakers are filed under the American and NSA cryptographer subcategories, not under the flat top-level categories that were harvested.",
+   "answers": [
+    {
+     "name": "Herbert Yardley",
+     "aliases": [
+      "Herbert O. Yardley"
+     ]
+    },
+    {
+     "name": "Frank Rowlett",
+     "aliases": [
+      "Frank B. Rowlett"
+     ]
+    },
+    {
+     "name": "Abraham Sinkov",
+     "aliases": []
+    },
+    {
+     "name": "Solomon Kullback",
+     "aliases": []
+    },
+    {
+     "name": "Genevieve Grotjan Feinstein",
+     "aliases": [
+      "Genevieve Grotjan"
+     ]
+    },
+    {
+     "name": "Meredith Gardner",
+     "aliases": []
+    },
+    {
+     "name": "Joseph Rochefort",
+     "aliases": []
+    },
+    {
+     "name": "Ann Caracristi",
+     "aliases": []
+    },
+    {
+     "name": "Laurance Safford",
+     "aliases": []
+    },
+    {
+     "name": "Agnes Meyer Driscoll",
+     "aliases": [
+      "Agnes Driscoll"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:American cryptographers",
+     "path": "",
+     "why": "nationality subcategory not harvested"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:National Security Agency cryptographers",
+     "path": "",
+     "why": "organisation subcategory not harvested"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:American women cryptographers",
+     "path": "",
+     "why": "Code Girls and Arlington Hall breakers"
+    }
+   ]
+  },
+  {
+   "kind": "Renaissance and 19th-century cipher designers and analysts",
+   "why": "Pre-computer figures are filed in era and nationality subcategories, and the harvested list skews toward modern people.",
+   "answers": [
+    {
+     "name": "Giovan Battista Bellaso",
+     "aliases": [
+      "Bellaso",
+      "Giovan Battista Bellaso"
+     ]
+    },
+    {
+     "name": "Johannes Trithemius",
+     "aliases": [
+      "Trithemius"
+     ]
+    },
+    {
+     "name": "Giambattista della Porta",
+     "aliases": [
+      "Giovanni Battista della Porta",
+      "della Porta"
+     ]
+    },
+    {
+     "name": "Antoine Rossignol",
+     "aliases": [
+      "Rossignol"
+     ]
+    },
+    {
+     "name": "John Wallis",
+     "aliases": []
+    },
+    {
+     "name": "Charles Wheatstone",
+     "aliases": [
+      "Wheatstone"
+     ]
+    },
+    {
+     "name": "Friedrich Kasiski",
+     "aliases": [
+      "Kasiski"
+     ]
+    },
+    {
+     "name": "Auguste Kerckhoffs",
+     "aliases": [
+      "Kerckhoffs"
+     ]
+    },
+    {
+     "name": "Étienne Bazeries",
+     "aliases": [
+      "Etienne Bazeries",
+      "Bazeries"
+     ]
+    },
+    {
+     "name": "Thomas Phelippes",
+     "aliases": [
+      "Phelippes"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Timeline_of_cryptography.links.txt",
+     "path": "",
+     "why": "timeline links historical people"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Pre-computer cryptographers",
+     "path": "",
+     "why": "era subcategory"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:French cryptographers",
+     "path": "",
+     "why": "nationality subcategory"
+    }
+   ]
+  },
+  {
+   "kind": "Non-Anglophone European codebreakers (Polish, French, German, Nordic)",
+   "why": "English-centric list pages and flat categories under-cover continental breakers, who are filed by nationality.",
+   "answers": [
+    {
+     "name": "Jerzy Różycki",
+     "aliases": [
+      "Jerzy Rozycki",
+      "Różycki"
+     ]
+    },
+    {
+     "name": "Henryk Zygalski",
+     "aliases": [
+      "Zygalski"
+     ]
+    },
+    {
+     "name": "Georges Painvin",
+     "aliases": [
+      "Painvin"
+     ]
+    },
+    {
+     "name": "Arne Beurling",
+     "aliases": [
+      "Beurling"
+     ]
+    },
+    {
+     "name": "Wilhelm Fenner",
+     "aliases": []
+    },
+    {
+     "name": "Reino Hallamaa",
+     "aliases": []
+    },
+    {
+     "name": "Maksymilian Ciężki",
+     "aliases": [
+      "Maksymilian Ciezki"
+     ]
+    },
+    {
+     "name": "Arvid Damm",
+     "aliases": []
+    },
+    {
+     "name": "Boris Hagelin",
+     "aliases": [
+      "Hagelin"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Polish cryptographers",
+     "path": "",
+     "why": "Cipher Bureau members"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:German cryptographers",
+     "path": "",
+     "why": "nationality subcategory"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Swedish cryptographers",
+     "path": "",
+     "why": "nationality subcategory"
+    }
+   ]
+  },
+  {
+   "kind": "Medieval Arab cryptanalysts",
+   "why": "The harvested categories and list pages barely cover the medieval Islamic-world pioneers of frequency analysis, so they are easy to miss.",
+   "answers": [
+    {
+     "name": "Al-Kindi",
+     "aliases": [
+      "Alkindus",
+      "Abu Yusuf al-Kindi"
+     ]
+    },
+    {
+     "name": "Ibn Adlan",
+     "aliases": []
+    },
+    {
+     "name": "Ibn al-Durayhim",
+     "aliases": [
+      "Ibn ad-Durayhim"
+     ]
+    },
+    {
+     "name": "Ibn Wahshiyya",
+     "aliases": []
+    },
+    {
+     "name": "Al-Qalqashandi",
+     "aliases": [
+      "Qalqashandi"
+     ]
+    },
+    {
+     "name": "Ibn Dunainir",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Timeline_of_cryptography.links.txt",
+     "path": "",
+     "why": "links early cryptanalysts"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/History_of_cryptography",
+     "path": "",
+     "why": "names medieval Arab cryptanalysts"
+    }
+   ]
+  },
+  {
+   "kind": "Post-quantum, lattice and FHE researchers",
+   "why": "These researchers became notable recently and are named in scheme articles more often than in curated cryptographer lists.",
+   "answers": [
+    {
+     "name": "Oded Regev",
+     "aliases": [
+      "Regev"
+     ]
+    },
+    {
+     "name": "Chris Peikert",
+     "aliases": [
+      "Peikert"
+     ]
+    },
+    {
+     "name": "Craig Gentry",
+     "aliases": [
+      "Gentry"
+     ]
+    },
+    {
+     "name": "Tanja Lange",
+     "aliases": []
+    },
+    {
+     "name": "Peter Schwabe",
+     "aliases": []
+    },
+    {
+     "name": "Léo Ducas",
+     "aliases": [
+      "Leo Ducas"
+     ]
+    },
+    {
+     "name": "Vadim Lyubashevsky",
+     "aliases": []
+    },
+    {
+     "name": "Jacques Patarin",
+     "aliases": []
+    },
+    {
+     "name": "Jeffrey Hoffstein",
+     "aliases": []
+    },
+    {
+     "name": "Jill Pipher",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Post-quantum_cryptography.links.txt",
+     "path": "",
+     "why": "links scheme authors"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Post-quantum_cryptography.json",
+     "path": "",
+     "why": "names inventors in text"
+    }
+   ]
+  },
+  {
+   "kind": "Symmetric primitive and hash designers named in cipher articles",
+   "why": "Designers of individual block ciphers, stream ciphers and hashes often appear only in algorithm articles, not in cryptographer categories.",
+   "answers": [
+    {
+     "name": "Xuejia Lai",
+     "aliases": [
+      "Lai Xuejia"
+     ]
+    },
+    {
+     "name": "James Massey",
+     "aliases": [
+      "James L. Massey"
+     ]
+    },
+    {
+     "name": "Mitsuru Matsui",
+     "aliases": [
+      "Matsui"
+     ]
+    },
+    {
+     "name": "Lars Knudsen",
+     "aliases": [
+      "Lars R. Knudsen"
+     ]
+    },
+    {
+     "name": "Hans Dobbertin",
+     "aliases": []
+    },
+    {
+     "name": "Jean-Philippe Aumasson",
+     "aliases": [
+      "JP Aumasson"
+     ]
+    },
+    {
+     "name": "Guido Bertoni",
+     "aliases": []
+    },
+    {
+     "name": "Gilles Van Assche",
+     "aliases": []
+    },
+    {
+     "name": "Michaël Peeters",
+     "aliases": [
+      "Michael Peeters"
+     ]
+    },
+    {
+     "name": "Martin Hell",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Block_cipher.links.txt",
+     "path": "",
+     "why": "cipher articles link designers"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Comparison_of_cryptographic_hash_functions.json",
+     "path": "",
+     "why": "hash designer names"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Stream_cipher.links.txt",
+     "path": "",
+     "why": "stream cipher designers"
+    }
+   ]
+  }
+ ]
+}

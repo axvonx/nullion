@@ -15,8 +15,10 @@ id: bug · domain: languages-tools · status: approved
 - Infinite recursion (auto)
 
 ## Works on my machine
+- feature
+  note: closed: works as intended
 - heisenbug
-  note: The bug that vanishes when you try to observe it — everyone's favorite jargon pick (and our 8-frame tier!).
+  note: you found one. now it's gone.
 
 ## Null pointer exception
 - race condition | data race
@@ -111,7 +113,8 @@ id: bug · domain: languages-tools · status: approved
 - Type confusion | object type confusion (auto)
 - silent data corruption | SDC (auto)
 - Spurious wakeup (auto)
-- Misaligned access | unaligned access (auto)
+- Misaligned access | unaligned access | Misaligned pointer (auto)
+- Year 2100 problem (auto)
 
 ## Heisenbug
 - Mandelbug
@@ -137,7 +140,7 @@ id: bug · domain: languages-tools · status: approved
 - DLL preloading | binary planting (auto)
 - HTTP request smuggling | HTTP response smuggling | HTTP smuggling | HRS | CWE-444 (auto)
 - Reflection injection | unsafe reflection (auto)
-- HQL injection (auto)
+- HQL injection | Hibernate Query Language injection (auto)
 - XPath injection (auto)
 - XQuery injection (auto)
 - Mismatched memory management routines (auto)
@@ -147,7 +150,7 @@ id: bug · domain: languages-tools · status: approved
 - Stale file descriptor (auto)
 - EL injection | expression language injection (auto)
 - Intent spoofing (auto)
-- CRLF injection (auto)
+- CRLF injection | carriage return line feed injection (auto)
 - Eval injection (auto)
 - Deserialization of untrusted data | PHP object injection | insecure deserialization (auto)
 - Open redirect | cross-site redirect | cross-domain redirect | unvalidated redirect (auto)
@@ -162,7 +165,6 @@ id: bug · domain: languages-tools · status: approved
 - Beaujolais effect (auto)
 - Cupertino effect | Auto incorrect (auto)
 - Fandango on core (auto)
-- Year 2100 problem (auto)
 - Lock convoy (auto)
 - Memory ordering bug (auto)
 - Sleeping in atomic context | Sleep in atomic context (auto)
@@ -186,7 +188,7 @@ id: bug · domain: languages-tools · status: approved
 - Bridging fault (auto)
 - Halloween Problem (auto)
 - Paper cut bug (auto)
-- Poison message (auto)
+- Poison message | poison pill (auto)
 - Z-fighting | z-buffer fighting (auto)
 - Uncontrolled format string (auto)
 - Y10K problem | Year 10,000 problem (auto)
@@ -202,22 +204,7 @@ id: bug · domain: languages-tools · status: approved
   note: 1947: the Harvard Mark II logbook, "first actual case of bug being found".
 
 ## Inbox
-- Copy-paste bug (suggested: npe)
 - Lock order inversion (suggested: race)
-- Clipping (suggested: npe)
 - core leak (suggested: leak)
-- Desync (suggested: race)
-- memory smash (suggested: leak)
-- Metastability (suggested: heisenbug)
-- Misaligned pointer (suggested: leak)
-- Missing break statement (suggested: off-by-one)
-- Missing unlock (suggested: leak)
 - obi-wan error (suggested: leak)
-- Overrun screw (suggested: race)
-- Phantom read (suggested: race)
-- Precedence lossage (suggested: race)
-- Rowhammer (suggested: race)
-- secondary damage (suggested: heisenbug)
-- Split brain (suggested: leak)
 - Stack exhaustion (suggested: leak)
-- truncation error (suggested: npe)

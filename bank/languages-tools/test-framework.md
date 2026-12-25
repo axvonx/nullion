@@ -6,10 +6,6 @@ id: test-framework · domain: languages-tools · status: approved
 - JUnit | JUnit 5 | JUnit 4 (auto)
 - Jest | jest.js (auto)
 
-## Works on my machine
-- QuickCheck | Haskell QuickCheck
-  note: you wrote one property and let it find the bug, then shrink it down to the most embarrassing possible counterexample.
-
 ## Null pointer exception
 - MSTest | Visual Studio Unit Testing (auto)
 - Vitest | vitest.js (auto)
@@ -138,6 +134,7 @@ id: test-framework · domain: languages-tools · status: approved
 - Expectations (auto)
 - TestStand | NI TestStand (auto)
 - Athena | https://athena-oss.github.io/ (auto)
+- QuickCheck | Haskell QuickCheck (auto)
 
 ## Race condition
 - SmallCheck (auto)
@@ -481,4 +478,3 @@ id: test-framework · domain: languages-tools · status: approved
 ## Inbox
 - FIT (Framework for Integrated Test) | Framework for integrated test (suggested: heisenbug)
 - STAF (Software Testing Automation Framework) | Software Testing Automation Framework (suggested: heisenbug)
-- Solaris Test Framework (suggested: heisenbug)

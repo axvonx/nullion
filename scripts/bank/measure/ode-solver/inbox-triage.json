@@ -163,6 +163,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 23:15 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Dense output marks a variant; deSolve's bdf_d may differ further."
   }
  ],
  "BS5": [
@@ -249,6 +256,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
    "verdict": "alias",
    "when": "2026-12-22 23:15 UTC",
+   "why": "Julia package suffix spelling of BridgeDiffEq"
+  },
+  {
+   "of": "BridgeDiffEq",
+   "outcome": "aliased to BridgeDiffEq",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
    "why": "Julia package suffix spelling of BridgeDiffEq"
   }
  ],
@@ -499,6 +514,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:15 UTC",
    "why": "Named collocation method for ODE boundary-value and optimal-control problems."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope."
   }
  ],
  "Crank–Nicolson method": [
@@ -576,6 +598,17 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
    "verdict": "alias",
    "when": "2026-12-22 23:15 UTC",
+   "why": "DE/STEP/INTRP routines form the Shampine-Gordon Adams code"
+  },
+  {
+   "first_why": "Shampine-Gordon DE code's routine triple, not a single name",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Shampine-Gordon",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
    "why": "DE/STEP/INTRP routines form the Shampine-Gordon Adams code"
   }
  ],
@@ -932,6 +965,17 @@
    "verdict": "alias",
    "when": "2026-12-22 23:15 UTC",
    "why": "Package-qualified Crouzeix SDIRK method"
+  },
+  {
+   "first_why": "Package-qualified Crouzeix method name; not a natural typed answer.",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "Crouzeix method",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Package-qualified Crouzeix SDIRK method"
   }
  ],
  "GeometricIntegratorsDiffEq.GIEuler": [
@@ -954,6 +998,17 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
    "verdict": "alias",
    "when": "2026-12-22 23:15 UTC",
+   "why": "Package-qualified Gauss-Legendre RK with stage parameter"
+  },
+  {
+   "first_why": "Gauss-Legendre RK with a '(s)' parameter; qualified name.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Gauss-Legendre Runge-Kutta",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
    "why": "Package-qualified Gauss-Legendre RK with stage parameter"
   }
  ],
@@ -1003,6 +1058,17 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
    "verdict": "alias",
    "when": "2026-12-22 23:15 UTC",
+   "why": "Package-qualified Kutta third-order method"
+  },
+  {
+   "first_why": "Kutta's method, package-qualified name.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Kutta's method",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
    "why": "Package-qualified Kutta third-order method"
   }
  ],
@@ -1186,6 +1252,17 @@
    "verdict": "alias",
    "when": "2026-12-22 23:15 UTC",
    "why": "Wrapper of the Qin-Zhang symplectic integrator"
+  },
+  {
+   "first_why": "Qin-Zhang symplectic method, package-qualified.",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "Qin-Zhang method",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Wrapper of the Qin-Zhang symplectic integrator"
   }
  ],
  "GeometricIntegratorsDiffEq.GIRK4": [
@@ -1224,6 +1301,17 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
    "verdict": "alias",
    "when": "2026-12-22 23:15 UTC",
+   "why": "Wrapper of Kutta's 3/8-rule fourth-order method"
+  },
+  {
+   "first_why": "RK 3/8-rule method wrapper, package-qualified.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "3/8-rule Runge-Kutta",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
    "why": "Wrapper of Kutta's 3/8-rule fourth-order method"
   }
  ],
@@ -1316,6 +1404,17 @@
    "verdict": "alias",
    "when": "2026-12-22 23:15 UTC",
    "why": "Wrapper of Runge's second-order method"
+  },
+  {
+   "first_why": "Runge's method wrapper, package-qualified.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Runge's method",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Wrapper of Runge's second-order method"
   }
  ],
  "GeometricIntegratorsDiffEq.GISRK3": [
@@ -1329,6 +1428,17 @@
    "verdict": "alias",
    "when": "2026-12-22 23:15 UTC",
    "why": "Wrapper of a symmetric/symplectic third-order RK method"
+  },
+  {
+   "first_why": "Symplectic RK3 wrapper, package-qualified.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "SRK3",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Wrapper of a symmetric/symplectic third-order RK method"
   }
  ],
  "GeometricIntegratorsDiffEq.GISSPRK3": [
@@ -1341,6 +1451,17 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
    "verdict": "alias",
    "when": "2026-12-22 23:15 UTC",
+   "why": "Wrapper of the strong-stability-preserving third-order RK method"
+  },
+  {
+   "first_why": "Strong-stability symplectic RK3 wrapper, package-qualified.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "SSPRK3",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
    "why": "Wrapper of the strong-stability-preserving third-order RK method"
   }
  ],
@@ -1373,6 +1494,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:15 UTC",
+   "why": "Khashin table label, possibly Hairer-Nørsett-Wanner tableau; cannot confirm."
+  },
+  {
+   "first_why": "HNV is a Runge-Kutta scheme name on Khashin's page; ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
    "why": "Khashin table label, possibly Hairer-Nørsett-Wanner tableau; cannot confirm."
   }
  ],
@@ -1427,6 +1558,14 @@
    "verdict": "not asked",
    "when": "2026-12-22 23:15 UTC",
    "why": ""
+  },
+  {
+   "of": "Heun's method",
+   "outcome": "aliased to Heun's method",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Standard Heun's method is second order; bracket only describes it."
   }
  ],
  "Heun's method (third order)": [
@@ -1450,6 +1589,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 23:15 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Third-order Heun is a distinct method from the standard second-order one."
   }
  ],
  "HochOst4": [
@@ -1581,6 +1727,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:15 UTC",
    "why": "Kutta's third-order method is a real named Runge-Kutta scheme."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance)."
   }
  ],
  "Kutta's 3/8 rule": [
@@ -2268,6 +2421,14 @@
    "verdict": "alias",
    "when": "2026-12-22 23:15 UTC",
    "why": "Same package with .jl suffix."
+  },
+  {
+   "of": "QuDiffEq",
+   "outcome": "aliased to QuDiffEq",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Same package with .jl suffix."
   }
  ],
  "QuantumNLDiffEq": [
@@ -2770,6 +2931,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:15 UTC",
    "why": "Runge's second-order method is a real named one-step method."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry."
   }
  ],
  "Runge-Kutta 3/8 method": [
@@ -2802,6 +2970,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:15 UTC",
    "why": "Kutta's 3/8-rule fourth-order Runge-Kutta method is a real named method."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it."
   }
  ],
  "Ruth's method": [
@@ -3101,6 +3276,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:15 UTC",
    "why": "SSPRK3 (Shu-Osher) is a well-known named ODE time integrator."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label."
   }
  ],
  "TIDES": [
@@ -3403,6 +3585,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:15 UTC",
    "why": "deSolve implicit Adams (lsode-family) wrapper, a named ODE solver."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind."
   }
  ],
  "mstep": [
@@ -3435,6 +3624,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:15 UTC",
    "why": "Listed in SciML docs but the referent is unclear; may be a fragment"
+  },
+  {
+   "first_why": "mstep is a generic multistep option/label, not clearly a named solver",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Listed in SciML docs but the referent is unclear; may be a fragment"
   }
  ],
  "ode23 (Bogacki–Shampine BS3)": [
@@ -3458,6 +3657,14 @@
    "verdict": "not asked",
    "when": "2026-12-22 23:15 UTC",
    "why": ""
+  },
+  {
+   "of": "ode23",
+   "outcome": "aliased to ode23",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Bracket only names the underlying Bogacki–Shampine BS3 method."
   }
  ],
  "ode23 (Bogacki–Shampine)": [
@@ -3481,6 +3688,14 @@
    "verdict": "not asked",
    "when": "2026-12-22 23:15 UTC",
    "why": ""
+  },
+  {
+   "of": "ode23",
+   "outcome": "aliased to ode23",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Bracket names the Bogacki–Shampine pair that ode23 implements."
   }
  ],
  "ode23t (trapezoidal rule)": [
@@ -3504,6 +3719,14 @@
    "verdict": "not asked",
    "when": "2026-12-22 23:15 UTC",
    "why": ""
+  },
+  {
+   "of": "ode23t",
+   "outcome": "aliased to ode23t",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "ode23t is a trapezoidal rule implementation; bracket describes it."
   }
  ],
  "ode23tb (TR-BDF2)": [
@@ -3547,6 +3770,14 @@
    "verdict": "not asked",
    "when": "2026-12-22 23:15 UTC",
    "why": ""
+  },
+  {
+   "of": "ode45",
+   "outcome": "aliased to ode45",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Bracket names the Dormand–Prince pair that ode45 implements."
   }
  ],
  "ode4ms": [
@@ -3615,6 +3846,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 23:15 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Bracket singles out the deSolve package's implementation."
   }
  ],
  "rkMethod (deSolve)": [
@@ -3637,6 +3875,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): impAdams_d (This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.)",
    "verdict": "not asked",
    "when": "2026-12-22 23:15 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
    "why": ""
   }
  ],

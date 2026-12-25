@@ -7,6 +7,8 @@ id: stream-processing-system · domain: data-graphics-algorithms · status: appr
 - Apache Flink | Flink (auto)
 
 ## Works on my machine
+- Netflix
+  note: wrong kind of streaming.
 
 ## Null pointer exception
 - Apache Storm | Storm | Twitter Storm (auto)
@@ -52,7 +54,7 @@ id: stream-processing-system · domain: data-graphics-algorithms · status: appr
 - Streamparse (auto)
 - ZIO Streams (auto)
 - GenStage (auto)
-- DBSP (auto)
+- DBSP | Database Stream Processor (auto)
 - Feldera (auto)
 - JStorm (auto)
 - Apache Edgent | Edgent (auto)
@@ -93,8 +95,8 @@ id: stream-processing-system · domain: data-graphics-algorithms · status: appr
 - Discretized Streams | D-Streams (auto)
 - Apache Flink Stateful Functions | StateFun | Stateful Functions (auto)
 - Trill (auto)
-- Timely Dataflow (auto)
-- Naiad (auto)
+- Timely Dataflow | Timely (auto)
+- Naiad | Microsoft Naiad (auto)
 - System S | IBM System S (auto)
 - Medusa (auto)
 - Apache SAMOA | Scalable Advanced Massive Online Analysis (auto)
@@ -148,13 +150,13 @@ id: stream-processing-system · domain: data-graphics-algorithms · status: appr
 - Tencent Cloud Oceanus | Oceanus (auto)
 - Tribeca (auto)
 - WebSphere Business Events (auto)
-- openPDC (auto)
+- openPDC | Open Source Phasor Data Concentrator (auto)
 - Apache Pekko Streams | Pekko Streams (auto)
-- Alibaba Cloud Realtime Compute for Apache Flink (auto)
+- Alibaba Cloud Realtime Compute for Apache Flink | Alibaba Cloud Flink (auto)
 - Broadway (auto)
 - Cloudera Streaming Analytics | CSA (auto)
 - Estuary Flow (auto)
-- Oracle Event Processing | OEP (auto)
+- Oracle Event Processing | OEP | Oracle CEP (auto)
 - TIBCO BusinessEvents | TIBCO BE (auto)
 - Timeplus (auto)
 - Timeplus Proton (auto)
@@ -183,8 +185,8 @@ id: stream-processing-system · domain: data-graphics-algorithms · status: appr
 - Streamline (auto)
 - CocoIndex (auto)
 - Coast (auto)
-- Aiven for Apache Flink (auto)
-- Confluent Cloud for Apache Flink (auto)
+- Aiven for Apache Flink | Aiven Flink (auto)
+- Confluent Cloud for Apache Flink | Confluent Flink (auto)
 - Hydroflow (auto)
 - Storm Trident (auto)
 
@@ -202,5 +204,3 @@ id: stream-processing-system · domain: data-graphics-algorithms · status: appr
 - mq-bridge (suggested: heisenbug)
 - yasdb (suggested: heisenbug)
 - MOA (Massive Online Analysis) | Massive Online Analysis (suggested: heisenbug)
-- Oracle CEP (suggested: race)
-- psi (suggested: heisenbug)

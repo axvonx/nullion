@@ -6,6 +6,10 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - SGD | Stochastic Gradient Descent | gradient descent | Polyak SGD | GradientDescentOptimizer | MomentumOptimizer | mini-batch SGD | Gradient descent in machine learning | Incremental gradient descent | Gradient with momentum | Steepest descent (auto)
 - Adam | Adaptive Moment Estimation | Optimistic Adam v2 | optax.optimistic_adam_v2 (auto)
 
+## Works on my machine
+- graduate student descent
+  note: slow, expensive, converges eventually.
+
 ## Null pointer exception
 - AdamW | Adam with decoupled weight decay (auto)
 - Adagrad | Adaptive Gradient (auto)
@@ -33,7 +37,7 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 ## Heisenbug
 - Schedule-Free AdamW | Schedule-Free (auto)
 - AdaHessian (auto)
-- Adan (auto)
+- Adan | Adaptive Nesterov momentum (auto)
 - Prodigy (auto)
 - D-Adaptation | D-Adaptation AdamW | DAdaptAdamW (auto)
 - QHAdam | Quasi-Hyperbolic Adam (auto)
@@ -95,7 +99,7 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - Schedule-Free SGD | optax.contrib.schedule_free_sgd (auto)
 - Quickprop | Quick propagation (auto)
 - Stochastic gradient Langevin dynamics | SGLD (auto)
-- Kron (auto)
+- Kron | PSGD Kron (auto)
 - EKFAC | Eigenvalue-corrected K-FAC (auto)
 - GGT (auto)
 - Padam | Partially Adaptive Momentum Estimation (auto)
@@ -106,7 +110,7 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - AggMo | Aggregated Momentum (auto)
 - BAdam (auto)
 - CAME (auto)
-- Delta-bar-delta (auto)
+- Delta-bar-delta | DBD (auto)
 - Dion (auto)
 - Downpour SGD (auto)
 - Dual averaging (auto)
@@ -132,7 +136,7 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - Scion (auto)
 - SuperSAB | Super Self-Adaptive Backpropagation (auto)
 - VOGN | Variational Online Gauss-Newton (auto)
-- Vadam (auto)
+- Vadam | Variational Adam (auto)
 - AccSGD | Accelerated SGD (auto)
 - AdaGC (auto)
 - AdaLite (auto)
@@ -160,7 +164,7 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - Projected gradient descent | PGD (auto)
 - Fletcher–Reeves (auto)
 - Local SGD (auto)
-- SGDW (auto)
+- SGDW | SGD with decoupled weight decay (auto)
 - 0/1 Adam | ZeroOneAdam (auto)
 - 1-bit Adam | OneBitAdam (auto)
 - 8-bit Adam | Adam8bit (auto)
@@ -177,11 +181,11 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - QSGD | Quantized SGD (auto)
 - SARAH | Stochastic Recursive Gradient Algorithm (auto)
 - SPIDER | Stochastic Path-Integrated Differential Estimator (auto)
-- SWATS (auto)
+- SWATS | Switching from Adam to SGD (auto)
 - A2Grad (auto)
 - AdaShift (auto)
 - Dash (auto)
-- PNM (auto)
+- PNM | Positive-Negative Momentum (auto)
 - SGDP (auto)
 - DP-SGD | optax.contrib.dpsgd | Differentially private SGD (auto)
 - Subgradient method | subgradient descent (auto)
@@ -200,23 +204,6 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
   note: Second-order preconditioned optimizer using Kronecker-factored matrix roots of gradient statistics.
 
 ## Inbox
-- Noisy SGD | optax.noisy_sgd (suggested: heisenbug)
-- Random coordinate descent (suggested: race)
-- ASAM (suggested: heisenbug)
-- DP-FTRL (suggested: heisenbug)
-- Dai–Yuan conjugate gradient | Dai–Yuan (suggested: heisenbug)
-- DiLoCo (suggested: heisenbug)
-- FedAvg (suggested: leak)
-- FedProx (suggested: race)
-- Hogwild! (suggested: race)
-- MISO (suggested: heisenbug)
-- Noisy K-FAC (suggested: heisenbug)
-- Polak–Ribière (suggested: heisenbug)
-- SCAFFOLD (suggested: race)
-- Scaled conjugate gradient (suggested: heisenbug)
-- TernGrad (suggested: heisenbug)
-- Reduced gradient (suggested: race)
 - dual_adam (suggested: heisenbug)
 - grokfast (suggested: heisenbug)
 - OrthoGrad (suggested: heisenbug)
-- SSO (suggested: heisenbug)

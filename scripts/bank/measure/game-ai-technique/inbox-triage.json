@@ -495,6 +495,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:04 UTC",
    "why": "Named planning method from a paper for Minecraft game agents."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: DEPS (describe, explain, plan, select) is an LLM Minecraft agent prompting method, not established as a game-AI technique; unsure it counts, also an unclear name."
   }
  ],
  "Decision tree learning": [
@@ -654,6 +661,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:04 UTC",
    "why": "Facebook's ELF game-AI research platform; Gym-style tooling is in scope"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Facebook's ELF is an RL research platform/framework (product-like), unsure it is a named technique; Wikipedia page is only a disambiguation. No source."
   }
  ],
  "Efficient Crowd Simulation for Mobile Games": [
@@ -789,6 +803,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:04 UTC",
    "why": "Flee is a standard named steering behaviour."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: A single steering behaviour, generic and an alias-level part of steering behaviours; no article; not a distinct technique name."
   }
  ],
  "Flow fields / continuum crowds": [
@@ -823,6 +844,17 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Voyager (A specific LLM agent system for Minecraft rather than a kind of technique; a single product/system, and the source evidence is empty.); Goal-driven agent behaviour (Generic description, not a named technique; GOAP or hierarchical goals cover the idea.); Static evaluation function (A generic concept (a heuristic scoring function) rather than a named technique; the Wikipedia article is titled Evaluation function and it is a general component of search.); Flee (A single steering behaviour, generic and an alias-level part of steering behaviours; no article; not a distinct technique name.); PID controller (General control-theory method; not a game-AI-named technique per scope (only listed via a GameAIPro chapter on racing vehicle control). Tier also too deep for a common name.); DEPS (DEPS (describe, explain, plan, select) is an LLM Minecraft agent prompting method, not established as a game-AI technique; unsure it counts, also an unclear name.); Nested rollout policy adaptation (NRPA is a real Monte Carlo search algorithm (Rosin 2011), but it is a general search method not named as a game-AI technique in the scope spec, and the only evidence is a model's memory with no source line. Unsure it counts as a game-AI technique.)",
    "verdict": "alias",
    "when": "2026-12-22 23:04 UTC",
+   "why": "Flow field variant combined with continuum crowds."
+  },
+  {
+   "first_why": "Combines flow fields with continuum crowds, a related but distinct technique.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "flow field",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Flow field variant combined with continuum crowds."
   }
  ],
@@ -943,6 +975,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:04 UTC",
    "why": "GVGAI framework is game-AI research tooling, like Gym-style environments"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: GVGAI is a competition/framework, not a technique for controlling agents; out of scope as a product/benchmark."
   }
  ],
  "General video game playing": [
@@ -1006,6 +1045,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:04 UTC",
    "why": "Goal-driven agent behaviour is a named architecture (Buckland)."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Generic description, not a named technique; GOAP or hierarchical goals cover the idea."
   }
  ],
  "Godot NavigationServer": [
@@ -1097,6 +1143,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:04 UTC",
    "why": "Unclear if this is a named technique or a description of navmesh."
+  },
+  {
+   "first_why": "Hierarchical pathfinding on navmesh exists; not clearly a named technique.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Unclear if this is a named technique or a description of navmesh."
   }
  ],
  "Hill climbing": [
@@ -1136,6 +1192,14 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Voyager (A specific LLM agent system for Minecraft rather than a kind of technique; a single product/system, and the source evidence is empty.); Goal-driven agent behaviour (Generic description, not a named technique; GOAP or hierarchical goals cover the idea.); Static evaluation function (A generic concept (a heuristic scoring function) rather than a named technique; the Wikipedia article is titled Evaluation function and it is a general component of search.); Flee (A single steering behaviour, generic and an alias-level part of steering behaviours; no article; not a distinct technique name.); PID controller (General control-theory method; not a game-AI-named technique per scope (only listed via a GameAIPro chapter on racing vehicle control). Tier also too deep for a common name.); DEPS (DEPS (describe, explain, plan, select) is an LLM Minecraft agent prompting method, not established as a game-AI technique; unsure it counts, also an unclear name.); Nested rollout policy adaptation (NRPA is a real Monte Carlo search algorithm (Rosin 2011), but it is a general search method not named as a game-AI technique in the scope spec, and the only evidence is a model's memory with no source line. Unsure it counts as a game-AI technique.)",
    "verdict": "alias",
    "when": "2026-12-22 23:04 UTC",
+   "why": "Variant of the velocity obstacle family; separate answer unclear."
+  },
+  {
+   "of": "Reciprocal velocity obstacles",
+   "outcome": "aliased to Reciprocal velocity obstacles",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Variant of the velocity obstacle family; separate answer unclear."
   }
  ],
@@ -1265,6 +1329,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:04 UTC",
    "why": "Named AI pathfinding middleware, comparable to Recast/Detour in scope."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Kynapse is a commercial game AI middleware product (Kynogon/Autodesk), not a technique; the scope excludes tools as products, and only named features count."
   }
  ],
  "Kythera AI": [
@@ -1398,6 +1469,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:04 UTC",
    "why": "Project Malmo, Minecraft agent research platform; game-AI tooling"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Project Malmo is a Minecraft AI experimentation platform (a tool/product), not a technique; no source evidence."
   }
  ],
  "Markov decision process": [
@@ -1547,6 +1625,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:04 UTC",
    "why": "Named NRPA algorithm from game search literature."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: NRPA is a real Monte Carlo search algorithm (Rosin 2011), but it is a general search method not named as a game-AI technique in the scope spec, and the only evidence is a model's memory with no source line. Unsure it counts as a game-AI technique."
   }
  ],
  "Neural Fictitious Self-Play (NFSP)": [
@@ -1698,6 +1783,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:04 UTC",
    "why": "PID controller is a named control technique used for racing AI steering."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: General control-theory method; not a game-AI-named technique per scope (only listed via a GameAIPro chapter on racing vehicle control). Tier also too deep for a common name."
   }
  ],
  "POMDP (partially observable Markov decision process)": [
@@ -1720,6 +1812,13 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Voyager (A specific LLM agent system for Minecraft rather than a kind of technique; a single product/system, and the source evidence is empty.); Goal-driven agent behaviour (Generic description, not a named technique; GOAP or hierarchical goals cover the idea.); Static evaluation function (A generic concept (a heuristic scoring function) rather than a named technique; the Wikipedia article is titled Evaluation function and it is a general component of search.); Flee (A single steering behaviour, generic and an alias-level part of steering behaviours; no article; not a distinct technique name.); PID controller (General control-theory method; not a game-AI-named technique per scope (only listed via a GameAIPro chapter on racing vehicle control). Tier also too deep for a common name.); DEPS (DEPS (describe, explain, plan, select) is an LLM Minecraft agent prompting method, not established as a game-AI technique; unsure it counts, also an unclear name.); Nested rollout policy adaptation (NRPA is a real Monte Carlo search algorithm (Rosin 2011), but it is a general search method not named as a game-AI technique in the scope spec, and the only evidence is a model's memory with no source line. Unsure it counts as a game-AI technique.)",
    "verdict": "not asked",
    "when": "2026-12-22 23:04 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:10 UTC",
    "why": ""
   }
  ],
@@ -1853,6 +1952,14 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Voyager (A specific LLM agent system for Minecraft rather than a kind of technique; a single product/system, and the source evidence is empty.); Goal-driven agent behaviour (Generic description, not a named technique; GOAP or hierarchical goals cover the idea.); Static evaluation function (A generic concept (a heuristic scoring function) rather than a named technique; the Wikipedia article is titled Evaluation function and it is a general component of search.); Flee (A single steering behaviour, generic and an alias-level part of steering behaviours; no article; not a distinct technique name.); PID controller (General control-theory method; not a game-AI-named technique per scope (only listed via a GameAIPro chapter on racing vehicle control). Tier also too deep for a common name.); DEPS (DEPS (describe, explain, plan, select) is an LLM Minecraft agent prompting method, not established as a game-AI technique; unsure it counts, also an unclear name.); Nested rollout policy adaptation (NRPA is a real Monte Carlo search algorithm (Rosin 2011), but it is a general search method not named as a game-AI technique in the scope spec, and the only evidence is a model's memory with no source line. Unsure it counts as a game-AI technique.)",
    "verdict": "alias",
    "when": "2026-12-22 23:04 UTC",
+   "why": "Same as PSRO, spelled out."
+  },
+  {
+   "of": "Policy-Space Response Oracles (PSRO)",
+   "outcome": "aliased to Policy-Space Response Oracles (PSRO)",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Same as PSRO, spelled out."
   }
  ],
@@ -2113,6 +2220,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:04 UTC",
    "why": "Named basic Reynolds steering behaviours."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Two separate Reynolds steering behaviours (seek, flee) joined into a fragment; not a single named technique."
   }
  ],
  "Simulated annealing": [
@@ -2209,6 +2323,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:04 UTC",
    "why": "Evaluation function is a core named game-AI technique (Game AI category)"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: A generic concept (a heuristic scoring function) rather than a named technique; the Wikipedia article is titled Evaluation function and it is a general component of search."
   }
  ],
  "Stochastic Grammars": [
@@ -2297,6 +2418,14 @@
    "verdict": "alias",
    "when": "2026-12-22 23:04 UTC",
    "why": "Generic name for the same tactical point selection technique."
+  },
+  {
+   "of": "Tactical Point System",
+   "outcome": "aliased to Tactical Point System",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Generic name for the same tactical point selection technique."
   }
  ],
  "Tactical waypoints": [
@@ -2353,6 +2482,17 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (24 more, 2 more flagged); flagged (stayed in the Inbox): Voyager (A specific LLM agent system for Minecraft rather than a kind of technique; a single product/system, and the source evidence is empty.); Goal-driven agent behaviour (Generic description, not a named technique; GOAP or hierarchical goals cover the idea.); Static evaluation function (A generic concept (a heuristic scoring function) rather than a named technique; the Wikipedia article is titled Evaluation function and it is a general component of search.); Flee (A single steering behaviour, generic and an alias-level part of steering behaviours; no article; not a distinct technique name.); PID controller (General control-theory method; not a game-AI-named technique per scope (only listed via a GameAIPro chapter on racing vehicle control). Tier also too deep for a common name.); DEPS (DEPS (describe, explain, plan, select) is an LLM Minecraft agent prompting method, not established as a game-AI technique; unsure it counts, also an unclear name.); Nested rollout policy adaptation (NRPA is a real Monte Carlo search algorithm (Rosin 2011), but it is a general search method not named as a game-AI technique in the scope spec, and the only evidence is a model's memory with no source line. Unsure it counts as a game-AI technique.)",
    "verdict": "alias",
    "when": "2026-12-22 23:04 UTC",
+   "why": "Threat maps are a kind of tactical influence map."
+  },
+  {
+   "first_why": "Threat map is a kind of influence map; separate answer unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "influence map",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Threat maps are a kind of tactical influence map."
   }
  ],
@@ -2489,6 +2629,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:04 UTC",
    "why": "The name is ambiguous; it may be a tactical-map variant."
+  },
+  {
+   "first_why": "Visibility maps used in game AI; naming ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "The name is ambiguous; it may be a tactical-map variant."
   }
  ],
  "Vision Zones and Object Identification Certainty": [
@@ -2528,6 +2678,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:04 UTC",
    "why": "Named LLM-driven Minecraft agent framework with skill library."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: A specific LLM agent system for Minecraft rather than a kind of technique; a single product/system, and the source evidence is empty."
   }
  ],
  "Wave function collapse": [

@@ -1568,3 +1568,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - RDFa (suggested: race) — RDFa embeds RDF in HTML attributes; a markup syntax, not clearly a serialization format.
 - StrictYAML (suggested: race) — Primarily a Python parser library for a YAML subset.
 - cXML (suggested: race) — XML vocabulary and protocol for commerce, not a serialization format.
+
+## 2026-12-25
+
+- Microdata (suggested: race) — the precision check: HTML Microdata is an HTML attribute-based markup for embedding metadata, not a serialization format in its own right; disambiguation page only. Borderline, rejected as markup annotation.
+- GeoParquet (suggested: race) — the precision check: A geospatial metadata specification layered on Parquet, not a serialization format of its own; Parquet is the format.

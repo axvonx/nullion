@@ -1,0 +1,379 @@
+{
+ "cid": "modern-ai-system",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "game-playing AI and engines",
+   "why": "Only Category:AlphaGo touches games, so other DeepMind, OpenAI, poker and open-source neural engines fall outside every LLM, chatbot and generative category.",
+   "answers": [
+    {
+     "name": "AlphaZero",
+     "aliases": [
+      "Alpha Zero"
+     ]
+    },
+    {
+     "name": "AlphaGo Zero",
+     "aliases": []
+    },
+    {
+     "name": "MuZero",
+     "aliases": [
+      "Mu Zero"
+     ]
+    },
+    {
+     "name": "AlphaStar",
+     "aliases": []
+    },
+    {
+     "name": "OpenAI Five",
+     "aliases": []
+    },
+    {
+     "name": "Libratus",
+     "aliases": []
+    },
+    {
+     "name": "Pluribus",
+     "aliases": []
+    },
+    {
+     "name": "Leela Chess Zero",
+     "aliases": [
+      "Lc0",
+      "Leela Chess"
+     ]
+    },
+    {
+     "name": "Leela Zero",
+     "aliases": []
+    },
+    {
+     "name": "KataGo",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Google_DeepMind",
+     "path": "",
+     "why": "names DeepMind's game systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Computer_Go",
+     "path": "",
+     "why": "lists neural Go programs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Computer_poker_player",
+     "path": "",
+     "why": "names Libratus and Pluribus"
+    }
+   ]
+  },
+  {
+   "kind": "scientific discovery AI systems",
+   "why": "Science models are categorised under biology, weather or mathematics, not under language, generative or chatbot categories.",
+   "answers": [
+    {
+     "name": "AlphaFold",
+     "aliases": [
+      "AlphaFold 2",
+      "AlphaFold 3"
+     ]
+    },
+    {
+     "name": "RoseTTAFold",
+     "aliases": []
+    },
+    {
+     "name": "GraphCast",
+     "aliases": []
+    },
+    {
+     "name": "AlphaTensor",
+     "aliases": []
+    },
+    {
+     "name": "AlphaDev",
+     "aliases": []
+    },
+    {
+     "name": "AlphaGeometry",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Google_DeepMind",
+     "path": "",
+     "why": "lists DeepMind's science projects"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Protein_structure_prediction",
+     "path": "",
+     "why": "names AI protein folding systems"
+    }
+   ]
+  },
+  {
+   "kind": "speech and music models",
+   "why": "The harvest centres on text and image generation, so speech recognition, text-to-speech and music generators are left out.",
+   "answers": [
+    {
+     "name": "WaveNet",
+     "aliases": []
+    },
+    {
+     "name": "Whisper",
+     "aliases": [
+      "OpenAI Whisper"
+     ]
+    },
+    {
+     "name": "Tacotron",
+     "aliases": []
+    },
+    {
+     "name": "MusicLM",
+     "aliases": []
+    },
+    {
+     "name": "Jukebox",
+     "aliases": [
+      "OpenAI Jukebox"
+     ]
+    },
+    {
+     "name": "Udio",
+     "aliases": []
+    },
+    {
+     "name": "Suno AI",
+     "aliases": [
+      "Suno"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Music_and_artificial_intelligence",
+     "path": "",
+     "why": "lists music generation systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Deep_learning_speech_synthesis",
+     "path": "",
+     "why": "names neural TTS models"
+    }
+   ]
+  },
+  {
+   "kind": "text-to-video models",
+   "why": "Only text-to-image and broad generative categories were harvested, and video models are recent and categorised separately.",
+   "answers": [
+    {
+     "name": "Sora",
+     "aliases": [
+      "OpenAI Sora"
+     ]
+    },
+    {
+     "name": "Veo",
+     "aliases": [
+      "Google Veo"
+     ]
+    },
+    {
+     "name": "Kling",
+     "aliases": [
+      "Kling AI"
+     ]
+    },
+    {
+     "name": "Dream Machine",
+     "aliases": [
+      "Luma Dream Machine"
+     ]
+    },
+    {
+     "name": "Make-A-Video",
+     "aliases": []
+    },
+    {
+     "name": "VideoPoet",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Text-to-video generation",
+     "path": "",
+     "why": "enumerates video models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Text-to-video_model",
+     "path": "",
+     "why": "lists models by vendor"
+    }
+   ]
+  },
+  {
+   "kind": "non-English regional chatbots, LLMs and assistants",
+   "why": "The English categories and lists cover US vendors well but miss Chinese, Russian, Japanese and Korean products that are categorised by country.",
+   "answers": [
+    {
+     "name": "Ernie Bot",
+     "aliases": [
+      "ERNIE",
+      "Wenxin Yiyan"
+     ]
+    },
+    {
+     "name": "Qwen",
+     "aliases": [
+      "Tongyi Qianwen"
+     ]
+    },
+    {
+     "name": "Doubao",
+     "aliases": []
+    },
+    {
+     "name": "Kimi",
+     "aliases": [
+      "Kimi Chat"
+     ]
+    },
+    {
+     "name": "GigaChat",
+     "aliases": []
+    },
+    {
+     "name": "Alice",
+     "aliases": [
+      "Yandex Alice"
+     ]
+    },
+    {
+     "name": "Rinna",
+     "aliases": []
+    },
+    {
+     "name": "Zo",
+     "aliases": [
+      "Zo bot"
+     ]
+    },
+    {
+     "name": "Bixby",
+     "aliases": []
+    },
+    {
+     "name": "Xiaoice",
+     "aliases": [
+      "XiaoIce",
+      "Xiaobing"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Artificial_intelligence_industry_in_China",
+     "path": "",
+     "why": "names Chinese chatbots and LLMs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Virtual_assistant",
+     "path": "",
+     "why": "lists regional assistants"
+    }
+   ]
+  },
+  {
+   "kind": "landmark vision and embedding models",
+   "why": "Early-2010s trained models predate the generative and LLM categories, and Category:Neural network architectures leans toward general techniques.",
+   "answers": [
+    {
+     "name": "AlexNet",
+     "aliases": []
+    },
+    {
+     "name": "VGGNet",
+     "aliases": [
+      "VGG",
+      "VGG-16"
+     ]
+    },
+    {
+     "name": "Inception",
+     "aliases": [
+      "GoogLeNet",
+      "Inception v3"
+     ]
+    },
+    {
+     "name": "ResNet",
+     "aliases": [
+      "Residual network"
+     ]
+    },
+    {
+     "name": "YOLO",
+     "aliases": [
+      "You Only Look Once"
+     ]
+    },
+    {
+     "name": "DeepFace",
+     "aliases": []
+    },
+    {
+     "name": "DeepDream",
+     "aliases": []
+    },
+    {
+     "name": "Word2vec",
+     "aliases": [
+      "word2vec"
+     ]
+    },
+    {
+     "name": "GloVe",
+     "aliases": []
+    },
+    {
+     "name": "ELMo",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/ImageNet",
+     "path": "",
+     "why": "challenge history names winning models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Word_embedding",
+     "path": "",
+     "why": "names embedding models"
+    }
+   ]
+  }
+ ]
+}

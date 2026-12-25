@@ -1,0 +1,463 @@
+{
+ "cid": "well-known-ip-address",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "virtualization, container and OS-local default addresses",
+   "why": "These addresses are fixed by hypervisor, container and init-system documentation, not by IANA or Wikipedia, so IP-address categories and lists never enumerate them.",
+   "answers": [
+    {
+     "name": "127.0.0.53",
+     "aliases": [
+      "systemd-resolved stub"
+     ]
+    },
+    {
+     "name": "127.0.0.54",
+     "aliases": []
+    },
+    {
+     "name": "127.0.1.1",
+     "aliases": []
+    },
+    {
+     "name": "10.0.2.2",
+     "aliases": []
+    },
+    {
+     "name": "10.0.2.15",
+     "aliases": []
+    },
+    {
+     "name": "10.0.2.3",
+     "aliases": []
+    },
+    {
+     "name": "172.17.0.1",
+     "aliases": [
+      "docker0"
+     ]
+    },
+    {
+     "name": "192.168.56.1",
+     "aliases": []
+    },
+    {
+     "name": "10.96.0.1",
+     "aliases": []
+    },
+    {
+     "name": "10.96.0.10",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/systemd",
+     "path": "man/systemd-resolved.service.xml",
+     "why": "documents the 127.0.0.53 and 127.0.0.54 stubs"
+    },
+    {
+     "kind": "github",
+     "ref": "qemu/qemu",
+     "path": "docs/system/devices/net.rst",
+     "why": "user-mode network 10.0.2.x layout"
+    },
+    {
+     "kind": "github",
+     "ref": "docker/docs",
+     "path": "content/manuals/engine/network",
+     "why": "docker0 bridge defaults"
+    }
+   ]
+  },
+  {
+   "kind": "cloud instance-metadata and platform magic addresses",
+   "why": "Cloud vendors publish these in their own docs and in security payload lists, and no Wikipedia IP category or list covers vendor platform endpoints.",
+   "answers": [
+    {
+     "name": "169.254.169.254",
+     "aliases": [
+      "IMDS"
+     ]
+    },
+    {
+     "name": "fd00:ec2::254",
+     "aliases": []
+    },
+    {
+     "name": "168.63.129.16",
+     "aliases": [
+      "Azure wireserver"
+     ]
+    },
+    {
+     "name": "169.254.169.253",
+     "aliases": []
+    },
+    {
+     "name": "169.254.169.123",
+     "aliases": []
+    },
+    {
+     "name": "169.254.170.2",
+     "aliases": []
+    },
+    {
+     "name": "100.100.100.200",
+     "aliases": []
+    },
+    {
+     "name": "100.100.100.100",
+     "aliases": [
+      "Tailscale MagicDNS"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "swisskyrepo/PayloadsAllTheThings",
+     "path": "Server Side Request Forgery",
+     "why": "enumerates cloud metadata endpoints"
+    },
+    {
+     "kind": "local",
+     "ref": "src/seclists",
+     "path": "",
+     "why": "SSRF and cloud fuzz lists"
+    }
+   ]
+  },
+  {
+   "kind": "regional and national public DNS resolvers",
+   "why": "English Wikipedia's public-resolver coverage centres on US and Western providers, so Chinese, Russian and other national resolvers are missing.",
+   "answers": [
+    {
+     "name": "114.114.114.114",
+     "aliases": []
+    },
+    {
+     "name": "114.114.115.115",
+     "aliases": []
+    },
+    {
+     "name": "223.5.5.5",
+     "aliases": [
+      "AliDNS"
+     ]
+    },
+    {
+     "name": "223.6.6.6",
+     "aliases": []
+    },
+    {
+     "name": "119.29.29.29",
+     "aliases": [
+      "DNSPod"
+     ]
+    },
+    {
+     "name": "180.76.76.76",
+     "aliases": []
+    },
+    {
+     "name": "77.88.8.8",
+     "aliases": [
+      "Yandex DNS"
+     ]
+    },
+    {
+     "name": "77.88.8.1",
+     "aliases": []
+    },
+    {
+     "name": "1.2.4.8",
+     "aliases": []
+    },
+    {
+     "name": "210.2.4.8",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "AdguardTeam/KnowledgeBaseDNS",
+     "path": "docs/general/dns-providers.md",
+     "why": "big provider table with addresses"
+    },
+    {
+     "kind": "url",
+     "ref": "https://zh.wikipedia.org/wiki/公共DNS",
+     "path": "",
+     "why": "lists Chinese public resolvers"
+    }
+   ]
+  },
+  {
+   "kind": "filtering, family and IPv6 variants of public resolvers",
+   "why": "The sources name each provider's headline address, but the malware-blocking, family and IPv6 secondary addresses appear only in provider docs.",
+   "answers": [
+    {
+     "name": "1.1.1.2",
+     "aliases": []
+    },
+    {
+     "name": "1.1.1.3",
+     "aliases": []
+    },
+    {
+     "name": "1.0.0.2",
+     "aliases": []
+    },
+    {
+     "name": "208.67.222.123",
+     "aliases": [
+      "FamilyShield"
+     ]
+    },
+    {
+     "name": "208.67.220.123",
+     "aliases": []
+    },
+    {
+     "name": "9.9.9.10",
+     "aliases": []
+    },
+    {
+     "name": "94.140.14.14",
+     "aliases": [
+      "AdGuard DNS"
+     ]
+    },
+    {
+     "name": "185.228.168.9",
+     "aliases": [
+      "CleanBrowsing"
+     ]
+    },
+    {
+     "name": "2620:fe::fe",
+     "aliases": []
+    },
+    {
+     "name": "2001:4860:4860::8844",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "AdguardTeam/KnowledgeBaseDNS",
+     "path": "docs/general/dns-providers.md",
+     "why": "per-variant addresses"
+    },
+    {
+     "kind": "github",
+     "ref": "curl/curl.wiki",
+     "path": "DNS-over-HTTPS.md",
+     "why": "public resolver list"
+    }
+   ]
+  },
+  {
+   "kind": "vendor-specific router and modem defaults",
+   "why": "Router defaults live in vendor manuals and help sites, and Wikipedia records only the generic 192.168.x.1 examples.",
+   "answers": [
+    {
+     "name": "192.168.178.1",
+     "aliases": [
+      "fritz.box"
+     ]
+    },
+    {
+     "name": "192.168.1.254",
+     "aliases": []
+    },
+    {
+     "name": "192.168.100.1",
+     "aliases": []
+    },
+    {
+     "name": "192.168.88.1",
+     "aliases": []
+    },
+    {
+     "name": "192.168.8.1",
+     "aliases": []
+    },
+    {
+     "name": "192.168.31.1",
+     "aliases": []
+    },
+    {
+     "name": "192.168.50.1",
+     "aliases": []
+    },
+    {
+     "name": "192.168.4.1",
+     "aliases": []
+    },
+    {
+     "name": "10.0.0.138",
+     "aliases": []
+    },
+    {
+     "name": "192.168.49.1",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.techspot.com/guides/287-default-router-ip-addresses/",
+     "path": "",
+     "why": "per-brand default gateway table"
+    }
+   ]
+  },
+  {
+   "kind": "lesser and recent IANA special-purpose blocks",
+   "why": "The plan has no Reserved IP addresses page or IANA registry, and blocks allocated since 2024 postdate most category membership.",
+   "answers": [
+    {
+     "name": "198.18.0.0/15",
+     "aliases": [
+      "198.18.0.0"
+     ]
+    },
+    {
+     "name": "240.0.0.0/4",
+     "aliases": [
+      "240.0.0.0"
+     ]
+    },
+    {
+     "name": "192.0.0.0/24",
+     "aliases": [
+      "192.0.0.0"
+     ]
+    },
+    {
+     "name": "192.88.99.0/24",
+     "aliases": [
+      "192.88.99.0"
+     ]
+    },
+    {
+     "name": "192.0.0.170",
+     "aliases": []
+    },
+    {
+     "name": "233.252.0.0/24",
+     "aliases": [
+      "233.252.0.0"
+     ]
+    },
+    {
+     "name": "3fff::/20",
+     "aliases": [
+      "3fff::"
+     ]
+    },
+    {
+     "name": "5f00::/16",
+     "aliases": [
+      "5f00::"
+     ]
+    },
+    {
+     "name": "2002::/16",
+     "aliases": [
+      "2002::"
+     ]
+    },
+    {
+     "name": "::ffff:0:0/96",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/assignments/iana-ipv4-special-registry/iana-ipv4-special-registry-1.csv",
+     "path": "",
+     "why": "IPv4 special-purpose registry"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/assignments/iana-ipv6-special-registry/iana-ipv6-special-registry-1.csv",
+     "path": "",
+     "why": "IPv6 special-purpose registry"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Reserved_IP_addresses",
+     "path": "",
+     "why": "combined table of reserved blocks"
+    }
+   ]
+  },
+  {
+   "kind": "legacy and retired anycast resolvers",
+   "why": "Current resolver lists drop unofficial or discontinued services, so era-famous addresses such as 4.2.2.2 fall out of the sources.",
+   "answers": [
+    {
+     "name": "4.2.2.2",
+     "aliases": [
+      "Level 3 DNS"
+     ]
+    },
+    {
+     "name": "4.2.2.1",
+     "aliases": []
+    },
+    {
+     "name": "4.2.2.3",
+     "aliases": []
+    },
+    {
+     "name": "4.2.2.4",
+     "aliases": []
+    },
+    {
+     "name": "8.26.56.26",
+     "aliases": [
+      "Comodo Secure DNS"
+     ]
+    },
+    {
+     "name": "8.20.247.20",
+     "aliases": []
+    },
+    {
+     "name": "64.6.64.6",
+     "aliases": [
+      "Verisign DNS"
+     ]
+    },
+    {
+     "name": "156.154.70.1",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Level_3_Communications",
+     "path": "",
+     "why": "mentions 4.2.2.x resolvers"
+    },
+    {
+     "kind": "github",
+     "ref": "AdguardTeam/KnowledgeBaseDNS",
+     "path": "docs/general/dns-providers.md",
+     "why": "may still list Comodo and Neustar"
+    }
+   ]
+  }
+ ]
+}

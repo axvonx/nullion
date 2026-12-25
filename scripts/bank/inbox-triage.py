@@ -11,9 +11,10 @@ inbox-evidence-backfill.py on it first.
   accept  a clear member under a name players type -> its suggested tier as an (auto) line (unconfirmed, like any
           pipeline addition). Guarded like a re-source: the precision reviewer (Sonnet, given the same evidence and
           told that obscure is no reason to reject; 2026-12-06: on Haiku with bare names it failed real codenames
-          such as Smurf Suite and accepted nothing of 81 lines) samples 10 of the accepted; its flagged names stay
-          in the Inbox, and below 90% a second sample decides; a second fail sends every accepted line to the
-          reviewer, which keeps the ones it flags (GitHub #3, 2026-12-14: a failed sample used to block the whole
+          such as Smurf Suite and accepted nothing of 81 lines) samples 10 of the accepted; its flagged names are
+          rejected with its reason (owner, 2026-12-24: 524 sat in the Inboxes, where nothing would ever ask about them
+          again), and below 90% a second sample decides; a second fail sends every accepted line to the
+          reviewer, which rejects the ones it flags (GitHub #3, 2026-12-14: a failed sample used to block the whole
           category, 52 display-technology lines over a few bad ones).
   reject  clearly not a member -> design/inbox-rejected/<id>.md with the reason (not deleted: rescue by hand).
   alias   another name or version of one answer already tiered (Salsa20/20 -> Salsa20): appended to that line as an
@@ -22,7 +23,10 @@ inbox-evidence-backfill.py on it first.
           article by that name exist, and what categories is it in): its accept, alias and reject count like the first
           judge's; only what Opus too is unsure of stays in the Inbox for the owner (GitHub #2, #3, 2026-12-14: 6,307
           lines were left by the 12-07 run, about 6,000 of them Sonnet's unsure).
-Lines the owner must name stay without a call: a disambiguated title whose bare name is taken (merge-mined's PAREN).
+A bracketed title ("Multicast DNS (mDNS)") whose bare name is in play gets one question, same thing or not: the same is an
+alias, anything else stays for the owner to name, as does a title whose bare name is not in play (never asked).
+An alias may point at an answer this same run accepts, and an alias verdict from an earlier run applies as soon as its
+target is in play (2026-12-24: 469 lines waited on targets that had since gone in).
 An accepted line that clashes with a tiered key stays too. After moving lines it reruns the names stages (aliases,
 links, search) so bank/links and bank/search match the tiers, and appends "## Inbox triage" to bank/reports/<id>.md.
 Every Inbox line's verdict, reason and outcome go in scripts/bank/measure/<id>/inbox-triage.json (`record`), newest last.
@@ -209,6 +213,53 @@ def proposed_to(recs: list[dict]) -> str | None:
     return None
 
 
+GUARD = "left: the precision guard flagged it ("  # until 2026-12-24 a flagged line stayed in the Inbox
+SETTLED = "left: both judges saw it"
+
+
+def turned_down(recs: list[dict], found_n: int) -> str | None:
+    """The precision guard's reason, when it is what last decided this line and nothing new was found since."""
+    for h in reversed(recs):
+        if h.get("found_n", found_n) != found_n:
+            return None
+        if h["outcome"].startswith(GUARD):
+            return h["outcome"][len(GUARD):].removesuffix(")")
+        if not h["outcome"].startswith(SETTLED):
+            return None
+    return None
+
+
+def bare(name: str) -> str:
+    """A bracketed title without its last bracket: "Multicast DNS (mDNS)" -> "Multicast DNS"."""
+    return re.sub(r"\s*\([^()]*\)\s*$", "", name)
+
+
+def same_thing(run: P.Run, b: dict, rows: list[dict], targets: dict[int, str]) -> dict[int, dict]:
+    """Is each bracketed title the answer that holds its bare name, or a different thing the bracket sets apart?"""
+    listing = "\n".join(f"{k}. {r['names'][0]}\n    in play: {targets[r['i']]}" + "".join(f"\n    found: {f}" for f in r["found"])
+                        for k, r in enumerate(rows))
+    prompt = f"""You compare names for nullion, a computing-trivia game. Category prompt: "{b['prompt']}"; accepts: {b['accepts'] or 'any named kind of it'}.
+Each line below is a name with a bracket, and the answer already in play that holds the name without it. For each:
+- "alias": the same thing; the bracket only expands, abbreviates or describes it ("Multicast DNS (mDNS)" is Multicast DNS).
+- "unsure": anything else: the bracket sets a different thing apart (another maker's, another version or model, another
+  field's), or you cannot tell. Prefer unsure over guessing: a wrong alias scores the wrong answer.
+{P.scope_block(run.cid)}
+Lines:
+{listing}
+
+Reply with only JSON: {{"verdicts": [{{"n": <line number>, "v": "alias"|"unsure", "of": "<the answer in play, for alias only>", "why": "<at most 15 words>"}}, ...]}} with one entry per line."""
+
+    def check(d):
+        got = verdict_list(d, len(rows))
+        for k, v in got.items():
+            if v["v"] not in ("alias", "unsure") or (v["v"] == "alias" and misses.norm(v["of"]) != misses.norm(targets[rows[k]["i"]])):
+                raise ValueError(f"line {k}: alias of its own answer in play, or unsure; got {v!r}")
+        return got
+
+    got = llm.call("sonnet", prompt, check, log=run.log("inbox-triage"))
+    return {rows[k]["i"]: got[k] for k in range(len(rows))}
+
+
 LOG = BE.TRIAGE_LOG  # scripts/bank/measure/<id>/: every judged line's verdict, reason and outcome, per run
 
 
@@ -258,6 +309,17 @@ def triage(cid: str, dry: bool) -> str:
     log = json.loads(log_f.read_text()) if log_f.exists() else {}
     waiting = {r["i"]: t for r in ask if (t := proposed_to(log.get(r["names"][0], []))) in confirmed}
     ask = [r for r in ask if r["i"] not in waiting]
+    # What the precision guard turned down before 2026-12-24 is rejected now, with its reason (see the docstring).
+    down = {r["i"]: why for r in ask if (why := turned_down(log.get(r["names"][0], []), len(r["found"]))) is not None}
+    ask = [r for r in ask if r["i"] not in down]
+    # An earlier alias verdict whose target has come into play since: it stands, and nobody is asked again.
+    standing = {r["i"]: h[-1] for r in ask if (h := log.get(r["names"][0])) and h[-1]["verdict"] == "alias"
+                and h[-1]["outcome"].startswith("left") and misses.norm(h[-1]["of"]) in line_of}
+    ask = [r for r in ask if r["i"] not in standing]
+    # A bracketed title whose bare name is in play, asked once (its record then says so).
+    titled = {r["i"]: line_of[misses.norm(bare(r["names"][0]))] for r in owner_names
+              if misses.norm(bare(r["names"][0])) in line_of
+              and not any(h["verdict"] != "not asked" for h in log.get(r["names"][0], []))}
     # A line both judges saw and that stayed in the Inbox (Opus unsure, an Opus alias with no tiered target, an Opus
     # accept the guard flagged, a clash) is not asked again until it has new evidence (more "found" records): sweeps
     # drain their categories after every run (misses.drain), and paying Opus each time for the same answer buys nothing.
@@ -266,6 +328,11 @@ def triage(cid: str, dry: bool) -> str:
     ask = [r for r in ask if r["i"] not in settled]
     verdicts: dict[int, dict] = {i: {"v": h["verdict"], "why": h["why"], "first": h["first_why"], "judge": "opus",
                                      **({"of": h["of"]} if "of" in h else {})} for i, h in settled.items()}
+    verdicts |= {i: {"v": "alias", "of": h["of"], "why": h["why"]} for i, h in standing.items()}
+    verdicts |= {i: {"v": "reject", "why": f"the precision check: {why}"} for i, why in down.items()}
+    brackets = [r for r in owner_names if r["i"] in titled]
+    for k in range(0, len(brackets), CHUNK):
+        verdicts |= same_thing(run, b, brackets[k:k + CHUNK], titled)
     for k in range(0, len(ask), CHUNK):
         verdicts |= judge(run, b, ask[k:k + CHUNK])
     doubt = [r for r in ask if verdicts[r["i"]]["v"] == "unsure"]
@@ -273,8 +340,11 @@ def triage(cid: str, dry: bool) -> str:
         verdicts |= escalate(run, b, doubt[k:k + ESCALATE_CHUNK], verdicts)
     answered = sum(verdicts[r["i"]]["v"] != "unsure" for r in doubt)  # accept, alias or reject: not all of them move
     by = {v: [r for r in ask if verdicts[r["i"]]["v"] == v] for v in ("accept", "alias", "reject", "unsure")}
+    by["reject"] += [r for r in rows if r["i"] in down]
+    by["alias"] += [r for r in rows if r["i"] in standing or (r["i"] in titled and verdicts[r["i"]]["v"] == "alias")]
+    owner_names = [r for r in owner_names if r not in by["alias"]]
     outcome: dict[int, str] = {r["i"]: "left: unsure" for r in by["unsure"]}
-    outcome |= {r["i"]: "left: a title for the owner to name (not asked)" for r in owner_names}
+    outcome |= {r["i"]: "left: a title for the owner to name" + ("" if r["i"] in titled else " (not asked)") for r in owner_names}
     outcome |= {i: proposal(t) + "; not asked again" for i, t in waiting.items()}
     outcome |= {i: f"left: both judges saw it ({h['verdict']}); not asked again until it has new evidence"
                 for i, h in settled.items()}
@@ -283,12 +353,12 @@ def triage(cid: str, dry: bool) -> str:
     # A confirmed line takes aliases from the owner only (owner, 2026-12-14: scripts propose, the owner applies): the
     # Inbox line stays, listed in the report as a proposal.
     proposed: list[str] = []
+    waits: list[dict] = []  # aliases of a name not in play yet: perhaps one this run accepts (settled after the guard)
     for r in list(by["alias"]):
         t = line_of.get(misses.norm(verdicts[r["i"]]["of"]))
         if t is None:
             by["alias"].remove(r)
-            by["unsure"].append(r)
-            outcome[r["i"]] = f"left: alias of {verdicts[r['i']]['of']!r}, which is no tiered answer"
+            waits.append(r)
         elif t in confirmed:
             by["alias"].remove(r)
             by["unsure"].append(r)
@@ -338,17 +408,28 @@ def triage(cid: str, dry: bool) -> str:
             note += (f"; below {P.MIN_PRECISION:.0%}: every accepted line reviewed ({len(rest)} more, "
                      f"{len(bad) - n_bad} more flagged)")
         if flagged:
-            note += f"; flagged (stayed in the Inbox): {'; '.join(flagged)}"
-        outcome |= {r["i"]: f"left: the precision guard flagged it ({guard_why[r['names'][0]]})"
-                    for r in acc if r["names"][0] in bad}
-        by["unsure"] += [r for r in acc if r["names"][0] in bad]
+            note += f"; flagged (rejected): {'; '.join(flagged)}"
+        for r in acc:
+            if r["names"][0] in bad:
+                verdicts[r["i"]] = {**verdicts[r["i"]], "v": "reject", "why": f"the precision check: {guard_why[r['names'][0]]}"}
+        by["reject"] += [r for r in acc if r["names"][0] in bad]
         by["accept"] = acc = [r for r in acc if r["names"][0] not in bad]
+
+    arriving = {misses.norm(n): r["names"][0] for r in acc for n in r["names"]}
+    for r in waits:
+        t = arriving.get(misses.norm(verdicts[r["i"]]["of"]))
+        if t is None:
+            by["unsure"].append(r)
+            outcome[r["i"]] = f"left: alias of {verdicts[r['i']]['of']!r}, which is no tiered answer"
+        else:
+            r["target"] = t
+            by["alias"].append(r)
 
     if dry:
         n_prop = len(proposed) + len(waiting)
         return (f"{cid}: {len(rows)} Inbox -> accept {len(acc)}, alias {len(by['alias'])}, reject {len(by['reject'])}, "
                 f"unsure {len(by['unsure']) - len(proposed)}, proposed aliases {n_prop}, "
-                f"owner-named {len(owner_names)}, settled {len(settled)}, Opus answered {answered} of {len(doubt)} unsure "
+                f"owner-named {len(owner_names)}, settled {len(settled)}, turned down before {len(down)}, Opus answered {answered} of {len(doubt)} unsure "
                 f"(dry run); {note}")
 
     if by["reject"]:  # kept before the bank edit removes them: a failure in between loses nothing
@@ -364,6 +445,7 @@ def triage(cid: str, dry: bool) -> str:
 
     clashed: list[dict] = []
     late: list[dict] = []
+    orphaned: list[dict] = []  # aliases of an accepted line that then clashed or could not be keyed
     unkeyable: list[dict] = []
     aliased: list[str] = []
 
@@ -387,6 +469,9 @@ def triage(cid: str, dry: bool) -> str:
             bank.promote(r["names"][0])
             taken |= {misses.norm(n) for n in r["names"]}  # a second row (or an alias below) must not reuse these keys
         for r in by["alias"]:
+            if any(r["target"] == x["names"][0] for x in [*clashed, *unkeyable]):
+                orphaned.append(r)
+                continue
             if not bank.find(r["target"], "tiers")[1].auto:  # confirmed while Sonnet was judging: a proposal instead
                 late.append(r)
                 continue
@@ -407,6 +492,10 @@ def triage(cid: str, dry: bool) -> str:
         by["unsure"].append(r)
         outcome[r["i"]] = proposal(r["target"])
         proposed.append(f"{r['names'][0]} -> {r['target']}")
+    for r in orphaned:
+        by["alias"].remove(r)
+        by["unsure"].append(r)
+        outcome[r["i"]] = f"left: alias of {r['target']!r}, which is no tiered answer"
     if proposed:  # the rule's place for proposals (docs/bank-names.md, "Aliases on confirmed lines")
         pf = REPO / "design" / "aliases" / "inbox-triage-proposals.md"
         head = pf.read_text().rstrip("\n") + "\n" if pf.exists() else (

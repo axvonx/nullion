@@ -23,20 +23,6 @@
    "when": "2026-12-06"
   }
  ],
- "Access token injection": [
-  {
-   "source": "url:https://www.rfc-editor.org/rfc/rfc9700.txt",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called token injection",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Account pre-hijacking": [
   {
    "source": "wiki:Account pre-hijacking",
@@ -119,18 +105,16 @@
    "when": "2026-12-22"
   }
  ],
- "CL.0": [
-  {
-   "source": "https://portswigger.net/web-security/request-smuggling/advanced",
-   "text": "Testing for CL.0 vulnerabilities",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "CL.0 request smuggling": [
   {
    "source": "https://portswigger.net/web-security/request-smuggling/advanced",
    "text": "CL.0 request smuggling",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://portswigger.net/web-security/request-smuggling/advanced",
+   "text": "Testing for CL.0 vulnerabilities",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -205,9 +189,7 @@
    "text": "Client-side cache poisoning",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Client-side cache poisoning with a redirect": [
+  },
   {
    "source": "https://portswigger.net/web-security/request-smuggling/advanced",
    "text": "Client-side cache poisoning With a redirect",
@@ -498,20 +480,6 @@
    "when": "2026-12-21"
   }
  ],
- "Filejacking": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Clickjacking",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called file jacking",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Forced browsing": [
   {
    "source": "https://owasp.org/www-community/attacks/",
@@ -526,26 +494,6 @@
    "text": "Form action hijacking",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Frame counting": [
-  {
-   "source": "github:xsleaks/wiki content/docs/attacks",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://xsleaks.dev/",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called frame counting attack",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "Frame injection": [
@@ -639,6 +587,12 @@
   {
    "source": "https://portswigger.net/web-security/request-smuggling/advanced",
    "text": "HTTP/2 request tunnelling",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://portswigger.net/web-security/request-smuggling/advanced",
+   "text": "Non-blind request tunnelling using HEAD requests",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -783,14 +737,6 @@
    "when": "2026-12-06"
   }
  ],
- "Non-blind request tunnelling using HEAD requests": [
-  {
-   "source": "https://portswigger.net/web-security/request-smuggling/advanced",
-   "text": "Non-blind request tunnelling using HEAD requests",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "OAuth mix-up attack": [
   {
    "source": "model memory",
@@ -869,6 +815,12 @@
   {
    "source": "https://portswigger.net/web-security/request-smuggling/advanced",
    "text": "Pause-based desync attacks",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://portswigger.net/web-security/request-smuggling/advanced",
+   "text": "Server side pause-based desync",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -1035,14 +987,6 @@
    "text": "Server-Side Includes",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Server-side pause-based desync": [
-  {
-   "source": "https://portswigger.net/web-security/request-smuggling/advanced",
-   "text": "Server side pause-based desync",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "Server-side prototype pollution": [

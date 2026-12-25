@@ -147,6 +147,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:40 UTC",
    "why": "Google's Application Layer Transport Security protocol"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "the precision check: Google's Application Layer Transport Security is an authentication and encryption system, but it is a transport security handshake protocol used by Google; the Wikipedia description is 'Authentication and encryption system'. Borderline; rejected as not a clearly named network protocol."
   }
  ],
  "ANSI C12.18": [
@@ -207,6 +214,16 @@
    "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): MOST (MOST (Media Oriented Systems Transport) is a vehicle bus, not a network protocol under the scope; the source line is 'None'. Disambiguation page only.); DSP (Ambiguous; Wireshark dissector name for Directory System Protocol (X.500 DSP) is only inferred, and the evidence lists only a bare file/service name with a disambiguation page. Unsure it stands as a name; also the tier is far too deep for a bare acronym.); charging_ase (A Wireshark dissector file name (packet-charging_ase), with underscore; it is not the protocol's own name. The protocol is the Charging Application Service Element, and this is a file-name alias.); p772 (A Wireshark dissector file name for STANAG 4406/ITU-T P772 military messaging; it is a file-name alias, not the protocol's own name form.); HSE (Bare 'HSE' is a disambiguation page; the vehicle-bus list entry is unclear and likely refers to Foundation Fieldbus High Speed Ethernet, but the bare acronym is not reliably identified. Unsure, so reject.); H1 (Ambiguous bare name; the Vehicle_bus list entry refers to a fieldbus (Foundation Fieldbus H1) but 'H1' alone is not the protocol's name, and Wireshark packet-h1 is a Siemens H1 protocol; too ambiguous/generic as a name.)",
    "verdict": "unsure",
    "when": "2026-12-23 04:40 UTC",
+   "why": "Cannot tell which vehicle-bus protocol APC refers to."
+  },
+  {
+   "first_why": "Bare 'APC' is ambiguous; unclear which protocol the vehicle-bus list means.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:08 UTC",
    "why": "Cannot tell which vehicle-bus protocol APC refers to."
   }
  ],
@@ -389,6 +406,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 04:40 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:08 UTC",
+   "why": ""
   }
  ],
  "BNEP": [
@@ -420,6 +444,13 @@
    "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): MOST (MOST (Media Oriented Systems Transport) is a vehicle bus, not a network protocol under the scope; the source line is 'None'. Disambiguation page only.); DSP (Ambiguous; Wireshark dissector name for Directory System Protocol (X.500 DSP) is only inferred, and the evidence lists only a bare file/service name with a disambiguation page. Unsure it stands as a name; also the tier is far too deep for a bare acronym.); charging_ase (A Wireshark dissector file name (packet-charging_ase), with underscore; it is not the protocol's own name. The protocol is the Charging Application Service Element, and this is a file-name alias.); p772 (A Wireshark dissector file name for STANAG 4406/ITU-T P772 military messaging; it is a file-name alias, not the protocol's own name form.); HSE (Bare 'HSE' is a disambiguation page; the vehicle-bus list entry is unclear and likely refers to Foundation Fieldbus High Speed Ethernet, but the bare acronym is not reliably identified. Unsure, so reject.); H1 (Ambiguous bare name; the Vehicle_bus list entry refers to a fieldbus (Foundation Fieldbus H1) but 'H1' alone is not the protocol's name, and Wireshark packet-h1 is a Siemens H1 protocol; too ambiguous/generic as a name.)",
    "verdict": "not asked",
    "when": "2026-12-23 04:40 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:08 UTC",
    "why": ""
   }
  ],
@@ -511,6 +542,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 04:40 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "Common Indexing Protocol differs from Common Industrial Protocol."
   }
  ],
  "COPS (Common Open Policy Service)": [
@@ -534,6 +572,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 04:40 UTC",
    "why": ""
+  },
+  {
+   "of": "COPS",
+   "outcome": "aliased to COPS",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "Bracket only expands the acronym COPS."
   }
  ],
  "COSEM": [
@@ -617,6 +663,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:40 UTC",
    "why": "RFC 6962 protocol for public certificate logs"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "the precision check: A system of public logs/framework (RFC 6962), not a communication protocol by name; out of scope."
   }
  ],
  "Circuit Switched Data": [
@@ -729,6 +782,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:40 UTC",
    "why": "Email signing protocol specified in RFC 6376."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "the precision check: DKIM is an email authentication method (signing mechanism, RFC 6376), not a communication protocol with endpoint message exchange; out of scope."
   }
  ],
  "DLMS/IEC 62056": [
@@ -803,6 +863,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:40 UTC",
    "why": "X.500 Directory System Protocol, standard acronym alongside DAP and DISP."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "the precision check: Ambiguous; Wireshark dissector name for Directory System Protocol (X.500 DSP) is only inferred, and the evidence lists only a bare file/service name with a disambiguation page. Unsure it stands as a name; also the tier is far too deep for a bare acronym."
   }
  ],
  "DVB-RCT": [
@@ -856,6 +923,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:40 UTC",
    "why": "Named wireless link standard family, IEEE 802.11p based"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "the precision check: A general type of wireless communication, not a single named protocol; the protocol stack is WAVE/IEEE 802.11p."
   }
  ],
  "E-carrier": [
@@ -888,6 +962,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:40 UTC",
    "why": "ITU digital carrier framing and multiplexing standard (E1); a telecom protocol."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "the precision check: E-carrier is a physical/digital telecom transmission hierarchy (E1 etc.), listed on the OSI protocols page, but it is a carrier system standard (ITU G.703/G.704), not a communication protocol in the usual sense. Borderline; rejecting."
   }
  ],
  "E2SM-KPM v2": [
@@ -971,6 +1052,13 @@
    "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): MOST (MOST (Media Oriented Systems Transport) is a vehicle bus, not a network protocol under the scope; the source line is 'None'. Disambiguation page only.); DSP (Ambiguous; Wireshark dissector name for Directory System Protocol (X.500 DSP) is only inferred, and the evidence lists only a bare file/service name with a disambiguation page. Unsure it stands as a name; also the tier is far too deep for a bare acronym.); charging_ase (A Wireshark dissector file name (packet-charging_ase), with underscore; it is not the protocol's own name. The protocol is the Charging Application Service Element, and this is a file-name alias.); p772 (A Wireshark dissector file name for STANAG 4406/ITU-T P772 military messaging; it is a file-name alias, not the protocol's own name form.); HSE (Bare 'HSE' is a disambiguation page; the vehicle-bus list entry is unclear and likely refers to Foundation Fieldbus High Speed Ethernet, but the bare acronym is not reliably identified. Unsure, so reject.); H1 (Ambiguous bare name; the Vehicle_bus list entry refers to a fieldbus (Foundation Fieldbus H1) but 'H1' alone is not the protocol's name, and Wireshark packet-h1 is a Siemens H1 protocol; too ambiguous/generic as a name.)",
    "verdict": "not asked",
    "when": "2026-12-23 04:40 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:08 UTC",
    "why": ""
   }
  ],
@@ -1187,6 +1275,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:40 UTC",
    "why": "3GPP packet data standard; Wikipedia link protocols category"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "the precision check: A mobile data service/network technology, not itself a named protocol; its protocols are GTP and LLC. Wikipedia describes it as a service, so it is out of scope."
   }
  ],
  "GSM": [
@@ -1219,6 +1314,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:40 UTC",
    "why": "ETSI cellular protocol suite; players commonly name it"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "the precision check: A cellular network standard rather than a single protocol; the evidence describes it as a telephone network standard. Out of scope for a protocol answer."
   }
  ],
  "GSM MAP": [
@@ -1257,6 +1359,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:40 UTC",
    "why": "ITU-T H.323 security protocol, known by its recommendation name."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "the precision check: H.235 is an ITU-T security recommendation framework for H.323 systems, not a protocol itself; a standards document number."
   }
  ],
  "H.239": [
@@ -1305,6 +1414,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:40 UTC",
    "why": "ITU-T video signalling procedures for H.300-series systems."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "the precision check: H.241 is an ITU-T recommendation on extended video procedures and control signals; a standards document number, not a protocol name."
   }
  ],
  "H.282": [
@@ -1413,6 +1529,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:40 UTC",
    "why": "ITU-T H.323 extension protocols, e.g. H.460.18 NAT traversal."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "the precision check: H.460 is a series of extension recommendations to H.323, identified only by standards number; not a protocol name."
   }
  ],
  "H.501": [
@@ -1434,6 +1557,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:40 UTC",
    "why": "Foundation Fieldbus H1, also Siemens Sinec H1 protocol."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "the precision check: Ambiguous bare name; the Vehicle_bus list entry refers to a fieldbus (Foundation Fieldbus H1) but 'H1' alone is not the protocol's name, and Wireshark packet-h1 is a Siemens H1 protocol; too ambiguous/generic as a name."
   }
  ],
  "HELLO": [
@@ -1456,6 +1586,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:40 UTC",
    "why": "Historic DCN HELLO routing protocol, RFC 891."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "the precision check: HELLO is a packet type or message in many protocols (OSPF Hello); the historic HELLO routing protocol exists, but this is an unsourced generic word, ambiguous and likely a packet type."
   }
  ],
  "HI2Operations": [
@@ -1486,6 +1623,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:40 UTC",
    "why": "Foundation Fieldbus High Speed Ethernet protocol."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "the precision check: Bare 'HSE' is a disambiguation page; the vehicle-bus list entry is unclear and likely refers to Foundation Fieldbus High Speed Ethernet, but the bare acronym is not reliably identified. Unsure, so reject."
   }
  ],
  "HSTS": [
@@ -1562,6 +1706,17 @@
    "verdict": "alias",
    "when": "2026-12-23 04:40 UTC",
    "why": "IEC 60870-6 TASE.2 is ICCP."
+  },
+  {
+   "first_why": "Standard number for TASE.2/ICCP, not the protocol's own name",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "ICCP",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "IEC 60870-6 TASE.2 is ICCP."
   }
  ],
  "IEC 61107": [
@@ -1617,6 +1772,13 @@
    "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): MOST (MOST (Media Oriented Systems Transport) is a vehicle bus, not a network protocol under the scope; the source line is 'None'. Disambiguation page only.); DSP (Ambiguous; Wireshark dissector name for Directory System Protocol (X.500 DSP) is only inferred, and the evidence lists only a bare file/service name with a disambiguation page. Unsure it stands as a name; also the tier is far too deep for a bare acronym.); charging_ase (A Wireshark dissector file name (packet-charging_ase), with underscore; it is not the protocol's own name. The protocol is the Charging Application Service Element, and this is a file-name alias.); p772 (A Wireshark dissector file name for STANAG 4406/ITU-T P772 military messaging; it is a file-name alias, not the protocol's own name form.); HSE (Bare 'HSE' is a disambiguation page; the vehicle-bus list entry is unclear and likely refers to Foundation Fieldbus High Speed Ethernet, but the bare acronym is not reliably identified. Unsure, so reject.); H1 (Ambiguous bare name; the Vehicle_bus list entry refers to a fieldbus (Foundation Fieldbus H1) but 'H1' alone is not the protocol's name, and Wireshark packet-h1 is a Siemens H1 protocol; too ambiguous/generic as a name.)",
    "verdict": "not asked",
    "when": "2026-12-23 04:40 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:08 UTC",
    "why": ""
   }
  ],
@@ -1686,6 +1848,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 04:40 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:08 UTC",
+   "why": ""
   }
  ],
  "IPv4 Residual Deployment (4rd)": [
@@ -1708,6 +1877,13 @@
    "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): MOST (MOST (Media Oriented Systems Transport) is a vehicle bus, not a network protocol under the scope; the source line is 'None'. Disambiguation page only.); DSP (Ambiguous; Wireshark dissector name for Directory System Protocol (X.500 DSP) is only inferred, and the evidence lists only a bare file/service name with a disambiguation page. Unsure it stands as a name; also the tier is far too deep for a bare acronym.); charging_ase (A Wireshark dissector file name (packet-charging_ase), with underscore; it is not the protocol's own name. The protocol is the Charging Application Service Element, and this is a file-name alias.); p772 (A Wireshark dissector file name for STANAG 4406/ITU-T P772 military messaging; it is a file-name alias, not the protocol's own name form.); HSE (Bare 'HSE' is a disambiguation page; the vehicle-bus list entry is unclear and likely refers to Foundation Fieldbus High Speed Ethernet, but the bare acronym is not reliably identified. Unsure, so reject.); H1 (Ambiguous bare name; the Vehicle_bus list entry refers to a fieldbus (Foundation Fieldbus H1) but 'H1' alone is not the protocol's name, and Wireshark packet-h1 is a Siemens H1 protocol; too ambiguous/generic as a name.)",
    "verdict": "not asked",
    "when": "2026-12-23 04:40 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:08 UTC",
    "why": ""
   }
  ],
@@ -1744,6 +1920,13 @@
    "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): MOST (MOST (Media Oriented Systems Transport) is a vehicle bus, not a network protocol under the scope; the source line is 'None'. Disambiguation page only.); DSP (Ambiguous; Wireshark dissector name for Directory System Protocol (X.500 DSP) is only inferred, and the evidence lists only a bare file/service name with a disambiguation page. Unsure it stands as a name; also the tier is far too deep for a bare acronym.); charging_ase (A Wireshark dissector file name (packet-charging_ase), with underscore; it is not the protocol's own name. The protocol is the Charging Application Service Element, and this is a file-name alias.); p772 (A Wireshark dissector file name for STANAG 4406/ITU-T P772 military messaging; it is a file-name alias, not the protocol's own name form.); HSE (Bare 'HSE' is a disambiguation page; the vehicle-bus list entry is unclear and likely refers to Foundation Fieldbus High Speed Ethernet, but the bare acronym is not reliably identified. Unsure, so reject.); H1 (Ambiguous bare name; the Vehicle_bus list entry refers to a fieldbus (Foundation Fieldbus H1) but 'H1' alone is not the protocol's name, and Wireshark packet-h1 is a Siemens H1 protocol; too ambiguous/generic as a name.)",
    "verdict": "not asked",
    "when": "2026-12-23 04:40 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:08 UTC",
    "why": ""
   }
  ],
@@ -1810,6 +1993,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 04:40 UTC",
    "why": ""
+  },
+  {
+   "of": "Ident protocol",
+   "outcome": "aliased to Ident protocol",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "Identification Protocol, known as ident, is the RFC 1413 Ident protocol."
   }
  ],
  "Internet Protocol Suite": [
@@ -1844,6 +2035,17 @@
    "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): MOST (MOST (Media Oriented Systems Transport) is a vehicle bus, not a network protocol under the scope; the source line is 'None'. Disambiguation page only.); DSP (Ambiguous; Wireshark dissector name for Directory System Protocol (X.500 DSP) is only inferred, and the evidence lists only a bare file/service name with a disambiguation page. Unsure it stands as a name; also the tier is far too deep for a bare acronym.); charging_ase (A Wireshark dissector file name (packet-charging_ase), with underscore; it is not the protocol's own name. The protocol is the Charging Application Service Element, and this is a file-name alias.); p772 (A Wireshark dissector file name for STANAG 4406/ITU-T P772 military messaging; it is a file-name alias, not the protocol's own name form.); HSE (Bare 'HSE' is a disambiguation page; the vehicle-bus list entry is unclear and likely refers to Foundation Fieldbus High Speed Ethernet, but the bare acronym is not reliably identified. Unsure, so reject.); H1 (Ambiguous bare name; the Vehicle_bus list entry refers to a fieldbus (Foundation Fieldbus H1) but 'H1' alone is not the protocol's name, and Wireshark packet-h1 is a Siemens H1 protocol; too ambiguous/generic as a name.)",
    "verdict": "alias",
    "when": "2026-12-23 04:40 UTC",
+   "why": "Another name for the TCP/IP suite."
+  },
+  {
+   "first_why": "A protocol suite rather than a single protocol; alias of TCP/IP possible.",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "TCP/IP",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:08 UTC",
    "why": "Another name for the TCP/IP suite."
   }
  ],
@@ -1973,6 +2175,17 @@
    "verdict": "alias",
    "when": "2026-12-23 04:40 UTC",
    "why": "Later release of LTE"
+  },
+  {
+   "first_why": "3GPP cellular standard; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "LTE",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "Later release of LTE"
   }
  ],
  "LTE RRC": [
@@ -2005,6 +2218,16 @@
    "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): MOST (MOST (Media Oriented Systems Transport) is a vehicle bus, not a network protocol under the scope; the source line is 'None'. Disambiguation page only.); DSP (Ambiguous; Wireshark dissector name for Directory System Protocol (X.500 DSP) is only inferred, and the evidence lists only a bare file/service name with a disambiguation page. Unsure it stands as a name; also the tier is far too deep for a bare acronym.); charging_ase (A Wireshark dissector file name (packet-charging_ase), with underscore; it is not the protocol's own name. The protocol is the Charging Application Service Element, and this is a file-name alias.); p772 (A Wireshark dissector file name for STANAG 4406/ITU-T P772 military messaging; it is a file-name alias, not the protocol's own name form.); HSE (Bare 'HSE' is a disambiguation page; the vehicle-bus list entry is unclear and likely refers to Foundation Fieldbus High Speed Ethernet, but the bare acronym is not reliably identified. Unsure, so reject.); H1 (Ambiguous bare name; the Vehicle_bus list entry refers to a fieldbus (Foundation Fieldbus H1) but 'H1' alone is not the protocol's name, and Wireshark packet-h1 is a Siemens H1 protocol; too ambiguous/generic as a name.)",
    "verdict": "unsure",
    "when": "2026-12-23 04:40 UTC",
+   "why": "Possibly a ratio-cheating BBS transfer variant; Leech Zmodem is better known."
+  },
+  {
+   "first_why": "Obscure; cannot confirm it is a protocol rather than software.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:08 UTC",
    "why": "Possibly a ratio-cheating BBS transfer variant; Leech Zmodem is better known."
   }
  ],
@@ -2140,6 +2363,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 04:40 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "Microsoft Media Server differs from Multimedia Messaging Service."
   }
  ],
  "MOST": [
@@ -2149,6 +2379,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:40 UTC",
    "why": "Media Oriented Systems Transport is an automotive network protocol."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "the precision check: MOST (Media Oriented Systems Transport) is a vehicle bus, not a network protocol under the scope; the source line is 'None'. Disambiguation page only."
   }
  ],
  "MPEG-PES": [
@@ -2190,6 +2427,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:40 UTC",
    "why": "Historic Message Processing Module protocol, IANA port 45."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "the precision check: IANA port entry (Message Processing Module); the Wikipedia page is only a disambiguation. Names a module, not a clearly documented protocol."
   }
  ],
  "MPM-SND": [
@@ -2224,6 +2468,17 @@
    "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): MOST (MOST (Media Oriented Systems Transport) is a vehicle bus, not a network protocol under the scope; the source line is 'None'. Disambiguation page only.); DSP (Ambiguous; Wireshark dissector name for Directory System Protocol (X.500 DSP) is only inferred, and the evidence lists only a bare file/service name with a disambiguation page. Unsure it stands as a name; also the tier is far too deep for a bare acronym.); charging_ase (A Wireshark dissector file name (packet-charging_ase), with underscore; it is not the protocol's own name. The protocol is the Charging Application Service Element, and this is a file-name alias.); p772 (A Wireshark dissector file name for STANAG 4406/ITU-T P772 military messaging; it is a file-name alias, not the protocol's own name form.); HSE (Bare 'HSE' is a disambiguation page; the vehicle-bus list entry is unclear and likely refers to Foundation Fieldbus High Speed Ethernet, but the bare acronym is not reliably identified. Unsure, so reject.); H1 (Ambiguous bare name; the Vehicle_bus list entry refers to a fieldbus (Foundation Fieldbus H1) but 'H1' alone is not the protocol's name, and Wireshark packet-h1 is a Siemens H1 protocol; too ambiguous/generic as a name.)",
    "verdict": "alias",
    "when": "2026-12-23 04:40 UTC",
+   "why": "Send-side port assignment of the same MPM protocol."
+  },
+  {
+   "first_why": "IANA service name; obscure, unclear protocol.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "MPM",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:08 UTC",
    "why": "Send-side port assignment of the same MPM protocol."
   }
  ],
@@ -2260,6 +2515,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 04:40 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "RFC 264 predates SMTP; in-play MTP may be another MTP, e.g. Media Transfer Protocol."
   }
  ],
  "MTP3": [
@@ -2326,6 +2588,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 04:40 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:08 UTC",
+   "why": ""
   }
  ],
  "Military Message Handling System": [
@@ -2358,6 +2627,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:40 UTC",
    "why": "STANAG 4406/ACP 123 military messaging standard"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "the precision check: MMHS is a messaging system/standard (STANAG 4406) rather than a clearly named protocol; the article describes a system, not a protocol per se."
   }
  ],
  "MulteFire": [
@@ -2390,6 +2666,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:40 UTC",
    "why": "Wireless networking standard, LTE in unlicensed bands"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "the precision check: An LTE-based wireless technology/networking standard for unlicensed spectrum, not a named communication protocol; source line is a description."
   }
  ],
  "Multicast DNS (mDNS)": [
@@ -2413,6 +2696,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 04:40 UTC",
    "why": ""
+  },
+  {
+   "of": "Multicast DNS",
+   "outcome": "aliased to Multicast DNS",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "mDNS is the abbreviation of Multicast DNS."
   }
  ],
  "Multimedia Messaging Service": [
@@ -2444,6 +2735,13 @@
    "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): MOST (MOST (Media Oriented Systems Transport) is a vehicle bus, not a network protocol under the scope; the source line is 'None'. Disambiguation page only.); DSP (Ambiguous; Wireshark dissector name for Directory System Protocol (X.500 DSP) is only inferred, and the evidence lists only a bare file/service name with a disambiguation page. Unsure it stands as a name; also the tier is far too deep for a bare acronym.); charging_ase (A Wireshark dissector file name (packet-charging_ase), with underscore; it is not the protocol's own name. The protocol is the Charging Application Service Element, and this is a file-name alias.); p772 (A Wireshark dissector file name for STANAG 4406/ITU-T P772 military messaging; it is a file-name alias, not the protocol's own name form.); HSE (Bare 'HSE' is a disambiguation page; the vehicle-bus list entry is unclear and likely refers to Foundation Fieldbus High Speed Ethernet, but the bare acronym is not reliably identified. Unsure, so reject.); H1 (Ambiguous bare name; the Vehicle_bus list entry refers to a fieldbus (Foundation Fieldbus H1) but 'H1' alone is not the protocol's name, and Wireshark packet-h1 is a Siemens H1 protocol; too ambiguous/generic as a name.)",
    "verdict": "not asked",
    "when": "2026-12-23 04:40 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:08 UTC",
    "why": ""
   }
  ],
@@ -2549,6 +2847,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:40 UTC",
    "why": "NSP is DECnet's Network Services Protocol, a real transport protocol."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "the precision check: Ambiguous: only a disambiguation page, no source line. Could be Network Service Part (an OSI concept) or XNS/DECnet NSP; unsure it is a distinct protocol name. Judged from memory, unsure."
   }
  ],
  "NSW-FE": [
@@ -2677,6 +2982,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 04:40 UTC",
    "why": ""
+  },
+  {
+   "of": "ODMR",
+   "outcome": "aliased to ODMR",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "Bracket only expands the acronym ODMR."
   }
  ],
  "ONC RPC binding protocols": [
@@ -2724,6 +3037,17 @@
    "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): MOST (MOST (Media Oriented Systems Transport) is a vehicle bus, not a network protocol under the scope; the source line is 'None'. Disambiguation page only.); DSP (Ambiguous; Wireshark dissector name for Directory System Protocol (X.500 DSP) is only inferred, and the evidence lists only a bare file/service name with a disambiguation page. Unsure it stands as a name; also the tier is far too deep for a bare acronym.); charging_ase (A Wireshark dissector file name (packet-charging_ase), with underscore; it is not the protocol's own name. The protocol is the Charging Application Service Element, and this is a file-name alias.); p772 (A Wireshark dissector file name for STANAG 4406/ITU-T P772 military messaging; it is a file-name alias, not the protocol's own name form.); HSE (Bare 'HSE' is a disambiguation page; the vehicle-bus list entry is unclear and likely refers to Foundation Fieldbus High Speed Ethernet, but the bare acronym is not reliably identified. Unsure, so reject.); H1 (Ambiguous bare name; the Vehicle_bus list entry refers to a fieldbus (Foundation Fieldbus H1) but 'H1' alone is not the protocol's name, and Wireshark packet-h1 is a Siemens H1 protocol; too ambiguous/generic as a name.)",
    "verdict": "alias",
    "when": "2026-12-23 04:40 UTC",
+   "why": "Version of ONC RPC"
+  },
+  {
+   "first_why": "ONC RPC is a protocol; version variant, may alias ONC RPC.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "ONC RPC",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:08 UTC",
    "why": "Version of ONC RPC"
   }
  ],
@@ -2790,6 +3114,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:40 UTC",
    "why": "Optical Transport Network, ITU-T G.709 transport protocol; OTN is its usual name."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "the precision check: No source line; OTN (Optical Transport Network, ITU-T G.709) is a transport network standard/hierarchy, not clearly a communication protocol; unsure. Tier label also not a valid tier."
   }
  ],
  "Omni-Path": [
@@ -2834,6 +3165,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:40 UTC",
    "why": "IETF one-time password challenge-response authentication protocol, successor to S/KEY"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "the precision check: RFC 1938 (S/KEY-style OTP) is an authentication mechanism listed in the RFC index; it is a system for authentication, not clearly a communication protocol. Unsure; lean reject."
   }
  ],
  "OpenAutonomy": [
@@ -2845,6 +3183,16 @@
    "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): MOST (MOST (Media Oriented Systems Transport) is a vehicle bus, not a network protocol under the scope; the source line is 'None'. Disambiguation page only.); DSP (Ambiguous; Wireshark dissector name for Directory System Protocol (X.500 DSP) is only inferred, and the evidence lists only a bare file/service name with a disambiguation page. Unsure it stands as a name; also the tier is far too deep for a bare acronym.); charging_ase (A Wireshark dissector file name (packet-charging_ase), with underscore; it is not the protocol's own name. The protocol is the Charging Application Service Element, and this is a file-name alias.); p772 (A Wireshark dissector file name for STANAG 4406/ITU-T P772 military messaging; it is a file-name alias, not the protocol's own name form.); HSE (Bare 'HSE' is a disambiguation page; the vehicle-bus list entry is unclear and likely refers to Foundation Fieldbus High Speed Ethernet, but the bare acronym is not reliably identified. Unsure, so reject.); H1 (Ambiguous bare name; the Vehicle_bus list entry refers to a fieldbus (Foundation Fieldbus H1) but 'H1' alone is not the protocol's name, and Wireshark packet-h1 is a Siemens H1 protocol; too ambiguous/generic as a name.)",
    "verdict": "unsure",
    "when": "2026-12-23 04:40 UTC",
+   "why": "Article categories suggest a service; protocol status unclear."
+  },
+  {
+   "first_why": "Obscure social networking protocol; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:08 UTC",
    "why": "Article categories suggest a service; protocol status unclear."
   }
  ],
@@ -3003,6 +3351,17 @@
    "verdict": "alias",
    "when": "2026-12-23 04:40 UTC",
    "why": "Mozilla Persona is the BrowserID protocol."
+  },
+  {
+   "first_why": "Mozilla Persona authentication system; borderline protocol",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "BrowserID",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "Mozilla Persona is the BrowserID protocol."
   }
  ],
  "Privacy-Enhanced Mail (PEM)": [
@@ -3035,6 +3394,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:40 UTC",
    "why": "Historic email security protocol defined by RFCs 1421-1424"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "the precision check: RFC 1421 specifies message encryption and authentication procedures and a format for email, not a communication protocol; it is also a message/encoding format."
   }
  ],
  "Q.710": [
@@ -3070,6 +3436,14 @@
    "verdict": "alias",
    "when": "2026-12-23 04:40 UTC",
    "why": "Recommendation number naming the Simplified MTP."
+  },
+  {
+   "of": "Simplified Message Transfer Part (Q.710)",
+   "outcome": "aliased to Simplified Message Transfer Part (Q.710)",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "Recommendation number naming the Simplified MTP."
   }
  ],
  "Q.932": [
@@ -3088,6 +3462,14 @@
    "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): MOST (MOST (Media Oriented Systems Transport) is a vehicle bus, not a network protocol under the scope; the source line is 'None'. Disambiguation page only.); DSP (Ambiguous; Wireshark dissector name for Directory System Protocol (X.500 DSP) is only inferred, and the evidence lists only a bare file/service name with a disambiguation page. Unsure it stands as a name; also the tier is far too deep for a bare acronym.); charging_ase (A Wireshark dissector file name (packet-charging_ase), with underscore; it is not the protocol's own name. The protocol is the Charging Application Service Element, and this is a file-name alias.); p772 (A Wireshark dissector file name for STANAG 4406/ITU-T P772 military messaging; it is a file-name alias, not the protocol's own name form.); HSE (Bare 'HSE' is a disambiguation page; the vehicle-bus list entry is unclear and likely refers to Foundation Fieldbus High Speed Ethernet, but the bare acronym is not reliably identified. Unsure, so reject.); H1 (Ambiguous bare name; the Vehicle_bus list entry refers to a fieldbus (Foundation Fieldbus H1) but 'H1' alone is not the protocol's name, and Wireshark packet-h1 is a Siemens H1 protocol; too ambiguous/generic as a name.)",
    "verdict": "alias",
    "when": "2026-12-23 04:40 UTC",
+   "why": "The Q.932 ROS entry is the operations part of the same spec."
+  },
+  {
+   "of": "Q.932",
+   "outcome": "aliased to Q.932",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:08 UTC",
    "why": "The Q.932 ROS entry is the operations part of the same spec."
   }
  ],
@@ -3144,6 +3526,13 @@
    "run": "precision check 5/10, second sample 9/10; flagged (stayed in the Inbox): MOST (MOST (Media Oriented Systems Transport) is a vehicle bus, not a network protocol under the scope; the source line is 'None'. Disambiguation page only.); DSP (Ambiguous; Wireshark dissector name for Directory System Protocol (X.500 DSP) is only inferred, and the evidence lists only a bare file/service name with a disambiguation page. Unsure it stands as a name; also the tier is far too deep for a bare acronym.); charging_ase (A Wireshark dissector file name (packet-charging_ase), with underscore; it is not the protocol's own name. The protocol is the Charging Application Service Element, and this is a file-name alias.); p772 (A Wireshark dissector file name for STANAG 4406/ITU-T P772 military messaging; it is a file-name alias, not the protocol's own name form.); HSE (Bare 'HSE' is a disambiguation page; the vehicle-bus list entry is unclear and likely refers to Foundation Fieldbus High Speed Ethernet, but the bare acronym is not reliably identified. Unsure, so reject.); H1 (Ambiguous bare name; the Vehicle_bus list entry refers to a fieldbus (Foundation Fieldbus H1) but 'H1' alone is not the protocol's name, and Wireshark packet-h1 is a Siemens H1 protocol; too ambiguous/generic as a name.)",
    "verdict": "not asked",
    "when": "2026-12-23 04:40 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:08 UTC",
    "why": ""
   }
  ],
@@ -3277,6 +3666,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:40 UTC",
    "why": "RFC 2769 protocol for replicating routing policy databases"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "the precision check: RFC 2769 describes a replication procedure for routing policy databases (RPSL/IRR), not a distinctly named protocol; a descriptive title."
   }
  ],
  "S1AP": [
@@ -3408,6 +3804,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 04:40 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:08 UTC",
+   "why": ""
   }
  ],
  "SLAAC": [
@@ -3440,6 +3843,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:40 UTC",
    "why": "IPv6 Stateless Address Autoconfiguration, an RFC-specified protocol"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "the precision check: Alias of IPv6 Stateless Address Autoconfiguration (RFC 4862), which is the same thing; duplicate entry, so SLAAC is the abbreviation form."
   }
  ],
  "SMARTwireX": [
@@ -3831,6 +4241,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:40 UTC",
    "why": "Historic proprietary NCR wireless LAN technology with its own MAC, 802.11 precursor"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "the precision check: WaveLAN is a family of proprietary wireless networking hardware/products by NCR/AT&T, not a named protocol; it is a product line."
   }
  ],
  "Weave": [
@@ -3890,6 +4307,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:40 UTC",
    "why": "IETF RTCWEB protocol suite (RFC 8825 family), not only a W3C API"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "the precision check: The source describes WebRTC as an API for browser-to-browser communication, and APIs are Out under the scope spec. It is a framework that bundles several protocols, not a protocol itself."
   }
  ],
  "WebTransport": [
@@ -3987,6 +4411,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:40 UTC",
    "why": "ITU-T Charging ASE protocol, which Wireshark dissects."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "the precision check: A Wireshark dissector file name (packet-charging_ase), with underscore; it is not the protocol's own name. The protocol is the Charging Application Service Element, and this is a file-name alias."
   }
  ],
  "diaspora*": [
@@ -4089,6 +4520,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:40 UTC",
    "why": "STANAG 4406 military messaging protocol (P772)."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:08 UTC",
+   "why": "the precision check: A Wireshark dissector file name for STANAG 4406/ITU-T P772 military messaging; it is a file-name alias, not the protocol's own name form."
   }
  ],
  "pump.io": [

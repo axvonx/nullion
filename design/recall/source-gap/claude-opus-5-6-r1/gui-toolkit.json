@@ -1,0 +1,607 @@
+{
+ "cid": "gui-toolkit",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Modern Rust GUI toolkits",
+   "why": "They are recent GitHub/crates.io projects, mostly without Wikipedia articles and not packaged as FreeBSD x11-toolkits ports.",
+   "answers": [
+    {
+     "name": "egui",
+     "aliases": [
+      "eframe"
+     ]
+    },
+    {
+     "name": "iced",
+     "aliases": [
+      "iced-rs"
+     ]
+    },
+    {
+     "name": "Druid",
+     "aliases": [
+      "druid-rs"
+     ]
+    },
+    {
+     "name": "Xilem",
+     "aliases": [
+      "Masonry"
+     ]
+    },
+    {
+     "name": "Slint",
+     "aliases": [
+      "SixtyFPS"
+     ]
+    },
+    {
+     "name": "GPUI",
+     "aliases": [
+      "Zed GPUI"
+     ]
+    },
+    {
+     "name": "Floem",
+     "aliases": []
+    },
+    {
+     "name": "Makepad",
+     "aliases": [
+      "Makepad Widgets"
+     ]
+    },
+    {
+     "name": "Freya",
+     "aliases": [
+      "freya-rs"
+     ]
+    },
+    {
+     "name": "Relm4",
+     "aliases": [
+      "Relm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rust-unofficial/awesome-rust",
+     "path": "README.md",
+     "why": "GUI section lists Rust toolkits"
+    },
+    {
+     "kind": "url",
+     "ref": "https://areweguiyet.com/",
+     "path": "",
+     "why": "directory of Rust GUI crates"
+    }
+   ]
+  },
+  {
+   "kind": "Modern .NET, Windows and JVM UI frameworks",
+   "why": "The win32 docs cover the classic API and the Java sources cover the JDK, so separately shipped vendor and community frameworks are missed.",
+   "answers": [
+    {
+     "name": "Avalonia",
+     "aliases": [
+      "Avalonia UI",
+      "AvaloniaUI"
+     ]
+    },
+    {
+     "name": "Uno Platform",
+     "aliases": [
+      "Uno"
+     ]
+    },
+    {
+     "name": ".NET MAUI",
+     "aliases": [
+      "MAUI",
+      "Multi-platform App UI"
+     ]
+    },
+    {
+     "name": "WinUI",
+     "aliases": [
+      "WinUI 3",
+      "Windows UI Library"
+     ]
+    },
+    {
+     "name": "Eto.Forms",
+     "aliases": [
+      "Eto"
+     ]
+    },
+    {
+     "name": "Compose Multiplatform",
+     "aliases": [
+      "Compose for Desktop",
+      "JetBrains Compose"
+     ]
+    },
+    {
+     "name": "Windows Template Library",
+     "aliases": [
+      "WTL"
+     ]
+    },
+    {
+     "name": "Gtk#",
+     "aliases": [
+      "GtkSharp",
+      "Gtk Sharp"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "quozd/awesome-dotnet",
+     "path": "README.md",
+     "why": "GUI section lists .NET frameworks"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:.NET",
+     "path": "",
+     "why": "lists .NET UI frameworks"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows APIs",
+     "path": "",
+     "why": "may list Microsoft UI frameworks"
+    }
+   ]
+  },
+  {
+   "kind": "Retro non-Unix platform toolkits",
+   "why": "The sources centre on X11, FreeBSD and current Windows or Java, so Amiga, classic Mac, Atari, BeOS and DOS-era toolkits fall outside them.",
+   "answers": [
+    {
+     "name": "Intuition",
+     "aliases": [
+      "Amiga Intuition",
+      "intuition.library"
+     ]
+    },
+    {
+     "name": "Magic User Interface",
+     "aliases": [
+      "MUI"
+     ]
+    },
+    {
+     "name": "ReAction",
+     "aliases": [
+      "ReAction GUI",
+      "ClassAct"
+     ]
+    },
+    {
+     "name": "BOOPSI",
+     "aliases": [
+      "Basic Object-Oriented Programming System for Intuition"
+     ]
+    },
+    {
+     "name": "GEM",
+     "aliases": [
+      "Graphics Environment Manager",
+      "GEM AES"
+     ]
+    },
+    {
+     "name": "Macintosh Toolbox",
+     "aliases": [
+      "Mac Toolbox",
+      "Toolbox"
+     ]
+    },
+    {
+     "name": "MacApp",
+     "aliases": []
+    },
+    {
+     "name": "PowerPlant",
+     "aliases": [
+      "Metrowerks PowerPlant"
+     ]
+    },
+    {
+     "name": "Object Windows Library",
+     "aliases": [
+      "OWL",
+      "ObjectWindows"
+     ]
+    },
+    {
+     "name": "Interface Kit",
+     "aliases": [
+      "Be API",
+      "BeOS Interface Kit",
+      "Haiku Interface Kit"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:AmigaOS",
+     "path": "",
+     "why": "Amiga GUI systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_widget_toolkits",
+     "path": "",
+     "why": "groups toolkits by platform, including Amiga and classic Mac"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Classic Mac OS programming tools",
+     "path": "",
+     "why": "classic Mac frameworks"
+    }
+   ]
+  },
+  {
+   "kind": "Python GUI toolkits and bindings",
+   "why": "The CPython docs cover mainly Tkinter, while third-party toolkits and bindings live on PyPI and in Python lists.",
+   "answers": [
+    {
+     "name": "PySide",
+     "aliases": [
+      "PySide6",
+      "PySide2",
+      "Qt for Python"
+     ]
+    },
+    {
+     "name": "PyQt",
+     "aliases": [
+      "PyQt5",
+      "PyQt6"
+     ]
+    },
+    {
+     "name": "wxPython",
+     "aliases": [
+      "wxPython Phoenix"
+     ]
+    },
+    {
+     "name": "PyGObject",
+     "aliases": [
+      "PyGTK"
+     ]
+    },
+    {
+     "name": "Kivy",
+     "aliases": []
+    },
+    {
+     "name": "Dear PyGui",
+     "aliases": [
+      "DearPyGui"
+     ]
+    },
+    {
+     "name": "CustomTkinter",
+     "aliases": [
+      "ctk"
+     ]
+    },
+    {
+     "name": "Toga",
+     "aliases": [
+      "BeeWare Toga"
+     ]
+    },
+    {
+     "name": "PySimpleGUI",
+     "aliases": [
+      "FreeSimpleGUI"
+     ]
+    },
+    {
+     "name": "Flet",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "vinta/awesome-python",
+     "path": "README.md",
+     "why": "GUI development section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.python.org/moin/GuiProgramming",
+     "path": "",
+     "why": "long list of Python GUI toolkits"
+    }
+   ]
+  },
+  {
+   "kind": "Go and other newer-language native toolkits",
+   "why": "The sources have no Go, Nim, D or Haskell package lists, and these projects rarely have Wikipedia articles.",
+   "answers": [
+    {
+     "name": "Fyne",
+     "aliases": [
+      "fyne.io"
+     ]
+    },
+    {
+     "name": "Gio",
+     "aliases": [
+      "Gio UI",
+      "gioui"
+     ]
+    },
+    {
+     "name": "Walk",
+     "aliases": [
+      "lxn/walk",
+      "Windows Application Library Kit"
+     ]
+    },
+    {
+     "name": "NiGui",
+     "aliases": []
+    },
+    {
+     "name": "DlangUI",
+     "aliases": [
+      "Dlang UI"
+     ]
+    },
+    {
+     "name": "GtkD",
+     "aliases": []
+    },
+    {
+     "name": "gotk3",
+     "aliases": [
+      "gotk4"
+     ]
+    },
+    {
+     "name": "Monomer",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "avelino/awesome-go",
+     "path": "README.md",
+     "why": "GUI section lists Go toolkits"
+    },
+    {
+     "kind": "github",
+     "ref": "ringabout/awesome-nim",
+     "path": "",
+     "why": "GUI section lists Nim toolkits"
+    },
+    {
+     "kind": "github",
+     "ref": "dlang-community/awesome-d",
+     "path": "README.md",
+     "why": "GUI libraries section lists D toolkits"
+    }
+   ]
+  },
+  {
+   "kind": "Embedded GUI toolkits with desktop simulators",
+   "why": "They come from microcontroller vendors and firmware projects, which desktop Unix ports and general library categories do not enumerate.",
+   "answers": [
+    {
+     "name": "LVGL",
+     "aliases": [
+      "LittlevGL",
+      "Light and Versatile Graphics Library"
+     ]
+    },
+    {
+     "name": "emWin",
+     "aliases": [
+      "SEGGER emWin",
+      "STemWin"
+     ]
+    },
+    {
+     "name": "TouchGFX",
+     "aliases": []
+    },
+    {
+     "name": "Qt for MCUs",
+     "aliases": [
+      "Qt Quick Ultralite"
+     ]
+    },
+    {
+     "name": "GUIX",
+     "aliases": [
+      "Azure RTOS GUIX",
+      "Eclipse ThreadX GUIX"
+     ]
+    },
+    {
+     "name": "MiniGUI",
+     "aliases": []
+    },
+    {
+     "name": "Embedded Wizard",
+     "aliases": []
+    },
+    {
+     "name": "AWTK",
+     "aliases": [
+      "Toolkit AnyWhere"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "nhivp/Awesome-Embedded",
+     "path": "README.md",
+     "why": "embedded list that may include GUI libraries"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Embedded systems",
+     "path": "",
+     "why": "may include embedded GUI libraries"
+    }
+   ]
+  },
+  {
+   "kind": "Immediate-mode and small C/C++ GUI libraries",
+   "why": "They are often vendored as source files rather than packaged, and most lack Wikipedia articles.",
+   "answers": [
+    {
+     "name": "Nuklear",
+     "aliases": [
+      "nuklear.h"
+     ]
+    },
+    {
+     "name": "raygui",
+     "aliases": []
+    },
+    {
+     "name": "microui",
+     "aliases": []
+    },
+    {
+     "name": "NanoGUI",
+     "aliases": []
+    },
+    {
+     "name": "libui",
+     "aliases": [
+      "libui-ng"
+     ]
+    },
+    {
+     "name": "Nana",
+     "aliases": [
+      "Nana C++ Library"
+     ]
+    },
+    {
+     "name": "Elements",
+     "aliases": [
+      "Cycfi Elements"
+     ]
+    },
+    {
+     "name": "CEGUI",
+     "aliases": [
+      "Crazy Eddie's GUI"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "fffaraz/awesome-cpp",
+     "path": "README.md",
+     "why": "GUI section lists C and C++ toolkits"
+    },
+    {
+     "kind": "github",
+     "ref": "oz123/awesome-c",
+     "path": "README.md",
+     "why": "lists C GUI libraries"
+    }
+   ]
+  },
+  {
+   "kind": "Pascal, Delphi and Smalltalk/Lisp toolkits",
+   "why": "The sources cover C, C++, Java and Python, not the Pascal, Smalltalk or Lisp ecosystems.",
+   "answers": [
+    {
+     "name": "Visual Component Library",
+     "aliases": [
+      "VCL",
+      "Delphi VCL"
+     ]
+    },
+    {
+     "name": "FireMonkey",
+     "aliases": [
+      "FMX"
+     ]
+    },
+    {
+     "name": "Lazarus Component Library",
+     "aliases": [
+      "LCL"
+     ]
+    },
+    {
+     "name": "CLX",
+     "aliases": [
+      "Component Library for Cross Platform"
+     ]
+    },
+    {
+     "name": "fpGUI",
+     "aliases": [
+      "fpGUI Toolkit"
+     ]
+    },
+    {
+     "name": "MSEgui",
+     "aliases": [
+      "MSEide+MSEgui"
+     ]
+    },
+    {
+     "name": "Morphic",
+     "aliases": [
+      "Squeak Morphic"
+     ]
+    },
+    {
+     "name": "McCLIM",
+     "aliases": [
+      "CLIM",
+      "Common Lisp Interface Manager"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Fr0sT-Brutal/awesome-pascal",
+     "path": "README.md",
+     "why": "GUI section lists Pascal toolkits"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Pascal (programming language) libraries",
+     "path": "",
+     "why": "Pascal component libraries"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Common Lisp (programming language) software",
+     "path": "",
+     "why": "covers CLIM and McCLIM"
+    }
+   ]
+  }
+ ]
+}

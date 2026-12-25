@@ -19,6 +19,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:32 UTC",
    "why": "Microsoft's named Ajax framework for building ASP.NET web applications."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Set of ASP.NET extensions (client-side AJAX library), not a standalone web framework; an extension of ASP.NET."
   }
  ],
  "Agoo": [
@@ -38,6 +45,13 @@
    "verdict": "alias",
    "when": "2026-12-23 04:32 UTC",
    "why": "Analog is the common short name of AnalogJS meta-framework."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Analog (AnalogJS) is a published Angular meta-framework for full-stack apps."
   }
  ],
  "Beego": [
@@ -200,6 +214,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:32 UTC",
    "why": "Gorilla is a Go web toolkit including mux; real, documented."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Gorilla is a toolkit (gorilla/mux, websocket) for Go, not a framework by that bare name; bare 'Gorilla' mostly means the animal, so it is too ambiguous. Evidence lines are empty."
   }
  ],
  "Grape": [
@@ -297,6 +318,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:32 UTC",
    "why": "Wikipedia categorizes it under rich web application frameworks."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Rich internet application plugin framework for client-side apps, not a framework for building web apps or HTTP services on the server side."
   }
  ],
  "Nancy": [
@@ -384,6 +412,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:32 UTC",
    "why": "Open-source framework for building web apps in C#/XAML via WebAssembly."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Open-source reimplementation of Silverlight for C#/XAML; a client-side app framework, borderline, but not a web framework per se. Reject for consistency with Silverlight."
   }
  ],
  "Oracle Application Express": [

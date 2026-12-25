@@ -563,6 +563,14 @@
    "verdict": "alias",
    "when": "2026-12-22 23:12 UTC",
    "why": "DeepLabv3 is a version of the DeepLab family"
+  },
+  {
+   "of": "DeepLab",
+   "outcome": "aliased to DeepLab",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "DeepLabv3 is a version of the DeepLab family"
   }
  ],
  "DeepLabv3+": [
@@ -714,6 +722,14 @@
    "verdict": "alias",
    "when": "2026-12-22 23:12 UTC",
    "why": "Second version of EfficientFormer."
+  },
+  {
+   "of": "EfficientFormer",
+   "outcome": "aliased to EfficientFormer",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Second version of EfficientFormer."
   }
  ],
  "EfficientViT": [
@@ -858,6 +874,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:12 UTC",
    "why": "Frequency improved Legendre Memory model, a named time-series architecture."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted."
   }
  ],
  "Flow-based deep generative models": [
@@ -1058,6 +1081,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
    "verdict": "not asked",
    "when": "2026-12-22 23:12 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/1",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:10 UTC",
    "why": ""
   }
  ],
@@ -1305,6 +1335,13 @@
    "verdict": "alias",
    "when": "2026-12-22 23:12 UTC",
    "why": "Version 2 of Multiscale Vision Transformer."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Improved Multiscale Vision Transformer, a named architecture from its own paper."
   }
  ],
  "Mamba-2": [
@@ -1518,6 +1555,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): FiLM (In Time-Series-Library, FiLM is the Frequency improved Legendre Memory model, which is real, but the name more commonly means Feature-wise Linear Modulation, a layer/conditioning component. Ambiguous and leaning toward a layer part, so not accepted.)",
    "verdict": "not asked",
    "when": "2026-12-22 23:12 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/1",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:10 UTC",
    "why": ""
   }
  ],

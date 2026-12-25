@@ -7,8 +7,8 @@ id: intel-microarchitecture · domain: hardware-security-history · status: appr
 - Core | Intel Core microarchitecture (auto)
 
 ## Works on my machine
-- Cannon Lake | CNL
-  note: Intel's 10nm debut shipped in essentially one chip, the Core i3-8121U, graphics fused off. a microarchitecture in the strictly technical sense.
+- Lake Tahoe
+  note: a real lake. Intel hasn't used it yet.
 
 ## Null pointer exception
 - Alder Lake | ADL | Intel Alder Lake (auto)
@@ -145,17 +145,13 @@ id: intel-microarchitecture · domain: hardware-security-history · status: appr
 - Lincroft (auto)
 - Lakemont (auto)
 - Mendocino (auto)
+- Cannon Lake | CNL (auto)
 
 ## Bit Flip
 - Larrabee
   note: Intel's x86-cores-as-a-GPU was cancelled as a consumer graphics card in 2009–2010, and its design was reborn as Knights Ferry and then Xeon Phi.
 
 ## Inbox
-- Cascades (suggested: race)
-- Cloverview (suggested: race)
-- Covington (suggested: race)
-- Deerfield (suggested: race)
-- Dixon (suggested: heisenbug)
 - Apalachia (suggested: heisenbug)
 - Apple Hill (suggested: heisenbug)
 - Argus SR (suggested: heisenbug)
@@ -177,11 +173,9 @@ id: intel-microarchitecture · domain: hardware-security-history · status: appr
 - Cedar Cove (suggested: heisenbug)
 - Claremont (suggested: heisenbug)
 - Coryville (suggested: heisenbug)
-- Cotulla (suggested: heisenbug)
 - Coupeville (suggested: heisenbug)
 - Coyanosa (suggested: heisenbug)
 - Cranberry Lake (suggested: race)
-- Cranford (suggested: race)
 - Creede (suggested: heisenbug)
 - Crow Point (suggested: race)
 - Cube Cove (suggested: heisenbug)
@@ -209,10 +203,6 @@ id: intel-microarchitecture · domain: hardware-security-history · status: appr
 - Houlton Legacy (suggested: heisenbug)
 - Houston (suggested: heisenbug)
 - Hula Valley (suggested: heisenbug)
-- Intel Core (suggested: off-by-one)
-- Pentium | Intel Pentium (suggested: off-by-one)
-- Intel i860 (suggested: leak)
-- Intel i960 (suggested: race)
 - Iron Falls (suggested: heisenbug)
 - Iron Pass (suggested: heisenbug)
 - Iron Pond (suggested: heisenbug)
@@ -247,16 +237,12 @@ id: intel-microarchitecture · domain: hardware-security-history · status: appr
 - Millville (suggested: heisenbug)
 - Moab (suggested: heisenbug)
 - Mobile Bay (suggested: heisenbug)
-- Montpelier (suggested: heisenbug)
 - Morgan Hill (suggested: heisenbug)
 - Morrison (suggested: heisenbug)
 - Mount Gilo (suggested: heisenbug)
 - Mount Odem (suggested: heisenbug)
 - Mount Prospect (suggested: heisenbug)
 - Mount Robson (suggested: race)
-- Paxville DP (suggested: heisenbug)
-- Paxville MP (suggested: heisenbug)
-- Potomac (suggested: race)
 - Ramsdale (suggested: heisenbug)
 - Redwater (suggested: heisenbug)
 - Reidland (suggested: heisenbug)

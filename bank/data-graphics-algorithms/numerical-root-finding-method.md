@@ -114,17 +114,7 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
   note: Arnold Schönhage's 1982 method splits a polynomial into factors along circles in the complex plane, and Xavier Gourdon's implementation became PARI/GP's root finder.
 
 ## Inbox
-- Mann iteration (suggested: race)
-- Ishikawa iteration (suggested: heisenbug)
 - Krasnosel'skii iteration (suggested: race)
-- Noor iteration (suggested: heisenbug)
-- Agarwal S-iteration (suggested: heisenbug)
 - Brent's method (brenth) | brenth (suggested: race)
 - Anderson–Björck–King method (suggested: race)
 - Hutton's method (suggested: heisenbug)
-- Klement's method (suggested: heisenbug)
-- Vincent–Collins–Akritas method (suggested: race)
-- Zhang's method (suggested: heisenbug)
-- Nonlinear GMRES (suggested: heisenbug)
-- Interval Gauss–Seidel Newton method (suggested: heisenbug)
-- Irons–Tuck method (suggested: heisenbug)

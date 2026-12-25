@@ -127,3 +127,20 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Zettabox (suggested: heisenbug) — Cloud storage service, out of scope.
 - jDCBot (suggested: heisenbug) — Java bot-building library, not a file-sharing program.
 - RuTracker | ruTracker.org (suggested: race) — Torrent tracker website, not a network or client.
+
+## 2026-12-25
+
+- AirDrop (suggested: npe) — the precision check: Apple's device-to-device sharing feature, not a P2P network, protocol or client of the file-sharing kind in the spec; also tier label is nonsense.
+- Bump (suggested: race) — the precision check: Discontinued phone-bump file sharing app; a generic common English word and not a P2P network/protocol; out of scope.
+- Qtrax (suggested: race) — the precision check: Qtrax was an ad-supported legal music download service built on P2P tech, but it is a music store/service rather than a file-sharing network or client.
+- Quick Share (suggested: leak) — the precision check: Samsung/Google nearby device-to-device transfer program (like AirDrop), not a P2P file-sharing network or protocol of the kind the category names; closer to a local data transfer tool.
+- Carracho (suggested: heisenbug) — the precision check: Carracho is a real eDonkey-network client, but I am not sure enough of it, and no source names it; the filter kept it from memory only.
+- Halite (suggested: heisenbug) — the precision check: No evidence it's a file-sharing program; Wikipedia 'Halite' is the mineral (rock salt). Unsure it exists as P2P software.
+- KDX (suggested: heisenbug) — the precision check: Wikipedia only has a disambiguation page; I can't confirm a KDX file-sharing program (a Korean P2P name is vague). Unsure it exists.
+- LibreTorrent (suggested: leak) — the precision check: No source names it and I am unsure it exists as a distinct client; it may be a generic or invented name. It could be confused with LibreTorrent the Android client, but I can't verify that.
+- ShareDrop (suggested: race) — the precision check: ShareDrop is a browser-based WebRTC local file transfer tool, an AirDrop-like service rather than a named P2P file-sharing network. The source line is empty ('None') and shows nothing.
+- Snapdrop (suggested: race) — the precision check: Browser-based local-network file transfer tool (WebRTC), not a named P2P network or client of the file-sharing kind in the spec; not clearly in scope.
+- Poisoned | #F4E3FF</span>"}]]}'> Poisoned (suggested: heisenbug) — the precision check: Scraped HTML fragment from the Gnutella page; describes an attack, not a network or program.
+- Share (suggested: race) — the precision check: Bare 'Share' is a generic word/disambiguation; the Japanese P2P 'Share' is real but the name is too generic and ambiguous (also matches gnome-user-share), so reject.
+- Tahoe-LAFS (suggested: heisenbug) — the precision check: Distributed encrypted storage filesystem, a cloud storage-like system, not a file-sharing network/client in the P2P sense.
+- Tuotu (suggested: heisenbug) — the precision check: Only evidence is a distributed data storage category listing; no basis that it is a file-sharing network or client. Unsure it fits.

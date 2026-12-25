@@ -23,3 +23,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Ada-KV (suggested: race) — Ada-KV allocates KV budget across heads; it is not an eviction rule itself
 - Page Fault Frequency (suggested: race) — Page Fault Frequency sets frame allocation, not which page is evicted
 - PyramidKV (suggested: heisenbug) — PyramidKV mainly allocates KV budget per layer; it is compression, not replacement
+
+## 2026-12-25
+
+- TOVA (suggested: heisenbug) — the precision check: TOVA (Token Omission Via Attention) is a KV-cache eviction method for LLM attention, not a classic cache replacement policy in this scope; the Wikipedia hit is an unrelated namesake and no source line backs it, so unsure it belongs.

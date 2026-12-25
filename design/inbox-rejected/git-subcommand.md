@@ -19,3 +19,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - merge-resolve (suggested: heisenbug) — Merge strategy name, not a documented command in the git(1) command lists.
 - merge-subtree (suggested: race) — Merge strategy name, not a documented command in the git(1) command lists.
 - submodule--helper (suggested: heisenbug) — Undocumented internal helper behind submodule, not in git(1) or git help -a.
+
+## 2026-12-25
+
+- gitk (suggested: npe) — the precision check: gitk is a Tcl/Tk history browser listed in git's Documentation (gitk(1)) but it is not a git subcommand; it is a separate program, not shown in git help -a command lists as a subcommand. Out of scope as a helper/third-party-style program. Tier would be plausible (npe) if accepted.

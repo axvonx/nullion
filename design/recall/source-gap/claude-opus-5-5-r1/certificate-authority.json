@@ -1,0 +1,415 @@
+{
+ "cid": "certificate-authority",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "European national and regional commercial CAs",
+   "why": "English Wikipedia categories and the code trees name mostly US and global brands, so European CAs that are eIDAS trust providers and have few English articles are missed.",
+   "answers": [
+    {
+     "name": "D-TRUST",
+     "aliases": [
+      "Bundesdruckerei",
+      "D-Trust GmbH"
+     ]
+    },
+    {
+     "name": "Telekom Security",
+     "aliases": [
+      "T-TeleSec",
+      "T-Systems",
+      "Deutsche Telekom Security"
+     ]
+    },
+    {
+     "name": "HARICA",
+     "aliases": [
+      "Hellenic Academic and Research Institutions CA",
+      "Hellenic Academic and Research Institutions Certification Authority"
+     ]
+    },
+    {
+     "name": "Certigna",
+     "aliases": [
+      "Dhimyotis"
+     ]
+    },
+    {
+     "name": "Microsec",
+     "aliases": [
+      "e-Szigno",
+      "Microsec e-Szigno"
+     ]
+    },
+    {
+     "name": "NetLock",
+     "aliases": [
+      "NETLOCK"
+     ]
+    },
+    {
+     "name": "Disig",
+     "aliases": [
+      "CA Disig"
+     ]
+    },
+    {
+     "name": "Firmaprofesional",
+     "aliases": []
+    },
+    {
+     "name": "Telia",
+     "aliases": [
+      "TeliaSonera",
+      "Telia Company"
+     ]
+    },
+    {
+     "name": "OISTE WISeKey",
+     "aliases": [
+      "WISeKey",
+      "OISTE"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/freebsd/secure/caroots/trusted",
+     "path": "",
+     "why": "FreeBSD ships the NSS root bundle as one file per root, named by root"
+    },
+    {
+     "kind": "github",
+     "ref": "nss-dev/nss",
+     "path": "lib/ckfw/builtins/certdata.txt",
+     "why": "Mozilla's built-in root store, with the organization in each root's label"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
+     "path": "",
+     "why": "CCADB report of the CA owners included by Mozilla"
+    }
+   ]
+  },
+  {
+   "kind": "Legacy root brands absorbed by acquisitions",
+   "why": "Root names such as AddTrust and Baltimore survive only in certificate subject names and are rarely listed in wiki categories as separate CAs.",
+   "answers": [
+    {
+     "name": "AddTrust",
+     "aliases": [
+      "AddTrust External CA"
+     ]
+    },
+    {
+     "name": "USERTrust",
+     "aliases": [
+      "The USERTRUST Network",
+      "UTN"
+     ]
+    },
+    {
+     "name": "Baltimore CyberTrust",
+     "aliases": [
+      "Baltimore Technologies",
+      "Cybertrust"
+     ]
+    },
+    {
+     "name": "GTE CyberTrust",
+     "aliases": [
+      "GTE"
+     ]
+    },
+    {
+     "name": "Equifax Secure",
+     "aliases": [
+      "Equifax"
+     ]
+    },
+    {
+     "name": "QuoVadis",
+     "aliases": []
+    },
+    {
+     "name": "Starfield Technologies",
+     "aliases": [
+      "Starfield"
+     ]
+    },
+    {
+     "name": "AffirmTrust",
+     "aliases": []
+    },
+    {
+     "name": "XRamp",
+     "aliases": [
+      "XRamp Security"
+     ]
+    },
+    {
+     "name": "Entrust.net",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/freebsd/secure/caroots",
+     "path": "",
+     "why": "contains both the trusted and the untrusted (expired or removed) legacy roots"
+    },
+    {
+     "kind": "github",
+     "ref": "nss-dev/nss",
+     "path": "lib/ckfw/builtins/certdata.txt",
+     "why": "legacy root names are kept as root labels"
+    }
+   ]
+  },
+  {
+   "kind": "Asia-Pacific and Middle East CAs",
+   "why": "These CAs have few or no English Wikipedia articles and appear in no source tree except as opaque root blobs.",
+   "answers": [
+    {
+     "name": "SECOM Trust Systems",
+     "aliases": [
+      "SECOM"
+     ]
+    },
+    {
+     "name": "TWCA",
+     "aliases": [
+      "Taiwan-CA"
+     ]
+    },
+    {
+     "name": "eMudhra",
+     "aliases": [
+      "emSign"
+     ]
+    },
+    {
+     "name": "GDCA",
+     "aliases": [
+      "Global Digital Cybersecurity Authority"
+     ]
+    },
+    {
+     "name": "CFCA",
+     "aliases": [
+      "China Financial Certification Authority"
+     ]
+    },
+    {
+     "name": "iTrusChina",
+     "aliases": [
+      "vTrus"
+     ]
+    },
+    {
+     "name": "Hongkong Post",
+     "aliases": [
+      "Hongkong Post e-Cert"
+     ]
+    },
+    {
+     "name": "TUBITAK Kamu SM",
+     "aliases": [
+      "Kamu SM",
+      "TUBITAK"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
+     "path": "",
+     "why": "the CA owner column lists every included Asian CA"
+    },
+    {
+     "kind": "local",
+     "ref": "src/freebsd/secure/caroots/trusted",
+     "path": "",
+     "why": "per-root files named by CA"
+    }
+   ]
+  },
+  {
+   "kind": "Lesser-known distrusted or removed CAs",
+   "why": "The Wikipedia category 'Former certificate authorities' covers only the headline incidents, not the quieter removals recorded in Mozilla bugs.",
+   "answers": [
+    {
+     "name": "Camerfirma",
+     "aliases": [
+      "AC Camerfirma",
+      "Chambers of Commerce Root"
+     ]
+    },
+    {
+     "name": "Certinomis",
+     "aliases": []
+    },
+    {
+     "name": "E-Tugra",
+     "aliases": [
+      "e-Tuğra"
+     ]
+    },
+    {
+     "name": "TÜRKTRUST",
+     "aliases": [
+      "TURKTRUST"
+     ]
+    },
+    {
+     "name": "Staat der Nederlanden",
+     "aliases": [
+      "PKIoverheid",
+      "Dutch government PKI"
+     ]
+    },
+    {
+     "name": "Visa",
+     "aliases": [
+      "Visa eCommerce Root"
+     ]
+    },
+    {
+     "name": "PROCERT",
+     "aliases": [
+      "PSCProcert"
+     ]
+    },
+    {
+     "name": "Certplus",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ccadb.my.salesforce-sites.com/mozilla/RemovedCACertificateReport",
+     "path": "",
+     "why": "Mozilla's list of removed root certificates"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.mozilla.org/CA/Incident_Dashboard",
+     "path": "",
+     "why": "incident and distrust history by CA"
+    },
+    {
+     "kind": "local",
+     "ref": "src/freebsd/secure/caroots/untrusted",
+     "path": "",
+     "why": "removed roots kept as untrusted"
+    }
+   ]
+  },
+  {
+   "kind": "Recently admitted CAs (post-2020)",
+   "why": "New CAs are added to the root store years before wiki articles or bundled cacerts in code trees catch up.",
+   "answers": [
+    {
+     "name": "Certainly",
+     "aliases": [
+      "Fastly Certainly"
+     ]
+    },
+    {
+     "name": "SSL.com",
+     "aliases": []
+    },
+    {
+     "name": "Microsoft",
+     "aliases": [
+      "Microsoft RSA Root",
+      "Microsoft ECC Root"
+     ]
+    },
+    {
+     "name": "NAVER Cloud Trust Services",
+     "aliases": [
+      "NAVER"
+     ]
+    },
+    {
+     "name": "SecureTrust",
+     "aliases": [
+      "Trustwave",
+      "Viking Cloud"
+     ]
+    },
+    {
+     "name": "Atos",
+     "aliases": [
+      "Atos TrustedRoot"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
+     "path": "",
+     "why": "includes recently added roots, with their dates"
+    },
+    {
+     "kind": "github",
+     "ref": "nss-dev/nss",
+     "path": "lib/ckfw/builtins/certdata.txt",
+     "why": "current root store"
+    }
+   ]
+  },
+  {
+   "kind": "Spanish and other regional-government CAs",
+   "why": "CAs run by sub-national governments rarely appear in English categories or in code.",
+   "answers": [
+    {
+     "name": "ACCV",
+     "aliases": [
+      "Agencia de Tecnología y Certificación Electrónica",
+      "Generalitat Valenciana"
+     ]
+    },
+    {
+     "name": "Izenpe",
+     "aliases": []
+    },
+    {
+     "name": "FNMT-RCM",
+     "aliases": [
+      "FNMT"
+     ]
+    },
+    {
+     "name": "Government Root Certification Authority",
+     "aliases": [
+      "GRCA",
+      "Government of Taiwan"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/freebsd/secure/caroots/trusted",
+     "path": "",
+     "why": "per-root files"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
+     "path": "",
+     "why": "CA owner list"
+    }
+   ]
+  }
+ ]
+}

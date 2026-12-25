@@ -7,8 +7,8 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 - Deep Blue | IBM Deep Blue (auto)
 
 ## Works on my machine
-- ILLIAC IV | ILLIAC 4 | Illiac Four
-  note: planned with 256 processors, delivered with 64, years late and well over budget. the most supercomputer thing about it.
+- Deep Thought
+  note: answer: 42. build time: 7.5 million years.
 
 ## Null pointer exception
 - Cray Y-MP | Cray Y-MP/832 | Y-MP/832 | Cray Y-MP C916/1024 | Y-MP C916/161024, | Cray Y-MP C916/256 | Y-MP C916/16256, | Cray Y-MP C916/512 | Y-MP C916/16512, (auto)
@@ -54,7 +54,7 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 - Cray-4 | Cray IV (auto)
 - Cosmic Cube | Caltech Cosmic Cube (auto)
 - Berkeley NOW | Network of Workstations (auto)
-- Avalon (auto)
+- Avalon | Avalon Beowulf (auto)
 - Cedar (auto)
 - Meiko CS-2 | CS-2 (auto)
 - Stone SouperComputer (auto)
@@ -134,7 +134,7 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 - PACE (auto)
 - PS-3000 (auto)
 - QCDSP (auto)
-- BBN TC2000 (auto)
+- BBN TC2000 | TC2000 (auto)
 - CDC Cyber 203 | Control Data Cyber 203 | Cyber 203 (auto)
 - Convex C3 (auto)
 - Convex C4 (auto)
@@ -154,14 +154,11 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 - IBM System/360 Model 195 | 360/195 | IBM 360/195 | S/360 Model 195 (auto)
 - CDC Cyber | Control Data Cyber (auto)
 - IBM SP1 | Scalable POWERparallel 1 (auto)
+- ILLIAC IV | ILLIAC 4 | Illiac Four (auto)
 
 ## Bit Flip
 - Heterogeneous Element Processor | HEP
   note: Denelcor's HEP of around 1982 is widely cited as the first commercial computer with fine-grained hardware multithreading, and Burton Smith carried its design into the Tera MTA.
 
 ## Inbox
-- Origin 2000 (suggested: leak)
-- SGI Origin 2000 (suggested: leak)
-- STARAN (suggested: race)
-- CDC 6400 (suggested: race)
 - Fujitsu VPP5000 (suggested: race)

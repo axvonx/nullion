@@ -5,12 +5,12 @@
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 10 (4%) | 10 | 0 |
-| npe | 26 (10%) | 33 | 0 |
-| leak | 8 (3%) | 39 | 0 |
-| race | 22 (9%) | 68 | 0 |
-| heisenbug | 189 (74%) | 105 | 0 |
+| npe | 26 (10%) | 26 | 0 |
+| leak | 8 (3%) | 8 | 0 |
+| race | 22 (9%) | 22 | 0 |
+| heisenbug | 189 (74%) | 189 | 0 |
 
-Same tier as today: 162/255 (64%).
+Same tier as today: 255/255 (100%).
 
 ## Off-by-one (10)
 
@@ -30,6 +30,6 @@ DIN connector 2.0 [3404c 0q 0f 0s 0p], Parallel ATA 1.9 [4673c 0q 0f 0s 7p], TRR
 
 ## Heisenbug (189)
 
-ATX 24-pin 1.9 [0c 0q 0f 0s 0p], DIN 1.9 [0c 0q 0f 0s 0p], Apple 30-pin dock connector 1.9 [0c 0q 0f 0s 3p], SCSI connector 1.9 [1129c 0q 0f 0s 2p], PCIe 8-pin power connector 1.9 [0c 0q 0f 0s 4p], Mini-VGA 1.9 [397c 0q 0f 0s 1p], SATA power connector 1.8 [0c 0q 0f 0s 16p], Pin header 1.8 [1198c 0q 0f 0s 11p], Floppy drive connector 1.7 [0c 0q 0f 0s 0p], DB-23 1.7 [0c 0q 0f 0s 3p], FireWire 800 1.7 [0c 0q 0f 0s 9p], IEC C13 1.6 [0c 0q 0f 0s 4p], Berg connector 1.6 [633c 0q 0f 0s 0p], AV Multi 1.6 [0c 0q 0f 0s 0p], SFP 1.6 [0c 0q 0f 0s 0p], LC connector 1.5 [0c 0q 0f 0s 4p], Mini-DVI 1.5 [547c 7q 0f 0s 1p], AT power connector 1.4 [0c 0q 0f 0s 0p], 2.5 mm TRS 1.4 [0c 0q 0f 0s 2p], 8-pin DIN 1.4 [0c 0q 0f 0s 2p], DA-15 1.4 [0c 0q 0f 0s 9p], DockPort 1.4 [61c 0q 0f 0s 0p], 4-pin PWM fan connector 1.4 [0c 0q 0f 0s 1p], DIN-5 1.4 [0c 0q 0f 0s 1p], RJ-12 1.3 [0c 0q 0f 0s 4p], SC connector 1.3 [0c 0q 0f 0s 1p], ST connector 1.3 [0c 0q 0f 0s 0p], data link connector 1.3 [444c 0q 0f 0s 15p], Keystone module 1.2 [606c 0q 0f 0s 0p], micro ribbon connector 1.2 [411c 0q 0f 0s 0p], Micro-DVI 1.2 [292c 0q 0f 0s 1p], IEC C7 1.2 [0c 0q 0f 0s 3p], PlayStation controller port 1.2 [0c 0q 0f 0s 0p], FME 1.2 [0c 0q 0f 0s 0p], IEC C5 1.2 [0c 0q 0f 0s 0p], ATX12V / EPS12V power connector 1.2 [0c 0q 0f 0s 0p], Surface Connect 1.2 [0c 0q 0f 0s 0p], JST XH 1.2 [0c 0q 0f 0s 1p], DB-19 1.2 [0c 0q 0f 0s 7p], ADB 1.2 [0c 0q 0f 0s 8p], DC-37 1.1 [0c 0q 0f 0s 1p], SNES controller port 1.1 [0c 0q 0f 0s 0p], NES controller port 1.1 [0c 0q 0f 0s 1p], Mini SAS 1.1 [0c 0q 0f 0s 4p], SMB connector 1.1 [638c 0q 0f 0s 0p], Multimedia extension connector 1.1 [12c 0q 0f 0s 0p], EtherCON 1.1 [255c 0q 0f 0s 3p], IEC C14 1.1 [0c 0q 0f 0s 2p], IDC connector 1.1 [1267c 0q 0f 0s 0p], ATX12V 1.1 [0c 0q 0f 0s 2p], Nintendo 64 controller port 1.1 [0c 0q 0f 0s 0p], JST PH 1.1 [0c 0q 0f 0s 3p], Game Link port 1.1 [0c 0q 0f 0s 0p], UEXT 1.0 [127c 0q 0f 0s 2p], TNC 1.0 [0c 0q 0f 0s 0p], DB-60 1.0 [0c 0q 0f 0s 0p], SMB 1.0* [0c 0q 0f 0s 0p], EPS12V 1.0 [0c 0q 0f 0s 5p], MMJ 1.0 [0c 0q 0f 0s 0p], TERA 1.0 [641c 0q 1f 0s 0p] ...
+ATX 24-pin 1.9 [0c 0q 0f 0s 0p], DIN 1.9 [0c 0q 0f 0s 0p], Apple 30-pin dock connector 1.9 [0c 0q 0f 0s 3p], SCSI connector 1.9 [1129c 0q 0f 0s 2p], PCIe 8-pin power connector 1.9 [0c 0q 0f 0s 4p], Mini-VGA 1.9 [397c 0q 0f 0s 1p], SATA power connector 1.8 [0c 0q 0f 0s 16p], Pin header 1.8 [1198c 0q 0f 0s 11p], Floppy drive connector 1.7 [0c 0q 0f 0s 0p], DB-23 1.7 [0c 0q 0f 0s 3p], FireWire 800 1.7 [0c 0q 0f 0s 9p], IEC C13 1.6 [0c 0q 0f 0s 4p], Berg connector 1.6 [633c 0q 0f 0s 0p], SFP 1.6 [0c 0q 0f 0s 0p], AV Multi 1.6 [0c 0q 0f 0s 0p], LC connector 1.5 [0c 0q 0f 0s 4p], Mini-DVI 1.5 [547c 7q 0f 0s 1p], AT power connector 1.4 [0c 0q 0f 0s 0p], 2.5 mm TRS 1.4 [0c 0q 0f 0s 2p], 8-pin DIN 1.4 [0c 0q 0f 0s 2p], DA-15 1.4 [0c 0q 0f 0s 9p], DockPort 1.4 [61c 0q 0f 0s 0p], 4-pin PWM fan connector 1.4 [0c 0q 0f 0s 1p], DIN-5 1.4 [0c 0q 0f 0s 1p], RJ-12 1.3 [0c 0q 0f 0s 4p], SC connector 1.3 [0c 0q 0f 0s 1p], ST connector 1.3 [0c 0q 0f 0s 0p], data link connector 1.3 [444c 0q 0f 0s 15p], Keystone module 1.2 [606c 0q 0f 0s 0p], micro ribbon connector 1.2 [411c 0q 0f 0s 0p], Micro-DVI 1.2 [292c 0q 0f 0s 1p], IEC C7 1.2 [0c 0q 0f 0s 3p], PlayStation controller port 1.2 [0c 0q 0f 0s 0p], FME 1.2 [0c 0q 0f 0s 0p], Surface Connect 1.2 [0c 0q 0f 0s 0p], IEC C5 1.2 [0c 0q 0f 0s 0p], ATX12V / EPS12V power connector 1.2 [0c 0q 0f 0s 0p], JST XH 1.2 [0c 0q 0f 0s 1p], ADB 1.2 [0c 0q 0f 0s 8p], DB-19 1.2 [0c 0q 0f 0s 7p], SNES controller port 1.1 [0c 0q 0f 0s 0p], DC-37 1.1 [0c 0q 0f 0s 1p], Mini SAS 1.1 [0c 0q 0f 0s 4p], NES controller port 1.1 [0c 0q 0f 0s 1p], SMB connector 1.1 [638c 0q 0f 0s 0p], Multimedia extension connector 1.1 [12c 0q 0f 0s 0p], EtherCON 1.1 [255c 0q 0f 0s 3p], IEC C14 1.1 [0c 0q 0f 0s 2p], IDC connector 1.1 [1267c 0q 0f 0s 0p], ATX12V 1.1 [0c 0q 0f 0s 2p], Nintendo 64 controller port 1.1 [0c 0q 0f 0s 0p], JST PH 1.1 [0c 0q 0f 0s 3p], Game Link port 1.1 [0c 0q 0f 0s 0p], UEXT 1.0 [127c 0q 0f 0s 2p], TNC 1.0 [0c 0q 0f 0s 0p], DB-60 1.0 [0c 0q 0f 0s 0p], SMB 1.0* [0c 0q 0f 0s 0p], MMJ 1.0 [0c 0q 0f 0s 0p], EPS12V 1.0 [0c 0q 0f 0s 5p], TERA 1.0 [641c 0q 1f 0s 0p] ...
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars, Hacker News people]

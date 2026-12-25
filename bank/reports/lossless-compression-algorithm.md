@@ -161,3 +161,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (7): PAQ8L -> PAQ, PAQ8PX -> PAQ, PAQ6 -> PAQ, PAQ7 -> PAQ, PAQ8HP -> PAQ, PAQ9A -> PAQ, PAQ1 -> PAQ.
 - Rejected to design/inbox-rejected/lossless-compression-algorithm.md: 139.
 - Left for you in the Inbox: 34 (25 unsure, 7 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-25 05:10 UTC (Sonnet; its 0 unsure to Opus, which answered 0; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (5): LZSSE4-Fast -> LZSSE4, misa77 0.9.0 -> misa77, CorePNG [ de ] -> CorePNG, LHA -> LZH (LHA), TAK (Tom's lossless Audio Kompressor) -> TAK.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/lossless-compression-algorithm.md: 2.
+- Left for you in the Inbox: 27 (19 unsure, 7 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

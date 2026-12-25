@@ -153,6 +153,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:57 UTC",
    "why": "Perl blog engine; mainly CGI, static mode unclear."
+  },
+  {
+   "first_why": "Perl blog engine; static and dynamic modes",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Perl blog engine; mainly CGI, static mode unclear."
   }
  ],
  "CMS.js": [
@@ -408,6 +418,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:57 UTC",
    "why": "Unknown project; only a curated list entry, no confirming source"
+  },
+  {
+   "first_why": "Unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Unknown project; only a curated list entry, no confirming source"
   }
  ],
  "Fansoro": [
@@ -462,6 +482,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:57 UTC",
    "why": "Unknown project; Wikipedia hit is an unrelated namesake"
+  },
+  {
+   "first_why": "Unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Unknown project; Wikipedia hit is an unrelated namesake"
   }
  ],
  "Forester": [
@@ -495,6 +525,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:57 UTC",
    "why": "Unknown project; Wikipedia hit is a given name"
+  },
+  {
+   "first_why": "Unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Unknown project; Wikipedia hit is a given name"
   }
  ],
  "Genesis": [
@@ -506,6 +546,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
    "verdict": "unsure",
    "when": "2026-12-23 03:57 UTC",
+   "why": "Ambiguous name; cannot confirm this generator"
+  },
+  {
+   "first_why": "Ambiguous name, unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
    "why": "Ambiguous name; cannot confirm this generator"
   }
  ],
@@ -539,6 +589,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
    "verdict": "unsure",
    "when": "2026-12-23 03:57 UTC",
+   "why": "Unknown project; Wikipedia hit is physics"
+  },
+  {
+   "first_why": "Unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
    "why": "Unknown project; Wikipedia hit is physics"
   }
  ],
@@ -642,6 +702,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:57 UTC",
    "why": "Unknown project; Wikipedia hit is a disambiguation page"
+  },
+  {
+   "first_why": "Unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Unknown project; Wikipedia hit is a disambiguation page"
   }
  ],
  "Jott": [
@@ -653,6 +723,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
    "verdict": "unsure",
    "when": "2026-12-23 03:57 UTC",
+   "why": "Unknown project; Wikipedia hit is an unrelated speech service"
+  },
+  {
+   "first_why": "Unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
    "why": "Unknown project; Wikipedia hit is an unrelated speech service"
   }
  ],
@@ -675,6 +755,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:57 UTC",
    "why": "Unknown project; cannot confirm"
+  },
+  {
+   "first_why": "Unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Unknown project; cannot confirm"
   }
  ],
  "Kerouac": [
@@ -696,6 +786,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:57 UTC",
    "why": "Unknown project; cannot confirm"
+  },
+  {
+   "first_why": "Unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Unknown project; cannot confirm"
   }
  ],
  "Letterpress": [
@@ -707,6 +807,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
    "verdict": "unsure",
    "when": "2026-12-23 03:57 UTC",
+   "why": "Possibly a Python static blog generator; cannot confirm"
+  },
+  {
+   "first_why": "Unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
    "why": "Possibly a Python static blog generator; cannot confirm"
   }
  ],
@@ -767,6 +877,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
    "verdict": "unsure",
    "when": "2026-12-23 03:57 UTC",
+   "why": "Unknown project; cannot confirm"
+  },
+  {
+   "first_why": "Unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
    "why": "Unknown project; cannot confirm"
   }
  ],
@@ -873,6 +993,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:57 UTC",
    "why": "Mod.js may be a front-end build tool rather than a generator."
+  },
+  {
+   "first_why": "Possibly a build tool, not an SSG.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Mod.js may be a front-end build tool rather than a generator."
   }
  ],
  "Movable Type": [
@@ -891,6 +1021,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
    "verdict": "alias",
    "when": "2026-12-23 03:57 UTC",
+   "why": "Muse is the short name of Emacs Muse."
+  },
+  {
+   "of": "Emacs Muse",
+   "outcome": "aliased to Emacs Muse",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:22 UTC",
    "why": "Muse is the short name of Emacs Muse."
   }
  ],
@@ -1005,6 +1143,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
    "verdict": "unsure",
    "when": "2026-12-23 03:57 UTC",
+   "why": "Org-mode's publish module; unclear it counts as a standalone named generator."
+  },
+  {
+   "first_why": "org-publish is an Emacs Org feature, not clearly a named generator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
    "why": "Org-mode's publish module; unclear it counts as a standalone named generator."
   }
  ],
@@ -1159,6 +1307,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:57 UTC",
    "why": "Static gallery app driven by JSON and JavaScript, not HTML pages."
+  },
+  {
+   "first_why": "PhotoFloat is a web photo gallery generating JSON; not clearly an SSG.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Static gallery app driven by JSON and JavaScript, not HTML pages."
   }
  ],
  "Phrozn": [
@@ -1212,6 +1370,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
    "verdict": "unsure",
    "when": "2026-12-23 03:57 UTC",
+   "why": "Mainly a CGI blog engine with an optional static render mode."
+  },
+  {
+   "first_why": "Blog engine with a static rendering mode; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
    "why": "Mainly a CGI blog engine with an optional static render mode."
   }
  ],
@@ -1502,6 +1670,14 @@
    "verdict": "alias",
    "when": "2026-12-23 03:57 UTC",
    "why": "Successor or fork of the Ruby generator StaticMatic."
+  },
+  {
+   "of": "StaticMatic",
+   "outcome": "aliased to StaticMatic",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Successor or fork of the Ruby generator StaticMatic."
   }
  ],
  "StaticVolt": [
@@ -1636,6 +1812,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:57 UTC",
    "why": "Umi/UmiJS is a React framework with static export; listed on jamstack generators."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes."
   }
  ],
  "Vee": [
@@ -1821,6 +2004,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
    "verdict": "unsure",
    "when": "2026-12-23 03:57 UTC",
+   "why": "Several projects share this name; cannot verify which one."
+  },
+  {
+   "first_why": "blogit is obscure; unclear which project and whether static.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
    "why": "Several projects share this name; cannot verify which one."
   }
  ],
@@ -2116,6 +2309,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Umi (UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.)",
    "verdict": "alias",
    "when": "2026-12-23 03:57 UTC",
+   "why": "ox-publish is the Org export library behind org-publish"
+  },
+  {
+   "of": "org-publish",
+   "outcome": "aliased to org-publish",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:22 UTC",
    "why": "ox-publish is the Org export library behind org-publish"
   }
  ],

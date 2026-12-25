@@ -1,5 +1,7 @@
 # Works on my machine, krillion-style: a re-pick of all 222 approved categories
 
+**Applied 2026-12-24 (owner):** the 100 ticked items and the 31 dropped picks are in the bank (`scripts/bank/apply-womm-sheet.py`). The 15 unticked ones in section 3 were left as they are: tick one and rerun the script to add it.
+
 **107 of 222 approved categories have no Works on my machine in this revision, on purpose** (31 of them drop the pick they have now; the list is at the end). 115 have picks, 12 of them more than one (128 picks in all): 30 keep today's pick with a new quip, 13 promote an answer already in the bank, 84 are answers the bank does not have (puns and gotchas), and 1 is a real answer the bank is missing.
 
 The rule this follows (owner, 2026-12-08, from krillion's real Too Clever picks: Jensen Huang, Human, Dr Pepper): a pick is what a player types **to be cute**: a pun, a gotcha, a joke answer or the "obscure" pick everyone reaches for. Never a pick that rewards knowing the field (futex, PAQ, bhyve). As many per prompt as are equally good (owner, 2026-12-08: bogosort and sleep sort), none where nothing is funny, and every pick has a quip aimed at the player. Puns that aren't members (Dr Pepper) are allowed but owner-picked only.

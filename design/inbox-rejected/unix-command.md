@@ -203,3 +203,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-23, taken out of play by accepted-audit.py
 
 - fort77 — POSIX Fortran compiler; scope excludes compilers (only cc ruled in)
+
+## 2026-12-25
+
+- Speak (suggested: heisenbug) — the precision check: The source is a disambiguation page, and 'Speak (Unix)' is described only as a 'Unix utility', which is too vague to confirm. I am unsure that a standard speak command exists in a POSIX, GNU, util-linux or BSD toolset, so it is rejected.
+- mail.local (suggested: heisenbug) — the precision check: An MDA invoked by the mail transfer agent (sendmail) to deliver mail, not a command a user runs from a shell. Treated as part of the mail daemon machinery, which the spec places out of scope.

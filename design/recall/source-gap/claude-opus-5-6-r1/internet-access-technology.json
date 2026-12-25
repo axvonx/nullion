@@ -1,0 +1,677 @@
+{
+ "cid": "internet-access-technology",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "2G/3G/4G mobile data standards and air interfaces",
+   "why": "The mobile category is mostly concepts, operators and generations, while the individual standards sit in per-generation subcategories that were not harvested.",
+   "answers": [
+    {
+     "name": "EDGE",
+     "aliases": [
+      "Enhanced Data rates for GSM Evolution",
+      "EGPRS",
+      "2.75G"
+     ]
+    },
+    {
+     "name": "EV-DO",
+     "aliases": [
+      "EVDO",
+      "1xEV-DO",
+      "Evolution-Data Optimized",
+      "CDMA2000 EV-DO"
+     ]
+    },
+    {
+     "name": "UMTS",
+     "aliases": [
+      "Universal Mobile Telecommunications System",
+      "W-CDMA",
+      "WCDMA"
+     ]
+    },
+    {
+     "name": "CDMA2000",
+     "aliases": [
+      "1xRTT",
+      "CDMA2000 1x",
+      "CDMA 1x"
+     ]
+    },
+    {
+     "name": "HSPA+",
+     "aliases": [
+      "Evolved HSPA",
+      "HSPA Plus",
+      "DC-HSPA+"
+     ]
+    },
+    {
+     "name": "HSDPA",
+     "aliases": [
+      "High Speed Downlink Packet Access",
+      "3.5G"
+     ]
+    },
+    {
+     "name": "TD-SCDMA",
+     "aliases": [
+      "UTRA-TDD LCR"
+     ]
+    },
+    {
+     "name": "LTE Advanced",
+     "aliases": [
+      "LTE-A",
+      "LTE+",
+      "4G+"
+     ]
+    },
+    {
+     "name": "HSCSD",
+     "aliases": [
+      "High-Speed Circuit-Switched Data"
+     ]
+    },
+    {
+     "name": "5G NR",
+     "aliases": [
+      "5G New Radio",
+      "New Radio"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:3GPP standards",
+     "path": "",
+     "why": "GSM to 5G family standards"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile telecommunications standards",
+     "path": "",
+     "why": "includes the CDMA branch"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_mobile_phone_standards",
+     "path": "",
+     "why": "tabulates standards by generation"
+    }
+   ]
+  },
+  {
+   "kind": "Passive optical network generations",
+   "why": "The fibre category is organised by premises deployment and providers, and the G Series list tends to use Recommendation numbers rather than the PON names people type.",
+   "answers": [
+    {
+     "name": "XGS-PON",
+     "aliases": [
+      "XGSPON",
+      "G.9807.1",
+      "10G symmetric PON"
+     ]
+    },
+    {
+     "name": "EPON",
+     "aliases": [
+      "Ethernet PON",
+      "GEPON",
+      "Ethernet passive optical network"
+     ]
+    },
+    {
+     "name": "10G-EPON",
+     "aliases": [
+      "10GEPON",
+      "10 Gigabit EPON",
+      "802.3av"
+     ]
+    },
+    {
+     "name": "XG-PON",
+     "aliases": [
+      "10G-PON",
+      "G.987"
+     ]
+    },
+    {
+     "name": "NG-PON2",
+     "aliases": [
+      "NGPON2",
+      "TWDM-PON",
+      "G.989"
+     ]
+    },
+    {
+     "name": "BPON",
+     "aliases": [
+      "Broadband PON",
+      "G.983"
+     ]
+    },
+    {
+     "name": "APON",
+     "aliases": [
+      "ATM PON",
+      "ATM passive optical network"
+     ]
+    },
+    {
+     "name": "50G-PON",
+     "aliases": [
+      "50G PON",
+      "G.9804",
+      "Higher Speed PON"
+     ]
+    },
+    {
+     "name": "WDM-PON",
+     "aliases": [
+      "Wavelength division multiplexing PON"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Passive_optical_network",
+     "path": "",
+     "why": "covers the PON generations"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Fiber-optic communications",
+     "path": "",
+     "why": "holds PON standard articles"
+    }
+   ]
+  },
+  {
+   "kind": "Fixed wireless and wireless broadband systems",
+   "why": "Vendor, regional and IEEE 802 wireless access systems are filed under wireless networking or metropolitan networks, not under internet access.",
+   "answers": [
+    {
+     "name": "LMDS",
+     "aliases": [
+      "Local Multipoint Distribution Service"
+     ]
+    },
+    {
+     "name": "MMDS",
+     "aliases": [
+      "Multichannel Multipoint Distribution Service",
+      "wireless cable"
+     ]
+    },
+    {
+     "name": "WiBro",
+     "aliases": [
+      "Wireless Broadband",
+      "Mobile WiMAX Korea"
+     ]
+    },
+    {
+     "name": "iBurst",
+     "aliases": [
+      "HC-SDMA",
+      "High Capacity Spatial Division Multiple Access"
+     ]
+    },
+    {
+     "name": "Flash-OFDM",
+     "aliases": [
+      "Flash OFDM",
+      "F-OFDM"
+     ]
+    },
+    {
+     "name": "HiperMAN",
+     "aliases": [
+      "High Performance Radio Metropolitan Area Network"
+     ]
+    },
+    {
+     "name": "Motorola Canopy",
+     "aliases": [
+      "Canopy",
+      "Cambium Canopy"
+     ]
+    },
+    {
+     "name": "White space internet",
+     "aliases": [
+      "TV white space",
+      "TVWS",
+      "Super Wi-Fi",
+      "802.22"
+     ]
+    },
+    {
+     "name": "corDECT",
+     "aliases": [
+      "cor DECT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Wireless_broadband",
+     "path": "",
+     "why": "surveys wireless broadband systems"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Metropolitan area networks",
+     "path": "",
+     "why": "metro wireless access standards"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Wireless networking standards",
+     "path": "",
+     "why": "IEEE and ETSI wireless systems"
+    }
+   ]
+  },
+  {
+   "kind": "Leased lines and business data circuits",
+   "why": "The sources lean towards consumer broadband, while carrier circuits for businesses are classed as digital transmission or wide area networking.",
+   "answers": [
+    {
+     "name": "Leased line",
+     "aliases": [
+      "dedicated line",
+      "private line",
+      "dedicated internet access"
+     ]
+    },
+    {
+     "name": "T1",
+     "aliases": [
+      "T-1",
+      "DS1",
+      "T1 line"
+     ]
+    },
+    {
+     "name": "T3",
+     "aliases": [
+      "T-3",
+      "DS3",
+      "T3 line"
+     ]
+    },
+    {
+     "name": "E1",
+     "aliases": [
+      "E-1",
+      "E1 line"
+     ]
+    },
+    {
+     "name": "E3",
+     "aliases": [
+      "E-3",
+      "E3 line"
+     ]
+    },
+    {
+     "name": "Frame Relay",
+     "aliases": [
+      "frame-relay"
+     ]
+    },
+    {
+     "name": "ATM",
+     "aliases": [
+      "Asynchronous Transfer Mode"
+     ]
+    },
+    {
+     "name": "SMDS",
+     "aliases": [
+      "Switched Multi-megabit Data Service"
+     ]
+    },
+    {
+     "name": "Switched 56",
+     "aliases": [
+      "Switched-56",
+      "SW56"
+     ]
+    },
+    {
+     "name": "Fractional T1",
+     "aliases": [
+      "FT1",
+      "fractional T-1"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Internet_access",
+     "path": "",
+     "why": "lists leased lines, ATM and Frame Relay"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
+     "path": "",
+     "why": "tabulates circuit types"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "defines 1990s circuit services"
+    }
+   ]
+  },
+  {
+   "kind": "Satellite and high-altitude services by name",
+   "why": "New constellations, older mobile satellite data services and balloon or drone projects are often filed under spacecraft, operators or aircraft.",
+   "answers": [
+    {
+     "name": "Amazon Leo",
+     "aliases": [
+      "Project Kuiper",
+      "Kuiper",
+      "Amazon Kuiper"
+     ]
+    },
+    {
+     "name": "OneWeb",
+     "aliases": [
+      "Eutelsat OneWeb",
+      "One Web"
+     ]
+    },
+    {
+     "name": "BGAN",
+     "aliases": [
+      "Broadband Global Area Network",
+      "Inmarsat BGAN"
+     ]
+    },
+    {
+     "name": "Iridium Certus",
+     "aliases": [
+      "Certus"
+     ]
+    },
+    {
+     "name": "Teledesic",
+     "aliases": []
+    },
+    {
+     "name": "O3b",
+     "aliases": [
+      "O3b mPOWER",
+      "Other 3 Billion"
+     ]
+    },
+    {
+     "name": "Facebook Aquila",
+     "aliases": [
+      "Aquila",
+      "Aquila drone"
+     ]
+    },
+    {
+     "name": "High-altitude platform station",
+     "aliases": [
+      "HAPS",
+      "high-altitude platform",
+      "atmospheric satellite"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Satellite_internet_constellation",
+     "path": "",
+     "why": "lists constellations"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Communications satellite constellations",
+     "path": "",
+     "why": "constellations filed as spacecraft"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:High-altitude platform stations",
+     "path": "",
+     "why": "balloon and drone access"
+    }
+   ]
+  },
+  {
+   "kind": "Access over power lines, coax and light",
+   "why": "Technologies defined by an unusual medium are categorised by that medium, not as internet access.",
+   "answers": [
+    {
+     "name": "Broadband over power lines",
+     "aliases": [
+      "BPL",
+      "power line internet",
+      "powerline broadband",
+      "PLC"
+     ]
+    },
+    {
+     "name": "Free-space optical communication",
+     "aliases": [
+      "FSO",
+      "free space optics",
+      "laser internet"
+     ]
+    },
+    {
+     "name": "Project Taara",
+     "aliases": [
+      "Taara",
+      "Google Taara"
+     ]
+    },
+    {
+     "name": "Li-Fi",
+     "aliases": [
+      "LiFi",
+      "light fidelity"
+     ]
+    },
+    {
+     "name": "MoCA Access",
+     "aliases": [
+      "MoCA",
+      "Multimedia over Coax Alliance"
+     ]
+    },
+    {
+     "name": "Ethernet over coax",
+     "aliases": [
+      "EoC",
+      "Ethernet over coaxial"
+     ]
+    },
+    {
+     "name": "RFoG",
+     "aliases": [
+      "Radio Frequency over Glass",
+      "RF over glass"
+     ]
+    },
+    {
+     "name": "EPoC",
+     "aliases": [
+      "EPON Protocol over Coax"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Power-line communication",
+     "path": "",
+     "why": "power line access"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Last_mile_(telecommunications)",
+     "path": "",
+     "why": "surveys last-mile media"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Free-space_optical_communication",
+     "path": "",
+     "why": "optical links and projects"
+    }
+   ]
+  },
+  {
+   "kind": "Dial-up modem standards",
+   "why": "Modem standards are ITU-T V Series or vendor schemes, and only the G Series was harvested.",
+   "answers": [
+    {
+     "name": "V.90",
+     "aliases": [
+      "V90",
+      "V.90 dial-up"
+     ]
+    },
+    {
+     "name": "V.92",
+     "aliases": [
+      "V92",
+      "V.92 dial-up"
+     ]
+    },
+    {
+     "name": "V.34",
+     "aliases": [
+      "V34",
+      "33.6k dial-up",
+      "28.8k dial-up"
+     ]
+    },
+    {
+     "name": "V.32bis",
+     "aliases": [
+      "V.32 bis",
+      "14.4k dial-up"
+     ]
+    },
+    {
+     "name": "K56flex",
+     "aliases": [
+      "K56 flex",
+      "KFlex"
+     ]
+    },
+    {
+     "name": "X2",
+     "aliases": [
+      "USRobotics X2",
+      "x2 modem"
+     ]
+    },
+    {
+     "name": "V.22bis",
+     "aliases": [
+      "V.22 bis",
+      "2400 baud dial-up"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:ITU-T V Series Recommendations",
+     "path": "",
+     "why": "lists V-series standards"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
+     "path": "",
+     "why": "table of modem standards"
+    }
+   ]
+  },
+  {
+   "kind": "Low-power and IoT cellular access",
+   "why": "These recent machine-type access networks are filed under Internet of things or LPWAN rather than consumer internet access.",
+   "answers": [
+    {
+     "name": "NB-IoT",
+     "aliases": [
+      "Narrowband IoT",
+      "LTE Cat NB1"
+     ]
+    },
+    {
+     "name": "LTE-M",
+     "aliases": [
+      "LTE Cat M1",
+      "eMTC",
+      "Cat-M1"
+     ]
+    },
+    {
+     "name": "5G RedCap",
+     "aliases": [
+      "RedCap",
+      "NR-Light",
+      "Reduced Capability"
+     ]
+    },
+    {
+     "name": "EC-GSM-IoT",
+     "aliases": [
+      "EC-GSM",
+      "Extended Coverage GSM IoT"
+     ]
+    },
+    {
+     "name": "LoRaWAN",
+     "aliases": [
+      "LoRa",
+      "Long Range WAN"
+     ]
+    },
+    {
+     "name": "Sigfox",
+     "aliases": [
+      "Sigfox 0G",
+      "0G network"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Low-power_wide-area_network",
+     "path": "",
+     "why": "lists LPWAN technologies"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:LPWAN",
+     "path": "",
+     "why": "groups LPWAN articles"
+    }
+   ]
+  }
+ ]
+}

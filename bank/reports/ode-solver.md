@@ -219,3 +219,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/ode-solver.md: 2.
 - Left for you in the Inbox: 28 (19 unsure, 0 proposed aliases, 9 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-25 05:11 UTC (Sonnet; its 0 unsure to Opus, which answered 0; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (7): Heun's method (second order) -> Heun's method, ode23 (Bogacki–Shampine) -> ode23, ode45 (Dormand–Prince) -> ode45, ode23 (Bogacki–Shampine BS3) -> ode23, ode23t (trapezoidal rule) -> ode23t, BridgeDiffEq.jl -> BridgeDiffEq, QuDiffEq.jl -> QuDiffEq.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/ode-solver.md: 6.
+- Left for you in the Inbox: 15 (11 unsure, 0 proposed aliases, 4 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

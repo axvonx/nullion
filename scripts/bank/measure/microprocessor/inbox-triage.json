@@ -51,6 +51,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:14 UTC",
    "why": "Fairchild 9440 Microflame, a single-chip Nova-compatible CPU"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: A bare part number (Fairchild 9440, a Data General Nova-on-chip), with no article and no other name. Part numbers alone are out under the scope spec, and a bare number is too generic to accept."
   }
  ],
  "A100/A110": [
@@ -96,6 +103,14 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 0 more flagged); flagged (stayed in the Inbox): Nvidia Tegra X1 (Tegra X1 is a SoC (Cortex-A57/A53 plus Maxwell GPU) product name; the scope's SoC rule allows application-class CPU SoCs, but the evidence lines are 'None' and the Wikipedia article is the generic Tegra, so existence as a CPU chip answer is unclear; it is an SoC brand-line part, so reject.); Snapdragon 8 Gen 2 (A mobile SoC marketing name/SKU line (SM8550), not a CPU design; SoC marketing name, out per scope.); AMD Élan (Élan (Am386SC/Élan SC400 etc.) is an embedded microcontroller/SoC family, and the evidence lists it on Athlon XP page; a product line, not a clear single CPU chip. Reject.); MediaTek Helio X20 (A smartphone SoC product/SKU name, a part number rather than a named processor design; the scope excludes part numbers and SKUs.); Loongson 3A5000 (Part-number style SKU of the Loongson 3 family (a LoongArch quad-core CPU); it is a specific chip, but the scope excludes part numbers and SKUs, so it is not an entry on its own.)",
    "verdict": "alias",
    "when": "2026-12-23 02:14 UTC",
+   "why": "Model numbers of the Stealey processor"
+  },
+  {
+   "of": "Intel Stealey",
+   "outcome": "aliased to Stealey",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Model numbers of the Stealey processor"
   }
  ],
@@ -212,6 +227,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:14 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:17 UTC",
+   "why": ""
   }
  ],
  "AMD EPYC 7003 series (Milan)": [
@@ -241,6 +263,13 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 0 more flagged); flagged (stayed in the Inbox): Nvidia Tegra X1 (Tegra X1 is a SoC (Cortex-A57/A53 plus Maxwell GPU) product name; the scope's SoC rule allows application-class CPU SoCs, but the evidence lines are 'None' and the Wikipedia article is the generic Tegra, so existence as a CPU chip answer is unclear; it is an SoC brand-line part, so reject.); Snapdragon 8 Gen 2 (A mobile SoC marketing name/SKU line (SM8550), not a CPU design; SoC marketing name, out per scope.); AMD Élan (Élan (Am386SC/Élan SC400 etc.) is an embedded microcontroller/SoC family, and the evidence lists it on Athlon XP page; a product line, not a clear single CPU chip. Reject.); MediaTek Helio X20 (A smartphone SoC product/SKU name, a part number rather than a named processor design; the scope excludes part numbers and SKUs.); Loongson 3A5000 (Part-number style SKU of the Loongson 3 family (a LoongArch quad-core CPU); it is a specific chip, but the scope excludes part numbers and SKUs, so it is not an entry on its own.)",
    "verdict": "not asked",
    "when": "2026-12-23 02:14 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:17 UTC",
    "why": ""
   }
  ],
@@ -272,6 +301,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:14 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:17 UTC",
+   "why": ""
   }
  ],
  "AMD EPYC 9004 series (Genoa)": [
@@ -301,6 +337,13 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 0 more flagged); flagged (stayed in the Inbox): Nvidia Tegra X1 (Tegra X1 is a SoC (Cortex-A57/A53 plus Maxwell GPU) product name; the scope's SoC rule allows application-class CPU SoCs, but the evidence lines are 'None' and the Wikipedia article is the generic Tegra, so existence as a CPU chip answer is unclear; it is an SoC brand-line part, so reject.); Snapdragon 8 Gen 2 (A mobile SoC marketing name/SKU line (SM8550), not a CPU design; SoC marketing name, out per scope.); AMD Élan (Élan (Am386SC/Élan SC400 etc.) is an embedded microcontroller/SoC family, and the evidence lists it on Athlon XP page; a product line, not a clear single CPU chip. Reject.); MediaTek Helio X20 (A smartphone SoC product/SKU name, a part number rather than a named processor design; the scope excludes part numbers and SKUs.); Loongson 3A5000 (Part-number style SKU of the Loongson 3 family (a LoongArch quad-core CPU); it is a specific chip, but the scope excludes part numbers and SKUs, so it is not an entry on its own.)",
    "verdict": "not asked",
    "when": "2026-12-23 02:14 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:17 UTC",
    "why": ""
   }
  ],
@@ -332,6 +375,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:14 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:17 UTC",
+   "why": ""
   }
  ],
  "AMD EPYC 9005 series (Turin)": [
@@ -361,6 +411,13 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 0 more flagged); flagged (stayed in the Inbox): Nvidia Tegra X1 (Tegra X1 is a SoC (Cortex-A57/A53 plus Maxwell GPU) product name; the scope's SoC rule allows application-class CPU SoCs, but the evidence lines are 'None' and the Wikipedia article is the generic Tegra, so existence as a CPU chip answer is unclear; it is an SoC brand-line part, so reject.); Snapdragon 8 Gen 2 (A mobile SoC marketing name/SKU line (SM8550), not a CPU design; SoC marketing name, out per scope.); AMD Élan (Élan (Am386SC/Élan SC400 etc.) is an embedded microcontroller/SoC family, and the evidence lists it on Athlon XP page; a product line, not a clear single CPU chip. Reject.); MediaTek Helio X20 (A smartphone SoC product/SKU name, a part number rather than a named processor design; the scope excludes part numbers and SKUs.); Loongson 3A5000 (Part-number style SKU of the Loongson 3 family (a LoongArch quad-core CPU); it is a specific chip, but the scope excludes part numbers and SKUs, so it is not an entry on its own.)",
    "verdict": "not asked",
    "when": "2026-12-23 02:14 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:17 UTC",
    "why": ""
   }
  ],
@@ -407,6 +464,17 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 0 more flagged); flagged (stayed in the Inbox): Nvidia Tegra X1 (Tegra X1 is a SoC (Cortex-A57/A53 plus Maxwell GPU) product name; the scope's SoC rule allows application-class CPU SoCs, but the evidence lines are 'None' and the Wikipedia article is the generic Tegra, so existence as a CPU chip answer is unclear; it is an SoC brand-line part, so reject.); Snapdragon 8 Gen 2 (A mobile SoC marketing name/SKU line (SM8550), not a CPU design; SoC marketing name, out per scope.); AMD Élan (Élan (Am386SC/Élan SC400 etc.) is an embedded microcontroller/SoC family, and the evidence lists it on Athlon XP page; a product line, not a clear single CPU chip. Reject.); MediaTek Helio X20 (A smartphone SoC product/SKU name, a part number rather than a named processor design; the scope excludes part numbers and SKUs.); Loongson 3A5000 (Part-number style SKU of the Loongson 3 family (a LoongArch quad-core CPU); it is a specific chip, but the scope excludes part numbers and SKUs, so it is not an entry on its own.)",
    "verdict": "alias",
    "when": "2026-12-23 02:14 UTC",
+   "why": "Dense Zen 5c variant of Turin"
+  },
+  {
+   "first_why": "Zen 5c-based Epyc variant; unclear if a separate design or a brand line.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "AMD Turin",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Dense Zen 5c variant of Turin"
   }
  ],
@@ -465,6 +533,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:14 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:17 UTC",
+   "why": ""
   }
  ],
  "AMD K10 series APUs": [
@@ -519,6 +594,17 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 0 more flagged); flagged (stayed in the Inbox): Nvidia Tegra X1 (Tegra X1 is a SoC (Cortex-A57/A53 plus Maxwell GPU) product name; the scope's SoC rule allows application-class CPU SoCs, but the evidence lines are 'None' and the Wikipedia article is the generic Tegra, so existence as a CPU chip answer is unclear; it is an SoC brand-line part, so reject.); Snapdragon 8 Gen 2 (A mobile SoC marketing name/SKU line (SM8550), not a CPU design; SoC marketing name, out per scope.); AMD Élan (Élan (Am386SC/Élan SC400 etc.) is an embedded microcontroller/SoC family, and the evidence lists it on Athlon XP page; a product line, not a clear single CPU chip. Reject.); MediaTek Helio X20 (A smartphone SoC product/SKU name, a part number rather than a named processor design; the scope excludes part numbers and SKUs.); Loongson 3A5000 (Part-number style SKU of the Loongson 3 family (a LoongArch quad-core CPU); it is a specific chip, but the scope excludes part numbers and SKUs, so it is not an entry on its own.)",
    "verdict": "alias",
    "when": "2026-12-23 02:14 UTC",
+   "why": "List heading for the K10 microarchitecture"
+  },
+  {
+   "first_why": "Heading for K10 family; K10 may be an answer, unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "AMD K10",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
    "why": "List heading for the K10 microarchitecture"
   }
  ],
@@ -608,6 +694,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:14 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:17 UTC",
+   "why": ""
   }
  ],
  "AMD Ryzen 6000 series (Rembrandt)": [
@@ -637,6 +730,13 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 0 more flagged); flagged (stayed in the Inbox): Nvidia Tegra X1 (Tegra X1 is a SoC (Cortex-A57/A53 plus Maxwell GPU) product name; the scope's SoC rule allows application-class CPU SoCs, but the evidence lines are 'None' and the Wikipedia article is the generic Tegra, so existence as a CPU chip answer is unclear; it is an SoC brand-line part, so reject.); Snapdragon 8 Gen 2 (A mobile SoC marketing name/SKU line (SM8550), not a CPU design; SoC marketing name, out per scope.); AMD Élan (Élan (Am386SC/Élan SC400 etc.) is an embedded microcontroller/SoC family, and the evidence lists it on Athlon XP page; a product line, not a clear single CPU chip. Reject.); MediaTek Helio X20 (A smartphone SoC product/SKU name, a part number rather than a named processor design; the scope excludes part numbers and SKUs.); Loongson 3A5000 (Part-number style SKU of the Loongson 3 family (a LoongArch quad-core CPU); it is a specific chip, but the scope excludes part numbers and SKUs, so it is not an entry on its own.)",
    "verdict": "not asked",
    "when": "2026-12-23 02:14 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:17 UTC",
    "why": ""
   }
  ],
@@ -668,6 +768,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:14 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:17 UTC",
+   "why": ""
   }
  ],
  "AMD Ryzen 8040/8045 series (Hawk Point)": [
@@ -697,6 +804,13 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 0 more flagged); flagged (stayed in the Inbox): Nvidia Tegra X1 (Tegra X1 is a SoC (Cortex-A57/A53 plus Maxwell GPU) product name; the scope's SoC rule allows application-class CPU SoCs, but the evidence lines are 'None' and the Wikipedia article is the generic Tegra, so existence as a CPU chip answer is unclear; it is an SoC brand-line part, so reject.); Snapdragon 8 Gen 2 (A mobile SoC marketing name/SKU line (SM8550), not a CPU design; SoC marketing name, out per scope.); AMD Élan (Élan (Am386SC/Élan SC400 etc.) is an embedded microcontroller/SoC family, and the evidence lists it on Athlon XP page; a product line, not a clear single CPU chip. Reject.); MediaTek Helio X20 (A smartphone SoC product/SKU name, a part number rather than a named processor design; the scope excludes part numbers and SKUs.); Loongson 3A5000 (Part-number style SKU of the Loongson 3 family (a LoongArch quad-core CPU); it is a specific chip, but the scope excludes part numbers and SKUs, so it is not an entry on its own.)",
    "verdict": "not asked",
    "when": "2026-12-23 02:14 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:17 UTC",
    "why": ""
   }
  ],
@@ -728,6 +842,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:14 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:17 UTC",
+   "why": ""
   }
  ],
  "AMD Ryzen AI 300 series (Strix Point)": [
@@ -757,6 +878,13 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 0 more flagged); flagged (stayed in the Inbox): Nvidia Tegra X1 (Tegra X1 is a SoC (Cortex-A57/A53 plus Maxwell GPU) product name; the scope's SoC rule allows application-class CPU SoCs, but the evidence lines are 'None' and the Wikipedia article is the generic Tegra, so existence as a CPU chip answer is unclear; it is an SoC brand-line part, so reject.); Snapdragon 8 Gen 2 (A mobile SoC marketing name/SKU line (SM8550), not a CPU design; SoC marketing name, out per scope.); AMD Élan (Élan (Am386SC/Élan SC400 etc.) is an embedded microcontroller/SoC family, and the evidence lists it on Athlon XP page; a product line, not a clear single CPU chip. Reject.); MediaTek Helio X20 (A smartphone SoC product/SKU name, a part number rather than a named processor design; the scope excludes part numbers and SKUs.); Loongson 3A5000 (Part-number style SKU of the Loongson 3 family (a LoongArch quad-core CPU); it is a specific chip, but the scope excludes part numbers and SKUs, so it is not an entry on its own.)",
    "verdict": "not asked",
    "when": "2026-12-23 02:14 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:17 UTC",
    "why": ""
   }
  ],
@@ -863,6 +991,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:14 UTC",
    "why": "Am5x86-core embedded x86 chip family, no on-chip flash; application-class CPU counts"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: Élan (Am386SC/Élan SC400 etc.) is an embedded microcontroller/SoC family, and the evidence lists it on Athlon XP page; a product line, not a clear single CPU chip. Reject."
   }
  ],
  "ARM Cortex-A57": [
@@ -903,6 +1038,17 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 0 more flagged); flagged (stayed in the Inbox): Nvidia Tegra X1 (Tegra X1 is a SoC (Cortex-A57/A53 plus Maxwell GPU) product name; the scope's SoC rule allows application-class CPU SoCs, but the evidence lines are 'None' and the Wikipedia article is the generic Tegra, so existence as a CPU chip answer is unclear; it is an SoC brand-line part, so reject.); Snapdragon 8 Gen 2 (A mobile SoC marketing name/SKU line (SM8550), not a CPU design; SoC marketing name, out per scope.); AMD Élan (Élan (Am386SC/Élan SC400 etc.) is an embedded microcontroller/SoC family, and the evidence lists it on Athlon XP page; a product line, not a clear single CPU chip. Reject.); MediaTek Helio X20 (A smartphone SoC product/SKU name, a part number rather than a named processor design; the scope excludes part numbers and SKUs.); Loongson 3A5000 (Part-number style SKU of the Loongson 3 family (a LoongArch quad-core CPU); it is a specific chip, but the scope excludes part numbers and SKUs, so it is not an entry on its own.)",
    "verdict": "alias",
    "when": "2026-12-23 02:14 UTC",
+   "why": "MPCore is Arm's multicore configuration name for the Cortex-A7 core."
+  },
+  {
+   "first_why": "MPCore variant of Cortex-A7; unclear if separate answer or alias.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "ARM Cortex-A7",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
    "why": "MPCore is Arm's multicore configuration name for the Cortex-A7 core."
   }
  ],
@@ -1032,6 +1178,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:14 UTC",
    "why": "Low-cost shrink variant of the 21066 family, not a separate design"
+  },
+  {
+   "of": "Alpha 21066",
+   "outcome": "aliased to Alpha 21066",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Low-cost shrink variant of the 21066 family, not a separate design"
   }
  ],
  "Alpha 21068": [
@@ -1075,6 +1229,14 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 0 more flagged); flagged (stayed in the Inbox): Nvidia Tegra X1 (Tegra X1 is a SoC (Cortex-A57/A53 plus Maxwell GPU) product name; the scope's SoC rule allows application-class CPU SoCs, but the evidence lines are 'None' and the Wikipedia article is the generic Tegra, so existence as a CPU chip answer is unclear; it is an SoC brand-line part, so reject.); Snapdragon 8 Gen 2 (A mobile SoC marketing name/SKU line (SM8550), not a CPU design; SoC marketing name, out per scope.); AMD Élan (Élan (Am386SC/Élan SC400 etc.) is an embedded microcontroller/SoC family, and the evidence lists it on Athlon XP page; a product line, not a clear single CPU chip. Reject.); MediaTek Helio X20 (A smartphone SoC product/SKU name, a part number rather than a named processor design; the scope excludes part numbers and SKUs.); Loongson 3A5000 (Part-number style SKU of the Loongson 3 family (a LoongArch quad-core CPU); it is a specific chip, but the scope excludes part numbers and SKUs, so it is not an entry on its own.)",
    "verdict": "alias",
    "when": "2026-12-23 02:14 UTC",
+   "why": "Variant of 21068/21066A line, same design"
+  },
+  {
+   "of": "Alpha 21068",
+   "outcome": "aliased to Alpha 21068",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Variant of 21068/21066A line, same design"
   }
  ],
@@ -1791,6 +1953,17 @@
    "verdict": "alias",
    "when": "2026-12-23 02:14 UTC",
    "why": "Tablet variant of the Bay Trail design"
+  },
+  {
+   "first_why": "Variant of Bay Trail; Bay Trail itself isn't confirmed in the category.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Bay Trail",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Tablet variant of the Bay Trail design"
   }
  ],
  "CM601": [
@@ -2031,6 +2204,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:14 UTC",
    "why": "Axis CPU chip family that runs Linux"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: ETRAX is a series of Axis embedded SoCs built around the CRIS architecture; an architecture/embedded family, not a single CPU chip, and closer to microcontroller-class."
   }
  ],
  "Elbrus-16S": [
@@ -2467,6 +2647,17 @@
    "verdict": "alias",
    "when": "2026-12-23 02:14 UTC",
    "why": "Combined entry; SH-2 is the main named chip"
+  },
+  {
+   "first_why": "Combined two-chip entry; SuperH is embedded RISC, so microcontroller status is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Hitachi SH-2",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Combined entry; SH-2 is the main named chip"
   }
  ],
  "Honeywell 29KII": [
@@ -2569,6 +2760,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:14 UTC",
    "why": "Clock-doubled version of IBM 486SLC"
+  },
+  {
+   "of": "IBM 486SLC",
+   "outcome": "aliased to IBM 486SLC",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Clock-doubled version of IBM 486SLC"
   }
  ],
  "IBM 486SLC3": [
@@ -2603,6 +2802,14 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 0 more flagged); flagged (stayed in the Inbox): Nvidia Tegra X1 (Tegra X1 is a SoC (Cortex-A57/A53 plus Maxwell GPU) product name; the scope's SoC rule allows application-class CPU SoCs, but the evidence lines are 'None' and the Wikipedia article is the generic Tegra, so existence as a CPU chip answer is unclear; it is an SoC brand-line part, so reject.); Snapdragon 8 Gen 2 (A mobile SoC marketing name/SKU line (SM8550), not a CPU design; SoC marketing name, out per scope.); AMD Élan (Élan (Am386SC/Élan SC400 etc.) is an embedded microcontroller/SoC family, and the evidence lists it on Athlon XP page; a product line, not a clear single CPU chip. Reject.); MediaTek Helio X20 (A smartphone SoC product/SKU name, a part number rather than a named processor design; the scope excludes part numbers and SKUs.); Loongson 3A5000 (Part-number style SKU of the Loongson 3 family (a LoongArch quad-core CPU); it is a specific chip, but the scope excludes part numbers and SKUs, so it is not an entry on its own.)",
    "verdict": "alias",
    "when": "2026-12-23 02:14 UTC",
+   "why": "Clock-tripled version of IBM 486SLC"
+  },
+  {
+   "of": "IBM 486SLC",
+   "outcome": "aliased to IBM 486SLC",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Clock-tripled version of IBM 486SLC"
   }
  ],
@@ -2766,6 +2973,14 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 0 more flagged); flagged (stayed in the Inbox): Nvidia Tegra X1 (Tegra X1 is a SoC (Cortex-A57/A53 plus Maxwell GPU) product name; the scope's SoC rule allows application-class CPU SoCs, but the evidence lines are 'None' and the Wikipedia article is the generic Tegra, so existence as a CPU chip answer is unclear; it is an SoC brand-line part, so reject.); Snapdragon 8 Gen 2 (A mobile SoC marketing name/SKU line (SM8550), not a CPU design; SoC marketing name, out per scope.); AMD Élan (Élan (Am386SC/Élan SC400 etc.) is an embedded microcontroller/SoC family, and the evidence lists it on Athlon XP page; a product line, not a clear single CPU chip. Reject.); MediaTek Helio X20 (A smartphone SoC product/SKU name, a part number rather than a named processor design; the scope excludes part numbers and SKUs.); Loongson 3A5000 (Part-number style SKU of the Loongson 3 family (a LoongArch quad-core CPU); it is a specific chip, but the scope excludes part numbers and SKUs, so it is not an entry on its own.)",
    "verdict": "alias",
    "when": "2026-12-23 02:14 UTC",
+   "why": "3.3 V low-voltage variant of the R4700"
+  },
+  {
+   "of": "R4700",
+   "outcome": "aliased to MIPS R4700",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
    "why": "3.3 V low-voltage variant of the R4700"
   }
  ],
@@ -3201,6 +3416,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:14 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:17 UTC",
+   "why": ""
   }
  ],
  "Intel Centerton": [
@@ -3474,6 +3696,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:14 UTC",
    "why": "Renamed C0 revision of the PXA250"
+  },
+  {
+   "of": "Intel PXA250",
+   "outcome": "aliased to Intel PXA250",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Renamed C0 revision of the PXA250"
   }
  ],
  "Intel PXA260": [
@@ -3521,6 +3751,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:14 UTC",
    "why": "PXA260 variant with stacked memory"
+  },
+  {
+   "of": "Intel PXA260",
+   "outcome": "aliased to Intel PXA260",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "PXA260 variant with stacked memory"
   }
  ],
  "Intel PXA262": [
@@ -3556,6 +3794,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:14 UTC",
    "why": "PXA260 variant with stacked memory"
+  },
+  {
+   "of": "Intel PXA260",
+   "outcome": "aliased to Intel PXA260",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "PXA260 variant with stacked memory"
   }
  ],
  "Intel PXA263": [
@@ -3590,6 +3836,14 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 0 more flagged); flagged (stayed in the Inbox): Nvidia Tegra X1 (Tegra X1 is a SoC (Cortex-A57/A53 plus Maxwell GPU) product name; the scope's SoC rule allows application-class CPU SoCs, but the evidence lines are 'None' and the Wikipedia article is the generic Tegra, so existence as a CPU chip answer is unclear; it is an SoC brand-line part, so reject.); Snapdragon 8 Gen 2 (A mobile SoC marketing name/SKU line (SM8550), not a CPU design; SoC marketing name, out per scope.); AMD Élan (Élan (Am386SC/Élan SC400 etc.) is an embedded microcontroller/SoC family, and the evidence lists it on Athlon XP page; a product line, not a clear single CPU chip. Reject.); MediaTek Helio X20 (A smartphone SoC product/SKU name, a part number rather than a named processor design; the scope excludes part numbers and SKUs.); Loongson 3A5000 (Part-number style SKU of the Loongson 3 family (a LoongArch quad-core CPU); it is a specific chip, but the scope excludes part numbers and SKUs, so it is not an entry on its own.)",
    "verdict": "alias",
    "when": "2026-12-23 02:14 UTC",
+   "why": "PXA260 variant with stacked memory"
+  },
+  {
+   "of": "Intel PXA260",
+   "outcome": "aliased to Intel PXA260",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
    "why": "PXA260 variant with stacked memory"
   }
  ],
@@ -3638,6 +3892,17 @@
    "verdict": "alias",
    "when": "2026-12-23 02:14 UTC",
    "why": "Memory-stacked package variant of the PXA27x XScale processor"
+  },
+  {
+   "first_why": "XScale application SoC; part-number-like",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Intel PXA27x",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Memory-stacked package variant of the PXA27x XScale processor"
   }
  ],
  "Intel PXA272": [
@@ -3672,6 +3937,17 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 0 more flagged); flagged (stayed in the Inbox): Nvidia Tegra X1 (Tegra X1 is a SoC (Cortex-A57/A53 plus Maxwell GPU) product name; the scope's SoC rule allows application-class CPU SoCs, but the evidence lines are 'None' and the Wikipedia article is the generic Tegra, so existence as a CPU chip answer is unclear; it is an SoC brand-line part, so reject.); Snapdragon 8 Gen 2 (A mobile SoC marketing name/SKU line (SM8550), not a CPU design; SoC marketing name, out per scope.); AMD Élan (Élan (Am386SC/Élan SC400 etc.) is an embedded microcontroller/SoC family, and the evidence lists it on Athlon XP page; a product line, not a clear single CPU chip. Reject.); MediaTek Helio X20 (A smartphone SoC product/SKU name, a part number rather than a named processor design; the scope excludes part numbers and SKUs.); Loongson 3A5000 (Part-number style SKU of the Loongson 3 family (a LoongArch quad-core CPU); it is a specific chip, but the scope excludes part numbers and SKUs, so it is not an entry on its own.)",
    "verdict": "alias",
    "when": "2026-12-23 02:14 UTC",
+   "why": "Package or memory variant of the PXA27x XScale processor"
+  },
+  {
+   "first_why": "XScale application SoC; part-number-like",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Intel PXA27x",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Package or memory variant of the PXA27x XScale processor"
   }
  ],
@@ -3749,6 +4025,13 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 0 more flagged); flagged (stayed in the Inbox): Nvidia Tegra X1 (Tegra X1 is a SoC (Cortex-A57/A53 plus Maxwell GPU) product name; the scope's SoC rule allows application-class CPU SoCs, but the evidence lines are 'None' and the Wikipedia article is the generic Tegra, so existence as a CPU chip answer is unclear; it is an SoC brand-line part, so reject.); Snapdragon 8 Gen 2 (A mobile SoC marketing name/SKU line (SM8550), not a CPU design; SoC marketing name, out per scope.); AMD Élan (Élan (Am386SC/Élan SC400 etc.) is an embedded microcontroller/SoC family, and the evidence lists it on Athlon XP page; a product line, not a clear single CPU chip. Reject.); MediaTek Helio X20 (A smartphone SoC product/SKU name, a part number rather than a named processor design; the scope excludes part numbers and SKUs.); Loongson 3A5000 (Part-number style SKU of the Loongson 3 family (a LoongArch quad-core CPU); it is a specific chip, but the scope excludes part numbers and SKUs, so it is not an entry on its own.)",
    "verdict": "not asked",
    "when": "2026-12-23 02:14 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:17 UTC",
    "why": ""
   }
  ],
@@ -3877,6 +4160,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:14 UTC",
    "why": ""
+  },
+  {
+   "of": "Itanium 2",
+   "outcome": "aliased to Itanium 2",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "McKinley is the codename of the original Itanium 2 processor."
   }
  ],
  "K1801VM1": [
@@ -3980,6 +4271,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:14 UTC",
    "why": "Named Loongson MIPS-compatible processor."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: Part-number style SKU of the Loongson 3 family (a LoongArch quad-core CPU); it is a specific chip, but the scope excludes part numbers and SKUs, so it is not an entry on its own."
   }
  ],
  "Low-power Athlon XP 2200+": [
@@ -4344,6 +4642,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:14 UTC",
    "why": "Dual-core variant of the MPC8640"
+  },
+  {
+   "of": "MPC8640",
+   "outcome": "aliased to MPC8640",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Dual-core variant of the MPC8640"
   }
  ],
  "MPC8641": [
@@ -4390,6 +4696,14 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 0 more flagged); flagged (stayed in the Inbox): Nvidia Tegra X1 (Tegra X1 is a SoC (Cortex-A57/A53 plus Maxwell GPU) product name; the scope's SoC rule allows application-class CPU SoCs, but the evidence lines are 'None' and the Wikipedia article is the generic Tegra, so existence as a CPU chip answer is unclear; it is an SoC brand-line part, so reject.); Snapdragon 8 Gen 2 (A mobile SoC marketing name/SKU line (SM8550), not a CPU design; SoC marketing name, out per scope.); AMD Élan (Élan (Am386SC/Élan SC400 etc.) is an embedded microcontroller/SoC family, and the evidence lists it on Athlon XP page; a product line, not a clear single CPU chip. Reject.); MediaTek Helio X20 (A smartphone SoC product/SKU name, a part number rather than a named processor design; the scope excludes part numbers and SKUs.); Loongson 3A5000 (Part-number style SKU of the Loongson 3 family (a LoongArch quad-core CPU); it is a specific chip, but the scope excludes part numbers and SKUs, so it is not an entry on its own.)",
    "verdict": "alias",
    "when": "2026-12-23 02:14 UTC",
+   "why": "Dual-core variant of the MPC8641"
+  },
+  {
+   "of": "MPC8641",
+   "outcome": "aliased to MPC8641",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Dual-core variant of the MPC8641"
   }
  ],
@@ -4481,6 +4795,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:14 UTC",
    "why": "Application-class mobile SoC."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: A smartphone SoC product/SKU name, a part number rather than a named processor design; the scope excludes part numbers and SKUs."
   }
  ],
  "Merrifield": [
@@ -4664,6 +4985,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:14 UTC",
    "why": "A 6802 with its RAM disabled, sold under another number."
+  },
+  {
+   "of": "Motorola MC6802",
+   "outcome": "aliased to Motorola MC6802",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "A 6802 with its RAM disabled, sold under another number."
   }
  ],
  "Motorola 68SEC000": [
@@ -4719,6 +5048,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:14 UTC",
    "why": "68k-based application CPU of Palm PDAs, without on-chip flash"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: Wikipedia article is titled DragonBall (microcontroller); it is a microcontroller-style SoC family, which the scope excludes."
   }
  ],
  "Motorola MC10800": [
@@ -5366,6 +5702,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:14 UTC",
    "why": "Same chip as the NC4000, renamed after release"
+  },
+  {
+   "of": "Novix NC4000",
+   "outcome": "aliased to Novix NC4000",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Same chip as the NC4000, renamed after release"
   }
  ],
  "Novix NC5016": [
@@ -5396,6 +5740,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:14 UTC",
    "why": "Application-class SoC with Cortex-A57 cores."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: Tegra X1 is a SoC (Cortex-A57/A53 plus Maxwell GPU) product name; the scope's SoC rule allows application-class CPU SoCs, but the evidence lines are 'None' and the Wikipedia article is the generic Tegra, so existence as a CPU chip answer is unclear; it is an SoC brand-line part, so reject."
   }
  ],
  "OPD Mini Processor": [
@@ -5513,6 +5864,14 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 0 more flagged); flagged (stayed in the Inbox): Nvidia Tegra X1 (Tegra X1 is a SoC (Cortex-A57/A53 plus Maxwell GPU) product name; the scope's SoC rule allows application-class CPU SoCs, but the evidence lines are 'None' and the Wikipedia article is the generic Tegra, so existence as a CPU chip answer is unclear; it is an SoC brand-line part, so reject.); Snapdragon 8 Gen 2 (A mobile SoC marketing name/SKU line (SM8550), not a CPU design; SoC marketing name, out per scope.); AMD Élan (Élan (Am386SC/Élan SC400 etc.) is an embedded microcontroller/SoC family, and the evidence lists it on Athlon XP page; a product line, not a clear single CPU chip. Reject.); MediaTek Helio X20 (A smartphone SoC product/SKU name, a part number rather than a named processor design; the scope excludes part numbers and SKUs.); Loongson 3A5000 (Part-number style SKU of the Loongson 3 family (a LoongArch quad-core CPU); it is a specific chip, but the scope excludes part numbers and SKUs, so it is not an entry on its own.)",
    "verdict": "alias",
    "when": "2026-12-23 02:14 UTC",
+   "why": "Part number of the PWRficient chip"
+  },
+  {
+   "of": "PWRficient",
+   "outcome": "aliased to PWRficient",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Part number of the PWRficient chip"
   }
  ],
@@ -5781,6 +6140,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:14 UTC",
    "why": "Low-power revision of the 740"
+  },
+  {
+   "of": "PowerPC 740",
+   "outcome": "aliased to PowerPC 740",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Low-power revision of the 740"
   }
  ],
  "PowerPC 7410": [
@@ -5852,6 +6219,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:14 UTC",
    "why": "Revision of the 7447"
+  },
+  {
+   "of": "PowerPC 7447",
+   "outcome": "aliased to PowerPC 7447",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Revision of the 7447"
   }
  ],
  "PowerPC 7447B": [
@@ -5886,6 +6261,14 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 0 more flagged); flagged (stayed in the Inbox): Nvidia Tegra X1 (Tegra X1 is a SoC (Cortex-A57/A53 plus Maxwell GPU) product name; the scope's SoC rule allows application-class CPU SoCs, but the evidence lines are 'None' and the Wikipedia article is the generic Tegra, so existence as a CPU chip answer is unclear; it is an SoC brand-line part, so reject.); Snapdragon 8 Gen 2 (A mobile SoC marketing name/SKU line (SM8550), not a CPU design; SoC marketing name, out per scope.); AMD Élan (Élan (Am386SC/Élan SC400 etc.) is an embedded microcontroller/SoC family, and the evidence lists it on Athlon XP page; a product line, not a clear single CPU chip. Reject.); MediaTek Helio X20 (A smartphone SoC product/SKU name, a part number rather than a named processor design; the scope excludes part numbers and SKUs.); Loongson 3A5000 (Part-number style SKU of the Loongson 3 family (a LoongArch quad-core CPU); it is a specific chip, but the scope excludes part numbers and SKUs, so it is not an entry on its own.)",
    "verdict": "alias",
    "when": "2026-12-23 02:14 UTC",
+   "why": "Higher-frequency 7447A revision"
+  },
+  {
+   "of": "PowerPC 7447",
+   "outcome": "aliased to PowerPC 7447",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Higher-frequency 7447A revision"
   }
  ],
@@ -5967,6 +6350,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:14 UTC",
    "why": "Revision of the 7457"
+  },
+  {
+   "of": "PowerPC 7457",
+   "outcome": "aliased to PowerPC 7457",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Revision of the 7457"
   }
  ],
  "PowerPC 750CL": [
@@ -6029,6 +6420,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:14 UTC",
    "why": "Cost-reduced 750CXe, itself a 750CX variant"
+  },
+  {
+   "of": "PowerPC 750CX",
+   "outcome": "aliased to PowerPC 750CX",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Cost-reduced 750CXe, itself a 750CX variant"
   }
  ],
  "PowerPC 750FL": [
@@ -6063,6 +6462,14 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 0 more flagged); flagged (stayed in the Inbox): Nvidia Tegra X1 (Tegra X1 is a SoC (Cortex-A57/A53 plus Maxwell GPU) product name; the scope's SoC rule allows application-class CPU SoCs, but the evidence lines are 'None' and the Wikipedia article is the generic Tegra, so existence as a CPU chip answer is unclear; it is an SoC brand-line part, so reject.); Snapdragon 8 Gen 2 (A mobile SoC marketing name/SKU line (SM8550), not a CPU design; SoC marketing name, out per scope.); AMD Élan (Élan (Am386SC/Élan SC400 etc.) is an embedded microcontroller/SoC family, and the evidence lists it on Athlon XP page; a product line, not a clear single CPU chip. Reject.); MediaTek Helio X20 (A smartphone SoC product/SKU name, a part number rather than a named processor design; the scope excludes part numbers and SKUs.); Loongson 3A5000 (Part-number style SKU of the Loongson 3 family (a LoongArch quad-core CPU); it is a specific chip, but the scope excludes part numbers and SKUs, so it is not an entry on its own.)",
    "verdict": "alias",
    "when": "2026-12-23 02:14 UTC",
+   "why": "Low-power version of the 750FX"
+  },
+  {
+   "of": "PowerPC 750FX",
+   "outcome": "aliased to PowerPC 750FX",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Low-power version of the 750FX"
   }
  ],
@@ -6107,6 +6514,14 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 0 more flagged); flagged (stayed in the Inbox): Nvidia Tegra X1 (Tegra X1 is a SoC (Cortex-A57/A53 plus Maxwell GPU) product name; the scope's SoC rule allows application-class CPU SoCs, but the evidence lines are 'None' and the Wikipedia article is the generic Tegra, so existence as a CPU chip answer is unclear; it is an SoC brand-line part, so reject.); Snapdragon 8 Gen 2 (A mobile SoC marketing name/SKU line (SM8550), not a CPU design; SoC marketing name, out per scope.); AMD Élan (Élan (Am386SC/Élan SC400 etc.) is an embedded microcontroller/SoC family, and the evidence lists it on Athlon XP page; a product line, not a clear single CPU chip. Reject.); MediaTek Helio X20 (A smartphone SoC product/SKU name, a part number rather than a named processor design; the scope excludes part numbers and SKUs.); Loongson 3A5000 (Part-number style SKU of the Loongson 3 family (a LoongArch quad-core CPU); it is a specific chip, but the scope excludes part numbers and SKUs, so it is not an entry on its own.)",
    "verdict": "alias",
    "when": "2026-12-23 02:14 UTC",
+   "why": "Low-power version of the 750GX"
+  },
+  {
+   "of": "PowerPC 750GX",
+   "outcome": "aliased to PowerPC 750GX",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Low-power version of the 750GX"
   }
  ],
@@ -6352,6 +6767,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:14 UTC",
    "why": "PowerPC communications processor family with application-class cores"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: Wikipedia describes it as a name for several communications microcontrollers/SoCs (Freescale/Motorola PowerPC-based integrated processors), a product line rather than a single chip; scope excludes microcontrollers and product lines."
   }
  ],
  "Prescott-2M": [
@@ -6439,6 +6861,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:14 UTC",
    "why": "Later variant of the RM5230."
+  },
+  {
+   "of": "QED RM5230",
+   "outcome": "aliased to QED RM5230",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Later variant of the RM5230."
   }
  ],
  "QED RM5260": [
@@ -6486,6 +6916,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:14 UTC",
    "why": "Later variant of the RM5260."
+  },
+  {
+   "of": "QED RM5260",
+   "outcome": "aliased to QED RM5260",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Later variant of the RM5260."
   }
  ],
  "QED RM5270": [
@@ -6532,6 +6970,14 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 0 more flagged); flagged (stayed in the Inbox): Nvidia Tegra X1 (Tegra X1 is a SoC (Cortex-A57/A53 plus Maxwell GPU) product name; the scope's SoC rule allows application-class CPU SoCs, but the evidence lines are 'None' and the Wikipedia article is the generic Tegra, so existence as a CPU chip answer is unclear; it is an SoC brand-line part, so reject.); Snapdragon 8 Gen 2 (A mobile SoC marketing name/SKU line (SM8550), not a CPU design; SoC marketing name, out per scope.); AMD Élan (Élan (Am386SC/Élan SC400 etc.) is an embedded microcontroller/SoC family, and the evidence lists it on Athlon XP page; a product line, not a clear single CPU chip. Reject.); MediaTek Helio X20 (A smartphone SoC product/SKU name, a part number rather than a named processor design; the scope excludes part numbers and SKUs.); Loongson 3A5000 (Part-number style SKU of the Loongson 3 family (a LoongArch quad-core CPU); it is a specific chip, but the scope excludes part numbers and SKUs, so it is not an entry on its own.)",
    "verdict": "alias",
    "when": "2026-12-23 02:14 UTC",
+   "why": "Later variant of the RM5270."
+  },
+  {
+   "of": "QED RM5270",
+   "outcome": "aliased to QED RM5270",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Later variant of the RM5270."
   }
  ],
@@ -6593,6 +7039,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:14 UTC",
    "why": "MC68360 integrated processor with a CPU32 core and no flash"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: QUICC (Quad Integrated Communications Controller) is the communications-processor block in Freescale's PowerQUICC, a communications controller/SoC rather than a general CPU chip. It is not a microprocessor in the scope's sense."
   }
  ],
  "R3400": [
@@ -6762,6 +7215,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:14 UTC",
    "why": "DEC Rigel VAX microprocessor chip"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: Wikipedia article is the star. The list entry is likely a Rigel-named processor, but the evidence doesn't show which chip, and I can't confirm a commercial single-chip CPU named Rigel. Unsure, so false."
   }
  ],
  "Ryzen Threadripper": [
@@ -6967,6 +7427,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:14 UTC",
    "why": "Application-class SoC, named product."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: A mobile SoC marketing name/SKU line (SM8550), not a CPU design; SoC marketing name, out per scope."
   }
  ],
  "Snapdragon X Elite": [
@@ -7355,6 +7822,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:14 UTC",
    "why": "Intel processor codename on the Intel processors list"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: Vermilion Range is an Intel Xeon platform/product-line codename (Xeon E7 platform, Eagle Lake family), not a chip design; the evidence is only a disambiguation page, so reject."
   }
  ],
  "Vortex86": [
@@ -7486,6 +7960,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:14 UTC",
    "why": "RMI XLS multicore MIPS processor family"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: Series label, not a single named chip; listed in the source but unclear what it is. Unsure it is a distinct named processor, so reject."
   }
  ],
  "Xeon Nehalem-EX": [
@@ -7531,6 +8012,17 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 0 more flagged); flagged (stayed in the Inbox): Nvidia Tegra X1 (Tegra X1 is a SoC (Cortex-A57/A53 plus Maxwell GPU) product name; the scope's SoC rule allows application-class CPU SoCs, but the evidence lines are 'None' and the Wikipedia article is the generic Tegra, so existence as a CPU chip answer is unclear; it is an SoC brand-line part, so reject.); Snapdragon 8 Gen 2 (A mobile SoC marketing name/SKU line (SM8550), not a CPU design; SoC marketing name, out per scope.); AMD Élan (Élan (Am386SC/Élan SC400 etc.) is an embedded microcontroller/SoC family, and the evidence lists it on Athlon XP page; a product line, not a clear single CPU chip. Reject.); MediaTek Helio X20 (A smartphone SoC product/SKU name, a part number rather than a named processor design; the scope excludes part numbers and SKUs.); Loongson 3A5000 (Part-number style SKU of the Loongson 3 family (a LoongArch quad-core CPU); it is a specific chip, but the scope excludes part numbers and SKUs, so it is not an entry on its own.)",
    "verdict": "alias",
    "when": "2026-12-23 02:14 UTC",
+   "why": "Expandable server variant of Nehalem"
+  },
+  {
+   "first_why": "Nehalem-EX is a real codename but may be a variant of Nehalem.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Nehalem",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Expandable server variant of Nehalem"
   }
  ],
@@ -7833,6 +8325,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:14 UTC",
    "why": "Early NEC microprocessor set named by its chips"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: Listed as a pair of part numbers on the microprocessors list; two chips joined by a slash, a part-number string rather than one name, and obscure. Not a single answer."
   }
  ],
  "μPD780C/μPD780C-1": [
@@ -7875,6 +8374,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:14 UTC",
    "why": "NEC's Z80-compatible CPU chip, a distinct commercial product"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: This is a slash-joined pair of part numbers (NEC's Z80 clone), not a single name; the part-number rule excludes it. The chip is better named as NEC μPD780 or by the Z80 family."
   }
  ]
 }

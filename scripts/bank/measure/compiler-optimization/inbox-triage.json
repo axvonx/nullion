@@ -100,6 +100,14 @@
    "verdict": "alias",
    "when": "2026-12-23 03:37 UTC",
    "why": "Same GHC SpecConstr transformation"
+  },
+  {
+   "of": "Constructor specialization",
+   "outcome": "aliased to Constructor specialization",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Same GHC SpecConstr transformation"
   }
  ],
  "Case of known constructor": [
@@ -212,6 +220,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:37 UTC",
    "why": "Empty base optimization is a real, named C++ compiler layout optimization."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: EBO is a C++ layout rule, an ABI/language-mandated feature of object layout, not a transformation the compiler applies to improve generated code. Weak fit; also Leak tier is too common."
   }
  ],
  "Eta expansion": [

@@ -20,8 +20,8 @@ id: git-subcommand · domain: languages-tools · status: approved
 - help | git-help (auto)
 
 ## Works on my machine
-- rerere | git-rerere
-  note: Reuse Recorded Resolution — the 'hidden gem' git command every blog post recommends.
+- gud
+  note: skill issue.
 
 ## Null pointer exception
 - bisect | git-bisect (auto)
@@ -68,6 +68,7 @@ id: git-subcommand · domain: languages-tools · status: approved
 - am | git-am (auto)
 - bundle | git-bundle (auto)
 - fast-import | git-fast-import (auto)
+- rerere | git-rerere (auto)
 
 ## Race condition
 - send-email | git-send-email (auto)
@@ -87,7 +88,6 @@ id: git-subcommand · domain: languages-tools · status: approved
 - credential-store | git-credential-store (auto)
 - diff-files | git-diff-files (auto)
 - merge-tree | git-merge-tree (auto)
-- scalar (auto)
 
 ## Heisenbug
 - archimport | git-archimport (auto)
@@ -174,10 +174,8 @@ id: git-subcommand · domain: languages-tools · status: approved
 - fast-export | git-fast-export (auto)
 - stripspace | git-stripspace (auto)
   note: Normalizes whitespace and strips comment lines from commit messages and patches.
+- scalar (auto)
 
 ## Bit Flip
 - whatchanged | git-whatchanged
   note: git whatchanged is an early command that predates the modern git log; it was deprecated for Git 3.0, and since Git 2.51 it refuses to run unless you pass the flag --i-still-use-this.
-
-## Inbox
-- gitk (suggested: npe)

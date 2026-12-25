@@ -15,20 +15,6 @@
    "when": "2026-12-06"
   }
  ],
- "ACPI RAS2 Feature Table": [
-  {
-   "source": "https://uefi.org/specs/ACPI/6.6/05_ACPI_Software_Programming_Model.html",
-   "text": "5.2.21. ACPI RAS2 Feature Table",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
-   "text": "5.2.21. ACPI RAS2 Feature Table",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "ASF!": [
   {
    "source": "model memory",
@@ -139,7 +125,7 @@
    "when": "2026-12-06"
   }
  ],
- "DSDT (Differentiated System Description Table)": [
+ "DSDT": [
   {
    "source": "https://uefi.org/specs/ACPI/6.6/05_ACPI_Software_Programming_Model.html",
    "text": "5.2.11.1. Differentiated System Description Table",
@@ -215,7 +201,7 @@
    "when": "2026-12-06"
   }
  ],
- "FACS (Firmware ACPI Control Structure)": [
+ "FACS": [
   {
    "source": "https://uefi.org/specs/ACPI/6.6/05_ACPI_Software_Programming_Model.html",
    "text": "5.2.10. Firmware ACPI Control Structure",
@@ -226,14 +212,6 @@
    "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
    "text": "5.2.10. Firmware ACPI Control Structure",
    "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "FIDT": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called AMI FIDT, Firmware ID Table",
-   "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
  ],
@@ -349,7 +327,7 @@
    "when": "2026-12-22"
   }
  ],
- "MADT (Multiple APIC Description Table)": [
+ "MADT": [
   {
    "source": "https://uefi.org/specs/ACPI/6.6/05_ACPI_Software_Programming_Model.html",
    "text": "5.2.12. Multiple APIC Description Table",
@@ -447,22 +425,6 @@
    "when": "2026-12-22"
   }
  ],
- "Non-HDAudio Link Table": [
-  {
-   "source": "https://uefi.org/specs/ACPI/6.6/05_ACPI_Software_Programming_Model.html",
-   "text": "Non HDAudio Link Table",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "OSDT": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Override System Description Table",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "PDTT": [
   {
    "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
@@ -495,7 +457,7 @@
    "when": "2026-12-06"
   }
  ],
- "PSDT (Persistent System Description Table)": [
+ "PSDT": [
   {
    "source": "https://uefi.org/specs/ACPI/6.6/05_ACPI_Software_Programming_Model.html",
    "text": "5.2.11.3. Persistent System Description Table",
@@ -629,7 +591,7 @@
    "when": "2026-12-22"
   }
  ],
- "SSDT (Secondary System Description Table)": [
+ "SSDT": [
   {
    "source": "https://uefi.org/specs/ACPI/6.6/05_ACPI_Software_Programming_Model.html",
    "text": "5.2.11.2. Secondary System Description Table",

@@ -431,7 +431,7 @@ id: map-software · domain: everyday-computing · status: approved
 - TerraGo (auto)
 - Territorial Environmental Information System of the Colombian Amazon (auto)
 - Navitia (auto)
-- ODYSSEY (auto)
+- ODYSSEY | Odyssey GIS (auto)
 - OruxMaps (auto)
 - ASComplete (auto)
 - AccessMap (auto)
@@ -537,7 +537,7 @@ id: map-software · domain: everyday-computing · status: approved
 - OSM2World (auto)
 - OSMNames (auto)
 - OSMTracker (auto)
-- Tasking Manager | Tasking Managers | HOT Tasking Manager | HOT TM (auto)
+- Tasking Manager | Tasking Managers | HOT Tasking Manager | HOT TM | TeachOSM Tasking Manager (auto)
 - geosphere (auto)
 - iD (auto)
 - Atlas GIS (auto)
@@ -627,7 +627,7 @@ id: map-software · domain: everyday-computing · status: approved
 - node-osmium (auto)
 - ohsome Dashboard (auto)
 - osmapi (auto)
-- OSMCha (auto)
+- OSMCha | OSMCha API (auto)
 - osmdata (auto)
 - overpy (auto)
 - prettymapp (auto)
@@ -715,11 +715,6 @@ id: map-software · domain: everyday-computing · status: approved
   note: Steve Putz built it at Xerox PARC in 1993: one of the first interactive maps on the Web, drawing a fresh map for every request.
 
 ## Inbox
-- Spyglass (suggested: heisenbug)
-- Odyssey GIS (suggested: heisenbug)
-- OSMCha API (suggested: race)
 - SafeStreets (suggested: race)
-- TeachOSM Tasking Manager (suggested: heisenbug)
 - VSI (suggested: heisenbug)
 - Visit Sights (suggested: heisenbug)
-- ads (suggested: heisenbug)

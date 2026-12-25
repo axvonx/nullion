@@ -6,10 +6,6 @@ id: time-series-database · domain: data-graphics-algorithms · status: approved
 - InfluxDB | Influx | InfluxDB 3 | InfluxDB Cloud (auto)
 - Prometheus | Prometheus (software) | Prometheus TSDB | prom (auto)
 
-## Works on my machine
-- kdb+ | kdb
-  note: the 'obscure' pick that holds tick data on trading floors worldwide. now read Arthur Whitney's C.
-
 ## Null pointer exception
 - Graphite | Graphite (software) (auto)
 - OpenTSDB (auto)
@@ -94,12 +90,12 @@ id: time-series-database · domain: data-graphics-algorithms · status: approved
 - Seriesly | https://github.com/dustin/seriesly (auto)
 - TempoIQ | https://www.tempoiq.com/ | TempoDB (auto)
 - Lindorm | Alibaba Lindorm (auto)
-- μts | mu ts (auto)
+- μts | mu ts | https://github.com/mixer/uts (auto)
 - ByteSeries (auto)
 - Exaquantum (auto)
 - FlashDB (auto)
 - InfoPlus.21 | IP.21 | Aspen InfoPlus.21 (auto)
-- KWDB (auto)
+- KWDB | KaiwuDB (auto)
 - LittleTable (auto)
 - MarketStore (auto)
 - OneTick (auto)
@@ -117,15 +113,8 @@ id: time-series-database · domain: data-graphics-algorithms · status: approved
 - Heroic | Spotify Heroic (auto)
 - Argus (auto)
 - Informix TimeSeries | IBM Informix TimeSeries (auto)
+- kdb+ | kdb (auto)
 
 ## Bit Flip
 - FAME | FAME (database)
   note: One of the first commercial time-series databases, from the early 1980s, long the workhorse for economic series at central banks and statistics agencies.
-
-## Inbox
-- https://github.com/mixer/uts (suggested: heisenbug)
-- https://github.com/richardartoul/tsdb-layer (suggested: heisenbug)
-- ArcticDB (suggested: race)
-- Heracles (suggested: heisenbug)
-- Hosted Graphite (suggested: race)
-- TimeUnion (suggested: heisenbug)

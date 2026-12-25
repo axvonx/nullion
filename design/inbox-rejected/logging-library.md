@@ -42,3 +42,12 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - log documentation (suggested: heisenbug) — Documentation link text for the log crate, not a library name
 - logcontrol-log (suggested: heisenbug) — Utility for controlling log levels over D-Bus, not a logging library.
 - grpclog (suggested: race) — Internal logging package of grpc-go, not a standalone logging library.
+
+## 2026-12-25
+
+- Pulse | https://github.com/kean/Pulse (suggested: race) — the precision check: kean/Pulse is a Swift network/log inspection and viewing tool, not a leveled logging library; the alias is a URL, and the evidence is a topic page rather than a logging library list.
+- slog-logrus (suggested: race) — the precision check: A slog-to-logrus adapter or bridge, a plain binding between two libraries rather than a named logging library of its own.
+- slog-multi (suggested: heisenbug) — the precision check: A slog handler-composition helper (fanout, routing), not a logging library in its own right; it is a utility around slog.
+- slog-zap (suggested: race) — the precision check: A slog handler that sends records to zap, a binding between two existing libraries and not a separate logging library.
+- slog-zerolog (suggested: race) — the precision check: A slog handler that sends records to zerolog, a binding between two existing libraries and not a separate logging library.
+- Napier (suggested: heisenbug) — the precision check: I am not sure a logging library called Napier exists. The AAkira/Napier project is an Kotlin Multiplatform logger, but the evidence is memory-only, and the Wikipedia page is only a disambiguation of namesakes. Unsure it is real, so reject.

@@ -6,15 +6,15 @@ lead: windows, windows nt
 ## Off-by-one
 - Windows 95 | Win95 (auto)
 - Windows 98 | Win98 | Windows 98 Second Edition (auto)
-- Windows 10 | Win10 | Anniversary Update | April 2018 Update | Creators Update | Fall Creators Update | Interface Manager | Redstone | Threshold | Windows 1.01 | Windows 1.02 | Windows 1.03 | Windows 1.04 | Windows 10 April 2018 Update | Windows 10 Creators Update | Windows 10 Fall Creators Update | Windows 10 version 1507 | Windows 10 version 1511 | Windows 10 version 1607 | Windows 10 version 1703 | Windows 10 version 1709 | Windows 10 version 1803 | Windows 10 version 20H2 | 20H2 | Windows 10 version 21H1 | 21H1 | Windows 10 version 21H2 | 21H2 | Vanadium | Windows 10 Anniversary Update | Windows 10 November Update | Windows 10 Redstone 1 | 19H1 | 19H2 | Windows 10 Threshold 1 | Windows 10 19H1 | Windows 10 19H2 | Windows 10 20H1 | Windows 10 May 2020 Update | Windows 10 November 2019 Update | Windows 10 May 2019 Update | Windows 10 October 2018 Update | 20H1 | Windows 10 20H2 | Windows 10 May 2021 Update | Windows 10 October 2020 Update | Version 1809 | Version 1903 | Windows 10 version 20H1 | Windows 10 21H2 | Windows 10 version 22H2 | Version 1607 | Version 1511 | Version 1909 | Version 20H2 | Version 1709 | Version 1507 | Version 2004 | Version 1703 | Version 1803 | Windows 10 22H2 | Windows 10, version 2009 (auto)
+- Windows 10 | Win10 | Anniversary Update | April 2018 Update | Creators Update | Fall Creators Update | Redstone | Threshold | Windows 10 April 2018 Update | Windows 10 Creators Update | Windows 10 Fall Creators Update | Windows 10 version 1507 | Windows 10 version 1511 | Windows 10 version 1607 | Windows 10 version 1703 | Windows 10 version 1709 | Windows 10 version 1803 | Windows 10 version 20H2 | 20H2 | Windows 10 version 21H1 | 21H1 | Windows 10 version 21H2 | 21H2 | Vanadium | Windows 10 Anniversary Update | Windows 10 November Update | Windows 10 Redstone 1 | 19H1 | 19H2 | Windows 10 Threshold 1 | Windows 10 19H1 | Windows 10 19H2 | Windows 10 20H1 | Windows 10 May 2020 Update | Windows 10 November 2019 Update | Windows 10 May 2019 Update | Windows 10 October 2018 Update | 20H1 | Windows 10 20H2 | Windows 10 May 2021 Update | Windows 10 October 2020 Update | Version 1809 | Version 1903 | Windows 10 version 20H1 | Windows 10 21H2 | Windows 10 version 22H2 | Version 1607 | Version 1511 | Version 1909 | Version 20H2 | Version 1709 | Version 1507 | Version 2004 | Version 1703 | Version 1803 | Windows 10 22H2 | Windows 10, version 2009 (auto)
 - Windows 11 | Win11 | Sun Valley | Windows 11 version 22H2 | 22H2 | Windows 11 version 23H2 | 23H2 | Windows 11 version 24H2 | 24H2 | Windows 11 version 25H2 | 25H2 | Windows version 26H1 | 26H1 | Windows version 26H2 | 26H2 | Windows 11 version 21H2 | Windows 11 21H2 | Windows 11 22H2 | Windows 11 2022 Update | Windows 11 23H2 | Windows 11 24H2 | Windows 11 25H2 (auto)
 - Windows XP | WinXP | Windows Experience | Whistler | XP (auto)
 - Windows 8 | Win8 (auto)
 - Windows 7 | Win7 (auto)
 
 ## Works on my machine
-- Longhorn
-  note: naming the Windows that never shipped: bold. it was reset in 2004 and came back as Vista, which is its own punchline.
+- Windows 9
+  note: skipped. too many programs checked for "Windows 9".
 
 ## Null pointer exception
 - Windows Mobile | WinMo | Windows Smartphone | Microsoft Windows Mobile | Win Mobile | MS Windows Mobile (auto)
@@ -58,9 +58,10 @@ lead: windows, windows nt
 - Windows IoT (auto)
 - Windows Mobile 6 (auto)
 - Windows Small Business Server 2008 | SBS 2008 (auto)
-- Pocket PC (auto)
+- Pocket PC | PPC (auto)
 - Windows 9x | 9x | Win9x | Microsoft Windows 9x | Microsoft Windows 95/98/ME | MS Windows 9x | Windows 4.x | Windows 9x Series | Windows 95/98/ME (auto)
 - Windows Phone 7.8 | WP7.8 (auto)
+- Windows 10 IoT | Windows 10 IoT Core (auto)
 
 ## Race condition
 - Windows 10X (auto)
@@ -69,7 +70,6 @@ lead: windows, windows nt
 - Windows Embedded Standard | WES (auto)
 - Windows Embedded 8 | WES8 | Windows Embedded Standard 8 (auto)
 - Windows Storage Server | Storage Server (auto)
-- Windows 10 IoT (auto)
 
 ## Heisenbug
 - Windows Mobile 6.0 | WM6 | WM6.0 (auto)
@@ -111,8 +111,8 @@ lead: windows, windows nt
 - Cascades (auto)
 - Cedar (auto)
 - Windows Small Business Server 2011 Essentials | SBS 2011 Essentials (auto)
-- Handheld PC 2000 (auto)
-- Handheld PC Professional (auto)
+- Handheld PC 2000 | HPC 2000 (auto)
+- Handheld PC Professional | HPC Pro (auto)
 - Windows Embedded POSReady 2009 | POSReady 2009 (auto)
 - Crossbow (auto)
 - Merlin (auto)
@@ -159,29 +159,25 @@ lead: windows, windows nt
 - Windows Thin PC (auto)
 - Windows Embedded NavReady | NavReady (auto)
 - Windows Server, version 1709 | Windows Server 1709 (auto)
+- Longhorn | Windows Longhorn (auto)
+- Windows 1 | Windows 1.01 | Windows 1.02 | Windows 1.03 | Windows 1.04 | Interface Manager (auto)
 
 ## Bit Flip
 - Windows Embedded Automotive
   note: It ran Ford SYNC and MyFord Touch, whose glitches helped drag Ford down J.D. Power's 2011 quality rankings and pushed SYNC 3 onto QNX.
 
 ## Inbox
-- Windows 10 IoT Core (suggested: heisenbug)
 - Champagne (suggested: heisenbug)
 - Detroit (suggested: heisenbug)
 - Firefly (suggested: heisenbug)
 - Helsinki (suggested: heisenbug)
 - Kratos (suggested: heisenbug)
 - Verve (suggested: heisenbug)
-- Apollo (suggested: race)
-- Microsoft Hyper-V Server 2008 (suggested: leak)
-- Windows Core OS (suggested: race)
-- Windows Small Business Server 2011 (suggested: leak)
 - Aris (suggested: heisenbug)
 - Aspen (suggested: heisenbug)
 - Asteroid (suggested: heisenbug)
 - Athena (suggested: heisenbug)
 - Auckland (suggested: heisenbug)
-- Aurora (suggested: heisenbug)
 - Boston (suggested: heisenbug)
 - Brazil (suggested: heisenbug)
 - Brooklin (suggested: heisenbug)
@@ -205,9 +201,7 @@ lead: windows, windows nt
 - Jastro (suggested: heisenbug)
 - Outer Banks (suggested: heisenbug)
 - Picasso (suggested: heisenbug)
-- Sparta (suggested: race)
 - Springfield (suggested: heisenbug)
 - Tahiti (suggested: heisenbug)
 - Tokyo (suggested: race)
 - Tuscany (suggested: race)
-- Windows Small Business Server 2011 Standard (suggested: heisenbug)

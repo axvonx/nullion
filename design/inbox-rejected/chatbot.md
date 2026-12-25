@@ -41,3 +41,13 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Robert Medeksza (suggested: heisenbug) — Person's name (author of Loebner winner), not a chatbot.
 - Scott Hutchins (suggested: heisenbug) — Person's name, not a chatbot.
 - Tim Child (suggested: heisenbug) — Person's name, not a chatbot.
+
+## 2026-12-25
+
+- GLM 5.2 (suggested: race) — GLM 5.2 is a versioned model name; Z.ai's chat product is Z.ai.
+- Claude Code (suggested: leak) — the precision check: Coding agent/tool, listed on List of chatbots but it is a product of Claude; scope counts Claude as the product. Treat as alias/variant of Claude, not separate entry.
+- Internxt AI (suggested: heisenbug) — the precision check: Only evidence is a German list line with no article. Unsure it is a distinct named chatbot rather than a feature of the Internxt storage service, so reject.
+- AI Mode (suggested: leak) — the precision check: Google Search AI feature, not a named chatbot product; a search feature rather than a conversational agent with its own name.
+- Cluely (suggested: race) — the precision check: Wikipedia describes Cluely as a company; its product is a cheating/meeting assistant overlay, not clearly a conversational chatbot. Line is a company description.
+- OpenEvidence (suggested: race) — the precision check: Described as a medical information platform; it is a search/answer tool for clinicians, and the evidence does not show it is presented as a chatbot or assistant.
+- Talkie (suggested: race) — the precision check: Talkie is a language model of pre-1931 English, a model rather than a chat product; the Wikipedia article match is a namesake, so it is not a clear assistant.

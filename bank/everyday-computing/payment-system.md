@@ -14,8 +14,8 @@ id: payment-system · domain: everyday-computing · status: approved
 - Western Union | WU (auto)
 
 ## Works on my machine
-- DigiCash | Ecash
-  note: David Chaum's untraceable digital cash, founded 1989, bankrupt 1998. ten years early is just another way of being wrong.
+- exposure
+  note: great for your portfolio.
 
 ## Null pointer exception
 - Adyen | adyenplatform (auto)
@@ -99,7 +99,7 @@ id: payment-system · domain: everyday-computing · status: approved
 - jPOS (auto)
 
 ## Race condition
-- Payeezy (auto)
+- Payeezy | First Data Payeezy (auto)
 - Bambora | beanstream | bamboraapac (auto)
 - Paysafe | netbanx (auto)
 - Paystack (auto)
@@ -109,7 +109,7 @@ id: payment-system · domain: everyday-computing · status: approved
 - Fortumo (auto)
 - ISO 20022 (auto)
 - JazzCash | MobiCash (auto)
-- RuPay (auto)
+- RuPay | RuPay card (auto)
 - MobiKwik (auto)
 - BharatPe (auto)
 - bKash (auto)
@@ -140,7 +140,7 @@ id: payment-system · domain: everyday-computing · status: approved
 - FeliCa (auto)
 - Digital rupee | eRupee (auto)
 - Agentic Commerce Protocol | ACP (auto)
-- L402 (auto)
+- L402 | LSAT (auto)
 - Lynx (auto)
 - OMNY | One Metro New York (auto)
 - Opus card | Opus | Carte Opus | Montreal Metro OPUS card (auto)
@@ -283,7 +283,7 @@ id: payment-system · domain: everyday-computing · status: approved
 - Shetab | Shetab Banking System (auto)
 - BEFTN | Bangladesh Electronic Funds Transfer Network (auto)
 - SPFS | System for Transfer of Financial Messages (auto)
-- STET-CORE (auto)
+- STET-CORE | CORE (auto)
 - SFMS | Structured Financial Messaging System (auto)
 - MEPS+ | MAS Electronic Payment System | MEPS (auto)
 - Bharat Connect | BBPS | Bharat Bill Payment System (auto)
@@ -312,7 +312,7 @@ id: payment-system · domain: everyday-computing · status: approved
 - Upay (auto)
 - Vcash (auto)
 - Payanywhere (auto)
-- Wizzit (auto)
+- Wizzit | WIZZIT Bank (auto)
 - LevelUp (auto)
 - Spice Money (auto)
 - Bangla QR (auto)
@@ -647,14 +647,14 @@ id: payment-system · domain: everyday-computing · status: approved
 - BankAxept (auto)
 - Cyclos (auto)
 - DuitNow (auto)
-- EMVCo QR (auto)
+- EMVCo QR | EMV QRCPS (auto)
 - ICOCA | イコカ (auto)
 - Mastercard Agent Pay (auto)
 - NetCash (auto)
 - NetCheque (auto)
 - Project Nexus (auto)
 - RITS | Reserve Bank Information and Transfer System (auto)
-- Swiss Interbank Clearing (auto)
+- Swiss Interbank Clearing | SIC (auto)
 - Visa Intelligent Commerce (auto)
 - Web Monetization (auto)
 - Akbil (auto)
@@ -795,6 +795,7 @@ id: payment-system · domain: everyday-computing · status: approved
 - TrueMoney (auto)
 - Ualá (auto)
 - Viva Wallet | Viva Wallet Group (auto)
+- DigiCash | Ecash (auto)
 
 ## Bit Flip
 - Mondex
@@ -803,11 +804,7 @@ id: payment-system · domain: everyday-computing · status: approved
 ## Inbox
 - Faster Payment System (Hong Kong) | FPS Hong Kong (suggested: heisenbug)
 - Faster Payment System (Russia) | SBP | System for Fast Payments (suggested: heisenbug)
-- Bill.com (suggested: race)
 - Digital renminbi (e-CNY) | Digital renminbi (suggested: race)
-- ECache (suggested: heisenbug)
-- Naranja X (suggested: leak)
-- SIC (suggested: race)
 - Koku (suggested: heisenbug)
 - OpenMarket (suggested: heisenbug)
 - Shere SMART (suggested: heisenbug)

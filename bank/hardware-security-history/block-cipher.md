@@ -6,6 +6,10 @@ id: block-cipher · domain: hardware-security-history · status: approved
 - AES | Rijndael | Advanced Encryption Standard | Rijndael encryption algorithm | FIPS 197 | AES encryption (auto)
 - DES | Data Encryption Standard | des_generic | SDES (auto)
 
+## Works on my machine
+- ROT13
+  note: use two rounds for extra security.
+
 ## Null pointer exception
 - Blowfish | blowfish_common | blowfish_generic | Blowfish encryption algorithm (auto)
 - Triple DES | 3DES | TDEA | TDES | Triple Data Encryption Algorithm | Triple DEA | Triple Data Encryption Standard | 3DES-EDE (auto)

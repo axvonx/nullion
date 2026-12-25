@@ -296,6 +296,26 @@
     "code injection vulnerability"
    ]
   },
+  "Collision attack": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "lead": "In cryptography, a <b>collision attack</b> on a cryptographic hash tries to find two inputs producing the same hash value, i.e. a hash collision. This is in contrast to a preimage attack where a specific target hash value is specified.",
+   "missing": false,
+   "qid": "Q389463",
+   "redirects": {
+    "Chosen prefix collision": [],
+    "Chosen prefix collision attack": [],
+    "Chosen-prefix attack": [],
+    "Chosen-prefix collision": [],
+    "Chosen-prefix collision attack": [],
+    "Hash flooding": [],
+    "HashDOS": [],
+    "HashDoS": [],
+    "Prefix collision attack": []
+   },
+   "title": "Collision attack",
+   "wikidata": []
+  },
   "Credential stuffing": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -881,6 +901,32 @@
    "title": "Slow DoS attack",
    "wikidata": []
   },
+  "Slowloris": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "lead": "<b>Slow lorises</b> are a group of several species of nocturnal strepsirrhine primates that make up the genus <i><b>Nycticebus</b></i>. Found in Southeast Asia and nearby areas, they range from Bangladesh and Northeast India in the west to the Sulu Archipelago in the Philippines in the east, and from Yunnan province in China in the north to the island of Java in the south.",
+   "missing": false,
+   "qid": "Q74941",
+   "redirects": {
+    "Nycticebus": [
+     "Redirects from scientific names of mammals"
+    ],
+    "Nycticebus tardigradus": [],
+    "Slow Loris": [
+     "Redirects from other capitalisations"
+    ],
+    "Slow Lorises": [],
+    "Slow lorises": [
+     "Redirects from plurals"
+    ],
+    "Slowloris": []
+   },
+   "title": "Slow loris",
+   "wikidata": [
+    "slow loris",
+    "slow lorises"
+   ]
+  },
   "Tabnabbing": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1381,6 +1427,22 @@
    "rcats": [],
    "redirect": true,
    "to": "Clickjacking"
+  },
+  "Nycticebus": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [
+    "Redirects from scientific names of mammals"
+   ],
+   "redirect": true,
+   "to": "Slow loris"
+  },
+  "Nycticebus tardigradus": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Slow loris"
   },
   "OOB SQLi": {
    "disambiguation": false,

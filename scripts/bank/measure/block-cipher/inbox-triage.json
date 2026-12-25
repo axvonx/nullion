@@ -469,6 +469,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 02:00 UTC",
    "why": "Possibly a white-box ARX cipher paper; cannot confirm, lookup is a radio station."
+  },
+  {
+   "first_why": "WARX is not confidently identified as a published cipher.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Possibly a white-box ARX cipher paper; cannot confirm, lookup is a radio station."
   }
  ],
  "WEM": [
@@ -492,6 +502,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 02:00 UTC",
+   "why": "Possibly a white-box block cipher design; cannot confirm the paper."
+  },
+  {
+   "first_why": "Possibly a lightweight block cipher, but I can't confirm it from memory.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Possibly a white-box block cipher design; cannot confirm the paper."
   }
  ],

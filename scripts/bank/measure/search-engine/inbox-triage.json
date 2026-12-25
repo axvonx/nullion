@@ -118,6 +118,17 @@
    "verdict": "alias",
    "when": "2026-12-23 01:02 UTC",
    "why": "Garbled spelling of Blog-search.com, which seirdy lists as an engine with its own index"
+  },
+  {
+   "first_why": "Blog- search.com has a garbled name, likely blog-search.com; verify the spelling.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Blog-search.com",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:13 UTC",
+   "why": "Garbled spelling of Blog-search.com, which seirdy lists as an engine with its own index"
   }
  ],
  "Bonzamate": [
@@ -181,6 +192,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:02 UTC",
    "why": "Wikipedia lookup is about candles; the search engine project is unverified"
+  },
+  {
+   "first_why": "Candle was a search engine project, but I can't verify it well.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:13 UTC",
+   "why": "Wikipedia lookup is about candles; the search engine project is unverified"
   }
  ],
  "Censys": [
@@ -237,6 +258,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
    "verdict": "unsure",
    "when": "2026-12-23 01:02 UTC",
+   "why": "Two names in one entry; unclear which name a player would type"
+  },
+  {
+   "first_why": "Combined name of two entries; unclear which is the typed name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:13 UTC",
    "why": "Two names in one entry; unclear which name a player would type"
   }
  ],
@@ -502,6 +533,13 @@
    "verdict": "accept",
    "when": "2026-12-23 01:02 UTC",
    "why": "GreyNoise is a search service for internet scanner traffic, a Shodan-like vertical."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:13 UTC",
+   "why": "the precision check: GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope."
   }
  ],
  "Haystak": [
@@ -629,6 +667,14 @@
    "verdict": "alias",
    "when": "2026-12-23 01:02 UTC",
    "why": "Lens.org is the web address of The Lens."
+  },
+  {
+   "of": "The Lens",
+   "outcome": "aliased to The Lens",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:13 UTC",
+   "why": "Lens.org is the web address of The Lens."
   }
  ],
  "LetSearch.ru": [
@@ -669,6 +715,13 @@
    "verdict": "alias",
    "when": "2026-12-23 01:02 UTC",
    "why": "go.mail.ru is the Mail.ru search site."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-25 05:13 UTC",
+   "why": "Mail.ru's web search engine, a real regional search product at go.mail.ru."
   }
  ],
  "Marlo": [
@@ -818,6 +871,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): GreyNoise (GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.)",
    "verdict": "unsure",
    "when": "2026-12-23 01:02 UTC",
+   "why": "Unknown name; the listing alone doesn't show what it searches."
+  },
+  {
+   "first_why": "Obscure listed engine; can't confirm it is a real web search engine.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:13 UTC",
    "why": "Unknown name; the listing alone doesn't show what it searches."
   }
  ],

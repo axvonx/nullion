@@ -69,6 +69,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:11 UTC",
    "why": "Alternating decision tree is a named tree kind."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: A machine-learning classifier model stored as a tree, not a graph kind in the graph-theory sense; neighbouring-domain concept."
   }
  ],
  "American college football network": [
@@ -756,6 +763,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:11 UTC",
    "why": "Named trie variant; tree kind like trie."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: A cache-conscious hybrid data structure for string storage; an implementation, not a graph kind. Plain trie is the graph answer."
   }
  ],
  "Hash trie": [
@@ -1048,6 +1062,14 @@
    "verdict": "alias",
    "when": "2026-12-22 23:11 UTC",
    "why": "Same dataset as the dolphin social network under another name."
+  },
+  {
+   "of": "Dolphin social network",
+   "outcome": "aliased to Dolphin social network",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Same dataset as the dolphin social network under another name."
   }
  ],
  "M-tree": [
@@ -1240,6 +1262,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:11 UTC",
    "why": "Named augmented search tree kind."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: An augmented balanced search tree data structure, not a named graph kind; variant of the generic tree."
   }
  ],
  "Ordinal tree": [
@@ -1543,6 +1572,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:11 UTC",
    "why": "Named geometric tree data structure."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: A data structure for range queries, not a graph kind in its own right; variant of the generic tree."
   }
  ],
  "Range tree": [
@@ -1876,6 +1912,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:11 UTC",
    "why": "Named tree kind akin to trie."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: A trie-like data structure for string storage, not a named graph kind; variant of the generic tree."
   }
  ],
  "Ternary tree": [
@@ -2137,6 +2180,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:11 UTC",
    "why": "Named randomized binary search tree kind."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: A randomized balanced BST data structure, not a graph kind; variant of the generic tree."
   }
  ],
  "balanced tree": [
@@ -2221,6 +2271,13 @@
    "verdict": "alias",
    "when": "2026-12-22 23:11 UTC",
    "why": "Square of a graph is the k=2 case of graph power."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Square graph G² is a standard derived-graph kind, like line graph."
   }
  ]
 }

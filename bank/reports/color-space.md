@@ -203,3 +203,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/color-space.md: 7.
 - Left for you in the Inbox: 27 (22 unsure, 0 proposed aliases, 5 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-25 05:10 UTC (Sonnet; its 3 unsure to Opus, which answered 3; precision check 2/4; flagged (rejected): CRPC6 (A CGATS 21 reference printing condition (characterization dataset), not a color space or encoding; akin to the excluded profile names. Evidence is a model suggestion and source lines reading 'None'.); GRACoL 2006 (Kept from memory; a print specification and characterization dataset used through ICC profiles, not a color space.))
+
+- Accepted into their suggested tiers as (auto), no source names them (2): DaVinci Intermediate OETF, Extended Linear sRGB.
+- Folded into an existing answer as an alias (3): Japan Color 2001 Coated -> Japan Color 2001, helmgenlch -> helmgen, Helmlab Metric -> Helmlab.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/color-space.md: 17.
+- Left for you in the Inbox: 5 (0 unsure, 0 proposed aliases, 5 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

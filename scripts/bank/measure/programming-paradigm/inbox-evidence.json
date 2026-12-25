@@ -1,12 +1,4 @@
 {
- "ACP": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Process_calculus",
-   "text": "ACP",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "API Calculus": [
   {
    "source": "wiki:Category:Models of computation",
@@ -87,6 +79,12 @@
   {
    "source": "wiki:Category:Process calculi",
    "text": "Algebra of communicating processes",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Process_calculus",
+   "text": "ACP",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -395,14 +393,6 @@
    "when": "2026-12-22"
   }
  ],
- "Distributed computing": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Parallel_programming_model",
-   "text": "Distributed computing",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Distributed programming": [
   {
    "source": "https://en.wikipedia.org/wiki/Programming_paradigm",
@@ -530,18 +520,16 @@
    "when": "2026-12-22"
   }
  ],
- "Interactive": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Parallel_programming_model",
-   "text": "Interactive",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Interactive programming": [
   {
    "source": "wiki:Category:Models of computation",
    "text": "Interactive programming",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Parallel_programming_model",
+   "text": "Interactive",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -572,20 +560,6 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "Linda": [
-  {
-   "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Linda, tuple space, tuple-space programming",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "MapReduce": [
@@ -620,38 +594,6 @@
    "when": "2026-12-22"
   }
  ],
- "Markov algorithm": [
-  {
-   "source": "wiki:Category:Models of computation",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "wiki:Category:Rewriting systems",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "wiki:Markov algorithm",
-   "under": "its own article",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Markov algorithms, normal algorithm",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "wiki:Category:Models of computation",
-   "text": "Markov algorithm",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Message passing": [
   {
    "source": "https://en.wikipedia.org/wiki/Programming_paradigm",
@@ -666,14 +608,6 @@
    "text": "Language-oriented programming paradigm",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Nets within nets": [
-  {
-   "source": "wiki:Category:Models of computation",
-   "text": "Nets within nets",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "Object-based programming": [
@@ -800,9 +734,7 @@
    "text": "Petri net",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Petri nets": [
+  },
   {
    "source": "url:https://en.wikipedia.org/wiki/Process_calculus",
    "under": "a list naming it",
@@ -894,14 +826,6 @@
    "text": "by example",
    "via": "authority-finds.py (programming-paradigm.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Quantum circuit model": [
-  {
-   "source": "wiki:Category:Models of computation",
-   "text": "Quantum circuit",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "Relational model": [
@@ -1103,6 +1027,18 @@
    "under": "named by claude-opus-5-6-r1; also called Linda, Linda tuple spaces, tuple space",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Linda, tuple space, tuple-space programming",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Unstructured programming": [
@@ -1274,14 +1210,6 @@
    "text": "Von Neumann programming languages",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "μ-recursive functions": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Process_calculus",
-   "text": "μ -recursive functions",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ]
 }

@@ -5,6 +5,12 @@
    "under": "named by claude-opus-5-6-r1; also called BBC Micro 1 MHz bus, One megahertz bus",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called 1MHz bus, One Megahertz Bus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "AC'97": [
@@ -101,22 +107,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Advanced_Microcontroller_Bus_Architecture",
    "text": "AXI Coherency Extensions Lite",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "AMBA AXI4": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Advanced_Microcontroller_Bus_Architecture",
-   "text": "Advanced Extensible Interface 4",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "AMBA AXI5": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Advanced_Microcontroller_Bus_Architecture",
-   "text": "AXI5",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -301,6 +291,12 @@
    "under": "named by claude-opus-5-5-r1; also called Tube",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Acorn Tube, BBC Micro Tube, Tube interface",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Advanced Communications Riser (ACR)": [
@@ -309,20 +305,6 @@
    "text": "PC motherboard expansion slot format",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Advanced Interface Bus": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/UCIe",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called AIB",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "Advanced Mezzanine Card (AMC)": [
@@ -371,14 +353,6 @@
    "text": "Expansion data interface in Apple Macintosh computers",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Apple II bus": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Apple II expansion slot, Apple II slot bus",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "Apple II peripheral slot": [
@@ -464,14 +438,6 @@
    "source": "https://en.wikipedia.org/wiki/Advanced_Microcontroller_Bus_Architecture",
    "text": "Avalon",
    "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "BBC 1 MHz bus": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called 1MHz bus, One Megahertz Bus",
-   "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
  ],
@@ -1305,6 +1271,12 @@
    "text": "IDB-1394",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Bus_(computing)",
+   "text": "IEEE 1394 interface",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "Fireplane": [
@@ -1717,14 +1689,6 @@
    "when": "2026-12-06"
   }
  ],
- "IEEE 1394 (FireWire)": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Bus_(computing)",
-   "text": "IEEE 1394 interface",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "IFSP": [
   {
    "source": "https://en.wikipedia.org/wiki/IFSP",
@@ -1747,14 +1711,6 @@
    "text": "Communication protocol",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "IPBus by IDT": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Advanced_Microcontroller_Bus_Architecture",
-   "text": "IPBus by IDT",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "IPI": [
@@ -1927,14 +1883,6 @@
    "when": "2026-12-06"
   }
  ],
- "LVDS Display Interface": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
-   "text": "LVDS Display Interface",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Local Bus 98": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
@@ -2077,14 +2025,6 @@
    "text": "MOST Bus",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "MSX cartridge slot": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MSX bus, MSX slot",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "MVIP": [
@@ -2813,12 +2753,10 @@
    "text": "RSGMII",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "RSGMII-PLUS": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
-   "text": "RSGMII-PLUS",
+   "text": "Reduced serial gigabit/s MII plus",
    "via": "unsure-recheck",
    "when": "2026-12-06"
   }
@@ -2828,14 +2766,6 @@
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
    "text": "Reduced Pin XAUI",
    "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Reduced serial gigabit/s MII plus": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
-   "text": "Reduced serial gigabit/s MII plus",
-   "via": "unsure-recheck",
    "when": "2026-12-06"
   }
  ],
@@ -3459,14 +3389,6 @@
    "text": "A hierarchical combination of two fieldbus for data transmission within trains",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Tube": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Acorn Tube, BBC Micro Tube, Tube interface",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "U.2": [

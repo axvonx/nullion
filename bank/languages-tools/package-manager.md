@@ -6,6 +6,10 @@ id: package-manager · domain: languages-tools · status: approved
 - npm | Node Package Manager (auto)
 - pip | pip3 | Pyinstall | Python pip (auto)
 
+## Works on my machine
+- UPS
+  note: delivers packages. no lockfile.
+
 ## Null pointer exception
 - Composer | PHP Composer (auto)
 - dnf | dnf5 | Dandified Yum (auto)
@@ -74,7 +78,7 @@ id: package-manager · domain: languages-tools · status: approved
 - Shards | Crystalshards (auto)
 - F-Droid (auto)
 - clib (auto)
-- dep (auto)
+- dep | Go dep (auto)
 - Haxelib (auto)
 - jspm (auto)
 - PlatformIO | PlatformaIO (auto)
@@ -172,7 +176,7 @@ id: package-manager · domain: languages-tools · status: approved
 - Entware (auto)
 - FDNPKG (auto)
 - HaikuDepot (auto)
-- IRIX inst (auto)
+- IRIX inst | inst (auto)
 - KISS (auto)
 - PCSI | POLYCENTER Software Installation (auto)
 - RiscPkg (auto)
@@ -213,7 +217,7 @@ id: package-manager · domain: languages-tools · status: approved
 - Puppy Package Manager (auto)
 - ReaPack (auto)
 - WAPT (auto)
-- ZYpp (auto)
+- ZYpp | libzypp (auto)
 - dselect (auto)
 - netpkg (auto)
 - Smart (auto)
@@ -243,5 +247,3 @@ id: package-manager · domain: languages-tools · status: approved
 
 ## Inbox
 - progsbase (suggested: heisenbug)
-- Zebra (suggested: race)
-- inst (suggested: race)

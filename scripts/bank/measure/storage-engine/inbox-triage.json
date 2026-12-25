@@ -9,6 +9,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:47 UTC",
    "why": "Greenplum's append-optimized column-oriented table storage, a table access method."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 0/1; flagged (rejected): pblIsam GPL implementation written in C [ 11 ] (Prose fragment: the answer includes a description and citation marker copied from the Wikipedia ISAM list. The underlying library, pblIsam, would qualify and should be re-added under that name alone.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: Greenplum's append-optimized column-oriented table storage format; a table type/format, not a named standalone engine. No source line."
   }
  ],
  "Advantage Database Server": [
@@ -229,6 +236,14 @@
    "verdict": "alias",
    "when": "2026-12-23 00:47 UTC",
    "why": "FairCom DB is the current name of c-tree."
+  },
+  {
+   "of": "c-tree",
+   "outcome": "aliased to c-tree",
+   "run": "precision check 0/1; flagged (rejected): pblIsam GPL implementation written in C [ 11 ] (Prose fragment: the answer includes a description and citation marker copied from the Wikipedia ISAM list. The underlying library, pblIsam, would qualify and should be re-added under that name alone.)",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "FairCom DB is the current name of c-tree."
   }
  ],
  "Files-11": [
@@ -271,6 +286,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:47 UTC",
    "why": "Real key-value store from a USENIX ATC paper, with released code."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 0/1; flagged (rejected): pblIsam GPL implementation written in C [ 11 ] (Prose fragment: the answer includes a description and citation marker copied from the Wikipedia ISAM list. The underlying library, pblIsam, would qualify and should be re-added under that name alone.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: HashKV is a research prototype (USENIX ATC 2018) value-management technique for LSM stores built on RocksDB, not clearly a standalone named engine; unsure."
   }
  ],
  "Hydra": [
@@ -293,6 +315,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:47 UTC",
    "why": "Hydra Columnar is a real Postgres columnar table access method."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 0/1; flagged (rejected): pblIsam GPL implementation written in C [ 11 ] (Prose fragment: the answer includes a description and citation marker copied from the Wikipedia ISAM list. The underlying library, pblIsam, would qualify and should be re-added under that name alone.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: Hydra is a Citus-derived columnar Postgres product/extension, not a distinct named engine; Citus columnar is the engine. Only a disambiguation page as evidence."
   }
  ],
  "Hypercore": [
@@ -305,6 +334,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:47 UTC",
    "why": "TimescaleDB's hybrid row-columnar table access method; in scope."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 0/1; flagged (rejected): pblIsam GPL implementation written in C [ 11 ] (Prose fragment: the answer includes a description and citation marker copied from the Wikipedia ISAM list. The underlying library, pblIsam, would qualify and should be re-added under that name alone.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: TimescaleDB's Hypercore is a hybrid row-columnar table access method, which fits Table access methods sub-kind; but the Hypercore name is also an unrelated append-only log protocol. Marked false because of ambiguity and no source line."
   }
  ],
  "InfiniDB": [
@@ -345,6 +381,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:47 UTC",
    "why": "Named storage engine behind InfluxDB 3.0, the successor of TSM."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 0/1; flagged (rejected): pblIsam GPL implementation written in C [ 11 ] (Prose fragment: the answer includes a description and citation marker copied from the Wikipedia ISAM list. The underlying library, pblIsam, would qualify and should be re-added under that name alone.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: IOx is InfluxDB's whole database server/engine rewrite built on Arrow/DataFusion, not a standalone storage engine; the engine under InfluxDB is TSM. Product, not a library."
   }
  ],
  "Infobright": [
@@ -488,6 +531,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:47 UTC",
    "why": "Couchbase's in-memory index storage engine, described in a VLDB paper."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 0/1; flagged (rejected): pblIsam GPL implementation written in C [ 11 ] (Prose fragment: the answer includes a description and citation marker copied from the Wikipedia ISAM list. The underlying library, pblIsam, would qualify and should be re-added under that name alone.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: Couchbase's Nitro storage engine exists but the bare name is ambiguous (disambiguation page); not reliably identifiable as an engine."
   }
  ],
  "NitroEDB": [
@@ -625,6 +675,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:47 UTC",
    "why": "librrd is an embedded round-robin time-series store used by many tools."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 0/1; flagged (rejected): pblIsam GPL implementation written in C [ 11 ] (Prose fragment: the answer includes a description and citation marker copied from the Wikipedia ISAM list. The underlying library, pblIsam, would qualify and should be re-added under that name alone.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: RRDtool is a data logging and graphing tool with a round-robin file format, not a storage engine library."
   }
  ],
  "Raima": [
@@ -783,6 +840,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:47 UTC",
    "why": "Standalone cdb constant-database library by Tokarev, an embedded engine."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 0/1; flagged (rejected): pblIsam GPL implementation written in C [ 11 ] (Prose fragment: the answer includes a description and citation marker copied from the Wikipedia ISAM list. The underlying library, pblIsam, would qualify and should be re-added under that name alone.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: TinyCDB is a cdb library implementation; cdb is a constant on-disk file format and database, with no clear engine status. Borderline, but it is a small read-only constant database library, so it is a format implementation rather than an engine."
   }
  ],
  "ToplingDB": [
@@ -924,6 +988,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:47 UTC",
    "why": "Citus columnar storage engine for Postgres, predecessor of Citus columnar."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 0/1; flagged (rejected): pblIsam GPL implementation written in C [ 11 ] (Prose fragment: the answer includes a description and citation marker copied from the Wikipedia ISAM list. The underlying library, pblIsam, would qualify and should be re-added under that name alone.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: A foreign data wrapper extension for columnar storage in PostgreSQL, not itself a storage engine; the successor Citus columnar is the engine."
   }
  ],
  "eleveldb": [
@@ -949,6 +1020,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:47 UTC",
    "why": "Free cdb implementation library, an embedded constant key-value store."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 0/1; flagged (rejected): pblIsam GPL implementation written in C [ 11 ] (Prose fragment: the answer includes a description and citation marker copied from the Wikipedia ISAM list. The underlying library, pblIsam, would qualify and should be re-added under that name alone.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: freecdb is a cdb (constant database) implementation listed under DBM on Wikipedia, a library clone of a read-only format, not a distinct named engine; it is effectively a variant of cdb."
   }
  ],
  "ft-index": [
@@ -986,6 +1064,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:47 UTC",
    "why": "ndbm is a real embedded key-value database library, a DBM variant."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 0/1; flagged (rejected): pblIsam GPL implementation written in C [ 11 ] (Prose fragment: the answer includes a description and citation marker copied from the Wikipedia ISAM list. The underlying library, pblIsam, would qualify and should be re-added under that name alone.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: Part of the dbm family; the DBM (computing) article covers it. It is an API/interface (new dbm) rather than a distinct engine, so treated as an alias of dbm, which is not otherwise in the bank."
   }
  ],
  "pblIsam GPL implementation written in C [ 11 ]": [
@@ -996,6 +1081,13 @@
    "verdict": "alias",
    "when": "2026-12-23 00:47 UTC",
    "why": "Description string for pblIsam, a GPL ISAM library."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 0/1; flagged (rejected): pblIsam GPL implementation written in C [ 11 ] (Prose fragment: the answer includes a description and citation marker copied from the Wikipedia ISAM list. The underlying library, pblIsam, would qualify and should be re-added under that name alone.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: Prose fragment: the answer includes a description and citation marker copied from the Wikipedia ISAM list. The underlying library, pblIsam, would qualify and should be re-added under that name alone."
   }
  ],
  "sdbm.bun": [
@@ -1049,6 +1141,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:47 UTC",
    "why": "Real embedded key-value store library listed on awesome-db; embedded engines count."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 0/1; flagged (rejected): pblIsam GPL implementation written in C [ 11 ] (Prose fragment: the answer includes a description and citation marker copied from the Wikipedia ISAM list. The underlying library, pblIsam, would qualify and should be re-added under that name alone.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: Found only on an awesome-db list; I can't confirm it's a real, named storage engine. Unsure it exists, so rejected."
   }
  ]
 }

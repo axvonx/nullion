@@ -385,3 +385,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/video-game-console.md: 155.
 - Left for you in the Inbox: 42 (42 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-25 05:15 UTC (Sonnet; its 0 unsure to Opus, which answered 0; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (17): Colour Video Sport 106C -> Colour Video Sport, Hide Away Colour TV game -> Hide-Away TV Game, Gradiente Phantom System -> Phantom System, Atari Flashback 2+ -> Atari Flashback 2, Atari Flashback Portable 2.0 -> Atari Flashback Portable, Atari Flashback Portable 3.0 -> Atari Flashback Portable, Atari Flashback Portable 4.0 -> Atari Flashback Portable, Intellivision 10 2nd Edition TV Play Power -> Intellivision 10 TV Play Power, Magic Computer PC-95 -> Magic Computer, Super Pocket Activision Edition -> Super Pocket, Super Pocket Atari Edition -> Super Pocket, Super Pocket Capcom Edition -> Super Pocket, Super Pocket Data East Edition -> Super Pocket, Super Pocket Neo Geo Edition -> Super Pocket, Super Pocket Rare Edition -> Super Pocket, Super Pocket Taito Edition -> Super Pocket, Super Pocket Technōs Edition -> Super Pocket.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/video-game-console.md: 3.
+- Left for you in the Inbox: 22 (22 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

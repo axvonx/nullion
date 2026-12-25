@@ -54,3 +54,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - dterm | dterm-git (suggested: heisenbug) — Command-line serial program run inside a terminal, not an emulator.
 - fshell (suggested: heisenbug) — Symbian command shell; shells are out of scope.
 - tinyserial (suggested: heisenbug) — Minimal command-line serial program, not a terminal emulator.
+
+## 2026-12-25
+
+- Bitvise SSH Client (suggested: race) — the precision check: Primarily an SSH client; the scope excludes remote clients that only open a session, and nothing shows it is named as an emulator. The 'None' source line is no evidence.

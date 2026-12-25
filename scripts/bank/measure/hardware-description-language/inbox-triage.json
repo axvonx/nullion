@@ -229,6 +229,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:07 UTC",
    "why": "Julia-embedded hardware description that generates Verilog, listed as an HDL"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: A Julia package for parsing/generating Verilog, not a language itself; a tool/binding rather than a named HDL."
   }
  ],
  "Kansas Lava": [
@@ -282,6 +289,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:07 UTC",
    "why": "Alchitry's Lucid is an FPGA hardware description language."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: Lucid is a dataflow programming language, not an HDL; not sure it is used as one, so reject."
   }
  ],
  "Mitrion-C": [
@@ -303,6 +317,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:07 UTC",
    "why": "PDL (PipeDL), a PLDI 2022 language for designing pipelined processors."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: Ambiguous bare name; PDL as pipeline description language is unclear and I am not sure it exists as a named HDL; unverified, too generic."
   }
  ],
  "PHDL": [
@@ -440,6 +461,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PDL (Ambiguous bare name; PDL as pipeline description language is unclear and I am not sure it exists as a named HDL; unverified, too generic.)",
    "verdict": "unsure",
    "when": "2026-12-23 02:07 UTC",
+   "why": "Possibly a Texas Instruments in-house HDL; cannot confirm it."
+  },
+  {
+   "first_why": "TI-HDL cannot be confirmed as a distinct named language.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Possibly a Texas Instruments in-house HDL; cannot confirm it."
   }
  ],

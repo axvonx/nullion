@@ -160,6 +160,13 @@
    "verdict": "not asked",
    "when": "2026-12-24 17:47 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:16 UTC",
+   "why": ""
   }
  ],
  "Flasm": [
@@ -199,6 +206,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:47 UTC",
    "why": "gdsdecomp is a named GDScript bytecode decompiler; project recovery is extra."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "the precision check: GDRE Tools mainly recovers Godot projects and unpacks PCKs; GDScript decompile is a feature, but it is chiefly an unpacker, not a named disassembler."
   }
  ],
  "HT Editor": [

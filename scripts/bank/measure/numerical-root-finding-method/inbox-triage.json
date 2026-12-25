@@ -61,6 +61,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:56 UTC",
    "why": "Named fixed-point iteration scheme by Agarwal, O'Regan and Sahu."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: Fixed-point iterative scheme from operator theory, not a root-finding method for scalar equations or polynomials; no source."
   }
  ],
  "Anderson–Björck–King method": [
@@ -82,6 +89,16 @@
    "run": "precision check 7/10, second sample 5/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Interval Gauss–Seidel Newton method (Interval Newton method is the named method; the Gauss–Seidel variant is a linear-solver step variant within it, not a separate named entry.); Mann iteration (Fixed-point iteration scheme for nonexpansive maps/fixed points, not a named root-finding method; a variant of fixed-point iteration, not in scope list.); Vincent–Collins–Akritas method (VCA isolates real roots of polynomials (root isolation via Descartes' rule), not itself an iterative root-finder; falls under the Descartes/Sturm-type exclusion.); Zhang's method (Source line is 'None'; the only support is a model's memory of an improvement of Brent's method, which is vague and unverifiable as a standard named method.); Ishikawa iteration (Ishikawa iteration is a fixed-point iteration scheme for approximating fixed points of nonexpansive/pseudocontractive maps in Banach spaces; not a named root-finding method for scalar equations or polynomials.); Irons–Tuck method (Irons–Tuck is a sequence/fixed-point acceleration (Aitken-like extrapolation) technique, not a distinct root-finding method; it is an accelerator of iterations.); Nonlinear GMRES (NGMRES is a nonlinear acceleration/solver technique (Washio-Oosterlee), mainly for nonlinear systems and optimisation preconditioning; not a classic named root-finder, and only memory supports it.); Klement's method (Klement's 2014 'On the Convergence of the Newton-like method of Klement' is not well established; I cannot confirm it as a named root-finding method, so unsure it exists.)",
    "verdict": "unsure",
    "when": "2026-12-24 17:56 UTC",
+   "why": "King and Anderson–Björck are both false-position variants; this combined name is unverified."
+  },
+  {
+   "first_why": "Anderson–Björck is in scope; the 'King' combination is not standard.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
    "why": "King and Anderson–Björck are both false-position variants; this combined name is unverified."
   }
  ],
@@ -113,6 +130,13 @@
    "verdict": "not asked",
    "when": "2026-12-24 17:56 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "brenth is SciPy's hyperbolic-extrapolation variant, a distinct version of Brent's method."
   }
  ],
  "Broyden's bad method": [
@@ -356,6 +380,16 @@
    "verdict": "unsure",
    "when": "2026-12-24 17:56 UTC",
    "why": "Possibly Hutton's root-extraction formula, an instance; cannot identify which method."
+  },
+  {
+   "first_why": "Unclear which method is meant; no evidence.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Possibly Hutton's root-extraction formula, an instance; cannot identify which method."
   }
  ],
  "Hybrid Newton–bisection method": [
@@ -399,6 +433,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:56 UTC",
    "why": "Hansen's interval Newton Gauss–Seidel method for nonlinear systems."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: Interval Newton method is the named method; the Gauss–Seidel variant is a linear-solver step variant within it, not a separate named entry."
   }
  ],
  "Irons–Tuck method": [
@@ -411,6 +452,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:56 UTC",
    "why": "Irons–Tuck fixed-point acceleration, a named method akin to Aitken's process."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: Irons–Tuck is a sequence/fixed-point acceleration (Aitken-like extrapolation) technique, not a distinct root-finding method; it is an accelerator of iterations."
   }
  ],
  "Ishikawa iteration": [
@@ -453,6 +501,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:56 UTC",
    "why": "Ishikawa's two-step fixed-point iteration, a named method from his 1974 paper."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: Ishikawa iteration is a fixed-point iteration scheme for approximating fixed points of nonexpansive/pseudocontractive maps in Banach spaces; not a named root-finding method for scalar equations or polynomials."
   }
  ],
  "Klement's method": [
@@ -475,6 +530,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:56 UTC",
    "why": "Klement's 2014 quasi-Newton method for nonlinear systems, cited alongside Broyden."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: Klement's 2014 'On the Convergence of the Newton-like method of Klement' is not well established; I cannot confirm it as a named root-finding method, so unsure it exists."
   }
  ],
  "Krasnosel'skii iteration": [
@@ -520,6 +582,17 @@
    "run": "precision check 7/10, second sample 5/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Interval Gauss–Seidel Newton method (Interval Newton method is the named method; the Gauss–Seidel variant is a linear-solver step variant within it, not a separate named entry.); Mann iteration (Fixed-point iteration scheme for nonexpansive maps/fixed points, not a named root-finding method; a variant of fixed-point iteration, not in scope list.); Vincent–Collins–Akritas method (VCA isolates real roots of polynomials (root isolation via Descartes' rule), not itself an iterative root-finder; falls under the Descartes/Sturm-type exclusion.); Zhang's method (Source line is 'None'; the only support is a model's memory of an improvement of Brent's method, which is vague and unverifiable as a standard named method.); Ishikawa iteration (Ishikawa iteration is a fixed-point iteration scheme for approximating fixed points of nonexpansive/pseudocontractive maps in Banach spaces; not a named root-finding method for scalar equations or polynomials.); Irons–Tuck method (Irons–Tuck is a sequence/fixed-point acceleration (Aitken-like extrapolation) technique, not a distinct root-finding method; it is an accelerator of iterations.); Nonlinear GMRES (NGMRES is a nonlinear acceleration/solver technique (Washio-Oosterlee), mainly for nonlinear systems and optimisation preconditioning; not a classic named root-finder, and only memory supports it.); Klement's method (Klement's 2014 'On the Convergence of the Newton-like method of Klement' is not well established; I cannot confirm it as a named root-finding method, so unsure it exists.)",
    "verdict": "alias",
    "when": "2026-12-24 17:56 UTC",
+   "why": "Krasnosel'skii–Mann averaging; Mann iteration with constant step one half."
+  },
+  {
+   "first_why": "Krasnosel'skii iteration is operator fixed-point averaging; scope fit unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Mann iteration",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
    "why": "Krasnosel'skii–Mann averaging; Mann iteration with constant step one half."
   }
  ],
@@ -652,6 +725,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:56 UTC",
    "why": "Krasnoselskii–Mann iteration, a named fixed-point method; fixed-point methods are in scope."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: Fixed-point iteration scheme for nonexpansive maps/fixed points, not a named root-finding method; a variant of fixed-point iteration, not in scope list."
   }
  ],
  "Moore–Skelboe algorithm": [
@@ -736,6 +816,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:56 UTC",
    "why": "Nonlinear GMRES, a named solver for nonlinear systems (Oosterlee, PETSc)."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: NGMRES is a nonlinear acceleration/solver technique (Washio-Oosterlee), mainly for nonlinear systems and optimisation preconditioning; not a classic named root-finder, and only memory supports it."
   }
  ],
  "Noor iteration": [
@@ -778,6 +865,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:56 UTC",
    "why": "Named three-step fixed-point iteration scheme by Muhammad Aslam Noor."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: Fixed-point iteration scheme from approximation theory; not a recognized root-finding method; kept only from memory."
   }
  ],
  "Nourein's method": [
@@ -1136,6 +1230,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:56 UTC",
    "why": "Named iterative polynomial real-root method (isolation plus refinement), like Lehmer–Schur."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: VCA isolates real roots of polynomials (root isolation via Descartes' rule), not itself an iterative root-finder; falls under the Descartes/Sturm-type exclusion."
   }
  ],
  "Weerakoon–Fernando method": [
@@ -1191,6 +1292,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:56 UTC",
    "why": "Zhang's 2011 improvement of Brent's method, a named bracketing hybrid."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: Source line is 'None'; the only support is a model's memory of an improvement of Brent's method, which is vague and unverifiable as a standard named method."
   }
  ]
 }

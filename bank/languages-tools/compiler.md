@@ -150,7 +150,7 @@ id: compiler · domain: languages-tools · status: approved
 - gccrs | GCC Rust (auto)
 - Jikes | IBM Jikes (auto)
 - CompCert (auto)
-- GHC | Glasgow Haskell Compiler | The Glorious Glasgow Haskell Compilation System | Glorious Glasgow Haskell Compilation System | GHC Haskell | Glasgow Haskel Compiler | Glorious Haskell Compiler (auto)
+- GHC | Glasgow Haskell Compiler | The Glorious Glasgow Haskell Compilation System | Glorious Glasgow Haskell Compilation System | GHC Haskell | Glasgow Haskel Compiler | Glorious Haskell Compiler | GHC (WebAssembly backend) | GHC WASM (auto)
   note: The de facto Haskell compiler, written mostly in Haskell itself.
 - PeachPie | PeachPie Compiler (auto)
 - LDC | LLVM D compiler (auto)
@@ -202,6 +202,7 @@ id: compiler · domain: languages-tools · status: approved
 - HLSL2GLSL (auto)
 - shc | Shell Script Compiler (auto)
 - GNU Guile | Guile (auto)
+- KCL | KCLVM (auto)
 
 ## Heisenbug
 - Gerbil | Gerbil Scheme (auto)
@@ -403,7 +404,7 @@ id: compiler · domain: languages-tools · status: approved
 - Co (auto)
 - Cobaul (auto)
 - Eclair | eclair-lang (auto)
-- Forest (auto)
+- Forest | ForestLang (auto)
 - JWebAssembly (auto)
 - Javy (auto)
 - Kou (auto)
@@ -454,9 +455,8 @@ id: compiler · domain: languages-tools · status: approved
 - Bytecoder (auto)
 - Ciao Prolog | Ciao (auto)
 - Guile Hoot (auto)
-- KCL (auto)
 - Virgil (auto)
-- Wa (auto)
+- Wa | Wa (凹语言) | Wa/凹语言(English) (auto)
 - wasm2lua (auto)
 - Wisp (auto)
 - Hermes (auto)
@@ -515,19 +515,13 @@ id: compiler · domain: languages-tools · status: approved
   note: A Rust compiler written in C++ that emits C, used to bootstrap rustc without an existing Rust.
 
 ## Inbox
-- Retro Forth (suggested: heisenbug)
-- IAR (suggested: race)
 - Brainfuck Wa-lang (suggested: heisenbug)
 - BrainfuckRsWasm (suggested: heisenbug)
 - BrainfuckWebassembly (suggested: heisenbug)
 - Coi (suggested: heisenbug)
 - Cyber (suggested: heisenbug)
 - Eel (suggested: heisenbug)
-- ForestLang (suggested: heisenbug)
-- GHC (WebAssembly backend) | GHC WASM (suggested: race)
 - GrainWeb (suggested: heisenbug)
-- KCLVM (suggested: heisenbug)
 - WASM Forth (suggested: heisenbug)
-- Wa (凹语言) | Wa/凹语言(English) (suggested: race)
 - AdaWebPack (suggested: heisenbug)
 - nwasm (suggested: heisenbug)

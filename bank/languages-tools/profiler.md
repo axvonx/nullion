@@ -7,6 +7,8 @@ id: profiler · domain: languages-tools · status: approved
 - Valgrind | valgrind tools | valgrind suite (auto)
 
 ## Works on my machine
+- FBI profiler
+  note: wrong kind of profiling.
 
 ## Null pointer exception
 - perf | Perf (Linux) | linux perf | perf tools | perf_events | Performance Counters for Linux (auto)
@@ -43,7 +45,7 @@ id: profiler · domain: languages-tools · status: approved
 - Unity Profiler (auto)
 - Chrome DevTools | Chrome profiler (auto)
 - YourKit Java Profiler | YourKit (auto)
-- Android Studio Profiler (auto)
+- Android Studio Profiler | Android Profiler (auto)
 - honest-profiler (auto)
 - Xdebug (auto)
 - pyinstrument (auto)
@@ -185,7 +187,7 @@ id: profiler · domain: languages-tools · status: approved
 - ofxTimeMeasurements (auto)
 - Radeon Compute Profiler | RCP (auto)
 - Amazon CodeGuru Profiler | CodeGuru Profiler (auto)
-- Elastic Universal Profiling | Universal Profiling (auto)
+- Elastic Universal Profiling | Universal Profiling | Prodfiler (auto)
 - Unreal Insights (auto)
 - Kokkos Tools (auto)
 - memtrail (auto)
@@ -198,7 +200,7 @@ id: profiler · domain: languages-tools · status: approved
 - NVIDIA Nsight Graphics | Nsight Graphics (auto)
 - PIX | PIX for Windows (auto)
 - Radeon GPU Profiler | RGP (auto)
-- SciTech .NET Memory Profiler (auto)
+- SciTech .NET Memory Profiler | SciTech Memory Profiler (auto)
 - Simpleperf (auto)
 - Snapdragon Profiler (auto)
 - SpeedShop (auto)
@@ -215,7 +217,7 @@ id: profiler · domain: languages-tools · status: approved
 - ETW | Event Tracing for Windows (auto)
 - IBM Rational Purify (auto)
 - NetBeans Profiler (auto)
-- PyTorch Profiler (auto)
+- PyTorch Profiler | torch.profiler (auto)
 - Rational PurifyPlus | PurifyPlus (auto)
 - JDK Mission Control | JMC (auto)
 - Intel GPA | Intel Graphics Performance Analyzers (auto)
@@ -227,7 +229,7 @@ id: profiler · domain: languages-tools · status: approved
 - AMD CodeXL (auto)
 - AQtime Pro (auto)
 - Bistoury (auto)
-- JRockit Mission Control (auto)
+- JRockit Mission Control | JRMC (auto)
 - PyTorch Memory Profiler (auto)
 - BCC | https://github.com/iovisor/bcc | BPF Compiler Collection (auto)
 - GlowCode | GlowCode by Electric Software (auto)
@@ -235,7 +237,7 @@ id: profiler · domain: languages-tools · status: approved
 - Arm Streamline | Streamline (auto)
 - Fil (auto)
 - FlameScope (auto)
-- Poor man's profiler (auto)
+- Poor man's profiler | PMP (auto)
 - dotnet-trace (auto)
 - stackprof (auto)
 - uftrace (auto)
@@ -245,6 +247,4 @@ id: profiler · domain: languages-tools · status: approved
   note: Quantify was a performance profiler from Pure Software, the company Reed Hastings founded in 1991 before he co-founded Netflix.
 
 ## Inbox
-- Cpuusage (suggested: heisenbug)
 - JS-Profiler (suggested: race)
-- Prodfiler (suggested: heisenbug)

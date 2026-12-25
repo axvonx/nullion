@@ -1,0 +1,547 @@
+{
+ "cid": "app-store",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Chinese Android OEM and portal app stores",
+   "why": "The English Wikipedia categories under-list China's fragmented Android market, where Google Play is absent and OEM, search and security vendors run the main stores.",
+   "answers": [
+    {
+     "name": "Tencent MyApp",
+     "aliases": [
+      "Yingyongbao",
+      "应用宝",
+      "Tencent App Store"
+     ]
+    },
+    {
+     "name": "Baidu Mobile Assistant",
+     "aliases": [
+      "Baidu App Store",
+      "百度手机助手"
+     ]
+    },
+    {
+     "name": "360 Mobile Assistant",
+     "aliases": [
+      "Qihoo 360 Mobile Assistant",
+      "360手机助手"
+     ]
+    },
+    {
+     "name": "Wandoujia",
+     "aliases": [
+      "豌豆荚",
+      "Pea Pod"
+     ]
+    },
+    {
+     "name": "Xiaomi App Store",
+     "aliases": [
+      "Mi App Store",
+      "Mi Market",
+      "GetApps"
+     ]
+    },
+    {
+     "name": "OPPO App Market",
+     "aliases": [
+      "OPPO Software Store",
+      "App Market"
+     ]
+    },
+    {
+     "name": "vivo App Store",
+     "aliases": [
+      "V-Appstore"
+     ]
+    },
+    {
+     "name": "Anzhi Market",
+     "aliases": [
+      "安智市场",
+      "Anzhi"
+     ]
+    },
+    {
+     "name": "Meizu App Store",
+     "aliases": [
+      "Flyme App Store"
+     ]
+    },
+    {
+     "name": "TapTap",
+     "aliases": [
+      "Tap Tap"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_mobile_app_distribution_platforms",
+     "path": "",
+     "why": "table of mobile stores incl. Chinese markets"
+    },
+    {
+     "kind": "url",
+     "ref": "https://zh.wikipedia.org/wiki/Category:应用商店",
+     "path": "",
+     "why": "Chinese-wiki app store category"
+    }
+   ]
+  },
+  {
+   "kind": "Feature-phone era and carrier mobile stores",
+   "why": "Pre-smartphone J2ME/BREW stores and carrier decks predate the modern distribution categories and are rarely tagged as platforms.",
+   "answers": [
+    {
+     "name": "Handango",
+     "aliases": []
+    },
+    {
+     "name": "PocketGear",
+     "aliases": [
+      "Pocket Gear"
+     ]
+    },
+    {
+     "name": "Verizon Get It Now",
+     "aliases": [
+      "Get It Now"
+     ]
+    },
+    {
+     "name": "Sony Ericsson PlayNow",
+     "aliases": [
+      "PlayNow arena",
+      "PlayNow"
+     ]
+    },
+    {
+     "name": "Samsung Apps",
+     "aliases": []
+    },
+    {
+     "name": "LG SmartWorld",
+     "aliases": [
+      "LG Application Store"
+     ]
+    },
+    {
+     "name": "Motorola Shop4Apps",
+     "aliases": [
+      "Shop4Apps"
+     ]
+    },
+    {
+     "name": "Opera Mobile Store",
+     "aliases": [
+      "Handster"
+     ]
+    },
+    {
+     "name": "Palm Software Store",
+     "aliases": [
+      "PalmGear"
+     ]
+    },
+    {
+     "name": "Nokia Download!",
+     "aliases": [
+      "Download!"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_mobile_app_distribution_platforms",
+     "path": "",
+     "why": "includes defunct stores section"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Defunct online retailers",
+     "path": "",
+     "why": "closed storefronts"
+    }
+   ]
+  },
+  {
+   "kind": "Legacy and handheld console stores",
+   "why": "Older console shops are filed under console online-service categories, not software distribution ones.",
+   "answers": [
+    {
+     "name": "Xbox Live Marketplace",
+     "aliases": [
+      "Xbox Live Arcade",
+      "XBLA"
+     ]
+    },
+    {
+     "name": "Nintendo DSi Shop",
+     "aliases": [
+      "DSi Shop",
+      "DSiWare Shop"
+     ]
+    },
+    {
+     "name": "Sega Channel",
+     "aliases": []
+    },
+    {
+     "name": "Satellaview",
+     "aliases": [
+      "BS-X"
+     ]
+    },
+    {
+     "name": "Ouya Store",
+     "aliases": [
+      "Ouya Discover",
+      "Discover"
+     ]
+    },
+    {
+     "name": "Xbox Live Indie Games",
+     "aliases": [
+      "XBLIG",
+      "Xbox Live Community Games"
+     ]
+    },
+    {
+     "name": "PlayStation Mobile",
+     "aliases": [
+      "PlayStation Suite"
+     ]
+    },
+    {
+     "name": "N-Gage Arena",
+     "aliases": [
+      "N-Gage store"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Xbox network",
+     "path": "",
+     "why": "Xbox Live Marketplace, XBLA, XBLIG"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Nintendo online services",
+     "path": "",
+     "why": "DSi Shop, Wii Shop, Satellaview"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:PlayStation online services",
+     "path": "",
+     "why": "PlayStation Mobile, PS Store"
+    }
+   ]
+  },
+  {
+   "kind": "PC game stores outside the West and early digital stores",
+   "why": "The Online-only retailers category misses Asian launcher-stores and 2000s download shops that later closed or merged.",
+   "answers": [
+    {
+     "name": "WeGame",
+     "aliases": [
+      "Tencent WeGame",
+      "TGP"
+     ]
+    },
+    {
+     "name": "DMM Games",
+     "aliases": [
+      "DMM GAMES"
+     ]
+    },
+    {
+     "name": "Stove",
+     "aliases": [
+      "Smilegate Stove",
+      "STOVE Store"
+     ]
+    },
+    {
+     "name": "Direct2Drive",
+     "aliases": [
+      "D2D"
+     ]
+    },
+    {
+     "name": "Impulse",
+     "aliases": [
+      "Stardock Impulse"
+     ]
+    },
+    {
+     "name": "GamersGate",
+     "aliases": [
+      "Gamers Gate"
+     ]
+    },
+    {
+     "name": "Fanatical",
+     "aliases": [
+      "Bundle Stars"
+     ]
+    },
+    {
+     "name": "IndieGala",
+     "aliases": [
+      "Indie Gala"
+     ]
+    },
+    {
+     "name": "ZOOM Platform",
+     "aliases": [
+      "Zoom Platform"
+     ]
+    },
+    {
+     "name": "Games for Windows Marketplace",
+     "aliases": [
+      "Games for Windows – Live Marketplace",
+      "GFWL Marketplace"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game digital distribution platforms",
+     "path": "",
+     "why": "PC game stores incl. defunct"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Digital_distribution_of_video_games",
+     "path": "",
+     "why": "history lists early stores"
+    }
+   ]
+  },
+  {
+   "kind": "VR headset stores",
+   "why": "VR storefronts are recent and categorized under virtual-reality topics rather than software distribution.",
+   "answers": [
+    {
+     "name": "Meta Quest Store",
+     "aliases": [
+      "Oculus Store",
+      "Horizon Store",
+      "Quest Store"
+     ]
+    },
+    {
+     "name": "Viveport",
+     "aliases": []
+    },
+    {
+     "name": "SideQuest",
+     "aliases": []
+    },
+    {
+     "name": "App Lab",
+     "aliases": [
+      "Oculus App Lab"
+     ]
+    },
+    {
+     "name": "Pico Store",
+     "aliases": []
+    },
+    {
+     "name": "Windows Mixed Reality store",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Virtual reality",
+     "path": "",
+     "why": "VR platforms and stores"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Viveport",
+     "path": "",
+     "why": "names competing VR stores"
+    }
+   ]
+  },
+  {
+   "kind": "Smart TV and streaming device app stores",
+   "why": "TV platform stores live under smart-TV and streaming-device articles, not distribution categories.",
+   "answers": [
+    {
+     "name": "Roku Channel Store",
+     "aliases": [
+      "Roku Streaming Store"
+     ]
+    },
+    {
+     "name": "LG Content Store",
+     "aliases": [
+      "LG Apps TV"
+     ]
+    },
+    {
+     "name": "Samsung Smart Hub",
+     "aliases": [
+      "Samsung Apps TV"
+     ]
+    },
+    {
+     "name": "VIDAA Store",
+     "aliases": [
+      "VIDAA App Store"
+     ]
+    },
+    {
+     "name": "Google TV apps store",
+     "aliases": [
+      "Android TV Play Store"
+     ]
+    },
+    {
+     "name": "Opera TV Store",
+     "aliases": [
+      "Vewd Store"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Smart TV",
+     "path": "",
+     "why": "TV platforms and their stores"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Streaming media players",
+     "path": "",
+     "why": "Roku and similar device stores"
+    }
+   ]
+  },
+  {
+   "kind": "Alternative iOS and macOS stores",
+   "why": "EU DMA marketplaces appeared in 2024 and Mac subscription or jailbreak stores sit outside distribution categories.",
+   "answers": [
+    {
+     "name": "AltStore PAL",
+     "aliases": [
+      "AltStore"
+     ]
+    },
+    {
+     "name": "Setapp",
+     "aliases": [
+      "Setapp Mobile"
+     ]
+    },
+    {
+     "name": "Sileo",
+     "aliases": []
+    },
+    {
+     "name": "Installer",
+     "aliases": [
+      "Installer.app",
+      "AppTapp Installer"
+     ]
+    },
+    {
+     "name": "Zebra",
+     "aliases": []
+    },
+    {
+     "name": "MacUpdate Desktop",
+     "aliases": [
+      "MacUpdate"
+     ]
+    },
+    {
+     "name": "Aptoide iOS",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Alternative_app_marketplace",
+     "path": "",
+     "why": "DMA alternative marketplaces"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/IOS_jailbreaking",
+     "path": "",
+     "why": "jailbreak stores list"
+    }
+   ]
+  },
+  {
+   "kind": "Wearable and smartwatch app stores",
+   "why": "Watch stores are small, device-specific brands missing from general distribution categories.",
+   "answers": [
+    {
+     "name": "Garmin Connect IQ Store",
+     "aliases": [
+      "Connect IQ"
+     ]
+    },
+    {
+     "name": "Pebble appstore",
+     "aliases": [
+      "Rebble appstore"
+     ]
+    },
+    {
+     "name": "Fitbit App Gallery",
+     "aliases": [
+      "Fitbit Gallery"
+     ]
+    },
+    {
+     "name": "Tizen Store",
+     "aliases": []
+    },
+    {
+     "name": "Zepp Store",
+     "aliases": [
+      "Amazfit app store"
+     ]
+    },
+    {
+     "name": "Huawei Watch AppGallery",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Smartwatches",
+     "path": "",
+     "why": "watch platforms with stores"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Tizen",
+     "path": "",
+     "why": "Tizen Store details"
+    }
+   ]
+  }
+ ]
+}

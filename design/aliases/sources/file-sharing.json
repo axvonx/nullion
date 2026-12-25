@@ -267,6 +267,16 @@
    "title": "FrostWire",
    "wikidata": []
   },
+  "Funshion": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "lead": "<b>Funshion</b> is a Chinese peer-to-peer streaming video network software and website. The vast majority of content is from East Asia, mostly Mainland China, Japan, Korea. It provides a free streaming service and also has its own brand of smart TV.",
+   "missing": false,
+   "qid": "Q15995081",
+   "redirects": {},
+   "title": "Funshion",
+   "wikidata": []
+  },
   "GNUnet": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -677,6 +687,25 @@
     "Napster Inc"
    ]
   },
+  "OFFSystem": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "lead": "The <b>Owner-Free File System</b> (<b>OFF System</b>, or <b>OFFS</b> for short) is a peer-to-peer distributed file system in which all shared files are represented by randomized multi-used data blocks. Instead of anonymizing the network, the data blocks are anonymized and therefore, only data garbage is ever exchanged and stored and no forwarding via intermediate nodes is required. <i>OFFS</i> claims to have been created with the expressed intention \"to cut off some gangrene-infested bits of the copyright industry.\"",
+   "missing": false,
+   "qid": "Q726493",
+   "redirects": {
+    "Brightnet": [],
+    "OFF System": [],
+    "Off system": [],
+    "Owner free file system": [],
+    "Owner free filing system": [],
+    "Owner-Free File System": [],
+    "The OFF System": [],
+    "The Owner-Free Filesystem": []
+   },
+   "title": "OFFSystem",
+   "wikidata": []
+  },
   "OneSwarm": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -699,6 +728,16 @@
     "Onionshare": []
    },
    "title": "OnionShare",
+   "wikidata": []
+  },
+  "Open Media Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "lead": "The <b>Open Media Network</b> (OMN) was a P2PTV service and application which provided distribution of educational and public service programs. The network was founded in 2005 by Netscape pioneers Mike Homer and Marc Andreessen. After operating for an extended beta period, development ended with the serious illness and subsequent death in 2009 of founder Homer.",
+   "missing": false,
+   "qid": "Q9052568",
+   "redirects": {},
+   "title": "Open Media Network",
    "wikidata": []
   },
   "OpenNap": {
@@ -1154,6 +1193,13 @@
    "redirect": true,
    "to": "EMule"
   },
+  "ANts": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Advanced Intelligent Corruption Handling": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1162,6 +1208,13 @@
    ],
    "redirect": true,
    "to": "EMule"
+  },
+  "Alliance P2P": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Antinny": {
    "disambiguation": false,
@@ -1256,6 +1309,13 @@
    "redirect": true,
    "to": "Resilio Sync"
   },
+  "Brightnet": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "OFFSystem"
+  },
   "Butter": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1291,6 +1351,13 @@
    "redirect": true,
    "to": "2,3-Dichlorophenylpiperazine"
   },
+  "DDCH": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "DarkMX": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1306,6 +1373,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Direct Connect (protocol)"
+  },
+  "DevDirect Connect Hub": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Direct Connect Text Client": {
    "disambiguation": false,
@@ -1699,6 +1773,13 @@
    "redirect": true,
    "to": "ΜTorrent"
   },
+  "NCurses Direct Connect": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Napigator": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1727,6 +1808,20 @@
    "redirect": true,
    "to": "Direct Connect (protocol)"
   },
+  "Nicotine": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "Nicotine"
+  },
+  "OFFS": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Open Napster": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1754,6 +1849,20 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "Owner free filing system": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "OFFSystem"
+  },
+  "Owner-Free File System": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "OFFSystem"
   },
   "PTorrent": {
    "disambiguation": false,
@@ -1920,6 +2029,17 @@
    "redirect": false,
    "to": "Snark"
   },
+  "Swarm": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [
+    "Redirects from common nouns",
+    "Redirects from verbs",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Swarm behaviour"
+  },
   "SwarmPlayer": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1936,6 +2056,13 @@
    ],
    "redirect": true,
    "to": "I2P"
+  },
+  "The Owner-Free Filesystem": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "OFFSystem"
   },
   "Thunder": {
    "disambiguation": false,

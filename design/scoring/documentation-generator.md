@@ -5,12 +5,12 @@
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 2 (1%) | 2 | 0 |
-| npe | 20 (13%) | 19 | 0 |
-| leak | 25 (16%) | 31 | 0 |
-| race | 24 (15%) | 45 | 0 |
-| heisenbug | 86 (55%) | 60 | 0 |
+| npe | 20 (13%) | 20 | 0 |
+| leak | 25 (16%) | 25 | 0 |
+| race | 24 (15%) | 24 | 0 |
+| heisenbug | 86 (55%) | 86 | 0 |
 
-Same tier as today: 114/157 (73%).
+Same tier as today: 157/157 (100%).
 
 ## Off-by-one (2)
 
@@ -30,6 +30,6 @@ help2man 1.9 [0c 0q 50f 0s 3p], Dokka 1.8 [0c 14q 3f 3818s 2p], terraform-docs 1
 
 ## Heisenbug (86)
 
-LDoc 1.9 [0c 0q 6f 873s 0p], Slate 1.8 [0c 0q 3f 0s 0p], API Documenter 1.7 [0c 0q 0f 0s 0p], Jazzy 1.7 [0c 0q 1f 0s 0p], makeinfo 1.6 [0c 0q 0f 0s 1p], Haddock 1.6 [11c 0q 2f 359s 0p], dumi 1.6 [0c 0q 0f 0s 0p], pod2html 1.6 [0c 0q 0f 0s 1p], odoc 1.5 [0c 0q 0f 0s 0p], kernel-doc 1.4 [0c 0q 0f 0s 0p], Natural Docs 1.4 [31c 0q 9f 225s 0p], Teedoc 1.4 [0c 0q 0f 0s 0p], Documenter.jl 1.4 [0c 0q 0f 0s 1p], AutoDuck 1.3 [0c 0q 0f 0s 0p], Scribble 1.3 [0c 0q 1f 0s 0p], Valadoc 1.3 [0c 0q 0f 0s 0p], Sphinx-Gallery 1.3 [0c 0q 2f 457s 0p], EDoc 1.2 [0c 3q 0f 0s 0p], Docz 1.2 [0c 5q 0f 0s 0p], cldoc 1.2 [0c 1q 0f 0s 0p], Spectacle 1.2 [0c 0q 0f 0s 0p], Ddoc 1.2 [0c 4q 0f 0s 0p], SwiftDoc 1.1 [0c 0q 0f 0s 0p], PlDoc 1.1 [0c 0q 0f 0s 0p], VSdocman 1.1 [0c 0q 0f 0s 0p], shdoc 1.1 [0c 0q 2f 364s 0p], pydoctor 1.1 [0c 0q 1f 224s 0p], Doc++ 1.1 [0c 0q 3f 0s 0p], Doclava 1.1 [0c 0q 0f 0s 0p], MarkBind 1.1 [0c 0q 0f 0s 0p], SourceKitten 1.1 [0c 0q 3f 0s 0p], Dgeni 1.0 [0c 0q 0f 0s 0p], Docpress 1.0 [0c 0q 0f 0s 0p], Groc 1.0 [0c 4q 0f 0s 0p], SassDoc 1.0 [0c 0q 0f 0s 1p], Doc-O-Matic 1.0 [0c 0q 0f 0s 0p], CWEB 1.0 [795c 0q 2f 0s 0p], Scalar 1.0* [0c 0q 2f 0s 0p], PasDoc 1.0 [0c 0q 4f 215s 0p], DocFlex/Javadoc 1.0* [0c 0q 0f 0s 0p], pydoc-markdown 1.0 [0c 0q 0f 0s 0p], Sami 1.0* [0c 0q 0f 0s 0p], Orchid 1.0 [0c 0q 1f 0s 0p], Pycco 1.0 [0c 0q 0f 0s 1p], GraphQLDocs 0.9 [0c 0q 0f 0s 0p], Literate.jl 0.9 [0c 0q 0f 0s 0p], fpdoc 0.9 [0c 0q 0f 0s 0p], ansible-doctor 0.9 [0c 0q 2f 159s 0p], ROBODoc 0.9 [47c 0q 10f 85s 0p], raml2html 0.9 [0c 0q 0f 0s 0p], Couscous 0.9 [0c 0q 0f 0s 0p], Docnado 0.8 [0c 0q 0f 0s 0p], Doctave 0.8 [0c 0q 3f 668s 0p], VBdocman 0.8 [0c 0q 0f 0s 0p], lazydocs 0.8 [0c 0q 0f 0s 0p], docbook2man 0.8 [0c 0q 0f 0s 0p], Codox 0.8 [0c 0q 0f 0s 0p], Magidoc 0.8 [0c 0q 0f 0s 0p], Codedoc 0.8 [0c 0q 0f 0s 0p], Marginalia 0.7 [0c 0q 1f 0s 0p] ...
+LDoc 1.9 [0c 0q 6f 873s 0p], Slate 1.8 [0c 0q 3f 0s 0p], API Documenter 1.7 [0c 0q 0f 0s 0p], Jazzy 1.7 [0c 0q 1f 0s 0p], makeinfo 1.6 [0c 0q 0f 0s 1p], Haddock 1.6 [11c 0q 2f 359s 0p], dumi 1.6 [0c 0q 0f 0s 0p], pod2html 1.6 [0c 0q 0f 0s 1p], odoc 1.5 [0c 0q 0f 0s 0p], kernel-doc 1.4 [0c 0q 0f 0s 0p], Natural Docs 1.4 [31c 0q 9f 225s 0p], Teedoc 1.4 [0c 0q 0f 0s 0p], Documenter.jl 1.4 [0c 0q 0f 0s 1p], AutoDuck 1.3 [0c 0q 0f 0s 0p], Scribble 1.3 [0c 0q 1f 0s 0p], Valadoc 1.3 [0c 0q 0f 0s 0p], Sphinx-Gallery 1.3 [0c 0q 2f 457s 0p], EDoc 1.2 [0c 3q 0f 0s 0p], Docz 1.2 [0c 5q 0f 0s 0p], cldoc 1.2 [0c 1q 0f 0s 0p], Spectacle 1.2 [0c 0q 0f 0s 0p], Ddoc 1.2 [0c 4q 0f 0s 0p], PlDoc 1.1 [0c 0q 0f 0s 0p], SwiftDoc 1.1 [0c 0q 0f 0s 0p], VSdocman 1.1 [0c 0q 0f 0s 0p], shdoc 1.1 [0c 0q 2f 364s 0p], pydoctor 1.1 [0c 0q 1f 224s 0p], Doc++ 1.1 [0c 0q 3f 0s 0p], Doclava 1.1 [0c 0q 0f 0s 0p], MarkBind 1.1 [0c 0q 0f 0s 0p], SourceKitten 1.1 [0c 0q 3f 0s 0p], Dgeni 1.0 [0c 0q 0f 0s 0p], Docpress 1.0 [0c 0q 0f 0s 0p], Groc 1.0 [0c 4q 0f 0s 0p], Doc-O-Matic 1.0 [0c 0q 0f 0s 0p], SassDoc 1.0 [0c 0q 0f 0s 1p], CWEB 1.0 [795c 0q 2f 0s 0p], pydoc-markdown 1.0 [0c 0q 0f 0s 0p], Sami 1.0* [0c 0q 0f 0s 0p], Orchid 1.0 [0c 0q 1f 0s 0p], DocFlex/Javadoc 1.0* [0c 0q 0f 0s 0p], Scalar 1.0* [0c 0q 2f 0s 0p], PasDoc 1.0 [0c 0q 4f 215s 0p], Pycco 1.0 [0c 0q 0f 0s 1p], GraphQLDocs 0.9 [0c 0q 0f 0s 0p], Literate.jl 0.9 [0c 0q 1f 0s 0p], fpdoc 0.9 [0c 0q 0f 0s 0p], ansible-doctor 0.9 [0c 0q 2f 159s 0p], ROBODoc 0.9 [47c 0q 10f 85s 0p], raml2html 0.9 [0c 0q 0f 0s 0p], Couscous 0.9 [0c 0q 0f 0s 0p], Docnado 0.8 [0c 0q 0f 0s 0p], Doctave 0.8 [0c 0q 3f 668s 0p], VBdocman 0.8 [0c 0q 0f 0s 0p], docbook2man 0.8 [0c 0q 0f 0s 0p], lazydocs 0.8 [0c 0q 0f 0s 0p], Codox 0.8 [0c 0q 0f 0s 0p], Magidoc 0.8 [0c 0q 0f 0s 0p], Codedoc 0.8 [0c 0q 0f 0s 0p], Marginalia 0.7 [0c 0q 1f 0s 0p] ...
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars, Hacker News people]

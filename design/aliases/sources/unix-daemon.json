@@ -1538,6 +1538,15 @@
    "redirect": true,
    "to": "MySQL"
   },
+  "PartImage": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Partimage"
+  },
   "Performance Co-Pilot": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1764,6 +1773,13 @@
    "redirect": true,
    "to": "Apache SpamAssassin"
   },
+  "Spotlight": {
+   "disambiguation": true,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "Spotlight"
+  },
   "Stronghold": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1836,6 +1852,15 @@
    "rcats": [],
    "redirect": false,
    "to": "Varnish"
+  },
+  "Varnish Cache": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [
+    "Redirects from former names"
+   ],
+   "redirect": true,
+   "to": "Vinyl Cache"
   },
   "Volume Daemon": {
    "disambiguation": false,
@@ -1939,6 +1964,13 @@
    "redirect": false,
    "to": null
   },
+  "devfs daemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "djbdns": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1973,6 +2005,13 @@
    "rcats": [],
    "redirect": false,
    "to": "Fail2ban"
+  },
+  "fcrond": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "file access policy daemon": {
    "disambiguation": false,
@@ -2056,6 +2095,13 @@
    "redirect": false,
    "to": null
   },
+  "ldmd": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "libunbound": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2076,6 +2122,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Lighttpd"
+  },
+  "local resource manager daemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "lockd": {
    "disambiguation": false,
@@ -2221,6 +2274,13 @@
    "redirect": false,
    "to": null
   },
+  "postgres_exporter": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "powerdns": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2268,6 +2328,13 @@
   "redis_exporter": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "resource capping daemon": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -2345,6 +2412,13 @@
   "squid-exporter": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "startd": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
    "rcats": [],
    "redirect": false,
    "to": null

@@ -1,0 +1,499 @@
+{
+ "cid": "internet-meme",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Image-macro and reaction templates without their own Wikipedia article",
+   "why": "Wikipedia categories list only templates that have standalone articles, and most widely used exploitable templates never get one.",
+   "answers": [
+    {
+     "name": "Drakeposting",
+     "aliases": [
+      "Drake meme",
+      "Hotline Bling meme",
+      "Drake yes no"
+     ]
+    },
+    {
+     "name": "Woman Yelling at a Cat",
+     "aliases": [
+      "Smudge the cat",
+      "woman yelling at cat"
+     ]
+    },
+    {
+     "name": "Expanding Brain",
+     "aliases": [
+      "Galaxy brain",
+      "big brain"
+     ]
+    },
+    {
+     "name": "Two Buttons",
+     "aliases": [
+      "Daily Struggle",
+      "two buttons meme"
+     ]
+    },
+    {
+     "name": "Change My Mind",
+     "aliases": [
+      "Steven Crowder change my mind"
+     ]
+    },
+    {
+     "name": "Is This a Pigeon?",
+     "aliases": [
+      "is this a butterfly",
+      "is this a pigeon"
+     ]
+    },
+    {
+     "name": "Surprised Pikachu",
+     "aliases": [
+      "shocked Pikachu"
+     ]
+    },
+    {
+     "name": "Stonks",
+     "aliases": [
+      "Meme Man stonks"
+     ]
+    },
+    {
+     "name": "Gru's Plan",
+     "aliases": [
+      "Gru plan meme"
+     ]
+    },
+    {
+     "name": "Roll Safe",
+     "aliases": [
+      "Think About It guy",
+      "roll safe think"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "jacebrowning/memegen",
+     "path": "templates",
+     "why": "one directory per named meme template"
+    },
+    {
+     "kind": "url",
+     "ref": "https://imgflip.com/memetemplates",
+     "path": "",
+     "why": "ranked list of popular named templates"
+    }
+   ]
+  },
+  {
+   "kind": "Recent brainrot and 2024–2026 memes",
+   "why": "Wikipedia meme categories lag new memes, and short-lived TikTok-born memes rarely get articles before they peak.",
+   "answers": [
+    {
+     "name": "Chill Guy",
+     "aliases": [
+      "my new character is a chill guy",
+      "just a chill guy"
+     ]
+    },
+    {
+     "name": "Tung Tung Tung Sahur",
+     "aliases": [
+      "tung tung sahur"
+     ]
+    },
+    {
+     "name": "Tralalero Tralala",
+     "aliases": [
+      "tralalero"
+     ]
+    },
+    {
+     "name": "Bombardiro Crocodilo",
+     "aliases": [
+      "bombardino crocodilo"
+     ]
+    },
+    {
+     "name": "Ballerina Cappuccina",
+     "aliases": [
+      "ballerina cappucina"
+     ]
+    },
+    {
+     "name": "Italian brainrot",
+     "aliases": [
+      "brainrot italiano"
+     ]
+    },
+    {
+     "name": "Moo Deng",
+     "aliases": [
+      "baby pygmy hippo"
+     ]
+    },
+    {
+     "name": "Hawk Tuah",
+     "aliases": [
+      "hawk tuah girl"
+     ]
+    },
+    {
+     "name": "Pedro Pedro Pedro",
+     "aliases": [
+      "Pedro raccoon",
+      "dancing raccoon"
+     ]
+    },
+    {
+     "name": "Fanum tax",
+     "aliases": [
+      "fanum taxing"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet memes introduced in 2024",
+     "path": "",
+     "why": "year-dated meme category"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet memes introduced in 2025",
+     "path": "",
+     "why": "year-dated meme category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://knowyourmeme.com/memes/subcultures/italian-brainrot",
+     "path": "",
+     "why": "lists each Italian brainrot character"
+    }
+   ]
+  },
+  {
+   "kind": "Dev and tech-culture memes",
+   "why": "Programmer in-jokes spread on Reddit, Stack Overflow and xkcd and almost never get Wikipedia articles or meme categories.",
+   "answers": [
+    {
+     "name": "It works on my machine",
+     "aliases": [
+      "works on my machine"
+     ]
+    },
+    {
+     "name": "I use Arch btw",
+     "aliases": [
+      "btw I use Arch"
+     ]
+    },
+    {
+     "name": "Rewrite it in Rust",
+     "aliases": [
+      "RIIR"
+     ]
+    },
+    {
+     "name": "Year of the Linux desktop",
+     "aliases": [
+      "year of Linux on the desktop"
+     ]
+    },
+    {
+     "name": "Little Bobby Tables",
+     "aliases": [
+      "Bobby Tables",
+      "exploits of a mom"
+     ]
+    },
+    {
+     "name": "How do I exit Vim",
+     "aliases": [
+      "exiting Vim",
+      ":q!"
+     ]
+    },
+    {
+     "name": "Have you tried turning it off and on again",
+     "aliases": [
+      "turn it off and on again"
+     ]
+    },
+    {
+     "name": "Sudo make me a sandwich",
+     "aliases": [
+      "sudo sandwich"
+     ]
+    },
+    {
+     "name": "Hacker voice: I'm in",
+     "aliases": [
+      "I'm in",
+      "hacker voice I'm in"
+     ]
+    },
+    {
+     "name": "Enhance!",
+     "aliases": [
+      "zoom and enhance",
+      "enhance"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/jargon",
+     "path": "",
+     "why": "Jargon File, the hacker-culture in-joke lexicon"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.explainxkcd.com/wiki/index.php/List_of_all_comics",
+     "path": "",
+     "why": "origin of Bobby Tables, sudo sandwich and others"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.reddit.com/r/ProgrammerHumor/top/?t=all",
+     "path": "",
+     "why": "top recurring programmer memes"
+    }
+   ]
+  },
+  {
+   "kind": "Gaming catchphrases with no standalone article",
+   "why": "These are covered only inside game articles, so the meme categories and the quotations category miss most of them.",
+   "answers": [
+    {
+     "name": "Arrow in the knee",
+     "aliases": [
+      "I used to be an adventurer like you",
+      "arrow to the knee"
+     ]
+    },
+    {
+     "name": "Do a barrel roll",
+     "aliases": [
+      "barrel roll"
+     ]
+    },
+    {
+     "name": "It's dangerous to go alone",
+     "aliases": [
+      "it's dangerous to go alone take this"
+     ]
+    },
+    {
+     "name": "Praise the Sun",
+     "aliases": [
+      "Solaire praise the sun"
+     ]
+    },
+    {
+     "name": "Git gud",
+     "aliases": [
+      "get good"
+     ]
+    },
+    {
+     "name": "Wololo",
+     "aliases": [
+      "wololo priest"
+     ]
+    },
+    {
+     "name": "Press X to Jason",
+     "aliases": [
+      "Jason!",
+      "press X to Shaun"
+     ]
+    },
+    {
+     "name": "Our princess is in another castle",
+     "aliases": [
+      "the princess is in another castle"
+     ]
+    },
+    {
+     "name": "Hey, listen!",
+     "aliases": [
+      "hey listen",
+      "Navi"
+     ]
+    },
+    {
+     "name": "War. War never changes",
+     "aliases": [
+      "war never changes"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://tvtropes.org/pmwiki/pmwiki.php/Main/MemeticMutation",
+     "path": "",
+     "why": "index of per-game meme pages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://knowyourmeme.com/search?q=video+game+catchphrase",
+     "path": "",
+     "why": "KYM catchphrase entries from games"
+    }
+   ]
+  },
+  {
+   "kind": "Non-English and regional memes",
+   "why": "The sources are English Wikipedia only, so memes from Chinese, Russian, Japanese, Spanish and Portuguese internet are mostly missing.",
+   "answers": [
+    {
+     "name": "Grass Mud Horse",
+     "aliases": [
+      "Cao Ni Ma",
+      "草泥马"
+     ]
+    },
+    {
+     "name": "Zhdun",
+     "aliases": [
+      "Ждун",
+      "Homunculus Loxodontus"
+     ]
+    },
+    {
+     "name": "Math Lady",
+     "aliases": [
+      "Confused Math Lady",
+      "Nazaré Confusa"
+     ]
+    },
+    {
+     "name": "Omae wa mou shindeiru",
+     "aliases": [
+      "you are already dead",
+      "nani"
+     ]
+    },
+    {
+     "name": "Ola k ase",
+     "aliases": [
+      "ola ke ase"
+     ]
+    },
+    {
+     "name": "Kono Dio da",
+     "aliases": [
+      "it was me, Dio",
+      "JoJo reference"
+     ]
+    },
+    {
+     "name": "Yaranaika",
+     "aliases": [
+      "やらないか"
+     ]
+    },
+    {
+     "name": "El Risitas",
+     "aliases": [
+      "Spanish laughing guy"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://ru.wikipedia.org/wiki/Категория:Интернет-мемы",
+     "path": "",
+     "why": "Russian Wikipedia meme category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://ja.wikipedia.org/wiki/Category:インターネット・ミーム",
+     "path": "",
+     "why": "Japanese Wikipedia meme category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://zh.wikipedia.org/wiki/Category:网络迷因",
+     "path": "",
+     "why": "Chinese Wikipedia meme category"
+    }
+   ]
+  },
+  {
+   "kind": "Copypastas and text-only memes",
+   "why": "Text memes have no image or video to anchor an article, so Wikipedia rarely covers them.",
+   "answers": [
+    {
+     "name": "Navy Seal copypasta",
+     "aliases": [
+      "what the fuck did you just say about me",
+      "gorilla warfare"
+     ]
+    },
+    {
+     "name": "GNU/Linux interjection",
+     "aliases": [
+      "I'd just like to interject for a moment",
+      "GNU plus Linux"
+     ]
+    },
+    {
+     "name": "To be fair, you have to have a very high IQ",
+     "aliases": [
+      "Rick and Morty copypasta"
+     ]
+    },
+    {
+     "name": "Bee Movie script",
+     "aliases": [
+      "according to all known laws of aviation"
+     ]
+    },
+    {
+     "name": "Ligma",
+     "aliases": [
+      "what's ligma"
+     ]
+    },
+    {
+     "name": "OwO what's this",
+     "aliases": [
+      "OwO",
+      "UwU"
+     ]
+    },
+    {
+     "name": "Ackchyually",
+     "aliases": [
+      "actually guy"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://knowyourmeme.com/search?q=copypasta",
+     "path": "",
+     "why": "KYM copypasta entries"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.reddit.com/r/copypasta/top/?t=all",
+     "path": "",
+     "why": "top recurring copypastas"
+    }
+   ]
+  }
+ ]
+}

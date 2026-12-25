@@ -65,40 +65,12 @@
    "when": "2026-12-22"
   }
  ],
- "Application Controller": [
-  {
-   "source": "url:https://martinfowler.com/eaaCatalog/",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called application controller pattern",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://martinfowler.com/eaaCatalog/",
-   "text": "Application Controller",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Asynchronous Request-Reply": [
   {
    "source": "https://learn.microsoft.com/azure/architecture/patterns/",
    "text": "Asynchronous Request-Reply",
    "via": "authority-finds.py (architectural-pattern.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "BLoC": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called business logic component",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "Backend for Frontends": [
@@ -133,26 +105,6 @@
    "when": "2026-12-07"
   }
  ],
- "Canonical data model": [
-  {
-   "source": "url:https://www.enterpriseintegrationpatterns.com/patterns/messaging/",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called CDM",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html",
-   "text": "Canonical Data Model",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Choreography": [
   {
    "source": "https://learn.microsoft.com/azure/architecture/patterns/",
@@ -181,20 +133,6 @@
    "text": "Claim Check",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Clean Swift": [
-  {
-   "source": "github:onmyway133/awesome-ios-architecture README.md",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called VIP, View Interactor Presenter",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "Client-queue-client": [
@@ -275,65 +213,11 @@
    "when": "2026-12-07"
   }
  ],
- "Consistent core": [
-  {
-   "source": "url:https://martinfowler.com/articles/patterns-of-distributed-systems/",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Content-Based Router": [
-  {
-   "source": "url:https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called content based routing",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html",
-   "text": "Content-Based Router",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Corporate Information Factory": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called CIF, Inmon architecture",
    "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Data Mapper": [
-  {
-   "source": "url:https://martinfowler.com/eaaCatalog/",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called data mapper pattern",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://martinfowler.com/eaaCatalog/",
-   "text": "Data Mapper",
-   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -433,32 +317,6 @@
    "when": "2026-12-06"
   }
  ],
- "Domain Model": [
-  {
-   "source": "url:https://martinfowler.com/eaaCatalog/",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "wiki:Domain model",
-   "under": "its own article",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called domain model pattern",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://martinfowler.com/eaaCatalog/",
-   "text": "Domain Model",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Domain inventory": [
   {
    "source": "https://en.wikipedia.org/wiki/Domain_inventory_pattern",
@@ -473,26 +331,6 @@
    "text": "Enterprise inventory pattern",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Evaluator-optimizer": [
-  {
-   "source": "url:https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/ai-agent-design-patterns",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://www.anthropic.com/engineering/building-effective-agents",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called generator-critic, maker-checker",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "Exokernel": [
@@ -645,14 +483,6 @@
    "when": "2026-12-07"
   }
  ],
- "Hub and spoke data warehouse": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Inmon architecture, corporate information factory",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Hub-and-spoke architecture": [
   {
    "source": "model memory",
@@ -759,14 +589,6 @@
    "text": "JSP model 2 architecture",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "MapReduce": [
-  {
-   "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
   }
  ],
  "Medallion architecture": [
@@ -935,34 +757,6 @@
    "when": "2026-12-22"
   }
  ],
- "Page Controller": [
-  {
-   "source": "url:https://martinfowler.com/eaaCatalog/",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called page controller pattern",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://martinfowler.com/eaaCatalog/",
-   "text": "Page Controller",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Point-to-point integration": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called point-to-point",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Polyglot persistence": [
   {
    "source": "https://en.wikipedia.org/wiki/Polyglot_persistence",
@@ -999,26 +793,6 @@
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Prompt chaining": [
-  {
-   "source": "url:https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/ai-agent-design-patterns",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://www.anthropic.com/engineering/building-effective-agents",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called prompt chain, sequential orchestration",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "Queue-Based Load Leveling": [
@@ -1080,26 +854,6 @@
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called RAG, RAG architecture",
    "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Routing Slip": [
-  {
-   "source": "url:https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called routing slip pattern",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html",
-   "text": "Routing Slip",
-   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -1383,26 +1137,6 @@
    "when": "2026-12-06"
   }
  ],
- "Transaction Script": [
-  {
-   "source": "url:https://martinfowler.com/eaaCatalog/",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called transaction script pattern",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://martinfowler.com/eaaCatalog/",
-   "text": "Transaction Script",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Transaction log tailing": [
   {
    "source": "https://microservices.io/patterns/",
@@ -1425,26 +1159,6 @@
    "text": "Transactional outbox",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Two Step View": [
-  {
-   "source": "url:https://martinfowler.com/eaaCatalog/",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called two-step view",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://martinfowler.com/eaaCatalog/",
-   "text": "Two Step View",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "Unidirectional data flow": [

@@ -378,3 +378,21 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - i386SX (suggested: npe) — A product SKU of the i386, which predates the i486-onward scope.
 - i486SX (suggested: npe) — i486SX is a product SKU of the i486, which scope excludes.
 - Valley (suggested: race) — Fragment of a longer codename, not an answer
+
+## 2026-12-25
+
+- Cascades (suggested: race) — the precision check: Cascades is a Pentium III Coppermine-based Xeon/platform codename, not a core design; the Wikipedia hit is a disambiguation page. The Cascades core was Coppermine; this is a product/SKU name.
+- Cloverview (suggested: race) — the precision check: A Clover Trail SoC or platform codename. The core is Saltwell, and it is not on the microarchitectures list.
+- Covington (suggested: race) — the precision check: Codename for the first Celeron (Pentium II-based, no L2 cache) core, a product variant of Deschutes rather than a distinct core design. Evidence is model memory plus a codename list. Not a separate microarchitecture.
+- Deerfield (suggested: race) — the precision check: Deerfield was a planned/cancelled Xscale/IXP or Itanium-related product codename (Deerfield Itanium 2 low-voltage SKU), a product variant rather than a distinct core design; the Wikipedia page is a disambiguation.
+- Dixon (suggested: heisenbug) — the precision check: Dixon was a Pentium MMX mobile module/Tillamook-based cache variant (Pentium II PE with on-die L2), a product/package variant rather than a named core design; the Wikipedia page is a disambiguation.
+- Cotulla (suggested: heisenbug) — the precision check: Cotulla was the StrongARM SA-1110-based XScale/ARM chip codename (Intel PXA210/PXA250 family), not an x86 core design in the intended sense; it is an ARM design, so fails the scope that treats named Intel core designs. The Wikipedia hit is about a Texas town.
+- Cranford (suggested: race) — the precision check: Codename for a Xeon MP server processor SKU/platform (Pentium 4 Netburst Xeon MP, Cranford), a product on the Nocona/Prescott core rather than its own core design.
+- Intel Core (suggested: off-by-one) — the precision check: A brand name, which is out of scope. The microarchitecture itself is Merom/Conroe, covered by other entries.
+- Pentium | Intel Pentium (suggested: off-by-one) — the precision check: Pentium is a brand/product name, which the scope excludes. The original design is P5, which is a separate entry; Pentium (original) is the category article title, but the bare brand name is out.
+- Intel i860 (suggested: leak) — the precision check: The i860 is a RISC processor product line, a distinct architecture rather than a named Intel x86 core codename. It is listed as a microprocessor, not under Intel microarchitectures, and 'Intel i860' is a product name.
+- Intel i960 (suggested: race) — the precision check: A separate RISC processor family and ISA, not a named x86 core microarchitecture codename.
+- Montpelier (suggested: heisenbug) — the precision check: Itanium 2 Montecito-based platform/product codename (Montvale/Montecito-era DP Itanium), not a core design of its own. Listed only on a codename list.
+- Paxville DP (suggested: heisenbug) — the precision check: Paxville DP is a Xeon dual-core product/SKU variant of the Paxville core (NetBurst Smithfield-class). It is a platform-specific variant, not a separate design; any real entry would be Paxville.
+- Paxville MP (suggested: heisenbug) — the precision check: Paxville MP is a Xeon MP product/SKU variant of the Paxville core. It is a variant of another entry, not a separate design.
+- Potomac (suggested: race) — the precision check: Codename for a Xeon MP product based on Pentium 4 Netburst (Cranford successor with L3 cache), a product variant, not a distinct core design.

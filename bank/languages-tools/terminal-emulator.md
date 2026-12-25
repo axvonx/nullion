@@ -7,8 +7,8 @@ id: terminal-emulator · domain: languages-tools · status: approved
 - PuTTY | putty terminal (auto)
 
 ## Works on my machine
-- st | suckless st | simple terminal | st-rs-git | st-rs | https://codeberg.org/ideasman42/st-rs
-  note: configured by editing config.h and recompiling, which is the suckless way of saying no.
+- Terminator | terminator terminal
+  note: I'll be back. (it's a real terminal emulator, too.)
 
 ## Null pointer exception
 - Guake | Guake terminal (auto)
@@ -63,7 +63,6 @@ id: terminal-emulator · domain: languages-tools · status: approved
 - GNOME Console | kgx (auto)
 - QTermWidget | qtermwidget6 (auto)
 - kmscon (auto)
-- Terminator | terminator terminal (auto)
 - Contour | contour-terminal (auto)
 - Terminology | Enlightenment Terminology (auto)
 - libvterm | emacs-libvterm (auto)
@@ -72,7 +71,7 @@ id: terminal-emulator · domain: languages-tools · status: approved
 - mtm (auto)
 - Attachmate EXTRA! (auto)
 - JuiceSSH (auto)
-- ProComm Plus (auto)
+- ProComm Plus | ProComm (auto)
 - Darktile (auto)
 - wsltty (auto)
 - Kermit (auto)
@@ -137,9 +136,9 @@ id: terminal-emulator · domain: languages-tools · status: approved
 - Commo (auto)
 - NCSA Telnet (auto)
 - SmarTTY (auto)
-- Android Terminal Emulator (auto)
+- Android Terminal Emulator | Terminal Emulator for Android (auto)
 - ConnectBot (auto)
-- Attachmate Reflection (auto)
+- Attachmate Reflection | Reflection (auto)
 - BlueZone | Rocket BlueZone (auto)
 - DECterm (auto)
 - GNUstep Terminal (auto)
@@ -183,6 +182,7 @@ id: terminal-emulator · domain: languages-tools · status: approved
 - Deepin Terminal (GTK) | https://github.com/martyr-deepin/deepin-terminal-gtk (auto)
 - iSH (auto)
 - Cathode (auto)
+- st | suckless st | simple terminal | st-rs-git | st-rs | https://codeberg.org/ideasman42/st-rs (auto)
 
 ## Bit Flip
 - x3270
@@ -195,7 +195,3 @@ id: terminal-emulator · domain: languages-tools · status: approved
 - OnePilot | https://onepilotapp.com (suggested: heisenbug)
 - https://vanitty.dev (suggested: heisenbug)
 - https://wess.io/sinclair/ (suggested: heisenbug)
-- Bitvise SSH Client (suggested: race)
-- ProComm (suggested: race)
-- Reflection (suggested: leak)
-- Terminal Emulator for Android (suggested: npe)

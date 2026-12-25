@@ -5,12 +5,12 @@
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 2 (1%) | 2 | 0 |
-| npe | 12 (3%) | 13 | 0 |
-| leak | 24 (6%) | 41 | 0 |
-| race | 24 (6%) | 98 | 0 |
-| heisenbug | 308 (83%) | 216 | 0 |
+| npe | 12 (3%) | 12 | 0 |
+| leak | 24 (6%) | 24 | 0 |
+| race | 24 (6%) | 24 | 0 |
+| heisenbug | 308 (83%) | 308 | 0 |
 
-Same tier as today: 263/370 (71%).
+Same tier as today: 370/370 (100%).
 
 ## Off-by-one (2)
 
@@ -30,6 +30,6 @@ VAX 1.9 [4168c 0q 0f 0s 0p], SSEM 1.8 [0c 0q 0f 0s 20p], PDP-8 1.3 [2253c 0q 0f 
 
 ## Heisenbug (308)
 
-Berkeley RISC 1.9 [546c 0q 0f 0s 13p], DLX 1.8 [414c 0q 0f 0s 0p], 6800 1.8 [0c 8q 0f 0s 14p], LC-3 1.8 [0c 0q 0f 0s 11p], Hack 1.7 [0c 0q 0f 0s 0p], LC-2 1.6 [0c 0q 0f 0s 0p], System/370 1.6 [0c 0q 0f 0s 17p], Simplified Instructional Computer 1.6 [0c 0q 0f 0s 0p], 6809 1.4 [0c 0q 0f 0s 10p], ARC 1.4 [785c 0q 0f 0s 0p], Z8 1.3 [0c 0q 0f 0s 0p], MIPS-X 1.2 [36c 0q 0f 0s 0p], Y86 1.2 [0c 0q 0f 0s 0p], 65816 1.2 [0c 8q 0f 0s 14p], SAP-1 1.1 [0c 0q 0f 0s 0p], CRIS 1.1 [64c 0q 0f 0s 0p], FR 1.0 [0c 0q 0f 0s 1p], Motorola 6805 1.0 [0c 0q 0f 0s 0p], VISC architecture 1.0 [0c 0q 0f 0s 0p], 8x300 1.0* [0c 0q 0f 0s 0p], Motorola 88000 1.0 [662c 0q 0f 0s 5p], u'nSP 1.0 [0c 0q 0f 0s 1p], Cell SPU 1.0 [0c 0q 0f 0s 1p], ShBoom 1.0 [0c 0q 0f 0s 1p], IBM ESA/390 1.0 [0c 0q 0f 0s 3p], PTX 0.9 [382c 0q 0f 0s 8p], Intel 4040 0.9 [0c 0q 0f 0s 0p], TMS320 0.9 [0c 0q 0f 0s 1p], Z8000 0.9 [0c 0q 0f 0s 16p], IBM System/370-XA 0.9 [0c 0q 0f 0s 2p], Zilog Z8000 0.9 [830c 0q 0f 0s 16p], hpc 0.8 [0c 0q 0f 0s 0p], TI C6000 0.8 [0c 0q 0f 0s 0p], ARCompact 0.8 [0c 0q 0f 0s 1p], Freescale HC16 0.8 [0c 0q 0f 0s 0p], IBM System/7 0.8 [0c 0q 0f 0s 1p], Zilog Z800 0.8 [0c 0q 0f 0s 0p], MCS-40 0.8 [0c 0q 0f 0s 0p], ROMP 0.8 [0c 0q 0f 0s 0p], SM510 0.8 [0c 0q 0f 0s 0p], V60 0.7 [0c 0q 0f 0s 1p], EISC 0.7 [0c 0q 0f 0s 0p], TMS9900 0.7 [0c 0q 0f 0s 16p], MIX 0.7 [0c 0q 0f 0s 3p], Infineon TriCore 0.7 [351c 9q 0f 0s 8p], LR35902 0.7 [0c 0q 0f 0s 2p], C166 0.7 [0c 0q 0f 0s 0p], CCPU 0.7 [0c 0q 0f 0s 0p], OpenRISC 0.7 [511c 0q 0f 0s 8p], IBM System/3 0.7 [0c 0q 0f 0s 2p], Intel MCS-48 0.7 [894c 0q 0f 0s 2p], Unicore 0.7 [48c 0q 0f 0s 0p], RiSC-16 0.7 [0c 0q 0f 0s 0p], OpenRISC 1000 0.7 [0c 0q 0f 0s 2p], PDP-5 0.7 [341c 0q 0f 0s 2p], Motorola S08 0.7 [0c 0q 0f 0s 0p], TMS320C5x 0.7 [0c 0q 0f 0s 0p], 78K 0.7 [774c 0q 0f 0s 0p], IBM 7090 0.7 [0c 0q 0f 0s 4p], TMS320C54x 0.7 [0c 0q 0f 0s 0p] ...
+Berkeley RISC 1.9 [546c 0q 0f 0s 13p], DLX 1.8 [414c 0q 0f 0s 0p], 6800 1.8 [0c 8q 0f 0s 14p], LC-3 1.8 [0c 0q 0f 0s 11p], Hack 1.7 [0c 0q 0f 0s 0p], LC-2 1.6 [0c 0q 0f 0s 0p], System/370 1.6 [0c 0q 0f 0s 17p], Simplified Instructional Computer 1.6 [0c 0q 0f 0s 0p], 6809 1.4 [0c 0q 0f 0s 10p], ARC 1.4 [785c 0q 0f 0s 0p], Z8 1.3 [0c 0q 0f 0s 0p], MIPS-X 1.2 [36c 0q 0f 0s 0p], 65816 1.2 [0c 8q 0f 0s 14p], Y86 1.2 [0c 0q 0f 0s 0p], SAP-1 1.1 [0c 0q 0f 0s 0p], CRIS 1.1 [64c 0q 0f 0s 0p], FR 1.0 [0c 0q 0f 0s 1p], Motorola 6805 1.0 [0c 0q 0f 0s 0p], VISC architecture 1.0 [0c 0q 0f 0s 0p], 8x300 1.0* [0c 0q 0f 0s 0p], Motorola 88000 1.0 [662c 0q 0f 0s 5p], u'nSP 1.0 [0c 0q 0f 0s 1p], Cell SPU 1.0 [0c 0q 0f 0s 1p], ShBoom 1.0 [0c 0q 0f 0s 1p], IBM ESA/390 1.0 [0c 0q 0f 0s 3p], PTX 0.9 [382c 0q 0f 0s 8p], Intel 4040 0.9 [0c 0q 0f 0s 0p], TMS320 0.9 [0c 0q 0f 0s 1p], Z8000 0.9 [0c 0q 0f 0s 16p], IBM System/370-XA 0.9 [0c 0q 0f 0s 2p], Zilog Z8000 0.9 [830c 0q 0f 0s 16p], hpc 0.8 [0c 0q 0f 0s 0p], TI C6000 0.8 [0c 0q 0f 0s 0p], ARCompact 0.8 [0c 0q 0f 0s 1p], Freescale HC16 0.8 [0c 0q 0f 0s 0p], IBM System/7 0.8 [0c 0q 0f 0s 1p], Zilog Z800 0.8 [0c 0q 0f 0s 0p], ROMP 0.8 [0c 0q 0f 0s 0p], MCS-40 0.8 [0c 0q 0f 0s 0p], SM510 0.8 [0c 0q 0f 0s 0p], EISC 0.7 [0c 0q 0f 0s 0p], TMS9900 0.7 [0c 0q 0f 0s 16p], V60 0.7 [0c 0q 0f 0s 1p], MIX 0.7 [0c 0q 0f 0s 3p], Infineon TriCore 0.7 [351c 9q 0f 0s 8p], LR35902 0.7 [0c 0q 0f 0s 2p], C166 0.7 [0c 0q 0f 0s 0p], CCPU 0.7 [0c 0q 0f 0s 0p], OpenRISC 0.7 [511c 0q 0f 0s 8p], IBM System/3 0.7 [0c 0q 0f 0s 2p], Intel MCS-48 0.7 [894c 0q 0f 0s 2p], Unicore 0.7 [48c 0q 0f 0s 0p], OpenRISC 1000 0.7 [0c 0q 0f 0s 2p], RiSC-16 0.7 [0c 0q 0f 0s 0p], PDP-5 0.7 [341c 0q 0f 0s 2p], Motorola S08 0.7 [0c 0q 0f 0s 0p], TMS320C5x 0.7 [0c 0q 0f 0s 0p], 78K 0.7 [774c 0q 0f 0s 0p], TMS320C54x 0.7 [0c 0q 0f 0s 0p], V60/V70 0.7 [0c 0q 0f 0s 0p] ...
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars, Hacker News people]

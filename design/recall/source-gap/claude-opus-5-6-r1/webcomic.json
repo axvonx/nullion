@@ -1,0 +1,504 @@
+{
+ "cid": "webcomic",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Korean webtoons",
+   "why": "Wikipedia files these under webtoon categories rather than the general webcomic categories and list that were harvested.",
+   "answers": [
+    {
+     "name": "Tower of God",
+     "aliases": [
+      "Sin-ui Tap",
+      "Kami no Tou"
+     ]
+    },
+    {
+     "name": "The God of High School",
+     "aliases": [
+      "God of High School",
+      "GOHS"
+     ]
+    },
+    {
+     "name": "Noblesse",
+     "aliases": []
+    },
+    {
+     "name": "Solo Leveling",
+     "aliases": [
+      "Na Honjaman Level Up",
+      "I Level Up Alone"
+     ]
+    },
+    {
+     "name": "True Beauty",
+     "aliases": [
+      "Yeosin Gangnim"
+     ]
+    },
+    {
+     "name": "Sweet Home",
+     "aliases": []
+    },
+    {
+     "name": "Lookism",
+     "aliases": []
+    },
+    {
+     "name": "Cheese in the Trap",
+     "aliases": []
+    },
+    {
+     "name": "Bastard",
+     "aliases": []
+    },
+    {
+     "name": "The Breaker: Eternal Force",
+     "aliases": [
+      "Breaker Eternal Force"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:South Korean webtoons",
+     "path": "",
+     "why": "lists Korean webtoon series"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.webtoons.com/en/originals",
+     "path": "",
+     "why": "official list of translated and original series"
+    }
+   ]
+  },
+  {
+   "kind": "English-language Webtoon and Tapas series",
+   "why": "Most platform series have no Wikipedia article, so categories and the notable-only list omit them.",
+   "answers": [
+    {
+     "name": "Let's Play",
+     "aliases": [
+      "Lets Play"
+     ]
+    },
+    {
+     "name": "unOrdinary",
+     "aliases": [
+      "Un Ordinary"
+     ]
+    },
+    {
+     "name": "SubZero",
+     "aliases": [
+      "Sub Zero"
+     ]
+    },
+    {
+     "name": "I Love Yoo",
+     "aliases": [
+      "ILY"
+     ]
+    },
+    {
+     "name": "Cursed Princess Club",
+     "aliases": [
+      "CPC"
+     ]
+    },
+    {
+     "name": "Purple Hyacinth",
+     "aliases": []
+    },
+    {
+     "name": "Boyfriends",
+     "aliases": [
+      "Boyfriends."
+     ]
+    },
+    {
+     "name": "Siren's Lament",
+     "aliases": [
+      "Sirens Lament"
+     ]
+    },
+    {
+     "name": "Midnight Poppy Land",
+     "aliases": []
+    },
+    {
+     "name": "Adventures of God",
+     "aliases": [
+      "The Adventures of God"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.webtoons.com/en/originals",
+     "path": "",
+     "why": "enumerates Webtoon Originals"
+    },
+    {
+     "kind": "url",
+     "ref": "https://tapas.io/comics",
+     "path": "",
+     "why": "Tapas comics directory"
+    }
+   ]
+  },
+  {
+   "kind": "Programmer and office-tech gag comics",
+   "why": "Developer strips spread through blogs and social feeds and rarely get the press coverage a Wikipedia article needs.",
+   "answers": [
+    {
+     "name": "CommitStrip",
+     "aliases": [
+      "Commit Strip"
+     ]
+    },
+    {
+     "name": "MonkeyUser",
+     "aliases": [
+      "Monkey User",
+      "monkeyuser.com"
+     ]
+    },
+    {
+     "name": "turnoff.us",
+     "aliases": [
+      "turnoff us",
+      "Turnoff"
+     ]
+    },
+    {
+     "name": "Work Chronicles",
+     "aliases": [
+      "Workchronicles"
+     ]
+    },
+    {
+     "name": "Toggl comics",
+     "aliases": [
+      "Toggl Track comics"
+     ]
+    },
+    {
+     "name": "Bonkers World",
+     "aliases": [
+      "bonkersworld"
+     ]
+    },
+    {
+     "name": "Not Invented Here",
+     "aliases": [
+      "NIH"
+     ]
+    },
+    {
+     "name": "Everywhere Girl Genius",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.commitstrip.com/en/",
+     "path": "",
+     "why": "CommitStrip's own site"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.monkeyuser.com/",
+     "path": "",
+     "why": "MonkeyUser's own site"
+    },
+    {
+     "kind": "url",
+     "ref": "https://turnoff.us/",
+     "path": "",
+     "why": "turnoff.us's own site"
+    }
+   ]
+  },
+  {
+   "kind": "Social-media-era gag comics",
+   "why": "These grew on Instagram, Tumblr, Facebook and Reddit, and are often documented under their artist or not at all on Wikipedia.",
+   "answers": [
+    {
+     "name": "Poorly Drawn Lines",
+     "aliases": [
+      "PDL"
+     ]
+    },
+    {
+     "name": "Safely Endangered",
+     "aliases": []
+    },
+    {
+     "name": "War and Peas",
+     "aliases": [
+      "War & Peas"
+     ]
+    },
+    {
+     "name": "Loading Artist",
+     "aliases": [
+      "LoadingArtist"
+     ]
+    },
+    {
+     "name": "Mr. Lovenstein",
+     "aliases": [
+      "MrLovenstein",
+      "Mr Lovenstein"
+     ]
+    },
+    {
+     "name": "Fowl Language",
+     "aliases": [
+      "Fowl Language Comics"
+     ]
+    },
+    {
+     "name": "Extra Fabulous Comics",
+     "aliases": [
+      "ExtraFabulousComics",
+      "EFC"
+     ]
+    },
+    {
+     "name": "Owlturd",
+     "aliases": [
+      "Owlturd Comix",
+      "Shen Comix"
+     ]
+    },
+    {
+     "name": "Pizzacake",
+     "aliases": [
+      "Pizzacake Comic",
+      "Pizzacake Comics"
+     ]
+    },
+    {
+     "name": "False Knees",
+     "aliases": [
+      "FalseKnees"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.gocomics.com/comics/a-to-z",
+     "path": "",
+     "why": "A to Z index that includes many web-first strips"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.webtoons.com/en/canvas",
+     "path": "",
+     "why": "self-published series, many mirrored from social media"
+    }
+   ]
+  },
+  {
+   "kind": "Japanese web manga",
+   "why": "Wikipedia tends to file web-first Japanese series under manga and Japanese webcomic categories, outside the harvested ones.",
+   "answers": [
+    {
+     "name": "One-Punch Man",
+     "aliases": [
+      "One Punch Man",
+      "OPM",
+      "Wanpanman"
+     ]
+    },
+    {
+     "name": "Hetalia: Axis Powers",
+     "aliases": [
+      "Hetalia",
+      "Axis Powers Hetalia"
+     ]
+    },
+    {
+     "name": "ReLIFE",
+     "aliases": [
+      "Re LIFE"
+     ]
+    },
+    {
+     "name": "Mob Psycho 100",
+     "aliases": [
+      "Mob Psycho"
+     ]
+    },
+    {
+     "name": "Wotakoi: Love Is Hard for Otaku",
+     "aliases": [
+      "Wotakoi",
+      "Love Is Hard for Otaku"
+     ]
+    },
+    {
+     "name": "Recovery of an MMO Junkie",
+     "aliases": [
+      "Net-juu no Susume"
+     ]
+    },
+    {
+     "name": "Horimiya",
+     "aliases": [
+      "Hori-san to Miyamura-kun",
+      "Hori and Miyamura"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Japanese webcomics",
+     "path": "",
+     "why": "lists web-first Japanese series"
+    }
+   ]
+  },
+  {
+   "kind": "Independent long-form fantasy and sci-fi serials",
+   "why": "Small self-hosted and collective-hosted serials have loyal readers but often fail Wikipedia notability.",
+   "answers": [
+    {
+     "name": "Kill Six Billion Demons",
+     "aliases": [
+      "K6BD",
+      "KSBD"
+     ]
+    },
+    {
+     "name": "Unsounded",
+     "aliases": []
+    },
+    {
+     "name": "Ava's Demon",
+     "aliases": [
+      "Avas Demon"
+     ]
+    },
+    {
+     "name": "Paranatural",
+     "aliases": []
+    },
+    {
+     "name": "Sleepless Domain",
+     "aliases": []
+    },
+    {
+     "name": "Wilde Life",
+     "aliases": []
+    },
+    {
+     "name": "Alice and the Nightmare",
+     "aliases": []
+    },
+    {
+     "name": "Daughter of the Lilies",
+     "aliases": [
+      "DotL"
+     ]
+    },
+    {
+     "name": "Cucumber Quest",
+     "aliases": []
+    },
+    {
+     "name": "Never Satisfied",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.thehiveworks.com/",
+     "path": "",
+     "why": "Hiveworks collective's comic listing"
+    },
+    {
+     "kind": "url",
+     "ref": "https://spiderforest.com/",
+     "path": "",
+     "why": "SpiderForest collective's comic listing"
+    },
+    {
+     "kind": "url",
+     "ref": "https://topwebcomics.com/",
+     "path": "",
+     "why": "ranked directory of independent webcomics"
+    }
+   ]
+  },
+  {
+   "kind": "Furry and anthropomorphic webcomics",
+   "why": "This large community keeps its records on its own wiki, while general Wikipedia categories hold only the few notable titles.",
+   "answers": [
+    {
+     "name": "Housepets!",
+     "aliases": [
+      "Housepets"
+     ]
+    },
+    {
+     "name": "TwoKinds",
+     "aliases": [
+      "Two Kinds"
+     ]
+    },
+    {
+     "name": "Freefall",
+     "aliases": []
+    },
+    {
+     "name": "Lackadaisy",
+     "aliases": [
+      "Lackadaisy Cats"
+     ]
+    },
+    {
+     "name": "Dan and Mab's Furry Adventures",
+     "aliases": [
+      "DMFA"
+     ]
+    },
+    {
+     "name": "Carry On",
+     "aliases": []
+    },
+    {
+     "name": "Peter & Company",
+     "aliases": [
+      "Peter and Company"
+     ]
+    },
+    {
+     "name": "Savestate",
+     "aliases": [
+      "Save State"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikifur.com/wiki/Category:Webcomics",
+     "path": "",
+     "why": "WikiFur's webcomic category"
+    }
+   ]
+  }
+ ]
+}

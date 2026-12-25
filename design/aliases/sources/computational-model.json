@@ -459,6 +459,21 @@
    "title": "CARDboard Illustrative Aid to Computation",
    "wikidata": []
   },
+  "Cache-oblivious algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "lead": "In computing, a <b>cache-oblivious algorithm</b> (or cache-transcendent algorithm) is an algorithm designed to take advantage of a processor cache without having the size of the cache (or the length of the cache lines, etc.) as an explicit parameter. An <b>optimal cache-oblivious algorithm</b> is a cache-oblivious algorithm that uses the cache optimally (in an asymptotic sense, ignoring constant factors). Thus, a cache-oblivious algorithm is designed to perform well, without modification, on multiple machines with different cache sizes, or for a memory hierarchy with different levels of cache having different sizes. Cache-oblivious algorithms are contrasted with explicit <i>loop tiling</i>, which explicitly breaks a problem into blocks that are optimally sized for a given cache.",
+   "missing": false,
+   "qid": "Q5015938",
+   "redirects": {
+    "Cache oblivious": [],
+    "Cache oblivious model": [],
+    "Cache-oblivious": [],
+    "Cache-oblivious model": []
+   },
+   "title": "Cache-oblivious algorithm",
+   "wikidata": []
+  },
   "Calculus of broadcasting systems": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1553,6 +1568,29 @@
     "untyped lambda calculus",
     "type-free lambda calculus"
    ]
+  },
+  "Langton's ant": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "lead": "<b>Langton's ant</b> is a two-dimensional Turing machine with a very simple set of rules but complex emergent behavior. It was invented by Chris Langton in 1986 and runs on a square lattice of black and white cells. The idea has been generalized in several different ways, such as turmites which add more colors and more states.",
+   "missing": false,
+   "qid": "Q460805",
+   "redirects": {
+    "Cohen Kung theorem": [],
+    "Cohen kung theorem": [],
+    "Cohen-Kung theorem": [],
+    "Cohen-kung theorem": [],
+    "Langton ant": [],
+    "Langton's Ant": [
+     "Redirects from other capitalisations"
+    ],
+    "Langtons ant": [
+     "Redirects from modifications"
+    ],
+    "Langton’s Ant": []
+   },
+   "title": "Langton's ant",
+   "wikidata": []
   },
   "Language of Temporal Ordering Specification": {
    "disambiguation": false,
@@ -4056,6 +4094,13 @@
    "redirect": true,
    "to": "Codd's cellular automaton"
   },
+  "Cohen-Kung theorem": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Langton's ant"
+  },
   "Combinator": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -4963,6 +5008,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Lambda calculus"
+  },
+  "Langton ant": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Langton's ant"
   },
   "Language P": {
    "disambiguation": false,

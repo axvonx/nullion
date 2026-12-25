@@ -1,0 +1,381 @@
+{
+ "cid": "music-streaming-service",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Regional services outside the English-language web",
+   "why": "The English Wikipedia category and comparison list underrepresent Asian, Middle Eastern, African, Latin American and Eastern European services that have only local-language articles or none.",
+   "answers": [
+    {
+     "name": "Kugou",
+     "aliases": [
+      "KuGou Music",
+      "酷狗音乐"
+     ]
+    },
+    {
+     "name": "Kuwo",
+     "aliases": [
+      "Kuwo Music",
+      "酷我音乐"
+     ]
+    },
+    {
+     "name": "Genie Music",
+     "aliases": [
+      "Genie"
+     ]
+    },
+    {
+     "name": "Bugs",
+     "aliases": [
+      "Bugs Music"
+     ]
+    },
+    {
+     "name": "FLO",
+     "aliases": [
+      "FLO Music"
+     ]
+    },
+    {
+     "name": "LINE Music",
+     "aliases": []
+    },
+    {
+     "name": "AWA",
+     "aliases": [
+      "AWA Music"
+     ]
+    },
+    {
+     "name": "Zvuk",
+     "aliases": [
+      "Zvooq",
+      "SberZvuk"
+     ]
+    },
+    {
+     "name": "Wynk Music",
+     "aliases": [
+      "Wynk"
+     ]
+    },
+    {
+     "name": "Hungama Music",
+     "aliases": [
+      "Hungama"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Music streaming services",
+     "path": "",
+     "why": "check which regional names are missing; also browse ko/ja/zh/ru interwiki equivalents"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Online music services",
+     "path": "",
+     "why": "sibling category often holding regional services"
+    }
+   ]
+  },
+  {
+   "kind": "Defunct 2000s–2010s services",
+   "why": "Shut-down services lose category tags or sit only in history and redirect articles, so live-service categories and the current comparison list drop them.",
+   "answers": [
+    {
+     "name": "Imeem",
+     "aliases": [
+      "imeem"
+     ]
+    },
+    {
+     "name": "Lala",
+     "aliases": [
+      "Lala.com"
+     ]
+    },
+    {
+     "name": "We7",
+     "aliases": []
+    },
+    {
+     "name": "Rara",
+     "aliases": [
+      "rara.com"
+     ]
+    },
+    {
+     "name": "Xbox Music",
+     "aliases": []
+    },
+    {
+     "name": "Nokia Music",
+     "aliases": [
+      "MixRadio",
+      "Comes With Music"
+     ]
+    },
+    {
+     "name": "Samsung Milk Music",
+     "aliases": [
+      "Milk Music"
+     ]
+    },
+    {
+     "name": "Guvera",
+     "aliases": []
+    },
+    {
+     "name": "Blip.fm",
+     "aliases": [
+      "Blip"
+     ]
+    },
+    {
+     "name": "Songza",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Defunct online companies of the United States",
+     "path": "",
+     "why": "holds many dead music startups"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet properties disestablished in 2015",
+     "path": "",
+     "why": "year categories catch shutdowns; also scan 2010-2020"
+    }
+   ]
+  },
+  {
+   "kind": "Telecom- and device-bundled music services",
+   "why": "Carrier and handset-maker services are categorised under their parent company, not under music streaming.",
+   "answers": [
+    {
+     "name": "Verizon VCAST Music",
+     "aliases": [
+      "V CAST Music"
+     ]
+    },
+    {
+     "name": "Sprint Music Plus",
+     "aliases": []
+    },
+    {
+     "name": "Huawei Music",
+     "aliases": []
+    },
+    {
+     "name": "Mi Music",
+     "aliases": [
+      "Xiaomi Music"
+     ]
+    },
+    {
+     "name": "Telmore Musik",
+     "aliases": []
+    },
+    {
+     "name": "WiMP",
+     "aliases": []
+    },
+    {
+     "name": "Simfy",
+     "aliases": [
+      "Simfy Africa"
+     ]
+    },
+    {
+     "name": "Muve Music",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile telecommunication services",
+     "path": "",
+     "why": "carrier-run media services"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_on-demand_streaming_music_services",
+     "path": "",
+     "why": "defunct section and footnotes"
+    }
+   ]
+  },
+  {
+   "kind": "Classical, genre and DJ specialist services",
+   "why": "Niche genre services are small companies rarely tagged in the broad categories, and the comparison list covers mainstream catalogues.",
+   "answers": [
+    {
+     "name": "Naxos Music Library",
+     "aliases": []
+    },
+    {
+     "name": "Presto Music",
+     "aliases": []
+    },
+    {
+     "name": "Beatport Streaming",
+     "aliases": [
+      "Beatport LINK"
+     ]
+    },
+    {
+     "name": "Beatsource",
+     "aliases": []
+    },
+    {
+     "name": "Nugs.net",
+     "aliases": [
+      "nugs"
+     ]
+    },
+    {
+     "name": "Marquis Classics",
+     "aliases": []
+    },
+    {
+     "name": "LiveXLive",
+     "aliases": [
+      "LiveOne"
+     ]
+    },
+    {
+     "name": "Calm Radio",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Classical music websites",
+     "path": "",
+     "why": "classical streaming services"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Electronic dance music websites",
+     "path": "",
+     "why": "DJ streaming services"
+    }
+   ]
+  },
+  {
+   "kind": "Recent launches and rebrands",
+   "why": "Services launched or renamed in the last few years lag in Wikipedia categories and comparison tables.",
+   "answers": [
+    {
+     "name": "Amazon Music Unlimited",
+     "aliases": []
+    },
+    {
+     "name": "Resso",
+     "aliases": []
+    },
+    {
+     "name": "TikTok Music",
+     "aliases": []
+    },
+    {
+     "name": "Apple Music Classical",
+     "aliases": []
+    },
+    {
+     "name": "Audius",
+     "aliases": []
+    },
+    {
+     "name": "Stationhead",
+     "aliases": []
+    },
+    {
+     "name": "Sound.xyz",
+     "aliases": [
+      "Sound"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet properties established in 2020",
+     "path": "",
+     "why": "year categories catch new launches; also scan 2018-2024"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:ByteDance",
+     "path": "",
+     "why": "Resso and TikTok Music"
+    }
+   ]
+  },
+  {
+   "kind": "Indie and community upload platforms",
+   "why": "Small upload and indie platforms are tagged as social or community websites, not as streaming services.",
+   "answers": [
+    {
+     "name": "Jamendo",
+     "aliases": []
+    },
+    {
+     "name": "ReverbNation",
+     "aliases": []
+    },
+    {
+     "name": "PureVolume",
+     "aliases": []
+    },
+    {
+     "name": "Hype Machine",
+     "aliases": [
+      "Hypem"
+     ]
+    },
+    {
+     "name": "Myspace Music",
+     "aliases": []
+    },
+    {
+     "name": "Free Music Archive",
+     "aliases": [
+      "FMA"
+     ]
+    },
+    {
+     "name": "Resonate",
+     "aliases": [
+      "Resonate.is"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Online music and lyrics databases",
+     "path": "",
+     "why": "community music sites"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Free music",
+     "path": "",
+     "why": "Jamendo, Free Music Archive and similar"
+    }
+   ]
+  }
+ ]
+}

@@ -257,14 +257,6 @@
    "when": "2026-12-06"
   }
  ],
- "AddConsoleAliasW": [
-  {
-   "source": "https://geoffchappell.com/studies/windows/win32/kernel32/api/index.htm",
-   "text": "AddConsoleAliasW",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "AddDllDirectory": [
   {
    "source": "https://geoffchappell.com/studies/windows/win32/kernel32/api/index.htm",
@@ -314,9 +306,7 @@
    "text": "AddLocalAlternateComputerNameA",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "AddLocalAlternateComputerNameW": [
+  },
   {
    "source": "https://geoffchappell.com/studies/windows/win32/kernel32/api/index.htm",
    "text": "AddLocalAlternateComputerNameW",
@@ -386,14 +376,6 @@
   {
    "source": "https://geoffchappell.com/studies/windows/win32/kernel32/api/index.htm",
    "text": "AddVectoredExceptionHandler",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "AdjustCalendarDate": [
-  {
-   "source": "https://geoffchappell.com/studies/windows/win32/kernel32/api/index.htm",
-   "text": "AdjustCalendarDate",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -4967,14 +4949,6 @@
   {
    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
    "text": "DbgPrintReturnControlC",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "DbgPrompt": [
-  {
-   "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
-   "text": "DbgPrompt",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -16264,32 +16238,10 @@
    "when": "2026-12-21"
   }
  ],
- "NtCreateEvent": [
-  {
-   "source": "https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/ntxxx-routines",
-   "text": "NtCreateEvent",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
-   "text": "NtCreateEvent",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "NtDeviceIoControlFile": [
   {
    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
    "text": "NtDeviceIoControlFile",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "NtDuplicateObject": [
-  {
-   "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
-   "text": "NtDuplicateObject",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -20001,14 +19953,6 @@
    "when": "2026-12-06"
   }
  ],
- "RtlAssert": [
-  {
-   "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
-   "text": "RtlAssert",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "RtlCaptureContext": [
   {
    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
@@ -20097,14 +20041,6 @@
   {
    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
    "text": "RtlCompareUnicodeString",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "RtlCompareUnicodeStrings": [
-  {
-   "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
-   "text": "RtlCompareUnicodeStrings",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -20322,14 +20258,6 @@
    "when": "2026-12-21"
   }
  ],
- "RtlDeleteAce": [
-  {
-   "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
-   "text": "RtlDeleteAce",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "RtlDeleteAtomFromAtomTable": [
   {
    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
@@ -20386,14 +20314,6 @@
    "when": "2026-12-06"
   }
  ],
- "RtlDeleteNoSplay": [
-  {
-   "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
-   "text": "RtlDeleteNoSplay",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "RtlDeleteRegistryValue": [
   {
    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
@@ -20414,14 +20334,6 @@
   {
    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
    "text": "RtlDeriveCapabilitySidsFromName",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "RtlDowncaseUnicodeChar": [
-  {
-   "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
-   "text": "RtlDowncaseUnicodeChar",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -20545,14 +20457,6 @@
   {
    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
    "text": "RtlEnumerateGenericTableWithoutSplayingAvl",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "RtlEqualLuid": [
-  {
-   "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
-   "text": "RtlEqualLuid",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -20801,14 +20705,6 @@
    "when": "2026-12-06"
   }
  ],
- "RtlFindRange": [
-  {
-   "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
-   "text": "RtlFindRange",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
  "RtlFindSetBits": [
   {
    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
@@ -20988,14 +20884,6 @@
   {
    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
    "text": "RtlGetElementGenericTableAvl",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "RtlGetEnabledExtendedFeatures": [
-  {
-   "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
-   "text": "RtlGetEnabledExtendedFeatures",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -21730,14 +21618,6 @@
    "when": "2026-12-06"
   }
  ],
- "RtlNumberOfSetBitsUlongPtr": [
-  {
-   "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
-   "text": "RtlNumberOfSetBitsUlongPtr",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "RtlOemStringToUnicodeSize": [
   {
    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
@@ -21940,44 +21820,6 @@
    "when": "2026-12-06"
   }
  ],
- "RtlRunOnceBeginInitialize": [
-  {
-   "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
-   "text": "RtlRunOnceBeginInitialize",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "RtlRunOnceComplete": [
-  {
-   "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
-   "text": "RtlRunOnceComplete",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "RtlRunOnceExecuteOnce": [
-  {
-   "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
-   "text": "RtlRunOnceExecuteOnce",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "RtlRunOnceInitialize": [
-  {
-   "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
-   "text": "RtlRunOnceInitialize",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://source.winehq.org/WineAPI/kernel32.html",
-   "text": "RtlRunOnceInitialize",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "RtlSecondsSince1970ToTime": [
   {
    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
@@ -21986,26 +21828,10 @@
    "when": "2026-12-06"
   }
  ],
- "RtlSecondsSince1980ToTime": [
-  {
-   "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
-   "text": "RtlSecondsSince1980ToTime",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "RtlSelfRelativeToAbsoluteSD": [
   {
    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
    "text": "RtlSelfRelativeToAbsoluteSD",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "RtlSelfRelativeToAbsoluteSD2": [
-  {
-   "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
-   "text": "RtlSelfRelativeToAbsoluteSD2",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -22092,14 +21918,6 @@
   {
    "source": "https://source.winehq.org/WineAPI/kernel32.html",
    "text": "RtlSizeHeap",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "RtlSplay": [
-  {
-   "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
-   "text": "RtlSplay",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -22325,26 +22143,10 @@
    "when": "2026-12-06"
   }
  ],
- "RtlUpcaseUnicodeToMultiByteN": [
-  {
-   "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
-   "text": "RtlUpcaseUnicodeToMultiByteN",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "RtlUpcaseUnicodeToOemN": [
   {
    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
    "text": "RtlUpcaseUnicodeToOemN",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "RtlUpperChar": [
-  {
-   "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
-   "text": "RtlUpperChar",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -29143,6 +28945,18 @@
    "text": "ZwCreateEvent",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/ntxxx-routines",
+   "text": "NtCreateEvent",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+   "text": "NtCreateEvent",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "ZwCreateKey": [
@@ -29191,14 +29005,6 @@
   {
    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
    "text": "NtCreateSection",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "ZwCreateSymbolicLinkObject": [
-  {
-   "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
-   "text": "ZwCreateSymbolicLinkObject",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -29267,12 +29073,10 @@
    "text": "ZwDuplicateObject",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "ZwDuplicateToken": [
+  },
   {
    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
-   "text": "ZwDuplicateToken",
+   "text": "NtDuplicateObject",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -29331,14 +29135,6 @@
   {
    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
    "text": "NtFlushKey",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "ZwFlushVirtualMemory": [
-  {
-   "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
-   "text": "ZwFlushVirtualMemory",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -29443,14 +29239,6 @@
   {
    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
    "text": "ZwOpenEnlistment",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "ZwOpenEvent": [
-  {
-   "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
-   "text": "ZwOpenEvent",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -29597,14 +29385,6 @@
   {
    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
    "text": "ZwOpenSemaphore",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "ZwOpenThread": [
-  {
-   "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
-   "text": "ZwOpenThread",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }

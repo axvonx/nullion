@@ -17,3 +17,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-22
 
 - Massive (suggested: heisenbug) — Massive.js is a SQL-first Postgres data mapper and says it is not an ORM.
+
+## 2026-12-25
+
+- CakePHP (suggested: leak) — the precision check: CakePHP is a web framework; it contains an ORM but is listed on the Wikipedia ORM list as a framework with ORM. Not named as an ORM by itself; the ORM is part of it. Doubtful, so rejected.

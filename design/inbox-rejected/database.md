@@ -68,3 +68,15 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - DataStax (suggested: race) — Company, not a product; its databases are Astra DB and DataStax Enterprise.
 - IndexedDB (suggested: leak) — W3C browser storage API standard, not a named DBMS product.
+
+## 2026-12-25
+
+- Apache Hive (suggested: leak) — the precision check: Hive is a data warehouse layer/query engine over Hadoop; not a standalone DBMS storing data itself. Though Wikipedia lists it as a data warehouse system, it is commonly treated as a SQL-on-Hadoop engine. Borderline; excluded as a query layer, no source line.
+- BagelDB (suggested: heisenbug) — the precision check: No source line, no article. I am unsure it exists as a DBMS; it may be a small hosted no-code backend service rather than a named database.
+- Hawkular Metrics (suggested: heisenbug) — the precision check: No source line; Hawkular Metrics is a time-series metrics storage service (part of Hawkular monitoring), not clearly a DBMS; unsure.
+- Heroic (suggested: heisenbug) — the precision check: Heroic is Spotify's time-series monitoring system built on Bigtable/Elasticsearch, not clearly a DBMS; the only evidence is a disambiguation page. Reject.
+- VictoriaLogs (suggested: race) — the precision check: A log-storage and search product from VictoriaMetrics, so it is closer to a log search engine than a general DBMS. No evidence for it in the sources, and it is out of scope as a search engine.
+- Sesame (suggested: race) — the precision check: Sesame (OpenRDF Sesame) is an RDF triple store framework; listed on dbdb.io but the evidence is ambiguous with a namesake. Treated as a framework rather than a DBMS. If kept, heisenbug.
+- Tera (suggested: heisenbug) — the precision check: Bare 'Tera' is a generic/ambiguous name (disambiguation page); too generic and likely a variant of another entry (Terark/TeraData). Not reliably a distinct DBMS.
+- GNU recutils | Recutils (suggested: heisenbug) — the precision check: A toolset for working with plain-text record files (rec format); the evidence calls it a toolset, which falls under tools/format rather than a named DBMS. Though it describes itself as a human-editable text database, it is borderline; rejected as a toolset.
+- TAO (suggested: race) — the precision check: The evidence is the Wikipedia page TAO (software), which is Facebook's TAO graph data store but is a data-access/caching layer over MySQL, i.e. a component, not a standalone DBMS; also the found line is a disambiguation namesake.

@@ -327,4 +327,3 @@ id: woman-in-computing · domain: hardware-security-history · status: approved
 ## Inbox
 - Maia Arson Crimew (suggested: heisenbug)
 - Jessica Mak (suggested: heisenbug)
-- Suki Lee (suggested: heisenbug)

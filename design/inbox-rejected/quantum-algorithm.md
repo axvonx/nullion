@@ -51,3 +51,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Feynman's algorithm (suggested: race) — Classical path-sum simulation of quantum circuits, not a quantum algorithm
 - Quantum phase estimation for chemistry (suggested: heisenbug) — Application description of phase estimation, not a separate named algorithm
+
+## 2026-12-25
+
+- Qubitization / Quantum Signal Processing (suggested: heisenbug) — the precision check: Combined entry of two distinct named techniques (qubitization, QSP) from the zoo; a slash-joined pair is not a single name. Each belongs as a separate entry.
+- Abelian stabilizer problem algorithm (suggested: race) — the precision check: Kitaev's abelian stabilizer problem is the framing of his phase estimation; this is a descriptive phrase for it, not a distinct commonly named algorithm. Alias/variant of Kitaev's phase estimation.

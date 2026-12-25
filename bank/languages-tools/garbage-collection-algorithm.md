@@ -34,7 +34,7 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 
 ## Memory leak
 - Boehm GC | Boehm-Demers-Weiser | Boehm | Boehm collector | libgc (auto)
-- SGen (auto)
+- SGen | Mono SGen (auto)
 
 ## Race condition
 - Shenandoah | Shenandoah GC (auto)
@@ -98,19 +98,19 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 - Stopless (auto)
 - optavgpause (auto)
 - optthruput (auto)
-- CPython cycle collector (auto)
+- CPython cycle collector | CPython cyclic garbage collector (auto)
 - Lua incremental collector (auto)
 - Scavenger (auto)
 - Generation scavenging | Ungar's generation scavenging (auto)
-- ART Concurrent Copying (auto)
+- ART Concurrent Copying | CC collector (auto)
 - Age-oriented collection (auto)
-- GHC nonmoving collector (auto)
+- GHC nonmoving collector | GHC nonmoving GC (auto)
 - Lazy reference counting (auto)
-- Lease-based garbage collection (auto)
-- Pauseless (auto)
+- Lease-based garbage collection | Java RMI distributed garbage collection (auto)
+- Pauseless | Azul Pauseless GC (auto)
 - RGenGC | Restricted generational GC (auto)
 - Reference listing (auto)
-- Go's concurrent tri-color collector (auto)
+- Go's concurrent tri-color collector | Go GC (auto)
 - Baker's real-time copying collection (auto)
 - One-bit reference counting (auto)
 - Balanced GC | Balanced (auto)
@@ -123,12 +123,8 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 - Mostly parallel collection | Mostly parallel garbage collection (auto)
 - Older-first (auto)
 - Sticky mark bits (auto)
+- Morris's sliding compaction (auto)
 
 ## Bit Flip
 - train algorithm | Mature Object Space
   note: Hudson and Moss's mature-object-space collector that evacuates cyclic garbage car by car.
-
-## Inbox
-- .NET garbage collector (suggested: npe)
-- Java RMI distributed garbage collection (suggested: leak)
-- Morris's sliding compaction (suggested: heisenbug)

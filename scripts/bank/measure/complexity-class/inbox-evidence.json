@@ -52,14 +52,6 @@
    "when": "2026-12-06"
   }
  ],
- "AEXP(poly)": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called AEXP_pol, AEXPpoly, STA(*, 2^poly, poly)",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "AM^cc": [
   {
    "source": "model memory",
@@ -259,13 +251,6 @@
    "when": "2026-12-06"
   }
  ],
- "CL#P": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "CLP": [
   {
    "source": "model memory",
@@ -371,13 +356,6 @@
    "under": "named by claude-opus-5-6-r1; also called Deterministic MapReduce Class",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "DiffAC⁰": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "DisNP": [
@@ -562,28 +540,6 @@
   }
  ],
  "FewUL": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "GI": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "GI-complete": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Complexity_classes",
-   "text": "GI-complete",
-   "via": "authority-finds.py (complexity-class.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "GapAC0": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
@@ -778,13 +734,6 @@
    "when": "2026-12-06"
   }
  ],
- "MAC^0": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "MA^cc": [
   {
    "source": "unknown",
@@ -843,28 +792,7 @@
    "when": "2026-12-06"
   }
  ],
- "MaxSNP": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "MaxSNP_0": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "ModL": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "ModP": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
@@ -1045,20 +973,6 @@
    "when": "2026-12-06"
   }
  ],
- "NP-equivalent": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_complexity_classes",
-   "text": "NP-equivalent",
-   "via": "authority-finds.py (complexity-class.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Complexity_classes",
-   "text": "NP-equivalent",
-   "via": "authority-finds.py (complexity-class.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "NP-intermediate": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Complexity_classes",
@@ -1155,20 +1069,6 @@
    "when": "2026-12-06"
   }
  ],
- "P-LOCAL": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "P-RLOCAL": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "P-Sel": [
   {
    "source": "unknown",
@@ -1180,13 +1080,6 @@
   {
    "source": "model memory",
    "under": "memory.json (?)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "PAC^0": [
-  {
-   "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -1687,20 +1580,6 @@
    "when": "2026-12-22"
   }
  ],
- "SO(Horn)": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Descriptive_complexity_theory",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called SO-Horn",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "SO(Krom)": [
   {
    "source": "url:https://en.wikipedia.org/wiki/Descriptive_complexity_theory",
@@ -1896,20 +1775,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "VNP": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/VP_(complexity)",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Valiant's NP",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -2512,14 +2377,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called state-BQP",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "statePSPACE": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called state-PSPACE",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }

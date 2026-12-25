@@ -47,3 +47,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-24
 
 - ESMeta (suggested: race) — ESMeta extracts and analyzes the spec; it is a tool, not an engine.
+
+## 2026-12-25
+
+- Continuum (suggested: heisenbug) — the precision check: Continuum is a JS implementation I cannot confirm exists as an engine; the Wikipedia page is only a disambiguation. Unsure, so reject.
+- Photon (suggested: heisenbug) — the precision check: No source line names it and the Wikipedia 'Photon' article is a namesake (physics). I can't confirm a JavaScript engine called Photon exists, so I reject it.
+- Bali (suggested: heisenbug) — the precision check: Bali is a Wikipedia namesake (island); the engine 'Bali' (Ladybird's/another JS engine) is not something I can confirm. Source lines show only 'None'. Unsure, so reject.
+- NGS JavaScript Interpreter (suggested: heisenbug) — the precision check: NGS is a separate scripting language; I cannot confirm a JavaScript interpreter by this name. Unsure, so reject.

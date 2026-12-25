@@ -1,0 +1,440 @@
+{
+ "cid": "cartridge-chip",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Atari 2600 bank-switching schemes",
+   "why": "The heads (mapper, MMC, MBC, VRC) and the Nintendo- and SNES-focused listings never match Atari's hotspot-named schemes, so only DPC from the spec examples could surface.",
+   "answers": [
+    {
+     "name": "F8",
+     "aliases": [
+      "F8 bankswitching",
+      "Atari F8"
+     ]
+    },
+    {
+     "name": "F6",
+     "aliases": [
+      "F6 bankswitching",
+      "Atari F6"
+     ]
+    },
+    {
+     "name": "F4",
+     "aliases": [
+      "F4 bankswitching"
+     ]
+    },
+    {
+     "name": "E0",
+     "aliases": [
+      "Parker Brothers E0",
+      "Parker Bros bankswitching"
+     ]
+    },
+    {
+     "name": "FE",
+     "aliases": [
+      "Activision FE"
+     ]
+    },
+    {
+     "name": "E7",
+     "aliases": [
+      "M-Network E7"
+     ]
+    },
+    {
+     "name": "3F",
+     "aliases": [
+      "Tigervision 3F"
+     ]
+    },
+    {
+     "name": "FA",
+     "aliases": [
+      "CBS RAM Plus",
+      "RAM Plus"
+     ]
+    },
+    {
+     "name": "DPC+",
+     "aliases": [
+      "DPC Plus"
+     ]
+    },
+    {
+     "name": "Superchip",
+     "aliases": [
+      "SC",
+      "Atari Superchip"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "stella-emu/stella",
+     "path": "src/emucore",
+     "why": "one Cart*.cxx file per scheme"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame/src/devices/bus/vcs",
+     "path": "",
+     "why": "MAME 2600 cart types"
+    }
+   ]
+  },
+  {
+   "kind": "Third-party Famicom licensee mappers",
+   "why": "The Mesen2 listing covers only the Nintendo folder, and the VRC head catches Konami, so the Namco, Sunsoft, Bandai, Jaleco, Irem, Taito and Tengen chips are missed.",
+   "answers": [
+    {
+     "name": "Namco 108",
+     "aliases": [
+      "Namcot 108",
+      "Namco 118"
+     ]
+    },
+    {
+     "name": "Namco 175",
+     "aliases": [
+      "Namcot 175"
+     ]
+    },
+    {
+     "name": "Namco 340",
+     "aliases": [
+      "Namcot 340"
+     ]
+    },
+    {
+     "name": "Sunsoft-4",
+     "aliases": [
+      "Sunsoft 4"
+     ]
+    },
+    {
+     "name": "Bandai FCG",
+     "aliases": [
+      "FCG-1",
+      "FCG-2"
+     ]
+    },
+    {
+     "name": "Jaleco SS88006",
+     "aliases": [
+      "SS88006"
+     ]
+    },
+    {
+     "name": "Irem G-101",
+     "aliases": [
+      "G-101"
+     ]
+    },
+    {
+     "name": "Irem H3001",
+     "aliases": [
+      "H3001"
+     ]
+    },
+    {
+     "name": "Taito X1-005",
+     "aliases": [
+      "X1-005"
+     ]
+    },
+    {
+     "name": "Tengen RAMBO-1",
+     "aliases": [
+      "RAMBO-1",
+      "Tengen 800032"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "SourMesen/Mesen2",
+     "path": "Core/NES/Mappers",
+     "why": "per-vendor mapper folders"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.nesdev.org/wiki/Mapper",
+     "path": "",
+     "why": "named mapper index"
+    }
+   ]
+  },
+  {
+   "kind": "MSX MegaROM mappers",
+   "why": "The context terms list only Nintendo and Sega platforms, so MSX game-cartridge mappers are never searched.",
+   "answers": [
+    {
+     "name": "Konami SCC",
+     "aliases": [
+      "SCC",
+      "Konami5",
+      "Konami SCC mapper"
+     ]
+    },
+    {
+     "name": "Konami MegaROM",
+     "aliases": [
+      "Konami4",
+      "Konami mapper"
+     ]
+    },
+    {
+     "name": "ASCII8",
+     "aliases": [
+      "ASCII 8K mapper"
+     ]
+    },
+    {
+     "name": "ASCII16",
+     "aliases": [
+      "ASCII 16K mapper"
+     ]
+    },
+    {
+     "name": "Game Master 2",
+     "aliases": [
+      "Konami Game Master 2"
+     ]
+    },
+    {
+     "name": "Cross Blaim mapper",
+     "aliases": [
+      "Cross Blaim"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/mame/src/devices/bus/msx/cart",
+     "path": "",
+     "why": "MAME MSX cart mapper types"
+    },
+    {
+     "kind": "github",
+     "ref": "openMSX/openMSX",
+     "path": "src/memory",
+     "why": "RomKonami*, RomAscii* classes"
+    }
+   ]
+  },
+  {
+   "kind": "Sega Master System and Mega Drive mappers",
+   "why": "Sega mappers carry part numbers or publisher names rather than the harvested heads, and the only Sega coverage is generic context words.",
+   "answers": [
+    {
+     "name": "Sega 315-5235",
+     "aliases": [
+      "315-5235",
+      "Sega mapper"
+     ]
+    },
+    {
+     "name": "Sega 315-5208",
+     "aliases": [
+      "315-5208"
+     ]
+    },
+    {
+     "name": "Codemasters mapper",
+     "aliases": [
+      "Codemasters SMS mapper"
+     ]
+    },
+    {
+     "name": "Korean mapper",
+     "aliases": [
+      "SMS Korean mapper"
+     ]
+    },
+    {
+     "name": "SSF2 mapper",
+     "aliases": [
+      "Super Street Fighter II mapper",
+      "Sega SSF2 mapper"
+     ]
+    },
+    {
+     "name": "SVP",
+     "aliases": [
+      "Sega Virtua Processor",
+      "SSP1601"
+     ]
+    },
+    {
+     "name": "Realtec mapper",
+     "aliases": [
+      "Realtec"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/mame/src/devices/bus/sega8",
+     "path": "",
+     "why": "SMS/GG cart mappers"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame/src/devices/bus/megadrive",
+     "path": "",
+     "why": "Mega Drive cart types"
+    }
+   ]
+  },
+  {
+   "kind": "Non-MBC Game Boy cartridge controllers",
+   "why": "The MBC head catches MBC1 to MBC7, but the HuC, MMM01, TAMA5, camera and unlicensed controllers use other names that no listing covers.",
+   "answers": [
+    {
+     "name": "HuC-1",
+     "aliases": [
+      "HuC1",
+      "Hudson HuC-1"
+     ]
+    },
+    {
+     "name": "HuC-3",
+     "aliases": [
+      "HuC3",
+      "Hudson HuC-3"
+     ]
+    },
+    {
+     "name": "MMM01",
+     "aliases": [
+      "MMM-01"
+     ]
+    },
+    {
+     "name": "TAMA5",
+     "aliases": [
+      "Bandai TAMA5"
+     ]
+    },
+    {
+     "name": "MAC-GBD",
+     "aliases": [
+      "Pocket Camera mapper",
+      "Game Boy Camera mapper"
+     ]
+    },
+    {
+     "name": "M161",
+     "aliases": [
+      "Mani M161"
+     ]
+    },
+    {
+     "name": "Wisdom Tree mapper",
+     "aliases": [
+      "Wisdom Tree"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://gbdev.io/pandocs/MBCs.html",
+     "path": "",
+     "why": "Pan Docs controller list"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame/src/devices/bus/gameboy",
+     "path": "",
+     "why": "MAME GB cart types"
+    }
+   ]
+  },
+  {
+   "kind": "Cartridge chips on other consoles",
+   "why": "The context terms restrict the harvest to Nintendo and Sega, so Neo Geo, Atari 7800, ColecoVision and PC Engine cartridge chips fall outside it.",
+   "answers": [
+    {
+     "name": "NEO-SMA",
+     "aliases": [
+      "SMA"
+     ]
+    },
+    {
+     "name": "NEO-PVC",
+     "aliases": [
+      "PVC"
+     ]
+    },
+    {
+     "name": "NEO-CMC",
+     "aliases": [
+      "CMC42",
+      "CMC50"
+     ]
+    },
+    {
+     "name": "NEO-ZMC2",
+     "aliases": [
+      "ZMC2"
+     ]
+    },
+    {
+     "name": "PRO-CT0",
+     "aliases": [
+      "CT0"
+     ]
+    },
+    {
+     "name": "Atari 7800 SuperGame",
+     "aliases": [
+      "SuperGame bankswitching"
+     ]
+    },
+    {
+     "name": "ColecoVision MegaCart",
+     "aliases": [
+      "MegaCart"
+     ]
+    },
+    {
+     "name": "Street Fighter II mapper",
+     "aliases": [
+      "PC Engine SF2 mapper",
+      "SF2 mapper"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/mame/src/devices/bus/neogeo",
+     "path": "",
+     "why": "Neo Geo cart chip types"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame/src/devices/bus/a7800",
+     "path": "",
+     "why": "7800 cart types"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame/src/devices/bus/pce",
+     "path": "",
+     "why": "HuCard types incl. SF2"
+    }
+   ]
+  }
+ ]
+}

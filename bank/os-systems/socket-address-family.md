@@ -7,6 +7,8 @@ id: socket-address-family · domain: os-systems · status: approved
 - AF_INET | IPv4 | PF_INET | inet | Internet | Internet Protocol version 4 | IP Version 4 | Internet protocol version four (auto)
 
 ## Works on my machine
+- Addams Family
+  note: snap snap.
 
 ## Null pointer exception
 - AF_INET6 | IPv6 | PF_INET6 | inet6 | AF_INET6 (IPv6) | Internet Protocol version 6 | IP version 6 | IPng | IP Next Generation | IP Version Six | Internet protocol version six | Internet Protocol Next Generation (auto)
@@ -116,7 +118,3 @@ id: socket-address-family · domain: os-systems · status: approved
 ## Bit Flip
 - AF_CHAOS | PF_CHAOS | CHAOSnet
   note: AF_CHAOS is the 4.2BSD family for Chaosnet, MIT's Lisp Machine network, and Chaosnet still survives as the DNS 'CH' class used by queries such as 'dig CH TXT version.bind'.
-
-## Inbox
-- AF_RESERVED_36 (suggested: race)
-- AF_UTUN (suggested: race)

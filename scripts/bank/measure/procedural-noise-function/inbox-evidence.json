@@ -43,28 +43,6 @@
    "when": "2026-12-22"
   }
  ],
- "Blistered turbulence": [
-  {
-   "source": "url:https://help.maxon.net/r3d/maya/en-us/Content/html/Maxon+Noise.html",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called blistered turbulence noise",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Buya noise": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Buya",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Cubist noise": [
   {
    "source": "model memory",
@@ -85,20 +63,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called cyclostationary noise",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Displaced turbulence": [
-  {
-   "source": "url:https://help.maxon.net/r3d/maya/en-us/Content/html/Maxon+Noise.html",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called displaced turbulence noise",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -200,58 +164,12 @@
    "when": "2026-12-21"
   }
  ],
- "Luka noise": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Luka",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Musgrave noise": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Musgrave texture",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Naki noise": [
-  {
-   "source": "url:https://help.maxon.net/r3d/maya/en-us/Content/html/Maxon+Noise.html",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Naki",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Nutous noise": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Nutous",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "OpenSimplex2": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "PCG hash noise": [
-  {
-   "source": "model memory",
-   "under": "probe.json",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "Perlin noise": [
@@ -350,20 +268,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called ubernoise",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "VL noise": [
-  {
-   "source": "url:https://help.maxon.net/r3d/maya/en-us/Content/html/Maxon+Noise.html",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called VL",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }

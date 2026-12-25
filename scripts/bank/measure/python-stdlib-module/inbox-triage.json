@@ -33,6 +33,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:51 UTC",
    "why": "Tkinter Dialog module; unclear whether any docs gave it an entry."
+  },
+  {
+   "first_why": "Old Tkinter Dialog module, removed in Python 3",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Tkinter Dialog module; unclear whether any docs gave it an entry."
   }
  ],
  "EasyDialogs": [
@@ -45,6 +55,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:51 UTC",
    "why": "Documented Mac stdlib module in Python 2.7 docs"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Classic Mac OS module listed only in the Python 2.7 index. It was removed in Python 3 and is not in the current stdlib."
   }
  ],
  "FrameWork": [
@@ -298,6 +315,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:51 UTC",
    "why": "SGI cl module shipped and documented in Python 2; annotation is source noise."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: The only evidence is a PEP 3108 prose line. The name is under 3 characters and not confirmed as a documented stdlib module."
   }
  ],
  "commands": [
@@ -322,6 +346,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:51 UTC",
    "why": "Documented stdlib package in 2.7 module index."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Python 2 compiler package listed only in the 2.7 index. It was removed in Python 3."
   }
  ],
  "compiler.ast": [
@@ -1015,6 +1046,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:51 UTC",
    "why": "Python 2 stdlib high-performance logging profiler module"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Python 2 profiler listed only in the 2.7 index. It was removed in Python 3."
   }
  ],
  "hotshot.stats": [
@@ -1051,6 +1089,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:51 UTC",
    "why": "Documented IRIX stdlib module in Python 2.7 docs"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: SGI IRIX module listed only in the 2.7 index. It was removed in Python 3 and is not in the current stdlib."
   }
  ],
  "lib2to3": [
@@ -1301,6 +1346,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:51 UTC",
    "why": "Documented stdlib module in 2.7, split into urllib.request."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Python 2 module that PEP 3108 merged into urllib. It is not in the Python 3 stdlib."
   }
  ],
  "user": [

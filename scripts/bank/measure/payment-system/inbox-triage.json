@@ -307,6 +307,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:19 UTC",
    "why": "Payment service provider that moves payables and receivables"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:13 UTC",
+   "why": "the precision check: Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems."
   }
  ],
  "Breeze Card": [
@@ -587,6 +594,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 19:19 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:13 UTC",
+   "why": ""
   }
  ],
  "Drex": [
@@ -651,6 +665,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:19 UTC",
    "why": "Chaumian digital cash scheme, like DigiCash ecash"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:13 UTC",
+   "why": "the precision check: Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject."
   }
  ],
  "EMVCo QR": [
@@ -796,6 +817,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 19:19 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:13 UTC",
+   "why": "Hong Kong's FPS is a separate system from the UK's Faster Payments."
   }
  ],
  "Faster Payment System (Russia)": [
@@ -812,6 +840,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 19:19 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:13 UTC",
+   "why": "Russia's system (SBP) is distinct from the UK's Faster Payments."
   }
  ],
  "Flowbird": [
@@ -1180,6 +1215,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "CBDC listing unclear; article found is the Japanese unit"
+  },
+  {
+   "first_why": "Listed under CBDCs; unclear what it is",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:13 UTC",
    "why": "CBDC listing unclear; article found is the Japanese unit"
   }
  ],
@@ -1587,6 +1632,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:19 UTC",
    "why": "Own card brand and payment product, which the scope allows"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:13 UTC",
+   "why": "the precision check: Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity."
   }
  ],
  "National Common Mobility Card (NCMC)": [
@@ -1802,6 +1854,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Company name; linked article is an unrelated messaging firm"
+  },
+  {
+   "first_why": "Micropayment company on W3C list; company versus system unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:13 UTC",
    "why": "Company name; linked article is an unrelated messaging firm"
   }
  ],
@@ -2185,6 +2247,14 @@
    "verdict": "alias",
    "when": "2026-12-22 19:19 UTC",
    "why": "SIC is the abbreviation of Swiss Interbank Clearing."
+  },
+  {
+   "of": "Swiss Interbank Clearing",
+   "outcome": "aliased to Swiss Interbank Clearing",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:13 UTC",
+   "why": "SIC is the abbreviation of Swiss Interbank Clearing."
   }
  ],
  "SORBNET2": [
@@ -2265,6 +2335,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
+   "why": "Surrey travel-tech project; unclear whether it moves money."
+  },
+  {
+   "first_why": "Fare collection system; payment role unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:13 UTC",
    "why": "Surrey travel-tech project; unclear whether it moves money."
   }
  ],
@@ -2593,6 +2673,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:19 UTC",
    "why": "Cannot identify which country's RTGS system UNIS is."
+  },
+  {
+   "first_why": "Listed on RTGS page but ambiguous; can't identify the system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:13 UTC",
+   "why": "Cannot identify which country's RTGS system UNIS is."
   }
  ],
  "Ualá": [
@@ -2742,6 +2832,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-22 19:19 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:13 UTC",
    "why": ""
   }
  ],

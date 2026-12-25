@@ -5,16 +5,12 @@ id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: app
 ## Off-by-one
 - trapezoidal rule | trapezoid rule | trapezium rule | trapezoidal | trapezoid | Composite trapezoidal rule | Composite trapezoid method | Composite trapezium rule | Composite Trapezoid Rule (auto)
 
-## Works on my machine
-- tanh–sinh quadrature | tanh-sinh quadrature | Double-exponential quadrature | Double Exponential Integration
-  note: Takahasi and Mori's 1974 change of variables, still mpmath's default. endpoint singularities fear you, apparently.
-
 ## Null pointer exception
 - Gauss–Legendre quadrature | Gauss-Legendre quadrature | Gauss–Legendre | Legendre quadrature (auto)
 - Simpson's rule | Simpson rule | Simpson's | Simpson quadrature | Simpson's 1/3 rule | Composite Simpson's rule | Simpson formula | Simpson's formula | Simpson's formulas | Simpson formulas (auto)
 - Romberg integration | Romberg method | Romberg quadrature | Romberg (auto)
 - midpoint rule | midpoint rectangle rule | midpoint quadrature (auto)
-- Gaussian quadrature | Gauss quadrature | Gaussian integration | Gaussian numerical integration (auto)
+- Gaussian quadrature | Gauss quadrature | Gaussian integration | Gaussian numerical integration | Gauss-Jacobi mechanical quadrature (auto)
 - Rectangle rule | left Riemann sum | right Riemann sum (auto)
 - Riemann sum (auto)
 - Adaptive Simpson's method | Adaptive Simpson quadrature (auto)
@@ -53,7 +49,7 @@ id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: app
 - Gauss–Laguerre quadrature | Gauss-Laguerre quadrature | Gauss–Laguerre | Laguerre quadrature (auto)
 - Gauss–Kronrod | Gauss-Kronrod | Gauss–Kronrod quadrature | Kronrod (auto)
 - Simpson's 3/8 rule | Simpson's three-eighths rule (auto)
-- Gauss–Chebyshev quadrature (auto)
+- Gauss–Chebyshev quadrature | Chebyshev–Gauss (auto)
 - Newton–Cotes formulas | Newton–Cotes quadrature | Newton–Cotes rules | Newton and Cotes formulas | Newton–Cotes formulae (auto)
 - Gregory's rule (auto)
 - Gauss–Jacobi quadrature | Gauss-Jacobi quadrature (auto)
@@ -85,12 +81,12 @@ id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: app
 - Gander–Gautschi adaptive Lobatto (auto)
 - Hardy's rule (auto)
 - Smolyak–Gauss–Patterson (auto)
-- Ooura–Mori quadrature (auto)
+- Ooura–Mori quadrature | Ooura–Mori method (auto)
 - Bažant–Oh rules (auto)
 - Durand's rule (auto)
 - Longman's method (auto)
 - Shovelton's rule (auto)
-- WSABI (auto)
+- WSABI | Warped Sequential Active Bayesian Integration (auto)
 - kernel herding (auto)
 - polynomial lattice rule (auto)
 - spherical-radial cubature rule (auto)
@@ -113,15 +109,12 @@ id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: app
 - Bayesian quadrature (auto)
 - Sparse grids (auto)
 - Levin method (auto)
+- Stroud's cube rules (auto)
+- tanh–sinh quadrature | tanh-sinh quadrature | Double-exponential quadrature | Double Exponential Integration (auto)
 
 ## Bit Flip
 - Bode's rule
   note: 'Bode's rule' is a misnomer for Boole's rule, spread by a typographical error in Abramowitz and Stegun's Handbook of Mathematical Functions (p. 886), as MathWorld notes.
 
 ## Inbox
-- Gauss-Jacobi mechanical quadrature (suggested: heisenbug)
-- Chebyshev–Gauss (suggested: race)
 - T-Integration (suggested: heisenbug)
-- Stroud's cube rules (suggested: heisenbug)
-- Ooura–Mori method (suggested: race)
-- unscented transform (suggested: heisenbug)

@@ -6,10 +6,6 @@ id: gpu-microarchitecture · domain: hardware-security-history · status: approv
 - Ampere | NVIDIA Ampere | Ampere architecture (auto)
 - Turing | NVIDIA Turing | Turing architecture (auto)
 
-## Works on my machine
-- Larrabee | Intel Larrabee | Intel Larrabee GPU
-  note: a GPU made of x86 cores that shipped as neither. Xeon Phi got the cores; you get the trivia point.
-
 ## Null pointer exception
 - RDNA 2 | Navi 2x (auto)
 - RDNA 3 | Navi 3X (auto)
@@ -29,7 +25,7 @@ id: gpu-microarchitecture · domain: hardware-security-history · status: approv
 - Vega | AMD Vega (auto)
 - Navi | AMD Navi (auto)
 - Bifrost | Arm Bifrost (auto)
-- Polaris | AMD Polaris (auto)
+- Polaris | AMD Polaris | Polaris (Arctic Islands) | Arctic Islands / Polaris (auto)
 - Rubin | NVIDIA Rubin (auto)
 - Mali (auto)
 - Xe (auto)
@@ -178,22 +174,12 @@ id: gpu-microarchitecture · domain: hardware-security-history · status: approv
 - Xe-HP (auto)
 - Xe-LPG (auto)
 - MIAOW | MIAOW GPU (auto)
+- Larrabee | Intel Larrabee | Intel Larrabee GPU (auto)
 
 ## Bit Flip
 - Rankine
   note: NV30's GeForce FX 5800 Ultra was so loud it was nicknamed the Dustbuster, and NVIDIA joined in with its own spoof video about the cooler.
 
 ## Inbox
-- Polaris (Arctic Islands) | Arctic Islands / Polaris (suggested: npe)
-- Apple9 (suggested: race)
-- Photon (suggested: heisenbug)
-- Sudi (suggested: heisenbug)
-- TrueGPU (suggested: heisenbug)
-- VSA-100 (suggested: race)
-- Ventus (suggested: heisenbug)
-- Voodoo2 (suggested: npe)
 - Voodoo 4 (suggested: leak)
 - Voodoo 5 (suggested: leak)
-- Voodoo Banshee (suggested: leak)
-- Voodoo3 (suggested: leak)
-- Rendition Vérité V1000 | Vérité V1000 (suggested: race)

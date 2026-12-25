@@ -73,6 +73,13 @@
    "verdict": "alias",
    "when": "2026-12-23 03:47 UTC",
    "why": "Phrase wraps Brooker's Atlas Compiler Compiler; the tool name is the answer."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-25 05:21 UTC",
+   "why": "Brooker's Atlas Compiler Compiler is a historical compiler-compiler, in scope."
   }
  ],
  "Aurochs": [
@@ -207,6 +214,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:47 UTC",
    "why": "Extensible-grammar system that builds OCaml parsers from grammar rules"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:21 UTC",
+   "why": "the precision check: Camlp4 is a preprocessor and pretty-printing system for OCaml. It includes extensible grammar (stream parser) facilities, but the evidence line only says 'Programming software system', which does not show it is a parser generator. Not a clear member under the scope."
   }
  ],
  "Cocktail": [
@@ -267,6 +281,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:47 UTC",
    "why": "Listed in comparison, but identity and kind unverified"
+  },
+  {
+   "first_why": "E3 is listed in the comparison but obscure; name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:21 UTC",
+   "why": "Listed in comparison, but identity and kind unverified"
   }
  ],
  "EPL": [
@@ -278,6 +302,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
    "verdict": "unsure",
    "when": "2026-12-23 03:47 UTC",
+   "why": "Listed in comparison, but could be a lexer entry; unverified"
+  },
+  {
+   "first_why": "EPL is listed in the comparison but obscure; name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:21 UTC",
    "why": "Listed in comparison, but could be a lexer entry; unverified"
   }
  ],
@@ -345,6 +379,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:47 UTC",
    "why": "JBurg is a Java bottom-up rewrite generator; code-generator generator, but listed as compiler-compiler. Unsure-ish but real tool."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:21 UTC",
+   "why": "the precision check: JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page."
   }
  ],
  "Jacc": [
@@ -578,6 +619,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 03:47 UTC",
    "why": ""
+  },
+  {
+   "of": "PLY",
+   "outcome": "aliased to PLY",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:21 UTC",
+   "why": "Bracket just expands the acronym PLY: Python Lex-Yacc."
   }
  ],
  "PQCC": [
@@ -758,6 +807,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): JBurg (JBurg is a code-generator generator (BURG-style instruction selector), not a parser generator, though listed on the Compiler-compiler page.)",
    "verdict": "unsure",
    "when": "2026-12-23 03:47 UTC",
+   "why": "Listed in comparison; identity unclear"
+  },
+  {
+   "first_why": "SP is ambiguous; listed in comparison but identity unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:21 UTC",
    "why": "Listed in comparison; identity unclear"
   }
  ],

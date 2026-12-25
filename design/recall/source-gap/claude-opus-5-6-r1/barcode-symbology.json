@@ -1,0 +1,487 @@
+{
+ "cid": "barcode-symbology",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Pre-QR proprietary 2D, stacked and dot codes (1980s-1990s)",
+   "why": "Zint, OkapiBarcode and ZXing implement only symbologies with public specs still in use, so defunct vendor codes have no source file.",
+   "answers": [
+    {
+     "name": "VeriCode",
+     "aliases": [
+      "Veritec VeriCode",
+      "Veri Code"
+     ]
+    },
+    {
+     "name": "ArrayTag",
+     "aliases": [
+      "Array Tag"
+     ]
+    },
+    {
+     "name": "Softstrip",
+     "aliases": [
+      "Cauzin Softstrip",
+      "Cauzin strip"
+     ]
+    },
+    {
+     "name": "Datastrip Code",
+     "aliases": [
+      "Datastrip",
+      "Data Strip"
+     ]
+    },
+    {
+     "name": "DataGlyphs",
+     "aliases": [
+      "DataGlyph",
+      "Xerox DataGlyphs"
+     ]
+    },
+    {
+     "name": "SuperCode",
+     "aliases": [
+      "Super Code"
+     ]
+    },
+    {
+     "name": "CP Code",
+     "aliases": [
+      "CPCode"
+     ]
+    },
+    {
+     "name": "Philips Dot Code",
+     "aliases": [
+      "Dot Code A"
+     ]
+    },
+    {
+     "name": "Snowflake Code",
+     "aliases": [
+      "Snowflake"
+     ]
+    },
+    {
+     "name": "INTACTA.CODE",
+     "aliases": [
+      "Intacta Code",
+      "Intacta"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "http://www.adams1.com/stack.html",
+     "path": "",
+     "why": "BarCode 1 page describing 2D and stacked codes one by one"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Barcode",
+     "path": "",
+     "why": "matrix code table includes defunct proprietary codes"
+    }
+   ]
+  },
+  {
+   "kind": "Symbologies grouped inside a shared encoder file: 2 of 5 family and national postal codes",
+   "why": "A file listing yields only names like 2of5 or postal, hiding the separate symbologies implemented inside each file.",
+   "answers": [
+    {
+     "name": "Matrix 2 of 5",
+     "aliases": [
+      "Code 2 of 5 Matrix",
+      "Standard 2 of 5 Matrix"
+     ]
+    },
+    {
+     "name": "IATA 2 of 5",
+     "aliases": [
+      "Code 2 of 5 IATA",
+      "Airline 2 of 5"
+     ]
+    },
+    {
+     "name": "Industrial 2 of 5",
+     "aliases": [
+      "Code 2 of 5 Industrial"
+     ]
+    },
+    {
+     "name": "Datalogic 2 of 5",
+     "aliases": [
+      "Data Logic 2 of 5",
+      "Code 2 of 5 Data Logic"
+     ]
+    },
+    {
+     "name": "COOP 2 of 5",
+     "aliases": [
+      "Coop 2 of 5"
+     ]
+    },
+    {
+     "name": "Facing Identification Mark",
+     "aliases": [
+      "FIM"
+     ]
+    },
+    {
+     "name": "Deutsche Post Leitcode",
+     "aliases": [
+      "Leitcode"
+     ]
+    },
+    {
+     "name": "Deutsche Post Identcode",
+     "aliases": [
+      "Identcode"
+     ]
+    },
+    {
+     "name": "Korea Post barcode",
+     "aliases": [
+      "Korea Post",
+      "Korean Postal Authority code"
+     ]
+    },
+    {
+     "name": "PostBar",
+     "aliases": [
+      "Canada Post 4-state",
+      "CPC 4-State"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "bwipp/postscriptbarcode",
+     "path": "src",
+     "why": "one source file per symbology"
+    },
+    {
+     "kind": "github",
+     "ref": "zint/zint",
+     "path": "backend/zint.h",
+     "why": "BARCODE_ constants name every symbology, not every file"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.tec-it.com/en/support/knowbase/symbologies/barcode-overview/Default.aspx",
+     "path": "",
+     "why": "vendor overview of 2 of 5 and postal variants"
+    }
+   ]
+  },
+  {
+   "kind": "Camera-phone, colour and research 2D codes",
+   "why": "These belonged to single companies or research papers and needed their own reader apps, so open source encoders skip them.",
+   "answers": [
+    {
+     "name": "High Capacity Color Barcode",
+     "aliases": [
+      "HCCB",
+      "Microsoft Tag"
+     ]
+    },
+    {
+     "name": "ShotCode",
+     "aliases": [
+      "Shot Code",
+      "SpotCode"
+     ]
+    },
+    {
+     "name": "EZcode",
+     "aliases": [
+      "EZ Code",
+      "ScanLife EZcode"
+     ]
+    },
+    {
+     "name": "BeeTagg",
+     "aliases": [
+      "BeeTagg code"
+     ]
+    },
+    {
+     "name": "mCode",
+     "aliases": [
+      "m-Code"
+     ]
+    },
+    {
+     "name": "ColorCode",
+     "aliases": [
+      "ColorZip",
+      "Color Code"
+     ]
+    },
+    {
+     "name": "CyberCode",
+     "aliases": [
+      "Sony CyberCode"
+     ]
+    },
+    {
+     "name": "Bokode",
+     "aliases": []
+    },
+    {
+     "name": "CrontoSign",
+     "aliases": [
+      "Cronto",
+      "Cronto visual cryptogram",
+      "photoTAN code"
+     ]
+    },
+    {
+     "name": "HCC2D",
+     "aliases": [
+      "High Capacity Colored 2D code"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Barcode",
+     "path": "",
+     "why": "matrix code table lists many mobile and colour codes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Mobile_tagging",
+     "path": "",
+     "why": "covers codes used for phone tagging"
+    }
+   ]
+  },
+  {
+   "kind": "East Asian vendor codes and newer QR derivatives",
+   "why": "The sources are Western open source projects and English pages, while these are licensed products documented mainly by Japanese, Chinese or Korean vendors.",
+   "answers": [
+    {
+     "name": "iQR Code",
+     "aliases": [
+      "iQR"
+     ]
+    },
+    {
+     "name": "SQRC",
+     "aliases": [
+      "Security QR Code",
+      "Secure QR Code"
+     ]
+    },
+    {
+     "name": "FrameQR",
+     "aliases": [
+      "Frame QR"
+     ]
+    },
+    {
+     "name": "tQR",
+     "aliases": [
+      "tQR code"
+     ]
+    },
+    {
+     "name": "Chameleon Code",
+     "aliases": [
+      "Kameleon Code",
+      "カメレオンコード"
+     ]
+    },
+    {
+     "name": "PM-code",
+     "aliases": [
+      "PM Code",
+      "Paper Memory code"
+     ]
+    },
+    {
+     "name": "Compact Matrix Code",
+     "aliases": [
+      "CM Code"
+     ]
+    },
+    {
+     "name": "VOICEYE",
+     "aliases": [
+      "Voiceye code"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.qrcode.com/en/codes/",
+     "path": "",
+     "why": "Denso Wave list of QR code types"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/QR_code",
+     "path": "",
+     "why": "variants section covers QR derivatives"
+    }
+   ]
+  },
+  {
+   "kind": "Pre-UPC and early retail or industrial linear codes",
+   "why": "Encoder libraries drop codes no modern scanner reads, and wiki categories hold only those with their own article.",
+   "answers": [
+    {
+     "name": "KarTrak",
+     "aliases": [
+      "KarTrak ACI",
+      "Automatic Car Identification",
+      "ACI barcode"
+     ]
+    },
+    {
+     "name": "Bull's-eye code",
+     "aliases": [
+      "Bullseye barcode",
+      "RCA bull's-eye code"
+     ]
+    },
+    {
+     "name": "Delta Distance A",
+     "aliases": [
+      "Delta A",
+      "IBM Delta Distance"
+     ]
+    },
+    {
+     "name": "Plessey Code",
+     "aliases": [
+      "Plessey",
+      "UK Plessey"
+     ]
+    },
+    {
+     "name": "Ames Code",
+     "aliases": [
+      "Ames"
+     ]
+    },
+    {
+     "name": "Nixdorf Code",
+     "aliases": [
+      "Nixdorf"
+     ]
+    },
+    {
+     "name": "Telepen",
+     "aliases": [
+      "Telepen Alpha",
+      "Telepen Numeric"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Barcodes",
+     "path": "",
+     "why": "article bodies, not only titles, name historic codes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Barcode",
+     "path": "",
+     "why": "history section and linear table"
+    },
+    {
+     "kind": "url",
+     "ref": "http://www.adams1.com/",
+     "path": "",
+     "why": "BarCode 1 index of older symbologies"
+    }
+   ]
+  },
+  {
+   "kind": "Sector-specific named symbols: pharmacy, military, print finishing, semiconductor",
+   "why": "They are often implemented as modes of Code 39 or as small routines in shared files, so file names and general lists rarely show them.",
+   "answers": [
+    {
+     "name": "Code 32",
+     "aliases": [
+      "Italian Pharmacode",
+      "Radix 32 barcode"
+     ]
+    },
+    {
+     "name": "PZN barcode",
+     "aliases": [
+      "PZN",
+      "Pharmazentralnummer",
+      "PZN8"
+     ]
+    },
+    {
+     "name": "LOGMARS",
+     "aliases": [
+      "LOGMARS barcode"
+     ]
+    },
+    {
+     "name": "HIBC barcode",
+     "aliases": [
+      "HIBC",
+      "HIBC Code 39",
+      "Health Industry Bar Code"
+     ]
+    },
+    {
+     "name": "Two-track Pharmacode",
+     "aliases": [
+      "Pharmacode Two-Track",
+      "2-track Pharmacode"
+     ]
+    },
+    {
+     "name": "Flattermarken",
+     "aliases": [
+      "Flattermarke"
+     ]
+    },
+    {
+     "name": "BC412",
+     "aliases": [
+      "BC 412",
+      "IBM BC412"
+     ]
+    },
+    {
+     "name": "PosiCode",
+     "aliases": [
+      "Posi Code"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "bwipp/postscriptbarcode",
+     "path": "src",
+     "why": "separate files for code32, pzn, bc412, posicode and others"
+    },
+    {
+     "kind": "github",
+     "ref": "zint/zint",
+     "path": "backend/zint.h",
+     "why": "constants for LOGMARS, PZN, HIBC and Flattermarken"
+    }
+   ]
+  }
+ ]
+}

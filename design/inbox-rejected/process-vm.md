@@ -45,3 +45,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - wapc-go (suggested: heisenbug) — Go host library for waPC, not a VM
 - WebAssembly C API | wasm-c-api (suggested: heisenbug) — It is an API for embedding Wasm engines, not a VM.
 - wasmCloud (suggested: leak) — wasmCloud is an orchestration platform, not a bytecode VM.
+
+## 2026-12-25
+
+- SQLite (suggested: heisenbug) — the precision check: SQLite is a database engine. It does have an internal bytecode VM (VDBE), but the answer names the database rather than the VM, so it is out of scope as listed.
+- StoffelVM [ 3 ] (suggested: heisenbug) — the precision check: The name carries a footnote marker '[ 3 ]', a spelling variant of 'StoffelVM'. The listed form is not a clean answer name. I cannot confirm the project's details beyond the source line.
+- Genetix (suggested: heisenbug) — the precision check: Genetix is a Wikipedia article in Category:Virtual machines, but the evidence shows only a generic 'Virtual machine' line and no sign it runs bytecode. It is not shown to be a bytecode VM.

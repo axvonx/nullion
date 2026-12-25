@@ -430,18 +430,16 @@
    "when": "2026-12-22"
   }
  ],
- "DragonRuby": [
-  {
-   "source": "https://itch.io/game-development/engines",
-   "text": "dragonruby.org",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "DragonRuby Game Toolkit": [
   {
    "source": "https://itch.io/game-development/engines",
    "text": "DragonRuby Game Toolkit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://itch.io/game-development/engines",
+   "text": "dragonruby.org",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -660,6 +658,12 @@
   {
    "source": "https://itch.io/game-development/engines",
    "text": "Flickgame",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://itch.io/game-development/engines",
+   "text": "www.flickgame.org",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -1288,14 +1292,6 @@
    "when": "2026-12-06"
   }
  ],
- "Naughty Dog Engine": [
-  {
-   "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
-  }
- ],
  "Nazara Engine": [
   {
    "source": "https://github.com/stevinz/awesome-game-engine-dev",
@@ -1554,20 +1550,6 @@
    "when": "2026-12-06"
   }
  ],
- "Quest": [
-  {
-   "source": "url:https://www.ifwiki.org/Authoring_system",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Quest 5, Text Adventures Quest",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "REDengine 3": [
   {
    "source": "https://github.com/raysan5/custom_game_engines",
@@ -1624,20 +1606,6 @@
    "under": "named by claude-opus-5-6-r1; also called Real Live",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Rebel Fork Framework": [
-  {
-   "source": "https://github.com/ChessMax/awesome-game-engines",
-   "text": "Rebel Fork Framework",
-   "via": "authority-finds.py (game-engine.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://github.com/boraty14/awesome-game-engines",
-   "text": "Rebel Fork Framework",
-   "via": "authority-finds.py (game-engine.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "Recoil": [
@@ -2218,20 +2186,6 @@
    "when": "2026-12-06"
   }
  ],
- "jle": [
-  {
-   "source": "https://github.com/ChessMax/awesome-game-engines",
-   "text": "jle",
-   "via": "authority-finds.py (game-engine.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://github.com/boraty14/awesome-game-engines",
-   "text": "jle",
-   "via": "authority-finds.py (game-engine.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "melonJS": [
   {
    "source": "https://github.com/stevinz/awesome-game-engine-dev",
@@ -2266,14 +2220,6 @@
    "text": "nCine",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "www.flickgame.org": [
-  {
-   "source": "https://itch.io/game-development/engines",
-   "text": "www.flickgame.org",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "ÖbEngine": [

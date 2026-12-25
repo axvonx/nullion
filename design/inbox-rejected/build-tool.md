@@ -15,3 +15,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-23
 
 - west (suggested: heisenbug) — Zephyr meta-tool for repo management; build command just wraps CMake/Ninja.
+
+## 2026-12-25
+
+- Yocto Project (suggested: leak) — the precision check: Yocto Project is an umbrella project for building embedded Linux distributions, not a single build tool; its build engine is BitBake (the actual build tool), so Yocto is not a named program that drives builds. Listed in Wikipedia's Build automation category, but that shows existence, not scope fit. If kept, tier would be race or heisenbug, not leak.

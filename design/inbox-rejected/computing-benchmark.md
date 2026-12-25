@@ -22,3 +22,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - GDM Capabilities (suggested: heisenbug) — A grouping of DeepMind evals, not one benchmark.
 - llubenchmark (suggested: heisenbug) — Single program inside the LLVM test suite, a workload.
 - resourcestresser (suggested: race) — ResourceStresser is a BenchBase workload, a micro-workload rather than a standalone named suite.
+
+## 2026-12-25
+
+- DOE ProxyApps C++ (suggested: heisenbug) — LLVM test-suite folder grouping DOE proxy apps by language, not a named benchmark
+- LAMMPS Benchmarks (suggested: heisenbug) — the precision check: Workloads bundled with the LAMMPS molecular dynamics code, not a standalone named suite; a single-application benchmark set, listed generically.
+- Speedof.me (suggested: heisenbug) — the precision check: Internet speed test service, a bandwidth measurement website rather than a benchmark program or suite; out of scope for benchmark tools.
+- x264 benchmark (suggested: leak) — the precision check: Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.

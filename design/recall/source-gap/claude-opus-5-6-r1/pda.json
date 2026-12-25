@@ -1,0 +1,683 @@
+{
+ "cid": "pda",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "1980s BASIC pocket computers",
+   "why": "The categories centre on 1990s PDAs, Palm and Windows CE, while pocket computers sit in a separate category that was not harvested.",
+   "answers": [
+    {
+     "name": "Sharp PC-1211",
+     "aliases": [
+      "PC-1211"
+     ]
+    },
+    {
+     "name": "TRS-80 Pocket Computer",
+     "aliases": [
+      "Tandy Pocket Computer",
+      "TRS-80 PC-1",
+      "Tandy PC-1"
+     ]
+    },
+    {
+     "name": "Casio PB-100",
+     "aliases": [
+      "PB-100"
+     ]
+    },
+    {
+     "name": "Casio FX-702P",
+     "aliases": [
+      "FX-702P"
+     ]
+    },
+    {
+     "name": "Casio PB-700",
+     "aliases": [
+      "PB-700"
+     ]
+    },
+    {
+     "name": "Sharp PC-1251",
+     "aliases": [
+      "PC-1251"
+     ]
+    },
+    {
+     "name": "Sharp PC-1403",
+     "aliases": [
+      "PC-1403"
+     ]
+    },
+    {
+     "name": "Sharp PC-E500",
+     "aliases": [
+      "PC-E500",
+      "Sharp PC-E500S"
+     ]
+    },
+    {
+     "name": "Casio FX-850P",
+     "aliases": [
+      "FX-850P"
+     ]
+    },
+    {
+     "name": "Panasonic HHC",
+     "aliases": [
+      "Panasonic RL-H1400",
+      "Quasar HHC",
+      "Hand Held Computer"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Pocket computers",
+     "path": "",
+     "why": "lists pocket computers by article"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame/sharp",
+     "why": "Sharp pocket computer drivers with full model names"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Pocket_computer",
+     "path": "",
+     "why": "lists models by maker"
+    }
+   ]
+  },
+  {
+   "kind": "Rugged industrial and barcode handhelds",
+   "why": "Enterprise data-capture devices rarely get their own Wikipedia articles, and the only industrial head term is Workabout.",
+   "answers": [
+    {
+     "name": "Symbol MC70",
+     "aliases": [
+      "Motorola MC70",
+      "MC70"
+     ]
+    },
+    {
+     "name": "Motorola MC75",
+     "aliases": [
+      "MC75",
+      "Symbol MC75"
+     ]
+    },
+    {
+     "name": "Symbol PPT 8800",
+     "aliases": [
+      "PPT 8800",
+      "PPT8800"
+     ]
+    },
+    {
+     "name": "Symbol SPT 1500",
+     "aliases": [
+      "SPT 1500",
+      "SPT1500"
+     ]
+    },
+    {
+     "name": "Intermec CN3",
+     "aliases": [
+      "CN3"
+     ]
+    },
+    {
+     "name": "Intermec CK3",
+     "aliases": [
+      "CK3"
+     ]
+    },
+    {
+     "name": "Honeywell Dolphin",
+     "aliases": [
+      "Hand Held Products Dolphin",
+      "Dolphin 9900",
+      "Dolphin 9500"
+     ]
+    },
+    {
+     "name": "Datalogic Falcon",
+     "aliases": [
+      "Falcon X3",
+      "PSC Falcon"
+     ]
+    },
+    {
+     "name": "Trimble Recon",
+     "aliases": [
+      "TDS Recon"
+     ]
+    },
+    {
+     "name": "Psion HC",
+     "aliases": [
+      "Psion HC100",
+      "Psion HC110"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Symbol_Technologies",
+     "path": "",
+     "why": "covers the Symbol handheld lines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Mobile_data_terminal",
+     "path": "",
+     "why": "related device page with makers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Intermec",
+     "path": "",
+     "why": "covers Intermec mobile computers"
+    }
+   ]
+  },
+  {
+   "kind": "Windows CE Handheld PCs from minor vendors",
+   "why": "The Windows CE categories list only devices with articles, so most clamshell H/PCs of 1996 to 2000 are absent.",
+   "answers": [
+    {
+     "name": "NEC MobilePro",
+     "aliases": [
+      "MobilePro",
+      "MobilePro 780",
+      "MobilePro 900"
+     ]
+    },
+    {
+     "name": "Philips Velo",
+     "aliases": [
+      "Velo 1",
+      "Velo 500"
+     ]
+    },
+    {
+     "name": "Philips Nino",
+     "aliases": [
+      "Nino"
+     ]
+    },
+    {
+     "name": "Sharp Mobilon",
+     "aliases": [
+      "Mobilon",
+      "Mobilon HC-4500"
+     ]
+    },
+    {
+     "name": "Compaq Aero",
+     "aliases": [
+      "Aero 1550",
+      "Aero 2100",
+      "Aero 8000"
+     ]
+    },
+    {
+     "name": "Compaq C-Series",
+     "aliases": [
+      "Compaq C120",
+      "Compaq PC Companion"
+     ]
+    },
+    {
+     "name": "LG Phenom",
+     "aliases": [
+      "Phenom Express",
+      "Phenom Ultra"
+     ]
+    },
+    {
+     "name": "Hitachi Persona",
+     "aliases": [
+      "Persona HPW-50PA"
+     ]
+    },
+    {
+     "name": "Ericsson MC 16",
+     "aliases": [
+      "Ericsson MC16",
+      "Ericsson MC 12"
+     ]
+    },
+    {
+     "name": "NTT DoCoMo sigmarion",
+     "aliases": [
+      "sigmarion",
+      "sigmarion II",
+      "sigmarion III"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "NetBSD/src",
+     "path": "sys/arch/hpc",
+     "why": "platform ID tables name H/PC vendors and models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.hpcfactor.com/hardware/",
+     "path": "",
+     "why": "Handheld PC device database"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.netbsd.org/ports/hpcmips/",
+     "path": "",
+     "why": "supported MIPS Windows CE machines"
+    }
+   ]
+  },
+  {
+   "kind": "Individual models within big PDA lines",
+   "why": "Wikipedia often folds models into a line article, so category titles miss the model names people type.",
+   "answers": [
+    {
+     "name": "Palm Vx",
+     "aliases": [
+      "Palm 5x"
+     ]
+    },
+    {
+     "name": "Palm IIIxe",
+     "aliases": [
+      "Palm 3xe"
+     ]
+    },
+    {
+     "name": "Palm m505",
+     "aliases": [
+      "m505"
+     ]
+    },
+    {
+     "name": "Palm m100",
+     "aliases": [
+      "m100"
+     ]
+    },
+    {
+     "name": "Palm Tungsten T3",
+     "aliases": [
+      "Tungsten T3"
+     ]
+    },
+    {
+     "name": "Palm Zire 72",
+     "aliases": [
+      "Zire 72"
+     ]
+    },
+    {
+     "name": "Handspring Visor Edge",
+     "aliases": [
+      "Visor Edge"
+     ]
+    },
+    {
+     "name": "Sony Clié PEG-UX50",
+     "aliases": [
+      "Clie UX50",
+      "PEG-UX50"
+     ]
+    },
+    {
+     "name": "Dell Axim X51v",
+     "aliases": [
+      "Axim X51v",
+      "X51v"
+     ]
+    },
+    {
+     "name": "Compaq iPAQ H3600",
+     "aliases": [
+      "iPAQ H3600",
+      "iPAQ 3600"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Palm_OS_devices",
+     "path": "",
+     "why": "enumerates Palm OS models by maker"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/IPAQ",
+     "path": "",
+     "why": "iPAQ model tables"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/CLI%C3%89",
+     "path": "",
+     "why": "Clié model list"
+    }
+   ]
+  },
+  {
+   "kind": "Carrier and rebadged Pocket PC phones",
+   "why": "One HTC design sold under many brand names, while articles and categories usually keep a single title.",
+   "answers": [
+    {
+     "name": "T-Mobile MDA",
+     "aliases": [
+      "MDA",
+      "MDA Compact",
+      "MDA Vario"
+     ]
+    },
+    {
+     "name": "i-mate JAM",
+     "aliases": [
+      "imate JAM"
+     ]
+    },
+    {
+     "name": "i-mate K-JAM",
+     "aliases": [
+      "imate K-JAM"
+     ]
+    },
+    {
+     "name": "i-mate JASJAR",
+     "aliases": [
+      "imate JASJAR"
+     ]
+    },
+    {
+     "name": "Qtek 9000",
+     "aliases": [
+      "Qtek9000"
+     ]
+    },
+    {
+     "name": "Orange SPV M5000",
+     "aliases": [
+      "SPV M5000"
+     ]
+    },
+    {
+     "name": "Dopod 900",
+     "aliases": [
+      "Dopod900"
+     ]
+    },
+    {
+     "name": "Cingular 8125",
+     "aliases": [
+      "HTC Wizard"
+     ]
+    },
+    {
+     "name": "Audiovox PPC-6700",
+     "aliases": [
+      "Sprint PPC-6700",
+      "HTC Apache"
+     ]
+    },
+    {
+     "name": "HTC Himalaya",
+     "aliases": [
+      "O2 XDA II",
+      "Qtek 2020"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:HTC Corporation mobile phones",
+     "path": "",
+     "why": "HTC designs, whose articles list rebadges"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_HTC_phones",
+     "path": "",
+     "why": "codenames with carrier names"
+    }
+   ]
+  },
+  {
+   "kind": "Budget organisers and PDAs with proprietary systems",
+   "why": "The sources follow the major platforms, so devices running a small in-house system fall outside the platform categories.",
+   "answers": [
+    {
+     "name": "Royal daVinci",
+     "aliases": [
+      "daVinci PDA",
+      "Olivetti daVinci"
+     ]
+    },
+    {
+     "name": "Franklin REX",
+     "aliases": [
+      "REX PC Companion",
+      "Rex 3",
+      "REX 5"
+     ]
+    },
+    {
+     "name": "Xircom REX 6000",
+     "aliases": [
+      "REX 6000",
+      "Intel REX 6000"
+     ]
+    },
+    {
+     "name": "TI Avigo",
+     "aliases": [
+      "Texas Instruments Avigo",
+      "Avigo 10"
+     ]
+    },
+    {
+     "name": "VTech Helio",
+     "aliases": [
+      "Helio"
+     ]
+    },
+    {
+     "name": "Franklin eBookMan",
+     "aliases": [
+      "eBookMan"
+     ]
+    },
+    {
+     "name": "Casio PV-S250",
+     "aliases": [
+      "Pocket Viewer",
+      "Casio Pocket Viewer"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "path": "src/mame",
+     "why": "drivers for Avigo, REX 6000 and similar organisers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_personal_digital_assistants",
+     "path": "",
+     "why": "would list PDAs across platforms"
+    }
+   ]
+  },
+  {
+   "kind": "Linux PDAs and modern hobbyist handheld computers",
+   "why": "The platform categories cover Palm and Windows devices, and recent open-hardware or crowdfunded handhelds are not filed as PDAs.",
+   "answers": [
+    {
+     "name": "Agenda VR3",
+     "aliases": [
+      "Agenda VR3d",
+      "VR3"
+     ]
+    },
+    {
+     "name": "G.Mate Yopy",
+     "aliases": [
+      "Yopy",
+      "Yopy 3500"
+     ]
+    },
+    {
+     "name": "Simputer",
+     "aliases": [
+      "Amida Simputer"
+     ]
+    },
+    {
+     "name": "Ben NanoNote",
+     "aliases": [
+      "NanoNote",
+      "Qi Hardware Ben NanoNote"
+     ]
+    },
+    {
+     "name": "Gemini PDA",
+     "aliases": [
+      "Planet Computers Gemini",
+      "Gemini"
+     ]
+    },
+    {
+     "name": "PocketCHIP",
+     "aliases": [
+      "Pocket C.H.I.P."
+     ]
+    },
+    {
+     "name": "ClockworkPi uConsole",
+     "aliases": [
+      "uConsole"
+     ]
+    },
+    {
+     "name": "Beepy",
+     "aliases": [
+      "Beepberry",
+      "SQFMI Beepy"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Linux-based devices",
+     "path": "",
+     "why": "groups Linux hardware, including handhelds"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Open-source hardware",
+     "path": "",
+     "why": "covers open handheld projects"
+    }
+   ]
+  },
+  {
+   "kind": "Early 1990s pen and wireless communicators, and Newton licensees",
+   "why": "Only 1993 introductions and the 68k category reach this era, so neighbouring years and rebadged units slip through.",
+   "answers": [
+    {
+     "name": "Sony Magic Link",
+     "aliases": [
+      "Magic Link",
+      "Sony PIC-1000"
+     ]
+    },
+    {
+     "name": "Motorola Envoy",
+     "aliases": [
+      "Envoy"
+     ]
+    },
+    {
+     "name": "Motorola Marco",
+     "aliases": [
+      "Marco"
+     ]
+    },
+    {
+     "name": "Sharp ExpertPad",
+     "aliases": [
+      "ExpertPad",
+      "Sharp ExpertPad PI-7000"
+     ]
+    },
+    {
+     "name": "Casio Z-7000",
+     "aliases": [
+      "Casio XL-7000",
+      "Z-7000"
+     ]
+    },
+    {
+     "name": "Tandy Z-PDA",
+     "aliases": [
+      "Z-PDA",
+      "Tandy Zoomer"
+     ]
+    },
+    {
+     "name": "HP OmniGo 100",
+     "aliases": [
+      "OmniGo 100",
+      "OmniGo"
+     ]
+    },
+    {
+     "name": "Sony PalmTop PTC-500",
+     "aliases": [
+      "Sony PTC-500",
+      "PTC-500"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Apple Newton",
+     "path": "",
+     "why": "Newton hardware and licensees"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Magic_Cap",
+     "path": "",
+     "why": "names Magic Cap devices"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/GEOS_(16-bit_operating_system)",
+     "path": "",
+     "why": "names GEOS-based handhelds"
+    }
+   ]
+  }
+ ]
+}

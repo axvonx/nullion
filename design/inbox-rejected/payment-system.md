@@ -71,3 +71,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Transfare (suggested: race) — Tyne and Wear through-ticketing arrangement, not a payment system.
 - Tribute (suggested: race) — Feudal tribute concept; not a named payment system.
 - ePSO Inventory DataBase (suggested: heisenbug) — An inventory database of payment systems, not a payment system.
+
+## 2026-12-25
+
+- Bill.com (suggested: race) — the precision check: Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.
+- ECache (suggested: heisenbug) — the precision check: Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.
+- Naranja X (suggested: leak) — the precision check: Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.

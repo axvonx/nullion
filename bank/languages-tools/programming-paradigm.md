@@ -9,8 +9,8 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - imperative programming | imperative (auto)
 
 ## Works on my machine
-- literate programming
-  note: Knuth wrote TeX this way. you once wrote a README.
+- vibe coding
+  note: the paradigm of not reading the diff.
 
 ## Null pointer exception
 - declarative programming | declarative (auto)
@@ -28,12 +28,12 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - concurrent programming | Concurrent | Concurrency (auto)
 - parallel programming (auto)
 - Scripting (auto)
-- Block-based programming (auto)
+- Block-based programming | block coding (auto)
 - MapReduce (auto)
 - Class-based (auto)
 - Higher-order programming | Higher-order (auto)
 - Parallel programming model (auto)
-- Visual programming (auto)
+- Visual programming | VPL (auto)
 - Concurrent computing (auto)
 - Parallel computing (auto)
 - Distributed programming (auto)
@@ -49,8 +49,8 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - combinatory logic | Combinator calculus (auto)
 - answer set programming | ASP | AnsProlog (auto)
 - tacit programming | Point-free programming | point-free style programming | Pointless programming (auto)
-- Relational model (auto)
-- Petri net (auto)
+- Relational model | Relational data model | Relational model of database management | Relational database model (auto)
+- Petri net | Petri nets (auto)
 - Fork-join model | Fork-join (auto)
 - SPMD | single program multiple data (auto)
 - Bayesian programming | Bayesian (auto)
@@ -59,6 +59,7 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - Structured concurrency (auto)
 - nondeterministic programming | Nondeterministic (auto)
 - quantum programming | Quantum program | Quantum computing (auto)
+- literate programming | Literate Program (auto)
 
 ## Race condition
 - communicating sequential processes | CSP (auto)
@@ -78,8 +79,8 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - Natural language programming (auto)
 - Data-oriented programming (auto)
 - Data parallelism (auto)
-- Interactive programming (auto)
-- SKI combinator calculus (auto)
+- Interactive programming | Interactive (auto)
+- SKI combinator calculus | SKI calculus (auto)
 - Interaction nets (auto)
 - stack-oriented programming | Stack-based | stack-based programming | Stack language | Stack-oriented language | Stacked based programming (auto)
 
@@ -107,7 +108,7 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - adaptive object-oriented programming (auto)
 - bigraphical programming (auto)
 - chemical programming model | chemical abstract machine | CHAM (auto)
-- functional logic programming (auto)
+- functional logic programming | FLP (auto)
 - concurrent logic programming (auto)
 - inductive programming | Inductive (auto)
 - multi-stage programming | staged programming | MSP | Multistaged programming (auto)
@@ -148,14 +149,14 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - Relativistic programming (auto)
 - Scientific community metaphor (auto)
 - fusion calculus (auto)
-- Algebra of communicating processes (auto)
+- Algebra of communicating processes | ACP (auto)
 - Bidirectional programming (auto)
 - Task parallelism (auto)
 - Bulk synchronous parallel | BSP (auto)
 - Spreadsheet programming (auto)
 - Applicative computing systems (auto)
 - Associative processing (auto)
-- Calculus of broadcasting systems (auto)
+- Calculus of broadcasting systems | CBS (auto)
 - Coordination programming | Coordination (auto)
 - Transaction logic (auto)
 - Expression-oriented programming | Expression-oriented programming language (auto)
@@ -168,19 +169,8 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - Programming by example | by example | PBE | demonstrational programming (auto)
 - Signal programming (auto)
 - Context-oriented programming (auto)
+- Tuple spaces | Linda | Linda tuple spaces (auto)
 
 ## Bit Flip
 - choreographic programming
   note: Write one global script of who sends what to whom, and the compiler projects each participant's code; Fabrizio Montesi named it in his 2013 PhD thesis.
-
-## Inbox
-- Linda | Linda tuple spaces (suggested: race)
-- Markov algorithm (suggested: heisenbug)
-- Petri nets (suggested: race)
-- Tuple spaces (suggested: race)
-- ACP (suggested: heisenbug)
-- Distributed computing (suggested: npe)
-- Interactive (suggested: race)
-- Nets within nets (suggested: heisenbug)
-- Quantum circuit model | Quantum circuit (suggested: heisenbug)
-- μ-recursive functions (suggested: race)

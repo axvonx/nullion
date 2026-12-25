@@ -31,3 +31,14 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Vector-Packed-Decimal-Enhancement Facility (suggested: heisenbug) — Packed-decimal enhancement, not lane-parallel SIMD.
 - DSP (suggested: npe) — Generic word 'DSP' is excluded by scope.
 - Horus (suggested: heisenbug) — Not a SIMD extension; likely a namesake or unrelated entry.
+
+## 2026-12-25
+
+- DL Boost (suggested: race) — the precision check: DL Boost is Intel's marketing name for a bundle of AVX-512 features (VNNI, BF16), not its own named SIMD extension; the specific extensions are AVX-512 VNNI / AVX-VNNI, so it is an umbrella brand rather than a distinct instruction set entry.
+- FEAT_DotProd (suggested: race) — the precision check: Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.
+- FEAT_FCMA (suggested: race) — the precision check: Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.
+- FEAT_FHM (suggested: race) — the precision check: Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.
+- FEAT_RDM (suggested: race) — the precision check: Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.
+- FEAT_SVE_AES (suggested: race) — the precision check: Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.
+- Zvfbfwma (suggested: heisenbug) — the precision check: A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.
+- Zvfhmin (suggested: heisenbug) — the precision check: Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.

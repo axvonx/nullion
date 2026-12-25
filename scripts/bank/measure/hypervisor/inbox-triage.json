@@ -181,6 +181,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 02:09 UTC",
    "why": "Unknown project; listing alone does not show it is a hypervisor."
+  },
+  {
+   "first_why": "HOSS is listed, but I can't confirm it's a hypervisor.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Unknown project; listing alone does not show it is a hypervisor."
   }
  ],
  "Heckler": [
@@ -355,6 +365,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:09 UTC",
    "why": "SCO/Locus Merge ran DOS/Windows guests via virtual 8086 mode"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: Merge (software) is a Windows-on-Unix compatibility layer (Locus Merge), not a hypervisor; it is a disambiguation page and the name is a generic English word."
   }
  ],
  "MicroV": [
@@ -382,6 +399,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
    "verdict": "alias",
    "when": "2026-12-23 02:09 UTC",
+   "why": "Same product, shortened name"
+  },
+  {
+   "of": "Amdahl Multiple Domain Facility",
+   "outcome": "aliased to Amdahl Multiple Domain Facility",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Same product, shortened name"
   }
  ],
@@ -809,6 +834,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:09 UTC",
    "why": "Ran Windows on Linux; later versions were virtualization software built on QEMU/KQEMU."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure."
   }
  ],
  "XMHF": [
@@ -856,6 +888,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
    "verdict": "unsure",
    "when": "2026-12-23 02:09 UTC",
+   "why": "May be only a Go wrapper library rather than a VMM."
+  },
+  {
+   "first_why": "go-microvm is a Go library for microVMs, likely a wrapper, not certain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "May be only a Go wrapper library rather than a VMM."
   }
  ],
@@ -961,6 +1003,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Win4Lin (Win4Lin is a Windows-on-Linux product (Wikipedia: Category:Virtualization software), but it's a hosted Windows compatibility layer, not clearly a hypervisor; Win4Lin Pro is a virtualization product though. Evidence is weak on it being a VMM; reject as unsure.)",
    "verdict": "unsure",
    "when": "2026-12-23 02:09 UTC",
+   "why": "Possibly Bitdefender's virtualization-based hardening hypervisor; unconfirmed."
+  },
+  {
+   "first_why": "vbh is a hypervisor-based project listed, but details are uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Possibly Bitdefender's virtualization-based hardening hypervisor; unconfirmed."
   }
  ],

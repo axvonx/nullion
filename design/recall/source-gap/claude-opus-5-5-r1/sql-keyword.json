@@ -1,0 +1,537 @@
+{
+ "cid": "sql-keyword",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "multi-word clauses and phrases",
+   "why": "kwlist.h lists only single lowercase tokens, and a Wikipedia category holds article titles, so compound clauses that the scope accepts as one answer never appear.",
+   "answers": [
+    {
+     "name": "GROUP BY",
+     "aliases": [
+      "group by"
+     ]
+    },
+    {
+     "name": "ORDER BY",
+     "aliases": [
+      "order by"
+     ]
+    },
+    {
+     "name": "PARTITION BY",
+     "aliases": [
+      "partition by"
+     ]
+    },
+    {
+     "name": "INNER JOIN",
+     "aliases": [
+      "inner join"
+     ]
+    },
+    {
+     "name": "LEFT OUTER JOIN",
+     "aliases": [
+      "LEFT JOIN",
+      "left outer join"
+     ]
+    },
+    {
+     "name": "FULL OUTER JOIN",
+     "aliases": [
+      "FULL JOIN"
+     ]
+    },
+    {
+     "name": "UNION ALL",
+     "aliases": [
+      "union all"
+     ]
+    },
+    {
+     "name": "ON CONFLICT",
+     "aliases": [
+      "ON CONFLICT DO NOTHING",
+      "ON CONFLICT DO UPDATE"
+     ]
+    },
+    {
+     "name": "IS NOT NULL",
+     "aliases": [
+      "is not null"
+     ]
+    },
+    {
+     "name": "FETCH FIRST",
+     "aliases": [
+      "FETCH FIRST ROWS ONLY",
+      "FETCH NEXT"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/postgres/doc/src/sgml/ref/select.sgml",
+     "path": "",
+     "why": "SELECT synopsis spells out GROUP BY, ORDER BY, UNION ALL, FETCH FIRST and the join forms"
+    },
+    {
+     "kind": "local",
+     "ref": "src/postgres/doc/src/sgml/ref/insert.sgml",
+     "path": "",
+     "why": "INSERT synopsis lists ON CONFLICT DO NOTHING and DO UPDATE"
+    }
+   ]
+  },
+  {
+   "kind": "MySQL/MariaDB-only keywords",
+   "why": "The only harvested grammar is PostgreSQL's, so keywords that exist only in MySQL or MariaDB are missed.",
+   "answers": [
+    {
+     "name": "AUTO_INCREMENT",
+     "aliases": [
+      "auto_increment"
+     ]
+    },
+    {
+     "name": "STRAIGHT_JOIN",
+     "aliases": []
+    },
+    {
+     "name": "ZEROFILL",
+     "aliases": []
+    },
+    {
+     "name": "SQL_CALC_FOUND_ROWS",
+     "aliases": []
+    },
+    {
+     "name": "HIGH_PRIORITY",
+     "aliases": []
+    },
+    {
+     "name": "LOW_PRIORITY",
+     "aliases": []
+    },
+    {
+     "name": "DELAYED",
+     "aliases": [
+      "INSERT DELAYED"
+     ]
+    },
+    {
+     "name": "RLIKE",
+     "aliases": []
+    },
+    {
+     "name": "REGEXP",
+     "aliases": []
+    },
+    {
+     "name": "ON DUPLICATE KEY UPDATE",
+     "aliases": [
+      "ON DUPLICATE KEY"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mysql/mysql-server",
+     "path": "sql/lex.h",
+     "why": "MySQL's lexer symbol table of every keyword"
+    },
+    {
+     "kind": "github",
+     "ref": "MariaDB/server",
+     "path": "sql/lex.h",
+     "why": "MariaDB's keyword symbol table"
+    }
+   ]
+  },
+  {
+   "kind": "T-SQL (SQL Server/Sybase) keywords",
+   "why": "None of the sources covers Transact-SQL, whose reserved list is vendor-specific.",
+   "answers": [
+    {
+     "name": "TOP",
+     "aliases": [
+      "SELECT TOP"
+     ]
+    },
+    {
+     "name": "PIVOT",
+     "aliases": []
+    },
+    {
+     "name": "UNPIVOT",
+     "aliases": []
+    },
+    {
+     "name": "CROSS APPLY",
+     "aliases": []
+    },
+    {
+     "name": "OUTER APPLY",
+     "aliases": []
+    },
+    {
+     "name": "IDENTITY_INSERT",
+     "aliases": []
+    },
+    {
+     "name": "TRAN",
+     "aliases": [
+      "BEGIN TRAN"
+     ]
+    },
+    {
+     "name": "WAITFOR",
+     "aliases": []
+    },
+    {
+     "name": "RAISERROR",
+     "aliases": []
+    },
+    {
+     "name": "NOLOCK",
+     "aliases": [
+      "WITH (NOLOCK)"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sql-docs",
+     "path": "docs/t-sql/language-elements/reserved-keywords-transact-sql.md",
+     "why": "official T-SQL reserved keyword list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/sql/t-sql/queries/hints-transact-sql-table",
+     "path": "",
+     "why": "table hints such as NOLOCK"
+    }
+   ]
+  },
+  {
+   "kind": "Oracle-only keywords",
+   "why": "Oracle's grammar is closed and not mirrored by PostgreSQL, so its hierarchical-query and storage keywords are absent.",
+   "answers": [
+    {
+     "name": "ROWNUM",
+     "aliases": []
+    },
+    {
+     "name": "ROWID",
+     "aliases": []
+    },
+    {
+     "name": "MINUS",
+     "aliases": []
+    },
+    {
+     "name": "CONNECT BY",
+     "aliases": []
+    },
+    {
+     "name": "START WITH",
+     "aliases": []
+    },
+    {
+     "name": "NOCYCLE",
+     "aliases": []
+    },
+    {
+     "name": "PCTFREE",
+     "aliases": []
+    },
+    {
+     "name": "NOAUDIT",
+     "aliases": []
+    },
+    {
+     "name": "IDENTIFIED",
+     "aliases": [
+      "IDENTIFIED BY"
+     ]
+    },
+    {
+     "name": "NOCOMPRESS",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://docs.oracle.com/en/database/oracle/oracle-database/23/sqlrf/Oracle-SQL-Reserved-Words.html",
+     "path": "",
+     "why": "Oracle SQL reserved word list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.oracle.com/en/database/oracle/oracle-database/23/sqlrf/Hierarchical-Queries.html",
+     "path": "",
+     "why": "CONNECT BY, START WITH and NOCYCLE"
+    }
+   ]
+  },
+  {
+   "kind": "procedural SQL keywords (PL/pgSQL, SQL/PSM, PL/SQL)",
+   "why": "kwlist.h covers only the core parser; procedural-language keywords live in separate keyword lists.",
+   "answers": [
+    {
+     "name": "ELSIF",
+     "aliases": []
+    },
+    {
+     "name": "ELSEIF",
+     "aliases": []
+    },
+    {
+     "name": "RAISE",
+     "aliases": []
+    },
+    {
+     "name": "PERFORM",
+     "aliases": []
+    },
+    {
+     "name": "FOREACH",
+     "aliases": []
+    },
+    {
+     "name": "DIAGNOSTICS",
+     "aliases": [
+      "GET DIAGNOSTICS"
+     ]
+    },
+    {
+     "name": "LEAVE",
+     "aliases": []
+    },
+    {
+     "name": "ITERATE",
+     "aliases": []
+    },
+    {
+     "name": "SIGNAL",
+     "aliases": []
+    },
+    {
+     "name": "RESIGNAL",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/postgres/src/pl/plpgsql/src/pl_unreserved_kwlist.h",
+     "path": "",
+     "why": "PL/pgSQL unreserved keywords"
+    },
+    {
+     "kind": "local",
+     "ref": "src/postgres/src/pl/plpgsql/src/pl_reserved_kwlist.h",
+     "path": "",
+     "why": "PL/pgSQL reserved keywords"
+    },
+    {
+     "kind": "github",
+     "ref": "mysql/mysql-server",
+     "path": "sql/lex.h",
+     "why": "SQL/PSM words: ELSEIF, LEAVE, ITERATE, SIGNAL, RESIGNAL"
+    }
+   ]
+  },
+  {
+   "kind": "SQL-standard features PostgreSQL never implemented",
+   "why": "PostgreSQL's parser lists only keywords it implements, so standard-only keywords are absent.",
+   "answers": [
+    {
+     "name": "MATCH_RECOGNIZE",
+     "aliases": []
+    },
+    {
+     "name": "MEASURES",
+     "aliases": []
+    },
+    {
+     "name": "PATTERN",
+     "aliases": []
+    },
+    {
+     "name": "DEFINE",
+     "aliases": []
+    },
+    {
+     "name": "PERMUTE",
+     "aliases": []
+    },
+    {
+     "name": "SUBSET",
+     "aliases": []
+    },
+    {
+     "name": "PERIOD",
+     "aliases": [
+      "PERIOD FOR"
+     ]
+    },
+    {
+     "name": "SYSTEM_TIME",
+     "aliases": [
+      "FOR SYSTEM_TIME"
+     ]
+    },
+    {
+     "name": "SQLEXCEPTION",
+     "aliases": []
+    },
+    {
+     "name": "SQLWARNING",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_SQL_reserved_words",
+     "path": "",
+     "why": "reserved-word table across SQL standard editions"
+    },
+    {
+     "kind": "github",
+     "ref": "apache/calcite",
+     "path": "site/_docs/reference.md",
+     "why": "keyword list includes standard MATCH_RECOGNIZE terms"
+    }
+   ]
+  },
+  {
+   "kind": "SQLite-only keywords",
+   "why": "SQLite's keyword hash is not in any harvested source, and its few unique words are seldom Wikipedia articles.",
+   "answers": [
+    {
+     "name": "PRAGMA",
+     "aliases": []
+    },
+    {
+     "name": "AUTOINCREMENT",
+     "aliases": []
+    },
+    {
+     "name": "GLOB",
+     "aliases": []
+    },
+    {
+     "name": "INDEXED",
+     "aliases": [
+      "INDEXED BY",
+      "NOT INDEXED"
+     ]
+    },
+    {
+     "name": "WITHOUT ROWID",
+     "aliases": []
+    },
+    {
+     "name": "FAIL",
+     "aliases": [
+      "ON CONFLICT FAIL"
+     ]
+    },
+    {
+     "name": "IGNORE",
+     "aliases": [
+      "INSERT OR IGNORE"
+     ]
+    },
+    {
+     "name": "QUERY PLAN",
+     "aliases": [
+      "EXPLAIN QUERY PLAN"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "sqlite/sqlite",
+     "path": "tool/mkkeywordhash.c",
+     "why": "SQLite's full keyword table"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.sqlite.org/lang_keywords.html",
+     "path": "",
+     "why": "documented SQLite keyword list"
+    }
+   ]
+  },
+  {
+   "kind": "recent analytic dialects (Snowflake, DuckDB, BigQuery)",
+   "why": "These newer cloud and embedded engines postdate or sit outside PostgreSQL's grammar.",
+   "answers": [
+    {
+     "name": "QUALIFY",
+     "aliases": []
+    },
+    {
+     "name": "ASOF",
+     "aliases": [
+      "ASOF JOIN"
+     ]
+    },
+    {
+     "name": "SEMI JOIN",
+     "aliases": []
+    },
+    {
+     "name": "ANTI JOIN",
+     "aliases": []
+    },
+    {
+     "name": "POSITIONAL JOIN",
+     "aliases": []
+    },
+    {
+     "name": "SUMMARIZE",
+     "aliases": []
+    },
+    {
+     "name": "SAMPLE",
+     "aliases": []
+    },
+    {
+     "name": "UNDROP",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://docs.snowflake.com/en/sql-reference/reserved-keywords",
+     "path": "",
+     "why": "Snowflake reserved keywords"
+    },
+    {
+     "kind": "github",
+     "ref": "duckdb/duckdb",
+     "path": "third_party/libpg_query/grammar/keywords",
+     "why": "DuckDB keyword lists"
+    },
+    {
+     "kind": "url",
+     "ref": "https://cloud.google.com/bigquery/docs/reference/standard-sql/lexical#reserved_keywords",
+     "path": "",
+     "why": "BigQuery reserved keywords"
+    }
+   ]
+  }
+ ]
+}

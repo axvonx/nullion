@@ -1,0 +1,582 @@
+{
+ "cid": "windows-accessory",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Store-era inbox apps of Windows 8, 10 and 11",
+   "why": "ReactOS clones the NT 5 era, and the Wikipedia categories cover only apps notable enough for their own article.",
+   "answers": [
+    {
+     "name": "Feedback Hub",
+     "aliases": [
+      "Windows Feedback"
+     ]
+    },
+    {
+     "name": "Get Help",
+     "aliases": [
+      "Contact Support"
+     ]
+    },
+    {
+     "name": "Tips",
+     "aliases": [
+      "Microsoft Tips",
+      "Get Started"
+     ]
+    },
+    {
+     "name": "Phone Link",
+     "aliases": [
+      "Your Phone"
+     ]
+    },
+    {
+     "name": "Clipchamp",
+     "aliases": [
+      "Microsoft Clipchamp"
+     ]
+    },
+    {
+     "name": "3D Viewer",
+     "aliases": [
+      "Mixed Reality Viewer",
+      "View 3D"
+     ]
+    },
+    {
+     "name": "Movies & TV",
+     "aliases": [
+      "Films & TV",
+      "Movies and TV",
+      "Xbox Video"
+     ]
+    },
+    {
+     "name": "Quick Assist",
+     "aliases": []
+    },
+    {
+     "name": "Camera",
+     "aliases": [
+      "Windows Camera"
+     ]
+    },
+    {
+     "name": "People",
+     "aliases": [
+      "Microsoft People"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/windows/application-management/overview-windows-apps",
+     "path": "",
+     "why": "Microsoft's overview of apps on Windows"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Universal Windows Platform apps",
+     "path": "",
+     "why": "Store-era app articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Microsoft_Windows_components",
+     "path": "",
+     "why": "component tables include modern apps"
+    }
+   ]
+  },
+  {
+   "kind": "Command-line tools of NT and modern Windows",
+   "why": "ReactOS implements only a subset of the commands, and the Wikipedia category lists only those with their own article.",
+   "answers": [
+    {
+     "name": "DISM",
+     "aliases": [
+      "Deployment Image Servicing and Management",
+      "dism.exe"
+     ]
+    },
+    {
+     "name": "bcdedit",
+     "aliases": [
+      "bcdedit.exe"
+     ]
+    },
+    {
+     "name": "winget",
+     "aliases": [
+      "Windows Package Manager"
+     ]
+    },
+    {
+     "name": "certutil",
+     "aliases": [
+      "certutil.exe"
+     ]
+    },
+    {
+     "name": "bitsadmin",
+     "aliases": [
+      "bitsadmin.exe"
+     ]
+    },
+    {
+     "name": "powercfg",
+     "aliases": [
+      "powercfg.exe"
+     ]
+    },
+    {
+     "name": "wevtutil",
+     "aliases": [
+      "wevtutil.exe"
+     ]
+    },
+    {
+     "name": "icacls",
+     "aliases": [
+      "icacls.exe"
+     ]
+    },
+    {
+     "name": "schtasks",
+     "aliases": [
+      "schtasks.exe"
+     ]
+    },
+    {
+     "name": "tzutil",
+     "aliases": [
+      "tzutil.exe"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windowsserverdocs",
+     "path": "WindowsServerDocs/administration/windows-commands",
+     "why": "one file per Windows command"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/git/tldr/pages/windows",
+     "path": "",
+     "why": "one page per Windows command"
+    }
+   ]
+  },
+  {
+   "kind": "Windows 9x maintenance and system tools",
+   "why": "ReactOS follows the NT line, so tools tied to the DOS-based 9x releases have no counterpart there and few have articles.",
+   "answers": [
+    {
+     "name": "DriveSpace",
+     "aliases": [
+      "DoubleSpace",
+      "DriveSpace 3"
+     ]
+    },
+    {
+     "name": "Registry Checker",
+     "aliases": [
+      "ScanReg",
+      "ScanRegW"
+     ]
+    },
+    {
+     "name": "Maintenance Wizard",
+     "aliases": [
+      "Windows Maintenance Wizard"
+     ]
+    },
+    {
+     "name": "Resource Meter",
+     "aliases": [
+      "rsrcmtr"
+     ]
+    },
+    {
+     "name": "Net Watcher",
+     "aliases": [
+      "netwatch"
+     ]
+    },
+    {
+     "name": "Direct Cable Connection",
+     "aliases": [
+      "DCC"
+     ]
+    },
+    {
+     "name": "System Configuration Utility",
+     "aliases": [
+      "msconfig",
+      "System Configuration"
+     ]
+    },
+    {
+     "name": "Dr. Watson",
+     "aliases": [
+      "drwatson",
+      "Doctor Watson"
+     ]
+    },
+    {
+     "name": "Drive Converter",
+     "aliases": [
+      "FAT32 Converter",
+      "cvt1"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Microsoft_Windows_components",
+     "path": "",
+     "why": "lists maintenance tools, including removed ones"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Windows_98",
+     "path": "",
+     "why": "describes the system tools added in 98"
+    }
+   ]
+  },
+  {
+   "kind": "Windows 1.x to 3.x and early NT shells and accessories",
+   "why": "The sources lean on NT 5 clones and Windows 7 pages, while the 16-bit era's small programs often share one article or have none.",
+   "answers": [
+    {
+     "name": "Program Manager",
+     "aliases": [
+      "progman",
+      "progman.exe"
+     ]
+    },
+    {
+     "name": "File Manager",
+     "aliases": [
+      "winfile",
+      "winfile.exe"
+     ]
+    },
+    {
+     "name": "MS-DOS Executive",
+     "aliases": [
+      "msdos.exe"
+     ]
+    },
+    {
+     "name": "Terminal",
+     "aliases": [
+      "Windows Terminal 3.1",
+      "terminal.exe"
+     ]
+    },
+    {
+     "name": "Recorder",
+     "aliases": [
+      "Macro Recorder"
+     ]
+    },
+    {
+     "name": "Object Packager",
+     "aliases": [
+      "packager"
+     ]
+    },
+    {
+     "name": "PIF Editor",
+     "aliases": [
+      "pifedit"
+     ]
+    },
+    {
+     "name": "Print Manager",
+     "aliases": [
+      "printman"
+     ]
+    },
+    {
+     "name": "WinChat",
+     "aliases": [
+      "Chat",
+      "winchat.exe"
+     ]
+    },
+    {
+     "name": "Schedule+",
+     "aliases": [
+      "Microsoft Schedule Plus",
+      "Schedule Plus"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Discontinued Windows components",
+     "path": "",
+     "why": "removed programs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Windows_3.1",
+     "path": "",
+     "why": "names bundled programs of the era"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Microsoft_Windows_components",
+     "path": "",
+     "why": "includes early shells and accessories"
+    }
+   ]
+  },
+  {
+   "kind": "Internet, mail and media programs of Windows 95 to XP",
+   "why": "Many were optional components or arrived with Internet Explorer, so they sit outside the Windows Live and browser categories and ReactOS did not clone them.",
+   "answers": [
+    {
+     "name": "FrontPage Express",
+     "aliases": [
+      "FrontPad"
+     ]
+    },
+    {
+     "name": "Windows Messaging",
+     "aliases": [
+      "Microsoft Exchange Client",
+      "Exchange Inbox"
+     ]
+    },
+    {
+     "name": "Microsoft Chat",
+     "aliases": [
+      "Comic Chat",
+      "Microsoft Comic Chat"
+     ]
+    },
+    {
+     "name": "MSN Explorer",
+     "aliases": []
+    },
+    {
+     "name": "Personal Web Server",
+     "aliases": [
+      "PWS",
+      "Microsoft Personal Web Server"
+     ]
+    },
+    {
+     "name": "Windows Address Book",
+     "aliases": [
+      "Address Book",
+      "WAB"
+     ]
+    },
+    {
+     "name": "Imaging for Windows",
+     "aliases": [
+      "Imaging",
+      "Kodak Imaging",
+      "Wang Imaging"
+     ]
+    },
+    {
+     "name": "CD Player",
+     "aliases": [
+      "cdplayer.exe"
+     ]
+    },
+    {
+     "name": "WebTV for Windows",
+     "aliases": [
+      "Web TV for Windows"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Discontinued Windows components",
+     "path": "",
+     "why": "retired internet and media programs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Windows_98",
+     "path": "",
+     "why": "names bundled internet and TV programs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Windows_95",
+     "path": "",
+     "why": "covers its bundled internet and mail software"
+    }
+   ]
+  },
+  {
+   "kind": "Wizards and small helper tools of XP, Vista and 7",
+   "why": "These are Start menu entries or bare executables that usually lack a standalone article and that ReactOS mostly has not reimplemented.",
+   "answers": [
+    {
+     "name": "Steps Recorder",
+     "aliases": [
+      "Problem Steps Recorder",
+      "psr"
+     ]
+    },
+    {
+     "name": "Math Input Panel",
+     "aliases": [
+      "mip.exe"
+     ]
+    },
+    {
+     "name": "Windows Fax and Scan",
+     "aliases": [
+      "Fax and Scan",
+      "WFS"
+     ]
+    },
+    {
+     "name": "XPS Viewer",
+     "aliases": []
+    },
+    {
+     "name": "Windows Easy Transfer",
+     "aliases": [
+      "Easy Transfer"
+     ]
+    },
+    {
+     "name": "Files and Settings Transfer Wizard",
+     "aliases": [
+      "migwiz"
+     ]
+    },
+    {
+     "name": "IExpress",
+     "aliases": [
+      "iexpress.exe"
+     ]
+    },
+    {
+     "name": "Private Character Editor",
+     "aliases": [
+      "eudcedit"
+     ]
+    },
+    {
+     "name": "Windows DVD Maker",
+     "aliases": [
+      "DVD Maker"
+     ]
+    },
+    {
+     "name": "Windows Mobility Center",
+     "aliases": [
+      "Mobility Center",
+      "mblctr"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Microsoft_Windows_components",
+     "path": "",
+     "why": "tables of utilities and wizards"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Features_new_to_Windows_Vista",
+     "path": "",
+     "why": "names programs new in Vista"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Features_new_to_Windows_7",
+     "path": "",
+     "why": "names programs new in 7"
+    }
+   ]
+  },
+  {
+   "kind": "Plus! pack, online and edition-specific games",
+   "why": "Games that shipped in Plus! packs, as online versions or in certain editions are usually covered inside a parent article, not as category members.",
+   "answers": [
+    {
+     "name": "InkBall",
+     "aliases": [
+      "Ink Ball"
+     ]
+    },
+    {
+     "name": "Hold 'Em",
+     "aliases": [
+      "Texas Hold 'Em",
+      "Hold Em"
+     ]
+    },
+    {
+     "name": "Internet Backgammon",
+     "aliases": [
+      "Backgammon"
+     ]
+    },
+    {
+     "name": "Internet Checkers",
+     "aliases": [
+      "Checkers"
+     ]
+    },
+    {
+     "name": "Internet Spades",
+     "aliases": [
+      "Spades"
+     ]
+    },
+    {
+     "name": "Lose Your Marbles",
+     "aliases": []
+    },
+    {
+     "name": "Russian Square",
+     "aliases": []
+    },
+    {
+     "name": "HyperBowl",
+     "aliases": [
+      "HyperBowl Plus! Edition"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Microsoft_Plus!",
+     "path": "",
+     "why": "lists the contents of each Plus! pack"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_games_included_with_Windows",
+     "path": "",
+     "why": "table of bundled games by release"
+    }
+   ]
+  }
+ ]
+}

@@ -288,14 +288,6 @@
    "when": "2026-12-22"
   }
  ],
- "ASPEED AST2500": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called AST2500",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "ATI 8514/Ultra": [
   {
    "source": "https://en.wikipedia.org/wiki/IBM_8514/A",
@@ -1010,15 +1002,6 @@
    "when": "2026-12-21"
   }
  ],
- "Adreno 726": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Adreno",
-   "text": "The Adreno X1-45 is internally called the Adreno 726,",
-   "under": "Adreno; it has no article of its own",
-   "via": "sibling-pass.py",
-   "when": "2026-12-21"
-  }
- ],
  "Adreno 730": [
   {
    "source": "https://en.wikipedia.org/wiki/Adreno",
@@ -1051,15 +1034,6 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Adreno 741": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Adreno",
-   "text": "The Adreno X1-85 is internally called the Adreno 741,",
-   "under": "Adreno; it has no article of its own",
-   "via": "sibling-pass.py",
-   "when": "2026-12-21"
   }
  ],
  "Adreno 750": [
@@ -1524,6 +1498,13 @@
   {
    "source": "https://en.wikipedia.org/wiki/S3_Chrome",
    "text": "The Chrome 460 was to DirectX 10 and adopt a 90 nm process, while the Chrome 430 supports DirectX 10.1",
+   "under": "S3 Chrome; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/S3_Chrome",
+   "text": "S3 Graphics 4300E It is the embedded version of S3 Graphics Chrome 430.",
    "under": "S3 Chrome; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
@@ -3874,15 +3855,6 @@
    "when": "2026-12-21"
   }
  ],
- "GeForce 9200M": [
-  {
-   "source": "https://en.wikipedia.org/wiki/GeForce_8_series",
-   "text": "based on the GeForce 9200M/9300M GS GPUs",
-   "under": "GeForce 8 series; it has no article of its own",
-   "via": "sibling-pass.py",
-   "when": "2026-12-21"
-  }
- ],
  "GeForce 9200M GS": [
   {
    "source": "https://en.wikipedia.org/wiki/GeForce_9_series",
@@ -3895,6 +3867,13 @@
    "source": "https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units",
    "text": "GeForce 9200M GS",
    "under": "List of Nvidia graphics processing units; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/GeForce_8_series",
+   "text": "based on the GeForce 9200M/9300M GS GPUs",
+   "under": "GeForce 8 series; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
   }
@@ -6746,6 +6725,13 @@
    "under": "Nvidia Quadro Plex; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/GeForce_RTX_30_series",
+   "text": "the laptop-exclusive RTX 3080 16GB, and the enthusiast-class RTX 3080 Ti",
+   "under": "GeForce RTX 30 series; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "GeForce RTX 3050 Ti": [
@@ -6760,15 +6746,6 @@
    "source": "https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units",
    "text": "GeForce RTX 3050 Ti Mobile/ Laptop",
    "under": "List of Nvidia graphics processing units; it has no article of its own",
-   "via": "sibling-pass.py",
-   "when": "2026-12-21"
-  }
- ],
- "GeForce RTX 3080 16GB": [
-  {
-   "source": "https://en.wikipedia.org/wiki/GeForce_RTX_30_series",
-   "text": "the laptop-exclusive RTX 3080 16GB, and the enthusiast-class RTX 3080 Ti",
-   "under": "GeForce RTX 30 series; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
   }
@@ -8043,14 +8020,6 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Latte": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called AMD Latte, Wii U GPU",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "MI300X": [
@@ -9899,14 +9868,6 @@
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called OTI-077, OTI077, Oak OTI-077",
    "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Oberon": [
-  {
-   "source": "https://en.wikipedia.org/wiki/AMD_Instinct",
-   "text": "Oberon",
-   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -11874,6 +11835,13 @@
    "under": "Matrox G400; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Voodoo_5",
+   "text": "up against the new GeForce 2 GTS and Radeon DDR",
+   "under": "Voodoo 5; it has no article of its own",
+   "via": "sibling-pass.py",
+   "when": "2026-12-21"
   }
  ],
  "Radeon 740M": [
@@ -12014,15 +11982,6 @@
    "source": "https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units",
    "text": "Radeon 9800 XXL | October 1, 2003 | R360",
    "under": "List of AMD graphics processing units; it has no article of its own",
-   "via": "sibling-pass.py",
-   "when": "2026-12-21"
-  }
- ],
- "Radeon DDR": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Voodoo_5",
-   "text": "up against the new GeForce 2 GTS and Radeon DDR",
-   "under": "Voodoo 5; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
   }
@@ -14343,15 +14302,6 @@
    "when": "2026-12-21"
   }
  ],
- "S3 Graphics 4300E": [
-  {
-   "source": "https://en.wikipedia.org/wiki/S3_Chrome",
-   "text": "S3 Graphics 4300E It is the embedded version of S3 Graphics Chrome 430.",
-   "under": "S3 Chrome; it has no article of its own",
-   "via": "sibling-pass.py",
-   "when": "2026-12-21"
-  }
- ],
  "S3 Savage 2000": [
   {
    "source": "https://en.wikipedia.org/wiki/Voodoo_5",
@@ -14865,14 +14815,6 @@
    "under": "PowerVR; it has no article of its own",
    "via": "sibling-pass.py",
    "when": "2026-12-21"
-  }
- ],
- "Viola": [
-  {
-   "source": "https://en.wikipedia.org/wiki/AMD_Instinct",
-   "text": "Viola",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "VirGL": [

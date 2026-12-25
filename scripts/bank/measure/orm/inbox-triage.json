@@ -89,6 +89,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:46 UTC",
    "why": "Wikipedia lists it as ORM software; its built-in ORM is called CakePHP ORM."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:21 UTC",
+   "why": "the precision check: CakePHP is a web framework; it contains an ORM but is listed on the Wikipedia ORM list as a framework with ORM. Not named as an ORM by itself; the ORM is part of it. Doubtful, so rejected."
   }
  ],
  "CakePHP ORM": [
@@ -510,6 +517,14 @@
    "verdict": "alias",
    "when": "2026-12-23 03:46 UTC",
    "why": "Spot is the earlier name of the same PHP ORM."
+  },
+  {
+   "of": "Spot2",
+   "outcome": "aliased to Spot2",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:21 UTC",
+   "why": "Spot is the earlier name of the same PHP ORM."
   }
  ],
  "Spot2": [
@@ -649,6 +664,14 @@
    "verdict": "alias",
    "when": "2026-12-23 03:46 UTC",
    "why": "XPO is the short name for DevExpress XPO."
+  },
+  {
+   "of": "DevExpress XPO",
+   "outcome": "aliased to DevExpress XPO",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:21 UTC",
+   "why": "XPO is the short name for DevExpress XPO."
   }
  ],
  "beego": [
@@ -692,6 +715,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 03:46 UTC",
+   "why": "Possibly a Redis key-value store, not an object-relational mapper; cannot verify."
+  },
+  {
+   "first_why": "go-store is obscure; unclear whether it is a true ORM.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:21 UTC",
    "why": "Possibly a Redis key-value store, not an object-relational mapper; cannot verify."
   }
  ],

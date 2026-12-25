@@ -1805,6 +1805,13 @@
    "redirect": true,
    "to": "Blackboard (design pattern)"
   },
+  "Blob": {
+   "disambiguation": true,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "Blob"
+  },
   "Borg pattern": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2148,6 +2155,13 @@
    "redirect": false,
    "to": "Future"
   },
+  "God class": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "God object"
+  },
   "Hierarchical visitor pattern": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2191,6 +2205,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Mock object"
+  },
+  "Layers": {
+   "disambiguation": true,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Layer"
   },
   "Loan Pattern": {
    "disambiguation": false,
@@ -2790,6 +2811,13 @@
    "redirect": true,
    "to": "Monitor (synchronization)"
   },
+  "connection pooling": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Connection pool"
+  },
   "coordinator election": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2804,12 +2832,29 @@
    "redirect": false,
    "to": null
   },
+  "copy-swap idiom": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "dirty bit": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": "Dirty bit"
+  },
+  "double buffering": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Multiple buffering"
   },
   "double-checked locking optimization": {
    "disambiguation": false,
@@ -2912,6 +2957,13 @@
    "redirect": false,
    "to": null
   },
+  "poison message": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "Poison message"
+  },
   "policy pattern": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2981,12 +3033,26 @@
    "redirect": false,
    "to": null
   },
+  "restricted template expansion": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "single-writer": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "spatial partitioning": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Space partitioning"
   },
   "staged builder": {
    "disambiguation": false,

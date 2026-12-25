@@ -161,14 +161,6 @@
    "when": "2026-12-07"
   }
  ],
- "Colibri": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Colibri player",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "CorePlayer": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_video_player_software",
@@ -698,14 +690,6 @@
    "when": "2026-12-22"
   }
  ],
- "Pulsar Music Player": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Pulsar",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "QQPlayer": [
   {
    "source": "model memory",
@@ -758,14 +742,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Sony_Connect",
    "text": "Series of software products by Sony",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Squeezelite": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Squeezelite",
-   "text": "Streaming audio software",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -927,14 +903,6 @@
    "text": "Windows Media Player Legacy",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "XMMS / XMMS2": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Module_file",
-   "text": "XMMS and XMMS2",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "Xawtv": [

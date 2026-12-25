@@ -41,6 +41,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:06 UTC",
    "why": "Cannot confirm .about was ever delegated in the root zone."
+  },
+  {
+   "first_why": "Listed as retired, but I can't confirm .about was ever delegated.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 5/5",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Cannot confirm .about was ever delegated in the root zone."
   }
  ],
  ".aeg": [
@@ -197,6 +207,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:06 UTC",
    "why": "Cannot confirm .bazaar was ever delegated."
+  },
+  {
+   "first_why": "Applied for in the 2012 round; I can't confirm delegation.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 5/5",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Cannot confirm .bazaar was ever delegated."
   }
  ],
  ".bcn": [
@@ -339,6 +359,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 01:06 UTC",
+   "why": "Google applied in 2012; delegation not confirmed."
+  },
+  {
+   "first_why": "Applied for in the 2012 round; I can't confirm it was delegated.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 5/5",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Google applied in 2012; delegation not confirmed."
   }
  ],
@@ -993,6 +1023,17 @@
    "verdict": "alias",
    "when": "2026-12-23 01:06 UTC",
    "why": "Brand spelling of delegated ASCII brand TLD .hermes"
+  },
+  {
+   "first_why": "IANA's TLD is ASCII .hermes; accented hermès not a delegated string, possible alias.",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "hermes",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 5/5",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Brand spelling of delegated ASCII brand TLD .hermes"
   }
  ],
  ".hgtv": [
@@ -1247,6 +1288,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 01:06 UTC",
+   "why": "Cannot confirm .logo was ever delegated to the root"
+  },
+  {
+   "first_why": "Appears on termination page; delegation to root not confirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 5/5",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Cannot confirm .logo was ever delegated to the root"
   }
  ],
@@ -1658,6 +1709,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:06 UTC",
    "why": "Listed as defunct, but delegation is unconfirmed."
+  },
+  {
+   "first_why": "Listed on a page of defunct TLDs; delegation unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 5/5",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Listed as defunct, but delegation is unconfirmed."
   }
  ],
  ".pohl": [
@@ -1770,6 +1831,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 01:06 UTC",
+   "why": "Listed as defunct, but delegation is unconfirmed."
+  },
+  {
+   "first_why": "Listed on a page of defunct TLDs; delegation unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 5/5",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Listed as defunct, but delegation is unconfirmed."
   }
  ],
@@ -2311,6 +2382,13 @@
    "verdict": "accept",
    "when": "2026-12-23 01:06 UTC",
    "why": "Delegated gTLD .weibo, in IANA root db."
+  },
+  {
+   "outcome": "left: clashes with a tiered name",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-25 05:15 UTC",
+   "why": ".weibo is a delegated brand gTLD in the root zone."
   }
  ],
  ".winners": [
@@ -2414,6 +2492,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 01:06 UTC",
+   "why": "Alias xn--42c2d9a is คอม; delegation of ร้าน is unconfirmed."
+  },
+  {
+   "first_why": "xn--42c2d9a is คอม, not ร้าน; name and code mismatch.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 5/5",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Alias xn--42c2d9a is คอม; delegation of ร้าน is unconfirmed."
   }
  ],
@@ -2821,6 +2909,13 @@
    "verdict": "accept",
    "when": "2026-12-23 01:06 UTC",
    "why": "Delegated brand gTLD .microsoft, listed in IANA root db."
+  },
+  {
+   "outcome": "left: clashes with a tiered name",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-25 05:15 UTC",
+   "why": ".microsoft is a delegated brand gTLD in the root zone."
   }
  ],
  "Mint": [
@@ -2880,6 +2975,13 @@
    "verdict": "accept",
    "when": "2026-12-23 01:06 UTC",
    "why": "Delegated brand gTLD .movistar, in IANA root db."
+  },
+  {
+   "outcome": "left: clashes with a tiered name",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-25 05:15 UTC",
+   "why": ".movistar was delegated as Telefónica's brand gTLD."
   }
  ],
  "MultiChoice": [
@@ -2933,6 +3035,13 @@
    "verdict": "accept",
    "when": "2026-12-23 01:06 UTC",
    "why": "Delegated brand gTLD .nec, in IANA root db."
+  },
+  {
+   "outcome": "left: clashes with a tiered name",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-25 05:15 UTC",
+   "why": ".nec is a delegated brand gTLD in the root zone."
   }
  ],
  "PamperedChef": [
@@ -2957,6 +3066,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 01:06 UTC",
+   "why": "Mixed-script misspelling of the IDN TLD .русский"
+  },
+  {
+   "first_why": "Mixed Latin P with Cyrillic; likely corrupted .русский; delegation unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "русский",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 5/5",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Mixed-script misspelling of the IDN TLD .русский"
   }
  ],
@@ -3047,6 +3167,13 @@
    "verdict": "accept",
    "when": "2026-12-23 01:06 UTC",
    "why": "Delegated brand gTLD .volvo, in IANA root db."
+  },
+  {
+   "outcome": "left: clashes with a tiered name",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-25 05:15 UTC",
+   "why": ".volvo was delegated as a brand gTLD; retired TLDs count."
   }
  ],
  "xn--3oq18vl8pn36a": [

@@ -119,8 +119,3 @@ id: concurrency-control-protocol · domain: data-graphics-algorithms · status: 
 ## Bit Flip
 - Lehman-Yao B-link protocol
   note: Lehman and Yao's 1981 B-link tree adds right-link pointers so that searches take no locks at all, and PostgreSQL's B-tree indexes (nbtree) implement it to this day.
-
-## Inbox
-- FaRM (suggested: heisenbug)
-- Lanin–Shasha (suggested: heisenbug)
-- OPT-SACRIFICE (suggested: heisenbug)

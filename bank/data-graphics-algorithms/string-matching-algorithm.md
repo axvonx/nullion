@@ -6,6 +6,8 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 - Brute Force algorithm | Naive algorithm | brute force | naive search (auto)
 
 ## Works on my machine
+- Ctrl+F
+  note: O(n), give or take.
 
 ## Null pointer exception
 - Rabin-Karp | Rabin–Karp algorithm | Rabin-Karp algorithm | Karp-Rabin | Rabin–Karp string matching | Karp-Rabin string matching | Rabin–Karp string-search algorithm (auto)
@@ -54,7 +56,7 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 - Levenshtein automaton | Levenshtein automata (auto)
 - Shift-Or | Shift-Or algorithm (auto)
 - Myers' bit-vector algorithm | Myers bit-parallel algorithm (auto)
-- Landau-Vishkin (auto)
+- Landau-Vishkin | Landau-Vishkin k-differences (auto)
 - Wu-Manber k-errors (auto)
 - Bitap with errors (auto)
 - Manber-Myers (auto)
@@ -67,7 +69,7 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 - SA-IS | Nong-Zhang-Chan (auto)
 - two-way string-matching | Two-way string-matching algorithm | Two-Way algorithm | Crochemore-Perrin | Crochemore-Perrin string-matching algorithm (auto)
 - Bitap | Bitap algorithm | Baeza-Yates-Gonnet (auto)
-- Burrows-Wheeler search (auto)
+- Burrows-Wheeler search | BWT search (auto)
 - Quick Search | Sunday algorithm | Quick Search algorithm (auto)
 - Zhu-Takaoka | Zhu–Takaoka string matching algorithm | Zhu-Takaoka string matching algorithm (auto)
 - Apostolico–Crochemore algorithm (auto)
@@ -109,10 +111,10 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 - Weak Factor Recognition (auto)
 - ABNDM | Automaton-based Nondeterministic DAWG Matching (auto)
 - DFC (auto)
-- EPSM (auto)
+- EPSM | Exact Packed String Matching (auto)
 - Generic SIMD (auto)
 - Tarhio-Ukkonen (auto)
-- Ukkonen cut-off (auto)
+- Ukkonen cut-off | Ukkonen's cut-off algorithm (auto)
 - Sellers algorithm (auto)
 - Galil–Giancarlo algorithm (auto)
 - KMP Skip Search | KMP Skip Search algorithm (auto)
@@ -125,10 +127,3 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 ## Bit Flip
 - Weiner's algorithm
   note: Peter Weiner's 1973 algorithm was the first linear-time suffix tree construction, and Donald Knuth called it the 'Algorithm of the Year 1973'.
-
-## Inbox
-- Cole-Gottlieb-Lewenstein (suggested: heisenbug)
-- Karp-Miller-Rosenberg (suggested: race)
-- Ukkonen's cutoff (suggested: heisenbug)
-- Exact Packed String Matching (suggested: race)
-- Ukkonen's cut-off algorithm (suggested: race)

@@ -97,3 +97,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - full_name_hash (suggested: heisenbug) — Linux kernel API function name, not a separately named hash
 - hash_32 (suggested: heisenbug) — Generic kernel API name for golden-ratio multiplicative hashing
 - sdhash (suggested: heisenbug) — Similarity digest whose size grows with input; not fixed-size
+
+## 2026-12-25
+
+- TLSH (suggested: heisenbug) — the precision check: TLSH is a locality-sensitive fuzzy hash for similarity, not a fixed digest of exact input in the sense of the spec's hash/checksum functions; it is a similarity digest, and the evidence is not strong enough to count it. Unsure it fits.
+- ssdeep (suggested: race) — the precision check: Wikipedia article exists but ssdeep is a fuzzy (context triggered piecewise) hashing program, not a fixed-size digest of the plain kind; it is a tool, and the scope's fixed-size checksum/hash definition excludes similarity-hash tools.
+- xfs_da_hashname (suggested: heisenbug) — the precision check: It is a function name in the XFS kernel code, not a named hash kind; functions never count.

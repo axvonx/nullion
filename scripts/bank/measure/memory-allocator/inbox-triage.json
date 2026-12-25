@@ -732,6 +732,16 @@
    "verdict": "unsure",
    "when": "2026-12-24 17:52 UTC",
    "why": "Possibly a specific GitHub project; cannot confirm it is not generic."
+  },
+  {
+   "first_why": "Generic name, not a clearly specific project",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Possibly a specific GitHub project; cannot confirm it is not generic."
   }
  ],
  "lol_alloc": [
@@ -955,6 +965,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-24 17:52 UTC",
+   "why": "picolibc's malloc is derived from newlib's nano-malloc."
+  },
+  {
+   "of": "newlib nano-malloc",
+   "outcome": "aliased to nano-malloc",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
    "why": "picolibc's malloc is derived from newlib's nano-malloc."
   }
  ],

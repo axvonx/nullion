@@ -103,6 +103,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:40 UTC",
    "why": "Jakarta CDI; scope admits standards-based containers named by their spec."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: CDI (Contexts and Dependency Injection for Java) is a specification, not a named framework or container; the scope accepts standards-based containers by their implementation (Weld for CDI), and the bank already has Weld. It is also an abbreviation or alias of the standard that Weld implements. Evidence is only model memory plus a disambiguation page. If it were kept, the leak tier would be too deep, since many Java developers know CDI."
   }
  ],
  "CanDI": [
@@ -154,6 +161,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:40 UTC",
    "why": "TypeScript framework built around its own named injector, @deepkit/injector"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Deepkit is a general TypeScript framework; the source line does not name it as a DI framework, and its DI is built in without a separate name."
   }
  ],
  "Deepkit Framework": [
@@ -199,6 +213,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 03:40 UTC",
+   "why": "Same project as Deepkit"
+  },
+  {
+   "first_why": "Same project as Deepkit; pending ruling on line 0",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Deepkit",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Same project as Deepkit"
   }
  ],
@@ -311,6 +336,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:40 UTC",
    "why": "Node web framework with a built-in service manager; NestJS precedent unclear here"
+  },
+  {
+   "first_why": "Node web framework with built-in DI; scope borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Node web framework with a built-in service manager; NestJS precedent unclear here"
   }
  ],
  "Frint": [
@@ -353,6 +388,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:40 UTC",
    "why": "Modular JavaScript framework built on its own DI container"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Frint is a modular JavaScript framework. The source line does not describe it as DI, and it is not primarily known as a DI container."
   }
  ],
  "Fruit": [
@@ -619,6 +661,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 03:40 UTC",
+   "why": "Sisu is the short name of Eclipse Sisu."
+  },
+  {
+   "of": "Eclipse Sisu",
+   "outcome": "aliased to Eclipse Sisu",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Sisu is the short name of Eclipse Sisu."
   }
  ],

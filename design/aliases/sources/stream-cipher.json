@@ -134,6 +134,25 @@
    "title": "E0 (cipher)",
    "wikidata": []
   },
+  "ESTREAM": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "lead": "<b>eSTREAM</b> is a project to \"identify new stream ciphers suitable for widespread adoption\", organised by the EU ECRYPT network. It was set up as a result of the failure of all six stream ciphers submitted to the NESSIE project.  The call for primitives was first issued in November 2004. The project was completed in April 2008. The project was divided into separate phases and the project goal was to find algorithms suitable for different application profiles.",
+   "missing": false,
+   "qid": "Q1050768",
+   "redirects": {
+    "ECRYPT Stream Cipher project": [],
+    "ECRYPT stream cipher project": [],
+    "EStream": [
+     "Redirects from other capitalisations"
+    ],
+    "ZK-Crypt": [
+     "Redirects connected to a Wikidata item"
+    ]
+   },
+   "title": "ESTREAM",
+   "wikidata": []
+  },
   "F-FCSR": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -589,6 +608,19 @@
     "SNOW 3G"
    ]
   },
+  "SOBER": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "lead": "In cryptography, <b>SOBER</b> is a family of stream ciphers initially designed by Greg Rose of QUALCOMM Australia starting in 1997. The name is a contrived acronym for <i>S</i>eventeen <i>O</i>ctet <i>B</i>yte <i>E</i>nabled <i>R</i>egister. Initially the cipher was intended as a replacement for broken ciphers in cellular telephony. The ciphers evolved, and other developers (primarily Phillip Hawkes) joined the project.",
+   "missing": false,
+   "qid": "Q7391998",
+   "redirects": {
+    "SOBER (cipher)": [],
+    "SOBER-t32": []
+   },
+   "title": "SOBER",
+   "wikidata": []
+  },
   "SOBER-128": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -712,6 +744,21 @@
    "title": "TSC-3",
    "wikidata": []
   },
+  "Tiny Encryption Algorithm": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "lead": "In cryptography, the <b>Tiny Encryption Algorithm</b> (<b>TEA</b>) is a block cipher notable for its simplicity of description and implementation, typically a few lines of code. It was designed by David Wheeler and Roger Needham of the Cambridge Computer Laboratory; it was first  presented at the Fast Software Encryption workshop in Leuven in 1994, and first published in the proceedings of that workshop.",
+   "missing": false,
+   "qid": "Q1595597",
+   "redirects": {
+    "TEA (cipher)": [],
+    "TEA3": []
+   },
+   "title": "Tiny Encryption Algorithm",
+   "wikidata": [
+    "TEA"
+   ]
+  },
   "Trivium (cipher)": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -826,12 +873,26 @@
    "redirect": true,
    "to": "C38"
   },
+  "CX-52": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "C-52 (cipher machine)"
+  },
   "Cipher pad": {
    "disambiguation": false,
    "fetched": "2026-12-21",
    "rcats": [],
    "redirect": true,
    "to": "One-time pad"
+  },
+  "CipherSaber-2": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "CryptMT/Fubuki": {
    "disambiguation": false,
@@ -846,6 +907,13 @@
    "rcats": [],
    "redirect": false,
    "to": "DSC"
+  },
+  "Enocoro-128v2": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "GMR-1": {
    "disambiguation": false,
@@ -947,6 +1015,13 @@
    "redirect": true,
    "to": "Lorenz cipher"
   },
+  "M-209": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "M-209"
+  },
   "MIFARE Classic cipher": {
    "disambiguation": false,
    "fetched": "2026-12-22",
@@ -967,6 +1042,13 @@
    "rcats": [],
    "redirect": true,
    "to": "VEST"
+  },
+  "Non-Linear Stream cipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "One time code": {
    "disambiguation": false,
@@ -1048,6 +1130,13 @@
   "Ron's Code 4": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SOBER-t16": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -1160,6 +1249,13 @@
    ],
    "redirect": true,
    "to": "Salsa20"
+  },
+  "XChaCha20-Poly1305": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "ChaCha20-Poly1305"
   },
   "XSalsa": {
    "disambiguation": false,

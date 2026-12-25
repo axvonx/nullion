@@ -106,6 +106,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:55 UTC",
    "why": "Ransomware took city services down; listed among 2010s internet outages"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Ransomware attack remembered for the intrusion and extortion. The scope excludes malware outbreaks remembered for the attack rather than an outage, although services did go down; it is borderline and leans out."
   }
  ],
  "Australian Census 2016": [
@@ -157,6 +164,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:55 UTC",
    "why": "2010 Bank of Queensland EFTPOS date bug took card terminals down"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare company name with no incident identified; the evidence is just a bank name on a bugs list, and the scope needs a named incident (who plus year)."
   }
  ],
  "Battle.net DDoS (2016)": [
@@ -310,6 +324,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:55 UTC",
    "why": "2025 MUSE check-in outage disrupted European airports; outage remembered"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare vendor name. The 2025 MUSE check-in ransomware outage is real, but this answer names no incident, and it is a cyberattack remembered for airport disruption; it needs the year and incident name."
   }
  ],
  "Colonial Pipeline ransomware attack (2021)": [
@@ -352,6 +373,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:55 UTC",
    "why": "Ransomware shut the pipeline down; the shutdown is what people remember"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Ransomware attack remembered for the fuel disruption and ransom, not a computer service going down; out as malware, an attack on an operational system."
   }
  ],
  "Comair crew scheduling crash (2004)": [
@@ -500,6 +528,14 @@
    "verdict": "alias",
    "when": "2026-12-23 00:55 UTC",
    "why": "Same 1998 Galaxy IV incident."
+  },
+  {
+   "of": "Galaxy IV pager outage (1998)",
+   "outcome": "aliased to Galaxy IV pager outage (1998)",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Same 1998 Galaxy IV incident."
   }
  ],
  "GitLab database deletion 2017": [
@@ -627,6 +663,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:55 UTC",
    "why": "Cyberattack shut down JLR's systems and production for weeks"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Cyberattack remembered for the production shutdown and the breach, a malware or ransomware incident rather than an IT service outage; leans out of scope."
   }
  ],
  "KDDI outage (2022)": [
@@ -972,6 +1015,14 @@
    "verdict": "alias",
    "when": "2026-12-23 00:55 UTC",
    "why": "Same incident as line 12."
+  },
+  {
+   "of": "Ticketmaster Eras Tour presale crash (2022)",
+   "outcome": "aliased to Ticketmaster presale crash 2022",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Same incident as line 12."
   }
  ],
  "Ticketmaster Eras Tour presale crash (2022)": [
@@ -1023,6 +1074,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:55 UTC",
    "why": "United Airlines system outages (2015 ground stop) are famous; bare name fits"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare company name; United had several incidents (2015 and 2019 groundings, 2023). Does not identify one incident, and the scope requires the year when a company had several."
   }
  ],
  "Verizon BGP leak 2019": [
@@ -1113,6 +1171,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:55 UTC",
    "why": "Wikipedia's 2019 DDoS outage is its famous incident; bare name fits"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Not an outage; the site name appears only as a stray fragment in source lists. Not a named incident."
   }
  ],
  "Wix": [
@@ -1154,6 +1219,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 00:55 UTC",
+   "why": "Bare company name; cannot identify a specific famous Wix outage"
+  },
+  {
+   "first_why": "Wix outage unclear which incident; bare company name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:12 UTC",
    "why": "Bare company name; cannot identify a specific famous Wix outage"
   }
  ],
@@ -1236,6 +1311,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:55 UTC",
    "why": "YouTube's 2018 global outage is famous; bare name fits"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Bare platform name with no incident. The 2018 YouTube outage and the 2008 Pakistan BGP hijack are the real ones, so a year is needed; the CCP Games line is unrelated."
   }
  ],
  "YouTube Pakistan hijack (2008)": [

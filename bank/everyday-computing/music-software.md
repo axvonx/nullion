@@ -420,7 +420,5 @@ id: music-software · domain: everyday-computing · status: approved
   note: Microsoft Research's 2009 Songsmith generated chord accompaniment for a sung melody, and its awkward promotional video and the 'Songsmith remixes' of famous rock vocals became an internet meme.
 
 ## Inbox
-- Early notation typesetter (suggested: heisenbug)
-- JamKazam (suggested: leak)
 - Music (Jester Interactive) (suggested: heisenbug)
 - Jam2go (suggested: heisenbug)

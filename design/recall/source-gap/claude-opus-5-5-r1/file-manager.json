@@ -1,0 +1,383 @@
+{
+ "cid": "file-manager",
+ "model": "claude-opus-5-5",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "Proprietary mobile file managers",
+   "why": "The only mobile source is F-Droid, which lists free Android apps only, so closed-source Android apps and all iOS apps are missing.",
+   "answers": [
+    {
+     "name": "Solid Explorer",
+     "aliases": [
+      "Solid Explorer File Manager"
+     ]
+    },
+    {
+     "name": "X-plore File Manager",
+     "aliases": [
+      "X-plore"
+     ]
+    },
+    {
+     "name": "MiXplorer",
+     "aliases": [
+      "MiX"
+     ]
+    },
+    {
+     "name": "FX File Explorer",
+     "aliases": [
+      "FX"
+     ]
+    },
+    {
+     "name": "Root Explorer",
+     "aliases": []
+    },
+    {
+     "name": "CX File Explorer",
+     "aliases": [
+      "CX Explorer"
+     ]
+    },
+    {
+     "name": "Astro File Manager",
+     "aliases": [
+      "ASTRO"
+     ]
+    },
+    {
+     "name": "File Commander",
+     "aliases": []
+    },
+    {
+     "name": "Documents by Readdle",
+     "aliases": [
+      "Documents"
+     ]
+    },
+    {
+     "name": "FE File Explorer",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://alternativeto.net/category/file-management/file-manager/?platform=android",
+     "path": "",
+     "why": "lists Android file managers, closed source included"
+    },
+    {
+     "kind": "url",
+     "ref": "https://alternativeto.net/category/file-management/file-manager/?platform=iphone",
+     "path": "",
+     "why": "lists iOS file managers"
+    }
+   ]
+  },
+  {
+   "kind": "Recent terminal (TUI) file managers",
+   "why": "These are new GitHub projects, mostly in Rust or Go, so Wikipedia categories and distro repos like EPEL 7 lag behind them.",
+   "answers": [
+    {
+     "name": "broot",
+     "aliases": []
+    },
+    {
+     "name": "xplr",
+     "aliases": []
+    },
+    {
+     "name": "joshuto",
+     "aliases": []
+    },
+    {
+     "name": "superfile",
+     "aliases": [
+      "spf"
+     ]
+    },
+    {
+     "name": "clifm",
+     "aliases": [
+      "CliFM"
+     ]
+    },
+    {
+     "name": "felix",
+     "aliases": [
+      "fx"
+     ]
+    },
+    {
+     "name": "hunter",
+     "aliases": []
+    },
+    {
+     "name": "walk",
+     "aliases": [
+      "llama"
+     ]
+    },
+    {
+     "name": "fff",
+     "aliases": [
+      "fucking fast file-manager"
+     ]
+    },
+    {
+     "name": "far2l",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rothgar/awesome-tuis",
+     "path": "README.md",
+     "why": "has a file managers section"
+    },
+    {
+     "kind": "github",
+     "ref": "agarrharr/awesome-cli-apps",
+     "path": "readme.md",
+     "why": "has a file managers section"
+    }
+   ]
+  },
+  {
+   "kind": "Commercial macOS file managers",
+   "why": "The Wikipedia categories used are for free, GTK and Windows managers, and no macOS repo was harvested, so paid Mac Finder replacements are missing.",
+   "answers": [
+    {
+     "name": "Path Finder",
+     "aliases": [
+      "PathFinder"
+     ]
+    },
+    {
+     "name": "ForkLift",
+     "aliases": []
+    },
+    {
+     "name": "Commander One",
+     "aliases": []
+    },
+    {
+     "name": "Nimble Commander",
+     "aliases": [
+      "Files"
+     ]
+    },
+    {
+     "name": "Marta",
+     "aliases": []
+    },
+    {
+     "name": "QSpace",
+     "aliases": [
+      "QSpace Pro"
+     ]
+    },
+    {
+     "name": "muCommander",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "jaywcjlove/awesome-mac",
+     "path": "README.md",
+     "why": "lists Mac file management apps"
+    },
+    {
+     "kind": "github",
+     "ref": "serhii-londar/open-source-mac-os-apps",
+     "path": "README.md",
+     "why": "lists macOS file managers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://alternativeto.net/software/finder/",
+     "path": "",
+     "why": "Finder alternatives"
+    }
+   ]
+  },
+  {
+   "kind": "DOS-era and Eastern European DOS managers",
+   "why": "Many DOS shareware tools and Russian or Czech Norton Commander clones predate Wikipedia's categories and are named only in clone sections of articles.",
+   "answers": [
+    {
+     "name": "Volkov Commander",
+     "aliases": [
+      "VC"
+     ]
+    },
+    {
+     "name": "DOS Navigator",
+     "aliases": [
+      "DN"
+     ]
+    },
+    {
+     "name": "PathMinder",
+     "aliases": []
+    },
+    {
+     "name": "ZTreeWin",
+     "aliases": [
+      "ZTree"
+     ]
+    },
+    {
+     "name": "Lotus Magellan",
+     "aliases": [
+      "Magellan"
+     ]
+    },
+    {
+     "name": "XTreePro Gold",
+     "aliases": [
+      "XTreeGold"
+     ]
+    },
+    {
+     "name": "PC Shell",
+     "aliases": [
+      "PC Tools Shell"
+     ]
+    },
+    {
+     "name": "Norton Navigator",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Norton_Commander",
+     "path": "",
+     "why": "clones and successors section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/XTree",
+     "path": "",
+     "why": "lists XTree versions and clones"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/File_manager",
+     "path": "",
+     "why": "names historical managers by type"
+    }
+   ]
+  },
+  {
+   "kind": "Web-based self-hosted file managers",
+   "why": "They run in a browser on a server, a medium that none of the desktop categories or package repos used here cover.",
+   "answers": [
+    {
+     "name": "File Browser",
+     "aliases": [
+      "filebrowser"
+     ]
+    },
+    {
+     "name": "elFinder",
+     "aliases": []
+    },
+    {
+     "name": "Tiny File Manager",
+     "aliases": []
+    },
+    {
+     "name": "Filestash",
+     "aliases": []
+    },
+    {
+     "name": "Cloud Commander",
+     "aliases": [
+      "cloudcmd"
+     ]
+    },
+    {
+     "name": "KodExplorer",
+     "aliases": [
+      "KodCloud"
+     ]
+    },
+    {
+     "name": "FileGator",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "awesome-selfhosted/awesome-selfhosted",
+     "path": "README.md",
+     "why": "File Transfer - Web-based File Managers section"
+    }
+   ]
+  },
+  {
+   "kind": "Managers of non-PC platforms (BeOS, RISC OS, NeXT, Amiga)",
+   "why": "Apart from OS4Depot, the sources cover Windows, Linux and RHEL, so the native file managers of other platforms are missing.",
+   "answers": [
+    {
+     "name": "Tracker",
+     "aliases": [
+      "Haiku Tracker",
+      "BeOS Tracker"
+     ]
+    },
+    {
+     "name": "Filer",
+     "aliases": [
+      "RISC OS Filer"
+     ]
+    },
+    {
+     "name": "Workspace Manager",
+     "aliases": [
+      "NeXTSTEP Workspace Manager"
+     ]
+    },
+    {
+     "name": "DiskMaster",
+     "aliases": []
+    },
+    {
+     "name": "SID",
+     "aliases": []
+    },
+    {
+     "name": "Directory Opus Magellan",
+     "aliases": [
+      "Opus Magellan",
+      "DOpus Magellan"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/File_manager",
+     "path": "",
+     "why": "names platform-native managers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Amiga software",
+     "path": "",
+     "why": "includes Amiga file managers"
+    }
+   ]
+  }
+ ]
+}

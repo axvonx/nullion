@@ -14,8 +14,8 @@ id: social-network · domain: everyday-computing · status: approved
 - Snapchat (auto)
 
 ## Works on my machine
-- The WELL | Whole Earth 'Lectronic Link
-  note: dial-up from Sausalito, 1985, still running and still paid. you own your own words, and this pick.
+- Google+ | G+
+  note: it had circles.
 
 ## Null pointer exception
 - Badoo (auto)
@@ -35,7 +35,6 @@ id: social-network · domain: everyday-computing · status: approved
 - Clubhouse | Clubhouse (app) | Clubhouse: Social audio (auto)
 - Weibo | Sina Weibo | Weibo.com (auto)
 - Orkut | Orkut.com (auto)
-- Google+ | G+ (auto)
 - Mastodon | Mastodon (social network) | Mastodon Social | Hometown | Mastodon Glitch Edition | Mastodon Glitch Edition (glitch-soc) (auto)
 - Vine | Vine (service) | Vine.co | Vine app (auto)
 - Last.fm | Audioscrobbler (auto)
@@ -63,7 +62,7 @@ id: social-network · domain: everyday-computing · status: approved
 - Farcaster (auto)
 - Blind (auto)
 - Grindr (auto)
-- Meetup (auto)
+- Meetup | Meetup.com (auto)
 - Ning (auto)
 - Periscope (auto)
 - StumbleUpon (auto)
@@ -95,11 +94,11 @@ id: social-network · domain: everyday-computing · status: approved
 - Gaia Online | Gaia (auto)
 - FetLife (auto)
 - Pixelfed (auto)
-- Wattpad (auto)
+- Wattpad | Watpad (auto)
 - Dreamwidth (auto)
 - OpenFeint (auto)
 - pixiv | ピクシブ (auto)
-- OkCupid (auto)
+- OkCupid | OKC (auto)
 - Tea (auto)
 - MOSH (auto)
 - Loops (auto)
@@ -126,7 +125,7 @@ id: social-network · domain: everyday-computing · status: approved
 - Blued (auto)
 - Cara (auto)
 - Pump.io | ActivityPump (auto)
-- Dubsmash (auto)
+- Dubsmash | Dubmash (auto)
 - Misskey (auto)
 - Rate Your Music | RYM (auto)
 - 500px (auto)
@@ -173,7 +172,7 @@ id: social-network · domain: everyday-computing · status: approved
 - NSosyal | Next Sosyal | NEXT TEKNOFEST Sosyal (auto)
 - Naymz | Visible.me (auto)
 - WhosHere (auto)
-- Whrrl (auto)
+- Whrrl | Whrrrl (auto)
 - Wall.fm (auto)
 - Zorpia (auto)
 - Lapse | Lapse (social network) (auto)
@@ -185,7 +184,7 @@ id: social-network · domain: everyday-computing · status: approved
 - Hyves (auto)
 - Ameba | Ameba (website) (auto)
 - Cloob (auto)
-- Imeem (auto)
+- Imeem | Imeme (auto)
 - Pownce (auto)
 - Nettby (auto)
 - Sonico.com | Sonico (auto)
@@ -332,7 +331,7 @@ id: social-network · domain: everyday-computing · status: approved
 - ScienceStage (auto)
 - Skoob (auto)
 - Students Circle Network (auto)
-- Tastebuds.fm (auto)
+- Tastebuds.fm | Tastebuds (auto)
 - TravBuddy | TravBuddy.com (auto)
 - Trombi | Trombi.com (auto)
 - WeOurFamily (auto)
@@ -461,7 +460,7 @@ id: social-network · domain: everyday-computing · status: approved
 - Twister (auto)
 - UpScrolled (auto)
 - VTime XR | VTime (auto)
-- WebChat Broadcasting System (auto)
+- WebChat Broadcasting System | WBS (auto)
 - Where I've Been (auto)
 - Woo Media (auto)
 - Woozworld (auto)
@@ -507,7 +506,7 @@ id: social-network · domain: everyday-computing · status: approved
 - Arto (auto)
 - Damus (auto)
 - DeadJournal (auto)
-- Firefish (auto)
+- Firefish | Calckey (auto)
 - Hubzilla (auto)
 - InsaneJournal (auto)
 - Post News (auto)
@@ -644,6 +643,7 @@ id: social-network · domain: everyday-computing · status: approved
 - Moj (auto)
 - Polyvore (auto)
 - PureVolume (auto)
+- The WELL | Whole Earth 'Lectronic Link (auto)
 
 ## Bit Flip
 - theglobe.com

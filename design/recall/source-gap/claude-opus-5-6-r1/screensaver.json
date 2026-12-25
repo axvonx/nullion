@@ -1,0 +1,599 @@
+{
+ "cid": "screensaver",
+ "model": "claude-opus-5-6",
+ "run": "r1",
+ "gaps": [
+  {
+   "kind": "After Dark and Berkeley Systems modules",
+   "why": "The sources list X11 hacks and savers with their own Wikipedia article, but 1990s commercial Mac/Windows modules only appear inside the article on their parent package.",
+   "answers": [
+    {
+     "name": "Bad Dog!",
+     "aliases": [
+      "Bad Dog",
+      "After Dark Bad Dog"
+     ]
+    },
+    {
+     "name": "Starry Night",
+     "aliases": [
+      "After Dark Starry Night"
+     ]
+    },
+    {
+     "name": "Fish World",
+     "aliases": [
+      "Fish",
+      "After Dark Fish"
+     ]
+    },
+    {
+     "name": "Hard Rain",
+     "aliases": [
+      "After Dark Hard Rain"
+     ]
+    },
+    {
+     "name": "Lunatic Fringe",
+     "aliases": [
+      "After Dark Lunatic Fringe"
+     ]
+    },
+    {
+     "name": "Mowin' Man",
+     "aliases": [
+      "Mowing Man",
+      "Mowin Man"
+     ]
+    },
+    {
+     "name": "Boris",
+     "aliases": [
+      "Boris the Cat",
+      "After Dark Boris"
+     ]
+    },
+    {
+     "name": "Daredevil Dan",
+     "aliases": [
+      "Dare Devil Dan"
+     ]
+    },
+    {
+     "name": "Rat Race",
+     "aliases": [
+      "After Dark Rat Race"
+     ]
+    },
+    {
+     "name": "Nocturnes",
+     "aliases": [
+      "After Dark Nocturnes"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/After_Dark_(software)",
+     "path": "",
+     "why": "names modules and editions"
+    },
+    {
+     "kind": "github",
+     "ref": "bryanbraun/after-dark-css",
+     "path": "README.md",
+     "why": "CSS recreations of After Dark modules"
+    }
+   ]
+  },
+  {
+   "kind": "Windows bundled and Microsoft Plus! savers",
+   "why": "The win32 tree is developer documentation, not an inventory of shipped .scr files, and most bundled savers have no Wikipedia article.",
+   "answers": [
+    {
+     "name": "3D Flower Box",
+     "aliases": [
+      "Flower Box",
+      "3D FlowerBox",
+      "ssflwbox"
+     ]
+    },
+    {
+     "name": "3D Flying Objects",
+     "aliases": [
+      "Flying Objects",
+      "ss3dfo"
+     ]
+    },
+    {
+     "name": "3D Text",
+     "aliases": [
+      "sstext3d",
+      "3D Text screensaver"
+     ]
+    },
+    {
+     "name": "Flying Windows",
+     "aliases": [
+      "Flying Windows screensaver"
+     ]
+    },
+    {
+     "name": "Curves and Colors",
+     "aliases": [
+      "Curves and Colours"
+     ]
+    },
+    {
+     "name": "Scrolling Marquee",
+     "aliases": [
+      "Marquee"
+     ]
+    },
+    {
+     "name": "Beziers",
+     "aliases": [
+      "Bezier",
+      "ssbezier"
+     ]
+    },
+    {
+     "name": "Windows Energy",
+     "aliases": [
+      "Energy"
+     ]
+    },
+    {
+     "name": "Ribbons",
+     "aliases": [
+      "Windows Ribbons"
+     ]
+    },
+    {
+     "name": "Bubbles",
+     "aliases": [
+      "Windows Bubbles"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Screensaver",
+     "path": "",
+     "why": "discusses Windows bundled savers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Microsoft_Plus!",
+     "path": "",
+     "why": "lists Plus! pack contents, including savers"
+    }
+   ]
+  },
+  {
+   "kind": "macOS bundled savers",
+   "why": "The xnu tree is only the kernel, while Apple's savers ship in the closed-source userland and rarely have their own articles.",
+   "answers": [
+    {
+     "name": "Arabesque",
+     "aliases": [
+      "macOS Arabesque"
+     ]
+    },
+    {
+     "name": "Drift",
+     "aliases": [
+      "macOS Drift"
+     ]
+    },
+    {
+     "name": "Shell",
+     "aliases": [
+      "macOS Shell screensaver"
+     ]
+    },
+    {
+     "name": "Word of the Day",
+     "aliases": [
+      "Word of the Day screensaver"
+     ]
+    },
+    {
+     "name": "Album Artwork",
+     "aliases": [
+      "iTunes Artwork"
+     ]
+    },
+    {
+     "name": "Message",
+     "aliases": [
+      "Computer Name"
+     ]
+    },
+    {
+     "name": "Hello",
+     "aliases": [
+      "macOS Hello"
+     ]
+    },
+    {
+     "name": "Ken Burns",
+     "aliases": [
+      "Ken Burns screensaver"
+     ]
+    },
+    {
+     "name": "Shifting Tiles",
+     "aliases": []
+    },
+    {
+     "name": "Photo Mobile",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://support.apple.com/guide/mac-help/use-a-screen-saver-mchl4b68853d/mac",
+     "path": "",
+     "why": "Apple's screen saver guide"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Screensaver",
+     "path": "",
+     "why": "covers macOS savers"
+    }
+   ]
+  },
+  {
+   "kind": "Modern independent macOS savers",
+   "why": "These are recent small GitHub or indie releases for a platform that the X11, Amiga and Wikipedia listings do not index.",
+   "answers": [
+    {
+     "name": "Aerial",
+     "aliases": [
+      "Aerial screensaver",
+      "Aerial for Mac"
+     ]
+    },
+    {
+     "name": "Fliqlo",
+     "aliases": [
+      "Fliqlo flip clock"
+     ]
+    },
+    {
+     "name": "Brooklyn",
+     "aliases": [
+      "Brooklyn screensaver"
+     ]
+    },
+    {
+     "name": "Padbury Clock",
+     "aliases": [
+      "Padbury"
+     ]
+    },
+    {
+     "name": "Grid Clock",
+     "aliases": [
+      "GridClock"
+     ]
+    },
+    {
+     "name": "WebViewScreenSaver",
+     "aliases": [
+      "WebView Screen Saver"
+     ]
+    },
+    {
+     "name": "SaveHollywood",
+     "aliases": [
+      "Save Hollywood"
+     ]
+    },
+    {
+     "name": "Predator",
+     "aliases": [
+      "Predator clock"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "agarrharr/awesome-macos-screensavers",
+     "path": "",
+     "why": "curated list of macOS savers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/screensaver",
+     "path": "",
+     "why": "GitHub projects tagged screensaver"
+    }
+   ]
+  },
+  {
+   "kind": "Really Slick Screensavers and the rss-glx port",
+   "why": "This OpenGL collection for Windows, later ported to Linux, is separate from XScreenSaver, so its modules are absent from hacks/config.",
+   "answers": [
+    {
+     "name": "Euphoria",
+     "aliases": [
+      "Really Slick Euphoria"
+     ]
+    },
+    {
+     "name": "Skyrocket",
+     "aliases": [
+      "Sky Rocket"
+     ]
+    },
+    {
+     "name": "Solar Winds",
+     "aliases": [
+      "SolarWinds"
+     ]
+    },
+    {
+     "name": "Helios",
+     "aliases": [
+      "Really Slick Helios"
+     ]
+    },
+    {
+     "name": "Hyperspace",
+     "aliases": [
+      "Really Slick Hyperspace"
+     ]
+    },
+    {
+     "name": "Field Lines",
+     "aliases": [
+      "Fieldlines"
+     ]
+    },
+    {
+     "name": "Flocks",
+     "aliases": [
+      "Really Slick Flocks"
+     ]
+    },
+    {
+     "name": "Flux",
+     "aliases": [
+      "Really Slick Flux"
+     ]
+    },
+    {
+     "name": "Cyclone",
+     "aliases": [
+      "Really Slick Cyclone"
+     ]
+    },
+    {
+     "name": "Microcosm",
+     "aliases": [
+      "Really Slick Microcosm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "http://www.reallyslick.com/screensavers/",
+     "path": "",
+     "why": "author's own list of the collection"
+    },
+    {
+     "kind": "url",
+     "ref": "https://rss-glx.sourceforge.net/",
+     "path": "",
+     "why": "Linux port's list of savers"
+    }
+   ]
+  },
+  {
+   "kind": "TV, streaming-box and mobile ambient savers",
+   "why": "The sources cover desktop systems, while these are recent proprietary device features usually described only inside product pages.",
+   "answers": [
+    {
+     "name": "Roku City",
+     "aliases": [
+      "Roku City screensaver"
+     ]
+    },
+    {
+     "name": "Apple TV Aerial",
+     "aliases": [
+      "Aerial",
+      "Apple TV Aerial screensavers"
+     ]
+    },
+    {
+     "name": "Chromecast Ambient Mode",
+     "aliases": [
+      "Ambient Mode",
+      "Chromecast Backdrop",
+      "Backdrop"
+     ]
+    },
+    {
+     "name": "Photo Table",
+     "aliases": [
+      "PhotoTable",
+      "Android Photo Table"
+     ]
+    },
+    {
+     "name": "Photo Frame",
+     "aliases": [
+      "Android Photo Frame"
+     ]
+    },
+    {
+     "name": "Colors",
+     "aliases": [
+      "Android Colors",
+      "Colors Daydream"
+     ]
+    },
+    {
+     "name": "BeanFlinger",
+     "aliases": [
+      "Bean Flinger",
+      "Jelly Bean Daydream"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://android.googlesource.com/platform/packages/screensavers/",
+     "path": "",
+     "why": "AOSP directory of built-in savers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Roku_City",
+     "path": "",
+     "why": "article on the Roku saver"
+    }
+   ]
+  },
+  {
+   "kind": "KDE and GNOME native savers",
+   "why": "The only X11 collection harvested is XScreenSaver, so savers written for the desktop environments' own packages are missed.",
+   "answers": [
+    {
+     "name": "KPendulum",
+     "aliases": [
+      "Pendulum"
+     ]
+    },
+    {
+     "name": "KRotation",
+     "aliases": [
+      "Rotation"
+     ]
+    },
+    {
+     "name": "Asciiquarium",
+     "aliases": [
+      "KDE Asciiquarium"
+     ]
+    },
+    {
+     "name": "Gravity",
+     "aliases": [
+      "KDE Gravity"
+     ]
+    },
+    {
+     "name": "Fountain",
+     "aliases": [
+      "Particle Fountain"
+     ]
+    },
+    {
+     "name": "Lorenz",
+     "aliases": [
+      "Lorenz Attractor"
+     ]
+    },
+    {
+     "name": "Floating Feet",
+     "aliases": [
+      "Floating GNOME",
+      "GNOME Feet"
+     ]
+    },
+    {
+     "name": "Cosmos",
+     "aliases": [
+      "GNOME Cosmos"
+     ]
+    },
+    {
+     "name": "Pop art squares",
+     "aliases": [
+      "Popsquares"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "KDE/kdeartwork",
+     "path": "kscreensaver",
+     "why": "KDE artwork saver sources"
+    },
+    {
+     "kind": "github",
+     "ref": "GNOME/gnome-screensaver",
+     "path": "savers",
+     "why": "GNOME native saver sources"
+    }
+   ]
+  },
+  {
+   "kind": "Commercial, licensed and distributed-computing savers",
+   "why": "These standalone products are often filed under their franchise, vendor or research project, not under the screensaver category.",
+   "answers": [
+    {
+     "name": "Marine Aquarium",
+     "aliases": [
+      "SereneScreen Marine Aquarium",
+      "SereneScreen"
+     ]
+    },
+    {
+     "name": "Dream Aquarium",
+     "aliases": []
+    },
+    {
+     "name": "Star Trek: The Screen Saver",
+     "aliases": [
+      "Star Trek Screen Saver"
+     ]
+    },
+    {
+     "name": "Star Wars Screen Entertainment",
+     "aliases": []
+    },
+    {
+     "name": "Opus 'n Bill Brain Saver",
+     "aliases": [
+      "Opus n Bill",
+      "Opus 'n Bill"
+     ]
+    },
+    {
+     "name": "SETI@home",
+     "aliases": [
+      "SETI at home",
+      "SETI@home screensaver"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Screensaver",
+     "path": "",
+     "why": "names notable standalone savers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Berkeley_Systems",
+     "path": "",
+     "why": "publisher's licensed saver titles"
+    }
+   ]
+  }
+ ]
+}
