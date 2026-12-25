@@ -13,6 +13,7 @@ player-facing release notes, when they exist, live in `writing/`.
 - Closing the reveal no longer flashes a square of the shaft you just left. (patch)
 - The world is drawn in finer pixels on most laptop and desktop screens; phones are unchanged. (patch)
 - Memory leak, Race condition and Heisenbug copy and shake the 3D rooms' own props again, instead of random squares of the picture. (patch)
+- The rooms' colours, glow and outlines are worked out by the graphics chip instead of the page, so they take a fraction of the time they did (all rooms but Ring −2). (patch)
 
 ## 0.29.0-alpha — 2026-12-25
 

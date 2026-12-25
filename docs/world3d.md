@@ -34,6 +34,10 @@ Endless and True Endless still use the drawn 2D world (`docs/world.md`), which o
   there (owner, 2026-12-25). `dive.test.ts` pins this from every depth for every tier.
 - **The camera never waits** for a stopped clock (Ring −2's, or a reaction's): a fall that stopped would leave two rooms
   half dissolved.
+- **The finish** (grade, glow, outline) runs on the graphics chip (`setFinish` in the workshop's `three/kit.js`, `chipFinish` in
+  `page.js`). The JavaScript one stays as the reference and still finishes a room's first pictures, which is how the scene's
+  colours are learned, and all of Ring −2, which paints its light shafts on the finished frame. After a change to either, run
+  `dive/finishcheck.mjs`: it compares the two.
 - **Upright phones** have their own shot of each room; the picture fills 74 % of the height and fades behind the answer box (the first screen has no box there: its floor goes on to the edge).
 - **Reduced motion** cuts straight to the new depth.
 
