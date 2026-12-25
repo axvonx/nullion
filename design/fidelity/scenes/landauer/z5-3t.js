@@ -112,10 +112,10 @@ function world(P, room, now) {
   const key = JSON.stringify(P); if (worlds.has(key)) return worlds.get(key);
   const G = L.frameOf(P), scene = new THREE.Scene(), anim = [], M = (band, colour, o) => mat(PAL.band(band), colour, o), holes = {}; scene.add(waterDome());
   // the hole has a size of its own (`now`), apart from the lens: so it can come nearer while what stands on the rock stays as large as it is. One for each picture, wide and phone; `mid` is how far it stands higher on the phone
-  const hole = () => { const n = now(), h = (holes[n.at] ??= { key: null }); if (h.key !== n.R + ' ' + !!n.rays) { const was = h.sheet; h.key = n.R + ' ' + !!n.rays; h.G = L.frameOf({ ...P, R: n.R }); h.sheet = holeSheet(h.G, G.f, n.rays?.(h.G)); h.sheet.mesh.position.y = (n.up * (L.D + 8)) / G.f;
+  const hole = () => { const n = now(), h = (holes[n.at] ??= { key: null }); if (h.key !== n.R + ' ' + !!n.rays) { const was = h.sheet; h.key = n.R + ' ' + !!n.rays; h.G = L.frameOf({ ...P, R: n.R }); h.sheet = holeSheet(h.G, G.f, n.rays?.(h.G));
       if (was) { scene.remove(was.mesh); was.mesh.geometry.dispose(); for (const u of ['tA', 'tB', 'tP']) was.m.uniforms[u].value.dispose(); was.m.dispose(); } // after the new one is there, so that its shader is kept
       scene.add(h.sheet.mesh); }
-    for (const q of Object.values(holes)) if (q.sheet) q.sheet.mesh.visible = q === h; h.up = n.up; return h; };
+    for (const q of Object.values(holes)) if (q.sheet) q.sheet.mesh.visible = q === h; h.sheet.mesh.position.y = (n.up * (L.D + 8)) / G.f; h.up = n.up; return h; };
   let H0 = null; anim.push((t) => { H0 = hole(); H0.sheet.m.uniforms.ph.value = L.SPIN * t; });
   const pl = (q, i, sh) => { const l = new THREE.PointLight(0xffb070, i, 0, 1); l.position.copy(V(...q)); if (sh) { l.castShadow = true; l.shadow.mapSize.set(512, 512); l.shadow.bias = -0.002; } scene.add(l); }; // the disk lights what there is: its beamed left (the key), its dim right, its front
   pl(G.onDisk(4.6, Math.PI, 0.2), 26, true); pl(G.onDisk(4.6, 0, 0.2), 7, false); pl(G.onDisk(5.5, Math.PI / 2, 0.2), 9, false); scene.add(new THREE.HemisphereLight(0x2a5c9a, 0x1a0c10, 0.38));
@@ -130,19 +130,19 @@ function world(P, room, now) {
   }
   const cam = K.pinhole(new THREE.PerspectiveCamera(), { vx: G.cx, vy: G.cy, f: G.f, eye: 0, ex: 0, near: 0.5, far: 400 }), w = { scene, cam, update: (t, m) => { for (const a of anim) a(t, m); } }; worlds.set(key, w); return w;
 }
-/** One version: its shot (e: how far above the disk the eye is, R: the shadow's radius in pixels, cy: its middle; and its room; `near`: how large the hole itself is, when not as the lens has it. */
-function version(id, { shot, near, room, name, card, takes, landed, pickWhy }) {
+/** One version: its shot (e: how far above the disk the eye is, R: the shadow's radius in pixels, cy: its middle; and its room; `near`: how large the hole itself is, when not as the lens has it; `low`: how many pixels lower it hangs than the shot has it, in the wide picture and in the phone's. */
+function version(id, { shot, near, low = { wide: 0, phone: 0 }, room, name, card, takes, landed, pickWhy }) {
   const P0 = { cx: 150, roll: 0, ...shot }, G = L.frameOf(P0), size = { wide: near ?? P0.R, phone: near ?? P0.R }, by = (x) => (typeof x === 'function' ? x : () => x); let quick = null;
-  const now = () => { const at = globalThis.SP_PHONE ? 'phone' : 'wide'; return { at, R: size[at], up: at === 'phone' && room.up ? room.up(size.phone) : 0, rays: quick }; };
+  const now = () => { const at = globalThis.SP_PHONE ? 'phone' : 'wide'; return { at, R: size[at], up: (at === 'phone' && room.up ? room.up(size.phone) : 0) - low[at], rays: quick }; };
   room = { ...room, demon: ((d) => () => ({ ...d(now().R), up: now().up }))(by(room.demon)), bit: by(room.bit) };
   const paint = (img, fl, P, t, mask) => { const w = world(P, room, now), m = fl.motion !== false; w.update(m ? t : 0, m); if (window.SP_MODE === 'props') P3.furnish(id, w.scene, w.cam, m ? t : 0, { K, PAL, R }); return K.frame(w.scene, w.cam, img, { fl, pal: PAL, mask, spread: 0.06, grain: 0.008, edge: 0.25, crease: 0.12, ao: 0.3 }); };
   SCENES[id] = { title: `Landauer limit: ${name}`, name, card, layer: 'landauer', mode: 'abyss-hot', ramps: (({ critter, ...set }) => set)(R), s2: { default: 0.8 }, takes, landed, thumbs: [{ label: name, ...P0 }], pick: 0, pickWhy,
     titles: [{ id: 'none', name: 'No name', how: 'The room carries no name (owner, 2026-12-25: "remove the title from this one").', rec: true, why: 'The owner asked for it twice.' }],
     room: { ...room, G, at: (x, z = (room.rock?.z ?? 20) + 0.7) => [((x - G.cx) * z) / G.f, ((G.cy - room.rock.y) * (room.rock.z ?? 20)) / G.f, z] },
-    render: (F, fl, P) => ({ L: { amb: 0.1, key: { dir: [0, 1, 0], i: 0 }, points: [], haze: { pos: 0, amt: 0 } }, notes: [], keepOut: P.bit === 0 ? [] : [{ x: room.bit(size.wide)[0] - 28, y: 0, w: 56, h: room.bit(size.wide)[1] + 28 }] }),
+    render: (F, fl, P) => ({ L: { amb: 0.1, key: { dir: [0, 1, 0], i: 0 }, points: [], haze: { pos: 0, amt: 0 } }, notes: [], keepOut: P.bit === 0 ? [] : [{ x: room.bit(size.wide)[0] - 28, y: 0, w: 56, h: room.bit(size.wide)[1] + low.wide + 28 }] }),
     postSnap(img, fl, P, t, ex) { paint(img, fl, P, t, ex?.propMask); }, paint,
     /** How near the hole is: its shadow's radius in pixels, for the wide picture and the phone's. `drag`: read off one large cast instead of cast anew (landauer-near.html, while the slider moves). */
-    near(wide, phone = wide, drag = false) { Object.assign(size, { wide, phone }); if (drag) { if (!BIG) { const g = L.frameOf({ ...P0, R: 80, cx: 300 }); BIG = [cast(g, 600), g]; } quick = (g) => resized(BIG[0], BIG[1], g); } else quick = null; } };
+    near(wide, phone = wide, drag = false, lower = low) { Object.assign(size, { wide, phone }); low = { ...lower }; if (drag) { if (!BIG) { const g = L.frameOf({ ...P0, R: 80, cx: 300 }); BIG = [cast(g, 600), g]; } quick = (g) => resized(BIG[0], BIG[1], g); } else quick = null; } };
 }
 const LIB = { version, rock };
 const HOLE = { id: 'M1', name: 'The shadow is the picture', area: 'form', refs: ['r1', 'r2'], seen: 'In r1 the dark inside the ring is a third of the whole ring\u2019s width and nothing stands in it; in r2 one ring round one black disc is all there is.', rule: 'The black inside is the largest quiet shape, and nothing big may stand before it.' };
