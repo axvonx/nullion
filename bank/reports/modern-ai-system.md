@@ -304,3 +304,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): PanGu-Σ -> Huawei PanGu.
 - Rejected to design/inbox-rejected/modern-ai-system.md: 0.
 - Left for you in the Inbox: 13 (13 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 12:12 UTC (Sonnet; its 25 unsure to Opus, which answered 24; precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.))
+
+- Accepted into their suggested tiers as (auto), no source names them (20): DuerOS, Pluribus, YOLO, CLIP, AIVA, Apple Intelligence, Cepheus, ChatGPT Atlas, Claude Code, Cursor, DeepFace, DeepStack, EfficientNet, FaceApp, Inception, MobileNet, Nano Banana, Prisma, Seedance, Tabnine.
+- Folded into an existing answer as an alias (3): RoBERTa -> BERT, Meena -> LaMDA, Rinna -> Xiaoice.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/modern-ai-system.md: 21.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

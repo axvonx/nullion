@@ -7,6 +7,168 @@
    "when": "2026-12-06"
   }
  ],
+ "Array.of": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ArrayBuffer.isView": [
+  {
+   "source": "github:tc39/ecma262 spec.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called isView",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ArrayBuffer.prototype.resize": [
+  {
+   "source": "github:tc39/ecma262 spec.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called resize",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ArrayBuffer.prototype.transfer": [
+  {
+   "source": "github:tc39/ecma262 spec.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called transfer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "BigInt64Array": [
+  {
+   "source": "github:tc39/test262 test/built-ins/TypedArrayConstructors",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DataView.prototype.getBigInt64": [
+  {
+   "source": "github:tc39/ecma262 spec.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called getBigInt64",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DataView.prototype.getFloat32": [
+  {
+   "source": "github:tc39/ecma262 spec.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called getFloat32",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DataView.prototype.getInt8": [
+  {
+   "source": "github:tc39/ecma262 spec.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called getInt8",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DataView.prototype.getUint8": [
+  {
+   "source": "github:tc39/ecma262 spec.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called getUint8",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DataView.prototype.setFloat64": [
+  {
+   "source": "github:tc39/ecma262 spec.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called setFloat64",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DataView.prototype.setUint16": [
+  {
+   "source": "github:tc39/ecma262 spec.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called setUint16",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Date.now": [
+  {
+   "source": "github:tc39/ecma262 spec.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Date.prototype.setYear": [
   {
    "source": "model memory",
@@ -23,12 +185,344 @@
    "when": "2026-12-06"
   }
  ],
+ "Error.isError": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "FinalizationRegistry.prototype.register": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called FinalizationRegistry.prototype.register",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "FinalizationRegistry.prototype.unregister": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called FinalizationRegistry.prototype.unregister",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Float32Array": [
+  {
+   "source": "github:tc39/test262 test/built-ins/TypedArrayConstructors",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Float64Array": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Function.prototype.bind": [
+  {
+   "source": "github:tc39/ecma262 spec.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called bind",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Function.prototype.call": [
+  {
+   "source": "github:tc39/ecma262 spec.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called call",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Generator.prototype.next": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called next",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Generator.prototype.return": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Generator.prototype.throw": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Int8Array": [
+  {
+   "source": "github:tc39/test262 test/built-ins/TypedArrayConstructors",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Intl.Collator.supportedLocalesOf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Intl.DateTimeFormat.prototype.formatRange": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called formatRange",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Intl.DateTimeFormat.prototype.formatRangeToParts": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called formatRangeToParts",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Intl.DateTimeFormat.prototype.formatToParts": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called formatToParts",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Intl.DateTimeFormat.prototype.resolvedOptions": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called resolvedOptions",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Intl.DateTimeFormat.supportedLocalesOf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called supportedLocalesOf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Intl.Locale.prototype.maximize": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called maximize",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Intl.Locale.prototype.minimize": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called minimize",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Intl.PluralRules.prototype.selectRange": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called selectRange",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Intl.Segmenter.prototype.segment": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called segment",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Intl.getCanonicalLocales": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called getCanonicalLocales",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Intl.supportedValuesOf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called supportedValuesOf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Iterator.from": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Iterator.prototype.drop": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called drop",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:tc39/test262 test/built-ins/Iterator/prototype",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Drop (company)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Iterator.prototype.drop",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://github.com/tc39/test262/test/built-ins/Iterator/prototype",
+   "text": "drop",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Iterator.prototype.flatMap": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Iterator.prototype.forEach": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Iterator.prototype.reduce": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Iterator.prototype.take": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called take",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Iterator.prototype.toArray": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called toArray",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "JSON.rawJSON": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called rawJSON",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Map.groupBy": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Map.prototype.forEach": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Number.EPSILON": [
+  {
+   "source": "github:tc39/ecma262 spec.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called EPSILON",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Number.MAX_SAFE_INTEGER": [
+  {
+   "source": "github:tc39/ecma262 spec.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MAX_SAFE_INTEGER",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Number.isInteger": [
@@ -39,6 +533,42 @@
    "when": "2026-12-06"
   }
  ],
+ "Number.isSafeInteger": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called isSafeInteger",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Number.prototype.toFixed": [
+  {
+   "source": "github:tc39/ecma262 spec.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called toFixed",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Number.prototype.toPrecision": [
+  {
+   "source": "github:tc39/ecma262 spec.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called toPrecision",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Object.prototype.__defineGetter__": [
   {
    "source": "model memory",
@@ -47,12 +577,204 @@
    "when": "2026-12-06"
   }
  ],
+ "Object.prototype.__defineSetter__": [
+  {
+   "source": "github:tc39/ecma262 spec.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called __defineSetter__",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Object.prototype.__lookupGetter__": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Object.prototype.__lookupSetter__": [
+  {
+   "source": "github:tc39/ecma262 spec.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called __lookupSetter__",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Object.prototype.hasOwnProperty": [
+  {
+   "source": "github:tc39/ecma262 spec.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called hasOwnProperty",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Object.prototype.isPrototypeOf": [
+  {
+   "source": "github:tc39/ecma262 spec.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called isPrototypeOf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Object.prototype.propertyIsEnumerable": [
+  {
+   "source": "github:tc39/test262 test/built-ins/Object/prototype",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Object.prototype.propertyIsEnumerable",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Promise.prototype.finally": [
+  {
+   "source": "github:tc39/ecma262 spec.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called finally",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Promise.prototype.finally",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Promise.prototype.then": [
+  {
+   "source": "github:tc39/ecma262 spec.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called then",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "RegExp.escape": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "RegExp.prototype.compile": [
+  {
+   "source": "github:tc39/ecma262 spec.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called compile",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:tc39/test262 test/annexB/built-ins/RegExp/prototype",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called RegExp.prototype.compile",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "RegExp.prototype.exec": [
+  {
+   "source": "github:tc39/ecma262 spec.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called exec",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called RegExp.prototype.exec",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SharedArrayBuffer.prototype.grow": [
+  {
+   "source": "github:tc39/ecma262 spec.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called grow",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "String.fromCharCode": [
+  {
+   "source": "github:tc39/ecma262 spec.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called fromCharCode",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "String.raw": [
@@ -71,12 +793,98 @@
    "when": "2026-12-06"
   }
  ],
+ "Symbol.dispose": [
+  {
+   "source": "https://github.com/tc39/test262/test/built-ins/Iterator/prototype",
+   "text": "Symbol.dispose",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Symbol.for": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Symbol.hasInstance": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called @@hasInstance",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Symbol.isConcatSpreadable": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called @@isConcatSpreadable",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Symbol.keyFor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called keyFor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Uint8Array.fromBase64": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called fromBase64",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Uint8Array.fromHex": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called fromHex",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Uint8Array.prototype.toBase64": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Uint8Array.prototype.toBase64",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Uint8ClampedArray": [
+  {
+   "source": "github:tc39/test262 test/built-ins/TypedArrayConstructors",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "__proto__": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "deref": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called WeakRef.prototype.deref",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ]
 }

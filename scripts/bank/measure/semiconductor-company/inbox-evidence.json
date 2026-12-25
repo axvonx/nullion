@@ -15,12 +15,92 @@
    "when": "2026-12-06"
   }
  ],
+ "Ambiq": [
+  {
+   "source": "github:zephyrproject-rtos/zephyr dts/bindings/vendor-prefixes.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Ambiq Micro",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Andes Technology": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Anlogic": [
+  {
+   "source": "github:trabucayre/openFPGALoader doc/FPGAs.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Anlogic Infotech",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Artery Technology": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called AT32, Artery, ArteryTek",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Asahi Kasei Microdevices": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called AKM, AsahiKASEI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Axelera AI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Axelera",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Bosch Sensortec": [
+  {
+   "source": "github:torvalds/linux Documentation/devicetree/bindings/vendor-prefixes.yaml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Bosch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Bouffalo Lab": [
+  {
+   "source": "github:zephyrproject-rtos/zephyr dts/bindings/vendor-prefixes.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Bouffalo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "CEITEC": [
@@ -38,6 +118,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Cambricon": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cambricon Technologies",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Canaan": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Canaan Creative, Kendryte",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Cixtech": [
   {
    "source": "batch-00.txt line 19",
@@ -45,6 +141,74 @@
    "under": "torvalds/linux/arch/arm64/boot/dts (dir names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Cologne Chip": [
+  {
+   "source": "github:trabucayre/openFPGALoader doc/FPGAs.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Field-programmable_gate_array",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cologne Chip AG",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Credo": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Credo Semiconductor, Credo Technology",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ELAN Microelectronics": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ELAN, EMC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ESS Technology": [
+  {
+   "source": "github:torvalds/linux Documentation/devicetree/bindings/vendor-prefixes.yaml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:torvalds/linux sound/soc/codecs/Kconfig",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:ESS Technology",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ESS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Efficient Power Conversion (EPC)": [
@@ -55,12 +219,196 @@
    "when": "2026-12-06"
   }
  ],
+ "Efinix": [
+  {
+   "source": "github:trabucayre/openFPGALoader doc/FPGAs.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Field-programmable_gate_array",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Etched": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Etched.ai",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "FTDI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Future Technology Devices International",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Frontgrade Gaisler": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cobham Gaisler, Gaisler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Fuji Electric": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "GalaxyCore": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Geehy Semiconductor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Geehy",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Genesys Logic": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "GigaDevice": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Goodix": [
+  {
+   "source": "github:torvalds/linux Documentation/devicetree/bindings/vendor-prefixes.yaml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Goodix Technology",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Gowin Semiconductor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GOWIN, Gowin",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "GreenArrays": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GreenArrays Inc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "HDSC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Huada Semiconductor, Xiaohua Semiconductor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Hailo": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/AI_accelerator",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Hailo Technologies",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "InvenSense": [
+  {
+   "source": "github:torvalds/linux Documentation/devicetree/bindings/vendor-prefixes.yaml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:InvenSense",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called TDK InvenSense",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Littelfuse": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Littelfuse Inc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Loongson": [
+  {
+   "source": "github:zephyrproject-rtos/zephyr dts/bindings/vendor-prefixes.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Loongson",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Loongson Technology",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "MACOM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called M/A-COM, MACOM Technology Solutions",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "MCube": [
@@ -72,6 +420,20 @@
    "when": "2026-12-06"
   }
  ],
+ "MEMSIC": [
+  {
+   "source": "github:torvalds/linux Documentation/devicetree/bindings/vendor-prefixes.yaml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Memsic Inc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Melexis": [
   {
    "source": "model memory",
@@ -80,12 +442,74 @@
    "when": "2026-12-06"
   }
  ],
+ "MindMotion": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called MindMotion Microelectronics",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Mitsubishi Electric": [
+  {
+   "source": "wiki:Mitsubishi Electric",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Monolithic Power Systems": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Moore Threads": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NanoXplore": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Nations Technologies": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Nations",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Navitas Semiconductor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Navitas",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Nisshinbo Micro Devices": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called NJR, New Japan Radio, Nisshinbo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Novatek Microelectronics": [
@@ -113,6 +537,104 @@
    "when": "2026-12-06"
   }
  ],
+ "Parallax": [
+  {
+   "source": "github:zephyrproject-rtos/zephyr dts/bindings/vendor-prefixes.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Parallax",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Parallax Inc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "PixArt Imaging": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PixArt",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Power Integrations": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PI, POWI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Prolific": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Prolific Technology",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Puya Semiconductor": [
+  {
+   "source": "github:zephyrproject-rtos/zephyr dts/bindings/vendor-prefixes.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Puya",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "QuickLogic": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Field-programmable_gate_array",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Richtek": [
+  {
+   "source": "github:torvalds/linux Documentation/devicetree/bindings/vendor-prefixes.yaml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:torvalds/linux drivers/regulator/Kconfig",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Richtek Technology",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "SJ Semiconductor": [
   {
    "source": "batch-00.txt line 334",
@@ -120,6 +642,20 @@
    "under": "Wikipedia Category:Foundry semiconductor companies (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SambaNova": [
+  {
+   "source": "wiki:SambaNova",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SambaNova Systems",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Sandisk": [
@@ -138,12 +674,34 @@
    "when": "2026-12-06"
   }
  ],
+ "Sensirion": [
+  {
+   "source": "github:torvalds/linux Documentation/devicetree/bindings/vendor-prefixes.yaml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Shindengen Electric": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Silergy": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Silergy Corp",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Silicon Motion": [
@@ -162,12 +720,64 @@
    "when": "2026-12-06"
   }
  ],
+ "SpacemiT": [
+  {
+   "source": "wiki:SpacemiT",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "StarFive": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called StarFive Technology",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "T-Head": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Pingtouge, T-Head Semiconductor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Telink": [
+  {
+   "source": "github:zephyrproject-rtos/zephyr dts/bindings/vendor-prefixes.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Telink Semiconductor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Tenstorrent": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "VIA Labs": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called VLI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Visera Technologies": [
@@ -177,6 +787,42 @@
    "under": "Wikipedia page: List of semiconductor fabrication plants (list entries)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "WCH": [
+  {
+   "source": "github:zephyrproject-rtos/zephyr dts/bindings/vendor-prefixes.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Nanjing Qinheng, Nanjing Qinheng Microelectronics, Qinheng, WinChipHead",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Western Design Center": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_common_microcontrollers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called The Western Design Center, WDC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "d-Matrix": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called dMatrix",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ]
 }

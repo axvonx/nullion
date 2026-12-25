@@ -1,0 +1,806 @@
+{
+ "Makefile": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "reject",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Source-tree build file in those listings, not an /etc file."
+  }
+ ],
+ "SuSE-release": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Historical SUSE release identification file."
+  }
+ ],
+ "acct": [
+  {
+   "first_why": "BSD acct lives under /var; Solaris has an /etc/acct directory.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Solaris ships top-level /etc/acct directory (holidays file) with core accounting package."
+  }
+ ],
+ "adduser.conf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Debian base adduser configuration."
+  }
+ ],
+ "afpovertcp": [
+  {
+   "first_why": "macOS file is afpovertcp.cfg; bare name is doubtful.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "reject",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "the precision check: The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name."
+  }
+ ],
+ "alpine-release": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Alpine version file from the base system."
+  }
+ ],
+ "alternatives": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Top-level directory for the alternatives system."
+  }
+ ],
+ "apk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Alpine package manager's top-level directory."
+  }
+ ],
+ "apt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "APT's top-level configuration directory."
+  }
+ ],
+ "arch-release": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Arch Linux identification file."
+  }
+ ],
+ "asl.conf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Apple System Log configuration in macOS."
+  }
+ ],
+ "auto_home": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Automounter home map on macOS and Solaris."
+  }
+ ],
+ "autofs.conf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Top-level autofs configuration on Linux and macOS."
+  }
+ ],
+ "bashrc_Apple_Terminal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Shipped by macOS for Terminal's bash sessions."
+  }
+ ],
+ "ca-certificates.conf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Configuration from the ca-certificates core package."
+  }
+ ],
+ "centos-release": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "CentOS release identification file."
+  }
+ ],
+ "debconf.conf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Debconf's main configuration on Debian."
+  }
+ ],
+ "defaultrouter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Solaris default gateway file."
+  }
+ ],
+ "deluser.conf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Debian base deluser configuration."
+  }
+ ],
+ "devd.conf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "FreeBSD devd daemon configuration."
+  }
+ ],
+ "devfs.conf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "FreeBSD base devfs settings file."
+  }
+ ],
+ "devfs.rules": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "FreeBSD devfs ruleset file in /etc."
+  }
+ ],
+ "dnf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "DNF's top-level configuration directory."
+  }
+ ],
+ "doas.conf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "OpenBSD base system doas configuration."
+  }
+ ],
+ "dpkg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "dpkg's top-level configuration directory."
+  }
+ ],
+ "driver_aliases": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Solaris driver alias table."
+  }
+ ],
+ "dumpadm.conf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Solaris crash dump configuration."
+  }
+ ],
+ "env.d": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Gentoo base system environment directory."
+  }
+ ],
+ "fbtab": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "BSD login device permission table."
+  }
+ ],
+ "fedora-release": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Fedora release identification file."
+  }
+ ],
+ "freebsd-update.conf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "FreeBSD base update tool configuration."
+  }
+ ],
+ "gai.conf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "glibc address selection configuration."
+  }
+ ],
+ "gentoo-release": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Gentoo release identification file."
+  }
+ ],
+ "hesiod.conf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "FreeBSD base system's /etc/hesiod.conf configures Hesiod lookups."
+  }
+ ],
+ "hosts.lpd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "/etc/hosts.lpd lists hosts allowed to use the BSD lpd spooler."
+  }
+ ],
+ "jail.conf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "FreeBSD base jail configuration."
+  }
+ ],
+ "kcpassword": [
+  {
+   "first_why": "macOS auto-login password file; generated only when enabled.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Real macOS base-system file /etc/kcpassword, conventional name, top-level; used by loginwindow auto-login."
+  }
+ ],
+ "launchd.conf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Historical macOS launchd configuration file."
+  }
+ ],
+ "ld.so.preload": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Dynamic linker preload list."
+  }
+ ],
+ "libmap.conf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "/etc/libmap.conf configures FreeBSD's runtime linker library mapping."
+  }
+ ],
+ "login.access": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "BSD and shadow login access control table, top-level."
+  }
+ ],
+ "lvmtab": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "LVM volume group table on HP-UX and old Linux."
+  }
+ ],
+ "mac.conf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "FreeBSD mandatory access control label configuration."
+  }
+ ],
+ "machine-info": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "systemd machine metadata file."
+  }
+ ],
+ "mailname": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Debian's conventional system mail name file."
+  }
+ ],
+ "make.conf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "/etc/make.conf is the standard BSD system-wide build configuration."
+  }
+ ],
+ "makepkg.conf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Configuration from Arch's core pacman package."
+  }
+ ],
+ "manpaths": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "macOS base file /etc/manpaths, read by path_helper."
+  }
+ ],
+ "manpaths.d": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "macOS top-level directory /etc/manpaths.d."
+  }
+ ],
+ "minor_perm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Solaris device permission file /etc/minor_perm."
+  }
+ ],
+ "mkinitcpio.conf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Arch core initramfs configuration file."
+  }
+ ],
+ "mnttab": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Solaris and System V mounted filesystem table."
+  }
+ ],
+ "mount.conf": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "reject",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "mount.conf(5) describes the root-mount file /.mount.conf, not an /etc file."
+  }
+ ],
+ "name_to_major": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Solaris driver major number table."
+  }
+ ],
+ "nodename": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Solaris hostname file /etc/nodename."
+  }
+ ],
+ "nologin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Standard file whose presence blocks non-root logins."
+  }
+ ],
+ "nsmb.conf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "BSD and macOS SMB client configuration."
+  }
+ ],
+ "objrepos": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "AIX ODM database directory in /etc."
+  }
+ ],
+ "pacman.conf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Arch core package manager configuration."
+  }
+ ],
+ "pacman.d": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Arch top-level directory holding pacman mirrorlist."
+  }
+ ],
+ "path_to_inst": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Solaris device instance mapping file."
+  }
+ ],
+ "paths": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "macOS base file /etc/paths."
+  }
+ ],
+ "paths.d": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "macOS top-level directory /etc/paths.d."
+  }
+ ],
+ "pf.os": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "/etc/pf.os is the base-system OS fingerprint database for pf."
+  }
+ ],
+ "portage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Gentoo base package manager configuration directory."
+  }
+ ],
+ "portsnap.conf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "FreeBSD base system portsnap configuration."
+  }
+ ],
+ "qconfig": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "AIX queueing system configuration file."
+  }
+ ],
+ "rc.tcpip": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "AIX TCP/IP startup script in /etc."
+  }
+ ],
+ "rctl.conf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "/etc/rctl.conf holds FreeBSD resource limit rules."
+  }
+ ],
+ "regdomain.xml": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "FreeBSD wireless regulatory domain database."
+  }
+ ],
+ "request-key.conf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "keyutils configuration for kernel key requests."
+  }
+ ],
+ "resolver": [
+  {
+   "first_why": "macOS uses /etc/resolver/ directory, but FreeBSD's resolver(5) documents resolv.conf.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "macOS top-level /etc/resolver directory, documented in resolver(5), for per-domain DNS configuration."
+  }
+ ],
+ "slackware-version": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Slackware release identification file."
+  }
+ ],
+ "src.conf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "FreeBSD source build configuration file."
+  }
+ ],
+ "swapspaces": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "AIX paging space list."
+  }
+ ],
+ "synthetic.conf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "macOS synthetic root entries configuration."
+  }
+ ],
+ "sysconfig": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Red Hat and SUSE top-level configuration directory."
+  }
+ ],
+ "sysconfigtab": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Tru64 kernel subsystem configuration file."
+  }
+ ],
+ "system": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Solaris kernel tunables file /etc/system."
+  }
+ ],
+ "system-release": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Fedora and RHEL release file."
+  }
+ ],
+ "system-release-cpe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Fedora and RHEL CPE release file."
+  }
+ ],
+ "sysusers.d": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "systemd's top-level administrator override directory."
+  }
+ ],
+ "update-motd.d": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Ubuntu and Debian dynamic MOTD script directory."
+  }
+ ],
+ "user_attr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Solaris extended user attributes database."
+  }
+ ],
+ "yum.conf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Base package manager configuration on Red Hat systems."
+  }
+ ],
+ "yum.repos.d": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "Top-level repository definition directory on Red Hat systems."
+  }
+ ],
+ "zprofile": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "System-wide zsh login file, shipped by macOS."
+  }
+ ],
+ "zshrc_Apple_Terminal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): afpovertcp (The Apple listing is cited, but the file I know is /etc/afpovertcp.cfg, so this is a truncated name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:58 UTC",
+   "why": "macOS shipped zsh setup file for Terminal."
+  }
+ ]
+}

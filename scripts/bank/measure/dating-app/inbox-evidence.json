@@ -1,10 +1,46 @@
 {
+ "AdopteUnMec": [
+  {
+   "source": "url:https://fr.wikipedia.org/wiki/Site_de_rencontres",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called adopte, adopte un mec",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Aisle": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Alt.com": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called alt",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Amanda": [
+  {
+   "source": "wiki:Amanda (software)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called amanda app, 아만다",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "American Singles": [
@@ -15,12 +51,108 @@
    "when": "2026-12-06"
   }
  ],
+ "AnastasiaDate": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Matrimonial_website",
+   "text": "AnastasiaDate",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AsianDating": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called asiandating.com",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Baihe": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called baihe.com, 百合网",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Be2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Matrimonial_website",
+   "text": "Be2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "BeautifulPeople": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Matrimonial_website",
+   "text": "BeautifulPeople",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Betterhalf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called better half, betterhalf.ai",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "BharatMatrimony": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Matrimonial_website",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Matrimonial websites",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called bharat matrimony",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Matrimonial_website",
+   "text": "BharatMatrimony",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Birdy": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called birdy dating",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "BlackPeopleMeet": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Boo": [
+  {
+   "source": "wiki:Boo (programming language)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Boo app, boo app, boo.world",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "CatholicMatch": [
@@ -39,12 +171,64 @@
    "when": "2026-12-06"
   }
  ],
+ "Christian Connection": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Matrimonial_website",
+   "text": "Christian Connection",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "ChristianCafe": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Christian Cafe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Contact": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Online_dating",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Timeline_of_online_dating_services",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called contact inc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Cupid": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Matrimonial_website",
+   "text": "Cupid",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "Date.com": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Dateline": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called dateline computer dating",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Dil Mil": [
@@ -55,12 +239,42 @@
    "when": "2026-12-06"
   }
  ],
+ "Ditto": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Matrimonial_website",
+   "text": "Ditto",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "EastMeetEast": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called East Meet East",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "ElitePartner": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "EliteSingles": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Spark_Networks",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Elite Singles, elite singles",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Farmers Only": [
@@ -71,12 +285,74 @@
    "when": "2026-12-06"
   }
  ],
+ "FilipinoCupid": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called filipino cupid",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Fling": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Flirtomatic": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Matrimonial_website",
+   "text": "Flirtomatic",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Fruitz": [
+  {
+   "source": "url:https://fr.wikipedia.org/wiki/Site_de_rencontres",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called fruitz app",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Gleeden": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_online_dating_services",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Online_dating",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Gleeden",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called gleeden.com",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Matrimonial_website",
+   "text": "Gleeden",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "Growlr": [
@@ -95,6 +371,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Hot or Not": [
+  {
+   "source": "wiki:Hot or Not",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called hotornot",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "HowAboutWe": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called how about we",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Huggle": [
   {
    "source": "batch-00.txt line 182",
@@ -109,6 +407,20 @@
    "under": "Wikipedia Category:Mobile social software (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Matrimonial_website",
+   "text": "Huggle",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Illicit Encounters": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called illicitencounters",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Inner Circle": [
@@ -119,12 +431,90 @@
    "when": "2026-12-06"
   }
  ],
+ "Iris": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called iris dating",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "JOYclub": [
+  {
+   "source": "wiki:JOYclub",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called joy club, joyclub.de",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Matrimonial_website",
+   "text": "JOYclub",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Jeevansathi": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Matrimonial_website",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Matrimonial websites",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called jeevan sathi, jeevansathi.com",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Jeevansathi.com": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Matrimonial_website",
+   "text": "Jeevansathi.com",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "Jiayuan": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Jigsaw": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Matrimonial_website",
+   "text": "Jigsaw",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Kippo": [
+  {
+   "source": "wiki:Kippo",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called kippo app",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Kiss.com": [
@@ -143,12 +533,80 @@
    "when": "2026-12-06"
   }
  ],
+ "LatinAmericanCupid": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called latin american cupid",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Lexa": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called lexa.nl",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "LoveScout24": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called friendscout24, love scout",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Lovestruck.com": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Matrimonial_website",
+   "text": "Lovestruck.com",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Lumen": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Matrimonial_website",
+   "text": "Lumen",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "Luxy": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Mamba": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Comparison_of_online_dating_services",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Online dating services",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called mamba.ru",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ManCrunch": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Matrimonial_website",
+   "text": "ManCrunch",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "Matchmaker.com": [
@@ -159,12 +617,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Matrimony.com": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Matrimonial_website",
+   "text": "Matrimony.com",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "Minder": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Mouse Mingle": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Matrimonial_website",
+   "text": "Mouse Mingle",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "Muslima": [
@@ -175,6 +649,44 @@
    "when": "2026-12-06"
   }
  ],
+ "MySingleFriend": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Matrimonial_website",
+   "text": "MySingleFriend",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Nerve Personals": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called nerve, nerve.com",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Noondate": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called noon date, 정오의 데이트",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Omiai": [
+  {
+   "source": "url:https://ja.wikipedia.org/wiki/マッチングアプリ",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called omiai app",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "OurTime": [
   {
    "source": "model memory",
@@ -183,12 +695,52 @@
    "when": "2026-12-06"
   }
  ],
+ "Pairs": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Pairs Japan, pairs.lv, ペアーズ",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Par Perfeito": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ParPerfeito",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Parship": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Pear": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called pear dating",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "PositiveSingles": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Matrimonial_website",
+   "text": "PositiveSingles",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Project TACT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called TACT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Pure": [
@@ -200,6 +752,14 @@
    "when": "2026-12-06"
   }
  ],
+ "QuackQuack": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called quack quack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Salams": [
   {
    "source": "model memory",
@@ -208,12 +768,74 @@
    "when": "2026-12-06"
   }
  ],
+ "Secret Benefits": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called secretbenefits",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SeniorPeopleMeet": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called senior people meet",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Shaadi.com": [
+  {
+   "source": "wiki:Category:Matrimonial websites",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called shaadi",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "SilverSingles": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SimplyMarry": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called simply marry",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Sitch": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called sitch app",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Snack": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Snack app, snack dating",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Spark": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Matrimonial_website",
+   "text": "Spark",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "Spoonr": [
@@ -230,6 +852,56 @@
    "under": "Wikipedia Category:Mobile social software (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Matrimonial_website",
+   "text": "Spoonr",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "SugarDaddyMeet": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called sugar daddy meet",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Sympatia": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called sympatia.pl",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Tapple": [
+  {
+   "source": "wiki:Tapple",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called tapple, tapple tanjo, タップル",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ThaiCupid": [
+  {
+   "source": "url:https://www.cupidmedia.com/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called thai cupid",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Thursday": [
@@ -257,6 +929,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Udate": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called udate.com",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Victoria Milan": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called victoriamilan",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Wapa": [
   {
    "source": "model memory",
@@ -265,12 +953,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Woo": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called woo dating",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Yahoo! Personals": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Youbride": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called you bride",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Zexy Enmusubi": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called zexy, ゼクシィ縁結び",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Zhenai": [

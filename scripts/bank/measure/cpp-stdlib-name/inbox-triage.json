@@ -1,0 +1,896 @@
+{
+ "hive": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "std::hive is a C++26 container in <hive>."
+  }
+ ],
+ "simd": [
+  {
+   "first_why": "C++26 header/namespace name; class std::simd exists only in earlier drafts, experimental.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "C++26 std::simd is a namespace and header; class simd exists only in experimental TS."
+  }
+ ],
+ "std::basic_stacktrace": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Class template in <stacktrace>, C++23."
+  }
+ ],
+ "std::bernoulli_distribution": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Distribution class in <random>."
+  }
+ ],
+ "std::boolalpha": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "std::boolalpha stream manipulator."
+  }
+ ],
+ "std::call_once": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Function in <mutex>."
+  }
+ ],
+ "std::chrono::duration_cast": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Function template in <chrono>."
+  }
+ ],
+ "std::chrono::hh_mm_ss": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "std::chrono::hh_mm_ss class template, C++20."
+  }
+ ],
+ "std::chrono::high_resolution_clock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Clock class in <chrono>."
+  }
+ ],
+ "std::chrono::milliseconds": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Standard duration type in <chrono>."
+  }
+ ],
+ "std::chrono::seconds": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Standard duration type in <chrono>."
+  }
+ ],
+ "std::chrono::steady_clock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Clock class in <chrono>."
+  }
+ ],
+ "std::chrono::system_clock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Clock class in <chrono>."
+  }
+ ],
+ "std::chrono::time_point": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Class template in <chrono>."
+  }
+ ],
+ "std::chrono::year_month_day": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "C++20 calendar class in <chrono>."
+  }
+ ],
+ "std::chrono::zoned_time": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "C++20 time zone class template in <chrono>."
+  }
+ ],
+ "std::conditional": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Type trait in <type_traits>."
+  }
+ ],
+ "std::copyable_function": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "C++26 function wrapper in <functional>."
+  }
+ ],
+ "std::decay": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Type trait in <type_traits>."
+  }
+ ],
+ "std::default_random_engine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Engine type alias in <random>."
+  }
+ ],
+ "std::discrete_distribution": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Distribution class template in <random>."
+  }
+ ],
+ "std::enable_if": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Type trait in <type_traits>."
+  }
+ ],
+ "std::endl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Stream manipulator in <ostream>."
+  }
+ ],
+ "std::filesystem::copy_file": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Non-member function in <filesystem>."
+  }
+ ],
+ "std::filesystem::create_directories": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Non-member function in <filesystem>."
+  }
+ ],
+ "std::filesystem::current_path": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Non-member function in <filesystem>."
+  }
+ ],
+ "std::filesystem::directory_entry": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Class in <filesystem>."
+  }
+ ],
+ "std::filesystem::directory_iterator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Iterator class in <filesystem>."
+  }
+ ],
+ "std::filesystem::exists": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Non-member function in <filesystem>."
+  }
+ ],
+ "std::filesystem::file_size": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Non-member function in <filesystem>."
+  }
+ ],
+ "std::filesystem::filesystem_error": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Exception class in <filesystem>."
+  }
+ ],
+ "std::filesystem::recursive_directory_iterator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Iterator class in <filesystem>."
+  }
+ ],
+ "std::filesystem::remove_all": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Non-member function in <filesystem>."
+  }
+ ],
+ "std::fixed": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "std::fixed stream manipulator."
+  }
+ ],
+ "std::flush": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "std::flush stream manipulator."
+  }
+ ],
+ "std::format_error": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Exception class in <format>."
+  }
+ ],
+ "std::format_string": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Class template alias in <format>."
+  }
+ ],
+ "std::format_to": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Function template in <format>."
+  }
+ ],
+ "std::format_to_n": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Function template in <format>."
+  }
+ ],
+ "std::formatted_size": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Function template in <format>."
+  }
+ ],
+ "std::formatter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Class template in <format>."
+  }
+ ],
+ "std::from_chars": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "C++17 function in <charconv>."
+  }
+ ],
+ "std::generator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "C++23 class template in <generator>."
+  }
+ ],
+ "std::getline": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Standard function in <string>."
+  }
+ ],
+ "std::hex": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Standard stream manipulator in <ios>."
+  }
+ ],
+ "std::integral_constant": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Class template in <type_traits>."
+  }
+ ],
+ "std::invoke_result": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "C++17 type trait in <type_traits>."
+  }
+ ],
+ "std::is_base_of": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Type trait in <type_traits>."
+  }
+ ],
+ "std::is_integral": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Type trait in <type_traits>."
+  }
+ ],
+ "std::is_same": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Type trait in <type_traits>."
+  }
+ ],
+ "std::is_trivially_copyable": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Type trait in <type_traits>."
+  }
+ ],
+ "std::ispanstream": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "C++23 stream class in <spanstream>."
+  }
+ ],
+ "std::make_format_args": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "C++20 function in <format>."
+  }
+ ],
+ "std::mersenne_twister_engine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Class template in <random>."
+  }
+ ],
+ "std::minstd_rand": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Engine type alias in <random>."
+  }
+ ],
+ "std::mt19937_64": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Distinct std:: engine symbol in <random>."
+  }
+ ],
+ "std::normal_distribution": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Distribution class template in <random>."
+  }
+ ],
+ "std::pmr::memory_resource": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "std::pmr class declared in <memory_resource>."
+  }
+ ],
+ "std::println": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "C++23 function in <print>."
+  }
+ ],
+ "std::put_time": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Stream manipulator in <iomanip>."
+  }
+ ],
+ "std::quoted": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "C++14 manipulator in <iomanip>."
+  }
+ ],
+ "std::random_device": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Class in <random>."
+  }
+ ],
+ "std::ranges::subrange": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "C++20 class template in <ranges>."
+  }
+ ],
+ "std::ranges::to": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "C++23 function template in <ranges>."
+  }
+ ],
+ "std::recursive_mutex": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Class in <mutex>."
+  }
+ ],
+ "std::regex_match": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Function in <regex>."
+  }
+ ],
+ "std::regex_replace": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Function in <regex>."
+  }
+ ],
+ "std::remove_reference": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Type trait in <type_traits>."
+  }
+ ],
+ "std::seed_seq": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Class in <random>."
+  }
+ ],
+ "std::setfill": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Stream manipulator in <iomanip>."
+  }
+ ],
+ "std::setprecision": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Stream manipulator in <iomanip>."
+  }
+ ],
+ "std::setw": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Stream manipulator in <iomanip>."
+  }
+ ],
+ "std::smatch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Match results type alias in <regex>."
+  }
+ ],
+ "std::spanstream": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "C++23 stream class in <spanstream>."
+  }
+ ],
+ "std::stacktrace": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "C++23 type in <stacktrace>."
+  }
+ ],
+ "std::stacktrace_entry": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "C++23 class in <stacktrace>."
+  }
+ ],
+ "std::stoi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Function in <string>."
+  }
+ ],
+ "std::system_error": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Exception class declared in <system_error>."
+  }
+ ],
+ "std::timed_mutex": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Class in <mutex>."
+  }
+ ],
+ "std::to_string": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Function in <string>."
+  }
+ ],
+ "std::true_type": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Type alias in <type_traits>."
+  }
+ ],
+ "std::underlying_type": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Type trait in <type_traits>."
+  }
+ ],
+ "std::uniform_int_distribution": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Class template declared in <random>."
+  }
+ ],
+ "std::uniform_real_distribution": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Class template declared in <random>."
+  }
+ ],
+ "std::use_facet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Function template declared in <locale>."
+  }
+ ],
+ "std::vformat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Function declared in <format> since C++20."
+  }
+ ],
+ "std::views::drop": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Range adaptor object in <ranges>."
+  }
+ ],
+ "std::views::filter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Range adaptor object in <ranges>."
+  }
+ ],
+ "std::views::iota": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Range factory object in <ranges>."
+  }
+ ],
+ "std::views::join": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Range adaptor object in <ranges>."
+  }
+ ],
+ "std::views::reverse": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Range adaptor object in <ranges>."
+  }
+ ],
+ "std::views::split": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Range adaptor object in <ranges>."
+  }
+ ],
+ "std::views::take": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Range adaptor object in <ranges>."
+  }
+ ],
+ "std::views::transform": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Range adaptor object in <ranges>."
+  }
+ ],
+ "std::views::zip": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "C++23 range adaptor object in <ranges>."
+  }
+ ],
+ "std::void_t": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Alias template in <type_traits>; a real std:: symbol."
+  }
+ ],
+ "std::wcout": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Wide output stream object in <iostream>."
+  }
+ ],
+ "std::ws": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Whitespace-consuming input manipulator in <istream>."
+  }
+ ],
+ "u8string": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "std::u8string, C++20 string type in <string>."
+  }
+ ]
+}

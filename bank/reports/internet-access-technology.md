@@ -214,3 +214,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (4): Geostationary satellite internet -> satellite, LEO satellite internet -> satellite, Mobile WiMAX -> WiMAX, LTE-Advanced -> 4G.
 - Rejected to design/inbox-rejected/internet-access-technology.md: 0.
 - Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 11:48 UTC (Sonnet; its 17 unsure to Opus, which answered 17; precision check 9/10; flagged (rejected): O3b (Sources show it exists (Satellite Internet access category), but it is an SES operator's wholesale/backhaul constellation, a provider network more than an access technology; borderline with Starlink.))
+
+- Accepted into their suggested tiers as (auto), no source names them (34): PHS, APON, Active Ethernet, DVB-RCS, DataTAC, E1, E3, Ethernet over coax, Facebook Aquila, Flash-OFDM, Fractional T1, Frame Relay, Free-space optical communication, HSCSD, High-altitude platform station, Iridium Certus, K56flex, Li-Fi, MoCA Access, Mobitex, Motorola Canopy, OneWeb, Project Taara, SMDS, T1, T3, TD-SCDMA, V.22bis, V.32, V.32bis, V.34, V.90, WDM-PON, iBurst.
+- Folded into an existing answer as an alias (2): 5G RedCap -> 5G, X2 -> dial-up.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/internet-access-technology.md: 8.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

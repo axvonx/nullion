@@ -3,7 +3,7 @@ id: sysinternals-tool · domain: os-systems · status: approved
 > A tool in Microsoft's Sysinternals suite (Process Explorer, Process Monitor, Autoruns, PsExec, Sysmon, ZoomIt), current or retired, but not built-in Windows tools or other Microsoft utilities.
 
 ## Off-by-one
-- Process Explorer | procexp (auto)
+- Process Explorer | procexp | HandleEx (auto)
 - PsExec | psexec.exe | psexec64 (auto)
 
 ## Null pointer exception
@@ -39,15 +39,29 @@ id: sysinternals-tool · domain: os-systems · status: approved
 - VolumeID (auto)
 - Whois (auto)
 - WinObj | winobj.exe (auto)
-- Filemon | File Monitor (auto)
+- Filemon | File Monitor | NTFilmon (auto)
 - Regmon | Registry Monitor (auto)
 
 ## Memory leak
 - BlueScreen | blue screen screen saver (auto)
 - LoadOrder (auto)
+- CPUMon (auto)
+- DLLView (auto)
+- FAT32 for Windows NT 4.0 (auto)
+- NTFS for Windows 98 | NTFSWin (auto)
+- NTFSDOS (auto)
+- PMon (auto)
+- PsUptime (auto)
 
 ## Race condition
 - MoveFile (auto)
+- Chkdskx (auto)
+- Formatx (auto)
+- Fundelete (auto)
+- NTCrash | NTCrash2 (auto)
+- Netstatp (auto)
+- Tokenmon (auto)
+- VxDMon (auto)
 
 ## Heisenbug
 - Ctrl2cap (auto)
@@ -80,10 +94,10 @@ id: sysinternals-tool · domain: os-systems · status: approved
 - PendMoves (auto)
 - PipeList (auto)
 - PsFile (auto)
-- PsGetSid (auto)
+- PsGetSid | GetSid (auto)
 - PsInfo (auto)
 - PsLoggedOn (auto)
-- PsLogList (auto)
+- PsLogList | ELogDump (auto)
 - PsPasswd (auto)
 - PsService (auto)
 - PsShutdown (auto)

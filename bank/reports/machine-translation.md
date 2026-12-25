@@ -168,3 +168,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/machine-translation.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 12:05 UTC (Sonnet; its 3 unsure to Opus, which answered 3; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (59): Timekettle, ALMA, ALPS, ATLAS, Al-Wafi, Alibaba Translate, AnglaBharati, AppTek, Bhashini, CTranslate2, Caiyun Xiaoyi, CANDIDE, ENGSPAN, Elia, Globalese, Honyaku Pikaichi, Hunyuan-MT, IndicTrans2, IraqComm, Itzuli, Jane, Joey NMT, KANT, Kakao i Translate, LEC Translate, Langogo, Lingvanex, MADLAD-400, MT@EC, Matxin, Mirai Translator, Omniscien, Opus-MT, PC-Translator, PIVOT, Pangloss, Personal Translator, Power Translator, RTranslator, SDL BeGlobal, SPANAM, SUSY, SeamlessStreaming, Seed-X, Tencent Translate, Thot, Tilde MT, Tower, Transcend, TranslateGemma, Translate Locally, Travis Translator, Vasco Translator, VoiceTra, Volcengine Translate, Waverly Labs Pilot, XNMT, eTranslation, ili.
+- Folded into an existing answer as an alias (6): AutoML Translation -> Google Cloud Translation, Microsoft Custom Translator -> Microsoft Translator, Fujitsu ATLAS -> ATLAS, LingoCloud -> Caiyun Xiaoyi, Mirai Translate -> Mirai Translator, Travis Touch -> Travis Translator.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/machine-translation.md: 0.
+- Left for you in the Inbox: 1 (0 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

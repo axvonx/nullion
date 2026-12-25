@@ -1,0 +1,522 @@
+{
+ "8BITMIME": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "SMTP extension for 8-bit MIME transport, RFC 6152."
+  }
+ ],
+ "ACP 123": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "Allied military messaging standard based on X.400."
+  }
+ ],
+ "APOP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "POP3 authentication mechanism defined in the POP3 standard."
+  }
+ ],
+ "BURL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "IMAP/submission extension, RFC 4468."
+  }
+ ],
+ "Babyl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "Named mailbox format used by Emacs Rmail."
+  }
+ ],
+ "Batch SMTP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "Batch SMTP format, RFC 2442."
+  }
+ ],
+ "BinHex": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "Legacy encoding format used for email attachments."
+  }
+ ],
+ "BinkP": [
+  {
+   "first_why": "FidoNet transfer protocol; unclear whether it counts as email.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "Real FidoNet mail transfer protocol; legacy mail transport, comparable to UUCP mail"
+  }
+ ],
+ "CHUNKING": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "SMTP CHUNKING extension, RFC 3030."
+  }
+ ],
+ "CONDSTORE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "Named IMAP extension for conditional store."
+  }
+ ],
+ "DELIVERBY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "SMTP Deliver By extension, RFC 2852."
+  }
+ ],
+ "DKIM2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "IETF successor effort to DKIM, a distinct protocol."
+  }
+ ],
+ "DMARCbis": [
+  {
+   "of": "DMARC",
+   "outcome": "aliased to DMARC",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "alias",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "Revision of DMARC."
+  }
+ ],
+ "DMSP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "Early mail access protocol, RFC 1056."
+  }
+ ],
+ "DNSWL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "DNS-based allowlisting, a real anti-spam technique."
+  }
+ ],
+ "De-Mail": [
+  {
+   "first_why": "German secure mail scheme, but also a provider-run service.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "German legally defined secure email scheme with BSI technical specification, run by several providers"
+  }
+ ],
+ "Designated Mailers Protocol": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "Early sender authentication proposal preceding SPF."
+  }
+ ],
+ "EML": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "Common email message file format."
+  }
+ ],
+ "EMLX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "Apple Mail's message file format."
+  }
+ ],
+ "EMSI": [
+  {
+   "first_why": "FidoNet mailer handshake; email relevance is marginal.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "Electronic Mail Standard Identification: real FidoNet mailer session handshake protocol"
+  }
+ ],
+ "ENHANCEDSTATUSCODES": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "SMTP enhanced status codes extension."
+  }
+ ],
+ "Encoded-word": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "Named MIME header encoding, RFC 2047."
+  }
+ ],
+ "FTS-0001": [
+  {
+   "first_why": "FidoNet base standard; an obscure document number as a name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "FidoNet's base standard for netmail packets and transfer; commonly cited by this name"
+  }
+ ],
+ "Format=Flowed": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "Plain-text email format, RFC 3676."
+  }
+ ],
+ "IMAP METADATA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "Named IMAP extension, RFC 5464."
+  }
+ ],
+ "IMAP MOVE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "Named IMAP extension, RFC 6851."
+  }
+ ],
+ "IMAP NAMESPACE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "Named IMAP extension, RFC 2342."
+  }
+ ],
+ "IMAP NOTIFY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "Named IMAP extension, RFC 5465."
+  }
+ ],
+ "IMAP2": [
+  {
+   "of": "IMAP",
+   "outcome": "aliased to IMAP",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "alias",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "Earlier version of IMAP."
+  }
+ ],
+ "Identified Internet Mail": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "Cisco's sender authentication scheme, a DKIM predecessor."
+  }
+ ],
+ "List-Unsubscribe": [
+  {
+   "first_why": "Standardised mechanism, but scope excludes headers as such.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "reject",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "A header field; scope excludes headers as such"
+  }
+ ],
+ "MIXER": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "X.400 to MIME mapping standard, RFC 2156."
+  }
+ ],
+ "MSG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "Outlook's documented message file format."
+  }
+ ],
+ "Mail Box Protocol": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "Early ARPANET mail protocol, RFC 196."
+  }
+ ],
+ "OPENPGPKEY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "DNS-based email key publication standard, RFC 7929."
+  }
+ ],
+ "One-Click Unsubscribe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "One-click unsubscribe standard, RFC 8058."
+  }
+ ],
+ "PIPELINING": [
+  {
+   "of": "SMTP Pipelining",
+   "outcome": "aliased to SMTP Pipelining",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "alias",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "Same SMTP extension as line 1."
+  }
+ ],
+ "PST": [
+  {
+   "first_why": "Outlook data store holding more than mail.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "Outlook mail storage format with published MS-PST specification; comparable to mbox"
+  }
+ ],
+ "QMQP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "qmail's mail queuing protocol."
+  }
+ ],
+ "QMTP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "Quick Mail Transfer Protocol, Bernstein's real alternative to SMTP."
+  }
+ ],
+ "QRESYNC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "Named IMAP extension for quick mailbox resynchronization."
+  }
+ ],
+ "REQUIRETLS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "RFC 8689 SMTP extension requiring TLS delivery."
+  }
+ ],
+ "RHSBL": [
+  {
+   "of": "DNSBL",
+   "outcome": "aliased to DNSBL",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "alias",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "Domain-name variant of DNS-based blocklists."
+  }
+ ],
+ "Reverse MX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "RMX, a proposed sender authentication scheme preceding SPF."
+  }
+ ],
+ "SIZE": [
+  {
+   "first_why": "Real SMTP extension, but the bare keyword reads like a command symbol.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "Registered SMTP service extension (RFC 1870), named by keyword like STARTTLS"
+  }
+ ],
+ "SMIMEA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "RFC 8162 standard binding S/MIME certificates via DNS."
+  }
+ ],
+ "SMTP Pipelining": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "Standard SMTP extension, RFC 2920."
+  }
+ ],
+ "UIDPLUS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "Named IMAP extension, RFC 4315."
+  }
+ ],
+ "Unlisting": [
+  {
+   "first_why": "Not a well-established anti-spam term; possibly confused with nolisting.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "reject",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "the precision check: Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting."
+  }
+ ],
+ "X.411": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "X.400-series recommendation defining the Message Transfer System."
+  }
+ ],
+ "X.413": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "X.400-series recommendation defining the Message Store."
+  }
+ ],
+ "X.420": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "X.400-series recommendation defining Interpersonal Messaging."
+  }
+ ],
+ "X.435": [
+  {
+   "first_why": "EDI messaging over X.400; arguably not an email standard.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "ITU-T standard defining EDI message type for X.400 mail; legacy counts"
+  }
+ ],
+ "pEp": [
+  {
+   "first_why": "Both an encryption software project and a drafted protocol.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Unlisting (Memory-only with no article or source line; not confident it is an established technique distinct from nolisting or greylisting.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:56 UTC",
+   "why": "Pretty Easy privacy: email encryption protocol documented in IETF drafts, not only software"
+  }
+ ]
+}

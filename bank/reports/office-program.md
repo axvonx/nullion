@@ -169,3 +169,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/office-program.md: 1.
 - Left for you in the Inbox: 14 (14 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 12:14 UTC (Sonnet; its 10 unsure to Opus, which answered 10; precision check 9/10; flagged (rejected): Office Mobile (List lines show the mobile edition of the Office suite, not a distinct program within it.))
+
+- Accepted into their suggested tiers as (auto), no source names them (23): Kaizala, Microsoft Query, Microsoft Organization Chart, Office Shortcut Bar, Spreadsheet Compare, Database Compare, Office Upload Center, Save My Settings Wizard, Microsoft Office Application Recovery, Microsoft Office Language Preferences, Digital Certificate for VBA Projects, Microsoft Messenger for Mac, Microsoft Document Connection, Microsoft Designer, Microsoft Direct Mail Manager, Microsoft Equation Editor, Microsoft Office Accounting, Microsoft Office Diagnostics, Office Telemetry Dashboard, Office Telemetry Log, Power Apps, Power Automate, Project Gallery.
+- Folded into an existing answer as an alias (7): Microsoft Communicator for Mac -> Skype for Business, OneNote Mobile -> OneNote, Pocket Excel -> Excel, Pocket Outlook -> Outlook, Pocket PowerPoint -> PowerPoint, Pocket Word -> Word, Microsoft Office Small Business Accounting -> Microsoft Office Accounting.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/office-program.md: 3.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

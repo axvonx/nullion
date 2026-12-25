@@ -1,0 +1,611 @@
+{
+ "ALMA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "ALMA is a named research model built specifically for translation."
+  }
+ ],
+ "ALPS": [
+  {
+   "first_why": "ALPS was largely interactive, computer-assisted translation; scope fit unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Automated Language Processing Systems, Provo: real 1980s commercial MT product, though interactive; BYU descendant."
+  }
+ ],
+ "ATLAS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Fujitsu's commercial machine translation system."
+  }
+ ],
+ "Al-Wafi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "ATA Software's Arabic-English machine translator."
+  }
+ ],
+ "Alibaba Translate": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Alibaba's machine translation service."
+  }
+ ],
+ "AnglaBharati": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "IIT Kanpur's English to Indian languages MT system."
+  }
+ ],
+ "AppTek": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Speech and language vendor offering its own machine translation."
+  }
+ ],
+ "AutoML Translation": [
+  {
+   "first_why": "Custom-model feature of Google Cloud Translation; separate status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Google Cloud Translation",
+   "outcome": "aliased to Google Cloud Translation",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Custom-model variant of Google Cloud Translation, now folded into it."
+  }
+ ],
+ "Bhashini": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "India's national machine translation platform."
+  }
+ ],
+ "CANDIDE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "IBM's pioneering statistical MT system."
+  }
+ ],
+ "CTranslate2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Open-source inference engine from OpenNMT, widely used for translation."
+  }
+ ],
+ "Caiyun Xiaoyi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Caiyun's Chinese translation product."
+  }
+ ],
+ "ENGSPAN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "PAHO's English-Spanish machine translation system."
+  }
+ ],
+ "Elia": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Elhuyar's neural translator."
+  }
+ ],
+ "Fujitsu ATLAS": [
+  {
+   "of": "ATLAS",
+   "outcome": "aliased to ATLAS",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Same system with vendor name."
+  }
+ ],
+ "Globalese": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Custom neural MT platform."
+  }
+ ],
+ "Honyaku Pikaichi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Japanese commercial translation software."
+  }
+ ],
+ "Hunyuan-MT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Tencent's dedicated translation model."
+  }
+ ],
+ "IndicTrans2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "AI4Bharat's Indic translation model."
+  }
+ ],
+ "IraqComm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "SRI's speech-to-speech translation system."
+  }
+ ],
+ "Itzuli": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Basque Government's neural translator."
+  }
+ ],
+ "Jane": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "RWTH Aachen's statistical MT toolkit."
+  }
+ ],
+ "Joey NMT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Open-source neural MT toolkit."
+  }
+ ],
+ "KANT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Carnegie Mellon's knowledge-based MT system."
+  }
+ ],
+ "Kakao i Translate": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Kakao's translation service."
+  }
+ ],
+ "LEC Translate": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Language Engineering Company's translation software."
+  }
+ ],
+ "Langogo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Handheld AI translator device."
+  }
+ ],
+ "LingoCloud": [
+  {
+   "of": "Caiyun Xiaoyi",
+   "outcome": "aliased to Caiyun Xiaoyi",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Same Caiyun translation product under another name."
+  }
+ ],
+ "Lingvanex": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Commercial machine translation product."
+  }
+ ],
+ "MADLAD-400": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Google's named multilingual translation model, also a dataset."
+  }
+ ],
+ "MT@EC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "European Commission's machine translation service."
+  }
+ ],
+ "Matxin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Open-source rule-based Spanish-Basque MT system."
+  }
+ ],
+ "Microsoft Custom Translator": [
+  {
+   "first_why": "Customisation service within Microsoft Translator; separate status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Microsoft Translator",
+   "outcome": "aliased to Microsoft Translator",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Customisation feature of Microsoft/Azure Translator, successor to Translator Hub; not a separate engine."
+  }
+ ],
+ "Mirai Translate": [
+  {
+   "of": "Mirai Translator",
+   "outcome": "aliased to Mirai Translator",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Company-name form of the same service."
+  }
+ ],
+ "Mirai Translator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Japanese commercial neural translation service."
+  }
+ ],
+ "Omniscien": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "MT vendor, formerly Asia Online."
+  }
+ ],
+ "Opus-MT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Helsinki-NLP's open translation system, not a single checkpoint."
+  }
+ ],
+ "PC-Translator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Czech commercial translation software."
+  }
+ ],
+ "PIVOT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "NEC's interlingua-based MT system."
+  }
+ ],
+ "Pangloss": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "1990s US research MT system from CMU, ISI and NMSU."
+  }
+ ],
+ "Personal Translator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Linguatec's commercial desktop translation software."
+  }
+ ],
+ "Power Translator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Commercial desktop MT software from Globalink, later LEC."
+  }
+ ],
+ "RTranslator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Open-source offline Android translation app."
+  }
+ ],
+ "Rosetta (Philips)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-25 12:05 UTC",
+   "why": ""
+  }
+ ],
+ "SDL BeGlobal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "SDL's cloud machine translation service."
+  }
+ ],
+ "SPANAM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Pan American Health Organization's Spanish-English MT system."
+  }
+ ],
+ "SUSY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Saarbrücken research machine translation system."
+  }
+ ],
+ "SeamlessStreaming": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Meta's streaming speech translation model."
+  }
+ ],
+ "Seed-X": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "ByteDance's dedicated open translation model."
+  }
+ ],
+ "Tencent Translate": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Tencent's machine translation service."
+  }
+ ],
+ "Thot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Open-source statistical machine translation toolkit."
+  }
+ ],
+ "Tilde MT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Tilde's machine translation platform."
+  }
+ ],
+ "Timekettle": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Dedicated translator earbuds and devices brand."
+  }
+ ],
+ "Tower": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Unbabel's translation-dedicated model family."
+  }
+ ],
+ "Transcend": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Commercial MT software from Intergraph, later Transparent Language."
+  }
+ ],
+ "Translate Locally": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Bergamot-based offline desktop translator."
+  }
+ ],
+ "TranslateGemma": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Google's dedicated open translation models."
+  }
+ ],
+ "Travis Touch": [
+  {
+   "of": "Travis Translator",
+   "outcome": "aliased to Travis Translator",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Same handheld device as line 17."
+  }
+ ],
+ "Travis Translator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Handheld speech translation device."
+  }
+ ],
+ "Vasco Translator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Vasco Electronics' handheld translation devices."
+  }
+ ],
+ "VoiceTra": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "NICT's speech translation app."
+  }
+ ],
+ "Volcengine Translate": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "ByteDance's cloud translation service."
+  }
+ ],
+ "Waverly Labs Pilot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Waverly Labs' translation earpiece."
+  }
+ ],
+ "XNMT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Open-source neural machine translation toolkit."
+  }
+ ],
+ "eTranslation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "European Commission's machine translation service."
+  }
+ ],
+ "ili": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Logbar's wearable offline speech translator."
+  }
+ ]
+}

@@ -1,0 +1,3987 @@
+{
+ "263": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Chinese company that sold dial-up internet access."
+  }
+ ],
+ "2degrees": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "New Zealand mobile and broadband provider."
+  }
+ ],
+ "@nifty": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Major Japanese consumer ISP."
+  }
+ ],
+ "AARNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Australian company selling internet access to universities and research bodies."
+  }
+ ],
+ "ARNES": [
+  {
+   "first_why": "Slovenian public research network; retail sale of access is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Provides internet access to Slovenian institutions; categorised as a Slovenian ISP."
+  }
+ ],
+ "ATM Mobilis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Algerian mobile carrier selling data."
+  }
+ ],
+ "ATOM Myanmar": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Myanmar mobile carrier selling data."
+  }
+ ],
+ "Access Communications": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Saskatchewan cable and internet provider."
+  }
+ ],
+ "Actcom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Israeli ISP."
+  }
+ ],
+ "Active 24": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Web hosting and domain company, not an access provider."
+  }
+ ],
+ "Advanced Network and Services": [
+  {
+   "first_why": "NSFNET backbone operator; commercial access sales came through a subsidiary.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Early internet provider; sold commercial access through its ANS CO+RE arm."
+  }
+ ],
+ "Afrihost": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "South African ISP."
+  }
+ ],
+ "Airalo": [
+  {
+   "first_why": "eSIM data marketplace; reseller status is a policy call.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Sells mobile data directly to consumers; categorised as a virtual network operator."
+  }
+ ],
+ "Algar Telecom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Brazilian telecom selling internet access."
+  }
+ ],
+ "Alice": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "HanseNet and Telecom Italia's consumer DSL provider brand."
+  }
+ ],
+ "Amis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Slovenian ISP."
+  }
+ ],
+ "Arminco": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Armenian ISP."
+  }
+ ],
+ "Asahi Net": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Japanese ISP."
+  }
+ ],
+ "Asian Vision": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Philippine cable and internet provider."
+  }
+ ],
+ "Asiatech Data Transmission": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Iranian ISP."
+  }
+ ],
+ "Astound Broadband": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "US cable internet provider."
+  }
+ ],
+ "Atlantic": [
+  {
+   "first_why": "Truncated from Atlantic.net, an early ISP turned hosting company.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Atlantic.net",
+   "outcome": "left: alias of 'Atlantic.net', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Truncated name of Atlantic.net, an early US ISP."
+  }
+ ],
+ "Aussie Broadband": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Australian ISP."
+  }
+ ],
+ "Avantel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Telecom operator that sold internet access."
+  }
+ ],
+ "Axtel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Mexican telecom and ISP."
+  }
+ ],
+ "AzQTel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Azerbaijani broadband provider."
+  }
+ ],
+ "B4RN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Community-owned rural fibre ISP in England."
+  }
+ ],
+ "BELNET": [
+  {
+   "first_why": "Belgian government research network; retail sale of access is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Provides internet access to Belgian institutions; categorised as a Belgian ISP."
+  }
+ ],
+ "BH Telecom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Bosnian telecom and ISP."
+  }
+ ],
+ "BIGLOBE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Major Japanese ISP."
+  }
+ ],
+ "BT Business and Public Sector": [
+  {
+   "of": "BT",
+   "outcome": "aliased to BT",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "BT business division."
+  }
+ ],
+ "BT Enterprise": [
+  {
+   "of": "BT",
+   "outcome": "aliased to BT",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "BT business division."
+  }
+ ],
+ "BT Ireland": [
+  {
+   "of": "BT",
+   "outcome": "aliased to BT",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "BT's Irish arm, same brand."
+  }
+ ],
+ "BT Italia": [
+  {
+   "of": "BT",
+   "outcome": "aliased to BT",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "BT's Italian arm, same brand."
+  }
+ ],
+ "BVU OptiNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Virginia municipal utility's internet service."
+  }
+ ],
+ "Bahnhof": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Swedish ISP."
+  }
+ ],
+ "Banglalion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Bangladeshi WiMAX internet provider."
+  }
+ ],
+ "Bayan Telecommunications": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Philippine telecom and ISP."
+  }
+ ],
+ "BeFibre": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "UK fibre broadband provider."
+  }
+ ],
+ "Beeline": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Carrier brand selling mobile and home internet."
+  }
+ ],
+ "Bell Aliant": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Atlantic Canadian telecom and ISP."
+  }
+ ],
+ "Bezeq": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Israeli telecom selling internet access."
+  }
+ ],
+ "Bouygues Telecom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "French mobile and broadband provider."
+  }
+ ],
+ "Bragatel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Portuguese cable and internet provider."
+  }
+ ],
+ "Brasil Online": [
+  {
+   "first_why": "Brazilian portal; unclear whether it sold access itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Brazilian portal and provider (BOL); categorised as a Brazilian ISP."
+  }
+ ],
+ "Bredbandsbolaget": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Swedish broadband provider."
+  }
+ ],
+ "Broadband for the Rural North": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "English community fibre ISP."
+  }
+ ],
+ "Burgeo Broadcasting System": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Newfoundland cable and internet provider."
+  }
+ ],
+ "Burlington Telecom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Vermont municipal internet provider."
+  }
+ ],
+ "CIK Telecom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Canadian ISP."
+  }
+ ],
+ "Cable Axion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Quebec cable and internet provider."
+  }
+ ],
+ "Cablelink": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Cable company selling internet access."
+  }
+ ],
+ "Caiway": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Dutch cable and fibre provider."
+  }
+ ],
+ "CallPlus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "New Zealand ISP."
+  }
+ ],
+ "Camtel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Cameroon's national telecom operator sells internet access."
+  }
+ ],
+ "Canal Digital": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Nordic TV distributor that also sold consumer broadband."
+  }
+ ],
+ "Captive Audience": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Susan Crawford's book about the telecom industry, not a company."
+  }
+ ],
+ "Cariaccess Communications": [
+  {
+   "first_why": "Cannot confirm what this company sells.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Has an article; categorised as a Barbados ISP."
+  }
+ ],
+ "Casema": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Dutch cable company that sold internet access."
+  }
+ ],
+ "Caspian Telecom": [
+  {
+   "first_why": "Not confident of its retail internet business.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Azerbaijani telecom company; categorised as an ISP."
+  }
+ ],
+ "Cedar Falls Utilities": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Iowa municipal utility selling internet access."
+  }
+ ],
+ "Celcom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Malaysian mobile carrier selling data."
+  }
+ ],
+ "CelcomDigi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Merged Malaysian mobile carrier selling internet access."
+  }
+ ],
+ "Cell C": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "South African mobile carrier selling data."
+  }
+ ],
+ "Centracom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Utah regional telecom and ISP."
+  }
+ ],
+ "Chebucto Community Net": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Halifax community ISP offering paid access memberships."
+  }
+ ],
+ "China Mobile": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Chinese carrier selling mobile data and broadband."
+  }
+ ],
+ "China Mobile Tietong": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "China Mobile's fixed broadband subsidiary, formerly China Tietong."
+  }
+ ],
+ "China Netcom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Defunct Chinese fixed-line and broadband provider."
+  }
+ ],
+ "China Telecommunications Corporation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "China Telecom's parent, a major ISP."
+  }
+ ],
+ "China Unicom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Major Chinese ISP."
+  }
+ ],
+ "Chorus": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "New Zealand wholesale-only network operator; no retail customers."
+  }
+ ],
+ "CityFibre": [
+  {
+   "first_why": "Mainly a wholesale fibre network; direct retail access uncertain.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Wholesale fibre network; retail ISPs sell the access to customers."
+  }
+ ],
+ "Cityline": [
+  {
+   "first_why": "Ambiguous name; cannot confirm the provider.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Listed as an ISP; matches the 1990s Russian provider Cityline."
+  }
+ ],
+ "Claro Brasil": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Brazilian carrier selling mobile and broadband internet."
+  }
+ ],
+ "Club-Internet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Historic French ISP."
+  }
+ ],
+ "Cogeco": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Canadian cable ISP."
+  }
+ ],
+ "Cogent Communications": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Scope explicitly excludes Cogent as transit carrier."
+  }
+ ],
+ "Com Hem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Swedish cable broadband provider."
+  }
+ ],
+ "Consumer Cellular": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "US mobile virtual operator selling data plans."
+  }
+ ],
+ "Converge ICT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Philippine fibre ISP."
+  }
+ ],
+ "Cool Ideas": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "South African fibre ISP."
+  }
+ ],
+ "Craig Wireless": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Canadian wireless broadband provider."
+  }
+ ],
+ "Crnogorski Telekom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Montenegro's incumbent telecom and ISP."
+  }
+ ],
+ "Cyber Internet Services": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Pakistani ISP, known as Cybernet."
+  }
+ ],
+ "Cyberia": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Middle Eastern ISP named Cyberia sold internet access."
+  }
+ ],
+ "DEMOS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Pioneering Soviet and Russian ISP."
+  }
+ ],
+ "DNA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Finnish telecom selling broadband and mobile data."
+  }
+ ],
+ "Daisy Group": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "UK business communications provider selling internet access."
+  }
+ ],
+ "Dataphone": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Swedish telecom operator selling broadband."
+  }
+ ],
+ "Delta": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Dutch Zeeland cable and internet provider."
+  }
+ ],
+ "Dery Telecom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Quebec cable and internet provider."
+  }
+ ],
+ "Dhiraagu": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Maldivian telecom and ISP."
+  }
+ ],
+ "Digi Communications": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Romanian-based operator selling internet access."
+  }
+ ],
+ "Digiweb": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Irish broadband provider."
+  }
+ ],
+ "Distributel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Canadian ISP."
+  }
+ ],
+ "Djezzy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Algerian mobile carrier selling data."
+  }
+ ],
+ "Dodo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Australian ISP."
+  }
+ ],
+ "Dutakom Wibawa Putra": [
+  {
+   "first_why": "Obscure Indonesian company; cannot confirm its services.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Surabaya telecom company; categorised as an Indonesian ISP."
+  }
+ ],
+ "EBOX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Quebec independent ISP."
+  }
+ ],
+ "EDPnet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Belgian independent ISP."
+  }
+ ],
+ "ETAPA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Cuenca, Ecuador municipal telecom selling internet access."
+  }
+ ],
+ "Eastern Communications": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Philippine telco selling internet services."
+  }
+ ],
+ "EasyCall": [
+  {
+   "first_why": "Philippine paging firm; internet access business uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Philippine paging and telecom company; also categorised as an ISP."
+  }
+ ],
+ "Econet Global": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Telecom group selling mobile data and internet access."
+  }
+ ],
+ "EdgeUno": [
+  {
+   "first_why": "Latin American connectivity and cloud firm; customer access role unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Sells internet connectivity to businesses; categorised as an ISP."
+  }
+ ],
+ "Edzcom": [
+  {
+   "first_why": "Private wireless network provider; retail internet access unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Finnish wireless operator, formerly Ukkoverkot; categorised as a Finnish ISP."
+  }
+ ],
+ "Elisa": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Finnish telco and ISP."
+  }
+ ],
+ "Elisa Saunalahti": [
+  {
+   "of": "Elisa",
+   "outcome": "aliased to Elisa",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Saunalahti is Elisa's consumer brand."
+  }
+ ],
+ "Elta Kabel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Bosnian cable operator selling internet access."
+  }
+ ],
+ "Embratel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Brazilian telecom selling internet access."
+  }
+ ],
+ "Epifora": [
+  {
+   "first_why": "Cannot confirm what this company sells.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Real company listed in Wikipedia's internet service provider categories."
+  }
+ ],
+ "Etisalat Egypt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Egyptian mobile carrier selling data and internet."
+  }
+ ],
+ "Everus Communications": [
+  {
+   "first_why": "Cannot confirm details of this company.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Ontario company with an article; categorised as a Canadian ISP."
+  }
+ ],
+ "Exetel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Australian ISP."
+  }
+ ],
+ "EzerNet": [
+  {
+   "first_why": "Latvian firm; access versus hosting business unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Liepāja telecom company; categorised as a Latvian ISP."
+  }
+ ],
+ "FairlawnGig": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Fairlawn, Ohio municipal broadband service."
+  }
+ ],
+ "Fibertel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Argentine cable ISP brand."
+  }
+ ],
+ "Fiducia IT": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Banking IT services company, not an access seller."
+  }
+ ],
+ "First Media": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Indonesian cable broadband provider."
+  }
+ ],
+ "Fonus Mobile": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "US mobile carrier selling data plans."
+  }
+ ],
+ "Fort Collins Connexion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Fort Collins municipal broadband service."
+  }
+ ],
+ "Free": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Major French ISP."
+  }
+ ],
+ "French Data Network": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "French non-profit ISP selling subscriptions."
+  }
+ ],
+ "GMO Internet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Japanese company operating consumer ISP services."
+  }
+ ],
+ "GWI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Maine-based ISP."
+  }
+ ],
+ "Get AS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Norwegian cable broadband provider."
+  }
+ ],
+ "Giganews": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Usenet service provider, not internet access."
+  }
+ ],
+ "Global Capacity": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "US business connectivity provider, owner of MegaPath."
+  }
+ ],
+ "Global OnLine Japan": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Japanese ISP."
+  }
+ ],
+ "Global Village Telecom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Brazilian broadband provider GVT."
+  }
+ ],
+ "Globe Telecom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Philippine telco selling mobile and home internet."
+  }
+ ],
+ "Glocalnet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Swedish broadband provider."
+  }
+ ],
+ "Golden Telecom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Russian telecom and ISP."
+  }
+ ],
+ "Greenlight": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Wilson, North Carolina municipal broadband provider."
+  }
+ ],
+ "HKBN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Hong Kong broadband provider."
+  }
+ ],
+ "HT Eronet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Bosnian telecom selling internet access."
+  }
+ ],
+ "Haut Débit Radio Régional": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "French wireless broadband provider."
+  }
+ ],
+ "Hellas Online": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Greek broadband ISP."
+  }
+ ],
+ "Herotel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "South African ISP."
+  }
+ ],
+ "HiNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Chunghwa Telecom's Taiwanese ISP brand."
+  }
+ ],
+ "Hive": [
+  {
+   "first_why": "Ambiguous name; which company is meant is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Disambiguation title only; no source identifies which Hive is the ISP."
+  }
+ ],
+ "Hot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Israeli cable company selling internet access."
+  }
+ ],
+ "Hurricane Electric": [
+  {
+   "first_why": "Mainly transit backbone; some business customers.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Sells internet access directly to businesses; not named in the Out list."
+  }
+ ],
+ "IAsiaWorks": [
+  {
+   "first_why": "Asian data center and internet firm; retail access role unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Sold internet access and hosting to Asian businesses; categorised as an ISP."
+  }
+ ],
+ "ICELL Network": [
+  {
+   "first_why": "Listed as wireless ISP, but details unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Singapore wireless ISP founded 2004; categories confirm."
+  }
+ ],
+ "ICONZ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "New Zealand internet service provider."
+  }
+ ],
+ "IDM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Lebanese internet service provider."
+  }
+ ],
+ "IIJ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Internet Initiative Japan, a pioneering Japanese ISP."
+  }
+ ],
+ "IONOS": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Web hosting and cloud company, excluded by scope."
+  }
+ ],
+ "Ilevo": [
+  {
+   "first_why": "Possibly the Swedish powerline equipment maker, not an ISP.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Swedish powerline communication equipment maker, not an access seller."
+  }
+ ],
+ "Infinitum": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Telmex's consumer internet brand in Mexico."
+  }
+ ],
+ "Infolink": [
+  {
+   "first_why": "Ambiguous name shared by several companies.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Bangladeshi ISP established 2011; categories confirm."
+  }
+ ],
+ "Information To Every One": [
+  {
+   "first_why": "i2e1 appears to be a Wi-Fi platform; retail access unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "i2e1, Indian public Wi-Fi internet provider; listed as ISP of India."
+  }
+ ],
+ "Init7": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Swiss ISP."
+  }
+ ],
+ "Insight Communications": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Defunct US cable company that sold broadband."
+  }
+ ],
+ "Intelig Telecom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Brazilian telecom that sold internet and data access."
+  }
+ ],
+ "Internet Group": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Brazil's iG, a well-known former dial-up provider."
+  }
+ ],
+ "Internet Initiative Japan": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Major Japanese ISP."
+  }
+ ],
+ "Internex Online": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Early Canadian ISP."
+  }
+ ],
+ "Internode": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Australian ISP selling home and business broadband."
+  }
+ ],
+ "Inukshuk Wireless": [
+  {
+   "first_why": "Bell-Rogers network venture; direct retail sales unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Bell-Rogers wholesale network venture; the parents sold the retail service."
+  }
+ ],
+ "Irish Broadband": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Irish wireless broadband provider."
+  }
+ ],
+ "J:COM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Japanese cable operator selling broadband."
+  }
+ ],
+ "JARING": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Malaysia's first ISP."
+  }
+ ],
+ "Japan Computer Access Network": [
+  {
+   "first_why": "Unclear whether it sold internet access.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "JCA-NET, Japanese non-profit ISP for civic groups; categories confirm."
+  }
+ ],
+ "Jazz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Pakistani mobile carrier selling data."
+  }
+ ],
+ "K Telecom": [
+  {
+   "first_why": "Several companies share this name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Telecom operator listed as ISP; mobile carriers selling data count."
+  }
+ ],
+ "KPNQwest": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Defunct European business internet provider."
+  }
+ ],
+ "KSC Commercial Internet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Thailand's first commercial ISP."
+  }
+ ],
+ "Kabelnoord": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Dutch cable internet provider."
+  }
+ ],
+ "Kinetic": [
+  {
+   "of": "Windstream",
+   "outcome": "aliased to Windstream",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Windstream's consumer internet brand."
+  }
+ ],
+ "LUS Fiber": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Lafayette's municipal fiber ISP."
+  }
+ ],
+ "Lebara": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Mobile virtual operator selling data plans."
+  }
+ ],
+ "Libya Telecom & Technology": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Libyan state internet provider."
+  }
+ ],
+ "Lightwire Limited": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "New Zealand ISP."
+  }
+ ],
+ "Link3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Bangladeshi ISP."
+  }
+ ],
+ "Lit Fibre": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "UK full-fibre broadband provider."
+  }
+ ],
+ "Look Communications": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Canadian wireless internet provider."
+  }
+ ],
+ "Lycamobile": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Mobile virtual operator selling data."
+  }
+ ],
+ "Lyse AS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Norwegian utility selling fibre broadband."
+  }
+ ],
+ "M&H Company": [
+  {
+   "first_why": "Company not recognised.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Sarajevo cable television and internet provider; categories confirm."
+  }
+ ],
+ "M-net": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Munich-based regional ISP."
+  }
+ ],
+ "M1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Singapore carrier selling broadband and mobile data."
+  }
+ ],
+ "MDS America": [
+  {
+   "first_why": "Appears mainly to build wireless systems, not sell access.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Primarily a wireless equipment vendor, not a retail access seller."
+  }
+ ],
+ "MEO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Portuguese consumer internet brand."
+  }
+ ],
+ "MNSi Telecom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "ISP in Windsor, Ontario."
+  }
+ ],
+ "MSN Dial-up Internet Access": [
+  {
+   "first_why": "Product title; likely belongs under MSN.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "MSN",
+   "outcome": "aliased to MSN",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Microsoft's MSN dial-up ISP service under its product title."
+  }
+ ],
+ "MTN Group": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "African mobile carrier selling data."
+  }
+ ],
+ "MWEB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Long-running South African ISP."
+  }
+ ],
+ "Matrix Business Technologies": [
+  {
+   "first_why": "Company not recognised.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Texas business telecom and internet provider; categories confirm."
+  }
+ ],
+ "MaximaTelecom": [
+  {
+   "first_why": "Ad-funded transit Wi-Fi operator; retail relationship unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Moscow Metro Wi-Fi operator, with paid ad-free access; Russian ISP."
+  }
+ ],
+ "Maxis Communications": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Malaysian carrier selling broadband and mobile data."
+  }
+ ],
+ "Megacable": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Mexican cable internet provider."
+  }
+ ],
+ "Merit Network": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Michigan nonprofit network selling internet access to institutions."
+  }
+ ],
+ "Miranda": [
+  {
+   "first_why": "Ambiguous name; company not identified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Disambiguation title only; no source identifies which Miranda is the ISP."
+  }
+ ],
+ "Mobile TeleSystems": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Russian carrier MTS sells internet access."
+  }
+ ],
+ "Mobinnet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Iranian wireless ISP."
+  }
+ ],
+ "Mountain Cablevision": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Former Ontario cable internet provider."
+  }
+ ],
+ "Movistar Argentina": [
+  {
+   "first_why": "National unit of Movistar; may duplicate a parent entry.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Movistar",
+   "outcome": "aliased to Telefónica",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Argentine unit of the Movistar brand."
+  }
+ ],
+ "Mozcom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Philippine internet service provider."
+  }
+ ],
+ "MyRepublic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Singapore-based broadband provider."
+  }
+ ],
+ "Mytel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Myanmar mobile carrier selling data."
+  }
+ ],
+ "NBN Co": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Wholesale-only Australian network; no retail relationship."
+  }
+ ],
+ "NET Serviços": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Brazilian cable broadband provider, later folded into Claro."
+  }
+ ],
+ "NOS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Portuguese telecom selling broadband and mobile."
+  }
+ ],
+ "NTT Plala": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Japanese consumer ISP owned by NTT."
+  }
+ ],
+ "NYNEX": [
+  {
+   "first_why": "Regional Bell telco; its own retail internet access is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Regional Bell telco, now Verizon; listed among US internet service providers."
+  }
+ ],
+ "Nando": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Nando.net sold dial-up access in North Carolina."
+  }
+ ],
+ "National Capital FreeNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Ottawa community provider selling internet access."
+  }
+ ],
+ "NaviSoft": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "AOL-owned web publishing software maker, not an access seller."
+  }
+ ],
+ "Nayatel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Pakistani fiber ISP."
+  }
+ ],
+ "NetCologne": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Cologne regional ISP."
+  }
+ ],
+ "NetSmart": [
+  {
+   "first_why": "Cannot confirm which NetSmart this is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Tauranga, New Zealand ISP established 1998; categories confirm."
+  }
+ ],
+ "Networx BG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Bulgarian internet provider."
+  }
+ ],
+ "Neuf Cegetel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Defunct French ISP."
+  }
+ ],
+ "Nexfibre": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Wholesale-only UK fibre network builder."
+  }
+ ],
+ "NextGenTel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Norwegian broadband provider."
+  }
+ ],
+ "NextLight": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Longmont's municipal fiber ISP."
+  }
+ ],
+ "Nodo50": [
+  {
+   "first_why": "Activist hosting collective; selling access unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Spanish activist provider that sold internet access; categorised as ISP."
+  }
+ ],
+ "Nord Trøndelag Elektrisitetsverk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Norwegian utility that sells broadband."
+  }
+ ],
+ "Northcom Group": [
+  {
+   "first_why": "Unclear whether it sells internet access.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Chinese internet provider; its only category is ISPs of China."
+  }
+ ],
+ "Northwestel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Northern Canadian telecom and ISP."
+  }
+ ],
+ "Nova": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Name of real providers in Greece and Iceland."
+  }
+ ],
+ "Novus Entertainment": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Vancouver cable and internet provider."
+  }
+ ],
+ "Nowo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Portuguese cable and internet provider."
+  }
+ ],
+ "OCN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Major Japanese consumer ISP brand from NTT."
+  }
+ ],
+ "OTE Group": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Greek incumbent telecom selling internet access."
+  }
+ ],
+ "Ohio Public Library Information Network": [
+  {
+   "first_why": "Public network supplying libraries; retail sale doubtful.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "State-funded library consortium; no retail customers."
+  }
+ ],
+ "Oi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Brazilian telecom and ISP."
+  }
+ ],
+ "Oleane": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Early French business ISP."
+  }
+ ],
+ "Olé": [
+  {
+   "first_why": "Cannot confirm which Olé sold access.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Article is the Spanish word; Olé was a search portal, not an ISP."
+  }
+ ],
+ "Omantel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Omani incumbent telecom and ISP."
+  }
+ ],
+ "On Telecoms": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Greek broadband provider."
+  }
+ ],
+ "One Maryland Inter County Broadband Network": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Government network for public institutions, not a retail ISP."
+  }
+ ],
+ "One NZ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "New Zealand carrier and ISP."
+  }
+ ],
+ "Ontera": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Ontario telecom and internet provider."
+  }
+ ],
+ "Ooredoo Algeria": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Algerian mobile carrier selling data."
+  }
+ ],
+ "OpNet": [
+  {
+   "first_why": "Italian operator; current retail status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Formerly Linkem, Italian fixed wireless ISP that sold home broadband."
+  }
+ ],
+ "Open Computer Network": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "OCN, NTT's Japanese consumer ISP."
+  }
+ ],
+ "OpenWeb": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "South African internet service provider."
+  }
+ ],
+ "Optimus Clix": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Portuguese ISP brand."
+  }
+ ],
+ "Optimus Comunicações": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Defunct Portuguese telecom and ISP."
+  }
+ ],
+ "Orange Belgium": [
+  {
+   "of": "Orange",
+   "outcome": "aliased to Orange",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Orange's Belgian operating company."
+  }
+ ],
+ "Orange Group": [
+  {
+   "of": "Orange",
+   "outcome": "aliased to Orange",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Parent group name for Orange."
+  }
+ ],
+ "Orcon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "New Zealand ISP."
+  }
+ ],
+ "Oslonett": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Early Norwegian ISP."
+  }
+ ],
+ "Otenet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Greek ISP, OTE's internet arm."
+  }
+ ],
+ "OzEmail": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Historic Australian ISP."
+  }
+ ],
+ "Ozone Wireless": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Wireless internet provider listed among ISPs."
+  }
+ ],
+ "PLDT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Philippine incumbent telco selling internet access."
+  }
+ ],
+ "PRQ": [
+  {
+   "first_why": "Swedish firm known mainly for hosting; retail access unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Swedish web hosting company; hosts are out of scope."
+  }
+ ],
+ "PTCL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Pakistan's incumbent telco and ISP."
+  }
+ ],
+ "Parasat Cable Television": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Philippine cable company selling broadband."
+  }
+ ],
+ "Pars Online": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Iranian ISP."
+  }
+ ],
+ "Partner Communications": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Israeli mobile carrier and ISP."
+  }
+ ],
+ "Persona Communications": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Canadian cable and internet provider."
+  }
+ ],
+ "Personal Telco": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Volunteer community wireless project, not a company selling access."
+  }
+ ],
+ "Peterstar": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "St Petersburg telecom operator selling internet access."
+  }
+ ],
+ "Plala": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Japanese consumer ISP, an NTT subsidiary."
+  }
+ ],
+ "PowerTech Information Systems": [
+  {
+   "first_why": "Not confident this company sold internet access.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Norwegian ISP founded 1993; categories confirm."
+  }
+ ],
+ "Project Chapleau": [
+  {
+   "first_why": "Community wireless broadband project, not clearly a selling company.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Ontario community wireless broadband provider; categorised as Wi-Fi provider and Canadian ISP."
+  }
+ ],
+ "QSC AG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "German business ISP and DSL provider."
+  }
+ ],
+ "Quantum Fiber": [
+  {
+   "of": "CenturyLink",
+   "outcome": "aliased to CenturyLink",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Lumen's consumer fiber brand."
+  }
+ ],
+ "Quik Internet (NZ) Ltd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "New Zealand ISP."
+  }
+ ],
+ "RELCOM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Pioneering Russian ISP."
+  }
+ ],
+ "Raajjé Online": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Maldivian ISP."
+  }
+ ],
+ "Red Link Communications": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Myanmar ISP."
+  }
+ ],
+ "Rush Communications Ltd.": [
+  {
+   "first_why": "Cannot confirm it sold internet access.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Defunct Nova Scotia cable company, categorised as Canadian ISP."
+  }
+ ],
+ "SFR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "French telecom selling mobile and broadband."
+  }
+ ],
+ "SMS.ac, Inc.": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Mobile content and social service, not an access provider."
+  }
+ ],
+ "SSi Canada": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Northern Canadian internet provider."
+  }
+ ],
+ "Sabanet": [
+  {
+   "first_why": "Not confident of this company's identity.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Private Iranian internet company, categorised as Iranian ISP."
+  }
+ ],
+ "Salamfone": [
+  {
+   "first_why": "Not confident it sold internet access.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Defunct Malaysian mobile carrier, categorised as ISP; mobile carriers are in scope."
+  }
+ ],
+ "SaskTel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Saskatchewan telco and ISP."
+  }
+ ],
+ "Scarlet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Belgian ISP."
+  }
+ ],
+ "Seaside Communications": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Canadian cable and internet provider."
+  }
+ ],
+ "Sepanta": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Iranian ISP."
+  }
+ ],
+ "Sercomtel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Brazilian telecom selling internet access."
+  }
+ ],
+ "Serious Tubes Networks": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Swedish network provider selling internet access."
+  }
+ ],
+ "Shatel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Iranian ISP."
+  }
+ ],
+ "Simba Telecom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Singapore carrier selling mobile and broadband."
+  }
+ ],
+ "Sky Cable": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Philippine cable and broadband provider."
+  }
+ ],
+ "Sky Cable Corporation": [
+  {
+   "of": "Sky Cable",
+   "outcome": "aliased to Sky Cable",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Corporate name of Sky Cable."
+  }
+ ],
+ "Slingshot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "New Zealand ISP."
+  }
+ ],
+ "Smart Communications": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Philippine mobile carrier selling data."
+  }
+ ],
+ "So-net": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Sony's Japanese ISP."
+  }
+ ],
+ "Socket": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Socket, a Missouri telecom and ISP."
+  }
+ ],
+ "SoftBank": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Japanese carrier selling mobile and broadband."
+  }
+ ],
+ "Source Cable": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Ontario cable and internet provider."
+  }
+ ],
+ "Special Communications Organization": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Pakistani telecom operator selling internet access."
+  }
+ ],
+ "StarText": [
+  {
+   "first_why": "Newspaper online service; internet access sales unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Fort Worth online service that later offered internet access; categorised as US ISP."
+  }
+ ],
+ "Start Network": [
+  {
+   "first_why": "Cannot confirm it sold internet access.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Article's sole category is Norwegian internet service providers."
+  }
+ ],
+ "Streamtech": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Philippine fiber internet provider."
+  }
+ ],
+ "Sunbeach": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Barbadian internet service provider."
+  }
+ ],
+ "Sunrise": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Sunrise is a telecom selling internet access."
+  }
+ ],
+ "Superloop": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Australian ISP selling consumer and business broadband."
+  }
+ ],
+ "Syrian Telecom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Syria's incumbent telco, sells internet access."
+  }
+ ],
+ "Syriatel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Syrian mobile carrier selling data."
+  }
+ ],
+ "Síminn": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Icelandic incumbent telco and ISP."
+  }
+ ],
+ "Sýn": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Icelandic telecom group selling internet, formerly Vodafone Iceland."
+  }
+ ],
+ "TIM Brasil": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Brazilian mobile and broadband provider."
+  }
+ ],
+ "TIME dotCom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Malaysian broadband provider."
+  }
+ ],
+ "TM Net": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Telekom Malaysia's internet service provider."
+  }
+ ],
+ "TTNET": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Turkish ISP under Türk Telekom."
+  }
+ ],
+ "TV Rey": [
+  {
+   "first_why": "Cannot confirm it sells internet access.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Mexican cable company, categorised as Mexican ISP."
+  }
+ ],
+ "TVTEL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Portuguese cable TV and internet provider."
+  }
+ ],
+ "Tbaytel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Thunder Bay telco selling internet."
+  }
+ ],
+ "TekSavvy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Canadian independent ISP."
+  }
+ ],
+ "TelOne Zimbabwe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Zimbabwe's state telco and ISP."
+  }
+ ],
+ "Telcom": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Generic fragment of names like Hawaiian Telcom."
+  }
+ ],
+ "Tele2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "European telecom selling internet access."
+  }
+ ],
+ "TeleBarbados": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Barbadian telecom and internet provider."
+  }
+ ],
+ "Telecel Zimbabwe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Zimbabwean mobile carrier selling data."
+  }
+ ],
+ "Telecom Argentina": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Argentine incumbent telco and ISP."
+  }
+ ],
+ "Telecom Personal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Argentine mobile carrier selling data."
+  }
+ ],
+ "Telefónica Germany": [
+  {
+   "of": "Telefónica",
+   "outcome": "aliased to Telefónica",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Telefónica's German subsidiary."
+  }
+ ],
+ "Telefônica Brasil": [
+  {
+   "of": "Telefónica",
+   "outcome": "aliased to Telefónica",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Telefónica's Brazilian subsidiary."
+  }
+ ],
+ "Telekom Deutschland": [
+  {
+   "of": "Deutsche Telekom",
+   "outcome": "aliased to Deutsche Telekom",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Deutsche Telekom's German operating subsidiary."
+  }
+ ],
+ "Telemach": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Slovenian and Bosnian cable internet provider."
+  }
+ ],
+ "Telenet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Belgian broadband provider."
+  }
+ ],
+ "Telenet Group": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Belgian cable internet provider."
+  }
+ ],
+ "Telenor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Norwegian telco selling internet access."
+  }
+ ],
+ "Telenor Denmark": [
+  {
+   "of": "Telenor",
+   "outcome": "aliased to Telenor",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Telenor's Danish subsidiary."
+  }
+ ],
+ "Telenor Myanmar": [
+  {
+   "of": "Telenor",
+   "outcome": "aliased to Telenor",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Telenor's former Myanmar subsidiary."
+  }
+ ],
+ "Telenor Pakistan": [
+  {
+   "of": "Telenor",
+   "outcome": "aliased to Telenor",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Telenor's former Pakistan subsidiary."
+  }
+ ],
+ "Telenordia": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Former Swedish telecom and internet provider."
+  }
+ ],
+ "Telesphere": [
+  {
+   "first_why": "Seemingly voice services; internet access sales unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "US business VoIP and connectivity provider, categorised as US ISP; bought by Vonage."
+  }
+ ],
+ "Telia Company": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Swedish telco selling internet access."
+  }
+ ],
+ "Telinea": [
+  {
+   "first_why": "Cannot confirm what it sells.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Bosnian cable operator, categorised as ISP of Bosnia and Herzegovina."
+  }
+ ],
+ "Telkom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "South African telco and ISP."
+  }
+ ],
+ "Telkom Indonesia": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Indonesian incumbent telco and ISP."
+  }
+ ],
+ "Telkomcel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "East Timor carrier selling mobile data."
+  }
+ ],
+ "Tello": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "US mobile virtual operator selling data."
+  }
+ ],
+ "Telmex": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Mexican incumbent telco and ISP."
+  }
+ ],
+ "Telus Communications": [
+  {
+   "of": "Telus",
+   "outcome": "aliased to Telus",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Operating name of Telus."
+  }
+ ],
+ "Terra": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Terra Networks sold internet access in Latin America and Spain."
+  }
+ ],
+ "Tessellis": [
+  {
+   "of": "Tiscali",
+   "outcome": "aliased to Tiscali",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Tessellis is the renamed Tiscali parent company."
+  }
+ ],
+ "The Planet Internet Services": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "The Planet was a web and dedicated server host."
+  }
+ ],
+ "Timor Telecom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "East Timor telecom operator selling internet access."
+  }
+ ],
+ "Totality Corporation": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Managed IT services firm, not an access provider."
+  }
+ ],
+ "Totalplay": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Mexican fiber internet provider."
+  }
+ ],
+ "Transworld Associates": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Pakistani operator selling retail and business internet."
+  }
+ ],
+ "Travel Wifi": [
+  {
+   "first_why": "Portable hotspot service; unclear whether it counts as a provider.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Sells and rents mobile internet access to travellers; categorised as an ISP."
+  }
+ ],
+ "Troms Kraft": [
+  {
+   "first_why": "Norwegian power company; its direct retail internet sales are unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Norwegian power company with telecom business, categorised as Norwegian ISP."
+  }
+ ],
+ "Trooli": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "UK fibre broadband provider."
+  }
+ ],
+ "Tuenti Argentina": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Argentine mobile brand selling data."
+  }
+ ],
+ "Tune Talk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Malaysian mobile operator selling data."
+  }
+ ],
+ "TurkNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Turkish consumer ISP."
+  }
+ ],
+ "Turkcell": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Turkish mobile and broadband provider."
+  }
+ ],
+ "Télébec": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Quebec telco selling internet access."
+  }
+ ],
+ "Télésonique": [
+  {
+   "first_why": "Cannot confirm it sold internet access.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Swiss telecom company founded 1998, categorised as Swiss ISP."
+  }
+ ],
+ "Türk Telekom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Turkish incumbent ISP."
+  }
+ ],
+ "Türksat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Sells cable internet to consumers in Turkey."
+  }
+ ],
+ "U Mobile": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Malaysian mobile operator selling data."
+  }
+ ],
+ "U9 Myanmar": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Myanmar mobile operator, formerly Ooredoo Myanmar, selling data."
+  }
+ ],
+ "UOL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Brazilian portal that sold internet access."
+  }
+ ],
+ "UPC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "European cable internet provider."
+  }
+ ],
+ "UPC Netherlands": [
+  {
+   "of": "UPC",
+   "outcome": "aliased to UPC",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "National arm of the UPC brand."
+  }
+ ],
+ "UPC Romania": [
+  {
+   "of": "UPC",
+   "outcome": "aliased to UPC",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "National arm of the UPC brand."
+  }
+ ],
+ "UPC Switzerland": [
+  {
+   "of": "UPC",
+   "outcome": "aliased to UPC",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "National arm of the UPC brand."
+  }
+ ],
+ "UTOPIA Fiber": [
+  {
+   "first_why": "Open-access network; other companies sell the retail service.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Open-access wholesale network; separate ISPs sell the internet service."
+  }
+ ],
+ "Ucom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Armenian internet and mobile provider."
+  }
+ ],
+ "Ufone": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Pakistani mobile operator selling data."
+  }
+ ],
+ "Unifi": [
+  {
+   "of": "Telekom Malaysia",
+   "outcome": "left: alias of 'Telekom Malaysia', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Telekom Malaysia's consumer broadband brand."
+  }
+ ],
+ "Unifi Mobile": [
+  {
+   "of": "Telekom Malaysia",
+   "outcome": "left: alias of 'Telekom Malaysia', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Telekom Malaysia's mobile brand."
+  }
+ ],
+ "Uninett": [
+  {
+   "first_why": "Norwegian research network operator; not clearly a seller of access.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "State research and education network, not a retail internet seller."
+  }
+ ],
+ "United Internet": [
+  {
+   "of": "1&1",
+   "outcome": "left: alias of '1&1', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Parent company of the 1&1 access brand."
+  }
+ ],
+ "Unitymedia": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Former German cable ISP, bought by Vodafone."
+  }
+ ],
+ "Uralsvyazinform": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Russian regional telco selling internet access."
+  }
+ ],
+ "Vancouver Community Network": [
+  {
+   "first_why": "Nonprofit community network, not clearly a company selling access.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Vancouver nonprofit providing dial-up internet access to the public; categorised as Canadian ISP."
+  }
+ ],
+ "Veon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Telecom group selling mobile and broadband through its operators."
+  }
+ ],
+ "Vertel": [
+  {
+   "first_why": "Australian network operator; retail internet access not certain.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Australian wireless ISP selling connectivity to businesses."
+  }
+ ],
+ "Vidéotron": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Quebec cable ISP."
+  }
+ ],
+ "ViewQwest": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Singapore fibre ISP."
+  }
+ ],
+ "VimpelCom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Telecom operator (Beeline) selling mobile and home internet."
+  }
+ ],
+ "Virgin Media Ireland": [
+  {
+   "of": "Virgin Media",
+   "outcome": "aliased to Virgin Media",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Irish arm of Virgin Media."
+  }
+ ],
+ "Vivo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Brazilian telecom brand selling mobile and broadband."
+  }
+ ],
+ "Vivodi Telecom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Greek broadband provider, now defunct."
+  }
+ ],
+ "Vodacom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "South African mobile operator selling data."
+  }
+ ],
+ "Vodafone Iceland": [
+  {
+   "of": "Vodafone",
+   "outcome": "aliased to Vodafone",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "National Vodafone operation."
+  }
+ ],
+ "Vodafone Ireland": [
+  {
+   "of": "Vodafone",
+   "outcome": "aliased to Vodafone",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "National Vodafone operation."
+  }
+ ],
+ "Vodafone Portugal": [
+  {
+   "of": "Vodafone",
+   "outcome": "aliased to Vodafone",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "National Vodafone operation."
+  }
+ ],
+ "Vodafone Turkey": [
+  {
+   "of": "Vodafone",
+   "outcome": "aliased to Vodafone",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "National Vodafone operation."
+  }
+ ],
+ "Vortex": [
+  {
+   "first_why": "Ambiguous name; cannot confirm which provider.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Lookup is fluid dynamics; no evidence identifies an ISP of this name."
+  }
+ ],
+ "Vox Telecom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "South African ISP selling consumer and business internet access."
+  }
+ ],
+ "Wateen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Pakistani telecom that sold WiMAX and business internet access."
+  }
+ ],
+ "Wi-tribe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Wireless broadband provider in Pakistan and other countries."
+  }
+ ],
+ "Wind Hellas": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Greek telecom that sold broadband and mobile internet."
+  }
+ ],
+ "Wind Telecomunicazioni": [
+  {
+   "of": "WindTre",
+   "outcome": "aliased to WindTre",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Italian Wind company, merged into Wind Tre; Infostrada internet seller."
+  }
+ ],
+ "WindTre": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Italian carrier selling home and mobile internet."
+  }
+ ],
+ "Wireless Nomad": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Toronto cooperative wireless internet provider."
+  }
+ ],
+ "WiscNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Wisconsin cooperative providing internet access to schools and libraries."
+  }
+ ],
+ "WorldCall": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Pakistani company selling broadband internet."
+  }
+ ],
+ "WorldNet": [
+  {
+   "first_why": "Ambiguous name: World-NET versus AT&T WorldNet service.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "French ISP World-NET; AT&T WorldNet was also a real consumer ISP."
+  }
+ ],
+ "XS4ALL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Pioneering Dutch ISP."
+  }
+ ],
+ "Xfone": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Telecom that sold internet access, notably in Israel."
+  }
+ ],
+ "Xplore Inc.": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Canadian rural broadband provider."
+  }
+ ],
+ "Xtra": [
+  {
+   "first_why": "Telecom New Zealand's ISP brand; may duplicate Spark entry.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Telecom New Zealand's consumer ISP brand, widely known under its own name."
+  }
+ ],
+ "YTL Communications": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Malaysian operator of Yes wireless broadband."
+  }
+ ],
+ "Ygnition": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "US provider of broadband to multi-dwelling properties."
+  }
+ ],
+ "YouFibre": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "UK fibre broadband provider."
+  }
+ ],
+ "YouSee": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Danish consumer broadband and mobile brand."
+  }
+ ],
+ "Zong": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Pakistani mobile carrier selling data."
+  }
+ ],
+ "du": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "UAE telecom selling home and mobile internet."
+  }
+ ],
+ "eWorld": [
+  {
+   "first_why": "Apple online service; internet access was limited.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Apple's paid dial-up online service, comparable to CompuServe; categorised as an ISP."
+  }
+ ],
+ "eir": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Irish incumbent telco and broadband provider."
+  }
+ ],
+ "freenet AG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "German telecom that sold internet access."
+  }
+ ],
+ "giffgaff": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "UK mobile virtual operator selling data."
+  }
+ ],
+ "guifi.net": [
+  {
+   "first_why": "Community network, not clearly a company selling access.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Community network in Catalonia; categorised as ISP and telecom company of Spain."
+  }
+ ],
+ "iPass": [
+  {
+   "first_why": "Roaming connectivity aggregator; retail ISP status is debatable.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Sold dial-up and Wi-Fi internet access to business customers."
+  }
+ ],
+ "iProvo": [
+  {
+   "first_why": "Municipal network, largely wholesale to retail providers.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Municipal wholesale network; private retail providers sold the internet service."
+  }
+ ],
+ "ihug": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Defunct New Zealand ISP."
+  }
+ ],
+ "izzi": [
+  {
+   "of": "izzi Telecom",
+   "outcome": "aliased to izzi Telecom",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Same company as line 1."
+  }
+ ],
+ "izzi Telecom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Mexican cable internet provider."
+  }
+ ],
+ "toob": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "UK fibre broadband provider."
+  }
+ ],
+ "Ålcom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:53 UTC",
+   "why": "Åland telecom selling internet access."
+  }
+ ]
+}

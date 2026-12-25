@@ -1,10 +1,264 @@
 {
+ "AI voice cloning scam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AI voice scam, voice clone scam, voice cloning scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Ad fraud": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Ad_fraud",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Ad fraud",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called advertising fraud, impression fraud",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Affiliate fraud": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called affiliate marketing fraud, cookie stuffing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Approval phishing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called approval scam, token approval scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Bitcoin ATM scam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called crypto ATM scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called bitcoin ATM scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Browser-in-the-browser": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Phishing",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BitB, browser in the browser attack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "CEO fraud": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Car warranty scam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called auto warranty scam, extended warranty scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Chinese police scam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Chinese authority scam, Chinese embassy scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Click fraud": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Ad_fraud",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Click fraud",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PPC fraud, pay-per-click fraud",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ClickFix": [
+  {
+   "source": "local:refs/attack-enterprise.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Phishing",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:ClickFix",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ClickFix scam, fake CAPTCHA scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Cloud mining scam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called crypto mining scam, fake cloud mining",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Consent phishing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OAuth phishing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Courier fraud": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Credit repair scam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called credit repair fraud",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Debt relief scam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called debt settlement scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Deepfake investment scam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called celebrity deepfake ad scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Deepfake scam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called deepfake CEO scam, deepfake fraud, deepfake video call scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Digital arrest scam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called digital arrest",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Fake ICO": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ICO scam, initial coin offering scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Fake airdrop": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called airdrop scam, crypto airdrop scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Fake airdrop scam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called airdrop scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Fake check scam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called fake cheque scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Fake crypto exchange": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called fake trading platform scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Fake review scam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called fake reviews, review fraud",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Government grant scam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called fake grant scam, grant scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Hi Mum scam": [
@@ -15,12 +269,302 @@
    "when": "2026-12-06"
   }
  ],
+ "Honeypot scam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called crypto honeypot, honeypot contract, honeypot token",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Honeypot token": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called honeypot scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Ice phishing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called approval phishing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Loan app scam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called instant loan app scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Mandate fraud": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called invoice redirection fraud, payment diversion fraud, payment redirection scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Medicare scam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called health insurance scam, medicare card scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Money mule scam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called money mule, money muling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Mortgage relief scam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called foreclosure relief scam, foreclosure rescue scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "One-ring scam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called one ring phone scam, wangiri, wangiri fraud",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Payroll diversion": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called direct deposit scam, payroll diversion fraud",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Pet scam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called puppy scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Phone cramming": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called bill cramming, cramming",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Premium rate scam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called premium-rate number scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Premium-rate number scam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IRSF, international revenue share fraud, premium rate fraud",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Puppy scam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called fake puppy scam, pet adoption scam, pet scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Refund fraud": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called refund scam, return fraud",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Refund scam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called refund fraud",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Robocall scam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "SIM swapping": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SMS pumping": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Phone_fraud",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SMS toll fraud, artificially inflated traffic",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Seed phrase phishing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called recovery phrase scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Student loan forgiveness scam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called student loan scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Subscription trap": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called free trial scam, subscription scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Tax refund scam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called tax identity theft, tax refund fraud, tax scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Telephone slamming": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called phone slamming, slamming",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Ticket scam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called concert ticket scam, fake ticket scam, ticket fraud",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Timeshare scam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called timeshare fraud, timeshare resale scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Toll scam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called E-ZPass scam, toll road scam, toll road smishing, toll text scam, unpaid toll scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Triangulation fraud": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called triangulation scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Utility scam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called power company scam, utility bill scam, utility shutoff scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Vacation scam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called holiday fraud, holiday scam, travel scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Vehicle scam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called car buying scam, online vehicle sale scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Voice cloning scam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called AI voice scam, voice clone scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Wallet drainer": [
+  {
+   "source": "url:https://dfpi.ca.gov/crypto-scams/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called crypto drainer, drainer scam, wallet drainer scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Wangiri": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Phone_fraud",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called one ring scam, one-ring scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "address poisoning": [
@@ -157,6 +701,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "grandparent scam": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called it's me scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "inheritance scam": [

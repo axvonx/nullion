@@ -1,0 +1,98 @@
+{
+ "articles": {
+  "Hextet": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "In computing, a <b>hextet</b>, or a <i>chomp</i>, is a sixteen-bit aggregation, or four nibbles. As a nibble is typically notated in hexadecimal format, a hextet consists of 4 hexadecimal digits. A hextet is the unofficial name for each of the 8 blocks in an IPv6 address.",
+   "missing": false,
+   "qid": "Q18207756",
+   "redirects": {
+    "Hexadectet": [],
+    "Hextet (computing)": [
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Hextet (unit)": [
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Quad nibble": [
+     "Redirects to related topics"
+    ],
+    "Quibble (computing)": [
+     "Redirects to related topics"
+    ],
+    "Quibble (unit)": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "Hextet",
+   "wikidata": []
+  },
+  "Qudit": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "In quantum computing, a <b>qudit</b> (<span></span>) or <b>quantum dit</b> is the generalized unit of quantum information described by a superposition of states, where the number of states <i>d</i> is an integer equal to or greater than two. The term \"dit\" in qudit refers to <i>d</i>-ary digit.",
+   "missing": false,
+   "qid": "Q32695981",
+   "redirects": {},
+   "title": "Qudit",
+   "wikidata": []
+  },
+  "Qutrit": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "A <b>qutrit</b> (or <b>quantum trit</b>) is a unit of quantum information that is realized by a 3-level quantum system (qudit with radix 3), that may be in a superposition of three mutually orthogonal quantum states.",
+   "missing": false,
+   "qid": "Q2300171",
+   "redirects": {
+    "Quantum ternary digit": [
+     "Redirects from long names"
+    ],
+    "Quantum trinary digit": [
+     "Redirects from long names"
+    ],
+    "Quantum trit": [
+     "Redirects from long names"
+    ],
+    "Qutrits": [
+     "Redirects from plurals"
+    ]
+   },
+   "title": "Qutrit",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "Hexadectet": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hextet"
+  },
+  "Quantum ternary digit": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "Qutrit"
+  },
+  "Quantum trinary digit": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects from long names"
+   ],
+   "redirect": true,
+   "to": "Qutrit"
+  },
+  "mSh": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

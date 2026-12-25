@@ -1,0 +1,204 @@
+{
+ "articles": {
+  "Connection pool": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "In software engineering, a <b>connection pool</b> is a cache of reusable database connections managed by the client or middleware. It reduces the overhead of opening and closing connections, improving performance and scalability in database applications.",
+   "missing": false,
+   "qid": "Q1126239",
+   "redirects": {
+    "Connection Pool": [
+     "Redirects from other capitalisations"
+    ],
+    "Connection pooling": []
+   },
+   "title": "Connection pool",
+   "wikidata": [
+    "database connection pooling"
+   ]
+  },
+  "Haml": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>Haml</b> (<b>HTML Abstraction Markup Language</b>) is a templating system that is designed to avoid writing inline code in a web document and make the HTML cleaner. Similar to other template systems like eRuby, Haml also embeds some code that gets executed during runtime and generates HTML code in order to provide some dynamic content. In order to run Haml code, files need to have a <span>.haml</span> extension. These files are similar to .erb or .eRuby files, which also help embed Ruby code while developing a web application.",
+   "missing": false,
+   "qid": "Q1573599",
+   "redirects": {
+    "HAML": [
+     "Redirects from other capitalisations"
+    ],
+    "PhpHaml": []
+   },
+   "title": "Haml",
+   "wikidata": [
+    "HTML Abstraction Markup Language"
+   ]
+  },
+  "WEBrick": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>WEBrick</b> is a Ruby library providing simple HTTP web servers. It uses basic access authentication and digest access authentication for different kinds of servers that it can create - HTTP based server, HTTPS server, proxy server and virtual-host server. Construction of several non-HTTP servers such as the Day Time Server which uses the Daytime Protocol rather than the HTTP is also facilitated by WEBrick. It is used by the Ruby on Rails and Padrino frameworks to test applications in a development environment as well as production mode for small loads. It is now a part of Ruby standard library.",
+   "missing": false,
+   "qid": "Q1778267",
+   "redirects": {
+    "WeBRick": [
+     "Redirects from other capitalisations"
+    ],
+    "Webrick": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "WEBrick",
+   "wikidata": []
+  },
+  "Watir": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>Watir</b> (<b>W</b>eb <b>A</b>pplication <b>T</b>esting <b>i</b>n <b>R</b>uby, pronounced water), is an open-source family of Ruby libraries for automating web browsers. It drives Internet Explorer, Firefox, Chrome, Opera and Safari, and is available as a RubyGems gem. Watir was primarily developed by Bret Pettichord and Paul Rogers.",
+   "missing": false,
+   "qid": "Q4052880",
+   "redirects": {
+    "WatiN": []
+   },
+   "title": "Watir",
+   "wikidata": [
+    "Watin"
+   ]
+  }
+ },
+ "names": {
+  "Connection pooling": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Connection pool"
+  },
+  "Foreign Function Interface": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Foreign function interface"
+  },
+  "HTML Abstraction Markup Language": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "New Relic": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": "New Relic"
+  },
+  "PhpHaml": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Haml"
+  },
+  "Watin": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects from surnames"
+   ],
+   "redirect": true,
+   "to": "Georges Watin"
+  },
+  "Windows Remote Management": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": "Windows Remote Management"
+  },
+  "adobe font metrics": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "bson-ruby": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "bugsnag-ruby": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "database connection pooling": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "dd-trace-rb": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "distributed ruby": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "lsp": {
+   "disambiguation": true,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "LSP"
+  },
+  "network kanji filter": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "optimized json": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "rollbar-gem": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "topological sort": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Topological sorting"
+  }
+ }
+}

@@ -414,3 +414,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/webcomic.md: 3.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 12:31 UTC (Sonnet; its 4 unsure to Opus, which answered 4; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (53): Help Desk, Adventures of God, Alice and the Nightmare, Bastard, Bonkers World, Bouletcorp, Boyfriends, Carry On, Dan and Mab's Furry Adventures, Daughter of the Lilies, Extra Fabulous Comics, False Knees, Fowl Language, Fox Spirit Matchmaker, Freefall, Hardcore Leveling Warrior, Hell's Paradise: Jigokuraku, Housepets!, I Love Yoo, Les Autres Gens, Loading Artist, Lumine, Mage & Demon Queen, Malvados, Midnight Poppy Land, MonkeyUser, Mr. Lovenstein, Nichtlustig, Not Invented Here, Owlturd, Peter & Company, Pizzacake, Prequel, Purple Hyacinth, Rakshasa Street, Recovery of an MMO Junkie, Safely Endangered, Savestate, Silver Guardian, Siren's Lament, Strange Planet, SubZero, The Breaker: Eternal Force, The God of High School, The Outcast, Their Story, Tomo-chan Is a Girl!, TwoKinds, Um Sábado Qualquer, War and Peas, Wilde Life, Work Chronicles, turnoff.us.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/webcomic.md: 2.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

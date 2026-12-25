@@ -1,4 +1,28 @@
 {
+ "3 D Docking Mission": [
+  {
+   "source": "wiki:Category:1978 video games",
+   "text": "3 D Docking Mission",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Acey Ducey": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Acey Deucey, Aceyducey",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Acheton": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Adventureland": [
   {
    "source": "model memory",
@@ -7,12 +31,76 @@
    "when": "2026-12-06"
   }
  ],
+ "Air Raid": [
+  {
+   "source": "wiki:Category:1978 video games",
+   "text": "Air Raid",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "Akalabeth: World of Doom": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Alto Trek": [
+  {
+   "source": "wiki:Category:1978 video games",
+   "text": "Alto Trek",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Analogic": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Magnavox_Odyssey",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Android Nim": [
+  {
+   "source": "wiki:Category:1978 video games",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:TRS-80 games",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:1978 video games",
+   "text": "Android Nim",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Astro Battle 2009": [
+  {
+   "source": "wiki:Category:1978 video games",
+   "text": "Astro Battle 2009",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "Astro Fighter": [
@@ -39,6 +127,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Bagels": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Baseball": [
+  {
+   "source": "wiki:Category:1978 video games",
+   "text": "Baseball!",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "Beneath Apple Manor": [
   {
    "source": "model memory",
@@ -54,6 +158,14 @@
    "under": "Wikipedia page: List of Atari 2600 games (list entries)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Bombardment": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Bowling": [
@@ -73,6 +185,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Chomp": [
+  {
+   "source": "wiki:Chomp",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Circus": [
   {
    "source": "model memory",
@@ -81,27 +207,122 @@
    "when": "2026-12-06"
   }
  ],
- "F-1": [
+ "Civil War": [
   {
-   "source": "batch-01.txt line 143",
-   "text": "F-1 (arcade game)",
-   "under": "Wikipedia Category:Discrete video arcade games (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Civil War (BASIC)",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Clowns": [
+  {
+   "source": "wiki:Category:1978 video games",
+   "text": "Clowns",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Computer Othello": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Othello (Nintendo)",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Cosmic Conflict!": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_Magnavox_Odyssey_2_games",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   },
   {
-   "source": "batch-01.txt line 188",
-   "text": "F-1 (arcade game)",
-   "under": "Wikipedia Category:Atari arcade games (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cosmic Conflict",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Cosmic Monsters": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Desert Fox": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Fairchild_Channel_F",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   },
   {
-   "source": "batch-01.txt line 325",
-   "text": "F-1 (arcade game)",
-   "under": "Wikipedia Category:Namco arcade games (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Desert Fox (Channel F)",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Dodge It": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Fairchild_Channel_F",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Dodge-It",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Dog Star Adventure": [
+  {
+   "source": "wiki:Category:1979 video games",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:TRS-80 games",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Dogfight": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Dogfight (PLATO)",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Drygulch": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Dry Gulch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Dungeon Campaign": [
+  {
+   "source": "wiki:Category:1978 video games",
+   "text": "Dungeon Campaign",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "Football (Atari)": [
@@ -118,6 +339,12 @@
    "under": "Wikipedia page: List of Atari 2600 games (list entries)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "wiki:Category:1978 video games",
+   "text": "Football",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "FreeCell": [
@@ -129,6 +356,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Futurewar": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/PLATO_(computer_system)",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Future War",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Gunner": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Hangman": [
   {
    "source": "batch-00.txt line 25",
@@ -136,6 +385,94 @@
    "under": "NetBSD/src/games (dir names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "wiki:Category:1978 video games",
+   "text": "Hangman",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Hurkle": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Interplanetary Voyage": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Magnavox_Odyssey",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Microchess": [
+  {
+   "source": "wiki:Category:Apple II games",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:TRS-80 games",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Micro Chess, MicroChess",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Monkey Magic": [
+  {
+   "source": "wiki:Category:Nintendo arcade games",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Mystery Mansion": [
+  {
+   "source": "wiki:Category:1970s interactive fiction",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:1978 video games",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:1978 video games",
+   "text": "Mystery Mansion",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "Orbit": [
@@ -146,12 +483,104 @@
    "when": "2026-12-06"
   }
  ],
+ "Ozma Wars": [
+  {
+   "source": "wiki:Category:SNK games",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Personk": [
+  {
+   "source": "wiki:Category:1978 video games",
+   "text": "Personk",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Phasor Zap": [
+  {
+   "source": "wiki:Category:1978 video games",
+   "text": "Phasor Zap",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Pinball Challenge": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Fairchild_Channel_F",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Pirate Adventure": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Safari Rally": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Sargon": [
+  {
+   "source": "wiki:Category:1978 video games",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Apple II games",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Sargon Chess, Sargon chess",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:1978 video games",
+   "text": "Sargon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Sheriff": [
+  {
+   "source": "wiki:Category:Nintendo arcade games",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Bandido",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Shooting Gallery": [
@@ -162,12 +591,84 @@
    "when": "2026-12-06"
   }
  ],
+ "Showdown in 2100 A.D.": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_Magnavox_Odyssey_2_games",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Showdown in 2100 AD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Ski": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Magnavox_Odyssey",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Ski (Odyssey)",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Sky Raider": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Snark": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Sonar Search": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Fairchild_Channel_F",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Space Battle": [
+  {
+   "source": "wiki:Category:1978 video games",
+   "text": "Space Battle",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Space Fever": [
+  {
+   "source": "wiki:Category:Nintendo arcade games",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Space Wars": [
@@ -178,11 +679,67 @@
    "when": "2026-12-06"
   }
  ],
+ "Speed Freak": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Spitfire": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Fairchild_Channel_F",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Channel F Spitfire, Spitfire (Channel F)",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Splat": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Star Traders": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Starfleet Orion": [
+  {
+   "source": "wiki:Category:1978 video games",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:TRS-80 games",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:1978 video games",
+   "text": "Starfleet Orion",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "Starhawk": [
@@ -193,12 +750,46 @@
    "when": "2026-12-06"
   }
  ],
+ "Stuga": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Stugan",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Submarine": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Magnavox_Odyssey",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Odyssey Submarine, Submarine (Odyssey)",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Table Tennis": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Magnavox_Odyssey",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Odyssey Table Tennis",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Tail Gunner": [
@@ -209,6 +800,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Take the Money and Run!": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_Magnavox_Odyssey_2_games",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Take the Money and Run",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Temple of Apshai": [
   {
    "source": "model memory",
@@ -217,12 +822,56 @@
    "when": "2026-12-06"
   }
  ],
+ "Time Trek": [
+  {
+   "source": "wiki:Category:1978 video games",
+   "text": "Time Trek",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Turnir": [
+  {
+   "source": "wiki:Category:1978 video games",
+   "text": "Turnir",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Video Whizball": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Fairchild_Channel_F",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Whizball (Channel F)",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Warrior": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Wipeout": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Magnavox_Odyssey",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Wipeout (Odyssey)",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ]
 }

@@ -1,0 +1,225 @@
+{
+ "articles": {
+  "SELinux": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>Security-Enhanced Linux</b> (<b>SELinux</b>) is a Linux kernel security module that provides a mechanism for supporting access control security policies, including mandatory access controls (MAC).",
+   "missing": false,
+   "qid": "Q116038",
+   "redirects": {
+    "Access vector cache": [
+     "Redirects to embedded anchors"
+    ],
+    "NSA Linux": [],
+    "NSA linux": [],
+    "SE Linux": [],
+    "SElinux": [],
+    "Security Enhanced Linux": [],
+    "Security-Enhanced Android": [],
+    "Security-Enhanced Linux": [
+     "Redirects from moves"
+    ],
+    "Selinux": []
+   },
+   "title": "SELinux",
+   "wikidata": [
+    "SELinux"
+   ]
+  },
+  "Systemd": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>systemd</b> is a software suite for system and service management on Linux built to unify service configuration and behavior across Linux distributions. Its main component is an init system used to bootstrap user space and manage user processes. It also provides various daemons and utilities, including device management, login management, network connection management, and event logging. The name <i>systemd</i> adheres to the Unix convention of naming daemons by appending the letter <i>d,</i> and also plays on the French phrase <i>Système D</i> (a person's ability to quickly adapt and improvise in the face of problems).",
+   "missing": false,
+   "qid": "Q286124",
+   "redirects": {
+    "Consoled (software)": [
+     "Redirects to embedded anchors"
+    ],
+    "Elogind": [
+     "Redirects to sections"
+    ],
+    "Eudev": [
+     "Redirects to sections"
+    ],
+    "Hostnamed": [
+     "Redirects to embedded anchors"
+    ],
+    "Init Freedom": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Journalctl": [
+     "Redirects to subtopics"
+    ],
+    "Journald": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to embedded anchors"
+    ],
+    "Kcmsystemd": [
+     "Redirects to sections"
+    ],
+    "Localed": [
+     "Redirects to embedded anchors"
+    ],
+    "Logind": [
+     "Redirects to embedded anchors"
+    ],
+    "Machinectl": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics",
+     "Redirects to embedded anchors"
+    ],
+    "Machined (software)": [
+     "Redirects to embedded anchors"
+    ],
+    "Networkd": [
+     "Redirects to embedded anchors"
+    ],
+    "Resolved (software)": [
+     "Redirects to embedded anchors"
+    ],
+    "Shutdownd": [
+     "Redirects to embedded anchors"
+    ],
+    "System 500": [],
+    "Systembsd": [],
+    "Systemctl": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Systemd-logind": [],
+    "Systemd-network": [],
+    "Systemd-nspawn": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics",
+     "Redirects to embedded anchors",
+     "Redirects with possibilities"
+    ],
+    "Systemd-resolve": [],
+    "Systemd-resolved": [
+     "Redirects with possibilities"
+    ],
+    "Systemd-timesync": [],
+    "Systemd-ui": [
+     "Redirects to sections"
+    ],
+    "Systemd/Linux": [
+     "Redirects from alternative names"
+    ],
+    "Timedated": [
+     "Redirects to embedded anchors"
+    ],
+    "Timesyncd": [
+     "Redirects to embedded anchors"
+    ],
+    "Uselessd": [
+     "Redirects to embedded anchors"
+    ]
+   },
+   "title": "Systemd",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "Init Freedom": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Systemd"
+  },
+  "NSA Linux": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "SELinux"
+  },
+  "Security-Enhanced Android": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "SELinux"
+  },
+  "Security-Enhanced Linux": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "SELinux"
+  },
+  "System 500": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Systemd"
+  },
+  "Systembsd": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Systemd"
+  },
+  "Systemctl": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Systemd"
+  },
+  "Systemd-logind": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Systemd"
+  },
+  "Systemd-network": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Systemd"
+  },
+  "Systemd-resolve": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Systemd"
+  },
+  "Systemd-resolved": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Systemd"
+  },
+  "Systemd-timesync": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Systemd"
+  },
+  "Systemd/Linux": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Systemd"
+  }
+ }
+}

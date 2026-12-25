@@ -277,3 +277,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/information-unit.md: 2.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 11:47 UTC (Sonnet; its 3 unsure to Opus, which answered 3; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (26): centiban, chawmp, cobit, crumb, decle, doublet, dynner, hexaword, kiloword, megaword, millishannon, nickel, octaword, octlet, paragraph, quadlet, ququart, rebit, septet, sextet, tetrabyte, tryte, wyde, XMMWORD, YMMWORD, ZMMWORD.
+- Folded into an existing answer as an alias (15): binit -> bit, cbit -> bit, exaoctet -> exabyte, gibioctet -> gibibyte, gigaoctet -> gigabyte, kibioctet -> kibibyte, kilooctet -> kilobyte, mébioctet -> mebibyte, mégaoctet -> megabyte, petaoctet -> petabyte, tébioctet -> tebibyte, téraoctet -> terabyte, oword -> octaword, double quadword -> octaword, tydbit -> crumb.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/information-unit.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -1,10 +1,38 @@
 {
+ "APRS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Automatic Packet Reporting System",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Bluetooth Low Energy": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "CIPURSE": [
+  {
+   "source": "github:RfidResearchGroup/proxmark3 doc",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:CIPURSE",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "CT1": [
@@ -21,6 +49,54 @@
    "under": "Wikipedia Category:Wireless communication systems (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Calypso": [
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Radio-frequency identification",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Calypso card",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Consumer IR": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Consumer_IR",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CIR, consumer infrared",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Cota": [
+  {
+   "source": "wiki:Category:Wireless energy transfer",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Ossia Cota",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "D-STAR": [
@@ -55,12 +131,34 @@
    "when": "2026-12-06"
   }
  ],
+ "ELTRES": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Low-power_wide-area_network",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Sony ELTRES",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "EPC Gen2": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Enhanced ShockBurst": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ESB, ShockBurst",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "FT8": [
@@ -144,6 +242,14 @@
    "when": "2026-12-06"
   }
  ],
+ "KleerNet": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "M17": [
   {
    "source": "batch-01.txt line 265",
@@ -160,6 +266,24 @@
    "under": "Wikipedia Category:Wireless communication (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "wiki:Category:Contactless smart cards",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:MIFARE",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MIFARE Classic, MIFARE DESFire, Mifare",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Meteor burst communications": [
@@ -169,6 +293,20 @@
    "under": "Wikipedia Category:Wireless communication (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Microwave power transmission": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Wireless_power_transfer",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called microwave power transfer, power beaming",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Microwave transmission": [
@@ -185,6 +323,30 @@
    "under": "Wikipedia Category:Wireless networking (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "NEC infrared protocol": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called NEC IR, NEC protocol",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NET/ROM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called NETROM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NFC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called NFC WLC, WLC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "NXDN": [
@@ -220,6 +382,38 @@
    "when": "2026-12-06"
   }
  ],
+ "Project 25": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Digital_mobile_radio",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Trunked radio systems",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Project 25",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called APCO-25, P25",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called APCO-25, P25, Project 25",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "RC-5": [
   {
    "source": "batch-00.txt line 788",
@@ -227,6 +421,32 @@
    "under": "Wikipedia Category:Wireless communication (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "github:crankyoldgit/IRremoteESP8266 SupportedProtocols.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Consumer_IR",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Philips RC-5, RC5",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "RC-MM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called RCMM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "RF4CE": [
@@ -235,6 +455,28 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "RONJA": [
+  {
+   "source": "wiki:RONJA",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Reasonable Optical Near Joint Access, Ronja",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ROSE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ROSE packet radio",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Radioteletype": [
@@ -269,6 +511,62 @@
    "when": "2026-12-06"
   }
  ],
+ "Resonant inductive coupling": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Inductive_charging",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Wireless_power_transfer",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called magnetic resonance charging, resonant charging",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Ricochet": [
+  {
+   "source": "wiki:Ricochet (software)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Metricom Ricochet",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SIRC": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Consumer_IR",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SIRCS, Sony IR, Sony SIRC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SKAA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Symphony Link": [
   {
    "source": "model memory",
@@ -284,6 +582,62 @@
    "under": "Wikipedia Category:Wireless networking standards (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "github:DSheirer/sdrtrunk README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Digital_mobile_radio",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Trunked radio systems",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:TETRA",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Terrestrial Trunked Radio",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "TETRAPOL": [
+  {
+   "source": "github:DSheirer/sdrtrunk README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Digital_mobile_radio",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Trunked radio systems",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "TSMP": [
@@ -342,6 +696,14 @@
    "when": "2026-12-06"
   }
  ],
+ "WIA-PA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IEC 62601",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "WREL": [
   {
    "source": "batch-00.txt line 1107",
@@ -351,12 +713,70 @@
    "when": "2026-12-06"
   }
  ],
+ "Wi-Fi": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called 802.11ah, HaLow",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Wireless M-Bus": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Wize": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "dPMR": [
+  {
+   "source": "github:DSheirer/sdrtrunk README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Digital_mobile_radio",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Digital Private Mobile Radio, digital PMR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "iCLASS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HID iCLASS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "io-homecontrol": [
+  {
+   "source": "github:merbanan/rtl_433 README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called io homecontrol",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ]
 }

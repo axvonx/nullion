@@ -1,0 +1,92 @@
+{
+ "crypto/mlkem/mlkemtest": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "Public testing package for ML-KEM, added in Go 1.26."
+  }
+ ],
+ "debug/buildinfo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "Standard library package for reading build information from Go binaries."
+  }
+ ],
+ "debug/plan9obj": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "Standard library package for parsing Plan 9 object files."
+  }
+ ],
+ "go/doc/comment": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "Standard library doc comment parser, added in Go 1.19."
+  }
+ ],
+ "math/bits": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "Standard library bit counting and manipulation package."
+  }
+ ],
+ "mime/quotedprintable": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "Standard library quoted-printable encoding package."
+  }
+ ],
+ "net/http/cookiejar": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "Standard library cookie jar package under net/http."
+  }
+ ],
+ "net/http/httptrace": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "Standard library HTTP client request tracing package."
+  }
+ ],
+ "syscall/js": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "Standard library WebAssembly JavaScript interop package, listed on pkg.go.dev/std."
+  }
+ ],
+ "testing/cryptotest": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 10:30 UTC",
+   "why": "Public cryptography testing package, added in Go 1.26."
+  }
+ ]
+}

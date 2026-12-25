@@ -25,6 +25,8 @@ id: well-known-ip-address · domain: os-systems · status: approved
 - 208.67.222.222 (auto)
 - 208.67.220.220 (auto)
 - 2001:4860:4860::8888 (auto)
+- 169.254.169.254 (auto)
+- 172.17.0.0/16 (auto)
 
 ## Memory leak
 - fe80::/10 | fe80:: (auto)
@@ -33,6 +35,12 @@ id: well-known-ip-address · domain: os-systems · status: approved
 - 192.168.2.1 (auto)
 - 10.0.1.1 (auto)
 - 192.168.1.254 (auto)
+- 127.0.1.1 (auto)
+- 172.17.0.1 | docker0 (auto)
+- 192.168.122.1 (auto)
+- 192.168.137.1 (auto)
+- 192.168.43.1 | Android hotspot (auto)
+- 192.168.56.1 (auto)
 
 ## Race condition
 - ff00::/8 | ff00:: (auto)
@@ -45,6 +53,20 @@ id: well-known-ip-address · domain: os-systems · status: approved
 - 192.168.50.1 (auto)
 - 192.168.88.1 (auto)
 - ff02::1 (auto)
+- 1.0.0.2 (auto)
+- 10.0.2.15 (auto)
+- 10.0.2.2 (auto)
+- 10.244.0.0/16 (auto)
+- 10.96.0.1 (auto)
+- 100.100.100.100 | Tailscale MagicDNS (auto)
+- 169.254.169.253 (auto)
+- 170.247.170.2 (auto)
+- 172.20.10.1 | iPhone hotspot (auto)
+- 180.76.76.76 | Baidu DNS (auto)
+- 192.168.4.1 (auto)
+- 192.168.86.1 (auto)
+- 192.33.4.12 | C-root (auto)
+- 192.5.5.241 | F-root (auto)
 
 ## Heisenbug
 - 224.0.0.2 | all routers multicast (auto)
@@ -110,6 +132,25 @@ id: well-known-ip-address · domain: os-systems · status: approved
 - 192.88.99.0/24 (auto)
 - 192.0.0.0/24 (auto)
 - 192.168.123.254 (auto)
+- 127.0.0.53 (auto)
+- fd00::/8 (auto)
+- 192.168.10.1 (auto)
+- 192.168.3.1 (auto)
+- 10.0.2.3 (auto)
+- 10.42.0.1 (auto)
+- 10.96.0.10 (auto)
+- 100.100.100.200 (auto)
+- 127.0.0.54 (auto)
+- 169.254.170.2 (auto)
+- 192.0.0.10 (auto)
+- 192.0.0.170 (auto)
+- 192.0.0.9 (auto)
+- 192.168.42.129 (auto)
+- 192.168.49.1 (auto)
+- 192.175.48.0/24 (auto)
+- 192.31.196.0/24 (auto)
+- 192.36.148.17 | I-root (auto)
+- 210.2.4.8 (auto)
 
 ## Bit Flip
 - 3ffe::/16 | 3ffe::
@@ -117,7 +158,7 @@ id: well-known-ip-address · domain: os-systems · status: approved
 
 ## Inbox
 - :: (suggested: race)
-- 127.0.0.53 (suggested: heisenbug)
-- fd00::/8 (suggested: heisenbug)
-- 192.168.10.1 (suggested: heisenbug)
-- 192.168.3.1 (suggested: heisenbug)
+- AMT relay anycast (192.52.193.0/24) | 192.52.193.0/24 (suggested: heisenbug)
+- MCAST-TEST-NET (233.252.0.0/24) | 233.252.0.0/24 (suggested: heisenbug)
+- Level 3 DNS (4.2.2.3) | 4.2.2.3 (suggested: race)
+- Level 3 DNS (4.2.2.4) | 4.2.2.4 (suggested: race)

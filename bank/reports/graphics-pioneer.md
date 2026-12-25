@@ -266,3 +266,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/graphics-pioneer.md: 0.
 - Left for you in the Inbox: 10 (10 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 10:30 UTC (Sonnet; its 1 unsure to Opus, which answered 1; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (57): Chris Malachowsky, Mary Whitton, Charles D. Hansen, Kwan-Liu Ma, Ronald Baecker, Maneesh Agrawala, Isaac Jacob Schoenberg, Les Piegl, Scott Sellers, Sean Barrett, Ben Mildenhall, Bernhard Kerbl, Christophe Schlick, Darwyn Peachey, Edward Zajac, Eihachiro Nakamae, Elaine Cohen, Erik Lindholm, F. Kenton Musgrave, Gary Demos, Gary Tarolli, George Drettakis, Georgios Kopanas, Greg Humphreys, Greg Ward, Harold Cohen, Harvey Cline, Hiroshi Kawano, Jay Miner, Joe Decuir, Johan Andersson, Jonathan Barron, José Luis Encarnação, Karl Guttag, Ken Silverman, Ken Versprille, Lyle Ramshaw, Manfred Mohr, Matthew Tancik, Michael Oren, Morgan McGuire, Natalya Tatarchuk, Nikolai Konstantinov, Pratul Srinivasan, Robin Forrest, Stefan Gustavson, Steve Wozniak, Steven Worley, Thomas Müller, Tiago Sousa, Timothy Lottes, Tosiyasu Kunii, Tzu-Mao Li, Wenzel Jakob, William Lorensen, Wolfgang Engel, Xiaolin Wu.
+- Folded into an existing answer as an alias (1): Jonathan T. Barron -> Jonathan Barron.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/graphics-pioneer.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

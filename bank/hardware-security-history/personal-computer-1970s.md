@@ -15,13 +15,18 @@ id: personal-computer-1970s · domain: hardware-security-history · status: appr
 - TRS-80 | TRS-80 Model I | Radio Shack TRS-80 | Trash-80 | TRS-80 Model 1 (auto)
 
 ## Memory leak
-- NEC PC-8001 (auto)
+- NEC PC-8001 | PC-8001 (auto)
 
 ## Race condition
 - Altair 680 (auto)
 - Poly-88 | Polymorphic Systems Poly-88 (auto)
 - OSI Superboard II | Superboard II (auto)
 - Vector 1 | Vector Graphic 1 (auto)
+- Intertec Superbrain | Superbrain (auto)
+- Compucolor 8001 (auto)
+- Digital Group Z80 System (auto)
+- Elektor SC/MP (auto)
+- Intel SDK-80 (auto)
 
 ## Heisenbug
 - Mark-8 (auto)
@@ -38,7 +43,7 @@ id: personal-computer-1970s · domain: hardware-security-history · status: appr
 - Newbear 77-68 | System 68 (auto)
 - Telmac 1800 (auto)
 - Transam Triton | Triton (auto)
-- RGS-008 (auto)
+- RGS-008 | RGS-008A (auto)
 - Sphere 1 | Sphere (auto)
 - PSI Comp 80 (auto)
 - Elektor TV Games Computer (auto)
@@ -56,9 +61,9 @@ id: personal-computer-1970s · domain: hardware-security-history · status: appr
 - Sharp MZ-80K | Sharp MZ | MZ-80K (auto)
 - Sinclair MK14 | MK14 | Science of Cambridge MK14 (auto)
 - Kenbak-1 | Kenbak (auto)
-- Cromemco Z-2 (auto)
+- Cromemco Z-2 | Cromemco Z-2 Computers (auto)
 - Acorn System 1 | Acorn Microcomputer | System 1 (auto)
-- Ohio Scientific Challenger | Ohio Scientific | Ohio Scientific Model 500 | OSI Challenger | Challenger 4P | OSI Challenger 4P (auto)
+- Ohio Scientific Challenger | Ohio Scientific | Ohio Scientific Model 500 | OSI Challenger | Challenger 4P | OSI Challenger 4P | Ohio Scientific Challenger 1P (auto)
 - Heathkit H8 | Heath H8 | H8 (auto)
 - Heathkit H11 | Heath H11 (auto)
 - Exidy Sorcerer | Sorcerer | Exidy (auto)
@@ -76,19 +81,25 @@ id: personal-computer-1970s · domain: hardware-security-history · status: appr
 - VideoBrain Family Computer | VideoBrain (auto)
 - TRS-80 Model II | Model II (auto)
 - Dyna-micro (auto)
-- Signetics Instructor 50 (auto)
+- Signetics Instructor 50 | Instructor 50 (auto)
 - Hitachi Basic Master | Hitachi MB-6880 | MB-6880 (auto)
+- Q1 | Q1 Corp Q1 (auto)
+- Heathkit ET-3400 | ET-3400 (auto)
+- Jolt (auto)
+- Sord M200 (auto)
+- Interact Model One (auto)
+- Sharp MZ-40K | MZ-40K (auto)
+- Byt-8 (auto)
+- DREAM 6800 (auto)
+- Equinox 100 (auto)
+- Hitachi H68/TR (auto)
+- Ithaca Intersystems DPS-1 | DPS-1 (auto)
+- Panafacom LKIT-16 | Lkit-16 (auto)
+- Mini Scamp (auto)
+- Smoke Signal Chieftain | Chieftain (auto)
+- Toshiba EX-80 (auto)
+- Xitan Alpha 1 (auto)
 
 ## Bit Flip
 - Micral N | Micral
   note: France got there in 1973, two years before the Altair: the Computer History Museum calls it the earliest commercial non-kit personal computer based on a microprocessor.
-
-## Inbox
-- Q1 | Q1 Corp Q1 (suggested: heisenbug)
-- The Digital Group | Digital Group (suggested: heisenbug)
-- Heathkit ET-3400 (suggested: heisenbug)
-- Jolt (suggested: heisenbug)
-- Sord M200 (suggested: heisenbug)
-- Interact Model One (suggested: heisenbug)
-- Sharp MZ-40K (suggested: heisenbug)
-- Intertec Superbrain (suggested: race)

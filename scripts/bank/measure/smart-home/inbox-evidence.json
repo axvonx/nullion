@@ -1,4 +1,40 @@
 {
+ "AMX": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Home_automation",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called AMX NetLinx, AMX by Harman",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Amazon Dash Button": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Amazon Dash, Dash Button",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Amazon Echo (4th Gen)": [
+  {
+   "source": "wiki:ECHO IV",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Electronic Computing Home Operator, Westinghouse ECHO IV",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Amazon Sidewalk": [
   {
    "source": "batch-03.txt line 551",
@@ -26,6 +62,108 @@
    "when": "2026-12-06"
   }
  ],
+ "Brilliant": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Brilliant Control, Brilliant Smart Home",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CEBus": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Home_automation",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/KNX",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:CEBus",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Consumer Electronics Bus, EIA-600",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Calaos": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Clear Connect": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Lutron Clear Connect",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Clova": [
+  {
+   "source": "wiki:Category:Virtual assistants",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Line Clova, Naver Clova",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DECT ULE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called DECT Ultra Low Energy",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ECHONET Lite": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ECHONET",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ELAN": [
+  {
+   "source": "wiki:ELAN (programming language)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ELAN Home Systems, ELAN g!, Nice ELAN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ESPurna": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "FHEM": [
   {
    "source": "model memory",
@@ -43,6 +181,90 @@
    "when": "2026-12-06"
   }
  ],
+ "Furbo": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Furbo Dog Camera",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Geeni": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Merkury Geeni",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "GiGA Genie": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called KT GiGA Genie",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Gladys Assistant": [
+  {
+   "source": "github:awesome-selfhosted/awesome-selfhosted README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Gladys",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Google Home": [
+  {
+   "source": "github:codyogden/killedbygoogle graveyard.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Nest Guard",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "HAL2000": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called HAL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Haier U+": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Haier Smart Home, U+ Smart Life",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Heyu": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "HomeGenie": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Home Genie",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "HomeLink Wireless Control System": [
   {
    "source": "batch-02.txt line 1095",
@@ -57,6 +279,14 @@
    "under": "Wikipedia Category:Building automation (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "HomeLogic": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "HomeView": [
@@ -82,12 +312,60 @@
    "when": "2026-12-06"
   }
  ],
+ "Huawei HiLink": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called HarmonyOS Connect, HiLink, Huawei AI Life",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IBM Home Director": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Home Director",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "JDS Stargate": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Stargate",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Jeedom": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Jibo": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Josh.ai": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Josh, Josh AI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Kakao Mini": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Kakao i",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Legrand": [
@@ -113,6 +391,68 @@
    "when": "2026-12-06"
   }
  ],
+ "Level Lock": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Level, Level Home",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "LiteTouch": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Savant LiteTouch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Lockitron": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Lockly": [
+  {
+   "source": "github:hacs/default integration",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Marusia": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Mail.ru Capsule, VK Capsule",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Midea MSmartHome": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called MSmartHome, Midea Air",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "MisterHouse": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Mister House",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Mozilla WebThings": [
   {
    "source": "model memory",
@@ -130,6 +470,168 @@
    "when": "2026-12-06"
   }
  ],
+ "NEEO": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called NEEO remote",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NUGU": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SK Telecom NUGU",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called NUGU, SKT NUGU",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Nabaztag": [
+  {
+   "source": "wiki:Nabaztag",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Karotz",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Naver Clova": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Clova, Clova Wave, Line Clova",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Neon AI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Neon, NeonAI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "OpenBeken": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OpenBK, OpenBK7231T",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "OpenMQTTGateway": [
+  {
+   "source": "github:frenck/awesome-home-assistant README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://github.com/topics/home-automation",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OMG, Open MQTT Gateway",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "OpenRemote": [
+  {
+   "source": "github:awesome-selfhosted/awesome-selfhosted README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:OpenRemote",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "OpenVoiceOS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OVOS, Open Voice OS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Osram Lightify": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Lightify",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Panasonic AiSEG": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called AiSEG",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Petcube": [
+  {
+   "source": "wiki:Petcube",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Pimatic": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "RTI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Remote Technologies Inc, Remote Technologies Incorporated",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SEPIA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SEPIA Framework",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Savant": [
   {
    "source": "model memory",
@@ -138,12 +640,82 @@
    "when": "2026-12-06"
   }
  ],
+ "Snips": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Snips AI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Somfy RTS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called RTS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "URC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called URC Total Control, Universal Remote Control",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called URC, Universal Remote Control",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Ultraloq": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called U-tec, U-tec Ultraloq",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Vantage": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Legrand Vantage, Vantage Controls",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Weave": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "X10": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ActiveHome Pro, X10 ActiveHome",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Xiao AI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Xiao Ai Tongxue, XiaoAI, XiaoAi, Xiaoai Speaker, Xiaomi Xiao AI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Xiaodu": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Baidu Xiaodu, DuerOS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "iSocket": [
@@ -160,6 +732,14 @@
    "under": "Wikipedia Category:Smart devices (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "io-homecontrol": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "ioBroker": [

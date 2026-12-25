@@ -1,0 +1,398 @@
+{
+ "AWTK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "ZLG's C GUI toolkit for embedded and desktop."
+  }
+ ],
+ "CLX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Borland's cross-platform component library for Kylix and Delphi."
+  }
+ ],
+ "CustomTkinter": [
+  {
+   "first_why": "Themed widget library over Tkinter; separate answer or Tkinter variant?",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Distinct named library supplying its own themed widgets; own project, not a mere Tkinter binding."
+  }
+ ],
+ "Dear PyGui": [
+  {
+   "first_why": "Python framework built on Dear ImGui; may count as its binding.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Standalone Python GUI framework with its own retained-mode API, not a plain Dear ImGui binding."
+  }
+ ],
+ "DlangUI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Cross-platform GUI toolkit for D."
+  }
+ ],
+ "Elements": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Cycfi's C++ GUI library."
+  }
+ ],
+ "Embedded Wizard": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Embedded GUI framework with desktop simulation."
+  }
+ ],
+ "Eto.Forms": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Cross-platform .NET desktop UI framework."
+  }
+ ],
+ "Flet": [
+  {
+   "first_why": "Flutter-powered Python framework; separate answer or Flutter binding?",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Own framework and control API for desktop apps; built on Flutter, not a direct binding."
+  }
+ ],
+ "Floem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Native Rust UI library."
+  }
+ ],
+ "Freya": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Native Rust GUI library rendering with Skia."
+  }
+ ],
+ "GPUI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Zed's Rust GUI framework."
+  }
+ ],
+ "GUIX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "ThreadX embedded GUI toolkit with desktop simulation."
+  }
+ ],
+ "GUIslice": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Embedded C GUI library that also runs on Linux."
+  }
+ ],
+ "GWEN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "C++ GUI widget library from Facepunch."
+  }
+ ],
+ "Gio": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Go immediate-mode native GUI toolkit."
+  }
+ ],
+ "MSEgui": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Free Pascal GUI toolkit."
+  }
+ ],
+ "Mac Catalyst": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Apple framework for desktop Mac apps; scope counts it."
+  }
+ ],
+ "Makepad": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Rust UI framework with its own rendering."
+  }
+ ],
+ "McCLIM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Common Lisp GUI toolkit implementing CLIM."
+  }
+ ],
+ "MiniGUI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Embedded and desktop windowing and widget toolkit."
+  }
+ ],
+ "Monomer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Haskell native GUI library."
+  }
+ ],
+ "Morphic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Self and Squeak graphical interface framework."
+  }
+ ],
+ "MyGUI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "C++ widget library with windows and controls, runs on desktop."
+  }
+ ],
+ "Nana": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Cross-platform C++ GUI library."
+  }
+ ],
+ "NiGui": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Cross-platform GUI toolkit for Nim."
+  }
+ ],
+ "Presentation Manager": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "OS/2's native windowing and widget framework."
+  }
+ ],
+ "PySimpleGUI": [
+  {
+   "first_why": "Wrapper over Tkinter, Qt and wx with its own API.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Well-known Python GUI library with its own API over several toolkits, so no single parent."
+  }
+ ],
+ "RISC OS Toolbox": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "RISC OS native GUI toolkit."
+  }
+ ],
+ "Relm4": [
+  {
+   "first_why": "Elm-style framework over GTK4; may count as GTK.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Named Rust GUI framework with its own Elm-style architecture and components, beyond gtk4-rs bindings."
+  }
+ ],
+ "StarView": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "C++ cross-platform toolkit used by StarOffice."
+  }
+ ],
+ "Toga": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "BeeWare's native Python GUI toolkit."
+  }
+ ],
+ "Turbo Badger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Lightweight C++ GUI toolkit."
+  }
+ ],
+ "Turbo Vision": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Borland's toolkit; scope lists it among retro toolkits."
+  }
+ ],
+ "VCL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Delphi's Visual Component Library, listed in scope."
+  }
+ ],
+ "Visual Component Library": [
+  {
+   "of": "VCL",
+   "outcome": "aliased to VCL",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Full name of VCL."
+  }
+ ],
+ "Xamarin.Mac": [
+  {
+   "of": "Cocoa",
+   "outcome": "aliased to AppKit",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:43 UTC",
+   "why": ".NET bindings for Apple's Cocoa/AppKit."
+  }
+ ],
+ "Xwt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Cross-platform .NET UI toolkit."
+  }
+ ],
+ "fpGUI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Free Pascal GUI toolkit."
+  }
+ ],
+ "gotk3": [
+  {
+   "of": "GTK",
+   "outcome": "aliased to GTK",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Go bindings for GTK."
+  }
+ ],
+ "microui": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "rxi's microui is a real tiny immediate-mode UI library used on desktop."
+  }
+ ],
+ "µGFX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "µGFX is a real embedded GUI library that also runs on desktop."
+  }
+ ]
+}

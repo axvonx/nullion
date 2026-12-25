@@ -1,0 +1,191 @@
+{
+ "articles": {
+  "Anacron": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>anacron</b> is a computer program that performs periodic command scheduling, which is traditionally done by cron, but without assuming that the system is running continuously.  Thus, it can be used to control the execution of daily, weekly, and monthly jobs (or anything with a period of <i>n</i> days) on systems that don't run 24 hours a day.  anacron was originally conceived and implemented by Christian Schwarz in Perl, for the Unix operating system. It was later rewritten in C by Itai Tzur; maintainers have included Sean 'Shaleh' Perry and Pascal Hakim.",
+   "missing": false,
+   "qid": "Q483614",
+   "redirects": {},
+   "title": "Anacron",
+   "wikidata": []
+  },
+  "Fcron": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>fcron</b> is a computer program with a GNU General Public License (GNU GPL) license that performs periodic command scheduling. It has been developed on Linux and should work on POSIX systems. As with Anacron, it does not assume that the system is running continuously, and can run in systems that do not run all the time or regularly. It aims to replace Vixie-cron and Anacron with a single integrated program, providing many features missing from the original Cron daemon.",
+   "missing": false,
+   "qid": "Q3067813",
+   "redirects": {},
+   "title": "Fcron",
+   "wikidata": []
+  },
+  "Launchd": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>launchd</b> is an init and operating system service management daemon created by Apple Inc. as part of macOS, iOS, iPadOS, watchOS, tvOS, and visionOS to replace its BSD-style init and SystemStarter.  There have been efforts to port launchd to FreeBSD and derived systems.",
+   "missing": false,
+   "qid": "Q286735",
+   "redirects": {
+    "Launchctl": []
+   },
+   "title": "Launchd",
+   "wikidata": []
+  },
+  "OpenLava": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>OpenLava</b> is a workload job scheduler for a cluster of computers. OpenLava was based from the last revision of Platform Lava, which was discontinued in 2011. Its configuration file syntax, application program interface (API), and command-line interface (CLI) have been kept unchanged. Therefore, OpenLava is mostly compatible with Platform LSF.",
+   "missing": false,
+   "qid": "Q22907489",
+   "redirects": {
+    "Openlava": []
+   },
+   "title": "OpenLava",
+   "wikidata": []
+  },
+  "SynfiniWay": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>SynfiniWay</b> was middleware with which a virtualised IT framework can be created that provides a uniform and global view of resources within a department, a company, or a company with its suppliers. This virtualised IT framework is service-oriented, meaning that applications are run as services, which are a system-independent view of applications. Several applications can be linked in a workflow, and data exchange between the applications participating in the workflow is implicitly managed by the IT framework. SynfiniWay is platform-independent, allowing almost any distributed heterogeneous platform to be linked into its virtualised IT framework.",
+   "missing": false,
+   "qid": "Q7662432",
+   "redirects": {},
+   "title": "SynfiniWay",
+   "wikidata": []
+  },
+  "VisualCron": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>VisualCron</b> is a job scheduler and automation tool for Windows.",
+   "missing": false,
+   "qid": "Q7936513",
+   "redirects": {},
+   "title": "VisualCron",
+   "wikidata": []
+  }
+ },
+ "names": {
+  "ADF": {
+   "disambiguation": true,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": "ADF"
+  },
+  "Apache ShardingSphere ElasticJob": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Celery": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": "Celery"
+  },
+  "ESP": {
+   "disambiguation": true,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": "ESP"
+  },
+  "Flux Framework": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "JAMS Scheduler": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "KFP": {
+   "disambiguation": true,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": "KFP"
+  },
+  "Launchctl": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Launchd"
+  },
+  "Logic Apps": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Managed Workflows for Apache Airflow": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Microsoft Azure Automation": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Microsoft Azure Data Factory": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Microsoft Azure"
+  },
+  "Network Queuing System": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PagerDuty Process Automation": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SQL Agent": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Workers Cron Triggers": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "YuniKorn": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  }
+ }
+}

@@ -1,4 +1,34 @@
 {
+ "8BITMIME": [
+  {
+   "source": "url:https://www.iana.org/assignments/mail-parameters/mail-parameters.xhtml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called 8-bit MIME, 8-bit MIME transport, 8BIT-MIMEtransport, RFC 6152",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ACP 123": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Allied Communication Publication 123",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "APOP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Authenticated Post Office Protocol, POP3 APOP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "ATPS": [
   {
    "source": "model memory",
@@ -21,6 +51,52 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "local:refs/rfc-index.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.iana.org/assignments/mail-parameters/mail-parameters.xhtml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Message Submission BURL, RFC 4468",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Babyl": [
+  {
+   "source": "local:src/cpython/Doc/library/mailbox.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Babyl format, Rmail Babyl",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Batch SMTP": [
+  {
+   "source": "local:refs/rfc-index.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BSMTP, RFC 2442",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "BinHex": [
@@ -29,6 +105,32 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "local:refs/DROID_SignatureFile_V125.xml refs/DROID_SignatureFile_V125.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:BinHex",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "BinkP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Binkley protocol",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "CHUNKING": [
@@ -37,6 +139,56 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "local:refs/rfc-index.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "local:refs/rfc-index.xml refs/rfc-index.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.iana.org/assignments/mail-parameters/mail-parameters.xhtml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called BDAT, BINARYMIME, RFC 3030, SMTP chunking",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CONDSTORE": [
+  {
+   "source": "local:refs/rfc-index.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "local:refs/rfc-index.xml refs/rfc-index.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.iana.org/assignments/imap-capabilities/imap-capabilities.xhtml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Conditional STORE, IMAP CONDSTORE, conditional STORE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Caller ID for Email": [
@@ -47,6 +199,168 @@
    "when": "2026-12-06"
   }
  ],
+ "DELIVERBY": [
+  {
+   "source": "local:refs/rfc-index.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.iana.org/assignments/mail-parameters/mail-parameters.xhtml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Deliver By, RFC 2852",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DKIM2": [
+  {
+   "source": "url:https://datatracker.ietf.org/wg/dkim/documents/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DomainKeys Identified Mail 2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DMARC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DMSP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Distributed Mail System Protocol, PCMAIL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DNSBL": [
+  {
+   "source": "url:https://www.postfix.org/postconf.5.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Right-Hand Side Blacklist, domain blocklist",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DNSWL": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Anti-spam_techniques",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.postfix.org/postconf.5.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DNS allowlist, DNS whitelist",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "De-Mail": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DE-Mail",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Designated Mailers Protocol": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DMP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "EML": [
+  {
+   "source": "local:refs/DROID_SignatureFile_V125.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "local:refs/DROID_SignatureFile_V125.xml refs/DROID_SignatureFile_V125.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_file_formats",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called .eml, EML format",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "EMLX": [
+  {
+   "source": "local:refs/DROID_SignatureFile_V125.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called .emlx, Apple Mail EMLX",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "EMSI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Electronic Mail Standard Identification",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ENHANCEDSTATUSCODES": [
+  {
+   "source": "url:https://www.iana.org/assignments/mail-parameters/mail-parameters.xhtml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called RFC 3463, enhanced status codes",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Early talker detection": [
   {
    "source": "model memory",
@@ -55,12 +369,190 @@
    "when": "2026-12-06"
   }
  ],
+ "Encoded-word": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called MIME encoded-word, RFC 2047",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "FTS-0001": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called FidoNet Technical Standard 1, FidoNet netmail",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Format=Flowed": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RFC 3676, format flowed",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IMAP": [
+  {
+   "source": "local:refs/iana-service-names-port-numbers.csv",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "local:refs/rfc-index.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Interactive Mail Access Protocol, RFC 1176",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IMAP METADATA": [
+  {
+   "source": "local:refs/rfc-index.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called METADATA, RFC 5464",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IMAP MOVE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MOVE, RFC 6851",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IMAP NAMESPACE": [
+  {
+   "source": "local:refs/rfc-index.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called NAMESPACE, RFC 2342",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IMAP NOTIFY": [
+  {
+   "source": "local:refs/rfc-index.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called NOTIFY, RFC 5465",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Identified Internet Mail": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cisco Identified Internet Mail, IIM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "MIXER": [
+  {
+   "source": "local:refs/rfc-index.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MIME Internet X.400 Enhanced Relay, RFC 2156",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "MSG": [
+  {
+   "source": "local:refs/DROID_SignatureFile_V125.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "local:src/cpython/Doc/library/mailbox.rst",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_file_formats",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called .msg, MS-OXMSG, Outlook MSG format",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Mail Box Protocol": [
+  {
+   "source": "local:refs/rfc-index.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RFC 196",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "ManageSieve": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "OPENPGPKEY": [
+  {
+   "source": "local:refs/iana-dns-parameters.csv refs/iana-dns-parameters.csv",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called OPENPGPKEY record, RFC 7929",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "One-Click Unsubscribe": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called List-Unsubscribe-Post, RFC 8058",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "PGP/MIME": [
@@ -79,6 +571,100 @@
    "when": "2026-12-06"
   }
  ],
+ "PST": [
+  {
+   "source": "local:refs/DROID_SignatureFile_V125.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "local:refs/DROID_SignatureFile_V125.xml refs/DROID_SignatureFile_V125.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_file_formats",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called .pst, MS-PST, Personal Storage Table",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "QMQP": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "local:refs/iana-service-names-port-numbers.csv",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Quick Mail Queuing Protocol",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "QMTP": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "local:refs/iana-service-names-port-numbers.csv",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Quick Mail Transfer Protocol",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "QRESYNC": [
+  {
+   "source": "url:https://www.iana.org/assignments/imap-capabilities/imap-capabilities.xhtml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called IMAP QRESYNC, Quick Mailbox Resynchronization, quick resynchronization",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "REQUIRETLS": [
+  {
+   "source": "url:https://www.iana.org/assignments/mail-parameters/mail-parameters.xhtml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called RFC 8689, SMTP Require TLS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "RFC 733": [
   {
    "source": "model memory",
@@ -87,12 +673,78 @@
    "when": "2026-12-06"
   }
  ],
+ "Reverse MX": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RMX",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SIZE": [
+  {
+   "source": "local:refs/rfc-index.xml refs/rfc-index.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.iana.org/assignments/mail-parameters/mail-parameters.xhtml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SMTP SIZE extension, message size declaration",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SMIMEA": [
+  {
+   "source": "local:refs/iana-dns-parameters.csv refs/iana-dns-parameters.csv",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called RFC 8162, SMIMEA record",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "SMTP Pipelining": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "local:refs/rfc-index.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "local:refs/rfc-index.xml refs/rfc-index.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.iana.org/assignments/mail-parameters/mail-parameters.xhtml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Command Pipelining, RFC 2920, SMTP pipelining, command pipelining",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "TLS-RPT": [
@@ -101,6 +753,32 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "UIDPLUS": [
+  {
+   "source": "local:refs/rfc-index.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "local:refs/rfc-index.xml refs/rfc-index.xml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.iana.org/assignments/imap-capabilities/imap-capabilities.xhtml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called IMAP UIDPLUS, RFC 4315",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "UUCP mail": [
@@ -117,6 +795,100 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "X.411": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/X.400",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.itu.int/rec/T-REC-X/en",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MTS abstract service, Message Transfer System",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "X.413": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/X.400",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.itu.int/rec/T-REC-X/en",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MS abstract service, Message Store",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "X.420": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/X.400",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.itu.int/rec/T-REC-X/en",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IPMS, Interpersonal Messaging System",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "X.435": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/X.400",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.itu.int/rec/T-REC-X/en",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called EDI Messaging System, EDIMS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "pEp": [
+  {
+   "source": "wiki:Pretty Easy privacy",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called pEp",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ]
 }

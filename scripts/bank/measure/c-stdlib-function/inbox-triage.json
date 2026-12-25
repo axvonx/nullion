@@ -1,0 +1,3074 @@
+{
+ "abort_handler_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO Annex K function."
+  }
+ ],
+ "abs, labs, llabs": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "A list of several functions, not one name."
+  }
+ ],
+ "abs, labs, llabs, imaxabs": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "A list of several functions, not one name."
+  }
+ ],
+ "acos, acosf, acosl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "A list of several functions, not one name."
+  }
+ ],
+ "acosh, acoshf, acoshl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "A list of several functions, not one name."
+  }
+ ],
+ "acoshl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 long double variant in <math.h>."
+  }
+ ],
+ "asctime_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO Annex K function."
+  }
+ ],
+ "asin, asinf, asinl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "A list of several functions, not one name."
+  }
+ ],
+ "asinh, asinhf, asinhl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "A list of several functions, not one name."
+  }
+ ],
+ "asinhl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 long double variant in <math.h>."
+  }
+ ],
+ "asinl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Long double variant in <math.h>."
+  }
+ ],
+ "atan2pi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C23 function in <math.h>."
+  }
+ ],
+ "atanhl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 long double variant in <math.h>."
+  }
+ ],
+ "atanl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Long double variant in <math.h>."
+  }
+ ],
+ "atomic_compare_exchange_strong": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C11 stdatomic.h generic function."
+  }
+ ],
+ "atomic_compare_exchange_strong_explicit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C11 stdatomic.h generic function."
+  }
+ ],
+ "atomic_compare_exchange_weak": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C11 stdatomic.h generic function."
+  }
+ ],
+ "atomic_compare_exchange_weak_explicit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C11 stdatomic.h generic function."
+  }
+ ],
+ "atomic_exchange": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C11 stdatomic.h generic function."
+  }
+ ],
+ "atomic_exchange_explicit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C11 stdatomic.h generic function."
+  }
+ ],
+ "atomic_fetch_add": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C11 stdatomic.h generic function."
+  }
+ ],
+ "atomic_fetch_add_explicit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C11 stdatomic.h generic function."
+  }
+ ],
+ "atomic_fetch_and": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C11 stdatomic.h generic function."
+  }
+ ],
+ "atomic_fetch_and_explicit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C11 stdatomic.h generic function."
+  }
+ ],
+ "atomic_fetch_or": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C11 stdatomic.h generic function."
+  }
+ ],
+ "atomic_fetch_or_explicit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C11 stdatomic.h generic function."
+  }
+ ],
+ "atomic_fetch_sub": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C11 stdatomic.h generic function."
+  }
+ ],
+ "atomic_fetch_sub_explicit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C11 stdatomic.h generic function."
+  }
+ ],
+ "atomic_fetch_xor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C11 stdatomic.h generic function."
+  }
+ ],
+ "atomic_fetch_xor_explicit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C11 stdatomic.h generic function."
+  }
+ ],
+ "atomic_flag_clear": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C11 atomic flag function."
+  }
+ ],
+ "atomic_flag_clear_explicit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C11 atomic flag function."
+  }
+ ],
+ "atomic_flag_test_and_set": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C11 atomic flag function."
+  }
+ ],
+ "atomic_flag_test_and_set_explicit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C11 atomic flag function."
+  }
+ ],
+ "atomic_init": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C11 stdatomic.h generic function."
+  }
+ ],
+ "atomic_is_lock_free": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C11 stdatomic.h generic function."
+  }
+ ],
+ "atomic_load_explicit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C11 stdatomic.h generic function."
+  }
+ ],
+ "atomic_signal_fence": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C11 stdatomic.h fence function."
+  }
+ ],
+ "atomic_store": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C11 stdatomic.h generic function."
+  }
+ ],
+ "atomic_store_explicit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C11 stdatomic.h generic function."
+  }
+ ],
+ "atomic_thread_fence": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C11 stdatomic.h fence function."
+  }
+ ],
+ "bsearch_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO Annex K function."
+  }
+ ],
+ "btowc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard wchar.h conversion function."
+  }
+ ],
+ "c16rtomb": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C11 uchar.h conversion function."
+  }
+ ],
+ "c32rtomb": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C11 uchar.h conversion function."
+  }
+ ],
+ "cabs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "complex.h absolute value function."
+  }
+ ],
+ "cabsf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard float variant of cabs."
+  }
+ ],
+ "cabsl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard long double variant of cabs."
+  }
+ ],
+ "cacos": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 complex.h function."
+  }
+ ],
+ "cacosf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard float variant of cacos."
+  }
+ ],
+ "cacosh": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 math and complex function family."
+  }
+ ],
+ "cacoshf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard float variant of cacosh."
+  }
+ ],
+ "cacoshl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard long double variant of cacosh."
+  }
+ ],
+ "cacosl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard long double variant of cacos."
+  }
+ ],
+ "carg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "complex.h argument function."
+  }
+ ],
+ "cargf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard float variant of carg."
+  }
+ ],
+ "cargl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard long double variant of carg."
+  }
+ ],
+ "casin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 complex.h function."
+  }
+ ],
+ "casinf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard float variant of casin."
+  }
+ ],
+ "casinh": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 complex.h function."
+  }
+ ],
+ "casinhf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard float variant of casinh."
+  }
+ ],
+ "casinhl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard long double variant of casinh."
+  }
+ ],
+ "casinl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard long double variant of casin."
+  }
+ ],
+ "catan": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 complex.h function."
+  }
+ ],
+ "catanf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard float variant of catan."
+  }
+ ],
+ "catanh": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 complex.h function."
+  }
+ ],
+ "catanhf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard float variant of catanh."
+  }
+ ],
+ "catanhl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C99 long double complex inverse hyperbolic tangent."
+  }
+ ],
+ "catanl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C99 long double complex arctangent."
+  }
+ ],
+ "cbrtl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C99 long double cube root."
+  }
+ ],
+ "ccos": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C99 complex cosine."
+  }
+ ],
+ "ccosf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C99 float complex cosine."
+  }
+ ],
+ "ccosh": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C99 complex hyperbolic cosine."
+  }
+ ],
+ "ccoshf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C99 float complex hyperbolic cosine."
+  }
+ ],
+ "ccoshl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C99 long double complex hyperbolic cosine."
+  }
+ ],
+ "ccosl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C99 long double complex cosine."
+  }
+ ],
+ "cexp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "complex.h exponential function."
+  }
+ ],
+ "cexpf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C99 float complex exponential."
+  }
+ ],
+ "cexpl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C99 long double complex exponential."
+  }
+ ],
+ "cimag": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "complex.h imaginary part function."
+  }
+ ],
+ "cimagf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C99 float imaginary part."
+  }
+ ],
+ "cimagl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C99 long double imaginary part."
+  }
+ ],
+ "ckd_add": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C23 stdckdint.h type-generic macro."
+  }
+ ],
+ "ckd_mul": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C23 stdckdint.h type-generic macro."
+  }
+ ],
+ "ckd_sub": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C23 stdckdint.h type-generic macro."
+  }
+ ],
+ "clog": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "complex.h natural logarithm function."
+  }
+ ],
+ "clogf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C99 float complex logarithm."
+  }
+ ],
+ "clogl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C99 long double complex logarithm."
+  }
+ ],
+ "conj": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "complex.h conjugate function."
+  }
+ ],
+ "conjf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C99 float complex conjugate."
+  }
+ ],
+ "conjl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C99 long double complex conjugate."
+  }
+ ],
+ "copysign, copysignf, copysignl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Three names joined in one phrase, not a single answer."
+  }
+ ],
+ "cos, cosf, cosl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Three names joined in one phrase, not a single answer."
+  }
+ ],
+ "cosh, coshf, coshl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Three names joined in one phrase, not a single answer."
+  }
+ ],
+ "coshl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C99 long double hyperbolic cosine."
+  }
+ ],
+ "cosl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C99 long double cosine."
+  }
+ ],
+ "cpow": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "complex.h power function."
+  }
+ ],
+ "cpowf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C99 float complex power."
+  }
+ ],
+ "cpowl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C99 long double complex power."
+  }
+ ],
+ "cproj": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "complex.h Riemann sphere projection function."
+  }
+ ],
+ "cprojf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C99 float Riemann sphere projection."
+  }
+ ],
+ "cprojl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C99 long double Riemann sphere projection."
+  }
+ ],
+ "creal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "complex.h real part function."
+  }
+ ],
+ "crealf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C99 float real part."
+  }
+ ],
+ "creall": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C99 long double real part."
+  }
+ ],
+ "csin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C99 complex sine."
+  }
+ ],
+ "csinf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C99 float complex sine."
+  }
+ ],
+ "csinh": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C99 complex hyperbolic sine."
+  }
+ ],
+ "csinhf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C99 float complex hyperbolic sine."
+  }
+ ],
+ "csinhl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C99 long double complex hyperbolic sine."
+  }
+ ],
+ "csinl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C99 long double complex sine."
+  }
+ ],
+ "csqrtf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C99 float complex square root."
+  }
+ ],
+ "csqrtl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C99 long double complex square root."
+  }
+ ],
+ "ctan": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C99 complex tangent."
+  }
+ ],
+ "ctanf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C99 float complex tangent."
+  }
+ ],
+ "ctanh": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C99 complex hyperbolic tangent."
+  }
+ ],
+ "ctanhf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C99 float complex hyperbolic tangent."
+  }
+ ],
+ "ctanhl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 complex hyperbolic tangent, long double."
+  }
+ ],
+ "ctanl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 complex tangent, long double."
+  }
+ ],
+ "ctime_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C Annex K function."
+  }
+ ],
+ "div, ldiv, lldiv": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "List of several functions, not one name."
+  }
+ ],
+ "div, ldiv, lldiv, imaxdiv": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "List of several functions, not one name."
+  }
+ ],
+ "erf, erff, erfl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "List of several functions, not one name."
+  }
+ ],
+ "erfc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 complementary error function."
+  }
+ ],
+ "erfc, erfcf, erfcl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "List of several functions, not one name."
+  }
+ ],
+ "erfcf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard float variant of erfc."
+  }
+ ],
+ "erfcl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard long double variant of erfc."
+  }
+ ],
+ "erfl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard long double variant of erf."
+  }
+ ],
+ "exp2l": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard long double variant of exp2."
+  }
+ ],
+ "expl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard long double variant of exp."
+  }
+ ],
+ "expm1l": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard long double variant of expm1."
+  }
+ ],
+ "feclearexcept": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 fenv.h function."
+  }
+ ],
+ "fegetenv": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 fenv.h function."
+  }
+ ],
+ "fegetexceptflag": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 fenv.h function."
+  }
+ ],
+ "fegetround": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 fenv.h function."
+  }
+ ],
+ "feholdexcept": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 fenv.h function."
+  }
+ ],
+ "feraiseexcept": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 fenv.h function."
+  }
+ ],
+ "fesetenv": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 fenv.h function."
+  }
+ ],
+ "fesetexceptflag": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 fenv.h function."
+  }
+ ],
+ "fesetround": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 fenv.h function."
+  }
+ ],
+ "fetestexcept": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 fenv.h function."
+  }
+ ],
+ "feupdateenv": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 fenv.h function."
+  }
+ ],
+ "fgetws": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard wide-character input function."
+  }
+ ],
+ "fmal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard long double variant of fma."
+  }
+ ],
+ "fopen_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C Annex K function."
+  }
+ ],
+ "fpclassify": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 math.h classification macro."
+  }
+ ],
+ "fprintf_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C Annex K function."
+  }
+ ],
+ "fputwc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard wide-character output function."
+  }
+ ],
+ "fputws": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "wchar.h wide string output function."
+  }
+ ],
+ "freopen_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C Annex K function."
+  }
+ ],
+ "fscanf_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C Annex K function."
+  }
+ ],
+ "fwide": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard wchar.h stream orientation function."
+  }
+ ],
+ "fwprintf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard wide formatted output function."
+  }
+ ],
+ "fwprintf_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C Annex K function."
+  }
+ ],
+ "fwscanf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard wide formatted input function."
+  }
+ ],
+ "fwscanf_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C Annex K function."
+  }
+ ],
+ "getenv_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C Annex K function."
+  }
+ ],
+ "gets_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C Annex K function."
+  }
+ ],
+ "getwc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard wide-character input function."
+  }
+ ],
+ "getwchar": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard wide-character input function."
+  }
+ ],
+ "gmtime_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Specified in Annex K and C time.h."
+  }
+ ],
+ "hypotl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard long double variant of hypot."
+  }
+ ],
+ "ignore_handler_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C Annex K constraint handler function."
+  }
+ ],
+ "imaxabs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 inttypes.h function."
+  }
+ ],
+ "imaxdiv": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 inttypes.h function."
+  }
+ ],
+ "iseqsig": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C23 comparison macro in math.h."
+  }
+ ],
+ "isfinite": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 math.h classification macro."
+  }
+ ],
+ "isgreater": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 math.h comparison macro."
+  }
+ ],
+ "isgreaterequal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 comparison macro in math.h."
+  }
+ ],
+ "isinf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 math.h classification macro."
+  }
+ ],
+ "isless": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 math.h comparison macro."
+  }
+ ],
+ "islessequal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 comparison macro in math.h."
+  }
+ ],
+ "islessgreater": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 math.h comparison macro."
+  }
+ ],
+ "isnormal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 classification macro in <math.h>."
+  }
+ ],
+ "issubnormal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C23 classification macro in math.h."
+  }
+ ],
+ "isunordered": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 comparison macro in <math.h>."
+  }
+ ],
+ "iswalnum": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C wide-character classification function in <wctype.h>."
+  }
+ ],
+ "iswalpha": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Wide-character classification function in <wctype.h>."
+  }
+ ],
+ "iswblank": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 wide-character classification function in <wctype.h>."
+  }
+ ],
+ "iswcntrl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C wide-character classification function in <wctype.h>."
+  }
+ ],
+ "iswctype": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C extensible wide-character classification function."
+  }
+ ],
+ "iswdigit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C wide-character classification function in <wctype.h>."
+  }
+ ],
+ "iswgraph": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C wide-character classification function in <wctype.h>."
+  }
+ ],
+ "iswlower": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C wide-character classification function in <wctype.h>."
+  }
+ ],
+ "iswprint": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C wide-character classification function in <wctype.h>."
+  }
+ ],
+ "iswpunct": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C wide-character classification function in <wctype.h>."
+  }
+ ],
+ "iswspace": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C wide-character classification function in <wctype.h>."
+  }
+ ],
+ "iswupper": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C wide-character classification function in <wctype.h>."
+  }
+ ],
+ "iswxdigit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C wide-character classification function in <wctype.h>."
+  }
+ ],
+ "iszero": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C23 classification macro in <math.h>."
+  }
+ ],
+ "kill_dependency": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C11 function-like macro in <stdatomic.h>."
+  }
+ ],
+ "lgammal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard long double variant of lgamma."
+  }
+ ],
+ "localeconv": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard function in <locale.h>."
+  }
+ ],
+ "localtime_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C Annex K function."
+  }
+ ],
+ "log logf logl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Lists several functions; not a single typeable name."
+  }
+ ],
+ "log10 log10f log10l": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Lists several functions; not a single typeable name."
+  }
+ ],
+ "log10l": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard long double variant of log10."
+  }
+ ],
+ "log1p log1pf log1pl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Lists several functions; not a single typeable name."
+  }
+ ],
+ "log1p logp1": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Lists two functions; not a single typeable name."
+  }
+ ],
+ "log1pl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard long double variant of log1p."
+  }
+ ],
+ "log2 log2f log2l": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Lists several functions; not a single typeable name."
+  }
+ ],
+ "log2l": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard long double variant of log2."
+  }
+ ],
+ "logb logbf logbl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Lists several functions; not a single typeable name."
+  }
+ ],
+ "logl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard long double variant of log."
+  }
+ ],
+ "mbrlen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C restartable multibyte function in <wchar.h>."
+  }
+ ],
+ "mbrtoc16": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C11 conversion function in <uchar.h>."
+  }
+ ],
+ "mbrtoc32": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C11 conversion function in <uchar.h>."
+  }
+ ],
+ "mbrtoc8": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C23 conversion function in <uchar.h>."
+  }
+ ],
+ "mbrtowc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard multibyte conversion function in <wchar.h>."
+  }
+ ],
+ "mbsinit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C function in <wchar.h>."
+  }
+ ],
+ "mbsrtowcs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C restartable string conversion function."
+  }
+ ],
+ "mbsrtowcs_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C Annex K function."
+  }
+ ],
+ "mbstowcs_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C Annex K function."
+  }
+ ],
+ "memcpy_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C Annex K function."
+  }
+ ],
+ "memmove_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C Annex K function."
+  }
+ ],
+ "memset_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C Annex K function."
+  }
+ ],
+ "modf, modff, modfl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Lists several functions; not a single typeable name."
+  }
+ ],
+ "nan, nanf, nanl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Lists several functions; not a single typeable name."
+  }
+ ],
+ "nearbyint, nearbyintf, nearbyintl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Lists several functions; not a single typeable name."
+  }
+ ],
+ "nextafter, nexttoward": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Lists two functions; not a single typeable name."
+  }
+ ],
+ "nextup, nextdown": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Lists two functions; not a single typeable name."
+  }
+ ],
+ "nextup, nextupf, nextupl, nextdown, nextdownf, nextdownl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Lists several functions; not a single typeable name."
+  }
+ ],
+ "pow, powf, powl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "A list of three names, not one typeable answer."
+  }
+ ],
+ "powl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard long double variant of pow."
+  }
+ ],
+ "pown": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C23 math function in math.h."
+  }
+ ],
+ "powr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C23 math function in math.h."
+  }
+ ],
+ "printf_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO Annex K function."
+  }
+ ],
+ "putwc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard wide-character output function."
+  }
+ ],
+ "putwchar": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard wide-character output function."
+  }
+ ],
+ "qsort_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO Annex K function."
+  }
+ ],
+ "raise": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard function in <signal.h>."
+  }
+ ],
+ "scanf_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO Annex K function."
+  }
+ ],
+ "set_constraint_handler_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO Annex K function."
+  }
+ ],
+ "setlocale": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard function in <locale.h>."
+  }
+ ],
+ "signbit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 macro in <math.h>."
+  }
+ ],
+ "sinhl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard long double variant of sinh."
+  }
+ ],
+ "sinl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard long double variant of sin."
+  }
+ ],
+ "snprintf_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO Annex K function."
+  }
+ ],
+ "snwprintf_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO Annex K function."
+  }
+ ],
+ "sprintf_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO Annex K function."
+  }
+ ],
+ "sscanf_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO Annex K function."
+  }
+ ],
+ "stdc_bit_ceil": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C23 type-generic macro in <stdbit.h>."
+  }
+ ],
+ "stdc_bit_floor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C23 type-generic macro in <stdbit.h>."
+  }
+ ],
+ "stdc_bit_width": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C23 type-generic macro in <stdbit.h>."
+  }
+ ],
+ "stdc_count_ones": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C23 type-generic macro in <stdbit.h>."
+  }
+ ],
+ "stdc_has_single_bit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C23 type-generic macro in <stdbit.h>."
+  }
+ ],
+ "stdc_leading_zeros": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C23 type-generic macro in <stdbit.h>."
+  }
+ ],
+ "stdc_trailing_zeros": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C23 type-generic macro in <stdbit.h>."
+  }
+ ],
+ "strcat_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO Annex K function."
+  }
+ ],
+ "strcpy_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO Annex K function, named in scope."
+  }
+ ],
+ "strdup": [
+  {
+   "first_why": "C23 standardized it, but scope's Out list names it as POSIX-only.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C23 <string.h> defines it; scope covers C23, Out line is qualified \"pre-C23 reading\""
+  }
+ ],
+ "strerror_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO Annex K function."
+  }
+ ],
+ "strerrorlen_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO Annex K function."
+  }
+ ],
+ "strncat_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO Annex K function."
+  }
+ ],
+ "strncpy_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO Annex K function."
+  }
+ ],
+ "strtoimax": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 function in <inttypes.h>."
+  }
+ ],
+ "strtok_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO Annex K function."
+  }
+ ],
+ "strtoumax": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 function in inttypes.h."
+  }
+ ],
+ "swprintf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard wide formatted output function."
+  }
+ ],
+ "swprintf_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO Annex K function."
+  }
+ ],
+ "swscanf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard wide-character input function."
+  }
+ ],
+ "swscanf_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO Annex K function."
+  }
+ ],
+ "tanhl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard long double variant of tanh."
+  }
+ ],
+ "tanl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard long double variant of tan."
+  }
+ ],
+ "tgammal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard long double variant of tgamma."
+  }
+ ],
+ "timespec_getres": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C23 function in time.h."
+  }
+ ],
+ "tmpfile_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO Annex K function."
+  }
+ ],
+ "tmpnam_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO Annex K function."
+  }
+ ],
+ "towctrans": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard function in wctype.h."
+  }
+ ],
+ "towlower": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard function in wctype.h."
+  }
+ ],
+ "ungetwc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard wide-character stream function."
+  }
+ ],
+ "vfprintf_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO Annex K function."
+  }
+ ],
+ "vfscanf_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO Annex K function."
+  }
+ ],
+ "vfwprintf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard wide formatted output function."
+  }
+ ],
+ "vfwprintf_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO Annex K function."
+  }
+ ],
+ "vfwscanf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C wide formatted input, wchar.h."
+  }
+ ],
+ "vfwscanf_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Annex K function."
+  }
+ ],
+ "vprintf_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Annex K function."
+  }
+ ],
+ "vscanf_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Annex K function."
+  }
+ ],
+ "vsnprintf_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Annex K function."
+  }
+ ],
+ "vsnwprintf_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Annex K function."
+  }
+ ],
+ "vsprintf_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Annex K function."
+  }
+ ],
+ "vsscanf_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Annex K function."
+  }
+ ],
+ "vswprintf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C wide formatted output."
+  }
+ ],
+ "vswprintf_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Annex K function."
+  }
+ ],
+ "vswscanf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C wide formatted input."
+  }
+ ],
+ "vswscanf_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Annex K function."
+  }
+ ],
+ "vwprintf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C wide formatted output."
+  }
+ ],
+ "vwprintf_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Annex K function."
+  }
+ ],
+ "vwscanf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C wide formatted input."
+  }
+ ],
+ "vwscanf_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Annex K function."
+  }
+ ],
+ "wcrtomb": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard conversion function in <wchar.h>."
+  }
+ ],
+ "wcrtomb_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Annex K function."
+  }
+ ],
+ "wcscat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C wide string function."
+  }
+ ],
+ "wcscat_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Annex K function."
+  }
+ ],
+ "wcschr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C wide string function."
+  }
+ ],
+ "wcscmp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard wide string comparison function."
+  }
+ ],
+ "wcscoll": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C wide string function."
+  }
+ ],
+ "wcscpy_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Annex K function."
+  }
+ ],
+ "wcscspn": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C wide string function."
+  }
+ ],
+ "wcsftime": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C wide time formatting function."
+  }
+ ],
+ "wcsncat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C wide string function."
+  }
+ ],
+ "wcsncat_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Annex K function."
+  }
+ ],
+ "wcsncmp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C wide string function."
+  }
+ ],
+ "wcsncpy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C wide string function."
+  }
+ ],
+ "wcsncpy_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Annex K function."
+  }
+ ],
+ "wcsnlen_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Annex K function."
+  }
+ ],
+ "wcspbrk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C wide string function."
+  }
+ ],
+ "wcsrchr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C wide string function."
+  }
+ ],
+ "wcsrtombs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C multibyte conversion function."
+  }
+ ],
+ "wcsrtombs_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Annex K function."
+  }
+ ],
+ "wcsspn": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C wide string function."
+  }
+ ],
+ "wcsstr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C wide string function."
+  }
+ ],
+ "wcstod": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C wide numeric conversion."
+  }
+ ],
+ "wcstof": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C wide numeric conversion."
+  }
+ ],
+ "wcstoimax": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C function in inttypes.h."
+  }
+ ],
+ "wcstok": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C wide string tokenizer."
+  }
+ ],
+ "wcstok_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C Annex K function in wchar.h."
+  }
+ ],
+ "wcstol": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard wide string conversion function."
+  }
+ ],
+ "wcstold": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 wide-string to long double conversion."
+  }
+ ],
+ "wcstoll": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 wide-string to long long conversion."
+  }
+ ],
+ "wcstombs_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C Annex K function in stdlib.h."
+  }
+ ],
+ "wcstoul": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard wide-string to unsigned long conversion."
+  }
+ ],
+ "wcstoull": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 wide-string to unsigned long long conversion."
+  }
+ ],
+ "wcstoumax": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "C99 function in inttypes.h."
+  }
+ ],
+ "wcsxfrm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard wide-string collation transform."
+  }
+ ],
+ "wctob": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard wide character to byte conversion."
+  }
+ ],
+ "wctomb_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C Annex K function in stdlib.h."
+  }
+ ],
+ "wctrans": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard function in wctype.h."
+  }
+ ],
+ "wctype": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard function in wctype.h returning a character class."
+  }
+ ],
+ "wmemchr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard wide memory search function."
+  }
+ ],
+ "wmemcmp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard wide memory comparison function."
+  }
+ ],
+ "wmemcpy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard wide memory copy function."
+  }
+ ],
+ "wmemcpy_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C Annex K function."
+  }
+ ],
+ "wmemmove": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard wide memory move function."
+  }
+ ],
+ "wmemmove_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C Annex K function."
+  }
+ ],
+ "wmemset": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard wide memory fill function."
+  }
+ ],
+ "wprintf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard wide formatted output function."
+  }
+ ],
+ "wprintf_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C Annex K function."
+  }
+ ],
+ "wscanf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Standard wide formatted input function."
+  }
+ ],
+ "wscanf_s": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "ISO C Annex K function."
+  }
+ ]
+}

@@ -1,10 +1,176 @@
 {
+ "5E26": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 5Э26",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AC1": [
+  {
+   "source": "github:mamedev/mame src/mame/ddr",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Amateurcomputer AC1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AKAT-1": [
+  {
+   "source": "wiki:AKAT-1",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AKAT 1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Aircomp-16": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Aircomp 16, Homelab 2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Apogey BK-01": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Argon": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ES_EVM",
+   "text": "Argon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Argon-16": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Argon, Argon 16, Аргон-16",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "BIC A5105": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called A 5105, Bildungscomputer, Robotron A 5105",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Baltic": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_ZX_Spectrum_clones",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Baltik, Балтик",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Baltik",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CIFA-1": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CIFA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CIP-03": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_ZX_Spectrum_clones",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called CIP, CIP 03",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CUM-1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ES_EVM",
+   "text": "CUM-1",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Cellatron SER 2": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cellatron, SER 2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Consul 2717": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Zbrojovka Consul 2717",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Coral 4011": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Coral",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "D4a": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Dresden D4a",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DACICC-1": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DACICC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DVK-3": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called DVK 3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Dnepr": [
@@ -15,12 +181,216 @@
    "when": "2026-12-06"
   }
  ],
+ "EMG 830": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called EMG-830",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "EPOS": [
+  {
+   "source": "url:https://cs.wikipedia.org/wiki/Kategorie:Československé_počítače",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called EPOS 1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "EPOS 1": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called EPOS, EPOS-1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "EPOS 2": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called EPOS-2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ES EVM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ES_EVM",
+   "text": "Riad",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "ES-1020": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called EC-1020, ES 1020, R-20",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ES-1022": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called EC-1022, ES 1022",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ES-1033": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called EC-1033, ES 1033",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ES-1045": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called EC-1045, ES 1045",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ES-1055": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/ES_EVM",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called EC-1055, ES 1055, Robotron EC 1055",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "ES-1060": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ES-1066": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/ES_EVM",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called EC-1066, ES 1066",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ES-1840": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called EC-1840, ES 1840",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ES-1841": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called EC-1841, ES 1841",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Electronika BK": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ES_EVM",
+   "text": "Elektronika BK",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Elektronika 100": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Electronika 100, Elektronika-100",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Elektronika 79": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Electronika 79",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Elektronika 85": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Electronika 85",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/ES_EVM",
+   "text": "Elektronika 85",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Elektronika D3-28": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called D3-28",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Elektronika MS 1502": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Electronika MS 1502, MS 1502",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/ES_EVM",
+   "text": "Elektronika MS 1502",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Elektronika SS BIS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SS BIS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/ES_EVM",
+   "text": "Elektronika SS BIS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Elwro": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Elwro 500",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Elwro 800 Junior": [
@@ -31,12 +401,80 @@
    "when": "2026-12-06"
   }
  ],
+ "Felix C-256": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called FELIX C-256, Felix, Felix C256",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "HC-91": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_ZX_Spectrum_clones",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called HC 91",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "HT-1080Z": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Homelab": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Aircomp, Homelab 2, Homelab 3, Homelab 4",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Hrazdan": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ES_EVM",
+   "text": "Hrazdan",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Independent I-100": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called I-100, Independent",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Irisha": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Ириша",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/ES_EVM",
+   "text": "Irisha",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Iskra": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ES_EVM",
+   "text": "Iskra",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "K-202": [
@@ -55,12 +493,70 @@
    "when": "2026-12-06"
   }
  ],
+ "KVM-1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ES_EVM",
+   "text": "KVM-1",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "Kiev": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Krista": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Криста",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Kvorum": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_ZX_Spectrum_clones",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Kvorum 128, Quorum",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Leningrad": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_ZX_Spectrum_clones",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Leningrad 48, Leningrad 48K, Leningrad-1, Ленинград",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Lviv PK-01": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Lviv, Lvov PK-01, PK-01 Lviv",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Lvov PC-01, PK-01 Lvov, Львов ПК-01",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Lviv PS-01": [
@@ -71,12 +567,52 @@
    "when": "2026-12-06"
   }
  ],
+ "M-40": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called M40, М-40",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "MECIPT-1": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MECIPT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "MERA 400": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MERA-400, Mera, Mera 400",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "MESz-1": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called MESZ-1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Mazovia": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Microsha": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ES_EVM",
+   "text": "Microsha",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "Mikrosha": [
@@ -87,12 +623,102 @@
    "when": "2026-12-06"
   }
  ],
+ "Moskva": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_ZX_Spectrum_clones",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Moscow 48K, Moskva 128K, Москва",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Neiron I9.66": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Neuron, Нейрон",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Odra": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Odra 1204": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ODRA 1204, Odra 1200",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Okean-240": [
+  {
+   "source": "github:mamedev/mame src/mame/ussr",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Okean 240, Океан-240",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Oprema": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OPREMA, Zeiss Oprema",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "PMI-80": [
+  {
+   "source": "wiki:PMI-80",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PMI 80, Tesla PMI-80",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "PP 01": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PP-01, PP01",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "PRAE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PRAE-M, Prae",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "PS-3000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ES_EVM",
+   "text": "PS-3000",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "Partner 01.01": [
@@ -127,12 +753,64 @@
    "when": "2026-12-06"
   }
  ],
+ "Profi": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_ZX_Spectrum_clones",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Profi 1024, Profi ZX, ZX Profi",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Promin": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/ES_EVM",
+   "text": "Promina",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Proper-16": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Proper 16",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Radon": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ES_EVM",
+   "text": "Radon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Robotron 300": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called R 300, R300",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Robotron A 7150": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called A7150, Robotron 7150",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "SAPI-1": [
@@ -143,6 +821,58 @@
    "when": "2026-12-06"
   }
  ],
+ "SAPO": [
+  {
+   "source": "url:https://cs.wikipedia.org/wiki/Kategorie:Československé_počítače",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:SAPO (company)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SAPO computer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SM-1800": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called CM-1800, SM 1800",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SM-3": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called CM-3, SM 3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SVS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ES_EVM",
+   "text": "SVS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Scholar": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ES_EVM",
+   "text": "scholar",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "Scorpion ZS-256": [
   {
    "source": "model memory",
@@ -151,12 +881,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Sneg": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ES_EVM",
+   "text": "Sneg",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "TIM-S": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "TPA-1140": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called KFKI TPA, TPA 1140, TPA-11",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "TPA-i": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TPA/i",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Tesla Ondra": [
@@ -173,6 +927,62 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "UM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ES_EVM",
+   "text": "UM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "UMC-1": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called UMC 1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Vesna": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ES_EVM",
+   "text": "Vesna",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Videoton R-10": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called EC-1010, ES-1010, Videoton R10",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ZAM-41": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ZAM, ZAM 41",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ZRA 1": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ZRA1, Zeiss-Rechen-Automat 1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "aMIC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called AMIC, a-MIC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ]
 }

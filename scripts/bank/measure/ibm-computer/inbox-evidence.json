@@ -1,4 +1,12 @@
 {
+ "ASCI Purple": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Cyclops64": [
   {
    "source": "batch-00.txt line 187",
@@ -6,6 +14,52 @@
    "under": "Wikipedia Category:IBM computer hardware (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "IBM 3084": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called 3084",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IBM 5540": [
+  {
+   "source": "url:https://ja.wikipedia.org/wiki/IBM_5550",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called 5540",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IBM BladeCenter HS20": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BladeCenter HS20, HS20",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IBM BladeCenter HS22": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BladeCenter HS22, HS22",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IBM BladeCenter LS21": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BladeCenter LS21, LS21",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "IBM Deep Thunder": [
@@ -32,6 +86,128 @@
    "when": "2026-12-06"
   }
  ],
+ "IBM Network Station": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Network Station",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IBM Power 750": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/IBM_Power_Systems",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called IBM Power 750",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IBM Power 775": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Power 775",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IBM Power 795": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Power 795",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IBM Power E1050": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/IBM_Power_Systems",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called E1050",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IBM Power E1080": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called E1080, Power E1080",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IBM Power E980": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called E980, IBM Power E980",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called E980, Power E980",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IBM Power S1022": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Power S1022, S1022",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IBM Power S922": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called S922",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IBM Power S924": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called S924",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IBM Power System AC922": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AC922, Power AC922",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IBM Power System S822LC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Power S822LC, S822LC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IBM Quantum System Two": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Quantum System Two",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "IBM RP3": [
   {
    "source": "model memory",
@@ -47,6 +223,80 @@
    "when": "2026-12-06"
   }
  ],
+ "IBM System x iDataPlex": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/IBM_System_x",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called iDataPlex",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IBM System x3550": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/IBM_System_x",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called System x3550, x3550",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IBM System x3650": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/IBM_System_x",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called System x3650, x3650",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IBM System x3850": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called System x3850, x3850",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IBM ThinkPad 755C": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called 755C",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IBM ThinkPad A31": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called A31",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IBM ThinkPad X31": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called X31",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "IBM Vulcan": [
   {
    "source": "model memory",
@@ -55,12 +305,42 @@
    "when": "2026-12-06"
   }
  ],
+ "IBM pSeries 690": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Regatta, eServer p690, p690",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "IBM z16": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "IBM z17": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/IBM_Z",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called z17",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Lassen": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Lassen supercomputer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "ThinkPad T43": [

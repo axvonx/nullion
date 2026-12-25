@@ -1,4 +1,40 @@
 {
+ "AirPods 4": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Timeline_of_Apple_Inc._products",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called AirPods (4th generation)",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AirPods Pro 2": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AirPods Pro (2nd generation)",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AirPods Pro 3": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Timeline_of_Apple_Inc._products",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called AirPods Pro (3rd generation)",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "AirPort Card": [
   {
    "source": "model memory",
@@ -15,6 +51,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Apple Design Keyboard": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Apple_keyboards",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Apple Desktop Bus Mouse": [
   {
    "source": "model memory",
@@ -23,12 +73,58 @@
    "when": "2026-12-06"
   }
  ],
+ "Apple DuoDisk": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Apple DuoDisk",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Apple Extended 80-Column Text Card": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Apple IIe Extended 80-Column Card, Extended 80 Column Card",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Apple Extended Keyboard": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Apple Extended Keyboard II": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Apple_keyboards",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AEK II, Extended Keyboard II",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Apple GeoPort Telecom Adapter": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Apple GeoPort Telecom Adapter, GeoPort adapter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Apple Graphics Tablet": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Graphics Tablet",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Apple HomeView": [
@@ -45,6 +141,30 @@
    "under": "Wikipedia page: Timeline of Apple Inc. products (list entries)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Apple II High-Speed SCSI Card": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called High Speed SCSI Card",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Apple II Memory Expansion Card": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Memory Expansion Card",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Apple II Mouse Card": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AppleMouse II, Mouse Interface Card",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Apple III Plus": [
@@ -64,12 +184,106 @@
    "when": "2026-12-06"
   }
  ],
+ "Apple ImageWriter LQ": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/ImageWriter",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Apple ImageWriter LQ",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Apple Language Card": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Language Card",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Apple LaserWriter IINT": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/LaserWriter",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LaserWriter II NT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Apple LaserWriter Select 360": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Apple LaserWriter Select 360",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Apple Paladin": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Template:Apple_hardware",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Apple Paladin",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Paladin",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Apple Pencil (USB-C)": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Timeline_of_Apple_Inc._products",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called USB-C Apple Pencil",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Apple Personal Modem": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Personal Modem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Apple Pro Mouse": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Apple Security Research Device": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SRD, Security Research Device",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Apple TV 4K": [
@@ -88,6 +302,48 @@
    "when": "2026-12-06"
   }
  ],
+ "Apple Watch Series 10": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Timeline_of_Apple_Inc._products",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Series 10, Watch Series 10",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Apple Watch Series 11": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Timeline_of_Apple_Inc._products",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Series 11, Watch Series 11",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Apple Watch Ultra 3": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Timeline_of_Apple_Inc._products",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Watch Ultra 3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "AppleCD 300": [
   {
    "source": "model memory",
@@ -102,6 +358,68 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "AppleVision 1710AV": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AppleVision 1710AV Display",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Color StyleWriter 2400": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Apple Color StyleWriter 2400",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Lightning to 3.5 mm Headphone Jack Adapter": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Lightning dongle, Lightning headphone adapter, headphone dongle",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "MagSafe Battery Pack": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Apple MagSafe Battery",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Magic Keyboard for iPad Pro": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Timeline_of_Apple_Inc._products",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "MessagePad 2000": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "MessagePad 2100": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Newton MessagePad 2000": [
@@ -128,6 +446,72 @@
    "when": "2026-12-06"
   }
  ],
+ "Smart Battery Case": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called iPhone Smart Battery Case",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Smart Cover": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called iPad Smart Cover",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Smart Folio": [
+  {
+   "source": "url:https://www.apple.com/shop/accessories/all",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called iPad Smart Folio",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Super Serial Card": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Apple II Super Serial Card, Apple Super Serial Card",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "USB-C Digital AV Multiport Adapter": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "W.A.L.T.": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Apple_Network_Server",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Template:Apple_hardware",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called WALT, Wizzy Active Lifestyle Telephone",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Xserve": [
   {
    "source": "batch-00.txt line 394",
@@ -149,6 +533,22 @@
    "under": "Wikipedia page: Timeline of Apple Inc. products (list entries)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "iPad Camera Connection Kit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Camera Connection Kit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "iPhone Leather Wallet": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Leather Wallet with MagSafe, MagSafe Wallet",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "iPod": [

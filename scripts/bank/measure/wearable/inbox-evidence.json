@@ -7,12 +7,52 @@
    "when": "2026-12-06"
   }
  ],
+ "Amazfit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Helio Ring",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Amiigo": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Amiigo Band",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Angel Watch": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Atlas Wristband": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Atlas Wearables",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Basis Peak": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Bellabeat Leaf": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Bellabeat, Bellabeat Ivy",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Biostrap": [
@@ -23,12 +63,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Breitling Exospace": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Exospace B55",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Bryton": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Bushnell iON": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Bushnell Golf watch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "COSMO JrTrack": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called COSMO Watch, JrTrack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Casio Pro Trek": [
@@ -55,12 +119,50 @@
    "when": "2026-12-06"
   }
  ],
+ "Cressi Leonardo": [
+  {
+   "source": "github:libdivecomputer/libdivecomputer src/descriptor.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Leonardo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DSTIKE Deauther Watch": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DSTIKE Watch, Deauther Watch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Diesel On": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Diesel Full Guard, Diesel On Full Guard",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Epson Pulsense": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Epson RC-20": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RC-20, Seiko Epson RC-20",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Epson Runsense": [
@@ -71,12 +173,132 @@
    "when": "2026-12-06"
   }
  ],
+ "Fastrack Reflex": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Fastrack, Reflex",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Fire-Boltt": [
+  {
+   "source": "url:https://www.smartprix.com/smartwatches",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Fire Boltt, Fireboltt",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Fitbug Orb": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Fitbug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Frédérique Constant Horological Smartwatch": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Frederique Constant Horological Smartwatch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Gabb Watch": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Gabb",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "GizmoWatch": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Gizmo Watch, Verizon Gizmo, Verizon GizmoWatch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "GolfBuddy": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called GolfBuddy aim",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "GoodWatch": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Good Watch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "HP-01": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Calculator_watch",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Wearable_computer",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HP 01, Hewlett-Packard HP-01",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Healbe GoBe": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GoBe, Healbe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Heinrichs Weikamp OSTC": [
+  {
+   "source": "github:libdivecomputer/libdivecomputer src/descriptor.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OSTC, hwOSTC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Hexiwear": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Honor Band": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Honor Watch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Honor MagicWatch": [
@@ -87,6 +309,30 @@
    "when": "2026-12-06"
   }
  ],
+ "Hublot Big Bang e": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Big Bang e",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "KOSPET": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Kospet Tank",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Kieslect": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Kieslect Watch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Kronaby": [
   {
    "source": "model memory",
@@ -95,12 +341,34 @@
    "when": "2026-12-06"
   }
  ],
+ "LEMFO": [
+  {
+   "source": "url:https://www.smartprix.com/smartwatches",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Lemfo Watch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "LG Lifeband Touch": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Louis Vuitton Tambour Horizon": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Tambour Horizon",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Luna Ring": [
@@ -119,12 +387,42 @@
    "when": "2026-12-06"
   }
  ],
+ "Mares Puck": [
+  {
+   "source": "github:libdivecomputer/libdivecomputer src/descriptor.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Mares Puck Pro, Puck Pro",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Matrix PowerWatch": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Mibro": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Mibro Watch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Michael Kors Access": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MK Access",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Microsoft SPOT": [
@@ -175,6 +473,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Movado Connect": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Movano Evie": [
   {
    "source": "model memory",
@@ -189,6 +495,34 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Noise ColorFit": [
+  {
+   "source": "url:https://www.smartprix.com/smartwatches",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ColorFit, Noise, NoiseFit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Oceanic Geo": [
+  {
+   "source": "github:libdivecomputer/libdivecomputer src/descriptor.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Oceanic Geo 2.0, Oceanic Geo 4.0",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "OnePlus Watch": [
@@ -223,6 +557,26 @@
    "when": "2026-12-06"
   }
  ],
+ "Ratio iX3M": [
+  {
+   "source": "github:libdivecomputer/libdivecomputer src/descriptor.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Dive_computer",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called iX3M",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Razer Nabu": [
   {
    "source": "model memory",
@@ -237,6 +591,20 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Redmi Watch": [
+  {
+   "source": "url:https://www.smartprix.com/smartwatches",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Redmi Band",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "RingConn": [
@@ -263,12 +631,96 @@
    "when": "2026-12-06"
   }
  ],
+ "Scubapro Galileo": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Dive_computer",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Galileo, Uwatec Galileo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Seiko MessageWatch": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MessageWatch, Receptor MessageWatch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Seiko RC-1000": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RC-1000, Seiko Wrist Terminal",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Sensor Watch": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Oddly Specific Objects Sensor Watch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Shearwater Perdix": [
+  {
+   "source": "github:libdivecomputer/libdivecomputer src/descriptor.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Dive_computer",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Perdix, Shearwater",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Shearwater Teric": [
+  {
+   "source": "github:libdivecomputer/libdivecomputer src/descriptor.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Dive_computer",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Teric",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Shot Scope": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Skagen Falster": [
@@ -279,12 +731,40 @@
    "when": "2026-12-06"
   }
  ],
+ "Sony Ericsson LiveView": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Smartwatch",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Sony Ericsson LiveView",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called LiveView",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Sony SmartBand": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Spacetalk": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Spacetalk Adventurer, Spacetalk Watch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Striiv": [
@@ -311,6 +791,38 @@
    "when": "2026-12-06"
   }
  ],
+ "TickTalk": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called TickTalk Watch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Tissot T-Touch Connect": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called T-Touch Connect, T-Touch Connect Solar",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Titan Smart": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Titan smartwatch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Tobi Robot Smartwatch": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Little Tikes Tobi, Tobi",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "TomTom Runner": [
   {
    "source": "model memory",
@@ -319,12 +831,28 @@
    "when": "2026-12-06"
   }
  ],
+ "VTech KidiZoom Smartwatch": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called KidiZoom, KidiZoom Smartwatch, VTech KidiZoom",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Vector Watch": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Voice Caddie": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Watchy": [
@@ -343,12 +871,72 @@
    "when": "2026-12-06"
   }
  ],
+ "Xplora": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Xplora Kids Watch, Xplora Watch, Xplora watch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ZSWatch": [
+  {
+   "source": "url:https://github.com/topics/smartwatch",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ZS Watch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Zeblaze": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Zeblaze Thor, Zeblaze Vibe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "boAt Storm": [
+  {
+   "source": "url:https://www.smartprix.com/smartwatches",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called boAt, boAt Watch, boAt Xtend",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "boAt Wave": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called boAt, boAt Xtend",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "eZ430-Chronos": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "imoo Watch Phone": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Little Genius, Xiaotiancai, imoo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "inPulse": [

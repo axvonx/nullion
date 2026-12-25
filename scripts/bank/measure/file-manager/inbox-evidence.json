@@ -1,10 +1,66 @@
 {
+ "1dir": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 1DIR+, One Dir",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "3DShell": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 3D Shell",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CRAX Commander": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Crax",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Cloud Commander": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called cloudcmd",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Cx File Explorer": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Directory Opus": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called DOpus Magellan, Opus Magellan",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Documents by Readdle": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Documents, Readdle Documents",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "FE File Explorer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "FX File Explorer": [
@@ -15,12 +71,148 @@
    "when": "2026-12-06"
   }
  ],
+ "Far Manager": [
+  {
+   "source": "github:agarrharr/awesome-cli-apps readme.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:rothgar/awesome-tuis README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "File Commander": [
+  {
+   "source": "url:https://play.google.com/store/search?q=file%20manager&c=apps",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MobiSystems File Commander",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "FileGator": [
+  {
+   "source": "github:awesome-selfhosted/awesome-selfhosted README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://awesome-selfhosted.net/tags/file-transfer---web-based-file-managers.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called File Gator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "FilePilot": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FilePilot",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Filer": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/File_manager",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called RISC OS Filer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Filestash": [
+  {
+   "source": "github:awesome-selfhosted/awesome-selfhosted README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://awesome-selfhosted.net/tags/file-transfer---web-based-file-managers.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Nuage",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Filza": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Filza File Manager",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "GEM Desktop": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GEM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "GWorkspace": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "GodMode9": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GM9, God Mode 9",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "KFM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called K File Manager, KDE File Manager",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "KodExplorer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Kod Explorer, KodCloud",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Lotus Magellan": [
@@ -53,6 +245,38 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Midnight Commander": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GMC, GNOME Midnight Commander",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Multi Commander": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MultiCommander",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NX-Shell": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called NXShell",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Norton Navigator": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "OI File Manager": [
@@ -95,6 +319,34 @@
    "when": "2026-12-06"
   }
  ],
+ "QSpace": [
+  {
+   "source": "github:jaywcjlove/awesome-mac README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called QSpace Pro",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "RISC OS Filer": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/File_manager",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Filer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Root Explorer": [
   {
    "source": "model memory",
@@ -103,12 +355,62 @@
    "when": "2026-12-06"
   }
  ],
+ "SID": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Sunflower": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Tablacus Explorer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Tablacus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Tiny File Manager": [
+  {
+   "source": "github:awesome-selfhosted/awesome-selfhosted README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://awesome-selfhosted.net/tags/file-transfer---web-based-file-managers.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called TinyFileManager",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Tracker": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/File_manager",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called BeOS Tracker, Haiku Tracker, OpenTracker",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Tux Commander": [
@@ -127,6 +429,14 @@
    "when": "2026-12-06"
   }
  ],
+ "VitaShell": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Vita Shell",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Voyager": [
   {
    "source": "batch-00.txt line 12",
@@ -134,6 +444,20 @@
    "under": "Repology fdroid category File Manager (package names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "WiiXplorer": [
+  {
+   "source": "url:https://wiibrew.org/wiki/List_of_homebrew_applications",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Wii Xplorer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "WinSCP": [
@@ -157,6 +481,26 @@
    "under": "Wikipedia page: Comparison of file managers (list entries)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Workbench": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/File_manager",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Desktop environments",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Amiga Workbench",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "X-plore File Manager": [
@@ -183,6 +527,44 @@
    "when": "2026-12-06"
   }
  ],
+ "dtfile": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CDE File Manager",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "eXtplorer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called extplorer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "elFinder": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called el Finder",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "felix": [
+  {
+   "source": "github:toolleeo/awesome-cli-apps-in-a-csv README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called felix-rs, fx",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "fff": [
   {
    "source": "model memory",
@@ -191,12 +573,76 @@
    "when": "2026-12-06"
   }
  ],
+ "fman": [
+  {
+   "source": "github:jaywcjlove/awesome-mac README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "hunter": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "joshuto": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "superfile": [
+  {
+   "source": "github:rothgar/awesome-tuis README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:toolleeo/awesome-cli-apps-in-a-csv README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://wiki.archlinux.org/title/List_of_applications/Utilities",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called spf",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "uLaunchELF": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LaunchELF, uLE, wLaunchELF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "walk": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called llama",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "xplr": [

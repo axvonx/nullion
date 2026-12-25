@@ -1,4 +1,174 @@
 {
+ "AbstractMap.SimpleEntry": [
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/21/docs/api/allclasses-index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/package-summary.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/25/docs/api/allclasses-index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SimpleEntry, java.util.AbstractMap.SimpleEntry",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/package-summary.html",
+   "text": "AbstractMap.SimpleEntry",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AbstractMap.SimpleImmutableEntry": [
+  {
+   "source": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/package-summary.html",
+   "text": "AbstractMap.SimpleImmutableEntry",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "ActionListener": [
+  {
+   "source": "github:openjdk/jdk src/java.desktop/share/classes/java/awt/event",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/21/docs/api/allclasses-index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called java.awt.event.ActionListener",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AffineTransform": [
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/21/docs/api/allclasses-index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called java.awt.geom.AffineTransform",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Arena": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/java/lang/foreign",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Arena (software)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called java.lang.foreign.Arena",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AtomicLong": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/java/util/concurrent/atomic",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called java.util.concurrent.atomic.AtomicLong",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AtomicReference": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/java/util/concurrent/atomic",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called java.util.concurrent.atomic.AtomicReference",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Base64.Decoder": [
+  {
+   "source": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/package-summary.html",
+   "text": "Base64.Decoder",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Base64.Encoder": [
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/21/docs/api/allclasses-index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/package-summary.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called java.util.Base64.Encoder",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/package-summary.html",
+   "text": "Base64.Encoder",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "BasicFileAttributes": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/java/nio/file/attribute",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called java.nio.file.attribute.BasicFileAttributes",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "BigInteger": [
   {
    "source": "model memory",
@@ -32,6 +202,124 @@
    "when": "2026-12-06"
   }
  ],
+ "ByteOrder": [
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/nio/package-summary.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called java.nio.ByteOrder",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CRC32": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/java/util/zip",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called java.util.zip.CRC32",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Calendar.Builder": [
+  {
+   "source": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/package-summary.html",
+   "text": "Calendar.Builder",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "CharBuffer": [
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/nio/package-summary.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called java.nio.CharBuffer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Character.UnicodeBlock": [
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/21/docs/api/allclasses-index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/25/docs/api/allclasses-index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called UnicodeBlock, java.lang.Character.UnicodeBlock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Charset": [
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/nio/charset/package-summary.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/nio/package-summary.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called java.nio.charset.Charset",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CharsetDecoder": [
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/nio/charset/package-summary.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called java.nio.charset.CharsetDecoder",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ChronoField": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/java/time/temporal",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called java.time.temporal.ChronoField",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "ChronoUnit": [
   {
    "source": "model memory",
@@ -54,6 +342,34 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Collector.Characteristics": [
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/25/docs/api/allclasses-index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called java.util.stream.Collector.Characteristics",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Condition": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/java/util/concurrent/locks",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called java.util.concurrent.locks.Condition",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Connection": [
@@ -80,12 +396,176 @@
    "when": "2026-12-06"
   }
  ],
+ "DefaultMutableTreeNode": [
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/21/docs/api/allclasses-index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called javax.swing.tree.DefaultMutableTreeNode",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DefaultTableModel": [
+  {
+   "source": "github:openjdk/jdk src/java.desktop/share/classes/javax/swing/table",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/21/docs/api/allclasses-index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called javax.swing.table.DefaultTableModel",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DocumentBuilder": [
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/25/docs/api/allclasses-index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called javax.xml.parsers.DocumentBuilder",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DocumentBuilderFactory": [
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/21/docs/api/allclasses-index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called javax.xml.parsers.DocumentBuilderFactory",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DriverManager": [
+  {
+   "source": "github:openjdk/jdk src/java.sql/share/classes/java/sql",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/25/docs/api/allclasses-index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called java.sql.DriverManager",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "ElementType": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "EmptyBorder": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called javax.swing.border.EmptyBorder",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Flow.Subscriber": [
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/21/docs/api/allclasses-index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Subscriber, java.util.concurrent.Flow.Subscriber",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "FormatProcessor": [
+  {
+   "source": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/package-summary.html",
+   "text": "FormatProcessor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "FormatStyle": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/java/time/format",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called java.time.format.FormatStyle",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Formatter.BigDecimalLayoutForm": [
+  {
+   "source": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/package-summary.html",
+   "text": "Formatter.BigDecimalLayoutForm",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "GCMParameterSpec": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called javax.crypto.spec.GCMParameterSpec",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "GZIPInputStream": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called java.util.zip.GZIPInputStream",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "HijrahDate": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/java/time/chrono",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called java.time.chrono.HijrahDate",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "HttpClient": [
@@ -96,12 +576,178 @@
    "when": "2026-12-06"
   }
  ],
+ "HttpRequest": [
+  {
+   "source": "github:openjdk/jdk src/java.net.http/share/classes/java/net/http",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/25/docs/api/allclasses-index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called java.net.http.HttpRequest",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "HttpResponse": [
+  {
+   "source": "github:openjdk/jdk src/java.net.http/share/classes/java/net/http",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/25/docs/api/allclasses-index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called java.net.http.HttpResponse",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "ImageIO": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "InitialContext": [
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/21/docs/api/allclasses-index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called javax.naming.InitialContext",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IntBuffer": [
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/nio/package-summary.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called java.nio.IntBuffer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "JTextComponent": [
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/21/docs/api/allclasses-index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called javax.swing.text.JTextComponent",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "JapaneseDate": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/java/time/chrono",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called java.time.chrono.JapaneseDate",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "JarFile": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called java.util.jar.JarFile",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "KeyEvent": [
+  {
+   "source": "github:openjdk/jdk src/java.desktop/share/classes/java/awt/event",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called java.awt.event.KeyEvent",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "KeyGenerator": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/javax/crypto",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called javax.crypto.KeyGenerator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "KeyListener": [
+  {
+   "source": "github:openjdk/jdk src/java.desktop/share/classes/java/awt/event",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/21/docs/api/allclasses-index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called java.awt.event.KeyListener",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "LambdaMetafactory": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/java/lang/invoke",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called java.lang.invoke.LambdaMetafactory",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "LazyConstant": [
@@ -113,12 +759,176 @@
    "when": "2026-12-06"
   }
  ],
+ "Locale.Builder": [
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/21/docs/api/allclasses-index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/package-summary.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/25/docs/api/allclasses-index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called java.util.Locale.Builder",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/package-summary.html",
+   "text": "Locale.Builder",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Locale.Category": [
+  {
+   "source": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/package-summary.html",
+   "text": "Locale.Category",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Locale.FilteringMode": [
+  {
+   "source": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/package-summary.html",
+   "text": "Locale.FilteringMode",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Locale.IsoCountryCode": [
+  {
+   "source": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/package-summary.html",
+   "text": "Locale.IsoCountryCode",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Locale.LanguageRange": [
+  {
+   "source": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/package-summary.html",
+   "text": "Locale.LanguageRange",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "LockSupport": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/java/util/concurrent/locks",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called java.util.concurrent.locks.LockSupport",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Logger": [
+  {
+   "source": "github:openjdk/jdk src/java.logging/share/classes/java/util/logging",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/21/docs/api/allclasses-index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/25/docs/api/allclasses-index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called java.util.logging.Logger",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "LongAdder": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MBeanServer": [
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/21/docs/api/allclasses-index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called javax.management.MBeanServer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Mac": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/javax/crypto",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called javax.crypto.Mac",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Map.Entry": [
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/21/docs/api/allclasses-index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/package-summary.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/25/docs/api/allclasses-index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Entry, java.util.Map.Entry",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/package-summary.html",
+   "text": "Map.Entry",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "MappedByteBuffer": [
@@ -129,12 +939,40 @@
    "when": "2026-12-06"
   }
  ],
+ "Matcher": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/java/util/regex",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called java.util.regex.Matcher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "MathContext": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MemorySegment": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/java/lang/foreign",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called java.lang.foreign.MemorySegment",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "MethodHandle": [
@@ -151,6 +989,62 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ModuleDescriptor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called java.lang.module.ModuleDescriptor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "MouseAdapter": [
+  {
+   "source": "github:openjdk/jdk src/java.desktop/share/classes/java/awt/event",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called java.awt.event.MouseAdapter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "MouseEvent": [
+  {
+   "source": "github:openjdk/jdk src/java.desktop/share/classes/java/awt/event",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/21/docs/api/allclasses-index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called java.awt.event.MouseEvent",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NimbusLookAndFeel": [
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/21/docs/api/allclasses-index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called javax.swing.plaf.nimbus.NimbusLookAndFeel",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "PEM": [
@@ -180,6 +1074,76 @@
    "when": "2026-12-06"
   }
  ],
+ "PKCS8EncodedKeySpec": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/java/security/spec",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called java.security.spec.PKCS8EncodedKeySpec",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Pattern": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/java/util/regex",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called java.util.regex.Pattern",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "PhantomReference": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/java/lang/ref",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called java.lang.ref.PhantomReference",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "PosixFilePermission": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/java/nio/file/attribute",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called java.nio.file.attribute.PosixFilePermission",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Preferences": [
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/21/docs/api/allclasses-index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called java.util.prefs.Preferences",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "PreparedStatement": [
   {
    "source": "model memory",
@@ -188,12 +1152,128 @@
    "when": "2026-12-06"
   }
  ],
+ "PrimitiveIterator.OfDouble": [
+  {
+   "source": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/package-summary.html",
+   "text": "PrimitiveIterator.OfDouble",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "PrimitiveIterator.OfInt": [
+  {
+   "source": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/package-summary.html",
+   "text": "PrimitiveIterator.OfInt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "PrimitiveIterator.OfLong": [
+  {
+   "source": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/package-summary.html",
+   "text": "PrimitiveIterator.OfLong",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "ProcessBuilder.Redirect": [
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/21/docs/api/allclasses-index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/25/docs/api/allclasses-index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Redirect, java.lang.ProcessBuilder.Redirect",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "RSAPublicKey": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called java.security.interfaces.RSAPublicKey",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Rectangle2D": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called java.awt.geom.Rectangle2D",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "ReentrantLock": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ReentrantReadWriteLock": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/java/util/concurrent/locks",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called java.util.concurrent.locks.ReentrantReadWriteLock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ResourceBundle.Control": [
+  {
+   "source": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/package-summary.html",
+   "text": "ResourceBundle.Control",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "ResultSet": [
+  {
+   "source": "github:openjdk/jdk src/java.sql/share/classes/java/sql",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/21/docs/api/allclasses-index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/25/docs/api/allclasses-index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called java.sql.ResultSet",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Retention": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called @Retention, java.lang.annotation.Retention",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "RetentionPolicy": [
@@ -220,6 +1300,114 @@
    "when": "2026-12-06"
   }
  ],
+ "SSLSocket": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/javax/net/ssl",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called javax.net.ssl.SSLSocket",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SecretKeySpec": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called javax.crypto.spec.SecretKeySpec",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ServiceLoader.Provider": [
+  {
+   "source": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/package-summary.html",
+   "text": "ServiceLoader.Provider",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "SoftReference": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/java/lang/ref",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called java.lang.ref.SoftReference",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Spliterator.OfDouble": [
+  {
+   "source": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/package-summary.html",
+   "text": "Spliterator.OfDouble",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Spliterator.OfInt": [
+  {
+   "source": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/package-summary.html",
+   "text": "Spliterator.OfInt",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Spliterator.OfLong": [
+  {
+   "source": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/package-summary.html",
+   "text": "Spliterator.OfLong",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Spliterator.OfPrimitive": [
+  {
+   "source": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/package-summary.html",
+   "text": "Spliterator.OfPrimitive",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Spliterators.AbstractDoubleSpliterator": [
+  {
+   "source": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/package-summary.html",
+   "text": "Spliterators.AbstractDoubleSpliterator",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Spliterators.AbstractIntSpliterator": [
+  {
+   "source": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/package-summary.html",
+   "text": "Spliterators.AbstractIntSpliterator",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Spliterators.AbstractLongSpliterator": [
+  {
+   "source": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/package-summary.html",
+   "text": "Spliterators.AbstractLongSpliterator",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Spliterators.AbstractSpliterator": [
+  {
+   "source": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/package-summary.html",
+   "text": "Spliterators.AbstractSpliterator",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "StampedLock": [
   {
    "source": "model memory",
@@ -236,12 +1424,70 @@
    "when": "2026-12-06"
   }
  ],
+ "Stream.Builder": [
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/25/docs/api/allclasses-index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called java.util.stream.Stream.Builder",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "StringTemplate": [
+  {
+   "source": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/package-summary.html",
+   "text": "StringTemplate",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "StringTemplate.Processor": [
+  {
+   "source": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/package-summary.html",
+   "text": "StringTemplate.Processor",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Temporal": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/java/time/temporal",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called java.time.temporal.Temporal",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "TemporalAdjusters": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Thread.Builder": [
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/25/docs/api/allclasses-index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called java.lang.Thread.Builder",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Thread.State": [
@@ -252,12 +1498,98 @@
    "when": "2026-12-06"
   }
  ],
+ "Thread.UncaughtExceptionHandler": [
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/21/docs/api/allclasses-index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called UncaughtExceptionHandler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ThreadPoolExecutor.CallerRunsPolicy": [
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/21/docs/api/allclasses-index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CallerRunsPolicy",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "TitledBorder": [
+  {
+   "source": "url:https://docs.oracle.com/en/java/javase/21/docs/api/allclasses-index.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called javax.swing.border.TitledBorder",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "VarHandle": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "WeakReference": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/java/lang/ref",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called java.lang.ref.WeakReference",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "X509Certificate": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called java.security.cert.X509Certificate",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ZipFile": [
+  {
+   "source": "github:openjdk/jdk src/java.base/share/classes/java/util/zip",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called java.util.zip.ZipFile",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ZoneRules": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called java.time.zone.ZoneRules",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ]
 }

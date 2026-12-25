@@ -1,0 +1,2153 @@
+{
+ "ADDUSERS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Resource kit command for bulk user creation."
+  }
+ ],
+ "AccessChk": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Sysinternals utility, excluded by scope."
+  }
+ ],
+ "AddInUtil": [
+  {
+   "first_why": ".NET Framework add-in tool; arguably a development tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": ".NET Framework add-in cache tool; development tool, out of scope."
+  }
+ ],
+ "Applaunch": [
+  {
+   "first_why": ".NET ClickOnce launch helper; unclear as a prompt command.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "ClickOnce launch helper started by the system, not a prompt command."
+  }
+ ],
+ "Atbroker": [
+  {
+   "first_why": "Accessibility broker helper, rarely typed as a command.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Accessibility helper process, not a command-line command."
+  }
+ ],
+ "Bash": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Unix/WSL shell, explicitly out."
+  }
+ ],
+ "CSCcmd": [
+  {
+   "first_why": "Microsoft Offline Files tool, but distributed as a separate download.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Microsoft Offline Files command-line tool, listed on SS64."
+  }
+ ],
+ "Certreq2": [
+  {
+   "of": "certreq",
+   "outcome": "aliased to certreq",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Duplicate documentation page variant of certreq."
+  }
+ ],
+ "CheckNetIsolation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "CheckNetIsolation.exe ships with Windows for app loopback exemptions."
+  }
+ ],
+ "ConfigSecurityPolicy": [
+  {
+   "first_why": "Defender policy binary; unclear as a user command.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Internal Defender helper binary, not a documented command."
+  }
+ ],
+ "Convert2": [
+  {
+   "of": "convert",
+   "outcome": "aliased to convert",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Duplicate documentation page variant of convert."
+  }
+ ],
+ "Coreinfo": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Sysinternals utility, counted as third-party."
+  }
+ ],
+ "CustomShellHost": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Shell host component, not a command-line command."
+  }
+ ],
+ "DataSvcUtil": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": ".NET code generation development tool."
+  }
+ ],
+ "DeviceCredentialDeployment": [
+  {
+   "first_why": "Internal deployment binary; command use unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Internal credential deployment helper, not a documented command."
+  }
+ ],
+ "Diskedit": [
+  {
+   "first_why": "Cannot confirm a Microsoft command by this name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Known as Norton's third-party or GUI resource kit disk editor."
+  }
+ ],
+ "DisplaySwitch": [
+  {
+   "first_why": "Takes switches but is essentially a graphical switcher.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Ships with Windows, takes documented switches, listed as a command on SS64."
+  }
+ ],
+ "Eventquery.vbs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented Windows command for querying event logs."
+  }
+ ],
+ "Eventtriggers": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented Windows command for event triggers."
+  }
+ ],
+ "Extexport": [
+  {
+   "first_why": "Internet Explorer helper binary, not a normal command.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Internet Explorer internal helper, not a prompt command."
+  }
+ ],
+ "Extrac32": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Shipped command-line cabinet extractor."
+  }
+ ],
+ "Filescrn": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented file screening command."
+  }
+ ],
+ "Gpscript": [
+  {
+   "first_why": "Group Policy script runner, mostly invoked by the system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Group Policy script runner invoked by the system, not users."
+  }
+ ],
+ "Hashgen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented BranchCache hash generation command."
+  }
+ ],
+ "IExpress": [
+  {
+   "first_why": "Mainly a GUI wizard, with command-line options.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Primarily a GUI wizard for building self-extracting packages."
+  }
+ ],
+ "IMEWDBLD": [
+  {
+   "first_why": "IME dictionary builder binary, not normally typed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Internal IME dictionary helper, not a documented command."
+  }
+ ],
+ "INUSE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Microsoft resource kit command for replacing in-use files."
+  }
+ ],
+ "Ie4uinit": [
+  {
+   "first_why": "Internet Explorer initialisation helper; command status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Windows-shipped System32 executable run with switches, e.g. ie4uinit -show to refresh icons."
+  }
+ ],
+ "IfMember": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Microsoft resource kit command for checking group membership."
+  }
+ ],
+ "ImageX": [
+  {
+   "first_why": "Imaging tool from the separately downloaded deployment kit.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Microsoft command-line imaging tool from the Windows deployment kit."
+  }
+ ],
+ "InstallUtil": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": ".NET developer installer tool; development tools are out of scope."
+  }
+ ],
+ "MBR2GPT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Built-in Windows disk conversion command-line tool."
+  }
+ ],
+ "MSBuild": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Build tool, explicitly out of scope."
+  }
+ ],
+ "MSDT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented in Microsoft's Windows commands reference."
+  }
+ ],
+ "MSHTA": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "HTML Application scripting host; scripting hosts are out."
+  }
+ ],
+ "MSTSC": [
+  {
+   "first_why": "Documented Windows command, but it launches the Remote Desktop GUI.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Listed in Microsoft's Windows commands reference with command-line syntax."
+  }
+ ],
+ "Mavinject": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Microsoft App-V injector executable shipped in System32, run from command line."
+  }
+ ],
+ "MdmDiagnosticsTool": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "MdmDiagnosticsTool.exe ships with Windows and runs from the command prompt."
+  }
+ ],
+ "Microsoft.Workflow.Compiler": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": ".NET workflow compiler, a development tool."
+  }
+ ],
+ "MpCmdRun": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Microsoft Defender command-line utility shipped with Windows."
+  }
+ ],
+ "NETDIAG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Windows Support Tools network diagnostic, in Microsoft's command reference."
+  }
+ ],
+ "NGen": [
+  {
+   "first_why": ".NET Native Image Generator; borderline development tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": ".NET Framework development tool; build and development tools are out of scope."
+  }
+ ],
+ "NLB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Network Load Balancing command, documented in Windows commands reference."
+  }
+ ],
+ "NMBIND": [
+  {
+   "first_why": "Network binding tool; unclear whether it shipped as a Windows command.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Microsoft network binding command-line tool for Server Core; listed as NT command."
+  }
+ ],
+ "NTDSUtil": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Active Directory command-line utility shipped with Windows Server."
+  }
+ ],
+ "NTRIGHTS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Microsoft Resource Kit command for assigning user rights."
+  }
+ ],
+ "NVSPBIND": [
+  {
+   "first_why": "Separately downloaded Microsoft Hyper-V binding tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Microsoft command-line network binding tool, listed among Windows CMD commands."
+  }
+ ],
+ "Odbcconf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Windows ODBC configuration command-line tool."
+  }
+ ],
+ "OfflineScannerShell": [
+  {
+   "first_why": "Internal Defender Offline component, not clearly a typed command.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Internal Defender Offline component, not on PATH or a prompt command."
+  }
+ ],
+ "Pagefileconfig.vbs": [
+  {
+   "first_why": "Documented command, but a VBScript file run via script host.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented in Microsoft's Windows command-line reference; shipped with Windows XP and Server 2003."
+  }
+ ],
+ "Pcalua": [
+  {
+   "first_why": "Program Compatibility Assistant component, rarely considered a command.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Program Compatibility Assistant component, a GUI-subsystem program, not a command."
+  }
+ ],
+ "Pcwrun": [
+  {
+   "first_why": "Program Compatibility wizard launcher; likely opens a GUI.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Launches the Program Compatibility Troubleshooter GUI, not a command-line program."
+  }
+ ],
+ "PortQry": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Microsoft command-line port query support tool."
+  }
+ ],
+ "PrintBrm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Windows printer backup and migration command-line tool."
+  }
+ ],
+ "Prncnfg.vbs": [
+  {
+   "first_why": "Documented command, but a VBScript file run via script host.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented in Microsoft's Windows commands reference; ships with Windows, configures printers."
+  }
+ ],
+ "Prndrvr.vbs": [
+  {
+   "first_why": "Documented command, but a VBScript file run via script host.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented in Microsoft's Windows commands reference; ships with Windows, manages printer drivers."
+  }
+ ],
+ "Prnjobs.vbs": [
+  {
+   "first_why": "Documented command, but a VBScript file run via script host.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented in Microsoft's Windows commands reference; ships with Windows, manages print jobs."
+  }
+ ],
+ "Prnmngr.vbs": [
+  {
+   "first_why": "Documented command, but a VBScript file run via script host.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented in Microsoft's Windows commands reference; ships with Windows, manages printers."
+  }
+ ],
+ "Prnport.vbs": [
+  {
+   "first_why": "Documented Windows printing command, but it is a VBScript run through cscript.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented in Microsoft's Windows commands reference; ships with Windows, manages printer ports."
+  }
+ ],
+ "Prnqctl.vbs": [
+  {
+   "first_why": "Documented Windows printing command, but it is a VBScript run through cscript.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented in Microsoft's Windows commands reference; ships with Windows, controls print queues."
+  }
+ ],
+ "ProcDump": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Sysinternals tool, excluded as third-party."
+  }
+ ],
+ "Provlaunch": [
+  {
+   "first_why": "Ships with Windows, but barely documented as a user command.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Internal provisioning launcher run by scheduled tasks, not a prompt command."
+  }
+ ],
+ "PsExec": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Sysinternals tool, excluded."
+  }
+ ],
+ "PsFile": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Sysinternals tool, excluded."
+  }
+ ],
+ "PsGetSid": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Sysinternals tool, excluded."
+  }
+ ],
+ "PsInfo": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Sysinternals tool, excluded."
+  }
+ ],
+ "PsKill": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Sysinternals tool, excluded."
+  }
+ ],
+ "PsList": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Sysinternals tool, excluded."
+  }
+ ],
+ "PsLogList": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Sysinternals tool, excluded."
+  }
+ ],
+ "PsLoggedOn": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Sysinternals tool, excluded."
+  }
+ ],
+ "PsPasswd": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Sysinternals tool, excluded."
+  }
+ ],
+ "PsPing": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Sysinternals tool, excluded."
+  }
+ ],
+ "PsService": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Sysinternals tool, excluded."
+  }
+ ],
+ "PsShutdown": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Sysinternals tool, excluded."
+  }
+ ],
+ "PsSuspend": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Sysinternals tool, excluded."
+  }
+ ],
+ "Pubprn.vbs": [
+  {
+   "first_why": "Documented Windows printing command, but it is a VBScript run through cscript.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented in Microsoft's Windows commands reference; publishes printers to Active Directory."
+  }
+ ],
+ "Rasautou": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Windows command-line Remote Access dialer diagnostic."
+  }
+ ],
+ "Rdrleakdiag": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Windows command-line resource leak diagnostic executable."
+  }
+ ],
+ "Regasm": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": ".NET development tool, excluded."
+  }
+ ],
+ "Register-CimProvider": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Windows executable for registering CIM providers, not a cmdlet."
+  }
+ ],
+ "Regsvcs": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": ".NET development tool, excluded."
+  }
+ ],
+ "Rsm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented Windows Removable Storage Manager command."
+  }
+ ],
+ "Runexehelper": [
+  {
+   "first_why": "Internal helper binary; unclear it counts as a command.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Internal helper binary launched by Windows, not a documented prompt command."
+  }
+ ],
+ "Runonce": [
+  {
+   "first_why": "System binary, mostly invoked by Windows rather than typed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Internal RunOnce registry key processor invoked by Windows, not a prompt command."
+  }
+ ],
+ "Runscripthelper": [
+  {
+   "first_why": "Internal helper binary; unclear it counts as a command.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Internal helper for running diagnostic scripts, not a prompt command."
+  }
+ ],
+ "ScriptRunner": [
+  {
+   "first_why": "Ships with Windows, but barely documented as a command.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Windows-shipped App-V executable with documented command-line switches; listed as CMD command."
+  }
+ ],
+ "Set2": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documentation link artifact for a second 'set' page."
+  }
+ ],
+ "SetObjectSecurity": [
+  {
+   "first_why": "Uncertain whether this Microsoft tool shipped with Windows or a kit.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Separate Security Compliance Toolkit download; not shipped with Windows or a resource kit."
+  }
+ ],
+ "Setres": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented Windows command for setting screen resolution."
+  }
+ ],
+ "SettingSyncHost": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Background host process, not a command."
+  }
+ ],
+ "ShellRunAs": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Sysinternals tool, excluded."
+  }
+ ],
+ "Stordiag": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Windows command-line storage diagnostic tool."
+  }
+ ],
+ "Storrept": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented Windows command for File Server Resource Manager reports."
+  }
+ ],
+ "SyncAppvPublishingServer": [
+  {
+   "first_why": "Shipped App-V sync script host; borderline as a typed command.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Executable shipped in System32 with Windows 10; run by name with arguments."
+  }
+ ],
+ "Uddiconfig": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "UDDI Services command-line tool in Microsoft's Windows commands reference."
+  }
+ ],
+ "VBC": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Visual Basic compiler, a development tool excluded by scope."
+  }
+ ],
+ "WinRM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Built-in winrm command configures remote management."
+  }
+ ],
+ "WorkFolders": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Work Folders client program, not a command prompt command."
+  }
+ ],
+ "Xwizard": [
+  {
+   "first_why": "Wizard host executable that displays GUI wizards.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Extensible Wizards Host Process; a GUI wizard host, not a console command."
+  }
+ ],
+ "appcmd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "IIS command-line tool from an optional Windows feature."
+  }
+ ],
+ "aspnet_compiler": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "ASP.NET build tool; development tools are out."
+  }
+ ],
+ "bootsect": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Bootsect is a documented Windows boot-sector command."
+  }
+ ],
+ "certoc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Shipped Windows Server command-line certificate tool."
+  }
+ ],
+ "changepk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Shipped changepk.exe changes the product key from the command line."
+  }
+ ],
+ "cluster": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "cluster.exe is the failover cluster command-line tool."
+  }
+ ],
+ "cmdl32": [
+  {
+   "first_why": "Connection Manager download helper, not normally typed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Connection Manager GUI download helper, not a prompt command."
+  }
+ ],
+ "conhost": [
+  {
+   "first_why": "Console host process, though launchable from the prompt.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Console host process started by the system, not a command."
+  }
+ ],
+ "control": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Launches Control Panel, a GUI program."
+  }
+ ],
+ "copype": [
+  {
+   "first_why": "Windows PE script from the separately downloaded ADK.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Microsoft WinPE command-line script, documented by Microsoft; optional deployment kit command."
+  }
+ ],
+ "csc": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "C# compiler, a development tool."
+  }
+ ],
+ "cscript": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Scripting host, explicitly out."
+  }
+ ],
+ "csvde": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented Windows Server directory import/export command."
+  }
+ ],
+ "curl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "curl.exe has shipped with Windows since Windows 10."
+  }
+ ],
+ "cvt": [
+  {
+   "first_why": "Windows 98 drive converter; command-line versus GUI role unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Windows 98 FAT32 converter; cvt.exe runs from the DOS prompt."
+  }
+ ],
+ "delprof": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Resource Kit command-line tool for deleting user profiles."
+  }
+ ],
+ "desktopimgdownldr": [
+  {
+   "first_why": "Internal lock screen image downloader binary.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Internal lock screen image helper, not a documented command."
+  }
+ ],
+ "devcon": [
+  {
+   "first_why": "Driver Kit tool, not shipped with Windows itself.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Microsoft command-line device manager, documented by Microsoft and listed on SS64."
+  }
+ ],
+ "dfscmd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented DFS command-line command."
+  }
+ ],
+ "dirquota": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented File Server Resource Manager command."
+  }
+ ],
+ "diruse": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Resource Kit command reporting directory disk usage."
+  }
+ ],
+ "djoin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented Windows offline domain join command."
+  }
+ ],
+ "dpath": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "DPATH is a real external DOS and Windows command."
+  }
+ ],
+ "drvload": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Windows PE command for loading drivers."
+  }
+ ],
+ "dsacls": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented Windows directory service permissions command."
+  }
+ ],
+ "dsadd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented Windows Server directory command."
+  }
+ ],
+ "dsamain": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented Active Directory database mounting command."
+  }
+ ],
+ "dsdbutil": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented AD LDS database command-line utility."
+  }
+ ],
+ "dsget": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented Windows Server directory command."
+  }
+ ],
+ "dsmgmt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented directory services management command."
+  }
+ ],
+ "dsmod": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented Windows Server directory command."
+  }
+ ],
+ "dsmove": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented Windows Server directory command."
+  }
+ ],
+ "dsquery": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented Windows Server directory command."
+  }
+ ],
+ "dsregcmd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Built-in device registration diagnostic command."
+  }
+ ],
+ "dsrm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented Windows Server directory command."
+  }
+ ],
+ "du": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Disk Usage is a Sysinternals utility."
+  }
+ ],
+ "esentutl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Built-in database utility command."
+  }
+ ],
+ "fixboot": [
+  {
+   "first_why": "Recovery Console command, not the standard command prompt.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Real Windows Recovery Console command, run by name at its prompt."
+  }
+ ],
+ "fixmbr": [
+  {
+   "first_why": "Recovery Console command, not the standard command prompt.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Real Windows Recovery Console command, run by name at its prompt."
+  }
+ ],
+ "fltmc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Built-in filter manager control command."
+  }
+ ],
+ "forcedos": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Windows NT command forcing programs to run as DOS."
+  }
+ ],
+ "hcsdiag": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Host Compute Service diagnostic command shipped with Windows."
+  }
+ ],
+ "iediagcmd": [
+  {
+   "first_why": "IE diagnostics executable; command-line, but not on PATH or documented as command.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Command-line IE diagnostics collector shipped with Windows; real console program."
+  }
+ ],
+ "ieexec": [
+  {
+   "first_why": "Obscure .NET Framework launcher; unclear it counts as a prompt command.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": ".NET Framework application launcher, not a Windows command prompt command."
+  }
+ ],
+ "iisreset": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "IIS restart command from an optional Windows feature."
+  }
+ ],
+ "ilasm": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "IL assembler is a development tool, which is out of scope."
+  }
+ ],
+ "infdefaultinstall": [
+  {
+   "first_why": "Ships with Windows to install INF files; rarely treated as a command.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Windows-shipped System32 executable, run with an INF path to install it."
+  }
+ ],
+ "instsrv": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Resource Kit command for installing services."
+  }
+ ],
+ "ipsec6": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Windows IPv6 IPsec configuration command."
+  }
+ ],
+ "ipv6": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "ipv6.exe configured IPv6 on Windows XP."
+  }
+ ],
+ "jsc": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "JScript.NET compiler, a development tool."
+  }
+ ],
+ "ldifde": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented Windows directory import/export command."
+  }
+ ],
+ "lfnfor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Windows 9x command toggling long filenames in FOR."
+  }
+ ],
+ "linkd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Resource Kit command for creating directory junctions."
+  }
+ ],
+ "listsvc": [
+  {
+   "first_why": "Recovery Console command, not the standard command prompt.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Real Windows Recovery Console command listing services and drivers."
+  }
+ ],
+ "lock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "LOCK is a Windows 9x DOS command for disk access."
+  }
+ ],
+ "logon": [
+  {
+   "first_why": "Mainly a Recovery Console command; standalone use unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Real Windows Recovery Console command for logging on to an installation."
+  }
+ ],
+ "map": [
+  {
+   "first_why": "Recovery Console command, not the standard command prompt.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Real Windows Recovery Console command showing drive letter mappings."
+  }
+ ],
+ "msedge_proxy": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Edge browser launcher proxy, part of a GUI program."
+  }
+ ],
+ "net computer": [
+  {
+   "of": "net",
+   "outcome": "aliased to net",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Subcommand of net."
+  }
+ ],
+ "net group": [
+  {
+   "of": "net",
+   "outcome": "aliased to net",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Subcommand of net."
+  }
+ ],
+ "net localgroup": [
+  {
+   "of": "net",
+   "outcome": "aliased to net",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Subcommand of net."
+  }
+ ],
+ "net print": [
+  {
+   "of": "net",
+   "outcome": "aliased to net",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Subcommand of net."
+  }
+ ],
+ "net session": [
+  {
+   "of": "net",
+   "outcome": "aliased to net",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Subcommand of net."
+  }
+ ],
+ "net share": [
+  {
+   "of": "net",
+   "outcome": "aliased to net",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Subcommand of net."
+  }
+ ],
+ "net view": [
+  {
+   "of": "net",
+   "outcome": "aliased to net",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Subcommand of net."
+  }
+ ],
+ "ngentask": [
+  {
+   "first_why": "Internal .NET native image task executable; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Internal .NET Framework native image task helper, not a prompt command."
+  }
+ ],
+ "nltest": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented Windows command for domain trust testing."
+  }
+ ],
+ "oclist": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Windows Server command listing optional components."
+  }
+ ],
+ "ocsetup": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Windows command-line optional component installer."
+  }
+ ],
+ "oscdimg": [
+  {
+   "first_why": "ADK deployment tool, not shipped with Windows itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Microsoft command-line ISO image builder from the Windows deployment kit."
+  }
+ ],
+ "pkgmgr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Vista package manager command-line tool shipped with Windows."
+  }
+ ],
+ "powercfg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Built-in Windows power configuration command."
+  }
+ ],
+ "pulist": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Resource kit command-line tool listing processes and users."
+  }
+ ],
+ "query process": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented Windows Remote Desktop Services command."
+  }
+ ],
+ "query session": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented Windows Remote Desktop Services command."
+  }
+ ],
+ "query termserver": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented Windows Remote Desktop Services command."
+  }
+ ],
+ "query user": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented Windows Remote Desktop Services command."
+  }
+ ],
+ "rasdial": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Built-in Windows command-line dial-up and VPN connector."
+  }
+ ],
+ "rcp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented Windows remote copy command, since removed."
+  }
+ ],
+ "reagentc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Built-in Windows Recovery Environment configuration command."
+  }
+ ],
+ "redircmp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented command redirecting the default computers container."
+  }
+ ],
+ "redirusr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented command redirecting the default users container."
+  }
+ ],
+ "repadmin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented Windows Server replication administration command."
+  }
+ ],
+ "rmtshare": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Resource kit command for managing remote shares."
+  }
+ ],
+ "scanreg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Windows 98 Registry Checker command."
+  }
+ ],
+ "sconfig": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Server Core configuration command shipped with Windows Server."
+  }
+ ],
+ "scp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "OpenSSH client command shipped with Windows."
+  }
+ ],
+ "sdbinst": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Built-in application compatibility database installer command."
+  }
+ ],
+ "setupugc": [
+  {
+   "first_why": "Internal Windows Setup component, not clearly a user command.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Setup unattend command-line executable shipped in System32, run with a pass argument."
+  }
+ ],
+ "sftp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "OpenSSH client command shipped with Windows."
+  }
+ ],
+ "showacls": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Resource kit command displaying access control lists."
+  }
+ ],
+ "slmgr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Built-in software licensing command, typed as slmgr."
+  }
+ ],
+ "ssh": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "OpenSSH client shipped with Windows."
+  }
+ ],
+ "ssh-add": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "OpenSSH command shipped with Windows."
+  }
+ ],
+ "ssh-keygen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "OpenSSH key tool shipped with Windows."
+  }
+ ],
+ "subinacl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Microsoft resource kit command for editing permissions."
+  }
+ ],
+ "sudo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Sudo for Windows ships with Windows 11."
+  }
+ ],
+ "tar": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "tar.exe ships with current Windows."
+  }
+ ],
+ "timethis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Resource kit command that times another command."
+  }
+ ],
+ "tlist": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Microsoft support tools command listing tasks."
+  }
+ ],
+ "ttdinject": [
+  {
+   "first_why": "Internal Time Travel Debugging injector, rarely run directly.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Command-line Time Travel Debugging injector shipped in System32 in Windows 10."
+  }
+ ],
+ "tttracer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Built-in command-line Time Travel Debugging tracer shipped with Windows."
+  }
+ ],
+ "unlock": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Only a manage-bde parameter, not a standalone command."
+  }
+ ],
+ "unregmp2": [
+  {
+   "first_why": "Internal Media Player setup helper, not clearly a user command.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Windows Media Player setup utility shipped in System32; run with switches."
+  }
+ ],
+ "verclsid": [
+  {
+   "first_why": "Internal shell-extension verification helper, not clearly a command.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Shell extension CLSID verifier shipped in System32; takes command-line switches."
+  }
+ ],
+ "w32tm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Built-in Windows Time service command."
+  }
+ ],
+ "winget": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Windows Package Manager command shipped with Windows."
+  }
+ ],
+ "winmgmt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "WMI service management command, run with switches at the prompt."
+  }
+ ],
+ "wlbs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Network Load Balancing control command in Microsoft's command reference."
+  }
+ ],
+ "wpeinit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented Windows PE initialization command."
+  }
+ ],
+ "wpeutil": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Documented Windows PE utility command."
+  }
+ ],
+ "wpr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Windows Performance Recorder command-line tool shipped with Windows."
+  }
+ ],
+ "wscript": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Scripting host, explicitly excluded by scope."
+  }
+ ],
+ "wsl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "wsl.exe is a Windows command, not a Unix one."
+  }
+ ],
+ "wsreset": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Shipped Microsoft Store cache reset tool, typed by name."
+  }
+ ],
+ "wt": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Launches Windows Terminal, a GUI application."
+  }
+ ],
+ "wuauclt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Windows Update client command, commonly typed with switches."
+  }
+ ],
+ "wusa": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Windows Update Standalone Installer, run from the command prompt."
+  }
+ ],
+ "xcacls": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:37 UTC",
+   "why": "Microsoft resource kit command for file ACLs."
+  }
+ ]
+}

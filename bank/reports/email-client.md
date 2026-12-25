@@ -238,3 +238,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Icedove -> Thunderbird.
 - Rejected to design/inbox-rejected/email-client.md: 0.
 - Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 07:54 UTC (Sonnet; its 3 unsure to Opus, which answered 3; precision check 9/10; flagged (rejected): MUSH (Mail User's Shell (mush) is a real Unix mail reader, but the only evidence is memory, and the MUSH article is about the multi-user game. I know Mush as a real terminal mail client, though.))
+
+- Accepted into their suggested tiers as (auto), no source names them (54): Excite Mail, Dispatch, TypeApp, Open-Xchange, AL-Mail, AT&T Mail, AfterLogic WebMail, All-in-One, BT Email, BigPond, Bigfoot, CTemplar, CompuServe Mail, CounterMail, Cypht, DaVinci eMail, Datula, EarthLink, Edmax, Hanmail, Laposte.net, Laurel, Libero Mail, MCI Mail, Migadu, Missive, Naver Mail, NetAddress, NetEase Mail, Nextcloud Mail, Notion Mail, Onet Poczta, Orange Mail, PROFS, QQ Mail, QuickMail, Riseup, Runbox, SNDMSG, SOGo, Seznam Email, Shortwave, Shuriken, Skiff Mail, StartMail, T-Online, Triage, UOL Mail, VMSmail, Virgin Media Mail, Web.de, Xfinity Email, iName, mailbox.org.
+- Folded into an existing answer as an alias (3): Heirloom mailx -> mailx, Notmuch (Emacs) -> notmuch, Daum Mail -> Hanmail.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/email-client.md: 2.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

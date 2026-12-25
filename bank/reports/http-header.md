@@ -343,3 +343,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/http-header.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 11:45 UTC (Sonnet; its 0 unsure to Opus, which answered 0; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (47): Accept-Additions, Accept-Features, Alternates, Authentication-Control, CDN-Loop, Cache-Group-Invalidation, Cache-Groups, Capsule-Protocol, Client-Cert, Client-Cert-Chain, Content-Base, Content-Version, DPoP-Nonce, Deprecation, Derived-From, EDIINT-Features, Hobareg, If, If-Schedule-Tag-Match, Large-Allocation, Link-Template, Lock-Token, Memento-Datetime, Meter, OData-EntityId, OData-Isolation, OData-MaxVersion, OData-Version, OSCORE, OSLC-Core-Version, Optional-WWW-Authenticate, Ordering-Type, PICS-Label, Public, Public-Key-Pins-Report-Only, Replay-Nonce, SOAPAction, Schedule-Tag, Sec-Token-Binding, Signature, Signature-Input, Slug, Sunset, TCN, Timeout, Topic, Variant-Vary.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/http-header.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

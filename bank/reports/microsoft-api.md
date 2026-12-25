@@ -371,3 +371,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/microsoft-api.md: 0.
 - Left for you in the Inbox: 1 (0 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 12:08 UTC (Sonnet; its 3 unsure to Opus, which answered 3; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (38): ADOMD.NET, ADSI, Active Scripting, .NET Aspire, Asynchronous Agents Library, Background Intelligent Transfer Service, Broadcast Driver Architecture, C++ AMP, Concurrency Runtime, Cryptography API: Next Generation, DirectSR, DirectX Tool Kit, GameInput, IddCx, Kernel Streaming, MSMQ, Microsoft Agent, PLINQ, Parallel Patterns Library, PortCls, Razor Pages, React Native for Windows, SQL Server Management Objects, Semantic Kernel, Video for Windows, Visual Basic Extension, Visual Studio Tools for Office, WCF RIA Services, Win2D, WinHTTP, WinINet, WinUSB, Windows Implementation Libraries, Windows ML, Windows Open Services Architecture, Windows Runtime C++ Template Library, X3DAudio, YARP.
+- Folded into an existing answer as an alias (1): BITS -> Background Intelligent Transfer Service.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/microsoft-api.md: 0.
+- Left for you in the Inbox: 1 (0 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

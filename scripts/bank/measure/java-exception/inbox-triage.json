@@ -1,0 +1,740 @@
+{
+ "AEADBadTagException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "javax.crypto exception."
+  }
+ ],
+ "AWTError": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "java.awt error."
+  }
+ ],
+ "AWTException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "java.awt exception."
+  }
+ ],
+ "AbsentInformationException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "Public JDK exception in com.sun.jdi."
+  }
+ ],
+ "AgentInitializationException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "Public JDK exception in com.sun.tools.attach."
+  }
+ ],
+ "AgentLoadException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "Public JDK exception in com.sun.tools.attach."
+  }
+ ],
+ "AlreadyBoundException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "java.rmi and java.nio.channels exception."
+  }
+ ],
+ "AnnotationFormatError": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "java.lang.annotation error."
+  }
+ ],
+ "AnnotationTypeMismatchException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "java.lang.annotation exception."
+  }
+ ],
+ "AsynchronousCloseException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "java.nio.channels exception."
+  }
+ ],
+ "AttachNotSupportedException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "Public JDK exception in com.sun.tools.attach."
+  }
+ ],
+ "BadLocationException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "javax.swing.text exception."
+  }
+ ],
+ "BadPaddingException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "javax.crypto exception."
+  }
+ ],
+ "CancelledKeyException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "java.nio.channels exception."
+  }
+ ],
+ "CertPathValidatorException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "java.security.cert exception."
+  }
+ ],
+ "CertificateException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "java.security.cert exception."
+  }
+ ],
+ "CertificateExpiredException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "java.security.cert exception."
+  }
+ ],
+ "CertificateNotYetValidException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "java.security.cert exception."
+  }
+ ],
+ "CharacterCodingException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "java.nio.charset exception."
+  }
+ ],
+ "ClosedByInterruptException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "java.nio.channels exception."
+  }
+ ],
+ "ClosedChannelException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "java.nio.channels exception."
+  }
+ ],
+ "CommunicationException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "javax.naming exception."
+  }
+ ],
+ "DOMException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "org.w3c.dom exception shipped in Java SE."
+  }
+ ],
+ "DatatypeConfigurationException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "javax.xml.datatype exception."
+  }
+ ],
+ "FactoryConfigurationError": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "javax.xml.parsers error."
+  }
+ ],
+ "FailedLoginException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "javax.security.auth.login exception."
+  }
+ ],
+ "FindException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "java.lang.module exception."
+  }
+ ],
+ "FontFormatException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "java.awt exception."
+  }
+ ],
+ "HeadlessException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "java.awt exception."
+  }
+ ],
+ "IIOException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "javax.imageio exception."
+  }
+ ],
+ "IdentityException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "java.lang class listed in OpenJDK java.base sources."
+  }
+ ],
+ "IllegalBlockSizeException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "javax.crypto exception."
+  }
+ ],
+ "IllegalComponentStateException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "java.awt exception."
+  }
+ ],
+ "IncompatibleThreadStateException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "Public JDK exception in com.sun.jdi."
+  }
+ ],
+ "IncompleteAnnotationException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "java.lang.annotation exception."
+  }
+ ],
+ "InstanceAlreadyExistsException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "javax.management exception."
+  }
+ ],
+ "InstanceNotFoundException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "javax.management exception."
+  }
+ ],
+ "InvalidKeySpecException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "java.security.spec exception."
+  }
+ ],
+ "InvalidMarkException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "java.nio exception."
+  }
+ ],
+ "InvalidSearchFilterException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "javax.naming.directory exception."
+  }
+ ],
+ "InvalidStackFrameException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "Public com.sun.jdi runtime exception in jdk.jdi module."
+  }
+ ],
+ "LdapReferralException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "javax.naming.ldap exception class."
+  }
+ ],
+ "LineUnavailableException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "javax.sound.sampled checked exception."
+  }
+ ],
+ "LoginException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "javax.security.auth.login exception class."
+  }
+ ],
+ "MBeanException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "javax.management exception class."
+  }
+ ],
+ "MBeanRegistrationException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "javax.management exception class."
+  }
+ ],
+ "MalformedObjectNameException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "javax.management exception class."
+  }
+ ],
+ "MidiUnavailableException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "javax.sound.midi exception class."
+  }
+ ],
+ "NameAlreadyBoundException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "javax.naming exception class."
+  }
+ ],
+ "NameNotFoundException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "javax.naming exception class."
+  }
+ ],
+ "NamingException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "Base checked exception of javax.naming."
+  }
+ ],
+ "NoInitialContextException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "javax.naming exception class."
+  }
+ ],
+ "NoSuchObjectException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "java.rmi exception class."
+  }
+ ],
+ "NoSuchPaddingException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "javax.crypto exception class."
+  }
+ ],
+ "NotBoundException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "java.rmi exception class."
+  }
+ ],
+ "NotCompliantMBeanException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "javax.management exception class."
+  }
+ ],
+ "NotYetConnectedException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "java.nio.channels runtime exception."
+  }
+ ],
+ "ObjectCollectedException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "Public com.sun.jdi exception in jdk.jdi module."
+  }
+ ],
+ "OverlappingFileLockException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "java.nio.channels runtime exception."
+  }
+ ],
+ "ParseException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "java.text checked exception."
+  }
+ ],
+ "ParserConfigurationException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "javax.xml.parsers exception class."
+  }
+ ],
+ "PrinterException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "java.awt.print exception class."
+  }
+ ],
+ "PropertyVetoException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "java.beans exception class."
+  }
+ ],
+ "RemoteException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "java.rmi exception class."
+  }
+ ],
+ "SAXException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "org.xml.sax exception shipped in java.xml module."
+  }
+ ],
+ "SAXNotRecognizedException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "org.xml.sax exception shipped in java.xml module."
+  }
+ ],
+ "SAXParseException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "org.xml.sax exception shipped in java.xml module."
+  }
+ ],
+ "ServiceUnavailableException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "javax.naming exception class."
+  }
+ ],
+ "ShortBufferException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "javax.crypto exception class."
+  }
+ ],
+ "SizeLimitExceededException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "javax.naming exception class."
+  }
+ ],
+ "TransformerConfigurationException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "javax.xml.transform exception class."
+  }
+ ],
+ "TransformerException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "javax.xml.transform exception class."
+  }
+ ],
+ "TransformerFactoryConfigurationError": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "javax.xml.transform Error subclass."
+  }
+ ],
+ "UnmarshalException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "java.rmi exception class."
+  }
+ ],
+ "UnresolvedReferenceException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "Public exception in the jdk.jshell module."
+  }
+ ],
+ "UnsupportedAudioFileException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "javax.sound.sampled exception class."
+  }
+ ],
+ "UnsupportedFlavorException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "java.awt.datatransfer exception class."
+  }
+ ],
+ "UnsupportedLookAndFeelException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "javax.swing exception class."
+  }
+ ],
+ "VMDisconnectedException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "Public com.sun.jdi exception in jdk.jdi module."
+  }
+ ],
+ "WrongMethodTypeException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "java.lang.invoke runtime exception."
+  }
+ ],
+ "XMLStreamException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "javax.xml.stream.XMLStreamException is a public checked exception in the JDK."
+  }
+ ],
+ "XPathExpressionException": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:55 UTC",
+   "why": "javax.xml.xpath.XPathExpressionException is a public checked exception in the JDK."
+  }
+ ]
+}

@@ -206,3 +206,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Wibree -> Bluetooth Low Energy.
 - Rejected to design/inbox-rejected/wireless-technology.md: 0.
 - Left for you in the Inbox: 9 (9 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 12:35 UTC (Sonnet; its 5 unsure to Opus, which answered 5; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (34): MIFARE, ReFLEX, RC-5, Meteor burst communications, Tropospheric scatter, TETRA, FT8, Radioteletype, Optical camera communication, APRS, CIPURSE, Calypso, Consumer IR, Cota, ELTRES, Enhanced ShockBurst, KleerNet, Microwave power transmission, NEC infrared protocol, NET/ROM, Project 25, RC-MM, RONJA, ROSE, Resonant inductive coupling, Ricochet, SIRC, SKAA, TETRAPOL, WIA-PA, Wize, dPMR, iCLASS, io-homecontrol.
+- Folded into an existing answer as an alias (3): NFC Wireless Charging -> NFC, Wi-Fi HaLow -> Wi-Fi, APCO Project 25 -> Project 25.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/wireless-technology.md: 2.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

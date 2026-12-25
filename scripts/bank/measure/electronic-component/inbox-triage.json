@@ -1,0 +1,1416 @@
+{
+ "Ammeter shunt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Shunt resistor sold as a discrete part."
+  }
+ ],
+ "Antifuse": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real one-time programmable component, counterpart of the fuse."
+  }
+ ],
+ "Axial-lead resistor": [
+  {
+   "of": "Resistor",
+   "outcome": "aliased to resistor",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Lead style of resistor, not a distinct component type."
+  }
+ ],
+ "BNC connector": [
+  {
+   "first_why": "Scope does not say whether connectors count.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Discrete electromechanical part bought and placed on circuits; one basic job."
+  }
+ ],
+ "Ballistic collection transistor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real transistor type."
+  }
+ ],
+ "Ballistic deflection transistor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real, experimental transistor type."
+  }
+ ],
+ "Bifacial solar cell": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real solar cell subtype."
+  }
+ ],
+ "BioFET": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real field-effect transistor sensor type."
+  }
+ ],
+ "Cermet": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "A material, not a component."
+  }
+ ],
+ "Charactron": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real character-display vacuum tube."
+  }
+ ],
+ "Chua's diode": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Named nonlinear diode element, listed among diodes."
+  }
+ ],
+ "Computron tube": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real vacuum tube type."
+  }
+ ],
+ "Crystal filter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Discrete quartz filter part."
+  }
+ ],
+ "DIN 40825": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "A standard, not a component."
+  }
+ ],
+ "DIN 41429": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "A standard, not a component."
+  }
+ ],
+ "DNA field-effect transistor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real field-effect transistor sensor type."
+  }
+ ],
+ "Dielectric resonator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Discrete RF resonator part."
+  }
+ ],
+ "Directional coupler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Discrete passive RF component."
+  }
+ ],
+ "Dye-sensitized solar cell": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real solar cell subtype."
+  }
+ ],
+ "EOSFET": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real field-effect transistor type."
+  }
+ ],
+ "Electret microphone": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Microphone subtype sold as a part."
+  }
+ ],
+ "Fast-recovery diode": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real diode subtype."
+  }
+ ],
+ "FeFET": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real ferroelectric transistor type."
+  }
+ ],
+ "Ferrite": [
+  {
+   "first_why": "Ferrite is a material; may be shorthand for ferrite bead.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "A ceramic material; the parts are ferrite bead and ferrite core."
+  }
+ ],
+ "Four-terminal resistor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real resistor type used for current sensing."
+  }
+ ],
+ "Fourteen-segment display": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Discrete segment display part."
+  }
+ ],
+ "Gas discharge tube": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Discrete gas-discharge surge protection part."
+  }
+ ],
+ "Gas-filled tube": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real family of discrete gas-discharge tubes."
+  }
+ ],
+ "Heterojunction solar cell": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real solar cell subtype."
+  }
+ ],
+ "Heterostructure barrier varactor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real varactor subtype used in frequency multipliers."
+  }
+ ],
+ "Heterostructure-emitter bipolar transistor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real bipolar transistor subtype."
+  }
+ ],
+ "Hole accumulation diode": [
+  {
+   "first_why": "Image sensor photodiode structure, not clearly a discrete part.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real named diode type, categorised under diodes; photodiode family."
+  }
+ ],
+ "IC socket": [
+  {
+   "first_why": "Scope does not say whether sockets count.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Discrete electromechanical part soldered to boards; one basic job."
+  }
+ ],
+ "IS 8186": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "A marking-code standard, not a component."
+  }
+ ],
+ "ITFET": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Inverted-T field-effect transistor, a real transistor type."
+  }
+ ],
+ "Iconoscope": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Early television camera vacuum tube."
+  }
+ ],
+ "Incandescent lamp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Discrete lamp part used on circuits."
+  }
+ ],
+ "Infrared LED": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "LED subtype."
+  }
+ ],
+ "Interband cascade laser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real semiconductor laser diode type."
+  }
+ ],
+ "Iron-hydrogen resistor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real current-regulating resistive component."
+  }
+ ],
+ "Isolator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Discrete passive RF component."
+  }
+ ],
+ "Josephson diode": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real superconducting diode device."
+  }
+ ],
+ "Junctionless nanowire transistor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real transistor type."
+  }
+ ],
+ "LED bar graph": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Discrete LED display part."
+  }
+ ],
+ "Light-emitting capacitor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real electroluminescent capacitor component."
+  }
+ ],
+ "Light-emitting transistor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real transistor type."
+  }
+ ],
+ "Lr-diode": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Listed diode type with its own article."
+  }
+ ],
+ "MEMS microphone": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Microphone subtype sold as a part."
+  }
+ ],
+ "MEMS oscillator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Discrete oscillator part, like a crystal oscillator."
+  }
+ ],
+ "MOS composite static induction thyristor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real thyristor subtype."
+  }
+ ],
+ "MOS transistor": [
+  {
+   "of": "MOSFET",
+   "outcome": "aliased to MOSFET",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Another name for MOSFET."
+  }
+ ],
+ "Magnetic tunnel junction": [
+  {
+   "first_why": "Device structure inside MRAM and sensors, rarely a discrete part.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Thin-film structure inside MRAM and sensors, not a discrete part."
+  }
+ ],
+ "Maser": [
+  {
+   "first_why": "More an apparatus than a discrete circuit component.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Microwave amplifier or oscillator apparatus, not a discrete circuit part."
+  }
+ ],
+ "Memtransistor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real experimental transistor type."
+  }
+ ],
+ "Metal film resistor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Standard resistor subtype sold as a discrete part."
+  }
+ ],
+ "Metal-oxide varistor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Common varistor subtype, sold as a part."
+  }
+ ],
+ "Metal–insulator–metal diode": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real diode type."
+  }
+ ],
+ "Micropup": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real style of transmitting vacuum tube."
+  }
+ ],
+ "Multi-gate field-effect transistor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real transistor subtype."
+  }
+ ],
+ "Multi-junction solar cell": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real solar cell subtype."
+  }
+ ],
+ "NMOS": [
+  {
+   "first_why": "May mean n-channel MOSFET or the logic family.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "NMOS transistor",
+   "outcome": "aliased to NMOS transistor",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Common short name for the n-channel MOS transistor."
+  }
+ ],
+ "NMOS transistor": [
+  {
+   "first_why": "NMOS transistor is valid, but attached alias names a logic family.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "N-channel MOSFET is a real transistor subtype; drop the logic-family alias."
+  }
+ ],
+ "NOMFET": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real organic memory transistor."
+  }
+ ],
+ "Nanoscale vacuum-channel transistor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real transistor type."
+  }
+ ],
+ "Native transistor": [
+  {
+   "first_why": "MOSFET variant found mainly inside integrated circuits.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real named transistor type; MOSFET subtypes count."
+  }
+ ],
+ "Neutron tube": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real tube component that generates neutrons."
+  }
+ ],
+ "OCXO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Oven-controlled crystal oscillator, sold as a part."
+  }
+ ],
+ "Organic FET": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real field-effect transistor subtype."
+  }
+ ],
+ "Organic electrochemical transistor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real transistor type."
+  }
+ ],
+ "Oxide thin-film transistor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real thin-film transistor subtype."
+  }
+ ],
+ "PMOS": [
+  {
+   "first_why": "May mean p-channel MOSFET or the logic family.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Common name for p-channel MOSFET, a real transistor subtype."
+  }
+ ],
+ "Paper capacitor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real historical capacitor type."
+  }
+ ],
+ "Phosphorescent organic light-emitting diode": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real LED subtype (PHOLED)."
+  }
+ ],
+ "Photodarlington": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Discrete Darlington phototransistor."
+  }
+ ],
+ "Photoelectrochemical cell": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real light-converting cell, akin to solar cells."
+  }
+ ],
+ "Photointerrupter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Discrete slotted optical sensor part."
+  }
+ ],
+ "Piezoelectric speaker": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Discrete electromechanical sound component."
+  }
+ ],
+ "Piezoelectric transducer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Discrete electromechanical part, bought and placed on circuits."
+  }
+ ],
+ "Pin header": [
+  {
+   "first_why": "Connector; scope lists no connector family.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Discrete board-mounted connector, listed among electrical components."
+  }
+ ],
+ "Planar Hall sensor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real magnetic sensor component."
+  }
+ ],
+ "Plasmonic solar cell": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real solar cell subtype."
+  }
+ ],
+ "Polypropylene capacitor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real film capacitor subtype."
+  }
+ ],
+ "Potentiometer digital": [
+  {
+   "first_why": "Inverted wording of digital potentiometer; canonical entry unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "digital potentiometer",
+   "outcome": "aliased to digital potentiometer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Inverted wording of digital potentiometer."
+  }
+ ],
+ "Power divider": [
+  {
+   "first_why": "May be a discrete part or a circuit technique.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Sold as a discrete passive RF component with one job."
+  }
+ ],
+ "Pulse transformer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real transformer subtype sold as a part."
+  }
+ ],
+ "QFET": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Quantum field-effect transistor, a real transistor type."
+  }
+ ],
+ "Quantum cascade detector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real semiconductor photodetector device."
+  }
+ ],
+ "Quantum dot laser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real laser diode subtype."
+  }
+ ],
+ "Quantum dot solar cell": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real solar cell subtype."
+  }
+ ],
+ "Quantum well infrared photodetector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real photodetector component."
+  }
+ ],
+ "Quantum-cascade laser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real semiconductor laser device."
+  }
+ ],
+ "Resistor network": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Discrete packaged resistor array."
+  }
+ ],
+ "Resonant-cavity-enhanced photodetector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real photodiode-type detector."
+  }
+ ],
+ "SAW filter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Discrete surface acoustic wave filter."
+  }
+ ],
+ "SMA connector": [
+  {
+   "first_why": "Scope does not say whether connectors count.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Discrete RF connector part, bought and board-mounted."
+  }
+ ],
+ "SQUID": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real superconducting magnetometer device, used as a sensor."
+  }
+ ],
+ "Schottky junction solar cell": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real solar cell subtype."
+  }
+ ],
+ "Seven-segment display": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Discrete display component."
+  }
+ ],
+ "Silicon-controlled switch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real four-layer thyristor-family device."
+  }
+ ],
+ "Sixteen-segment display": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Discrete display component."
+  }
+ ],
+ "Slow-blow fuse": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real fuse subtype."
+  }
+ ],
+ "Spin transistor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real, if experimental, transistor type."
+  }
+ ],
+ "Spin valve": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real magnetoresistive device used in sensors and read heads."
+  }
+ ],
+ "Split-pi": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "A DC-DC converter circuit topology, not a component."
+  }
+ ],
+ "Storage tube": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real type of cathode-ray vacuum tube."
+  }
+ ],
+ "Surge arrester": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Discrete overvoltage protection component."
+  }
+ ],
+ "Sutton tube": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real reflex klystron vacuum tube."
+  }
+ ],
+ "Synaptic transistor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real experimental transistor type."
+  }
+ ],
+ "TCXO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Temperature-compensated crystal oscillator, sold as a part."
+  }
+ ],
+ "Terminal block": [
+  {
+   "first_why": "Connector hardware; scope lists no connector family.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Discrete board-mounted electromechanical connector part."
+  }
+ ],
+ "Thick film resistor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Standard resistor subtype."
+  }
+ ],
+ "Thin-film diode": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real diode type."
+  }
+ ],
+ "Toroidal inductor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real inductor subtype."
+  }
+ ],
+ "Trochotron": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real beam-switching vacuum tube."
+  }
+ ],
+ "Tunnel field-effect transistor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real transistor type."
+  }
+ ],
+ "UMOSFET": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Trench-gate power MOSFET, a real MOSFET subtype."
+  }
+ ],
+ "VCXO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Voltage-controlled crystal oscillator, sold as a part."
+  }
+ ],
+ "Vacuum fluorescent display": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Vacuum tube display component."
+  }
+ ],
+ "Variometer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Variable inductor component, despite the instrument namesake."
+  }
+ ],
+ "Vertical-cavity surface-emitting laser (VCSEL)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real laser diode subtype."
+  }
+ ],
+ "Video camera tube": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real class of vacuum tube."
+  }
+ ],
+ "Vircator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real microwave-generating vacuum tube."
+  }
+ ],
+ "Water resistor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real liquid-based resistor."
+  }
+ ],
+ "Wirewound resistor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Standard resistor subtype."
+  }
+ ],
+ "X-ray tube": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real vacuum tube type."
+  }
+ ],
+ "YIG filter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real discrete tunable microwave filter."
+  }
+ ],
+ "ZIF socket": [
+  {
+   "first_why": "Scope does not say whether sockets count.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real distinct socket type sold as a discrete part."
+  }
+ ],
+ "Zero-ohm resistor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real discrete part placed on circuit boards."
+  }
+ ],
+ "attenuator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Discrete passive component."
+  }
+ ],
+ "banana connector": [
+  {
+   "first_why": "Scope does not say whether connectors count.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real discrete connector part with one basic job."
+  }
+ ],
+ "barrel jack": [
+  {
+   "first_why": "Scope does not say whether connectors count.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Common discrete DC power connector part placed on boards."
+  }
+ ],
+ "blade fuse": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Fuse subtype."
+  }
+ ],
+ "bleeder resistor": [
+  {
+   "first_why": "Resistor named by circuit role; unclear if it counts as a subtype.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Named resistor kind with its own article; resistor family is in scope."
+  }
+ ],
+ "carbon composition resistor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Resistor subtype."
+  }
+ ],
+ "carbon film resistor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Resistor subtype."
+  }
+ ],
+ "ceramic filter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Discrete piezoelectric filter part."
+  }
+ ],
+ "circulator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Discrete passive RF component."
+  }
+ ],
+ "common-mode choke": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Choke subtype."
+  }
+ ],
+ "condenser microphone": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Microphone subtype."
+  }
+ ],
+ "decoupling capacitor": [
+  {
+   "first_why": "Capacitor named by circuit role, not a distinct part type.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Well-known named capacitor kind, categorised under capacitors."
+  }
+ ],
+ "ggNMOS": [
+  {
+   "first_why": "ESD protection structure, mostly on-chip rather than a discrete part.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real named MOSFET device for ESD protection, listed under transistor types."
+  }
+ ],
+ "pentode transistor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real, rare multi-terminal transistor type."
+  }
+ ],
+ "piezoelectric accelerometer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Discrete sensor part."
+  }
+ ],
+ "pull-up resistor": [
+  {
+   "first_why": "Resistor named by circuit role, not a distinct part type.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Well-known named resistor kind; players would type it."
+  }
+ ],
+ "p–n diode": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real basic diode type."
+  }
+ ],
+ "stretch sensor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Discrete resistive sensor part."
+  }
+ ],
+ "synchro": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Discrete electromechanical rotary transducer."
+  }
+ ],
+ "thermophone": [
+  {
+   "first_why": "Real transducer, but mostly experimental rather than a bought part.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Real electroacoustic transducer, categorised as an electrical component; speaker family."
+  }
+ ],
+ "thermostat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:54 UTC",
+   "why": "Temperature-operated switch sold as a discrete part."
+  }
+ ]
+}

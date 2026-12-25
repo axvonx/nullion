@@ -1,0 +1,839 @@
+{
+ "ADDG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "A64 MTE instruction: add with tag."
+  }
+ ],
+ "ADDHA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "SME instruction: add horizontally to ZA tile."
+  }
+ ],
+ "ADDVA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "SME instruction: add vertically to ZA tile."
+  }
+ ],
+ "AUTIASP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "A64 pointer authentication mnemonic, authenticating LR against SP."
+  }
+ ],
+ "BCAX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "A64 SHA3 instruction: bit clear and XOR."
+  }
+ ],
+ "BFDOT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "BFloat16 dot product instruction."
+  }
+ ],
+ "BFMOPA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "SME BFloat16 outer product and accumulate."
+  }
+ ],
+ "BLRAA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "A64 authenticated branch with link."
+  }
+ ],
+ "BLXNS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Armv8-M TrustZone branch with link to Non-secure."
+  }
+ ],
+ "BRKA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "SVE break-after predicate instruction."
+  }
+ ],
+ "BXNS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Armv8-M TrustZone branch to Non-secure state."
+  }
+ ],
+ "CASP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "A64 compare and swap pair."
+  }
+ ],
+ "CDP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "A32/T32 coprocessor data processing instruction."
+  }
+ ],
+ "CFINV": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "A64 instruction inverting the carry flag."
+  }
+ ],
+ "CNTB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "SVE instruction counting byte elements."
+  }
+ ],
+ "COMPACT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "SVE instruction compacting active vector elements."
+  }
+ ],
+ "CPYE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "A64 memory copy epilogue instruction."
+  }
+ ],
+ "CPYM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "A64 memory copy main instruction."
+  }
+ ],
+ "CPYP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "A64 memory copy prologue instruction."
+  }
+ ],
+ "DLS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Armv8.1-M low-overhead loop start instruction."
+  }
+ ],
+ "EOR3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "A64 three-way exclusive OR."
+  }
+ ],
+ "FADDA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "SVE strictly ordered floating-point add reduction."
+  }
+ ],
+ "FCMLA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Floating-point complex multiply-accumulate instruction."
+  }
+ ],
+ "FJCVTZS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "A64 JavaScript-style float to integer conversion."
+  }
+ ],
+ "FMOPA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "SME floating-point outer product and accumulate."
+  }
+ ],
+ "FMOPS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "SME floating-point outer product and subtract."
+  }
+ ],
+ "HISTCNT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "SVE2 histogram count instruction."
+  }
+ ],
+ "INCD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "SVE increment by doubleword element count."
+  }
+ ],
+ "IRG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "A64 MTE insert random tag."
+  }
+ ],
+ "LD1W": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "SVE contiguous word load."
+  }
+ ],
+ "LDAPR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "A64 load-acquire RCpc register."
+  }
+ ],
+ "LDCLR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "A64 atomic bit clear."
+  }
+ ],
+ "LDEOR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "A64 atomic exclusive OR."
+  }
+ ],
+ "LDFF1B": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "SVE first-faulting byte load."
+  }
+ ],
+ "LDG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "A64 MTE load allocation tag."
+  }
+ ],
+ "LDSET": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "A64 atomic bit set."
+  }
+ ],
+ "LDSMAX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "A64 atomic signed maximum."
+  }
+ ],
+ "LDUMIN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "A64 atomic unsigned minimum."
+  }
+ ],
+ "LETP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Armv8.1-M loop end with tail predication."
+  }
+ ],
+ "LUTI2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "SME2 lookup table read with 2-bit indices."
+  }
+ ],
+ "MCR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "A32/T32 move to coprocessor register instruction."
+  }
+ ],
+ "MOVPRFX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "SVE move-prefix instruction in A64."
+  }
+ ],
+ "MRC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "A32/T32 move from coprocessor register instruction."
+  }
+ ],
+ "PACIA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "A64 pointer authentication instruction using key A."
+  }
+ ],
+ "PACIASP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "A64 mnemonic signing LR with SP as modifier."
+  }
+ ],
+ "PFALSE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "SVE instruction setting a predicate to all false."
+  }
+ ],
+ "PTEST": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "SVE predicate test instruction."
+  }
+ ],
+ "PTRUE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "SVE instruction initialising a predicate to true."
+  }
+ ],
+ "RAX1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "A64 SHA3 rotate and exclusive-OR instruction."
+  }
+ ],
+ "RDSVL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "SME instruction reading the streaming vector length."
+  }
+ ],
+ "RDVL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "SVE instruction reading the vector length."
+  }
+ ],
+ "RFE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "A32/T32 Return From Exception instruction."
+  }
+ ],
+ "RMIF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "A64 rotate, mask and insert into flags instruction."
+  }
+ ],
+ "SDOT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Signed dot product SIMD instruction."
+  }
+ ],
+ "SETF8": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "A64 flag-setting instruction for 8-bit values."
+  }
+ ],
+ "SETM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "A64 memory set main instruction from FEAT_MOPS."
+  }
+ ],
+ "SETP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "A64 memory set prologue instruction from FEAT_MOPS."
+  }
+ ],
+ "SG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Armv8-M Secure Gateway instruction in T32."
+  }
+ ],
+ "SHA512H": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "A64 SHA-512 hash update instruction."
+  }
+ ],
+ "SMOPA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "SME signed outer product and accumulate instruction."
+  }
+ ],
+ "SMSTART": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "SME architectural alias with its own reference page."
+  }
+ ],
+ "SMSTOP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "SME architectural alias with its own reference page."
+  }
+ ],
+ "SPLICE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "SVE vector splice instruction."
+  }
+ ],
+ "SRS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "A32/T32 Store Return State instruction."
+  }
+ ],
+ "ST1D": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "SVE contiguous doubleword store instruction."
+  }
+ ],
+ "STADD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "A64 atomic add alias with its own reference page."
+  }
+ ],
+ "STG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "A64 Store Allocation Tag instruction (MTE)."
+  }
+ ],
+ "STLUR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "A64 store-release register with unscaled offset."
+  }
+ ],
+ "TBB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "T32 Table Branch Byte instruction."
+  }
+ ],
+ "TBH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "T32 Table Branch Halfword instruction."
+  }
+ ],
+ "TT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Armv8-M Test Target instruction."
+  }
+ ],
+ "UDOT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Unsigned dot product SIMD instruction."
+  }
+ ],
+ "UMOPA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "SME unsigned outer product and accumulate instruction."
+  }
+ ],
+ "VCTP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Armv8.1-M MVE create tail predicate instruction."
+  }
+ ],
+ "VDUP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "AArch32 Advanced SIMD duplicate instruction."
+  }
+ ],
+ "VEXT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "AArch32 Advanced SIMD vector extract instruction."
+  }
+ ],
+ "VLDM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "AArch32 SIMD/floating-point load multiple instruction."
+  }
+ ],
+ "VMLA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "AArch32 vector multiply accumulate instruction."
+  }
+ ],
+ "VMLADAV": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "MVE multiply-add dual accumulate across vector instruction."
+  }
+ ],
+ "VMULL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "AArch32 vector multiply long instruction."
+  }
+ ],
+ "VPST": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Armv8.1-M MVE (Helium) vector predicate instruction."
+  }
+ ],
+ "VQADD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Advanced SIMD saturating add."
+  }
+ ],
+ "VREV64": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Advanced SIMD instruction reversing elements within doublewords."
+  }
+ ],
+ "VST1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Advanced SIMD structure store instruction."
+  }
+ ],
+ "VTBL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Advanced SIMD table lookup instruction."
+  }
+ ],
+ "VUZP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Advanced SIMD vector unzip instruction."
+  }
+ ],
+ "VZIP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Advanced SIMD vector zip instruction."
+  }
+ ],
+ "WHILELO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "SVE while-lower predicate generation instruction."
+  }
+ ],
+ "WHILELT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "SVE while-less-than predicate generation instruction."
+  }
+ ],
+ "WLS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "Armv8.1-M low-overhead loop instruction, While Loop Start."
+  }
+ ],
+ "XAR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "A64 exclusive-OR and rotate, SHA3 and SVE2."
+  }
+ ],
+ "XPACI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "A64 pointer authentication strip instruction."
+  }
+ ],
+ "XPACLRI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:40 UTC",
+   "why": "A64 instruction stripping the PAC from the link register."
+  }
+ ]
+}

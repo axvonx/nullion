@@ -209,3 +209,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/analog-computer.md: 0.
 - Left for you in the Inbox: 8 (8 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 07:37 UTC (Sonnet; its 5 unsure to Opus, which answered 4; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (44): Turing Tumble, Armillary sphere, Prague Orloj, Su Song's astronomical clock tower, Strasbourg astronomical clock, Addometer, Al-Jazari's Castle Clock, Albion, Argo clock, Bendix Central Air Data Computer, Doodson-Légé Tide Predicting Machine, Dreyer table, Faber-Castell 2/83N, Facit calculator, Felix arithmometer, Ferrel's Tide-Predicting Machine, Golden Gem, Hahn's calculating machine, Henrici Harmonic Analyser, Jens Olsen's World Clock, Jeppesen CR-3, K&E Log Log Duplex Decitrig, Lightning Portable Adding Machine, Locke Adder, Loga calculator, MADAS, Magic Brain calculator, Mallock machine, Morland's adding machine, Müller's calculating machine, Müller's difference engine, Nuclear Bomb Effects Computer, Olivetti Divisumma 24, Pickett N600-ES, Poleni's calculating machine, Prytz planimeter, Staffel's calculating machine, Stanhope's calculating machine, Thacher cylindrical slide rule, Torres Quevedo's algebraic machine, Triumphator, Troncet Arithmographe, Vickers Predictor, Webb Adder.
+- Folded into an existing answer as an alias (4): Difference Engine No. 1 demonstration piece -> Difference engine, Grand Orrery -> Orrery, T-1 bombsight -> Mark XIV bomb sight, Facit C1-13 -> Facit calculator.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/analog-computer.md: 1.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

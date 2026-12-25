@@ -1,0 +1,666 @@
+{
+ "2Game": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Digital PC game key store."
+  }
+ ],
+ "360 Mobile Assistant": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Qihoo 360's Chinese Android app store."
+  }
+ ],
+ "Accrescent": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Privacy-focused alternative Android app store."
+  }
+ ],
+ "Anzhi Market": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Chinese Android app market."
+  }
+ ],
+ "App Lab": [
+  {
+   "first_why": "Quest distribution channel; arguably part of Meta Horizon Store.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "reject",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "the precision check: Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront."
+  }
+ ],
+ "AppImageHub": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Catalog site for browsing and downloading AppImage apps."
+  }
+ ],
+ "Baidu Mobile Assistant": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Baidu's Android app store."
+  }
+ ],
+ "BuildStore": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Alternative iOS app store for sideloading."
+  }
+ ],
+ "Bundle Stars": [
+  {
+   "of": "Fanatical",
+   "outcome": "aliased to Fanatical",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "alias",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Bundle Stars was renamed Fanatical."
+  }
+ ],
+ "CNR": [
+  {
+   "first_why": "Linspire's software store, but close to a distro repository.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Linspire's Click'N'Run storefront sold and distributed desktop Linux apps, including commercial ones."
+  }
+ ],
+ "Connect IQ Store": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Garmin's app store for wearables."
+  }
+ ],
+ "DLGamer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "French digital game store."
+  }
+ ],
+ "DLsite": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Japanese digital storefront selling games."
+  }
+ ],
+ "DMM Games": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "DMM's digital game storefront."
+  }
+ ],
+ "Deepin App Store": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Deepin's desktop app store."
+  }
+ ],
+ "Fitbit App Gallery": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Fitbit's app storefront."
+  }
+ ],
+ "GameBillet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Digital PC game store."
+  }
+ ],
+ "Games for Windows Marketplace": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Microsoft's former PC game storefront."
+  }
+ ],
+ "Get It Now": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Verizon's mobile app and game store."
+  }
+ ],
+ "Google TV apps store": [
+  {
+   "of": "Google Play",
+   "outcome": "aliased to Google Play",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "alias",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Google Play on TV devices."
+  }
+ ],
+ "HaikuDepot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Haiku's desktop app store client."
+  }
+ ],
+ "HiMarket": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "91's Chinese Android app market."
+  }
+ ],
+ "Homebrew App Store": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Homebrew app store for Switch and Wii U."
+  }
+ ],
+ "Homebrew Browser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Wii app for browsing and downloading homebrew."
+  }
+ ],
+ "Icy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Early iPhone installer storefront, a Cydia rival."
+  }
+ ],
+ "JioStore": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Jio's app store."
+  }
+ ],
+ "KaiStore": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "KaiOS app store."
+  }
+ ],
+ "MacUpdate Desktop": [
+  {
+   "first_why": "Mostly an updater and download catalog; store status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "reject",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Updater client app for MacUpdate, not the storefront itself."
+  }
+ ],
+ "MangaGamer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Online store selling visual novel games."
+  }
+ ],
+ "Meizu App Store": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Meizu's Flyme app store."
+  }
+ ],
+ "MobiHand": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Former mobile app store and distributor."
+  }
+ ],
+ "Mobivention App Marketplace": [
+  {
+   "first_why": "Possibly a white-label marketplace product, not one storefront.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "reject",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Mobivention is a developer offering white-label app stores, not one named storefront."
+  }
+ ],
+ "Motorola Shop4Apps": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Motorola's Android app store."
+  }
+ ],
+ "Nokia Download!": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Nokia's pre-Ovi app and game download store."
+  }
+ ],
+ "Nuuvem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Brazilian digital game store."
+  }
+ ],
+ "ONE Store": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Korean Android app store."
+  }
+ ],
+ "Onside": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Alternative iOS app marketplace in the EU."
+  }
+ ],
+ "Open Shop Channel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Homebrew app store for the Wii."
+  }
+ ],
+ "Opera TV Store": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Opera's smart TV app store, later Vewd Store."
+  }
+ ],
+ "Ouya Store": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Ouya console's digital game store."
+  }
+ ],
+ "Pebble appstore": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Pebble smartwatch app store."
+  }
+ ],
+ "Pico Store": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "App and game store for Pico VR headsets."
+  }
+ ],
+ "PlayStation Mobile": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "reject",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Sony game platform and framework; sales went through PlayStation Store."
+  }
+ ],
+ "Pling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "OpenDesktop.org's storefront for Linux apps and add-ons."
+  }
+ ],
+ "PocketGear": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Former mobile app and game storefront."
+  }
+ ],
+ "Pokki": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "SweetLabs desktop app platform with its own app store."
+  }
+ ],
+ "Reflexive Arcade": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Reflexive's casual game download store."
+  }
+ ],
+ "Roku Channel Store": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Roku's channel and app store."
+  }
+ ],
+ "STOVE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Smilegate's PC game store."
+  }
+ ],
+ "Samsung Smart Hub": [
+  {
+   "first_why": "Smart Hub is the TV interface; Samsung Apps is the store.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "reject",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Smart TV interface/platform; the store within it is Samsung Apps."
+  }
+ ],
+ "Satellaview": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "reject",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Satellite modem add-on and broadcast service, not a storefront."
+  }
+ ],
+ "Sega Channel": [
+  {
+   "first_why": "Subscription game download service; storefront status debatable.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Game download service for Genesis; Wikipedia categorises it as online-only video game retailer."
+  }
+ ],
+ "SideQuest": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Alternative VR app store for Quest headsets."
+  }
+ ],
+ "Sileo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "App store for jailbroken iOS, Cydia alternative."
+  }
+ ],
+ "Skich": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Alternative mobile game and app store."
+  }
+ ],
+ "Universal-Updater": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Homebrew app store for Nintendo 3DS."
+  }
+ ],
+ "V CAST Apps": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Verizon's mobile app store."
+  }
+ ],
+ "VIDAA Store": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "App store for Hisense VIDAA TVs."
+  }
+ ],
+ "Verizon Get It Now": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Verizon's early mobile game and app download store."
+  }
+ ],
+ "Viveport": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "HTC's VR app and game store."
+  }
+ ],
+ "Voidu": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Digital PC game store."
+  }
+ ],
+ "WeGame": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Tencent's PC game store."
+  }
+ ],
+ "WildTangent Games": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Casual game download storefront."
+  }
+ ],
+ "WinGameStore": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Digital PC game store."
+  }
+ ],
+ "Windows Mixed Reality store": [
+  {
+   "of": "Microsoft Store",
+   "outcome": "aliased to Microsoft Store",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "alias",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Mixed Reality section of Microsoft's store."
+  }
+ ],
+ "Xbox Live Indie Games": [
+  {
+   "first_why": "Named indie section within Xbox 360 Marketplace.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Named, branded Xbox 360 storefront section selling indie games, now closed."
+  }
+ ],
+ "Xiaomi App Store": [
+  {
+   "of": "Xiaomi GetApps",
+   "outcome": "aliased to Xiaomi GetApps",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "alias",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Xiaomi's store under its earlier name."
+  }
+ ],
+ "Xiaomi GetApps": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Xiaomi's Android app store, named in scope."
+  }
+ ],
+ "ZOOM Platform": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "Digital PC game store."
+  }
+ ],
+ "Zepp Store": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "App store for Amazfit and Zepp OS watches."
+  }
+ ],
+ "elementary AppCenter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:37 UTC",
+   "why": "elementary OS's app store."
+  }
+ ]
+}

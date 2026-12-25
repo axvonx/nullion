@@ -287,3 +287,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (2): BOINC Manager -> BOINC, RC5-64 -> distributed.net.
 - Rejected to design/inbox-rejected/volunteer-computing.md: 0.
 - Left for you in the Inbox: 17 (17 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 12:29 UTC (Sonnet; its 23 unsure to Opus, which answered 22; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (45): BOINC Central, Golem@home, PRIVATE GFN SERVER, The Puzzle, Cleanmobility.now, Constellation, Goldbach's Conjecture, Majestic-12, Pi Segment, Ramanujan machine, Second Computing, Surveill@Home, Entropia, Acoustics@home, Africa Rainfall Project, ChessBrain, Conjectures 'R Us, D2OL, DESCHALL, ECMNET, ElevenSmooth, GPU to 72, Generalized Fermat Prime Search, HTC Power To Give, Intel Philanthropic Peer-to-Peer Program, LODA, Mapping Cancer Markers, No Prime Left Behind, OpenPandemics, OpenZika, Operation Billion Digits, Outsmart Ebola Together, Popular Power, Prime Sierpinski Problem, ZetaGrid, Décrypthon, Help Fight Childhood Cancer, Influenza Antiviral Drug Search, Kryptos@Home, Nutritious Rice for the World, ODLK1, Smash Childhood Cancer, VGTU@Home, XtremLab, iThena.
+- Folded into an existing answer as an alias (2): AndrOINC -> BOINC, BBC Climate Change Experiment -> Climateprediction.net.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/volunteer-computing.md: 11.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

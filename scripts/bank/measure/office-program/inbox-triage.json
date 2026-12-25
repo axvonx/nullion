@@ -1,0 +1,336 @@
+{
+ "Database Compare": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Office Mobile (List lines show the mobile edition of the Office suite, not a distinct program within it.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Standalone Access comparison tool shipped with Office Professional Plus."
+  }
+ ],
+ "Digital Certificate for VBA Projects": [
+  {
+   "first_why": "SelfCert utility's menu label; borderline as a program.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Office Mobile (List lines show the mobile edition of the Office suite, not a distinct program within it.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "SelfCert.exe, separate program shipped in Office Tools menu."
+  }
+ ],
+ "Kaizala": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Office Mobile (List lines show the mobile edition of the Office suite, not a distinct program within it.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Messaging app included in Office 365 plans before folding into Teams."
+  }
+ ],
+ "Microsoft Communicator for Mac": [
+  {
+   "of": "Lync",
+   "outcome": "aliased to Skype for Business",
+   "run": "precision check 9/10; flagged (rejected): Office Mobile (List lines show the mobile edition of the Office suite, not a distinct program within it.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Earlier name of the Mac Lync client."
+  }
+ ],
+ "Microsoft Designer": [
+  {
+   "first_why": "Consumer design app; Microsoft 365 bundling is loose.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Office Mobile (List lines show the mobile edition of the Office suite, not a distinct program within it.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Real design app included in Microsoft 365 Personal and Family subscriptions."
+  }
+ ],
+ "Microsoft Direct Mail Manager": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Office Mobile (List lines show the mobile edition of the Office suite, not a distinct program within it.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Application bundled in Office 97 Small Business Edition."
+  }
+ ],
+ "Microsoft Document Connection": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Office Mobile (List lines show the mobile edition of the Office suite, not a distinct program within it.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Mac application shipped with Office 2008 and 2011."
+  }
+ ],
+ "Microsoft Equation Editor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Office Mobile (List lines show the mobile edition of the Office suite, not a distinct program within it.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Separate equation application shipped with Office for years."
+  }
+ ],
+ "Microsoft Messenger for Mac": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Office Mobile (List lines show the mobile edition of the Office suite, not a distinct program within it.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Messaging client included in Office for Mac 2011."
+  }
+ ],
+ "Microsoft Office Accounting": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Office Mobile (List lines show the mobile edition of the Office suite, not a distinct program within it.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Accounting application included in some Office 2007 editions."
+  }
+ ],
+ "Microsoft Office Application Recovery": [
+  {
+   "first_why": "Bundled recovery utility; borderline as an Office program.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Office Mobile (List lines show the mobile edition of the Office suite, not a distinct program within it.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Standalone utility in Office Tools menu, shipped with Office XP and 2003."
+  }
+ ],
+ "Microsoft Office Diagnostics": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Office Mobile (List lines show the mobile edition of the Office suite, not a distinct program within it.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Standalone repair tool shipped with Office 2007."
+  }
+ ],
+ "Microsoft Office Language Preferences": [
+  {
+   "first_why": "Bundled settings utility; borderline as an Office program.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Office Mobile (List lines show the mobile edition of the Office suite, not a distinct program within it.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Standalone Office Tools program (setlang.exe) shipped with Office for many versions."
+  }
+ ],
+ "Microsoft Office Small Business Accounting": [
+  {
+   "of": "Microsoft Office Accounting",
+   "outcome": "aliased to Microsoft Office Accounting",
+   "run": "precision check 9/10; flagged (rejected): Office Mobile (List lines show the mobile edition of the Office suite, not a distinct program within it.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Earlier name of Office Accounting."
+  }
+ ],
+ "Microsoft Organization Chart": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Office Mobile (List lines show the mobile edition of the Office suite, not a distinct program within it.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Standalone org chart applet bundled with earlier Office versions."
+  }
+ ],
+ "Microsoft Query": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Office Mobile (List lines show the mobile edition of the Office suite, not a distinct program within it.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Standalone query application shipped with Office alongside Excel."
+  }
+ ],
+ "Office Mobile": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): Office Mobile (List lines show the mobile edition of the Office suite, not a distinct program within it.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "the precision check: List lines show the mobile edition of the Office suite, not a distinct program within it."
+  }
+ ],
+ "Office Remote": [
+  {
+   "first_why": "Companion phone app released separately; bundling unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): Office Mobile (List lines show the mobile edition of the Office suite, not a distinct program within it.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Separately downloaded phone app plus add-in; never bundled with Office."
+  }
+ ],
+ "Office Shortcut Bar": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Office Mobile (List lines show the mobile edition of the Office suite, not a distinct program within it.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Standalone launcher program shipped with Office 95 through XP."
+  }
+ ],
+ "Office Telemetry Dashboard": [
+  {
+   "first_why": "Admin tool built on an Excel workbook; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Office Mobile (List lines show the mobile edition of the Office suite, not a distinct program within it.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Shipped in Office 2013 and 2016 Office Tools menu as its own entry."
+  }
+ ],
+ "Office Telemetry Log": [
+  {
+   "first_why": "Admin log tool built on Excel; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Office Mobile (List lines show the mobile edition of the Office suite, not a distinct program within it.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Shipped in Office 2013 and 2016 Office Tools menu as its own entry."
+  }
+ ],
+ "Office Upload Center": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Office Mobile (List lines show the mobile edition of the Office suite, not a distinct program within it.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Standalone upload manager application shipped with Office 2010 to 2016."
+  }
+ ],
+ "OneNote Mobile": [
+  {
+   "of": "OneNote",
+   "outcome": "aliased to OneNote",
+   "run": "precision check 9/10; flagged (rejected): Office Mobile (List lines show the mobile edition of the Office suite, not a distinct program within it.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Mobile version of OneNote."
+  }
+ ],
+ "Pocket Excel": [
+  {
+   "of": "Excel",
+   "outcome": "aliased to Excel",
+   "run": "precision check 9/10; flagged (rejected): Office Mobile (List lines show the mobile edition of the Office suite, not a distinct program within it.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Mobile variant of Excel."
+  }
+ ],
+ "Pocket Outlook": [
+  {
+   "of": "Outlook",
+   "outcome": "aliased to Outlook",
+   "run": "precision check 9/10; flagged (rejected): Office Mobile (List lines show the mobile edition of the Office suite, not a distinct program within it.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Mobile variant of Outlook."
+  }
+ ],
+ "Pocket PowerPoint": [
+  {
+   "of": "PowerPoint",
+   "outcome": "aliased to PowerPoint",
+   "run": "precision check 9/10; flagged (rejected): Office Mobile (List lines show the mobile edition of the Office suite, not a distinct program within it.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Mobile variant of PowerPoint."
+  }
+ ],
+ "Pocket Word": [
+  {
+   "of": "Word",
+   "outcome": "aliased to Word",
+   "run": "precision check 9/10; flagged (rejected): Office Mobile (List lines show the mobile edition of the Office suite, not a distinct program within it.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Mobile variant of Word."
+  }
+ ],
+ "Power Apps": [
+  {
+   "first_why": "Power Platform product, included in some Microsoft 365 plans.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Office Mobile (List lines show the mobile edition of the Office suite, not a distinct program within it.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Included in Microsoft 365 business plans and listed among its apps."
+  }
+ ],
+ "Power Automate": [
+  {
+   "first_why": "Power Platform product, included in some Microsoft 365 plans.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Office Mobile (List lines show the mobile edition of the Office suite, not a distinct program within it.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Included in Microsoft 365 business plans and listed among its apps; formerly Flow."
+  }
+ ],
+ "Project Gallery": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Office Mobile (List lines show the mobile edition of the Office suite, not a distinct program within it.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Launcher application shipped with Office for Mac."
+  }
+ ],
+ "Save My Settings Wizard": [
+  {
+   "first_why": "Minor settings wizard; unclear whether it counts as a program.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Office Mobile (List lines show the mobile edition of the Office suite, not a distinct program within it.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Separate Office Tools executable shipped with Office XP and 2003; bundled tool."
+  }
+ ],
+ "Spreadsheet Compare": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Office Mobile (List lines show the mobile edition of the Office suite, not a distinct program within it.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Standalone tool shipped with Office Professional Plus since 2013."
+  }
+ ],
+ "WordArt": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): Office Mobile (List lines show the mobile edition of the Office suite, not a distinct program within it.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "A text-effect feature inside Office apps, not a program."
+  }
+ ]
+}

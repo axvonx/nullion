@@ -1,0 +1,371 @@
+{
+ "APCO Project 25": [
+  {
+   "of": "Project 25",
+   "outcome": "aliased to Project 25",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Same standard as line 24."
+  }
+ ],
+ "APRS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Amateur packet radio protocol for position and message data."
+  }
+ ],
+ "CIPURSE": [
+  {
+   "first_why": "Transit security standard layered on contactless cards.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Named open contactless transit security standard, comparable to FeliCa under proximity and tagging."
+  }
+ ],
+ "Calypso": [
+  {
+   "first_why": "Ticketing application standard over contactless cards.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Named contactless ticketing standard, categorised under RFID and contactless smart cards."
+  }
+ ],
+ "Consumer IR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Infrared remote control technology, distinct from IrDA."
+  }
+ ],
+ "Cota": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Ossia's radio-frequency wireless power technology."
+  }
+ ],
+ "ELTRES": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Sony's non-cellular LPWAN standard."
+  }
+ ],
+ "EM4100": [
+  {
+   "first_why": "RFID chip format; may count as hardware or RFID variant.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Specific RFID transponder chip by EM Microelectronic; hardware and chips are out of scope."
+  }
+ ],
+ "Enhanced ShockBurst": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Nordic Semiconductor's short-range 2.4 GHz radio protocol."
+  }
+ ],
+ "FT8": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Amateur radio digital data mode."
+  }
+ ],
+ "KeeLoq": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "A block cipher used in remote keyless entry."
+  }
+ ],
+ "KleerNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Proprietary short-range wireless audio technology."
+  }
+ ],
+ "MIFARE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "NXP's contactless RFID smart card technology family."
+  }
+ ],
+ "Meteor burst communications": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Radio link technique reflecting signals off meteor trails."
+  }
+ ],
+ "Microwave power transmission": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Wireless power transfer technology using microwaves."
+  }
+ ],
+ "NEC infrared protocol": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Widely used infrared remote control protocol."
+  }
+ ],
+ "NET/ROM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Amateur packet radio networking protocol."
+  }
+ ],
+ "NFC Wireless Charging": [
+  {
+   "of": "NFC",
+   "outcome": "aliased to NFC",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Charging feature of the NFC Forum standard."
+  }
+ ],
+ "Optical camera communication": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Optical wireless communication using cameras as receivers, within IEEE 802.15.7."
+  }
+ ],
+ "Project 25": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Digital two-way radio standard, not cellular."
+  }
+ ],
+ "RC-5": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Philips infrared remote control protocol."
+  }
+ ],
+ "RC-MM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Philips infrared remote control protocol."
+  }
+ ],
+ "RONJA": [
+  {
+   "first_why": "Open-source free-space optics device; could count as hardware.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Named free-space optical link technology; Wikipedia categorises it under physical layer protocols."
+  }
+ ],
+ "ROSE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Amateur packet radio networking protocol."
+  }
+ ],
+ "Radioteletype": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Radio-borne teleprinter data communication technology."
+  }
+ ],
+ "ReFLEX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Motorola's two-way wireless paging protocol."
+  }
+ ],
+ "Resonant inductive coupling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Wireless power transfer technique."
+  }
+ ],
+ "Ricochet": [
+  {
+   "first_why": "Metricom's wireless internet service; service versus technology unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Metricom's named non-cellular packet radio mesh network; historical wireless data technology."
+  }
+ ],
+ "SIRC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Sony's infrared remote control protocol."
+  }
+ ],
+ "SKAA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Proprietary wireless audio protocol."
+  }
+ ],
+ "TETRA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "ETSI trunked radio standard, not cellular."
+  }
+ ],
+ "TETRAPOL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Digital trunked radio technology, not cellular."
+  }
+ ],
+ "Tropospheric scatter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Over-the-horizon microwave radio link technology."
+  }
+ ],
+ "WIA-PA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Industrial wireless standard, IEC 62601."
+  }
+ ],
+ "Wi-Fi HaLow": [
+  {
+   "of": "Wi-Fi",
+   "outcome": "aliased to Wi-Fi",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "802.11ah is a Wi-Fi sub-variant."
+  }
+ ],
+ "Wize": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "169 MHz LPWAN protocol."
+  }
+ ],
+ "dPMR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "ETSI digital private mobile radio standard."
+  }
+ ],
+ "iCLASS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "HID's contactless smart card technology."
+  }
+ ],
+ "io-homecontrol": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Wireless home automation protocol."
+  }
+ ]
+}

@@ -1,10 +1,120 @@
 {
+ "Activity": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Diagnostics.DiagnosticSource/src/System/Diagnostics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called System.Diagnostics.Activity",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ActivitySource": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Diagnostics.DiagnosticSource/src/System/Diagnostics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called System.Diagnostics.ActivitySource",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Aes": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Security.Cryptography/ref/System.Security.Cryptography.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Security.Cryptography/src/System/Security/Cryptography",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called System.Security.Cryptography.Aes",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AesGcm": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Security.Cryptography/ref/System.Security.Cryptography.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Security.Cryptography/src/System/Security/Cryptography",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called System.Security.Cryptography.AesGcm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ArrayList": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Private.CoreLib/src/System/Collections",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called System.Collections.ArrayList",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Assembly": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Private.CoreLib/src/System/Reflection",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called System.Reflection.Assembly",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "AssemblyLoadContext": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "AsyncTaskMethodBuilder": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Private.CoreLib/src/System/Runtime/CompilerServices",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called System.Runtime.CompilerServices.AsyncTaskMethodBuilder",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Barrier": [
@@ -15,12 +125,144 @@
    "when": "2026-12-06"
   }
  ],
+ "BigInteger": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Runtime.Numerics/ref/System.Runtime.Numerics.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called System.Numerics.BigInteger",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "BinaryExpression": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Linq.Expressions/src/System/Linq/Expressions",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called System.Linq.Expressions.BinaryExpression",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "BitArray": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Private.CoreLib/src/System/Collections",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called System.Collections.BitArray",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "BitOperations": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "BlockingCollection": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Collections.Concurrent/ref/System.Collections.Concurrent.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Collections.Concurrent/src/System/Collections/Concurrent",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called BlockingCollection<T>, System.Collections.Concurrent.BlockingCollection",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "BrotliStream": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called System.IO.Compression.BrotliStream",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CallerMemberNameAttribute": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Private.CoreLib/src/System/Runtime/CompilerServices",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CallerMemberName, System.Runtime.CompilerServices.CallerMemberNameAttribute",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Channel": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Threading.Channels/src/System/Threading/Channels",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called System.Threading.Channels.Channel",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Complex": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Runtime.Numerics/ref/System.Runtime.Numerics.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called System.Numerics.Complex",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ConcurrentBag": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Collections.Concurrent/ref/System.Collections.Concurrent.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Collections.Concurrent/src/System/Collections/Concurrent",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ConcurrentBag<T>, System.Collections.Concurrent.ConcurrentBag",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "ConcurrentDictionary": [
@@ -31,6 +273,34 @@
    "when": "2026-12-06"
   }
  ],
+ "ConcurrentQueue": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called System.Collections.Concurrent.ConcurrentQueue",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ConcurrentStack": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Collections.Concurrent/ref/System.Collections.Concurrent.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Collections.Concurrent/src/System/Collections/Concurrent",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ConcurrentStack<T>, System.Collections.Concurrent.ConcurrentStack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "ConditionalWeakTable": [
   {
    "source": "model memory",
@@ -39,12 +309,646 @@
    "when": "2026-12-06"
   }
  ],
+ "ConfiguredTaskAwaitable": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called System.Runtime.CompilerServices.ConfiguredTaskAwaitable",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ConstructorInfo": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Private.CoreLib/src/System/Reflection",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called System.Reflection.ConstructorInfo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CookieContainer": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Net.Primitives/ref/System.Net.Primitives.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called System.Net.CookieContainer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CryptoStream": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Security.Cryptography/ref/System.Security.Cryptography.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Security.Cryptography/src/System/Security/Cryptography",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called System.Security.Cryptography.CryptoStream",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DataSet": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Data.Common/ref/System.Data.Common.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called System.Data.DataSet",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DataTable": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Data.Common/ref/System.Data.Common.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called System.Data.DataTable",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DbConnection": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Data.Common/ref/System.Data.Common.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called System.Data.Common.DbConnection",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Debug": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Diagnostics.Process/ref/System.Diagnostics.Process.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Private.CoreLib/src/System/Diagnostics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called System.Diagnostics.Debug",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Debugger": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Private.CoreLib/src/System/Diagnostics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Debugger",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called System.Diagnostics.Debugger",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DefaultInterpolatedStringHandler": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Private.CoreLib/src/System/Runtime/CompilerServices",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called System.Runtime.CompilerServices.DefaultInterpolatedStringHandler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DeflateStream": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.IO.Compression/ref/System.IO.Compression.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called System.IO.Compression.DeflateStream",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Dns": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Net.Primitives/ref/System.Net.Primitives.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called System.Net.Dns",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DynamicMethod": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Private.CoreLib/src/System/Reflection/Emit",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called System.Reflection.Emit.DynamicMethod",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ECDsa": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Security.Cryptography/ref/System.Security.Cryptography.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Security.Cryptography/src/System/Security/Cryptography",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called System.Security.Cryptography.ECDsa",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Enumerable": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Linq/ref/System.Linq.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Linq/src/System/Linq",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called System.Linq.Enumerable",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "EventSource": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called System.Diagnostics.Tracing.EventSource",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Expression": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Linq.Expressions/src/System/Linq/Expressions",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called System.Linq.Expressions.Expression",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ExpressionVisitor": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Linq.Expressions/src/System/Linq/Expressions",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called System.Linq.Expressions.ExpressionVisitor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "FieldInfo": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Private.CoreLib/src/System/Reflection",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called System.Reflection.FieldInfo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "FileSystemWatcher": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called System.IO.FileSystemWatcher",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "FrozenDictionary": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "GZipStream": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.IO.Compression/ref/System.IO.Compression.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called System.IO.Compression.GZipStream",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "HMACSHA256": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Security.Cryptography/ref/System.Security.Cryptography.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Security.Cryptography/src/System/Security/Cryptography",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called System.Security.Cryptography.HMACSHA256",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Hashtable": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Private.CoreLib/src/System/Collections",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Hash table",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called System.Collections.Hashtable",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "HttpListener": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called System.Net.HttpListener",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ILGenerator": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Private.CoreLib/src/System/Reflection/Emit",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called System.Reflection.Emit.ILGenerator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IPAddress": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Net.Primitives/ref/System.Net.Primitives.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called System.Net.IPAddress",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IPEndPoint": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Net.Primitives/ref/System.Net.Primitives.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called System.Net.IPEndPoint",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "InternalsVisibleToAttribute": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Private.CoreLib/src/System/Runtime/CompilerServices",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called InternalsVisibleTo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "JsonArray": [
+  {
+   "source": "url:https://learn.microsoft.com/en-us/dotnet/api/system.text.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://learn.microsoft.com/en-us/dotnet/api/system.text.json.nodes",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called System.Text.Json.Nodes.JsonArray",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "JsonDocument": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Text.Json/ref/System.Text.Json.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Text.Json/src/System/Text/Json/Document",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://learn.microsoft.com/en-us/dotnet/api/system.text.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://learn.microsoft.com/en-us/dotnet/api/system.text.json.nodes",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called System.Text.Json.JsonDocument",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "JsonElement": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Text.Json/src/System/Text/Json/Document",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://learn.microsoft.com/en-us/dotnet/api/system.text.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called System.Text.Json.JsonElement",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "JsonNode": [
+  {
+   "source": "url:https://learn.microsoft.com/en-us/dotnet/api/system.text.json.nodes",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called System.Text.Json.Nodes.JsonNode",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "JsonObject": [
+  {
+   "source": "url:https://learn.microsoft.com/en-us/dotnet/api/system.text.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://learn.microsoft.com/en-us/dotnet/api/system.text.json.nodes",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called System.Text.Json.Nodes.JsonObject",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "JsonPropertyNameAttribute": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called JsonPropertyName",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "JsonSerializer": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Text.Json/ref/System.Text.Json.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://learn.microsoft.com/en-us/dotnet/api/system.text.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called System.Text.Json.JsonSerializer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "JsonSerializerOptions": [
+  {
+   "source": "url:https://learn.microsoft.com/en-us/dotnet/api/system.text.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called System.Text.Json.JsonSerializerOptions",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "KeyedCollection": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.ObjectModel/src/System/Collections/ObjectModel",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called System.Collections.ObjectModel.KeyedCollection",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "LambdaExpression": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Linq.Expressions/src/System/Linq/Expressions",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called System.Linq.Expressions.LambdaExpression",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "MD5": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Security.Cryptography/src/System/Security/Cryptography",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:MD5",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called System.Security.Cryptography.MD5",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Matrix4x4": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Private.CoreLib/src/System/Numerics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called System.Numerics.Matrix4x4",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "MemberInfo": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Private.CoreLib/src/System/Reflection",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called System.Reflection.MemberInfo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "MemoryMappedFile": [
@@ -63,12 +967,318 @@
    "when": "2026-12-06"
   }
  ],
+ "MethodCallExpression": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Linq.Expressions/src/System/Linq/Expressions",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called System.Linq.Expressions.MethodCallExpression",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "MethodImplAttribute": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Private.CoreLib/src/System/Runtime/CompilerServices",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called MethodImpl",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "MethodInfo": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Private.CoreLib/src/System/Reflection",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called System.Reflection.MethodInfo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NameValueCollection": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called System.Collections.Specialized.NameValueCollection",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NamedPipeClientStream": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.IO.Pipes/ref/System.IO.Pipes.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called System.IO.Pipes.NamedPipeClientStream",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NamedPipeServerStream": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.IO.Pipes/ref/System.IO.Pipes.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called System.IO.Pipes.NamedPipeServerStream",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NetworkCredential": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Net.Primitives/ref/System.Net.Primitives.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Net.Security/ref/System.Net.Security.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called System.Net.NetworkCredential",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ObservableCollection": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.ObjectModel/src/System/Collections/ObjectModel",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ObservableCollection<T>, System.Collections.ObjectModel.ObservableCollection",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ParallelEnumerable": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called System.Linq.ParallelEnumerable",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ParameterExpression": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Linq.Expressions/src/System/Linq/Expressions",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called System.Linq.Expressions.ParameterExpression",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ParameterInfo": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Private.CoreLib/src/System/Reflection",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called System.Reflection.ParameterInfo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Partitioner": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Collections.Concurrent/src/System/Collections/Concurrent",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called System.Collections.Concurrent.Partitioner",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Ping": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called System.Net.NetworkInformation.Ping",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "PipeReader": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Process": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Diagnostics.Process/ref/System.Diagnostics.Process.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Diagnostics.Process/src/System/Diagnostics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Process (computing)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called System.Diagnostics.Process",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ProcessStartInfo": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Diagnostics.Process/ref/System.Diagnostics.Process.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Diagnostics.Process/src/System/Diagnostics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called System.Diagnostics.ProcessStartInfo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "PropertyInfo": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Private.CoreLib/src/System/Reflection",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called System.Reflection.PropertyInfo",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Quaternion": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Private.CoreLib/src/System/Numerics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called System.Numerics.Quaternion",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Queryable": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Linq.Queryable/src/System/Linq",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called System.Linq.Queryable",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "RSA": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Security.Cryptography/ref/System.Security.Cryptography.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Security.Cryptography/src/System/Security/Cryptography",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called System.Security.Cryptography.RSA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "RandomNumberGenerator": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Security.Cryptography/ref/System.Security.Cryptography.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Security.Cryptography/src/System/Security/Cryptography",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called System.Security.Cryptography.RandomNumberGenerator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ReadOnlyCollection": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called System.Collections.ObjectModel.ReadOnlyCollection",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "ReadOnlySequence": [
@@ -79,6 +1289,26 @@
    "when": "2026-12-06"
   }
  ],
+ "Rfc2898DeriveBytes": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Security.Cryptography/ref/System.Security.Cryptography.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Security.Cryptography/src/System/Security/Cryptography",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called System.Security.Cryptography.Rfc2898DeriveBytes",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "RuntimeHelpers": [
   {
    "source": "model memory",
@@ -87,12 +1317,46 @@
    "when": "2026-12-06"
   }
  ],
+ "SHA256": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Security.Cryptography/ref/System.Security.Cryptography.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Security.Cryptography/src/System/Security/Cryptography",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called System.Security.Cryptography.SHA256",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "SearchValues": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SmtpClient": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Net.Mail/ref/System.Net.Mail.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called System.Net.Mail.SmtpClient",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "SocketsHttpHandler": [
@@ -112,6 +1376,82 @@
    "when": "2026-12-06"
   }
  ],
+ "SslStream": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Net.Primitives/ref/System.Net.Primitives.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Net.Security/ref/System.Net.Security.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called System.Net.Security.SslStream",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "StackFrame": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Private.CoreLib/src/System/Diagnostics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called System.Diagnostics.StackFrame",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "StackTrace": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Private.CoreLib/src/System/Diagnostics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called System.Diagnostics.StackTrace",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "TaskAwaiter": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Private.CoreLib/src/System/Runtime/CompilerServices",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called System.Runtime.CompilerServices.TaskAwaiter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "TypeBuilder": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Private.CoreLib/src/System/Reflection/Emit",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called System.Reflection.Emit.TypeBuilder",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Unsafe": [
   {
    "source": "model memory",
@@ -126,6 +1466,238 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Utf8JsonWriter": [
+  {
+   "source": "url:https://learn.microsoft.com/en-us/dotnet/api/system.text.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called System.Text.Json.Utf8JsonWriter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Vector2": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Private.CoreLib/src/System/Numerics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called System.Numerics.Vector2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Vector3": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Private.CoreLib/src/System/Numerics",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called System.Numerics.Vector3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "WebClient": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called System.Net.WebClient",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "X509Certificate2": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Security.Cryptography/ref/System.Security.Cryptography.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Security.Cryptography/src/System/Security/Cryptography/X509Certificates",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called System.Security.Cryptography.X509Certificates.X509Certificate2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "XAttribute": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Private.Xml.Linq/src/System/Xml/Linq",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called System.Xml.Linq.XAttribute",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "XDocument": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Private.Xml.Linq/src/System/Xml/Linq",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called System.Xml.Linq.XDocument",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "XElement": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Private.Xml.Linq/src/System/Xml/Linq",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called System.Xml.Linq.XElement",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "XPathNavigator": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called System.Xml.XPath.XPathNavigator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "XmlDocument": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Data.Common/ref/System.Data.Common.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Xml.ReaderWriter/ref/System.Xml.ReaderWriter.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called System.Xml.XmlDocument",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "XmlNode": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called System.Xml.XmlNode",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "XmlReader": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Data.Common/ref/System.Data.Common.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Xml.ReaderWriter/ref/System.Xml.ReaderWriter.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called System.Xml.XmlReader",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "XmlSerializer": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Xml.ReaderWriter/ref/System.Xml.ReaderWriter.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called System.Xml.Serialization.XmlSerializer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "XmlWriter": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Data.Common/ref/System.Data.Common.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:dotnet/runtime src/libraries/System.Xml.ReaderWriter/ref/System.Xml.ReaderWriter.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called System.Xml.XmlWriter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "XslCompiledTransform": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called System.Xml.Xsl.XslCompiledTransform",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ZipArchive": [
+  {
+   "source": "github:dotnet/runtime src/libraries/System.IO.Compression/ref/System.IO.Compression.cs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called System.IO.Compression.ZipArchive",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ZipFile": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called System.IO.Compression.ZipFile",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ]
 }

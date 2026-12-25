@@ -1,0 +1,336 @@
+{
+ "ActiveMQ Artemis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:36 UTC",
+   "why": "Artemis, formerly ActiveMQ's broker, is now its own top-level project."
+  }
+ ],
+ "Apache Amoro": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:36 UTC",
+   "why": "ASF lakehouse management project, formerly Arctic."
+  }
+ ],
+ "Apache Answer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:36 UTC",
+   "why": "ASF question-and-answer platform."
+  }
+ ],
+ "Apache Celeborn": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:36 UTC",
+   "why": "ASF remote shuffle service."
+  }
+ ],
+ "Apache Cloudberry": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:36 UTC",
+   "why": "ASF incubating MPP database."
+  }
+ ],
+ "Apache Edgent": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:36 UTC",
+   "why": "Retired ASF incubator project for edge analytics."
+  }
+ ],
+ "Apache Fory": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:36 UTC",
+   "why": "ASF serialization framework, formerly Fury."
+  }
+ ],
+ "Apache Gluten": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:36 UTC",
+   "why": "ASF native execution plugin project for Spark."
+  }
+ ],
+ "Apache GraphAr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:36 UTC",
+   "why": "ASF graph data file format project."
+  }
+ ],
+ "Apache Gravitino": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:36 UTC",
+   "why": "ASF metadata lake project."
+  }
+ ],
+ "Apache HertzBeat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:36 UTC",
+   "why": "ASF monitoring system."
+  }
+ ],
+ "Apache HoraeDB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:36 UTC",
+   "why": "ASF incubating time-series database, formerly CeresDB."
+  }
+ ],
+ "Apache HugeGraph": [
+  {
+   "of": "HugeGraph",
+   "outcome": "aliased to HugeGraph",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:36 UTC",
+   "why": "Same project as line 1, with Apache prefix."
+  }
+ ],
+ "Apache Iggy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:36 UTC",
+   "why": "ASF message streaming project."
+  }
+ ],
+ "Apache IvyDE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:36 UTC",
+   "why": "Listed Ant PMC project: Eclipse plugin for Ivy."
+  }
+ ],
+ "Apache Kyuubi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:36 UTC",
+   "why": "ASF SQL gateway project."
+  }
+ ],
+ "Apache Linkis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:36 UTC",
+   "why": "ASF computation middleware project."
+  }
+ ],
+ "Apache Livy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:36 UTC",
+   "why": "ASF REST service project for Spark."
+  }
+ ],
+ "Apache Milagro": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:36 UTC",
+   "why": "ASF incubator cryptography project."
+  }
+ ],
+ "Apache Neethi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:36 UTC",
+   "why": "ASF WS-Policy library under Web Services."
+  }
+ ],
+ "Apache Nemo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:36 UTC",
+   "why": "ASF data processing system from the incubator."
+  }
+ ],
+ "Apache OpenDAL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:36 UTC",
+   "why": "ASF data access layer project."
+  }
+ ],
+ "Apache Paimon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:36 UTC",
+   "why": "ASF lake table format, formerly Flink Table Store."
+  }
+ ],
+ "Apache Pegasus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:36 UTC",
+   "why": "ASF distributed key-value store."
+  }
+ ],
+ "Apache Polaris": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:36 UTC",
+   "why": "ASF Iceberg catalog project."
+  }
+ ],
+ "Apache Rampart": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:36 UTC",
+   "why": "ASF WS-Security module project for Axis2."
+  }
+ ],
+ "Apache ResilientDB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:36 UTC",
+   "why": "ASF incubating blockchain database."
+  }
+ ],
+ "Apache Seata": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:36 UTC",
+   "why": "ASF distributed transaction project."
+  }
+ ],
+ "Apache Spot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:36 UTC",
+   "why": "ASF incubator security analytics project."
+  }
+ ],
+ "Apache StreamPark": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:36 UTC",
+   "why": "ASF stream application management project."
+  }
+ ],
+ "Apache Tamaya": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:36 UTC",
+   "why": "ASF incubator configuration library."
+  }
+ ],
+ "Apache Teaclave": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:36 UTC",
+   "why": "ASF confidential computing project, formerly MesaTEE."
+  }
+ ],
+ "Apache Toree": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:36 UTC",
+   "why": "ASF Jupyter kernel for Spark."
+  }
+ ],
+ "Apache Uniffle": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:36 UTC",
+   "why": "ASF remote shuffle service."
+  }
+ ],
+ "Apache Wayang": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:36 UTC",
+   "why": "ASF cross-platform data processing project, formerly Rheem."
+  }
+ ],
+ "Apache XTable": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:36 UTC",
+   "why": "ASF table format interoperability project, formerly OneTable."
+  }
+ ],
+ "HugeGraph": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:36 UTC",
+   "why": "ASF graph database project."
+  }
+ ]
+}

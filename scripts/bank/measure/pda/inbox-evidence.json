@@ -31,6 +31,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Beepy": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Beepberry, SQFMI Beepy",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "BlackBerry 950": [
   {
    "source": "batch-00.txt line 14",
@@ -55,6 +63,70 @@
    "when": "2026-12-06"
   }
  ],
+ "Casio FX-702P": [
+  {
+   "source": "wiki:Category:Pocket computers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Casio FX-702P",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called FX-702P",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Casio FX-850P": [
+  {
+   "source": "wiki:Category:Pocket computers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Casio FX-850P",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called FX-850P",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Casio PB-100": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PB-100",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Casio PB-700": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PB-700",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ClockworkPi DevTerm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called DevTerm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Datalogic Falcon": [
   {
    "source": "model memory",
@@ -63,12 +135,56 @@
    "when": "2026-12-06"
   }
  ],
+ "Dell Axim": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Axim X51v, X51v",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Dopod 900": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_HTC_phones",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Dopod900",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DragonBox Pyra": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Pyra",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Ericsson MC 16": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Ericsson MC 12, Ericsson MC16",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Ericsson MC218": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called MC218",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Ericsson R380": [
@@ -80,12 +196,28 @@
    "when": "2026-12-06"
   }
  ],
+ "GPD MicroPC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called MicroPC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "GRiDPad": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Geofox One": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called geofox-one",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "HP 100LX": [
@@ -104,12 +236,34 @@
    "when": "2026-12-06"
   }
  ],
+ "HP OmniGo 100": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/GEOS_(16-bit_operating_system)",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called OmniGo, OmniGo 100",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Handspring Visor Edge": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Hitachi Persona": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Persona HPW-50PA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Honeywell Dolphin": [
@@ -126,6 +280,28 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CK3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Intermec CN3": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CN3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Intermec CN50": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called CN50",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Juniper Allegro": [
@@ -136,6 +312,30 @@
    "when": "2026-12-06"
   }
  ],
+ "Juniper Systems Archer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Archer Field PC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Microwriter": [
+  {
+   "source": "wiki:Category:Pocket computers",
+   "text": "Microwriter",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Microwriter Agenda": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Agenda",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Mitac Mio 168": [
   {
    "source": "model memory",
@@ -144,12 +344,20 @@
    "when": "2026-12-06"
   }
  ],
- "Momenta Pentop": [
+ "Motorola MC55": [
   {
    "source": "model memory",
-   "under": "memory.json (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "under": "named by claude-opus-5-5-r1; also called MC55, Symbol MC55",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Motorola MC75": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MC75, Symbol MC75",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Motorola MC9000": [
@@ -158,6 +366,110 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Motorola Zoomer": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/GEOS_(16-bit_operating_system)",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Casio XL-7000, Z-7000",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Tandy Zoomer, Z-PDA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Casio Z-7000",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NEC MobileGear": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called MobileGear",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NTT DoCoMo Sigmarion": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called sigmarion, sigmarion II, sigmarion III",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "O2 Xda": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called O2 XDA II, Qtek 2020",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Orange SPV M5000": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SPV M5000",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Palm Tungsten T3": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Tungsten T3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Palm m505": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_Palm_OS_devices",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called m505",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Panasonic HHC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hand Held Computer, Panasonic RL-H1400, Quasar HHC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "PocketCHIP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Pocket C.H.I.P.",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Psion HC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Psion HC100, Psion HC110",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Psion Teklogix Ikon": [
@@ -184,6 +496,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Royal daVinci": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Olivetti daVinci, daVinci PDA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Ruputer": [
   {
    "source": "batch-00.txt line 165",
@@ -206,6 +526,142 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ExpertPad, Sharp ExpertPad PI-7000",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Sharp Mobilon": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Mobilon, Mobilon HC-4100, Mobilon HC-4500",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Sharp PC 3000": [
+  {
+   "source": "wiki:Category:Pocket computers",
+   "text": "Sharp PC 3000",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Sharp PC-1211": [
+  {
+   "source": "wiki:Category:Pocket computers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Sharp PC-1211",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PC-1211",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Sharp PC-1251": [
+  {
+   "source": "wiki:Category:Pocket computers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Sharp PC-1251",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PC-1251",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Sharp PC-1350": [
+  {
+   "source": "wiki:Category:Pocket computers",
+   "text": "Sharp PC 1350",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Sharp PC-1401": [
+  {
+   "source": "wiki:Category:Pocket computers",
+   "text": "Sharp PC 1401",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Sharp PC-1403": [
+  {
+   "source": "wiki:Category:Pocket computers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Sharp PC-1403",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PC-1403",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Sharp PC-1600": [
+  {
+   "source": "wiki:Category:Pocket computers",
+   "text": "Sharp PC 1600",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Sharp PC-E220": [
+  {
+   "source": "wiki:Category:Pocket computers",
+   "text": "Sharp PC E220",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Sharp PC-E500": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PC-E500, Sharp PC-E500S",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Pocket computers",
+   "text": "Sharp PC E500S",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Sharp Zaurus": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called PI-3000",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Sharp Zaurus SL-C3000": [
@@ -216,6 +672,40 @@
    "when": "2026-12-06"
   }
  ],
+ "Simputer": [
+  {
+   "source": "wiki:Category:Linux-based devices",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Open-source hardware",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Simputer",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Amida Simputer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Sony Clié": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Clie UX50, PEG-UX50",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Sony Clié PEG-NR70": [
   {
    "source": "model memory",
@@ -224,12 +714,34 @@
    "when": "2026-12-06"
   }
  ],
+ "Sony PalmTop PTC-500": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PTC-500, Sony PTC-500, Sony PalmTop",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Symbol MC70": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MC70, Motorola MC70",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Symbol PDT": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called PDT3100",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Symbol PPT 2800": [
@@ -240,6 +752,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Symbol PPT 8800": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PPT 8800, PPT8800",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Symbol SPT 1500": [
   {
    "source": "model memory",
@@ -248,11 +768,27 @@
    "when": "2026-12-06"
   }
  ],
+ "T-Mobile MDA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MDA, MDA Compact, MDA Vario",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Toshiba Dynapocket": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Toshiba Genio": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Genio e",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Toshiba e740": [
@@ -271,12 +807,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Trimble Recon": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called TDS Recon",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Unitech PA series": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "VTech Helio": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Helio",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Vulcan FlipStart": [
@@ -294,6 +846,22 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Zebra TC51": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called TC51",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "iPAQ": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called iPAQ 3600, iPAQ H3600",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ]
 }

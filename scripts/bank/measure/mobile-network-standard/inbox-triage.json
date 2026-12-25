@@ -1,0 +1,780 @@
+{
+ "0G 1G": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Fragment joining two generation labels."
+  }
+ ],
+ "0G radio telephones": [
+  {
+   "first_why": "Pre-cellular generation heading; 0G falls outside stated 1G-6G.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "List heading for pre-cellular systems; scope starts at 1G"
+  }
+ ],
+ "1xEV-DO Revision A": [
+  {
+   "of": "EV-DO",
+   "outcome": "aliased to EV-DO",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Revision of EV-DO."
+  }
+ ],
+ "3.9G/3.95G": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Combined list heading, not one answer."
+  }
+ ],
+ "3GPP family": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Grouping heading for a standards body's family."
+  }
+ ],
+ "3GPP2 family": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Grouping heading for a standards body's family."
+  }
+ ],
+ "3xRTT": [
+  {
+   "of": "CDMA2000",
+   "outcome": "aliased to CDMA2000",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Multicarrier 3x variant of CDMA2000."
+  }
+ ],
+ "4G/4.5G": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Combined list heading, not one answer."
+  }
+ ],
+ "5G NSA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Scope explicitly lists NSA 5G."
+  }
+ ],
+ "5G RedCap": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Named 3GPP reduced-capability NR technology, comparable to LTE-M."
+  }
+ ],
+ "5G eRedCap": [
+  {
+   "first_why": "Enhanced RedCap; depends on whether 5G RedCap is admitted.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "NR RedCap",
+   "outcome": "left: alias of 'NR RedCap', which is no tiered answer",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Release 18 enhanced variant of RedCap"
+  }
+ ],
+ "AMTS": [
+  {
+   "first_why": "Ambiguous acronym for a pre-cellular radiotelephone system.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Pre-cellular 0G radiotelephone system; scope starts at 1G"
+  }
+ ],
+ "ARDIS": [
+  {
+   "first_why": "Mobile data network run on DataTAC; may be a service, not standard.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "A specific US data network/service, not a standard; it ran on DataTAC"
+  }
+ ],
+ "Autotel": [
+  {
+   "first_why": "Pre-cellular mobile telephone system; scope starts at 1G.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Pre-cellular 0G radiotelephone system; scope starts at 1G"
+  }
+ ],
+ "C-V2X": [
+  {
+   "first_why": "Cellular V2X includes direct vehicle links, not just network access.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Named 3GPP cellular standard for vehicles, with network and direct modes"
+  }
+ ],
+ "CDMA2000 1X Advanced": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Named CDMA2000 evolution, comparable to LTE-Advanced."
+  }
+ ],
+ "CDMA2000 1xEV-DO Release 0": [
+  {
+   "of": "EV-DO",
+   "outcome": "aliased to EV-DO",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Initial release of EV-DO."
+  }
+ ],
+ "CDMA2000 1xEV-DO Revision A": [
+  {
+   "of": "EV-DO",
+   "outcome": "aliased to EV-DO",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Revision of EV-DO."
+  }
+ ],
+ "CSD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Circuit Switched Data, the original GSM data standard."
+  }
+ ],
+ "CT2": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Cordless telephony standard, not wide-area cellular."
+  }
+ ],
+ "DC-HSDPA": [
+  {
+   "of": "HSDPA",
+   "outcome": "aliased to HSDPA",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Dual-carrier variant of HSDPA."
+  }
+ ],
+ "DECT-2020": [
+  {
+   "first_why": "Non-cellular radio standard, though recognised within IMT-2020 5G.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Explicitly non-cellular radio standard, despite IMT-2020 recognition"
+  }
+ ],
+ "DataTAC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Motorola's wide-area mobile data network standard."
+  }
+ ],
+ "EV-DO Rev. 0": [
+  {
+   "of": "EV-DO",
+   "outcome": "aliased to EV-DO",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Revision of EV-DO."
+  }
+ ],
+ "EV-DO Rev. A": [
+  {
+   "of": "EV-DO",
+   "outcome": "aliased to EV-DO",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Revision of EV-DO."
+  }
+ ],
+ "EV-DO Rev. B": [
+  {
+   "of": "EV-DO",
+   "outcome": "aliased to EV-DO",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Revision of EV-DO."
+  }
+ ],
+ "EV-DO Revision B": [
+  {
+   "of": "EV-DO",
+   "outcome": "aliased to EV-DO",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Revision of EV-DO."
+  }
+ ],
+ "EV-DO Revision C": [
+  {
+   "of": "EV-DO",
+   "outcome": "aliased to EV-DO",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Revision of EV-DO."
+  }
+ ],
+ "FDD-LTE": [
+  {
+   "of": "LTE",
+   "outcome": "aliased to LTE",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Duplex mode of LTE."
+  }
+ ],
+ "FOMA": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "NTT Docomo's 3G service brand, not a standard."
+  }
+ ],
+ "FRMCS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "5G-based railway mobile communication standard, successor to GSM-R."
+  }
+ ],
+ "HSCSD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "High-Speed Circuit-Switched Data, a named GSM data standard."
+  }
+ ],
+ "IEEE 802.16e": [
+  {
+   "of": "WiMAX",
+   "outcome": "aliased to WiMAX",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "The IEEE specification behind Mobile WiMAX."
+  }
+ ],
+ "IEEE 802.16m": [
+  {
+   "of": "WiMAX",
+   "outcome": "aliased to WiMAX",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "WiMAX 2, a later version of mobile WiMAX."
+  }
+ ],
+ "IMS": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Core network subsystem, a network component."
+  }
+ ],
+ "IMS VoLTE": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Voice service feature, excluded by scope."
+  }
+ ],
+ "IMT-2030": [
+  {
+   "of": "6G",
+   "outcome": "aliased to 6G",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "ITU's name for 6G."
+  }
+ ],
+ "IMTS": [
+  {
+   "first_why": "Pre-cellular 0G radiotelephone standard; scope starts at 1G.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Pre-cellular 0G radiotelephone system; scope starts at 1G"
+  }
+ ],
+ "IS-2000": [
+  {
+   "of": "CDMA2000",
+   "outcome": "aliased to CDMA2000",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "TIA interim standard number for CDMA2000."
+  }
+ ],
+ "IS-54": [
+  {
+   "of": "D-AMPS",
+   "outcome": "aliased to D-AMPS",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Interim standard defining D-AMPS."
+  }
+ ],
+ "IS-856": [
+  {
+   "of": "EV-DO",
+   "outcome": "aliased to EV-DO",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "TIA interim standard number for EV-DO."
+  }
+ ],
+ "IS-95B": [
+  {
+   "of": "cdmaOne",
+   "outcome": "aliased to cdmaOne",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Revision of IS-95."
+  }
+ ],
+ "LAA": [
+  {
+   "of": "LTE",
+   "outcome": "aliased to LTE",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "LTE operation in unlicensed spectrum."
+  }
+ ],
+ "LTE Cat 0": [
+  {
+   "of": "LTE",
+   "outcome": "aliased to LTE",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "LTE device category."
+  }
+ ],
+ "LTE Cat 1": [
+  {
+   "of": "LTE",
+   "outcome": "aliased to LTE",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "LTE device category."
+  }
+ ],
+ "LTE Cat 1 bis": [
+  {
+   "of": "LTE",
+   "outcome": "aliased to LTE",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "LTE device category."
+  }
+ ],
+ "LTE Cat M1": [
+  {
+   "of": "LTE-M",
+   "outcome": "aliased to LTE-M",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Device category of LTE-M."
+  }
+ ],
+ "LTE Cat NB1": [
+  {
+   "of": "NB-IoT",
+   "outcome": "aliased to NB-IoT",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Device category of NB-IoT."
+  }
+ ],
+ "LTE Cat NB2": [
+  {
+   "of": "NB-IoT",
+   "outcome": "aliased to NB-IoT",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Device category of NB-IoT."
+  }
+ ],
+ "LTE-LAA": [
+  {
+   "of": "LTE",
+   "outcome": "aliased to LTE",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "LTE operation in unlicensed spectrum."
+  }
+ ],
+ "LTE-R": [
+  {
+   "first_why": "Railway LTE profile; separate system or just LTE is debatable.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Named LTE-based railway mobile communication standard, successor to GSM-R"
+  }
+ ],
+ "LTE-U": [
+  {
+   "of": "LTE",
+   "outcome": "aliased to LTE",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "LTE operation in unlicensed spectrum."
+  }
+ ],
+ "MCS-L1 and MCS-L2": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Two system names joined in one phrase."
+  }
+ ],
+ "MPT 1327": [
+  {
+   "first_why": "Trunked private radio standard; cellular status doubtful.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Trunked private radio signalling standard, not cellular"
+  }
+ ],
+ "MTS": [
+  {
+   "first_why": "Pre-cellular 0G telephone service; scope starts at 1G.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Pre-cellular 0G telephone service; scope starts at 1G"
+  }
+ ],
+ "Mobile WiMAX": [
+  {
+   "of": "WiMAX",
+   "outcome": "aliased to WiMAX",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Mobile variant of WiMAX."
+  }
+ ],
+ "Mobile WiMAX (IEEE 802.16e)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "not asked",
+   "when": "2026-12-25 12:09 UTC",
+   "why": ""
+  }
+ ],
+ "Mobitex": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Wide-area cellular-style mobile data network standard."
+  }
+ ],
+ "Multimedia Broadcast Multicast Service": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Broadcast service feature within cellular standards."
+  }
+ ],
+ "NMT-450": [
+  {
+   "of": "NMT",
+   "outcome": "aliased to NMT",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Frequency variant of NMT."
+  }
+ ],
+ "NMT-900": [
+  {
+   "of": "NMT",
+   "outcome": "aliased to NMT",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Frequency variant of NMT."
+  }
+ ],
+ "NR RedCap": [
+  {
+   "first_why": "Reduced-capability device tier within 5G NR; standard status debatable.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "the precision check: Duplicate of 5G RedCap: same standard under another name."
+  }
+ ],
+ "NR-U": [
+  {
+   "of": "5G NR",
+   "outcome": "aliased to 5G NR",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "5G NR in unlicensed spectrum."
+  }
+ ],
+ "NTACS": [
+  {
+   "of": "TACS",
+   "outcome": "aliased to TACS",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Narrowband variant of TACS."
+  }
+ ],
+ "RTMI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Italian analog 1G mobile system."
+  }
+ ],
+ "RTMS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Italian analog 1G cellular system, Radio Telephone Mobile System."
+  }
+ ],
+ "TD-CDMA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Named UMTS TDD air interface, distinct from TD-SCDMA."
+  }
+ ],
+ "TDMA": [
+  {
+   "first_why": "Access technique, but also common US name for D-AMPS.",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "D-AMPS",
+   "outcome": "aliased to D-AMPS",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Common US name for the IS-54/IS-136 system"
+  }
+ ],
+ "TETRA": [
+  {
+   "first_why": "Trunked professional radio standard; cellular scope is debatable.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Trunked professional radio, a non-cellular wide-area system"
+  }
+ ],
+ "TETRAPOL": [
+  {
+   "first_why": "Trunked professional radio system; cellular scope is debatable.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Trunked professional radio, a non-cellular wide-area system"
+  }
+ ],
+ "UTRA-FDD": [
+  {
+   "of": "W-CDMA",
+   "outcome": "aliased to W-CDMA",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "FDD mode of UMTS air interface, known as W-CDMA."
+  }
+ ],
+ "WiBro": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Korea's named mobile broadband standard, later aligned with Mobile WiMAX."
+  }
+ ],
+ "WiDEN": [
+  {
+   "of": "iDEN",
+   "outcome": "aliased to iDEN",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Wideband upgrade variant of iDEN."
+  }
+ ],
+ "WiMAX 2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "IEEE 802.16m, a distinct 4G IMT-Advanced standard, comparable to LTE-Advanced."
+  }
+ ],
+ "XGP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Japanese wide-area mobile broadband standard succeeding PHS."
+  }
+ ],
+ "eRedCap": [
+  {
+   "first_why": "Enhanced RedCap is a 5G NR device tier.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "NR RedCap",
+   "outcome": "left: alias of 'NR RedCap', which is no tiered answer",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Enhanced RedCap, Release 18 variant of RedCap"
+  }
+ ],
+ "iBurst": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): NR RedCap (Duplicate of 5G RedCap: same standard under another name.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:09 UTC",
+   "why": "Mobile broadband wireless standard, HC-SDMA, used in IEEE 802.20."
+  }
+ ]
+}

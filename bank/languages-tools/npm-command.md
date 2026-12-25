@@ -35,6 +35,8 @@ id: npm-command · domain: languages-tools · status: approved
 - patch (auto)
 - prune (auto)
 - rebuild (auto)
+- build (auto)
+- tag (auto)
 
 ## Memory leak
 - docs (auto)
@@ -82,6 +84,8 @@ id: npm-command · domain: languages-tools · status: approved
 - set-script (auto)
 - bin (auto)
 - hook (auto)
+- birthday (auto)
+- bundle (auto)
 
 ## Bit Flip
 - unpublish

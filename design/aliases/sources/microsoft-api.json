@@ -1,0 +1,865 @@
+{
+ "articles": {
+  "ASP.NET": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>ASP.NET</b> is a server-side web-application framework designed for web development to produce dynamic web pages. It was developed by Microsoft to allow programmers to build dynamic web sites, applications and services. The name stands for \"Active Server Pages .NET\".",
+   "missing": false,
+   "qid": "Q178817",
+   "redirects": {
+    ".ashx": [],
+    ".asp": [
+     "Redirects from file extensions"
+    ],
+    ".aspx": [
+     "Redirects from file extensions"
+    ],
+    "ASCX": [],
+    "ASHX": [],
+    "ASMX": [],
+    "ASP .Net": [],
+    "ASP master pages": [],
+    "ASP+": [],
+    "ASP.NET (programming language)": [],
+    "ASP.NET 2.0": [],
+    "ASP.NET 3.5": [],
+    "ASP.NET Framework": [],
+    "ASP.NET Identity": [],
+    "ASP.NET Web User Controls": [],
+    "ASP.NET master pages": [],
+    "ASP.NET state management": [],
+    "ASP.Net": [
+     "Redirects from other capitalisations"
+    ],
+    "ASP.net": [
+     "Redirects from other capitalisations"
+    ],
+    "ASPX": [
+     "Redirects from initialisms",
+     "Redirects from merges"
+    ],
+    "Asp dot net": [],
+    "Asp.net": [
+     "Redirects from other capitalisations"
+    ],
+    "Asp.net jobs": [],
+    "Aspx": [
+     "Redirects from file extensions"
+    ],
+    "Aspx file": [],
+    "Microsoft ASP.NET": [],
+    "Session State": [],
+    "Session state": [],
+    "Spring.NET": [],
+    "View State": [],
+    "ViewState": [],
+    "Web Forms": [],
+    "Web Forms application": []
+   },
+   "title": "ASP.NET",
+   "wikidata": []
+  },
+  "ASP.NET Core": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>ASP.NET Core</b> is an open-source modular web-application framework. It is a redesign of ASP.NET that unites the previously separate ASP.NET MVC and ASP.NET Web API into a single programming model. Despite being a new framework, built on a new web stack, it does have a high degree of concept compatibility with ASP.NET. The ASP.NET Core framework supports side-by-side versioning so that different applications being developed on a single machine can target different versions of ASP.NET Core. This was not possible with previous versions of ASP.NET. ASP.NET Core initially ran on both the Windows-only .NET Framework and the cross-platform .NET. However, support for the .NET Framework was dropped beginning with ASP.Net Core 3.0. ASP.NET Core supports programming in C#, F#, and Visual Basic.",
+   "missing": false,
+   "qid": "Q17513350",
+   "redirects": {
+    "ASP.NET vNext": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "ASP.NET Core",
+   "wikidata": [
+    "ASP.NET vNext"
+   ]
+  },
+  "ASP.NET MVC": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>ASP.NET MVC</b> is a web application framework developed by Microsoft that implements the model–view–controller (MVC) pattern. It is no longer in active development. It is open-source software, apart from the ASP.NET Web Forms component, which is proprietary.",
+   "missing": false,
+   "qid": "Q581643",
+   "redirects": {
+    "ASP.NET Core MVC": [],
+    "ASP.NET MVC Framework": [
+     "Redirects from moves"
+    ],
+    "ASP.NET Web API": [
+     "Redirects from subtopics"
+    ],
+    "Asp.net mvc": []
+   },
+   "title": "ASP.NET MVC",
+   "wikidata": [
+    "ASP.NET MVC"
+   ]
+  },
+  "COM Interop": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>COM Interop</b> is a technology included in the .NET Framework Common Language Runtime (CLR) that enables Component Object Model (COM) objects to interact with .NET objects, and <i>vice versa</i>.",
+   "missing": false,
+   "qid": "Q1045290",
+   "redirects": {
+    "COM interop": [
+     "Redirects from other capitalisations"
+    ],
+    "Com interop": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "COM Interop",
+   "wikidata": []
+  },
+  "ClickOnce": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>ClickOnce</b> is a component of Microsoft .NET Framework 2.0 and later, and supports deploying applications made with Windows Forms or Windows Presentation Foundation. It is similar to Java Web Start for the Java Platform or Zero Install for Linux.",
+   "missing": false,
+   "qid": "Q1100928",
+   "redirects": {
+    ".application": [],
+    "ClickOnce Deployment Manifest": []
+   },
+   "title": "ClickOnce",
+   "wikidata": []
+  },
+  "D3DX": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "In computing, <b>D3DX</b> (Direct3D Extension) is a high level API library which is written to supplement Microsoft's Direct3D graphics API. The D3DX library was introduced in Direct3D 7, and subsequently was improved in Direct3D 9. It provides classes for common calculations on vectors, matrices and colors, calculating look-at and projection matrices, spline interpolations, and several more complicated tasks, such as compiling or assembling shaders used for 3D graphic programming, compressed skeletal animation storage and matrix stacks. There are several functions that provide complex operations over 3D meshes like tangent-space computation, mesh simplification, precomputed radiance transfer, optimizing for vertex cache friendliness and strip reordering, and generators for 3D text meshes. 2D features include classes for drawing screen-space lines, text and sprite based particle systems. Spatial functions include various intersection routines, conversion from/to barycentric coordinates and bounding box and sphere generators.",
+   "missing": false,
+   "qid": "Q5204080",
+   "redirects": {
+    "D3dx": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "D3DX",
+   "wikidata": []
+  },
+  "DirectMusic": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>DirectMusic</b> is a deprecated component of the Microsoft DirectX API that allows music and sound effects to be composed and played and provides flexible interactive control over the way they are played. Architecturally, DirectMusic is a high-level set of objects, built on top of DirectSound, that allow the programmer to play sound and music without needing to get quite as low-level as DirectSound. DirectSound allows for the capture and playback of digital sound samples, whereas DirectMusic works with message-based musical data. Music can be synthesized either in hardware, in the Microsoft GS Wavetable SW Synth, or in a custom synthesizer.",
+   "missing": false,
+   "qid": "Q3495959",
+   "redirects": {
+    "DMusic": [],
+    "Directmusic": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "DirectMusic",
+   "wikidata": []
+  },
+  "DirectPlay": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>DirectPlay</b> is part of Microsoft's DirectX. It is a network communication library intended for computer game development, although it can be used for other purposes.",
+   "missing": false,
+   "qid": "Q1956969",
+   "redirects": {
+    "Directplay": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "DirectPlay",
+   "wikidata": []
+  },
+  "DirectX Media": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>DirectX Media</b> is a set of multimedia-related APIs for Microsoft Windows complementing DirectX.",
+   "missing": false,
+   "qid": "Q5280238",
+   "redirects": {
+    "DirectAnimation": []
+   },
+   "title": "DirectX Media",
+   "wikidata": []
+  },
+  "IFilter": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "An <b>IFilter</b> is a plugin that allows Microsoft's search engines to index various file formats (as documents, email attachments, database records, audio metadata etc.) so that they become searchable. Without an appropriate IFilter, contents of a file cannot be parsed and indexed by the search engine.",
+   "missing": false,
+   "qid": "Q1653592",
+   "redirects": {
+    "IFilters": []
+   },
+   "title": "IFilter",
+   "wikidata": []
+  },
+  "Infer.NET": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>Infer.NET</b> is a free and open source .NET software library for machine learning. It supports running Bayesian inference in graphical models and can also be used for probabilistic programming.",
+   "missing": false,
+   "qid": "Q97353882",
+   "redirects": {},
+   "title": "Infer.NET",
+   "wikidata": []
+  },
+  "Information Bridge Framework": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>Information Bridge Framework</b> is a Microsoft Office programmability framework from Microsoft targeting Microsoft Office 2003 and later versions. It can be used to extract data from Office documents or embedding functionality of Office applications in custom applications.",
+   "missing": false,
+   "qid": "Q16899139",
+   "redirects": {
+    "Information Bridge": []
+   },
+   "title": "Information Bridge Framework",
+   "wikidata": []
+  },
+  "List of .NET libraries and frameworks": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "This article lists libraries and application frameworks that can be used by languages targeting the Common Language Infrastructure (CLI). The standard libraries supplied with the runtime, including the Base Class Library, are not included.",
+   "missing": false,
+   "qid": "Q85776825",
+   "redirects": {
+    ".NET Standard": [],
+    "RecursiveExtractor": []
+   },
+   "title": "List of .NET libraries and frameworks",
+   "wikidata": [
+    ".NET Standard"
+   ]
+  },
+  "ML.NET": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>ML.NET</b> is a free software machine learning library for the C# and F# programming languages. It also supports Python models when used together with NimbusML. The preview release of ML.NET included transforms for feature engineering like n-gram creation, and learners to handle binary classification, multi-class classification, and regression tasks. Additional ML tasks like anomaly detection and recommendation systems have since been added, and other approaches like deep learning will be included in future versions.",
+   "missing": false,
+   "qid": "Q55080274",
+   "redirects": {},
+   "title": "ML.NET",
+   "wikidata": [
+    "ML dotnet",
+    "abelardo",
+    "garcia"
+   ]
+  },
+  "OLE Automation": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "In Microsoft Windows applications programming, <b>OLE Automation</b> (later renamed to simply <b>Automation</b>) is an inter-process communication mechanism created by Microsoft. It is based on a subset of Component Object Model (COM) that was intended for use by scripting languages – originally Visual Basic – but now is used by several languages on Windows. All automation objects are required to implement the IDispatch interface. It provides an infrastructure whereby applications called <i>automation controllers</i> can access and manipulate (i.e. set properties of or call methods on) shared <i>automation objects</i> that are exported by other applications. It supersedes Dynamic Data Exchange (DDE), an older mechanism for applications to control one another.  As with DDE, in OLE Automation the automation controller is the \"client\" and the application exporting the automation objects is the \"server\".",
+   "missing": false,
+   "qid": "Q2506700",
+   "redirects": {
+    "ActiveX Automation": [],
+    "ActiveX automation": [],
+    "Activex automation": [],
+    "COM Automation": [],
+    "COM automation": [],
+    "OLE automation": [
+     "Redirects from other capitalisations"
+    ],
+    "OLE automation client": [],
+    "OLE automation controller": [],
+    "OLE automation server": [],
+    "OLE client": []
+   },
+   "title": "OLE Automation",
+   "wikidata": []
+  },
+  "OLE DB": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>OLE DB</b> (<i>Object Linking and Embedding, Database</i>, sometimes written as <b>OLEDB</b> or <b>OLE-DB</b>) is an API designed by Microsoft that allows accessing data from a variety of sources in a uniform manner. The API provides a set of interfaces implemented using the Component Object Model (COM); it is otherwise unrelated to OLE. Microsoft originally intended OLE DB as a higher-level replacement for, and successor to, ODBC, extending its feature set to support a wider variety of non-relational databases, such as object databases and spreadsheets that do not necessarily implement ODBC.",
+   "missing": false,
+   "qid": "Q1193750",
+   "redirects": {
+    "OLE DB provider": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from merges"
+    ],
+    "OLE-DB": [],
+    "OLEDB": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "OLE DB",
+   "wikidata": []
+  },
+  "SignalR": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>SignalR</b> is a free and open-source software library for Microsoft ASP.NET that allows server code to send asynchronous notifications to client-side web applications. The library includes server-side and client-side JavaScript components.",
+   "missing": false,
+   "qid": "Q7512622",
+   "redirects": {
+    "ASP.NET SignalR": []
+   },
+   "title": "SignalR",
+   "wikidata": []
+  },
+  "Win32s": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>Win32s</b> is a 32-bit application runtime environment for the Microsoft Windows 3.1 and 3.11 operating systems.  It allowed some 32-bit applications to run on the 16-bit operating system using call thunks. A beta version of Win32s was available in October 1992. Version 1.10 was released in July 1993 simultaneously with Windows NT 3.1. The final Win32s version 1.30c was released in February 1996.",
+   "missing": false,
+   "qid": "Q1133567",
+   "redirects": {},
+   "title": "Win32s",
+   "wikidata": []
+  },
+  "WinG": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>WinG</b> (pronounced <i>Win Gee</i>) is an application programming interface release in 1994 that was designed to provide faster graphics performance on Windows 3.x operating systems. It was initially positioned as a way to help game developers more easily port MS-DOS games to Windows. WinG was quickly discontinued in favor of DirectX.",
+   "missing": false,
+   "qid": "Q916583",
+   "redirects": {
+    "WinG32": [
+     "Redirects from long names"
+    ],
+    "Wing.dll": [
+     "Redirects from filenames"
+    ],
+    "Wing32.dll": [
+     "Redirects from filenames"
+    ]
+   },
+   "title": "WinG",
+   "wikidata": []
+  },
+  "Windows Workflow Foundation": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>Windows Workflow Foundation</b> (<b>WF</b>) is a Microsoft technology that provides an API, an in-process workflow engine, and a rehostable designer to implement long-running processes as workflows within .NET applications. The latest version of WF was released as part of the .NET Framework version 4.5 and is referred to as (WF45).",
+   "missing": false,
+   "qid": "Q1154450",
+   "redirects": {
+    "WF4": [],
+    "Windows Overflow Foundation": [],
+    "Workflow Foundation": []
+   },
+   "title": "Windows Workflow Foundation",
+   "wikidata": []
+  }
+ },
+ "names": {
+  ".application": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "ClickOnce"
+  },
+  "ASCX": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "ASP.NET"
+  },
+  "ASHX": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "ASP.NET"
+  },
+  "ASMX": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "ASP.NET"
+  },
+  "ASP master pages": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "ASP.NET"
+  },
+  "ASP+": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "ASP.NET"
+  },
+  "ASP.NET Core MVC": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "ASP.NET MVC"
+  },
+  "ASP.NET Identity": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "ASP.NET"
+  },
+  "ASP.NET Razor Pages": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ASP.NET SignalR": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "SignalR"
+  },
+  "ASP.NET Web User Controls": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "ASP.NET"
+  },
+  "ASP.NET master pages": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "ASP.NET"
+  },
+  "ASP.NET state management": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "ASP.NET"
+  },
+  "ASP.NET vNext": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "ASP.NET Core"
+  },
+  "ASPX": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects from initialisms",
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "ASP.NET"
+  },
+  "Accelerated Massive Parallelism": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Active Directory Service Interfaces": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Active Directory"
+  },
+  "ActiveX Automation": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "OLE Automation"
+  },
+  "ActiveX Data Objects Multidimensional": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ActiveX Scripting": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Active Scripting"
+  },
+  "Agents Library": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Asp dot net": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "ASP.NET"
+  },
+  "Asp.net jobs": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "ASP.NET"
+  },
+  "Aspx file": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "ASP.NET"
+  },
+  "Automation": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": "Automation"
+  },
+  "BDA": {
+   "disambiguation": true,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": "BDA"
+  },
+  "COM Automation": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "OLE Automation"
+  },
+  "ClickOnce Deployment Manifest": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "ClickOnce"
+  },
+  "ConcRT": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Cryptography Next Generation": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Microsoft CryptoAPI"
+  },
+  "DMusic": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "DirectMusic"
+  },
+  "Direct Machine Learning": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Direct Super Resolution": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Direct3D Extension Library": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "DirectAnimation": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "DirectX Media"
+  },
+  "Indirect Display Driver Class Extension": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ML dotnet": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "MS Agent": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Microsoft Agent"
+  },
+  "Message Queuing": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Message queue"
+  },
+  "Microsoft Message Queuing": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": "Microsoft Message Queuing"
+  },
+  "OLE DB provider": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects from merges"
+   ],
+   "redirect": true,
+   "to": "OLE DB"
+  },
+  "OLE automation client": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "OLE Automation"
+  },
+  "OLE automation controller": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "OLE Automation"
+  },
+  "OLE automation server": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "OLE Automation"
+  },
+  "OLE client": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "OLE Automation"
+  },
+  "PPL": {
+   "disambiguation": true,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": "PPL"
+  },
+  "Parallel LINQ": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Parallel Extensions"
+  },
+  "Port Class": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RIA Services": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RNW": {
+   "disambiguation": true,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": "RNW"
+  },
+  "React Native Windows": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SMO": {
+   "disambiguation": true,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": "SMO"
+  },
+  "SQL Common Language Runtime": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "SQL Server CLR": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Session state": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "ASP.NET"
+  },
+  "VBX": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "VSTO": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Visual Studio Tools for Office"
+  },
+  "ViewState": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "ASP.NET"
+  },
+  "WF4": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Workflow Foundation"
+  },
+  "WIL": {
+   "disambiguation": true,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Wil (disambiguation)"
+  },
+  "WOSA": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": "WOSA"
+  },
+  "WRL": {
+   "disambiguation": true,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": "WRL"
+  },
+  "Web Forms application": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "ASP.NET"
+  },
+  "WinML": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Windows 2D Graphics": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Windows HTTP Services": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Windows Internet API": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Windows Overflow Foundation": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Workflow Foundation"
+  },
+  "Workflow Foundation": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Windows Workflow Foundation"
+  },
+  "Yet Another Reverse Proxy": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "abelardo": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": "Abelardo"
+  },
+  "garcia": {
+   "disambiguation": true,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects from titles without diacritics"
+   ],
+   "redirect": true,
+   "to": "García"
+  }
+ }
+}

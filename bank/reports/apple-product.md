@@ -315,3 +315,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (2): iPod Photo -> iPod, iPod U2 Special Edition -> iPod.
 - Rejected to design/inbox-rejected/apple-product.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 07:38 UTC (Sonnet; its 1 unsure to Opus, which answered 1; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (38): AirPods 4, AirPods Pro 2, AirPods Pro 3, Apple Extended Keyboard II, Apple Graphics Tablet, Apple II High-Speed SCSI Card, Apple II Memory Expansion Card, Apple II Mouse Card, Apple Language Card, Apple Paladin, Apple Pencil (USB-C), Apple Personal Modem, Apple Security Research Device, Apple Watch Series 10, Apple Watch Series 11, Apple Watch Ultra 3, Apple Design Keyboard, AppleVision 1710AV, Color StyleWriter 2400, Apple DuoDisk, Apple Extended 80-Column Text Card, Apple GeoPort Telecom Adapter, Apple ImageWriter LQ, Apple LaserWriter IINT, Apple LaserWriter Select 360, Lightning to 3.5 mm Headphone Jack Adapter, MagSafe Battery Pack, Magic Keyboard for iPad Pro, MessagePad 2000, MessagePad 2100, Smart Battery Case, Smart Cover, Smart Folio, Super Serial Card, USB-C Digital AV Multiport Adapter, W.A.L.T., iPad Camera Connection Kit, iPhone Leather Wallet.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/apple-product.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

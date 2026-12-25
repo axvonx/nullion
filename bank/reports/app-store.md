@@ -186,3 +186,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/app-store.md: 0.
 - Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 07:37 UTC (Sonnet; its 7 unsure to Opus, which answered 7; precision check 9/10; flagged (rejected): App Lab (Memory only; a distribution channel within the Meta Quest (Horizon) Store, not a separate storefront.))
+
+- Accepted into their suggested tiers as (auto), no source names them (61): Pokki, Xiaomi GetApps, Games for Windows Marketplace, 2Game, 360 Mobile Assistant, Accrescent, Anzhi Market, AppImageHub, Baidu Mobile Assistant, BuildStore, CNR, Connect IQ Store, DLGamer, DLsite, DMM Games, Deepin App Store, Fitbit App Gallery, GameBillet, Get It Now, HaikuDepot, HiMarket, Homebrew App Store, Homebrew Browser, Icy, JioStore, KaiStore, MangaGamer, Meizu App Store, MobiHand, Motorola Shop4Apps, Nokia Download!, Nuuvem, ONE Store, Onside, Open Shop Channel, Opera TV Store, Ouya Store, Pebble appstore, Pico Store, Pling, PocketGear, Reflexive Arcade, Roku Channel Store, Sega Channel, SideQuest, Sileo, Skich, STOVE, Universal-Updater, V CAST Apps, VIDAA Store, Verizon Get It Now, Viveport, Voidu, WeGame, WildTangent Games, WinGameStore, Xbox Live Indie Games, ZOOM Platform, Zepp Store, elementary AppCenter.
+- Folded into an existing answer as an alias (4): Bundle Stars -> Fanatical, Google TV apps store -> Google Play, Windows Mixed Reality store -> Microsoft Store, Xiaomi App Store -> Xiaomi GetApps.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/app-store.md: 6.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

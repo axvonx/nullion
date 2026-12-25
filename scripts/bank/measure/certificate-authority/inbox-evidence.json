@@ -7,6 +7,42 @@
    "when": "2026-12-06"
   }
  ],
+ "ANCE (Agence Nationale de Certification Electronique)": [
+  {
+   "source": "https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
+   "text": "Agence Nationale de Certification Electronique",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "ANSSI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DCSSI, Government of France, IGC/A",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AOL": [
+  {
+   "source": "url:https://ccadb.my.salesforce-sites.com/mozilla/RemovedCACertificateReport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:AOL",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called America Online, America Online Root Certification Authority",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Actalis": [
   {
    "source": "model memory",
@@ -21,6 +57,82 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "AffirmTrust": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Asseco Data Systems S.A. (Certum)": [
+  {
+   "source": "https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
+   "text": "Asseco Data Systems S.A",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Atos": [
+  {
+   "source": "github:certifi/python-certifi certifi/cacert.pem",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:nss-dev/nss lib/ckfw/builtins/certdata.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://raw.githubusercontent.com/certifi/python-certifi/2015.04.28/certifi/cacert.pem",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Atos TrustedRoot",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
+   "text": "Atos",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "BJCA": [
+  {
+   "source": "url:https://ccadb.my.salesforce-sites.com/mozilla/IncludedCACertificateReport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Beijing CA, Beijing Certificate Authority",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "BJCA (Beijing Certificate Authority Co.)": [
+  {
+   "source": "https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
+   "text": "BEIJING CERTIFICATE AUTHORITY Co",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "Baltimore CyberTrust": [
@@ -39,6 +151,40 @@
    "when": "2026-12-06"
   }
  ],
+ "CFCA": [
+  {
+   "source": "github:certifi/python-certifi certifi/cacert.pem",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://ccadb.my.salesforce-sites.com/mozilla/IncludedCACertificateReport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called China Financial Certification Authority",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CFCA (China Financial Certification Authority)": [
+  {
+   "source": "https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
+   "text": "China Financial Certification Authority",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "CNNIC": [
   {
    "source": "model memory",
@@ -53,6 +199,66 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Certainly": [
+  {
+   "source": "github:nss-dev/nss lib/ckfw/builtins/certdata.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://ccadb.my.salesforce-sites.com/mozilla/IncludedCACertificateReport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Certainly LLC, Fastly, Fastly Certainly",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Certicámara": [
+  {
+   "source": "url:https://ccadb.my.salesforce-sites.com/mozilla/RemovedCACertificateReport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Certicamara",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Certigna": [
+  {
+   "source": "github:nss-dev/nss lib/ckfw/builtins/certdata.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://ccadb.my.salesforce-sites.com/mozilla/IncludedCACertificateReport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Dhimyotis, Tessi",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Certinomis": [
@@ -71,12 +277,88 @@
    "when": "2026-12-06"
   }
  ],
+ "Certplus": [
+  {
+   "source": "url:https://ccadb.my.salesforce-sites.com/mozilla/RemovedCACertificateReport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Chunghwa Telecom": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ComSign": [
+  {
+   "source": "url:https://ccadb.my.salesforce-sites.com/mozilla/RemovedCACertificateReport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://raw.githubusercontent.com/certifi/python-certifi/2015.04.28/certifi/cacert.pem",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ComSign CA, ComSign Israel",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Consorci AOC": [
+  {
+   "source": "url:https://ccadb.my.salesforce-sites.com/mozilla/RemovedCACertificateReport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Agència Catalana de Certificació, CATCert, EC-ACC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Cybertrust Japan": [
+  {
+   "source": "github:certifi/python-certifi certifi/cacert.pem",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://ccadb.my.salesforce-sites.com/mozilla/IncludedCACertificateReport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called JCSI, SecureSign",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Cybertrust Japan / JCSI": [
+  {
+   "source": "https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
+   "text": "Cybertrust Japan / JCSI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "D-Trust": [
@@ -87,12 +369,80 @@
    "when": "2026-12-06"
   }
  ],
+ "Deutsche Telekom Security": [
+  {
+   "source": "https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
+   "text": "Deutsche Telekom Security GmbH",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "Digital Signature Trust": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Disig": [
+  {
+   "source": "github:certifi/python-certifi certifi/cacert.pem",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:nss-dev/nss lib/ckfw/builtins/certdata.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://ccadb.my.salesforce-sites.com/mozilla/IncludedCACertificateReport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CA Disig, Disig a.s.",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
+   "text": "Disig",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "E-Güven": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called E-Guven, EBG Elektronik Bilgi Güvenliği",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Entrust": [
+  {
+   "source": "github:nss-dev/nss lib/ckfw/builtins/certdata.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "FNMT-RCM": [
@@ -103,12 +453,122 @@
    "when": "2026-12-06"
   }
  ],
+ "Firmaprofesional": [
+  {
+   "source": "github:certifi/python-certifi certifi/cacert.pem",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:nss-dev/nss lib/ckfw/builtins/certdata.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://ccadb.my.salesforce-sites.com/mozilla/IncludedCACertificateReport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Autoridad de Certificacion Firmaprofesional",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "GDCA": [
+  {
+   "source": "github:certifi/python-certifi certifi/cacert.pem",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://ccadb.my.salesforce-sites.com/mozilla/IncludedCACertificateReport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Global Digital Cybersecurity Authority, Guang Dong Certificate Authority, TrustAUTH",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "GLOBALTRUST": [
+  {
+   "source": "url:https://ccadb.my.salesforce-sites.com/mozilla/RemovedCACertificateReport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called e-commerce monitoring, e-commerce monitoring GmbH",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "GTE CyberTrust": [
+  {
+   "source": "url:https://raw.githubusercontent.com/certifi/python-certifi/2015.04.28/certifi/cacert.pem",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called GTE, GTE CyberTrust Global Root",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "GlobalSign": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Alpha SSL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Government of Hong Kong": [
+  {
+   "source": "https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
+   "text": "Government of Hong Kong",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "Government of Taiwan GRCA": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Government of Turkey": [
+  {
+   "source": "https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
+   "text": "Government of Turkey",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "HARICA": [
@@ -135,12 +595,66 @@
    "when": "2026-12-06"
   }
  ],
+ "Izenpe": [
+  {
+   "source": "github:certifi/python-certifi certifi/cacert.pem",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://ccadb.my.salesforce-sites.com/mozilla/IncludedCACertificateReport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Izenpe S.A.",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Kamu SM": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Krajowa Izba Rozliczeniowa": [
+  {
+   "source": "github:certifi/python-certifi certifi/cacert.pem",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://ccadb.my.salesforce-sites.com/mozilla/IncludedCACertificateReport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called KIR, Szafir",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Krajowa Izba Rozliczeniowa S.A. (KIR)": [
+  {
+   "source": "https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
+   "text": "Krajowa Izba Rozliczeniowa S.A",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "Microsec": [
@@ -159,12 +673,90 @@
    "when": "2026-12-06"
   }
  ],
+ "NAVER Cloud Trust Services": [
+  {
+   "source": "url:https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://ccadb.my.salesforce-sites.com/mozilla/IncludedCACertificateReport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called NAVER, NAVER Business Platform, NAVER Cloud",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
+   "text": "NAVER Cloud Trust Services",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "NetLock": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "OISTE": [
+  {
+   "source": "url:https://ccadb.my.salesforce-sites.com/mozilla/IncludedCACertificateReport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OISTE Foundation, OISTE WISeKey, WISeKey",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
+   "text": "OISTE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "github:nss-dev/nss lib/ckfw/builtins/certdata.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called OISTE, WISeKey",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "PROCERT": [
+  {
+   "source": "url:https://raw.githubusercontent.com/certifi/python-certifi/2015.04.28/certifi/cacert.pem",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PSCProcert",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "QuoVadis": [
@@ -183,6 +775,46 @@
    "when": "2026-12-06"
   }
  ],
+ "SECOM Trust Systems": [
+  {
+   "source": "github:certifi/python-certifi certifi/cacert.pem",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://ccadb.my.salesforce-sites.com/mozilla/IncludedCACertificateReport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SECOM, SECOM Trust, Security Communication",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SHECA": [
+  {
+   "source": "url:https://ccadb.my.salesforce-sites.com/mozilla/IncludedCACertificateReport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Shanghai Electronic Certification Authority, UCA, UniTrust",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "SSL.com": [
   {
    "source": "model memory",
@@ -197,6 +829,26 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Essential SSL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Instant SSL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ShECA (Shanghai Electronic Certification Authority)": [
+  {
+   "source": "https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
+   "text": "Shanghai Electronic Certification Authority Co",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "SwissSign": [
@@ -205,6 +857,86 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Swisscom": [
+  {
+   "source": "url:https://ccadb.my.salesforce-sites.com/mozilla/RemovedCACertificateReport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://raw.githubusercontent.com/certifi/python-certifi/2015.04.28/certifi/cacert.pem",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Swisscom",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Swisscom Root CA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "TC TrustCenter": [
+  {
+   "source": "url:https://ccadb.my.salesforce-sites.com/mozilla/RemovedCACertificateReport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://raw.githubusercontent.com/certifi/python-certifi/2015.04.28/certifi/cacert.pem",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TC TrustCenter GmbH, TrustCenter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "TWCA": [
+  {
+   "source": "github:certifi/python-certifi certifi/cacert.pem",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://ccadb.my.salesforce-sites.com/mozilla/IncludedCACertificateReport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called TAIWAN-CA Inc., Taiwan-CA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "TWCA (Taiwan-CA Inc.)": [
+  {
+   "source": "https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
+   "text": "Taiwan-CA Inc",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "Telekom Security": [
@@ -223,6 +955,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Telia Company": [
+  {
+   "source": "https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
+   "text": "Telia Company",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "TrustAsia": [
   {
    "source": "model memory",
@@ -237,6 +977,20 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "TunTrust": [
+  {
+   "source": "url:https://ccadb.my.salesforce-sites.com/mozilla/IncludedCACertificateReport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ANCE, Agence Nationale de Certification Electronique, Government of Tunisia",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "TurkTrust": [
@@ -255,6 +1009,40 @@
    "when": "2026-12-06"
   }
  ],
+ "ValiCert": [
+  {
+   "source": "url:https://raw.githubusercontent.com/certifi/python-certifi/2015.04.28/certifi/cacert.pem",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ValiCert Inc.",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "XRamp": [
+  {
+   "source": "url:https://ccadb.my.salesforce-sites.com/mozilla/RemovedCACertificateReport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://raw.githubusercontent.com/certifi/python-certifi/2015.04.28/certifi/cacert.pem",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called XRamp Security, XRamp Security Services",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "ZeroSSL": [
   {
    "source": "model memory",
@@ -263,12 +1051,72 @@
    "when": "2026-12-06"
   }
  ],
+ "beTRUSTed": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Betrusted",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "certSIGN": [
+  {
+   "source": "github:certifi/python-certifi certifi/cacert.pem",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://ccadb.my.salesforce-sites.com/mozilla/IncludedCACertificateReport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called certSIGN Romania",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
+   "text": "certSIGN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "e-Tugra": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "iTrusChina": [
+  {
+   "source": "github:certifi/python-certifi certifi/cacert.pem",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://ccadb.my.salesforce-sites.com/mozilla/IncludedCACertificateReport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called vTrus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ]
 }

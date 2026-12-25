@@ -280,3 +280,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Robotron KC 85/4 -> KC 85.
 - Rejected to design/inbox-rejected/soviet-computer.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 12:26 UTC (Sonnet; its 12 unsure to Opus, which answered 11; precision check 9/10; flagged (rejected): Yerevan (The ES EVM page hit and the city article do not show a computer of this name; likely a production site, and I am unsure any such model exists.))
+
+- Accepted into their suggested tiers as (auto), no source names them (82): Lviv PS-01, 5E26, AC1, AKAT-1, Aircomp-16, Argon-16, BIC A5105, Baltic, CIFA-1, CIP-03, Cellatron SER 2, Consul 2717, Coral 4011, D4a, DACICC-1, DVK-3, EMG 830, EPOS, EPOS 1, EPOS 2, ES-1020, ES-1022, ES-1033, ES-1045, ES-1055, ES-1066, ES-1840, ES-1841, Elektronika 100, Elektronika 79, Elektronika 85, Elektronika D3-28, Elektronika MS 1502, Elektronika SS BIS, Elwro, Felix C-256, HC-91, Homelab, Independent I-100, Irisha, Krista, Kvorum, Leningrad, Lviv PK-01, M-40, MECIPT-1, MERA 400, MESz-1, Moskva, Neiron I9.66, Odra 1204, Okean-240, Oprema, PMI-80, PP 01, PRAE, Profi, Proper-16, Robotron 300, Robotron A 7150, SAPO, SM-1800, SM-3, TPA-1140, TPA-i, UMC-1, Videoton R-10, ZAM-41, ZRA 1, aMIC, Argon, CUM-1, Hrazdan, Iskra, KVM-1, Microsha, PS-3000, Radon, SVS, Sneg, UM, Vesna.
+- Folded into an existing answer as an alias (5): Elektronika BK -> Electronika BK, Promina -> Promin, Ryad -> ES EVM, Baltika -> Baltic, Lviv PC-01 -> Lviv PK-01.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/soviet-computer.md: 5.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -332,3 +332,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/hacker-group.md: 0.
 - Left for you in the Inbox: 12 (12 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 11:45 UTC (Sonnet; its 6 unsure to Opus, which answered 5; precision check 9/10; flagged (rejected): Knights of Shadow (No source line, only model memory; not confident this group exists.))
+
+- Accepted into their suggested tiers as (auto), no source names them (37): Helith, Jabaroot, Jewish Internet Defense Force, Team Jorge, GnosticPlayers, Urpage, 29A, 8Base, 8lgm, ADM, Agrius, Ashiyane Digital Security Team, BianLian, BlackTech, Cyber Army of Russia Reborn, FIN11, FIN8, Gallmaker, Hacking for Girlies, Hunters International, Inner Circle, Konni, Medusa, Moonstone Sleet, Moses Staff, NuKE, Phalcon/Skism, PoizonBox, RansomHub, Silence, Silver Lords, Star Blizzard, TeamTNT, Tortoiseshell, TraderTraitor, Winter Vivern, XakNet.
+- Folded into an existing answer as an alias (3): GOLD SOUTHFIELD -> REvil, Legion of Hackers -> Legion of Doom, People's Cyber Army -> Cyber Army of Russia Reborn.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/hacker-group.md: 6.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

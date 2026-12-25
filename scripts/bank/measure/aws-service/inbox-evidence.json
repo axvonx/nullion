@@ -1,4 +1,96 @@
 {
+ "AWS App Monetization": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS App Monetization",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS App Studio": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS App Studio",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS App2Container": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS App2Container",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS Assurance": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS Assurance",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS Billing and Cost Management": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS Billing and Cost Management",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS Blockchain Templates": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS Blockchain Templates",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS Chatbot": [
+  {
+   "source": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/management-governance.html",
+   "text": "Amazon Q Developer in chat applications",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "Amazon Q Developer in chat applications",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS Client VPN": [
+  {
+   "source": "url:https://docs.aws.amazon.com/whitepapers/latest/aws-overview/networking-services.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Client VPN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AWS Cloud Control API": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS Cloud Control API",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS Cloud WAN": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Cloud WAN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "AWS CloudEndure": [
   {
    "source": "model memory",
@@ -13,6 +105,102 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "AWS Console Mobile Application": [
+  {
+   "source": "url:https://docs.aws.amazon.com/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://docs.aws.amazon.com/whitepapers/latest/aws-overview/management-governance.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called AWS Console Mobile App, AWS Console app",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/management-governance.html",
+   "text": "AWS Console Mobile Application",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS Console Mobile Application",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS Continuum": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS Continuum",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS Data Transfer Terminal": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS Data Transfer Terminal",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS Deep Learning AMIs": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS Deep Learning AMIs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/machine-learning.html",
+   "text": "AWS Deep Learning AMIs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS Deep Learning Containers": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS Deep Learning Containers",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/machine-learning.html",
+   "text": "AWS Deep Learning Containers",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS DeepComposer": [
+  {
+   "source": "url:https://docs.aws.amazon.com/whitepapers/latest/aws-overview/machine-learning.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DeepComposer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/machine-learning.html",
+   "text": "AWS DeepComposer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "AWS DeepLens": [
@@ -31,6 +219,246 @@
    "when": "2026-12-06"
   }
  ],
+ "AWS DevOps Agent": [
+  {
+   "source": "url:https://aws.amazon.com/ai/services/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://docs.aws.amazon.com/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DevOps Agent",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS DevOps Agent",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS Elemental Conductor": [
+  {
+   "source": "url:https://aws.amazon.com/elemental-appliances-software/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Elemental Conductor, Elemental Conductor File, Elemental Conductor Live",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AWS Elemental Delta": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Elemental Delta",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AWS Elemental Inference": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS Elemental Inference",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS Elemental Link": [
+  {
+   "source": "url:https://aws.amazon.com/elemental-appliances-software/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Elemental Link",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AWS Elemental Live": [
+  {
+   "source": "url:https://aws.amazon.com/elemental-appliances-software/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Elemental Live",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AWS Elemental Server": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Elemental Server",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AWS Greenlight": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS Greenlight",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS Health": [
+  {
+   "source": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/management-governance.html",
+   "text": "AWS Health",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS Health",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "url:https://aws.amazon.com/about-aws/global-infrastructure/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://aws.amazon.com/products/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called AWS Health Dashboard, Personal Health Dashboard",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AWS HealthScribe": [
+  {
+   "source": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/machine-learning.html",
+   "text": "AWS HealthScribe",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS IQ": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AWS Incident Detection and Response": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS Incident Detection and Response",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS Infrastructure Composer": [
+  {
+   "source": "url:https://docs.aws.amazon.com/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://docs.aws.amazon.com/whitepapers/latest/aws-overview/developer-tools.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://docs.aws.amazon.com/whitepapers/latest/aws-overview/management-governance.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AWS Application Composer, Application Composer, Infrastructure Composer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/management-governance.html",
+   "text": "AWS Infrastructure Composer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS Infrastructure Composer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Application Composer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AWS Interconnect": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS Interconnect",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS IoT 1-Click": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called IoT 1-Click, IoT One Click",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AWS IoT Device Defender": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS IoT Device Defender",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS IoT Device Management": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS IoT Device Management",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS IoT ExpressLink": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS IoT ExpressLink",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "AWS IoT Wireless": [
   {
    "source": "batch-01.txt line 178",
@@ -38,6 +466,234 @@
    "under": "aws/aws-cdk/packages/aws-cdk-lib (dir names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS IoT Wireless",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS Local Zones": [
+  {
+   "source": "url:https://aws.amazon.com/about-aws/global-infrastructure/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://docs.aws.amazon.com/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://docs.aws.amazon.com/whitepapers/latest/aws-overview/compute-services.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Local Zones",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/networking-services.html",
+   "text": "AWS Local Zones",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/compute-services.html",
+   "text": "AWS Local Zones",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS Local Zones",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS MCP Server": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS MCP Server",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS Managed Services": [
+  {
+   "source": "url:https://docs.aws.amazon.com/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called AMS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS Managed Services",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS Management Console": [
+  {
+   "source": "url:https://aws.amazon.com/about-aws/global-infrastructure/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://aws.amazon.com/products/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://docs.aws.amazon.com/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://docs.aws.amazon.com/whitepapers/latest/aws-overview/management-governance.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called AWS Console, Management Console",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS Management Console",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS Marketplace": [
+  {
+   "source": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/management-governance.html",
+   "text": "AWS Marketplace",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS Marketplace",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/machine-learning.html",
+   "text": "AWS Marketplace",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS Microservice Extractor for .NET": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS Microservice Extractor for .NET",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS Mobile Hub": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Mobile Hub",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AWS Network Security Manager": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS Network Security Manager",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS OpsWorks Stacks": [
+  {
+   "source": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/management-governance.html",
+   "text": "OpsWorks Stacks",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS OpsWorks for Chef Automate": [
+  {
+   "source": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/management-governance.html",
+   "text": "OpsWorks for Chef Automate",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS OpsWorks for Puppet Enterprise": [
+  {
+   "source": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/management-governance.html",
+   "text": "OpsWorks for Puppet Enterprise",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS Payments Manager": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS Payments Manager",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS Pricing Calculator": [
+  {
+   "source": "url:https://docs.aws.amazon.com/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Pricing Calculator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS Pricing Calculator",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS Private 5G": [
+  {
+   "source": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/networking-services.html",
+   "text": "AWS Private 5G",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS Private Certificate Authority": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS Private Certificate Authority",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "AWS PrivateLink": [
@@ -46,6 +702,32 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "url:https://docs.aws.amazon.com/whitepapers/latest/aws-overview/networking-services.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PrivateLink",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/networking-services.html",
+   "text": "AWS PrivateLink",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS RTB Fabric": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS RTB Fabric",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "AWS Resource Explorer": [
@@ -53,6 +735,98 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "AWS Resource Groups": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS Resource Groups",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS Schema Conversion Tool": [
+  {
+   "source": "url:https://docs.aws.amazon.com/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AWS SCT, Schema Conversion Tool",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS Schema Conversion Tool",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS Security Agent": [
+  {
+   "source": "url:https://aws.amazon.com/ai/services/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://docs.aws.amazon.com/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Security Agent",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS Security Agent",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS Security Incident Response": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS Security Incident Response",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS Service Quotas": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "Service Quotas",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS Site-to-Site VPN": [
+  {
+   "source": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/networking-services.html",
+   "text": "Site-to-Site VPN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS Snow Family": [
+  {
+   "source": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/networking-services.html",
+   "text": "AWS Snow Family",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/compute-services.html",
+   "text": "AWS Snow Family",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "AWS Snowcone": [
@@ -63,12 +837,132 @@
    "when": "2026-12-06"
   }
  ],
+ "AWS Support": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS Support",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS Telco Network Builder": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS Telco Network Builder",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS Thinkbox Deadline": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Thinkbox Deadline",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AWS Transform": [
+  {
+   "source": "url:https://aws.amazon.com/ai/services/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://aws.amazon.com/products/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://docs.aws.amazon.com/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Amazon Q Developer transform",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS Transform",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "AWS Transit Gateway": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "url:https://docs.aws.amazon.com/whitepapers/latest/aws-overview/networking-services.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TGW, Transit Gateway",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/networking-services.html",
+   "text": "AWS Transit Gateway",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS User Notifications": [
+  {
+   "source": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/management-governance.html",
+   "text": "AWS User Notifications",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS User Notifications",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AWS Verified Access": [
+  {
+   "source": "url:https://aws.amazon.com/compliance/hipaa-eligible-services-reference/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://docs.aws.amazon.com/whitepapers/latest/aws-overview/networking-services.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Verified Access",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/networking-services.html",
+   "text": "AWS Verified Access",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS Verified Access",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "AWS Wavelength": [
@@ -79,12 +973,72 @@
    "when": "2026-12-06"
   }
  ],
+ "AWS re:Post Private": [
+  {
+   "source": "url:https://docs.aws.amazon.com/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called re:Post Private",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS re:Post Private",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Alexa Top Sites": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AWS Alexa Top Sites",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Alexa Web Information Service": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AWIS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Alexa for Business": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Amazon Application Recovery Controller": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "Amazon Application Recovery Controller",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Amazon Augmented AI": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "Amazon A2I",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Amazon Chime SDK": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "Amazon Chime SDK",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "Amazon CodeWhisperer": [
@@ -95,7 +1049,304 @@
    "when": "2026-12-06"
   }
  ],
- "Amazon EMR Serverless": [
+ "Amazon Connect Decisions": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "Amazon Connect Decisions",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Amazon Connect Health": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "Amazon Connect Health",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Amazon Connect Talent": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "Amazon Connect Talent",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Amazon DCV": [
+  {
+   "source": "url:https://docs.aws.amazon.com/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DCV, NICE DCV",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "Amazon DCV",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Amazon Data Lifecycle Manager": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "Amazon Data Lifecycle Manager",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Amazon DevPay": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DevPay",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Amazon EC2 Image Builder": [
+  {
+   "source": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/compute-services.html",
+   "text": "Amazon EC2 Image Builder",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Amazon EKS Anywhere": [
+  {
+   "source": "url:https://docs.aws.amazon.com/whitepapers/latest/aws-overview/compute-services.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called EKS Anywhere, EKS-A",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/compute-services.html",
+   "text": "Amazon EKS Anywhere",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Amazon Elastic Inference": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Amazon Elastic VMware Service": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "Amazon Elastic VMware Service",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Amazon Flexible Payments Service": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Amazon FPS, Flexible Payments Service",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Amazon Fulfillment Web Service": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Amazon FWS, Fulfillment Web Service",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Amazon GameLift Streams": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "Amazon GameLift Streams",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Amazon Honeycode": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Amazon Linux": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "Amazon Linux",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Amazon Managed Service for Apache Flink": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "Amazon Managed Service for Apache Flink",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Amazon Mobile Analytics": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Mobile Analytics",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Amazon Monitron": [
+  {
+   "source": "url:https://docs.aws.amazon.com/whitepapers/latest/aws-overview/machine-learning.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Monitron",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "Amazon Monitron",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/machine-learning.html",
+   "text": "Amazon Monitron",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Amazon Nova": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "Amazon Nova",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Amazon PartyRock": [
+  {
+   "source": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/machine-learning.html",
+   "text": "Amazon PartyRock",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Amazon Q": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Amazon Route 53 Application Recovery Controller": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Amazon SageMaker Studio Lab": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SageMaker Studio Lab, Studio Lab",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Amazon Simple Workflow Service": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "Amazon Simple Workflow Service",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Amazon Sumerian": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Amazon WorkSpaces Core": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "Amazon WorkSpaces Core",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Amazon WorkSpaces Secure Browser": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "Amazon WorkSpaces Secure Browser",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "AppStream": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "Amazon WorkSpaces Applications",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Application Migration Service": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS Transform MGN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Claude Platform on AWS": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "Claude Platform on AWS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Connect": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "Amazon Connect Customer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "EBS": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "Amazon Elastic Block Store",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "EMR": [
   {
    "source": "batch-00.txt line 172",
    "text": "emrserverless",
@@ -111,23 +1362,53 @@
    "when": "2026-12-06"
   }
  ],
- "Amazon Elastic Inference": [
+ "GameLift": [
   {
-   "source": "model memory",
-   "under": "memory.json (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "source": "https://docs.aws.amazon.com/",
+   "text": "Amazon GameLift Servers",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
- "Amazon Honeycode": [
+ "Kiro": [
+  {
+   "source": "url:https://aws.amazon.com/ai/services/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://aws.amazon.com/products/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://docs.aws.amazon.com/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
   {
    "source": "model memory",
-   "under": "memory.json (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "under": "named by claude-opus-5-6-r1; also called AWS Kiro, Amazon Kiro",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "Kiro",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/machine-learning.html",
+   "text": "Kiro",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
- "Amazon OpenSearch Serverless": [
+ "OpenSearch Service": [
   {
    "source": "batch-00.txt line 310",
    "text": "opensearchserverless",
@@ -143,15 +1424,51 @@
    "when": "2026-12-06"
   }
  ],
- "Amazon Q": [
+ "Oracle Database@AWS": [
   {
-   "source": "model memory",
-   "under": "memory.json (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "source": "https://docs.aws.amazon.com/",
+   "text": "Oracle Database@AWS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
- "Amazon Redshift Serverless": [
+ "PartyRock": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Amazon PartyRock, PartyRock Amazon Bedrock Playground",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "QuickSight": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Amazon Quick, Quick Suite",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Red Hat OpenShift Service on AWS": [
+  {
+   "source": "url:https://docs.aws.amazon.com/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ROSA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "Red Hat OpenShift Service on AWS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Redshift": [
   {
    "source": "batch-00.txt line 350",
    "text": "redshiftserverless",
@@ -167,51 +1484,52 @@
    "when": "2026-12-06"
   }
  ],
- "Amazon Route 53 Application Recovery Controller": [
+ "SageMaker": [
   {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "source": "https://docs.aws.amazon.com/",
+   "text": "Amazon SageMaker AI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/machine-learning.html",
+   "text": "Amazon SageMaker AI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
- "Amazon Sumerian": [
+ "Snowball": [
   {
    "source": "model memory",
-   "under": "memory.json (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Application Insights": [
-  {
-   "source": "batch-00.txt line 31",
-   "text": "applicationinsights",
-   "under": "aws/aws-sdk-go-v2/service (dir names)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "under": "named by claude-opus-5-6-r1; also called Snowball Edge",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   },
   {
-   "source": "batch-00.txt line 945",
-   "text": "application-insights",
-   "under": "boto/botocore/botocore/data (dir names)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS Snowball Edge",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
- "Application Signals": [
+ "VMware Cloud on AWS": [
   {
-   "source": "batch-00.txt line 32",
-   "text": "applicationsignals",
-   "under": "aws/aws-sdk-go-v2/service (dir names)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "source": "url:https://docs.aws.amazon.com/whitepapers/latest/aws-overview/compute-services.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   },
   {
-   "source": "batch-00.txt line 946",
-   "text": "application-signals",
-   "under": "boto/botocore/botocore/data (dir names)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called VMC on AWS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/compute-services.html",
+   "text": "VMware Cloud on AWS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ]
 }

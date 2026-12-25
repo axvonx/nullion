@@ -1,0 +1,372 @@
+{
+ ".NET Aspire": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:08 UTC",
+   "why": ".NET family stack for building distributed applications."
+  }
+ ],
+ "ADOMD.NET": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:08 UTC",
+   "why": ".NET data provider API for Analysis Services."
+  }
+ ],
+ "ADSI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:08 UTC",
+   "why": "Active Directory Service Interfaces, a COM-based API."
+  }
+ ],
+ "Active Scripting": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:08 UTC",
+   "why": "Microsoft's COM-based scripting host technology."
+  }
+ ],
+ "Asynchronous Agents Library": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:08 UTC",
+   "why": "Named Microsoft C++ concurrency library."
+  }
+ ],
+ "BITS": [
+  {
+   "of": "Background Intelligent Transfer Service",
+   "outcome": "aliased to Background Intelligent Transfer Service",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 12:08 UTC",
+   "why": "Abbreviation of line 6."
+  }
+ ],
+ "Background Intelligent Transfer Service": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:08 UTC",
+   "why": "Windows file transfer component with a developer API."
+  }
+ ],
+ "Broadcast Driver Architecture": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:08 UTC",
+   "why": "Windows driver and programming framework for digital TV."
+  }
+ ],
+ "C++ AMP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:08 UTC",
+   "why": "Microsoft library for GPU programming in C++."
+  }
+ ],
+ "CNG (Cryptography API: Next Generation)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-25 12:08 UTC",
+   "why": ""
+  }
+ ],
+ "Concurrency Runtime": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:08 UTC",
+   "why": "Microsoft C++ concurrency framework."
+  }
+ ],
+ "Cryptography API: Next Generation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:08 UTC",
+   "why": "Windows cryptography API, distinct successor to CryptoAPI."
+  }
+ ],
+ "DirectSR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:08 UTC",
+   "why": "DirectX super resolution API."
+  }
+ ],
+ "DirectX Tool Kit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:08 UTC",
+   "why": "Named Microsoft helper library for DirectX development."
+  }
+ ],
+ "GameInput": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:08 UTC",
+   "why": "Microsoft input API for games."
+  }
+ ],
+ "IddCx": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:08 UTC",
+   "why": "Driver framework class extension for indirect displays."
+  }
+ ],
+ "Kernel Streaming": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:08 UTC",
+   "why": "Windows kernel-mode multimedia streaming framework."
+  }
+ ],
+ "MSMQ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:08 UTC",
+   "why": "Microsoft message queuing technology that applications program against."
+  }
+ ],
+ "Microsoft Agent": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:08 UTC",
+   "why": "Programmable technology for animated on-screen characters."
+  }
+ ],
+ "PLINQ": [
+  {
+   "first_why": "Could count as a LINQ variant or a separate technology.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:08 UTC",
+   "why": "Parallel LINQ is a distinct named .NET parallel query engine, part of Parallel Extensions."
+  }
+ ],
+ "Parallel Patterns Library": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:08 UTC",
+   "why": "Microsoft C++ parallel programming library."
+  }
+ ],
+ "PortCls": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:08 UTC",
+   "why": "Windows audio port class driver framework."
+  }
+ ],
+ "Razor Pages": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:08 UTC",
+   "why": "Named ASP.NET Core web programming framework."
+  }
+ ],
+ "React Native for Windows": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:08 UTC",
+   "why": "Microsoft framework for building Windows apps with React Native."
+  }
+ ],
+ "SQL Server Management Objects": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:08 UTC",
+   "why": ".NET object library for managing SQL Server."
+  }
+ ],
+ "Semantic Kernel": [
+  {
+   "first_why": "AI SDK; unclear fit with Windows-platform focus.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:08 UTC",
+   "why": "Real Microsoft framework with .NET library; an SDK developers build against, not a cloud service."
+  }
+ ],
+ "Video for Windows": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:08 UTC",
+   "why": "Legacy Windows multimedia framework."
+  }
+ ],
+ "Visual Basic Extension": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:08 UTC",
+   "why": "Legacy Visual Basic component technology."
+  }
+ ],
+ "Visual Studio Tools for Office": [
+  {
+   "first_why": "Straddles developer tooling and programming framework.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:08 UTC",
+   "why": "VSTO is a .NET framework and runtime for Office add-ins, despite the tool-like name."
+  }
+ ],
+ "WCF RIA Services": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:08 UTC",
+   "why": "Named Microsoft framework for Silverlight n-tier applications."
+  }
+ ],
+ "Win2D": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:08 UTC",
+   "why": "Windows Runtime 2D graphics API from Microsoft."
+  }
+ ],
+ "WinHTTP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:08 UTC",
+   "why": "Windows HTTP client API."
+  }
+ ],
+ "WinINet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:08 UTC",
+   "why": "Windows internet protocols API."
+  }
+ ],
+ "WinUSB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:08 UTC",
+   "why": "Windows generic USB driver and API."
+  }
+ ],
+ "Windows Implementation Libraries": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:08 UTC",
+   "why": "Microsoft C++ library for Windows programming."
+  }
+ ],
+ "Windows ML": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:08 UTC",
+   "why": "Windows machine learning inference API."
+  }
+ ],
+ "Windows Open Services Architecture": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:08 UTC",
+   "why": "Microsoft's named architecture of Windows service APIs."
+  }
+ ],
+ "Windows Runtime C++ Template Library": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:08 UTC",
+   "why": "C++ template library for Windows Runtime and COM."
+  }
+ ],
+ "X3DAudio": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:08 UTC",
+   "why": "DirectX spatial audio library API."
+  }
+ ],
+ "YARP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:08 UTC",
+   "why": "Microsoft .NET reverse proxy library."
+  }
+ ]
+}

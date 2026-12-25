@@ -1,0 +1,487 @@
+{
+ "ANCE (Agence Nationale de Certification Electronique)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-25 07:44 UTC",
+   "why": ""
+  }
+ ],
+ "ANSSI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "French government IGC/A root was in Mozilla."
+  }
+ ],
+ "AOL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "America Online roots were formerly in Mozilla."
+  }
+ ],
+ "AffirmTrust": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Public CA with Mozilla-included roots."
+  }
+ ],
+ "AlphaSSL": [
+  {
+   "of": "GlobalSign",
+   "outcome": "aliased to GlobalSign",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "GlobalSign's retail certificate brand."
+  }
+ ],
+ "Asseco Data Systems S.A. (Certum)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-25 07:44 UTC",
+   "why": ""
+  }
+ ],
+ "Atos": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Atos TrustedRoot is in CCADB."
+  }
+ ],
+ "BJCA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Beijing CA has publicly trusted roots."
+  }
+ ],
+ "BJCA (Beijing Certificate Authority Co.)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-25 07:44 UTC",
+   "why": ""
+  }
+ ],
+ "CFCA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "China Financial Certification Authority, included root."
+  }
+ ],
+ "CFCA (China Financial Certification Authority)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-25 07:44 UTC",
+   "why": ""
+  }
+ ],
+ "Certainly": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Fastly's public CA with its own roots."
+  }
+ ],
+ "Certicámara": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Colombian CA formerly in Mozilla's root list."
+  }
+ ],
+ "Certigna": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "French public CA with included roots."
+  }
+ ],
+ "Certplus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "French CA whose roots were in Mozilla."
+  }
+ ],
+ "ComSign": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Israeli CA formerly in Mozilla."
+  }
+ ],
+ "Consorci AOC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Catalan CA; EC-ACC root was Mozilla-included."
+  }
+ ],
+ "Cybertrust Japan": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Japanese public CA with included roots."
+  }
+ ],
+ "Cybertrust Japan / JCSI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Japanese public CA listed in Mozilla's CA report."
+  }
+ ],
+ "Deutsche Telekom Security": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Public CA operating T-TeleSec and Telekom Security trusted roots."
+  }
+ ],
+ "Disig": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Slovak public CA in CCADB."
+  }
+ ],
+ "E-Güven": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Turkish CA formerly in Mozilla."
+  }
+ ],
+ "Entrust.net": [
+  {
+   "of": "Entrust",
+   "outcome": "aliased to Entrust",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Former name of Entrust's CA."
+  }
+ ],
+ "EssentialSSL": [
+  {
+   "of": "Sectigo",
+   "outcome": "aliased to Sectigo",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Comodo/Sectigo retail certificate brand."
+  }
+ ],
+ "Firmaprofesional": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Spanish public CA with included roots."
+  }
+ ],
+ "GDCA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Guangdong CA with included roots."
+  }
+ ],
+ "GLOBALTRUST": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Austrian CA whose root was Mozilla-included."
+  }
+ ],
+ "GTE CyberTrust": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Early public CA with formerly trusted roots."
+  }
+ ],
+ "Government of Hong Kong": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Hongkong Post roots are listed under Government of Hong Kong."
+  }
+ ],
+ "Government of Turkey": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Kamu SM government CA roots are listed under Government of Turkey."
+  }
+ ],
+ "India CCA": [
+  {
+   "first_why": "India's root CA was Microsoft-trusted; Mozilla inclusion doubtful.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Real government CA; root was Microsoft-trusted, restricted after 2014 NIC misissuance; never Mozilla-included."
+  }
+ ],
+ "InstantSSL": [
+  {
+   "of": "Sectigo",
+   "outcome": "aliased to Sectigo",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Comodo/Sectigo retail certificate brand."
+  }
+ ],
+ "Izenpe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Basque public CA with included roots."
+  }
+ ],
+ "Krajowa Izba Rozliczeniowa": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Polish CA (Szafir) with included roots."
+  }
+ ],
+ "Krajowa Izba Rozliczeniowa S.A. (KIR)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Polish public CA (Szafir roots) in Mozilla's included list."
+  }
+ ],
+ "NAVER Cloud Trust Services": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Korean public CA in CCADB."
+  }
+ ],
+ "OISTE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Swiss foundation owning included roots."
+  }
+ ],
+ "OISTE WISeKey": [
+  {
+   "of": "OISTE",
+   "outcome": "aliased to OISTE",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Same CA, with operator name appended."
+  }
+ ],
+ "PROCERT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Venezuelan CA, formerly trusted then removed."
+  }
+ ],
+ "SECOM Trust Systems": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Japanese public CA with included roots."
+  }
+ ],
+ "SHECA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Shanghai CA with included roots."
+  }
+ ],
+ "ShECA (Shanghai Electronic Certification Authority)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-25 07:44 UTC",
+   "why": ""
+  }
+ ],
+ "Swisscom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Swisscom roots were formerly Mozilla-included."
+  }
+ ],
+ "TC TrustCenter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "German CA, formerly trusted."
+  }
+ ],
+ "TWCA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Taiwan-CA has included roots."
+  }
+ ],
+ "TWCA (Taiwan-CA Inc.)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-25 07:44 UTC",
+   "why": ""
+  }
+ ],
+ "Telia Company": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Telia operates its own publicly trusted root certificates."
+  }
+ ],
+ "TunTrust": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Tunisian national CA with included root."
+  }
+ ],
+ "ValiCert": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Former public CA with trusted roots."
+  }
+ ],
+ "XRamp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Former public CA with Mozilla-included root."
+  }
+ ],
+ "beTRUSTed": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Former CA brand with trusted roots."
+  }
+ ],
+ "certSIGN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Romanian public CA in CCADB."
+  }
+ ],
+ "iTrusChina": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:44 UTC",
+   "why": "Chinese public CA (vTrus roots) in Mozilla's included list."
+  }
+ ]
+}

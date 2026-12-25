@@ -1,4 +1,84 @@
 {
+ "CPUMon": [
+  {
+   "source": "url:https://web.archive.org/web/2003/http://www.sysinternals.com/ntw2k/utilities.shtml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CPU Mon",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Chkdskx": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Chkdsk X",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DLLView": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DLL View",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "FAT32 for Windows NT 4.0": [
+  {
+   "source": "url:https://web.archive.org/web/2003/http://www.sysinternals.com/ntw2k/utilities.shtml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called FAT32 for NT, FAT32 for Windows NT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Filemon": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called NT Filemon",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Formatx": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Format X",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Fundelete": [
+  {
+   "source": "url:http://web.archive.org/web/2003/http://www.sysinternals.com/ntw2k/utilities.shtml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://web.archive.org/web/2003/http://www.sysinternals.com/ntw2k/utilities.shtml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called File Undelete, Undelete for NT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "ListEnt": [
   {
    "source": "batch-00.txt line 34",
@@ -16,6 +96,112 @@
    "when": "2026-12-06"
   }
  ],
+ "NTCrash": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called NT Crash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called NT Crash 2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NTFS for Windows 98": [
+  {
+   "source": "url:https://web.archive.org/web/2003/http://www.sysinternals.com/ntw2k/utilities.shtml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://web.archive.org/web/2003/http://www.sysinternals.com/win9x/98utilities.shtml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called NTFS for Win98, NTFS98",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called NTFS Win",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "NTFSDOS": [
+  {
+   "source": "url:http://web.archive.org/web/2003/http://www.sysinternals.com/ntw2k/utilities.shtml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Sysinternals",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://web.archive.org/web/2003/http://www.sysinternals.com/ntw2k/utilities.shtml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://web.archive.org/web/2003/http://www.sysinternals.com/win9x/98utilities.shtml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:NTFSDOS",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called NTFS DOS, NTFS for DOS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Netstatp": [
+  {
+   "source": "url:https://web.archive.org/web/2003/http://www.sysinternals.com/ntw2k/utilities.shtml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Netstat P",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "PMon": [
+  {
+   "source": "url:https://web.archive.org/web/2003/http://www.sysinternals.com/ntw2k/utilities.shtml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called NTPMon, P Mon",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "PageDefrag": [
   {
    "source": "model memory",
@@ -24,12 +210,72 @@
    "when": "2026-12-06"
   }
  ],
+ "Process Explorer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Handle Ex, Handle Explorer, NTHandleEx",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "PsGetSid": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Get SID",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "PsLogList": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Elog Dump",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "PsUptime": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Ps Uptime",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "TDIMon": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Tokenmon": [
+  {
+   "source": "url:https://web.archive.org/web/2003/http://www.sysinternals.com/ntw2k/utilities.shtml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Token Mon, Token Monitor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "VxDMon": [
+  {
+   "source": "url:https://web.archive.org/web/2003/http://www.sysinternals.com/win9x/98utilities.shtml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called VxD Mon, VxD Monitor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ]
 }

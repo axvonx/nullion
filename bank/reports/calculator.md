@@ -321,3 +321,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/calculator.md: 0.
 - Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 07:43 UTC (Sonnet; its 3 unsure to Opus, which answered 2; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (55): Dalton Adding Machine, Triumphator, Kummer calculator, ANITA Mk VII, Aristo Studio, Bowmar Brain, Busicom LE-120A, Canon Canola 130, Canon F-789SGA, Canon MP11DX, Casio HR-100RC, Casio HS-8, Casio SL-300, Casio fx-CG100, Casio fx-CG50, Citizen SR-270, Elektronika B3-18, Elektronika MK-54, Elektronika MK-85, Elka 22, Felix arithmometer, Friden EC-130, Friden STW-10, MADAS, Olivetti Summa Prima 20, Sanyo ICC-82D, Sharp EL-1801V, Sharp EL-501, Sharp EL-738, Sharp EL-8, Sharp EL-805, Sharp EL-W516, Sinclair Oxford, Sony SOBAX ICC-500, SwissMicros DM15L, SwissMicros DM16L, SwissMicros DM32, SwissMicros DM41X, SwissMicros DM42, TI-108, TI-15 Explorer, TI-1795, TI-2500 Datamath, Toshiba BC-1411, WP 34S, Dataman, TI-1030, TI 1031, TI-12 Math Explorer, TI-32 Math Explorer Plus, TI-34, TI-35, TI-36, TI 54, TI-7 MathMate.
+- Folded into an existing answer as an alias (3): Casio fx-991CW -> Casio fx-991, Bowmar 901B -> Bowmar Brain, TI-34 MultiView -> TI-34.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/calculator.md: 1.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

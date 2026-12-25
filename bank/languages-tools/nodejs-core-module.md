@@ -47,6 +47,9 @@ id: nodejs-core-module · domain: languages-tools · status: approved
 
 ## Race condition
 - vm | node:vm (auto)
+- _linklist (auto)
+- freelist (auto)
+- quic | node:quic (auto)
 
 ## Heisenbug
 - tty | node:tty (auto)
@@ -70,11 +73,10 @@ id: nodejs-core-module · domain: languages-tools · status: approved
 - _stream_transform (auto)
 - _stream_passthrough (auto)
 - _stream_wrap (auto)
+- _tls_common (auto)
+- _tls_wrap (auto)
+- smalloc (auto)
 
 ## Bit Flip
 - test | node:test | test/reporters
   note: Added in Node.js 18 as the first core module that loads only with the node: prefix, because plain require('test') already belonged to an npm package.
-
-## Inbox
-- _tls_common (suggested: heisenbug)
-- _tls_wrap (suggested: heisenbug)

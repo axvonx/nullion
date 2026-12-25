@@ -1,0 +1,479 @@
+{
+ "ARTag": [
+  {
+   "first_why": "Fiducial marker encoding IDs; scope unclear on fiducials.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Real 2D marker scheme encoding digital IDs in a module grid"
+  }
+ ],
+ "ARToolKit marker": [
+  {
+   "first_why": "AR fiducial marker; arguably not a code symbology.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Tracking library's marker, traditionally matched as an arbitrary image, not a symbology"
+  }
+ ],
+ "AprilTag": [
+  {
+   "first_why": "Fiducial tag system encoding IDs; owner should rule on fiducials.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Real 2D tag scheme encoding IDs in modules with error correction"
+  }
+ ],
+ "ArUco": [
+  {
+   "first_why": "Fiducial marker dictionary; owner should rule on fiducials.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Widely used square binary marker scheme encoding IDs in modules"
+  }
+ ],
+ "ArrayTag": [
+  {
+   "first_why": "Fiducial-style 2D tag; scope unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Named 2D matrix code of hexagonal symbols"
+  }
+ ],
+ "BeeTagg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Named 2D mobile tagging code."
+  }
+ ],
+ "Bokode": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "MIT optical data tag, listed among barcodes."
+  }
+ ],
+ "Bull's-eye barcode": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Woodland-Silver circular barcode, historical symbology."
+  }
+ ],
+ "Bull's-eye code": [
+  {
+   "of": "Bull's-eye barcode",
+   "outcome": "aliased to Bull's-eye barcode",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "alias",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Same circular barcode under another name."
+  }
+ ],
+ "CCTag": [
+  {
+   "first_why": "Concentric-circle fiducial marker; scope unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "the precision check: Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology."
+  }
+ ],
+ "COOP 2 of 5": [
+  {
+   "first_why": "2 of 5 variant; parent and separate status unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Real named 2 of 5 symbology supported by barcode software"
+  }
+ ],
+ "CP Code": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Named 2D matrix code from CP Tron."
+  }
+ ],
+ "ChArUco": [
+  {
+   "first_why": "Chessboard-ArUco calibration board, not clearly a symbology.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Calibration board combining a chessboard with ArUco markers, not a code itself"
+  }
+ ],
+ "Chameleon Code": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Japanese colour 2D code."
+  }
+ ],
+ "Chinese 2 of 5": [
+  {
+   "first_why": "2 of 5 variant; parent and separate status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Real 2 of 5 symbology, supported by commercial scanners"
+  }
+ ],
+ "ColorCode": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "ColorZip's colour 2D code."
+  }
+ ],
+ "Compact Matrix Code": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Named 2D matrix code, CM Code."
+  }
+ ],
+ "CrontoSign": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Colour-dot visual cryptogram code used in banking."
+  }
+ ],
+ "DAFT code": [
+  {
+   "first_why": "Generic four-state bar notation rather than a distinct symbology.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Notation for four-state bars (descender, ascender, full, tracker), not a symbology"
+  }
+ ],
+ "DataStrip Code": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Datastrip 2D code, historical symbology."
+  }
+ ],
+ "Delta Distance A": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "IBM linear symbology."
+  }
+ ],
+ "EZcode": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Scanbuy's 2D mobile code."
+  }
+ ],
+ "Flattermarken": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Print collation mark code supported by barcode encoders."
+  }
+ ],
+ "FrameQR": [
+  {
+   "of": "QR Code",
+   "outcome": "aliased to QR Code",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "alias",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Denso Wave QR variant with a frame area."
+  }
+ ],
+ "HCC2D": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "High-capacity colour 2D code from research."
+  }
+ ],
+ "HIBC": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Healthcare data standard carried on other symbologies."
+  }
+ ],
+ "Intacta Code": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Intacta.Code, a real 2D code for printing digital data."
+  }
+ ],
+ "Korean 3 of 5": [
+  {
+   "first_why": "Obscure postal code; status as separate symbology unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Real Korean postal symbology supported by commercial scanners"
+  }
+ ],
+ "NEC 2 of 5": [
+  {
+   "first_why": "2 of 5 variant; parent and separate status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Real named 2 of 5 symbology supported by commercial scanners"
+  }
+ ],
+ "Nixdorf Code": [
+  {
+   "first_why": "Cannot confirm as a distinct symbology.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Cannot confirm a symbology by this name; no source given"
+  }
+ ],
+ "Optar": [
+  {
+   "first_why": "Paper archiving codec; symbology status debatable.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "the precision check: Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology."
+  }
+ ],
+ "PM-code": [
+  {
+   "first_why": "Paper Memory code; details not confidently known.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Real Japanese colour-layered 2D code, Paper Memory code"
+  }
+ ],
+ "PaperByte": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Byte magazine's printed software barcode format."
+  }
+ ],
+ "Philips Dot Code": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Philips Dot Code, a named 2D dot symbology."
+  }
+ ],
+ "PosiCode": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Linear symbology by Intermec."
+  }
+ ],
+ "RUNE-Tag": [
+  {
+   "first_why": "Dot-ring fiducial marker; scope unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Named marker scheme encoding IDs in rings of dots"
+  }
+ ],
+ "SQRC": [
+  {
+   "of": "QR Code",
+   "outcome": "aliased to QR Code",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "alias",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Secure QR Code variant from Denso Wave."
+  }
+ ],
+ "STag": [
+  {
+   "first_why": "Fiducial marker system; scope unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Named square marker scheme encoding IDs in a dot pattern"
+  }
+ ],
+ "Snowflake Code": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Named 2D matrix code, Snowflake Code."
+  }
+ ],
+ "TopoTag": [
+  {
+   "first_why": "Fiducial marker system; scope unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Named marker scheme encoding IDs through topological structure"
+  }
+ ],
+ "Trioptic Code 39": [
+  {
+   "of": "Code 39",
+   "outcome": "aliased to Code 39",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "alias",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Code 39 variant used on magnetic tape cartridge labels."
+  }
+ ],
+ "VOICEYE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Korean 2D code storing text for voice output to visually impaired readers."
+  }
+ ],
+ "iQR Code": [
+  {
+   "of": "QR Code",
+   "outcome": "aliased to QR Code",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "alias",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Denso Wave's QR-family variant with square and rectangular forms."
+  }
+ ],
+ "mCode": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "accept",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "NextCode's 2D matrix symbology designed for camera phones."
+  }
+ ],
+ "reacTIVision fiducial": [
+  {
+   "first_why": "Computer-vision tracking marker; unclear whether it counts as a barcode symbology.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "reject",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "the precision check: Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology."
+  }
+ ],
+ "tQR": [
+  {
+   "of": "QR Code",
+   "outcome": "aliased to QR Code",
+   "run": "precision check 7/10, second sample 10/10; flagged (rejected): CCTag (Memory only: a concentric-circle fiducial marker for vision tracking, not a barcode symbology.); reacTIVision fiducial (Memory only: tracking markers for the reacTIVision tangible-interface framework, not a barcode symbology.); Optar (Memory only: Twibright's paper-archiving codec software, not a recognised barcode symbology.)",
+   "verdict": "alias",
+   "when": "2026-12-25 07:42 UTC",
+   "why": "Denso Wave's QR Code derivative."
+  }
+ ]
+}

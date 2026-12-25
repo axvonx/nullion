@@ -279,3 +279,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/gui-toolkit.md: 0.
 - Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 11:43 UTC (Sonnet; its 5 unsure to Opus, which answered 5; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (39): MyGUI, VCL, Turbo Vision, Gio, AWTK, CLX, CustomTkinter, Dear PyGui, DlangUI, Elements, Embedded Wizard, Eto.Forms, Flet, Floem, Freya, GPUI, GUIX, GUIslice, GWEN, MSEgui, Mac Catalyst, Makepad, McCLIM, MiniGUI, Monomer, Morphic, Nana, NiGui, Presentation Manager, PySimpleGUI, RISC OS Toolbox, Relm4, StarView, Toga, Turbo Badger, Xwt, fpGUI, microui, µGFX.
+- Folded into an existing answer as an alias (3): Xamarin.Mac -> AppKit, gotk3 -> GTK, Visual Component Library -> VCL.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/gui-toolkit.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

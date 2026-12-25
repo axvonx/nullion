@@ -1,10 +1,118 @@
 {
+ "7TV": [
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&category=games-entertainment&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&category=social-communication&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Seven TV",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AIPRM": [
+  {
+   "source": "url:https://chromewebstore.google.com/category/extensions/productivity/tools",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called AIPRM for ChatGPT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AllPeers": [
+  {
+   "source": "wiki:Category:Free Firefox legacy extensions",
+   "text": "AllPeers",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Angular DevTools": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Augury",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Apollo Client Devtools": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Apollo DevTools",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Augmented Steam": [
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&category=games-entertainment&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Enhanced Steam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Auto Tab Discard": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Avast SafePrice": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SafePrice",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Awesome Screenshot": [
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&category=photos-music-videos&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Awesome Screenshot & Screen Recorder",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "BTRoblox": [
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&category=games-entertainment&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BTR, Better Roblox",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "BeeLine Reader": [
@@ -38,12 +146,90 @@
    "when": "2026-12-06"
   }
  ],
+ "ChatGPT for Google": [
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&q=chatgpt&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ChatGPTBox for Google",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ChatZilla": [
+  {
+   "source": "wiki:Category:Free Firefox legacy extensions",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:ChatZilla",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Chat Zilla",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Free Firefox legacy extensions",
+   "text": "ChatZilla",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Classic Theme Restorer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CTR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "ClearURLs": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "CoScripter": [
+  {
+   "source": "wiki:Category:Free Firefox legacy extensions",
+   "text": "CoScripter",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Coinbase Wallet": [
+  {
+   "source": "github:rainbow-me/rainbowkit packages/rainbowkit/src/wallets/walletConnectors",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Coinbase Wallet extension",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Compose AI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Cookie AutoDelete": [
@@ -77,6 +263,44 @@
    "when": "2026-12-06"
   }
  ],
+ "Coupert": [
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&category=shopping&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DeArrow": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DeepL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called DeepL Translate",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Download Statusbar": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Download Status Bar",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "EditThisCookie": [
   {
    "source": "model memory",
@@ -93,12 +317,124 @@
    "when": "2026-12-06"
   }
  ],
+ "Fakespot": [
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&category=shopping&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Fasterfox": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Faster Fox",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "FireShot": [
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&category=photos-music-videos&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Fire Shot",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Firesheep": [
+  {
+   "source": "wiki:Category:Free Firefox legacy extensions",
+   "text": "Firesheep",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "FlashGot": [
+  {
+   "source": "url:https://web.archive.org/web/2012/https://addons.mozilla.org/en-US/firefox/extensions/?sort=users",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Free Firefox legacy extensions",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:FlashGot",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Flash Got",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Free Firefox legacy extensions",
+   "text": "FlashGot",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "FoxyProxy": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "FrankerFaceZ": [
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&category=games-entertainment&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&category=social-communication&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called FFZ",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "GoFullPage": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Full Page Screen Capture, Go Full Page",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Google Browser Sync": [
+  {
+   "source": "wiki:Category:Free Firefox legacy extensions",
+   "text": "Google Browser Sync",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "Google Sidewiki": [
@@ -117,6 +453,74 @@
    "when": "2026-12-06"
   }
  ],
+ "Google Translate": [
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&category=language-support&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&q=translate&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://chromewebstore.google.com/category/extensions/productivity/education",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Google Translate",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Google Translate extension",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "HARPA AI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called HARPA, Harpa",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ImTranslator": [
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&category=language-support&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&q=translate&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Image Downloader": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Imagus": [
   {
    "source": "model memory",
@@ -125,12 +529,102 @@
    "when": "2026-12-06"
   }
  ],
+ "Immersive Translate": [
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&category=language-support&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&q=translate&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "InvisibleHand": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Invisible Hand",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "JSON Formatter": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "JSONView": [
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&category=web-development&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called JSON View",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Karma": [
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&category=shopping&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://chromewebstore.google.com/category/extensions/lifestyle/shopping",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Karma Shopping, Shoptagr",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "KeePassXC-Browser": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Keepa": [
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&category=shopping&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://chromewebstore.google.com/category/extensions/lifestyle/shopping",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Keepa - Amazon Price Tracker, Keepa Amazon Price Tracker",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Keeper": [
@@ -142,12 +636,148 @@
    "when": "2026-12-06"
   }
  ],
+ "Keplr": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Keplr Wallet",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "LibX": [
+  {
+   "source": "wiki:Category:Free Firefox legacy extensions",
+   "text": "LibX",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Lightshot": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Loom": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Loom for Chrome",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Mate Translate": [
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&category=language-support&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&q=translate&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Mate",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "MaxAI": [
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&q=chatgpt&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MaxAI.me, UseChatGPT.AI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Mercury Reader": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Merlin": [
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&q=chatgpt&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://chromewebstore.google.com/category/extensions/productivity/tools",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Merlin AI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "MetaMask": [
+  {
+   "source": "wiki:MetaMask",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Meta Mask",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ModHeader": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Mod Header",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Monica": [
+  {
+   "source": "url:https://chromewebstore.google.com/category/extensions/productivity/tools",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://chromewebstore.google.com/search/ai%20assistant?itemType=EXTENSIONS",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Monica AI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Morning Coffee": [
+  {
+   "source": "wiki:Category:Free Firefox legacy extensions",
+   "text": "Morning Coffee",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "Mozilla Archive Format": [
@@ -159,6 +789,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Nimbus Screenshot": [
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&category=photos-music-videos&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Nimbus, Nimbus Capture, Nimbus Screenshot & Screen Video Recorder",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "NordPass": [
   {
    "source": "batch-00.txt line 919",
@@ -166,6 +810,20 @@
    "under": "Wikipedia Category:Password managers (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "OKX Wallet": [
+  {
+   "source": "github:rainbow-me/rainbowkit packages/rainbowkit/src/wallets/walletConnectors",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OKX",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Octotree": [
@@ -176,6 +834,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Old Reddit Redirect": [
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&category=social-communication&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "OneTab": [
   {
    "source": "model memory",
@@ -184,12 +856,78 @@
    "when": "2026-12-06"
   }
  ],
+ "Operator": [
+  {
+   "source": "wiki:Category:Free Firefox legacy extensions",
+   "text": "Operator",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Phantom": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Phantom Wallet",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "QuillBot": [
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&q=chatgpt&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Quill Bot",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Rabby": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Rabby Wallet",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Rakuten": [
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&category=shopping&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Ebates, Rakuten Cash Back Button",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "React Developer Tools": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Reddit Enhancement Suite": [
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&category=social-communication&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called RES",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Redux DevTools": [
@@ -208,12 +946,54 @@
    "when": "2026-12-06"
   }
  ],
+ "RetailMeNot": [
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&category=shopping&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:RetailMeNot",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RetailMeNot Deal Finder",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Return YouTube Dislike": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Rikaikun": [
+  {
+   "source": "url:https://chromewebstore.google.com/category/extensions/productivity/education",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called 10ten Japanese Reader, Rikaichamp",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "RoPro": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "RoboForm": [
@@ -225,12 +1005,98 @@
    "when": "2026-12-06"
   }
  ],
+ "ScrapBook": [
+  {
+   "source": "wiki:Category:Free Firefox legacy extensions",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Scrap Book",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Free Firefox legacy extensions",
+   "text": "ScrapBook",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Screencastify": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Session Buddy": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Sider": [
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&q=chatgpt&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Sider AI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Simple Translate": [
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&category=language-support&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&q=translate&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SingleFile": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Single File",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Social Fixer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Social Fixer for Facebook",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Solflare": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Solflare Wallet",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "SponsorBlock": [
@@ -247,6 +1113,22 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Stop Tony Meow": [
+  {
+   "source": "wiki:Category:Free Firefox legacy extensions",
+   "text": "Stop Tony Meow",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "StumbleUpon Toolbar": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called StumbleUpon",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Stylebot": [
@@ -273,6 +1155,54 @@
    "when": "2026-12-06"
   }
  ],
+ "Tactiq": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Teleparty": [
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&category=games-entertainment&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&category=social-communication&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://chromewebstore.google.com/category/extensions/lifestyle/entertainment",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Netflix Party",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "The Camelizer": [
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&category=shopping&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CamelCamelCamel, Camelizer, camelcamelcamel",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "The Great Suspender": [
   {
    "source": "model memory",
@@ -281,12 +1211,64 @@
    "when": "2026-12-06"
   }
  ],
+ "Toucan": [
+  {
+   "source": "url:https://chromewebstore.google.com/category/extensions/productivity/education",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Tree Style Tab": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "TronLink": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Tron Link",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Ubiquity": [
+  {
+   "source": "wiki:Category:Free Firefox legacy extensions",
+   "text": "Ubiquity",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Unhook": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Unhook YouTube",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Video Speed Controller": [
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&category=photos-music-videos&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Vimperator": [
@@ -303,6 +1285,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Volume Master": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Vue.js devtools": [
@@ -329,6 +1319,40 @@
    "when": "2026-12-06"
   }
  ],
+ "WebChatGPT": [
+  {
+   "source": "github:humanloop/awesome-chatgpt README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&q=chatgpt&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Web ChatGPT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "WhatFont": [
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&category=web-development&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called What Font",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Yahoo Axis": [
   {
    "source": "batch-00.txt line 89",
@@ -350,6 +1374,60 @@
    "under": "Wikipedia Category:Internet Explorer add-ons (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "wiki:Category:Free Firefox legacy extensions",
+   "text": "Yahoo Axis",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Yomitan": [
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&category=language-support&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Yomitan",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Zhongwen": [
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&category=language-support&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://addons.mozilla.org/api/v5/addons/search/?app=firefox&type=extension&q=translate&sort=users&page_size=50",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Zhongwen Chinese-English Dictionary",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "axe DevTools": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called axe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "uMatrix": [
@@ -358,6 +1436,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "uProxy": [
+  {
+   "source": "wiki:Category:Free Firefox legacy extensions",
+   "text": "UProxy",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ]
 }

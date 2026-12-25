@@ -155,3 +155,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (4): cronie -> cron, dcron -> cron, Open Grid Scheduler -> Grid Engine, Quartz.NET -> Quartz.
 - Rejected to design/inbox-rejected/job-scheduler.md: 0.
 - Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 12:01 UTC (Sonnet; its 7 unsure to Opus, which answered 7; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (62): Supervisor Monitoring Scheduler, PTC Scheduler, Flux, Amazon MWAA, Cloud Composer, Agenda, Alibaba Cloud SchedulerX, Apache YuniKorn, Armada, Azure Automation, Azure Data Factory, Azure Logic Apps, Bree, CA 7, Cloudflare Cron Triggers, Cobalt, Cylc, Digdag, Disjob, ESP Workload Automation, ElasticJob, Flyte, HyperQueue, JAMS, JobRunr, KAI Scheduler, Koordinator, Kubeflow Pipelines, Kueue, Mage AI, MySQL Event Scheduler, NQS, NQSV, Ofelia, OpCon, Oracle Scheduler, Pinball, PowerJob, Redwood RunMyJobs, Run:ai, RunMyJobs, SQL Server Agent, Saturn, SchedulerX, Snowflake Tasks, Stonebranch Universal Automation Center, Supercronic, Temporal, Tidal Workload Automation, Volcano, Windmill, XXL-JOB, bcron, db-scheduler, gocron, kube-batch, mcron, pgAgent, pg_cron, pg_timetable, sidekiq-cron, systemd-cron.
+- Folded into an existing answer as an alias (5): Slinky -> Slurm, Son of Grid Engine -> Grid Engine, Google Cloud Composer -> Cloud Composer, Stonebranch -> Stonebranch Universal Automation Center, Tidal -> Tidal Workload Automation.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/job-scheduler.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

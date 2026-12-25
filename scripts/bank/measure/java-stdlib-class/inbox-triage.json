@@ -1,0 +1,902 @@
+{
+ "AbstractMap.SimpleEntry": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public nested class in java.util."
+  }
+ ],
+ "AbstractMap.SimpleImmutableEntry": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public nested class of AbstractMap."
+  }
+ ],
+ "ActionListener": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Interface in java.awt.event."
+  }
+ ],
+ "AffineTransform": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Class in java.awt.geom."
+  }
+ ],
+ "Arena": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Interface in java.lang.foreign, final since Java 22."
+  }
+ ],
+ "AtomicLong": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Class in java.util.concurrent.atomic."
+  }
+ ],
+ "AtomicReference": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Class in java.util.concurrent.atomic."
+  }
+ ],
+ "Base64.Decoder": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public nested class of Base64."
+  }
+ ],
+ "Base64.Encoder": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public nested class of java.util.Base64."
+  }
+ ],
+ "BasicFileAttributes": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Interface in java.nio.file.attribute."
+  }
+ ],
+ "ByteOrder": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Class in java.nio."
+  }
+ ],
+ "CRC32": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Class in java.util.zip."
+  }
+ ],
+ "Calendar.Builder": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public nested class of Calendar."
+  }
+ ],
+ "CharBuffer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Class in java.nio."
+  }
+ ],
+ "Character.UnicodeBlock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public nested class of java.lang.Character."
+  }
+ ],
+ "Charset": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Class in java.nio.charset."
+  }
+ ],
+ "CharsetDecoder": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Class in java.nio.charset."
+  }
+ ],
+ "ChronoField": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Enum in java.time.temporal."
+  }
+ ],
+ "Collector.Characteristics": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public nested enum of java.util.stream.Collector."
+  }
+ ],
+ "Condition": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Interface in java.util.concurrent.locks."
+  }
+ ],
+ "DefaultMutableTreeNode": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Class in javax.swing.tree."
+  }
+ ],
+ "DefaultTableModel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Class in javax.swing.table."
+  }
+ ],
+ "DocumentBuilder": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Class in javax.xml.parsers."
+  }
+ ],
+ "DocumentBuilderFactory": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Class in javax.xml.parsers."
+  }
+ ],
+ "DriverManager": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Class in java.sql."
+  }
+ ],
+ "EmptyBorder": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Class in javax.swing.border."
+  }
+ ],
+ "Flow.Subscriber": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public nested interface of java.util.concurrent.Flow."
+  }
+ ],
+ "FormatProcessor": [
+  {
+   "first_why": "Preview string-template API in Java 21, later removed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public java.util class in Java SE 21 API docs, though preview and later removed."
+  }
+ ],
+ "FormatStyle": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Enum in java.time.format."
+  }
+ ],
+ "Formatter.BigDecimalLayoutForm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public nested enum of Formatter."
+  }
+ ],
+ "GCMParameterSpec": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Class in javax.crypto.spec."
+  }
+ ],
+ "GZIPInputStream": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Class in java.util.zip."
+  }
+ ],
+ "HijrahDate": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Class in java.time.chrono."
+  }
+ ],
+ "HttpRequest": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Class in java.net.http."
+  }
+ ],
+ "HttpResponse": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Interface in java.net.http."
+  }
+ ],
+ "InitialContext": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Class in javax.naming."
+  }
+ ],
+ "IntBuffer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Class in java.nio."
+  }
+ ],
+ "JTextComponent": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Class in javax.swing.text."
+  }
+ ],
+ "JapaneseDate": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Class in java.time.chrono."
+  }
+ ],
+ "JarFile": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Class in java.util.jar."
+  }
+ ],
+ "KeyEvent": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Class in java.awt.event."
+  }
+ ],
+ "KeyGenerator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Class in javax.crypto."
+  }
+ ],
+ "KeyListener": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Interface in java.awt.event."
+  }
+ ],
+ "LambdaMetafactory": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Class in java.lang.invoke."
+  }
+ ],
+ "Locale.Builder": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public nested class of java.util.Locale."
+  }
+ ],
+ "Locale.Category": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public nested enum of java.util.Locale."
+  }
+ ],
+ "Locale.FilteringMode": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public nested enum of java.util.Locale."
+  }
+ ],
+ "Locale.IsoCountryCode": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public nested enum of java.util.Locale."
+  }
+ ],
+ "Locale.LanguageRange": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public nested class of java.util.Locale."
+  }
+ ],
+ "LockSupport": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public class in java.util.concurrent.locks."
+  }
+ ],
+ "Logger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public class java.util.logging.Logger."
+  }
+ ],
+ "MBeanServer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public interface in javax.management."
+  }
+ ],
+ "Mac": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public class javax.crypto.Mac."
+  }
+ ],
+ "Map.Entry": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public nested interface of Map."
+  }
+ ],
+ "Matcher": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public class java.util.regex.Matcher."
+  }
+ ],
+ "MemorySegment": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public interface java.lang.foreign.MemorySegment."
+  }
+ ],
+ "ModuleDescriptor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public class java.lang.module.ModuleDescriptor."
+  }
+ ],
+ "MouseAdapter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public class java.awt.event.MouseAdapter."
+  }
+ ],
+ "MouseEvent": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public class java.awt.event.MouseEvent."
+  }
+ ],
+ "NimbusLookAndFeel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public class in javax.swing.plaf.nimbus."
+  }
+ ],
+ "PKCS8EncodedKeySpec": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public class java.security.spec.PKCS8EncodedKeySpec."
+  }
+ ],
+ "Pattern": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public class java.util.regex.Pattern."
+  }
+ ],
+ "PhantomReference": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public class java.lang.ref.PhantomReference."
+  }
+ ],
+ "PosixFilePermission": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public enum in java.nio.file.attribute."
+  }
+ ],
+ "Preferences": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public class java.util.prefs.Preferences."
+  }
+ ],
+ "PrimitiveIterator.OfDouble": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public nested interface of PrimitiveIterator."
+  }
+ ],
+ "PrimitiveIterator.OfInt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public nested interface of PrimitiveIterator."
+  }
+ ],
+ "PrimitiveIterator.OfLong": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public nested interface of PrimitiveIterator."
+  }
+ ],
+ "ProcessBuilder.Redirect": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public nested class of ProcessBuilder."
+  }
+ ],
+ "RSAPublicKey": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public interface java.security.interfaces.RSAPublicKey."
+  }
+ ],
+ "Rectangle2D": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public class java.awt.geom.Rectangle2D."
+  }
+ ],
+ "ReentrantReadWriteLock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public class in java.util.concurrent.locks."
+  }
+ ],
+ "ResourceBundle.Control": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public nested class of ResourceBundle."
+  }
+ ],
+ "ResultSet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public interface java.sql.ResultSet."
+  }
+ ],
+ "Retention": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Annotation interface java.lang.annotation.Retention."
+  }
+ ],
+ "SSLSocket": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public class javax.net.ssl.SSLSocket."
+  }
+ ],
+ "SecretKeySpec": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public class javax.crypto.spec.SecretKeySpec."
+  }
+ ],
+ "ServiceLoader.Provider": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public nested interface of ServiceLoader."
+  }
+ ],
+ "SoftReference": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public class java.lang.ref.SoftReference."
+  }
+ ],
+ "Spliterator.OfDouble": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public nested interface of Spliterator."
+  }
+ ],
+ "Spliterator.OfInt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public nested interface of Spliterator."
+  }
+ ],
+ "Spliterator.OfLong": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public nested interface of Spliterator."
+  }
+ ],
+ "Spliterator.OfPrimitive": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public nested interface of Spliterator."
+  }
+ ],
+ "Spliterators.AbstractDoubleSpliterator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public nested abstract class of Spliterators."
+  }
+ ],
+ "Spliterators.AbstractIntSpliterator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public nested abstract class of Spliterators."
+  }
+ ],
+ "Spliterators.AbstractLongSpliterator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public nested abstract class of Spliterators."
+  }
+ ],
+ "Spliterators.AbstractSpliterator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public nested abstract class of Spliterators."
+  }
+ ],
+ "Stream.Builder": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public nested interface of Stream."
+  }
+ ],
+ "StringTemplate": [
+  {
+   "first_why": "Preview API in Java 21–22, removed in 23.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public java.lang interface in Java SE 21 API docs, though preview and later removed."
+  }
+ ],
+ "StringTemplate.Processor": [
+  {
+   "first_why": "Preview nested interface, removed in Java 23.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public nested interface in Java SE 21 API docs; nested types count by usual name."
+  }
+ ],
+ "Temporal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public interface java.time.temporal.Temporal."
+  }
+ ],
+ "Thread.Builder": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public nested interface of Thread."
+  }
+ ],
+ "Thread.UncaughtExceptionHandler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public nested interface of Thread."
+  }
+ ],
+ "ThreadPoolExecutor.CallerRunsPolicy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public nested class of ThreadPoolExecutor."
+  }
+ ],
+ "TitledBorder": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public class javax.swing.border.TitledBorder."
+  }
+ ],
+ "WeakReference": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public class java.lang.ref.WeakReference."
+  }
+ ],
+ "X509Certificate": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public class java.security.cert.X509Certificate."
+  }
+ ],
+ "ZipFile": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public class java.util.zip.ZipFile."
+  }
+ ],
+ "ZoneRules": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:57 UTC",
+   "why": "Public class java.time.zone.ZoneRules."
+  }
+ ]
+}

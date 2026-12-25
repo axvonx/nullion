@@ -1,10 +1,32 @@
 {
+ "ANITA Mk VII": [
+  {
+   "source": "url:http://www.vintagecalculators.com/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ANITA calculator, Anita Mk 7, Sumlock ANITA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Anita Mk VIII": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Aristo Studio": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Aristo 0968, Aristo 968 Studio",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Aristo Studio 0968": [
@@ -15,12 +37,30 @@
    "when": "2026-12-06"
   }
  ],
- "Bowmar 901B": [
+ "Bowmar Brain": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Pocket_calculator",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Bowmar 901B",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Bowmar 901, Bowmar Brain",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Burroughs Class 16": [
@@ -37,6 +77,44 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Busicom LE-120A": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Pocket_calculator",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Busicom Handy, Busicom Handy-LE, LE-120A",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Canon Canola 130": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Canola 130",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Canon F-789SGA": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called F-789SGA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Canon MP11DX": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called MP11DX",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Canon Pocketronic": [
@@ -71,6 +149,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Casio HR-100RC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called HR-100RC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Casio HR-100TM": [
   {
    "source": "model memory",
@@ -79,12 +165,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Casio HS-8": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HS-8, HS-8VA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Casio Mini": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Casio SL-300": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SL-300, SL-300SV",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Casio fx-1": [
@@ -143,12 +245,44 @@
    "when": "2026-12-06"
   }
  ],
+ "Casio fx-991": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ClassWiz CW, fx-991CW",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Casio fx-991EX": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Casio fx-CG100": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Casio Graph Math+, fx-CG100",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Casio fx-CG50": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Prizm, fx-CG50",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Citizen SR-270": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SR-270X",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Concise Model 300": [
@@ -167,12 +301,76 @@
    "when": "2026-12-06"
   }
  ],
+ "Dataman": [
+  {
+   "source": "wiki:Category:Texas Instruments calculators",
+   "text": "Dataman",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Elektronika B3-18": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called B3-18, B3-18A, Электроника Б3-18",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Elektronika MK-54": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MK-54, Электроника МК-54",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Elektronika MK-85": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MK-85, Электроника МК-85",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Elka 22": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ELKA 22",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Faber-Castell 2/83N": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Felix arithmometer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Feliks, Felix, Felix-M, Феликс",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Friden EC-130": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called EC-130, Friden 130",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Friden STW-10": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Friden STW, STW-10",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "HP-38E": [
@@ -231,6 +429,14 @@
    "when": "2026-12-06"
   }
  ],
+ "MADAS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Madas calculator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Mathatron": [
   {
    "source": "model memory",
@@ -261,6 +467,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Olivetti Summa Prima 20": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Summa Prima 20",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Olivetti Tetractys": [
@@ -303,6 +517,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Sanyo ICC-82D": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ICC-82D",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Schickard's calculating clock": [
   {
    "source": "model memory",
@@ -317,6 +539,22 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Sharp EL-1801V": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called EL-1801V",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Sharp EL-501": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called EL-501, EL-501X",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Sharp EL-506": [
@@ -343,12 +581,50 @@
    "when": "2026-12-06"
   }
  ],
+ "Sharp EL-738": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called EL-738FB",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Sharp EL-8": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called EL-8",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Sharp EL-805": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Pocket_calculator",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called EL-805",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Sharp EL-9900": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Sharp EL-W516": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called EL-W516, EL-W516T, EL-W516X",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Sharp Elsi Mate": [
@@ -373,6 +649,90 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Sinclair Oxford": [
+  {
+   "source": "url:http://www.vintagecalculators.com/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Sinclair calculators",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Sinclair Oxford 300",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Sony SOBAX ICC-500": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SOBAX, Sony SOBAX",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SwissMicros DM15L": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DM15, DM15L",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SwissMicros DM16L": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DM16, DM16L",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SwissMicros DM32": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DM32",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SwissMicros DM41X": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DM41X",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SwissMicros DM42": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DM42",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "TI 1031": [
+  {
+   "source": "wiki:Category:Texas Instruments calculators",
+   "text": "TI 1031",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "TI 54": [
+  {
+   "source": "wiki:Category:Texas Instruments calculators",
+   "text": "TI 54",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "TI BA-35": [
@@ -423,12 +783,118 @@
    "when": "2026-12-06"
   }
  ],
+ "TI-1030": [
+  {
+   "source": "wiki:Category:Texas Instruments calculators",
+   "text": "TI 1030",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "TI-108": [
+  {
+   "source": "wiki:Category:Texas Instruments calculators",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Texas Instruments TI-108",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "TI-12 Math Explorer": [
+  {
+   "source": "wiki:Category:Texas Instruments calculators",
+   "text": "TI 12 Math Explorer",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "TI-15 Explorer": [
+  {
+   "source": "wiki:Category:Texas Instruments calculators",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called TI-15",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "TI-1795": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called TI-1795 SV",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "TI-2500 Datamath": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Datamath, TI-2500",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "TI-32 Math Explorer Plus": [
+  {
+   "source": "wiki:Category:Texas Instruments calculators",
+   "text": "TI 32 Math Explorer Plus",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "TI-34": [
+  {
+   "source": "wiki:Category:Texas Instruments calculators",
+   "text": "TI 34",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called TI-34",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "TI-35": [
+  {
+   "source": "wiki:Category:Texas Instruments calculators",
+   "text": "TI 35",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "TI-36": [
+  {
+   "source": "wiki:Category:Texas Instruments calculators",
+   "text": "TI 36",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "TI-5040": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "TI-7 MathMate": [
+  {
+   "source": "wiki:Category:Texas Instruments calculators",
+   "text": "TI 7 MathMate",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "Texas Instruments SR-10": [
@@ -447,12 +913,34 @@
    "when": "2026-12-06"
   }
  ],
+ "Toshiba BC-1411": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called BC-1411, Toscal BC-1411",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Triumphator": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Triumphator CRN1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "WP 34S": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called WP-34S, WP34S",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Wang LOCI-2": [

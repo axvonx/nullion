@@ -439,3 +439,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/ibm-computer.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 11:46 UTC (Sonnet; its 0 unsure to Opus, which answered 0; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (31): IBM SurePOS, IBM Vulcan, ASCI Purple, IBM 3084, IBM 5540, IBM BladeCenter HS20, IBM BladeCenter HS22, IBM BladeCenter LS21, IBM Network Station, IBM Power 775, IBM Power 795, IBM Power E1080, IBM Power S1022, IBM Power System AC922, IBM Power System S822LC, IBM Quantum System Two, IBM System x iDataPlex, IBM System x3550, IBM System x3650, IBM System x3850, IBM pSeries 690, IBM z17, Lassen, IBM Power 750, IBM Power E1050, IBM Power E980, IBM Power S922, IBM Power S924, IBM ThinkPad 755C, IBM ThinkPad A31, IBM ThinkPad X31.
+- Folded into an existing answer as an alias (1): IBM Power System E980 -> IBM Power E980.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/ibm-computer.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

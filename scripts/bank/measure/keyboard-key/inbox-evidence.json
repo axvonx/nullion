@@ -1,4 +1,26 @@
 {
+ "AR2 (AltGr)": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AR2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Abort": [
+  {
+   "source": "wiki:Abort (computing)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ABORT, Abort key",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Aspect Ratio": [
   {
    "source": "batch-01.txt line 1253",
@@ -15,6 +37,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Atari key": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Inverse Video key, Inverse key",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "BRK RLS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Break Release",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Brightness Adjust": [
   {
    "source": "batch-01.txt line 1288",
@@ -22,6 +60,14 @@
    "under": "src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "CLR/HOME": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Clr Home",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Caps Shift": [
@@ -32,6 +78,64 @@
    "when": "2026-12-06"
   }
  ],
+ "Circle": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Circle key",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Closed Apple": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Apple_keyboard",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Command_key",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Solid Apple",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Compose": [
+  {
+   "source": "https://vt100.net/docs/vt220-rm/chapter3.html",
+   "text": "Compose Character",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Copilot key": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Windows_key",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Copilot, Microsoft Copilot key",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Ctrl": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SU",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Cycle Angle": [
   {
    "source": "batch-01.txt line 1321",
@@ -39,6 +143,60 @@
    "under": "src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Data/Talk": [
+  {
+   "source": "url:https://vt100.net/docs/vt220-rm/chapter3.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Data Talk",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://vt100.net/docs/vt220-rm/chapter3.html",
+   "text": "DATA/TALK",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Do": [
+  {
+   "source": "url:https://vt100.net/docs/vt100-ug/chapter3.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://vt100.net/docs/vt220-rm/chapter3.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Do key",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://vt100.net/docs/vt220-rm/chapter3.html",
+   "text": "DO",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Extend Mode": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Extended Mode",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "F25": [
@@ -140,6 +298,106 @@
    "when": "2026-12-06"
   }
  ],
+ "FCTN": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TI-99/4A Function key",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "FIGS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Figures, Figures Shift",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Field Exit": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/IBM_5250",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Field Exit key",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Field Minus": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Field-",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Field Plus": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Field+",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "GRAPH": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Commodore_key",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Graph key",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Graph, Graph key",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Globe key": [
+  {
+   "source": "url:https://support.apple.com/en-us/102650",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Fn/Globe, Globe, fn/Globe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Greek": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Space-cadet_keyboard",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Greek key",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Space-cadet_keyboard",
+   "text": "Greek",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "Hangul Jamo": [
   {
    "source": "batch-01.txt line 638",
@@ -147,6 +405,50 @@
    "under": "src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Here Is": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Here Is key",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Hold Output": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hold Output key",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Hold Screen": [
+  {
+   "source": "url:https://vt100.net/docs/vt220-rm/chapter3.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Hold Screen key",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://vt100.net/docs/vt220-rm/chapter3.html",
+   "text": "HOLD SCREEN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "INST/DEL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Inst Del",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Jump": [
@@ -158,21 +460,28 @@
    "when": "2026-12-06"
   }
  ],
- "Kana Switch": [
-  {
-   "source": "batch-02.txt line 922",
-   "text": "kana_switch",
-   "under": "src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Keypad Clear": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "LAT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LAT, Lat key",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "LTRS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Letters, Letters Shift",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Launch key": [
@@ -191,6 +500,89 @@
    "when": "2026-12-06"
   }
  ],
+ "Launchpad": [
+  {
+   "source": "url:https://support.apple.com/en-us/102650",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Launchpad key",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Left Thumb Shift": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Thumb-shift_keyboard",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Left Oyayubi, Oyayubi Left",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Line Feed": [
+  {
+   "source": "https://vt100.net/docs/vt220-rm/chapter3.html",
+   "text": "LF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "MULT PCH": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Multiple Punch, Multipunch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Mission Control": [
+  {
+   "source": "url:https://support.apple.com/en-us/102650",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Exposé key, Mission Control key",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Mode Switch": [
+  {
+   "source": "batch-02.txt line 922",
+   "text": "kana_switch",
+   "under": "src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Muhenkan": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Non-transfer key",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Network": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called NETWORK key, Network key",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "New": [
   {
    "source": "batch-02.txt line 100",
@@ -207,6 +599,70 @@
    "when": "2026-12-06"
   }
  ],
+ "Next Screen": [
+  {
+   "source": "url:https://vt100.net/docs/vt220-rm/chapter3.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Next Screen key",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://vt100.net/docs/vt220-rm/chapter3.html",
+   "text": "NEXT SCREEN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "No Scroll": [
+  {
+   "source": "url:https://vt100.net/docs/vt100-ug/chapter3.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called NO SCROLL, No Scroll key",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "OPT.1": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OPT1, Option 1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "OPT.2": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OPT2, Option 2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Office key": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Windows_key",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Microsoft Office key",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "On-Screen Keyboard": [
   {
    "source": "batch-02.txt line 127",
@@ -221,6 +677,78 @@
    "under": "src/linux/include/uapi/linux/input-event-codes.h (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Open Apple": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Apple_keyboard",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Command_key",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Open Apple key, Open-Apple",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "PF1": [
+  {
+   "source": "https://vt100.net/docs/vt220-rm/chapter3.html",
+   "text": "PF1",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "PF2": [
+  {
+   "source": "https://vt100.net/docs/vt220-rm/chapter3.html",
+   "text": "PF2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "PF3": [
+  {
+   "source": "https://vt100.net/docs/vt220-rm/chapter3.html",
+   "text": "PF3",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "PF4": [
+  {
+   "source": "https://vt100.net/docs/vt220-rm/chapter3.html",
+   "text": "PF4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Page Up": [
+  {
+   "source": "url:https://vt100.net/docs/vt220-rm/chapter3.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Previous Screen",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://vt100.net/docs/vt220-rm/chapter3.html",
+   "text": "PREV SCREEN",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "Presentation": [
@@ -247,6 +775,178 @@
    "when": "2026-12-06"
   }
  ],
+ "Quick Insert key": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Quick Insert",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "REL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Release",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "RESTORE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Restore key",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "RUN/STOP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called RUN STOP, Run Stop, RunStop",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "RUS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RUS, Rus key",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "RUS/LAT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RUS/LAT, Rus Lat",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Record Backspace": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Rec Bksp",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Remove": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Remove key",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://vt100.net/docs/vt220-rm/chapter3.html",
+   "text": "REMOVE",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Repeat": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Apple_keyboard",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Command_key",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called REPT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called POVT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Repeat",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Reset": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Apple_keyboard",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Command_key",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Reset (computing)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called RESET",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Reset",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Resume": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called RESUME, Resume key",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Right Thumb Shift": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Thumb-shift_keyboard",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Oyayubi Right, Right Oyayubi",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Roll Down": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Roll Down key",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Roll Up": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Roll Up key",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Rotate Windows": [
   {
    "source": "batch-02.txt line 157",
@@ -262,6 +962,22 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Solid Apple": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Closed Apple",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Stop Output": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Stop Output key",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Subtitle": [
@@ -286,6 +1002,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ThinkVantage": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Access IBM, ThinkVantage button",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "To Do List": [
@@ -313,6 +1037,28 @@
    "when": "2026-12-06"
   }
  ],
+ "WRU": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Teletype_Model_33",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Who Are You",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "XF1": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called XF1 key",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Xfer": [
   {
    "source": "batch-02.txt line 234",
@@ -327,6 +1073,14 @@
    "under": "src/linux/include/uapi/linux/input-event-codes.h (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "vf1": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called VF1 key",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ]
 }

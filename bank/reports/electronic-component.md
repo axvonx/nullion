@@ -337,9 +337,86 @@ Bit Flip:
 
 20/20 sampled answers are members (100%); 20/20 also have an acceptable tier. Not members: none.
 
+## electronic-component
+_Name an electronic component_
+
+Works on my machine:
+- [ ] Nixie tube
+- [ ] memristor
+- [ ] varactor
+- [ ] thyratron
+- [ ] Thyratron
+- [ ] Mercury-arc valve
+- [ ] Darlington transistor
+- [ ] mercury-arc valve
+- [ ] unijunction transistor
+- [ ] triac
+- [ ] klystron
+- [ ] photomultiplier tube
+- [ ] bolometer
+- [ ] strain gauge
+- [ ] cathode-ray tube
+- [ ] other: 
+
+Bit Flip:
+- [ ] krytron
+- [ ] nuvistor
+- [ ] Selectron tube
+- [ ] cryotron
+- [ ] Spacistor
+- [ ] Magnetic amplifier
+- [ ] spacistor
+- [ ] selectron tube
+- [ ] Trisil
+- [ ] coherer
+- [ ] humistor
+- [ ] chemiresistor
+- [ ] sensistor
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 23 |
+| harvest | done | 11 |
+| filter | done | 77 |
+| compare | done | 0 |
+| escalate | done | 57 |
+| merge | done | 34 |
+| aliases | done | 62 |
+| recall | done | 11 |
+| links | done | 0 |
+| precision | done | 7 |
+| search | done | 1 |
+| report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:06 UTC (Sonnet; precision check 6/6)
+
+- Accepted into their suggested tiers as (auto), no source names them (6): neutristor, oscillistor, crossatron, crossed-field amplifier, pseudospark switch, Geiger-Müller tube.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/electronic-component.md: 3.
+- Left for you in the Inbox: 9 (9 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 07:54 UTC (Sonnet; its 23 unsure to Opus, which answered 23; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (137): bleeder resistor, pull-up resistor, decoupling capacitor, synchro, thermophone, stretch sensor, piezoelectric accelerometer, pentode transistor, thermostat, BNC connector, IC socket, LED bar graph, MEMS microphone, MEMS oscillator, OCXO, SAW filter, SMA connector, TCXO, VCXO, YIG filter, ZIF socket, attenuator, banana connector, barrel jack, blade fuse, carbon composition resistor, carbon film resistor, ceramic filter, circulator, common-mode choke, condenser microphone, Crystal filter, Dielectric resonator, Directional coupler, Electret microphone, Fourteen-segment display, Gas discharge tube, Incandescent lamp, Infrared LED, Isolator, Metal film resistor, Paper capacitor, Photodarlington, Photointerrupter, Piezoelectric speaker, Piezoelectric transducer, Pin header, Polypropylene capacitor, Power divider, Pulse transformer, Resistor network, Seven-segment display, Sixteen-segment display, Slow-blow fuse, Surge arrester, Terminal block, Thick film resistor, Toroidal inductor, Vacuum fluorescent display, Variometer, Wirewound resistor, Four-terminal resistor, Antifuse, Ballistic collection transistor, Ballistic deflection transistor, Bifacial solar cell, BioFET, Charactron, Chua's diode, Computron tube, DNA field-effect transistor, NMOS transistor, Dye-sensitized solar cell, EOSFET, Fast-recovery diode, FeFET, Gas-filled tube, Heterojunction solar cell, Heterostructure barrier varactor, Heterostructure-emitter bipolar transistor, Hole accumulation diode, ITFET, Iconoscope, Interband cascade laser, Iron-hydrogen resistor, Josephson diode, Junctionless nanowire transistor, Light-emitting capacitor, Light-emitting transistor, Lr-diode, MOS composite static induction thyristor, Memtransistor, Metal-oxide varistor, Metal–insulator–metal diode, Micropup, Multi-gate field-effect transistor, Multi-junction solar cell, NOMFET, Nanoscale vacuum-channel transistor, Native transistor, Neutron tube, Organic FET, Organic electrochemical transistor, Oxide thin-film transistor, PMOS, Phosphorescent organic light-emitting diode, Photoelectrochemical cell, Planar Hall sensor, Plasmonic solar cell, QFET, Quantum cascade detector, Quantum dot laser, Quantum dot solar cell, Quantum well infrared photodetector, Quantum-cascade laser, Resonant-cavity-enhanced photodetector, SQUID, Schottky junction solar cell, Silicon-controlled switch, Spin transistor, Spin valve, Storage tube, Sutton tube, Synaptic transistor, Thin-film diode, Trochotron, Tunnel field-effect transistor, UMOSFET, Vertical-cavity surface-emitting laser (VCSEL), Video camera tube, Vircator, Water resistor, X-ray tube, Ammeter shunt, ggNMOS, p–n diode, Zero-ohm resistor.
+- Folded into an existing answer as an alias (4): Axial-lead resistor -> resistor, MOS transistor -> MOSFET, Potentiometer digital -> digital potentiometer, NMOS -> NMOS transistor.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/electronic-component.md: 8.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Pipeline report
 
-Generated 2026-12-06 19:19 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
+Generated 2026-12-25 10:30 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `approved`: approval is the owner's call.
+
+**INCOMPLETE RUN: stage aliases failed: /opt/homebrew/opt/python@3.15/bin/python3.15 timed out after 3600s**
 
 Needs a human look:
 - scripts/bank/plans/electronic-component.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -353,11 +430,12 @@ Needs a human look:
 | filter kept | PASS | pass A kept 388, pass B kept 405 of 4549 harvested lines |
 | obvious coverage | PASS | 27/27 obvious answers accepted; skipped: potentiometer (its names match 2 different answers); diode (its names match 2 different answers) |
 | head recall | PASS | head 49/50 well-known probe answers playable (98%, bar 80% for claude-sonnet-5-5); all depths 90/91 (99%); 0 Inbox-only, 1 added to the Inbox; misses: Geiger-Muller tube, photomultiplier (design/recall/electronic-component-probe.md) |
-| link coverage | PASS | 188/243 answers have an article (188 found now) (77%); score.py looks up the rest itself |
+| link coverage | PASS | 189/249 answers have an article (1 found now) (76%); score.py looks up the rest itself |
 | precision | PASS | 20/20 sampled answers are members (100%), 20/20 with acceptable tier |
-| answer count | PASS | 243 tiered answers (roadmap admission test: at least 40) |
+| answer count | PASS | 386 tiered answers (roadmap admission test: at least 40) |
 | overlap with existing categories | PASS | no existing category shares 10% of its answers |
 | picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
+| source kinds the card promises | PASS | every promised kind has a source, or the card promises none |
 
 ### Tiers
 
@@ -365,13 +443,13 @@ Needs a human look:
 |---|---|---|
 | Off-by-one | 3 | 3 |
 | Works on my machine | 0 | 0 |
-| Null pointer exception | 14 | 14 |
-| Memory leak | 45 | 45 |
-| Race condition | 72 | 72 |
-| Heisenbug | 108 | 108 |
+| Null pointer exception | 28 | 28 |
+| Memory leak | 47 | 47 |
+| Race condition | 103 | 103 |
+| Heisenbug | 204 | 204 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 18.
+Inbox (never accepted in play): 0.
 
 Source gaps (report only, adopting a source is the owner's call): 4 listed answers the bank lacks; 17 proposed sources exist (design/source-audit/electronic-component.md).
 
@@ -439,20 +517,9 @@ Bit Flip:
 | compare | done | 0 |
 | escalate | done | 57 |
 | merge | done | 34 |
-| aliases | done | 62 |
+| aliases | failed | 9307 |
 | recall | done | 11 |
-| links | done | 0 |
+| links | pending |  |
 | precision | done | 7 |
-| search | done | 1 |
-| report | running |  |
-
-## Inbox triage
-
-scripts/bank/inbox-triage.py, newest last.
-
-### 2026-12-07 15:06 UTC (Sonnet; precision check 6/6)
-
-- Accepted into their suggested tiers as (auto), no source names them (6): neutristor, oscillistor, crossatron, crossed-field amplifier, pseudospark switch, Geiger-Müller tube.
-- Folded into an existing answer as an alias (0): none.
-- Rejected to design/inbox-rejected/electronic-component.md: 3.
-- Left for you in the Inbox: 9 (9 unsure, 0 titles to name, 0 clash with a tiered name).
+| search | pending |  |
+| report | done | 0 |

@@ -1,0 +1,1658 @@
+{
+ "Aardvark": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Acquired social search service, shut down by Google."
+  }
+ ],
+ "AdSense (mobile app)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "not asked",
+   "when": "2026-12-25 12:05 UTC",
+   "why": ""
+  }
+ ],
+ "AdSense for Feeds": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Distinct AdSense product for RSS feeds, discontinued."
+  }
+ ],
+ "Android Auto for phone screens": [
+  {
+   "first_why": "Standalone app, but Android Auto itself continues.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Standalone phone app, listed by Killed by Google as discontinued."
+  }
+ ],
+ "Android Instant Apps": [
+  {
+   "first_why": "Could count as an Android platform feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Named Google offering, listed by Killed by Google as discontinued."
+  }
+ ],
+ "Android@Home": [
+  {
+   "first_why": "Announced home automation framework that barely shipped.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Killed by Google lists it; named home automation project Google abandoned."
+  }
+ ],
+ "AngularJS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Google's web framework, officially end-of-life."
+  }
+ ],
+ "Apture": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Acquired by Google in 2011, then shut down."
+  }
+ ],
+ "Areo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Google's food delivery and home services app in India, discontinued."
+  }
+ ],
+ "Backup and Sync": [
+  {
+   "first_why": "Merged into Drive for desktop; merger ruling unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Separate desktop app replaced by Drive for desktop; listed by Killed by Google."
+  }
+ ],
+ "Blog Compass": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Google's blogger app for India, shut down."
+  }
+ ],
+ "Blogger Web Comments": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Discontinued Google browser extension for showing Blogger comments."
+  }
+ ],
+ "BufferBox": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Acquired parcel locker service, shut down."
+  }
+ ],
+ "Bump": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Acquired file-sharing app, shut down by Google."
+  }
+ ],
+ "CallJoy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Discontinued Google phone agent service for small businesses."
+  }
+ ],
+ "Chrome Apps": [
+  {
+   "first_why": "An app platform within Chrome rather than a clear standalone product.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Discontinued app platform, listed by Killed by Google as Google Chrome Apps."
+  }
+ ],
+ "Chromebook Pixel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Discontinued Google laptop line."
+  }
+ ],
+ "Chromecast Audio": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Distinct discontinued device, listed by Killed by Google."
+  }
+ ],
+ "Conversational Actions": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Developer platform inside Assistant, not a product."
+  }
+ ],
+ "Dark Web Reports": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Feature within Google accounts and Google One."
+  }
+ ],
+ "Dashboard Widgets for Mac": [
+  {
+   "first_why": "A widget bundle; unclear whether it counts as a whole product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Named downloadable Mac software suite, listed by Wikipedia among Google products and discontinued."
+  }
+ ],
+ "Data Saver Extension for Chrome": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Standalone Chrome extension, discontinued."
+  }
+ ],
+ "Doppl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Google Labs try-on app, listed as discontinued."
+  }
+ ],
+ "Dragonfly": [
+  {
+   "first_why": "Cancelled censored search project that never launched.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Google's cancelled censored search engine project; listed by Killed by Google."
+  }
+ ],
+ "Duplex on the Web": [
+  {
+   "first_why": "May be a feature of Duplex and Assistant.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Named Google service, listed by Killed by Google as discontinued."
+  }
+ ],
+ "Encrypted Search": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "A mode of Google Search, which still runs."
+  }
+ ],
+ "Enhanced 404 Pages": [
+  {
+   "first_why": "Small webmaster widget, possibly only a feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Named webmaster widget, listed by Killed by Google as discontinued."
+  }
+ ],
+ "Field Trip": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Discontinued Google location discovery app."
+  }
+ ],
+ "Firebase Dynamic Links": [
+  {
+   "first_why": "Shut down, but a developer service near the API/SDK exclusion.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Whole URL shortening service, listed by Wikipedia as shut down; not merely an API version."
+  }
+ ],
+ "Firebase Studio": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Sunset announced, but still running until 2027."
+  }
+ ],
+ "Fitbit Coach": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Fitbit workout app, discontinued under Google."
+  }
+ ],
+ "Fitstar Yoga": [
+  {
+   "first_why": "May have ended before Google owned Fitbit.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Standalone Fitbit yoga app, listed by Killed by Google."
+  }
+ ],
+ "Focals by North": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "North smart glasses, ended after Google's acquisition."
+  }
+ ],
+ "Follow Your World": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Google's satellite imagery alert service, discontinued."
+  }
+ ],
+ "Freebase": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Acquired knowledge base, shut down by Google."
+  }
+ ],
+ "G Suite (Legacy Free Edition)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "not asked",
+   "when": "2026-12-25 12:05 UTC",
+   "why": ""
+  }
+ ],
+ "G Suite Training": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Training extension product, discontinued."
+  }
+ ],
+ "Game Builder": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Discontinued Google game creation tool."
+  }
+ ],
+ "Gizmo5": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Acquired VoIP service, shut down."
+  }
+ ],
+ "Glass Enterprise Edition": [
+  {
+   "of": "Google Glass",
+   "outcome": "aliased to Google Glass",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "An edition of the Google Glass hardware line."
+  }
+ ],
+ "Glass OS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Google Glass operating system, discontinued."
+  }
+ ],
+ "Google Attribution": [
+  {
+   "first_why": "Shutdown status as a whole product is uncertain.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Real product, but no source here shows it was shut down."
+  }
+ ],
+ "Google Audio Ads": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Discontinued Google radio advertising service."
+  }
+ ],
+ "Google Blog Search API": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "APIs are out of scope."
+  }
+ ],
+ "Google Cache": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Feature of Google Search."
+  }
+ ],
+ "Google Chart API": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "APIs are out of scope."
+  }
+ ],
+ "Google Chrome Apps": [
+  {
+   "first_why": "App platform within Chrome, not clearly a product.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Chrome Apps",
+   "outcome": "aliased to Chrome Apps",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Same discontinued platform with the Google prefix."
+  }
+ ],
+ "Google Click-to-Call": [
+  {
+   "first_why": "May have been only an ads or search feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Named calling service, listed by Killed by Google as discontinued."
+  }
+ ],
+ "Google Cloud Connect": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Microsoft Office sync plugin, discontinued."
+  }
+ ],
+ "Google Cloud Messaging (GCM)": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Developer service, out under APIs and endpoints."
+  }
+ ],
+ "Google Cloud Prediction API": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "APIs are out of scope."
+  }
+ ],
+ "Google Code Jam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Google programming competition, discontinued in 2023."
+  }
+ ],
+ "Google Commerce Search": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Enterprise site-search product for retailers, discontinued."
+  }
+ ],
+ "Google Contributor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Reader-funding service Google shut down."
+  }
+ ],
+ "Google Crisis Map": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Google.org crisis mapping service, discontinued."
+  }
+ ],
+ "Google Duo": [
+  {
+   "first_why": "Listed by Killed by Google, but effectively merged and renamed into Meet.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Killed by Google lists it; Wikipedia categorises it as discontinued Google software."
+  }
+ ],
+ "Google Earth Browser Plug-in": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Discontinued browser plug-in for 3D Google Earth."
+  }
+ ],
+ "Google Expeditions": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "VR field trip app, discontinued in 2021."
+  }
+ ],
+ "Google Express": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Discontinued Google shopping and delivery service."
+  }
+ ],
+ "Google Flu Vaccine Finder": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Standalone flu shot locator service, discontinued."
+  }
+ ],
+ "Google Free Zone": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Discontinued Google free mobile access service."
+  }
+ ],
+ "Google Glass Explorer Edition": [
+  {
+   "of": "Google Glass",
+   "outcome": "aliased to Google Glass",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Edition of Google Glass."
+  }
+ ],
+ "Google Hash Code": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Google programming competition, discontinued in 2023."
+  }
+ ],
+ "Google Home Max": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Single model in a continuing speaker line."
+  }
+ ],
+ "Google Image Swirl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Google Labs image search experiment, discontinued."
+  }
+ ],
+ "Google Jules": [
+  {
+   "first_why": "Cannot confirm the Jules coding agent was shut down.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Google's coding agent; Killed by Google lists it, which scope says suffices."
+  }
+ ],
+ "Google Kick Start": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Google programming competition, discontinued in 2023."
+  }
+ ],
+ "Google Maps Coordinate": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Enterprise mobile workforce management product, discontinued."
+  }
+ ],
+ "Google Nearby Notifications": [
+  {
+   "first_why": "Arguably an Android feature rather than a whole product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "the precision check: A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing."
+  }
+ ],
+ "Google Notification Widget (Mr. Jingles)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "not asked",
+   "when": "2026-12-25 12:05 UTC",
+   "why": ""
+  }
+ ],
+ "Google Now": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Widely recognised discontinued assistant product."
+  }
+ ],
+ "Google One Pass": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Discontinued Google payment service for publishers."
+  }
+ ],
+ "Google Photos Print": [
+  {
+   "first_why": "Print service may count as a feature of Google Photos.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Distinct photo printing service, listed by Killed by Google as discontinued."
+  }
+ ],
+ "Google Pinyin IME": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Discontinued Chinese input method software."
+  }
+ ],
+ "Google Play Edition": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Discontinued line of stock-Android partner devices."
+  }
+ ],
+ "Google Play Newsstand": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "News and magazine app, discontinued in favour of Google News."
+  }
+ ],
+ "Google Portfolios": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Feature inside Google Finance, which still runs."
+  }
+ ],
+ "Google Print Ads": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Discontinued Google newspaper advertising service."
+  }
+ ],
+ "Google Public Alerts": [
+  {
+   "first_why": "Alerts persist in Search and Maps; may be a feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Standalone Google.org alert service with its own article; listed by Killed by Google."
+  }
+ ],
+ "Google Public Service Search": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Free site search service for nonprofits, discontinued."
+  }
+ ],
+ "Google Radio Automation": [
+  {
+   "first_why": "Business was sold to WideOrbit rather than simply shut down.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Google ended its radio automation line; listed by Killed by Google."
+  }
+ ],
+ "Google Real-Time Search": [
+  {
+   "first_why": "Listed as killed, but was a Search feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Had its own site and shut down in 2011; listed by Killed by Google."
+  }
+ ],
+ "Google Realtime API": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "APIs are out of scope."
+  }
+ ],
+ "Google Rebang": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Google China trending-search rankings service, discontinued."
+  }
+ ],
+ "Google Refine": [
+  {
+   "first_why": "Lives on as OpenRefine after Google dropped it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Google dropped it and OpenRefine continued independently; listed by Killed by Google."
+  }
+ ],
+ "Google Related": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Discontinued related-content browsing product."
+  }
+ ],
+ "Google Ride Finder": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Discontinued taxi and shuttle locating service."
+  }
+ ],
+ "Google Shared Stuff": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Discontinued web page sharing service."
+  }
+ ],
+ "Google Shopping Mobile App": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Standalone Shopping app, discontinued."
+  }
+ ],
+ "Google Site Search": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Discontinued Google site search product."
+  }
+ ],
+ "Google Sites (Classic)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "not asked",
+   "when": "2026-12-25 12:05 UTC",
+   "why": ""
+  }
+ ],
+ "Google Specialized Search": [
+  {
+   "first_why": "Topic-specific search collection; unclear as a distinct product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Named set of topic search engines, listed by Killed by Google as discontinued."
+  }
+ ],
+ "Google Spotlight Stories": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Discontinued Google immersive storytelling project."
+  }
+ ],
+ "Google Street View (standalone app)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "not asked",
+   "when": "2026-12-25 12:05 UTC",
+   "why": ""
+  }
+ ],
+ "Google TV Ads": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Discontinued Google television advertising service."
+  }
+ ],
+ "Google Toolbar": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Discontinued Google browser toolbar."
+  }
+ ],
+ "Google Trader": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Classifieds service in Africa, discontinued."
+  }
+ ],
+ "Google URL Shortener": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "goo.gl shortener, discontinued."
+  }
+ ],
+ "Google Video Player": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Separate desktop player software, discontinued."
+  }
+ ],
+ "Google Wallet Card": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Physical debit card product, discontinued."
+  }
+ ],
+ "Google Web APIs": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "APIs are out of scope."
+  }
+ ],
+ "Hangouts on Air": [
+  {
+   "first_why": "Feature of Hangouts, moved into YouTube Live.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Named live broadcasting service, ended 2019; listed by Killed by Google."
+  }
+ ],
+ "Hello": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Picasa's photo-sharing chat program, discontinued."
+  }
+ ],
+ "Kormo Jobs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Discontinued Google jobs app."
+  }
+ ],
+ "Material Gallery": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Material Design collaboration tool, discontinued."
+  }
+ ],
+ "Measure": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Google's AR measuring app, discontinued."
+  }
+ ],
+ "Message Center": [
+  {
+   "first_why": "Generic name; product identity not certain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Killed by Google lists it as a discontinued Google product under this name."
+  }
+ ],
+ "Needlebase": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Acquired with ITA Software, then shut down by Google."
+  }
+ ],
+ "Nest Protect": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Discontinued Google Nest smoke alarm line."
+  }
+ ],
+ "Nexus Player": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Discontinued Nexus hardware, listed by Killed by Google."
+  }
+ ],
+ "Noop Programming Language": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Google-launched programming language project, since abandoned."
+  }
+ ],
+ "On2 Flix Cloud": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "On2's cloud encoding service, ended under Google ownership."
+  }
+ ],
+ "Personal Blocklist": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Google's own Chrome extension, discontinued."
+  }
+ ],
+ "Pigeon Transit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Area 120 transit app, shut down."
+  }
+ ],
+ "Pixate": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Acquired prototyping tool, shut down by Google."
+  }
+ ],
+ "Pixel C": [
+  {
+   "first_why": "A single Pixel-branded tablet; model exclusion may apply.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Single model of the continuing Pixel hardware line, which scope excludes."
+  }
+ ],
+ "Pixel Pass": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Pixel subscription bundle, discontinued in 2023."
+  }
+ ],
+ "Pixelbook": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Discontinued Google laptop line."
+  }
+ ],
+ "Playground AR": [
+  {
+   "first_why": "AR sticker mode in Pixel Camera; arguably only a feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Named AR stickers app for Pixel phones, discontinued; listed by Killed by Google."
+  }
+ ],
+ "Polymer": [
+  {
+   "first_why": "Web library succeeded by Lit; product status and shutdown debatable.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Developer library succeeded by Lit; falls under the SDK exclusion."
+  }
+ ],
+ "Postini": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Acquired email security service, discontinued by Google."
+  }
+ ],
+ "Posts on Google": [
+  {
+   "first_why": "Search posting tool; product versus Search feature is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Named publishing service for organisations and public figures, shut down; listed by Killed by Google."
+  }
+ ],
+ "Project Loon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Balloon internet project, listed as shut down."
+  }
+ ],
+ "Punchd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Acquired loyalty card app, shut down."
+  }
+ ],
+ "QPX Express API": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Scope excludes APIs and developer endpoints."
+  }
+ ],
+ "Real Estate on Google Maps": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "A feature inside Google Maps, which still runs."
+  }
+ ],
+ "Reply": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Area 120 smart-reply app, discontinued."
+  }
+ ],
+ "Revolv": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Smart home hub shut down under Google ownership."
+  }
+ ],
+ "Rivet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Google Area 120 reading app, discontinued."
+  }
+ ],
+ "Save to Google Chrome Extension": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Google's own browser extension, discontinued."
+  }
+ ],
+ "Science Journal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Google's science app, ended and handed to Arduino."
+  }
+ ],
+ "Shoploop": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Discontinued Google video shopping service."
+  }
+ ],
+ "SlickLogin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Acquired sound-based login startup, ended under Google."
+  }
+ ],
+ "Socratic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Acquired homework help app, discontinued."
+  }
+ ],
+ "Songza": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Acquired music service, shut down by Google."
+  }
+ ],
+ "SoundStage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Google's VR music sandbox, discontinued."
+  }
+ ],
+ "Sparrow": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Acquired email client, discontinued under Google."
+  }
+ ],
+ "Steam for Chromebooks": [
+  {
+   "first_why": "Beta support for Valve's Steam; product or ChromeOS feature unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Named beta offering, support ended January 2026; listed by Killed by Google."
+  }
+ ],
+ "Streams": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "DeepMind Health clinician app, decommissioned under Google."
+  }
+ ],
+ "Swift for TensorFlow": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Google's Swift machine learning project, archived."
+  }
+ ],
+ "Tables by A120": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Area 120 work-tracking product, shut down."
+  }
+ ],
+ "Tangi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Discontinued Google short video app."
+  }
+ ],
+ "Tenor API": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "APIs are excluded by scope."
+  }
+ ],
+ "Threadit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Area 120 video Q&A product, shut down."
+  }
+ ],
+ "Tilt Brush": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Google's VR painting app, discontinued."
+  }
+ ],
+ "Timeful": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Acquired scheduling app, discontinued by Google."
+  }
+ ],
+ "Together": [
+  {
+   "first_why": "Ambiguous name; cannot confirm which product this is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Listed under this exact name by Killed by Google, which scope treats as authority."
+  }
+ ],
+ "Trusted Contacts": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Google's location-sharing safety app, discontinued."
+  }
+ ],
+ "Universal Analytics": [
+  {
+   "first_why": "A retired version of the still-running Google Analytics.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Wikipedia lists it as shut down and replaced by successor Google Analytics 4."
+  }
+ ],
+ "Urchin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Acquired web analytics software, discontinued by Google."
+  }
+ ],
+ "VR180 Creator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Google's VR180 video tool, discontinued."
+  }
+ ],
+ "Web Hosting in Google Drive": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "A feature of Google Drive, which still runs."
+  }
+ ],
+ "Wildfire Interactive": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Acquired social marketing company, its product shut down."
+  }
+ ],
+ "Word Lens": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Acquired translation app, discontinued after folding into Translate."
+  }
+ ],
+ "YouTube Community Contributions": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "A feature inside YouTube."
+  }
+ ],
+ "YouTube Go": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Lightweight YouTube app, discontinued in 2022."
+  }
+ ],
+ "YouTube Messages": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "A messaging feature inside YouTube."
+  }
+ ],
+ "YouTube Stories": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "A feature inside YouTube."
+  }
+ ],
+ "YouTube Streams": [
+  {
+   "first_why": "Unclear what distinct product this names.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Early YouTube watch-together chat service, discontinued; listed by Killed by Google."
+  }
+ ],
+ "YouTube VR (SteamVR)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "not asked",
+   "when": "2026-12-25 12:05 UTC",
+   "why": ""
+  }
+ ],
+ "YouTube Video Annotations": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "A feature inside YouTube."
+  }
+ ],
+ "YouTube Video Editor": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "A feature inside YouTube."
+  }
+ ],
+ "YouTube for Nintendo 3DS": [
+  {
+   "first_why": "Discontinued platform app of a still-running service.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Standalone official app, discontinued 2019; listed by Killed by Google and Wikipedia."
+  }
+ ],
+ "YouTube for PS Vita": [
+  {
+   "first_why": "Discontinued platform app of a still-running service.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Standalone official app, discontinued January 2015; listed by Killed by Google and Wikipedia."
+  }
+ ],
+ "YouTube for Wii": [
+  {
+   "first_why": "Discontinued platform app of a still-running service.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Standalone Wii app, discontinued; listed by Killed by Google."
+  }
+ ],
+ "YouTube for Wii U": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "A platform client of YouTube, which is still running."
+  }
+ ],
+ "Your News Update": [
+  {
+   "first_why": "Assistant audio news offering; product versus feature unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Named personalised audio news service, discontinued; listed by Killed by Google."
+  }
+ ],
+ "Zync Render": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Acquired cloud rendering service that Google discontinued; listed by Killed by Google."
+  }
+ ],
+ "fflick": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Google acquired fflick's movie-review service and shut it down."
+  }
+ ],
+ "reCAPTCHA Mailhide": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Standalone email-hiding web service from Google, discontinued."
+  }
+ ],
+ "uWeave": [
+  {
+   "first_why": "Embedded Weave protocol library; may fall under the SDK exclusion.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:05 UTC",
+   "why": "Weave protocol library for microcontrollers; falls under the SDK exclusion."
+  }
+ ]
+}

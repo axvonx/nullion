@@ -206,3 +206,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/sysinternals-tool.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 12:29 UTC (Sonnet; its 18 unsure to Opus, which answered 18; precision check 7/10, second sample 7/7; flagged (rejected): NTFrob (No source line or article; unsure it exists as a distinct Sysinternals tool.); NTFSCHK (Source line reads None; unsure it was a Sysinternals suite tool rather than a Winternals product feature.); CPUFrob (No source line or article; memory of it as a Sysinternals tool is too uncertain.))
+
+- Accepted into their suggested tiers as (auto), no source names them (14): CPUMon, Chkdskx, DLLView, FAT32 for Windows NT 4.0, Formatx, Fundelete, NTCrash, NTFS for Windows 98, NTFSDOS, Netstatp, PMon, PsUptime, Tokenmon, VxDMon.
+- Folded into an existing answer as an alias (6): ELogDump -> PsLogList, GetSid -> PsGetSid, HandleEx -> Process Explorer, NTFilmon -> Filemon, NTCrash2 -> NTCrash, NTFSWin -> NTFS for Windows 98.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/sysinternals-tool.md: 3.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

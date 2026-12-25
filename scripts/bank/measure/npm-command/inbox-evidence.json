@@ -7,6 +7,54 @@
    "when": "2026-12-06"
   }
  ],
+ "birthday": [
+  {
+   "source": "url:https://github.com/npm/cli/tree/v8.19.4/lib/commands",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://raw.githubusercontent.com/npm/cli/v8.19.4/lib/utils/cmd-list.js",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called npm birthday",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "build": [
+  {
+   "source": "url:https://github.com/npm/cli/tree/v6.14.18/lib",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://github.com/npm/cli/tree/v8.19.4/lib/commands",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called npm build",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "bundle": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called npm bundle",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "hook": [
   {
    "source": "model memory",
@@ -37,6 +85,44 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "tag": [
+  {
+   "source": "url:https://github.com/npm/npm/tree/v1.1.71/lib",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://github.com/npm/npm/tree/v1.4.29/lib",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://raw.githubusercontent.com/npm/cli/v6.14.18/lib/config/cmd-list.js",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://raw.githubusercontent.com/npm/cli/v8.19.4/lib/utils/cmd-list.js",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://raw.githubusercontent.com/npm/npm/v1.4.28/lib/npm.js",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called npm tag",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "unstar": [

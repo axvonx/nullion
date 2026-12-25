@@ -588,3 +588,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/keyboard-key.md: 0.
 - Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 12:03 UTC (Sonnet; its 9 unsure to Opus, which answered 9; precision check 9/10; flagged (rejected): Clear Input (No source line or article; I can't confirm a key by this name (the 3270 and 5250 key is Erase Input).))
+
+- Accepted into their suggested tiers as (auto), no source names them (61): Hangul Jamo, Launch key, Abort, Atari key, BRK RLS, CLR/HOME, Circle, Closed Apple, Copilot key, Data/Talk, Do, Extend Mode, FCTN, FIGS, Field Exit, Field Minus, Field Plus, GRAPH, Globe key, Greek, Here Is, Hold Output, Hold Screen, INST/DEL, LTRS, Launchpad, Left Thumb Shift, MULT PCH, Mission Control, Network, Next Screen, No Scroll, OPT.1, OPT.2, Office key, Open Apple, Quick Insert key, REL, RESTORE, RUN/STOP, Record Backspace, Remove, Repeat, Reset, Resume, Right Thumb Shift, Roll Down, Roll Up, Solid Apple, Stop Output, ThinkVantage, WRU, XF1, vf1, LAT, RUS, RUS/LAT, PF1, PF2, PF3, PF4.
+- Folded into an existing answer as an alias (10): Kana Switch -> Mode Switch, NFER -> Muhenkan, Prev Screen -> Page Up, SU -> Ctrl, Compose Character -> Compose, LF -> Line Feed, Error Reset -> Reset, GRPH -> GRAPH, REPT -> Repeat, POVT -> Repeat.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/keyboard-key.md: 2.
+- Left for you in the Inbox: 1 (0 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

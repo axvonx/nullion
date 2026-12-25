@@ -1,10 +1,32 @@
 {
+ ".NET Aspire": [
+  {
+   "source": "url:https://learn.microsoft.com/en-us/dotnet/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called .NET Aspire",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  ".NET Standard": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ADOMD.NET": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "ADOX": [
@@ -15,6 +37,14 @@
    "when": "2026-12-06"
   }
  ],
+ "ADSI": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Active Directory Service Interfaces",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "AVStream": [
   {
    "source": "model memory",
@@ -23,12 +53,94 @@
    "when": "2026-12-06"
   }
  ],
+ "Active Scripting": [
+  {
+   "source": "wiki:Active Scripting",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ActiveX Scripting",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Asynchronous Agents Library": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Agents Library",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Background Intelligent Transfer Service": [
+  {
+   "source": "url:https://learn.microsoft.com/en-us/windows/win32/apiindex/windows-api-list",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Background Intelligent Transfer Service",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BITS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Background Intelligent Transfer Service",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Broadcast Driver Architecture": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BDA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "C++ AMP": [
+  {
+   "source": "url:https://learn.microsoft.com/en-us/cpp/parallel/parallel-programming-in-visual-cpp",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:C++ AMP",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called C++ Accelerated Massive Parallelism",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "CNG (Cryptography API: Next Generation)": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Cryptography API: Next Generation, Cryptography Next Generation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Classic ASP": [
@@ -47,6 +159,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Concurrency Runtime": [
+  {
+   "source": "url:https://learn.microsoft.com/en-us/cpp/parallel/parallel-programming-in-visual-cpp",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ConcRT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Cryptography API: Next Generation": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CNG",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "DB-Library": [
   {
    "source": "model memory",
@@ -63,12 +197,34 @@
    "when": "2026-12-06"
   }
  ],
+ "DirectSR": [
+  {
+   "source": "github:microsoft/DirectX-Specs",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DirectX Super Resolution",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "DirectStorage": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "DirectX Tool Kit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DirectXTK",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "DirectXMath": [
@@ -95,12 +251,124 @@
    "when": "2026-12-06"
   }
  ],
+ "GameInput": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GameInput API",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IddCx": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Indirect Display Driver Class Extension",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Kernel Streaming": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called KS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "MSMQ": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Microsoft Message Queuing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Microsoft Agent": [
+  {
+   "source": "wiki:Microsoft Agent",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MS Agent",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "NetAdapterCx": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PLINQ": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Parallel LINQ",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Parallel Patterns Library": [
+  {
+   "source": "wiki:Parallel Patterns Library",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called PPL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "PortCls": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Port Class",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Razor Pages": [
+  {
+   "source": "github:dotnet/AspNetCore.Docs aspnetcore",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ASP.NET Core Razor Pages",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "React Native for Windows": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called react-native-windows",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SQL Server Management Objects": [
+  {
+   "source": "wiki:SQL Server Management Objects",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SMO",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "SQL Server Native Client": [
@@ -111,12 +379,40 @@
    "when": "2026-12-06"
   }
  ],
+ "Semantic Kernel": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Microsoft Semantic Kernel",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Storport": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Video for Windows": [
+  {
+   "source": "wiki:Category:Discontinued Microsoft software",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Video for Windows",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called VfW",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Virtual HID Framework": [
@@ -127,12 +423,164 @@
    "when": "2026-12-06"
   }
  ],
+ "Visual Basic Extension": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called VBX",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Visual Studio Tools for Office": [
+  {
+   "source": "wiki:Visual Studio Tools for Office",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called VSTO",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "WCF RIA Services": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called RIA Services",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Win2D": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "WinHTTP": [
+  {
+   "source": "url:https://learn.microsoft.com/en-us/windows/win32/apiindex/windows-api-list",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Windows HTTP Services",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "WinINet": [
+  {
+   "source": "url:https://learn.microsoft.com/en-us/windows/win32/apiindex/windows-api-list",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Windows Internet, Windows Internet API",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "WinUSB": [
+  {
+   "source": "wiki:WinUSB",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Windows USB",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Windows Filtering Platform": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Windows Implementation Libraries": [
+  {
+   "source": "url:https://github.com/microsoft/wil",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called WIL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Windows ML": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called WinML, Windows Machine Learning",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Windows Open Services Architecture": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Windows Open Services Architecture",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called WOSA",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Windows Runtime C++ Template Library": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called WRL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "X3DAudio": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "YARP": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Yet Another Reverse Proxy",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ]
 }

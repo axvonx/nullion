@@ -1,0 +1,170 @@
+{
+ "AZURE_DEVICE_FW_DUMP": [
+  {
+   "first_why": "Plausible recent bug check, but cannot confirm name or code.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (rejected): REGISTRY_LIVE_DUMP (No source line; only model memory, and I cannot confirm this exact name.); INVALID_THREAD_AFFINITY_STATE (No source line; only model memory, and I cannot confirm it exists as a bug check.); BREAKAWAY_CABLE_TRANSITION (No source line; only model memory, and I cannot confirm this bug check name or its 0x1E3 code.); CRASHDUMP_WATCHDOG_TIMEOUT (Memory-only with no source line or article, and I am not sure it exists.); AZURE_DEVICE_FW_DUMP (Memory-only with no source line or article, and I cannot confirm this symbolic bug check exists.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "the precision check: Memory-only with no source line or article, and I cannot confirm this symbolic bug check exists."
+  }
+ ],
+ "BREAKAWAY_CABLE_TRANSITION": [
+  {
+   "first_why": "Cannot confirm this bug check from reliable memory.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (rejected): REGISTRY_LIVE_DUMP (No source line; only model memory, and I cannot confirm this exact name.); INVALID_THREAD_AFFINITY_STATE (No source line; only model memory, and I cannot confirm it exists as a bug check.); BREAKAWAY_CABLE_TRANSITION (No source line; only model memory, and I cannot confirm this bug check name or its 0x1E3 code.); CRASHDUMP_WATCHDOG_TIMEOUT (Memory-only with no source line or article, and I am not sure it exists.); AZURE_DEVICE_FW_DUMP (Memory-only with no source line or article, and I cannot confirm this symbolic bug check exists.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "the precision check: No source line; only model memory, and I cannot confirm this bug check name or its 0x1E3 code."
+  }
+ ],
+ "CLUSTER_CSV_STATE_TRANSITION_INTERVAL_LIVEDUMP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (rejected): REGISTRY_LIVE_DUMP (No source line; only model memory, and I cannot confirm this exact name.); INVALID_THREAD_AFFINITY_STATE (No source line; only model memory, and I cannot confirm it exists as a bug check.); BREAKAWAY_CABLE_TRANSITION (No source line; only model memory, and I cannot confirm this bug check name or its 0x1E3 code.); CRASHDUMP_WATCHDOG_TIMEOUT (Memory-only with no source line or article, and I am not sure it exists.); AZURE_DEVICE_FW_DUMP (Memory-only with no source line or article, and I cannot confirm this symbolic bug check exists.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Documented cluster shared volume live dump bug check, 0x16F."
+  }
+ ],
+ "CRASHDUMP_WATCHDOG_TIMEOUT": [
+  {
+   "first_why": "Plausible watchdog bug check, but unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (rejected): REGISTRY_LIVE_DUMP (No source line; only model memory, and I cannot confirm this exact name.); INVALID_THREAD_AFFINITY_STATE (No source line; only model memory, and I cannot confirm it exists as a bug check.); BREAKAWAY_CABLE_TRANSITION (No source line; only model memory, and I cannot confirm this bug check name or its 0x1E3 code.); CRASHDUMP_WATCHDOG_TIMEOUT (Memory-only with no source line or article, and I am not sure it exists.); AZURE_DEVICE_FW_DUMP (Memory-only with no source line or article, and I cannot confirm this symbolic bug check exists.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "the precision check: Memory-only with no source line or article, and I am not sure it exists."
+  }
+ ],
+ "INVALID_THREAD_AFFINITY_STATE": [
+  {
+   "first_why": "Plausible kernel bug check, but unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (rejected): REGISTRY_LIVE_DUMP (No source line; only model memory, and I cannot confirm this exact name.); INVALID_THREAD_AFFINITY_STATE (No source line; only model memory, and I cannot confirm it exists as a bug check.); BREAKAWAY_CABLE_TRANSITION (No source line; only model memory, and I cannot confirm this bug check name or its 0x1E3 code.); CRASHDUMP_WATCHDOG_TIMEOUT (Memory-only with no source line or article, and I am not sure it exists.); AZURE_DEVICE_FW_DUMP (Memory-only with no source line or article, and I cannot confirm this symbolic bug check exists.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "the precision check: No source line; only model memory, and I cannot confirm it exists as a bug check."
+  }
+ ],
+ "REGISTRY_LIVE_DUMP": [
+  {
+   "first_why": "Plausible live dump code, but unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (rejected): REGISTRY_LIVE_DUMP (No source line; only model memory, and I cannot confirm this exact name.); INVALID_THREAD_AFFINITY_STATE (No source line; only model memory, and I cannot confirm it exists as a bug check.); BREAKAWAY_CABLE_TRANSITION (No source line; only model memory, and I cannot confirm this bug check name or its 0x1E3 code.); CRASHDUMP_WATCHDOG_TIMEOUT (Memory-only with no source line or article, and I am not sure it exists.); AZURE_DEVICE_FW_DUMP (Memory-only with no source line or article, and I cannot confirm this symbolic bug check exists.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "the precision check: No source line; only model memory, and I cannot confirm this exact name."
+  }
+ ],
+ "WVR_LIVEDUMP_APP_IO_TIMEOUT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (rejected): REGISTRY_LIVE_DUMP (No source line; only model memory, and I cannot confirm this exact name.); INVALID_THREAD_AFFINITY_STATE (No source line; only model memory, and I cannot confirm it exists as a bug check.); BREAKAWAY_CABLE_TRANSITION (No source line; only model memory, and I cannot confirm this bug check name or its 0x1E3 code.); CRASHDUMP_WATCHDOG_TIMEOUT (Memory-only with no source line or article, and I am not sure it exists.); AZURE_DEVICE_FW_DUMP (Memory-only with no source line or article, and I cannot confirm this symbolic bug check exists.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Storage Replica live dump bug check in Windows bug code list."
+  }
+ ],
+ "WVR_LIVEDUMP_CRITICAL_ERROR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (rejected): REGISTRY_LIVE_DUMP (No source line; only model memory, and I cannot confirm this exact name.); INVALID_THREAD_AFFINITY_STATE (No source line; only model memory, and I cannot confirm it exists as a bug check.); BREAKAWAY_CABLE_TRANSITION (No source line; only model memory, and I cannot confirm this bug check name or its 0x1E3 code.); CRASHDUMP_WATCHDOG_TIMEOUT (Memory-only with no source line or article, and I am not sure it exists.); AZURE_DEVICE_FW_DUMP (Memory-only with no source line or article, and I cannot confirm this symbolic bug check exists.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Storage Replica live dump bug check in Windows bug code list."
+  }
+ ],
+ "WVR_LIVEDUMP_RECOVERY_IOCONTEXT_TIMEOUT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (rejected): REGISTRY_LIVE_DUMP (No source line; only model memory, and I cannot confirm this exact name.); INVALID_THREAD_AFFINITY_STATE (No source line; only model memory, and I cannot confirm it exists as a bug check.); BREAKAWAY_CABLE_TRANSITION (No source line; only model memory, and I cannot confirm this bug check name or its 0x1E3 code.); CRASHDUMP_WATCHDOG_TIMEOUT (Memory-only with no source line or article, and I am not sure it exists.); AZURE_DEVICE_FW_DUMP (Memory-only with no source line or article, and I cannot confirm this symbolic bug check exists.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Storage Replica live dump bug check in Windows bug code list."
+  }
+ ],
+ "WVR_LIVEDUMP_REPLICATION_IOCONTEXT_TIMEOUT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (rejected): REGISTRY_LIVE_DUMP (No source line; only model memory, and I cannot confirm this exact name.); INVALID_THREAD_AFFINITY_STATE (No source line; only model memory, and I cannot confirm it exists as a bug check.); BREAKAWAY_CABLE_TRANSITION (No source line; only model memory, and I cannot confirm this bug check name or its 0x1E3 code.); CRASHDUMP_WATCHDOG_TIMEOUT (Memory-only with no source line or article, and I am not sure it exists.); AZURE_DEVICE_FW_DUMP (Memory-only with no source line or article, and I cannot confirm this symbolic bug check exists.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Storage Replica live dump bug check in Windows bug code list."
+  }
+ ],
+ "WVR_LIVEDUMP_STATE_FAILURE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (rejected): REGISTRY_LIVE_DUMP (No source line; only model memory, and I cannot confirm this exact name.); INVALID_THREAD_AFFINITY_STATE (No source line; only model memory, and I cannot confirm it exists as a bug check.); BREAKAWAY_CABLE_TRANSITION (No source line; only model memory, and I cannot confirm this bug check name or its 0x1E3 code.); CRASHDUMP_WATCHDOG_TIMEOUT (Memory-only with no source line or article, and I am not sure it exists.); AZURE_DEVICE_FW_DUMP (Memory-only with no source line or article, and I cannot confirm this symbolic bug check exists.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Storage Replica live dump bug check in Windows bug code list."
+  }
+ ],
+ "WVR_LIVEDUMP_STATE_TRANSITION_TIMEOUT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (rejected): REGISTRY_LIVE_DUMP (No source line; only model memory, and I cannot confirm this exact name.); INVALID_THREAD_AFFINITY_STATE (No source line; only model memory, and I cannot confirm it exists as a bug check.); BREAKAWAY_CABLE_TRANSITION (No source line; only model memory, and I cannot confirm this bug check name or its 0x1E3 code.); CRASHDUMP_WATCHDOG_TIMEOUT (Memory-only with no source line or article, and I am not sure it exists.); AZURE_DEVICE_FW_DUMP (Memory-only with no source line or article, and I cannot confirm this symbolic bug check exists.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Storage Replica live dump bug check in Windows bug code list."
+  }
+ ],
+ "XBOX_CORRUPTED_IMAGE_BASE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (rejected): REGISTRY_LIVE_DUMP (No source line; only model memory, and I cannot confirm this exact name.); INVALID_THREAD_AFFINITY_STATE (No source line; only model memory, and I cannot confirm it exists as a bug check.); BREAKAWAY_CABLE_TRANSITION (No source line; only model memory, and I cannot confirm this bug check name or its 0x1E3 code.); CRASHDUMP_WATCHDOG_TIMEOUT (Memory-only with no source line or article, and I am not sure it exists.); AZURE_DEVICE_FW_DUMP (Memory-only with no source line or article, and I cannot confirm this symbolic bug check exists.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Xbox-specific bug check listed in Windows bug codes, 0x35A."
+  }
+ ],
+ "XBOX_INVERTED_FUNCTION_TABLE_OVERFLOW": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (rejected): REGISTRY_LIVE_DUMP (No source line; only model memory, and I cannot confirm this exact name.); INVALID_THREAD_AFFINITY_STATE (No source line; only model memory, and I cannot confirm it exists as a bug check.); BREAKAWAY_CABLE_TRANSITION (No source line; only model memory, and I cannot confirm this bug check name or its 0x1E3 code.); CRASHDUMP_WATCHDOG_TIMEOUT (Memory-only with no source line or article, and I am not sure it exists.); AZURE_DEVICE_FW_DUMP (Memory-only with no source line or article, and I cannot confirm this symbolic bug check exists.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Xbox-specific bug check listed in Windows bug codes, 0x359."
+  }
+ ],
+ "XBOX_SHUTDOWN_WATCHDOG_TIMEOUT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (rejected): REGISTRY_LIVE_DUMP (No source line; only model memory, and I cannot confirm this exact name.); INVALID_THREAD_AFFINITY_STATE (No source line; only model memory, and I cannot confirm it exists as a bug check.); BREAKAWAY_CABLE_TRANSITION (No source line; only model memory, and I cannot confirm this bug check name or its 0x1E3 code.); CRASHDUMP_WATCHDOG_TIMEOUT (Memory-only with no source line or article, and I am not sure it exists.); AZURE_DEVICE_FW_DUMP (Memory-only with no source line or article, and I cannot confirm this symbolic bug check exists.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Xbox-specific bug check listed in Windows bug codes, 0x35C."
+  }
+ ],
+ "XBOX_VMCTRL_CS_TIMEOUT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (rejected): REGISTRY_LIVE_DUMP (No source line; only model memory, and I cannot confirm this exact name.); INVALID_THREAD_AFFINITY_STATE (No source line; only model memory, and I cannot confirm it exists as a bug check.); BREAKAWAY_CABLE_TRANSITION (No source line; only model memory, and I cannot confirm this bug check name or its 0x1E3 code.); CRASHDUMP_WATCHDOG_TIMEOUT (Memory-only with no source line or article, and I am not sure it exists.); AZURE_DEVICE_FW_DUMP (Memory-only with no source line or article, and I cannot confirm this symbolic bug check exists.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Xbox-specific bug check listed in Windows bug codes, 0x357."
+  }
+ ],
+ "XBOX_XDS_WATCHDOG_TIMEOUT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (rejected): REGISTRY_LIVE_DUMP (No source line; only model memory, and I cannot confirm this exact name.); INVALID_THREAD_AFFINITY_STATE (No source line; only model memory, and I cannot confirm it exists as a bug check.); BREAKAWAY_CABLE_TRANSITION (No source line; only model memory, and I cannot confirm this bug check name or its 0x1E3 code.); CRASHDUMP_WATCHDOG_TIMEOUT (Memory-only with no source line or article, and I am not sure it exists.); AZURE_DEVICE_FW_DUMP (Memory-only with no source line or article, and I cannot confirm this symbolic bug check exists.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:35 UTC",
+   "why": "Xbox-specific bug check listed in Windows bug codes, 0x35B."
+  }
+ ]
+}

@@ -8,55 +8,10 @@
    "when": "2026-12-06"
   }
  ],
- "1719": [
-  {
-   "source": "batch-00.txt line 405",
-   "text": "1719",
-   "under": "Wikipedia page: List of TCP and UDP port numbers (list entries)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "2000": [
-  {
-   "source": "batch-00.txt line 426",
-   "text": "2000",
-   "under": "Wikipedia page: List of TCP and UDP port numbers (list entries)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "2181 (ZooKeeper)": [
   {
    "source": "batch-00.txt line 451",
    "text": "2181",
-   "under": "Wikipedia page: List of TCP and UDP port numbers (list entries)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "2401": [
-  {
-   "source": "batch-00.txt line 482",
-   "text": "2401",
-   "under": "Wikipedia page: List of TCP and UDP port numbers (list entries)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "2404": [
-  {
-   "source": "batch-00.txt line 483",
-   "text": "2404",
-   "under": "Wikipedia page: List of TCP and UDP port numbers (list entries)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "2628": [
-  {
-   "source": "batch-00.txt line 501",
-   "text": "2628",
    "under": "Wikipedia page: List of TCP and UDP port numbers (list entries)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
@@ -71,45 +26,58 @@
    "when": "2026-12-06"
   }
  ],
- "3300": [
+ "3000 (Node dev server)": [
   {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "source": "github:grafana/grafana conf/defaults.ini",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Grafana, Node dev server, Rails",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
- "3301": [
+ "44818 (EtherNet/IP)": [
   {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "source": "github:ITI/ICS-Security-Tools protocols/PORTS.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "local:refs/iana-service-names-port-numbers.csv",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called EtherNet/IP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
- "3493": [
+ "4662 (eDonkey)": [
   {
-   "source": "batch-00.txt line 565",
-   "text": "3493",
-   "under": "Wikipedia page: List of TCP and UDP port numbers (list entries)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "3632": [
+   "source": "url:https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
   {
-   "source": "batch-00.txt line 573",
-   "text": "3632",
-   "under": "Wikipedia page: List of TCP and UDP port numbers (list entries)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "4420": [
-  {
-   "source": "batch-00.txt line 649",
-   "text": "4420",
-   "under": "Wikipedia page: List of TCP and UDP port numbers (list entries)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called eDonkey, eMule",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "47808": [
@@ -117,58 +85,52 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "github:ITI/ICS-Security-Tools protocols/PORTS.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "local:refs/iana-service-names-port-numbers.csv",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called BACnet, BACnet/IP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
- "4840": [
+ "5000 (Flask dev server)": [
   {
-   "source": "batch-00.txt line 683",
-   "text": "4840",
-   "under": "Wikipedia page: List of TCP and UDP port numbers (list entries)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "source": "url:https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Flask",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
- "5351": [
+ "6346 (Gnutella)": [
   {
-   "source": "batch-00.txt line 773",
-   "text": "5351",
-   "under": "Wikipedia page: List of TCP and UDP port numbers (list entries)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "5631": [
+   "source": "url:https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
   {
-   "source": "batch-00.txt line 809",
-   "text": "5631",
-   "under": "Wikipedia page: List of TCP and UDP port numbers (list entries)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "6432": [
-  {
-   "source": "batch-00.txt line 890",
-   "text": "6432",
-   "under": "Wikipedia page: List of TCP and UDP port numbers (list entries)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "6640": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "6653": [
-  {
-   "source": "batch-00.txt line 917",
-   "text": "6653",
-   "under": "Wikipedia page: List of TCP and UDP port numbers (list entries)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Gnutella",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "8000 (HTTP alternate)": [
@@ -178,6 +140,18 @@
    "under": "Wikipedia page: List of TCP and UDP port numbers (list entries)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Django, Python http.server",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "8086 (InfluxDB)": [
@@ -188,13 +162,18 @@
    "when": "2026-12-06"
   }
  ],
- "9001": [
+ "8888 (Jupyter)": [
   {
-   "source": "batch-00.txt line 1138",
-   "text": "9001",
-   "under": "Wikipedia page: List of TCP and UDP port numbers (list entries)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "source": "url:https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Jupyter, Jupyter Notebook",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "901": [
@@ -211,6 +190,68 @@
    "under": "Wikipedia page: List of TCP and UDP port numbers (list entries)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "9229 (Node.js inspector)": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Node debugger, Node.js inspector",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "9735 (Lightning Network)": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Lightning, Lightning Network",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DNP3": [
+  {
+   "source": "github:ITI/ICS-Security-Tools protocols/PORTS.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "local:refs/iana-service-names-port-numbers.csv",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DNP3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Source engine": [
+  {
+   "source": "github:gamedig/node-gamedig lib/games.js",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Counter-Strike, SRCDS, Source, Source Dedicated Server, Source engine, Steam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ]
 }

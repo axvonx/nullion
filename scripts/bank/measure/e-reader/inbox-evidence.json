@@ -1,10 +1,52 @@
 {
+ "Aluratek Libre": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Aluratek Libre Pro, Libre eBook Reader",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Bambook": [
+  {
+   "source": "url:https://zh.wikipedia.org/wiki/电子书阅读器",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Shanda Bambook, Snda Bambook",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "BenQ nReader": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called nReader, nReader K60",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Bigme": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Bigme, inkNote",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Boox Leaf": [
@@ -24,14 +66,6 @@
   }
  ],
  "Boox Note": [
-  {
-   "source": "model memory",
-   "under": "memory.json (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Boox Note Air": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
@@ -71,20 +105,12 @@
    "when": "2026-12-06"
   }
  ],
- "Boox Tab": [
+ "Energy Sistem eReader": [
   {
    "source": "model memory",
-   "under": "memory.json (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Boox Tab X": [
-  {
-   "source": "model memory",
-   "under": "memory.json (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "under": "named by claude-opus-5-5-r1; also called Energy eReader",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Everybook": [
@@ -127,6 +153,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Infibeam Pi": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Infibeam Pi2, Pi eReader",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Inkbook": [
   {
    "source": "model memory",
@@ -167,14 +201,6 @@
    "when": "2026-12-06"
   }
  ],
- "Kobo Elipsa 2E": [
-  {
-   "source": "model memory",
-   "under": "memory.json (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Kobo Nia": [
   {
    "source": "model memory",
@@ -191,12 +217,28 @@
    "when": "2026-12-06"
   }
  ],
- "Kyobo eBook": [
+ "Kogan eReader": [
   {
    "source": "model memory",
-   "under": "memory.json (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "under": "named by claude-opus-5-6-r1; also called Kogan eReader",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Kyobo SAM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called SAM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Kyobo eReader": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Kyobo Mirasol eReader",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Lenovo Smart Paper": [
@@ -215,12 +257,92 @@
    "when": "2026-12-06"
   }
  ],
+ "Meebook": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Meebook M6, Meebook P78",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Moaan": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called InkPalm, Moaan",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Xiaomi inkPalm, inkPalm, inkPalm 5",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Mobiscribe": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Onyx Boox": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Panasonic Sigma Book": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Sigma Book, ΣBook",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Panasonic Words Gear": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Words Gear",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Penstar eNote": [
+  {
+   "source": "url:https://ewritable.net/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Penstar",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "PineNote": [
+  {
+   "source": "url:https://pine64.org/devices/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://wiki.pine64.org/wiki/PineNote",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Pine64 PineNote",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Plastic Logic Que": [
@@ -255,12 +377,26 @@
    "when": "2026-12-06"
   }
  ],
+ "RIDIPAPER": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called RIDI Paper, Ridibooks Paper",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Skiff Reader": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Skiff",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Sony Librié": [
@@ -277,6 +413,28 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Tagus": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Casa del Libro Tagus, Tagus Lux",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "The Open Book": [
+  {
+   "source": "github:joeycastillo/The-Open-Book README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Open Book, Open Book Project",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Tolino": [
@@ -311,6 +469,14 @@
    "when": "2026-12-06"
   }
  ],
+ "TrekStor Pyrus": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Pyrus, Pyrus Mini",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Txtr Beagle": [
   {
    "source": "model memory",
@@ -319,12 +485,132 @@
    "when": "2026-12-06"
   }
  ],
+ "Vivlio": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Vivlio InkPad, Vivlio Touch Lux",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Viwoods AiPaper": [
+  {
+   "source": "url:https://ewritable.net/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AiPaper, Viwoods",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Xiaomi Mi Reader": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Mi EBook Reader, Mi Reader, Xiaomi eBook Reader",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Xteink X4": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called X4, Xteink",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "bq Cervantes": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Cervantes, bq Cervantes Touch",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "crema": [
+  {
+   "source": "url:https://ko.wikipedia.org/wiki/전자책_단말기",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Crema Carta, Crema Grande, Crema Touch, Yes24 Crema, Yes24 crema",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "eBookwise": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called eBookwise, eBookwise 1150",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "goReader": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called goReader eBook",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "hiebook": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Korea eBook hiebook, hieBook",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "iFlytek AINote": [
+  {
+   "source": "url:https://ewritable.net/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AINote, iFlytek AINote Air",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "iReader": [
+  {
+   "source": "url:https://zh.wikipedia.org/wiki/电子书阅读器",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Zhangyue iReader, iReader Ocean, iReader Smart, 掌阅 iReader",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "iRex DR1000": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "mooInk": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Readmoo mooInk, mooInk Plus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "reMarkable": [

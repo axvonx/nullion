@@ -331,3 +331,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): WSD -> DSD.
 - Rejected to design/inbox-rejected/audio-format.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 07:40 UTC (Sonnet; its 7 unsure to Opus, which answered 7; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (49): 669, AY, Apple Loops, Audio Vivid, Auro-3D, BCSTM, BFSTM, DBM, DTS:X, Descript Audio Codec, Dolby Atmos, FAR, GUS patch, GYM, GigaStudio GIG, HES, HiFi-Codec, IMBE, IVAS, KSS, LC3plus, LLAC, LPC-10, MED, MPTM, MTM, Mimi, OKT, PTM, RMID, RTTTL, SNDH, SP-MIDI, STM, Samsung Scalable Codec, Sony 360 Reality Audio, SoundStream, SpeechTokenizer, TETRA ACELP, ULT, WEM, WavTokenizer, XMA, XWB, YM, aptX Adaptive, aptX Lossless, iMelody, mSBC.
+- Folded into an existing answer as an alias (5): Acidized WAV -> WAV, M4R -> MP4, SF3 -> SoundFont, FS-1015 -> LPC-10, RTX -> RTTTL.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/audio-format.md: 3.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

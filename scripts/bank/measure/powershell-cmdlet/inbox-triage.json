@@ -1,0 +1,749 @@
+{
+ "Add-AppxPackage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box Appx module cmdlet."
+  }
+ ],
+ "Add-Printer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box PrintManagement module cmdlet."
+  }
+ ],
+ "Add-PrinterDriver": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box PrintManagement module cmdlet."
+  }
+ ],
+ "Add-VpnConnection": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box VpnClient module cmdlet."
+  }
+ ],
+ "Add-WindowsCapability": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box DISM module cmdlet."
+  }
+ ],
+ "Clear-Disk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box Storage module cmdlet."
+  }
+ ],
+ "Clear-DnsClientCache": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box DnsClient module cmdlet."
+  }
+ ],
+ "Compress-Archive": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "Ships in Microsoft.PowerShell.Archive module."
+  }
+ ],
+ "Confirm-SecureBootUEFI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box SecureBoot module cmdlet."
+  }
+ ],
+ "Disable-PnpDevice": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box PnpDevice module cmdlet."
+  }
+ ],
+ "Disable-WindowsErrorReporting": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box WindowsErrorReporting module cmdlet."
+  }
+ ],
+ "Disable-WindowsOptionalFeature": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box DISM module cmdlet."
+  }
+ ],
+ "Enable-BitLocker": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box BitLocker module cmdlet."
+  }
+ ],
+ "Enable-WindowsOptionalFeature": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box DISM module cmdlet."
+  }
+ ],
+ "Expand-Archive": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "Ships in Microsoft.PowerShell.Archive module."
+  }
+ ],
+ "Export-Counter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "Windows PowerShell 5.1 diagnostics cmdlet."
+  }
+ ],
+ "Export-StartLayout": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box StartLayout module cmdlet."
+  }
+ ],
+ "Find-Package": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box PackageManagement module cmdlet."
+  }
+ ],
+ "Format-Volume": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box Storage module cmdlet."
+  }
+ ],
+ "Get-AppLockerPolicy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box AppLocker module cmdlet."
+  }
+ ],
+ "Get-AppxPackageManifest": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box Appx module cmdlet."
+  }
+ ],
+ "Get-AppxProvisionedPackage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box DISM module cmdlet."
+  }
+ ],
+ "Get-BitsTransfer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box BitsTransfer module cmdlet."
+  }
+ ],
+ "Get-Counter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "Built-in diagnostics cmdlet."
+  }
+ ],
+ "Get-DnsClientServerAddress": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box DnsClient module cmdlet."
+  }
+ ],
+ "Get-MpThreatDetection": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box Defender module cmdlet."
+  }
+ ],
+ "Get-NetFirewallRule": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box NetSecurity module cmdlet."
+  }
+ ],
+ "Get-NetRoute": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box NetTCPIP module cmdlet."
+  }
+ ],
+ "Get-NetTCPConnection": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box NetTCPIP module cmdlet."
+  }
+ ],
+ "Get-PSReadLineKeyHandler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "PSReadLine ships by default with PowerShell."
+  }
+ ],
+ "Get-PSReadLineOption": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "PSReadLine ships by default with PowerShell."
+  }
+ ],
+ "Get-Package": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box PackageManagement module cmdlet."
+  }
+ ],
+ "Get-PackageProvider": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box PackageManagement module cmdlet."
+  }
+ ],
+ "Get-Partition": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box Storage module cmdlet."
+  }
+ ],
+ "Get-PhysicalDisk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box Storage module cmdlet."
+  }
+ ],
+ "Get-PrintJob": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box PrintManagement module cmdlet."
+  }
+ ],
+ "Get-Printer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box PrintManagement module cmdlet."
+  }
+ ],
+ "Get-ScheduledJob": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "Windows PowerShell 5.1 PSScheduledJob cmdlet."
+  }
+ ],
+ "Get-ScheduledTask": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box ScheduledTasks module cmdlet."
+  }
+ ],
+ "Get-SmbShare": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box SmbShare module cmdlet."
+  }
+ ],
+ "Get-Tpm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box TrustedPlatformModule module."
+  }
+ ],
+ "Get-WinSystemLocale": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box International module."
+  }
+ ],
+ "Get-WinUserLanguageList": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box International module."
+  }
+ ],
+ "Get-WindowsCapability": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box DISM module."
+  }
+ ],
+ "Get-WindowsOptionalFeature": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box DISM module."
+  }
+ ],
+ "Get-WindowsUpdateLog": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box WindowsUpdate module."
+  }
+ ],
+ "Import-Counter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "Windows PowerShell 5.1 Diagnostics cmdlet."
+  }
+ ],
+ "Initialize-Disk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box Storage module."
+  }
+ ],
+ "Install-Module": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "PowerShellGet ships by default with both editions."
+  }
+ ],
+ "Install-Package": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box PackageManagement cmdlet."
+  }
+ ],
+ "Invoke-CimMethod": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box CimCmdlets module."
+  }
+ ],
+ "Mount-DiskImage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box Storage module."
+  }
+ ],
+ "Mount-WindowsImage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box DISM module."
+  }
+ ],
+ "New-JobTrigger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "PSScheduledJob module in 5.1."
+  }
+ ],
+ "New-NetFirewallRule": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box NetSecurity module."
+  }
+ ],
+ "New-NetIPAddress": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box NetTCPIP module."
+  }
+ ],
+ "New-Partition": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box Storage module."
+  }
+ ],
+ "New-ScheduledTaskAction": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box ScheduledTasks module."
+  }
+ ],
+ "New-ScheduledTaskTrigger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box ScheduledTasks module."
+  }
+ ],
+ "New-SelfSignedCertificate": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box PKI module."
+  }
+ ],
+ "New-WinEvent": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "Built-in Diagnostics cmdlet."
+  }
+ ],
+ "Optimize-Volume": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box Storage module."
+  }
+ ],
+ "Register-PackageSource": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box PackageManagement cmdlet."
+  }
+ ],
+ "Register-ScheduledJob": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "PSScheduledJob module in 5.1."
+  }
+ ],
+ "Register-ScheduledTask": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box ScheduledTasks module."
+  }
+ ],
+ "Remove-Printer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box PrintManagement module."
+  }
+ ],
+ "Repair-Volume": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box Storage module."
+  }
+ ],
+ "Repair-WindowsImage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box DISM module."
+  }
+ ],
+ "Resize-Partition": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box Storage module."
+  }
+ ],
+ "Set-MpPreference": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box Defender module."
+  }
+ ],
+ "Set-PSReadLineKeyHandler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "PSReadLine ships by default."
+  }
+ ],
+ "Set-PSReadLineOption": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "PSReadLine ships by default."
+  }
+ ],
+ "Set-WinHomeLocation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box International module."
+  }
+ ],
+ "Set-WinSystemLocale": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box International module."
+  }
+ ],
+ "Set-WinUserLanguageList": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box International module."
+  }
+ ],
+ "Start-BitsTransfer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box BitsTransfer module."
+  }
+ ],
+ "Start-MpScan": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box Defender module."
+  }
+ ],
+ "Start-ScheduledTask": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box ScheduledTasks module."
+  }
+ ],
+ "Start-ThreadJob": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "ThreadJob module ships with PowerShell 7."
+  }
+ ],
+ "Start-Transcript": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "Built-in Microsoft.PowerShell.Host cmdlet."
+  }
+ ],
+ "Stop-Transcript": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "Built-in cmdlet in Microsoft.PowerShell.Host, both editions."
+  }
+ ],
+ "Unregister-ScheduledTask": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box ScheduledTasks module command; CDXML-based, like accepted Get-NetAdapter."
+  }
+ ],
+ "Update-MpSignature": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:21 UTC",
+   "why": "In-box Defender module command, like accepted Get-MpComputerStatus."
+  }
+ ]
+}

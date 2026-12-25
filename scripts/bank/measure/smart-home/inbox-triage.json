@@ -1,0 +1,609 @@
+{
+ "AMX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "AMX control systems are used for home automation."
+  }
+ ],
+ "ActiveHome": [
+  {
+   "of": "X10",
+   "outcome": "aliased to X10",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "X10's own home automation software and interface line."
+  }
+ ],
+ "Amazon Dash Button": [
+  {
+   "first_why": "Networked home button, but for reordering goods rather than home control.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Branded Wi-Fi home IoT button line; real, historical, widely repurposed for home automation."
+  }
+ ],
+ "Amazon Echo (4th Gen)": [
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Sources describe Westinghouse ECHO IV, a different thing from Amazon's 4th Gen Echo."
+  }
+ ],
+ "Amazon Sidewalk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Amazon's low-bandwidth network for smart home devices."
+  }
+ ],
+ "Brilliant": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Brilliant makes smart home control panels and switches."
+  }
+ ],
+ "CEBus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Historical home automation standard, EIA-600."
+  }
+ ],
+ "Calaos": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Open-source home automation platform."
+  }
+ ],
+ "Clear Connect": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Lutron's wireless protocol for home lighting and shade control."
+  }
+ ],
+ "Clova": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Naver and Line voice assistant with smart speakers."
+  }
+ ],
+ "DECT ULE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Wireless standard designed for home automation devices."
+  }
+ ],
+ "ECHONET Lite": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Japanese smart home communication standard."
+  }
+ ],
+ "ELAN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "ELAN is a home control system line."
+  }
+ ],
+ "ESPurna": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Open-source smart switch firmware."
+  }
+ ],
+ "Furbo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Network-connected home pet camera product."
+  }
+ ],
+ "Geeni": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Merkury's smart home device brand."
+  }
+ ],
+ "GiGA Genie": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "KT's smart speaker and home assistant platform."
+  }
+ ],
+ "Gladys Assistant": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Open-source home automation software."
+  }
+ ],
+ "HAL2000": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "HAL2000 is historical voice-controlled home automation software."
+  }
+ ],
+ "Haier U+": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Haier's smart home platform."
+  }
+ ],
+ "Heyu": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Home automation program for controlling X10 devices."
+  }
+ ],
+ "HomeGenie": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Open-source home automation server."
+  }
+ ],
+ "HomeLogic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "HomeLogic was a home control system maker."
+  }
+ ],
+ "HomePlug": [
+  {
+   "first_why": "Mainly powerline networking, though it had home control specifications.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Generic powerline networking standard, not specific to home automation."
+  }
+ ],
+ "HomeView": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Listed as a smart home hub and home automation product."
+  }
+ ],
+ "Huawei HiLink": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Huawei's smart home ecosystem."
+  }
+ ],
+ "IBM Home Director": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "IBM's historical home automation product line."
+  }
+ ],
+ "JDS Stargate": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "JDS Technologies' home automation controller."
+  }
+ ],
+ "Jibo": [
+  {
+   "first_why": "Social home robot; smart home control role is marginal.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Named networked home social robot with voice assistant; historical consumer smart home device."
+  }
+ ],
+ "Josh.ai": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Voice assistant built for home automation."
+  }
+ ],
+ "Kakao Mini": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Kakao's smart speaker."
+  }
+ ],
+ "Legrand": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Maker of connected home devices, supported by Home Assistant and Zigbee tooling."
+  }
+ ],
+ "Level Lock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Smart lock product line."
+  }
+ ],
+ "LiteTouch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Residential lighting control system, later acquired by Savant."
+  }
+ ],
+ "Lockitron": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Early network-controlled smart lock."
+  }
+ ],
+ "Lockly": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Smart lock brand."
+  }
+ ],
+ "Marusia": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "VK voice assistant with Capsule smart speakers."
+  }
+ ],
+ "Midea MSmartHome": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Midea's smart home platform."
+  }
+ ],
+ "MisterHouse": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Open-source Perl home automation software."
+  }
+ ],
+ "NEEO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Smart home remote control product."
+  }
+ ],
+ "NUGU": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "SK Telecom's smart speaker and voice assistant platform."
+  }
+ ],
+ "Nabaztag": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Network-connected home companion rabbit with voice features."
+  }
+ ],
+ "Naver Clova": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Naver and Line voice assistant platform with smart speakers."
+  }
+ ],
+ "Neon AI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Open-source voice assistant used for home control."
+  }
+ ],
+ "Nest Secure": [
+  {
+   "of": "Google Nest",
+   "outcome": "aliased to Google Home",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Discontinued Nest security system product line."
+  }
+ ],
+ "OpenBeken": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Open-source firmware for Beken-based smart home devices."
+  }
+ ],
+ "OpenMQTTGateway": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Open-source gateway firmware bridging home devices to MQTT."
+  }
+ ],
+ "OpenRemote": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Open-source platform with home automation roots."
+  }
+ ],
+ "OpenVoiceOS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Open-source voice assistant platform, successor to Mycroft."
+  }
+ ],
+ "Osram Lightify": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Osram's discontinued smart lighting line."
+  }
+ ],
+ "Panasonic AiSEG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Panasonic's home energy management controller."
+  }
+ ],
+ "Petcube": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Network-controlled home pet camera line."
+  }
+ ],
+ "Pimatic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Open-source home automation framework."
+  }
+ ],
+ "RTI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Maker of professional home control systems."
+  }
+ ],
+ "SEPIA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Open-source voice assistant with smart home control."
+  }
+ ],
+ "SK Telecom NUGU": [
+  {
+   "of": "NUGU",
+   "outcome": "aliased to NUGU",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Same product with maker's name; NUGU is line 0."
+  }
+ ],
+ "Snips": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Defunct private voice assistant platform for connected devices."
+  }
+ ],
+ "Somfy RTS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Somfy's radio protocol for motorised blinds and shutters."
+  }
+ ],
+ "URC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Universal Remote Control, maker of home automation systems."
+  }
+ ],
+ "URC Total Control": [
+  {
+   "of": "URC",
+   "outcome": "aliased to URC",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "URC's product line; URC is line 18."
+  }
+ ],
+ "Ultraloq": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "U-tec's smart lock line."
+  }
+ ],
+ "Vantage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Vantage Controls, professional home automation and lighting systems."
+  }
+ ],
+ "Weave": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Nest/Google smart home communication protocol."
+  }
+ ],
+ "Xiao AI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Xiaomi's voice assistant for smart speakers and homes."
+  }
+ ],
+ "Xiaodu": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Baidu's smart speaker and display line."
+  }
+ ],
+ "io-homecontrol": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:25 UTC",
+   "why": "Wireless home automation protocol used by Somfy and Velux."
+  }
+ ]
+}

@@ -7,12 +7,56 @@
    "when": "2026-12-06"
   }
  ],
+ "Addometer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Reliable Addometer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Admiralty Fire Control Table": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Al-Jazari's Castle Clock": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Castle clock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Albion": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Albion of Richard of Wallingford, Wallingford's Albion",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Argo clock": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Rangekeeper",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Ship_gun_fire-control_system",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Argo Aim Corrector, Pollen Argo clock, Pollen's Argo Clock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Armillary sphere": [
@@ -33,19 +77,18 @@
    "when": "2026-12-06"
   }
  ],
+ "Bendix Central Air Data Computer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Bendix CADC, MG-1A Central Air Data Computer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Burkhardt arithmometer": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Calculus ratiocinator": [
-  {
-   "source": "batch-00.txt line 16",
-   "text": "Calculus ratiocinator",
-   "under": "Wikipedia Category:Mechanical calculators (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -58,12 +101,40 @@
    "when": "2026-12-06"
   }
  ],
- "Difference Engine No. 1 demonstration piece": [
+ "Difference engine": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Doodson-Légé Tide Predicting Machine": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Doodson-Lege machine, Doodson–Légé TPM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Dreyer table": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Rangekeeper",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Ship_gun_fire-control_system",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Dreyer Fire Control Table",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Eisinga Planetarium": [
@@ -72,6 +143,56 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Faber-Castell 2/83N": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Faber-Castell 2/83N Novo-Duplex, Novo-Duplex",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Facit calculator": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Mechanical_calculator",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Facit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Facit, Facit calculator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Felix arithmometer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Feliks, Felix, Felix-M",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Ferrel's Tide-Predicting Machine": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Tide-predicting_machine",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Ferrel tide predictor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Fowler's ternary calculating machine": [
@@ -90,6 +211,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Golden Gem": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Golden Gem adding machine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Grant's difference engine": [
   {
    "source": "model memory",
@@ -106,6 +235,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Hahn's calculating machine": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hahn calculator, Philipp Matthäus Hahn calculator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Henrici Harmonic Analyser": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Hurter and Driffield's actinograph": [
   {
    "source": "batch-00.txt line 846",
@@ -115,12 +260,102 @@
    "when": "2026-12-06"
   }
  ],
+ "Jens Olsen's World Clock": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Astronomical_clock",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Astronomical clocks",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called World Clock Copenhagen",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Jeppesen CR-3": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CR-3 flight computer, Jeppesen CR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "K&E Log Log Duplex Decitrig": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called K&E 4081, Keuffel & Esser 4081",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Lightning Portable Adding Machine": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Lightning Adding Machine, Lightning Calculator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Locke Adder": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Locke adding machine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Loga calculator": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Loga Rechenwalze, Loga cylinder",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Ludgate's Analytical Machine": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MADAS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Egli MADAS, Madas calculator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Magic Brain calculator": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Magic Brain",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Mallock machine": [
+  {
+   "source": "wiki:Mallock machine",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Mallock's machine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Marchant calculator": [
@@ -147,6 +382,20 @@
    "when": "2026-12-06"
   }
  ],
+ "Mark XIV bomb sight": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Bombsight",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Meccano differential analyser": [
   {
    "source": "model memory",
@@ -171,12 +420,90 @@
    "when": "2026-12-06"
   }
  ],
+ "Morland's adding machine": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Morland calculating machine, Samuel Morland's calculator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Müller's calculating machine": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called J. H. Müller calculator, Johann Helfrich Müller's machine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Müller's difference engine": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Mueller difference engine",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Nuclear Bomb Effects Computer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Nuclear weapon effects computer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Olivetti Divisumma 24": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Divisumma, Divisumma 24",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Orrery": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Pickett N600-ES": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Slide_rule",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Apollo slide rule, Pickett N600",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Poleni's calculating machine": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Giovanni Poleni's machine, Poleni calculator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Prague Orloj": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Prytz planimeter": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Hatchet planimeter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Rockefeller Differential Analyzer": [
@@ -187,12 +514,46 @@
    "when": "2026-12-06"
   }
  ],
+ "Staffel's calculating machine": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Izrael Staffel's machine, Staffel calculator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Stanhope's calculating machine": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Earl Stanhope's machine, Stanhope calculator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Strasbourg astronomical clock": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Astronomical_clock",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Astronomical clocks",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Strasbourg Cathedral clock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Su Song's astronomical clock tower": [
@@ -201,6 +562,40 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Cosmic Engine, Su Song's clock",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Thacher cylindrical slide rule": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Flight_computer",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Slide_rule",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Thacher's calculating instrument",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Torres Quevedo's algebraic machine": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Máquina algebraica",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Torres y Quevedo's analogue calculating machines": [
@@ -210,6 +605,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Triumphator": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Triumphator CRN1, Triumphator calculator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Troncet Arithmographe": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Arithmographe Troncet, Troncet",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Turing Tumble": [
   {
    "source": "batch-00.txt line 322",
@@ -217,6 +628,46 @@
    "under": "Wikipedia Category:Mechanical computers (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Digi-Comp_I",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Mechanical_computer",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Turing Tumble",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Vickers Predictor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Vickers No. 1 Predictor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Webb Adder": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called The Adder, Webb's Adder",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "circular slide rule": [

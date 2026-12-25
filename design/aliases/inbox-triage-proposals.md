@@ -159,3 +159,7 @@ Scripts propose, the owner applies (2026-12-14). Each line is an Inbox line a ju
 ## lock (2026-12-25)
 
 - Byte-range lock -> record lock
+
+## cartridge-chip (2026-12-25)
+
+- ExROM -> MMC5

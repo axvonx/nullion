@@ -6,6 +6,24 @@
    "under": "Repology nix_unstable category rubyPackages (package names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "github:CocoaPods/CocoaPods Gemfile.lock",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:fastlane/fastlane fastlane.gemspec",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called cfpropertylist",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "abbrev": [
@@ -36,19 +54,68 @@
    "when": "2026-12-06"
   }
  ],
- "authlogic": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "aws-sdk-core": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "aws-sdk-dynamodb": [
+  {
+   "source": "github:aws/aws-sdk-ruby gems",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "aws-sdk-ec2": [
+  {
+   "source": "github:aws/aws-sdk-ruby gems",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called aws sdk ec2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "aws-sdk-kms": [
+  {
+   "source": "github:aws/aws-sdk-ruby gems",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called aws sdk kms",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "aws-sdk-lambda": [
+  {
+   "source": "github:aws/aws-sdk-ruby gems",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "aws-sdk-s3": [
@@ -59,6 +126,34 @@
    "when": "2026-12-06"
   }
  ],
+ "aws-sdk-sns": [
+  {
+   "source": "github:aws/aws-sdk-ruby gems",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "aws-sdk-sqs": [
+  {
+   "source": "github:aws/aws-sdk-ruby gems",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called aws sdk sqs",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "axiom-types": [
   {
    "source": "unknown",
@@ -66,11 +161,12 @@
    "when": "2026-12-06"
   }
  ],
- "berkshelf": [
+ "bootstrap-sass": [
   {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called bootstrap sass",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "brakeman": [
@@ -81,12 +177,88 @@
    "when": "2026-12-06"
   }
  ],
+ "bugsnag": [
+  {
+   "source": "github:markets/awesome-ruby README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "bundler-audit": [
+  {
+   "source": "github:markets/awesome-ruby README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called bundle audit, bundler audit",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "cancancan": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "chef-config": [
+  {
+   "source": "github:chef/chef Gemfile.lock",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:chef/chef-workstation components/gems/Gemfile.lock",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called chef config",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "chef-zero": [
+  {
+   "source": "github:chef/chef Gemfile.lock",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:chef/chef-workstation components/gems/Gemfile.lock",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called chef zero",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "chromedriver-helper": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called chromedriver helper",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "cocoapods-downloader": [
@@ -96,6 +268,38 @@
    "under": "Repology nix_unstable category rubyPackages (package names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "github:CocoaPods/CocoaPods Gemfile.lock",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:CocoaPods/CocoaPods cocoapods.gemspec",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called cocoapods downloader",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "cocoapods-trunk": [
+  {
+   "source": "github:CocoaPods/CocoaPods Gemfile.lock",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called cocoapods trunk",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "coercible": [
@@ -135,6 +339,28 @@
    "when": "2026-12-06"
   }
  ],
+ "cssbundling-rails": [
+  {
+   "source": "github:rails/rails Gemfile.lock",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called cssbundling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ddtrace": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called datadog, datadog tracing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "descendants_tracker": [
   {
    "source": "unknown",
@@ -147,6 +373,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "dogstatsd-ruby": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called dogstatsd",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "draper": [
@@ -163,19 +397,28 @@
    "when": "2026-12-06"
   }
  ],
- "falcon": [
+ "erb_lint": [
   {
    "source": "model memory",
-   "under": "memory.json (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
- "flexmock": [
+ "factory_bot_rails": [
   {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called factory girl rails",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "font-awesome-rails": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called font awesome rails",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "geocoder": [
@@ -203,21 +446,84 @@
    "when": "2026-12-06"
   }
  ],
- "github-pages": [
-  {
-   "source": "batch-00.txt line 854",
-   "text": "github-pages",
-   "under": "Repology nix_unstable category rubyPackages (package names)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "good_job": [
+ "google-apis-core": [
   {
    "source": "model memory",
-   "under": "memory.json (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "google-cloud-bigquery": [
+  {
+   "source": "github:googleapis/google-cloud-ruby",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "google-cloud-core": [
+  {
+   "source": "github:googleapis/google-cloud-ruby",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called google cloud core",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "google-cloud-env": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called google cloud env",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "google-cloud-pubsub": [
+  {
+   "source": "github:googleapis/google-cloud-ruby",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "google-cloud-storage": [
+  {
+   "source": "github:googleapis/google-cloud-ruby",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called google cloud storage",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "googleauth": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "hanami": [
@@ -242,6 +548,20 @@
    "when": "2026-12-06"
   }
  ],
+ "honeybadger": [
+  {
+   "source": "github:markets/awesome-ruby README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "i18n-tasks": [
   {
    "source": "model memory",
@@ -257,18 +577,41 @@
    "when": "2026-12-06"
   }
  ],
+ "jquery-ui-rails": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called jquery ui rails",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "jsbundling-rails": [
+  {
+   "source": "github:rails/rails Gemfile.lock",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called jsbundling",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "libv8": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "libxml-ruby": [
   {
    "source": "batch-00.txt line 937",
    "text": "libxml-ruby",
    "under": "Repology nix_unstable category rubyPackages (package names)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "linecache": [
-  {
-   "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -294,12 +637,60 @@
    "when": "2026-12-06"
   }
  ],
+ "mixlib-cli": [
+  {
+   "source": "github:chef/chef Gemfile.lock",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:chef/chef-workstation components/gems/Gemfile.lock",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called mixlib cli",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "mixlib-log": [
+  {
+   "source": "github:chef/chef Gemfile.lock",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:chef/chef-workstation components/gems/Gemfile.lock",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called mixlib log",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "mongoid": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "newrelic_rpm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called new relic, newrelic",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "nkf": [
@@ -316,6 +707,28 @@
    "when": "2026-12-06"
   }
  ],
+ "paperclip": [
+  {
+   "source": "wiki:Paper clip",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "poltergeist": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "prettier_print": [
   {
    "source": "batch-00.txt line 1006",
@@ -323,6 +736,28 @@
    "under": "Repology nix_unstable category rubyPackages (package names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "propshaft": [
+  {
+   "source": "github:rails/rails Gemfile.lock",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "protected_attributes": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called protected attributes",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "protobuf": [
@@ -339,18 +774,17 @@
    "when": "2026-12-06"
   }
  ],
+ "quiet_assets": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called quiet assets",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "rack-proxy": [
   {
    "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "rbnacl": [
-  {
-   "source": "batch-00.txt line 1033",
-   "text": "rbnacl",
-   "under": "Repology nix_unstable category rubyPackages (package names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -360,6 +794,32 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "github:markets/awesome-ruby README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "rollbar": [
+  {
+   "source": "github:markets/awesome-ruby README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "rqrcode_core": [
@@ -369,26 +829,66 @@
    "when": "2026-12-06"
   }
  ],
- "rr": [
+ "rubocop-capybara": [
   {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "source": "url:https://github.com/rubocop",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "rubocop-factory_bot": [
+  {
+   "source": "url:https://github.com/rubocop",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "rubocop-rake": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called rubocop rake",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "rubocop-rspec": [
+  {
+   "source": "github:markets/awesome-ruby README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://github.com/rubocop",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called rubocop rspec",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "ruby-vips": [
   {
    "source": "batch-00.txt line 1069",
    "text": "ruby-vips",
-   "under": "Repology nix_unstable category rubyPackages (package names)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "ruby2ruby": [
-  {
-   "source": "batch-00.txt line 1071",
-   "text": "ruby2ruby",
    "under": "Repology nix_unstable category rubyPackages (package names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
@@ -401,6 +901,36 @@
    "when": "2026-12-06"
   }
  ],
+ "sentry-rails": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "sentry-raven": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called raven",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "sentry-ruby": [
+  {
+   "source": "github:markets/awesome-ruby README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called sentry",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "sigdump": [
   {
    "source": "unknown",
@@ -408,11 +938,81 @@
    "when": "2026-12-06"
   }
  ],
+ "skylight": [
+  {
+   "source": "github:markets/awesome-ruby README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "snaky_hash": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "solid_cache": [
+  {
+   "source": "github:rails/rails railties/lib/rails/generators/rails/app/templates/Gemfile.tt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "solid_queue": [
+  {
+   "source": "github:rails/rails railties/lib/rails/generators/rails/app/templates/Gemfile.tt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called solid queue",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "stimulus-rails": [
+  {
+   "source": "github:rails/rails Gemfile.lock",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called stimulus, stimulus rails",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "stripe": [
+  {
+   "source": "github:markets/awesome-ruby README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "syntax_tree": [
@@ -431,6 +1031,14 @@
    "when": "2026-12-06"
   }
  ],
+ "tailwindcss-rails": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "terminal-notifier": [
   {
    "source": "unknown",
@@ -443,6 +1051,26 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "github:chef/chef-workstation components/gems/Gemfile.lock",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called test kitchen",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "therubyracer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called the ruby racer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "tomlrb": [
@@ -459,6 +1087,34 @@
    "under": "Repology nix_unstable category rubyPackages (package names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "turbo-rails": [
+  {
+   "source": "github:rails/rails Gemfile.lock",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called turbo, turbo rails",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "twilio-ruby": [
+  {
+   "source": "github:markets/awesome-ruby README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called twilio",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "typeprof": [
@@ -506,6 +1162,20 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "xcpretty": [
+  {
+   "source": "github:fastlane/fastlane fastlane.gemspec",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ]
 }

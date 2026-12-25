@@ -1,0 +1,692 @@
+{
+ "Array.of": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "ECMAScript static method on Array."
+  }
+ ],
+ "ArrayBuffer.isView": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "ECMAScript static method on ArrayBuffer."
+  }
+ ],
+ "ArrayBuffer.prototype.resize": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "ES2024 prototype method."
+  }
+ ],
+ "ArrayBuffer.prototype.transfer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "ES2024 prototype method."
+  }
+ ],
+ "BigInt64Array": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Spec typed array constructor."
+  }
+ ],
+ "DataView.prototype.getBigInt64": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Spec DataView method."
+  }
+ ],
+ "DataView.prototype.getFloat32": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Spec DataView method."
+  }
+ ],
+ "DataView.prototype.getInt8": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Spec DataView method."
+  }
+ ],
+ "DataView.prototype.getUint8": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Spec DataView method."
+  }
+ ],
+ "DataView.prototype.setFloat64": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Spec DataView method."
+  }
+ ],
+ "DataView.prototype.setUint16": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Spec DataView method."
+  }
+ ],
+ "Date.now": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "ECMAScript static method on Date."
+  }
+ ],
+ "Error.isError": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Finished proposal, part of ES2026."
+  }
+ ],
+ "FinalizationRegistry.prototype.register": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Standard FinalizationRegistry prototype method."
+  }
+ ],
+ "FinalizationRegistry.prototype.unregister": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Standard FinalizationRegistry prototype method."
+  }
+ ],
+ "Float32Array": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Spec typed array constructor."
+  }
+ ],
+ "Function.prototype.bind": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Spec Function prototype method."
+  }
+ ],
+ "Function.prototype.call": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Spec Function prototype method."
+  }
+ ],
+ "Generator.prototype.next": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Spec generator prototype method."
+  }
+ ],
+ "Generator.prototype.return": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Spec generator prototype method."
+  }
+ ],
+ "Generator.prototype.throw": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Spec generator prototype method."
+  }
+ ],
+ "Int8Array": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Spec typed array constructor."
+  }
+ ],
+ "Intl.Collator.supportedLocalesOf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "ECMA-402 static method."
+  }
+ ],
+ "Intl.DateTimeFormat.prototype.formatRange": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "ECMA-402 prototype method."
+  }
+ ],
+ "Intl.DateTimeFormat.prototype.formatRangeToParts": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "ECMA-402 prototype method."
+  }
+ ],
+ "Intl.DateTimeFormat.prototype.formatToParts": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "ECMA-402 prototype method."
+  }
+ ],
+ "Intl.DateTimeFormat.prototype.resolvedOptions": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "ECMA-402 prototype method."
+  }
+ ],
+ "Intl.DateTimeFormat.supportedLocalesOf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "ECMA-402 static method."
+  }
+ ],
+ "Intl.Locale.prototype.maximize": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "ECMA-402 Locale method."
+  }
+ ],
+ "Intl.Locale.prototype.minimize": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "ECMA-402 Locale method."
+  }
+ ],
+ "Intl.PluralRules.prototype.selectRange": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "ECMA-402 PluralRules method."
+  }
+ ],
+ "Intl.Segmenter.prototype.segment": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "ECMA-402 Segmenter method."
+  }
+ ],
+ "Intl.getCanonicalLocales": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "ECMA-402 Intl function."
+  }
+ ],
+ "Intl.supportedValuesOf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "ECMA-402 Intl function."
+  }
+ ],
+ "Iterator.from": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "ES2025 iterator helper static method."
+  }
+ ],
+ "Iterator.prototype.drop": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "ES2025 iterator helper."
+  }
+ ],
+ "Iterator.prototype.flatMap": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "ES2025 iterator helper."
+  }
+ ],
+ "Iterator.prototype.forEach": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "ES2025 iterator helper."
+  }
+ ],
+ "Iterator.prototype.reduce": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "ES2025 iterator helper."
+  }
+ ],
+ "Iterator.prototype.take": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "ES2025 iterator helper."
+  }
+ ],
+ "Iterator.prototype.toArray": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "ES2025 iterator helper."
+  }
+ ],
+ "JSON.rawJSON": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Finished proposal, part of ES2026."
+  }
+ ],
+ "Map.groupBy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "ES2024 static method on Map."
+  }
+ ],
+ "Map.prototype.forEach": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Standard Map prototype method."
+  }
+ ],
+ "Number.EPSILON": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Standard Number static value property."
+  }
+ ],
+ "Number.MAX_SAFE_INTEGER": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Standard Number static value property."
+  }
+ ],
+ "Number.isSafeInteger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Standard Number static method."
+  }
+ ],
+ "Number.prototype.toFixed": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Standard Number prototype method."
+  }
+ ],
+ "Number.prototype.toPrecision": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Standard Number prototype method."
+  }
+ ],
+ "Object.prototype.__defineSetter__": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Annex B legacy Object prototype method."
+  }
+ ],
+ "Object.prototype.__lookupSetter__": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Annex B legacy Object prototype method."
+  }
+ ],
+ "Object.prototype.hasOwnProperty": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Standard Object prototype method."
+  }
+ ],
+ "Object.prototype.isPrototypeOf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Standard Object prototype method."
+  }
+ ],
+ "Object.prototype.propertyIsEnumerable": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Standard Object prototype method."
+  }
+ ],
+ "Promise.prototype.finally": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Standard Promise prototype method."
+  }
+ ],
+ "Promise.prototype.then": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Standard Promise prototype method."
+  }
+ ],
+ "RegExp.escape": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Static method added in ES2025."
+  }
+ ],
+ "RegExp.prototype.compile": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Annex B legacy RegExp method."
+  }
+ ],
+ "RegExp.prototype.exec": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Standard RegExp prototype method."
+  }
+ ],
+ "SharedArrayBuffer.prototype.grow": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Added in ES2024 for growable shared buffers."
+  }
+ ],
+ "String.fromCharCode": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Standard String static method."
+  }
+ ],
+ "Symbol.dispose": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Well-known symbol from explicit resource management, shipped by engines."
+  }
+ ],
+ "Symbol.for": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Standard Symbol static method."
+  }
+ ],
+ "Symbol.hasInstance": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Well-known symbol defined by the spec."
+  }
+ ],
+ "Symbol.isConcatSpreadable": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Well-known symbol defined by the spec."
+  }
+ ],
+ "Symbol.keyFor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Standard Symbol static method."
+  }
+ ],
+ "Uint8Array.fromBase64": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Standardized base64 method, shipped by engines."
+  }
+ ],
+ "Uint8Array.fromHex": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Standardized hex method, shipped by engines."
+  }
+ ],
+ "Uint8Array.prototype.toBase64": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Standardized base64 method, shipped by engines."
+  }
+ ],
+ "Uint8ClampedArray": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Standard typed array constructor."
+  }
+ ],
+ "__defineSetter__": [
+  {
+   "of": "Object.prototype.__defineSetter__",
+   "outcome": "aliased to Object.prototype.__defineSetter__",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Bare name of the same method."
+  }
+ ],
+ "compile": [
+  {
+   "of": "RegExp.prototype.compile",
+   "outcome": "aliased to RegExp.prototype.compile",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Bare name of the same method."
+  }
+ ],
+ "deref": [
+  {
+   "of": "WeakRef.prototype.deref",
+   "outcome": "left: alias of 'WeakRef.prototype.deref', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Bare name of the same method."
+  }
+ ],
+ "drop": [
+  {
+   "of": "Iterator.prototype.drop",
+   "outcome": "aliased to Iterator.prototype.drop",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Bare name of the iterator helper."
+  }
+ ],
+ "exec": [
+  {
+   "of": "RegExp.prototype.exec",
+   "outcome": "aliased to RegExp.prototype.exec",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Bare name of the same method."
+  }
+ ],
+ "finally": [
+  {
+   "of": "Promise.prototype.finally",
+   "outcome": "aliased to Promise.prototype.finally",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 12:00 UTC",
+   "why": "Bare name of the same method."
+  }
+ ]
+}

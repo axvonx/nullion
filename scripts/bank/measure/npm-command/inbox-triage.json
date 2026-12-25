@@ -1,0 +1,38 @@
+{
+ "birthday": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "Hidden built-in npm birthday command, a joke command in the CLI source."
+  }
+ ],
+ "build": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "npm build was a documented plumbing command through npm 6, later removed."
+  }
+ ],
+ "bundle": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "npm bundle was a real command in early npm, removed in 1.0."
+  }
+ ],
+ "tag": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-25 12:14 UTC",
+   "why": "npm tag was its own command, deprecated for dist-tag and removed in npm 7."
+  }
+ ]
+}

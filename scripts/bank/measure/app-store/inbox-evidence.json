@@ -1,4 +1,58 @@
 {
+ "2Game": [
+  {
+   "source": "url:https://www.cheapshark.com/api/1.0/stores",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 2game.com",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "360 Mobile Assistant": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called 360 Market, 360手机助手, Qihoo 360 Mobile Assistant, Qihoo 360 app store",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Accrescent": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Anzhi Market": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Anzhi, 安智市场",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AppImageHub": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AppImage Hub",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Baidu Mobile Assistant": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Baidu App Store, Baidu Shouji Zhushou, 百度手机助手",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Big Fish Games": [
   {
    "source": "model memory",
@@ -7,12 +61,94 @@
    "when": "2026-12-06"
   }
  ],
- "Bundle Stars": [
+ "BuildStore": [
   {
    "source": "model memory",
-   "under": "memory.json (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "under": "named by claude-opus-5-6-r1; also called Build Store",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CNR": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/App_store",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Linux package management-related software",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called CNR.com, Click and Run, Click'N'Run",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Connect IQ Store": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Garmin Connect IQ Store, Garmin app store",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DLGamer": [
+  {
+   "source": "url:https://api.isthereanydeal.com/service/shops/v1",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.cheapshark.com/api/1.0/stores",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DL Gamer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DLsite": [
+  {
+   "source": "url:https://api.vndb.org/kana/schema",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:DLsite",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called DL site",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DMM Games": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Digital_distribution_of_video_games",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called DMM GAMES, DMM GAMES store, FANZA Games",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "DSi Shop": [
@@ -23,12 +159,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Deepin App Store": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Deepin Store",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Fanatical": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Fitbit App Gallery": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Fitbit Gallery, Fitbit app store",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Game Jolt": [
@@ -39,12 +191,44 @@
    "when": "2026-12-06"
   }
  ],
+ "GameBillet": [
+  {
+   "source": "url:https://api.isthereanydeal.com/service/shops/v1",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.cheapshark.com/api/1.0/stores",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Game Billet",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Games for Windows Marketplace": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Digital_distribution_of_video_games",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called GFWL Marketplace, Games for Windows – Live Marketplace",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Gamesplanet": [
@@ -55,12 +239,88 @@
    "when": "2026-12-06"
   }
  ],
+ "Get It Now": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Verizon Get It Now",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Google Play": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Android TV Play Store",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "HaikuDepot": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Haiku Depot",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "HiMarket": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 91 HiMarket, Hiapk",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Homebrew App Store": [
+  {
+   "source": "github:fortheusers/hb-appstore README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called HB App Store, Switch Homebrew App Store, hb-appstore",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Homebrew Browser": [
+  {
+   "source": "url:https://wiibrew.org/wiki/Homebrew_Browser",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Wii Homebrew Browser",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Icy": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Icy Project",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "IndieGameStand": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "JioStore": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Jio Store",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Jolla Store": [
@@ -71,12 +331,66 @@
    "when": "2026-12-06"
   }
  ],
+ "KaiStore": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called KaiOS Store",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "LG SmartWorld": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MangaGamer": [
+  {
+   "source": "url:https://api.vndb.org/kana/schema",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Manga Gamer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Meizu App Store": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Flyme App Store",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Microsoft Store": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "MobiHand": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Mobihand",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Motorola Shop4Apps": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Shop4Apps",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Mozilla Marketplace": [
@@ -95,12 +409,70 @@
    "when": "2026-12-06"
   }
  ],
+ "Nokia Download!": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_mobile_app_distribution_platforms",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Download!, Nokia Download",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Nuuvem": [
+  {
+   "source": "url:https://api.isthereanydeal.com/service/shops/v1",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ONE Store": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OneStore, T Store",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "OPPO App Market": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Onside": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Onside marketplace",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Open Shop Channel": [
+  {
+   "source": "url:https://wiibrew.org/wiki/Homebrew_Browser",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OSC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "OpenStore": [
@@ -111,12 +483,58 @@
    "when": "2026-12-06"
   }
  ],
- "PlayStation Mobile": [
+ "Opera TV Store": [
   {
    "source": "model memory",
-   "under": "memory.json (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "under": "named by claude-opus-5-5-r1; also called Vewd Store",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Ouya Store": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Discover, Ouya Discover",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Pebble appstore": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Pebble App Store, Rebble appstore",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Pico Store": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PICO VR store",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Pling": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called OpenDesktop.org, Pling Store",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "PocketGear": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_mobile_app_distribution_platforms",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Pocket Gear",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Pokki": [
@@ -135,6 +553,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Reflexive Arcade": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Reflexive",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Robot App Store": [
   {
    "source": "batch-00.txt line 86",
@@ -149,6 +575,66 @@
    "under": "Wikipedia Category:Software distribution (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Roku Channel Store": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Roku Store, Roku Streaming Store",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "STOVE": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called STOVE Store, Smilegate Stove",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Sega Channel": [
+  {
+   "source": "wiki:Sega Channel",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SideQuest": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called SideQuest VR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Sileo": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/IOS_jailbreaking",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Sileo app store",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Skich": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Skich Store",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "SlideME": [
@@ -175,12 +661,126 @@
    "when": "2026-12-06"
   }
  ],
+ "Universal-Updater": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Universal Updater",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "V CAST Apps": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Verizon Apps, Verizon V CAST Apps",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "VIDAA Store": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called VIDAA App Store",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Verizon Get It Now": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Get It Now",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Viveport": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_mobile_app_distribution_platforms",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Viveport",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called HTC Viveport",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Voidu": [
+  {
+   "source": "url:https://www.cheapshark.com/api/1.0/stores",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Wandoujia": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "WeGame": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Digital_distribution_of_video_games",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:WeGame",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called TGP, Tencent WeGame",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "WildTangent Games": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called WildTangent",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "WinGameStore": [
+  {
+   "source": "url:https://api.isthereanydeal.com/service/shops/v1",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.cheapshark.com/api/1.0/stores",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Win Game Store",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Xbox Live Arcade": [
@@ -191,12 +791,68 @@
    "when": "2026-12-06"
   }
  ],
+ "Xbox Live Indie Games": [
+  {
+   "source": "wiki:Category:Xbox network",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Xbox Live Indie Games",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called XBLIG, Xbox Live Community Games",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Xiaomi GetApps": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called GetApps, Mi App Store, Mi Market",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ZOOM Platform": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Digital_distribution_of_video_games",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Zoom Platform",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Zepp Store": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Amazfit app store",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "elementary AppCenter": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called AppCenter, elementary OS AppCenter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "vivo App Store": [

@@ -1,4 +1,816 @@
 {
+ "Alpha slider": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called alpha slider, alphasliders",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Animation control": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Arrow button": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called arrowbutton",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Button group": [
+  {
+   "source": "https://component.gallery/components/",
+   "text": "Button group",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Cascade button": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called cascading menu button",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Checklist box": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called checklist",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Color well": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called color swatch button, colour well",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Column view": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Miller columns, browser view, cascading lists",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Compass bar": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called HUD compass, compass strip",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Control menu": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Curve editor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called curves control, spline editor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Date input": [
+  {
+   "source": "https://component.gallery/components/",
+   "text": "Date input",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Dialogue wheel": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called conversation wheel, dialog wheel",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Envelope editor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ADSR editor, envelope generator display",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Event calendar": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called agenda view, calendar view, scheduler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Expander": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Feed": [
+  {
+   "source": "https://github.com/w3c/aria-practices/content/patterns",
+   "text": "feed",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "File upload": [
+  {
+   "source": "https://component.gallery/components/",
+   "text": "File upload",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Fisheye menu": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called fish-eye menu, fisheye menus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Gantt chart": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Gantt, gantt, gantt view",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Gradient editor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called color ramp, gradient picker",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Gutter": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called editor gutter, line number gutter, margin",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Header bar": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called headerbar",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Header control": [
+  {
+   "source": "url:https://learn.microsoft.com/en-us/windows/win32/controls/individual-control-info",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called column header, list header",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/win32/controls/individual-control-info",
+   "text": "Header Control",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Hot Key": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/win32/controls/individual-control-info",
+   "text": "Hot Key",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Hotbox": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Maya hotbox, hot box",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Hotkey control": [
+  {
+   "source": "url:https://learn.microsoft.com/en-us/windows/win32/controls/individual-control-info",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called hotkey control, hotkey field, shortcut recorder",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Hyperbolic tree": [
+  {
+   "source": "wiki:Hyperbolic tree",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called hyperbolic browser, hypertree",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IP address control": [
+  {
+   "source": "url:https://learn.microsoft.com/en-us/windows/win32/controls/individual-control-info",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called IP address box, IP address field",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/win32/controls/individual-control-info",
+   "text": "IP Address Control",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Image": [
+  {
+   "source": "https://component.gallery/components/",
+   "text": "Image",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Image List": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/win32/controls/individual-control-info",
+   "text": "Image List",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Image well": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called image view well",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "LED indicator": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called LED, indicator light, status light",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Level indicator": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called NSLevelIndicator, capacity indicator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called levelbar",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Lightbox": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called image lightbox, image viewer overlay",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Magic lens": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called magic lens filter, magic lenses",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Menu button": [
+  {
+   "source": "https://github.com/w3c/aria-practices/content/patterns",
+   "text": "menu-button",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Meter": [
+  {
+   "source": "github:w3c/aria-practices content/patterns",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://component.gallery/components/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Meter (company)",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://github.com/w3c/aria-practices/content/patterns",
+   "text": "meter",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Month calendar": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called calendar control, month calendar control",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/win32/controls/individual-control-info",
+   "text": "Month Calendar",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Node editor": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called graph editor, node graph, node graph editor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Options menu": [
+  {
+   "source": "github:tcltk/tk doc",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called optionmenu",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Org chart": [
+  {
+   "source": "url:https://js.devexpress.com/jQuery/Demos/WidgetsGallery/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.telerik.com/kendo-jquery-ui",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called organization chart",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Page control": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called page dots, page indicator, pager dots",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Piano keyboard": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MIDI keyboard component, on-screen piano",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Piano roll": [
+  {
+   "source": "wiki:Piano roll",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called note editor, piano roll editor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Pivot grid": [
+  {
+   "source": "url:https://js.devexpress.com/jQuery/Demos/WidgetsGallery/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.telerik.com/kendo-jquery-ui",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called pivot table",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Pivot table",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called pivot grid, pivotgrid",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Property sheet": [
+  {
+   "source": "url:https://learn.microsoft.com/en-us/windows/win32/controls/individual-control-info",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called properties dialog, property page, tabbed dialog",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/win32/controls/individual-control-info",
+   "text": "Property Sheet",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Pull-down button": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called pull-down menu, pull-down menu button, pulldown button",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Query builder": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called filter builder, rule builder",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Rebar": [
+  {
+   "source": "url:https://learn.microsoft.com/en-us/windows/win32/controls/individual-control-info",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called cool bar, coolbar, rebar control",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/win32/controls/individual-control-info",
+   "text": "Rebar",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Repeater": [
+  {
+   "source": "url:https://www.x.org/releases/current/doc/libXaw/libXaw.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Repeater",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called auto-repeat button, repeat button, repeater button",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Ruler": [
+  {
+   "source": "wiki:Ruler",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ruler bar, ruler control",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Scheduler": [
+  {
+   "source": "url:https://js.devexpress.com/jQuery/Demos/WidgetsGallery/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://www.telerik.com/kendo-jquery-ui",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called event calendar",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Scrolled window": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Signature pad": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called signature capture, signature field",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Size grip": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called gripper, resize grip, size box",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Skip link": [
+  {
+   "source": "url:https://component.gallery/components/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called skip navigation link",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://component.gallery/components/",
+   "text": "Skip link",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Split menu": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called adaptive split menu, split menus",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Strip chart": [
+  {
+   "source": "url:https://www.x.org/releases/current/doc/libXaw/libXaw.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called strip chart widget, stripchart",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Task dialog": [
+  {
+   "source": "url:https://learn.microsoft.com/en-us/windows/win32/controls/individual-control-info",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called taskdialog",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/win32/controls/individual-control-info",
+   "text": "Task Dialog",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Tear-off menu": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called detachable menu, tearoff menu, torn-off menu",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Thumbwheel": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called jog wheel, thumb wheel, wheel control",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Toggletip": [
+  {
+   "source": "url:https://component.gallery/components/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Toolglass": [
+  {
+   "source": "url:https://www.billbuxton.com/papers.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called click-through tool, toolglass widget",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Transform gizmo": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 3D manipulator, gizmo, manipulator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Treegrid": [
+  {
+   "source": "github:w3c/aria-practices content/patterns",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called tree grid",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "https://github.com/w3c/aria-practices/content/patterns",
+   "text": "treegrid",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Treemap": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called tree map",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "VU meter": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called level meter, peak meter, volume meter",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "View cube": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called ViewCube, navigation cube",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Virtual joystick": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called on-screen joystick, touch joystick, virtual thumbstick",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Wave menu": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Waveform display": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called audio waveform, waveform view",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "XY pad": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 2D slider, X-Y pad, XY controller",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "angle slider": [
   {
    "source": "batch-00.txt line 213",
@@ -17,12 +829,28 @@
    "when": "2026-12-06"
   }
  ],
+ "breadcrumb": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called path bar",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "checked list box": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "combo box": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/win32/controls/individual-control-info",
+   "text": "ComboBoxEx",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "context menu": [
@@ -33,6 +861,30 @@
    "when": "2026-12-06"
   }
  ],
+ "data grid": [
+  {
+   "source": "https://github.com/w3c/aria-practices/content/patterns",
+   "text": "grid",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "date picker": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/win32/controls/individual-control-info",
+   "text": "Date and Time Picker",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "drop-down list": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called pop-up menu button, popup button",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "fader": [
   {
    "source": "model memory",
@@ -41,12 +893,44 @@
    "when": "2026-12-06"
   }
  ],
- "jog dial": [
+ "flow menu": [
   {
    "source": "model memory",
-   "under": "memory.json (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called FlowMenu, flow menu",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "function key bar": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called key bar",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "hyperlink": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/win32/controls/individual-control-info",
+   "text": "SysLink",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "inventory grid": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called inventory slots, item grid",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "label": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/win32/controls/individual-control-info",
+   "text": "Static Control",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "mega menu": [
@@ -55,6 +939,20 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "panner": [
+  {
+   "source": "url:https://www.x.org/releases/current/doc/libXaw/libXaw.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called pan control, panner widget",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "pie menu": [
@@ -73,12 +971,44 @@
    "when": "2026-12-06"
   }
  ],
- "rocker switch": [
+ "pushpin": [
   {
    "source": "model memory",
-   "under": "memory.json (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "under": "named by claude-opus-5-6-r1; also called menu pushpin, push pin",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "radio button": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called radiolist",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "range slider": [
+  {
+   "source": "https://github.com/w3c/aria-practices/content/patterns",
+   "text": "slider-multithumb",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "rich text editor": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/win32/controls/individual-control-info",
+   "text": "Rich Edit",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "scroll bar": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/win32/controls/individual-control-info",
+   "text": "Flat Scroll Bar",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "scrubber": [
@@ -89,12 +1019,32 @@
    "when": "2026-12-06"
   }
  ],
+ "sidebar": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called source list sidebar",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "slider": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "github:tcltk/tk doc",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called scale widget",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "sparkline": [
@@ -105,7 +1055,57 @@
    "when": "2026-12-06"
   }
  ],
+ "split pane": [
+  {
+   "source": "github:thentenaar/motif lib/Xm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called grip, pane handle, sash handle",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:w3c/aria-practices content/patterns",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "system menu": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "tab": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called notebook widget",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "text field": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called inputbox",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "toggle switch": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
@@ -120,6 +1120,20 @@
    "under": "mantinedev/mantine/packages/@mantine/core/src/components (dir names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "tree view": [
+  {
+   "source": "github:Textualize/textual src/textual/widgets",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "tri-state checkbox": [

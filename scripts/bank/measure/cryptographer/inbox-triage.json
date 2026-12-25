@@ -1,0 +1,548 @@
+{
+ "Adam Langley": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Cryptographic protocol and library engineer: TLS, BoringSSL, Curve25519."
+  }
+ ],
+ "Andreas Hülsing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Hash-based signatures: XMSS, SPHINCS+."
+  }
+ ],
+ "Angeline Nanni": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "American codebreaker on the Venona project."
+  }
+ ],
+ "Antoine Rossignol": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Seventeenth-century French cryptanalyst and cipher designer."
+  }
+ ],
+ "Antoni Palluth": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Polish Cipher Bureau engineer who worked on breaking Enigma."
+  }
+ ],
+ "Ariel Gabizon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Co-designed the PLONK proof system."
+  }
+ ],
+ "Benedikt Bünz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Co-designed Bulletproofs."
+  }
+ ],
+ "Chris Peikert": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Lattice-based cryptography researcher."
+  }
+ ],
+ "Christian Rechberger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Symmetric cipher and hash designer and cryptanalyst."
+  }
+ ],
+ "Christoph Dobraunig": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Co-designed Ascon."
+  }
+ ],
+ "Daira-Emma Hopwood": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Zcash protocol cryptography designer."
+  }
+ ],
+ "Damien Stehlé": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Lattice cryptography; co-designed Kyber and Dilithium."
+  }
+ ],
+ "Danny Dolev": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Dolev-Yao model and non-malleable cryptography."
+  }
+ ],
+ "David Rees": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Mathematician who broke Enigma traffic at Bletchley Park."
+  }
+ ],
+ "Ernst Fetterlein": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Russian and later British codebreaker."
+  }
+ ],
+ "Filippo Valsorda": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Cryptography engineer: Go crypto libraries and age."
+  }
+ ],
+ "Florian Mendel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Hash cryptanalyst and Ascon co-designer."
+  }
+ ],
+ "Gene Grabeel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "American codebreaker who started the Venona project."
+  }
+ ],
+ "Giovanni Fontana": [
+  {
+   "first_why": "Engineer who wrote in cipher; design work may not be notable.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Engineer known for writing books in cipher, not for designing or breaking ciphers."
+  }
+ ],
+ "Guido Bertoni": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Co-designed Keccak (SHA-3)."
+  }
+ ],
+ "Helen Nibouar": [
+  {
+   "first_why": "Listed as cryptographer, but her codebreaking or design work is unclear to me.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Real WWII American cryptographer; Wikipedia categorises her primarily as a cryptographer."
+  }
+ ],
+ "Ibn Dunainir": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Medieval Arab author on cryptanalysis."
+  }
+ ],
+ "Jacques Patarin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Designed multivariate public-key schemes such as HFE."
+  }
+ ],
+ "Jason Donenfeld": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Designed the WireGuard cryptographic protocol."
+  }
+ ],
+ "Jeffrey Hoffstein": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Co-designed NTRU."
+  }
+ ],
+ "Jerry Roberts": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Bletchley Park codebreaker of the Tunny cipher."
+  }
+ ],
+ "Jill Pipher": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Co-designed NTRU."
+  }
+ ],
+ "John Herivel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Bletchley codebreaker, known for the Herivel tip."
+  }
+ ],
+ "John Somers": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Elizabethan courtier known for deciphering diplomatic letters."
+  }
+ ],
+ "Joppe Bos": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Co-designed Kyber and Frodo."
+  }
+ ],
+ "Jérôme Pasquier": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "French Renaissance-era codebreaker."
+  }
+ ],
+ "Keith Batey": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Bletchley Park codebreaker."
+  }
+ ],
+ "Leonard Hooper": [
+  {
+   "first_why": "Mainly known as GCHQ director; cryptanalytic work less notable.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Bletchley Park codebreaker on Italian and Japanese ciphers, later GCHQ director; categorised cryptographer."
+  }
+ ],
+ "Luca De Feo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Isogeny-based cryptography; co-designed SQIsign."
+  }
+ ],
+ "Léo Ducas": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Lattice cryptography; co-designed Dilithium."
+  }
+ ],
+ "Madars Virza": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Co-designed Zerocash and zk-SNARK systems."
+  }
+ ],
+ "Margaret Rock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Bletchley Park codebreaker."
+  }
+ ],
+ "Maria Eichlseder": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Symmetric cryptographer; co-designed Ascon."
+  }
+ ],
+ "Martin Hell": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Swedish cryptographer, co-designer of the Grain stream cipher."
+  }
+ ],
+ "Martin Schläffer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Co-designer of Ascon; hash function cryptanalyst."
+  }
+ ],
+ "Mary Maller": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Cryptographer known for zero-knowledge proof systems such as Sonic."
+  }
+ ],
+ "Melvin Currie": [
+  {
+   "first_why": "NSA mathematician and research leader; notable cipher work unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "NSA mathematician; Wikipedia categorises him as an American cryptographer."
+  }
+ ],
+ "Michael Wood": [
+  {
+   "first_why": "Ambiguous name; cannot confirm this cryptographer's work.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Real American cryptographer, designer of the REDOC cipher; own Wikipedia article."
+  }
+ ],
+ "Michaël Peeters": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Co-designer of Keccak (SHA-3)."
+  }
+ ],
+ "Mike Hamburg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Designed Ed448-Goldilocks and Decaf."
+  }
+ ],
+ "Peter Hilton": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Bletchley Park codebreaker who worked on Tunny."
+  }
+ ],
+ "Peter Schwabe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Cryptographer behind Kyber, SPHINCS+ and high-speed implementations."
+  }
+ ],
+ "Reino Hallamaa": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Finnish signals intelligence chief and codebreaker."
+  }
+ ],
+ "Rolf Noskwith": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Hut 8 codebreaker at Bletchley Park."
+  }
+ ],
+ "Samuel Neves": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Co-designer of BLAKE2."
+  }
+ ],
+ "Sean Bowe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Zcash cryptographer; designed the BLS12-381 curve."
+  }
+ ],
+ "Thomas Dyer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "US Navy cryptanalyst who broke Japanese codes."
+  }
+ ],
+ "Thomas Pornin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Cryptographer; Falcon co-designer and BearSSL author."
+  }
+ ],
+ "Thomas Prest": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Co-designer of the Falcon signature scheme."
+  }
+ ],
+ "Vadim Lyubashevsky": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Lattice cryptographer; co-designer of Kyber and Dilithium."
+  }
+ ],
+ "Wilma Davis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "American codebreaker who worked on Venona."
+  }
+ ],
+ "Wouter Castryck": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Cryptanalyst who co-broke SIDH."
+  }
+ ],
+ "Yves Gyldén": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Swedish cryptologist and codebreaking pioneer."
+  }
+ ],
+ "Zac Williamson": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 07:48 UTC",
+   "why": "Co-author of the PLONK proof system."
+  }
+ ]
+}

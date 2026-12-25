@@ -436,3 +436,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/dotnet-class.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 07:51 UTC (Sonnet; its 3 unsure to Opus, which answered 3; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (106): PipeReader, Activity, ActivitySource, Aes, AesGcm, ArrayList, Assembly, AsyncTaskMethodBuilder, BigInteger, BinaryExpression, BitArray, BlockingCollection, BrotliStream, CallerMemberNameAttribute, Channel, Complex, ConcurrentBag, ConcurrentQueue, ConcurrentStack, ConfiguredTaskAwaitable, ConstructorInfo, CookieContainer, CryptoStream, DataSet, DataTable, DbConnection, Debug, Debugger, DefaultInterpolatedStringHandler, DeflateStream, Dns, DynamicMethod, ECDsa, Enumerable, EventSource, Expression, ExpressionVisitor, FieldInfo, FileSystemWatcher, GZipStream, HMACSHA256, Hashtable, HttpListener, ILGenerator, IPAddress, IPEndPoint, InternalsVisibleToAttribute, JsonArray, JsonDocument, JsonElement, JsonNode, JsonObject, JsonPropertyNameAttribute, JsonSerializer, JsonSerializerOptions, KeyedCollection, LambdaExpression, MD5, Matrix4x4, MemberInfo, MethodCallExpression, MethodImplAttribute, MethodInfo, NameValueCollection, NamedPipeClientStream, NamedPipeServerStream, NetworkCredential, ObservableCollection, ParallelEnumerable, ParameterExpression, ParameterInfo, Partitioner, Ping, Process, ProcessStartInfo, PropertyInfo, Quaternion, Queryable, RSA, RandomNumberGenerator, ReadOnlyCollection, Rfc2898DeriveBytes, SHA256, SmtpClient, SslStream, StackFrame, StackTrace, TaskAwaiter, TypeBuilder, Utf8JsonWriter, Vector2, Vector3, WebClient, X509Certificate2, XAttribute, XDocument, XElement, XPathNavigator, XmlDocument, XmlNode, XmlReader, XmlSerializer, XmlWriter, XslCompiledTransform, ZipArchive, ZipFile.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/dotnet-class.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

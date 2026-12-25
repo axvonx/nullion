@@ -505,3 +505,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/tech-business-person.md: 1.
 - Left for you in the Inbox: 12 (12 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 12:28 UTC (Sonnet; its 0 unsure to Opus, which answered 0; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (69): Lee Jae-yong, Susan Estrada, Tarah Wheeler, Astro Teller, Guglielmo Marconi, Sumit Jain, Lee de Forest, Edward Ginzton, Tim Sweeney, Satoru Iwata, Trip Hawkins, Hiroshi Yamauchi, Aaron Levie, Alan Sugar, Alexandr Wang, Amnon Shashua, Anthony Tan, Aravind Srinivas, Arkady Volozh, Arthur Mensch, Avishai Abrahami, Barry Lam, C. C. Wei, Clément Delangue, Cristiano Amon, Daniel Ek, Daniela Amodei, Dario Amodei, Demis Hassabis, Dietmar Hopp, Dov Moran, Dylan Field, Eric Yuan, Eugene Kaspersky, Forrest Li, Ginni Rometty, Hector Ruiz, Henry Nicholas, Hermann Hauser, Hock Tan, Jim Balsillie, John Chambers, John Collison, Jonney Shih, Jorma Ollila, Kazuo Hirai, Kazuo Inamori, Kim Beom-su, Konosuke Matsushita, Koo In-hwoi, Lee Hae-jin, Marcos Galperin, Mark Hurd, Matthew Prince, Mike Lazaridis, Nadiem Makarim, Olugbenga Agboola, Patrick Collison, Pavel Durov, Rod Canion, Sam Palmisano, Sim Wong Hoo, Stewart Butterfield, T. J. Rodgers, Thomas J. Watson Jr., Tobi Lütke, Tokuji Hayakawa, Wilfred Corrigan, Xavier Niel.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/tech-business-person.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

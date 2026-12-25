@@ -1,0 +1,485 @@
+{
+ "AIVA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "2016 AI music composer with its own article."
+  }
+ ],
+ "AlphaCode": [
+  {
+   "first_why": "DeepMind coding system; standalone article uncertain.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "Covered only within Google DeepMind article; no own article."
+  }
+ ],
+ "AlphaProof": [
+  {
+   "first_why": "DeepMind theorem prover; standalone article uncertain.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "Real DeepMind system, but no own Wikipedia article evident."
+  }
+ ],
+ "Apple Intelligence": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "Apple's 2024 AI system with its own article."
+  }
+ ],
+ "BlenderBot": [
+  {
+   "first_why": "Meta chatbot; standalone article uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "Real Meta chatbot, but no own Wikipedia article evident."
+  }
+ ],
+ "CLIP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "OpenAI's 2021 contrastive language-image model."
+  }
+ ],
+ "Cepheus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "2015 poker program that essentially solved limit hold'em."
+  }
+ ],
+ "Cerebras-GPT": [
+  {
+   "first_why": "Real model family, but own Wikipedia article doubtful.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "Only a list entry; no own Wikipedia article, which scope requires."
+  }
+ ],
+ "Chameleon": [
+  {
+   "first_why": "Meta's Chameleon model likely lacks its own article; title may be namesake.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "Article is the lizard; Meta's model has no own article, which scope requires."
+  }
+ ],
+ "ChatGPT Atlas": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "OpenAI's 2025 AI browser with its own article."
+  }
+ ],
+ "Claude Code": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "Anthropic's agentic coding tool, a widely known AI product."
+  }
+ ],
+ "Craiyon": [
+  {
+   "first_why": "Formerly DALL-E Mini; distinct from DALL-E, article status uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "Separate system from DALL-E, covered only in DALL-E's article; no own article."
+  }
+ ],
+ "Cursor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "AI code editor, a named AI product covered by Wikipedia."
+  }
+ ],
+ "DeepFace": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "Facebook's 2014 deep learning face recognition system."
+  }
+ ],
+ "DeepNude": [
+  {
+   "first_why": "2019 AI undressing app; article status and suitability uncertain.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "Covered only within deepfake pornography article; no own article."
+  }
+ ],
+ "DeepStack": [
+  {
+   "first_why": "Poker AI, but the article title may be a namesake.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "Poker-playing AI from 2016-17 with its own article, categorised under poker tools."
+  }
+ ],
+ "DuerOS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "Baidu's conversational AI assistant platform, launched after 2012."
+  }
+ ],
+ "EfficientNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "2019 Google convolutional network family with its own article."
+  }
+ ],
+ "FaceApp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "2017 neural-network photo editing app with its own article."
+  }
+ ],
+ "GNoME": [
+  {
+   "first_why": "DeepMind materials model; own article doubtful.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "Real DeepMind model, but no own Wikipedia article evident."
+  }
+ ],
+ "GoogLeNet": [
+  {
+   "first_why": "Same as Inception (line 30), which is not yet in the category.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "the precision check: Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture)."
+  }
+ ],
+ "Google Duplex": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "the precision check: Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires."
+  }
+ ],
+ "GraphCast": [
+  {
+   "first_why": "DeepMind weather model; standalone article uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "Real DeepMind weather model, but no own Wikipedia article evident."
+  }
+ ],
+ "Grokipedia": [
+  {
+   "first_why": "AI-generated encyclopedia; arguably a website rather than AI system.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "Online encyclopedia with AI-generated content, not an AI model or system."
+  }
+ ],
+ "Hailuo AI": [
+  {
+   "first_why": "MiniMax video generator; only company article evident.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "Covered only within MiniMax company article; no own article."
+  }
+ ],
+ "Inception": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "Google's deep network architecture, also GoogLeNet, with its own article."
+  }
+ ],
+ "Jukebox": [
+  {
+   "first_why": "OpenAI music model; article title refers to the music machine.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "Article is the music machine; OpenAI's model has no own article."
+  }
+ ],
+ "Lensa": [
+  {
+   "first_why": "AI photo app; only company article evident.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "Covered only within Prisma Labs company article; no own article."
+  }
+ ],
+ "Make-A-Video": [
+  {
+   "first_why": "Meta video model; own article doubtful.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "Real Meta model, but no own Wikipedia article evident."
+  }
+ ],
+ "Meena": [
+  {
+   "first_why": "Google's 2020 chatbot; own article doubtful, title likely namesake.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "LaMDA",
+   "outcome": "aliased to LaMDA",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "Google's 2020 chatbot, the original name of what became LaMDA."
+  }
+ ],
+ "MobileNet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "2017 Google lightweight vision network with its own article."
+  }
+ ],
+ "MuseNet": [
+  {
+   "first_why": "Real OpenAI music model, but seemingly no standalone article.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "Covered only within OpenAI products article; no own article."
+  }
+ ],
+ "MusicLM": [
+  {
+   "first_why": "Google music model; standalone article uncertain.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "Covered only within AI in music article; no own article."
+  }
+ ],
+ "Nano Banana": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "Google's image model, widely known by this name, with coverage."
+  }
+ ],
+ "Pluribus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "2019 poker-playing AI from CMU and Facebook."
+  }
+ ],
+ "Prisma": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "2016 neural style transfer app with its own article."
+  }
+ ],
+ "Rinna": [
+  {
+   "first_why": "Japanese chatbot derived from Xiaoice; article status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Xiaoice",
+   "outcome": "aliased to Xiaoice",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "Microsoft's Japanese counterpart of Xiaoice; no own article."
+  }
+ ],
+ "RoBERTa": [
+  {
+   "first_why": "Named BERT variant; article redirects to BERT.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "BERT",
+   "outcome": "aliased to BERT",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "alias",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "BERT variant, covered in BERT's article."
+  }
+ ],
+ "RoseTTAFold": [
+  {
+   "first_why": "Protein structure model; own Wikipedia article uncertain.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "Real protein structure model, but no own Wikipedia article evident."
+  }
+ ],
+ "Runway Gen-2": [
+  {
+   "first_why": "Real Runway video model, but own Wikipedia article uncertain; may sit under Runway.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "Runway company's model; no own Wikipedia article evident."
+  }
+ ],
+ "Seedance": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "ByteDance text-to-video model with its own Wikipedia article."
+  }
+ ],
+ "Tabnine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "AI code completion assistant, post-2012, with its own Wikipedia article."
+  }
+ ],
+ "Tacotron": [
+  {
+   "first_why": "Google speech synthesis model, but apparently no standalone Wikipedia article.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "reject",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "Covered only within deep learning speech synthesis article; no own article."
+  }
+ ],
+ "YOLO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "accept",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "You Only Look Once, landmark 2015 object detection model."
+  }
+ ],
+ "Zao": [
+  {
+   "first_why": "Chinese deepfake face-swap app; AI product status and own article uncertain.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 8/10, second sample 10/10; flagged (rejected): GoogLeNet (Inception v1, a version and alias of the Inception entry; its article is Inception (deep learning architecture).); Google Duplex (Real 2018 system, but the evidence points to the Google Assistant article, so it lacks its own article as the scope requires.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 12:12 UTC",
+   "why": "Real 2019 face-swap app; disambiguation page does not show whether it has an article."
+  }
+ ]
+}

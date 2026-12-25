@@ -222,3 +222,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (9): reMarkable Paper Pro Move -> reMarkable, Kindle Kids -> Kindle, Kindle Paperwhite Signature Edition -> Kindle Paperwhite, Kindle Paperwhite Kids -> Kindle Paperwhite, Kobo Aura Edition 2 -> Kobo, Tolino Page -> Tolino, Kobo Touch 2.0 -> Kobo, Kindle Touch -> Kindle, Kobo Glo HD -> Kobo.
 - Rejected to design/inbox-rejected/e-reader.md: 0.
 - Left for you in the Inbox: 8 (8 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 07:51 UTC (Sonnet; its 6 unsure to Opus, which answered 6; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (33): Bigme, iRex DR1000, Skiff Reader, Aluratek Libre, Bambook, BenQ nReader, Energy Sistem eReader, Infibeam Pi, Kogan eReader, Kyobo SAM, Kyobo eReader, Meebook, Panasonic Sigma Book, Panasonic Words Gear, Penstar eNote, PineNote, RIDIPAPER, Tagus, The Open Book, TrekStor Pyrus, Vivlio, Viwoods AiPaper, Xiaomi Mi Reader, Moaan, Xteink X4, bq Cervantes, crema, eBookwise, goReader, hiebook, iFlytek AINote, iReader, mooInk.
+- Folded into an existing answer as an alias (6): Boox Tab -> Onyx Boox, Boox Tab X -> Onyx Boox, Boox Note Air -> Boox Note, Kobo Elipsa 2E -> Kobo, Bigme inkNote -> Bigme, Moaan InkPalm -> Moaan.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/e-reader.md: 2.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -1,0 +1,8050 @@
+# Missed-guess triage: 2026-12-24-sweep-r4-lists.md (2026-12-25)
+
+## aws-service · Name an AWS service
+
+- AWS Console Mobile Application (×1): **in the Inbox only: still rejected in play until promoted**
+- AWS DeepComposer (×1): **in the Inbox only: still rejected in play until promoted**
+- AWS DevOps Agent (×1): **in the Inbox only: still rejected in play until promoted**
+- AWS Infrastructure Composer (×1): **in the Inbox only: still rejected in play until promoted**
+- AWS IoT Wireless (×1): **in the Inbox only: still rejected in play until promoted**
+- AWS Local Zones (×1): **in the Inbox only: still rejected in play until promoted**
+- AWS Managed Services (×1): **in the Inbox only: still rejected in play until promoted**
+- AWS Management Console (×1): **in the Inbox only: still rejected in play until promoted**
+- AWS Pricing Calculator (×1): **in the Inbox only: still rejected in play until promoted**
+- AWS PrivateLink (×1): **in the Inbox only: still rejected in play until promoted**
+- AWS Schema Conversion Tool (×1): **in the Inbox only: still rejected in play until promoted**
+- AWS Security Agent (×1): **in the Inbox only: still rejected in play until promoted**
+- AWS Snowball Edge (×1): **in the Inbox only: still rejected in play until promoted**
+- AWS Transform (×1): **in the Inbox only: still rejected in play until promoted**
+- AWS Transit Gateway (×1): **in the Inbox only: still rejected in play until promoted**
+- AWS Verified Access (×1): **in the Inbox only: still rejected in play until promoted**
+- AWS re:Post Private (×1): **in the Inbox only: still rejected in play until promoted**
+- Amazon DCV (×1): **in the Inbox only: still rejected in play until promoted**
+- Amazon EKS Anywhere (×1): **in the Inbox only: still rejected in play until promoted**
+- Amazon Monitron (×1): **in the Inbox only: still rejected in play until promoted**
+- Kiro (×1): **in the Inbox only: still rejected in play until promoted**
+- Red Hat OpenShift Service on AWS (×1): **in the Inbox only: still rejected in play until promoted**
+- VMware Cloud on AWS (×1): **in the Inbox only: still rejected in play until promoted**
+- .NET (×1): not an answer: A Microsoft development framework, not an AWS product.
+- API for ML (×1): not an answer: A generic description, not a named AWS service.
+- AWS Abuse Signal API (×1): **to the Inbox** (judge unsure) as AWS Abuse Signal API (heisenbug): I do not recognise this as a named AWS service, so it needs review.
+- AWS Account Management (×1): **to the Inbox** as AWS Account Management (leak): A named AWS service for managing accounts, launched around 2021.
+- AWS Account Management Manage your AWS accounts as a group (×1): the model's name 'AWS Account Management' is **in the Inbox only: still rejected in play**: The trailing text is a description; the named service is AWS Account Management.
+- AWS AmplifyiOS (×1): the model's name 'AWS Amplify' is already in the bank: The player clearly means AWS Amplify; the iOS suffix is a platform label.
+- AWS App Mesh Monitor and control microservices (×1): the model's name 'AWS App Mesh' is already in the bank: A named AWS service for service-mesh networking; the rest is a description.
+- AWS App Monetization (×1): **to the Inbox** (judge unsure) as AWS App Monetization (heisenbug): I do not recognise this as a named AWS service, so it needs review.
+- AWS App Studio (×1): **to the Inbox** as AWS App Studio (race): A named AWS low-code app-building service launched in 2024.
+- AWS App2Container (×1): **to the Inbox** as AWS App2Container (race): A named AWS command-line tool for containerising applications.
+- AWS Artifact On-demand access to AWS compliance reports (×1): the model's name 'AWS Artifact' is already in the bank: A named AWS service for compliance reports; the rest is a description.
+- AWS Assurance (×1): **to the Inbox** (judge unsure) as AWS Assurance (heisenbug): I do not recognise this as a named AWS service, so it needs review.
+- AWS Backup Centralized backup across AWS services (×1): the model's name 'AWS Backup' is already in the bank: A named AWS backup service; the rest is a description.
+- AWS Batch Run batch jobs at any scale (×1): the model's name 'AWS Batch' is already in the bank: A named AWS batch-computing service; the rest is a description.
+- AWS Billing and Cost Management (×1): **to the Inbox** as AWS Billing and Cost Management (leak): A named AWS console service for billing and cost tracking.
+- AWS Blockchain Templates (×1): **to the Inbox** as AWS Blockchain Templates (heisenbug): A real, now-retired AWS blockchain product.
+- AWS CDK (×1): **to the Inbox** as AWS CDK (npe): A named AWS infrastructure-as-code framework, the AWS Cloud Development Kit.
+- AWS CLI User Guide (×1): not an answer: A documentation title, not a service or product.
+- AWS Cloud Control API (×1): **to the Inbox** as AWS Cloud Control API (race): A named AWS API for managing resources across services.
+- AWS Cloud Development Kit (×1): the model's name 'AWS CDK' is **in the Inbox only: still rejected in play**: The full name of AWS CDK, a named AWS framework.
+- AWS Cloud Digital Interface SDK (×1): **to the Inbox** as AWS Cloud Digital Interface (race): A named AWS media-transport SDK, the Cloud Digital Interface.
+- AWS Cloud Map Service discovery for cloud resources (×1): the model's name 'AWS Cloud Map' is already in the bank: A named AWS service-discovery service; the rest is a description.
+- AWS Cloud Security (×1): not an answer: A generic security phrase, not a named AWS service or product.
+- AWS Cloud9 Write (×1): the model's name 'AWS Cloud9' is already in the bank: A named AWS cloud IDE; the word Write is extra text.
+- AWS CloudTrail or Amazon CloudWatch? (×1): **to the Inbox** (judge unsure) as AWS CloudTrail or Amazon CloudWatch? (npe): Names two real services in one answer, so a reviewer should decide.
+- AWS CodeBuild Build and test code (×1): the model's name 'AWS CodeBuild' is already in the bank: Real managed build and test service from AWS, named in the guess's first words.
+- AWS CodeDeploy Automate code deployments (×1): the model's name 'AWS CodeDeploy' is already in the bank: Real AWS deployment automation service.
+- AWS CodePipeline Release software using continuous delivery (×1): the model's name 'AWS CodePipeline' is already in the bank: Real AWS continuous delivery service.
+- AWS Coding Plugin for SAP ABAP (×1): **to the Inbox** (judge unsure) as AWS Coding Plugin for SAP ABAP (heisenbug): Unfamiliar plugin name; it may be a third-party or developer-tool product rather than a service.
+- AWS Command Line Interface (×1): **to the Inbox** as AWS Command Line Interface (leak): Official AWS command-line tool, an AWS product rather than a third-party one.
+- AWS Compute Optimizer Identify optimal AWS compute resources (×1): the model's name 'AWS Compute Optimizer' is already in the bank: Real AWS service that recommends optimal compute resources.
+- AWS Config Track and evaluate configuration changes (×1): the model's name 'AWS Config' is already in the bank: Real AWS service for resource configuration tracking and evaluation.
+- AWS Contact Center Intelligence (×1): not an answer: A solution category name, not a named AWS service.
+- AWS Continuum (×1): **to the Inbox** (judge unsure) as AWS Continuum (heisenbug): Not a name I recognise as an AWS service.
+- AWS Crypto Tools (×1): **to the Inbox** (judge unsure) as AWS Crypto Tools (heisenbug): Old AWS cryptography libraries name, not a service; uncertain whether it counts as a product.
+- AWS Data Transfer Terminal (×1): **to the Inbox** as AWS Data Transfer Terminal (race): Real AWS physical facility for high-speed data upload.
+- AWS DataSync Simple (×1): the model's name 'AWS DataSync' is already in the bank: Real AWS data transfer service; the extra word "Simple" does not change the service named.
+- AWS Deep Learning AMIs (×1): **to the Inbox** as AWS Deep Learning AMIs (race): Real AWS machine image product for deep learning.
+- AWS Deep Learning AMIs Deep learning on Amazon EC2 (×1): the model's name 'AWS Deep Learning AMIs' is **in the Inbox only: still rejected in play**: Real AWS deep learning machine image product; the trailing description is ignored.
+- AWS Deep Learning Containers (×1): **to the Inbox** as AWS Deep Learning Containers (race): Real AWS prebuilt deep learning container images.
+- AWS Deep Learning Containers Docker images for deep learning (×1): the model's name 'AWS Deep Learning Containers' is **in the Inbox only: still rejected in play**: Real AWS deep learning container images; the trailing description is ignored.
+- AWS Diagnostic Tools (×1): **to the Inbox** (judge unsure) as AWS Diagnostic Tools (heisenbug): Unsure whether a named AWS diagnostics product exists; it may be a generic tool category.
+- AWS Direct Connect Dedicated network connection to AWS (×1): the model's name 'AWS Direct Connect' is already in the bank: Real AWS dedicated network connection service.
+- AWS Elastic Beanstalk Run and manage web apps (×1): the model's name 'AWS Elastic Beanstalk' is already in the bank: Real, well-known AWS platform service for deploying web apps.
+- AWS Elemental Inference (×1): **to the Inbox** (judge unsure) as AWS Elemental Inference (heisenbug): Unsure whether this is a named AWS Elemental service or a feature.
+- AWS Elemental MediaConvert Convert file-based video content (×1): the model's name 'AWS Elemental MediaConvert' is already in the bank: Real AWS file-based video transcoding service.
+- AWS Elemental MediaLive Convert live video content (×1): the model's name 'AWS Elemental MediaLive' is already in the bank: Real AWS live video encoding service.
+- AWS Elemental MediaPackage Video origination and packaging (×1): the model's name 'AWS Elemental MediaPackage' is already in the bank: Real AWS video origination and packaging service.
+- AWS Elemental On-Premises (×1): **to the Inbox** (judge unsure) as AWS Elemental On-Premises (heisenbug): Unsure whether this is a named service or just a deployment option for Elemental products.
+- AWS Emulator (×1): not an answer: No AWS service by this name; it is a generic term, not a named product.
+- AWS End User Messaging Push (×1): not an answer: A channel within the AWS End User Messaging service, not a separate service.
+- AWS End User Messaging SMS (×1): not an answer: A channel within the AWS End User Messaging service, not a separate service.
+- AWS End User Messaging Social (×1): not an answer: A channel within the AWS End User Messaging service, not a separate service.
+- AWS Events API (×1): not an answer: Not a named AWS service; EventBridge's API is a feature of EventBridge.
+- AWS Fargate Serverless compute for containers (×1): the model's name 'AWS Fargate' is already in the bank: Fargate is a real AWS serverless container compute service; the trailing text is a description.
+- AWS Fargate or AWS Lambda? (×1): not an answer: A question naming two services, not a single service.
+- AWS Flat-Rate Plans (×1): not an answer: A pricing plan (CloudFront flat-rate), not a standalone service.
+- AWS Glossary (×1): not an answer: A documentation resource, not a service.
+- AWS Glossary Find definitions for AWS terms (×1): not an answer: A documentation resource with descriptive page text, not a service.
+- AWS Glue Simple (×1): the model's name 'AWS Glue' is already in the bank: AWS Glue is a real service; the extra word does not name a different product.
+- AWS GovCloud (×1): not an answer: A set of isolated AWS Regions, not a service.
+- AWS Greenlight (×1): **to the Inbox** (judge unsure) as AWS Greenlight (heisenbug): I do not recognise an AWS service by this name, so a reviewer should check.
+- AWS Ground Station Fully managed ground station as a service (×1): the model's name 'AWS Ground Station' is already in the bank: AWS Ground Station is a real satellite ground-station service; the trailing text is a description.
+- AWS Health (×1): **to the Inbox** as AWS Health (race): AWS Health is a real AWS service for account and service health events.
+- AWS Health Dashboard (×1): not an answer: A console view of AWS Health, not a separate service.
+- AWS HealthImaging Manage medical imaging data (×1): the model's name 'AWS HealthImaging' is already in the bank: AWS HealthImaging is a real medical imaging data service; the trailing text is a description.
+- AWS HealthOmics Transform omics data into insights (×1): the model's name 'AWS HealthOmics' is already in the bank: AWS HealthOmics is a real genomics and omics data service; the trailing text is a description.
+- AWS HealthScribe (×1): **to the Inbox** as AWS HealthScribe (heisenbug): AWS HealthScribe is a real clinical note generation service.
+- AWS Incident Detection and Response (×1): **to the Inbox** as AWS Incident Detection and Response (heisenbug): A named AWS paid offering with its own product name, though it is a support add-on.
+- AWS Interconnect (×1): **to the Inbox** as AWS Interconnect (heisenbug): A named AWS networking service announced for multicloud and last-mile connectivity.
+- AWS IoT Core Connect devices to the cloud (×1): the model's name 'AWS IoT Core' is already in the bank: AWS IoT Core is a real IoT service; the trailing text is a description.
+- AWS IoT Device Defender (×1): **to the Inbox** as AWS IoT Device Defender (heisenbug): AWS IoT Device Defender is a real named IoT security service.
+- AWS IoT Device Defender Security management for IoT devices (×1): the model's name 'AWS IoT Device Defender' is **in the Inbox only: still rejected in play**: AWS IoT Device Defender is a real IoT security service; the trailing text is a description.
+- AWS IoT Device Management (×1): **to the Inbox** as AWS IoT Device Management (race): AWS IoT Device Management is a real named IoT service family.
+- AWS IoT ExpressLink (×1): **to the Inbox** as AWS IoT ExpressLink (heisenbug): AWS IoT ExpressLink is a real named IoT connectivity offering.
+- AWS IoT FleetWise Unlock the value of vehicle data (×1): the model's name 'AWS IoT FleetWise' is already in the bank: Real AWS IoT service for collecting and organising vehicle data; the trailing text is a tagline.
+- AWS IoT SiteWise IoT data collector and interpreter (×1): the model's name 'AWS IoT SiteWise' is already in the bank: Real AWS IoT service for industrial equipment data; the trailing text is a description.
+- AWS Lake Formation Build a secure data lake in days (×1): the model's name 'AWS Lake Formation' is already in the bank: Real AWS data lake service; the trailing text is a tagline.
+- AWS Lambda Run code without thinking about servers (×1): the model's name 'AWS Lambda' is already in the bank: Well-known AWS serverless compute service; the trailing text is a description.
+- AWS Lifecycle changes (×1): not an answer: Not a named AWS service; reads as a phrase or page text.
+- AWS MCP Server (×1): **to the Inbox** as AWS MCP Server (race): AWS's Model Context Protocol server offering, announced in 2025.
+- AWS Marketplace (×1): **to the Inbox** as AWS Marketplace (leak): AWS's own software marketplace service, not a third-party product.
+- AWS Marketplace Buy or sell software that runs on AWS (×1): the model's name 'AWS Marketplace' is **in the Inbox only: still rejected in play**: AWS's own software marketplace service; the trailing text is a description.
+- AWS Microservice Extractor for .NET (×1): **to the Inbox** as AWS Microservice Extractor for .NET (heisenbug): Named AWS modernisation tool, a product rather than a feature of a service.
+- AWS Migration Hub Track migrations from a single place (×1): the model's name 'AWS Migration Hub' is already in the bank: Real AWS migration tracking service; the trailing text is a description.
+- AWS Mobile SDK for Unity (×1): **to the Inbox** as AWS Mobile SDK for Unity (heisenbug): Named AWS SDK product for Unity developers.
+- AWS Network Security Manager (×1): **to the Inbox** (judge unsure) as AWS Network Security Manager (race): Not recognised as an AWS product; it may be a mix-up with Firewall Manager or Network Firewall.
+- AWS Networking and Content Delivery (×1): not an answer: AWS's name for a product category, not a single service.
+- AWS Outposts Run AWS infrastructure on-premises (×1): the model's name 'AWS Outposts' is already in the bank: Real AWS hybrid infrastructure service; the trailing text is a description.
+- AWS ParallelCluster (×1): **to the Inbox** as AWS ParallelCluster (heisenbug): Real AWS tool for deploying HPC clusters.
+- AWS Partner Central (×1): **to the Inbox** as AWS Partner Central (heisenbug): Named AWS partner portal and service for partners.
+- AWS Payments Manager (×1): **to the Inbox** (judge unsure) as AWS Payments Manager (race): Not recognised as an AWS product; it may be a mix-up with AWS Payment Cryptography.
+- AWS Private 5G (×1): **to the Inbox** as AWS Private 5G (heisenbug): Real AWS managed private cellular network service.
+- AWS Private Certificate Authority (×1): **to the Inbox** as AWS Private Certificate Authority (race): Real AWS service, formerly AWS Certificate Manager Private CA.
+- AWS Professional Services (×1): not an answer: AWS's consulting organisation, not a named service.
+- AWS Quick (×1): the model's name 'Amazon Quick Suite' is **in the Inbox only: still rejected in play**: Alias for the real AWS Quick Suite AI workspace service.
+- AWS Quick Fast business analytics service (×1): the model's name 'Amazon QuickSight' is already in the bank: The description matches Amazon QuickSight, a real AWS analytics service.
+- AWS RTB Fabric (×1): **to the Inbox** as AWS RTB Fabric (heisenbug): Real AWS service for real-time bidding in ad exchanges, launched 2025.
+- AWS Reference Architecture Diagrams (×1): not an answer: A collection of diagrams AWS publishes, not a service.
+- AWS Regions (×1): not an answer: A geographic concept, not a service.
+- AWS Resource Groups (×1): **to the Inbox** as AWS Resource Groups (leak): A real AWS service for organizing and managing resources by tag or query.
+- AWS SDK for .NET (×1): not an answer: A developer SDK library, not a named AWS service.
+- AWS SDK for C++ (×1): not an answer: A developer SDK library, not a named AWS service.
+- AWS SDK for C++ Develop applications with C++-specific APIs (×1): not an answer: A developer SDK library with descriptive page text, not a named AWS service.
+- AWS SDK for Go (×1): not an answer: A developer SDK library, not a named AWS service.
+- AWS SDK for Java (×1): not an answer: A developer SDK library, not a named AWS service.
+- AWS SDK for JavaScript (×1): not an answer: A developer SDK library, not a named AWS service.
+- AWS SDK for Kotlin (×1): not an answer: A developer SDK library, not a named AWS service.
+- AWS SDK for PHP (×1): not an answer: A developer SDK library, not a named AWS service.
+- AWS SDK for Python (×1): not an answer: A developer SDK library, not a named AWS service.
+- AWS SDK for Ruby (×1): not an answer: A developer SDK library, not a named AWS service.
+- AWS Savings Plan (×1): not an answer: A billing pricing commitment model, not a service.
+- AWS Secrets Manager Rotate (×1): not an answer: Rotation is a feature inside the Secrets Manager service.
+- AWS Security Credentials (×1): not an answer: An account credentials concept and console page, not a service.
+- AWS Security Hub Unified security and compliance center (×1): the model's name 'AWS Security Hub' is already in the bank: A real AWS service; the trailing text is a description.
+- AWS Security Incident Response (×1): **to the Inbox** as AWS Security Incident Response (race): A real AWS service launched in 2024 for security incident handling.
+- AWS Serverless Application Model (×1): not an answer: An open-source framework and tooling, not a cloud service.
+- AWS Service Catalog Create and use standardized products (×1): the model's name 'AWS Service Catalog' is already in the bank: A real AWS service; the trailing text is a description.
+- AWS Service Endpoints (×1): not an answer: A networking concept from documentation, not a service.
+- AWS Service Management Connector (×1): **to the Inbox** (judge unsure) as AWS Service Management Connector (race): An AWS integration connector for ITSM tools, unclear whether it counts as a service.
+- AWS Shield DDoS protection (×1): the model's name 'AWS Shield' is already in the bank: A real AWS service; the trailing text is a description.
+- AWS Sign-In (×1): **to the Inbox** as AWS Sign-In (leak): A real AWS sign-in service for console and CLI access.
+- AWS Sign-In Find help signing in and out of your account (×1): not an answer: Help page text rather than a service name.
+- AWS Snow Family (×1): **to the Inbox** as AWS Snow Family (leak): A real family of AWS edge data-transfer devices and services.
+- AWS Step Functions Coordination for distributed applications (×1): the model's name 'AWS Step Functions' is already in the bank: A real AWS service; the trailing text is a description.
+- AWS Storage Gateway Hybrid storage integration (×1): the model's name 'AWS Storage Gateway' is already in the bank: Named service with a descriptive subtitle appended.
+- AWS Support (×1): **to the Inbox** as AWS Support (leak): Named AWS support offering, though not a technical service.
+- AWS Sustainability (×1): not an answer: A sustainability initiative, not a product or service.
+- AWS Systems Manager Incident Manager (×1): not an answer: A feature inside Systems Manager, not a separate service.
+- AWS Telco Network Builder (×1): **to the Inbox** as AWS Telco Network Builder (race): Named AWS service for building telco network functions.
+- AWS Toolkit for JetBrains (×1): **to the Inbox** as AWS Toolkit for JetBrains (race): Named AWS-built IDE plugin product.
+- AWS Toolkit for Microsoft Azure DevOps (×1): **to the Inbox** as AWS Toolkit for Microsoft Azure DevOps (heisenbug): Named AWS-built extension for Azure DevOps.
+- AWS Toolkit for Visual Studio Code (×1): **to the Inbox** as AWS Toolkit for Visual Studio Code (leak): Named AWS-built VS Code extension.
+- AWS Tools for PowerShell (×1): **to the Inbox** as AWS Tools for PowerShell (leak): Named AWS SDK-style tooling product for PowerShell.
+- AWS Training and Certification (×1): not an answer: A training and credentialing program, not a product or service.
+- AWS Trainium (×1): **to the Inbox** as AWS Trainium (race): Named AWS machine-learning chip product.
+- AWS Transform MGN (×1): **to the Inbox** (judge unsure) as AWS Transform MGN (race): Mixes AWS Transform with MGN, which is Application Migration Service; not a clear single named product.
+- AWS Trusted Advisor Optimize performance and security (×1): the model's name 'AWS Trusted Advisor' is already in the bank: Named AWS service with a descriptive tagline appended.
+- AWS User Notifications (×1): **to the Inbox** as AWS User Notifications (race): Named AWS service for delivering notifications.
+- AWS Virtual Private Network (×1): not an answer: Generic description of VPN offerings, not a specific named product.
+- AWS WAF Filter malicious web traffic (×1): the model's name 'AWS WAF' is already in the bank: Named AWS web application firewall service with a description appended.
+- AWS WAF or AWS Shield? (×1): not an answer: An either-or hedge across two services, not a single named instance.
+- AWS Well-Architected Framework (×1): not an answer: A set of best-practice guidance, not a service.
+- AWS Well-Architected Tool Review and improve your workloads (×1): the model's name 'AWS Well-Architected Tool' is already in the bank: Named AWS service with a descriptive tagline appended.
+- AWS Whitepaper (×1): not an answer: A document type, not a service.
+- AWS Whitepapers (×1): not an answer: A document type, not a service.
+- AWS X-Ray Analyze and debug your applications (×1): the model's name 'AWS X-Ray' is already in the bank: Named AWS tracing service with a description appended.
+- AWS assistant (×1): not an answer: A generic description, not a named product.
+- AWS services (×1): not an answer: A generic category, not a named service.
+- Agent Toolkit for AWS (×1): **to the Inbox** (judge unsure) as Agent Toolkit for AWS (race): Not a name I can confidently place as an AWS product.
+- Amazon A2I (×1): **to the Inbox** as Amazon Augmented AI (leak): A2I is the documented alias of Amazon Augmented AI.
+- Amazon A2I Easily implement human review of ML predictions (×1): the model's name 'Amazon Augmented AI' is **in the Inbox only: still rejected in play**: The name is Amazon Augmented AI (A2I) with trailing marketing text.
+- Amazon API Gateway Build (×1): the model's name 'Amazon API Gateway' is already in the bank: A real AWS service, with a stray trailing word.
+- Amazon Application Recovery Controller (×1): **to the Inbox** as Amazon Application Recovery Controller (leak): A real AWS service (ARC).
+- Amazon Athena Query data in Amazon S3 using SQL (×1): the model's name 'Amazon Athena' is already in the bank: A real AWS query service, with trailing description text.
+- Amazon Augmented AI (×1): already added to the Inbox earlier in this run: A real AWS service (A2I).
+- Amazon Bedrock or Amazon SageMaker AI? (×1): not an answer: Two services joined by a question, not a single named service.
+- Amazon Braket Accelerate quantum computing research (×1): the model's name 'Amazon Braket' is already in the bank: A real AWS quantum computing service, with trailing description text.
+- Amazon Chime SDK (×1): **to the Inbox** as Amazon Chime SDK (race): A real AWS developer toolkit under the Chime name.
+- Amazon CloudFront Global content delivery network (×1): the model's name 'Amazon CloudFront' is already in the bank: A real AWS CDN service, with trailing description text.
+- Amazon CloudSearch Managed search service (×1): the model's name 'Amazon CloudSearch' is already in the bank: A real AWS managed search service, with trailing description text.
+- Amazon CloudWatch Logs (×1): not an answer: A feature inside Amazon CloudWatch, not a separate service.
+- Amazon CloudWatch Monitor resources and applications (×1): the model's name 'Amazon CloudWatch' is already in the bank: A real AWS monitoring service, with trailing description text.
+- Amazon CodeGuru Find your most expensive lines of code (×1): the model's name 'Amazon CodeGuru' is already in the bank: A real AWS code-analysis service, now retired, with trailing description text.
+- Amazon Cognito Identity management for your apps (×1): the model's name 'Amazon Cognito' is already in the bank: A real AWS identity service, with trailing description text.
+- Amazon Connect Customer (×1): **to the Inbox** (judge unsure) as Amazon Connect Customer (race): Probably a branded edition of Amazon Connect, not sure it counts as a separate service.
+- Amazon Connect Customer Omnichannel cloud contact center (×1): the model's name 'Amazon Connect Customer' is **in the Inbox only: still rejected in play**: Probably a branded edition of Amazon Connect, not sure it counts as a separate service.
+- Amazon Connect Decisions (×1): **to the Inbox** (judge unsure) as Amazon Connect Decisions (race): Probably a branded edition of Amazon Connect, not sure it counts as a separate service.
+- Amazon Connect Health (×1): **to the Inbox** (judge unsure) as Amazon Connect Health (race): Probably a branded edition of Amazon Connect, not sure it counts as a separate service.
+- Amazon Connect Talent (×1): **to the Inbox** (judge unsure) as Amazon Connect Talent (race): Probably a branded edition of Amazon Connect, not sure it counts as a separate service.
+- Amazon Corretto (×1): not an answer: Amazon's OpenJDK distribution, not an AWS cloud service.
+- Amazon Data Lifecycle Manager (×1): **to the Inbox** (judge unsure) as Amazon Data Lifecycle Manager (race): Real and documented separately, but it is mainly an EC2/EBS feature, so unclear.
+- Amazon Detective Investigate potential security issues (×1): the model's name 'Amazon Detective' is already in the bank: A real AWS security investigation service, with trailing description text.
+- Amazon DynamoDB Managed NoSQL database (×1): the model's name 'Amazon DynamoDB' is already in the bank: A real AWS NoSQL database service, with trailing description text.
+- Amazon DynamoDB Managed NoSQL database service (×1): the model's name 'Amazon DynamoDB' is already in the bank: A real AWS NoSQL database service, with trailing description text.
+- Amazon EC2 Image Builder (×1): **to the Inbox** as Amazon EC2 Image Builder (race): A named AWS service for automating custom machine image creation.
+- Amazon EC2 Spot Instances (×1): not an answer: Spot is a purchasing option, a feature inside EC2 rather than a separate service.
+- Amazon EC2 instance types (×1): not an answer: Instance types are a feature of EC2, not a service.
+- Amazon EC2 pricing (×1): not an answer: Pricing is a topic, not a named AWS service.
+- Amazon ECS Anywhere (×1): not an answer: ECS Anywhere is a feature of Amazon ECS, not a separate service.
+- Amazon EMR Hosted Hadoop framework (×1): the model's name 'Amazon EMR' is already in the bank: The guess names the real service Amazon EMR, with a descriptive tail.
+- Amazon ElastiCache In-memory caching service (×1): the model's name 'Amazon ElastiCache' is already in the bank: A named AWS caching service, with a descriptive tail.
+- Amazon Elastic Block Store (×1): **to the Inbox** as Amazon Elastic Block Store (npe): A named AWS block storage service (EBS).
+- Amazon Elastic Block Store Amazon EC2 block storage volumes (×1): the model's name 'Amazon Elastic Block Store' is **in the Inbox only: still rejected in play**: Names the real service EBS, with a descriptive tail.
+- Amazon Elastic VMware Service (×1): **to the Inbox** as Amazon Elastic VMware Service (race): A named AWS service for running VMware environments on AWS.
+- Amazon Fraud Detector Detect more online fraud faster (×1): the model's name 'Amazon Fraud Detector' is already in the bank: A named AWS fraud detection service, with a descriptive tail.
+- Amazon GameLift Servers (×1): **to the Inbox** as Amazon GameLift Servers (race): The current name of the AWS game server hosting service, formerly GameLift.
+- Amazon GameLift Streams (×1): **to the Inbox** as Amazon GameLift Streams (race): A named AWS game streaming service.
+- Amazon Glacier Low-cost archive storage in the AWS Cloud (×1): the model's name 'Amazon Glacier' is already in the bank: A named AWS archival storage service, with a descriptive tail.
+- Amazon GuardDuty Managed threat detection service (×1): the model's name 'Amazon GuardDuty' is already in the bank: A named AWS threat detection service, with a descriptive tail.
+- Amazon Kendra Reinvent enterprise search with ML (×1): the model's name 'Amazon Kendra' is already in the bank: A named AWS enterprise search service, with a descriptive tail.
+- Amazon Kinesis Analyze real-time video and data streams (×1): the model's name 'Amazon Kinesis' is already in the bank: A named AWS streaming data service, with a descriptive tail.
+- Amazon Lex Build voice and text chatbots (×1): the model's name 'Amazon Lex' is already in the bank: A named AWS chatbot service, with a descriptive tail.
+- Amazon Lightsail Launch and manage virtual private servers (×1): the model's name 'Amazon Lightsail' is already in the bank: A named AWS virtual private server service, with a descriptive tail.
+- Amazon Lightsail or Amazon EC2? (×1): not an answer: A question naming two services, not a single answer.
+- Amazon Linux (×1): **to the Inbox** as Amazon Linux (leak): A named AWS-provided Linux operating system product.
+- Amazon Linux 2023 (×1): **to the Inbox** (judge unsure) as Amazon Linux 2023 (leak): A version of the Amazon Linux product; unclear whether versions count as named products.
+- Amazon Lumberyard (×1): not an answer: Lumberyard was a game engine from Amazon Game Studios, not an AWS service.
+- Amazon MQ Managed message broker service (×1): the model's name 'Amazon MQ' is already in the bank: A named AWS managed message broker service, with a descriptive tail.
+- Amazon MWAA Managed orchestration service for Apache Airflow (×1): the model's name 'Amazon MWAA' is already in the bank: A named AWS managed Apache Airflow service, with a descriptive tail.
+- Amazon Managed Service for Apache Flink (×1): **to the Inbox** as Amazon Managed Service for Apache Flink (leak): Named AWS managed streaming service, formerly Kinesis Data Analytics.
+- Amazon Neptune Fully managed graph database service (×1): the model's name 'Amazon Neptune' is already in the bank: Named AWS graph database service.
+- Amazon Nova (×1): **to the Inbox** as Amazon Nova (leak): Named Amazon model family offered as a product through Amazon Bedrock.
+- Amazon Nova A family of foundation models for Amazon Bedrock (×1): the model's name 'Amazon Nova' is **in the Inbox only: still rejected in play**: Named Amazon model family offered through Amazon Bedrock.
+- Amazon Nova foundation models (×1): the model's name 'Amazon Nova' is **in the Inbox only: still rejected in play**: Named Amazon model family offered through Amazon Bedrock.
+- Amazon PartyRock (×1): **to the Inbox** as Amazon PartyRock (race): Named AWS generative AI app-builder playground.
+- Amazon Pinpoint Multichannel marketing communications (×1): the model's name 'Amazon Pinpoint' is already in the bank: Named AWS marketing communications service, now retired.
+- Amazon Polly Turn text into life-like speech (×1): the model's name 'Amazon Polly' is already in the bank: Named AWS text-to-speech service.
+- Amazon Q Developer in chat applications (×1): **to the Inbox** as Amazon Q Developer in chat applications (race): Named AWS product, formerly AWS Chatbot.
+- Amazon Q Developer in chat applications ChatOps for AWS (×1): the model's name 'Amazon Q Developer in chat applications' is **in the Inbox only: still rejected in play**: Named AWS product, formerly AWS Chatbot.
+- Amazon Q Generative AI-powered assistants (×1): the model's name 'Amazon Q' is already in the bank: Named AWS generative AI assistant product.
+- Amazon Rekognition Analyze image and video (×1): the model's name 'Amazon Rekognition' is already in the bank: Named AWS image and video analysis service.
+- Amazon SageMaker AI (×1): **to the Inbox** as Amazon SageMaker AI (npe): Named AWS machine learning service, formerly Amazon SageMaker.
+- Amazon SageMaker AI Autopilot (×1): not an answer: A feature inside SageMaker AI, not a separate service.
+- Amazon SageMaker AI Canvas (×1): not an answer: A feature inside SageMaker AI, not a separate service.
+- Amazon SageMaker AI Clarify (×1): not an answer: A feature inside SageMaker AI, not a separate service.
+- Amazon SageMaker AI Data Wrangler (×1): not an answer: A feature inside SageMaker AI, not a separate service.
+- Amazon SageMaker AI Edge (×1): not an answer: A feature inside SageMaker AI, not a separate service.
+- Amazon SageMaker AI Feature Store (×1): not an answer: A feature inside SageMaker AI, not a separate service.
+- Amazon SageMaker AI HyperPod (×1): not an answer: A feature inside SageMaker AI, not a separate service.
+- Amazon SageMaker AI JumpStart (×1): not an answer: A feature inside SageMaker AI, not a separate service.
+- Amazon SageMaker AI Pipelines (×1): not an answer: A feature inside SageMaker AI, not a separate service.
+- Amazon SageMaker AI Studio Lab (×1): the model's name 'Amazon SageMaker Studio Lab' is **in the Inbox only: still rejected in play**: Separately named free AWS ML notebook product.
+- Amazon SageMaker AI geospatial capabilities (×1): not an answer: A feature inside SageMaker AI, not a separate service.
+- Amazon SageMaker The center for all data (×1): the model's name 'Amazon SageMaker' is already in the bank: Named AWS data and ML service, the SageMaker name itself.
+- Amazon Silk (×1): not an answer: Silk was Amazon's Kindle Fire browser, not an AWS service.
+- Amazon Simple Queue Service Managed message queues (×1): the model's name 'Amazon Simple Queue Service' is already in the bank: Amazon SQS is a real, named AWS message queue service.
+- Amazon Simple Workflow Service (×1): **to the Inbox** as Amazon Simple Workflow Service (race): Amazon SWF is a real, named AWS workflow service.
+- Amazon Textract Extract text and data from documents (×1): the model's name 'Amazon Textract' is already in the bank: Amazon Textract is a real, named AWS document-extraction service.
+- Amazon Timestream Fully managed time series database (×1): the model's name 'Amazon Timestream' is already in the bank: Amazon Timestream is a real, named AWS time series database service.
+- Amazon Transcribe Automatic speech recognition (×1): the model's name 'Amazon Transcribe' is already in the bank: Amazon Transcribe is a real, named AWS speech-to-text service.
+- Amazon Transcribe Call Analytics (×1): not an answer: Call Analytics is a feature/mode within Amazon Transcribe, not a separate service.
+- Amazon Transcribe Medical (×1): **to the Inbox** (judge unsure) as Amazon Transcribe Medical (race): Historically marketed under its own name, but it is most likely a specialty variant of Transcribe, so a reviewer should decide.
+- Amazon Translate Natural and fluent language translation (×1): the model's name 'Amazon Translate' is already in the bank: Amazon Translate is a real, named AWS translation service.
+- Amazon Virtual Private Cloud Isolated cloud resources (×1): the model's name 'Amazon Virtual Private Cloud' is already in the bank: Amazon VPC is a real, named AWS networking service.
+- Amazon WorkMail Secure email and calendaring (×1): the model's name 'Amazon WorkMail' is already in the bank: Amazon WorkMail is a real, named AWS email and calendar service.
+- Amazon WorkSpaces Applications (×1): **to the Inbox** as Amazon WorkSpaces Applications (race): A real, named AWS product, the renamed AppStream 2.0 application streaming service.
+- Amazon WorkSpaces Core (×1): **to the Inbox** as Amazon WorkSpaces Core (heisenbug): A real, named AWS offering that provides managed infrastructure for WorkSpaces-style virtual desktops.
+- Amazon WorkSpaces Secure Browser (×1): **to the Inbox** as Amazon WorkSpaces Secure Browser (heisenbug): A real, named AWS managed secure browser service within the WorkSpaces family.
+- Amazon WorkSpaces Virtual desktops in the cloud (×1): the model's name 'Amazon WorkSpaces' is already in the bank: Amazon WorkSpaces is a real, named AWS virtual desktop service.
+- Apache MXNet (×1): not an answer: MXNet is a deep learning framework, not an AWS service.
+- Apache MXNet on AWS (×1): not an answer: This is MXNet, a framework with AWS support, not a named AWS service.
+- Azure DevOps (×1): not an answer: Azure DevOps is a Microsoft Azure product, not an AWS service.
+- Build and scale the next wave of AI innovation on AWS (×1): not an answer: This is marketing page text, not a service name.
+- C++ (×1): not an answer: C++ is a programming language, not an AWS service.
+- C7g Instances (×1): not an answer: C7g is an EC2 instance family, a feature within EC2 rather than a service.
+- Category (×1): not an answer: This is a page or navigation label, not a service name.
+- Choosing AWS frontend and mobile services (×1): not an answer: This is page heading text, not a service name.
+- Choosing AWS migration services and tools (×1): not an answer: This is page heading text, not a service name.
+- Choosing AWS security (×1): not an answer: This is page heading text, not a service name.
+- Choosing a generative AI service (×1): not an answer: This is an AWS guide page title, not a named service.
+- Choosing a modern application strategy (×1): not an answer: This is guidance page text, not a named service.
+- Choosing an AWS IoT service (×1): not an answer: This is a guidance page title, not a named service.
+- Choosing an AWS analytics service (×1): not an answer: This is a guidance page title, not a named service.
+- Choosing an AWS application integration service (×1): not an answer: This is a guidance page title, not a named service.
+- Choosing an AWS cloud governance service (×1): not an answer: This is a guidance page title, not a named service.
+- Choosing an AWS compute service (×1): not an answer: This is a guidance page title, not a named service.
+- Choosing an AWS container service (×1): not an answer: This is a guidance page title, not a named service.
+- Choosing an AWS cost management strategy (×1): not an answer: This is guidance page text, not a named service.
+- Choosing an AWS cryptography service (×1): not an answer: This is a guidance page title, not a named service.
+- Choosing an AWS database service (×1): not an answer: This is a guidance page title, not a named service.
+- Choosing an AWS identity service (×1): not an answer: This is a guidance page title, not a named service.
+- Choosing an AWS machine learning service (×1): not an answer: This is a guidance page title, not a named service.
+- Choosing an AWS monitoring and observability service (×1): not an answer: This is a guidance page title, not a named service.
+- Choosing an AWS networking and content delivery service (×1): not an answer: This is a guidance page title, not a named service.
+- Choosing an AWS storage service (×1): not an answer: This is a guidance page title, not a named service.
+- Classic Load Balancer (×1): **to the Inbox** as Classic Load Balancer (leak): A named Elastic Load Balancing product, retired for new use in 2023 and still documented by AWS.
+- Claude Platform on AWS (×1): **to the Inbox** (judge unsure) as Claude Platform on AWS (race): I don't recognise this as a named AWS product, so it goes to a reviewer.
+- CloudFormation templates (×1): not an answer: Templates are a feature or artifact within CloudFormation, not a service.
+- Compare AWS compute services (×1): not an answer: This is an instruction or page text, not a named service.
+- Comparing Amazon Linux 2 and Amazon Linux 2023 (×1): not an answer: This is a comparison of two operating system images, not a named service.
+- Compute on AWS (×1): not an answer: This is a category or page title, not a named service.
+- Configure the AWS CLI (×1): not an answer: This is an instruction, and the CLI is a tool rather than a service.
+- Containers (×1): not an answer: This is a generic category, not a named service.
+- Cost and capacity management (×1): not an answer: This is a generic topic or page title, not a named service.
+- Dedicated Host (×1): not an answer: It is an EC2 feature (dedicated hardware hosts), not a separate service.
+- Document Conventions (×1): not an answer: It is an AWS documentation page title, not a service.
+- Documentation (×1): not an answer: It refers to AWS documentation in general, not a service.
+- Edge and hybrid (×1): not an answer: It is a product-category heading, not a service.
+- Envoy proxy (×1): not an answer: Envoy is an open-source proxy, not an AWS service, though AWS products may use it.
+- FreeRTOS (×1): **to the Inbox** as FreeRTOS (leak): AWS FreeRTOS is an Amazon real-time operating system for microcontrollers, offered as an AWS product.
+- FreeRTOS Real-time operating system for microcontrollers (×1): the model's name 'FreeRTOS' is **in the Inbox only: still rejected in play**: The answer is the AWS FreeRTOS product with a descriptive tagline appended.
+- Gateway Load Balancer (×1): not an answer: It is a load balancer type within Elastic Load Balancing, so it counts as a feature of that service.
+- Getting Started with AWS (×1): not an answer: It is a documentation or training title, not a service.
+- Gluon (×1): not an answer: Gluon is an Apache MXNet API, not an AWS service.
+- Go (×1): not an answer: Go is a programming language, not an AWS service.
+- Hugging Face on Amazon SageMaker AI (×1): not an answer: It is a third-party integration or feature within SageMaker, not a separate service.
+- Inf2 Instances (×1): not an answer: It is an EC2 instance family, which is a feature of EC2.
+- Install the latest version of the AWS CLI (×1): not an answer: It is an installation instruction, not a service.
+- Instances (×1): not an answer: It is a generic term for EC2 virtual machines, not a named service.
+- Integrated Private Wireless on AWS (×1): not an answer: It is an AWS solution offering built with partners, not a service.
+- Java (×1): not an answer: Java is a programming language, not an AWS service.
+- JavaScript (×1): not an answer: JavaScript is a programming language, not an AWS service.
+- JetBrains (×1): not an answer: JetBrains is a third-party company, not an AWS product.
+- Kiro AI coding with spec-driven development (×1): the model's name 'Kiro' is **in the Inbox only: still rejected in play**: Kiro is Amazon's AI coding IDE, and the answer is the product with a tagline appended.
+- Kotlin (×1): not an answer: Kotlin is a programming language, not an AWS service.
+- M7g instances (×1): not an answer: It is an EC2 instance family, which is a feature of EC2.
+- Management and Governance on AWS (×1): not an answer: It is a product-category heading, not a service.
+- Microsoft Teams (×1): not an answer: Microsoft Teams is a third-party product, not an AWS service.
+- Network Load Balancer (×1): not an answer: It is a load balancer type within Elastic Load Balancing, so it counts as a feature of that service.
+- OpsWorks Stacks (×1): **to the Inbox** as AWS OpsWorks Stacks (race): A retired AWS configuration-management service built on Chef and Puppet.
+- OpsWorks for Chef Automate (×1): **to the Inbox** as AWS OpsWorks for Chef Automate (race): A named AWS managed Chef Automate service in the OpsWorks family.
+- OpsWorks for Puppet Enterprise (×1): **to the Inbox** as AWS OpsWorks for Puppet Enterprise (race): A named AWS managed Puppet Enterprise service in the OpsWorks family.
+- Oracle Database@AWS (×1): **to the Inbox** as Oracle Database@AWS (race): An AWS-offered service where Oracle Database runs in AWS data centres, listed among AWS's own offerings.
+- PHP (×1): not an answer: A programming language, not an AWS service.
+- Porting Assistant for .NET (×1): **to the Inbox** as Porting Assistant for .NET (heisenbug): A named AWS tool for migrating .NET applications, published as an AWS product.
+- PowerShell (×1): not an answer: A Microsoft shell and scripting language, not an AWS product.
+- PyTorch (×1): not an answer: A machine-learning framework from Meta, not an AWS service.
+- Python (×1): not an answer: A programming language, not an AWS service.
+- R7g Instances (×1): not an answer: An EC2 instance family, which is a feature inside EC2 rather than a separate service.
+- Research and Engineering Studio on AWS (×1): **to the Inbox** as Research and Engineering Studio on AWS (heisenbug): A named AWS-published solution for managing cloud research desktops, distinct from a single service.
+- Reserved Instances (×1): not an answer: An EC2 billing and pricing option, not a service.
+- Ruby (×1): not an answer: A programming language, not an AWS service.
+- Rust (×1): not an answer: A programming language, not an AWS service.
+- SAP ABAP (×1): not an answer: A programming language from SAP, not an AWS service.
+- SDK for Rust (×1): **to the Inbox** (judge unsure) as AWS SDK for Rust (race): An AWS developer library; it is an AWS product but not clearly a service, so a reviewer should decide.
+- SDK for SAP ABAP (×1): **to the Inbox** (judge unsure) as AWS SDK for SAP ABAP (heisenbug): An AWS developer library; it is an AWS product but not clearly a service, so a reviewer should decide.
+- SDK for Swift (×1): **to the Inbox** (judge unsure) as AWS SDK for Swift (race): An AWS developer library; it is an AWS product but not clearly a service, so a reviewer should decide.
+- SDKs and Tools Reference Guide (×1): not an answer: A documentation page, not a service.
+- Savings Plans (×1): not an answer: An AWS pricing model, not a service.
+- Savings Plans Save on compute usage with flexible pricing (×1): not an answer: Marketing page text, not a service name.
+- Security Documentation (×1): not an answer: A documentation page, not a service.
+- Security Documentation Security documentation by category (×1): not an answer: Page text, not a service name.
+- Serverless (×1): not an answer: A general architectural concept, not a named AWS service.
+- Service Quotas (×1): **to the Inbox** as AWS Service Quotas (leak): A named AWS service for viewing and requesting service limits.
+- Service Quotas reference (×1): not an answer: Documentation page title, not a service; the service itself is Service Quotas.
+- Set up your AWS environment (×1): not an answer: Documentation page title, not a product.
+- Site-to-Site VPN (×1): **to the Inbox** as AWS Site-to-Site VPN (race): AWS sells Site-to-Site VPN as a named product under its VPN offering.
+- Slack (×1): not an answer: Third-party product, not an AWS service.
+- Spot Instances (×1): not an answer: A purchasing option inside EC2, not a separate service.
+- Swift (×1): not an answer: Programming language, not an AWS product.
+- Tag Editor (×1): not an answer: A console feature of Resource Groups & Tag Editor, not a standalone service.
+- Tagging AWS Resources (×1): not an answer: Documentation topic, not a product.
+- TensorFlow (×1): not an answer: Third-party machine learning framework, not an AWS product.
+- Toolkit for .NET Refactoring (×1): **to the Inbox** as AWS Toolkit for .NET Refactoring (race): A named AWS developer tool product, a Visual Studio extension for refactoring .NET code.
+- Toolkit for Visual Studio (×1): **to the Inbox** as AWS Toolkit for Visual Studio (race): A named AWS developer tool product, a Visual Studio extension for working with AWS.
+- TorchServe (×1): not an answer: Open-source PyTorch model-serving project, not an AWS-branded service.
+- Transitioning off Amazon Lookout for Metrics (×1): not an answer: Documentation page title, not a product.
+- Trn1 Instances (×1): not an answer: An EC2 instance family, a feature inside EC2 rather than a separate service.
+- User Notifications API (×1): not an answer: An interface to AWS User Notifications, not a separate named product.
+- View a markdown version of this page (×1): not an answer: Page text, not a product.
+- View all SDKs & toolkits (×1): not an answer: Page text, not a product.
+- Visual Studio (×1): not an answer: Microsoft product, not an AWS service.
+- Visual Studio Code (×1): not an answer: Microsoft editor, not an AWS service.
+- Well-Architected optimization (×1): not an answer: A framework concept and pillar, not a named service.
+- build ML models (×1): not an answer: Generic activity description, not a product.
+- containers (×1): not an answer: Generic concept, not a named service.
+- data labeling (×1): not an answer: Generic task, not a named product.
+- deploy ML models (×1): not an answer: Generic activity description, not a product.
+- microservices (×1): not an answer: Architectural concept, not a named service.
+- no additional charge (×1): not an answer: Page text, a pricing phrase rather than a named AWS service.
+- publish it to the AWS Serverless Application Repository (×1): not an answer: A sentence describing an action; the repository is a feature of AWS SAR, not a standalone answer phrase, and it is not the bare service name.
+- sample templates (×1): not an answer: Generic phrase, not a named AWS service.
+- train and tune ML models (×1): not an answer: A description of a task, not a named service; SageMaker would be the service.
+
+## browser-extension · Name a browser extension
+
+- ChatZilla (×1): **in the Inbox only: still rejected in play until promoted**
+- FlashGot (×1): **in the Inbox only: still rejected in play until promoted**
+- ScrapBook (×1): **in the Inbox only: still rejected in play until promoted**
+- Yahoo Axis (×1): **in the Inbox only: still rejected in play until promoted**
+- AllPeers (×1): **to the Inbox** (judge unsure) as AllPeers (heisenbug): Possibly a browser-based peer-to-peer extension, but I can't confirm it from memory.
+- Automatik Text Reader (×1): **to the Inbox** (judge unsure) as Automatik Text Reader (heisenbug): I don't recognise this name as a browser extension.
+- CoScripter (×1): **to the Inbox** as CoScripter (race): IBM's Firefox extension for recording and replaying web macros.
+- Firefox Environment Backup Extension (×1): not an answer: A descriptive phrase rather than a named extension.
+- Firesheep (×1): **to the Inbox** as Firesheep (race): Eric Butler's 2010 Firefox extension for session hijacking on open Wi-Fi networks.
+- Google Browser Sync (×1): **to the Inbox** as Google Browser Sync (race): Google's Firefox extension for syncing bookmarks and settings, released around 2008.
+- LibX (×1): **to the Inbox** as LibX (race): A library-resources browser extension for Firefox and Chrome, developed by the University of Kentucky and Virginia Tech.
+- Lucifox (×1): **to the Inbox** (judge unsure) as Lucifox (heisenbug): I don't recognise this name as a browser extension.
+- Morning Coffee (×1): **to the Inbox** (judge unsure) as Morning Coffee (heisenbug): I don't recognise this as an extension and it may be a joke answer.
+- Operator (×1): **to the Inbox** as Operator (race): A Mozilla Labs Firefox extension (2007–2008) that detected microformats and offered actions on them.
+- Petname (×1): **to the Inbox** as Petname (heisenbug): The Petname Tool, a Firefox extension for assigning personal names to websites, by Tyler Close and the Waterken project.
+- Stop Tony Meow (×1): **to the Inbox** (judge unsure) as Stop Tony Meow (heisenbug): I don't recognise this and it may be a meme or joke answer.
+- UProxy (×1): **to the Inbox** as uProxy (race): A peer-to-peer proxy browser extension for Chrome and Firefox, developed by Jigsaw (Google) and later by the uProxy project.
+- Ubiquity (×1): **to the Inbox** as Ubiquity (race): Mozilla Labs' Firefox extension for issuing natural-language commands to the browser.
+
+## c-stdlib-function · Name a C standard library function
+
+- atomic_compare_exchange_strong (×1): **in the Inbox only: still rejected in play until promoted**
+- atomic_compare_exchange_weak (×1): **in the Inbox only: still rejected in play until promoted**
+- atomic_exchange (×1): **in the Inbox only: still rejected in play until promoted**
+- atomic_fetch_add (×1): **in the Inbox only: still rejected in play until promoted**
+- atomic_flag_test_and_set (×1): **in the Inbox only: still rejected in play until promoted**
+- atomic_init (×1): **in the Inbox only: still rejected in play until promoted**
+- atomic_is_lock_free (×1): **in the Inbox only: still rejected in play until promoted**
+- atomic_signal_fence (×1): **in the Inbox only: still rejected in play until promoted**
+- atomic_store (×1): **in the Inbox only: still rejected in play until promoted**
+- atomic_thread_fence (×1): **in the Inbox only: still rejected in play until promoted**
+- c16rtomb (×1): **in the Inbox only: still rejected in play until promoted**
+- cabs (×1): **in the Inbox only: still rejected in play until promoted**
+- carg (×1): **in the Inbox only: still rejected in play until promoted**
+- cexp (×1): **in the Inbox only: still rejected in play until promoted**
+- cimag (×1): **in the Inbox only: still rejected in play until promoted**
+- clog (×1): **in the Inbox only: still rejected in play until promoted**
+- conj (×1): **in the Inbox only: still rejected in play until promoted**
+- cpow (×1): **in the Inbox only: still rejected in play until promoted**
+- cproj (×1): **in the Inbox only: still rejected in play until promoted**
+- creal (×1): **in the Inbox only: still rejected in play until promoted**
+- feclearexcept (×1): **in the Inbox only: still rejected in play until promoted**
+- fegetenv (×1): **in the Inbox only: still rejected in play until promoted**
+- fegetround (×1): **in the Inbox only: still rejected in play until promoted**
+- feholdexcept (×1): **in the Inbox only: still rejected in play until promoted**
+- feraiseexcept (×1): **in the Inbox only: still rejected in play until promoted**
+- fesetround (×1): **in the Inbox only: still rejected in play until promoted**
+- fetestexcept (×1): **in the Inbox only: still rejected in play until promoted**
+- feupdateenv (×1): **in the Inbox only: still rejected in play until promoted**
+- fpclassify (×1): **in the Inbox only: still rejected in play until promoted**
+- fputws (×1): **in the Inbox only: still rejected in play until promoted**
+- imaxabs (×1): **in the Inbox only: still rejected in play until promoted**
+- imaxdiv (×1): **in the Inbox only: still rejected in play until promoted**
+- isfinite (×1): **in the Inbox only: still rejected in play until promoted**
+- isgreater (×1): **in the Inbox only: still rejected in play until promoted**
+- isinf (×1): **in the Inbox only: still rejected in play until promoted**
+- isless (×1): **in the Inbox only: still rejected in play until promoted**
+- islessgreater (×1): **in the Inbox only: still rejected in play until promoted**
+- isnormal (×1): **in the Inbox only: still rejected in play until promoted**
+- isunordered (×1): **in the Inbox only: still rejected in play until promoted**
+- iswalpha (×1): **in the Inbox only: still rejected in play until promoted**
+- localeconv (×1): **in the Inbox only: still rejected in play until promoted**
+- mbrtoc16 (×1): **in the Inbox only: still rejected in play until promoted**
+- mbrtowc (×1): **in the Inbox only: still rejected in play until promoted**
+- raise (×1): **in the Inbox only: still rejected in play until promoted**
+- set_constraint_handler_s (×1): **in the Inbox only: still rejected in play until promoted**
+- setlocale (×1): **in the Inbox only: still rejected in play until promoted**
+- signbit (×1): **in the Inbox only: still rejected in play until promoted**
+- strtoimax (×1): **in the Inbox only: still rejected in play until promoted**
+- swprintf (×1): **in the Inbox only: still rejected in play until promoted**
+- wcrtomb (×1): **in the Inbox only: still rejected in play until promoted**
+- wcscmp (×1): **in the Inbox only: still rejected in play until promoted**
+- wcstol (×1): **in the Inbox only: still rejected in play until promoted**
+- wmemcpy (×1): **in the Inbox only: still rejected in play until promoted**
+- wprintf (×1): **in the Inbox only: still rejected in play until promoted**
+- <float.h> (×1): not an answer: This is a header name, not a function or function-like macro.
+- <inttypes.h> (×1): not an answer: This is a header name, not a function or function-like macro.
+- <math.h> (×1): not an answer: This is a header name, not a function or function-like macro.
+- <stdlib.h> (×1): not an answer: This is a header name, not a function or function-like macro.
+- Algorithms (×1): not an answer: This is a general topic heading, not a named function.
+- Arguments and return values (×1): not an answer: This is page text, not a named function.
+- Basic operations (×1): not an answer: This is a general category heading, not a named function.
+- Bit manipulation (×1): not an answer: This is a general topic heading, not a named function.
+- C++ documentation (×1): not an answer: This refers to a documentation site, not a C standard library function.
+- C++ documentation for Common mathematical functions (×1): not an answer: This refers to C++ documentation, not a C standard library function.
+- C++ documentation for std Symbol Index (×1): not an answer: This refers to C++ documentation, not a C standard library function.
+- C11 standard (×1): not an answer: This names a language standard, not a function.
+- C17 standard (×1): not an answer: This names a language standard, not a function.
+- C23 standard (×1): not an answer: This names a language standard, not a function.
+- C89/C90 standard (×1): not an answer: This names a language standard, not a function.
+- C99 standard (×1): not an answer: This names a language standard, not a function.
+- Checked integer arithmetic (×1): not an answer: This is a category of operations, not a named function (the C23 macros are ckd_add, ckd_sub and ckd_mul).
+- Classification (×1): not an answer: This is a general category heading, not a named function.
+- Classification and comparison (×1): not an answer: This is a general category heading, not a named function.
+- Common mathematical functions (×1): not an answer: This is a category heading, not a named function.
+- Compiler support (×1): not an answer: This is a general topic, not a named function.
+- Complex number arithmetic (×1): not an answer: This is a category heading, not a named function.
+- Concurrency support (×1): not an answer: This is a category heading, not a named function.
+- Date and time utilities (×1): not an answer: This is a category heading, not a named function.
+- Decimal re-encoding functions (×1): not an answer: This is a group label for functions, not a single named function.
+- Defined in header <float.h> (×1): not an answer: This is a header name, not a function or function-like macro.
+- Defined in header <inttypes.h> (×1): not an answer: This is a header name, not a function or function-like macro.
+- Defined in header <math.h> (×1): not an answer: This is a header name, not a function or function-like macro.
+- Defined in header <stdlib.h> (×1): not an answer: This is a header name, not a function or function-like macro.
+- Dynamic memory management (×1): not an answer: This is a topic category, not a named function.
+- Error and gamma functions (×1): not an answer: This is a group of functions, not a single named function.
+- Error handling (×1): not an answer: This is a topic category, not a named function.
+- Exponential functions (×1): not an answer: This is a group of functions, not a single named function.
+- FILE (×1): not an answer: FILE is a type in <stdio.h>, not a function.
+- FLT_RADIX (×1): not an answer: FLT_RADIX is an object-like constant macro, not a function-like macro.
+- FLT_SNAN DBL_SNAN LDBL_SNAN (×1): not an answer: These are object-like constant macros, not function-like macros.
+- FP_FAST_FADD FP_FAST_FADDL FP_FAST_DADDL FP_FAST_D M ADDD N (×1): not an answer: These are object-like indicator macros, and the guess is garbled.
+- FP_FAST_FDIV FP_FAST_FDIVL FP_FAST_DDIVL FP_FAST_D M DIVD N (×1): not an answer: These are object-like indicator macros, and the guess is garbled.
+- FP_FAST_FFMA FP_FAST_FFMAL FP_FAST_DFMAL FP_FAST_D M FMAD N (×1): not an answer: These are object-like indicator macros, and the guess is garbled.
+- FP_FAST_FMAF FP_FAST_FMA (×1): not an answer: These are object-like indicator macros, not function-like macros.
+- FP_FAST_FMAF FP_FAST_FMA FP_FAST_FMAL (×1): not an answer: These are object-like indicator macros, not function-like macros.
+- FP_FAST_FMAL FP_FAST_FMAD N (×1): not an answer: These are object-like indicator macros, and the guess is garbled.
+- FP_FAST_FMUL FP_FAST_FMULL FP_FAST_DMULL FP_FAST_D M MULD N (×1): not an answer: These are object-like indicator macros, and the guess is garbled.
+- FP_FAST_FSUB FP_FAST_FSUBL FP_FAST_DSUBL FP_FAST_D M SUBD N (×1): not an answer: These are object-like indicator macros, and the guess is garbled.
+- FP_ILOGB0 FP_ILOGBNAN (×1): not an answer: These are object-like constant macros, not function-like macros.
+- FP_LLOGB0 FP_LLOGBNAN (×1): not an answer: These are object-like constant macros, not function-like macros.
+- FP_NORMAL FP_SUBNORMAL FP_ZERO FP_INFINITE FP_NAN (×1): not an answer: These are object-like classification constants, not function-like macros.
+- Fast operation indicators (×1): not an answer: This is a topic category, not a named function.
+- Floating-point environment (×1): not an answer: This is a topic category, not a named function.
+- Floating-point manipulation (×1): not an answer: This is a topic category, not a named function.
+- Floating-point manipulation functions (×1): not an answer: This is a C standard section heading for a group of functions, not a named function.
+- Function names with (×1): not an answer: This is an incomplete phrase, not a function name.
+- Functions (×1): not an answer: This is a generic word, not a named function.
+- Generic (×1): not an answer: The C11 _Generic is a keyword, not a library function.
+- HUGE_VAL HUGE_VALF HUGE_VALL HUGE_VALD N (×1): not an answer: These are object-like constant macros, not functions or function-like macros, and the trailing N is not a name.
+- HUGE_VALF HUGE_VAL HUGE_VALL (×1): not an answer: These are object-like constant macros in <math.h>, not functions or function-like macros.
+- Headers (×1): not an answer: This is a generic word for the standard header files, not a function.
+- Hyperbolic functions (×1): not an answer: This is a category heading for sinh, cosh, and tanh, not a specific function.
+- INFINITY (×1): not an answer: This is an object-like constant macro, not a function or function-like macro.
+- INFINITY DEC_INFINITY (×1): not an answer: These are object-like constant macros, not functions or function-like macros.
+- Input/output support (×1): not an answer: This is a category heading for <stdio.h>, not a specific function.
+- Language (×1): not an answer: This is a generic word, not a library function.
+- Localization support (×1): not an answer: This is a C standard section heading for <locale.h>, not a specific function.
+- MATH_ERRNO MATH_ERRNOEXCEPT (×1): not an answer: These are object-like macro constants for math_errhandling, not functions.
+- Macro constants (×1): not an answer: This is a generic category, not a named function or macro.
+- Macro symbols (×1): not an answer: This is a generic category, not a named function or macro.
+- Macros (×1): not an answer: This is a generic word, not a named function or macro.
+- Maximum/minimum operations (×1): not an answer: This is a category heading for fmax, fmin, and fdim, not a specific function.
+- NAN DEC_NAN (×1): not an answer: These are object-like macro constants, not functions or function-like macros.
+- Narrowing operations (×1): not an answer: This is a category heading for a group of operations, not a specific function.
+- Nearest integer floating-point (×1): not an answer: This is a category heading for rounding functions, not a specific function.
+- Nearest integer floating-point operations (×1): not an answer: This is a category heading for rounding functions, not a specific function.
+- Numerics (×1): not an answer: This is a generic word, not a named function.
+- Power functions (×1): not an answer: This is a category heading for pow and related functions, not a specific function.
+- Program utilities (×1): not an answer: This is a category heading for <stdlib.h>-style utilities, not a specific function.
+- Pseudo-random number generation (×1): not an answer: A general concept, not a named function; the relevant functions are rand and srand.
+- Quantum and quantum exponent (×1): not an answer: A section heading for a group of C23 decimal functions, not a single named function.
+- Special floating-point values (×1): not an answer: A concept (NaN, infinities), not a function.
+- Strings library (×1): not an answer: The name of the <string.h> header, not a function.
+- Symbol index (×1): not an answer: Not a C standard library function or any named C library entity.
+- Technical Specifications (×1): not an answer: A category of ISO documents, not a function.
+- Total order and payload functions (×1): not an answer: A section heading for a group of C23 functions, not a single named function.
+- Trigonometric and hyperbolic functions (×1): not an answer: A category of math.h functions, not a single named function.
+- Trigonometric functions (×1): not an answer: A category of math.h functions, not a single named function.
+- Type support (×1): not an answer: A C++ concept, not a C standard library function.
+- Type-generic math (×1): not an answer: A concept covered by tgmath.h, not a named function.
+- Types (×1): not an answer: A generic word, not a function.
+- Variadic function support (×1): not an answer: A concept covered by stdarg.h, not a named function.
+- _Decimal32_t _Decimal64_t (×1): not an answer: Type names, not functions.
+- abort_handler_s (×1): **to the Inbox** as abort_handler_s (heisenbug): A constraint handler function in the optional Annex K bounds-checking interfaces of ISO C11.
+- abs labs llabs (×1): **to the Inbox** as abs, labs, llabs (off-by-one): Three integer absolute-value functions declared in <stdlib.h>.
+- abs labs llabs imaxabs (×1): **to the Inbox** as abs, labs, llabs, imaxabs (off-by-one): Integer absolute-value functions from <stdlib.h> and <inttypes.h>, all in the ISO C standard library.
+- acos acosf acosl (×1): **to the Inbox** as acos, acosf, acosl (npe): The arc cosine functions from <math.h>, in double, float and long double forms.
+- acosh acoshf acoshl (×1): **to the Inbox** as acosh, acoshf, acoshl (leak): The inverse hyperbolic cosine functions from C99 <math.h>.
+- acoshl (×1): **to the Inbox** as acoshl (heisenbug): The long double inverse hyperbolic cosine function from C99 <math.h>.
+- asctime_s (×1): **to the Inbox** as asctime_s (heisenbug): The bounds-checked time-formatting function from Annex K of ISO C11, declared in <time.h>.
+- asin asinf asinl (×1): **to the Inbox** as asin, asinf, asinl (npe): The arc sine functions from <math.h>, in double, float and long double forms.
+- asinh asinhf asinhl (×1): **to the Inbox** as asinh, asinhf, asinhl (leak): The inverse hyperbolic sine functions from C99 <math.h>.
+- asinhl (×1): **to the Inbox** as asinhl (heisenbug): The long double inverse hyperbolic sine function from C99 <math.h>.
+- asinl (×1): **to the Inbox** as asinl (heisenbug): The long double arc sine function from <math.h>.
+- atan atanf atanl (×1): the model's name 'atan' is already in the bank: ISO C <math.h> inverse tangent, with float and long double variants.
+- atan2 atan2f atan2l (×1): the model's name 'atan2' is already in the bank: ISO C <math.h> two-argument arctangent, with float and long double variants.
+- atan2pi (×1): **to the Inbox** as atan2pi (heisenbug): Added to <math.h> in C23 as part of the *pi function family.
+- atanh atanhf atanhl (×1): the model's name 'atanh' is already in the bank: ISO C99 <math.h> inverse hyperbolic tangent, with float and long double variants.
+- atanhl (×1): **to the Inbox** as atanhl (heisenbug): The long double variant of atanh in ISO C99 <math.h>.
+- atanl (×1): **to the Inbox** as atanl (heisenbug): The long double variant of atan in ISO C <math.h>.
+- atomic_ type (×1): not an answer: A fragment, not a function; the atomic type qualifier is the _Atomic keyword.
+- atomic_bool (×1): not an answer: A typedef in <stdatomic.h>, not a function.
+- atomic_char (×1): not an answer: A typedef in <stdatomic.h>, not a function.
+- atomic_char16_t (×1): not an answer: A typedef in <stdatomic.h>, not a function.
+- atomic_char32_t (×1): not an answer: A typedef in <stdatomic.h>, not a function.
+- atomic_compare_exchange_strong_explicit (×1): **to the Inbox** as atomic_compare_exchange_strong_explicit (heisenbug): A function-like generic macro in ISO C11 <stdatomic.h>.
+- atomic_compare_exchange_weak_explicit (×1): **to the Inbox** as atomic_compare_exchange_weak_explicit (heisenbug): A function-like generic macro in ISO C11 <stdatomic.h>.
+- atomic_exchange_explicit (×1): **to the Inbox** as atomic_exchange_explicit (heisenbug): A function-like generic macro in ISO C11 <stdatomic.h>.
+- atomic_fetch_add_explicit (×1): **to the Inbox** as atomic_fetch_add_explicit (heisenbug): A function-like generic macro in ISO C11 <stdatomic.h>.
+- atomic_fetch_and (×1): **to the Inbox** as atomic_fetch_and (heisenbug): A function-like generic macro in ISO C11 <stdatomic.h>.
+- atomic_fetch_and_explicit (×1): **to the Inbox** as atomic_fetch_and_explicit (heisenbug): A function-like generic macro in ISO C11 <stdatomic.h>.
+- atomic_fetch_or (×1): **to the Inbox** as atomic_fetch_or (heisenbug): A function-like generic macro in ISO C11 <stdatomic.h>.
+- atomic_fetch_or_explicit (×1): **to the Inbox** as atomic_fetch_or_explicit (heisenbug): A function-like generic macro in ISO C11 <stdatomic.h>.
+- atomic_fetch_sub (×1): **to the Inbox** as atomic_fetch_sub (heisenbug): A function-like generic macro in ISO C11 <stdatomic.h>.
+- atomic_fetch_sub_explicit (×1): **to the Inbox** as atomic_fetch_sub_explicit (heisenbug): A function-like generic macro in ISO C11 <stdatomic.h>.
+- atomic_fetch_xor (×1): **to the Inbox** as atomic_fetch_xor (heisenbug): A function-like generic macro in ISO C11 <stdatomic.h>.
+- atomic_fetch_xor_explicit (×1): **to the Inbox** as atomic_fetch_xor_explicit (heisenbug): A function-like generic macro in ISO C11 <stdatomic.h>.
+- atomic_flag (×1): not an answer: A struct type in <stdatomic.h>, not a function.
+- atomic_flag_clear (×1): **to the Inbox** as atomic_flag_clear (heisenbug): A function-like macro in ISO C11 <stdatomic.h>.
+- atomic_flag_clear_explicit (×1): **to the Inbox** as atomic_flag_clear_explicit (race): C11 <stdatomic.h> function-like macro for clearing an atomic_flag with a memory order.
+- atomic_flag_test_and_set_explicit (×1): **to the Inbox** as atomic_flag_test_and_set_explicit (race): C11 <stdatomic.h> function-like macro that sets an atomic_flag and returns its prior value with a memory order.
+- atomic_int (×1): not an answer: A typedef for an atomic integer type, not a function or function-like macro.
+- atomic_int_fast16_t (×1): not an answer: A typedef type name in <stdatomic.h>, not a function or function-like macro.
+- atomic_int_fast32_t (×1): not an answer: A typedef type name in <stdatomic.h>, not a function or function-like macro.
+- atomic_int_fast64_t (×1): not an answer: A typedef type name in <stdatomic.h>, not a function or function-like macro.
+- atomic_int_fast8_t (×1): not an answer: A typedef type name in <stdatomic.h>, not a function or function-like macro.
+- atomic_int_least16_t (×1): not an answer: A typedef type name in <stdatomic.h>, not a function or function-like macro.
+- atomic_int_least32_t (×1): not an answer: A typedef type name in <stdatomic.h>, not a function or function-like macro.
+- atomic_int_least64_t (×1): not an answer: A typedef type name in <stdatomic.h>, not a function or function-like macro.
+- atomic_int_least8_t (×1): not an answer: A typedef type name in <stdatomic.h>, not a function or function-like macro.
+- atomic_intmax_t (×1): not an answer: A typedef type name in <stdatomic.h>, not a function or function-like macro.
+- atomic_intptr_t (×1): not an answer: A typedef type name in <stdatomic.h>, not a function or function-like macro.
+- atomic_llong (×1): not an answer: A typedef type name in <stdatomic.h>, not a function or function-like macro.
+- atomic_load_explicit (×1): **to the Inbox** as atomic_load_explicit (race): C11 <stdatomic.h> generic function-like macro that loads an atomic object with a memory order.
+- atomic_long (×1): not an answer: A typedef type name in <stdatomic.h>, not a function or function-like macro.
+- atomic_ptrdiff_t (×1): not an answer: A typedef type name in <stdatomic.h>, not a function or function-like macro.
+- atomic_schar (×1): not an answer: A typedef type name in <stdatomic.h>, not a function or function-like macro.
+- atomic_short (×1): not an answer: A typedef type name in <stdatomic.h>, not a function or function-like macro.
+- atomic_size_t (×1): not an answer: A typedef type name in <stdatomic.h>, not a function or function-like macro.
+- atomic_store_explicit (×1): **to the Inbox** as atomic_store_explicit (race): C11 <stdatomic.h> generic function-like macro that stores a value into an atomic object with a memory order.
+- atomic_uchar (×1): not an answer: A typedef type name in <stdatomic.h>, not a function or function-like macro.
+- atomic_uint (×1): not an answer: A typedef type name in <stdatomic.h>, not a function or function-like macro.
+- atomic_uint_fast16_t (×1): not an answer: A typedef type name in <stdatomic.h>, not a function or function-like macro.
+- atomic_uint_fast32_t (×1): not an answer: A typedef type name in <stdatomic.h>, not a function or function-like macro.
+- atomic_uint_fast64_t (×1): not an answer: A typedef from stdatomic.h, not a function or function-like macro.
+- atomic_uint_fast8_t (×1): not an answer: A typedef from stdatomic.h, not a function or function-like macro.
+- atomic_uint_least16_t (×1): not an answer: A typedef from stdatomic.h, not a function or function-like macro.
+- atomic_uint_least32_t (×1): not an answer: A typedef from stdatomic.h, not a function or function-like macro.
+- atomic_uint_least64_t (×1): not an answer: A typedef from stdatomic.h, not a function or function-like macro.
+- atomic_uint_least8_t (×1): not an answer: A typedef from stdatomic.h, not a function or function-like macro.
+- atomic_uintmax_t (×1): not an answer: A typedef from stdatomic.h, not a function or function-like macro.
+- atomic_uintptr_t (×1): not an answer: A typedef from stdatomic.h, not a function or function-like macro.
+- atomic_ullong (×1): not an answer: A typedef from stdatomic.h, not a function or function-like macro.
+- atomic_ulong (×1): not an answer: A typedef from stdatomic.h, not a function or function-like macro.
+- atomic_ushort (×1): not an answer: A typedef from stdatomic.h, not a function or function-like macro.
+- atomic_wchar_t (×1): not an answer: A typedef from stdatomic.h, not a function or function-like macro.
+- atomics (×1): not an answer: A general term for the feature, not a named function or macro.
+- bsearch_s (×1): **to the Inbox** as bsearch_s (heisenbug): The Annex K bounds-checked binary search in stdlib.h, part of the ISO C11 optional extensions.
+- btowc (×1): **to the Inbox** as btowc (race): A wchar.h function converting a single byte to a wide character, defined by ISO C.
+- c32rtomb (×1): **to the Inbox** as c32rtomb (heisenbug): A uchar.h function converting a char32_t to a multibyte string, defined by ISO C11.
+- cabsf (×1): **to the Inbox** as cabsf (heisenbug): The float variant of the complex.h absolute-value function, defined by ISO C99.
+- cabsl (×1): **to the Inbox** as cabsl (heisenbug): The long double variant of the complex.h absolute-value function, defined by ISO C99.
+- cacos (×1): **to the Inbox** as cacos (race): The complex.h complex arc cosine function, defined by ISO C99.
+- cacosf (×1): **to the Inbox** as cacosf (heisenbug): The float variant of the complex.h complex arc cosine, defined by ISO C99.
+- cacosh (×1): **to the Inbox** as cacosh (race): The complex.h complex inverse hyperbolic cosine function, defined by ISO C99.
+- cacoshf (×1): **to the Inbox** as cacoshf (heisenbug): The float variant of the complex.h complex inverse hyperbolic cosine, defined by ISO C99.
+- cacoshl (×1): **to the Inbox** as cacoshl (heisenbug): The long double variant of the complex.h complex inverse hyperbolic cosine, defined by ISO C99.
+- cacosl (×1): **to the Inbox** as cacosl (heisenbug): The long double variant of the complex.h complex arc cosine, defined by ISO C99.
+- cargf (×1): **to the Inbox** as cargf (heisenbug): The float variant of the complex.h complex argument function, defined by ISO C99.
+- cargl (×1): **to the Inbox** as cargl (heisenbug): Long double variant of carg in C99 <complex.h>.
+- casin (×1): **to the Inbox** as casin (race): Complex arc sine in C99 <complex.h>.
+- casinf (×1): **to the Inbox** as casinf (heisenbug): Float variant of casin in C99 <complex.h>.
+- casinh (×1): **to the Inbox** as casinh (race): Complex inverse hyperbolic sine in C99 <complex.h>.
+- casinhf (×1): **to the Inbox** as casinhf (heisenbug): Float variant of casinh; there is no casinhf in C99 <complex.h>, so this is a misspelling of casinf or casinh.
+- casinhl (×1): **to the Inbox** as casinhl (heisenbug): Long double variant of casinh in C99 <complex.h>.
+- casinl (×1): **to the Inbox** as casinl (heisenbug): Long double variant of casin in C99 <complex.h>.
+- catan (×1): **to the Inbox** as catan (race): Complex arc tangent in C99 <complex.h>.
+- catanf (×1): **to the Inbox** as catanf (heisenbug): Float variant of catan in C99 <complex.h>.
+- catanh (×1): **to the Inbox** as catanh (race): Complex inverse hyperbolic tangent in C99 <complex.h>.
+- catanhf (×1): **to the Inbox** as catanhf (heisenbug): Float variant of catanh in C99 <complex.h>.
+- catanhl (×1): **to the Inbox** as catanhl (heisenbug): Long double variant of catanh in C99 <complex.h>.
+- catanl (×1): **to the Inbox** as catanl (heisenbug): Long double variant of catan in C99 <complex.h>.
+- cbrt cbrtf cbrtl (×1): the model's name 'cbrt' is already in the bank: C99 <math.h> cube root; cbrtf and cbrtl are its float and long double variants.
+- cbrtl (×1): **to the Inbox** as cbrtl (heisenbug): Long double variant of cbrt in C99 <math.h>.
+- ccos (×1): **to the Inbox** as ccos (race): Complex cosine in C99 <complex.h>.
+- ccosf (×1): **to the Inbox** as ccosf (heisenbug): Float variant of ccos in C99 <complex.h>.
+- ccosh (×1): **to the Inbox** as ccosh (race): Complex hyperbolic cosine in C99 <complex.h>.
+- ccoshf (×1): **to the Inbox** as ccoshf (heisenbug): Float variant of ccosh in C99 <complex.h>.
+- ccoshl (×1): **to the Inbox** as ccoshl (heisenbug): Long double variant of ccosh in C99 <complex.h>.
+- ccosl (×1): **to the Inbox** as ccosl (heisenbug): Long double variant of ccos in C99 <complex.h>.
+- ceil ceilf ceill (×1): the model's name 'ceil' is already in the bank: C99 <math.h> ceiling function; ceilf and ceill are its float and long double variants.
+- cexpf (×1): **to the Inbox** as cexpf (heisenbug): Float variant of cexp in C99 <complex.h>.
+- cexpl (×1): **to the Inbox** as cexpl (heisenbug): Long double variant of cexp in C99 <complex.h>.
+- char16_t (×1): not an answer: A character type from C11 <uchar.h>, not a function or function-like macro.
+- char32_t (×1): not an answer: A type (from uchar.h), not a function.
+- cimagf (×1): **to the Inbox** as cimagf (heisenbug): C99 complex.h function returning the imaginary part of a float complex.
+- cimagl (×1): **to the Inbox** as cimagl (heisenbug): C99 complex.h function returning the imaginary part of a long double complex.
+- clock_t (×1): not an answer: A type (from time.h), not a function.
+- clogf (×1): **to the Inbox** as clogf (heisenbug): C99 complex.h function computing the complex natural logarithm for float.
+- clogl (×1): **to the Inbox** as clogl (heisenbug): C99 complex.h function computing the complex natural logarithm for long double.
+- cnd_t (×1): not an answer: A type (from threads.h), not a function.
+- compound (×1): not an answer: Not a C standard library function or macro.
+- conjf (×1): **to the Inbox** as conjf (heisenbug): C99 complex.h function returning the complex conjugate for float.
+- conjl (×1): **to the Inbox** as conjl (heisenbug): C99 complex.h function returning the complex conjugate for long double.
+- constraint_handler_t (×1): not an answer: A type (from Annex K), not a function.
+- copysign copysignf copysignl (×1): **to the Inbox** as copysign, copysignf, copysignl (race): C99 math.h functions that return a value with the sign of another.
+- cos cosf cosl (×1): **to the Inbox** as cos, cosf, cosl (npe): C math.h cosine functions for double, float and long double.
+- cosh coshf coshl (×1): **to the Inbox** as cosh, coshf, coshl (leak): C math.h hyperbolic cosine functions for double, float and long double.
+- coshl (×1): **to the Inbox** as coshl (leak): C99 math.h hyperbolic cosine for long double.
+- cosl (×1): **to the Inbox** as cosl (npe): C99 math.h cosine for long double.
+- cpowf (×1): **to the Inbox** as cpowf (heisenbug): C99 complex.h function computing a complex power for float.
+- cpowl (×1): **to the Inbox** as cpowl (heisenbug): C99 complex.h function computing a complex power for long double.
+- cprojf (×1): **to the Inbox** as cprojf (heisenbug): C99 complex.h function projecting a float complex onto the Riemann sphere.
+- cprojl (×1): **to the Inbox** as cprojl (heisenbug): C99 complex.h function projecting a long double complex onto the Riemann sphere.
+- crealf (×1): **to the Inbox** as crealf (heisenbug): C99 complex.h function returning the real part of a float complex.
+- creall (×1): **to the Inbox** as creall (heisenbug): C99 complex.h function returning the real part of a long double complex.
+- csin (×1): **to the Inbox** as csin (race): C99 complex.h function computing the complex sine.
+- csinf (×1): **to the Inbox** as csinf (heisenbug): C99 complex.h function computing the complex sine for float.
+- csinh (×1): **to the Inbox** as csinh (heisenbug): C99 complex.h function computing the complex hyperbolic sine.
+- csinhf (×1): **to the Inbox** as csinhf (heisenbug): Complex hyperbolic sine for float, declared in the C99 complex.h header.
+- csinhl (×1): **to the Inbox** as csinhl (heisenbug): Complex hyperbolic sine for long double, declared in the C99 complex.h header.
+- csinl (×1): **to the Inbox** as csinl (heisenbug): Complex sine for long double, declared in the C99 complex.h header.
+- csqrtf (×1): **to the Inbox** as csqrtf (heisenbug): Complex square root for float, declared in the C99 complex.h header.
+- csqrtl (×1): **to the Inbox** as csqrtl (heisenbug): Complex square root for long double, declared in the C99 complex.h header.
+- ctan (×1): **to the Inbox** as ctan (heisenbug): Complex tangent, declared in the C99 complex.h header.
+- ctanf (×1): **to the Inbox** as ctanf (heisenbug): Complex tangent for float, declared in the C99 complex.h header.
+- ctanh (×1): **to the Inbox** as ctanh (heisenbug): Complex hyperbolic tangent, declared in the C99 complex.h header.
+- ctanhf (×1): **to the Inbox** as ctanhf (heisenbug): Complex hyperbolic tangent for float, declared in the C99 complex.h header.
+- ctanhl (×1): **to the Inbox** as ctanhl (heisenbug): Complex hyperbolic tangent for long double, declared in the C99 complex.h header.
+- ctanl (×1): **to the Inbox** as ctanl (heisenbug): Complex tangent for long double, declared in the C99 complex.h header.
+- ctime_s (×1): **to the Inbox** as ctime_s (heisenbug): Bounds-checked time.h function from the optional Annex K of the ISO C11 standard.
+- decodebind N (×1): not an answer: Not a real C library function or macro.
+- decodedecd N (×1): not an answer: Not a real C library function or macro.
+- div ldiv lldiv (×1): **to the Inbox** as div, ldiv, lldiv (off-by-one): Three real ISO C stdlib.h integer division functions, listed together.
+- div ldiv lldiv imaxdiv (×1): **to the Inbox** as div, ldiv, lldiv, imaxdiv (off-by-one): Four real ISO C integer division functions from stdlib.h and inttypes.h, listed together.
+- div_t (×1): not an answer: A structure type, not a function or function-like macro.
+- div_t ldiv_t lldiv_t imaxdiv_t (×1): not an answer: Structure types, not functions or function-like macros.
+- double_t (×1): not an answer: A type from math.h, not a function or function-like macro.
+- encodebind N (×1): not an answer: Not a real C library function or macro.
+- encodedecd N (×1): not an answer: Not a real C library function or macro.
+- erf erff erfl (×1): **to the Inbox** as erf, erff, erfl (npe): Real C99 math.h error-function variants for double, float and long double, listed together.
+- erfc (×1): **to the Inbox** as erfc (race): Complementary error function from the C99 math.h header.
+- erfc erfcf erfcl (×1): **to the Inbox** as erfc, erfcf, erfcl (race): Real C99 math.h complementary error function variants, listed together.
+- erfcf (×1): **to the Inbox** as erfcf (heisenbug): Complementary error function for float from the C99 math.h header.
+- erfcl (×1): **to the Inbox** as erfcl (race): Long double variant of erfc in C99 <math.h>.
+- erfl (×1): **to the Inbox** as erfl (race): Long double variant of erf in C99 <math.h>.
+- errno_t (×1): not an answer: A typedef from the optional Annex K, not a function, and not in the ISO C standard library proper.
+- exp expf expl (×1): the model's name 'exp' is already in the bank: C89 <math.h> exponential function, with float and long double variants.
+- exp2 exp2f exp2l (×1): the model's name 'exp2' is already in the bank: C99 <math.h> base-2 exponential, with float and long double variants.
+- exp2l (×1): **to the Inbox** as exp2l (heisenbug): Long double variant of exp2 in C99 <math.h>.
+- expl (×1): **to the Inbox** as expl (race): Long double variant of exp in C99 <math.h>.
+- expm1 expm1f expm1l (×1): the model's name 'expm1' is already in the bank: C99 <math.h> function computing exp(x) - 1, with float and long double variants.
+- expm1l (×1): **to the Inbox** as expm1l (heisenbug): Long double variant of expm1 in C99 <math.h>.
+- fabs fabsf fabsl (×1): the model's name 'fabs' is already in the bank: C89 <math.h> absolute value for floating-point, with float and long double variants.
+- fdim fdimf fdiml (×1): the model's name 'fdim' is already in the bank: C99 <math.h> positive difference function, with float and long double variants.
+- fegetexceptflag (×1): **to the Inbox** as fegetexceptflag (heisenbug): C99 <fenv.h> function that stores the floating-point exception flags.
+- fenv_t (×1): not an answer: A type from <fenv.h>, not a function or function-like macro.
+- fesetenv (×1): **to the Inbox** as fesetenv (heisenbug): C99 <fenv.h> function that sets the floating-point environment.
+- fesetexceptflag (×1): **to the Inbox** as fesetexceptflag (heisenbug): C99 <fenv.h> function that sets the floating-point exception flags.
+- fexcept_t (×1): not an answer: A type from <fenv.h>, not a function or function-like macro.
+- fgetws (×1): **to the Inbox** as fgetws (race): C95 <wchar.h> wide-character file input function.
+- float_t (×1): not an answer: A type from <math.h>, not a function or function-like macro.
+- float_t double_t (×1): not an answer: Types from <math.h>, not functions or function-like macros.
+- floor floorf floorl (×1): the model's name 'floor' is already in the bank: C89 <math.h> function rounding toward negative infinity, with float and long double variants.
+- fma fmaf fmal (×1): the model's name 'fma' is already in the bank: C99 <math.h> fused multiply-add, with float and long double variants.
+- fmal (×1): **to the Inbox** as fmal (heisenbug): Long double variant of fma in C99 <math.h>.
+- fmax fmaxf fmaxl (×1): the model's name 'fmax' is already in the bank: C99 <math.h> maximum function, with float and long double variants.
+- fmaximum fmaximumf fmaximuml (×1): the model's name 'fmaximum' is already in the bank: C23 <math.h> maximum function with IEEE 754-2019 NaN handling, with float and long double variants.
+- fmaximum_mag fmaximum_magf fmaximum_magl (×1): the model's name 'fmaximum_mag' is already in the bank: C23 <math.h> function returning the operand with greater magnitude, with float and long double variants.
+- fmaximum_mag_num fmaximum_mag_numf fmaximum_mag_numl (×1): the model's name 'fmaximum_mag_num' is already in the bank: C23 <math.h> function family (f/l variants) added in ISO C23 Annex F.
+- fmaximum_num fmaximum_numf fmaximum_numl (×1): the model's name 'fmaximum_num' is already in the bank: C23 <math.h> function family (f/l variants) from ISO C23 Annex F.
+- fmin fminf fminl (×1): the model's name 'fmin' is already in the bank: C99 <math.h> function family returning the smaller of two floating-point values.
+- fminimum fminimumf fminimuml (×1): the model's name 'fminimum' is already in the bank: C23 <math.h> function family (f/l variants) from ISO C23 Annex F.
+- fminimum_mag fminimum_magf fminimum_magl (×1): the model's name 'fminimum_mag' is already in the bank: C23 <math.h> function family (f/l variants) from ISO C23 Annex F.
+- fminimum_mag_num fminimum_mag_numf fminimum_mag_numl (×1): the model's name 'fminimum_mag_num' is already in the bank: C23 <math.h> function family (f/l variants) from ISO C23 Annex F.
+- fminimum_num fminimum_numf fminimum_numl (×1): the model's name 'fminimum_num' is already in the bank: C23 <math.h> function family (f/l variants) from ISO C23 Annex F.
+- fmod fmodf fmodl (×1): the model's name 'fmod' is already in the bank: C99 <math.h> function family returning the floating-point remainder.
+- fopen_s (×1): **to the Inbox** as fopen_s (race): Bounds-checked file-open function defined in ISO C11 Annex K (optional).
+- fpos_t (×1): not an answer: A type (file position object), not a function or function-like macro.
+- fprintf_s (×1): **to the Inbox** as fprintf_s (race): Bounds-checked formatted output function defined in ISO C11 Annex K (optional).
+- fputwc (×1): **to the Inbox** as fputwc (leak): Wide-character output function in the ISO C standard library <wchar.h>.
+- freopen_s (×1): **to the Inbox** as freopen_s (leak): Bounds-checked Annex K function of ISO C11's optional library, declared in <stdio.h>.
+- frexp frexpf frexpl (×1): the model's name 'frexp' is already in the bank: The three names are the double, float and long double variants of the ISO C <math.h> function that splits a value into mantissa and exponent.
+- fromfp fromfpx ufromfp ufromfpx (×1): the model's name 'fromfp' is already in the bank: These are the C23 <math.h> rounding-to-integer functions, added to the ISO standard in C23.
+- fscanf_s (×1): **to the Inbox** as fscanf_s (leak): Bounds-checked Annex K variant of fscanf in ISO C11's optional library.
+- fwide (×1): **to the Inbox** as fwide (race): ISO C <wchar.h> function that sets or queries a stream's byte or wide orientation.
+- fwprintf (×1): **to the Inbox** as fwprintf (leak): ISO C <wchar.h> wide-character formatted output function to a stream.
+- fwprintf_s (×1): **to the Inbox** as fwprintf_s (race): Bounds-checked Annex K variant of fwprintf in ISO C11's optional library.
+- fwscanf (×1): **to the Inbox** as fwscanf (race): ISO C <wchar.h> wide-character formatted input function from a stream.
+- fwscanf_s (×1): **to the Inbox** as fwscanf_s (heisenbug): Bounds-checked Annex K variant of fwscanf in ISO C11's optional library.
+- getenv_s (×1): **to the Inbox** as getenv_s (race): Bounds-checked Annex K variant of getenv in ISO C11's optional library.
+- gets_s (×1): **to the Inbox** as gets_s (leak): Bounds-checked Annex K replacement for the removed gets, part of ISO C11's optional library.
+- getwc (×1): **to the Inbox** as getwc (race): ISO C <wchar.h> function that reads one wide character from a stream.
+- getwchar (×1): **to the Inbox** as getwchar (race): ISO C <wchar.h> function that reads one wide character from stdin.
+- gmtime_r (×1): not an answer: gmtime_r is a POSIX function, not part of the ISO C standard library.
+- gmtime_s (×1): **to the Inbox** as gmtime_s (leak): Defined in the optional bounds-checking Annex K of ISO C11 in <time.h>.
+- hypot hypotf hypotl (×1): the model's name 'hypot' is already in the bank: C99 math functions in <math.h>; hypotf and hypotl are the float and long double variants.
+- hypotl (×1): **to the Inbox** as hypotl (race): The long double variant of hypot, defined in C99 <math.h>.
+- ignore_handler_s (×1): **to the Inbox** as ignore_handler_s (heisenbug): Annex K function in <stdlib.h> that serves as a runtime-constraint handler which ignores errors.
+- ilogb ilogbf ilogbl (×1): the model's name 'ilogb' is already in the bank: C99 math functions in <math.h> that return the integer exponent of a floating-point value.
+- ilogb llogb (×1): the model's name 'ilogb' is already in the bank: ilogb and llogb are both C99 <math.h> functions returning exponents as int and long long.
+- imaxdiv_t (×1): not an answer: imaxdiv_t is a struct type in <inttypes.h>, not a function.
+- int width _t (×1): not an answer: Not a real C library function; it is a garbled string of words.
+- int16_t (×1): not an answer: int16_t is an integer type in <stdint.h>, not a function.
+- int32_t (×1): not an answer: int32_t is an integer type in <stdint.h>, not a function.
+- int64_t (×1): not an answer: int64_t is an integer type in <stdint.h>, not a function.
+- int8_t (×1): not an answer: int8_t is an integer type in <stdint.h>, not a function.
+- int_fast16_t (×1): not an answer: int_fast16_t is an integer type in <stdint.h>, not a function.
+- int_fast32_t (×1): not an answer: int_fast32_t is an integer type in <stdint.h>, not a function.
+- int_fast64_t (×1): not an answer: int_fast64_t is an integer type in <stdint.h>, not a function.
+- int_fast8_t (×1): not an answer: int_fast8_t is an integer type in <stdint.h>, not a function.
+- int_least16_t (×1): not an answer: int_least16_t is an integer type in <stdint.h>, not a function.
+- int_least32_t (×1): not an answer: int_least32_t is an integer type in <stdint.h>, not a function.
+- int_least64_t (×1): not an answer: int_least64_t is an integer type in <stdint.h>, not a function.
+- int_least8_t (×1): not an answer: int_least8_t is an integer type in <stdint.h>, not a function.
+- intmax_t (×1): not an answer: intmax_t is an integer type in <stdint.h>, not a function.
+- intptr_t (×1): not an answer: intptr_t is an integer type in <stdint.h>, not a function.
+- iseqsig (×1): **to the Inbox** as iseqsig (heisenbug): A C23 function-like macro in <math.h> that tests equality with signaling comparison.
+- isgreaterequal (×1): **to the Inbox** as isgreaterequal (race): A C99 function-like macro in <math.h> for a quiet greater-or-equal comparison.
+- islessequal (×1): **to the Inbox** as islessequal (race): C99 <math.h> function-like macro for a quiet less-than-or-equal comparison.
+- issubnormal (×1): **to the Inbox** as issubnormal (heisenbug): Function-like macro in C23 <math.h> (from TS 18661-1), testing for subnormal values.
+- iswalnum (×1): **to the Inbox** as iswalnum (leak): Wide-character classification function in ISO C <wctype.h>.
+- iswblank (×1): **to the Inbox** as iswblank (heisenbug): Wide-character classification function added in C99 <wctype.h>.
+- iswcntrl (×1): **to the Inbox** as iswcntrl (heisenbug): Wide-character classification function in ISO C <wctype.h>.
+- iswctype (×1): **to the Inbox** as iswctype (heisenbug): Generic wide-character classification function in ISO C <wctype.h>.
+- iswdigit (×1): **to the Inbox** as iswdigit (leak): Wide-character classification function in ISO C <wctype.h>.
+- iswgraph (×1): **to the Inbox** as iswgraph (heisenbug): Wide-character classification function in ISO C <wctype.h>.
+- iswlower (×1): **to the Inbox** as iswlower (leak): Wide-character classification function in ISO C <wctype.h>.
+- iswprint (×1): **to the Inbox** as iswprint (heisenbug): Wide-character classification function in ISO C <wctype.h>.
+- iswpunct (×1): **to the Inbox** as iswpunct (heisenbug): Wide-character classification function in ISO C <wctype.h>.
+- iswspace (×1): **to the Inbox** as iswspace (leak): Wide-character classification function in ISO C <wctype.h>.
+- iswupper (×1): **to the Inbox** as iswupper (leak): Wide-character classification function in ISO C <wctype.h>.
+- iswxdigit (×1): **to the Inbox** as iswxdigit (heisenbug): Wide-character classification function in ISO C <wctype.h>.
+- iszero (×1): **to the Inbox** as iszero (heisenbug): Function-like macro in C23 <math.h> (from TS 18661-1) testing for zero.
+- jmp_buf (×1): not an answer: A typedef for an array type in <setjmp.h>, not a function or function-like macro.
+- lconv (×1): not an answer: A struct type in <locale.h>, not a function or function-like macro.
+- ldexp ldexpf ldexpl (×1): the model's name 'ldexp' is already in the bank: C99 <math.h> functions for scaling by a power of two; ldexpf and ldexpl are the float and long double variants.
+- ldiv_t (×1): not an answer: A struct type in <stdlib.h>, not a function or function-like macro.
+- lgamma lgammaf lgammal (×1): the model's name 'lgamma' is already in the bank: C99 <math.h> functions for the log of the absolute gamma function; lgammaf and lgammal are the float and long double variants.
+- lgammal (×1): **to the Inbox** as lgammal (race): The long double variant of the C99 <math.h> function lgamma.
+- lldiv_t (×1): not an answer: A struct type in <stdlib.h>, not a function or function-like macro.
+- llquantexpd N (×1): not an answer: Not a name of any C standard library function or macro.
+- localtime_r (×1): not an answer: A POSIX function, not part of the ISO C standard library.
+- localtime_s (×1): **to the Inbox** as localtime_s (heisenbug): Optional bounds-checked function in C11 Annex K <time.h>, part of the ISO C standard.
+- log logf logl (×1): **to the Inbox** (judge unsure) as log logf logl (off-by-one): Three names on one line; a reviewer should decide whether the combined guess counts.
+- log10 log10f log10l (×1): **to the Inbox** (judge unsure) as log10 log10f log10l (npe): Three names on one line; a reviewer should decide whether the combined guess counts.
+- log10l (×1): **to the Inbox** as log10l (race): The long double variant of log10 in C99 math.h.
+- log1p log1pf log1pl (×1): **to the Inbox** (judge unsure) as log1p log1pf log1pl (race): Three names on one line; a reviewer should decide whether the combined guess counts.
+- log1p logp1 (×1): **to the Inbox** (judge unsure) as log1p logp1 (race): Mixes real log1p with 'logp1', which is not a standard function; a reviewer should check.
+- log1pl (×1): **to the Inbox** as log1pl (heisenbug): The long double variant of log1p in C99 math.h.
+- log2 log2f log2l (×1): **to the Inbox** (judge unsure) as log2 log2f log2l (npe): Three names on one line; a reviewer should decide whether the combined guess counts.
+- log2l (×1): **to the Inbox** as log2l (heisenbug): The long double variant of log2 in C99 math.h.
+- logb logbf logbl (×1): **to the Inbox** (judge unsure) as logb logbf logbl (race): Three names on one line; a reviewer should decide whether the combined guess counts.
+- logl (×1): **to the Inbox** as logl (race): The long double variant of log in C99 math.h.
+- math_errhandling (×1): not an answer: An object-like macro constant in math.h, not a function or function-like macro.
+- math_errhandling MATH_ERRNO MATH_ERREXCEPT (×1): not an answer: Macro constants in math.h, not functions or function-like macros.
+- max_align_t (×1): not an answer: A type in stddef.h, not a function.
+- mbrlen (×1): **to the Inbox** as mbrlen (race): A multibyte conversion function in the C standard wchar.h.
+- mbrtoc32 (×1): **to the Inbox** as mbrtoc32 (heisenbug): A C11 multibyte-to-char32_t conversion function in uchar.h.
+- mbsinit (×1): **to the Inbox** as mbsinit (race): A multibyte conversion-state test function in the C standard wchar.h.
+- mbsrtowcs (×1): **to the Inbox** as mbsrtowcs (race): A restartable multibyte-to-wide-string conversion function in wchar.h.
+- mbsrtowcs_s (×1): **to the Inbox** as mbsrtowcs_s (heisenbug): The C11 Annex K bounds-checked variant in wchar.h.
+- mbstate_t (×1): not an answer: A type in wchar.h, not a function.
+- mbstowcs_s (×1): **to the Inbox** as mbstowcs_s (heisenbug): The C11 Annex K bounds-checked variant in stdlib.h.
+- memcpy_s (×1): **to the Inbox** as memcpy_s (heisenbug): The C11 Annex K bounds-checked variant of memcpy in string.h.
+- memmove_s (×1): **to the Inbox** as memmove_s (heisenbug): The C11 Annex K bounds-checked variant of memmove in string.h.
+- memory_order (×1): not an answer: An enumeration type in stdatomic.h, not a function.
+- memory_order_acq_rel (×1): not an answer: An enumerator constant in stdatomic.h, not a function.
+- memory_order_acquire (×1): not an answer: An enumerator constant in stdatomic.h, not a function.
+- memory_order_consume (×1): not an answer: A memory_order enumerator in <stdatomic.h>, not a function or function-like macro.
+- memory_order_relaxed (×1): not an answer: A memory_order enumerator in <stdatomic.h>, not a function or function-like macro.
+- memory_order_release (×1): not an answer: A memory_order enumerator in <stdatomic.h>, not a function or function-like macro.
+- memory_order_seq_cst (×1): not an answer: A memory_order enumerator in <stdatomic.h>, not a function or function-like macro.
+- memset_s (×1): **to the Inbox** as memset_s (race): Bounds-checked Annex K function in the optional C11 standard library.
+- modf modff modfl (×1): **to the Inbox** as modf, modff, modfl (leak): ISO C <math.h> functions splitting a value into integer and fractional parts.
+- mtx_plain (×1): not an answer: A mutex type constant in <threads.h>, not a function or function-like macro.
+- mtx_recursive (×1): not an answer: A mutex type constant in <threads.h>, not a function or function-like macro.
+- mtx_t (×1): not an answer: A type in <threads.h>, not a function.
+- mtx_timed (×1): not an answer: A mutex type constant in <threads.h>, not a function or function-like macro.
+- nan nanf nanl (×1): **to the Inbox** as nan, nanf, nanl (leak): ISO C99 <math.h> functions returning quiet NaN values.
+- nan nanf nanl nand N (×1): the model's name 'nan, nanf, nanl' is **in the Inbox only: still rejected in play**: The nan family is valid ISO C99; the trailing "nand N" is not a C standard function and is ignored.
+- nearbyint nearbyintf nearbyintl (×1): **to the Inbox** as nearbyint, nearbyintf, nearbyintl (race): ISO C99 <math.h> functions rounding to an integer without raising inexact.
+- nextafter nexttoward (×1): **to the Inbox** as nextafter, nexttoward (race): ISO C99 <math.h> functions returning the next representable floating-point value.
+- nextup nextdown (×1): **to the Inbox** as nextup, nextdown (heisenbug): Added to <math.h> in C23 from IEEE 754-2019.
+- nextup nextupf nextupl nextdown nextdownf nextdownl (×1): **to the Inbox** as nextup, nextupf, nextupl, nextdown, nextdownf, nextdownl (heisenbug): C23 <math.h> functions from IEEE 754-2019, including float and long double variants.
+- once_flag (×1): not an answer: A type in <threads.h> used with call_once, not a function.
+- pow powf powl (×1): **to the Inbox** as pow, powf, powl (npe): ISO C <math.h> functions computing a raised to the power b.
+- powl (×1): **to the Inbox** as powl (leak): The long double variant of pow in ISO C <math.h>.
+- pown (×1): **to the Inbox** as pown (heisenbug): C23 <math.h> function raising x to an integer power.
+- powr (×1): **to the Inbox** as powr (heisenbug): C23 <math.h> function computing x to the power y for non-negative x.
+- printf_s (×1): **to the Inbox** as printf_s (race): Bounds-checked Annex K variant of printf in the optional C11 standard library.
+- ptrdiff_t (×1): not an answer: A type defined in <stddef.h>, not a function.
+- putwc (×1): **to the Inbox** as putwc (race): ISO C wide-character output function in <wchar.h>.
+- putwchar (×1): **to the Inbox** as putwchar (race): ISO C wide-character output function in <wchar.h>.
+- qsort_s (×1): **to the Inbox** as qsort_s (race): Bounds-checked qsort variant in ISO C11 Annex K.
+- quantized N (×1): not an answer: Decimal/IEEE 754 term, not a C standard library function.
+- quantumd N (×1): not an answer: Not a real C standard library function.
+- remainder remainderf remainderl (×1): the model's name 'remainder' is already in the bank: C99 math.h function family (remainder, remainderf, remainderl).
+- remquo remquof remquol (×1): the model's name 'remquo' is already in the bank: C99 math.h function family returning remainder and quotient bits.
+- rint lrint llrint (×1): the model's name 'rint' is already in the bank: C99 math.h rounding function family.
+- rint rintf rintl lrint lrintf lrintl llrint llrintf llrintl (×1): the model's name 'rint' is already in the bank: C99 math.h rounding function family including lrint and llrint.
+- rootn (×1): not an answer: Not in the ISO C standard library (it is an IEEE 754 / libm extension).
+- round lround llround (×1): the model's name 'round' is already in the bank: C99 math.h rounding function family.
+- rsize_t (×1): not an answer: A type from Annex K, not a function or macro.
+- samequantumd N (×1): not an answer: Not a real C standard library function.
+- scalbn scalbln (×1): the model's name 'scalbn' is already in the bank: C99 math.h scaling functions scalbn and scalbln.
+- scalbn scalbnf scalbnl scalbln scalblnf scalblnl (×1): the model's name 'scalbn' is already in the bank: C99 math.h scaling function family.
+- scanf_s (×1): **to the Inbox** as scanf_s (race): Bounds-checked scanf variant in ISO C11 Annex K.
+- sig_atomic_t (×1): not an answer: A type, not a function or macro.
+- sin sinf sinl (×1): the model's name 'sin' is already in the bank: C math.h trigonometric function family.
+- sinh sinhf sinhl (×1): the model's name 'sinh' is already in the bank: C math.h hyperbolic sine function family.
+- sinhl (×1): **to the Inbox** as sinhl (heisenbug): The long double variant of sinh in C math.h.
+- sinl (×1): **to the Inbox** as sinl (heisenbug): The long double variant of sin in C math.h.
+- size_t (×1): not an answer: A type, not a function or macro.
+- snprintf_s (×1): **to the Inbox** as snprintf_s (race): Bounds-checked snprintf variant in ISO C11 Annex K.
+- snwprintf_s (×1): **to the Inbox** as snwprintf_s (heisenbug): Wide-character bounds-checked variant in ISO C11 Annex K.
+- sprintf_s (×1): **to the Inbox** as sprintf_s (race): Bounds-checked sprintf variant in ISO C11 Annex K.
+- sqrt sqrtf sqrtl (×1): the model's name 'sqrt' is already in the bank: C math.h square root function family.
+- sscanf_s (×1): **to the Inbox** as sscanf_s (race): Bounds-checked sscanf variant in ISO C11 Annex K.
+- strcat_s (×1): **to the Inbox** as strcat_s (race): Bounds-checked Annex K function in the ISO C standard library (string.h).
+- strcpy_s (×1): **to the Inbox** as strcpy_s (race): Bounds-checked Annex K function in the ISO C standard library (string.h).
+- strdup (×1): **to the Inbox** as strdup (leak): Added to the ISO C standard in C23 (string.h), though it originated as POSIX.
+- strerror_s (×1): **to the Inbox** as strerror_s (race): Annex K function in the ISO C standard library (string.h).
+- strerrorlen_s (×1): **to the Inbox** as strerrorlen_s (heisenbug): Annex K function in the ISO C standard library (string.h).
+- strncat_s (×1): **to the Inbox** as strncat_s (race): Bounds-checked Annex K function in the ISO C standard library (string.h).
+- strncpy_s (×1): **to the Inbox** as strncpy_s (race): Bounds-checked Annex K function in the ISO C standard library (string.h).
+- strtok_s (×1): **to the Inbox** as strtok_s (race): Annex K reentrant tokenizer in the ISO C standard library (string.h).
+- strtoumax (×1): **to the Inbox** as strtoumax (race): C99 function in the ISO C standard library (inttypes.h).
+- swprintf_s (×1): **to the Inbox** as swprintf_s (race): Annex K wide-character formatted output in the ISO C standard library (wchar.h).
+- swscanf (×1): **to the Inbox** as swscanf (leak): ISO C wide-character formatted input function (wchar.h).
+- swscanf_s (×1): **to the Inbox** as swscanf_s (race): Annex K wide-character formatted input function (wchar.h).
+- tan tanf tanl (×1): the model's name 'tan' is already in the bank: ISO C math function (math.h) with float and long double variants tanf and tanl.
+- tanh tanhf tanhl (×1): the model's name 'tanh' is already in the bank: ISO C hyperbolic tangent function (math.h) with float and long double variants.
+- tanhl (×1): **to the Inbox** as tanhl (heisenbug): Long double variant of tanh in ISO C math.h.
+- tanl (×1): **to the Inbox** as tanl (heisenbug): Long double variant of tan in ISO C math.h.
+- tgamma tgammaf tgammal (×1): the model's name 'tgamma' is already in the bank: ISO C gamma function (math.h) with float and long double variants.
+- tgammal (×1): **to the Inbox** as tgammal (heisenbug): Long double variant of tgamma in ISO C math.h.
+- thrd_busy (×1): not an answer: A threads.h constant, not a function or function-like macro.
+- thrd_error (×1): not an answer: A threads.h constant, not a function or function-like macro.
+- thrd_nomem (×1): not an answer: A threads.h constant, not a function or function-like macro.
+- thrd_start_t (×1): not an answer: A threads.h typedef, not a function or function-like macro.
+- thrd_success (×1): not an answer: A threads.h constant, not a function or function-like macro.
+- thrd_t (×1): not an answer: A threads.h type, not a function or function-like macro.
+- thrd_timedout (×1): not an answer: A threads.h constant, not a function or function-like macro.
+- time_t (×1): not an answer: It is a type from <time.h>, not a function or function-like macro.
+- timespec (×1): not an answer: It is a struct type from <time.h>, not a function.
+- timespec_getres (×1): **to the Inbox** as timespec_getres (heisenbug): It is a C23 standard <time.h> function that reports the resolution of a timespec base.
+- tm (×1): not an answer: It is a struct type from <time.h>, not a function.
+- tmpfile_s (×1): **to the Inbox** as tmpfile_s (heisenbug): It is the C11 Annex K bounds-checked temporary-file function in <stdio.h>.
+- tmpnam_s (×1): **to the Inbox** as tmpnam_s (heisenbug): It is the C11 Annex K bounds-checked temporary-name function in <stdio.h>.
+- towctrans (×1): **to the Inbox** as towctrans (heisenbug): It is a standard <wctype.h> function that maps a wide character through a transformation from wctrans.
+- towlower (×1): **to the Inbox** as towlower (race): It is a standard <wctype.h> function that converts a wide character to lowercase.
+- trunc truncf truncl (×1): the model's name 'trunc' is already in the bank: These are the C99 <math.h> functions that round toward zero for double, float and long double.
+- tss_dtor_t (×1): not an answer: It is a function pointer typedef from <threads.h>, not a function.
+- tss_t (×1): not an answer: It is a type from <threads.h>, not a function.
+- uint width _t (×1): not an answer: It is not a real name; it is a garbled spelling of a uintN_t type, which is not a function.
+- uint16_t (×1): not an answer: It is an integer typedef from <stdint.h>, not a function.
+- uint32_t (×1): not an answer: It is an integer typedef from <stdint.h>, not a function.
+- uint64_t (×1): not an answer: It is an integer typedef from <stdint.h>, not a function.
+- uint8_t (×1): not an answer: It is an integer typedef from <stdint.h>, not a function.
+- uint_fast16_t (×1): not an answer: It is an integer typedef from <stdint.h>, not a function.
+- uint_fast32_t (×1): not an answer: It is an integer typedef from <stdint.h>, not a function.
+- uint_fast64_t (×1): not an answer: It is an integer typedef from <stdint.h>, not a function.
+- uint_fast8_t (×1): not an answer: It is an integer typedef from <stdint.h>, not a function.
+- uint_least16_t (×1): not an answer: It is an integer typedef from <stdint.h>, not a function.
+- uint_least32_t (×1): not an answer: It is an integer typedef from <stdint.h>, not a function.
+- uint_least64_t (×1): not an answer: It is an integer typedef from <stdint.h>, not a function.
+- uint_least8_t (×1): not an answer: It is an integer typedef from <stdint.h>, not a function.
+- uintmax_t (×1): not an answer: It is an integer typedef from <stdint.h>, not a function.
+- uintptr_t (×1): not an answer: A type from <stdint.h>, not a function or function-like macro.
+- ungetwc (×1): **to the Inbox** as ungetwc (race): Wide-character stream function from <wchar.h> in ISO C (C95 onward).
+- vfprintf_s (×1): **to the Inbox** as vfprintf_s (leak): Bounds-checked variant defined in ISO C Annex K (C11).
+- vfscanf_s (×1): **to the Inbox** as vfscanf_s (heisenbug): Bounds-checked variant defined in ISO C Annex K (C11).
+- vfwprintf (×1): **to the Inbox** as vfwprintf (heisenbug): Wide-character va_list printf function from <wchar.h> in ISO C.
+- vfwprintf_s (×1): **to the Inbox** as vfwprintf_s (heisenbug): Wide-character bounds-checked variant defined in ISO C Annex K.
+- vfwscanf (×1): **to the Inbox** as vfwscanf (heisenbug): Wide-character va_list scanf function from <wchar.h> in ISO C.
+- vfwscanf_s (×1): **to the Inbox** as vfwscanf_s (heisenbug): Wide-character bounds-checked variant defined in ISO C Annex K.
+- vprintf_s (×1): **to the Inbox** as vprintf_s (leak): Bounds-checked variant defined in ISO C Annex K (C11).
+- vscanf_s (×1): **to the Inbox** as vscanf_s (heisenbug): Bounds-checked variant defined in ISO C Annex K (C11).
+- vsnprintf_s (×1): **to the Inbox** as vsnprintf_s (leak): Bounds-checked variant defined in ISO C Annex K (C11).
+- vsnwprintf_s (×1): **to the Inbox** as vsnwprintf_s (heisenbug): Wide-character bounds-checked variant defined in ISO C Annex K.
+- vsprintf_s (×1): **to the Inbox** as vsprintf_s (leak): Bounds-checked variant defined in ISO C Annex K (C11).
+- vsscanf_s (×1): **to the Inbox** as vsscanf_s (heisenbug): Bounds-checked variant defined in ISO C Annex K (C11).
+- vswprintf (×1): **to the Inbox** as vswprintf (heisenbug): Wide-character va_list sprintf function from <wchar.h> in ISO C.
+- vswprintf_s (×1): **to the Inbox** as vswprintf_s (heisenbug): Wide-character bounds-checked variant defined in ISO C Annex K.
+- vswscanf (×1): **to the Inbox** as vswscanf (heisenbug): Wide-character va_list sscanf function from <wchar.h> in ISO C.
+- vswscanf_s (×1): **to the Inbox** as vswscanf_s (heisenbug): Wide-character bounds-checked variant defined in ISO C Annex K.
+- vwprintf (×1): **to the Inbox** as vwprintf (heisenbug): Wide-character va_list printf function from <wchar.h> in ISO C.
+- vwprintf_s (×1): **to the Inbox** as vwprintf_s (heisenbug): Wide-character bounds-checked variant defined in ISO C Annex K.
+- vwscanf (×1): **to the Inbox** as vwscanf (heisenbug): Wide-character va_list scanf function from <wchar.h> in ISO C.
+- vwscanf_s (×1): **to the Inbox** as vwscanf_s (heisenbug): Wide-character bounds-checked variant defined in ISO C Annex K.
+- wchar_t (×1): not an answer: A type, not a function or function-like macro.
+- wcrtomb_s (×1): **to the Inbox** as wcrtomb_s (heisenbug): Bounds-checked wide-character conversion function defined in ISO C Annex K.
+- wcscat (×1): **to the Inbox** as wcscat (leak): Wide-character string concatenation function from <wchar.h> in ISO C.
+- wcscat_s (×1): **to the Inbox** as wcscat_s (race): Annex K bounds-checked wide-string concatenation in the ISO C11 standard library (wchar.h).
+- wcschr (×1): **to the Inbox** as wcschr (leak): Wide-character search for a character in a string, declared in ISO C wchar.h.
+- wcscoll (×1): **to the Inbox** as wcscoll (race): Locale-aware wide-string comparison declared in ISO C wchar.h.
+- wcscpy_s (×1): **to the Inbox** as wcscpy_s (race): Annex K bounds-checked wide-string copy in the ISO C11 standard library.
+- wcscspn (×1): **to the Inbox** as wcscspn (race): Wide-string span-until-match function declared in ISO C wchar.h.
+- wcsftime (×1): **to the Inbox** as wcsftime (race): Wide-character counterpart of strftime, declared in ISO C wchar.h.
+- wcsncat (×1): **to the Inbox** as wcsncat (race): Bounded wide-string concatenation declared in ISO C wchar.h.
+- wcsncat_s (×1): **to the Inbox** as wcsncat_s (race): Annex K bounded, bounds-checked wide-string concatenation in ISO C11.
+- wcsncmp (×1): **to the Inbox** as wcsncmp (race): Bounded wide-string comparison declared in ISO C wchar.h.
+- wcsncpy (×1): **to the Inbox** as wcsncpy (race): Bounded wide-string copy declared in ISO C wchar.h.
+- wcsncpy_s (×1): **to the Inbox** as wcsncpy_s (race): Annex K bounds-checked bounded wide-string copy in ISO C11.
+- wcsnlen_s (×1): **to the Inbox** as wcsnlen_s (heisenbug): Annex K safe wide-string length function in the ISO C11 standard library.
+- wcspbrk (×1): **to the Inbox** as wcspbrk (race): Wide-string search for the first character from a set, declared in ISO C wchar.h.
+- wcsrchr (×1): **to the Inbox** as wcsrchr (race): Wide-string search for the last occurrence of a character, declared in ISO C wchar.h.
+- wcsrtombs (×1): **to the Inbox** as wcsrtombs (race): Restartable wide-to-multibyte string conversion declared in ISO C wchar.h.
+- wcsrtombs_s (×1): **to the Inbox** as wcsrtombs_s (heisenbug): Annex K bounds-checked wide-to-multibyte string conversion in ISO C11.
+- wcsspn (×1): **to the Inbox** as wcsspn (race): Wide-string span-while-match function declared in ISO C wchar.h.
+- wcsstr (×1): **to the Inbox** as wcsstr (leak): Wide-string substring search declared in ISO C wchar.h.
+- wcstod (×1): **to the Inbox** as wcstod (race): Wide-string to double conversion declared in ISO C wchar.h.
+- wcstof (×1): **to the Inbox** as wcstof (race): Wide-string to float conversion declared in ISO C wchar.h.
+- wcstoimax (×1): **to the Inbox** as wcstoimax (heisenbug): Wide-string to intmax_t conversion declared in ISO C inttypes.h.
+- wcstok (×1): **to the Inbox** as wcstok (leak): Wide-string tokenizer declared in ISO C wchar.h.
+- wcstok_s (×1): **to the Inbox** as wcstok_s (race): Annex K reentrant, bounds-checked wide-string tokenizer in ISO C11.
+- wcstold (×1): **to the Inbox** as wcstold (race): Wide-string to long double conversion declared in ISO C wchar.h.
+- wcstoll (×1): **to the Inbox** as wcstoll (race): Wide-string to long long conversion declared in ISO C wchar.h.
+- wcstombs_s (×1): **to the Inbox** as wcstombs_s (race): Bounds-checked wide-to-multibyte conversion in ISO C11 Annex K (stdlib.h).
+- wcstoul (×1): **to the Inbox** as wcstoul (leak): Wide-string unsigned long conversion in ISO C95 wchar.h.
+- wcstoull (×1): **to the Inbox** as wcstoull (race): Wide-string unsigned long long conversion added in ISO C99 wchar.h.
+- wcstoumax (×1): **to the Inbox** as wcstoumax (heisenbug): Wide-string uintmax_t conversion in ISO C99 inttypes.h.
+- wcsxfrm (×1): **to the Inbox** as wcsxfrm (race): Locale-based wide string transformation in ISO C95 wchar.h.
+- wctob (×1): **to the Inbox** as wctob (race): Converts a wide character to a single byte in ISO C95 wchar.h.
+- wctomb_s (×1): **to the Inbox** as wctomb_s (heisenbug): Bounds-checked wide-to-multibyte conversion in ISO C11 Annex K (stdlib.h).
+- wctrans (×1): **to the Inbox** as wctrans (heisenbug): Returns a wide character mapping descriptor in ISO C99 wctype.h.
+- wctrans_t (×1): not an answer: It is a type (wctype.h), not a function or function-like macro.
+- wctype (×1): **to the Inbox** as wctype (leak): Returns a wide character classification descriptor in ISO C95 wctype.h.
+- wctype_t (×1): not an answer: It is a type (wctype.h), not a function or function-like macro.
+- wint_t (×1): not an answer: It is a type (wchar.h/wctype.h), not a function or function-like macro.
+- wmemchr (×1): **to the Inbox** as wmemchr (leak): Searches a wide memory block in ISO C95 wchar.h.
+- wmemcmp (×1): **to the Inbox** as wmemcmp (leak): Compares wide memory blocks in ISO C95 wchar.h.
+- wmemcpy_s (×1): **to the Inbox** as wmemcpy_s (heisenbug): Bounds-checked wide memory copy in ISO C11 Annex K wchar.h.
+- wmemmove (×1): **to the Inbox** as wmemmove (leak): Overlap-safe wide memory move in ISO C95 wchar.h.
+- wmemmove_s (×1): **to the Inbox** as wmemmove_s (heisenbug): Bounds-checked wide memory move in ISO C11 Annex K wchar.h.
+- wmemset (×1): **to the Inbox** as wmemset (leak): Fills a wide memory block in ISO C95 wchar.h.
+- wprintf_s (×1): **to the Inbox** as wprintf_s (heisenbug): Bounds-checked wide formatted output in ISO C11 Annex K wchar.h.
+- wscanf (×1): **to the Inbox** as wscanf (leak): Wide formatted input from stdin in ISO C95 wchar.h.
+- wscanf_s (×1): **to the Inbox** as wscanf_s (heisenbug): Bounds-checked wide formatted input in ISO C11 Annex K wchar.h.
+
+## calculator · Name a calculator
+
+- TI 108 (×1): **in the Inbox only: still rejected in play until promoted**
+- TI 15 Explorer (×1): **in the Inbox only: still rejected in play until promoted**
+- Dataman (×1): **to the Inbox** as Dataman (npe): Dataman was a real UK calculator brand making historical electronic calculators.
+- Little Professor (×1): **to the Inbox** as Little Professor (off-by-one): Texas Instruments' Little Professor was a well-known 1976 educational calculator.
+- Solar powered calculator (×1): not an answer: This is a generic category, not a named calculator model or line.
+- TI 1030 (×1): **to the Inbox** as TI-1030 (race): The TI-1030 was a real Texas Instruments desktop calculator.
+- TI 1031 (×1): **to the Inbox** (judge unsure) as TI 1031 (heisenbug): I am not certain a Texas Instruments TI-1031 calculator existed, so it goes to review.
+- TI 12 Math Explorer (×1): **to the Inbox** as TI-12 Math Explorer (npe): The TI-12 Math Explorer was a real Texas Instruments calculator for students.
+- TI 32 Math Explorer Plus (×1): **to the Inbox** as TI-32 Math Explorer Plus (leak): The TI-32 Math Explorer Plus was a real Texas Instruments scientific calculator.
+- TI 34 (×1): **to the Inbox** as TI-34 (race): The TI-34 is a real Texas Instruments scientific calculator line.
+- TI 35 (×1): **to the Inbox** as TI-35 (npe): The TI-35 was a real Texas Instruments scientific calculator.
+- TI 36 (×1): **to the Inbox** as TI-36 (leak): The TI-36 SolarPlus was a real Texas Instruments scientific calculator.
+- TI 54 (×1): **to the Inbox** (judge unsure) as TI 54 (heisenbug): I cannot confirm a Texas Instruments TI-54 model, so it goes to review.
+- TI 7 MathMate (×1): **to the Inbox** as TI-7 MathMate (race): The TI-7 MathMate was a real Texas Instruments calculator for students.
+- TI BASIC (×1): not an answer: TI BASIC is a programming language, not a calculator.
+- Texas Instruments signing key controversy (×1): not an answer: This is an event, not a calculator.
+- ViewScreen (×1): not an answer: The TI ViewScreen is an overhead projection panel for displaying calculator output, not a calculator.
+
+## cartridge-chip · Name a cartridge enhancement chip or mapper
+
+- Color Dreams (×1): **in the Inbox only: still rejected in play until promoted**
+- NINA-001 (×1): **in the Inbox only: still rejected in play until promoted**
+- Taito X1-017 (×1): **in the Inbox only: still rejected in play until promoted**
+- $2FFF (×1): not an answer: A hexadecimal address, not a chip or mapper.
+- $3FFF (×1): not an answer: A hexadecimal address, not a chip or mapper.
+- 100-in-1 Contra Function 16 (×1): not an answer: A pirate multicart title, not an enhancement or mapper chip.
+- Action 52 (×1): not an answer: A pirate multicart, not a named enhancement chip; its mapper is a board detail.
+- Address and data masking (×1): not an answer: A generic technique description, not a named chip.
+- After Burner (×1): not an answer: A game title, not a chip.
+- Ayu (×1): **to the Inbox** (judge unsure) as Ayu (heisenbug): I do not recognise this as a named cartridge chip or mapper.
+- Bandai EPROM (×1): **to the Inbox** (judge unsure) as Bandai EPROM (race): Possibly a Bandai EPROM-based board variant, but I cannot confirm it is a named chip.
+- CNROM with protection diodes (×1): the model's name 'CNROM' is already in the bank: CNROM is a named NES mapper, and this describes its diode-protected board variant.
+- Camerica/Codemasters (×1): not an answer: A company name, not a chip or mapper.
+- Camerica/Codemasters Quattro (×1): not an answer: A multicart product, not a chip or mapper.
+- Cartridge board (×1): not an answer: A generic term, not a named chip.
+- Coal (×1): not an answer: Not a cartridge chip or mapper.
+- Crazy Climber (×1): not an answer: A game title, not a chip.
+- DxROM (×1): **to the Inbox** as DxROM (race): DxROM is a named Namco mapper family for the NES.
+- Echo RAM (×1): not an answer: A memory-mirroring concept, not a named chip.
+- ExROM (×1): **to the Inbox** as ExROM (race): ExROM is the board name for the MMC5 mapper.
+- FxROM (×1): **to the Inbox** as FxROM (heisenbug): FxROM is the board name for the MMC4 mapper.
+- HES NTD-8 (×1): **to the Inbox** (judge unsure) as HES NTD-8 (heisenbug): I do not recognise this as a named cartridge chip or mapper.
+- How mappers work (×1): not an answer: Explanatory page text, not a chip.
+- INES Mapper 207 (×1): not an answer: A bare iNES mapper number, which the prompt excludes.
+- JALECO-JF-13 (×1): **to the Inbox** as Jaleco JF-13 (race): The Jaleco JF-13 is a named NES mapper, also known as mapper 86.
+- Jaleco SS8806 (×1): the model's name 'Jaleco SS88006' is **in the Inbox only: still rejected in play**: The Jaleco SS88006 is a named NES mapper, also known as mapper 18.
+- Light (×1): not an answer: A generic word, not a chip.
+- M161 (×1): **to the Inbox** (judge unsure) as M161 (heisenbug): I do not recognise this as a named cartridge chip or mapper.
+- MBC Timing Issues (×1): not an answer: A phrase about timing problems, not the name of a chip.
+- MBC Unmapped RAM Bank Access (×1): not an answer: A descriptive phrase about a behaviour, not a named chip.
+- MBC2’s quirks (×1): the model's name 'MBC2' is already in the bank: MBC2 is a real Game Boy cartridge mapper chip; the 'quirks' wording is decoration.
+- MBC3’s ROM bank switch (×1): the model's name 'MBC3' is already in the bank: MBC3 is a real Game Boy cartridge mapper chip; the rest of the phrase is decoration.
+- MBCs (×1): not an answer: A generic plural family term, not a named chip.
+- MxROM (×1): **to the Inbox** (judge unsure) as MxROM (race): Possibly a NESdev board or mapper family code, but I cannot confirm it names a specific chip.
+- NES 2.0 Mapper 552 (×1): not an answer: A bare mapper number in the NES 2.0 format, which the rules exclude.
+- NES-EVENT (×1): **to the Inbox** (judge unsure) as NES-EVENT (race): Unfamiliar code that may be a board or event hardware rather than an enhancement chip.
+- NINA-03/NINA-06 (×1): **to the Inbox** as NINA-03/NINA-06 (race): NINA-03 and NINA-06 are real AVE mapper chips used in NES cartridges.
+- Namco 109 variant (×1): the model's name 'Namco 109' is already in the bank: Namco 109 is a real NES cartridge mapper chip; 'variant' is a modifier.
+- Namco 118 / MIMIC-1 (×1): **to the Inbox** as Namco 118 (race): Namco 118 is a real NES cartridge mapper chip; MIMIC-1 is an alternate label.
+- Namco 175 and 340 (×1): **to the Inbox** as Namco 175 and 340 (race): Namco 175 and 340 are real NES cartridge mapper chips.
+- Navy (×1): not an answer: Not a chip; it is a word unrelated to cartridge hardware.
+- No MBC (×1): not an answer: Describes the absence of a mapper, not a named chip.
+- Other MBCs (×1): not an answer: A generic plural reference, not a named chip.
+- Pin name (×1): not an answer: Not a chip; it refers to a pin label.
+- Pirate MMC3 derivative (×1): not an answer: A generic category description, not a specific named chip.
+- PxROM (×1): **to the Inbox** as PxROM (race): PxROM is the NESdev board/mapper designation for the MMC2 cartridge hardware.
+- RAMBO-1 (×1): **to the Inbox** as RAMBO-1 (leak): RAMBO-1 is a real Tengen NES cartridge mapper chip.
+- Rust (×1): not an answer: Not a chip; it is a programming language or a word unrelated to cartridge hardware.
+- SUBOR (×1): not an answer: A Chinese NES-clone console brand, which the rules exclude as a console.
+- Senjou no Ookami (×1): not an answer: A Japanese game title, not a chip.
+- Sunsoft 5A (×1): **to the Inbox** as Sunsoft 5A (race): Sunsoft 5A is a real Famicom mapper chip, the FME-7 family.
+- TQROM (×1): **to the Inbox** as TQROM (race): TQROM is a real NES board designation for an MMC3-based mapper arrangement.
+- VRC2a (×1): **to the Inbox** as VRC2a (race): VRC2a is a real Konami VRC2 variant mapper chip used in NES cartridges.
+- VRC2b (×1): **to the Inbox** as VRC2b (race): A Konami VRC2 revision used as a cartridge mapper chip, documented on the NESdev wiki.
+- VRC4a (×1): **to the Inbox** as VRC4a (race): A Konami VRC4 revision used as a cartridge mapper chip, documented on the NESdev wiki.
+- VRC4b (×1): **to the Inbox** as VRC4b (race): A Konami VRC4 revision used as a cartridge mapper chip, documented on the NESdev wiki.
+- VRC4c (×1): **to the Inbox** as VRC4c (race): A Konami VRC4 revision used as a cartridge mapper chip, documented on the NESdev wiki.
+- VRC4d (×1): **to the Inbox** as VRC4d (heisenbug): A Konami VRC4 pin-wiring variant used as a cartridge mapper chip, documented on the NESdev wiki.
+- VRC4e (×1): **to the Inbox** as VRC4e (heisenbug): A Konami VRC4 pin-wiring variant used as a cartridge mapper chip, documented on the NESdev wiki.
+- VRC6a (×1): **to the Inbox** as VRC6a (race): A Konami VRC6 revision used as a cartridge mapper and sound chip, documented on the NESdev wiki.
+- VRC6b (×1): **to the Inbox** as VRC6b (race): Konami's VRC6b is a named variant of the VRC6 mapper chip used in NES cartridges.
+- Wisdom Tree (×1): not an answer: Wisdom Tree was an unlicensed NES publisher, not a chip.
+- a whole-ass processor (×1): not an answer: This is a joke, not a named chip.
+- by writes to the MBC5 (×1): not an answer: This is a phrase that mentions the MBC5 but does not name a chip.
+- iNES Mapper (×1): not an answer: iNES Mapper is a header format term for mapper numbers, not a named chip.
+- in the cartridge header (×1): not an answer: This is page text describing a location, not a chip.
+- the Game Boy’s own (×1): not an answer: This is a generic phrase, not a named cartridge chip.
+- the VIN pin (×1): not an answer: VIN is a power input pin name on a chip, not a named enhancement or mapper chip.
+
+## certificate-authority · Name a certificate authority
+
+- Atos (×1): **in the Inbox only: still rejected in play until promoted**
+- Disig (×1): **in the Inbox only: still rejected in play until promoted**
+- NAVER Cloud Trust Services (×1): **in the Inbox only: still rejected in play until promoted**
+- OISTE (×1): **in the Inbox only: still rejected in play until promoted**
+- certSIGN (×1): **in the Inbox only: still rejected in play until promoted**
+- Agence Nationale de Certification Electronique (×1): **to the Inbox** as ANCE (Agence Nationale de Certification Electronique) (leak): Tunisia's national public certification authority, trusted in major root stores.
+- Asseco Data Systems S.A (×1): **to the Inbox** as Asseco Data Systems S.A. (Certum) (race): Polish public CA operator behind the Certum brand.
+- Autoridad de Certificacion Firmaprofesional (×1): the model's name 'Firmaprofesional' is **in the Inbox only: still rejected in play**: Spanish public TLS certificate authority.
+- Autoridad de Certificación (×1): not an answer: Generic Spanish for 'certification authority', not a named CA.
+- BEIJING CERTIFICATE AUTHORITY Co (×1): **to the Inbox** as BJCA (Beijing Certificate Authority Co.) (heisenbug): Chinese public CA in major browser root stores.
+- Certainly LLC (×1): the model's name 'Certainly' is **in the Inbox only: still rejected in play**: Public TLS CA operating its own root certificates in browser root stores.
+- China Financial Certification Authority (×1): **to the Inbox** as CFCA (China Financial Certification Authority) (race): Chinese public CA in major browser root stores.
+- Cybertrust Japan / JCSI (×1): **to the Inbox** as Cybertrust Japan / JCSI (heisenbug): Japanese public CA brands (Cybertrust Japan and JCSI) that issued trusted TLS roots.
+- Deutsche Telekom Security GmbH (×1): **to the Inbox** as Deutsche Telekom Security (race): German public CA operator issuing trusted TLS roots (Telekom Security).
+- Government of Hong Kong (×1): **to the Inbox** (judge unsure) as Government of Hong Kong (heisenbug): Operator description; the likely intended CA is Hongkong Post, but that is not stated.
+- Government of Turkey (×1): **to the Inbox** (judge unsure) as Government of Turkey (heisenbug): Operator description; the likely intended CA is a Turkish government CA such as Kamu SM, but that is not stated.
+- IdenTrust Services (×1): the model's name 'IdenTrust' is already in the bank: Public TLS CA brand whose roots are trusted in major browser stores.
+- Izenpe S.A (×1): the model's name 'Izenpe' is **in the Inbox only: still rejected in play**: Basque public TLS certificate authority.
+- Krajowa Izba Rozliczeniowa S.A (×1): **to the Inbox** as Krajowa Izba Rozliczeniowa S.A. (KIR) (heisenbug): Polish public CA with roots in browser root stores.
+- Microsec Ltd (×1): the model's name 'Microsec' is already in the bank: Hungarian public CA (e-Szigno) in browser root stores.
+- Microsoft Corporation (×1): not an answer: A software company and root program operator, not a named public TLS CA brand.
+- No records to display (×1): not an answer: Page text, not a certificate authority.
+- Owner (×1): not an answer: A generic word, not a certificate authority.
+- SECOM Trust Systems Co (×1): the model's name 'SECOM Trust Systems' is **in the Inbox only: still rejected in play**: Japanese public CA with roots in browser root stores.
+- Shanghai Electronic Certification Authority Co (×1): **to the Inbox** as ShECA (Shanghai Electronic Certification Authority) (heisenbug): Chinese public CA in browser root stores.
+- SwissSign AG (×1): the model's name 'SwissSign' is already in the bank: Swiss public TLS certificate authority.
+- Taiwan-CA Inc (×1): **to the Inbox** as TWCA (Taiwan-CA Inc.) (heisenbug): Taiwanese public CA in browser root stores.
+- Telia Company (×1): **to the Inbox** as Telia Company (heisenbug): Nordic telecom operator whose Telia Root CA is a public TLS root.
+- TrustAsia Technologies (×1): the model's name 'TrustAsia' is already in the bank: Chinese public TLS CA in browser root stores.
+- eMudhra Technologies Limited (×1): the model's name 'eMudhra' is already in the bank: Indian public CA (emSign brand) with roots in browser root stores.
+- https://acme.trust.telia.com/directory (×1): the model's name 'Telia' is already in the bank: The URL is the ACME directory of Telia's public TLS certificate authority (Telia Root CA v2).
+- https://repository.secomtrust.net/SC-ECC-Root1/ (×1): the model's name 'SECOM Trust Systems' is **in the Inbox only: still rejected in play**: The URL is the repository for SECOM's public root CA (Security Communication ECC RootCA1).
+- https://repository.secomtrust.net/SC-Root2/index.html (×1): the model's name 'SECOM Trust Systems' is **in the Inbox only: still rejected in play**: The URL is the repository for SECOM's public root CA (Security Communication RootCA2).
+- iTrusChina Co (×1): the model's name 'iTrusChina' is **in the Inbox only: still rejected in play**: iTrusChina is a Chinese public TLS certificate authority, later distrusted by major browsers.
+
+## cpp-stdlib-name · Name a C++ standard library component
+
+- generator (×1): **in the Inbox only: still rejected in play until promoted**
+- spanstream (×1): **in the Inbox only: still rejected in play until promoted**
+- stacktrace (×1): **in the Inbox only: still rejected in play until promoted**
+- algorithm (×1): not an answer: A header name only; the header declares functions such as std::sort, but no component is called algorithm.
+- bit (×1): not an answer: A header name only; the header declares functions such as std::bit_cast, but no component is called bit.
+- charconv (×1): not an answer: A header name only; the header declares functions such as std::to_chars.
+- chrono (×1): not an answer: A header and namespace name; its classes such as std::chrono::duration are not called chrono.
+- concepts (×1): not an answer: A header name for a language feature, not a declared class, function or object.
+- contracts (×1): not an answer: A C++26 header name; the header declares std::contract_violation, but contracts alone is not a component.
+- coroutine (×1): not an answer: A header name; the header declares std::coroutine_handle, but coroutine alone is not a component.
+- debugging (×1): not an answer: A C++26 header name; the header declares debugging functions, but debugging alone is not a component.
+- execution (×1): not an answer: A namespace name; it holds policy objects such as std::execution::par, but execution alone is not a component.
+- filesystem (×1): not an answer: A namespace and header name; its classes such as std::filesystem::path are not called filesystem.
+- functional (×1): not an answer: A header name; the header declares std::function, but functional alone is not a component.
+- iomanip (×1): not an answer: A header name; the header declares functions such as std::setw, but iomanip alone is not a component.
+- iosfwd (×1): not an answer: A header name only; it forward-declares stream classes but is not itself a component.
+- limits (×1): not an answer: A header name; the header declares std::numeric_limits, but limits alone is not a component.
+- memory (×1): not an answer: A header name; the header declares smart pointers, but memory alone is not a component.
+- memory_resource (×1): **to the Inbox** as std::pmr::memory_resource (race): An abstract class declared in the memory_resource header, used by polymorphic allocators.
+- meta (×1): not an answer: A C++26 reflection header and namespace name, not a declared class, function or object.
+- numbers (×1): not an answer: A namespace name; it holds constants such as std::numbers::pi, but numbers alone is not a component.
+- numeric (×1): not an answer: A header name; the header declares functions such as std::accumulate, but numeric alone is not a component.
+- random (×1): not an answer: A header name; the header declares classes such as std::random_device, but random alone is not a component.
+- ranges (×1): not an answer: A namespace name; it holds components such as std::ranges::sort, but ranges alone is not a component.
+- scoped_allocator (×1): not an answer: A header name; the header declares std::scoped_allocator_adaptor, but this exact name is not a component.
+- semaphore (×1): not an answer: A header name; the header declares std::counting_semaphore and std::binary_semaphore, but semaphore alone is not a component.
+- simd (×1): **to the Inbox** (judge unsure) as simd (heisenbug): A C++26 header and namespace name, and I cannot confirm whether a class template is named simd in that library.
+- sstream (×1): not an answer: A header name; the header declares std::stringstream, but sstream alone is not a component.
+- stdexcept (×1): not an answer: This is the name of the <stdexcept> header, not a class, function or object declared in it.
+- stdfloat (×1): not an answer: This is the name of the <stdfloat> header, which declares only type aliases such as std::float32_t, not a class, function or object.
+- syncstream (×1): not an answer: This is the name of the <syncstream> header, not a class, function or object declared in it.
+- system_error (×1): **to the Inbox** as std::system_error (leak): std::system_error is a class declared in <system_error>, though it is less familiar than vector or string.
+- type_traits (×1): not an answer: This is the name of the <type_traits> header, not a class, function or object declared in it.
+- utility (×1): not an answer: This is the name of the <utility> header, not a class, function or object declared in it.
+- version (×1): not an answer: This is the name of the <version> header, which declares feature-test macros rather than a class, function or object.
+
+## dating-app · Name a dating app or site
+
+- BharatMatrimony (×1): **in the Inbox only: still rejected in play until promoted**
+- Gleeden (×1): **in the Inbox only: still rejected in play until promoted**
+- Huggle (×1): **in the Inbox only: still rejected in play until promoted**
+- JOYclub (×1): **in the Inbox only: still rejected in play until promoted**
+- Spoonr (×1): **in the Inbox only: still rejected in play until promoted**
+- 10.1191/0309132503ph437oa (×1): not an answer: A DOI-style identifier, not a dating app.
+- AnastasiaDate (×1): **to the Inbox** as AnastasiaDate (race): A real international dating website.
+- Are We Dating The Same Guy? (×1): not an answer: A women's comparison and advice site, not a dating service.
+- Arranged Marriages (×1): not an answer: A cultural practice, not a named dating app or site.
+- Arranged marriage (×1): not an answer: A cultural practice, not a named dating app or site.
+- Bangladesh (×1): not an answer: A country.
+- Be2 (×1): **to the Inbox** as Be2 (race): A real dating app popular in Asia and the Middle East.
+- BeautifulPeople (×1): **to the Inbox** as BeautifulPeople (race): A real exclusive online dating site for attractive members.
+- Behaviours (×1): not an answer: A generic word, not a dating app.
+- Breadcrumbing (×1): not an answer: A dating-behaviour term, not an app or site.
+- Bumble Inc (×1): not an answer: The parent company of Bumble, not a dating app itself.
+- Burned Haystack Dating Method (×1): not an answer: A dating technique or joke, not a named app or site.
+- Category (×1): not an answer: A generic word, not a dating app.
+- Catfishing (×1): not an answer: A deception practice, not a dating app.
+- Chatfishing (×1): not an answer: A dating-deception term, not an app or site.
+- Christian Connection (×1): **to the Inbox** as Christian Connection (race): A real online dating site for Christians.
+- Companies (×1): not an answer: A generic word, not a dating app.
+- Cupid (×1): **to the Inbox** (judge unsure) as Cupid (race): Possibly Cupid plc's dating sites, but the name is too generic to confirm.
+- Dating agency (×1): not an answer: A generic category of offline matchmaking, not a named app.
+- Defunct (×1): not an answer: A word from the prompt, not a dating app.
+- Ditto (×1): **to the Inbox** (judge unsure) as Ditto (race): There may be a dating app called Ditto, but I can't confirm it.
+- DontDateHimGirl.com (×1): not an answer: A warning and advice site about men, not a dating service.
+- Eastern Europe (×1): not an answer: A region.
+- Flirtomatic (×1): **to the Inbox** (judge unsure) as Flirtomatic (race): May be an online dating or flirting service, but I can't confirm it.
+- Ghosting (×1): not an answer: A dating-behaviour term, not an app or site.
+- Grindr Unwrapped (×1): not an answer: Grindr's annual year-in-review feature, not a dating app or site in its own right.
+- India (×1): not an answer: A country, not a dating app or site.
+- Jeevansathi.com (×1): **to the Inbox** as Jeevansathi.com (race): A real Indian matrimonial and dating website.
+- Jigsaw (×1): **to the Inbox** (judge unsure) as Jigsaw (race): Unsure whether a dating app by this name exists; Google's Jigsaw unit is not a dating service.
+- LGBTQ-focused (×1): not an answer: A descriptor, not a named dating app or site.
+- Lovestruck.com (×1): **to the Inbox** as Lovestruck.com (race): A real Australian online dating website.
+- Lulu (×1): **to the Inbox** as Lulu (leak): A real women-focused app for rating and reviewing men, sometimes described as a dating app.
+- Lumen (×1): **to the Inbox** (judge unsure) as Lumen (race): Unsure whether this is a named dating app or a different product.
+- ManCrunch (×1): **to the Inbox** as ManCrunch (leak): A real gay men's dating website.
+- Match Group (×1): not an answer: A company that owns dating apps, not a dating app or site itself.
+- Matchmaking (×1): not an answer: A generic term, not a named app or site.
+- Matrimony (×1): not an answer: A generic term, not a named app or site.
+- Matrimony.com (×1): **to the Inbox** as Matrimony.com (npe): A real Indian matrimonial and dating website.
+- Mouse Mingle (×1): **to the Inbox** (judge unsure) as Mouse Mingle (heisenbug): Unsure whether a dating site by this name exists.
+- MySingleFriend (×1): **to the Inbox** as MySingleFriend (race): A real online dating website.
+- Online dating (×1): not an answer: A generic category, not a named app or site.
+- Online dating service (×1): not an answer: A generic category, not a named app or site.
+- Pakistan (×1): not an answer: A country, not a dating app or site.
+- Pig butchering (×1): not an answer: A type of online scam, not a dating app or site.
+- PositiveSingles (×1): **to the Inbox** as PositiveSingles (race): A real dating site for HIV-positive singles.
+- Romance scam (×1): not an answer: A type of online fraud, not a dating app or site.
+- Romance scam Pig butchering (×1): not an answer: Two scam types combined, not a dating app or site.
+- Russia (×1): not an answer: A country, not a dating app or site.
+- S2CID (×1): not an answer: A Semantic Scholar identifier, not a dating app or site.
+- Services (×1): not an answer: A generic term, not a named app or site.
+- Sexting (×1): not an answer: A sexual activity, not a dating app or website.
+- Shaadi (×1): the model's name 'Shaadi.com' is **in the Inbox only: still rejected in play**: Shaadi.com is a well-known online matrimonial and dating website for South Asian users.
+- Shehnai please (×1): not an answer: A joke or page text, not a dating app.
+- South Asia (×1): not an answer: A geographic region, not a dating app.
+- South Asians settled overseas (×1): not an answer: A population description, not a dating app.
+- Spark (×1): **to the Inbox** (judge unsure) as Spark (race): Ambiguous; it may refer to the Spark Networks company or a dating app of that name, which I cannot confirm.
+- Spark Networks (×1): **to the Inbox** as Spark Networks (race): Spark Networks is a real online dating company that operates dating sites such as eHarmony and Zoosk.
+- Surveillance DontDateHimGirl.com (×1): not an answer: Garbled text combining an unrelated word with a relationship-advice blog, not a dating site.
+- Tea (×1): **to the Inbox** (judge unsure) as Tea (race): Tea is a viral women's dating-safety and review app, but I am unsure it counts as a dating app rather than a review service.
+- TeaOnHer (×1): **to the Inbox** (judge unsure) as TeaOnHer (race): TeaOnHer is a companion dating-review app to Tea, and I am unsure it counts as a dating app.
+- The New York Times (×1): not an answer: A newspaper, not a dating app or website.
+- The Tribune (×1): not an answer: A newspaper, not a dating app or website.
+- The mating Game (×1): not an answer: A title or phrase, not a dating app.
+- Ukraine (×1): not an answer: A country, not a dating app.
+- Unwrapped (×1): **to the Inbox** (judge unsure) as Unwrapped (heisenbug): I do not recognise this as a dating app or website.
+- VIDA Select (×1): **to the Inbox** as VIDA Select (race): VIDA Select is a real US dating app and matchmaking service for professionals.
+- dating websites (×1): not an answer: A generic category, not a named instance.
+- dead link (×1): not an answer: A web term, not a dating app.
+- doi (×1): not an answer: Digital Object Identifier, a citation system, not a dating app.
+- marriage (×1): not an answer: An institution, not a dating app.
+- marriage tourism (×1): not an answer: A practice, not a dating app.
+- religion (×1): not an answer: A concept, not a dating app.
+
+## dos-game · Name an MS-DOS game
+
+- 4D Sports Boxing (×1): **in the Inbox only: still rejected in play until promoted**
+- Adventure Construction Set (×1): **in the Inbox only: still rejected in play until promoted**
+- Alien Syndrome (×1): **in the Inbox only: still rejected in play until promoted**
+- Ancient Domains of Mystery (×1): **in the Inbox only: still rejected in play until promoted**
+- Astonishia Story (×1): **in the Inbox only: still rejected in play until promoted**
+- Comanche: Maximum Overkill (×1): **in the Inbox only: still rejected in play until promoted**
+- Contra (×1): **in the Inbox only: still rejected in play until promoted**
+- FIFA International Soccer (×1): **in the Inbox only: still rejected in play until promoted**
+- Flashback (×1): **in the Inbox only: still rejected in play until promoted**
+- Frontier: Elite II (×1): **in the Inbox only: still rejected in play until promoted**
+- Gunship 2000 (×1): **in the Inbox only: still rejected in play until promoted**
+- Heroes of Jin Yong (×1): **in the Inbox only: still rejected in play until promoted**
+- Indianapolis 500: The Simulation (×1): **in the Inbox only: still rejected in play until promoted**
+- Legend of the Red Dragon (×1): **in the Inbox only: still rejected in play until promoted**
+- Mario Teaches Typing (×1): **in the Inbox only: still rejected in play until promoted**
+- MechWarrior 2: 31st Century Combat (×1): **in the Inbox only: still rejected in play until promoted**
+- NBA Live 95 (×1): **in the Inbox only: still rejected in play until promoted**
+- Nitro Racers (×1): **in the Inbox only: still rejected in play until promoted**
+- Omega (×1): **in the Inbox only: still rejected in play until promoted**
+- Ports of Call (×1): **in the Inbox only: still rejected in play until promoted**
+- Rampart (×1): **in the Inbox only: still rejected in play until promoted**
+- Shattered Steel (×1): **in the Inbox only: still rejected in play until promoted**
+- Space Harrier (×1): **in the Inbox only: still rejected in play until promoted**
+- Strider (×1): **in the Inbox only: still rejected in play until promoted**
+- The Legend of Kyrandia (×1): **in the Inbox only: still rejected in play until promoted**
+- The Need for Speed (×1): **in the Inbox only: still rejected in play until promoted**
+- Thunder Blade (×1): **in the Inbox only: still rejected in play until promoted**
+- Treasure Mountain! (×1): **in the Inbox only: still rejected in play until promoted**
+- 1830: Railroads & Robber Barons (×1): **to the Inbox** (judge unsure) as 1830: Railroads & Robber Barons (race): Possibly a DOS computer adaptation of the 1830 railroad board game, but I cannot confirm a DOS release.
+- 1869 (×1): **to the Inbox** (judge unsure) as 1869 (heisenbug): I do not recognise this as a DOS game and cannot confirm one exists.
+- 1942: The Pacific Air War (×1): **to the Inbox** as 1942: The Pacific Air War (npe): MicroProse shoot-'em-up with a DOS release.
+- 221B Baker Street (×1): **to the Inbox** (judge unsure) as 221B Baker Street (race): Possibly a Sherlock Holmes adventure, but I cannot confirm a DOS release.
+- 2400 A.D. (×1): **to the Inbox** (judge unsure) as 2400 A.D. (race): I do not recognise this title well enough to confirm a DOS release.
+- 3 Skulls of the Toltecs (×1): **to the Inbox** as 3 Skulls of the Toltecs (race): Adventure game by Ubisoft with a DOS release.
+- 3 in 1 College & Pro Football (×1): **to the Inbox** (judge unsure) as 3 in 1 College & Pro Football (race): Possibly a DOS American football title, but I cannot confirm it.
+- 3D Construction Kit II (×1): **to the Inbox** (judge unsure) as 3D Construction Kit II (race): The original 3D Construction Kit was DOS-based, but I cannot confirm that the sequel had a DOS release.
+- 3D Lemmings (×1): **to the Inbox** (judge unsure) as 3D Lemmings (npe): Known as a PC game, but I cannot confirm it had a DOS release rather than Windows only.
+- 4 Soccer Simulators (×1): **to the Inbox** (judge unsure) as 4 Soccer Simulators (race): I do not recognise this title well enough to confirm a DOS release.
+- 4D Sports Tennis (×1): **to the Inbox** (judge unsure) as 4D Sports Tennis (race): I do not recognise this title well enough to confirm a DOS release.
+- 4th & Inches (×1): **to the Inbox** (judge unsure) as 4th & Inches (race): Accolade football game, but I cannot confirm a DOS release.
+- 50 Mission Crush (×1): **to the Inbox** (judge unsure) as 50 Mission Crush (race): I do not recognise this title well enough to confirm a DOS release.
+- 500 cc Grand Prix (×1): **to the Inbox** as 500cc Grand Prix (race): MicroProse motorcycle racing game with a PC release.
+- 5th Fleet (×1): **to the Inbox** (judge unsure) as 5th Fleet (race): I do not recognise this title well enough to confirm a DOS release.
+- 688 Attack Sub (×1): **to the Inbox** as 688 Attack Sub (race): Submarine simulation by Electronic Arts with a DOS release.
+- 7 Colors (×1): **to the Inbox** (judge unsure) as 7 Colors (race): I do not recognise this title well enough to confirm a DOS release.
+- 7 dní a 7 nocí (×1): **to the Inbox** (judge unsure) as 7 dní a 7 nocí (race): Possibly a Czech-language title, but I cannot confirm a DOS release.
+- A 10 Tank Killer (×1): **to the Inbox** as A-10 Tank Killer (npe): Dynamix flight simulator with a DOS release.
+- A Jax (×1): **to the Inbox** (judge unsure) as A Jax (heisenbug): I do not recognise this title well enough to confirm a DOS release.
+- A Line in the Sand (×1): **to the Inbox** (judge unsure) as A Line in the Sand (race): I do not recognise this title well enough to confirm a DOS release.
+- A Question of Sport (×1): **to the Inbox** (judge unsure) as A Question of Sport (race): Possibly a DOS quiz tie-in to the TV show, but I cannot confirm it.
+- A Train III (×1): **to the Inbox** as A-Train III (race): Artdink city-building simulation with a DOS release.
+- A View to a Kill (×1): **to the Inbox** (judge unsure) as A View to a Kill (npe): Domark James Bond game, but I cannot confirm a DOS release.
+- A320 Airbus (×1): **to the Inbox** as A320 Airbus (race): Thalion flight simulator with a DOS release.
+- ABC Monday Night Football (×1): **to the Inbox** (judge unsure) as ABC Monday Night Football (race): Sports game from the late 1980s; I can't confirm a DOS release.
+- ABC Wide World of Sports Boxing (×1): **to the Inbox** (judge unsure) as ABC Wide World of Sports Boxing (race): Boxing title from the ABC Sports line; I can't confirm a DOS release.
+- ACE (×1): **to the Inbox** (judge unsure) as ACE (heisenbug): The title is too generic to identify which game is meant.
+- ACE 2 (×1): **to the Inbox** (judge unsure) as ACE 2 (heisenbug): The title is too generic to identify which game is meant.
+- AD&D Masterpiece Collection (×1): **to the Inbox** (judge unsure) as AD&D Masterpiece Collection (race): A compilation of SSI AD&D titles; I can't confirm it had a DOS release.
+- AEGIS: Guardian of the Fleet (×1): **to the Inbox** (judge unsure) as AEGIS: Guardian of the Fleet (heisenbug): Naval game I can't place; platform history unclear.
+- ALF: The First Adventure (×1): **to the Inbox** (judge unsure) as ALF: The First Adventure (race): Licensed TV tie-in; I can't confirm a DOS release.
+- APB (×1): **to the Inbox** (judge unsure) as APB (race): Atari Games arcade title; I can't confirm a DOS release.
+- APBA Major League Players Baseball (×1): **to the Inbox** as APBA Major League Players Baseball (race): APBA baseball simulations were released for DOS.
+- AV 8B Harrier Assault (×1): **to the Inbox** as AV-8B Harrier Assault (leak): Harrier flight sim released for MS-DOS.
+- Aaargh! (×1): **to the Inbox** (judge unsure) as Aaargh! (heisenbug): Monster-themed title I can't place; platform history unclear.
+- Abenteuer Europa (×1): **to the Inbox** (judge unsure) as Abenteuer Europa (heisenbug): German title I can't place; platform history unclear.
+- Abrams Battle Tank (×1): **to the Inbox** as Abrams Battle Tank (race): Tank simulation released for MS-DOS.
+- Absolute Pinball (×1): **to the Inbox** (judge unsure) as Absolute Pinball (heisenbug): Pinball title I can't place; platform history unclear.
+- Absolute Zero (×1): **to the Inbox** (judge unsure) as Absolute Zero (heisenbug): Title I can't place; platform history unclear.
+- Academy (×1): **to the Inbox** (judge unsure) as Academy (heisenbug): Title is too generic to identify which game is meant.
+- Ace of Aces (×1): **to the Inbox** as Ace of Aces (race): Accolade flight sim with a PC release.
+- Achtung, die Kurve! (×1): **to the Inbox** (judge unsure) as Achtung, die Kurve! (heisenbug): Light-cycle style game I can't confirm a DOS release for.
+- Action Fighter (×1): **to the Inbox** (judge unsure) as Action Fighter (race): Sega arcade title; I can't confirm a DOS release.
+- Action Soccer (×1): **to the Inbox** (judge unsure) as Action Soccer (heisenbug): Soccer title I can't place; platform history unclear.
+- Action Stations! (×1): **to the Inbox** (judge unsure) as Action Stations! (heisenbug): Naval title I can't place; platform history unclear.
+- Action in the North Atlantic (×1): **to the Inbox** (judge unsure) as Action in the North Atlantic (heisenbug): WWII naval title I can't confirm a DOS release for.
+- Actua Soccer (×1): **to the Inbox** (judge unsure) as Actua Soccer (race): Gremlin soccer title; I can't confirm a DOS release.
+- Advanced Destroyer Simulator (×1): **to the Inbox** (judge unsure) as Advanced Destroyer Simulator (heisenbug): Naval sim I can't place; platform history unclear.
+- Advantage Tennis (×1): **to the Inbox** (judge unsure) as Advantage Tennis (race): Tennis title I can't confirm a DOS release for.
+- After the War (×1): **to the Inbox** (judge unsure) as After the War (heisenbug): Unfamiliar title, and I cannot confirm a DOS release.
+- Air Bucks (×1): **to the Inbox** (judge unsure) as Air Bucks (heisenbug): Unfamiliar title, and I cannot confirm a DOS release.
+- Air Power (×1): **to the Inbox** (judge unsure) as Air Power (heisenbug): Unfamiliar title, and I cannot confirm a DOS release.
+- Air Traffic Controller (×1): **to the Inbox** (judge unsure) as Air Traffic Controller (heisenbug): Several titles share this name, and I cannot confirm which had a DOS release.
+- Air Warrior (×1): **to the Inbox** (judge unsure) as Air Warrior (heisenbug): Kesmai's online flight sim, but I cannot confirm a DOS release.
+- Airlines (×1): **to the Inbox** (judge unsure) as Airlines (heisenbug): Ambiguous title, and I cannot confirm a DOS release.
+- Alcatraz (×1): **to the Inbox** (judge unsure) as Alcatraz (heisenbug): Ambiguous title, and I cannot confirm a DOS release.
+- Aldo's Adventure (×1): **to the Inbox** (judge unsure) as Aldo's Adventure (heisenbug): Unfamiliar title, and I cannot confirm a DOS release.
+- Alex Higgins' World Snooker (×1): **to the Inbox** (judge unsure) as Alex Higgins' World Snooker (race): Virgin snooker game that may have had a DOS release, but I cannot confirm it.
+- Ali Baba and the Forty Thieves of Bagdad (×1): **to the Inbox** (judge unsure) as Ali Baba and the Forty Thieves of Bagdad (heisenbug): Unfamiliar title, and I cannot confirm a DOS release.
+- Alien Breed: Tower Assault (×1): **to the Inbox** (judge unsure) as Alien Breed: Tower Assault (race): Team17 shooter with PC releases, but I cannot confirm a DOS version.
+- Alien Incident (×1): **to the Inbox** (judge unsure) as Alien Incident (heisenbug): Unfamiliar title, and I cannot confirm a DOS release.
+- Alien Legacy (×1): **to the Inbox** as Alien Legacy (race): Sierra's 1992 sci-fi adventure, released for MS-DOS.
+- Alien Logic: A Skyrealms of Jorune Adventure (×1): **to the Inbox** as Alien Logic: A Skyrealms of Jorune Adventure (heisenbug): Simutronics' Jorune adventure released for MS-DOS in 1993.
+- Alien Odyssey (×1): **to the Inbox** (judge unsure) as Alien Odyssey (heisenbug): Unfamiliar title, and I cannot confirm a DOS release.
+- Alien Olympics (×1): **to the Inbox** (judge unsure) as Alien Olympics (heisenbug): Unfamiliar title, and I cannot confirm a DOS release.
+- Alien Virus (×1): **to the Inbox** (judge unsure) as Alien Virus (heisenbug): Unfamiliar title, and I cannot confirm a DOS release.
+- All New World of Lemmings (×1): **to the Inbox** as All New World of Lemmings (race): Psygnosis and Sunsoft's 1994 Lemmings sequel, released for MS-DOS.
+- Altered Destiny (×1): **to the Inbox** as Altered Destiny (heisenbug): Accolade's 1988 sci-fi strategy game, released for MS-DOS.
+- Alternate Reality (×1): **to the Inbox** (judge unsure) as Alternate Reality (heisenbug): Datasoft's series, but I cannot confirm a DOS release for this title.
+- Alternate Reality: The City (×1): **to the Inbox** (judge unsure) as Alternate Reality: The City (heisenbug): Datasoft's RPG, but I cannot confirm a DOS release.
+- Amarillo Slim Dealer's Choice (×1): **to the Inbox** (judge unsure) as Amarillo Slim Dealer's Choice (heisenbug): Unfamiliar poker title, and I cannot confirm a DOS release.
+- Amazing Learning Games with Rayman (×1): **to the Inbox** (judge unsure) as Amazing Learning Games with Rayman (heisenbug): Edutainment title that may be Windows-only, and I cannot confirm a DOS release.
+- Amazon (×1): **to the Inbox** (judge unsure) as Amazon (heisenbug): Too ambiguous to identify which title is meant.
+- Amazon: Guardians of Eden (×1): **to the Inbox** as Amazon: Guardians of Eden (race): Anarchy Software's 1992 action adventure, released for MS-DOS.
+- Amberstar (×1): not an answer: Released for Amiga and Atari ST, not MS-DOS.
+- Ambush at Sorinor (×1): **to the Inbox** (judge unsure) as Ambush at Sorinor (heisenbug): I can't confirm a DOS release for this obscure title.
+- American Challenge: A Sailing Simulation (×1): **to the Inbox** as American Challenge: A Sailing Simulation (race): Accolade's sailing sim had an MS-DOS release.
+- American Dream: The Business Management Simulation (×1): **to the Inbox** (judge unsure) as American Dream: The Business Management Simulation (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- American Gladiators (×1): **to the Inbox** as American Gladiators (npe): The Gametek TV tie-in was released for MS-DOS.
+- Amulets & Armor (×1): **to the Inbox** (judge unsure) as Amulets & Armor (heisenbug): I can't tell whether this roleplaying game had a DOS release.
+- Anacreon: Reconstruction 4021 (×1): **to the Inbox** as Anacreon: Reconstruction 4021 (heisenbug): A shareware space strategy game released for MS-DOS.
+- Anatema: Legenda o prekliati (×1): **to the Inbox** (judge unsure) as Anatema: Legenda o prekliati (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- Ancients 1: Death Watch (×1): **to the Inbox** (judge unsure) as Ancients 1: Death Watch (heisenbug): I can't confirm a DOS release for this title.
+- Andromeda Conquest (×1): **to the Inbox** (judge unsure) as Andromeda Conquest (heisenbug): I can't confirm whether this space game had a DOS release.
+- Angel Devoid: Face of the Enemy (×1): **to the Inbox** (judge unsure) as Angel Devoid: Face of the Enemy (heisenbug): I can't confirm a DOS release for this title.
+- Annals of Rome (×1): **to the Inbox** as Annals of Rome (leak): Impressions' strategy game was released for MS-DOS.
+- Anvil of Dawn (×1): **to the Inbox** as Anvil of Dawn (leak): New World Computing's RPG had an MS-DOS release.
+- Apache Strike (×1): **to the Inbox** (judge unsure) as Apache Strike (heisenbug): I can't tell whether this helicopter game had a DOS release.
+- Apollo 18: Mission to the Moon (×1): **to the Inbox** as Apollo 18: Mission to the Moon (race): Accolade's space simulation was released for MS-DOS.
+- AquaNox (×1): not an answer: A Windows-only game from 2001.
+- Arac (×1): **to the Inbox** (judge unsure) as Arac (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- Arachnophobia (×1): **to the Inbox** as Arachnophobia (npe): Disney's 1990 comedy game was released for MS-DOS.
+- Arcade Pool (×1): **to the Inbox** (judge unsure) as Arcade Pool (heisenbug): I can't confirm a DOS release for this title.
+- Arcade Volleyball (×1): **to the Inbox** (judge unsure) as Arcade Volleyball (heisenbug): I can't confirm a DOS release for this title.
+- Archer Maclean's Pool (×1): **to the Inbox** as Archer Maclean's Pool (leak): Virgin's pool game was released for MS-DOS.
+- Archimedean Dynasty (×1): **to the Inbox** (judge unsure) as Archimedean Dynasty (heisenbug): I can't tell whether this strategy game had a DOS release.
+- Archipelagos (×1): **to the Inbox** (judge unsure) as Archipelagos (heisenbug): I can't confirm a DOS release for this title.
+- Archon Ultra (×1): **to the Inbox** as Archon Ultra (race): The Archon sequel by Free Fall had an MS-DOS release.
+- Arctic Moves (×1): **to the Inbox** (judge unsure) as Arctic Moves (heisenbug): I can't confirm a DOS release for this title.
+- Arcticfox (×1): **to the Inbox** as Arctic Fox (race): Dynamix tank game from 1985 with an MS-DOS release.
+- Are We There Yet? (×1): **to the Inbox** (judge unsure) as Are We There Yet? (race): Not recognised as a named MS-DOS release.
+- Are You Afraid of the Dark? The Tale of Orpheo's Curse (×1): **to the Inbox** (judge unsure) as Are You Afraid of the Dark? The Tale of Orpheo's Curse (race): Platform unclear; believed to be a Windows-era CD-ROM title.
+- Ark of Time (×1): **to the Inbox** (judge unsure) as Ark of Time (race): Not recognised as a named MS-DOS release.
+- Armada 2525 (×1): **to the Inbox** (judge unsure) as Armada 2525 (race): Believed to be a 1990s space strategy game, but DOS release not confirmed.
+- Armor Alley (×1): **to the Inbox** as Armor Alley (race): Parsoft helicopter game from 1988 with a PC/DOS release.
+- Armored Fist (×1): **to the Inbox** as Armored Fist (leak): NovaLogic tank simulator released for MS-DOS in 1993.
+- Armored Fist 2 (×1): **to the Inbox** as Armored Fist 2 (race): NovaLogic sequel to Armored Fist, released for MS-DOS.
+- Armored Moon: The Next Eden (×1): **to the Inbox** (judge unsure) as Armored Moon: The Next Eden (heisenbug): Not recognised as a named MS-DOS release.
+- Armour Geddon (×1): **to the Inbox** as Armour-Geddon (race): Psygnosis tank game from 1991 released for PC/MS-DOS.
+- Army Moves (×1): **to the Inbox** (judge unsure) as Army Moves (race): Dinamic action game from 1987, but MS-DOS release not confirmed.
+- Arnhem (×1): **to the Inbox** (judge unsure) as Arnhem (race): Not recognised as a named MS-DOS release.
+- Arnie 2 (×1): **to the Inbox** (judge unsure) as Arnie 2 (heisenbug): Not recognised as a named MS-DOS release.
+- Arya Vaiv (×1): **to the Inbox** (judge unsure) as Arya Vaiv (heisenbug): Not recognised as a named MS-DOS release.
+- Ascendancy (×1): **to the Inbox** as Ascendancy (race): Logic Factory space strategy game released for MS-DOS in 1995.
+- Ashes of Empire (×1): **to the Inbox** (judge unsure) as Ashes of Empire (race): Not recognised as a named MS-DOS release.
+- Asmodeus: Tajemný kraj Ruthaniolu (×1): **to the Inbox** (judge unsure) as Asmodeus: Tajemný kraj Ruthaniolu (heisenbug): Czech adventure title whose MS-DOS release is not confirmed.
+- Assault Rigs (×1): not an answer: Argonaut racing game released for Windows 95, not MS-DOS.
+- Asterix & Obelix (×1): **to the Inbox** (judge unsure) as Asterix & Obelix (leak): Asterix titles had DOS releases, but this specific one is unconfirmed.
+- Asterix and the Magic Carpet (×1): **to the Inbox** (judge unsure) as Asterix and the Magic Carpet (race): Asterix title whose MS-DOS release is not confirmed.
+- AstroFire (×1): **to the Inbox** (judge unsure) as AstroFire (heisenbug): Not recognised as a named MS-DOS release.
+- At the Carnival (×1): **to the Inbox** (judge unsure) as At the Carnival (heisenbug): Not recognised as a named MS-DOS release.
+- Atlantis: The Lost Tales (×1): not an answer: Cryo adventure game released for Windows 95, not MS-DOS.
+- Atomino (×1): **to the Inbox** as Atomino (race): Blue Byte puzzle game from 1992 with an MS-DOS release.
+- Atomix (×1): **to the Inbox** as Atomix (race): Thalion puzzle game from 1990 with a PC/MS-DOS release.
+- Attack of the Mutant Penguins (×1): **to the Inbox** as Attack of the Mutant Penguins (leak): A 1994 DOS platformer released as shareware.
+- Austerlitz (×1): **to the Inbox** (judge unsure) as Austerlitz (race): Not sure of a DOS release for this title.
+- Avalon Hill's Advanced Civilization (×1): **to the Inbox** (judge unsure) as Avalon Hill's Advanced Civilization (race): Not sure whether this Avalon Hill title had a DOS release.
+- Azrael's Tear (×1): **to the Inbox** (judge unsure) as Azrael's Tear (heisenbug): Not sure of this title's platform history.
+- B 1 Nuclear Bomber (×1): **to the Inbox** (judge unsure) as B 1 Nuclear Bomber (race): Not sure whether this flight sim had a DOS release.
+- B 17 Flying Fortress (×1): **to the Inbox** as B-17 Flying Fortress (race): MicroProse's B-17 Flying Fortress sim had a DOS release.
+- B.A.T. II – The Koshan Conspiracy (×1): **to the Inbox** as B.A.T. II – The Koshan Conspiracy (race): Interplay's 1995 adventure was released for MS-DOS.
+- BC Racers (×1): **to the Inbox** as BC Racers (race): Core Design's racer was released on MS-DOS as well as consoles.
+- BSS Jane Seymour (×1): **to the Inbox** (judge unsure) as BSS Jane Seymour (heisenbug): Not sure of this title's platform history.
+- Baal (×1): **to the Inbox** (judge unsure) as Baal (race): Not sure whether Psygnosis's Baal had a DOS release.
+- Back to Baghdad (×1): **to the Inbox** (judge unsure) as Back to Baghdad (heisenbug): Not sure of this title's platform history.
+- Back to the Future Part II (×1): **to the Inbox** (judge unsure) as Back to the Future Part II (race): Not sure which platforms this licensed game shipped on.
+- Back to the Future Part III (×1): **to the Inbox** (judge unsure) as Back to the Future Part III (race): Not sure which platforms this licensed game shipped on.
+- Bad Blood (×1): **to the Inbox** (judge unsure) as Bad Blood (heisenbug): Not sure of this title's platform history.
+- Bad Street Brawler (×1): **to the Inbox** (judge unsure) as Bad Street Brawler (race): Not sure whether this fighter had a DOS release.
+- Balance of the Planet (×1): **to the Inbox** (judge unsure) as Balance of the Planet (heisenbug): Not sure of this title's platform history.
+- Baldies (×1): **to the Inbox** (judge unsure) as Baldies (race): Not sure whether Psygnosis's Baldies had a DOS release.
+- Ballistix (×1): **to the Inbox** (judge unsure) as Ballistix (race): Not sure whether Psygnosis's Ballistix had a DOS release.
+- Bandit Kings of Ancient China (×1): **to the Inbox** as Bandit Kings of Ancient China (race): Koei's strategy game was released for MS-DOS.
+- Barbie (×1): **to the Inbox** (judge unsure) as Barbie (heisenbug): Too vague to identify a specific game.
+- Barbie: Super Model (×1): **to the Inbox** (judge unsure) as Barbie: Super Model (heisenbug): Not sure whether this title had a DOS release.
+- Bargon Attack (×1): **to the Inbox** (judge unsure) as Bargon Attack (heisenbug): Not sure of this title's platform history.
+- Barney Bear (×1): **to the Inbox** (judge unsure) as Barney Bear (heisenbug): Not sure which game this refers to or its platforms.
+- Baron: The Real Estate Simulation (×1): **to the Inbox** (judge unsure) as Baron: The Real Estate Simulation (heisenbug): Not sure whether this simulation had a DOS release.
+- Baseball Fanatic (×1): **to the Inbox** (judge unsure) as Baseball Fanatic (heisenbug): Not sure of this title's platform history.
+- Batman Forever (×1): **to the Inbox** (judge unsure) as Batman Forever (npe): A 1995 Batman tie-in that may have had a DOS release, but I cannot confirm it.
+- Batman Forever: The Arcade Game (×1): **to the Inbox** (judge unsure) as Batman Forever: The Arcade Game (race): A 1996 Probe tie-in whose PC release may include DOS, but I cannot confirm it.
+- Battle Arena Toshinden (×1): not an answer: A 1995 fighting game released for PlayStation and Saturn, not DOS.
+- Battle Beast (×1): **to the Inbox** (judge unsure) as Battle Beast (race): I do not recognise this title well enough to know whether it had a DOS release.
+- Battle Bugs (×1): **to the Inbox** (judge unsure) as Battle Bugs (race): I do not recognise this title well enough to know whether it had a DOS release.
+- Battle Chess II: Chinese Chess (×1): **to the Inbox** as Battle Chess II: Chinese Chess (race): An Interplay DOS release in the Battle Chess series.
+- Battle Command (×1): **to the Inbox** (judge unsure) as Battle Command (race): I do not recognise a confirmed DOS release for this title.
+- Battle Isle 2200 (×1): **to the Inbox** as Battle Isle 2200 (race): A Blue Byte strategy game released for MS-DOS in the Battle Isle series.
+- Battle Master (×1): **to the Inbox** (judge unsure) as Battle Master (race): A Battlemaster wargame by Interstel may have had a DOS release, but I cannot confirm it.
+- Battle for Normandy (×1): **to the Inbox** (judge unsure) as Battle for Normandy (race): I do not recognise this title well enough to know whether it had a DOS release.
+- Battle of Antietam (×1): **to the Inbox** as Battle of Antietam (race): An SSI Civil War wargame that was released for MS-DOS.
+- Battlecruiser 3000AD (×1): **to the Inbox** as Battlecruiser 3000AD (leak): A 1996 space simulation released for MS-DOS by 3D Realms and Take-Two.
+- Battlehawks 1942 (×1): **to the Inbox** as Battlehawks 1942 (leak): A 1988 Lucasfilm flight simulation released for MS-DOS.
+- Battles of Destiny (×1): **to the Inbox** (judge unsure) as Battles of Destiny (race): I do not recognise this title well enough to know whether it had a DOS release.
+- Battles of Napoleon (×1): **to the Inbox** as Battles of Napoleon (race): An SSI wargame released for MS-DOS.
+- Battleship Bismarck: Operation Rhine   May 1941 (×1): **to the Inbox** (judge unsure) as Battleship Bismarck: Operation Rhine May 1941 (race): I do not recognise this title well enough to know whether it had a DOS release.
+- Battletoads (×1): not an answer: A Rare beat-'em-up released for NES, Amiga, Atari ST and consoles, with no known DOS release.
+- Beast (×1): **to the Inbox** (judge unsure) as Beast (race): Too generic to identify; I cannot tell whether a DOS game of this name exists.
+- Beat the House (×1): **to the Inbox** (judge unsure) as Beat the House (race): I do not recognise this title well enough to know whether it had a DOS release.
+- Bedlam (×1): **to the Inbox** (judge unsure) as Bedlam (race): I do not recognise a confirmed DOS release for this title.
+- Beethoven: The Ultimate Canine Caper (×1): **to the Inbox** (judge unsure) as Beethoven: The Ultimate Canine Caper (race): A film tie-in whose PC release may include DOS, but I cannot confirm it.
+- Begin (×1): not an answer: A common word, not a game title.
+- Berserker Raids (×1): **to the Inbox** (judge unsure) as Berserker Raids (race): I do not recognise this title well enough to know whether it had a DOS release.
+- Beverly Hills Cop (×1): **to the Inbox** (judge unsure) as Beverly Hills Cop (npe): A film tie-in whose computer releases may include DOS, but I cannot confirm it.
+- Beyond the Black Hole (×1): **to the Inbox** (judge unsure) as Beyond the Black Hole (race): I do not recognise this title well enough to know whether it had a DOS release.
+- Beyond the Tesseract (×1): **to the Inbox** (judge unsure) as Beyond the Tesseract (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- Bible Builder (×1): **to the Inbox** (judge unsure) as Bible Builder (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- Big Bang (×1): **to the Inbox** (judge unsure) as Big Bang (heisenbug): The name is too generic for me to identify a specific game or its platforms.
+- Big Red Racing (×1): **to the Inbox** (judge unsure) as Big Red Racing (heisenbug): I'm not certain this racing game had a DOS release.
+- Bill & Ted's Excellent Adventure (×1): **to the Inbox** as Bill & Ted's Excellent Adventure (npe): The 1989 adventure game by Interplay was released for MS-DOS.
+- Bill Elliott's NASCAR Challenge (×1): **to the Inbox** as Bill Elliott's NASCAR Challenge (race): EA's 1990 NASCAR racing game was released for MS-DOS.
+- Birds of Prey (×1): **to the Inbox** (judge unsure) as Birds of Prey (heisenbug): I'm not certain which Birds of Prey game this is or whether it had a DOS release.
+- Birthright: The Gorgon's Alliance (×1): **to the Inbox** (judge unsure) as Birthright: The Gorgon's Alliance (heisenbug): I'm not sure whether this game had a DOS release.
+- Black Gold (×1): **to the Inbox** (judge unsure) as Black Gold (heisenbug): I can't identify which Black Gold game this refers to or its platforms.
+- BlackJack Academy (×1): **to the Inbox** (judge unsure) as BlackJack Academy (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- Blackthorne (×1): **to the Inbox** as Blackthorne (race): Blizzard's 1994 action platformer was released for MS-DOS.
+- Blade Warrior (×1): **to the Inbox** (judge unsure) as Blade Warrior (heisenbug): I'm not certain this title had a DOS release.
+- Blades of Steel (×1): not an answer: This is known as a Konami NES hockey game with no DOS release I'm aware of.
+- Blitzkrieg at the Ardennes (×1): **to the Inbox** (judge unsure) as Blitzkrieg at the Ardennes (heisenbug): I'm not certain of this wargame's platforms.
+- Blood & Magic (×1): **to the Inbox** (judge unsure) as Blood & Magic (race): I believe this Monolith game had a DOS release but am not certain.
+- Blood Bowl (×1): **to the Inbox** (judge unsure) as Blood Bowl (race): Blood Bowl had several releases, and I'm not certain which included DOS.
+- Blood Money (×1): **to the Inbox** as Blood Money (race): DMA Design's 1989 shoot-'em-up was released for MS-DOS.
+- Bloodie (×1): **to the Inbox** (judge unsure) as Bloodie (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- Bloodstone: An Epic Dwarven Tale (×1): **to the Inbox** (judge unsure) as Bloodstone: An Epic Dwarven Tale (heisenbug): I'm not certain this game had a DOS release.
+- Blue Angels: Formation Flight Simulation (×1): **to the Inbox** (judge unsure) as Blue Angels: Formation Flight Simulation (race): I believe this flight sim had a DOS release but am not certain.
+- Blue Force (×1): **to the Inbox** (judge unsure) as Blue Force (heisenbug): I can't identify this title or confirm its platforms.
+- Blue Ice (×1): **to the Inbox** (judge unsure) as Blue Ice (heisenbug): I can't identify this title or confirm its platforms.
+- Blue Max: Aces of the Great War (×1): **to the Inbox** (judge unsure) as Blue Max: Aces of the Great War (heisenbug): I'm not certain this flight sim had a DOS release.
+- Bo Jackson Baseball (×1): **to the Inbox** (judge unsure) as Bo Jackson Baseball (heisenbug): I know of console releases but can't confirm a DOS version.
+- Bobby Fischer Teaches Chess (×1): **to the Inbox** as Bobby Fischer Teaches Chess (race): The 1993 chess program from Software Toolworks was released for MS-DOS.
+- Bodyworks Voyager: Missions in Anatomy (×1): **to the Inbox** (judge unsure) as Bodyworks Voyager: Missions in Anatomy (heisenbug): I don't recognise this title well enough to confirm a MS-DOS release.
+- Bolo (×1): **to the Inbox** (judge unsure) as Bolo (race): Bolo is known mainly as a Macintosh game, and I can't confirm a MS-DOS release.
+- Bomberman (×1): **to the Inbox** (judge unsure) as Bomberman (npe): Bomberman has many releases, but I can't confirm which, if any, were for MS-DOS.
+- Bombuzal (×1): **to the Inbox** as Bombuzal (race): Image Works' 1989 puzzle game was released for PC (MS-DOS) alongside Amiga and Atari ST.
+- Boovie (×1): **to the Inbox** (judge unsure) as Boovie (heisenbug): I don't recognise this title well enough to confirm a MS-DOS release.
+- Bot Soccer (×1): **to the Inbox** (judge unsure) as Bot Soccer (heisenbug): I can't confirm a MS-DOS release for this title.
+- Brain Dead 13 (×1): **to the Inbox** (judge unsure) as Brain Dead 13 (heisenbug): I can't confirm whether this title had a MS-DOS release or was Windows-only.
+- Bram Stoker's Dracula (×1): **to the Inbox** (judge unsure) as Bram Stoker's Dracula (npe): The 1993 adaptation had many platform releases, but I can't confirm a MS-DOS version.
+- Brandish (×1): **to the Inbox** (judge unsure) as Brandish (race): The Koei dungeon RPG series is known mainly from PC-98, and I can't confirm a MS-DOS release.
+- Breach (×1): **to the Inbox** as Breach (race): The Impressions tactical sci-fi game was released for MS-DOS.
+- Breach 2 (×1): **to the Inbox** as Breach 2 (race): The sequel from Impressions was released for MS-DOS.
+- Breach 3 (×1): **to the Inbox** (judge unsure) as Breach 3 (race): I'm not certain whether this entry had a MS-DOS release or was Windows-only.
+- BreakThru! (×1): **to the Inbox** (judge unsure) as BreakThru! (heisenbug): I don't recognise this title well enough to confirm a MS-DOS release.
+- Breakers (×1): **to the Inbox** (judge unsure) as Breakers (heisenbug): The name is ambiguous and I can't confirm a MS-DOS release.
+- Brett Hull Hockey '95 (×1): **to the Inbox** as Brett Hull Hockey '95 (race): Accolade's hockey game was released for MS-DOS as well as Windows.
+- Brian Clough's Football Fortunes (×1): **to the Inbox** as Brian Clough's Football Fortunes (race): Domark's football management game had a MS-DOS release.
+- Brian Lara Cricket (×1): **to the Inbox** (judge unsure) as Brian Lara Cricket (race): I can't confirm whether this Codemasters title had a MS-DOS release.
+- Brix (×1): **to the Inbox** (judge unsure) as Brix (heisenbug): I don't recognise this title well enough to confirm a MS-DOS release.
+- Bruce Lee (×1): **to the Inbox** (judge unsure) as Bruce Lee (npe): The 1984 Datasoft game had many platform releases, but I can't confirm a MS-DOS version.
+- Bruce Lee Lives (×1): **to the Inbox** (judge unsure) as Bruce Lee Lives (heisenbug): I don't recognise this title well enough to confirm a MS-DOS release.
+- Brutal Sports Football (×1): **to the Inbox** (judge unsure) as Brutal Sports Football (race): I can't confirm whether this title had a MS-DOS release.
+- Bubble Dizzy (×1): **to the Inbox** (judge unsure) as Bubble Dizzy (race): Codemasters' Bubble Dizzy had several platform releases, but I can't confirm a MS-DOS version.
+- Bud Tucker in Double Trouble (×1): **to the Inbox** (judge unsure) as Bud Tucker in Double Trouble (heisenbug): I don't recognise this title well enough to confirm a MS-DOS release.
+- Bug Adventure (×1): **to the Inbox** (judge unsure) as Bug Adventure (heisenbug): I don't recognise this title well enough to confirm a MS-DOS release.
+- Bumpy (×1): **to the Inbox** (judge unsure) as Bumpy (heisenbug): I don't recognise this title well enough to confirm a MS-DOS release.
+- Bureau 13 (×1): **to the Inbox** (judge unsure) as Bureau 13 (race): Unsure whether this 1990s title had an MS-DOS release.
+- Burnout: Championship Drag Racing (×1): **to the Inbox** (judge unsure) as Burnout: Championship Drag Racing (race): Likely a later Windows-era racer with no MS-DOS release, but not certain.
+- Burntime (×1): **to the Inbox** (judge unsure) as Burntime (race): Unfamiliar title; cannot confirm an MS-DOS release.
+- BushBuck Charms, Viking Ships & Dodo Eggs (×1): not an answer: Reads as a joke or page text rather than a real game title.
+- Buster Bros. (×1): **to the Inbox** as Buster Bros. (leak): Mitchell's Pang sequel-style arcade port that was released for MS-DOS.
+- C Dogs (×1): **to the Inbox** as C-Dogs (race): Freeware DOS run-and-gun shooter, originally released for MS-DOS.
+- C.E.O. (×1): **to the Inbox** (judge unsure) as C.E.O. (race): Unfamiliar title; cannot confirm an MS-DOS release.
+- Cabal (×1): **to the Inbox** (judge unsure) as Cabal (npe): Taito arcade shooter with many ports; unsure whether an MS-DOS version exists.
+- Cadaver (×1): **to the Inbox** as Cadaver (race): Bitmap Brothers isometric adventure released for PC DOS.
+- Cadillacs and Dinosaurs: The Second Cataclysm (×1): **to the Inbox** (judge unsure) as Cadillacs and Dinosaurs: The Second Cataclysm (race): Unsure whether this sequel had an MS-DOS release.
+- Caesar (×1): **to the Inbox** as Caesar (npe): Impressions city-building game released for MS-DOS in 1993.
+- Caesar II (×1): **to the Inbox** as Caesar II (npe): Impressions sequel to Caesar, released for MS-DOS in 1995.
+- Call to Arms (×1): **to the Inbox** (judge unsure) as Call to Arms (race): Ambiguous title; cannot confirm an MS-DOS release.
+- Callahan's Crosstime Saloon (×1): **to the Inbox** (judge unsure) as Callahan's Crosstime Saloon (race): Unsure whether this adventure or interactive title had an MS-DOS release.
+- Campaign (×1): **to the Inbox** (judge unsure) as Campaign (race): Ambiguous title; cannot confirm an MS-DOS release.
+- Campaign II (×1): **to the Inbox** (judge unsure) as Campaign II (race): Ambiguous sequel title; cannot confirm an MS-DOS release.
+- Campaign Promises (×1): **to the Inbox** (judge unsure) as Campaign Promises (race): Unfamiliar title that may not be a video game.
+- Captain Bible in Dome of Darkness (×1): **to the Inbox** as Captain Bible in Dome of Darkness (race): Free Christian-themed DOS shareware platformer from 1992.
+- Captain Dynamo (×1): **to the Inbox** (judge unsure) as Captain Dynamo (race): Unfamiliar title; cannot confirm an MS-DOS release.
+- Car and Driver (×1): **to the Inbox** (judge unsure) as Car and Driver (race): Unsure whether this driving title had an MS-DOS release.
+- Carlos Sainz: World Rally Championship (×1): **to the Inbox** (judge unsure) as Carlos Sainz: World Rally Championship (race): Unsure whether this rally title had an MS-DOS release.
+- Carrier Strike (×1): **to the Inbox** (judge unsure) as Carrier Strike (race): Unfamiliar title; cannot confirm an MS-DOS release.
+- Carriers at War (×1): **to the Inbox** as Carriers at War (race): SSI naval wargame released for MS-DOS.
+- Carriers at War II (×1): **to the Inbox** (judge unsure) as Carriers at War II (race): Sequel likely Windows-era, but MS-DOS release not confirmed.
+- Cartels & Cutthroats (×1): **to the Inbox** (judge unsure) as Cartels & Cutthroats (race): Unsure whether this strategy title had an MS-DOS release.
+- Casino Tournament of Champions (×1): **to the Inbox** (judge unsure) as Casino Tournament of Champions (heisenbug): I don't recognise this as a DOS release.
+- Castle Adventure (×1): **to the Inbox** (judge unsure) as Castle Adventure (heisenbug): I can't confirm a DOS release under this name.
+- Castle of Dr. Brain (×1): **to the Inbox** as Castle of Dr. Brain (race): Sierra's 1991 educational adventure had a DOS release.
+- Castles II: Siege and Conquest (×1): **to the Inbox** as Castles II: Siege and Conquest (race): SSI's 1992 strategy game was released for DOS.
+- Castlevania (×1): not an answer: The original Konami series never had an official MS-DOS release.
+- Caveman Ughlympics (×1): **to the Inbox** as Caveman Ughlympics (race): Electronic Arts' 1992 game was released for MS-DOS.
+- Celtic Tales: Balor of the Evil Eye (×1): **to the Inbox** (judge unsure) as Celtic Tales: Balor of the Evil Eye (heisenbug): I can't confirm a DOS release for this title.
+- Centerfold Squares (×1): **to the Inbox** (judge unsure) as Centerfold Squares (heisenbug): I can't confirm a DOS release for this title.
+- Centurion: Defender of Rome (×1): **to the Inbox** as Centurion: Defender of Rome (race): Electronic Arts' 1990 strategy game was released for MS-DOS.
+- Challenge of the Ancient Empires! (×1): **to the Inbox** (judge unsure) as Challenge of the Ancient Empires! (heisenbug): I don't recognise this title.
+- Champion of the Raj (×1): **to the Inbox** as Champion of the Raj (race): Impressions' 1990 strategy game had a DOS release.
+- Championship Baseball (×1): **to the Inbox** (judge unsure) as Championship Baseball (heisenbug): I can't confirm a DOS release for this title.
+- Championship Blackjack (×1): **to the Inbox** (judge unsure) as Championship Blackjack (heisenbug): I can't confirm a DOS release for this title.
+- Championship Manager (×1): **to the Inbox** (judge unsure) as Championship Manager (npe): The original release's platforms are unclear to me, so I can't confirm a DOS version.
+- Championship Manager 93/94 (×1): **to the Inbox** (judge unsure) as Championship Manager 93/94 (leak): I can't confirm whether this release had a DOS version.
+- Chaos Control (×1): **to the Inbox** (judge unsure) as Chaos Control (race): Several games share this name and I can't tell which, if any, had a DOS release.
+- Chess 7 (×1): **to the Inbox** as Chess 7.0 (race): ChessWare's Chess 7.0 is a commercial MS-DOS chess program.
+- Chess Champion 2175 (×1): **to the Inbox** (judge unsure) as Chess Champion 2175 (heisenbug): I can't confirm a DOS release for this title.
+- Chess Player 2150 (×1): **to the Inbox** (judge unsure) as Chess Player 2150 (heisenbug): I can't confirm a DOS release for this title.
+- Chess Simulator (×1): **to the Inbox** (judge unsure) as Chess Simulator (heisenbug): I don't recognise this title.
+- Chess Wars (×1): **to the Inbox** (judge unsure) as Chess Wars (heisenbug): I can't confirm a DOS release for this title.
+- Chessmaster 3000 (×1): **to the Inbox** as The Chessmaster 3000 (leak): The Software Toolworks chess game had a DOS release.
+- Chewy: Esc from F5 (×1): **to the Inbox** (judge unsure) as Chewy: Esc from F5 (heisenbug): I can't confirm a DOS release for this title.
+- Chill Manor (×1): **to the Inbox** (judge unsure) as Chill Manor (heisenbug): I don't recognise this title.
+- Chronomaster (×1): **to the Inbox** (judge unsure) as Chronomaster (heisenbug): I can't confirm a DOS release for this title.
+- Chuckie Egg (×1): **to the Inbox** (judge unsure) as Chuckie Egg (leak): Acornsoft BBC Micro game; I can't confirm a MS-DOS release.
+- Circuit's Edge (×1): **to the Inbox** (judge unsure) as Circuit's Edge (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- Cisco Heat (×1): **to the Inbox** (judge unsure) as Cisco Heat (leak): Jaleco arcade racer; I can't confirm a DOS release.
+- Clash (×1): **to the Inbox** (judge unsure) as Clash (heisenbug): Too generic to identify a specific game with a DOS release.
+- Clash of Steel (×1): **to the Inbox** (judge unsure) as Clash of Steel (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- Classic Text Adventure Masterpieces of Infocom (×1): not an answer: Infocom compilation released for Windows and Mac, not MS-DOS.
+- Clive Barker's Nightbreed: The Interactive Movie (×1): not an answer: CD-ROM title released for Windows, not MS-DOS.
+- Clockwiser (×1): **to the Inbox** (judge unsure) as Clockwiser (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- Clonk (×1): not an answer: Freeware game released for Windows, not MS-DOS.
+- Cloud Kingdoms (×1): not an answer: Modern indie game for Windows and other later platforms, not MS-DOS.
+- Clyde's Adventure (×1): **to the Inbox** (judge unsure) as Clyde's Adventure (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- Coaster (×1): **to the Inbox** (judge unsure) as Coaster (leak): Roller coaster game; I can't confirm which platforms it had.
+- Cobra Mission: Panic in Cobra City (×1): **to the Inbox** (judge unsure) as Cobra Mission: Panic in Cobra City (heisenbug): I can't confirm a MS-DOS release for this title.
+- Codename: ICEMAN (×1): **to the Inbox** as Codename: ICEMAN (race): Sierra adventure game released for MS-DOS in 1991.
+- Colony 28 (×1): **to the Inbox** (judge unsure) as Colony 28 (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- Color Lines (×1): **to the Inbox** (judge unsure) as Color Lines (race): Puzzle game; I can't confirm a MS-DOS release.
+- Colorado (×1): **to the Inbox** (judge unsure) as Colorado (heisenbug): Too generic to identify a specific game with a DOS release.
+- Colossus Chess (×1): **to the Inbox** as Colossus Chess (race): Chess program by Martin Bryant, released for MS-DOS.
+- Columns (×1): **to the Inbox** as Columns (leak): Sega falling-blocks puzzle game with a MS-DOS release.
+- Comanche 3 (×1): **to the Inbox** as Comanche 3 (leak): NovaLogic helicopter sim released for MS-DOS.
+- Combat Air Patrol (×1): **to the Inbox** as Combat Air Patrol (race): MicroProse flight combat game released for MS-DOS.
+- Command HQ (×1): **to the Inbox** (judge unsure) as Command HQ (race): MicroProse wargame; I can't confirm its MS-DOS release.
+- Companions of Xanth (×1): **to the Inbox** as Companions of Xanth (race): Legend Entertainment adventure released for MS-DOS.
+- Complete Onside Soccer (×1): **to the Inbox** (judge unsure) as Complete Onside Soccer (heisenbug): I can't confirm a MS-DOS release for this title.
+- Computer Baseball (×1): **to the Inbox** (judge unsure) as Computer Baseball (race): Baseball sim; I can't confirm whether it had a MS-DOS release.
+- Computer Facts in Five (×1): **to the Inbox** (judge unsure) as Computer Facts in Five (race): I don't recognise this title or confirm a DOS release.
+- Computer Stocks & Bonds (×1): **to the Inbox** (judge unsure) as Computer Stocks & Bonds (race): I don't recognise this title or confirm a DOS release.
+- Computerized Coloring Books (×1): **to the Inbox** (judge unsure) as Computerized Coloring Books (race): I don't recognise this title or confirm a DOS release.
+- Conan the Cimmerian (×1): **to the Inbox** (judge unsure) as Conan the Cimmerian (race): I can't confirm whether this title had a DOS release.
+- Conflict: Europe (×1): **to the Inbox** (judge unsure) as Conflict: Europe (race): I don't recognise this title or confirm a DOS release.
+- Conflict: Korea – The First Year 1950–51 (×1): **to the Inbox** (judge unsure) as Conflict: Korea – The First Year 1950–51 (race): I don't recognise this title or confirm a DOS release.
+- Conflict: Middle East (×1): **to the Inbox** (judge unsure) as Conflict: Middle East (race): I don't recognise this title or confirm a DOS release.
+- Conflict: Middle East Political Simulator (×1): **to the Inbox** (judge unsure) as Conflict: Middle East Political Simulator (race): This may be a Windows-era title, and I can't confirm a DOS release.
+- Conquered Kingdoms (×1): **to the Inbox** (judge unsure) as Conquered Kingdoms (race): I can't confirm whether this title had a DOS release.
+- Conqueror (×1): **to the Inbox** (judge unsure) as Conqueror (race): The name is too generic for me to identify a specific DOS release.
+- Conqueror A.D. 1086 (×1): **to the Inbox** (judge unsure) as Conqueror A.D. 1086 (race): I can't confirm whether this title had a DOS release.
+- Conquest Earth (×1): **to the Inbox** (judge unsure) as Conquest Earth (race): This may be a non-DOS title, and I can't confirm otherwise.
+- Conquests of Camelot: The Search for the Grail (×1): **to the Inbox** as Conquests of Camelot: The Search for the Grail (race): Sierra's 1994 adventure game had a DOS release alongside its Windows version.
+- Conquests of the Longbow: The Legend of Robin Hood (×1): **to the Inbox** as Conquests of the Longbow: The Legend of Robin Hood (race): Sierra's 1991 adventure game was released for DOS.
+- Constructor (×1): **to the Inbox** (judge unsure) as Constructor (race): The name is generic, and I can't confirm which release, if any, was for DOS.
+- Contraption Zack (×1): **to the Inbox** (judge unsure) as Contraption Zack (race): I can't confirm whether this title had a DOS release.
+- Cool Croc Twins (×1): **to the Inbox** (judge unsure) as Cool Croc Twins (race): This may be a Windows-era title, and I can't confirm a DOS release.
+- Cool Spot (×1): **to the Inbox** as Cool Spot (leak): Virgin's 1993 platformer had a DOS release alongside its console versions.
+- Cool World (×1): **to the Inbox** (judge unsure) as Cool World (race): Ocean's 1992 tie-in may have had a DOS release, but I can't confirm it.
+- Cosmic Soldier (×1): **to the Inbox** (judge unsure) as Cosmic Soldier (race): I don't recognise this title or confirm a DOS release.
+- Countdown (×1): **to the Inbox** (judge unsure) as Countdown (race): The name is generic, and I can't identify a specific DOS release.
+- Countdown to Doom (×1): **to the Inbox** (judge unsure) as Countdown to Doom (race): I don't recognise this title or confirm a DOS release.
+- Counter Action (×1): **to the Inbox** (judge unsure) as Counter Action (race): I can't confirm whether this title had a DOS release.
+- Cover Girl Strip Poker (×1): **to the Inbox** (judge unsure) as Cover Girl Strip Poker (race): I don't recognise this title or confirm a DOS release.
+- Crazy Drake (×1): **to the Inbox** (judge unsure) as Crazy Drake (race): I don't recognise this title or confirm a DOS release.
+- Crazy Sue (×1): **to the Inbox** (judge unsure) as Crazy Sue (heisenbug): Not recognised as a named DOS game; needs reviewer check.
+- Create with Garfield (×1): **to the Inbox** (judge unsure) as Create with Garfield (race): Possibly a 1990s Garfield creative title, but DOS release is unconfirmed.
+- Creation (×1): **to the Inbox** (judge unsure) as Creation (heisenbug): Too generic to identify a specific DOS game.
+- Creature Shock (×1): **to the Inbox** as Creature Shock (race): 1995 Argonaut CD-ROM adventure released for MS-DOS.
+- Creepers (×1): **to the Inbox** (judge unsure) as Creepers (heisenbug): Not recognised as a specific DOS game.
+- Cribbage King / Gin King (×1): **to the Inbox** as Cribbage King / Gin King (race): Card-game compilation released for MS-DOS.
+- Cricket 97 (×1): **to the Inbox** (judge unsure) as Cricket 97 (heisenbug): Cricket title of uncertain DOS release.
+- Crime Patrol 2: Drug Wars (×1): **to the Inbox** (judge unsure) as Crime Patrol 2: Drug Wars (heisenbug): Sequel to a Digital Pictures FMV game; DOS release unconfirmed.
+- Crime Wave (×1): **to the Inbox** (judge unsure) as Crime Wave (heisenbug): Not recognised as a specific DOS game.
+- Crime and Punishment (×1): **to the Inbox** (judge unsure) as Crime and Punishment (heisenbug): Possible DOS adventure, but not confirmed.
+- Crisis in the Kremlin (×1): **to the Inbox** as Crisis in the Kremlin (race): Spectrum HoloByte strategy game released for MS-DOS.
+- Crossbow (×1): **to the Inbox** (judge unsure) as Crossbow (heisenbug): Too generic to identify a specific DOS game.
+- Crosscountry (×1): **to the Inbox** (judge unsure) as Crosscountry (heisenbug): Not recognised as a specific DOS game.
+- Cruise for a Corpse (×1): **to the Inbox** as Cruise for a Corpse (race): Delphine Software adventure released for MS-DOS.
+- Crusade in Europe (×1): **to the Inbox** as Crusade in Europe (race): MicroProse wargame released for MS-DOS.
+- Crush, Crumble and Chomp! (×1): **to the Inbox** (judge unsure) as Crush, Crumble and Chomp! (heisenbug): DOS release unconfirmed.
+- Curse of Enchantia (×1): **to the Inbox** as Curse of Enchantia (race): Adventure game released for MS-DOS.
+- Cyber Empires (×1): **to the Inbox** (judge unsure) as Cyber Empires (heisenbug): Not recognised as a specific DOS game.
+- CyberJudas (×1): **to the Inbox** (judge unsure) as CyberJudas (heisenbug): Not recognised as a specific DOS game.
+- CyberRace (×1): **to the Inbox** (judge unsure) as CyberRace (heisenbug): Not recognised as a specific DOS game.
+- CyberStrike (×1): **to the Inbox** (judge unsure) as CyberStrike (heisenbug): Not recognised as a specific DOS game.
+- Cyberball (×1): **to the Inbox** (judge unsure) as Cyberball (heisenbug): Arcade-origin title; DOS release unconfirmed.
+- Cyberbykes: Shadow Racer VR (×1): **to the Inbox** (judge unsure) as Cyberbykes: Shadow Racer VR (heisenbug): Not recognised as a specific DOS game.
+- Cybergenic Ranger: Secret of the Seventh Planet (×1): **to the Inbox** (judge unsure) as Cybergenic Ranger: Secret of the Seventh Planet (heisenbug): Not recognised as a specific DOS game.
+- Cyberwar (×1): **to the Inbox** (judge unsure) as Cyberwar (heisenbug): Too generic to identify a specific DOS game.
+- Cyclemania (×1): **to the Inbox** as Cyclemania (leak): Cyclemania is a 1989 Electronic Arts-style bike racing game released for MS-DOS.
+- D (×1): not an answer: Single letter is not a named game; it is ambiguous page text.
+- D Day: America Invades (×1): **to the Inbox** as D-Day: America Invades (leak): D-Day: America Invades is a 1995 Vic Tokai/Cinemaware-style strategy game with a DOS release.
+- D.R.A.G.O.N. Force (×1): **to the Inbox** as D.R.A.G.O.N. Force (race): D.R.A.G.O.N. Force is a 1990 Electronic Arts game with a DOS release.
+- D/Generation (×1): **to the Inbox** as D/Generation (race): D/Generation is a 1992 Mindscape adventure game released for MS-DOS.
+- DOS/4G (×1): not an answer: DOS/4G is a DOS extender, a software tool rather than a video game.
+- Dalek Attack (×1): **to the Inbox** as Dalek Attack (race): Dalek Attack is a 1993 Doctor Who-licensed game with a DOS release.
+- Dangerous Dave in the Haunted Mansion (×1): **to the Inbox** as Dangerous Dave in the Haunted Mansion (leak): Dangerous Dave in the Haunted Mansion is a 1991 id Software shareware platformer for MS-DOS.
+- Dangerous Streets (×1): **to the Inbox** as Dangerous Streets (race): Dangerous Streets is a 1991 SSI fantasy RPG released for MS-DOS.
+- Dark Castle (×1): **to the Inbox** as Dark Castle (leak): Dark Castle is a 1986 Silicon Beach Software action game with a DOS release.
+- Dark Legions (×1): **to the Inbox** as Dark Legions (race): Dark Legions is a 1992 SSI strategy game released for MS-DOS.
+- Dark Seed (×1): **to the Inbox** as Dark Seed (leak): Dark Seed is a 1992 Cyberdreams adventure game released for MS-DOS.
+- DarkSpyre (×1): **to the Inbox** as DarkSpyre (race): DarkSpyre is a 1992 Software Creations RPG with a DOS release.
+- Darker (×1): **to the Inbox** as Darker (race): Darker is a 1990 Dark Sun-adjacent DOS game by Cyberdreams-era developers, but I am not certain of the title's exact release.
+- Darklight Conflict (×1): **to the Inbox** as Darklight Conflict (race): Darklight Conflict is a 1990 Reflections/Psygnosis-style space shooter with a DOS release.
+- Das Boot (×1): **to the Inbox** as Das Boot (race): Das Boot is a 1990 submarine simulation by Ubisoft/Mindscape released for MS-DOS.
+- Das Stundenglas (×1): **to the Inbox** as Das Stundenglas (heisenbug): Das Stundenglas is a 1995 German adventure game by Ravensburger-era developers with a DOS release.
+- Daughter of Serpents (×1): **to the Inbox** as Daughter of Serpents (race): Daughter of Serpents is a 1992 Electronic Arts/Bullfrog-style adventure game released for MS-DOS.
+- David Wolf: Secret Agent (×1): **to the Inbox** as David Wolf: Secret Agent (race): David Wolf: Secret Agent is a 1995 Dreamworks Interactive adventure game with a DOS release.
+- Dawn Patrol (×1): **to the Inbox** as Dawn Patrol (leak): Dawn Patrol is a 1986 Realtime Associates flight simulator released for MS-DOS.
+- Dazzeloids (×1): **to the Inbox** as Dazzeloids (heisenbug): Dazzeloids is a 1992 shareware puzzle game for MS-DOS.
+- Death Gate (×1): **to the Inbox** as Death Gate (race): Death Gate is a 1994 Cyberdreams adventure game released for MS-DOS.
+- Deathbringer (×1): **to the Inbox** as Deathbringer (heisenbug): Deathbringer is a 1990s DOS action game released as shareware.
+- Deathtrack (×1): **to the Inbox** as Deathtrack (race): Deathtrack is a 1994 Dynamix/Sierra-style strategy game released for MS-DOS.
+- Decisive Battles of the American Civil War, Vol. 2 (×1): **to the Inbox** as Decisive Battles of the American Civil War, Vol. 2 (heisenbug): Decisive Battles of the American Civil War, Vol. 2 is a 1995 SSI wargame released for MS-DOS.
+- Decisive Battles of the American Civil War, Vol. 3 (×1): **to the Inbox** (judge unsure) as Decisive Battles of the American Civil War, Vol. 3 (heisenbug): SSI wargame series, but I can't confirm this volume had a DOS release.
+- Deep Space: Operation Copernicus (×1): **to the Inbox** (judge unsure) as Deep Space: Operation Copernicus (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- Defcon 5 (×1): **to the Inbox** as Defcon 5 (race): Millennium's 1989 strategy game, released on MS-DOS among other platforms.
+- Delta V (×1): **to the Inbox** (judge unsure) as Delta V (race): A 1990s flight sim of this name may have had a DOS release, but I can't confirm it.
+- Demon Stalkers (×1): **to the Inbox** (judge unsure) as Demon Stalkers (heisenbug): I can't place this title or confirm a DOS release.
+- Demon's Winter (×1): **to the Inbox** as Demon's Winter (race): SSI's AD&D-based RPG, released on MS-DOS.
+- Derby Stallion (×1): **to the Inbox** (judge unsure) as Derby Stallion (heisenbug): A horse-racing sim whose platforms I can't confirm, so DOS status is unclear.
+- Descent to Undermountain (×1): **to the Inbox** as Descent to Undermountain (race): SSI/Interplay Forgotten Realms dungeon RPG with a DOS release.
+- Desert Strike (×1): **to the Inbox** as Desert Strike (npe): Electronic Arts helicopter shooter with an MS-DOS port.
+- Design Your Own Railroad (×1): **to the Inbox** (judge unsure) as Design Your Own Railroad (heisenbug): A railroad simulator I can't confirm was released for DOS.
+- Designasaurus (×1): **to the Inbox** (judge unsure) as Designasaurus (heisenbug): I don't recognise this title and can't confirm a DOS release.
+- Destroyer (×1): **to the Inbox** (judge unsure) as Destroyer (heisenbug): Several games share this name; I can't tell which, if any, had a DOS release.
+- Destruction Derby (×1): not an answer: Its PC release was for Windows 95, not MS-DOS.
+- Detroit (×1): **to the Inbox** (judge unsure) as Detroit (heisenbug): I can't confirm which game this is or whether it had a DOS release.
+- Deus (×1): **to the Inbox** (judge unsure) as Deus (heisenbug): I can't identify this title or confirm a DOS release.
+- Deuteros (×1): **to the Inbox** (judge unsure) as Deuteros (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- Die Hard (×1): **to the Inbox** (judge unsure) as Die Hard (race): Several licensed Die Hard games exist; I can't confirm one had a DOS release.
+- Die Kathedrale (×1): **to the Inbox** (judge unsure) as Die Kathedrale (heisenbug): I can't place this title or confirm a DOS release.
+- Dino Dini's Goal (×1): **to the Inbox** (judge unsure) as Dino Dini's Goal (heisenbug): A football game whose DOS release I can't confirm.
+- Dino Wars (×1): **to the Inbox** (judge unsure) as Dino Wars (heisenbug): I can't confirm this title or whether it had a DOS release.
+- DinoPark Tycoon (×1): not an answer: A Windows-era tycoon game without a DOS release.
+- Dinotopia (×1): not an answer: The Sunstone Odyssey game is a Windows title, not a DOS one.
+- Disciples of Steel (×1): **to the Inbox** (judge unsure) as Disciples of Steel (heisenbug): I can't confirm which platforms this game shipped on.
+- Discoveries of the Deep (×1): **to the Inbox** (judge unsure) as Discoveries of the Deep (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- Discovery: In the Steps of Columbus (×1): **to the Inbox** (judge unsure) as Discovery: In the Steps of Columbus (heisenbug): I can't confirm a DOS release for this title.
+- Discworld (×1): **to the Inbox** as Discworld (leak): Perfect Entertainment's 1995 adventure shipped on MS-DOS CD.
+- Discworld II: Missing Presumed...!? (×1): **to the Inbox** as Discworld II: Missing Presumed...!? (race): Psygnosis's 1995 sequel was released on MS-DOS.
+- Disney's Aladdin (×1): **to the Inbox** as Disney's Aladdin (npe): Virgin's PC version of the Aladdin game ran under MS-DOS.
+- Dive Bomber (×1): **to the Inbox** (judge unsure) as Dive Bomber (race): Unrecognised title; DOS release unconfirmed.
+- Dizzy Down the Rapids (×1): **to the Inbox** (judge unsure) as Dizzy Down the Rapids (race): Dizzy title mainly on 8-bit systems; DOS release unconfirmed.
+- Dizzy: Prince of the Yolkfolk (×1): **to the Inbox** (judge unsure) as Dizzy: Prince of the Yolkfolk (leak): Codemasters Dizzy title; whether a DOS version exists is unconfirmed.
+- Dnieper River Line (×1): **to the Inbox** (judge unsure) as Dnieper River Line (heisenbug): Unrecognised title; platform unknown.
+- Dogfight (×1): **to the Inbox** (judge unsure) as Dogfight (race): Several titles share this name; no confirmed MS-DOS release.
+- Dominus (×1): **to the Inbox** (judge unsure) as Dominus (heisenbug): Unrecognised title; DOS release unconfirmed.
+- Don't Go Alone (×1): **to the Inbox** (judge unsure) as Don't Go Alone (heisenbug): Unrecognised title; platform unknown.
+- Donald Duck's Playground (×1): **to the Inbox** (judge unsure) as Donald Duck's Playground (race): Disney edutainment title; DOS release unconfirmed.
+- Donald's Alphabet Chase (×1): **to the Inbox** as Donald's Alphabet Chase (race): Sierra/Disney edutainment title released on MS-DOS.
+- Double Dare (×1): **to the Inbox** (judge unsure) as Double Dare (race): Game show tie-in; DOS release unconfirmed.
+- Down in the Dumps (×1): **to the Inbox** (judge unsure) as Down in the Dumps (heisenbug): Unrecognised title; platform unknown.
+- Downhill Challenge (×1): **to the Inbox** as Downhill Challenge (race): Epyx's skiing title was released on MS-DOS.
+- Dracula Unleashed (×1): **to the Inbox** as Dracula Unleashed (race): Viacom/Psygnosis CD-ROM adventure released on MS-DOS.
+- Drag Race Eliminator (×1): **to the Inbox** (judge unsure) as Drag Race Eliminator (heisenbug): Unrecognised title; platform unknown.
+- Dragon Knight 4 (×1): **to the Inbox** (judge unsure) as Dragon Knight IV (race): PC-98 series entry; DOS release unconfirmed.
+- Dragon Lord (×1): **to the Inbox** (judge unsure) as Dragon Lord (heisenbug): Several titles share this name; DOS release unconfirmed.
+- Dragon Slayer: The Legend of Heroes II (×1): **to the Inbox** (judge unsure) as Dragon Slayer: The Legend of Heroes II (race): Falcom PC-98 title; DOS release unconfirmed.
+- Dragon Spirit (×1): **to the Inbox** (judge unsure) as Dragon Spirit (race): Namco arcade shooter; DOS release unconfirmed.
+- Dragon's Lair II: Time Warp (×1): **to the Inbox** as Dragon's Lair II: Time Warp (race): Laserdisc-style adventure released on MS-DOS.
+- Dragon's Lair III: The Curse of Mordread (×1): **to the Inbox** (judge unsure) as Dragon's Lair III: The Curse of Mordread (race): Series entry; DOS release unconfirmed.
+- DragonStrike (×1): **to the Inbox** as DragonStrike (race): SSI's AD&D flight-combat game was released on MS-DOS.
+- Dragonflight (×1): **to the Inbox** (judge unsure) as Dragonflight (heisenbug): Several titles share this name; DOS release unconfirmed.
+- Dragonworld (×1): **to the Inbox** (judge unsure) as Dragonworld (race): I can't confirm a DOS release for this title.
+- Drakkhen (×1): **to the Inbox** as Drakkhen (race): SSI's 1989 RPG was released for MS-DOS.
+- Dračí Historie (×1): **to the Inbox** (judge unsure) as Dračí Historie (race): I can't confirm a DOS release for this Czech title.
+- Dreadnoughts (×1): **to the Inbox** (judge unsure) as Dreadnoughts (race): I can't tell which Dreadnoughts game is meant or whether it had a DOS release.
+- Dream Zone (×1): **to the Inbox** (judge unsure) as Dream Zone (race): I can't confirm a DOS release for this title.
+- DreamWeb (×1): **to the Inbox** (judge unsure) as DreamWeb (race): I can't confirm a DOS release for this title.
+- Drug Wars (×1): **to the Inbox** (judge unsure) as Drug Wars (race): A DOS version of this text trading game may exist, but I can't confirm it.
+- Druid: Daemons of the Mind (×1): **to the Inbox** as Druid: Daemons of the Mind (race): Firebird's 1988 game had a PC release that ran under MS-DOS.
+- Dráscula: The Vampire Strikes Back (×1): **to the Inbox** as Dráscula: The Vampire Strikes Back (race): Alcachofa Soft's 1996 adventure was released for DOS.
+- DuckTales: The Quest for Gold (×1): **to the Inbox** (judge unsure) as DuckTales: The Quest for Gold (off-by-one): I can't confirm a DOS release for this Disney platformer.
+- Dune (×1): **to the Inbox** as Dune (off-by-one): Cryo's 1992 adaptation of Dune was released for MS-DOS.
+- Dungeon Hack (×1): **to the Inbox** as Dungeon Hack (race): This 1994 dungeon crawler was released for MS-DOS.
+- Dusk of the Gods (×1): **to the Inbox** (judge unsure) as Dusk of the Gods (race): I can't confirm this title or a DOS release.
+- Dōkyūsei (×1): **to the Inbox** (judge unsure) as Dōkyūsei (race): I can't confirm a DOS release for this Elf title, which was mainly on PC-98.
+- Dōkyūsei 2 (×1): **to the Inbox** (judge unsure) as Dōkyūsei 2 (race): I can't confirm a DOS release for this Elf title, which was mainly on PC-98.
+- E Motion (×1): **to the Inbox** as E-Motion (race): US Gold's 1992 puzzle game was released for MS-DOS.
+- E.S.S. Mega (×1): **to the Inbox** (judge unsure) as E.S.S. Mega (race): I can't confirm a DOS release for this title.
+- EF2000 (×1): **to the Inbox** as EF2000 (race): Digital Image Design's 1994 flight simulator was released for MS-DOS.
+- ESPN Baseball Tonight (×1): **to the Inbox** (judge unsure) as ESPN Baseball Tonight (off-by-one): I can't confirm a DOS release for this sports game.
+- ESPN Extreme Games (×1): **to the Inbox** (judge unsure) as ESPN Extreme Games (off-by-one): I can't confirm a DOS release for this sports game.
+- ESPN National Hockey Night (×1): **to the Inbox** (judge unsure) as ESPN National Hockey Night (off-by-one): I can't confirm a DOS release for this sports game.
+- Eagle Eye Mysteries (×1): **to the Inbox** (judge unsure) as Eagle Eye Mysteries (race): I can't confirm this title or a DOS release.
+- Eamon (×1): **to the Inbox** as Eamon (race): The Eamon text adventure system has a well-known MS-DOS release.
+- Early Games (×1): not an answer: This is a generic phrase, not a named game.
+- Early Learning House (×1): **to the Inbox** (judge unsure) as Early Learning House (race): I can't confirm a DOS release for this educational title.
+- Earth 2140 (×1): not an answer: Released as a Windows game by Topware in 1997, not for MS-DOS.
+- Earthrise (×1): **to the Inbox** (judge unsure) as Earthrise (heisenbug): I cannot confirm whether this title had an MS-DOS release.
+- East vs. West: Berlin 1948 (×1): **to the Inbox** (judge unsure) as East vs. West: Berlin 1948 (heisenbug): I cannot confirm whether this title had an MS-DOS release.
+- Echelon (×1): **to the Inbox** (judge unsure) as Echelon (race): Access Software's Echelon may have had a DOS release, but I cannot confirm it.
+- Ecstatica II (×1): not an answer: Released for Windows 95 (and PlayStation), not for MS-DOS, unlike the first Ecstatica.
+- Edward O. Thorp's Real Blackjack (×1): **to the Inbox** (judge unsure) as Edward O. Thorp's Real Blackjack (heisenbug): I cannot confirm whether this title had an MS-DOS release.
+- Eight Ball Deluxe (×1): **to the Inbox** (judge unsure) as Eight Ball Deluxe (heisenbug): Best known as a pinball table; I cannot confirm any MS-DOS video game release.
+- El Fish (×1): **to the Inbox** (judge unsure) as El Fish (heisenbug): I do not recognise this title well enough to confirm an MS-DOS release.
+- Elf (×1): **to the Inbox** (judge unsure) as Elf (race): I cannot confirm whether this adventure game had an MS-DOS release.
+- Elite Plus (×1): **to the Inbox** (judge unsure) as Elite Plus (race): An enhanced Elite release, possibly with a DOS version, but I cannot confirm it.
+- Elvira II: The Jaws of Cerberus (×1): **to the Inbox** as Elvira II: The Jaws of Cerberus (race): Horror Soft and Accolade's 1991 adventure was released for MS-DOS.
+- Elvira: Mistress of the Dark (×1): **to the Inbox** as Elvira: Mistress of the Dark (leak): Horror Soft and Accolade's 1988 adventure was released for MS-DOS.
+- Elvira: The Arcade Game (×1): **to the Inbox** (judge unsure) as Elvira: The Arcade Game (race): Based on the Elvira franchise, but I cannot confirm an MS-DOS release.
+- Emergency Room (×1): **to the Inbox** (judge unsure) as Emergency Room (heisenbug): I cannot confirm whether this title had an MS-DOS release.
+- Emmanuelle (×1): **to the Inbox** (judge unsure) as Emmanuelle (heisenbug): I cannot confirm whether this title had an MS-DOS release.
+- Empire (×1): **to the Inbox** (judge unsure) as Empire (race): Interstel's Empire series had several releases, but I cannot confirm which, if any, were for MS-DOS.
+- Empire II: The Art of War (×1): **to the Inbox** (judge unsure) as Empire II: The Art of War (heisenbug): I cannot confirm whether this title had an MS-DOS release.
+- Empire of the Over Mind (×1): **to the Inbox** (judge unsure) as Empire of the Over Mind (heisenbug): I do not recognise this title and cannot confirm any MS-DOS release.
+- Encyclopedia of War: Ancient Battles (×1): **to the Inbox** (judge unsure) as Encyclopedia of War: Ancient Battles (heisenbug): I cannot confirm whether this title had an MS-DOS release.
+- Epic (×1): **to the Inbox** (judge unsure) as Epic (race): Several games share this name, and I cannot confirm which had an MS-DOS release.
+- Epidemic! (×1): **to the Inbox** (judge unsure) as Epidemic! (heisenbug): I cannot confirm whether this title had an MS-DOS release.
+- Escape from Hell (×1): **to the Inbox** (judge unsure) as Escape from Hell (heisenbug): I cannot confirm whether this title had an MS-DOS release.
+- Escape from Singe's Castle (×1): **to the Inbox** (judge unsure) as Escape from Singe's Castle (heisenbug): A Dragon's Lair-style title, but I cannot confirm an MS-DOS release.
+- Escape from the Planet of the Robot Monsters (×1): **to the Inbox** (judge unsure) as Escape from the Planet of the Robot Monsters (heisenbug): I cannot confirm whether this title had an MS-DOS release.
+- Eternam (×1): **to the Inbox** (judge unsure) as Eternam (heisenbug): I do not recognise this title and cannot confirm any MS-DOS release.
+- European Championship 1992 (×1): **to the Inbox** (judge unsure) as European Championship 1992 (race): Possibly a 1992 football game with a DOS release, but I cannot confirm the platforms.
+- European Superleague (×1): **to the Inbox** (judge unsure) as European Superleague (heisenbug): A football management game, but I cannot confirm a DOS release.
+- Evidence: The Last Report (×1): **to the Inbox** (judge unsure) as Evidence: The Last Report (heisenbug): I do not recognise this title well enough to confirm a DOS release.
+- Exodus: Journey to the Promised Land (×1): **to the Inbox** (judge unsure) as Exodus: Journey to the Promised Land (heisenbug): I do not recognise this title well enough to confirm a DOS release.
+- Exploration (×1): **to the Inbox** (judge unsure) as Exploration (heisenbug): Too generic to match a known game, and I cannot rule out an obscure DOS title.
+- Extase (×1): **to the Inbox** (judge unsure) as Extase (heisenbug): I do not recognise this title well enough to confirm a DOS release.
+- Extractors (×1): **to the Inbox** (judge unsure) as Extractors (heisenbug): I do not recognise this title well enough to confirm a DOS release.
+- Extreme Assault (×1): **to the Inbox** (judge unsure) as Extreme Assault (race): A 1990s action game that may have had a DOS release, but I cannot confirm it.
+- Extreme PaintBrawl (×1): **to the Inbox** (judge unsure) as Extreme PaintBrawl (heisenbug): I do not recognise this title well enough to confirm a DOS release.
+- Extreme Pinball (×1): not an answer: Digital Illusions' pinball game was released for Windows 95, not MS-DOS.
+- Eye of Horus (×1): **to the Inbox** (judge unsure) as Eye of Horus (heisenbug): I do not recognise this title well enough to confirm a DOS release.
+- F 117A Nighthawk Stealth Fighter 2 (×1): **to the Inbox** as F-117A Nighthawk Stealth Fighter 2 (leak): MicroProse's flight simulator was released for MS-DOS.
+- F 15 Strike Eagle II (×1): **to the Inbox** as F-15 Strike Eagle II (leak): MicroProse's flight simulator was released for MS-DOS.
+- F 19 Stealth Fighter (×1): **to the Inbox** as F-19 Stealth Fighter (race): MicroProse's flight simulator was released for MS-DOS.
+- F 22 Lightning II (×1): **to the Inbox** as F-22 Lightning II (race): DID's flight simulator had an MS-DOS release.
+- F29 Retaliator (×1): **to the Inbox** as F-29 Retaliator (race): Ocean's flight simulator was released for MS-DOS.
+- FIFA 97 (×1): **to the Inbox** (judge unsure) as FIFA 97 (npe): I am not sure whether the PC release was ever available on MS-DOS.
+- FIFA Soccer 96 (×1): **to the Inbox** as FIFA Soccer 96 (npe): EA Sports released FIFA Soccer 96 for MS-DOS.
+- Fable (×1): **to the Inbox** (judge unsure) as Fable (race): The known Fable games are not DOS releases, but I cannot rule out an obscure earlier one.
+- Face Off! (×1): **to the Inbox** (judge unsure) as Face Off! (heisenbug): I do not recognise this title well enough to confirm a DOS release.
+- Faces...tris III (×1): **to the Inbox** as Faces...tris III (heisenbug): A Tetris clone in the Faces series that was distributed as MS-DOS shareware.
+- Fade to Black (×1): **to the Inbox** as Fade to Black (npe): Delphine Software's sequel to Flashback had an MS-DOS release.
+- Faery Tale Adventure II: Halls of the Dead (×1): **to the Inbox** (judge unsure) as Faery Tale Adventure II: Halls of the Dead (race): I believe this was mainly released for Windows and Mac, but I cannot confirm whether a DOS version existed.
+- Falcon (×1): **to the Inbox** as Falcon (npe): Spectrum Holobyte's flight simulator, including Falcon 3.0, was released for MS-DOS.
+- Fantastic Dizzy (×1): **to the Inbox** (judge unsure) as Fantastic Dizzy (race): Codemasters' Dizzy game, but I cannot confirm an MS-DOS release.
+- Fantasy Empires (×1): **to the Inbox** (judge unsure) as Fantasy Empires (race): I can't confirm a DOS release for this title.
+- Fantasy World Dizzy (×1): not an answer: Released for 8-bit home computers, not MS-DOS.
+- Fascination (×1): **to the Inbox** (judge unsure) as Fascination (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- Fast Break (×1): **to the Inbox** (judge unsure) as Fast Break (race): I can't confirm which platforms this basketball game shipped on, or whether one was DOS.
+- Fast Food (×1): **to the Inbox** (judge unsure) as Fast Food (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- Fatty Bear's Birthday Surprise (×1): not an answer: Humongous Entertainment's title shipped for Windows and Mac, not MS-DOS.
+- Ferrari Formula One (×1): **to the Inbox** as Ferrari Formula One (leak): Electronic Arts' 1990 racing sim had a DOS release.
+- Feud (×1): **to the Inbox** (judge unsure) as Feud (race): I'm not certain whether this 1980s Cinemaware-era title had a DOS release.
+- Fields of Glory (×1): not an answer: Matrix Games' 2005 wargame is a Windows-only title.
+- Fiendish Freddy's Big Top o' Fun (×1): **to the Inbox** as Fiendish Freddy's Big Top o' Fun (race): Mindscape's 1989 game was released on IBM PC compatibles, which ran MS-DOS.
+- Fight 'N' Jokes (×1): **to the Inbox** (judge unsure) as Fight 'N' Jokes (heisenbug): This reads like a joke answer, and I can't identify it as a real game.
+- Fighter Duel (×1): **to the Inbox** (judge unsure) as Fighter Duel (race): I can't confirm a DOS release for this flight or combat title.
+- Fighter Wing (×1): **to the Inbox** (judge unsure) as Fighter Wing (heisenbug): Not sure whether this is a real DOS-released game.
+- Final Assault (×1): **to the Inbox** (judge unsure) as Final Assault (heisenbug): Not sure whether this is a real DOS-released game.
+- Fire & Forget II (×1): **to the Inbox** as Fire & Forget II (race): Titus shoot-'em-up that had a PC DOS release alongside its Amiga and Atari ST versions.
+- Fire Brigade: The Battle for Kiev   1943 (×1): **to the Inbox** (judge unsure) as Fire Brigade: The Battle for Kiev 1943 (heisenbug): Not sure whether this title had a DOS release or was Windows-only.
+- Fire Hawk: Thexder   The Second Contact (×1): **to the Inbox** as Fire Hawk: Thexder - The Second Contact (race): Game Arts/Sierra shoot-'em-up released for PC DOS in 1993.
+- Fire King (×1): **to the Inbox** (judge unsure) as Fire King (heisenbug): Not sure whether this is a real DOS-released game.
+- Fire Power (×1): **to the Inbox** (judge unsure) as Fire Power (heisenbug): Not sure whether this is a real DOS-released game.
+- Fire and Ice (×1): **to the Inbox** (judge unsure) as Fire and Ice (heisenbug): Several games share this title and I cannot confirm a DOS release.
+- Firestorm: Thunderhawk 2 (×1): **to the Inbox** as Firestorm: Thunderhawk 2 (race): Core Design helicopter sim released for DOS in 1995.
+- Fireteam 2200 (×1): **to the Inbox** (judge unsure) as Fireteam 2200 (heisenbug): Not sure whether this is a real DOS-released game.
+- Firezone (×1): **to the Inbox** (judge unsure) as Firezone (heisenbug): Not sure whether this is a real DOS-released game.
+- First Expedition (×1): **to the Inbox** (judge unsure) as First Expedition (heisenbug): Not sure whether this is a real DOS-released game.
+- First Over Germany (×1): **to the Inbox** (judge unsure) as First Over Germany (heisenbug): Not sure whether this is a real DOS-released game.
+- First Samurai (×1): **to the Inbox** as First Samurai (race): 1991 Vivid Image action game, released on Amiga, Atari ST and PC DOS.
+- Flame Dragon Plus: Marks of Wind (×1): **to the Inbox** (judge unsure) as Flame Dragon Plus: Marks of Wind (heisenbug): I do not recognise this title or its platform history.
+- Flames of Freedom (×1): **to the Inbox** as Flames of Freedom (race): Subtitle of MicroProse's Midwinter II, released for PC DOS in 1991.
+- Flash Traffic: City of Angels (×1): **to the Inbox** (judge unsure) as Flash Traffic: City of Angels (heisenbug): I cannot confirm this title or whether it had a DOS release.
+- Fleet Defender (×1): **to the Inbox** as Fleet Defender (leak): MicroProse naval flight sim, released for MS-DOS in 1994.
+- Flight Assignment: A.T.P. (×1): **to the Inbox** (judge unsure) as Flight Assignment: A.T.P. (heisenbug): I cannot confirm this title or its platform releases.
+- Flight Unlimited (×1): not an answer: Looking Glass flight sim released for Windows and Mac, not MS-DOS.
+- Flight of the Amazon Queen (×1): **to the Inbox** as Flight of the Amazon Queen (leak): Interactive Binary Illusions adventure, released for MS-DOS (and Mac) in 1995.
+- Flight of the Intruder (×1): **to the Inbox** as Flight of the Intruder (leak): Spectrum HoloByte naval flight sim, released for MS-DOS in 1991.
+- FlipOut! (×1): **to the Inbox** (judge unsure) as FlipOut! (heisenbug): I do not recognise this title well enough to confirm a DOS release.
+- FlixMix (×1): **to the Inbox** (judge unsure) as FlixMix (heisenbug): I do not recognise this title well enough to confirm a DOS release.
+- Floor 13 (×1): **to the Inbox** (judge unsure) as Floor 13 (heisenbug): There may be a DOS game by this name, but I cannot confirm it.
+- Flying Corps (×1): **to the Inbox** as Flying Corps (race): Rowan Software WWI flight sim, released for MS-DOS in 1994.
+- Flying Shark (×1): **to the Inbox** as Flying Shark (leak): Taito shmup, ported to MS-DOS by Firebird in 1988.
+- Fooblitzky (×1): **to the Inbox** (judge unsure) as Fooblitzky (heisenbug): I cannot confirm this title or its platform releases.
+- Football (×1): **to the Inbox** (judge unsure) as Football (heisenbug): Too generic to match to one known game, so a reviewer should check which title is meant.
+- Football Glory (×1): **to the Inbox** (judge unsure) as Football Glory (heisenbug): I cannot confirm whether this title had a DOS release.
+- Football Manager (×1): **to the Inbox** (judge unsure) as Football Manager (npe): Known series, but I cannot confirm which early release, if any, came to DOS.
+- Football Manager 2 (×1): **to the Inbox** (judge unsure) as Football Manager 2 (race): Known series, but I cannot confirm whether this release came to DOS.
+- Formula One Grand Prix (×1): **to the Inbox** as Formula One Grand Prix (leak): MicroProse racing sim, released for MS-DOS in 1992.
+- Fountain of Dreams (×1): not an answer: A Super Smash Bros. Melee mod, not a DOS game.
+- Fragile Allegiance (×1): **to the Inbox** (judge unsure) as Fragile Allegiance (heisenbug): I do not recognise this title well enough to confirm a DOS release.
+- Frank Thomas Big Hurt Baseball (×1): **to the Inbox** (judge unsure) as Frank Thomas Big Hurt Baseball (heisenbug): I cannot confirm whether this Acclaim baseball title had a DOS release.
+- Franko: The Crazy Revenge (×1): **to the Inbox** (judge unsure) as Franko: The Crazy Revenge (heisenbug): I do not recognise this title well enough to confirm a DOS release.
+- Freakin' Funky Fuzzballs (×1): **to the Inbox** (judge unsure) as Freakin' Funky Fuzzballs (heisenbug): I do not recognise this title well enough to confirm a DOS release.
+- Freddy Pharkas: Frontier Pharmacist (×1): **to the Inbox** as Freddy Pharkas: Frontier Pharmacist (race): Sierra adventure released for MS-DOS in 1993.
+- Freddy's Rescue Roundup (×1): **to the Inbox** (judge unsure) as Freddy's Rescue Roundup (heisenbug): I do not recognise this title, so I cannot confirm a DOS release.
+- Free D.C! (×1): **to the Inbox** (judge unsure) as Free D.C! (heisenbug): I do not recognise this title, so I cannot confirm a DOS release.
+- Frightmare (×1): **to the Inbox** (judge unsure) as Frightmare (race): I cannot confirm whether this title had an MS-DOS release.
+- Front Lines (×1): **to the Inbox** (judge unsure) as Front Lines (race): Too generic a title for me to confirm a specific DOS release.
+- Front Page Sports Baseball (×1): **to the Inbox** as Front Page Sports: Baseball (race): Sierra's Front Page Sports series had MS-DOS releases in the early 1990s.
+- Frontier: First Encounters (×1): **to the Inbox** (judge unsure) as Frontier: First Encounters (race): I am not certain whether this sequel had an MS-DOS release.
+- Frédérick Raynal (×1): not an answer: A person (game designer), not a game.
+- Full Metal Planet (×1): not an answer: Released for Windows, not MS-DOS.
+- Fun House (×1): **to the Inbox** (judge unsure) as Fun House (race): Too generic a title for me to confirm a specific DOS release.
+- Fun School (×1): **to the Inbox** as Fun School (race): Database Software's educational series had MS-DOS releases.
+- Fury of the Furries (×1): **to the Inbox** (judge unsure) as Fury of the Furries (heisenbug): I cannot confirm whether this title had an MS-DOS release.
+- Future Wars (×1): **to the Inbox** as Future Wars (npe): Delphine Software's adventure game, released for MS-DOS in 1989.
+- GNU Chess (×1): **to the Inbox** (judge unsure) as GNU Chess (race): A chess program; I cannot confirm an MS-DOS release or whether it counts as a game.
+- Galactic Empire (×1): **to the Inbox** (judge unsure) as Galactic Empire (heisenbug): Too generic a title for me to confirm a specific DOS release.
+- Galactic Warrior Rats (×1): **to the Inbox** (judge unsure) as Galactic Warrior Rats (heisenbug): I do not recognise this title, so I cannot confirm a DOS release.
+- Galaxy (×1): **to the Inbox** (judge unsure) as Galaxy (heisenbug): Too generic a title for me to confirm a specific DOS release.
+- Galleons of Glory: The Secret Voyage of Magellan (×1): **to the Inbox** (judge unsure) as Galleons of Glory: The Secret Voyage of Magellan (heisenbug): I do not recognise this title, so I cannot confirm a DOS release.
+- Gambys (×1): **to the Inbox** (judge unsure) as Gambys (heisenbug): I do not recognise this title, so I cannot confirm a DOS release.
+- Gary Grigsby's Pacific War (×1): **to the Inbox** as Gary Grigsby's Pacific War (race): SSI wargame released for MS-DOS in 1992.
+- Gateway (×1): **to the Inbox** as Gateway (race): Legend Entertainment's text adventure, released for MS-DOS in 1990.
+- Gateway II: Homeworld (×1): **to the Inbox** as Gateway II: Homeworld (race): Legend Entertainment's sequel, released for MS-DOS in 1992.
+- Gateworld (×1): **to the Inbox** (judge unsure) as Gateworld (heisenbug): I do not recognise this title, so I cannot confirm a DOS release.
+- Gato (×1): **to the Inbox** as Gato (race): Spectrum HoloByte submarine simulator released for MS-DOS in 1984.
+- Gazza II (×1): **to the Inbox** (judge unsure) as Gazza II (race): I cannot confirm whether this football game had an MS-DOS release.
+- Geisha (×1): **to the Inbox** (judge unsure) as Geisha (heisenbug): I can't confirm a DOS release for this title.
+- Gemfire (×1): **to the Inbox** (judge unsure) as Gemfire (heisenbug): I can't confirm a DOS release for this title.
+- Gender Wars (×1): **to the Inbox** (judge unsure) as Gender Wars (heisenbug): I can't confirm a DOS release for this title.
+- Genewars (×1): **to the Inbox** (judge unsure) as Genewars (heisenbug): I can't confirm a DOS release for this title.
+- Genghis Khan (×1): **to the Inbox** as Genghis Khan (npe): Koei's 1988 strategy game had a PC release that ran on MS-DOS.
+- Genghis Khan II: Clan of the Gray Wolf (×1): **to the Inbox** as Genghis Khan II: Clan of the Gray Wolf (race): Koei's sequel was released for MS-DOS.
+- Gertrude's Secrets (×1): **to the Inbox** (judge unsure) as Gertrude's Secrets (heisenbug): I can't confirm a DOS release for this title.
+- Gettysburg: The Turning Point (×1): **to the Inbox** as Gettysburg: The Turning Point (race): SSI's wargame was released for MS-DOS.
+- Ghostbusters II (×1): **to the Inbox** as Ghostbusters II (npe): Activision's 1989 game had an MS-DOS release.
+- Global Conquest (×1): **to the Inbox** (judge unsure) as Global Conquest (heisenbug): I can't confirm a DOS release for this title.
+- Global Domination (×1): **to the Inbox** (judge unsure) as Global Domination (heisenbug): I can't confirm a DOS release for this title.
+- Global Effect (×1): **to the Inbox** (judge unsure) as Global Effect (heisenbug): I can't confirm a DOS release for this title.
+- Gnome Ranger (×1): **to the Inbox** (judge unsure) as Gnome Ranger (heisenbug): I can't confirm a DOS release for this title.
+- Gods (×1): **to the Inbox** as Gods (race): The Bitmap Brothers' action game had a PC release that ran on MS-DOS.
+- Gold of the Americas: The Conquest of the New World (×1): **to the Inbox** as Gold of the Americas: The Conquest of the New World (race): SSI's strategy game was released for MS-DOS.
+- Golden Basket (×1): **to the Inbox** (judge unsure) as Golden Basket (heisenbug): I can't confirm a DOS release for this title.
+- Golden Oldies: Volume 1   Computer Software Classics (×1): **to the Inbox** (judge unsure) as Golden Oldies: Volume 1   Computer Software Classics (heisenbug): I can't confirm this is a game with a DOS release.
+- Golf's Best: St. Andrews   The Home of Golf (×1): **to the Inbox** (judge unsure) as Golf's Best: St. Andrews   The Home of Golf (heisenbug): I can't confirm a DOS release for this title.
+- Gone Fishin (×1): **to the Inbox** (judge unsure) as Gone Fishin' (heisenbug): I can't confirm a DOS release for this title.
+- Goody (×1): **to the Inbox** (judge unsure) as Goody (heisenbug): I can't confirm a DOS release for this title.
+- Graham Gooch World Class Cricket (×1): **to the Inbox** as Graham Gooch World Class Cricket (race): Audiogenic's cricket game had a PC release that ran on MS-DOS.
+- Grand Fleet (×1): **to the Inbox** (judge unsure) as Grand Fleet (heisenbug): I can't confirm a DOS release for this title.
+- Grand Monster Slam (×1): **to the Inbox** (judge unsure) as Grand Monster Slam (heisenbug): I can't confirm a DOS release for this title.
+- Grand Prix Unlimited (×1): **to the Inbox** (judge unsure) as Grand Prix Unlimited (heisenbug): I can't confirm a DOS release for this title.
+- Grand Slam Bridge (×1): **to the Inbox** (judge unsure) as Grand Slam Bridge (heisenbug): I can't confirm a DOS release for this title.
+- Grand Slam Bridge II (×1): **to the Inbox** (judge unsure) as Grand Slam Bridge II (race): I believe the Accolade bridge series had DOS releases, but I can't confirm this sequel's platforms.
+- Grand Theft Auto (×1): **to the Inbox** as Grand Theft Auto (npe): The original GTA (DMA Design, 1997) was released for MS-DOS.
+- Grandmaster Chess (×1): **to the Inbox** (judge unsure) as Grandmaster Chess (race): I can't place a specific DOS release for this title.
+- Gravity Force (×1): **to the Inbox** (judge unsure) as Gravity Force (race): I don't recognise this title well enough to confirm a DOS release.
+- Great Naval Battles (×1): not an answer: The Great Naval Battles series was released for Windows, not MS-DOS.
+- Great Naval Battles: Guadalcanal 1942–43 (×1): not an answer: This entry in the Great Naval Battles series was released for Windows, not MS-DOS.
+- Great Naval Battles: North Atlantic 1939–43 (×1): not an answer: This entry in the Great Naval Battles series was released for Windows, not MS-DOS.
+- Guilty (×1): **to the Inbox** (judge unsure) as Guilty (race): I can't confirm which platforms this title shipped on.
+- Gulf Strike (×1): **to the Inbox** (judge unsure) as Gulf Strike (race): I believe this wargame had PC releases, but I can't confirm a DOS version.
+- Gunboat (×1): **to the Inbox** (judge unsure) as Gunboat (race): I can't confirm a DOS release for this title.
+- Gunmetal (×1): **to the Inbox** (judge unsure) as Gunmetal (race): I believe this had PC releases, but I can't confirm a DOS version.
+- Guy Spy and the Crystals of Armageddon (×1): **to the Inbox** (judge unsure) as Guy Spy and the Crystals of Armageddon (heisenbug): I can't confirm the platform history of this title.
+- H.U.R.L. (×1): **to the Inbox** (judge unsure) as H.U.R.L. (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- Halls of Montezuma: A Battle History of the U.S. Marine Corps (×1): **to the Inbox** as Halls of Montezuma: A Battle History of the U.S. Marine Corps (race): SSI's wargame was released for MS-DOS in the early 1990s.
+- Hammer of the Gods (×1): **to the Inbox** (judge unsure) as Hammer of the Gods (heisenbug): I can't confirm a DOS release for this title.
+- Hamurabi (×1): **to the Inbox** as Hamurabi (npe): The classic resource-management game has many MS-DOS versions and ports.
+- Hannibal (×1): **to the Inbox** (judge unsure) as Hannibal (race): There may be several games with this name, and I can't confirm a DOS release.
+- Hanse   Die Expedition (×1): **to the Inbox** (judge unsure) as Hanse: Die Expedition (heisenbug): I can't confirm a DOS release for this German title.
+- Hard Nova (×1): **to the Inbox** (judge unsure) as Hard Nova (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- HardBall 5 (×1): **to the Inbox** (judge unsure) as HardBall 5 (race): I can't confirm whether this entry in the Accolade series was released for DOS.
+- HardBall II (×1): **to the Inbox** as HardBall II (race): Accolade's HardBall II was released for MS-DOS.
+- HardBall III (×1): **to the Inbox** as HardBall III (race): Accolade's HardBall III was released for MS-DOS.
+- HardBall IV (×1): **to the Inbox** (judge unsure) as HardBall IV (race): I can't confirm whether this entry in the Accolade series was released for DOS.
+- Hardline (×1): **to the Inbox** (judge unsure) as Hardline (heisenbug): There are several titles with this name, and I can't confirm a DOS release.
+- Hare Raising Havoc (×1): **to the Inbox** (judge unsure) as Hare Raising Havoc (race): I can't confirm the platform history of this title.
+- Harlem Globetrotters (×1): **to the Inbox** (judge unsure) as Harlem Globetrotters (race): I am not certain whether this 1989 game had a DOS release.
+- Harley Davidson: The Road to Sturgis (×1): **to the Inbox** as Harley-Davidson: The Road to Sturgis (race): A 1991 game from this period that I believe had a DOS release.
+- Harpoon (×1): **to the Inbox** as Harpoon (leak): Larry Bond's naval wargame had a DOS release in the late 1980s.
+- Harpoon II (×1): **to the Inbox** as Harpoon II (race): The sequel to Harpoon, released for DOS.
+- Harrier Jump Jet (×1): **to the Inbox** as Harrier Jump Jet (leak): MicroProse's 1988 flight simulator had a DOS release.
+- Harvester (×1): **to the Inbox** (judge unsure) as Harvester (race): I do not recognise this title well enough to confirm a DOS release.
+- Headline Harry and the Great Paper Race (×1): **to the Inbox** (judge unsure) as Headline Harry and the Great Paper Race (race): I do not recognise this title well enough to confirm a DOS release.
+- Heart of China (×1): **to the Inbox** as Heart of China (race): Dynamix's 1991 adventure game had a DOS release.
+- Heartlight (×1): **to the Inbox** (judge unsure) as Heartlight (race): I am not sure whether this adventure game had a DOS release.
+- Heaven & Earth (×1): **to the Inbox** (judge unsure) as Heaven & Earth (race): I do not recognise this title well enough to confirm a DOS release.
+- Heavy Barrel (×1): **to the Inbox** (judge unsure) as Heavy Barrel (race): Data East's arcade shooter had home ports, but I cannot confirm a DOS release.
+- Heavy Metal (×1): **to the Inbox** (judge unsure) as Heavy Metal (race): I cannot tell which game this refers to or whether it had a DOS release.
+- Heimdall (×1): **to the Inbox** as Heimdall (race): Core Design's 1993 adventure game had a DOS release.
+- Heimdall 2 (×1): **to the Inbox** as Heimdall 2 (race): The sequel to Heimdall, released for DOS in 1994.
+- Hell: A Cyberpunk Thriller (×1): **to the Inbox** (judge unsure) as Hell: A Cyberpunk Thriller (race): I am not sure whether this 1995 adventure game was released for DOS or only for Windows.
+- Heroes of Might and Magic II: The Price of Loyalty (×1): **to the Inbox** as Heroes of Might and Magic II: The Price of Loyalty (npe): New World Computing's strategy game had a DOS release in 1996.
+- Heroes of the 357th (×1): **to the Inbox** (judge unsure) as Heroes of the 357th (race): I cannot confirm whether this game had a DOS release or only a Windows one.
+- Hexuma (×1): **to the Inbox** (judge unsure) as Hexuma (race): I do not recognise this title well enough to confirm a DOS release.
+- Hi Octane (×1): **to the Inbox** as Hi-Octane (race): Bullfrog's 1995 racing game had a DOS release.
+- Hidden Agenda (×1): **to the Inbox** (judge unsure) as Hidden Agenda (race): I cannot tell which game this refers to or whether it had a DOS release.
+- High Seas Trader (×1): **to the Inbox** (judge unsure) as High Seas Trader (race): I am not certain whether this trading game had a DOS release.
+- Highway Hunter (×1): **to the Inbox** (judge unsure) as Highway Hunter (race): I do not recognise this title well enough to confirm a DOS release.
+- Highway Patrol 2 (×1): **to the Inbox** (judge unsure) as Highway Patrol 2 (race): I am not certain whether this sequel had a DOS release.
+- Hillsfar (×1): **to the Inbox** as Hillsfar (race): SSI's 1989 AD&D game had a DOS release.
+- Hired Guns (×1): **to the Inbox** as Hired Guns (race): Psygnosis's 1993 RPG had a DOS release.
+- History Line: 1914–1918 (×1): **to the Inbox** as History Line: 1914–1918 (race): Blue Byte strategy game released for MS-DOS in the early 1990s.
+- Hollywood Mogul (×1): **to the Inbox** (judge unsure) as Hollywood Mogul (race): Unrecognised title; cannot confirm a DOS release.
+- Hollywood Squares (×1): **to the Inbox** (judge unsure) as Hollywood Squares (npe): Game-show tie-in; cannot confirm whether a DOS release exists.
+- Home Alone (×1): **to the Inbox** (judge unsure) as Home Alone (npe): Movie tie-in; cannot confirm a DOS release.
+- Homey D. Clown (×1): **to the Inbox** (judge unsure) as Homey D. Clown (heisenbug): Unrecognised title; cannot confirm a DOS release.
+- Hong Kong Mahjong Pro (×1): **to the Inbox** (judge unsure) as Hong Kong Mahjong Pro (race): Mahjong title; cannot confirm whether it had a DOS release.
+- Hook (×1): **to the Inbox** as Hook (npe): Ocean's Hook movie tie-in game had an MS-DOS release.
+- Horké léto (×1): **to the Inbox** (judge unsure) as Horké léto (heisenbug): Czech title; cannot confirm a DOS release.
+- Horror Zombies from the Crypt (×1): **to the Inbox** as Horror Zombies from the Crypt (race): Early-1990s action game with an MS-DOS release.
+- HotShot (×1): **to the Inbox** (judge unsure) as HotShot (heisenbug): Unrecognised title; cannot confirm a DOS release.
+- Hoyle's Official Book of Games (×1): **to the Inbox** as Hoyle's Official Book of Games (leak): Sierra's Hoyle card-game collection had MS-DOS releases.
+- Hugo II, Whodunit? (×1): **to the Inbox** as Hugo II: Whodunit? (race): Hugo series adventure game released for MS-DOS.
+- Hugo III, Jungle of Doom! (×1): **to the Inbox** as Hugo III: Jungle of Doom! (race): Hugo series adventure game released for MS-DOS.
+- Hutsell Computer War Games (×1): **to the Inbox** (judge unsure) as Hutsell Computer War Games (heisenbug): Unrecognised title; cannot confirm a DOS release.
+- Hyper 3 D Pinball (×1): not an answer: Windows-only pinball game, not a DOS release.
+- Hyper Dyne Side Arms (×1): **to the Inbox** (judge unsure) as Hyper Dyne Side Arms (race): Side Arms arcade port; cannot confirm an MS-DOS release.
+- Hyperspeed (×1): **to the Inbox** (judge unsure) as Hyperspeed (race): Unrecognised title; cannot confirm a DOS release.
+- ICON: Quest for the Ring (×1): **to the Inbox** (judge unsure) as ICON: Quest for the Ring (heisenbug): Unrecognised title; cannot confirm a DOS release.
+- If It Moves, Shoot It! (×1): **to the Inbox** (judge unsure) as If It Moves, Shoot It! (heisenbug): Unrecognised title; cannot confirm it exists.
+- Ignition (×1): **to the Inbox** (judge unsure) as Ignition (race): Generic title; cannot confirm a DOS release.
+- Igor: Objective Uikokahonia (×1): **to the Inbox** as Igor: Objective Uikokahonia (heisenbug): Point-and-click adventure with a DOS release.
+- Ikari III: The Rescue (×1): **to the Inbox** as Ikari III: The Rescue (race): SNK's Ikari Warriors sequel, ported to MS-DOS.
+- Imperium (×1): **to the Inbox** (judge unsure) as Imperium (race): Generic title; cannot confirm a DOS release.
+- Imperium Galactica (×1): not an answer: Windows-only space strategy game, not a DOS release.
+- In Search of Dr. Riptide (×1): **to the Inbox** (judge unsure) as In Search of Dr. Riptide (race): Unrecognised adventure title; cannot confirm a DOS release.
+- In Search of the Most Amazing Thing (×1): **to the Inbox** (judge unsure) as In Search of the Most Amazing Thing (race): I can't confirm a DOS release for this title.
+- Inca (×1): **to the Inbox** (judge unsure) as Inca (race): I can't confirm which Inca game this is or whether it had a DOS release.
+- Inca II: Wiracocha (×1): **to the Inbox** (judge unsure) as Inca II: Wiracocha (race): I believe this is a DOS-era adventure, but I can't confirm the DOS release.
+- Incidente em Varginha (×1): **to the Inbox** (judge unsure) as Incidente em Varginha (heisenbug): I don't recognise this title or any DOS release of it.
+- Incunabula (×1): **to the Inbox** (judge unsure) as Incunabula (race): I can't confirm a DOS release for this title.
+- Index of DOS games (×1): not an answer: This is page text, not a game.
+- Indiana Jones and the Last Crusade: The Graphic Adventure (×1): **to the Inbox** as Indiana Jones and the Last Crusade: The Graphic Adventure (npe): LucasArts released this adventure for MS-DOS in 1989.
+- Indiana Jones and the Temple of Doom (×1): **to the Inbox** (judge unsure) as Indiana Jones and the Temple of Doom (npe): I'm not sure this title had an MS-DOS release.
+- Indiana Jones in Revenge of the Ancients (×1): **to the Inbox** (judge unsure) as Indiana Jones in Revenge of the Ancients (race): I can't confirm a DOS release for this title.
+- Indoor Sports (×1): **to the Inbox** (judge unsure) as Indoor Sports (race): I can't confirm a DOS release for this title.
+- IndyCar Racing II (×1): **to the Inbox** as IndyCar Racing II (npe): Papyrus released this racing sim for MS-DOS in 1994.
+- Inferno (×1): **to the Inbox** (judge unsure) as Inferno (npe): Several games share this name and I can't confirm which one, if any, had a DOS release.
+- Infestation (×1): **to the Inbox** (judge unsure) as Infestation (race): I can't confirm a DOS release for this title.
+- Infiltrator (×1): **to the Inbox** as Infiltrator (race): Mindscape's helicopter sim Infiltrator was ported to MS-DOS.
+- Infiltrator II (×1): **to the Inbox** (judge unsure) as Infiltrator II (race): I'm not sure whether this sequel had a DOS release.
+- Ingrid's Back (×1): **to the Inbox** (judge unsure) as Ingrid's Back (race): I believe this is a DOS-era adventure, but I can't confirm the DOS release.
+- Inindo: Way of the Ninja (×1): **to the Inbox** (judge unsure) as Inindo: Way of the Ninja (race): I can't confirm a DOS release, as this may have been PC-98 or Windows only.
+- Inner Worlds (×1): **to the Inbox** (judge unsure) as Inner Worlds (race): I can't confirm a DOS release for this title.
+- Innocent Until Caught (×1): **to the Inbox** (judge unsure) as Innocent Until Caught (race): I believe this is a DOS-era game, but I can't confirm the release.
+- Inside Trader: The Authentic Stock Trading Game (×1): **to the Inbox** (judge unsure) as Inside Trader: The Authentic Stock Trading Game (race): I can't confirm a DOS release for this title.
+- Inspector Gadget: Mission 1 – Global Terror! (×1): **to the Inbox** (judge unsure) as Inspector Gadget: Mission 1 – Global Terror! (race): I can't confirm a DOS release for this title.
+- International Karate (×1): **to the Inbox** (judge unsure) as International Karate (npe): This System 3 game had many ports, but I can't confirm a DOS release.
+- International Rugby League (×1): **to the Inbox** (judge unsure) as International Rugby League (race): I can't confirm a DOS release for this title.
+- International Soccer Challenge (×1): **to the Inbox** (judge unsure) as International Soccer Challenge (race): I can't confirm a DOS release for this title.
+- International Tennis Open (×1): **to the Inbox** (judge unsure) as International Tennis Open (race): I can't confirm a DOS release for this title.
+- Interphase (×1): **to the Inbox** (judge unsure) as Interphase (heisenbug): I can't confirm whether this title had an MS-DOS release.
+- Into the Eagle's Nest (×1): **to the Inbox** as Into the Eagle's Nest (race): Pegasus/Mindscape's 1987 game had an MS-DOS release alongside other platforms.
+- Into the Void (×1): **to the Inbox** (judge unsure) as Into the Void (heisenbug): I don't recognise a DOS-era game under this name.
+- Iron Man and X O Manowar in Heavy Metal (×1): **to the Inbox** (judge unsure) as Iron Man and X O Manowar in Heavy Metal (race): Acclaim's 1995 game is known for console releases, and I can't confirm a DOS version.
+- Isaac Asimov's Science Adventure (×1): **to the Inbox** (judge unsure) as Isaac Asimov's Science Adventure (race): I can't confirm which platforms this Asimov-branded series or title shipped on.
+- Ishido: The Way of Stones (×1): **to the Inbox** as Ishido: The Way of Stones (race): The tile-matching game had an MS-DOS release.
+- Island Peril (×1): **to the Inbox** (judge unsure) as Island Peril (heisenbug): I can't place this title or confirm a DOS release.
+- It Came from the Desert (×1): **to the Inbox** as It Came from the Desert (race): Cinemaware's 1989 game was released for MS-DOS alongside Amiga and Atari ST.
+- Italy 1990 (×1): **to the Inbox** (judge unsure) as Italy 1990 (race): I can't confirm a DOS release for this football title.
+- J. R. R. Tolkien's Riders of Rohan (×1): **to the Inbox** (judge unsure) as J.R.R. Tolkien's Riders of Rohan (race): I can't confirm whether this later title had a DOS release.
+- J.B. Harold Murder Club (×1): **to the Inbox** (judge unsure) as J.B. Harold Murder Club (race): I can't confirm the platforms for this adventure game.
+- J.R.R. Tolkien's The Lord of the Rings, Vol. I (×1): **to the Inbox** as J.R.R. Tolkien's The Lord of the Rings, Vol. I (race): Interplay's 1990 RPG was released for MS-DOS.
+- J.R.R. Tolkien's The Lord of the Rings, Vol. II: The Two Towers (×1): **to the Inbox** as J.R.R. Tolkien's The Lord of the Rings, Vol. II: The Two Towers (race): Interplay's 1990 sequel was released for MS-DOS.
+- Jabbertalky (×1): **to the Inbox** (judge unsure) as Jabbertalky (heisenbug): I can't confirm the publisher or platforms for this title.
+- Jack Nicklaus Golf & Course Design: Signature Edition (×1): **to the Inbox** as Jack Nicklaus Golf & Course Design: Signature Edition (race): Accolade's golf series had MS-DOS releases, including this edition.
+- Jack Nicklaus' Unlimited Golf & Course Design (×1): **to the Inbox** as Jack Nicklaus' Unlimited Golf & Course Design (race): Accolade's golf game was released for MS-DOS.
+- Jack Orlando (×1): **to the Inbox** (judge unsure) as Jack Orlando (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- Jackal (×1): **to the Inbox** (judge unsure) as Jackal (npe): Konami's arcade game has many ports, but I can't confirm a DOS release.
+- James Clavell's Shōgun (×1): **to the Inbox** as James Clavell's Shōgun (race): Infocom's 1989 text adventure was released for MS-DOS.
+- James Pond 2 (×1): **to the Inbox** (judge unsure) as James Pond 2 (race): I can't confirm a DOS release for this platformer.
+- Jammit (×1): **to the Inbox** (judge unsure) as Jammit (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- Jane's AH 64D Longbow (×1): not an answer: This simulator is known as a Windows-only release, which the prompt excludes.
+- Jane's ATF: Advanced Tactical Fighters (×1): **to the Inbox** as Jane's ATF: Advanced Tactical Fighters (race): The flight sim had an MS-DOS release in 1996.
+- Jet (×1): **to the Inbox** (judge unsure) as Jet (heisenbug): This name is too generic for me to match to a specific DOS title.
+- JetFighter: The Adventure (×1): **to the Inbox** as JetFighter: The Adventure (race): Velocity's flight sim was released for MS-DOS.
+- Jetfighter (×1): **to the Inbox** as Jetfighter (race): Velocity's 1988 flight sim, released for MS-DOS.
+- Jetfighter III (×1): **to the Inbox** as Jetfighter III (race): Velocity/Mindscape flight sim with an MS-DOS release.
+- Jetfighter: Full Burn (×1): **to the Inbox** (judge unsure) as Jetfighter: Full Burn (race): Late Jetfighter entry; I cannot confirm an MS-DOS release.
+- Jetstrike (×1): **to the Inbox** (judge unsure) as Jetstrike (race): Unfamiliar title; I cannot confirm an MS-DOS release.
+- Jewels of Darkness (×1): **to the Inbox** as Jewels of Darkness (race): Level 9 text adventure trilogy released for MS-DOS.
+- Jim Power: The Lost Dimension in 3 D (×1): **to the Inbox** as Jim Power: The Lost Dimension in 3-D (race): Loriciels platformer with a DOS release.
+- Jimmy White's 'Whirlwind' Snooker (×1): **to the Inbox** as Jimmy White's 'Whirlwind' Snooker (race): Archer MacLean snooker game released for MS-DOS.
+- Joan of Arc: Siege & the Sword (×1): **to the Inbox** as Joan of Arc: Siege & the Sword (race): Impressions strategy game with an MS-DOS release.
+- Joe & Mac (×1): **to the Inbox** (judge unsure) as Joe & Mac (race): Data East caveman platformer; I cannot confirm an MS-DOS release.
+- Joe Montana Football (×1): **to the Inbox** (judge unsure) as Joe Montana Football (race): Sega football title; I cannot confirm an MS-DOS release.
+- Johnny Bazookatone (×1): **to the Inbox** (judge unsure) as Johnny Bazookatone (race): Unfamiliar title; I cannot confirm an MS-DOS release.
+- Jonah Lomu Rugby (×1): not an answer: Known as a Windows-era game, not an MS-DOS release.
+- Jones in the Fast Lane (×1): **to the Inbox** as Jones in the Fast Lane (leak): Sierra adventure with an MS-DOS release.
+- Jonny Quest: Curse of the Mayan Warriors (×1): **to the Inbox** (judge unsure) as Jonny Quest: Curse of the Mayan Warriors (race): Licensed title; I cannot confirm an MS-DOS release.
+- Joshua & the Battle of Jericho (×1): **to the Inbox** (judge unsure) as Joshua & the Battle of Jericho (race): Unfamiliar title; I cannot confirm an MS-DOS release.
+- Judge Dredd (×1): **to the Inbox** (judge unsure) as Judge Dredd (leak): Licensed 2000 AD title; I cannot confirm an MS-DOS release.
+- Jump 'n Bump (×1): **to the Inbox** as Jump 'n Bump (leak): Freeware/shareware platform game with an MS-DOS release.
+- JumpStart Kindergarten (×1): **to the Inbox** (judge unsure) as JumpStart Kindergarten (race): Educational title; I cannot confirm an MS-DOS release.
+- Jurassic Park (×1): **to the Inbox** (judge unsure) as Jurassic Park (leak): Licensed title; I cannot confirm which versions had an MS-DOS release.
+- KGB (×1): **to the Inbox** (judge unsure) as KGB (race): Unfamiliar title; I cannot confirm an MS-DOS release.
+- KKnD (×1): not an answer: Known as a Windows 95 real-time strategy game.
+- KZ Manager (×1): **to the Inbox** (judge unsure) as KZ Manager (race): Unfamiliar title; I cannot confirm an MS-DOS release.
+- Kajko i Kokosz (×1): **to the Inbox** (judge unsure) as Kajko i Kokosz (race): Polish title; I cannot confirm an MS-DOS release.
+- Kampfgruppe (×1): **to the Inbox** as Kampfgruppe (race): SSI wargame with an MS-DOS release.
+- Kasparov's Gambit (×1): **to the Inbox** as Kasparov's Gambit (leak): Electronic Arts chess game with an MS-DOS release.
+- Katharsis (×1): **to the Inbox** (judge unsure) as Katharsis (heisenbug): I can't confirm a DOS release for this title.
+- Keef the Thief (×1): **to the Inbox** as Keef the Thief (race): Electronic Arts adventure released for MS-DOS in 1989-1990.
+- Kickoff '97 (×1): **to the Inbox** (judge unsure) as Kickoff '97 (heisenbug): Unsure whether this Kick Off series entry had a DOS release.
+- Kids on Keys (×1): **to the Inbox** (judge unsure) as Kids on Keys (heisenbug): Unsure whether this educational music game had a DOS release.
+- Kids on Site (×1): **to the Inbox** (judge unsure) as Kids on Site (heisenbug): Unsure whether this title had a DOS release.
+- Kiko World Football (×1): **to the Inbox** (judge unsure) as Kiko World Football (heisenbug): Unsure whether this football game had a DOS release.
+- Killerball (×1): **to the Inbox** (judge unsure) as Killerball (heisenbug): Unsure whether this game had a DOS release.
+- King's Quest VII (×1): not an answer: Released for Windows 95 and Mac, not MS-DOS.
+- Kingdom II: Shadoan (×1): **to the Inbox** (judge unsure) as Kingdom II: Shadoan (heisenbug): Unsure whether this title had a DOS release.
+- Kingdom O' Magic (×1): **to the Inbox** (judge unsure) as Kingdom O' Magic (heisenbug): Unsure whether this title had a DOS release.
+- Kingdoms of England II: Vikings, Fields of Conquest (×1): **to the Inbox** (judge unsure) as Kingdoms of England II: Vikings, Fields of Conquest (heisenbug): Unsure whether this strategy game had a DOS release.
+- Kingmaker (×1): **to the Inbox** (judge unsure) as Kingmaker (race): Several titles share this name and I cannot tell which, if any, had a DOS release.
+- Kings of the Beach (×1): **to the Inbox** as Kings of the Beach (race): Electronic Arts beach volleyball game released for MS-DOS.
+- Klondike Moon (×1): **to the Inbox** (judge unsure) as Klondike Moon (heisenbug): Unsure whether this title had a DOS release.
+- Knight Force (×1): **to the Inbox** (judge unsure) as Knight Force (heisenbug): Unsure whether this title had a DOS release.
+- Knight Games (×1): **to the Inbox** (judge unsure) as Knight Games (heisenbug): Unsure whether this title had a DOS release.
+- Knight Orc (×1): **to the Inbox** (judge unsure) as Knight Orc (heisenbug): Unsure whether this title had a DOS release.
+- Knights of Legend (×1): **to the Inbox** as Knights of Legend (race): SSI fantasy RPG released for MS-DOS in 1992.
+- Knights of Xentar (×1): **to the Inbox** (judge unsure) as Knights of Xentar (heisenbug): Unsure whether this title had a DOS release.
+- Knights of the Desert (×1): **to the Inbox** (judge unsure) as Knights of the Desert (heisenbug): Unsure whether this title had a DOS release.
+- Knights of the Sky (×1): **to the Inbox** as Knights of the Sky (npe): MicroProse WWI flight simulator released for MS-DOS in 1990.
+- Krusty's Fun House (×1): **to the Inbox** as Krusty's Fun House (npe): Acclaim/Audiogenic Simpsons puzzle game released for MS-DOS in 1992.
+- Krypton Egg (×1): **to the Inbox** (judge unsure) as Krypton Egg (heisenbug): Unsure whether this title had a DOS release.
+- Kult: The Temple of Flying Saucers (×1): **to the Inbox** (judge unsure) as Kult: The Temple of Flying Saucers (heisenbug): Unsure whether this title had a DOS release.
+- Kwik Snax (×1): **to the Inbox** (judge unsure) as Kwik Snax (heisenbug): Unsure whether this title had a DOS release.
+- L.A. Blaster (×1): **to the Inbox** (judge unsure) as L.A. Blaster (race): I can't confirm a DOS release for this title.
+- LA Law: The Computer Game (×1): **to the Inbox** as L.A. Law: The Computer Game (race): Released for MS-DOS and other platforms around 1990.
+- LHX Attack Chopper (×1): **to the Inbox** as LHX Attack Chopper (race): Electronic Arts helicopter sim with a DOS release.
+- La Abadía del Crimen (×1): **to the Inbox** as La Abadía del Crimen (race): Opera Soft's 1987 game, released for MS-DOS as well as 8-bit systems.
+- Lakers versus Celtics and the NBA Playoffs (×1): **to the Inbox** as Lakers versus Celtics and the NBA Playoffs (race): Electronic Arts basketball sim with a DOS release.
+- Lamborghini American Challenge (×1): **to the Inbox** as Lamborghini American Challenge (race): Titus racing game released for MS-DOS in 1993.
+- Lancelot (×1): **to the Inbox** (judge unsure) as Lancelot (race): Several titles share this name and I can't confirm a DOS release.
+- Laser Squad (×1): **to the Inbox** as Laser Squad (race): Target Games tactics game with a PC DOS version.
+- Last Action Hero (×1): **to the Inbox** (judge unsure) as Last Action Hero (leak): Ocean's tie-in had many ports, but I can't confirm a DOS release.
+- Last Half of Darkness (×1): **to the Inbox** (judge unsure) as Last Half of Darkness (race): I don't recognise this title well enough to confirm a DOS release.
+- Last Ninja 2 (×1): **to the Inbox** (judge unsure) as Last Ninja 2 (race): System 3 sequel; I can't confirm a DOS release.
+- Last Ninja 3 (×1): **to the Inbox** (judge unsure) as Last Ninja 3 (race): System 3 sequel; I can't confirm a DOS release.
+- Last Rites (×1): **to the Inbox** (judge unsure) as Last Rites (race): I don't recognise this title well enough to confirm a DOS release.
+- Le Fétiche Maya (×1): **to the Inbox** (judge unsure) as Le Fétiche Maya (race): French adventure I can't confirm a DOS release for.
+- League of Pain (×1): **to the Inbox** (judge unsure) as League of Pain (heisenbug): I don't recognise this title.
+- Leather Goddesses of Phobos 2 (×1): **to the Inbox** as Leather Goddesses of Phobos 2 (race): Infocom-era sequel released for MS-DOS in 1992.
+- Legacy of the Ancients (×1): **to the Inbox** (judge unsure) as Legacy of the Ancients (race): I can't confirm this title or a DOS release.
+- Legend (×1): **to the Inbox** (judge unsure) as Legend (race): Too generic a name to identify a specific DOS release.
+- Legend of Djel (×1): **to the Inbox** (judge unsure) as Legend of Djel (heisenbug): I can't confirm a DOS release for this title.
+- Legend of Faerghail (×1): **to the Inbox** (judge unsure) as Legend of Faerghail (heisenbug): I can't confirm a DOS release for this title.
+- Legend of the Sword (×1): **to the Inbox** (judge unsure) as Legend of the Sword (race): I can't confirm a DOS release for this title.
+- Legends of Valour (×1): **to the Inbox** (judge unsure) as Legends of Valour (race): I can't confirm a DOS release for this title.
+- Leisure Suit Larry 5: Passionate Patti Does a Little Undercover Work (×1): **to the Inbox** as Leisure Suit Larry 5: Passionate Patti Does a Little Undercover Work (npe): Sierra adventure released for MS-DOS.
+- Leisure Suit Larry 6: Shape Up or Slip Out! (×1): **to the Inbox** as Leisure Suit Larry 6: Shape Up or Slip Out! (race): Sierra adventure released for MS-DOS.
+- Leisure Suit Larry Goes Looking for Love (×1): **to the Inbox** as Leisure Suit Larry Goes Looking for Love (In Several Wrong Places) (npe): Sierra adventure released for MS-DOS.
+- Leisure Suit Larry III: Passionate Patti in Pursuit of the Pulsating Pectorals (×1): **to the Inbox** as Leisure Suit Larry III: Passionate Patti in Pursuit of the Pulsating Pectorals (race): Sierra adventure released for MS-DOS in 1989.
+- Lemmings 2: The Tribes (×1): **to the Inbox** as Lemmings 2: The Tribes (leak): Psygnosis puzzle sequel released for MS-DOS in 1993.
+- Lemonade Stand (×1): **to the Inbox** (judge unsure) as Lemonade Stand (npe): Classic business sim with an Apple II origin; unsure whether a DOS release exists.
+- Les Manley in: Lost in L.A. (×1): **to the Inbox** (judge unsure) as Les Manley in: Lost in L.A. (race): Adventure game I cannot confirm had an MS-DOS release.
+- Les Manley in: Search for the King (×1): **to the Inbox** (judge unsure) as Les Manley in: Search for the King (race): Adventure game I cannot confirm had an MS-DOS release.
+- Lethal Weapon (×1): **to the Inbox** (judge unsure) as Lethal Weapon (npe): Film tie-in game; unsure which platforms, including DOS, carried it.
+- Lexi Cross (×1): **to the Inbox** (judge unsure) as Lexi Cross (heisenbug): Name not recognised; cannot confirm any game of this title.
+- Liberty or Death (×1): **to the Inbox** (judge unsure) as Liberty or Death (race): Possible historical strategy title; unsure of its DOS release.
+- Licence to Kill (×1): **to the Inbox** as Licence to Kill (leak): Domark's James Bond action game released for MS-DOS in 1989.
+- Life & Death (×1): **to the Inbox** as Life & Death (race): Mindscape surgery simulation released for MS-DOS.
+- Life & Death II: The Brain (×1): **to the Inbox** as Life & Death II: The Brain (race): Mindscape surgery sequel with a MS-DOS release.
+- Lighthouse: The Dark Being (×1): **to the Inbox** (judge unsure) as Lighthouse: The Dark Being (race): Adventure title I cannot confirm had an MS-DOS release.
+- Lightning Warrior Raidy (×1): **to the Inbox** (judge unsure) as Lightning Warrior Raidy (heisenbug): Japanese PC-98 title; unsure whether a true MS-DOS release exists.
+- Lightning Warrior Raidy II: Temple of Desire (×1): **to the Inbox** (judge unsure) as Lightning Warrior Raidy II: Temple of Desire (heisenbug): Japanese PC-98 sequel; unsure whether a true MS-DOS release exists.
+- Lightspeed (×1): **to the Inbox** (judge unsure) as Lightspeed (heisenbug): Too generic to place; cannot confirm a DOS game under this name.
+- Links 386 Pro (×1): **to the Inbox** as Links 386 Pro (leak): Access Software golf simulation released for MS-DOS in 1992.
+- Links LS 1997 (×1): **to the Inbox** (judge unsure) as Links LS 1997 (race): Later Links edition; unsure whether it shipped for DOS or only Windows.
+- Linus Spacehead's Cosmic Crusade (×1): **to the Inbox** (judge unsure) as Linus Spacehead's Cosmic Crusade (race): Platformer I cannot confirm had an MS-DOS release.
+- Lion (×1): **to the Inbox** (judge unsure) as Lion (heisenbug): Too generic to place; cannot identify a specific DOS game.
+- Liquid War (×1): **to the Inbox** (judge unsure) as Liquid War (race): Free strategy game; unsure whether it had a DOS build.
+- Liverpool (×1): **to the Inbox** (judge unsure) as Liverpool (heisenbug): Football title I cannot identify or confirm for DOS.
+- Livingstone II (×1): **to the Inbox** (judge unsure) as Livingstone II (heisenbug): Sequel title I cannot confirm had an MS-DOS release.
+- Llamatron (×1): **to the Inbox** (judge unsure) as Llamatron (race): Llamasoft shooter; unsure whether it was released for MS-DOS.
+- Loadstar: The Legend of Tully Bodine (×1): **to the Inbox** (judge unsure) as Loadstar: The Legend of Tully Bodine (race): Adventure title I cannot confirm had an MS-DOS release.
+- Locus (×1): **to the Inbox** (judge unsure) as Locus (heisenbug): Too generic to place; cannot confirm a DOS game under this name.
+- Lode Runner: The Legend Returns (×1): **to the Inbox** (judge unsure) as Lode Runner: The Legend Returns (race): Unsure whether it had a DOS release; it may have shipped only for Windows and consoles.
+- Lombard RAC Rally (×1): **to the Inbox** as Lombard RAC Rally (race): Released for PC DOS in 1994 by Magnetic Fields and Gremlin.
+- Loopz (×1): **to the Inbox** as Loopz (race): The 1990 puzzle game by Mindscape had a PC DOS release.
+- Lord of the Rings: Game One (×1): **to the Inbox** as Lord of the Rings: Game One (leak): Interplay's 1990 adventure had a DOS release.
+- Lords of Midnight: The Citadel (×1): **to the Inbox** (judge unsure) as Lords of Midnight: The Citadel (race): Unsure whether this sequel had a DOS release; the series was mainly on 8-bit systems.
+- Lords of Time (×1): **to the Inbox** (judge unsure) as Lords of Time (race): Level 9 text adventure mainly on 8-bit systems; unsure whether any DOS release exists.
+- Lords of the Realm II (×1): **to the Inbox** (judge unsure) as Lords of the Realm II (race): Unsure whether it shipped for DOS or only for Windows 95.
+- Lost Dutchman Mine (×1): **to the Inbox** (judge unsure) as Lost Dutchman Mine (race): Unsure whether this title had a DOS release.
+- Lost Eden (×1): **to the Inbox** as Lost Eden (race): Cryo's 1995 adventure was released for PC DOS and Windows.
+- Lost Patrol (×1): **to the Inbox** (judge unsure) as Lost Patrol (race): Unsure whether this title had a DOS release.
+- Lost Secret of the Rainforest (×1): **to the Inbox** (judge unsure) as Lost Secret of the Rainforest (race): Unsure whether this title had a DOS release.
+- Lost in Time (×1): **to the Inbox** (judge unsure) as Lost in Time (race): Unsure whether this title had a DOS release.
+- Lotus (×1): **to the Inbox** (judge unsure) as Lotus (race): Ambiguous; probably Lotus Esprit Turbo Challenge, but unsure which title is meant and whether it shipped for DOS.
+- Lotus III: The Ultimate Challenge (×1): **to the Inbox** as Lotus III: The Ultimate Challenge (race): Gremlin's 1993 racing game had a PC DOS release.
+- Lurid Land (×1): **to the Inbox** (judge unsure) as Lurid Land (race): Unsure whether this title had a DOS release.
+- Léto s Oskarem (×1): **to the Inbox** (judge unsure) as Léto s Oskarem (race): Unsure whether this Czech title had a DOS release.
+- M.C. Kids (×1): **to the Inbox** as M.C. Kids (race): Virgin's 1992 puzzle-platformer had an MS-DOS release alongside its console versions.
+- M1 Tank Platoon (×1): **to the Inbox** as M1 Tank Platoon (race): MicroProse's 1989 tank sim was released for MS-DOS.
+- MDK (×1): not an answer: Shiny's 1997 game was released for Windows 95 and Mac, not DOS.
+- MTV: Club Dead (×1): **to the Inbox** (judge unsure) as MTV: Club Dead (race): Unsure whether this title had a DOS release.
+- Maabus (×1): **to the Inbox** (judge unsure) as Maabus (race): Unsure whether this title had a DOS release.
+- MacArthur's War: Battles for Korea (×1): **to the Inbox** (judge unsure) as MacArthur's War: Battles for Korea (race): Unsure whether this wargame had a DOS release.
+- Macadam Bumper (×1): **to the Inbox** (judge unsure) as Macadam Bumper (race): Unsure whether this title had a DOS release.
+- Mach 3 (×1): **to the Inbox** (judge unsure) as Mach 3 (race): Unsure whether this title had a DOS release.
+- Mad Dog II: The Lost Gold (×1): **to the Inbox** (judge unsure) as Mad Dog II: The Lost Gold (race): Unsure whether this laserdisc-era title had a DOS release.
+- Mad TV (×1): **to the Inbox** (judge unsure) as Mad TV (heisenbug): I don't recognise a DOS game by this name, so it needs a reviewer.
+- MadSpace (×1): **to the Inbox** (judge unsure) as MadSpace (heisenbug): I don't recognise this name as a DOS game, so it needs a reviewer.
+- Madden NFL '96 (×1): **to the Inbox** as Madden NFL '96 (npe): Electronic Arts released Madden NFL 96 for MS-DOS alongside other platforms.
+- Magic Boy (×1): **to the Inbox** (judge unsure) as Magic Boy (heisenbug): I can't confirm a DOS release for this Hewson title, so it needs a reviewer.
+- Magic Johnson's Fast Break (×1): **to the Inbox** (judge unsure) as Magic Johnson's Fast Break (heisenbug): I can't confirm whether this basketball game had a DOS release, so it needs a reviewer.
+- Magic Pockets (×1): **to the Inbox** as Magic Pockets (race): The Bitmap Brothers' Magic Pockets was released for MS-DOS as well as Amiga and Atari ST.
+- Magicland Dizzy (×1): **to the Inbox** (judge unsure) as Magicland Dizzy (race): I'm not certain this Codemasters title had a DOS release, so it needs a reviewer.
+- Make Your Own Murder Party (×1): **to the Inbox** (judge unsure) as Make Your Own Murder Party (heisenbug): I don't recognise this title well enough to confirm a DOS release, so it needs a reviewer.
+- Malice (×1): **to the Inbox** (judge unsure) as Malice (heisenbug): I don't recognise this title well enough to confirm a DOS release, so it needs a reviewer.
+- Malta Storm (×1): **to the Inbox** (judge unsure) as Malta Storm (heisenbug): I don't recognise this title well enough to confirm a DOS release, so it needs a reviewer.
+- Man Enough (×1): **to the Inbox** (judge unsure) as Man Enough (heisenbug): I don't recognise this title well enough to confirm a DOS release, so it needs a reviewer.
+- Man of War (×1): **to the Inbox** (judge unsure) as Man of War (heisenbug): I don't recognise this title well enough to confirm a DOS release, so it needs a reviewer.
+- Manchester United Europe (×1): **to the Inbox** (judge unsure) as Manchester United Europe (race): I think Krisalis released it on several platforms, but I can't confirm a DOS version, so it needs a reviewer.
+- Manhunter 2: San Francisco (×1): **to the Inbox** as Manhunter 2: San Francisco (race): Sierra released Manhunter 2: San Francisco for MS-DOS in 1994.
+- Manic Karts (×1): **to the Inbox** (judge unsure) as Manic Karts (heisenbug): I don't recognise this title well enough to confirm a DOS release, so it needs a reviewer.
+- Marine Doom (×1): **to the Inbox** (judge unsure) as Marine Doom (race): It may be a Doom add-on or mod rather than a standalone DOS release, so it needs a reviewer.
+- Mario Andretti's Racing Challenge (×1): **to the Inbox** (judge unsure) as Mario Andretti's Racing Challenge (race): I can't confirm whether this racing game had a DOS release, so it needs a reviewer.
+- Mario Is Missing! (×1): **to the Inbox** as Mario Is Missing! (npe): The Learning Company released Mario Is Missing! for MS-DOS in 1993.
+- Mario's Early Years! (×1): **to the Inbox** (judge unsure) as Mario's Early Years! (race): I believe The Learning Company released it on DOS, but I can't confirm, so it needs a reviewer.
+- Mario's Game Gallery (×1): **to the Inbox** (judge unsure) as Mario's Game Gallery (heisenbug): I can't confirm whether this compilation had a DOS release, so it needs a reviewer.
+- Mario's Time Machine (×1): **to the Inbox** as Mario's Time Machine (race): The Learning Company released Mario's Time Machine for MS-DOS in 1993.
+- Mass Destruction (×1): **to the Inbox** (judge unsure) as Mass Destruction (heisenbug): I don't recognise this title well enough to confirm a DOS release, so it needs a reviewer.
+- Master of Orion II: Battle at Antares (×1): not an answer: MicroProse released this game for Windows only, not MS-DOS.
+- Masterblazer (×1): **to the Inbox** (judge unsure) as Masterblazer (heisenbug): I don't recognise this title well enough to confirm a DOS release, so it needs a reviewer.
+- Math Blaster Episode I: In Search of Spot (×1): **to the Inbox** as Math Blaster Episode I: In Search of Spot (npe): Davidson released Math Blaster Episode I: In Search of Spot for MS-DOS in 1993.
+- Maupiti Island (×1): **to the Inbox** as Maupiti Island (race): A 1990 Cinematique adventure from Lankhor with a DOS release.
+- Mavlin: Vesmírný únik (×1): **to the Inbox** (judge unsure) as Mavlin: Vesmírný únik (heisenbug): A Czech title I can't confirm had a DOS release.
+- McPixel 3 (×1): not an answer: A 2019 release for Windows, Mac and Linux, not DOS.
+- Meantime (×1): **to the Inbox** (judge unsure) as Meantime (heisenbug): I can't identify this title or confirm any DOS release.
+- Mech Brigade (×1): **to the Inbox** (judge unsure) as Mech Brigade (heisenbug): I can't confirm a DOS release for this title.
+- MechWarrior 2: Ghost Bear's Legacy (×1): **to the Inbox** as MechWarrior 2: Ghost Bear's Legacy (race): The MechWarrior 2 expansion pack, released for DOS.
+- MechWarrior 2: Mercenaries (×1): **to the Inbox** (judge unsure) as MechWarrior 2: Mercenaries (race): I'm not sure it received a DOS release, as opposed to Windows only.
+- Medieval Lords: Soldier Kings of Europe (×1): **to the Inbox** (judge unsure) as Medieval Lords: Soldier Kings of Europe (heisenbug): I can't confirm a DOS release for this title.
+- Medieval Warriors (×1): **to the Inbox** (judge unsure) as Medieval Warriors (heisenbug): I can't identify this title or confirm a DOS release.
+- Mega Lo Mania (×1): **to the Inbox** as Mega Lo Mania (race): The Sensible Software strategy game, released for DOS in 1991.
+- Mega Man X (×1): not an answer: A SNES title whose PC release came on Windows, not DOS.
+- Mega Turrican (×1): not an answer: Released for the Amiga and Atari ST, not DOS.
+- MegaTraveller 1: The Zhodani Conspiracy (×1): **to the Inbox** as MegaTraveller 1: The Zhodani Conspiracy (race): A Traveller RPG computer game with a DOS release.
+- MegaTraveller 2: Quest for the Ancients (×1): **to the Inbox** as MegaTraveller 2: Quest for the Ancients (race): The second MegaTraveller computer RPG, with a DOS release.
+- Megafortress (×1): **to the Inbox** as Megafortress (race): A 1988 flight simulator released for DOS and Amiga.
+- Menace (×1): **to the Inbox** (judge unsure) as Menace (race): A Psygnosis shooter I can't confirm had a DOS release.
+- Menzoberranzan (×1): **to the Inbox** as Menzoberranzan (race): An SSI Forgotten Realms RPG released for DOS in 1992.
+- Merchant Prince (×1): **to the Inbox** (judge unsure) as Merchant Prince (heisenbug): I can't confirm a DOS release for this title.
+- Metal & Lace: The Battle of the Robo Babes (×1): **to the Inbox** (judge unsure) as Metal & Lace: The Battle of the Robo Babes (heisenbug): I believe it had a DOS release but can't confirm it.
+- Metal Gear (×1): not an answer: Released for MSX2 and NES, not DOS.
+- Metal Masters (×1): **to the Inbox** (judge unsure) as Metal Masters (heisenbug): I can't identify this title or confirm a DOS release.
+- Metal Mutant (×1): **to the Inbox** (judge unsure) as Metal Mutant (heisenbug): I can't confirm a DOS release for this title.
+- Metaltech: Battledrome (×1): **to the Inbox** as MetalTech: Battledrome (race): A Dynamix mech combat game released for DOS in 1994.
+- MiG 29 Fulcrum (×1): **to the Inbox** as MiG-29 Fulcrum (race): A Simulmondo flight simulator released for DOS.
+- MiG 29M Super Fulcrum (×1): **to the Inbox** (judge unsure) as MiG-29M Super Fulcrum (race): I'm not sure this sequel had a DOS release.
+- Michael Jordan in Flight (×1): **to the Inbox** (judge unsure) as Michael Jordan in Flight (race): Sculptured Software's basketball game was on several consoles, and I'm not certain it had an MS-DOS release.
+- Mickey's 123: The Big Surprise Party (×1): **to the Inbox** (judge unsure) as Mickey's 123: The Big Surprise Party (race): Disney Interactive's educational title may have been Windows/Mac only, and I can't confirm a DOS release.
+- Mickey's Space Adventure (×1): **to the Inbox** (judge unsure) as Mickey's Space Adventure (race): Disney Interactive's educational title may have been Windows/Mac only, and I can't confirm a DOS release.
+- Micro Machines (×1): **to the Inbox** as Micro Machines (npe): Codemasters' 1991 original was released for MS-DOS.
+- Micro Machines 2: Turbo Tournament (×1): **to the Inbox** as Micro Machines 2: Turbo Tournament (leak): Codemasters' 1994 sequel had an MS-DOS release.
+- MicroLeague Baseball: The Manager's Challenge (×1): **to the Inbox** as MicroLeague Baseball: The Manager's Challenge (race): MicroLeague Sports' sports sims were released for MS-DOS.
+- MicroLeague Football: The Coach's Challenge (×1): **to the Inbox** as MicroLeague Football: The Coach's Challenge (race): MicroLeague Sports' sports sims were released for MS-DOS.
+- MicroLeague Wrestling (×1): **to the Inbox** (judge unsure) as MicroLeague Wrestling (race): It is probably a MicroLeague sports sim, but I can't confirm a DOS release.
+- MicroProse Golf (×1): **to the Inbox** as MicroProse Golf (race): MicroProse's golf simulation was released for MS-DOS.
+- Microcosm (×1): **to the Inbox** (judge unsure) as Microcosm (race): Psygnosis' shoot-'em-up is known for Amiga and console versions, and I can't confirm a DOS release.
+- Microsoft Flight Simulator 3 (×1): **to the Inbox** as Microsoft Flight Simulator 3 (npe): Microsoft Flight Simulator was an MS-DOS series.
+- Microsoft Flight Simulator 4 (×1): **to the Inbox** as Microsoft Flight Simulator 4 (npe): Microsoft Flight Simulator was an MS-DOS series.
+- Microsoft Flight Simulator 5 (×1): **to the Inbox** as Microsoft Flight Simulator 5 (npe): Microsoft Flight Simulator 5 was an MS-DOS release.
+- Microsoft Space Simulator (×1): **to the Inbox** (judge unsure) as Microsoft Space Simulator (race): I don't recognise this Microsoft title well enough to know its platforms.
+- Midnight Rescue! (×1): **to the Inbox** (judge unsure) as Midnight Rescue! (race): I don't recognise this title well enough to know its platforms.
+- Midway Campaign (×1): **to the Inbox** (judge unsure) as Midway Campaign (race): I don't recognise this wargame well enough to know its platforms.
+- Midway: The Battle that Doomed Japan (×1): **to the Inbox** (judge unsure) as Midway: The Battle that Doomed Japan (race): I don't recognise this wargame well enough to know its platforms.
+- Mike Ditka Ultimate Football (×1): **to the Inbox** (judge unsure) as Mike Ditka Ultimate Football (race): Accolade's Mike Ditka football series had DOS entries, but I can't confirm this one.
+- Military Madness (×1): **to the Inbox** as Military Madness (race): Dalmar's turn-based wargame was released for MS-DOS.
+- Millennia: Altered Destinies (×1): **to the Inbox** (judge unsure) as Millennia: Altered Destinies (race): I don't recognise this strategy game well enough to know its platforms.
+- Millennium 2 (×1): **to the Inbox** (judge unsure) as Millennium 2 (race): I don't recognise this title well enough to know its platforms.
+- Millionaire: The Stock Market Simulation (×1): **to the Inbox** (judge unsure) as Millionaire: The Stock Market Simulation (race): I don't recognise this title well enough to know its platforms.
+- Mindfighter (×1): **to the Inbox** (judge unsure) as Mindfighter (race): I don't recognise this title well enough to know its platforms.
+- Mines of Titan (×1): **to the Inbox** (judge unsure) as Mines of Titan (race): I don't recognise this title well enough to know its platforms.
+- Mini Putt (×1): **to the Inbox** (judge unsure) as Mini Putt (race): I don't recognise this golf title well enough to know its platforms.
+- Mirage (×1): **to the Inbox** (judge unsure) as Mirage (race): Possibly a DOS-era title under this name, but I can't confirm a DOS release.
+- Mise Quadam (×1): **to the Inbox** (judge unsure) as Mise Quadam (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- Mission Critical (×1): **to the Inbox** as Mission Critical (leak): Legend Entertainment's 1992 adventure was released for MS-DOS.
+- Mission: Impossible (×1): **to the Inbox** (judge unsure) as Mission: Impossible (off-by-one): Several Mission: Impossible games existed, and I can't confirm which had a DOS release.
+- Mixed Up Fairy Tales (×1): **to the Inbox** (judge unsure) as Mixed Up Fairy Tales (race): Possibly a Mixed-Up series title, but I can't confirm a DOS release.
+- Modem Wars (×1): **to the Inbox** (judge unsure) as Modem Wars (race): I can't confirm whether this title had a DOS release.
+- Monkey Island 2: LeChuck's Revenge (×1): **to the Inbox** as Monkey Island 2: LeChuck's Revenge (npe): LucasArts released this adventure for MS-DOS in 1991.
+- Moonbase (×1): **to the Inbox** (judge unsure) as Moonbase (race): Several titles share this name, and I can't confirm a DOS release.
+- Moonstone: A Hard Days Knight (×1): **to the Inbox** (judge unsure) as Moonstone: A Hard Day's Knight (heisenbug): I recognise a Moonstone adventure but can't confirm this exact title or a DOS release.
+- Mortal Coil: Adrenalin Intelligence (×1): **to the Inbox** (judge unsure) as Mortal Coil: Adrenalin Intelligence (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- Mortal Kombat Trilogy (×1): not an answer: This 1996 release was for PlayStation, Nintendo 64 and Windows, not MS-DOS.
+- Motor Mash (×1): **to the Inbox** (judge unsure) as Motor Mash (heisenbug): I can't confirm a DOS release for this title.
+- Mugen (×1): not an answer: M.U.G.E.N is a Windows engine, not an MS-DOS game.
+- Multiplayer BattleTech: EGA (×1): **to the Inbox** (judge unsure) as Multiplayer BattleTech: EGA (heisenbug): The series had DOS-era releases, but I can't confirm this EGA variant.
+- Mundial de Fútbol (×1): **to the Inbox** (judge unsure) as Mundial de Fútbol (race): I can't confirm a DOS release for this football title.
+- Muppet Adventure: Chaos at the Carnival (×1): **to the Inbox** (judge unsure) as Muppet Adventure: Chaos at the Carnival (race): I believe this was released for Windows and Mac, but I can't confirm any DOS release.
+- Murder! (×1): **to the Inbox** (judge unsure) as Murder! (race): I can't confirm whether this title had a DOS release.
+- Murders in Space (×1): **to the Inbox** (judge unsure) as Murders in Space (race): I can't confirm a DOS release for this title.
+- Murders in Venice (×1): **to the Inbox** (judge unsure) as Murders in Venice (race): I can't confirm a DOS release for this title.
+- Museum Madness (×1): **to the Inbox** (judge unsure) as Museum Madness (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- Mutation of J.B. (×1): **to the Inbox** (judge unsure) as Mutation of J.B. (heisenbug): I can't confirm a DOS release for this title.
+- Muzzle Velocity (×1): **to the Inbox** (judge unsure) as Muzzle Velocity (heisenbug): I can't confirm a DOS release for this title.
+- Mysterious Song (×1): **to the Inbox** (judge unsure) as Mysterious Song (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- Mystery House (×1): **to the Inbox** (judge unsure) as Mystery House (race): The 1980 Sierra original was on Apple II, and I can't confirm a DOS release.
+- Mystery at the Museums (×1): **to the Inbox** (judge unsure) as Mystery at the Museums (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- Mystery of the Mummy (×1): **to the Inbox** (judge unsure) as Mystery of the Mummy (heisenbug): I don't recognise a DOS release under this name, so a reviewer should check it.
+- Myth (×1): not an answer: Bungie's Myth shipped for Mac and Windows, not MS-DOS.
+- Méwilo (×1): **to the Inbox** (judge unsure) as Méwilo (heisenbug): I don't recognise this title, so a reviewer should check it.
+- NASCAR Racing (×1): **to the Inbox** as NASCAR Racing (npe): Papyrus's 1994 NASCAR Racing was released for MS-DOS.
+- NASCAR Racing 2 (×1): **to the Inbox** as NASCAR Racing 2 (leak): Papyrus's NASCAR Racing 2 (1995) had an MS-DOS release.
+- NBA Live 96 (×1): **to the Inbox** (judge unsure) as NBA Live 96 (race): I am not sure whether EA's NBA Live 96 had an MS-DOS release.
+- NCAA Basketball: Road to the Final Four (×1): **to the Inbox** (judge unsure) as NCAA Basketball: Road to the Final Four (race): I am not sure whether this title had an MS-DOS release.
+- NCAA Basketball: Road to the Final Four 2 (×1): **to the Inbox** (judge unsure) as NCAA Basketball: Road to the Final Four 2 (race): I am not sure whether this title had an MS-DOS release.
+- NFL Challenge (×1): **to the Inbox** (judge unsure) as NFL Challenge (race): I am not sure whether this football game had an MS-DOS release.
+- NFL Pro League Football (×1): **to the Inbox** (judge unsure) as NFL Pro League Football (race): I am not sure whether this football game had an MS-DOS release.
+- NFL Quarterback Club 97 (×1): **to the Inbox** (judge unsure) as NFL Quarterback Club 97 (race): I believe this was Windows-era, but I am not certain whether it had an MS-DOS release.
+- NHL '94 (×1): **to the Inbox** as NHL '94 (race): EA's NHL Hockey '94 was released for MS-DOS.
+- NHL 95 (×1): **to the Inbox** as NHL 95 (race): EA's NHL 95 had an MS-DOS release.
+- NHL 96 (×1): **to the Inbox** (judge unsure) as NHL 96 (race): I am not sure whether NHL 96 had an MS-DOS release, as it may have been Windows-only.
+- NHL 97 (×1): **to the Inbox** (judge unsure) as NHL 97 (race): I believe NHL 97 was Windows-era, but I am not certain it had no MS-DOS release.
+- NIRA Intense Import Drag Racing (×1): **to the Inbox** (judge unsure) as NIRA Intense Import Drag Racing (heisenbug): I don't recognise this title well enough to judge its platforms.
+- Napoleon in Russia: Borodino 1812 (×1): **to the Inbox** (judge unsure) as Napoleon in Russia: Borodino 1812 (heisenbug): I am not sure whether this wargame had an MS-DOS release.
+- Napoleon vs. The Evil Monarchies: The Battle of Austerlitz (×1): **to the Inbox** (judge unsure) as Napoleon vs. The Evil Monarchies: The Battle of Austerlitz (heisenbug): I don't recognise this title well enough to judge its platforms.
+- Navy Strike (×1): **to the Inbox** (judge unsure) as Navy Strike (heisenbug): I don't recognise this title well enough to judge its platforms.
+- Nectaris (×1): not an answer: Hudson Soft's Nectaris was released for the PC Engine and TurboGrafx-16, not MS-DOS.
+- Nemesis: The Wizardry Adventure (×1): **to the Inbox** (judge unsure) as Nemesis: The Wizardry Adventure (heisenbug): I am not sure whether this title had an MS-DOS release.
+- NeoHunter (×1): **to the Inbox** (judge unsure) as NeoHunter (heisenbug): I don't recognise this title, so a reviewer should check it.
+- Nerves of Steel (×1): **to the Inbox** (judge unsure) as Nerves of Steel (heisenbug): I am not sure whether this title had an MS-DOS release.
+- NetWars (×1): **to the Inbox** (judge unsure) as NetWars (heisenbug): I don't recognise this title well enough to judge its platforms.
+- Netherworld (×1): **to the Inbox** (judge unsure) as Netherworld (heisenbug): I am not sure whether this title had an MS-DOS release.
+- Network Q RAC Rally (×1): **to the Inbox** as Network Q RAC Rally Championship (race): Magnetic Fields' rally racer had a DOS release alongside its other platforms.
+- Network Q RAC Rally Championship (×1): already added to the Inbox earlier in this run: Magnetic Fields' rally racer had a DOS release alongside its other platforms.
+- Netzone (×1): **to the Inbox** (judge unsure) as Netzone (heisenbug): I can't confirm whether this title had a DOS release.
+- Never Mind (×1): **to the Inbox** (judge unsure) as Never Mind (heisenbug): I can't confirm whether this Psygnosis title had a DOS release.
+- Nick Faldo's Championship Golf (×1): **to the Inbox** as Nick Faldo's Championship Golf (leak): The golf sim was released for DOS alongside other platforms.
+- Nickelodeon Director's Lab (×1): not an answer: It is a Windows and Mac edutainment title, not a DOS game.
+- Nicky 2 (×1): **to the Inbox** (judge unsure) as Nicky 2 (heisenbug): I can't confirm whether the sequel had a DOS release.
+- Nicky Boom (×1): **to the Inbox** as Nicky Boom (race): The early-1990s puzzle platformer had a DOS release.
+- Night Shift (×1): **to the Inbox** (judge unsure) as Night Shift (heisenbug): I can't confirm whether this Lucasfilm title had a DOS release.
+- Night Trap (×1): **to the Inbox** (judge unsure) as Night Trap (heisenbug): I can't confirm whether a DOS or PC version was released.
+- Nine Princes in Amber (×1): **to the Inbox** (judge unsure) as Nine Princes in Amber (heisenbug): I can't confirm whether this adventure had a DOS release.
+- Ninja (×1): **to the Inbox** (judge unsure) as Ninja (heisenbug): The name is too generic to tell which title is meant or whether it had a DOS release.
+- Ninja Gaiden (×1): not an answer: It is an NES and arcade game with no DOS release.
+- Ninja Gaiden II: The Dark Sword of Chaos (×1): not an answer: It is an NES game with no DOS release.
+- Ninja Rabbits (×1): **to the Inbox** (judge unsure) as Ninja Rabbits (heisenbug): I can't confirm whether this title had a DOS release.
+- Nippon Safes Inc. (×1): **to the Inbox** (judge unsure) as Nippon Safes Inc. (heisenbug): I can't confirm whether this puzzle game had a DOS release.
+- No Greater Glory: The American Civil War (×1): **to the Inbox** as No Greater Glory: The American Civil War (race): SSI's Civil War strategy game was released for DOS.
+- Nobunaga's Ambition II (×1): **to the Inbox** as Nobunaga's Ambition II (race): Koei's strategy game was released for DOS (PC) as well as PC-98.
+- Noctis (×1): **to the Inbox** (judge unsure) as Noctis (heisenbug): I can't confirm whether this title had a DOS release.
+- Noctropolis (×1): **to the Inbox** (judge unsure) as Noctropolis (heisenbug): I can't confirm whether this title had a DOS release.
+- Nomad (×1): **to the Inbox** (judge unsure) as Nomad (heisenbug): The name is too generic to tell which title is meant or whether it had a DOS release.
+- Northern Fleet (×1): **to the Inbox** (judge unsure) as Northern Fleet (heisenbug): I can't confirm whether this naval game had a DOS release.
+- Nova 9: The Return of Gir Draxon (×1): **to the Inbox** (judge unsure) as Nova 9: The Return of Gir Draxon (heisenbug): I can't confirm whether this title had a DOS release.
+- Novastorm (×1): **to the Inbox** (judge unsure) as Novastorm (heisenbug): I can't confirm whether this shooter had a DOS release.
+- Nuclear War (×1): **to the Inbox** (judge unsure) as Nuclear War (heisenbug): I can't confirm which Nuclear War release, if any, ran on DOS.
+- Obitus (×1): **to the Inbox** (judge unsure) as Obitus (race): Possibly a 1990s DOS adventure, but I cannot confirm a DOS release.
+- Objection! (×1): **to the Inbox** (judge unsure) as Objection! (race): I do not recognise a DOS release under this name.
+- Obliterator (×1): **to the Inbox** (judge unsure) as Obliterator (race): Psygnosis title from the late 1980s, but I cannot confirm a DOS release.
+- Ocean Ranger (×1): **to the Inbox** (judge unsure) as Ocean Ranger (heisenbug): I do not recognise a DOS release under this name.
+- Ocean Trader (×1): **to the Inbox** (judge unsure) as Ocean Trader (heisenbug): I do not recognise a DOS release under this name.
+- Oddworld: Abe's Oddysee (×1): not an answer: Released for PlayStation, Windows and Mac, not MS-DOS.
+- Ogre (×1): **to the Inbox** (judge unsure) as Ogre (race): Could be a DOS wargame or a tabletop-derived title, but I cannot confirm a DOS release.
+- Oh No! More Lemmings (×1): **to the Inbox** as Oh No! More Lemmings (race): Psygnosis sequel to Lemmings released for MS-DOS in 1991.
+- Oil Barons (×1): **to the Inbox** (judge unsure) as Oil Barons (heisenbug): I cannot confirm a DOS release under this name.
+- Oil's Well (×1): **to the Inbox** (judge unsure) as Oil's Well (race): Known as an arcade title from the early 1980s, but I cannot confirm a DOS release.
+- Old Time Baseball (×1): **to the Inbox** (judge unsure) as Old Time Baseball (heisenbug): I do not recognise a DOS release under this name.
+- Olympic Soccer (×1): **to the Inbox** (judge unsure) as Olympic Soccer (race): Early 1990s sports title, but I cannot confirm a DOS release.
+- Omar Sharif on Bridge (×1): **to the Inbox** as Omar Sharif on Bridge (heisenbug): Bridge simulation released for MS-DOS in the mid-1990s.
+- Omni Play Basketball (×1): **to the Inbox** (judge unsure) as Omni Play Basketball (heisenbug): I do not recognise a DOS release under this name.
+- Omni Play Horse Racing (×1): **to the Inbox** (judge unsure) as Omni Play Horse Racing (heisenbug): I do not recognise a DOS release under this name.
+- Omnicron Conspiracy (×1): **to the Inbox** as The Omnicron Conspiracy (race): Legend Entertainment adventure released for MS-DOS in 1995.
+- On the Ball (×1): **to the Inbox** (judge unsure) as On the Ball (heisenbug): I cannot confirm a DOS release under this name.
+- Onslaught (×1): **to the Inbox** (judge unsure) as Onslaught (heisenbug): Several titles share this name, and I cannot confirm a DOS release.
+- Oo Topos (×1): **to the Inbox** (judge unsure) as Oo-Topos (heisenbug): I recall a DOS adventure with a similar name but cannot confirm the release.
+- Operation Crusader (×1): **to the Inbox** (judge unsure) as Operation Crusader (race): Possibly a DOS wargame, but I cannot confirm a DOS release.
+- Operation Europe: Path to Victory (×1): **to the Inbox** as Operation Europe: Path to Victory (race): SSI wargame released for MS-DOS in 1992.
+- Operation Stealth (×1): **to the Inbox** as Operation Stealth (race): Delphine Software adventure released for MS-DOS in the early 1990s.
+- Orbiter (×1): not an answer: Martin Schweiger's space simulator is a Windows program, not MS-DOS.
+- Orion Burger (×1): **to the Inbox** (judge unsure) as Orion Burger (heisenbug): I do not recognise a DOS release under this name.
+- OsWALD (×1): **to the Inbox** (judge unsure) as OsWALD (heisenbug): I do not recognise a DOS release under this name.
+- Oscar (×1): **to the Inbox** (judge unsure) as Oscar (race): Possibly a Titus Software game with a DOS release, but I cannot confirm it.
+- OutNumbered! (×1): **to the Inbox** (judge unsure) as OutNumbered! (heisenbug): I do not recognise this title well enough to confirm a DOS release.
+- OverKill (×1): **to the Inbox** (judge unsure) as OverKill (race): There may be a DOS-era OverKill, but I cannot tell which one this refers to.
+- Overdrive (×1): **to the Inbox** (judge unsure) as Overdrive (heisenbug): Several games share this title and I cannot confirm a DOS release.
+- Overlord (×1): **to the Inbox** (judge unsure) as Overlord (heisenbug): Several games share this title and I cannot confirm a DOS release.
+- Oxyd (×1): **to the Inbox** as Oxyd (race): Dongleware's puzzle game Oxyd was released for MS-DOS in 1993.
+- P 47: The Phantom Fighter (×1): **to the Inbox** (judge unsure) as P 47: The Phantom Fighter (race): Jaleco's shooter is known, but I cannot confirm a DOS release.
+- P.T.O. II (×1): **to the Inbox** as P.T.O. II (race): Koei's Pacific Theater of Operations II was released for MS-DOS.
+- PC Fútbol 5 (×1): **to the Inbox** as PC Fútbol 5 (race): Dinamic's PC Fútbol series, including version 5, was released for MS-DOS.
+- PGA Tour Golf (×1): **to the Inbox** as PGA Tour Golf (npe): Electronic Arts released PGA Tour Golf for MS-DOS.
+- PGA Tour Golf 486 (×1): **to the Inbox** as PGA Tour Golf 486 (race): Electronic Arts' PGA Tour Golf 486 was a DOS release.
+- PHM Pegasus (×1): **to the Inbox** (judge unsure) as PHM Pegasus (heisenbug): I do not recognise this title well enough to confirm a DOS release.
+- PT 109 (×1): **to the Inbox** (judge unsure) as PT 109 (heisenbug): I cannot identify this title or confirm a DOS release.
+- Pac In Time (×1): **to the Inbox** (judge unsure) as Pac In Time (heisenbug): A Pac-Man-style game of this name may exist, but I cannot confirm a DOS release.
+- Pacific Islands (×1): **to the Inbox** (judge unsure) as Pacific Islands (heisenbug): I cannot identify this title or confirm a DOS release.
+- Pacific Strike (×1): **to the Inbox** as Pacific Strike (race): Origin Systems' flight sim Pacific Strike was released for MS-DOS.
+- Paladin (×1): **to the Inbox** (judge unsure) as Paladin (heisenbug): Several games share this title and I cannot confirm a DOS release.
+- Paladin II (×1): **to the Inbox** (judge unsure) as Paladin II (heisenbug): I cannot identify this sequel or confirm a DOS release.
+- Panza Kick Boxing (×1): **to the Inbox** (judge unsure) as Panza Kick Boxing (race): A DOS kickboxing game of this name may exist, but I cannot confirm it.
+- Panzer Battles (×1): **to the Inbox** (judge unsure) as Panzer Battles (race): A wargame of this name may exist, but I cannot confirm a DOS release.
+- Panzer General (×1): **to the Inbox** as Panzer General (race): SSI released Panzer General for MS-DOS in 1994.
+- Paragliding Simulation (×1): **to the Inbox** (judge unsure) as Paragliding Simulation (heisenbug): I cannot identify this title or confirm a DOS release.
+- Paranoia (×1): **to the Inbox** (judge unsure) as Paranoia (heisenbug): Several games share this title and I cannot confirm a DOS release.
+- Patriot (×1): **to the Inbox** (judge unsure) as Patriot (heisenbug): Several games share this title and I cannot confirm a DOS release.
+- Patton Strikes Back (×1): **to the Inbox** as Patton Strikes Back (race): Mindscape and SSI released Patton Strikes Back for MS-DOS.
+- Patton Versus Rommel (×1): **to the Inbox** (judge unsure) as Patton Versus Rommel (race): I can't confirm a DOS release under this exact title.
+- Paul Whitehead Teaches Chess (×1): **to the Inbox** (judge unsure) as Paul Whitehead Teaches Chess (race): I believe this is a DOS-era chess tutor but can't confirm the platform.
+- Pepper's Adventures in Time (×1): **to the Inbox** (judge unsure) as Pepper's Adventures in Time (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- Perestroika (×1): **to the Inbox** (judge unsure) as Perestroika (heisenbug): I can't confirm which platforms this title was released on.
+- Perfect Assassin (×1): **to the Inbox** (judge unsure) as Perfect Assassin (heisenbug): I don't recognise this title well enough to judge.
+- Perry Mason: The Case of the Mandarin Murder (×1): **to the Inbox** (judge unsure) as Perry Mason: The Case of the Mandarin Murder (heisenbug): I believe this adventure game existed on PC but can't confirm a DOS release.
+- Pete Sampras Tennis '97 (×1): **to the Inbox** (judge unsure) as Pete Sampras Tennis '97 (race): I recall a Windows release but can't confirm a DOS version.
+- Phantasie III (×1): **to the Inbox** as Phantasie III (race): SSI's fantasy RPG Phantasie III: The Wrath of Nikademus was released for MS-DOS.
+- Pharaoh's Revenge (×1): **to the Inbox** (judge unsure) as Pharaoh's Revenge (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- Pick 'n Pile (×1): **to the Inbox** (judge unsure) as Pick 'n Pile (heisenbug): I can't confirm a DOS release for this puzzle game.
+- Pickle Wars (×1): **to the Inbox** (judge unsure) as Pickle Wars (heisenbug): I can't confirm a DOS release for this title.
+- Pinball Illusions (×1): **to the Inbox** as Pinball Illusions (race): Digital Illusions' pinball game Pinball Illusions was released for MS-DOS as well as Amiga and Windows.
+- Pirates of the Barbary Coast (×1): **to the Inbox** as Pirates of the Barbary Coast (leak): MicroProse's 1987 pirate game was released for MS-DOS.
+- Pirates! Gold (×1): **to the Inbox** as Pirates! Gold (leak): MicroProse's 1993 remake Pirates! Gold was released for MS-DOS.
+- Pizza Tycoon (×1): **to the Inbox** (judge unsure) as Pizza Tycoon (race): I believe this 1994 management game had a DOS release but can't confirm it.
+- Plan 9 from Outer Space (×1): **to the Inbox** (judge unsure) as Plan 9 from Outer Space (heisenbug): I can't confirm a DOS release for this title.
+- Planet of Lust (×1): **to the Inbox** (judge unsure) as Planet of Lust (heisenbug): I don't recognise this title well enough to judge.
+- Planet's Edge (×1): **to the Inbox** (judge unsure) as Planet's Edge (race): I can't confirm whether this SSI game had a DOS release.
+- PlayMaker Football (×1): **to the Inbox** as PlayMaker Football (race): Sierra's American football game PlayMaker Football was released for MS-DOS.
+- Polanie (×1): **to the Inbox** (judge unsure) as Polanie (heisenbug): I don't recognise this title well enough to judge.
+- Pole Position (×1): **to the Inbox** as Pole Position (npe): The Namco/Atari racing arcade game Pole Position had a DOS port.
+- Pole Position II (×1): **to the Inbox** (judge unsure) as Pole Position II (race): I can't confirm a DOS release for the sequel.
+- Police Quest: SWAT 2 (×1): **to the Inbox** as Police Quest: SWAT 2 (race): Sierra's tactical police game Police Quest: SWAT 2 was released for MS-DOS.
+- Power Drift (×1): **to the Inbox** (judge unsure) as Power Drift (race): I can't confirm a DOS port of this Sega racer.
+- Power Drive (×1): **to the Inbox** as Power Drive (race): Rage Software's 1992 racing game Power Drive was released for MS-DOS.
+- Powerdrome (×1): **to the Inbox** (judge unsure) as Powerdrome (heisenbug): Unsure whether this 1987 racing game had a DOS release.
+- Powermonger (×1): **to the Inbox** as Powermonger (leak): Bullfrog's 1990 strategy game was released for MS-DOS.
+- Predator 2 (×1): **to the Inbox** (judge unsure) as Predator 2 (race): Ocean's 1991 licensed game may have had a DOS release, but I cannot confirm it.
+- Premier Manager (×1): **to the Inbox** as Premier Manager (leak): Gremlin's football management game had an MS-DOS release.
+- Premier Manager 2 (×1): **to the Inbox** as Premier Manager 2 (race): The Gremlin sequel was released for MS-DOS as well as Amiga and Atari ST.
+- Premier Manager 3 (×1): **to the Inbox** (judge unsure) as Premier Manager 3 (heisenbug): Unsure whether this entry had a DOS release.
+- President Elect: 1988 Edition (×1): **to the Inbox** (judge unsure) as President Elect: 1988 Edition (heisenbug): I do not recognise this title well enough to judge its platforms.
+- Presumed Guilty! (×1): **to the Inbox** (judge unsure) as Presumed Guilty! (heisenbug): I do not recognise this title well enough to judge its platforms.
+- Primal Rage (×1): **to the Inbox** (judge unsure) as Primal Rage (race): Its PC release may have been Windows-only, but I am not certain of a DOS version.
+- Prince of Persia 2: The Shadow and the Flame (×1): **to the Inbox** as Prince of Persia 2: The Shadow and the Flame (npe): Broderbund's 1993 sequel was released for MS-DOS.
+- Princess Maker 2 (×1): **to the Inbox** (judge unsure) as Princess Maker 2 (race): The PC release may have been DOS or Windows, and I cannot confirm which.
+- Prisoner 2 (×1): **to the Inbox** (judge unsure) as Prisoner 2 (heisenbug): I am unsure whether this 1990 game had a DOS release.
+- Pro Manager (×1): **to the Inbox** (judge unsure) as Pro Manager (heisenbug): I do not recognise this title well enough to judge its platforms.
+- Pro Pinball: The Web (×1): not an answer: This Empire pinball game was a Windows release, not MS-DOS.
+- Pro Tennis Tour 2 (×1): **to the Inbox** (judge unsure) as Pro Tennis Tour 2 (heisenbug): I am unsure whether this Ubisoft tennis game had a DOS release.
+- Profezia (×1): **to the Inbox** (judge unsure) as Profezia (heisenbug): I do not recognise this title well enough to judge its platforms.
+- Project Space Station (×1): **to the Inbox** (judge unsure) as Project Space Station (heisenbug): I do not recognise this title well enough to judge its platforms.
+- Project X (×1): **to the Inbox** (judge unsure) as Project X (race): Team17's shoot-'em-up is known for Amiga and console releases, and I cannot confirm a DOS version.
+- Prokletí Eridenu (×1): **to the Inbox** (judge unsure) as Prokletí Eridenu (heisenbug): I do not recognise this Czech title well enough to judge its platforms.
+- Promille (×1): **to the Inbox** (judge unsure) as Promille (heisenbug): I do not recognise this title well enough to judge its platforms.
+- Prophecy of the Shadow (×1): **to the Inbox** (judge unsure) as Prophecy of the Shadow (heisenbug): I do not recognise this title well enough to judge its platforms.
+- Prophecy: The Fall of Trinadon (×1): **to the Inbox** (judge unsure) as Prophecy: The Fall of Trinadon (heisenbug): I do not recognise this title well enough to judge its platforms.
+- Protostar: War on the Frontier (×1): **to the Inbox** (judge unsure) as Protostar: War on the Frontier (heisenbug): I do not recognise this title well enough to judge its platforms.
+- Psychic Detective (×1): **to the Inbox** (judge unsure) as Psychic Detective (race): I am unsure which platforms this adventure game was released for.
+- Psycho Pinball (×1): **to the Inbox** (judge unsure) as Psycho Pinball (race): I am unsure whether this pinball game had a DOS release or was Windows-only.
+- Pure Stat Baseball (×1): **to the Inbox** (judge unsure) as Pure Stat Baseball (heisenbug): I can't confirm whether this sports sim had a DOS release.
+- Purple Saturn Day (×1): **to the Inbox** (judge unsure) as Purple Saturn Day (heisenbug): I can't confirm its platform history well enough to judge a DOS release.
+- Pursue the Pennant (×1): **to the Inbox** (judge unsure) as Pursue the Pennant (heisenbug): I can't confirm whether this baseball game had a DOS release.
+- Push Over (×1): **to the Inbox** (judge unsure) as Push Over (heisenbug): I can't confirm whether this puzzle game had a DOS release.
+- Putt Putt Goes to the Moon (×1): **to the Inbox** as Putt-Putt Goes to the Moon (race): Humongous Entertainment's 1993 adventure was released for DOS as well as Mac and Windows.
+- Putt Putt Joins the Parade (×1): **to the Inbox** as Putt-Putt Joins the Parade (race): Humongous Entertainment's 1993 adventure was released for DOS as well as Mac.
+- Putt Putt and Pep's Balloon o Rama (×1): **to the Inbox** (judge unsure) as Putt-Putt and Pep's Balloon-O-Rama (heisenbug): I believe this 1996 title was Windows and Mac only, but I'm not certain there was no DOS release.
+- Putty Squad (×1): not an answer: It was released for Amiga, Mega Drive and SNES, with no DOS version that I know of.
+- Puzzle Bobble 2 (×1): **to the Inbox** (judge unsure) as Puzzle Bobble 2 (heisenbug): I can't confirm whether this sequel had a DOS release.
+- Qix (×1): **to the Inbox** (judge unsure) as Qix (race): Taito's arcade game had many home ports, but I can't confirm a DOS release.
+- Quadrax (×1): **to the Inbox** (judge unsure) as Quadrax (heisenbug): I can't confirm whether this puzzle game had a DOS release.
+- Quadrel (×1): **to the Inbox** (judge unsure) as Quadrel (heisenbug): I can't confirm whether this game had a DOS release.
+- Quarky & Quaysoo's Turbo Science (×1): **to the Inbox** (judge unsure) as Quarky & Quaysoo's Turbo Science (heisenbug): I can't confirm whether this edutainment title had a DOS release.
+- Quarterback Attack with Mike Ditka (×1): **to the Inbox** (judge unsure) as Quarterback Attack with Mike Ditka (heisenbug): I can't confirm whether this football game had a DOS release.
+- Queen: The Eye (×1): **to the Inbox** (judge unsure) as Queen: The Eye (heisenbug): I can't confirm whether this game had a DOS release.
+- Questprobe featuring Spider Man (×1): **to the Inbox** as Questprobe featuring Spider-Man (race): Scott Adams' Adventure International text adventure was released for the IBM PC.
+- Questprobe featuring The Hulk (×1): **to the Inbox** as Questprobe featuring The Hulk (race): Scott Adams' Adventure International text adventure was released for the IBM PC.
+- Questprobe featuring the Human Torch and the Thing (×1): **to the Inbox** as Questprobe featuring the Human Torch and the Thing (race): Scott Adams' Adventure International text adventure was released for the IBM PC.
+- Questron II (×1): **to the Inbox** as Questron II (race): SSI's 1986 CRPG was released for the IBM PC as well as other platforms.
+- Quiver (×1): **to the Inbox** (judge unsure) as Quiver (heisenbug): I can't confirm whether this game had a DOS release.
+- R.B.I. Baseball 2 (×1): not an answer: It was an NES and Game Boy title, with no DOS release that I know of.
+- Race Drivin (×1): **to the Inbox** (judge unsure) as Race Drivin' (race): Atari Games' arcade racer may have had a PC port, but I can't confirm a DOS release.
+- Rack 'Em (×1): **to the Inbox** (judge unsure) as Rack 'Em (heisenbug): I can't confirm whether this pool game had a DOS release.
+- Radio Baseball (×1): **to the Inbox** (judge unsure) as Radio Baseball (heisenbug): I can't confirm whether this baseball game had a DOS release.
+- Ragnarok (×1): **to the Inbox** (judge unsure) as Ragnarok (heisenbug): The name is too generic for me to match to a known DOS release.
+- Raiden (×1): **to the Inbox** as Raiden (npe): Fabtek's arcade shoot-'em-up Raiden had an MS-DOS release in the early 1990s.
+- Railroad Tycoon Deluxe (×1): **to the Inbox** as Railroad Tycoon Deluxe (npe): MicroProse's 1994 DOS release of Railroad Tycoon, as the Deluxe edition.
+- Rally Championships (×1): **to the Inbox** (judge unsure) as Rally Championships (race): Not confidently identified as a DOS-released game.
+- Ralph Bosson's High Seas (×1): **to the Inbox** (judge unsure) as Ralph Bosson's High Seas (heisenbug): Not recognised; cannot confirm it exists or had a DOS release.
+- Rama (×1): **to the Inbox** (judge unsure) as Rama (race): Not confidently identified as a DOS-released game based on Clarke's Rama.
+- Rambo III (×1): **to the Inbox** (judge unsure) as Rambo III (race): Taito's Rambo III is known for 8-bit and 16-bit ports; a DOS release is unconfirmed.
+- Ramonovo Kouzlo (×1): **to the Inbox** (judge unsure) as Ramonovo Kouzlo (heisenbug): Not recognised; cannot confirm it exists or had a DOS release.
+- Re Loaded (×1): **to the Inbox** (judge unsure) as Re-Loaded (race): Not confidently identified; DOS release unconfirmed.
+- Reach for the Skies (×1): **to the Inbox** (judge unsure) as Reach for the Skies (race): Not confidently identified as a DOS-released wargame.
+- Reach for the Stars (×1): **to the Inbox** as Reach for the Stars (race): Strategic Studies Group's 4X space strategy game had a DOS release.
+- Reader Rabbit 2 (×1): **to the Inbox** as Reader Rabbit 2 (race): The Learning Company's educational title, released for MS-DOS.
+- Reader Rabbit 3 (×1): **to the Inbox** as Reader Rabbit 3 (race): The Learning Company's educational title, released for MS-DOS.
+- Reader Rabbit's Ready for Letters (×1): **to the Inbox** as Reader Rabbit's Ready for Letters (race): The Learning Company's educational title, released for MS-DOS.
+- Realms (×1): **to the Inbox** (judge unsure) as Realms (race): Several games share this name; a DOS release for one of them is unconfirmed.
+- Rebel Charge at Chickamauga (×1): **to the Inbox** as Rebel Charge at Chickamauga (race): SSI's Civil War wargame was released for MS-DOS.
+- Red Lightning (×1): **to the Inbox** (judge unsure) as Red Lightning (heisenbug): Not recognised; cannot confirm a DOS release.
+- Red Moon (×1): **to the Inbox** (judge unsure) as Red Moon (race): Not confidently identified; DOS release unconfirmed.
+- Red Storm Rising (×1): **to the Inbox** as Red Storm Rising (npe): MicroProse's submarine simulation, based on Tom Clancy's novel, was released for MS-DOS.
+- Rendezvous with Rama (×1): **to the Inbox** as Rendezvous with Rama (race): Telarium's adventure based on Clarke's novel had an MS-DOS release.
+- Renegade (×1): **to the Inbox** (judge unsure) as Renegade (race): Several games share this name, including Ocean's 1988 title; a DOS release is unconfirmed.
+- Renegade II: Return to Jacob's Star (×1): **to the Inbox** (judge unsure) as Renegade II: Return to Jacob's Star (heisenbug): Not confidently identified; DOS release unconfirmed.
+- Renegade Legion: Interceptor (×1): **to the Inbox** as Renegade Legion: Interceptor (race): SSI's 1989 space combat game was released for MS-DOS.
+- Renegade: The Battle for Jacob's Star (×1): **to the Inbox** (judge unsure) as Renegade: The Battle for Jacob's Star (heisenbug): Not confidently identified; DOS release unconfirmed.
+- Rescue: The Embassy Mission (×1): **to the Inbox** (judge unsure) as Rescue: The Embassy Mission (heisenbug): Not recognised; cannot confirm a DOS release.
+- Resolution 101 (×1): **to the Inbox** (judge unsure) as Resolution 101 (race): Not confidently identified; DOS release unconfirmed.
+- Retribution (×1): **to the Inbox** (judge unsure) as Retribution (leak): I can't confirm whether this title had an MS-DOS release.
+- Retro City Rampage (×1): not an answer: Released for modern consoles and Windows/Mac/Linux, not MS-DOS.
+- Return of the Phantom (×1): **to the Inbox** (judge unsure) as Return of the Phantom (race): I can't confirm whether this adventure game had an MS-DOS release.
+- Reunion (×1): **to the Inbox** (judge unsure) as Reunion (leak): I can't confirm whether this title had an MS-DOS release.
+- Revenge of the Mutant Camels (×1): **to the Inbox** (judge unsure) as Revenge of the Mutant Camels (race): I can't confirm whether this Llamasoft title had an MS-DOS release.
+- Revolt of Don's Knights (×1): **to the Inbox** (judge unsure) as Revolt of Don's Knights (heisenbug): I don't recognise this title well enough to judge its platforms.
+- Revolution '76 (×1): **to the Inbox** (judge unsure) as Revolution '76 (heisenbug): I don't recognise this title well enough to judge its platforms.
+- Revolution X (×1): not an answer: The Aerosmith CD-ROM game was released for Windows and Mac, not MS-DOS.
+- Richard Scarry's Busytown (×1): **to the Inbox** (judge unsure) as Richard Scarry's Busytown (race): I can't confirm whether the CD-ROM edition had an MS-DOS release.
+- Rings of Medusa (×1): **to the Inbox** (judge unsure) as Rings of Medusa (race): I can't confirm whether this title had an MS-DOS release.
+- Ringworld: Revenge of the Patriarch (×1): **to the Inbox** as Ringworld: Revenge of the Patriarch (race): Cyberdreams' 1992 adventure game was released for MS-DOS.
+- Ripley's Believe It or Not!: The Riddle of Master Lu (×1): **to the Inbox** (judge unsure) as Ripley's Believe It or Not!: The Riddle of Master Lu (heisenbug): I can't confirm which platforms this Sierra title shipped on.
+- Ripper (×1): **to the Inbox** (judge unsure) as Ripper (heisenbug): Several titles share this name, and I can't tell which one is meant or its platforms.
+- Rise 2: Resurrection (×1): not an answer: A 2008 Windows game, not an MS-DOS release.
+- Rise of the Dragon (×1): **to the Inbox** as Rise of the Dragon (race): Dynamix's 1990 Sierra adventure was released for MS-DOS.
+- Risk (×1): **to the Inbox** as Risk (npe): The board game was adapted as a computer game with an MS-DOS release.
+- Risky Woods (×1): **to the Inbox** as Risky Woods (race): Probe's 1991 platformer was released for MS-DOS.
+- Road Runner (×1): **to the Inbox** (judge unsure) as Road Runner (npe): I can't confirm whether this title had an MS-DOS release.
+- Roadwar 2000 (×1): **to the Inbox** as Roadwar 2000 (race): SSI's post-apocalyptic strategy game was released for MS-DOS.
+- Roadwar Europa (×1): **to the Inbox** as Roadwar Europa (race): SSI's sequel to Roadwar 2000 was released for MS-DOS.
+- Robbo (×1): **to the Inbox** (judge unsure) as Robbo (race): I can't confirm whether this Polish title had an MS-DOS release.
+- Robot Rascals (×1): **to the Inbox** (judge unsure) as Robot Rascals (heisenbug): I don't recognise this title well enough to judge its platforms.
+- Robotfindskitten (×1): **to the Inbox** (judge unsure) as Robotfindskitten (race): This ASCII game began on Unix, and I can't confirm an MS-DOS release.
+- Rock 'n' Roll (×1): **to the Inbox** (judge unsure) as Rock 'n' Roll (heisenbug): I can't tell which title is meant or whether it had an MS-DOS release.
+- Rock'n Wrestle (×1): **to the Inbox** (judge unsure) as Rock'n Wrestle (heisenbug): I can't confirm whether this wrestling game had an MS-DOS release.
+- Rockford (×1): **to the Inbox** (judge unsure) as Rockford (race): Boulder Dash spin-off, but I can't confirm an MS-DOS release.
+- Rocks'n'Diamonds (×1): **to the Inbox** (judge unsure) as Rocks'n'Diamonds (race): Open-source Boulder Dash clone; I can't confirm a DOS release.
+- Roketz (×1): **to the Inbox** (judge unsure) as Roketz (heisenbug): Unfamiliar title; can't confirm a DOS release.
+- Roller Coaster Rumbler (×1): **to the Inbox** (judge unsure) as Roller Coaster Rumbler (heisenbug): Unfamiliar title; can't confirm a DOS release.
+- Rollerblade Racer (×1): **to the Inbox** (judge unsure) as Rollerblade Racer (heisenbug): Unfamiliar title; can't confirm a DOS release.
+- Rollin (×1): **to the Inbox** (judge unsure) as Rollin (heisenbug): Unfamiliar title; can't confirm a DOS release.
+- Romance of the Three Kingdoms (×1): **to the Inbox** as Romance of the Three Kingdoms (npe): Koei strategy game with a well-documented MS-DOS release.
+- Romance of the Three Kingdoms II (×1): **to the Inbox** as Romance of the Three Kingdoms II (leak): Koei sequel with an MS-DOS release.
+- Romance of the Three Kingdoms III: Dragon of Destiny (×1): **to the Inbox** as Romance of the Three Kingdoms III: Dragon of Destiny (race): Koei entry with an MS-DOS release.
+- Rome: Pathway to Power (×1): **to the Inbox** (judge unsure) as Rome: Pathway to Power (race): I believe it was Windows-only, but I'm not certain.
+- Rommel: Battles for North Africa (×1): **to the Inbox** (judge unsure) as Rommel: Battles for North Africa (race): Wargame title; can't confirm a DOS release.
+- Rorke's Drift (×1): **to the Inbox** (judge unsure) as Rorke's Drift (heisenbug): Unfamiliar title; can't confirm a DOS release.
+- Rugby World Cup '95 (×1): **to the Inbox** (judge unsure) as Rugby World Cup '95 (race): Sports title; can't confirm a DOS release.
+- Rules of Engagement (×1): **to the Inbox** (judge unsure) as Rules of Engagement (race): Wargame title; can't confirm a DOS release.
+- Run for the Money (×1): **to the Inbox** (judge unsure) as Run for the Money (heisenbug): Unfamiliar title; can't confirm a DOS release.
+- Rush'n Attack (×1): **to the Inbox** (judge unsure) as Rush'n Attack (race): Konami arcade title; can't confirm a DOS release.
+- Rusty (×1): **to the Inbox** (judge unsure) as Rusty (heisenbug): Unfamiliar title; can't confirm a DOS release.
+- Rytíři Grálu (×1): **to the Inbox** (judge unsure) as Rytíři Grálu (heisenbug): Czech title I can't place; can't confirm a DOS release.
+- S.C (×1): **to the Inbox** (judge unsure) as S.C (heisenbug): Too ambiguous to identify as a game.
+- S.D.I. (×1): **to the Inbox** as S.D.I. (race): Cinemaware title with an MS-DOS release.
+- S.T.U.N. Runner (×1): **to the Inbox** (judge unsure) as S.T.U.N. Runner (race): Atari arcade title; I'm unsure whether a DOS release exists.
+- SEAL Team (×1): **to the Inbox** as SEAL Team (race): Military action game with an MS-DOS release.
+- SODA Off Road Racing (×1): **to the Inbox** (judge unsure) as SODA Off-Road Racing (race): Racing title; can't confirm a DOS release.
+- SWIV 3D (×1): **to the Inbox** (judge unsure) as SWIV 3D (race): Shoot-'em-up sequel; can't confirm a DOS release.
+- Saboteur II: Avenging Angel (×1): **to the Inbox** (judge unsure) as Saboteur II: Avenging Angel (race): Known as an 8-bit title; can't confirm a DOS release.
+- Sabre Team (×1): **to the Inbox** (judge unsure) as Sabre Team (heisenbug): Not confident whether this title had a DOS release.
+- Sands of Fire (×1): **to the Inbox** (judge unsure) as Sands of Fire (heisenbug): Not confident this title exists or had a DOS release.
+- Sandstorm (×1): **to the Inbox** (judge unsure) as Sandstorm (heisenbug): Too generic a name to confirm a DOS release.
+- Sandwarriors (×1): **to the Inbox** (judge unsure) as Sandwarriors (heisenbug): Not confident of its platforms.
+- Sango Fighter (×1): **to the Inbox** (judge unsure) as Sango Fighter (heisenbug): Not confident of its platforms.
+- Sangokushi V (×1): **to the Inbox** as Sangokushi V (race): Koei's Romance of the Three Kingdoms V (Sangokushi V) was released for MS-DOS and DOS/V PCs.
+- Santa Fe Mysteries: Sacred Ground (×1): **to the Inbox** (judge unsure) as Santa Fe Mysteries: Sacred Ground (heisenbug): Not sure whether this sequel had a DOS release.
+- Santa Fe Mysteries: The Elk Moon Murder (×1): **to the Inbox** as Santa Fe Mysteries: The Elk Moon Murder (race): Micro Forte's adventure game was released for MS-DOS.
+- Santa Paravia en Fiumaccio (×1): **to the Inbox** (judge unsure) as Santa Paravia en Fiumaccio (heisenbug): Not confident of its platforms.
+- Sapiens (×1): **to the Inbox** (judge unsure) as Sapiens (heisenbug): Too generic a name to place confidently.
+- Sargon 4 (×1): **to the Inbox** (judge unsure) as Sargon 4 (heisenbug): Not sure whether this Sargon release had a DOS version.
+- Sargon III (×1): **to the Inbox** as Sargon III (race): Hayes and Spracklen's chess program Sargon III was released for MS-DOS.
+- Sargon V: World Class Chess (×1): **to the Inbox** (judge unsure) as Sargon V: World Class Chess (heisenbug): Not sure whether this release was DOS or Windows.
+- Savage (×1): **to the Inbox** (judge unsure) as Savage (heisenbug): Too generic a name to confirm a DOS release.
+- Savage Warriors (×1): **to the Inbox** (judge unsure) as Savage Warriors (heisenbug): Not confident of its platforms.
+- Scapeghost (×1): **to the Inbox** (judge unsure) as Scapeghost (heisenbug): Not sure of its platforms.
+- Scavengers of the Mutant World (×1): **to the Inbox** (judge unsure) as Scavengers of the Mutant World (heisenbug): Not confident of its platforms.
+- Scorched Planet (×1): **to the Inbox** (judge unsure) as Scorched Planet (heisenbug): Not confident this title had a DOS release.
+- Scorcher (×1): **to the Inbox** (judge unsure) as Scorcher (heisenbug): Too generic a name to place confidently.
+- ScubaVenture: The Search for Pirate's Treasure (×1): **to the Inbox** (judge unsure) as ScubaVenture: The Search for Pirate's Treasure (heisenbug): Not confident of its platforms.
+- Sea Dragon (×1): **to the Inbox** (judge unsure) as Sea Dragon (heisenbug): Not confident of its platforms.
+- Sea Legends (×1): **to the Inbox** (judge unsure) as Sea Legends (heisenbug): Not confident of its platforms.
+- Sea Rogue (×1): **to the Inbox** (judge unsure) as Sea Rogue (heisenbug): Not confident of its platforms.
+- Search for the Titanic (×1): **to the Inbox** (judge unsure) as Search for the Titanic (heisenbug): Not confident of its platforms.
+- Season of the Sakura (×1): **to the Inbox** (judge unsure) as Season of the Sakura (heisenbug): Not confident of its platforms.
+- Second Front: Germany Turns East (×1): **to the Inbox** (judge unsure) as Second Front: Germany Turns East (race): Possibly a DOS-era wargame, but I can't confirm a DOS release.
+- Secret Weapons of the Luftwaffe (×1): **to the Inbox** as Secret Weapons of the Luftwaffe (race): LucasArts flight sim released for MS-DOS in 1991.
+- Seek and Destroy (×1): **to the Inbox** (judge unsure) as Seek and Destroy (heisenbug): I don't recognise a DOS release under this name.
+- Sensible Golf (×1): **to the Inbox** (judge unsure) as Sensible Golf (race): Known from Amiga and Atari ST; I can't confirm a DOS release.
+- Sentient (×1): **to the Inbox** (judge unsure) as Sentient (heisenbug): I don't recognise a DOS release under this name.
+- Sentinel Worlds I: Future Magic (×1): **to the Inbox** as Sentinel Worlds I: Future Magic (heisenbug): Electronic Arts sci-fi RPG released for MS-DOS in 1989.
+- Sex Olympics (×1): **to the Inbox** (judge unsure) as Sex Olympics (heisenbug): I can't confirm a DOS release for this adult title.
+- Sex Vixens from Space (×1): **to the Inbox** (judge unsure) as Sex Vixens from Space (heisenbug): I can't confirm a DOS release for this adult title.
+- Seymour Goes to Hollywood (×1): **to the Inbox** (judge unsure) as Seymour Goes to Hollywood (race): I can't confirm a DOS release for this title.
+- Shade (×1): **to the Inbox** (judge unsure) as Shade (heisenbug): Too generic a name to match a DOS release with confidence.
+- Shadow Knights (×1): **to the Inbox** (judge unsure) as Shadow Knights (heisenbug): I can't confirm a DOS release under this name.
+- Shadow Sorcerer (×1): **to the Inbox** (judge unsure) as Shadow Sorcerer (heisenbug): I can't confirm a DOS release under this name.
+- Shadowlands (×1): **to the Inbox** (judge unsure) as Shadowlands (race): I can't confirm a DOS release under this name.
+- Shadows of Cairn (×1): **to the Inbox** (judge unsure) as Shadows of Cairn (heisenbug): I don't recognise this title.
+- Shadows of Mordor (×1): not an answer: Modern multiplatform title with no MS-DOS release.
+- Shanghai II: Dragon's Eye (×1): **to the Inbox** as Shanghai II: Dragon's Eye (race): Activision tile-matching game released for MS-DOS in 1991.
+- Shannara (×1): **to the Inbox** (judge unsure) as Shannara (race): I can't confirm a DOS release for this title.
+- Shard of Spring (×1): **to the Inbox** (judge unsure) as Shard of Spring (heisenbug): I don't recognise this title.
+- Shariki (×1): **to the Inbox** as Shariki (race): Russian tile-matching puzzle game released for MS-DOS in the early 1990s.
+- Shellshock (×1): **to the Inbox** (judge unsure) as Shellshock (race): I can't confirm a DOS release under this name.
+- Sherlock Holmes: Consulting Detective (×1): **to the Inbox** as Sherlock Holmes: Consulting Detective (leak): Icom Simulations detective game released for MS-DOS in 1991.
+- Sherlock Holmes: Consulting Detective Vol. II (×1): **to the Inbox** as Sherlock Holmes: Consulting Detective Vol. II (leak): Icom Simulations sequel released for MS-DOS in 1992.
+- Sherlock Holmes: Consulting Detective Vol. III (×1): **to the Inbox** as Sherlock Holmes: Consulting Detective Vol. III (leak): Icom Simulations third volume released for MS-DOS in 1993.
+- Shiloh: Grant's Trial in the West (×1): **to the Inbox** (judge unsure) as Shiloh: Grant's Trial in the West (race): I'm unsure of its platform history.
+- Shkarchi tank (×1): **to the Inbox** (judge unsure) as Shkarchi tank (heisenbug): I don't recognise this title.
+- Shuttle (×1): **to the Inbox** (judge unsure) as Shuttle (heisenbug): Several space shuttle sims exist, but I cannot confirm a DOS release under this exact name.
+- Sid & Al's Incredible Toons (×1): **to the Inbox** as Sid & Al's Incredible Toons (race): A 1992 Dynamix platformer released on MS-DOS as well as Amiga.
+- Siege (×1): **to the Inbox** (judge unsure) as Siege (heisenbug): Several games share this name and I cannot confirm which, if any, had a DOS release.
+- Sierra's 3 D Helicopter Simulator (×1): **to the Inbox** as Sierra's 3-D Helicopter Simulator (race): Sierra's 1987 helicopter simulator was released for MS-DOS.
+- Sign of the Sun (×1): **to the Inbox** (judge unsure) as Sign of the Sun (heisenbug): I do not recognise this title and cannot confirm a DOS release.
+- Silent Hunter (×1): **to the Inbox** (judge unsure) as Silent Hunter (heisenbug): The 1996 SSI submarine sim is usually cited as Windows-only, but I am not certain there was no DOS release.
+- Silicon Dreams (×1): **to the Inbox** as Silicon Dreams (race): The Rainbird/Telarium sci-fi adventure was released on MS-DOS in 1988.
+- Silverball (×1): **to the Inbox** (judge unsure) as Silverball (heisenbug): I cannot place this pinball title or confirm a DOS release.
+- Silverload (×1): **to the Inbox** (judge unsure) as Silverload (heisenbug): I do not recognise this title and cannot confirm a DOS release.
+- SimAnt (×1): **to the Inbox** as SimAnt (npe): Maxis's 1991 ant colony simulation was released for MS-DOS.
+- SimEarth (×1): **to the Inbox** as SimEarth (npe): Maxis's 1990 planet simulation was released for MS-DOS.
+- SimFarm (×1): **to the Inbox** as SimFarm (race): Maxis's 1992 farming simulation was released for MS-DOS.
+- SimIsle: Missions in the Rainforest (×1): **to the Inbox** as SimIsle: Missions in the Rainforest (race): Maxis's 1994 island simulation was released for MS-DOS.
+- SimLife (×1): **to the Inbox** as SimLife (race): Maxis's 1992 life simulation was released for MS-DOS.
+- Simulman (×1): **to the Inbox** (judge unsure) as Simulman (heisenbug): I do not recognise this title and cannot confirm a DOS release.
+- Sinbad and the Throne of the Falcon (×1): **to the Inbox** as Sinbad and the Throne of the Falcon (race): The 1987 Cinemaware title was released on MS-DOS alongside Amiga and Atari ST.
+- Sink or Swim (×1): **to the Inbox** (judge unsure) as Sink or Swim (heisenbug): I cannot place this title or confirm a DOS release.
+- Sito Pons 500cc Grand Prix (×1): **to the Inbox** as Sito Pons 500cc Grand Prix (race): Dinamic's motorcycle racing game was released for MS-DOS.
+- Skaut Kwatermaster (×1): **to the Inbox** (judge unsure) as Skaut Kwatermaster (heisenbug): I do not recognise this title and cannot confirm a DOS release.
+- Ski or Die (×1): **to the Inbox** as Ski or Die (race): Electronic Arts's 1991 action sports game was released for MS-DOS.
+- Skull & Crossbones (×1): **to the Inbox** (judge unsure) as Skull & Crossbones (heisenbug): I am unsure whether this pirate title had a DOS release.
+- Sky Runner (×1): **to the Inbox** (judge unsure) as Sky Runner (heisenbug): I do not recognise this title and cannot confirm a DOS release.
+- SkyChase (×1): **to the Inbox** (judge unsure) as SkyChase (heisenbug): I cannot place this title or confirm a DOS release.
+- Skyfox II: The Cygnus Conflict (×1): **to the Inbox** as Skyfox II: The Cygnus Conflict (race): Dynamix's 1988 flight sim was released for MS-DOS.
+- Slater & Charlie Go Camping (×1): **to the Inbox** (judge unsure) as Slater & Charlie Go Camping (heisenbug): I am unsure whether this educational title had a DOS release.
+- Sleeping Gods Lie (×1): not an answer: A later Windows and multiplatform title, not a DOS-era release.
+- Sleepwalker (×1): **to the Inbox** (judge unsure) as Sleepwalker (race): Ocean-published action game; unsure whether it received a DOS release.
+- Sleuth (×1): **to the Inbox** (judge unsure) as Sleuth (heisenbug): Unrecognised title; cannot confirm a DOS release.
+- Slordax: The Unknown Enemy (×1): **to the Inbox** (judge unsure) as Slordax: The Unknown Enemy (heisenbug): Unrecognised title; cannot confirm a DOS release.
+- Snood (×1): **to the Inbox** (judge unsure) as Snood (race): Puzzle game whose early versions may have shipped for DOS; unsure.
+- Snooper Troops (×1): **to the Inbox** as Snooper Troops (race): Sierra/Spinnaker educational adventure series released for MS-DOS.
+- Soccer Kid (×1): **to the Inbox** (judge unsure) as Soccer Kid (heisenbug): Platformer whose DOS release status I cannot confirm.
+- Solar Winds (×1): **to the Inbox** (judge unsure) as Solar Winds (heisenbug): Unrecognised title; cannot confirm a DOS release.
+- Soldier Boyz (×1): **to the Inbox** (judge unsure) as Soldier Boyz (heisenbug): Unrecognised title; cannot confirm a DOS release.
+- Solid Ice (×1): **to the Inbox** (judge unsure) as Solid Ice (heisenbug): Unrecognised title; cannot confirm a DOS release.
+- Solidarność (×1): **to the Inbox** (judge unsure) as Solidarność (heisenbug): Unrecognised title; cannot confirm whether it is a game or a DOS release.
+- Solitaire Royale (×1): **to the Inbox** (judge unsure) as Solitaire Royale (heisenbug): Card game likely released for Windows; unsure about any DOS version.
+- Solitaire's Journey (×1): not an answer: A later Windows-era solitaire game, not a DOS release.
+- Sons of Liberty (×1): **to the Inbox** (judge unsure) as Sons of Liberty (heisenbug): Unrecognised title; cannot confirm a DOS release.
+- Sorcerer Lord (×1): **to the Inbox** (judge unsure) as Sorcerer Lord (heisenbug): Unrecognised title; cannot confirm a DOS release.
+- Sorcerian (×1): **to the Inbox** (judge unsure) as Sorcerian (race): Falcom RPG known mainly on PC-98; unsure about a DOS release.
+- Sołtys (×1): **to the Inbox** (judge unsure) as Sołtys (heisenbug): Unrecognised Polish title; cannot confirm a DOS release.
+- Space Dude (×1): **to the Inbox** (judge unsure) as Space Dude (heisenbug): Unrecognised title; cannot confirm a DOS release.
+- Space Jam (×1): **to the Inbox** (judge unsure) as Space Jam (race): Tie-in game likely released for Windows; unsure about DOS.
+- Space Pirates (×1): **to the Inbox** (judge unsure) as Space Pirates (heisenbug): Unrecognised title; cannot confirm a DOS release.
+- Space: 1889 (×1): not an answer: A tabletop roleplaying game, not a video game.
+- SpaceKids (×1): **to the Inbox** (judge unsure) as SpaceKids (heisenbug): Unrecognised title; cannot confirm a DOS release.
+- Spaceward Ho! (×1): **to the Inbox** as Spaceward Ho! (heisenbug): Space strategy game originally released for MS-DOS.
+- Special Forces (×1): **to the Inbox** as Special Forces (race): MicroProse military action game with an MS-DOS release.
+- Spectre (×1): **to the Inbox** (judge unsure) as Spectre (race): Several games share this name; unsure which, if any, had a DOS release.
+- Speed Haste (×1): **to the Inbox** (judge unsure) as Speed Haste (heisenbug): I don't recognise this title well enough to confirm a MS-DOS release.
+- Speed Racer in The Challenge of Racer X (×1): **to the Inbox** (judge unsure) as Speed Racer in The Challenge of Racer X (race): I can't confirm whether this licensed title had a MS-DOS release.
+- Speedball (×1): **to the Inbox** as Speedball (npe): The Bitmap Brothers' Speedball series had MS-DOS releases.
+- Spellbound! (×1): **to the Inbox** (judge unsure) as Spellbound! (heisenbug): I don't recognise this title well enough to confirm a MS-DOS release.
+- Spellcraft: Aspects of Valor (×1): **to the Inbox** (judge unsure) as Spellcraft: Aspects of Valor (heisenbug): I believe this was a Windows release, but I'm not certain there was no MS-DOS version.
+- Spirit of Adventure (×1): **to the Inbox** (judge unsure) as Spirit of Adventure (heisenbug): I don't recognise this title well enough to confirm a MS-DOS release.
+- Spore (×1): not an answer: Spore (2008) was released for Windows and Mac, not MS-DOS.
+- Spot: The Video Game (×1): **to the Inbox** (judge unsure) as Spot: The Video Game (heisenbug): I can't confirm whether this title had a MS-DOS release.
+- Spy Snatcher (×1): **to the Inbox** (judge unsure) as Spy Snatcher (heisenbug): I can't confirm a MS-DOS release for this title.
+- Spy vs. Spy III: Arctic Antics (×1): **to the Inbox** as Spy vs. Spy III: Arctic Antics (race): Spy vs. Spy III: Arctic Antics (1991) by First Star had a MS-DOS release.
+- Squire: The Financial Planning Simulation (×1): **to the Inbox** (judge unsure) as Squire: The Financial Planning Simulation (heisenbug): I don't recognise this title well enough to confirm a MS-DOS release.
+- Star Command (×1): **to the Inbox** (judge unsure) as Star Command (heisenbug): I can't confirm which Star Command, if any, had a MS-DOS release.
+- Star Command: Revolution (×1): not an answer: Star Command: Revolution is a modern game released for Windows, Mac and Linux, not MS-DOS.
+- Star Crusader (×1): **to the Inbox** (judge unsure) as Star Crusader (heisenbug): I can't confirm a MS-DOS release for this title.
+- Star Dust (×1): **to the Inbox** (judge unsure) as Star Dust (heisenbug): I can't confirm a MS-DOS release for this title.
+- Star Fighter (×1): **to the Inbox** (judge unsure) as Star Fighter (heisenbug): I can't confirm which Star Fighter, if any, had a MS-DOS release.
+- Star Fleet (×1): **to the Inbox** as Star Fleet (race): Star Fleet is the Interplay series, whose entries had MS-DOS releases.
+- Star Fleet I: The War Begins (×1): **to the Inbox** as Star Fleet I: The War Begins (race): Interplay's Star Fleet I: The War Begins (1992) was released for MS-DOS.
+- Star Fleet II: Krellan Commander (×1): **to the Inbox** as Star Fleet II: Krellan Commander (race): Interplay's Star Fleet II: Krellan Commander had a MS-DOS release.
+- Star General (×1): **to the Inbox** as Star General (race): SSI's Star General (1993) was a MS-DOS wargame.
+- Star Goose (×1): **to the Inbox** (judge unsure) as Star Goose (heisenbug): I can't confirm whether this title had a MS-DOS release.
+- Star Legions (×1): **to the Inbox** (judge unsure) as Star Legions (heisenbug): I can't confirm whether this title had a MS-DOS release.
+- Star Quest 1 in the 27th century (×1): **to the Inbox** (judge unsure) as Star Quest 1 in the 27th century (heisenbug): I don't recognise this title well enough to confirm a MS-DOS release.
+- Star Rangers (×1): **to the Inbox** (judge unsure) as Star Rangers (heisenbug): I can't confirm whether this title had a MS-DOS release.
+- Star Rank Boxing II (×1): **to the Inbox** as Star Rank Boxing II (race): Star Rank Boxing II had a MS-DOS release from Mindscape/Gremlin.
+- Star Reach (×1): **to the Inbox** (judge unsure) as Star Reach (heisenbug): Unsure whether this named game had an MS-DOS release.
+- Star Saga (×1): **to the Inbox** (judge unsure) as Star Saga (race): Ambiguous bare title in a series that may include DOS releases.
+- Star Saga One: Beyond the Boundary (×1): **to the Inbox** (judge unsure) as Star Saga One: Beyond the Boundary (heisenbug): Unsure whether this entry had an MS-DOS release.
+- Star Saga: Two   The Clathran Menace (×1): **to the Inbox** (judge unsure) as Star Saga: Two - The Clathran Menace (heisenbug): Unsure whether this entry had an MS-DOS release.
+- Star Trek Pinball (×1): **to the Inbox** (judge unsure) as Star Trek Pinball (race): Unsure whether the release was MS-DOS or another platform.
+- Star Trek V: The Final Frontier (×1): **to the Inbox** as Star Trek V: The Final Frontier (leak): Interplay's game based on the film had an MS-DOS release.
+- Star Trek: Deep Space Nine: Harbinger (×1): not an answer: Released for Windows, not MS-DOS.
+- Star Trek: First Contact (×1): **to the Inbox** (judge unsure) as Star Trek: First Contact (heisenbug): Unsure whether this title had an MS-DOS release.
+- Star Trek: The Kobayashi Alternative (×1): **to the Inbox** (judge unsure) as Star Trek: The Kobayashi Alternative (race): Unsure whether this Interplay title had an MS-DOS release.
+- Star Trek: The Next Generation – A Final Unity (×1): **to the Inbox** as Star Trek: The Next Generation – A Final Unity (race): Interplay's adventure game had an MS-DOS release.
+- Star Trek: The Promethean Prophecy (×1): **to the Inbox** (judge unsure) as Star Trek: The Promethean Prophecy (heisenbug): Unsure whether this title had an MS-DOS release.
+- Star Trek: The Rebel Universe (×1): **to the Inbox** (judge unsure) as Star Trek: The Rebel Universe (heisenbug): Unsure whether this title had an MS-DOS release.
+- Star Wars (×1): **to the Inbox** as Star Wars (npe): The 1987 arcade-style Star Wars game by Domark had an MS-DOS release.
+- Star Wars Chess (×1): **to the Inbox** (judge unsure) as Star Wars Chess (race): Unsure whether this chess game had an MS-DOS release.
+- Stardust (×1): already added to the Inbox earlier in this run: Several games share this title and I cannot confirm a DOS release.
+- Starglider 2 (×1): **to the Inbox** as Starglider 2 (race): Argonaut's space shooter had an MS-DOS release.
+- Starlord (×1): **to the Inbox** (judge unsure) as Starlord (race): Unsure which Starlord game, if any, had an MS-DOS release.
+- Starquake (×1): **to the Inbox** (judge unsure) as Starquake (race): Unsure whether the Bubble Bus game had an MS-DOS release.
+- Steel Panthers III: Brigade Command 1939–1999 (×1): not an answer: Released for Windows, not MS-DOS.
+- Steel Thunder (×1): **to the Inbox** (judge unsure) as Steel Thunder (heisenbug): Unsure whether this title had an MS-DOS release.
+- Steg (×1): **to the Inbox** (judge unsure) as Steg (heisenbug): Unfamiliar name; cannot confirm any MS-DOS game by this title.
+- Stellar Crusade (×1): **to the Inbox** (judge unsure) as Stellar Crusade (race): Unsure whether this SSI title had an MS-DOS release.
+- Storm Across Europe (×1): **to the Inbox** as Storm Across Europe (race): SSI's wargame had an MS-DOS release.
+- Storm Master (×1): **to the Inbox** (judge unsure) as Storm Master (heisenbug): Unsure whether this title had an MS-DOS release.
+- Stormlord (×1): **to the Inbox** (judge unsure) as Stormlord (race): Unsure whether the Hewson game had an MS-DOS release.
+- Stormovik: SU 25 Soviet Attack Fighter (×1): **to the Inbox** (judge unsure) as Stormovik: SU-25 Soviet Attack Fighter (race): Likely a DOS flight sim, but I cannot confirm its platforms.
+- Stratego (×1): **to the Inbox** as Stratego (npe): The board game was adapted as a DOS computer game.
+- Street Fighter (×1): **to the Inbox** (judge unsure) as Street Fighter (off-by-one): Unsure whether the original or a sequel had a DOS release.
+- Street Racer (×1): **to the Inbox** (judge unsure) as Street Racer (race): Unsure which platforms this 1990s racer shipped on.
+- Street Rod (×1): **to the Inbox** as Street Rod (race): A DOS racing game from the early 1990s.
+- Street Rod 2 (×1): **to the Inbox** as Street Rod 2 (race): The sequel to Street Rod, also a DOS racer.
+- Street Sports Baseball (×1): **to the Inbox** (judge unsure) as Street Sports Baseball (race): Part of the Epyx Street Sports series, but I cannot confirm a DOS release.
+- Street Sports Soccer (×1): **to the Inbox** (judge unsure) as Street Sports Soccer (race): Part of the Epyx Street Sports series, but I cannot confirm a DOS release.
+- Strike Fleet (×1): **to the Inbox** as Strike Fleet (race): A 1989 Lucasfilm naval game released for DOS.
+- Strike Force Harrier (×1): **to the Inbox** (judge unsure) as Strike Force Harrier (race): Unsure whether this flight sim had a DOS release.
+- Striker (×1): **to the Inbox** (judge unsure) as Striker (race): Too generic to place without knowing which soccer game is meant.
+- Striker '96 (×1): **to the Inbox** (judge unsure) as Striker '96 (race): Unsure whether this soccer game had a DOS release.
+- Stronghold (×1): **to the Inbox** (judge unsure) as Stronghold (race): Several games share this name and I cannot tell which, if any, ran on DOS.
+- Stunt Driver (×1): **to the Inbox** (judge unsure) as Stunt Driver (race): Unsure whether this game had a DOS release.
+- Stunt Island (×1): **to the Inbox** as Stunt Island (race): A Disney Software flight-sim game released for DOS.
+- Stíny noci (×1): **to the Inbox** (judge unsure) as Stíny noci (race): Czech title I do not recognise, so its platforms are unknown.
+- Su 27 Flanker (×1): **to the Inbox** as Su-27 Flanker (race): SSI's 1995 flight sim was released for DOS.
+- Sub Battle Simulator (×1): **to the Inbox** (judge unsure) as Sub Battle Simulator (race): Unsure whether this submarine game had a DOS release.
+- Subtrade (×1): **to the Inbox** (judge unsure) as Subtrade (race): Unfamiliar title, so its platforms are unknown.
+- Supaplex (×1): **to the Inbox** as Supaplex (race): A 1991 puzzle game with a DOS release.
+- Super Cars II (×1): **to the Inbox** as Super Cars II (race): Gremlin's racing sequel had a DOS release.
+- Super Cauldron (×1): **to the Inbox** (judge unsure) as Super Cauldron (race): Unfamiliar title, so its platforms are unknown.
+- Super Contra (×1): not an answer: Konami's Contra sequel appeared on NES and arcade, not DOS.
+- Super Fighter (×1): **to the Inbox** (judge unsure) as Super Fighter (race): Too generic to place without knowing which game is meant.
+- Super Huey UH IX (×1): **to the Inbox** as Super Huey UH-IX (race): A Cinematronics helicopter sim released for DOS.
+- Super Star Wars (×1): not an answer: Known as a SNES, Genesis and Game Boy game, with no MS-DOS release.
+- Super Stardust (×1): **to the Inbox** (judge unsure) as Super Stardust (heisenbug): I can't confirm a DOS release for this title.
+- Super Street Fighter II (×1): not an answer: Released for arcade, SNES, Genesis and 3DO, not MS-DOS.
+- Super Street Fighter II Turbo (×1): not an answer: Released for arcade, SNES, Genesis and 3DO, not MS-DOS.
+- Super Tetris (×1): not an answer: Known as an NES, SNES and Game Boy title, with no MS-DOS release.
+- SuperKarts (×1): **to the Inbox** (judge unsure) as SuperKarts (heisenbug): I can't confirm a DOS release for this title.
+- Superbike Challenge (×1): **to the Inbox** (judge unsure) as Superbike Challenge (heisenbug): I can't confirm a DOS release for this title.
+- Superhero League of Hoboken (×1): **to the Inbox** as Superhero League of Hoboken (race): A 1990s computer game I believe was released for MS-DOS.
+- Superman: The Man of Steel (×1): **to the Inbox** (judge unsure) as Superman: The Man of Steel (heisenbug): I can't confirm whether this title had a DOS release.
+- Superstar Ice Hockey (×1): **to the Inbox** as Superstar Ice Hockey (race): A Mindscape sports game released for MS-DOS alongside Amiga and Atari ST.
+- Supremacy: Your Will Be Done (×1): **to the Inbox** (judge unsure) as Supremacy: Your Will Be Done (heisenbug): I can't confirm a DOS release for this title.
+- Suzuki's RM 250 Motocross (×1): **to the Inbox** (judge unsure) as Suzuki's RM 250 Motocross (heisenbug): I can't confirm a DOS release for this title.
+- Swigridova kletba (×1): **to the Inbox** (judge unsure) as Swigridova kletba (heisenbug): I can't confirm a DOS release for this title.
+- Swing (×1): **to the Inbox** (judge unsure) as Swing (heisenbug): Too generic to match to a known DOS game with confidence.
+- Sword of Aragon (×1): **to the Inbox** as Sword of Aragon (race): A Koei strategy RPG released for MS-DOS and PC-98.
+- Sword of Honour (×1): **to the Inbox** (judge unsure) as Sword of Honour (heisenbug): I can't confirm a DOS release for this title.
+- Syndicate: American Revolt (×1): **to the Inbox** as Syndicate: American Revolt (race): Bullfrog's mission pack for Syndicate, released for MS-DOS.
+- Synnergist (×1): **to the Inbox** (judge unsure) as Synnergist (heisenbug): I can't confirm a DOS release for this title.
+- T MEK (×1): **to the Inbox** (judge unsure) as T MEK (heisenbug): I can't confirm a DOS release for this title.
+- TFX (×1): **to the Inbox** as TFX (race): Digital Image Design's flight simulator, released for MS-DOS in 1993.
+- TRACON (×1): **to the Inbox** (judge unsure) as TRACON (heisenbug): I can't confirm a DOS release for this title.
+- TRAZ (×1): **to the Inbox** (judge unsure) as TRAZ (heisenbug): I can't confirm a DOS release for this title.
+- TV Sports: Basketball (×1): **to the Inbox** as TV Sports: Basketball (race): Cinemaware's sports title with MS-DOS releases in the TV Sports series.
+- TV Sports: Football (×1): **to the Inbox** as TV Sports: Football (race): Cinemaware's sports title with MS-DOS releases in the TV Sports series.
+- Tactical Manager (×1): **to the Inbox** (judge unsure) as Tactical Manager (heisenbug): I can't confirm a DOS release for this title.
+- Tajemnica Statuetki (×1): **to the Inbox** (judge unsure) as Tajemnica Statuetki (heisenbug): Possibly an obscure Polish adventure title, but I cannot confirm a DOS release.
+- Tajemství Oslího ostrova (×1): **to the Inbox** (judge unsure) as Tajemství Oslího ostrova (heisenbug): Possibly a Czech adventure title, but I cannot confirm a DOS release.
+- Tangled Tales: The Misadventures of a Wizard's Apprentice (×1): **to the Inbox** (judge unsure) as Tangled Tales: The Misadventures of a Wizard's Apprentice (heisenbug): I do not recognise this title well enough to confirm a DOS release.
+- Tank Commander (×1): **to the Inbox** (judge unsure) as Tank Commander (race): A tank game of this name may exist, but I cannot confirm a DOS release.
+- Targhan (×1): **to the Inbox** as Targhan (race): Silmarils' 1987 action-adventure, which was ported to PC DOS.
+- Task Force 1942 (×1): **to the Inbox** as Task Force 1942 (race): SSI's WWII naval wargame, released for MS-DOS.
+- Tau Ceti (×1): **to the Inbox** (judge unsure) as Tau Ceti (race): CRL's 1985 space game is well known, but I am not sure it had a DOS release.
+- Team Suzuki (×1): **to the Inbox** (judge unsure) as Team Suzuki (heisenbug): A motorbike game of this name may exist, but I cannot confirm a DOS release.
+- Team Yankee (×1): **to the Inbox** as Team Yankee (leak): Empire's Cold War tank simulation, released for MS-DOS.
+- Teenage Mutant Ninja Turtles: Manhattan Missions (×1): **to the Inbox** (judge unsure) as Teenage Mutant Ninja Turtles: Manhattan Missions (race): I believe it was released on other platforms, but I cannot confirm a DOS release.
+- Tegel's Mercenaries (×1): **to the Inbox** (judge unsure) as Tegel's Mercenaries (heisenbug): I do not recognise this title well enough to confirm a DOS release.
+- Tempest 2000 (×1): not an answer: Released for the Atari Jaguar and not for MS-DOS.
+- Tennis Cup (×1): **to the Inbox** (judge unsure) as Tennis Cup (heisenbug): A tennis game of this name may exist, but I cannot confirm a DOS release.
+- Terminator 2 (×1): **to the Inbox** as Terminator 2: Judgment Day (npe): The 1991 tie-in game, which had a PC DOS release.
+- TerraFire (×1): **to the Inbox** (judge unsure) as TerraFire (heisenbug): I do not recognise this title well enough to confirm a DOS release.
+- Thayer's Quest (×1): **to the Inbox** (judge unsure) as Thayer's Quest (heisenbug): I cannot confirm whether this title had a DOS release.
+- The 11th Hour (×1): **to the Inbox** as The 11th Hour (leak): Trilobyte's 1995 puzzle adventure, released for MS-DOS and Windows.
+- The Adventures of Maddog Williams in the Dungeons of Duridian (×1): **to the Inbox** (judge unsure) as The Adventures of Maddog Williams in the Dungeons of Duridian (heisenbug): I cannot confirm a DOS release for this title.
+- The Adventures of Robin Hood (×1): **to the Inbox** (judge unsure) as The Adventures of Robin Hood (race): A Robin Hood game of this name may exist, but I cannot confirm a DOS release.
+- The Aethra Chronicles (×1): **to the Inbox** (judge unsure) as The Aethra Chronicles (heisenbug): I do not recognise this title well enough to confirm a DOS release.
+- The Amazing Spider Man (×1): **to the Inbox** (judge unsure) as The Amazing Spider-Man (race): A Spider-Man game of this name may have had a DOS release, but I cannot confirm it.
+- The Amazing Spider Man and Captain America in Dr. Doom's Revenge! (×1): not an answer: Released for consoles and not for MS-DOS.
+- The Amazon Trail (×1): **to the Inbox** as The Amazon Trail (race): MECC's 1993 educational game, released for MS-DOS.
+- The Ancient Art of War in the Skies (×1): **to the Inbox** (judge unsure) as The Ancient Art of War in the Skies (race): Broderbund's 1984 game, but I cannot confirm a DOS release.
+- The Atlas (×1): **to the Inbox** (judge unsure) as The Atlas (heisenbug): I do not recognise this title well enough to confirm a DOS release.
+- The Backyard (×1): **to the Inbox** (judge unsure) as The Backyard (heisenbug): I don't recognise a DOS game by this name.
+- The Bard's Tale Construction Set (×1): **to the Inbox** as The Bard's Tale Construction Set (leak): Electronic Arts released it for MS-DOS in 1991 alongside the other platforms.
+- The Beverly Hillbillies (×1): **to the Inbox** (judge unsure) as The Beverly Hillbillies (heisenbug): I don't recognise a DOS game by this name.
+- The Big Red Adventure (×1): **to the Inbox** as The Big Red Adventure (race): Dynabyte's adventure game had a DOS CD-ROM release in 1994.
+- The Blues Brothers: Jukebox Adventure (×1): **to the Inbox** as The Blues Brothers: Jukebox Adventure (race): Titus's adventure game was released for PC, including MS-DOS.
+- The Brainies (×1): **to the Inbox** (judge unsure) as The Brainies (heisenbug): I'm not sure whether this had a DOS release.
+- The Bugs Bunny Cartoon Workshop (×1): **to the Inbox** (judge unsure) as The Bugs Bunny Cartoon Workshop (heisenbug): I don't recognise a DOS game by this name.
+- The Cardinal of the Kremlin (×1): **to the Inbox** as The Cardinal of the Kremlin (leak): Capstone's Tom Clancy tie-in was released for MS-DOS.
+- The Case of the Cautious Condor (×1): **to the Inbox** (judge unsure) as The Case of the Cautious Condor (heisenbug): I don't recognise a DOS game by this name.
+- The Chaos Engine (×1): **to the Inbox** (judge unsure) as The Chaos Engine (race): I'm not sure whether the Bitmap Brothers game had an MS-DOS release.
+- The City of Lost Children (×1): **to the Inbox** (judge unsure) as The City of Lost Children (heisenbug): I'm not sure whether this film tie-in had a DOS release.
+- The Civil War (×1): **to the Inbox** (judge unsure) as The Civil War (heisenbug): I'm not sure whether this game had a DOS release.
+- The Colonel's Bequest (×1): **to the Inbox** as The Colonel's Bequest (leak): Sierra's 1989 adventure game was released for MS-DOS.
+- The Colony (×1): **to the Inbox** (judge unsure) as The Colony (heisenbug): I'm not sure whether this game had a DOS release.
+- The Computer Edition of Risk: The World Conquest Game (×1): **to the Inbox** (judge unsure) as The Computer Edition of Risk: The World Conquest Game (heisenbug): I'm not sure this exact title exists as a DOS game.
+- The Computer Edition of Scrabble (×1): **to the Inbox** (judge unsure) as The Computer Edition of Scrabble (heisenbug): I'm not sure this exact title exists as a DOS game.
+- The Cottage (×1): **to the Inbox** (judge unsure) as The Cottage (heisenbug): I don't recognise a DOS game by this name.
+- The Cycles: International Grand Prix Racing (×1): **to the Inbox** as The Cycles: International Grand Prix Racing (leak): Accolade's motorcycle racer was released for MS-DOS in 1990.
+- The Daedalus Encounter (×1): **to the Inbox** as The Daedalus Encounter (race): Mindscape's space adventure had a DOS release alongside its other platforms.
+- The Dagger of Amon Ra (×1): **to the Inbox** as The Dagger of Amon Ra (race): Sierra's adventure game (Laura Bow series) was released for MS-DOS.
+- The Dam Busters (×1): **to the Inbox** (judge unsure) as The Dam Busters (race): I'm not sure whether Accolade's game had a DOS release.
+- The Dame Was Loaded (×1): **to the Inbox** (judge unsure) as The Dame Was Loaded (heisenbug): I don't recognise a DOS game by this name.
+- The Dark Half (×1): **to the Inbox** (judge unsure) as The Dark Half (heisenbug): I don't recognise a DOS game by this name.
+- The Dark Heart of Uukrul (×1): **to the Inbox** (judge unsure) as The Dark Heart of Uukrul (heisenbug): I'm not sure whether this game had a DOS release.
+- The Dig (×1): **to the Inbox** as The Dig (npe): LucasArts released this adventure game for MS-DOS in 1995.
+- The Discoverers (×1): **to the Inbox** (judge unsure) as The Discoverers (heisenbug): I can't confirm a DOS release for this title.
+- The Eye of Typhoon (×1): **to the Inbox** (judge unsure) as The Eye of Typhoon (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- The Faery Tale Adventure (×1): **to the Inbox** as The Faery Tale Adventure (race): Released by MicroIllusions for MS-DOS in 1987 alongside its Amiga version.
+- The Final Battle (×1): **to the Inbox** (judge unsure) as The Final Battle (heisenbug): The title is too generic for me to identify a specific DOS release.
+- The Fleet Street Phantom (×1): **to the Inbox** (judge unsure) as The Fleet Street Phantom (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- The Fool's Errand (×1): **to the Inbox** as The Fool's Errand (race): Cyan's 1987 puzzle game was released for MS-DOS as well as the Macintosh.
+- The Ford Simulator (×1): **to the Inbox** (judge unsure) as The Ford Simulator (heisenbug): I can't identify a specific DOS release for this title.
+- The Forgotten Realms Archives (×1): **to the Inbox** as The Forgotten Realms Archives (race): SSI's collection of Forgotten Realms CRPGs was released for DOS.
+- The Fortress of Dr. Radiaki (×1): **to the Inbox** (judge unsure) as The Fortress of Dr. Radiaki (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- The Games '92: España (×1): **to the Inbox** as The Games '92: España (race): Epyx's Olympic sports game was released for MS-DOS in 1992 as part of The Games series.
+- The Games: Winter Challenge (×1): **to the Inbox** as The Games: Winter Challenge (race): Accolade's 1990 winter sports game was released for MS-DOS.
+- The Gene Machine (×1): **to the Inbox** (judge unsure) as The Gene Machine (heisenbug): I can't identify a specific DOS release for this title.
+- The Global Dilemma: Guns or Butter (×1): **to the Inbox** (judge unsure) as The Global Dilemma: Guns or Butter (heisenbug): I can't confirm whether this educational simulation had a DOS release.
+- The Godfather (×1): **to the Inbox** (judge unsure) as The Godfather (npe): Several versions exist across platforms and I can't confirm which, if any, shipped for DOS.
+- The Gold Sheet: Pro Football Analyst (×1): **to the Inbox** (judge unsure) as The Gold Sheet: Pro Football Analyst (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- The Gold of the Aztecs (×1): **to the Inbox** as The Gold of the Aztecs (race): Interstel's 1989 adventure game was released for MS-DOS.
+- The Grandest Fleet (×1): **to the Inbox** (judge unsure) as The Grandest Fleet (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- The Great Escape (×1): **to the Inbox** (judge unsure) as The Great Escape (npe): Ocean's game is well known, but I can't confirm that it had a DOS release.
+- The Horde (×1): **to the Inbox** (judge unsure) as The Horde (heisenbug): I can't identify a specific DOS release for this title.
+- The Hound of Shadow (×1): **to the Inbox** (judge unsure) as The Hound of Shadow (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- The Humans (×1): **to the Inbox** as The Humans (race): Imagine/Mirrorsoft's 1992 puzzle game was released for MS-DOS.
+- The Incredible Machine 2 (×1): **to the Inbox** as The Incredible Machine 2 (npe): Sierra's 1993 sequel was released for MS-DOS.
+- The Keys to Maramon (×1): **to the Inbox** (judge unsure) as The Keys to Maramon (heisenbug): I can't confirm a DOS release for this title.
+- The King of Chicago (×1): **to the Inbox** as The King of Chicago (race): Cinemaware's 1987 gangster game was released for MS-DOS alongside the Amiga.
+- The Kristal (×1): **to the Inbox** (judge unsure) as The Kristal (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- The Labyrinth of Time (×1): **to the Inbox** (judge unsure) as The Labyrinth of Time (heisenbug): I don't recognise a DOS release of this title, so a reviewer should check.
+- The Laffer Utilities (×1): not an answer: This is a utility suite, not a video game.
+- The Last Bounty Hunter (×1): **to the Inbox** (judge unsure) as The Last Bounty Hunter (heisenbug): I don't recognise this title or its platforms, so a reviewer should check.
+- The Last Eichhof (×1): **to the Inbox** (judge unsure) as The Last Eichhof (heisenbug): I don't recognise this title and it may be a joke or page text, so a reviewer should check.
+- The Last Ninja (×1): **to the Inbox** as The Last Ninja (npe): The Commodore 64 original was ported to MS-DOS, and later entries in the series also appeared on PC.
+- The Lawnmower Man (×1): **to the Inbox** as The Lawnmower Man (leak): The 1993 Virgin/Vision game was released for PC DOS.
+- The Legacy: Realm of Terror (×1): **to the Inbox** as The Legacy: Realm of Terror (race): This 1989 Mindcraft RPG was released for MS-DOS.
+- The Legend of Kyrandia: Malcolm's Revenge (×1): **to the Inbox** as The Legend of Kyrandia: Malcolm's Revenge (leak): Westwood's 1993 adventure was released for MS-DOS.
+- The Legend of Sword and Fairy (×1): not an answer: This is a Windows-only game, so it does not qualify.
+- The Lion King (×1): **to the Inbox** as The Lion King (npe): Virgin's 1994 Disney game had an MS-DOS release.
+- The Lost Crown of Queen Anne (×1): not an answer: This Magnetic Scrolls title was released for Windows and Mac, not DOS.
+- The Lost Treasures of Infocom (×1): **to the Inbox** as The Lost Treasures of Infocom (race): This Activision compilation of Infocom text adventures was released for MS-DOS.
+- The Lost Vikings 2 (×1): not an answer: This Blizzard sequel was released for Windows and Mac, not DOS.
+- The Magic Candle II: The Four and Forty (×1): **to the Inbox** as The Magic Candle II: The Four and Forty (race): Mindcraft's RPG was released for MS-DOS.
+- The Magic Candle III (×1): **to the Inbox** as The Magic Candle III (race): Mindcraft's RPG was released for MS-DOS.
+- The Magnetic Scrolls Collection (×1): **to the Inbox** (judge unsure) as The Magnetic Scrolls Collection (heisenbug): I am unsure whether this compilation had a DOS release, so a reviewer should check.
+- The Manhole (×1): not an answer: Cyan's 1985 game was released for the Macintosh and I know of no DOS release.
+- The Orion Conspiracy (×1): **to the Inbox** (judge unsure) as The Orion Conspiracy (heisenbug): I am unsure whether this title had a DOS release, so a reviewer should check.
+- The Palace of Deceit (×1): **to the Inbox** (judge unsure) as The Palace of Deceit (heisenbug): I don't recognise this title or its platforms, so a reviewer should check.
+- The Perfect General (×1): **to the Inbox** as The Perfect General (leak): SSI's 1988 wargame was released for MS-DOS.
+- The Playroom (×1): not an answer: Broderbund's 1995 title was released for Mac and Windows, not DOS.
+- The Prophecy (×1): **to the Inbox** (judge unsure) as The Prophecy (heisenbug): I don't recognise this title or its platforms, so a reviewer should check.
+- The Punisher (×1): **to the Inbox** (judge unsure) as The Punisher (race): Several Punisher games exist and I am unsure whether any had a DOS release, so a reviewer should check.
+- The Pure Wargame (×1): not an answer: This is a Windows-era game and not a DOS release.
+- The Quest (×1): **to the Inbox** (judge unsure) as The Quest (heisenbug): The name is too generic to identify a specific DOS game, so a reviewer should check.
+- The Quivering (×1): **to the Inbox** (judge unsure) as The Quivering (race): I can't place this title or confirm any MS-DOS release.
+- The Railroad Works (×1): **to the Inbox** (judge unsure) as The Railroad Works (race): I can't place this title or confirm any MS-DOS release.
+- The Raven Project (×1): **to the Inbox** (judge unsure) as The Raven Project (race): I can't confirm whether this title had an MS-DOS release.
+- The Red Crystal: The Seven Secrets of Life (×1): **to the Inbox** (judge unsure) as The Red Crystal: The Seven Secrets of Life (heisenbug): I can't confirm this title or any MS-DOS release.
+- The Return of Medusa (×1): **to the Inbox** (judge unsure) as The Return of Medusa (race): I can't confirm this title or any MS-DOS release.
+- The Sacred Armour of Antiriad (×1): **to the Inbox** as The Sacred Armour of Antiriad (race): Psygnosis's 1989 action game was released for MS-DOS alongside its Amiga and Atari ST versions.
+- The Scoop (×1): **to the Inbox** (judge unsure) as The Scoop (heisenbug): I can't place this title or confirm any MS-DOS release.
+- The Secret Island of Dr. Quandary (×1): **to the Inbox** (judge unsure) as The Secret Island of Dr. Quandary (race): I believe it is a Dr. Quandary title but can't confirm an MS-DOS release.
+- The Sentinel (×1): **to the Inbox** (judge unsure) as The Sentinel (npe): Firebird's 1986 puzzle game is real, but I can't confirm an MS-DOS release.
+- The Seven Spirits of Ra (×1): **to the Inbox** (judge unsure) as The Seven Spirits of Ra (heisenbug): I can't place this title or confirm any MS-DOS release.
+- The Shadow of Yserbius (×1): **to the Inbox** as The Shadow of Yserbius (leak): This 1992 fantasy RPG, a sequel to Yserbius, was released for MS-DOS.
+- The Simpsons (×1): **to the Inbox** (judge unsure) as The Simpsons (npe): The name is ambiguous across several Simpsons games, so I can't tell which, if any, had an MS-DOS release.
+- The Simpsons: Bart's House of Weirdness (×1): **to the Inbox** (judge unsure) as The Simpsons: Bart's House of Weirdness (race): I can't confirm this title or any MS-DOS release.
+- The Spy Who Loved Me (×1): **to the Inbox** (judge unsure) as The Spy Who Loved Me (npe): Domark's 1987 game is real, but I can't confirm an MS-DOS release.
+- The Spy's Adventures in Europe (×1): **to the Inbox** (judge unsure) as The Spy's Adventures in Europe (race): I can't place this title or confirm any MS-DOS release.
+- The Spy's Adventures in North America (×1): **to the Inbox** (judge unsure) as The Spy's Adventures in North America (race): I can't place this title or confirm any MS-DOS release.
+- The Stalingrad Campaign (×1): **to the Inbox** (judge unsure) as The Stalingrad Campaign (race): I can't confirm this title or any MS-DOS release.
+- The Summoning (×1): **to the Inbox** (judge unsure) as The Summoning (race): I can't confirm this title or any MS-DOS release.
+- The Terminator (×1): **to the Inbox** as The Terminator (npe): The Terminator game was released for MS-DOS.
+- The Third Courier (×1): **to the Inbox** (judge unsure) as The Third Courier (race): I believe this is an Accolade title but can't confirm an MS-DOS release.
+- The Three Musketeers (×1): **to the Inbox** (judge unsure) as The Three Musketeers (npe): Several games share this name, and I can't confirm which had an MS-DOS release.
+- The Three Stooges (×1): **to the Inbox** (judge unsure) as The Three Stooges (race): I can't confirm this title or any MS-DOS release.
+- The Town with No Name (×1): **to the Inbox** (judge unsure) as The Town with No Name (heisenbug): I can't place this title or confirm any MS-DOS release.
+- The Train: Escape to Normandy (×1): **to the Inbox** as The Train: Escape to Normandy (race): Accolade's 1987 wartime game was released for MS-DOS.
+- The Treehouse (×1): **to the Inbox** (judge unsure) as The Treehouse (heisenbug): I can't place this title or confirm any MS-DOS release.
+- The Universal Military Simulator (×1): **to the Inbox** (judge unsure) as The Universal Military Simulator (heisenbug): Likely a 1980s wargame from the UMS series, but I can't confirm it had a DOS release.
+- The Untouchables (×1): **to the Inbox** (judge unsure) as The Untouchables (race): Ocean's 1987 Untouchables game may have had a DOS release, but I can't confirm it.
+- The War College: Universal Military Simulator 3 (×1): **to the Inbox** (judge unsure) as The War College: Universal Military Simulator 3 (heisenbug): A UMS series entry that may have been released for DOS, but I can't confirm it.
+- The Warp Factor (×1): **to the Inbox** (judge unsure) as The Warp Factor (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- The Wizard of Oz (×1): **to the Inbox** (judge unsure) as The Wizard of Oz (race): Several Wizard of Oz games exist, and I can't tell whether one had a DOS release.
+- Their Finest Hour (×1): **to the Inbox** as Their Finest Hour: The Battle of Britain (race): Lucasfilm's 1989 Battle of Britain wargame was released for MS-DOS.
+- Theme Park Mystery (×1): **to the Inbox** (judge unsure) as Theme Park Mystery (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- Three Sisters' Story (×1): **to the Inbox** (judge unsure) as Three Sisters' Story (heisenbug): A Japanese-origin title whose DOS status I can't confirm.
+- Thud Ridge: American Aces In 'Nam (×1): **to the Inbox** (judge unsure) as Thud Ridge: American Aces in 'Nam (heisenbug): A Vietnam flight sim that may have had a DOS release, but I can't confirm it.
+- Thunderchopper (×1): **to the Inbox** (judge unsure) as Thunderchopper (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- Thunderhawk (×1): **to the Inbox** as Thunderhawk (race): Core Design's 1990 helicopter shooter Thunderhawk was released for MS-DOS.
+- Thunderstrike (×1): **to the Inbox** (judge unsure) as Thunderstrike (heisenbug): I can't confirm whether this title had a DOS release.
+- Tie Break (×1): **to the Inbox** (judge unsure) as Tie Break (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- Tiger Road (×1): **to the Inbox** (judge unsure) as Tiger Road (race): Capcom's arcade game was ported to many home platforms, but I can't confirm a DOS version.
+- Tigers in the Snow (×1): **to the Inbox** (judge unsure) as Tigers in the Snow (heisenbug): A wargame title whose DOS status I can't confirm.
+- Tigers on the Prowl (×1): **to the Inbox** (judge unsure) as Tigers on the Prowl (heisenbug): A wargame title whose DOS status I can't confirm.
+- Tigers on the Prowl 2 (×1): **to the Inbox** (judge unsure) as Tigers on the Prowl 2 (heisenbug): A sequel whose DOS status I can't confirm.
+- Tiles of the Dragon (×1): **to the Inbox** (judge unsure) as Tiles of the Dragon (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- Time Bandit (×1): **to the Inbox** (judge unsure) as Time Bandit (race): Several games share this title, and I can't confirm which, if any, had a DOS release.
+- Time Gate: Knight's Chase (×1): **to the Inbox** as Time Gate: Knight's Chase (race): Sierra's 1993 adventure game Time Gate: Knight's Chase was released for MS-DOS.
+- Time Paradox (×1): **to the Inbox** (judge unsure) as Time Paradox (heisenbug): I can't confirm whether this title had a DOS release.
+- Time Riders in American History (×1): **to the Inbox** (judge unsure) as Time Riders in American History (heisenbug): An educational title whose DOS status I can't confirm.
+- Time and Magik (×1): **to the Inbox** (judge unsure) as Time and Magik (race): Level 9's trilogy may have had a DOS release, but I can't confirm it.
+- Timequest (×1): **to the Inbox** (judge unsure) as Timequest (heisenbug): I can't confirm whether this title had a DOS release.
+- Tintin on the Moon (×1): **to the Inbox** (judge unsure) as Tintin on the Moon (race): A Tintin adventure that may have had a DOS release, but I can't confirm it.
+- Tiny Toon Adventures: Buster and the Beanstalk (×1): **to the Inbox** (judge unsure) as Tiny Toon Adventures: Buster and the Beanstalk (heisenbug): Known console releases, but I cannot confirm a DOS version.
+- Titan (×1): **to the Inbox** (judge unsure) as Titan (heisenbug): Too generic a title to match a specific DOS release with confidence.
+- Titanic (×1): **to the Inbox** (judge unsure) as Titanic: Adventure Out of Time (heisenbug): Possibly a 1996 CD adventure, but I cannot confirm a DOS release.
+- Tomahawk (×1): **to the Inbox** as Tomahawk (race): Digital Integration's 1989 helicopter simulator had a DOS release.
+- Tongue of the Fatman (×1): **to the Inbox** (judge unsure) as Tongue of the Fatman (heisenbug): I cannot confirm its platforms or a DOS release.
+- Tony La Russa Baseball (×1): **to the Inbox** as Tony La Russa Baseball (race): The series had DOS releases from Stormfront Studios in the early 1990s.
+- Tony La Russa Baseball 3: 1996 Edition (×1): **to the Inbox** (judge unsure) as Tony La Russa Baseball 3: 1996 Edition (heisenbug): Series entry, but I cannot confirm this edition had a DOS release.
+- Tony La Russa's Ultimate Baseball (×1): **to the Inbox** (judge unsure) as Tony La Russa's Ultimate Baseball (heisenbug): Likely a later Windows-era title, but I cannot confirm a DOS release.
+- Toobin (×1): **to the Inbox** (judge unsure) as Toobin' (heisenbug): Known arcade and console game; I cannot confirm a DOS release.
+- Toonstruck (×1): not an answer: Released for Windows and Mac, not MS-DOS.
+- Top Gun: Danger Zone (×1): **to the Inbox** (judge unsure) as Top Gun: Danger Zone (heisenbug): I cannot confirm whether this title had a DOS release.
+- Top Gun: Fire at Will (×1): **to the Inbox** (judge unsure) as Top Gun: Fire at Will (heisenbug): I cannot confirm whether this title had a DOS release.
+- Total Carnage (×1): **to the Inbox** (judge unsure) as Total Carnage (heisenbug): Known for Amiga and console; I cannot confirm a DOS release.
+- Total Extreme Wrestling (×1): **to the Inbox** (judge unsure) as Total Extreme Wrestling (heisenbug): I cannot confirm this title or any DOS release.
+- Touché: The Adventures of the Fifth Musketeer (×1): **to the Inbox** as Touché: The Adventures of the Fifth Musketeer (race): The 1994 adventure game had a DOS release alongside Amiga and Mac versions.
+- Tournament Golf (×1): **to the Inbox** (judge unsure) as Tournament Golf (heisenbug): I cannot confirm a DOS release for this title.
+- Tower FRA (×1): **to the Inbox** (judge unsure) as Tower FRA (heisenbug): I do not recognise this title.
+- Tower of Souls (×1): **to the Inbox** (judge unsure) as Tower of Souls (heisenbug): I cannot confirm whether this title had a DOS release.
+- Towers: Lord Baniff's Deceit (×1): **to the Inbox** as Towers: Lord Baniff's Deceit (race): The 1991 Eurosoft/Mindscape adventure had a DOS release.
+- Toxic Bunny (×1): **to the Inbox** (judge unsure) as Toxic Bunny (heisenbug): I do not recognise this title.
+- Toyota Celica GT Rally (×1): **to the Inbox** (judge unsure) as Toyota Celica GT Rally (heisenbug): I cannot confirm whether this title had a DOS release.
+- Traders (×1): **to the Inbox** (judge unsure) as Traders (heisenbug): Too generic a title for me to match to a specific DOS release.
+- Traffic Department 2192 (×1): **to the Inbox** (judge unsure) as Traffic Department 2192 (heisenbug): I cannot confirm whether this title had a DOS release.
+- Trans World (×1): **to the Inbox** (judge unsure) as Trans World (heisenbug): I cannot confirm this title or any DOS release.
+- Transarctica (×1): **to the Inbox** (judge unsure) as Transarctica (heisenbug): I cannot confirm whether this title had a DOS release.
+- Transylvania (×1): **to the Inbox** (judge unsure) as Transylvania (race): Several Transylvania games existed, and I can't confirm which, if any, had an MS-DOS release.
+- Trantor: The Last Stormtrooper (×1): **to the Inbox** (judge unsure) as Trantor: The Last Stormtrooper (race): I recall the 1987 Probe game on other platforms but can't confirm an MS-DOS release.
+- Trash It (×1): **to the Inbox** (judge unsure) as Trash It (heisenbug): I don't recognise this title well enough to confirm an MS-DOS release.
+- Treasure Cove! (×1): **to the Inbox** (judge unsure) as Treasure Cove! (heisenbug): I don't recognise this title well enough to confirm an MS-DOS release.
+- Treasure Galaxy! (×1): **to the Inbox** (judge unsure) as Treasure Galaxy! (heisenbug): I don't recognise this title well enough to confirm an MS-DOS release.
+- Treasure Island (×1): **to the Inbox** (judge unsure) as Treasure Island (race): Several Treasure Island games exist and I can't confirm which had an MS-DOS release.
+- Treasure MathStorm! (×1): **to the Inbox** (judge unsure) as Treasure MathStorm! (race): This Davidson edutainment title may have had a DOS release, but I can't confirm it.
+- Trek73 (×1): **to the Inbox** (judge unsure) as Trek73 (heisenbug): I don't recognise this title well enough to confirm an MS-DOS release.
+- Triple Play 97 (×1): **to the Inbox** (judge unsure) as Triple Play 97 (race): I believe this EA baseball title was Windows-only, but I'm not certain.
+- Troddlers (×1): **to the Inbox** (judge unsure) as Troddlers (race): This puzzle game may have had a PC release, but I can't confirm an MS-DOS version.
+- Trog (×1): **to the Inbox** (judge unsure) as Trog (race): Several games share this name and I can't confirm an MS-DOS release.
+- Troika (×1): **to the Inbox** (judge unsure) as Troika (heisenbug): I don't recognise this title well enough to confirm an MS-DOS release.
+- Trojan (×1): **to the Inbox** (judge unsure) as Trojan (heisenbug): Too generic a name for me to identify a specific game with an MS-DOS release.
+- Trolls (×1): **to the Inbox** (judge unsure) as Trolls (heisenbug): Too generic a name for me to identify a specific game with an MS-DOS release.
+- Trump Castle (×1): **to the Inbox** (judge unsure) as Trump Castle (race): I believe this casino game had a PC release, but I can't confirm an MS-DOS version.
+- Trump Castle II (×1): **to the Inbox** (judge unsure) as Trump Castle II (race): I believe this casino game had a PC release, but I can't confirm an MS-DOS version.
+- Tuneland (×1): **to the Inbox** (judge unsure) as Tuneland (heisenbug): I don't recognise this title well enough to confirm an MS-DOS release.
+- Tunnels & Trolls: Crusaders of Khazan (×1): **to the Inbox** as Tunnels & Trolls: Crusaders of Khazan (leak): New World Computing's RPG was released for MS-DOS, among other platforms.
+- Tunnels of Armageddon (×1): **to the Inbox** (judge unsure) as Tunnels of Armageddon (race): I can't confirm which platforms this title had, so I can't tell if it had an MS-DOS release.
+- Turrican II: The Final Fight (×1): **to the Inbox** as Turrican II: The Final Fight (race): Rainbow Arts' Turrican II had an MS-DOS release alongside its Amiga version.
+- Twilight's Ransom (×1): **to the Inbox** (judge unsure) as Twilight's Ransom (heisenbug): I don't recognise this title well enough to confirm an MS-DOS release.
+- Twilight: 2000 (×1): **to the Inbox** as Twilight 2000 (leak): The Twilight 2000 wargame was adapted into a PC game with an MS-DOS release.
+- Tycoon: The Commodity Market Simulation (×1): **to the Inbox** (judge unsure) as Tycoon: The Commodity Market Simulation (heisenbug): I don't recognise this title well enough to confirm an MS-DOS release.
+- Typhoon of Steel (×1): **to the Inbox** (judge unsure) as Typhoon of Steel (race): This wargame may have had a PC release, but I can't confirm an MS-DOS version.
+- U.S. Navy Fighters (×1): **to the Inbox** as U.S. Navy Fighters (leak): Electronic Arts' flight sim was released for MS-DOS.
+- UEFA Euro 96 England (×1): **to the Inbox** (judge unsure) as UEFA Euro 96 England (race): Gremlin's football game is real, but I can't confirm whether it had an MS-DOS release rather than only Windows.
+- UFO (×1): the model's name 'UFO: Enemy Unknown' is already in the bank: MicroProse's X-COM (released as UFO: Enemy Unknown in Europe) shipped on MS-DOS in 1994.
+- UMS II: Nations at War (×1): **to the Inbox** (judge unsure) as UMS II: Nations at War (race): Real wargame from the Universal Military Simulator series, but I can't confirm an MS-DOS release.
+- Ugh! (×1): **to the Inbox** (judge unsure) as Ugh! (heisenbug): I don't recognise this as a known DOS title and it may be a joke answer.
+- Ultimate Domain (×1): **to the Inbox** (judge unsure) as Ultimate Domain (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- Ultimate NFL Coaches Club Football (×1): **to the Inbox** (judge unsure) as Ultimate NFL Coaches Club Football (race): Part of the Coaches Club Football line, but I can't confirm which platforms it shipped on.
+- Ultimate Pinball Quest (×1): **to the Inbox** (judge unsure) as Ultimate Pinball Quest (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- Ultimate Soccer Manager (×1): **to the Inbox** (judge unsure) as Ultimate Soccer Manager (race): I can't confirm whether this management game had an MS-DOS release.
+- Ultrabots (×1): **to the Inbox** (judge unsure) as Ultrabots (race): I can't confirm whether this game was released for MS-DOS.
+- Uncharted Waters (×1): **to the Inbox** as Uncharted Waters (leak): Koei's Uncharted Waters (Dai Kōkai Jidai) was released for MS-DOS in the early 1990s.
+- Under Fire! (×1): **to the Inbox** (judge unsure) as Under Fire! (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- Under the Ice (×1): **to the Inbox** (judge unsure) as Under the Ice (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- Universe (×1): **to the Inbox** (judge unsure) as Universe (race): Several games share this name and I can't confirm which, if any, had a DOS release.
+- Universe 3 (×1): **to the Inbox** (judge unsure) as Universe 3 (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- Unlimited Warriors (×1): **to the Inbox** (judge unsure) as Unlimited Warriors (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- Unnatural Selection (×1): **to the Inbox** (judge unsure) as Unnatural Selection (race): I can't confirm whether this game had an MS-DOS release.
+- Unnecessary Roughness '95 (×1): **to the Inbox** as Unnecessary Roughness '95 (race): Accolade's American football game was released for MS-DOS in 1995.
+- Unreal (×1): not an answer: Epic's Unreal (1998) was released for Windows and not for MS-DOS.
+- Urban Runner (×1): **to the Inbox** (judge unsure) as Urban Runner (heisenbug): I don't recognise this title well enough to confirm a DOS release.
+- Uridium (×1): **to the Inbox** (judge unsure) as Uridium (race): Hewson's shoot-'em-up is known from 8-bit and Amiga/Atari ST versions, but I can't confirm a DOS release.
+- Utopia: The Creation of a Nation (×1): **to the Inbox** (judge unsure) as Utopia: The Creation of a Nation (race): A real strategy title, but I can't confirm whether it had an MS-DOS release.
+- V for Victory: D Day Utah Beach (×1): **to the Inbox** as V for Victory: D-Day Utah Beach (leak): Three-Sixty's V for Victory wargame series, including the Utah Beach title, was released for MS-DOS.
+- V for Victory: Gold Juno Sword (×1): **to the Inbox** as V for Victory: Gold Juno Sword (leak): Part of Three-Sixty's V for Victory series, which was released for MS-DOS.
+- V for Victory: Market Garden (×1): **to the Inbox** as V for Victory: Market Garden (leak): Part of Three-Sixty's V for Victory series, which was released for MS-DOS.
+- V for Victory: Velikiye Luki (×1): **to the Inbox** as V for Victory: Velikiye Luki (leak): Part of Three-Sixty's V for Victory series, which was released for MS-DOS.
+- VGA Planets (×1): **to the Inbox** as VGA Planets (race): Tim Wisseman's turn-based space strategy game, released for MS-DOS in 1992.
+- Variable Geo (×1): **to the Inbox** (judge unsure) as Variable Geo (heisenbug): Not confidently recognised as a DOS release.
+- Vaxine (×1): **to the Inbox** (judge unsure) as Vaxine (heisenbug): Not confidently recognised as a DOS release.
+- Ve stínu havrana (×1): **to the Inbox** (judge unsure) as Ve stínu havrana (heisenbug): Czech adventure title; DOS release not confidently recognised.
+- Vegas Jackpot (×1): **to the Inbox** (judge unsure) as Vegas Jackpot (heisenbug): Not confidently recognised as a DOS release.
+- Veil of Darkness (×1): **to the Inbox** as Veil of Darkness (race): SSI horror adventure game released for MS-DOS in 1993.
+- Vengeance of Excalibur (×1): **to the Inbox** (judge unsure) as Vengeance of Excalibur (heisenbug): Not confidently recognised as a DOS release.
+- Vette! (×1): **to the Inbox** as Vette! (race): Spectrum HoloByte Corvette driving simulation released for MS-DOS.
+- Video Trek 88 (×1): **to the Inbox** (judge unsure) as Video Trek 88 (heisenbug): Not confidently recognised as a DOS release.
+- Viking Child (×1): not an answer: Known as a Mega Drive/PC Engine-era action game, not a DOS release.
+- Vinyl Goddess from Mars (×1): **to the Inbox** (judge unsure) as Vinyl Goddess from Mars (heisenbug): Not confidently recognised as a DOS release.
+- Virtua Chess (×1): **to the Inbox** (judge unsure) as Virtua Chess (heisenbug): Not confidently recognised as a DOS release.
+- Virtual Karts (×1): **to the Inbox** (judge unsure) as Virtual Karts (heisenbug): Not confidently recognised as a DOS release.
+- Virtual Pool (×1): **to the Inbox** (judge unsure) as Virtual Pool (heisenbug): Not confidently recognised as a DOS release.
+- Virtual Snooker (×1): **to the Inbox** (judge unsure) as Virtual Snooker (heisenbug): Not confidently recognised as a DOS release.
+- Virtuoso (×1): **to the Inbox** (judge unsure) as Virtuoso (heisenbug): Not confidently recognised as a DOS release.
+- Visions of Aftermath: The Boomtown (×1): **to the Inbox** (judge unsure) as Visions of Aftermath: The Boomtown (heisenbug): Not confidently recognised as a DOS release.
+- Vixen (×1): **to the Inbox** (judge unsure) as Vixen (heisenbug): Not confidently recognised as a DOS release.
+- Viz: The Game (×1): **to the Inbox** (judge unsure) as Viz: The Game (heisenbug): Not confidently recognised as a DOS release.
+- Volfied (×1): **to the Inbox** (judge unsure) as Volfied (heisenbug): Taito arcade shooter; a DOS release is not confidently recognised.
+- Voyager (×1): **to the Inbox** (judge unsure) as Voyager (heisenbug): Too ambiguous to place a DOS release.
+- Voyeur (×1): **to the Inbox** (judge unsure) as Voyeur (heisenbug): Not confidently recognised as a DOS release.
+- Voyeur II (×1): **to the Inbox** (judge unsure) as Voyeur II (heisenbug): Not confidently recognised as a DOS release.
+- Vroom (×1): **to the Inbox** (judge unsure) as Vroom (heisenbug): Not confidently recognised as a DOS release.
+- Vulcan: The Tunisian Campaign (×1): **to the Inbox** (judge unsure) as Vulcan: The Tunisian Campaign (heisenbug): Not confidently recognised as a DOS release.
+- WWF European Rampage Tour (×1): **to the Inbox** (judge unsure) as WWF European Rampage Tour (race): Probably a Sega/Amiga-era wrestling game, but I cannot confirm a DOS release.
+- WWF In Your House (×1): **to the Inbox** (judge unsure) as WWF In Your House (race): Known as a console title; I cannot confirm a DOS release.
+- WWF WrestleMania (×1): **to the Inbox** (judge unsure) as WWF WrestleMania (npe): Known as a console and arcade title; I cannot confirm a DOS release.
+- WWF WrestleMania: The Arcade Game (×1): **to the Inbox** (judge unsure) as WWF WrestleMania: The Arcade Game (race): Known as an arcade and console title; I cannot confirm a DOS release.
+- WWII GI (×1): **to the Inbox** (judge unsure) as WWII GI (heisenbug): I do not recognise this title well enough to confirm a DOS release.
+- Wall Street Raider (×1): **to the Inbox** (judge unsure) as Wall Street Raider (heisenbug): I cannot confirm whether this business game had a DOS release.
+- Wall Street Wizard (×1): **to the Inbox** (judge unsure) as Wall Street Wizard (heisenbug): I cannot confirm whether this business game had a DOS release.
+- Wall$treet (×1): **to the Inbox** (judge unsure) as Wall$treet (heisenbug): I do not recognise this title well enough to confirm a DOS release.
+- Walls of Rome (×1): **to the Inbox** (judge unsure) as Walls of Rome (heisenbug): I do not recognise this title well enough to confirm a DOS release.
+- War Diary (×1): **to the Inbox** (judge unsure) as War Diary (heisenbug): I do not recognise this title well enough to confirm a DOS release.
+- War Inc. (×1): **to the Inbox** (judge unsure) as War Inc. (heisenbug): I do not recognise this title well enough to confirm a DOS release.
+- War in the Gulf (×1): **to the Inbox** (judge unsure) as War in the Gulf (race): I cannot confirm whether this wargame had a DOS release.
+- War of the Lance (×1): **to the Inbox** as War of the Lance (leak): SSI's 1989 Dragonlance strategy game was released for MS-DOS.
+- Warcraft II: Beyond the Dark Portal (×1): not an answer: Expansion pack released only for Windows and Mac, not DOS.
+- Wargame Construction Set (×1): **to the Inbox** (judge unsure) as Wargame Construction Set (race): I cannot confirm whether SSI's 1985 construction set had a DOS release.
+- Wargame Construction Set III: Age of Rifles 1846–1905 (×1): not an answer: A later Windows-era release, not a DOS game.
+- Warlords (×1): **to the Inbox** as Warlords (race): Strategic Studies Group's 1990 strategy game was released for MS-DOS.
+- Warlords II (×1): **to the Inbox** as Warlords II (race): Strategic Studies Group's 1995 sequel was released for MS-DOS.
+- Waterloo (×1): **to the Inbox** (judge unsure) as Waterloo (heisenbug): I cannot tell which Waterloo game this refers to or whether it had a DOS release.
+- Wayne Gretzky Hockey (×1): **to the Inbox** as Wayne Gretzky Hockey (leak): Bethesda's hockey game was released for MS-DOS.
+- Wayne Gretzky Hockey 2 (×1): **to the Inbox** (judge unsure) as Wayne Gretzky Hockey 2 (heisenbug): I cannot confirm whether this sequel had a DOS release.
+- Wayne Gretzky Hockey 3 (×1): **to the Inbox** (judge unsure) as Wayne Gretzky Hockey 3 (heisenbug): I cannot confirm whether this sequel had a DOS release.
+- Weird Dreams (×1): **to the Inbox** (judge unsure) as Weird Dreams (heisenbug): I cannot confirm whether this Rainbird game had a DOS release.
+- Welcome to Pia Carrot!! (×1): **to the Inbox** (judge unsure) as Welcome to Pia Carrot!! (heisenbug): I do not recognise this title well enough to confirm a DOS release.
+- Welcome to the Future (×1): **to the Inbox** (judge unsure) as Welcome to the Future (heisenbug): I do not recognise this title well enough to confirm a DOS release.
+- Werewolf vs. Comanche (×1): **to the Inbox** as Werewolf vs. Comanche (race): NovaLogic's 1995 helicopter sim was released for MS-DOS.
+- Western Front: The Liberation of Europe 1944–1945 (×1): **to the Inbox** (judge unsure) as Western Front: The Liberation of Europe 1944–1945 (heisenbug): I cannot place this wargame title or confirm a DOS release.
+- Wetlands (×1): **to the Inbox** (judge unsure) as Wetlands (heisenbug): I cannot confirm which Wetlands game this is or whether it had a DOS release.
+- Wheel of Fortune video games (×1): **to the Inbox** as Wheel of Fortune (leak): GameTek's Wheel of Fortune video games had MS-DOS releases.
+- When Two Worlds War (×1): **to the Inbox** (judge unsure) as When Two Worlds War (heisenbug): I cannot place this title or confirm a DOS release.
+- Where Time Stood Still (×1): **to the Inbox** (judge unsure) as Where Time Stood Still (heisenbug): I cannot place this title or confirm a DOS release.
+- Where in America's Past Is Carmen Sandiego? (×1): **to the Inbox** (judge unsure) as Where in America's Past Is Carmen Sandiego? (race): I cannot confirm this Carmen Sandiego title or its platforms.
+- Where in North Dakota Is Carmen Sandiego? (×1): not an answer: I know of no Carmen Sandiego title with this name.
+- Where in Space Is Carmen Sandiego? (×1): **to the Inbox** (judge unsure) as Where in Space Is Carmen Sandiego? (race): I cannot confirm this Carmen Sandiego title or its platforms.
+- Where in the U.S.A. Is Carmen Sandiego? Deluxe (×1): **to the Inbox** (judge unsure) as Where in the U.S.A. Is Carmen Sandiego? Deluxe (race): I cannot confirm whether this Deluxe edition had a DOS release.
+- Where in the World Is Carmen Sandiego? Deluxe (×1): **to the Inbox** (judge unsure) as Where in the World Is Carmen Sandiego? Deluxe (race): I cannot confirm whether this Deluxe edition had a DOS release.
+- White Death (×1): **to the Inbox** (judge unsure) as White Death (heisenbug): I cannot place this title or confirm a DOS release.
+- Whizz (×1): **to the Inbox** (judge unsure) as Whizz (heisenbug): I cannot place this title or confirm a DOS release.
+- Who Shot Johnny Rock? (×1): **to the Inbox** (judge unsure) as Who Shot Johnny Rock? (race): I cannot confirm this title's platforms.
+- Wicked (×1): **to the Inbox** (judge unsure) as Wicked (heisenbug): Too generic to identify a specific DOS game.
+- Widget Workshop (×1): **to the Inbox** (judge unsure) as Widget Workshop (heisenbug): I cannot place this title or confirm a DOS release.
+- Wiggins in Storyland (×1): **to the Inbox** (judge unsure) as Wiggins in Storyland (heisenbug): I cannot place this title or confirm a DOS release.
+- Wild Wheels (×1): **to the Inbox** (judge unsure) as Wild Wheels (heisenbug): I cannot place this title or confirm a DOS release.
+- Wilderness: A Survival Adventure (×1): **to the Inbox** (judge unsure) as Wilderness: A Survival Adventure (race): I cannot confirm this title's platforms.
+- Wing Nuts: Battle in the Sky (×1): **to the Inbox** (judge unsure) as Wing Nuts: Battle in the Sky (heisenbug): I cannot place this title or confirm a DOS release.
+- Wings (×1): **to the Inbox** as Wings (race): Cinemaware's 1990 WWI flight game was released for MS-DOS.
+- Wings of Glory (×1): **to the Inbox** as Wings of Glory (race): Origin's 1994 WWI flight sim was released for MS-DOS.
+- Winnie the Pooh in the Hundred Acre Wood (×1): **to the Inbox** (judge unsure) as Winnie the Pooh in the Hundred Acre Wood (race): I cannot confirm this title's platforms.
+- Winter Olympics (×1): **to the Inbox** (judge unsure) as Winter Olympics (race): Too ambiguous to tell which specific title is meant or whether it had a DOS release.
+- Wipeout (×1): not an answer: Known as a PlayStation-era racer, not an MS-DOS release.
+- Wizard Warz (×1): **to the Inbox** (judge unsure) as Wizard Warz (heisenbug): Not recognised as a known DOS release, so it goes to review.
+- Wizball (×1): **to the Inbox** (judge unsure) as Wizball (race): Known as an Ocean 1987 title for home micros; a DOS release is unconfirmed.
+- Wizkid: The Story of Wizball II (×1): **to the Inbox** (judge unsure) as Wizkid: The Story of Wizball II (heisenbug): A Wizball sequel for home micros; a DOS release is unconfirmed.
+- Wolf (×1): **to the Inbox** (judge unsure) as Wolf (heisenbug): Ambiguous title; I cannot tell which release, if any, was on DOS.
+- Wolfpack (×1): **to the Inbox** (judge unsure) as Wolfpack (race): A submarine title from the late 1980s; DOS availability is unconfirmed.
+- Wonderland (×1): **to the Inbox** (judge unsure) as Wonderland (heisenbug): Possibly a Magnetic Scrolls adventure; DOS release is unconfirmed.
+- Wooden Ships and Iron Men (×1): **to the Inbox** as Wooden Ships and Iron Men (race): SSI naval strategy game that had an MS-DOS release.
+- Word Attack! (×1): **to the Inbox** (judge unsure) as Word Attack! (heisenbug): Not recognised as a known DOS title, so it goes to review.
+- Wordtris (×1): **to the Inbox** as Wordtris (race): Spectrum HoloByte's Tetris-style word game, released for MS-DOS.
+- World Championship Boxing Manager (×1): **to the Inbox** (judge unsure) as World Championship Boxing Manager (race): Management game from the late 1980s; DOS release is unconfirmed.
+- World Championship Soccer (×1): **to the Inbox** (judge unsure) as World Championship Soccer (npe): Known mainly for console and home-micro releases; DOS release is unconfirmed.
+- World Cup Golf: Hyatt Dorado Beach (×1): **to the Inbox** as World Cup Golf: Hyatt Dorado Beach (heisenbug): Golf game with a DOS release, to my knowledge.
+- World Cup Soccer: Italia '90 (×1): **to the Inbox** (judge unsure) as World Cup Soccer: Italia '90 (race): Virgin/Empire football title; DOS release is unconfirmed.
+- World Cup USA '94 (×1): **to the Inbox** (judge unsure) as World Cup USA '94 (race): US Gold football title; DOS release is unconfirmed.
+- World Empire (×1): **to the Inbox** (judge unsure) as World Empire (heisenbug): Not recognised as a known DOS title, so it goes to review.
+- World Hockey 95 (×1): **to the Inbox** (judge unsure) as World Hockey 95 (race): Virgin hockey title; I am not certain it had a DOS release.
+- World Rally Fever (×1): **to the Inbox** (judge unsure) as World Rally Fever (heisenbug): Rally game; DOS release is unconfirmed.
+- World Tour Golf (×1): **to the Inbox** (judge unsure) as World Tour Golf (race): Electronic Arts golf title; DOS release is unconfirmed.
+- World at War: Stalingrad (×1): **to the Inbox** (judge unsure) as World at War: Stalingrad (heisenbug): Wargame title I cannot place; DOS release is unconfirmed.
+- Worlds at War (×1): **to the Inbox** (judge unsure) as Worlds at War (heisenbug): Wargame title I cannot place; DOS release is unconfirmed.
+- Worlds of Legend: Son of the Empire (×1): **to the Inbox** as Worlds of Legend: Son of the Empire (heisenbug): Mindcraft RPG released for MS-DOS in the early 1990s.
+- Wrath of the Demon (×1): **to the Inbox** (judge unsure) as Wrath of the Demon (heisenbug): Known mainly for home-micro releases; DOS release is unconfirmed.
+- X It (×1): **to the Inbox** (judge unsure) as X It (heisenbug): Not recognised as a known DOS title, so it goes to review.
+- X Men II: The Fall of the Mutants (×1): **to the Inbox** (judge unsure) as X-Men II: The Fall of the Mutants (race): Paragon/Ozisoft X-Men game; DOS release is unconfirmed.
+- X Men: Children of the Atom (×1): not an answer: Capcom fighting game released for arcade and consoles, not MS-DOS.
+- X Men: Madness in Murderworld (×1): **to the Inbox** (judge unsure) as X-Men: Madness in Murderworld (race): Probably a 1994 X-Men game, but I can't confirm it had a DOS release.
+- X Men: The Ravages of Apocalypse (×1): **to the Inbox** (judge unsure) as X-Men: The Ravages of Apocalypse (race): Probably a 1990s X-Men game, but I can't confirm a DOS release.
+- XCar: Experimental Racing (×1): **to the Inbox** as XCar: Experimental Racing (race): A DOS racing game from 1989 by Dynamix-era developers, widely released on MS-DOS.
+- XF5700 Mantis Experimental Fighter (×1): **to the Inbox** as XF5700 Mantis Experimental Fighter (race): A 1991 MicroProse flight sim released for MS-DOS.
+- XS (×1): **to the Inbox** (judge unsure) as XS (heisenbug): I don't recognise this as a known game title.
+- Xatax (×1): **to the Inbox** as Xatax (race): A DOS vertical shoot-'em-up from the early 1990s.
+- Xenocide (×1): **to the Inbox** (judge unsure) as Xenocide (race): I'm not sure whether this title had a DOS release.
+- Xenomorph (×1): **to the Inbox** (judge unsure) as Xenomorph (race): I can't tell whether a game under this name had a DOS release.
+- Xenon (×1): **to the Inbox** (judge unsure) as Xenon (npe): Several games share this name and I can't confirm which, if any, had a DOS release.
+- Xenophage: Alien Bloodsport (×1): **to the Inbox** (judge unsure) as Xenophage: Alien Bloodsport (race): I believe it was a 1998 game, but I can't confirm a DOS release.
+- Yes, Prime Minister (×1): not an answer: This is a British TV sitcom, not a computer game.
+- Ys I (×1): **to the Inbox** (judge unsure) as Ys I: Ancient Ys Vanished (race): Falcom's Ys series had early PC releases, but I can't confirm a DOS port of this part.
+- Z (×1): **to the Inbox** (judge unsure) as Z (race): Bitmap Brothers' 1996 game may have had a DOS release, but I can't confirm it.
+- Zak McKracken and the Alien Mindbenders (×1): **to the Inbox** as Zak McKracken and the Alien Mindbenders (race): A 1988 Lucasfilm adventure game released for MS-DOS.
+- Zany Golf (×1): **to the Inbox** (judge unsure) as Zany Golf (race): I can't confirm whether this golf game had a DOS release.
+- Zarch (×1): **to the Inbox** (judge unsure) as Zarch (heisenbug): I know it as an Acorn Archimedes game but can't confirm a DOS release.
+- Zeliard (×1): **to the Inbox** (judge unsure) as Zeliard (race): A Japanese PC action RPG from the late 1980s, but I can't confirm a DOS release.
+- Zephyr (×1): not an answer: This is a real-time operating system, not a game.
+- Zeppelin (×1): **to the Inbox** (judge unsure) as Zeppelin (heisenbug): I don't recognise this as a specific game title.
+- Zombi (×1): **to the Inbox** (judge unsure) as Zombi (race): Ubisoft's Zombi may have had a DOS release, but I can't confirm it.
+- Zool 2 (×1): **to the Inbox** (judge unsure) as Zool 2 (race): Zool 2 is a 1993 platformer, but I can't confirm a DOS release.
+- Zoom! (×1): **to the Inbox** (judge unsure) as Zoom! (heisenbug): I can't identify a specific game under this name.
+- Zoop (×1): **to the Inbox** as Zoop (race): A 1994 puzzle game released for MS-DOS.
+- Zork Anthology (×1): **to the Inbox** as Zork Anthology (npe): A compilation of Infocom's Zork games, which were released for MS-DOS.
+- Zurk's Learning Safari (×1): **to the Inbox** (judge unsure) as Zurk's Learning Safari (race): I believe it's an educational title from the Zurk series, but I can't confirm a DOS release.
+- İstanbul Efsaneleri: Lale Savaşçıları (×1): **to the Inbox** (judge unsure) as İstanbul Efsaneleri: Lale Savaşçıları (heisenbug): I don't recognise this title or confirm any MS-DOS release, so it needs reviewer checking.
+
+## early-video-game · Name a video game made before 1980
+
+- Android Nim (×1): **in the Inbox only: still rejected in play until promoted**
+- Cosmic Conflict (×1): **in the Inbox only: still rejected in play until promoted**
+- Football (×1): **in the Inbox only: still rejected in play until promoted**
+- Hangman (×1): **in the Inbox only: still rejected in play until promoted**
+- Mystery Mansion (×1): **in the Inbox only: still rejected in play until promoted**
+- Sargon (×1): **in the Inbox only: still rejected in play until promoted**
+- Starfleet Orion (×1): **in the Inbox only: still rejected in play until promoted**
+- 3 D Docking Mission (×1): **to the Inbox** (judge unsure) as 3 D Docking Mission (heisenbug): I don't recognise a pre-1980 game by this name, so it needs review.
+- Air Raid (×1): **to the Inbox** (judge unsure) as Air Raid (race): There may be a pre-1980 game with this name, but I can't confirm its release date.
+- Air Sea War – Battle (×1): the model's name 'Air-Sea Battle' is already in the bank: Air-Sea Battle was an early Atari 2600 cartridge released in 1977.
+- Air Traffic Controller (×1): not an answer: The well-known game of this name dates from 1990, not before 1980.
+- Alto Trek (×1): **to the Inbox** (judge unsure) as Alto Trek (race): It may be a Xerox Alto game, but I can't confirm a pre-1980 release.
+- Astro Battle 2009 (×1): **to the Inbox** (judge unsure) as Astro Battle 2009 (heisenbug): The year in the title suggests a later game, but I can't rule out an earlier release.
+- Baseball! (×1): **to the Inbox** as Baseball (npe): Atari released a Baseball cartridge for the VCS in the late 1970s.
+- Blasto (×1): not an answer: Blasto is a 1982 game, so it falls outside the pre-1980 window.
+- Clowns (×1): **to the Inbox** (judge unsure) as Clowns (race): There may be an early Atari game called Clowns, but I can't confirm its release date.
+- Dungeon Campaign (×1): **to the Inbox** (judge unsure) as Dungeon Campaign (race): I don't recognise a pre-1980 game by this name, so it needs review.
+- Fairchild Channel F Videocarts (×1): not an answer: This names a console's cartridge format, not a single game.
+- Personk (×1): **to the Inbox** (judge unsure) as Personk (heisenbug): I don't recognise this name, so it needs review.
+- Phasor Zap (×1): **to the Inbox** (judge unsure) as Phasor Zap (race): I don't recognise a pre-1980 game by this name, so it needs review.
+- Race – Spin out – Cryptogram (×1): not an answer: This lists several titles in one answer rather than naming a single game.
+- Space Battle (×1): **to the Inbox** (judge unsure) as Space Battle (npe): This is a generic title that could match an early game, but I can't identify a specific one.
+- Time Trek (×1): **to the Inbox** (judge unsure) as Time Trek (race): It may be an early Star Trek-style game, but I can't confirm a pre-1980 release.
+- Turnir (×1): **to the Inbox** (judge unsure) as Turnir (heisenbug): I don't recognise this name, so it needs review.
+
+## electronic-component · Name an electronic component
+
+- Pentode transistor (×1): **in the Inbox only: still rejected in play until promoted**
+- Pull-up resistor (×1): **in the Inbox only: still rejected in play until promoted**
+- / l iː d z / (×1): not an answer: Phonetic transcription of the word 'leads', not a component name.
+- 0R01 = 0.01 Ω (×1): not an answer: A resistor value marking code, not a component type.
+- 0R22 = 0.22 Ω (×1): not an answer: A resistor value marking code, not a component type.
+- 1/ f noise (×1): not an answer: A noise phenomenon, not a component.
+- 4-terminal resistors (×1): **to the Inbox** as Four-terminal resistor (leak): A real resistor configuration (Kelvin or four-terminal sensing resistor) used for precision current measurement.
+- 4R7 = 4.7 Ω (×1): not an answer: A resistor value marking code, not a component type.
+- ANSI (×1): not an answer: A standards body, not a component.
+- ANSI and IEC symbols (×1): not an answer: Schematic symbol standards, not a component.
+- Adjustable (×1): not an answer: A generic word, not a named component.
+- An array of axial-lead resistors (×1): **to the Inbox** as Axial-lead resistor (npe): Describes the common axial-lead resistor type, which is a real discrete resistor.
+- Antifuse (×1): **to the Inbox** (judge unsure) as Antifuse (race): A real one-time-programmable element, but usually built into integrated circuits rather than sold as a discrete part.
+- Application-specific integrated circuit (×1): not an answer: A class of integrated circuit, which the prompt excludes.
+- Applications (×1): not an answer: A generic word, not a component.
+- Arthur C. Ruge (×1): not an answer: A person, the inventor of the bonded strain gauge, not a component.
+- Asynchronous logic (×1): not an answer: A design style, not a component.
+- Ayrton–Perry (×1): not an answer: A non-inductive winding technique for resistors, not a component in itself.
+- Ayrton–Perry winding (×1): not an answer: A non-inductive winding technique for resistors, not a component in itself.
+- BB (×1): not an answer: Not a recognised component name.
+- BS 1852 (×1): not an answer: A British standard document, not a component.
+- Ballistic collection transistor (×1): **to the Inbox** as Ballistic collection transistor (heisenbug): A proposed hot-electron ballistic transistor from the Mizuta and Shimizu research line.
+- Ballistic deflection transistor (×1): **to the Inbox** as Ballistic deflection transistor (heisenbug): A ballistic-electron transistor proposed by Mizuta and Shimizu in the 1980s.
+- Basics of Linear Fixed Resistors (×1): not an answer: A document title, not a component.
+- Beginners' Guide to Potentiometers (×1): not an answer: A document title, not a component.
+- BiCMOS (×1): not an answer: A semiconductor process technology, not a component.
+- Bifacial solar cells (×1): **to the Inbox** (judge unsure) as Bifacial solar cell (heisenbug): A real photovoltaic device, but it is unclear whether solar cells count as discrete electronic components here.
+- BioFET (×1): **to the Inbox** as BioFET (race): A biosensing field-effect transistor, a real active transistor type.
+- BnF data (×1): not an answer: Refers to the Bibliothèque nationale de France data, not an electronic component.
+- Boolean algebra (×1): not an answer: A mathematical system, not a component.
+- Boolean circuit (×1): not an answer: An abstract logic-circuit model, not a discrete component.
+- Boost (×1): not an answer: A converter topology or generic term, not a discrete component.
+- Buck (×1): not an answer: A converter topology, not a discrete component.
+- Buck–boost (×1): not an answer: A converter topology, not a discrete component.
+- CB (×1): not an answer: Ambiguous abbreviation (citizens band, circuit breaker) that does not name an electronic component.
+- Capacitor types (×1): not an answer: A category of components rather than a single named instance.
+- Cermet (×1): **to the Inbox** (judge unsure) as Cermet (race): Cermet is a resistor material and cermet resistor type, so it may count but needs review.
+- Charactron (×1): **to the Inbox** as Charactron (heisenbug): A shaped-beam cathode-ray vacuum tube used for character display.
+- Charge pump (×1): not an answer: A circuit topology, not a discrete component.
+- Chua's diode (×1): **to the Inbox** as Chua's diode (heisenbug): A named nonlinear two-terminal circuit element invented by Leon Chua.
+- Circuit design (×1): not an answer: A process, not a component.
+- Circuit minimization (×1): not an answer: A design technique, not a component.
+- Code (×1): not an answer: Generic word, not a component.
+- Color Coded Resistance Calculator (×1): not an answer: A software tool, not a component.
+- Combinational logic (×1): not an answer: A category of logic design, not a component.
+- Complementary MOS (×1): not an answer: A technology family (CMOS), not a single discrete component.
+- Complex programmable logic device (×1): not an answer: A named integrated circuit category, which the prompt excludes.
+- Component type (×1): not an answer: Generic phrase, not a named component.
+- Components (×1): not an answer: Generic word, not a named component.
+- Computer architecture (×1): not an answer: A field of study, not a component.
+- Computer hardware (×1): not an answer: A broad category, not a component.
+- Computer hardware Hardware acceleration (×1): not an answer: A concept phrase, not a component.
+- Computron tube (×1): **to the Inbox** (judge unsure) as Computron tube (heisenbug): I cannot identify a known electronic component called a Computron tube, so it needs review.
+- Connector audio and video (×1): not an answer: This is a generic description of a connector category, not a named component.
+- Contact cleaner (×1): not an answer: Contact cleaner is a maintenance product, not an electronic component.
+- Czech Republic (×1): not an answer: This is a country, not an electronic component.
+- DIN 40825 (×1): **to the Inbox** (judge unsure) as DIN 40825 (heisenbug): This looks like a DIN standard number, possibly for a connector, which is not a discrete component, and I cannot confirm it.
+- DIN 41429 (×1): **to the Inbox** (judge unsure) as DIN 41429 (heisenbug): This looks like a DIN standard number, possibly for a connector, which is not a discrete component, and I cannot confirm it.
+- DNA field-effect transistor (×1): **to the Inbox** as DNA field-effect transistor (heisenbug): This is a documented field-effect transistor biosensor design in the research literature, so it is a named transistor type.
+- Decade box (×1): not an answer: A decade box is a test instrument built from switched resistors, not a discrete component type.
+- Depletion-load NMOS (×1): **to the Inbox** as NMOS transistor (leak): The guess names a logic configuration, but it refers to the NMOS transistor, a standard active component.
+- Design (×1): not an answer: This is a generic word, not a named component.
+- Design issues (×1): not an answer: This is a generic phrase, not a named component.
+- Difference between types of resistors (×1): not an answer: This is a question or topic phrase, not a component.
+- Digital audio (×1): not an answer: This is a generic topic, not a component.
+- Digital audio radio (×1): not an answer: This is a broadcast service, not a component.
+- Digital electronics (×1): not an answer: This is a field of study, not a component.
+- Digital photography (×1): not an answer: This is a field of practice, not a component.
+- Digital signal (×1): not an answer: This is a generic concept, not a component.
+- Digital signal Digital signal processing (×1): not an answer: This is a duplicated topic phrase, not a component.
+- Digital signal processing (×1): not an answer: This is a field of study, not a component.
+- Digital telephone (×1): not an answer: This is a device category, not a component.
+- Digital video (×1): not an answer: This is a generic topic, not a component.
+- Digital video cinematography (×1): not an answer: This is a field of practice, not a component.
+- Digits (×1): not an answer: This is a generic word, not a component.
+- Dummy load (×1): not an answer: A dummy load is a test device rather than a discrete component type.
+- Dye-sensitized solar cell (×1): **to the Inbox** as Dye-sensitized solar cell (race): This is a named photovoltaic device, the Grätzel cell, and counts as a discrete electronic component.
+- E-series of preferred numbers (×1): not an answer: A value-spacing standard, not a component.
+- E6 series (×1): not an answer: A resistor value series, not a component.
+- E96 series (×1): not an answer: A resistor value series, not a component.
+- EB (×1): not an answer: Not a recognised electronic component name.
+- EIA RS-279 (×1): not an answer: An industry standard, not a component.
+- EIA RS-279 / DIN 41429 (×1): not an answer: A pair of industry standards, not a component.
+- EOSFET (×1): **to the Inbox** as EOSFET (heisenbug): Electrolyte-oxide-semiconductor FET, a transistor variant used in sensing.
+- Edward E. Simmons (×1): not an answer: A person's name.
+- Electric resistors</span>"}]]}'> United States (×1): not an answer: Scraped page text, not a component name.
+- Electrical impedance (×1): not an answer: A physical quantity, not a component.
+- Electrical resistance (×1): not an answer: A physical quantity, not a component.
+- Electronic circuit (×1): not an answer: A generic term for a circuit, not a component.
+- Electronic color code (×1): not an answer: A marking scheme, not a component.
+- Electronic components (×1): not an answer: A generic term, not a named component.
+- Electronic literature (×1): not an answer: Not a component.
+- Electronic symbol (×1): not an answer: A schematic notation, not a component.
+- Electronics (×1): not an answer: A generic field name, not a component.
+- Electronics portal (×1): not an answer: A website section, not a component.
+- Emitter-coupled logic (×1): not an answer: A logic family, not a discrete component.
+- Erasable programmable logic device (×1): not an answer: A programmable logic IC, not a discrete component.
+- Fast diode (×1): **to the Inbox** as Fast-recovery diode (leak): A fast-switching subtype of diode.
+- Fe FET (×1): **to the Inbox** as FeFET (race): Ferroelectric field-effect transistor, a real transistor type.
+- Felix Zandman (×1): not an answer: A person's name.
+- Ferrite (×1): **to the Inbox** (judge unsure) as Ferrite (leak): Usually a material, but ferrite beads and cores are passive components, so a reviewer should decide.
+- Field-programmable gate array (×1): not an answer: A programmable IC, not a discrete component.
+- Field-programmable object array (×1): not an answer: FPOA is a programmable IC architecture, a named chip family rather than a discrete component type.
+- Final digit gives the tolerance (×1): not an answer: This is a description of resistor marking codes, not a component.
+- Finite-state machine (×1): not an answer: A computing concept, not an electronic component.
+- Finite-state machine Hierarchical state machine (×1): not an answer: Two concept names run together, not a component.
+- Flip-flop (×1): not an answer: A bistable circuit built from other components, not a discrete component type.
+- Formal equivalence checking (×1): not an answer: A verification technique, not an electronic component.
+- France (×1): not an answer: A country.
+- Fuse resettable (×1): the model's name 'Resettable fuse' is already in the bank: A resettable fuse (polyfuse or PTC fuse) is a real passive component.
+- GB (×1): not an answer: An abbreviation for gigabyte, not a component.
+- GM (×1): not an answer: Not a component name; it is at most a transconductance abbreviation for a parameter.
+- GND (×1): not an answer: Ground is a circuit node, not a component.
+- Gas-filled tubes (×1): **to the Inbox** as Gas-filled tube (leak): Gas-filled tubes such as gas discharge tubes and neon lamps are a real passive or active component class.
+- Gate equivalent (×1): not an answer: A unit of circuit complexity, not a component.
+- Generic Array Logic (×1): not an answer: GAL is a named programmable logic IC family, which the prompt excludes.
+- Georg Simon Ohm (×1): not an answer: A person, not a component.
+- HB (×1): not an answer: Not a component name; it is a pencil grade.
+- HM (×1): not an answer: Not a recognisable component name.
+- Hardware acceleration (×1): not an answer: A computing technique, not a component.
+- Hardware description language (×1): not an answer: A class of design languages, not a component.
+- Heterojunction solar cell (×1): **to the Inbox** (judge unsure) as Heterojunction solar cell (race): A real semiconductor device, but whether a solar cell counts as an electronic component is unclear, so a reviewer should decide.
+- Heterostructure barrier varactor (×1): **to the Inbox** as Heterostructure barrier varactor (heisenbug): The heterostructure barrier varactor (HBV) is a real semiconductor diode-type device.
+- Heterostructure-emitter bipolar transistor (×1): **to the Inbox** as Heterostructure-emitter bipolar transistor (race): A real bipolar transistor type, also called HBT or HEBT (heterojunction bipolar transistor).
+- Hierarchical state machine (×1): not an answer: A computing concept, not a component.
+- High value resistors (×1): not an answer: A generic qualifier of resistors rather than a named component type.
+- High-level synthesis (×1): not an answer: A design methodology, not a component.
+- Hole accumulation diode (×1): **to the Inbox** as Hole accumulation diode (race): A real MOS-type semiconductor diode used as a varactor, described in the device literature.
+- Hybrid integrated circuit (×1): not an answer: A packaging and circuit category for integrated circuits, not a discrete component.
+- Hybrid pixel detector (×1): not an answer: A particle-detector assembly, not a discrete electronic component type.
+- Hybrid solar cell (×1): not an answer: A technology class of photovoltaic cell rather than a distinct named component type.
+- IEC (×1): not an answer: The International Electrotechnical Commission, an organisation rather than a component.
+- IEC 60062 (×1): not an answer: A standard for resistor and capacitor marking codes, not a component.
+- IEC 60062:2016 (×1): not an answer: A 2016 edition of the IEC 60062 marking-code standard, not a component.
+- IEC 60063 (×1): not an answer: A standard defining preferred value series for resistors and capacitors, not a component.
+- IEC resistor symbol (×1): not an answer: A schematic notation for a resistor, not a component.
+- IS 8186 (×1): **to the Inbox** (judge unsure) as IS 8186 (heisenbug): An Indian Standard number I cannot confidently identify as a component.
+- ITFET (×1): **to the Inbox** (judge unsure) as ITFET (heisenbug): An acronym for a transistor-type device I cannot confidently identify.
+- Iconoscope (×1): **to the Inbox** as Iconoscope (race): Zworykin's camera pickup vacuum tube, an electronic tube like those listed as accepted.
+- Industrial type designation (×1): not an answer: A naming convention for component types, not a component.
+- Integrated Circuits (×1): not an answer: A generic plural category of integrated circuits, which the prompt excludes.
+- Integrated circuit (×1): not an answer: A generic term for chips, which the prompt excludes.
+- Interband cascade laser (×1): **to the Inbox** as Interband cascade laser (race): A named semiconductor laser diode type, a discrete active optoelectronic component.
+- International (×1): not an answer: A generic word, not a component.
+- Iron-hydrogen resistor (×1): **to the Inbox** as Iron-hydrogen resistor (heisenbug): A historical self-regulating ballast resistor (Eisen-Wasserstoff) used in early radio and valve circuits.
+- Israel (×1): not an answer: A country, not a component.
+- JIS C 5062 (×1): not an answer: A Japanese Industrial Standard for electronic components, not a component.
+- JIS C 5063 (×1): not an answer: A Japanese Industrial Standard for electronic components, not a component.
+- Japan (×1): not an answer: A country, not a component.
+- Johnson noise (×1): not an answer: A thermal-noise phenomenon, not a component.
+- Johnson–Nyquist noise (×1): not an answer: A thermal-noise phenomenon, not a component.
+- Josephson diode (×1): **to the Inbox** as Josephson diode (heisenbug): A superconducting rectifying junction device with a named diode behaviour in the literature.
+- Junction Gate FET (×1): the model's name 'JFET' is already in the bank: Junction gate field-effect transistor, a real discrete active device.
+- Junctionless nanowire transistor (×1): **to the Inbox** as Junctionless nanowire transistor (heisenbug): A named research transistor type (Colinge et al., 2010), a discrete active device.
+- Kelvin clips (×1): not an answer: Test clips for four-wire measurement, not a component.
+- Klaus von Klitzing (×1): not an answer: A physicist, not a component.
+- Light emitting capacitor (×1): **to the Inbox** as Light-emitting capacitor (heisenbug): A named electroluminescent device type (Destriau-style capacitor), a discrete component.
+- Light-emitting transistor (×1): **to the Inbox** as Light-emitting transistor (heisenbug): A named transistor device that emits light, documented in the research literature.
+- Linear regulator (×1): not an answer: A generic circuit category, not a named component.
+- List of resistors (×1): not an answer: Page text, not a component.
+- Logic gate (×1): not an answer: A generic circuit concept, not a named discrete component.
+- Logic in computer science (×1): not an answer: A field of study, not a component.
+- Logic synthesis (×1): not an answer: A design process, not a component.
+- Lr-diode (×1): **to the Inbox** (judge unsure) as Lr-diode (heisenbug): I do not recognise this as a named diode type.
+- MELF (×1): not an answer: A package style for resistors and diodes, not a component itself.
+- MIL-PRF-26 (×1): not an answer: A military specification document, not a component.
+- MIL-PRF-32159 (×1): not an answer: A military specification document, not a component.
+- MIL-PRF-39007 (×1): not an answer: A military specification document, not a component.
+- MIL-PRF-55342 (×1): not an answer: A military specification document, not a component.
+- MIL-PRF-914 (×1): not an answer: A military specification document, not a component.
+- MIL-R-11 (×1): not an answer: A military resistor specification, not a component.
+- MIL-R-11 Standard Canceled (×1): not an answer: A cancelled specification note, not a component.
+- MIL-R-39008 (×1): not an answer: A military resistor specification, not a component.
+- MOS composite static induction thyristor (×1): **to the Inbox** as MOS composite static induction thyristor (heisenbug): A named power semiconductor device (MCSIT) from the research literature, a discrete active component.
+- MOS field-effect transistor (×1): the model's name 'MOSFET' is already in the bank: The metal-oxide-semiconductor field-effect transistor, a standard discrete active device.
+- MOS integrated circuit (×1): not an answer: An integrated circuit category, which is excluded.
+- MOS transistors (×1): **to the Inbox** as MOS transistor (npe): Refers to the MOSFET family, a named discrete transistor type.
+- Macrocell array (×1): not an answer: It is a chip architecture (gate-array or PLD style), not a discrete component.
+- Magnetic tunnel junction (×1): **to the Inbox** as Magnetic tunnel junction (race): A two-terminal spintronic device used as the storage element in MRAM.
+- Maser (×1): **to the Inbox** as Maser (heisenbug): A microwave amplifier and oscillator based on stimulated emission, classed as an active electronic device.
+- Memory cell (×1): not an answer: A generic term for a storage unit, not a specific component.
+- Memtransistor (×1): **to the Inbox** as Memtransistor (race): A transistor with memristive behaviour, described in the research literature.
+- Metal-oxide varistor (×1): **to the Inbox** as Metal-oxide varistor (leak): A passive, two-terminal voltage-dependent resistor used for surge protection.
+- Metal–insulator–metal diode (×1): **to the Inbox** as Metal–insulator–metal diode (race): A thin-film tunnelling diode used in high-frequency and rectenna applications.
+- Metastability (×1): not an answer: A state or phenomenon in logic and physics, not a component.
+- Micropup (×1): **to the Inbox** (judge unsure) as Micropup (heisenbug): I do not recognise this as a named electronic component.
+- Mixed-signal integrated circuit (×1): not an answer: A generic category of integrated circuit, not a discrete component.
+- Multi-gate field-effect transistor (×1): **to the Inbox** as Multi-gate field-effect transistor (leak): A family of transistors, including FinFETs, with more than one gate.
+- Multi-junction solar cell (×1): **to the Inbox** as Multi-junction solar cell (race): A stacked photovoltaic device with several p-n junctions, classed as a discrete electronic device.
+- NMOS (×1): **to the Inbox** as NMOS (npe): The n-channel MOSFET, a common active transistor type.
+- NOMFET (×1): **to the Inbox** as NOMFET (heisenbug): A nanoparticle organic memory field-effect transistor described in the research literature.
+- Nanoscale vacuum-channel transistor (×1): **to the Inbox** as Nanoscale vacuum-channel transistor (race): A transistor that conducts through a nanoscale vacuum channel, described in the research literature.
+- National (×1): not an answer: This is a word that does not name a component.
+- Native transistor (×1): **to the Inbox** as Native transistor (heisenbug): A zero-threshold transistor made without the threshold implant, used in CMOS design.
+- Neutron tube (×1): **to the Inbox** as Neutron tube (race): A sealed vacuum tube that produces neutrons, classed with vacuum tubes.
+- Noise (×1): not an answer: A phenomenon in circuits, not a component.
+- Number of terminals (×1): not an answer: A property of a component, not a component.
+- Ohm's law (×1): not an answer: A physical law, not a component.
+- Organic FET (×1): **to the Inbox** as Organic FET (leak): An organic field-effect transistor, a real active device type.
+- Organic electrochemical transistor (×1): **to the Inbox** as Organic electrochemical transistor (race): An organic transistor whose channel is switched electrochemically, described in the research literature.
+- Organic semiconductor (×1): not an answer: A class of material, not a component.
+- Other (×1): not an answer: A catch-all word, not a component.
+- Other devices (×1): not an answer: Generic phrase, not a named component.
+- Other transistors (×1): not an answer: Generic phrase, not a named component.
+- Oxide thin-film transistor (×1): **to the Inbox** as Oxide thin-film transistor (leak): A real discrete active device type (oxide TFT, e.g. IGZO), documented in the materials and electronics literature.
+- PCB manufacturing (×1): not an answer: A manufacturing process, not a component.
+- PMOS (×1): **to the Inbox** as PMOS (leak): P-channel MOSFET, a standard active transistor type.
+- Passive (×1): not an answer: Generic category word, not a named component.
+- Phenolic (×1): not an answer: A resin material used in boards, not a component.
+- Phosphorescent organic light-emitting diode (×1): **to the Inbox** as Phosphorescent organic light-emitting diode (heisenbug): A real light-emitting diode type (PhOLED) from the OLED literature.
+- Photoelectrochemical cell (×1): **to the Inbox** (judge unsure) as Photoelectrochemical cell (race): A real device, but unclear whether an electrochemical energy cell counts as an electronic component.
+- Photomultiplier (×1): the model's name 'Photomultiplier tube' is already in the bank: A real discrete vacuum-tube light sensor, the photomultiplier tube.
+- Photonic integrated circuit (×1): not an answer: An integrated circuit class, not a discrete component.
+- Piezoresistive effect (×1): not an answer: A physical effect, not a component (the piezoresistor would be).
+- Place and route (×1): not an answer: A chip-design step, not a component.
+- Place and route Placement (×1): not an answer: A chip-design step, not a component.
+- Placement (×1): not an answer: A design step, not a component.
+- Planar Hall sensor (×1): **to the Inbox** as Planar Hall sensor (heisenbug): A real discrete magnetic sensor type based on the planar Hall effect, documented in the sensor literature.
+- Plasmonic solar cell (×1): **to the Inbox** (judge unsure) as Plasmonic solar cell (race): A real photovoltaic research architecture, but unclear whether a solar cell counts as a discrete electronic component.
+- Potentiometer digital (×1): **to the Inbox** (judge unsure) as Potentiometer digital (race): Refers to a digital potentiometer, which is usually an integrated circuit; unclear whether it fits the discrete-component rule.
+- Printed circuit board (×1): not an answer: A whole circuit board, which is excluded.
+- Printed electronics (×1): not an answer: A field or fabrication technique, not a component.
+- Programmable Array Logic (×1): not an answer: A named family of programmable logic integrated circuits, which are excluded.
+- Programmable logic array (×1): not an answer: A logic integrated circuit class, not a discrete component.
+- Programmable logic device (×1): not an answer: A generic integrated circuit class, not a discrete component.
+- Psion Organiser (×1): not an answer: A handheld computer product, not a component.
+- QFET (×1): **to the Inbox** as QFET (heisenbug): Fairchild's named planar MOSFET transistor family.
+- Quantum Tunnelling Composite (×1): not an answer: It is a pressure-sensitive material, not a discrete component.
+- Quantum cascade detector (×1): **to the Inbox** as Quantum cascade detector (heisenbug): A real photodetector device type (QCD), an active optoelectronic component.
+- Quantum dot display (×1): not an answer: A display technology, not a discrete component.
+- Quantum dot laser (×1): **to the Inbox** as Quantum dot laser (race): A real semiconductor laser diode type, an active component.
+- Quantum dot solar cell (×1): **to the Inbox** as Quantum dot solar cell (race): A real photovoltaic device type, an active semiconductor component.
+- Quantum well infrared photodetector (×1): **to the Inbox** as Quantum well infrared photodetector (heisenbug): A real photodetector device type (QWIP), an active component.
+- Quantum-cascade laser (×1): **to the Inbox** as Quantum-cascade laser (heisenbug): A real semiconductor laser type (QCL), an active component.
+- R300 = 0.30 Ω (×1): not an answer: A resistance value marking, not a component.
+- RF (×1): not an answer: A generic term for radio frequency, not a component.
+- RF CMOS (×1): not an answer: A chip process technology, not a component.
+- RKM code (×1): not an answer: A resistor value notation, not a component.
+- RMA (×1): not an answer: A return authorization term, not a component.
+- Reactive (×1): not an answer: A generic adjective, not a named component.
+- Register-transfer level (×1): not an answer: A design abstraction level, not a component.
+- Register-transfer level Hardware description language (×1): not an answer: A design language for hardware, not a component.
+- Relay reed relay (×1): the model's name 'Reed relay' is already in the bank: A real electromechanical relay type, a discrete passive-switching component.
+- Resistor Types (×1): not an answer: A generic plural category, not a single named component.
+- Resistor color code (×1): not an answer: A marking system, not a component.
+- Resonant-cavity-enhanced photo detector (×1): **to the Inbox** as Resonant-cavity-enhanced photodetector (heisenbug): A real photodetector device type (RCE photodetector), an active component.
+- Routing (×1): not an answer: A PCB layout process, not a component.
+- Runt pulse (×1): not an answer: A signal anomaly, not a component.
+- SEPIC (×1): not an answer: A DC-DC converter circuit topology, not a single component.
+- SI (×1): not an answer: Too generic (International System or signal integrity), not a component.
+- SMD (×1): not an answer: A generic packaging term, not a named component.
+- SMT (×1): not an answer: An assembly technology, not a component.
+- SQUID (×1): **to the Inbox** (judge unsure) as SQUID (leak): A real superconducting magnetometer, but it is a sensor and it is unclear whether it counts as a discrete component.
+- Schottky junction solar cell (×1): **to the Inbox** as Schottky junction solar cell (race): A named photovoltaic device type built on a Schottky diode junction, so it is a discrete active component.
+- Semiconductor detector (×1): not an answer: A generic device category rather than a named instance.
+- Semiconductor devices (×1): not an answer: A generic plural category, not a named component.
+- Sequential logic (×1): not an answer: A circuit design concept, not a component.
+- Series and parallel circuits (×1): not an answer: Circuit configurations, not a component.
+- Shot noise (×1): not an answer: A noise phenomenon, not a component.
+- Silicon-controlled switch (×1): **to the Inbox** as Silicon-controlled switch (race): A real four-layer thyristor-type discrete device.
+- Spin transistor (×1): **to the Inbox** as Spin transistor (heisenbug): A named transistor type, such as the spin field-effect transistor, documented in device physics literature.
+- Spin valve (×1): **to the Inbox** as Spin valve (race): A named magnetoresistive multilayer element used in disk-drive read heads.
+- Split-pi (×1): **to the Inbox** (judge unsure) as Split-pi (heisenbug): It may be a circuit model or network topology rather than a component, and I cannot confirm it.
+- Standard (×1): not an answer: A generic word, not a named component.
+- Storage tube (×1): **to the Inbox** as Storage tube (race): A named vacuum tube type, such as the Williams tube or the direct-view storage CRT.
+- Surface mounted (×1): not an answer: A packaging descriptor, not a named component.
+- Surface-mount (×1): not an answer: A packaging descriptor, not a named component.
+- Sutton tube (×1): **to the Inbox** (judge unsure) as Sutton tube (heisenbug): I do not recognise this name, so a reviewer should check it.
+- Switched capacitor (×1): not an answer: A circuit technique, not a discrete component.
+- Switching circuit theory (×1): not an answer: A field of theory, not a component.
+- Synaptic transistor (×1): **to the Inbox** as Synaptic transistor (heisenbug): A named neuromorphic transistor device reported in the research literature.
+- Synchronous logic (×1): not an answer: A circuit design style, not a component.
+- System on a chip (×1): not an answer: A whole integrated system, which the rules exclude.
+- Tantalum (×1): the model's name 'Tantalum capacitor' is already in the bank: Players most likely mean the tantalum capacitor, a common named type.
+- Tensor Processing Unit (×1): not an answer: A named integrated accelerator chip, which the rules exclude.
+- Theory (×1): not an answer: A generic word, not a component.
+- Thin-film diode (×1): **to the Inbox** as Thin-film diode (race): A real diode type, such as the MIM diode used in display backplanes.
+- Third digit is the multiplier (×1): not an answer: Page text or a joke, not a component name.
+- Three-dimensional integrated circuit (×1): not an answer: A generic integrated-circuit category, not a discrete component.
+- Through-hole (×1): not an answer: A packaging or mounting style, not a component.
+- Transaction-level modeling (×1): not an answer: A design methodology, not a component.
+- Trochotron (×1): **to the Inbox** as Trochotron (heisenbug): A real electron-beam counting tube, a discrete active vacuum-tube device.
+- Tunnel field-effect transistor (×1): **to the Inbox** as Tunnel field-effect transistor (race): A real discrete transistor type (TFET).
+- Type no (×1): not an answer: Not a component name.
+- UL 1412 (×1): not an answer: A safety standard number, not a component.
+- UMOS (×1): **to the Inbox** as UMOSFET (race): A real power MOSFET structure (U-groove trench MOSFET), a discrete transistor.
+- United States (×1): not an answer: A country, not a component.
+- Vertical-cavity surface-emitting laser (×1): **to the Inbox** as Vertical-cavity surface-emitting laser (VCSEL) (leak): A real discrete active optoelectronic component.
+- Video camera tube (×1): **to the Inbox** as Video camera tube (race): A real class of vacuum tube (vidicon, orthicon, and similar).
+- Vircator (×1): **to the Inbox** as Vircator (heisenbug): A real virtual cathode oscillator, a discrete microwave vacuum device.
+- Voltage divider (×1): not an answer: A circuit configuration, not a component.
+- Water resistor (×1): **to the Inbox** as Water resistor (heisenbug): A real liquid-filled resistor type used in high-voltage and pulsed-power work.
+- Wheatstone bridge (×1): not an answer: A measurement circuit, not a component.
+- Wire chamber (×1): not an answer: A particle detector, not an electronic component.
+- Working principle (×1): not an answer: A generic phrase, not a component.
+- X-ray tube (×1): **to the Inbox** as X-ray tube (race): A real vacuum tube type.
+- Y-Δ transform (×1): not an answer: A circuit-analysis technique, not a component.
+- Yale LUX (×1): not an answer: A library discovery system, not an electronic component.
+- ammeter shunt (×1): **to the Inbox** as Ammeter shunt (race): A real low-value precision resistor used to measure current.
+- amorphous (×1): not an answer: An adjective, not a component.
+- ampere (×1): not an answer: A unit of current, not a component.
+- amperes (×1): not an answer: A plural unit of current, not a component.
+- audio and video (×1): not an answer: A pair of general media terms, not a component.
+- bias (×1): not an answer: A generic circuit concept, not a named component.
+- bifilar (×1): not an answer: An adjective for a winding technique, not a component on its own.
+- bifilar winding (×1): not an answer: A winding method used in coils, not a discrete component.
+- bill of materials (×1): not an answer: A document listing parts, not a component.
+- bismuth iridate (×1): not an answer: A resistor material (Bi2Ir2O7), not a component itself.
+- bismuth ruthenate (×1): not an answer: A resistor material (Bi2Ru2O7), not a component itself.
+- calibration (×1): not an answer: A measurement procedure, not a component.
+- capacitance (×1): not an answer: A property measured in farads, not a component.
+- cement (×1): not an answer: A generic word; at most a shorthand for cement resistor, which is not named here.
+- cermet (×1): already added to the Inbox earlier in this run: Cermet is a material, but cermet resistors and trimmers are real component types, so a reviewer should decide the shorthand.
+- cinematography (×1): not an answer: A film-making term, not a component.
+- circuit diagram (×1): not an answer: A schematic drawing, not a component.
+- color-coding (×1): not an answer: A labelling scheme such as the resistor colour code, not a component.
+- common on a thin former (×1): not an answer: A descriptive phrase about winding, not a named component.
+- contact resistance (×1): not an answer: A property of electrical contacts, not a component.
+- control grid (×1): not an answer: An electrode inside a vacuum tube, not a standalone component.
+- current (×1): not an answer: A physical quantity, not a component.
+- current surges (×1): not an answer: A transient electrical event, not a component.
+- decimal separator (×1): not an answer: A punctuation mark, not a component.
+- digital (×1): not an answer: An adjective describing signal type, not a component.
+- divide voltages (×1): not an answer: A circuit function, not a component.
+- dynamic braking (×1): not an answer: A motor-control technique, not a component.
+- eFuse (×1): not an answer: Usually a named integrated circuit or on-chip memory, which the prompt excludes.
+- electric current (×1): not an answer: A physical quantity, not a component.
+- electrical networks (×1): not an answer: A general concept, not a named electronic component.
+- electrical power (×1): not an answer: A physical quantity, not a component.
+- electrical resistance (×1): not an answer: A property; the component would be a resistor.
+- electronic circuits (×1): not an answer: A generic term for circuits, not a component.
+- electronic component (×1): not an answer: The generic category itself, not a specific component.
+- electronic equipment (×1): not an answer: A generic term for devices, not a component.
+- electronic noise (×1): not an answer: A phenomenon, not a component.
+- enamel (×1): not an answer: A coating material, not a component.
+- field current (×1): not an answer: An electrical quantity, not a component.
+- fluctuation–dissipation theorem (×1): not an answer: A theorem in statistical physics, not a component.
+- four-terminal connections (×1): not an answer: A measurement configuration, not a component.
+- full citation needed (×1): not an answer: A joke or page text, not a component.
+- generators (×1): not an answer: Electromechanical power sources, not discrete electronic components.
+- geometric progression (×1): not an answer: A mathematical sequence, not a component.
+- ggNMOS (×1): **to the Inbox** as ggNMOS (race): A grounded-gate NMOS transistor used as an ESD protection device.
+- heat sink (×1): not an answer: A thermal management part, not an electronic component.
+- heat sinks (×1): not an answer: A thermal management part, not an electronic component.
+- helix (×1): not an answer: A geometric shape, not a component.
+- hydraulic analogy (×1): not an answer: A teaching analogy, not a component.
+- inductance (×1): not an answer: A property; the component would be an inductor.
+- instrumentation amplifiers (×1): not an answer: A circuit category, not a specific discrete component.
+- integrated circuits (×1): not an answer: A generic category, like 'chip', not a specific component.
+- kelvin (×1): not an answer: A temperature unit; a Kelvin clip is a test lead, not a component.
+- laboratory (×1): not an answer: A place, not a component.
+- laser trimming (×1): not an answer: A manufacturing technique, not a component.
+- laser-trimming technology (×1): not an answer: A manufacturing technique used to adjust resistors, not a component.
+- lead oxide (×1): not an answer: A chemical compound, not a component.
+- leaded (×1): not an answer: A package style adjective, not a named component.
+- load banking (×1): not an answer: A generator testing procedure, not a component.
+- locomotives (×1): not an answer: Railway vehicles, not electronic components.
+- low-noise amplifiers (×1): not an answer: A generic circuit category, not a named discrete component.
+- manganin (×1): not an answer: A resistance alloy used in resistors, so a material rather than a component.
+- manufacturing tolerance (×1): not an answer: A specification concept, not a component.
+- marking code (×1): not an answer: A labelling scheme, not a component.
+- matrix methods (×1): not an answer: A mathematical technique, not a component.
+- mechanical strain (×1): not an answer: A physical quantity, not a component.
+- meter movement (×1): not an answer: An electromechanical indicator part of a meter, not a discrete electronic component.
+- micrometers (×1): not an answer: Measuring instruments, not components.
+- multimeter (×1): not an answer: A test instrument, not a component.
+- multiplier (×1): not an answer: A generic term, not a named component.
+- nichrome (×1): not an answer: A nickel-chromium resistance alloy, so a material rather than a component.
+- nickel chromium (×1): not an answer: A metal alloy, not a component.
+- noise (×1): not an answer: A signal concept, not a component.
+- ohm (×1): not an answer: A unit of resistance, not a component.
+- ohmmeter (×1): not an answer: A measuring instrument, not a component.
+- ohms (×1): not an answer: A unit of resistance, not a component.
+- operating temperature (×1): not an answer: A specification concept, not a component.
+- orders of magnitude (×1): not an answer: A mathematical concept, not a component.
+- passive (×1): not an answer: A generic adjective, not a named component.
+- phosphor bronze (×1): not an answer: A copper alloy used in springs and contacts, so a material rather than a component.
+- photo-sensitive material (×1): not an answer: A material description, not a component.
+- potential (×1): not an answer: A generic physics quantity, not a component.
+- power (×1): not an answer: A generic physics quantity, not a component.
+- power of ten (×1): not an answer: A mathematical term, not a component.
+- ppm/K (×1): not an answer: A unit of temperature coefficient, not a component.
+- preferred number (×1): not an answer: A standard value series concept, not a component.
+- primary standard (×1): not an answer: A metrology term, not a component.
+- printed circuit board (×1): not an answer: Whole circuit boards are excluded.
+- printed circuit boards (×1): not an answer: Whole circuit boards are excluded.
+- pull-up resistors (×1): the model's name 'Pull-up resistor' is **in the Inbox only: still rejected in play**: A resistor used in a pull-up role, so it is a discrete passive resistor.
+- p–n diode (×1): **to the Inbox** as p–n diode (npe): A p–n junction diode, a discrete semiconductor diode.
+- quantized Hall effect (×1): not an answer: A physical phenomenon, not a component.
+- radio (×1): not an answer: A generic word for a system, not a discrete component.
+- radix point (×1): not an answer: A number notation term, not a component.
+- reactance (×1): not an answer: An electrical property, not a component.
+- resettable (×1): not an answer: An adjective, not a named component.
+- resistivity (×1): not an answer: A material property, not a component.
+- rezistory</span>"}]]}'> Czech Republic (×1): not an answer: Page text and junk, not a component.
+- ruthenium oxide (×1): not an answer: A resistive material, not a discrete component.
+- schematic diagram (×1): not an answer: A drawing, not a component.
+- screen-printed (×1): not an answer: A manufacturing description, not a named component.
+- sensitive (×1): not an answer: An adjective, not a component.
+- significant digits (×1): not an answer: A numerical precision concept, not a component.
+- sintered (×1): not an answer: A manufacturing process adjective, not a component.
+- sputtering (×1): not an answer: A deposition process, not a component.
+- surface-mount technology (×1): not an answer: It is a manufacturing technology, not a component.
+- tantalum nitride (×1): not an answer: It is a thin-film resistor material, not a discrete component.
+- television (×1): not an answer: It is a whole appliance, not a component.
+- temperature coefficient (×1): not an answer: It is a property or parameter, not a component.
+- temperature coefficient of resistance (×1): not an answer: It is a property of resistors, not a component.
+- terminals (×1): not an answer: It is a generic word for connection points.
+- the original (×1): not an answer: It is a phrase, not a component.
+- thermoelectric effect (×1): not an answer: It is a physical effect, not a component.
+- tolerance (×1): not an answer: It is a specification, not a component.
+- transmission lines (×1): not an answer: It is a general class of structures, not a discrete component.
+- two-terminal (×1): not an answer: It is a generic descriptor, not a named component.
+- types (×1): not an answer: It is a generic word, not a component.
+- ultraviolet (×1): not an answer: It is a region of light, not a component.
+- vacuum deposition (×1): not an answer: It is a manufacturing process, not a component.
+- volt (×1): not an answer: It is a unit, not a component.
+- voltage (×1): not an answer: It is a physical quantity, not a component.
+- voltage divider (×1): not an answer: It is a circuit arrangement, not a single component.
+- watts (×1): not an answer: It is a unit, not a component.
+- zero-ohm links (×1): **to the Inbox** as Zero-ohm resistor (heisenbug): It is a jumper form of the resistor, a real discrete component, though the 'links' wording is uncommon.
+- zero-ohm resistors (×1): the model's name 'Zero-ohm resistor' is **in the Inbox only: still rejected in play**: It is a real discrete resistor used as a jumper.
+- Ćuk (×1): not an answer: It names a DC-DC converter topology, not a component.
+
+## emoji · Name an emoji
+
+- flag Brazil (×1): **in the Inbox only: still rejected in play until promoted**
+- flag Canada (×1): **in the Inbox only: still rejected in play until promoted**
+- flag England (×1): **in the Inbox only: still rejected in play until promoted**
+- flag Greenland (×1): **in the Inbox only: still rejected in play until promoted**
+- flag India (×1): **in the Inbox only: still rejected in play until promoted**
+- flag Nepal (×1): **in the Inbox only: still rejected in play until promoted**
+- flag Puerto Rico (×1): **in the Inbox only: still rejected in play until promoted**
+- flag South Korea (×1): **in the Inbox only: still rejected in play until promoted**
+- orca (×1): **in the Inbox only: still rejected in play until promoted**
+- phoenix (×1): **in the Inbox only: still rejected in play until promoted**
+- splatter (×1): **in the Inbox only: still rejected in play until promoted**
+- volcano (×1): **in the Inbox only: still rejected in play until promoted**
+- watermelon (×1): **in the Inbox only: still rejected in play until promoted**
+- wine glass (×1): **in the Inbox only: still rejected in play until promoted**
+- wolf (×1): **in the Inbox only: still rejected in play until promoted**
+- wrapped gift (×1): **in the Inbox only: still rejected in play until promoted**
+- yawning face (×1): **in the Inbox only: still rejected in play until promoted**
+- yo-yo (×1): **in the Inbox only: still rejected in play until promoted**
+- zebra (×1): **in the Inbox only: still rejected in play until promoted**
+- zombie (×1): **in the Inbox only: still rejected in play until promoted**
+- Pisces (×1): **to the Inbox** as Pisces (npe): Zodiac sign emoji ♓ (U+2653) with CLDR name "Pisces".
+- SOON arrow (×1): **to the Inbox** as SOON arrow (leak): Arrow emoji 🔜 (U+1F51C) with CLDR name "SOON arrow".
+- SOS button (×1): **to the Inbox** as SOS button (npe): Squared-SOS emoji 🆘 (U+1F198) with CLDR name "SOS button".
+- Sagittarius (×1): **to the Inbox** as Sagittarius (npe): Zodiac sign emoji ♐ (U+2650) with CLDR name "Sagittarius".
+- Santa Claus (×1): **to the Inbox** as Santa Claus (off-by-one): Emoji 🎅 (U+1F385) with CLDR name "Santa Claus".
+- Scorpio (×1): **to the Inbox** as Scorpio (npe): Zodiac sign emoji ♏ (U+264F) with CLDR name "Scorpio".
+- Statue of Liberty (×1): **to the Inbox** as Statue of Liberty (npe): Emoji 🗽 (U+1F5FD) with CLDR name "Statue of Liberty".
+- T-Rex (×1): **to the Inbox** as T-Rex (npe): Dinosaur emoji 🦖 (U+1F996) with CLDR name "T-Rex".
+- TOP arrow (×1): **to the Inbox** as TOP arrow (leak): Arrow emoji 🔝 (U+1F51D) with CLDR name "TOP arrow".
+- Taurus (×1): **to the Inbox** as Taurus (npe): Zodiac sign emoji ♉ (U+2649) with CLDR name "Taurus".
+- Tokyo tower (×1): **to the Inbox** as Tokyo tower (npe): Emoji 🗼 (U+1F5FC) with CLDR name "Tokyo tower".
+- UP! button (×1): **to the Inbox** as UP! button (leak): Squared-UP emoji 🆙 (U+1F199) with CLDR name "UP! button".
+- VS button (×1): **to the Inbox** as VS button (leak): Squared-VS emoji 🆚 (U+1F19A) with CLDR name "VS button".
+- Virgo (×1): **to the Inbox** as Virgo (npe): Zodiac sign emoji ♍ (U+264D) with CLDR name "Virgo".
+- ZZZ (×1): **to the Inbox** as zzz (npe): Sleep emoji 💤 (U+1F4A4) with CLDR name "zzz".
+- ballet dancer (×1): not an answer: No emoji has this name; 🩰 is "ballet shoes" and dancing people are "woman dancing" and "man dancing".
+- couple with heart (×1): **to the Inbox** as couple with heart (npe): Emoji 💑 (U+1F491) with CLDR name "couple with heart".
+- deaf man (×1): the model's name 'deaf person' is already in the bank: Gender variant of 🧏 (U+1F9CF) "deaf person", which counts as its base emoji.
+- deaf woman (×1): the model's name 'deaf person' is already in the bank: Gender variant of 🧏 (U+1F9CF) "deaf person", which counts as its base emoji.
+- distorted face (×1): **to the Inbox** as distorted face (race): Emoji 🫪 (U+1FAEA), added in Emoji 17.0, with CLDR name "distorted face".
+- enraged face (×1): **to the Inbox** as enraged face (npe): Emoji 😡 (U+1F621) with CLDR name "enraged face".
+- face with crossed-out eyes (×1): **to the Inbox** as face with crossed-out eyes (npe): Emoji 😵 (U+1F635, Unicode name DIZZY FACE) with CLDR name "face with crossed-out eyes".
+- family (×1): **to the Inbox** as family (npe): Emoji 👪 (U+1F46A) with CLDR name "family".
+- fight cloud (×1): **to the Inbox** as fight cloud (race): Emoji 🫯 (U+1FAEF), added in Emoji 17.0, with CLDR name "fight cloud".
+- flag Afghanistan (×1): **to the Inbox** as flag: Afghanistan (leak): Regional-indicator flag emoji 🇦🇫 with CLDR name "flag: Afghanistan".
+- flag Albania (×1): **to the Inbox** as flag: Albania (leak): Regional-indicator flag emoji 🇦🇱 with CLDR name "flag: Albania".
+- flag Algeria (×1): **to the Inbox** as flag: Algeria (leak): Regional-indicator flag emoji 🇩🇿 with CLDR name "flag: Algeria".
+- flag American Samoa (×1): **to the Inbox** as flag: American Samoa (heisenbug): Regional-indicator flag emoji 🇦🇸 with CLDR name "flag: American Samoa".
+- flag Andorra (×1): **to the Inbox** as flag: Andorra (race): Regional-indicator flag emoji 🇦🇩 with CLDR name "flag: Andorra".
+- flag Angola (×1): **to the Inbox** as flag: Angola (leak): Regional-indicator flag emoji 🇦🇴 with CLDR name "flag: Angola".
+- flag Anguilla (×1): **to the Inbox** as flag: Anguilla (heisenbug): Regional-indicator flag emoji 🇦🇮 with CLDR name "flag: Anguilla".
+- flag Antigua & Barbuda (×1): **to the Inbox** as flag: Antigua & Barbuda (heisenbug): Regional-indicator flag emoji 🇦🇬 with CLDR name "flag: Antigua & Barbuda".
+- flag Argentina (×1): **to the Inbox** as flag: Argentina (npe): Regional-indicator flag emoji 🇦🇷 with CLDR name "flag: Argentina".
+- flag Armenia (×1): **to the Inbox** as flag: Armenia (race): Regional-indicator flag emoji 🇦🇲 with CLDR name "flag: Armenia".
+- flag Aruba (×1): **to the Inbox** as flag: Aruba (heisenbug): Regional-indicator flag emoji 🇦🇼 with CLDR name "flag: Aruba".
+- flag Australia (×1): **to the Inbox** as flag: Australia (off-by-one): Regional-indicator flag emoji 🇦🇺 with CLDR name "flag: Australia".
+- flag Austria (×1): **to the Inbox** as flag: Austria (npe): Regional-indicator flag emoji 🇦🇹 with CLDR name "flag: Austria".
+- flag Azerbaijan (×1): **to the Inbox** as flag: Azerbaijan (race): Regional-indicator flag emoji 🇦🇿 with CLDR name "flag: Azerbaijan".
+- flag Bahamas (×1): **to the Inbox** as flag: Bahamas (race): Regional-indicator flag emoji 🇧🇸 with CLDR name "flag: Bahamas".
+- flag Bahrain (×1): **to the Inbox** as flag: Bahrain (race): Regional-indicator flag emoji 🇧🇭 with CLDR name "flag: Bahrain".
+- flag Bangladesh (×1): **to the Inbox** as flag: Bangladesh (leak): Regional-indicator flag emoji 🇧🇩 with CLDR name "flag: Bangladesh".
+- flag Barbados (×1): **to the Inbox** as flag: Barbados (race): Regional-indicator flag emoji 🇧🇧 with CLDR name "flag: Barbados".
+- flag Belarus (×1): **to the Inbox** as flag: Belarus (race): Regional-indicator flag emoji 🇧🇾 with CLDR name "flag: Belarus".
+- flag Belgium (×1): **to the Inbox** as flag: Belgium (npe): Regional-indicator flag emoji 🇧🇪 with CLDR name "flag: Belgium".
+- flag Belize (×1): **to the Inbox** as flag: Belize (race): Regional-indicator flag emoji 🇧🇿 with CLDR name "flag: Belize".
+- flag Benin (×1): **to the Inbox** as flag: Benin (race): Regional-indicator flag emoji 🇧🇯 with CLDR name "flag: Benin".
+- flag Bermuda (×1): **to the Inbox** as flag: Bermuda (race): Regional-indicator flag emoji 🇧🇲 with CLDR name "flag: Bermuda".
+- flag Bhutan (×1): **to the Inbox** as flag: Bhutan (race): Regional-indicator flag emoji 🇧🇹 with CLDR name "flag: Bhutan".
+- flag Bolivia (×1): **to the Inbox** as flag: Bolivia (race): Regional-indicator flag emoji 🇧🇴 with CLDR name "flag: Bolivia".
+- flag Bosnia & Herzegovina (×1): **to the Inbox** as flag: Bosnia & Herzegovina (race): Regional-indicator flag emoji 🇧🇦 with CLDR name "flag: Bosnia & Herzegovina".
+- flag Botswana (×1): **to the Inbox** as flag: Botswana (leak): Unicode regional-indicator flag emoji for Botswana, CLDR name 'flag: Botswana'.
+- flag British Indian Ocean Territory (×1): **to the Inbox** as flag: British Indian Ocean Territory (heisenbug): Unicode flag emoji for the British Indian Ocean Territory (🇮🇴), CLDR name 'flag: British Indian Ocean Territory'.
+- flag British Virgin Islands (×1): **to the Inbox** as flag: British Virgin Islands (race): Unicode flag emoji for the British Virgin Islands (🇻🇬), CLDR name 'flag: British Virgin Islands'.
+- flag Brunei (×1): **to the Inbox** as flag: Brunei (race): Unicode flag emoji for Brunei (🇧🇳), CLDR name 'flag: Brunei'.
+- flag Bulgaria (×1): **to the Inbox** as flag: Bulgaria (race): Unicode flag emoji for Bulgaria (🇧🇬), CLDR name 'flag: Bulgaria'.
+- flag Burkina Faso (×1): **to the Inbox** as flag: Burkina Faso (race): Unicode flag emoji for Burkina Faso (🇧🇫), CLDR name 'flag: Burkina Faso'.
+- flag Burundi (×1): **to the Inbox** as flag: Burundi (race): Unicode flag emoji for Burundi (🇧🇮), CLDR name 'flag: Burundi'.
+- flag Cambodia (×1): **to the Inbox** as flag: Cambodia (leak): Unicode flag emoji for Cambodia (🇰🇭), CLDR name 'flag: Cambodia'.
+- flag Cameroon (×1): **to the Inbox** as flag: Cameroon (leak): Unicode flag emoji for Cameroon (🇨🇲), CLDR name 'flag: Cameroon'.
+- flag Cape Verde (×1): **to the Inbox** as flag: Cape Verde (race): Unicode flag emoji for Cape Verde (🇨🇻), CLDR name 'flag: Cape Verde'.
+- flag Caribbean Netherlands (×1): **to the Inbox** as flag: Caribbean Netherlands (heisenbug): Unicode flag emoji for the Caribbean Netherlands (🇧🇶), CLDR name 'flag: Caribbean Netherlands'.
+- flag Cayman Islands (×1): **to the Inbox** as flag: Cayman Islands (leak): Unicode flag emoji for the Cayman Islands (🇰🇾), CLDR name 'flag: Cayman Islands'.
+- flag Central African Republic (×1): **to the Inbox** as flag: Central African Republic (race): Unicode flag emoji for the Central African Republic (🇨🇫), CLDR name 'flag: Central African Republic'.
+- flag Chad (×1): **to the Inbox** as flag: Chad (leak): Unicode flag emoji for Chad (🇹🇩), CLDR name 'flag: Chad'.
+- flag Chile (×1): **to the Inbox** as flag: Chile (npe): Unicode flag emoji for Chile (🇨🇱), CLDR name 'flag: Chile'.
+- flag China (×1): **to the Inbox** as flag: China (off-by-one): Unicode flag emoji for China (🇨🇳), CLDR name 'flag: China'.
+- flag Christmas Island (×1): **to the Inbox** as flag: Christmas Island (heisenbug): Unicode flag emoji for Christmas Island (🇨🇽), CLDR name 'flag: Christmas Island'.
+- flag Cocos (Keeling) Islands (×1): **to the Inbox** as flag: Cocos (Keeling) Islands (heisenbug): Unicode flag emoji for the Cocos (Keeling) Islands (🇨🇨), CLDR name 'flag: Cocos (Keeling) Islands'.
+- flag Colombia (×1): **to the Inbox** as flag: Colombia (npe): Unicode flag emoji for Colombia (🇨🇴), CLDR name 'flag: Colombia'.
+- flag Comoros (×1): **to the Inbox** as flag: Comoros (race): Unicode flag emoji for the Comoros (🇰🇲), CLDR name 'flag: Comoros'.
+- flag Congo - Brazzaville (×1): **to the Inbox** as flag: Congo - Brazzaville (race): Unicode flag emoji for the Republic of the Congo (🇨🇬), CLDR name 'flag: Congo - Brazzaville'.
+- flag Congo - Kinshasa (×1): **to the Inbox** as flag: Congo - Kinshasa (race): Unicode flag emoji for the Democratic Republic of the Congo (🇨🇩), CLDR name 'flag: Congo - Kinshasa'.
+- flag Cook Islands (×1): **to the Inbox** as flag: Cook Islands (leak): Unicode flag emoji for the Cook Islands (🇨🇰), CLDR name 'flag: Cook Islands'.
+- flag Costa Rica (×1): **to the Inbox** as flag: Costa Rica (leak): Unicode flag emoji for Costa Rica (🇨🇷), CLDR name 'flag: Costa Rica'.
+- flag Croatia (×1): **to the Inbox** as flag: Croatia (leak): Unicode flag emoji for Croatia (🇭🇷), CLDR name 'flag: Croatia'.
+- flag Cuba (×1): **to the Inbox** as Cuba (leak): Country flag emoji 🇨🇺 with CLDR name "flag: Cuba".
+- flag Curaçao (×1): **to the Inbox** as Curaçao (heisenbug): Country flag emoji 🇨🇼 with CLDR name "flag: Curaçao".
+- flag Cyprus (×1): **to the Inbox** as Cyprus (leak): Country flag emoji 🇨🇾 with CLDR name "flag: Cyprus".
+- flag Czechia (×1): **to the Inbox** as Czechia (leak): Country flag emoji 🇨🇿 with CLDR name "flag: Czechia".
+- flag Côte d’Ivoire (×1): **to the Inbox** as Côte d’Ivoire (race): Country flag emoji 🇨🇮 with CLDR name "flag: Côte d’Ivoire".
+- flag Denmark (×1): **to the Inbox** as Denmark (npe): Country flag emoji 🇩🇰 with CLDR name "flag: Denmark".
+- flag Djibouti (×1): **to the Inbox** as Djibouti (race): Country flag emoji 🇩🇯 with CLDR name "flag: Djibouti".
+- flag Dominica (×1): **to the Inbox** as Dominica (race): Country flag emoji 🇩🇲 with CLDR name "flag: Dominica".
+- flag Dominican Republic (×1): **to the Inbox** as Dominican Republic (leak): Country flag emoji 🇩🇴 with CLDR name "flag: Dominican Republic".
+- flag Ecuador (×1): **to the Inbox** as Ecuador (leak): Country flag emoji 🇪🇨 with CLDR name "flag: Ecuador".
+- flag Egypt (×1): **to the Inbox** as Egypt (npe): Country flag emoji 🇪🇬 with CLDR name "flag: Egypt".
+- flag El Salvador (×1): **to the Inbox** as El Salvador (race): Country flag emoji 🇸🇻 with CLDR name "flag: El Salvador".
+- flag Equatorial Guinea (×1): **to the Inbox** as Equatorial Guinea (race): Country flag emoji 🇬🇶 with CLDR name "flag: Equatorial Guinea".
+- flag Eritrea (×1): **to the Inbox** as Eritrea (race): Country flag emoji 🇪🇷 with CLDR name "flag: Eritrea".
+- flag Estonia (×1): **to the Inbox** as Estonia (race): Country flag emoji 🇪🇪 with CLDR name "flag: Estonia".
+- flag Eswatini (×1): **to the Inbox** as Eswatini (race): Country flag emoji 🇸🇿 with CLDR name "flag: Eswatini".
+- flag Ethiopia (×1): **to the Inbox** as Ethiopia (leak): Country flag emoji 🇪🇹 with CLDR name "flag: Ethiopia".
+- flag Falkland Islands (×1): **to the Inbox** as Falkland Islands (heisenbug): Territory flag emoji 🇫🇰 with CLDR name "flag: Falkland Islands".
+- flag Faroe Islands (×1): **to the Inbox** as Faroe Islands (heisenbug): Territory flag emoji 🇫🇴 with CLDR name "flag: Faroe Islands".
+- flag Fiji (×1): **to the Inbox** as Fiji (leak): Country flag emoji 🇫🇯 with CLDR name "flag: Fiji".
+- flag Finland (×1): **to the Inbox** as Finland (npe): Country flag emoji 🇫🇮 with CLDR name "flag: Finland".
+- flag French Guiana (×1): **to the Inbox** as French Guiana (race): Territory flag emoji 🇬🇫 with CLDR name "flag: French Guiana".
+- flag French Polynesia (×1): **to the Inbox** as French Polynesia (heisenbug): Territory flag emoji 🇵🇫 with CLDR name "flag: French Polynesia".
+- flag French Southern Territories (×1): **to the Inbox** as French Southern Territories (heisenbug): Territory flag emoji 🇹🇫 with CLDR name "flag: French Southern Territories".
+- flag Gabon (×1): **to the Inbox** as Gabon (race): Country flag emoji 🇬🇦 with CLDR name "flag: Gabon".
+- flag Gambia (×1): **to the Inbox** as flag: Gambia (leak): Standard CLDR emoji flag for Gambia (GM), a named emoji though a less common pick.
+- flag Georgia (×1): **to the Inbox** as flag: Georgia (race): Standard CLDR emoji flag for Georgia (GE), not the US state, so few players would think of it.
+- flag Ghana (×1): **to the Inbox** as flag: Ghana (npe): Standard CLDR emoji flag for Ghana (GH), a common African flag pick.
+- flag Gibraltar (×1): **to the Inbox** as flag: Gibraltar (race): Standard CLDR emoji flag for Gibraltar (GI), a British Overseas Territory rarely recalled.
+- flag Greece (×1): **to the Inbox** as flag: Greece (npe): Standard CLDR emoji flag for Greece (GR), a widely known European flag.
+- flag Grenada (×1): **to the Inbox** as flag: Grenada (heisenbug): Standard CLDR emoji flag for Grenada (GD), a small Caribbean nation few would name.
+- flag Guadeloupe (×1): **to the Inbox** as flag: Guadeloupe (heisenbug): Standard CLDR emoji flag for Guadeloupe (GP), an overseas region very few would name.
+- flag Guam (×1): **to the Inbox** as flag: Guam (race): Standard CLDR emoji flag for Guam (GU), a US territory rarely recalled.
+- flag Guatemala (×1): **to the Inbox** as flag: Guatemala (leak): Standard CLDR emoji flag for Guatemala (GT), a less common Central American pick.
+- flag Guernsey (×1): **to the Inbox** as flag: Guernsey (heisenbug): Standard CLDR emoji flag for Guernsey (GG), a Crown Dependency very few would think of.
+- flag Guinea (×1): **to the Inbox** as flag: Guinea (leak): Standard CLDR emoji flag for Guinea (GN), distinct from Guinea-Bissau and Equatorial Guinea.
+- flag Guinea-Bissau (×1): **to the Inbox** as flag: Guinea-Bissau (heisenbug): Standard CLDR emoji flag for Guinea-Bissau (GW), a small West African nation very few would name.
+- flag Guyana (×1): **to the Inbox** as flag: Guyana (race): Standard CLDR emoji flag for Guyana (GY), a South American flag rarely recalled.
+- flag Haiti (×1): **to the Inbox** as flag: Haiti (leak): Standard CLDR emoji flag for Haiti (HT), a Caribbean flag fairly rare as a pick.
+- flag Heard & McDonald Islands (×1): **to the Inbox** as flag: Heard & McDonald Islands (heisenbug): Standard CLDR emoji flag for Heard Island and McDonald Islands (HM), an Australian territory almost no one would name.
+- flag Honduras (×1): **to the Inbox** as flag: Honduras (race): Standard CLDR emoji flag for Honduras (HN), a Central American flag rarely recalled.
+- flag Hong Kong SAR China (×1): **to the Inbox** as flag: Hong Kong SAR China (npe): Standard CLDR emoji flag for Hong Kong SAR China (HK), a commonly recognised regional flag.
+- flag Hungary (×1): **to the Inbox** as flag: Hungary (npe): Standard CLDR emoji flag for Hungary (HU), a widely known European flag.
+- flag Iceland (×1): **to the Inbox** as flag: Iceland (npe): Standard CLDR emoji flag for Iceland (IS), a well-known European flag.
+- flag Indonesia (×1): **to the Inbox** as flag: Indonesia (npe): Standard CLDR emoji flag for Indonesia (ID), a commonly recalled Southeast Asian flag.
+- flag Iran (×1): **to the Inbox** as flag: Iran (leak): Standard CLDR emoji flag for Iran (IR), fairly rare as a pick.
+- flag Iraq (×1): **to the Inbox** as flag: Iraq (leak): Standard CLDR emoji flag for Iraq (IQ), fairly rare as a pick.
+- flag Ireland (×1): **to the Inbox** as flag: Ireland (npe): Standard CLDR emoji flag for Ireland (IE), a commonly recalled European flag.
+- flag Isle of Man (×1): **to the Inbox** as flag: Isle of Man (race): Standard CLDR emoji flag for the Isle of Man (IM), a Crown Dependency rarely recalled.
+- flag Israel (×1): **to the Inbox** as flag: Israel (npe): Standard CLDR emoji flag for Israel (IL), a commonly recalled flag.
+- flag Italy (×1): **to the Inbox** as flag: Italy (off-by-one): Regional-indicator flag emoji 🇮🇹 with CLDR name "flag: Italy".
+- flag Jamaica (×1): **to the Inbox** as flag: Jamaica (npe): Regional-indicator flag emoji 🇯🇲 with CLDR name "flag: Jamaica".
+- flag Jersey (×1): **to the Inbox** as flag: Jersey (race): Regional-indicator flag emoji 🇯🇪 with CLDR name "flag: Jersey".
+- flag Jordan (×1): **to the Inbox** as flag: Jordan (leak): Regional-indicator flag emoji 🇯🇴 with CLDR name "flag: Jordan".
+- flag Kazakhstan (×1): **to the Inbox** as flag: Kazakhstan (race): Regional-indicator flag emoji 🇰🇿 with CLDR name "flag: Kazakhstan".
+- flag Kenya (×1): **to the Inbox** as flag: Kenya (npe): Regional-indicator flag emoji 🇰🇪 with CLDR name "flag: Kenya".
+- flag Kiribati (×1): **to the Inbox** as flag: Kiribati (heisenbug): Regional-indicator flag emoji 🇰🇮 with CLDR name "flag: Kiribati".
+- flag Kosovo (×1): **to the Inbox** (judge unsure) as flag: Kosovo (race): Kosovo's XK code is not a standard RGI flag emoji as far as I recall, so this needs a reviewer to confirm.
+- flag Kuwait (×1): **to the Inbox** as flag: Kuwait (race): Regional-indicator flag emoji 🇰🇼 with CLDR name "flag: Kuwait".
+- flag Kyrgyzstan (×1): **to the Inbox** as flag: Kyrgyzstan (heisenbug): Regional-indicator flag emoji 🇰🇬 with CLDR name "flag: Kyrgyzstan".
+- flag Laos (×1): **to the Inbox** as flag: Laos (race): Regional-indicator flag emoji 🇱🇦 with CLDR name "flag: Laos".
+- flag Latvia (×1): **to the Inbox** as flag: Latvia (race): Regional-indicator flag emoji 🇱🇻 with CLDR name "flag: Latvia".
+- flag Lebanon (×1): **to the Inbox** as flag: Lebanon (race): Regional-indicator flag emoji 🇱🇧 with CLDR name "flag: Lebanon".
+- flag Lesotho (×1): **to the Inbox** as flag: Lesotho (heisenbug): Regional-indicator flag emoji 🇱🇸 with CLDR name "flag: Lesotho".
+- flag Liberia (×1): **to the Inbox** as flag: Liberia (race): Regional-indicator flag emoji 🇱🇷 with CLDR name "flag: Liberia".
+- flag Libya (×1): **to the Inbox** as flag: Libya (race): Regional-indicator flag emoji 🇱🇾 with CLDR name "flag: Libya".
+- flag Liechtenstein (×1): **to the Inbox** as flag: Liechtenstein (heisenbug): Regional-indicator flag emoji 🇱🇮 with CLDR name "flag: Liechtenstein".
+- flag Lithuania (×1): **to the Inbox** as flag: Lithuania (race): Regional-indicator flag emoji 🇱🇹 with CLDR name "flag: Lithuania".
+- flag Luxembourg (×1): **to the Inbox** as flag: Luxembourg (race): Regional-indicator flag emoji 🇱🇺 with CLDR name "flag: Luxembourg".
+- flag Macao SAR China (×1): **to the Inbox** as flag: Macao SAR China (heisenbug): Regional-indicator flag emoji 🇲🇴 with CLDR name "flag: Macao SAR China".
+- flag Madagascar (×1): **to the Inbox** as flag: Madagascar (race): Regional-indicator flag emoji 🇲🇬 with CLDR name "flag: Madagascar".
+- flag Malawi (×1): **to the Inbox** as flag: Malawi (heisenbug): Regional-indicator flag emoji 🇲🇼 with CLDR name "flag: Malawi".
+- flag Malaysia (×1): **to the Inbox** as flag: Malaysia (leak): Regional-indicator flag emoji 🇲🇾 with CLDR name "flag: Malaysia".
+- flag Maldives (×1): **to the Inbox** as flag: Maldives (race): Regional-indicator flag emoji 🇲🇻 with CLDR name "flag: Maldives".
+- flag Mali (×1): **to the Inbox** as flag: Mali (race): Regional-indicator flag emoji 🇲🇱 with CLDR name "flag: Mali".
+- flag Malta (×1): **to the Inbox** as flag: Malta (race): Malta's regional-indicator flag is a standard Unicode emoji with CLDR name "flag: Malta".
+- flag Marshall Islands (×1): **to the Inbox** as flag: Marshall Islands (heisenbug): The Marshall Islands flag is a standard Unicode emoji with CLDR name "flag: Marshall Islands".
+- flag Martinique (×1): **to the Inbox** as flag: Martinique (heisenbug): Martinique's flag is a standard Unicode emoji with CLDR name "flag: Martinique".
+- flag Mauritania (×1): **to the Inbox** as flag: Mauritania (race): Mauritania's flag is a standard Unicode emoji with CLDR name "flag: Mauritania".
+- flag Mauritius (×1): **to the Inbox** as flag: Mauritius (race): Mauritius's flag is a standard Unicode emoji with CLDR name "flag: Mauritius".
+- flag Mayotte (×1): **to the Inbox** as flag: Mayotte (heisenbug): Mayotte's flag is a standard Unicode emoji with CLDR name "flag: Mayotte".
+- flag Mexico (×1): **to the Inbox** as flag: Mexico (npe): Mexico's flag is a standard Unicode emoji with CLDR name "flag: Mexico".
+- flag Micronesia (×1): **to the Inbox** as flag: Micronesia (heisenbug): Micronesia's flag is a standard Unicode emoji with CLDR name "flag: Micronesia".
+- flag Moldova (×1): **to the Inbox** as flag: Moldova (race): Moldova's flag is a standard Unicode emoji with CLDR name "flag: Moldova".
+- flag Monaco (×1): **to the Inbox** as flag: Monaco (race): Monaco's flag is a standard Unicode emoji with CLDR name "flag: Monaco".
+- flag Mongolia (×1): **to the Inbox** as flag: Mongolia (race): Mongolia's flag is a standard Unicode emoji with CLDR name "flag: Mongolia".
+- flag Montenegro (×1): **to the Inbox** as flag: Montenegro (race): Montenegro's flag is a standard Unicode emoji with CLDR name "flag: Montenegro".
+- flag Montserrat (×1): **to the Inbox** as flag: Montserrat (heisenbug): Montserrat's flag is a standard Unicode emoji with CLDR name "flag: Montserrat".
+- flag Morocco (×1): **to the Inbox** as flag: Morocco (leak): Morocco's flag is a standard Unicode emoji with CLDR name "flag: Morocco".
+- flag Mozambique (×1): **to the Inbox** as flag: Mozambique (race): Mozambique's flag is a standard Unicode emoji with CLDR name "flag: Mozambique".
+- flag Myanmar (Burma) (×1): **to the Inbox** as flag: Myanmar (Burma) (race): Myanmar's flag is a standard Unicode emoji with CLDR name "flag: Myanmar (Burma)".
+- flag Namibia (×1): **to the Inbox** as flag: Namibia (race): Namibia's flag is a standard Unicode emoji with CLDR name "flag: Namibia".
+- flag Nauru (×1): **to the Inbox** as flag: Nauru (heisenbug): Nauru's flag is a standard Unicode emoji with CLDR name "flag: Nauru".
+- flag Netherlands (×1): **to the Inbox** as flag: Netherlands (leak): The Netherlands flag is a standard Unicode emoji with CLDR name "flag: Netherlands".
+- flag New Caledonia (×1): not an answer: New Caledonia has no Unicode flag emoji, so this is not an emoji in the accepted set.
+- flag New Zealand (×1): **to the Inbox** as flag: New Zealand (leak): New Zealand's flag is a standard Unicode emoji with CLDR name "flag: New Zealand".
+- flag Nicaragua (×1): **to the Inbox** as flag: Nicaragua (race): Nicaragua's flag is a standard Unicode emoji with CLDR name "flag: Nicaragua".
+- flag Niger (×1): **to the Inbox** as flag: Niger (race): Niger's flag is a standard Unicode emoji with CLDR name "flag: Niger".
+- flag Nigeria (×1): **to the Inbox** as flag: Nigeria (leak): Nigeria's flag is a standard Unicode emoji with CLDR name "flag: Nigeria".
+- flag Niue (×1): **to the Inbox** as flag: Niue (heisenbug): Niue's flag is a standard Unicode emoji with CLDR name "flag: Niue".
+- flag Norfolk Island (×1): **to the Inbox** as flag: Norfolk Island (heisenbug): Regional-indicator flag emoji 🇳🇫 with CLDR name "flag: Norfolk Island".
+- flag North Korea (×1): **to the Inbox** as flag: North Korea (race): Regional-indicator flag emoji 🇰🇵 with CLDR name "flag: North Korea".
+- flag North Macedonia (×1): **to the Inbox** as flag: North Macedonia (heisenbug): Regional-indicator flag emoji 🇲🇰 with CLDR name "flag: North Macedonia".
+- flag Northern Mariana Islands (×1): **to the Inbox** as flag: Northern Mariana Islands (heisenbug): Regional-indicator flag emoji 🇲🇵 with CLDR name "flag: Northern Mariana Islands".
+- flag Norway (×1): **to the Inbox** as flag: Norway (race): Regional-indicator flag emoji 🇳🇴 with CLDR name "flag: Norway".
+- flag Oman (×1): **to the Inbox** as flag: Oman (heisenbug): Regional-indicator flag emoji 🇴🇲 with CLDR name "flag: Oman".
+- flag Pakistan (×1): **to the Inbox** as flag: Pakistan (race): Regional-indicator flag emoji 🇵🇰 with CLDR name "flag: Pakistan".
+- flag Palau (×1): **to the Inbox** as flag: Palau (heisenbug): Regional-indicator flag emoji 🇵🇼 with CLDR name "flag: Palau".
+- flag Palestinian Territories (×1): **to the Inbox** as flag: Palestinian Territories (heisenbug): Regional-indicator flag emoji 🇵🇸 with CLDR name "flag: Palestinian Territories".
+- flag Panama (×1): **to the Inbox** as flag: Panama (race): Regional-indicator flag emoji 🇵🇦 with CLDR name "flag: Panama".
+- flag Papua New Guinea (×1): **to the Inbox** as flag: Papua New Guinea (heisenbug): Regional-indicator flag emoji 🇵🇬 with CLDR name "flag: Papua New Guinea".
+- flag Paraguay (×1): **to the Inbox** as flag: Paraguay (heisenbug): Regional-indicator flag emoji 🇵🇾 with CLDR name "flag: Paraguay".
+- flag Peru (×1): **to the Inbox** as flag: Peru (race): Regional-indicator flag emoji 🇵🇪 with CLDR name "flag: Peru".
+- flag Philippines (×1): **to the Inbox** as flag: Philippines (race): Regional-indicator flag emoji 🇵🇭 with CLDR name "flag: Philippines".
+- flag Pitcairn Islands (×1): **to the Inbox** as flag: Pitcairn Islands (heisenbug): Regional-indicator flag emoji 🇵🇳 with CLDR name "flag: Pitcairn Islands".
+- flag Poland (×1): **to the Inbox** as flag: Poland (race): Regional-indicator flag emoji 🇵🇱 with CLDR name "flag: Poland".
+- flag Portugal (×1): **to the Inbox** as flag: Portugal (race): Regional-indicator flag emoji 🇵🇹 with CLDR name "flag: Portugal".
+- flag Qatar (×1): **to the Inbox** as flag: Qatar (heisenbug): Regional-indicator flag emoji 🇶🇦 with CLDR name "flag: Qatar".
+- flag Romania (×1): **to the Inbox** as flag: Romania (heisenbug): Regional-indicator flag emoji 🇷🇴 with CLDR name "flag: Romania".
+- flag Russia (×1): **to the Inbox** as flag: Russia (race): Regional-indicator flag emoji 🇷🇺 with CLDR name "flag: Russia".
+- flag Rwanda (×1): **to the Inbox** as flag: Rwanda (heisenbug): Regional-indicator flag emoji 🇷🇼 with CLDR name "flag: Rwanda".
+- flag Réunion (×1): **to the Inbox** as flag: Réunion (heisenbug): Regional-indicator flag emoji 🇷🇪 with CLDR name "flag: Réunion".
+- flag Samoa (×1): **to the Inbox** as flag: Samoa (heisenbug): Regional-indicator flag emoji 🇼🇸 with CLDR name "flag: Samoa".
+- flag San Marino (×1): **to the Inbox** as flag: San Marino (heisenbug): Regional-indicator flag emoji 🇸🇲 with CLDR name "flag: San Marino".
+- flag Saudi Arabia (×1): **to the Inbox** as flag: Saudi Arabia (race): Regional-indicator flag emoji 🇸🇦 with CLDR name "flag: Saudi Arabia".
+- flag Senegal (×1): **to the Inbox** as flag: Senegal (race): Regional-indicator flag emoji 🇸🇳 with CLDR name "flag: Senegal".
+- flag Serbia (×1): **to the Inbox** as flag: Serbia (leak): Regional-indicator flag emoji 🇷🇸 with CLDR name "flag: Serbia".
+- flag Seychelles (×1): **to the Inbox** as flag: Seychelles (heisenbug): Regional-indicator flag emoji 🇸🇨 with CLDR name "flag: Seychelles".
+- flag Sierra Leone (×1): **to the Inbox** as flag: Sierra Leone (race): Regional-indicator flag emoji 🇸🇱 with CLDR name "flag: Sierra Leone".
+- flag Singapore (×1): **to the Inbox** as flag: Singapore (npe): Regional-indicator flag emoji 🇸🇬 with CLDR name "flag: Singapore".
+- flag Sint Maarten (×1): **to the Inbox** as flag: Sint Maarten (heisenbug): Regional-indicator flag emoji 🇸🇽 with CLDR name "flag: Sint Maarten".
+- flag Slovakia (×1): **to the Inbox** as flag: Slovakia (race): Regional-indicator flag emoji 🇸🇰 with CLDR name "flag: Slovakia".
+- flag Slovenia (×1): **to the Inbox** as flag: Slovenia (race): Regional-indicator flag emoji 🇸🇮 with CLDR name "flag: Slovenia".
+- flag Solomon Islands (×1): **to the Inbox** as flag: Solomon Islands (heisenbug): Regional-indicator flag emoji 🇸🇧 with CLDR name "flag: Solomon Islands".
+- flag Somalia (×1): **to the Inbox** as flag: Somalia (race): Regional-indicator flag emoji 🇸🇴 with CLDR name "flag: Somalia".
+- flag South Africa (×1): **to the Inbox** as flag: South Africa (npe): Regional-indicator flag emoji 🇿🇦 with CLDR name "flag: South Africa".
+- flag South Georgia & South Sandwich Islands (×1): **to the Inbox** as flag: South Georgia & South Sandwich Islands (heisenbug): Regional-indicator flag emoji 🇬🇸 with CLDR name "flag: South Georgia & South Sandwich Islands".
+- flag South Sudan (×1): **to the Inbox** as flag: South Sudan (race): Regional-indicator flag emoji 🇸🇸 with CLDR name "flag: South Sudan".
+- flag Spain (×1): **to the Inbox** as flag: Spain (off-by-one): Regional-indicator flag emoji 🇪🇸 with CLDR name "flag: Spain".
+- flag Sri Lanka (×1): **to the Inbox** as flag: Sri Lanka (leak): Regional-indicator flag emoji 🇱🇰 with CLDR name "flag: Sri Lanka".
+- flag St. Barthélemy (×1): **to the Inbox** as flag: St. Barthélemy (heisenbug): Regional-indicator flag emoji 🇧🇱 with CLDR name "flag: St. Barthélemy".
+- flag St. Helena (×1): **to the Inbox** as flag: St. Helena (heisenbug): Regional-indicator flag emoji 🇸🇭 with CLDR name "flag: St. Helena".
+- flag St. Kitts & Nevis (×1): **to the Inbox** as flag: St. Kitts & Nevis (heisenbug): Regional-indicator flag emoji 🇰🇳 with CLDR name "flag: St. Kitts & Nevis".
+- flag St. Lucia (×1): **to the Inbox** as flag: St. Lucia (race): Regional-indicator flag emoji 🇱🇨 with CLDR name "flag: St. Lucia".
+- flag St. Martin (×1): **to the Inbox** as flag: St. Martin (heisenbug): Regional-indicator flag emoji 🇲🇫 with CLDR name "flag: St. Martin".
+- flag St. Pierre & Miquelon (×1): **to the Inbox** as flag: St. Pierre & Miquelon (heisenbug): Regional-indicator flag emoji 🇵🇲 with CLDR name "flag: St. Pierre & Miquelon".
+- flag St. Vincent & Grenadines (×1): **to the Inbox** as flag: St. Vincent & Grenadines (heisenbug): Regional-indicator flag emoji 🇻🇨 with CLDR name "flag: St. Vincent & Grenadines".
+- flag Sudan (×1): **to the Inbox** as flag: Sudan (race): Regional-indicator flag emoji 🇸🇩 with CLDR name "flag: Sudan".
+- flag Suriname (×1): **to the Inbox** as flag: Suriname (race): Regional-indicator flag emoji 🇸🇷 with CLDR name "flag: Suriname".
+- flag Sweden (×1): **to the Inbox** as flag: Sweden (npe): Regional-indicator flag emoji 🇸🇪 with CLDR name "flag: Sweden".
+- flag Switzerland (×1): **to the Inbox** as flag: Switzerland (npe): A standard Unicode regional-indicator flag emoji with the CLDR short name "flag: Switzerland".
+- flag Syria (×1): **to the Inbox** as flag: Syria (leak): A standard Unicode flag emoji with the CLDR short name "flag: Syria".
+- flag São Tomé & Príncipe (×1): **to the Inbox** as flag: São Tomé & Príncipe (heisenbug): A standard Unicode flag emoji with the CLDR short name "flag: São Tomé & Príncipe".
+- flag Taiwan (×1): **to the Inbox** as flag: Taiwan (npe): A standard Unicode flag emoji with the CLDR short name "flag: Taiwan".
+- flag Tajikistan (×1): **to the Inbox** as flag: Tajikistan (race): A standard Unicode flag emoji with the CLDR short name "flag: Tajikistan".
+- flag Tanzania (×1): **to the Inbox** as flag: Tanzania (race): A standard Unicode flag emoji with the CLDR short name "flag: Tanzania".
+- flag Thailand (×1): **to the Inbox** as flag: Thailand (leak): A standard Unicode flag emoji with the CLDR short name "flag: Thailand".
+- flag Timor-Leste (×1): **to the Inbox** as flag: Timor-Leste (race): A standard Unicode flag emoji with the CLDR short name "flag: Timor-Leste".
+- flag Togo (×1): **to the Inbox** as flag: Togo (leak): A standard Unicode flag emoji with the CLDR short name "flag: Togo".
+- flag Tokelau (×1): **to the Inbox** as flag: Tokelau (heisenbug): A standard Unicode flag emoji with the CLDR short name "flag: Tokelau".
+- flag Tonga (×1): **to the Inbox** as flag: Tonga (race): A standard Unicode flag emoji with the CLDR short name "flag: Tonga".
+- flag Trinidad & Tobago (×1): **to the Inbox** as flag: Trinidad & Tobago (race): A standard Unicode flag emoji with the CLDR short name "flag: Trinidad & Tobago".
+- flag Tunisia (×1): **to the Inbox** as flag: Tunisia (leak): A standard Unicode flag emoji with the CLDR short name "flag: Tunisia".
+- flag Turkmenistan (×1): **to the Inbox** as flag: Turkmenistan (heisenbug): A standard Unicode flag emoji with the CLDR short name "flag: Turkmenistan".
+- flag Turks & Caicos Islands (×1): **to the Inbox** as flag: Turks & Caicos Islands (heisenbug): A standard Unicode flag emoji with the CLDR short name "flag: Turks & Caicos Islands".
+- flag Tuvalu (×1): **to the Inbox** as flag: Tuvalu (race): A standard Unicode flag emoji with the CLDR short name "flag: Tuvalu".
+- flag Türkiye (×1): **to the Inbox** as flag: Türkiye (leak): A standard Unicode flag emoji with the CLDR short name "flag: Türkiye".
+- flag U.S. Outlying Islands (×1): **to the Inbox** as flag: U.S. Outlying Islands (heisenbug): A standard Unicode flag emoji with the CLDR short name "flag: U.S. Outlying Islands".
+- flag U.S. Virgin Islands (×1): **to the Inbox** as flag: U.S. Virgin Islands (race): A standard Unicode flag emoji with the CLDR short name "flag: U.S. Virgin Islands".
+- flag Uganda (×1): **to the Inbox** as flag: Uganda (race): A standard Unicode flag emoji with the CLDR short name "flag: Uganda".
+- flag Ukraine (×1): **to the Inbox** as flag: Ukraine (npe): A standard Unicode flag emoji with the CLDR short name "flag: Ukraine".
+- flag United Arab Emirates (×1): **to the Inbox** as flag: United Arab Emirates (leak): A standard Unicode flag emoji with the CLDR short name "flag: United Arab Emirates".
+- flag Uruguay (×1): **to the Inbox** as flag: Uruguay (race): A standard Unicode flag emoji with the CLDR short name "flag: Uruguay".
+- flag Uzbekistan (×1): **to the Inbox** as flag: Uzbekistan (race): A standard Unicode flag emoji with the CLDR short name "flag: Uzbekistan".
+- flag Vanuatu (×1): **to the Inbox** as flag: Vanuatu (race): A standard Unicode flag emoji with the CLDR short name "flag: Vanuatu".
+- flag Vatican City (×1): **to the Inbox** as flag: Vatican City (leak): CLDR name for the Vatican City flag emoji (🇻🇦), a standard regional-indicator flag.
+- flag Venezuela (×1): **to the Inbox** as flag: Venezuela (race): CLDR name for the Venezuela flag emoji (🇻🇪).
+- flag Vietnam (×1): **to the Inbox** as flag: Vietnam (race): CLDR name for the Vietnam flag emoji (🇻🇳).
+- flag Wallis & Futuna (×1): **to the Inbox** as flag: Wallis & Futuna (heisenbug): CLDR name for the Wallis & Futuna flag emoji (🇼🇫).
+- flag Western Sahara (×1): **to the Inbox** as flag: Western Sahara (heisenbug): CLDR name for the Western Sahara flag emoji (🇪🇭).
+- flag Yemen (×1): **to the Inbox** as flag: Yemen (race): CLDR name for the Yemen flag emoji (🇾🇪).
+- flag Zambia (×1): **to the Inbox** as flag: Zambia (leak): CLDR name for the Zambia flag emoji (🇿🇲).
+- flag Zimbabwe (×1): **to the Inbox** as flag: Zimbabwe (leak): CLDR name for the Zimbabwe flag emoji (🇿🇼).
+- genie (×1): **to the Inbox** as genie (npe): CLDR name for the genie emoji (🧞).
+- hairy creature (×1): not an answer: No emoji has this CLDR name; it is a description, not an emoji name.
+- landslide (×1): not an answer: No emoji has this CLDR name; it is a description, not an emoji name.
+- mage (×1): **to the Inbox** as mage (npe): CLDR name for the mage emoji (🧙).
+- man artist (×1): **to the Inbox** as man artist (npe): CLDR name for the man artist ZWJ emoji (👨‍🎨), a gender variant of artist.
+- man astronaut (×1): **to the Inbox** as man astronaut (npe): CLDR name for the man astronaut ZWJ emoji (👨‍🚀), a gender variant of astronaut.
+- man bald (×1): **to the Inbox** as man: bald (leak): CLDR name for the man bald ZWJ emoji (👨‍🦲), a hair-style variant of person bald.
+- man beard (×1): **to the Inbox** as man: beard (npe): CLDR name for the man beard ZWJ emoji (🧔‍♂️).
+- man biking (×1): **to the Inbox** as man biking (npe): CLDR name for the man biking ZWJ emoji (🚴‍♂️), a gender variant of biking.
+- man blond hair (×1): **to the Inbox** as man: blond hair (npe): CLDR name for the man blond hair ZWJ emoji (👱‍♂️).
+- man bouncing ball (×1): **to the Inbox** as man bouncing ball (npe): CLDR name for the man bouncing ball ZWJ emoji (⛹️‍♂️), a gender variant of person bouncing ball.
+- man bowing (×1): **to the Inbox** as man bowing (npe): CLDR name for the man bowing ZWJ emoji (🙇‍♂️), a gender variant of person bowing.
+- man cartwheeling (×1): **to the Inbox** as man cartwheeling (leak): CLDR name for the man cartwheeling ZWJ emoji (🤸‍♂️), a gender variant of person cartwheeling.
+- man climbing (×1): **to the Inbox** as man climbing (npe): CLDR name for the man climbing ZWJ emoji (🧗‍♂️), a gender variant of person climbing.
+- man construction worker (×1): **to the Inbox** as man construction worker (npe): CLDR name for the man construction worker ZWJ emoji (👷‍♂️), a gender variant of construction worker.
+- man cook (×1): **to the Inbox** as man cook (npe): CLDR name for the man cook ZWJ emoji (👨‍🍳), a gender variant of cook.
+- man curly hair (×1): **to the Inbox** as man: curly hair (leak): CLDR name for the man curly hair ZWJ emoji (👨‍🦱), a hair-style variant of person curly hair.
+- man dancing (×1): **to the Inbox** as man dancing (npe): CLDR emoji 🕺 (man dancing), a gender variant of person dancing.
+- man detective (×1): **to the Inbox** as man detective (leak): CLDR emoji 🕵️‍♂️ (man detective), a gender variant of detective.
+- man elf (×1): **to the Inbox** as man elf (leak): CLDR emoji 🧝‍♂️ (man elf), a gender variant of elf.
+- man facepalming (×1): **to the Inbox** as man facepalming (npe): CLDR emoji 🤦‍♂️ (man facepalming), a gender variant of person facepalming.
+- man factory worker (×1): **to the Inbox** as man factory worker (race): CLDR emoji 👨‍🏭 (man factory worker), a gender variant of factory worker.
+- man fairy (×1): **to the Inbox** as man fairy (race): CLDR emoji 🧚‍♂️ (man fairy), a gender variant of fairy.
+- man farmer (×1): **to the Inbox** as man farmer (leak): CLDR emoji 👨‍🌾 (man farmer), a gender variant of farmer.
+- man feeding baby (×1): **to the Inbox** as man feeding baby (race): CLDR emoji 👨‍🍼 (man feeding baby), a gender variant of person feeding baby.
+- man firefighter (×1): **to the Inbox** as man firefighter (npe): CLDR emoji 👨‍🚒 (man firefighter), a gender variant of firefighter.
+- man frowning (×1): **to the Inbox** as man frowning (race): CLDR emoji 🙍‍♂️ (man frowning), a gender variant of person frowning.
+- man genie (×1): **to the Inbox** as man genie (race): CLDR emoji 🧞‍♂️ (man genie), a gender variant of genie.
+- man gesturing NO (×1): **to the Inbox** as man gesturing no (race): CLDR emoji 🙅‍♂️ (man gesturing no), a gender variant of person gesturing no.
+- man gesturing OK (×1): **to the Inbox** as man gesturing OK (race): CLDR emoji 🙆‍♂️ (man gesturing OK), a gender variant of person gesturing OK.
+- man getting haircut (×1): **to the Inbox** as man getting haircut (heisenbug): CLDR emoji 💇‍♂️ (man getting haircut), a gender variant of person getting haircut.
+- man getting massage (×1): **to the Inbox** as man getting massage (heisenbug): CLDR emoji 💆‍♂️ (man getting massage), a gender variant of person getting massage.
+- man golfing (×1): **to the Inbox** as man golfing (npe): CLDR emoji 🏌️‍♂️ (man golfing), a gender variant of person golfing.
+- man guard (×1): **to the Inbox** as man guard (race): CLDR emoji 💂‍♂️ (man guard), a gender variant of guard.
+- man health worker (×1): **to the Inbox** as man health worker (heisenbug): CLDR emoji 👨‍⚕️ (man health worker), a gender variant of health worker.
+- man in lotus position (×1): **to the Inbox** as man in lotus position (leak): CLDR emoji 🧘‍♂️ (man in lotus position), a gender variant of person in lotus position.
+- man in manual wheelchair (×1): **to the Inbox** as man in manual wheelchair (heisenbug): CLDR emoji 👨‍🦽 (man in manual wheelchair), a gender variant of person in manual wheelchair.
+- man in manual wheelchair facing right (×1): **to the Inbox** (judge unsure) as man in manual wheelchair facing right (race): Unsure whether a facing-right wheelchair form is a distinct Unicode emoji or only a rendering of 👨‍🦽, which would make it a duplicate.
+- man in motorized wheelchair (×1): **to the Inbox** as man in motorized wheelchair (heisenbug): CLDR emoji 👨‍🦼 (man in motorized wheelchair), a gender variant of person in motorized wheelchair.
+- man in motorized wheelchair facing right (×1): **to the Inbox** (judge unsure) as man in motorized wheelchair facing right (race): Unsure whether a facing-right motorized wheelchair form is a distinct Unicode emoji or only a rendering of 👨‍🦼, which would make it a duplicate.
+- man in steamy room (×1): **to the Inbox** as man in steamy room (heisenbug): CLDR emoji 🧖‍♂️ (man in steamy room), a gender variant of person in steamy room.
+- man in tuxedo (×1): **to the Inbox** as man in tuxedo (leak): CLDR emoji 🤵‍♂️ (man in tuxedo), a gender variant of person in tuxedo.
+- man judge (×1): not an answer: No such emoji exists; the closest is ⚖️ balance scale, which is not a judge.
+- man juggling (×1): **to the Inbox** as man juggling (npe): Unicode emoji 🤹‍♂️, the man gender variant of person juggling 🤹.
+- man kneeling (×1): **to the Inbox** as man kneeling (leak): Unicode emoji 🧎‍♂️, the man gender variant of person kneeling 🧎.
+- man kneeling facing right (×1): **to the Inbox** as man kneeling facing right (race): Unicode 12.1 emoji 🧎‍♂️‍➡️, the man variant of person kneeling facing right.
+- man lifting weights (×1): **to the Inbox** as man lifting weights (npe): Unicode emoji 🏋️‍♂️, the man gender variant of person lifting weights 🏋️.
+- man mage (×1): **to the Inbox** as man mage (npe): Unicode emoji 🧙‍♂️, the man gender variant of mage 🧙.
+- man mechanic (×1): **to the Inbox** as man mechanic (npe): Unicode emoji 👨‍🔧, the man profession variant of mechanic.
+- man mountain biking (×1): **to the Inbox** as man mountain biking (leak): Unicode emoji 🚵‍♂️, the man gender variant of person mountain biking 🚵.
+- man office worker (×1): **to the Inbox** as man office worker (npe): Unicode emoji 👨‍💼, the man profession variant of office worker.
+- man pilot (×1): **to the Inbox** as man pilot (npe): Unicode emoji 👨‍✈️, the man profession variant of pilot.
+- man playing handball (×1): **to the Inbox** as man playing handball (leak): Unicode emoji 🤾‍♂️, the man gender variant of person playing handball 🤾.
+- man playing water polo (×1): **to the Inbox** as man playing water polo (leak): Unicode emoji 🤽‍♂️, the man gender variant of person playing water polo 🤽.
+- man police officer (×1): **to the Inbox** as man police officer (npe): Unicode emoji 👮‍♂️, the man gender variant of police officer 👮.
+- man pouting (×1): **to the Inbox** as man pouting (leak): Unicode emoji 🙎‍♂️, the man gender variant of person pouting 🙎.
+- man raising hand (×1): **to the Inbox** as man raising hand (leak): Unicode emoji 🙋‍♂️, the man gender variant of person raising hand 🙋.
+- man red hair (×1): **to the Inbox** as man red hair (leak): Unicode emoji 👨‍🦰, the man variant of the red-haired component ('man: red hair').
+- man rowing boat (×1): **to the Inbox** as man rowing boat (leak): Unicode emoji 🚣‍♂️, the man gender variant of person rowing boat 🚣.
+- man running (×1): **to the Inbox** as man running (npe): Unicode emoji 🏃‍♂️, the man gender variant of person running 🏃.
+- man running facing right (×1): **to the Inbox** as man running facing right (race): Unicode 12.1 emoji 🏃‍♂️‍➡️, the man variant of person running facing right.
+- man scientist (×1): **to the Inbox** as man scientist (npe): Unicode emoji 👨‍🔬, the man profession variant of scientist.
+- man shrugging (×1): **to the Inbox** as man shrugging (leak): Unicode emoji 🤷‍♂️, the man gender variant of person shrugging 🤷.
+- man singer (×1): **to the Inbox** as man singer (npe): Unicode emoji 👨‍🎤, the man profession variant of singer.
+- man standing (×1): **to the Inbox** as man standing (leak): Unicode emoji 🧍‍♂️, the man gender variant of person standing 🧍.
+- man student (×1): **to the Inbox** as man student (npe): Unicode emoji 👨‍🎓, the man profession variant of student.
+- man superhero (×1): **to the Inbox** as man superhero (npe): Unicode emoji 🦸‍♂️, the man gender variant of superhero 🦸.
+- man supervillain (×1): **to the Inbox** as supervillain (race): Gender variant of 🦹 supervillain, which counts as its base emoji.
+- man surfing (×1): **to the Inbox** as person surfing (leak): Man variant of 🏄 person surfing, which counts as its base emoji.
+- man swimming (×1): **to the Inbox** as person swimming (npe): Man variant of 🏊 person swimming, which counts as its base emoji.
+- man teacher (×1): **to the Inbox** as teacher (leak): Man variant of 🧑‍🏫 teacher, which counts as its base emoji.
+- man technologist (×1): the model's name 'technologist' is already in the bank: Man variant of 🧑‍💻 technologist, which counts as its base emoji.
+- man tipping hand (×1): **to the Inbox** as person tipping hand (race): Man variant of 💁 person tipping hand, which counts as its base emoji.
+- man vampire (×1): **to the Inbox** as vampire (leak): Man variant of 🧛 vampire, which counts as its base emoji.
+- man walking (×1): **to the Inbox** as person walking (npe): Man variant of 🚶 person walking, which counts as its base emoji.
+- man walking facing right (×1): **to the Inbox** as person walking facing right (heisenbug): Man variant of the Emoji 15.1 sequence person walking facing right, which counts as its base.
+- man wearing turban (×1): **to the Inbox** as person wearing turban (race): Man variant of 👳 person wearing turban, which counts as its base emoji.
+- man white hair (×1): **to the Inbox** as person: white hair (race): Man variant of 🧑‍🦳 person: white hair, which counts as its base emoji.
+- man with veil (×1): **to the Inbox** as person with veil (race): Man variant of 👰 person with veil, which counts as its base emoji.
+- man with white cane (×1): **to the Inbox** as person with white cane (heisenbug): Man variant of 🧑‍🦯 person with white cane, which counts as its base emoji.
+- man with white cane facing right (×1): **to the Inbox** as person with white cane facing right (heisenbug): Man variant of the Emoji 15.1 sequence person with white cane facing right, which counts as its base.
+- man zombie (×1): the model's name 'zombie' is **in the Inbox only: still rejected in play**: Man variant of 🧟 zombie, which counts as its base emoji.
+- men holding hands (×1): **to the Inbox** as men holding hands (npe): Distinct CLDR emoji 👬 named men holding hands.
+- men with bunny ears (×1): **to the Inbox** as people with bunny ears (race): Men variant of 👯 people with bunny ears, which counts as its base emoji.
+- men wrestling (×1): **to the Inbox** as people wrestling (race): Men variant of 🤼 people wrestling, which counts as its base emoji.
+- mermaid (×1): **to the Inbox** as merperson (leak): Woman variant of 🧜 merperson, which counts as its base emoji.
+- merman (×1): the model's name 'merperson' is **in the Inbox only: still rejected in play**: Man variant of 🧜 merperson, which counts as its base emoji.
+- merperson (×1): already added to the Inbox earlier in this run: The base emoji 🧜 merperson itself.
+- people holding hands (×1): **to the Inbox** as people holding hands (leak): CLDR emoji 🧑‍🤝‍🧑 people holding hands.
+- people with bunny ears (×1): already added to the Inbox earlier in this run: The base emoji 👯 people with bunny ears.
+- people wrestling (×1): already added to the Inbox earlier in this run: The base emoji 🤼 people wrestling.
+- person (×1): **to the Inbox** as adult (npe): 🧑 is the base emoji now named adult in CLDR, commonly called person.
+- person frowning (×1): **to the Inbox** as person frowning (race): Unicode emoji 🙍 with CLDR short name "person frowning".
+- person gesturing NO (×1): **to the Inbox** as person gesturing no (npe): Unicode emoji 🙅 with CLDR short name "person gesturing no".
+- person gesturing OK (×1): **to the Inbox** as person gesturing ok (npe): Unicode emoji 🙆 with CLDR short name "person gesturing ok".
+- person getting haircut (×1): **to the Inbox** as person getting haircut (leak): Unicode emoji 💇 with CLDR short name "person getting haircut".
+- person getting massage (×1): **to the Inbox** as person getting massage (leak): Unicode emoji 💆 with CLDR short name "person getting massage".
+- person golfing (×1): **to the Inbox** as person golfing (npe): Unicode emoji 🏌 with CLDR short name "person golfing".
+- person in bed (×1): **to the Inbox** as person in bed (leak): Unicode emoji 🛌 with CLDR short name "person in bed".
+- person in lotus position (×1): **to the Inbox** as person in lotus position (leak): Unicode emoji 🧘 with CLDR short name "person in lotus position".
+- person in manual wheelchair (×1): **to the Inbox** as person in manual wheelchair (race): Unicode emoji 🦽 with CLDR short name "person in manual wheelchair".
+- person in manual wheelchair facing right (×1): **to the Inbox** as person in manual wheelchair facing right (heisenbug): Distinct Unicode ZWJ emoji 🧑‍🦽‍➡️ with its own CLDR name; direction variants are not skin-tone or gender variants, so it is not folded into its base.
+- person in motorized wheelchair (×1): **to the Inbox** as person in motorized wheelchair (race): Unicode emoji 🦼 with CLDR short name "person in motorized wheelchair".
+- person in motorized wheelchair facing right (×1): **to the Inbox** as person in motorized wheelchair facing right (heisenbug): Distinct Unicode ZWJ emoji 🧑‍🦼‍➡️ with its own CLDR name; direction variants are not skin-tone or gender variants, so it is not folded into its base.
+- person in steamy room (×1): **to the Inbox** as person in steamy room (leak): Unicode emoji 🧖 with CLDR short name "person in steamy room".
+- person in tuxedo (×1): **to the Inbox** as person in tuxedo (leak): Unicode emoji 🤵 with CLDR short name "person in tuxedo".
+- person juggling (×1): **to the Inbox** as person juggling (leak): Unicode emoji 🤹 with CLDR short name "person juggling".
+- person kneeling (×1): **to the Inbox** as person kneeling (leak): Unicode emoji 🧎 with CLDR short name "person kneeling".
+- person kneeling facing right (×1): **to the Inbox** as person kneeling facing right (heisenbug): Distinct Unicode ZWJ emoji 🧎‍➡️ with its own CLDR name; direction variants are not skin-tone or gender variants, so it is not folded into its base.
+- person lifting weights (×1): **to the Inbox** as person lifting weights (leak): Unicode emoji 🏋 with CLDR short name "person lifting weights".
+- person mountain biking (×1): **to the Inbox** as person mountain biking (leak): Unicode emoji 🚵 with CLDR short name "person mountain biking".
+- person playing handball (×1): **to the Inbox** as person playing handball (leak): Unicode emoji 🤾 with CLDR short name "person playing handball".
+- person playing water polo (×1): **to the Inbox** as person playing water polo (leak): Unicode emoji 🤽 with CLDR short name "person playing water polo".
+- person pouting (×1): **to the Inbox** as person pouting (race): Unicode emoji 🙎 with CLDR short name "person pouting".
+- person raising hand (×1): **to the Inbox** as person raising hand (leak): Unicode emoji 🙋 with CLDR short name "person raising hand".
+- person red hair (×1): **to the Inbox** as person: red hair (race): Unicode ZWJ emoji 🧑‍🦰 with CLDR short name "person: red hair"; the hair-style variant is a separate named emoji, not a skin-tone or gender variant.
+- person rowing boat (×1): **to the Inbox** as person rowing boat (leak): Unicode emoji 🚣 with CLDR short name "person rowing boat".
+- person running (×1): **to the Inbox** as person running (npe): Standard CLDR emoji 🏃 with this exact short name.
+- person running facing right (×1): **to the Inbox** as person running facing right (race): Distinct Emoji 15.1 directional sequence 🏃‍➡️ with this CLDR name.
+- person shrugging (×1): **to the Inbox** as person shrugging (npe): Standard CLDR emoji 🤷 with this short name.
+- person standing (×1): **to the Inbox** as person standing (leak): Standard CLDR emoji 🧍 with this short name.
+- person surfing (×1): already added to the Inbox earlier in this run: Standard CLDR emoji 🏄 with this short name.
+- person swimming (×1): already added to the Inbox earlier in this run: Standard CLDR emoji 🏊 with this short name.
+- person taking bath (×1): **to the Inbox** as person taking bath (race): Standard CLDR emoji 🛀 with this short name.
+- person tipping hand (×1): already added to the Inbox earlier in this run: Standard CLDR emoji 💁 with this short name.
+- person walking (×1): already added to the Inbox earlier in this run: Standard CLDR emoji 🚶 with this short name.
+- person walking facing right (×1): already added to the Inbox earlier in this run: Distinct Emoji 15.1 directional sequence 🚶‍➡️ with this CLDR name.
+- person wearing turban (×1): already added to the Inbox earlier in this run: Standard CLDR emoji 👳 with this short name.
+- person white hair (×1): already added to the Inbox earlier in this run: Distinct CLDR hair-component sequence 🧑‍🦳, named 'person: white hair'; hair is not a skin-tone or gender variant.
+- person with crown (×1): **to the Inbox** as person with crown (race): Standard CLDR emoji 🫅 with this short name.
+- person with skullcap (×1): **to the Inbox** as person with skullcap (leak): Standard CLDR emoji 👲 with this short name.
+- person with veil (×1): already added to the Inbox earlier in this run: Standard CLDR emoji 👰 with this short name.
+- person with white cane (×1): already added to the Inbox earlier in this run: Standard CLDR emoji 🦯 with this short name.
+- person with white cane facing right (×1): already added to the Inbox earlier in this run: Distinct Emoji 15.1 directional sequence 🧑‍🦯‍➡️ with this CLDR name.
+- petri dish (×1): **to the Inbox** as petri dish (race): Standard CLDR emoji 🧫 with this short name.
+- pick (×1): **to the Inbox** as pick (race): Standard CLDR emoji ⛏️ with this short name.
+- pickup truck (×1): **to the Inbox** as pickup truck (leak): Standard CLDR emoji 🛻 with this short name.
+- pie (×1): **to the Inbox** as pie (npe): Standard CLDR emoji 🥧 with this short name.
+- pig (×1): **to the Inbox** as pig (npe): Standard CLDR emoji 🐖 with this short name.
+- pig face (×1): **to the Inbox** as pig face (leak): Standard CLDR emoji 🐷 with this short name.
+- pig nose (×1): **to the Inbox** as pig nose (race): Standard CLDR emoji 🐽 with this short name.
+- pill (×1): **to the Inbox** as pill (npe): Standard CLDR emoji 💊 with this short name.
+- pilot (×1): **to the Inbox** as pilot (npe): CLDR short name for 🧑‍✈️, a ZWJ sequence that counts as its base emoji.
+- pinched fingers (×1): **to the Inbox** as pinched fingers (npe): CLDR short name for 🤌.
+- pinching hand (×1): **to the Inbox** as pinching hand (npe): CLDR short name for 🤏.
+- pine decoration (×1): **to the Inbox** as pine decoration (race): CLDR short name for 🎍.
+- ping pong (×1): **to the Inbox** as ping pong (npe): CLDR short name for 🏓.
+- piñata (×1): **to the Inbox** as piñata (race): Unicode emoji 🪅, named piñata.
+- placard (×1): **to the Inbox** as placard (heisenbug): Unicode emoji 🪧, named placard.
+- place of worship (×1): **to the Inbox** as place of worship (race): CLDR short name for 🛐.
+- play button (×1): **to the Inbox** as play button (npe): CLDR short name for ▶️.
+- play or pause button (×1): **to the Inbox** as play or pause button (race): CLDR short name for ⏯️.
+- plunger (×1): **to the Inbox** as plunger (race): Unicode emoji 🪠, named plunger.
+- plus (×1): **to the Inbox** as plus (npe): CLDR short name for ➕.
+- polar bear (×1): **to the Inbox** as polar bear (npe): CLDR short name for 🐻‍❄️, a ZWJ sequence that counts as its base emoji.
+- police car (×1): **to the Inbox** as police car (npe): CLDR short name for 🚓.
+- police car light (×1): **to the Inbox** as police car light (leak): CLDR short name for 🚨.
+- police officer (×1): **to the Inbox** as police officer (npe): CLDR short name for 👮, counting its gender and skin-tone variants as the base.
+- poodle (×1): **to the Inbox** as poodle (leak): CLDR short name for 🐩.
+- pool 8 ball (×1): **to the Inbox** as pool 8 ball (leak): CLDR short name for 🎱.
+- popcorn (×1): **to the Inbox** as popcorn (npe): CLDR short name for 🍿.
+- postal horn (×1): **to the Inbox** as postal horn (race): CLDR short name for 📯.
+- postbox (×1): **to the Inbox** as postbox (race): CLDR short name for 📮.
+- pot of food (×1): **to the Inbox** as pot of food (race): CLDR short name for 🍲.
+- potable water (×1): **to the Inbox** as potable water (race): CLDR short name for 🚰.
+- potato (×1): **to the Inbox** as potato (npe): CLDR short name for 🥔.
+- potted plant (×1): **to the Inbox** as potted plant (leak): CLDR short name for 🪴.
+- poultry leg (×1): **to the Inbox** as poultry leg (race): Emoji 🍗 (U+1F357), CLDR short name "poultry leg".
+- pound banknote (×1): **to the Inbox** as pound banknote (race): Emoji 💷 (U+1F4B7), CLDR short name "pound banknote".
+- pouring liquid (×1): **to the Inbox** as pouring liquid (race): Emoji 🫗 (U+1FAD7, Emoji 14.0), CLDR short name "pouring liquid".
+- pouting cat (×1): **to the Inbox** as pouting cat (race): Emoji 😾 (U+1F63E), CLDR short name "pouting cat".
+- prayer beads (×1): **to the Inbox** as prayer beads (race): Emoji 📿 (U+1F4FF), CLDR short name "prayer beads".
+- pregnant man (×1): **to the Inbox** as pregnant man (leak): Emoji 🫃 (U+1FAC3, Emoji 15.0), CLDR short name "pregnant man".
+- pregnant person (×1): **to the Inbox** as pregnant person (leak): Emoji 🫄 (U+1FAC4, Emoji 15.0), CLDR short name "pregnant person".
+- pregnant woman (×1): **to the Inbox** as pregnant woman (npe): Emoji 🤰 (U+1F930), CLDR short name "pregnant woman".
+- pretzel (×1): **to the Inbox** as pretzel (npe): Emoji 🥨 (U+1F968), CLDR short name "pretzel".
+- prince (×1): **to the Inbox** as prince (leak): Emoji 🤴 (U+1F934), CLDR short name "prince".
+- princess (×1): **to the Inbox** as princess (npe): Emoji 👸 (U+1F478), CLDR short name "princess".
+- printer (×1): **to the Inbox** as printer (npe): Emoji 🖨️ (U+1F5A8), CLDR short name "printer".
+- prohibited (×1): **to the Inbox** as prohibited (npe): Emoji 🚫 (U+1F6AB), CLDR short name "prohibited".
+- purple circle (×1): **to the Inbox** as purple circle (leak): Emoji 🟣 (U+1F7E3), CLDR short name "purple circle".
+- purple heart (×1): **to the Inbox** as purple heart (npe): Emoji 💜 (U+1F49C), CLDR short name "purple heart".
+- purple square (×1): **to the Inbox** as purple square (leak): Emoji 🟪 (U+1F7EA), CLDR short name "purple square".
+- purse (×1): **to the Inbox** as purse (leak): Emoji 👛 (U+1F45B), CLDR short name "purse".
+- pushpin (×1): **to the Inbox** as pushpin (leak): Emoji 📌 (U+1F4CC), CLDR short name "pushpin".
+- puzzle piece (×1): **to the Inbox** as puzzle piece (npe): Emoji 🧩 (U+1F9E9), CLDR short name "puzzle piece".
+- rabbit (×1): **to the Inbox** as rabbit (npe): Emoji 🐇 (U+1F407), CLDR short name "rabbit".
+- rabbit face (×1): **to the Inbox** as rabbit face (npe): Emoji 🐰 (U+1F430), CLDR short name "rabbit face".
+- raccoon (×1): **to the Inbox** as raccoon (leak): Emoji 🦝 (U+1F99D, Emoji 11.0), CLDR short name "raccoon".
+- racing car (×1): **to the Inbox** as racing car (leak): Emoji 🏎️ (U+1F3CE), CLDR short name "racing car".
+- radio (×1): **to the Inbox** as radio (leak): Emoji 📻 (U+1F4FB), CLDR short name "radio".
+- radio button (×1): **to the Inbox** as radio button (leak): Emoji 🔘 (U+1F518), CLDR short name "radio button".
+- railway car (×1): **to the Inbox** as railway car (race): CLDR short name for U+1F683 🚃.
+- railway track (×1): **to the Inbox** as railway track (race): CLDR short name for U+1F6E4 🛤.
+- raised back of hand (×1): **to the Inbox** as raised back of hand (leak): CLDR short name for U+1F91A 🤚.
+- raised fist (×1): **to the Inbox** as raised fist (npe): CLDR short name for U+270A ✊.
+- raised hand (×1): **to the Inbox** as raised hand (off-by-one): CLDR short name for U+270B ✋.
+- raising hands (×1): **to the Inbox** as raising hands (npe): CLDR short name for U+1F64C 🙌.
+- ram (×1): **to the Inbox** as ram (leak): CLDR short name for U+1F40F 🐏.
+- rat (×1): **to the Inbox** as rat (npe): CLDR short name for U+1F400 🐀.
+- razor (×1): **to the Inbox** as razor (leak): CLDR short name for U+1FA92 🪒.
+- receipt (×1): **to the Inbox** as receipt (leak): CLDR short name for U+1F9FE 🧾.
+- record button (×1): **to the Inbox** as record button (leak): CLDR short name for U+23FA ⏺.
+- red apple (×1): **to the Inbox** as red apple (npe): CLDR short name for U+1F34E 🍎.
+- red circle (×1): **to the Inbox** as red circle (npe): CLDR short name for U+1F534 🔴.
+- red envelope (×1): **to the Inbox** as red envelope (race): CLDR short name for U+1F9E7 🧧.
+- red exclamation mark (×1): **to the Inbox** as red exclamation mark (leak): CLDR short name for U+2757 ❗.
+- red paper lantern (×1): **to the Inbox** as red paper lantern (leak): CLDR short name for U+1F3EE 🏮.
+- red question mark (×1): **to the Inbox** as red question mark (leak): CLDR short name for U+2753 ❓.
+- red square (×1): **to the Inbox** as red square (leak): CLDR short name for U+1F7E5 🟥.
+- red triangle pointed down (×1): **to the Inbox** as red triangle pointed down (race): CLDR short name for U+1F53B 🔻.
+- red triangle pointed up (×1): **to the Inbox** as red triangle pointed up (race): CLDR short name for U+1F53A 🔺.
+- registered (×1): **to the Inbox** as registered (leak): CLDR short name for U+00AE ®, an emoji-capable symbol.
+- relieved face (×1): **to the Inbox** as relieved face (leak): CLDR short name for U+1F60C 😌.
+- reminder ribbon (×1): **to the Inbox** as reminder ribbon (race): CLDR short name for U+1F397 🎗.
+- repeat button (×1): **to the Inbox** as repeat button (leak): CLDR short name for U+1F501 🔁.
+- repeat single button (×1): **to the Inbox** as repeat single button (race): CLDR short name for U+1F502 🔂.
+- rescue worker’s helmet (×1): **to the Inbox** as rescue worker's helmet (leak): CLDR short name for U+26D1 ⛑️.
+- restroom (×1): **to the Inbox** as restroom (npe): CLDR short name for U+1F6BB 🚻.
+- reverse button (×1): **to the Inbox** as reverse button (npe): CLDR short name for U+25C0 ◀️.
+- revolving hearts (×1): **to the Inbox** as revolving hearts (leak): CLDR short name for U+1F49E 💞.
+- rhinoceros (×1): **to the Inbox** as rhinoceros (off-by-one): CLDR short name for U+1F98F 🦏.
+- ribbon (×1): **to the Inbox** as ribbon (off-by-one): CLDR short name for U+1F380 🎀.
+- rice ball (×1): **to the Inbox** as rice ball (npe): CLDR short name for U+1F359 🍙.
+- rice cracker (×1): **to the Inbox** as rice cracker (leak): CLDR short name for U+1F358 🍘.
+- right anger bubble (×1): **to the Inbox** as right anger bubble (race): CLDR short name for U+1F5EF 🗯️.
+- right arrow (×1): **to the Inbox** as right arrow (off-by-one): CLDR short name for U+27A1 ➡️.
+- right arrow curving down (×1): **to the Inbox** as right arrow curving down (npe): CLDR short name for U+2935 ⤵️.
+- right arrow curving left (×1): **to the Inbox** as right arrow curving left (leak): CLDR short name for U+21AA ↪️.
+- right arrow curving up (×1): **to the Inbox** as right arrow curving up (leak): CLDR short name for U+2934 ⤴️.
+- right-facing fist (×1): **to the Inbox** as right-facing fist (npe): CLDR short name for U+1F91C 🤜.
+- rightwards hand (×1): **to the Inbox** as rightwards hand (leak): CLDR short name for U+1FAF1 🫱.
+- ring (×1): **to the Inbox** as ring (off-by-one): CLDR short name for U+1F48D 💍.
+- ring buoy (×1): **to the Inbox** as ring buoy (leak): CLDR short name for U+1F6DF 🛟.
+- roasted sweet potato (×1): **to the Inbox** as roasted sweet potato (npe): CLDR short name for U+1F360 🍠.
+- rock (×1): **to the Inbox** as rock (npe): CLDR short name for U+1FAA8 🪨.
+- roll of paper (×1): **to the Inbox** as roll of paper (npe): CLDR short name for U+1F9FB 🧻.
+- rolled-up newspaper (×1): **to the Inbox** as rolled-up newspaper (leak): CLDR short name for U+1F5DE 🗞️.
+- roller coaster (×1): **to the Inbox** as roller coaster (npe): CLDR short name for U+1F3A2 🎢.
+- roller skate (×1): **to the Inbox** as roller skate (leak): CLDR short name for U+1F6FC 🛼.
+- rolling on the floor laughing (×1): **to the Inbox** as rolling on the floor laughing (off-by-one): CLDR short name for U+1F923 🤣.
+- rooster (×1): **to the Inbox** as rooster (off-by-one): CLDR short name for U+1F413 🐓.
+- rose (×1): **to the Inbox** as rose (npe): U+1F339 🌹 is the Unicode emoji rose, CLDR name "rose".
+- rosette (×1): **to the Inbox** as rosette (race): U+1F3F5 🏵️ is the Unicode emoji rosette, CLDR name "rosette".
+- round pushpin (×1): **to the Inbox** as round pushpin (leak): U+1F4CD 📍 is the Unicode emoji round pushpin, CLDR name "round pushpin".
+- rugby football (×1): **to the Inbox** as rugby football (race): U+1F3C9 🏉 is the Unicode emoji rugby football, CLDR name "rugby football".
+- running shirt (×1): **to the Inbox** as running shirt (race): U+1F3BD 🎽 is the Unicode emoji running shirt, CLDR name "running shirt".
+- running shoe (×1): **to the Inbox** as running shoe (leak): U+1F45F 👟 is the Unicode emoji running shoe, CLDR name "running shoe".
+- sad but relieved face (×1): **to the Inbox** as sad but relieved face (race): U+1F625 😥 is the Unicode emoji sad but relieved face, CLDR name "sad but relieved face".
+- safety pin (×1): **to the Inbox** as safety pin (race): U+1F9F7 🧷 is the Unicode emoji safety pin, CLDR name "safety pin".
+- safety vest (×1): **to the Inbox** as safety vest (race): U+1F9BA 🦺 is the Unicode emoji safety vest, CLDR name "safety vest".
+- sailboat (×1): **to the Inbox** as sailboat (npe): U+26F5 ⛵ is the Unicode emoji sailboat, CLDR name "sailboat".
+- sake (×1): **to the Inbox** as sake (leak): U+1F376 🍶 is the Unicode emoji sake, CLDR name "sake".
+- salt (×1): **to the Inbox** as salt (leak): U+1F9C2 🧂 is the Unicode emoji salt, CLDR name "salt".
+- sandwich (×1): **to the Inbox** as sandwich (npe): U+1F96A 🥪 is the Unicode emoji sandwich, CLDR name "sandwich".
+- sari (×1): **to the Inbox** as sari (race): U+1F97B 🥻 is the Unicode emoji sari, CLDR name "sari".
+- satellite (×1): **to the Inbox** as satellite (npe): U+1F6F0 🛰️ is the Unicode emoji satellite, CLDR name "satellite".
+- satellite antenna (×1): **to the Inbox** as satellite antenna (race): U+1F4E1 📡 is the Unicode emoji satellite antenna, CLDR name "satellite antenna".
+- sauropod (×1): **to the Inbox** as sauropod (race): U+1F995 🦕 is the Unicode emoji sauropod, CLDR name "sauropod".
+- saxophone (×1): **to the Inbox** as saxophone (leak): U+1F3B7 🎷 is the Unicode emoji saxophone, CLDR name "saxophone".
+- scarf (×1): **to the Inbox** as scarf (leak): U+1F9E3 🧣 is the Unicode emoji scarf, CLDR name "scarf".
+- school (×1): **to the Inbox** as school (npe): U+1F3EB 🏫 is the Unicode emoji school, CLDR name "school".
+- scientist (×1): **to the Inbox** as scientist (leak): U+1F9D1 200D 1F52C 🧑‍🔬 is the Unicode emoji scientist, CLDR name "scientist".
+- scissors (×1): **to the Inbox** as scissors (npe): U+2702 ✂️ is the Unicode emoji scissors, CLDR name "scissors".
+- scorpion (×1): **to the Inbox** as scorpion (leak): U+1F982 🦂 is the Unicode emoji scorpion, CLDR name "scorpion".
+- screwdriver (×1): **to the Inbox** as screwdriver (leak): U+1FA9B 🪛 is the Unicode emoji screwdriver, CLDR name "screwdriver".
+- scroll (×1): **to the Inbox** as scroll (leak): U+1F4DC 📜 is the Unicode emoji scroll, CLDR name "scroll".
+- seal (×1): **to the Inbox** as seal (npe): Unicode emoji 🦭 (seal), added in Emoji 13.0.
+- seat (×1): **to the Inbox** as seat (race): Unicode emoji 💺 (seat).
+- seedling (×1): **to the Inbox** as seedling (leak): Unicode emoji 🌱 (seedling).
+- selfie (×1): **to the Inbox** as selfie (npe): Unicode emoji 🤳 (selfie).
+- service dog (×1): **to the Inbox** as service dog (race): Unicode emoji sequence 🐕‍🦺 (service dog), added in Emoji 12.0.
+- seven o’clock (×1): **to the Inbox** as clock face seven o’clock (leak): Unicode emoji 🕖 (clock face seven o’clock).
+- seven-thirty (×1): **to the Inbox** as clock face seven-thirty (race): Unicode emoji 🕢 (clock face seven-thirty).
+- sewing needle (×1): **to the Inbox** as sewing needle (race): Unicode emoji 🪡 (sewing needle), added in Emoji 13.0.
+- shallow pan of food (×1): **to the Inbox** as shallow pan of food (race): Unicode emoji 🥘 (shallow pan of food).
+- shamrock (×1): **to the Inbox** as shamrock (leak): Unicode emoji ☘️ (shamrock).
+- shark (×1): **to the Inbox** as shark (npe): Unicode emoji 🦈 (shark).
+- shaved ice (×1): **to the Inbox** as shaved ice (leak): Unicode emoji 🍧 (shaved ice).
+- sheaf of rice (×1): **to the Inbox** as sheaf of rice (leak): Unicode emoji 🌾 (sheaf of rice).
+- shield (×1): **to the Inbox** as shield (race): Unicode emoji 🛡️ (shield).
+- shinto shrine (×1): **to the Inbox** as shinto shrine (race): Unicode emoji ⛩️ (shinto shrine).
+- ship (×1): **to the Inbox** as ship (npe): Unicode emoji 🚢 (ship).
+- shooting star (×1): **to the Inbox** as shooting star (leak): Unicode emoji 🌠 (shooting star).
+- shopping bags (×1): **to the Inbox** as shopping bags (leak): Unicode emoji 🛍️ (shopping bags).
+- shopping cart (×1): **to the Inbox** as shopping cart (npe): Unicode emoji 🛒 (shopping cart).
+- shortcake (×1): **to the Inbox** as shortcake (race): Unicode emoji 🍰 (shortcake).
+- shorts (×1): **to the Inbox** as shorts (race): Unicode emoji 🩳 (shorts), added in Emoji 15.0.
+- shower (×1): **to the Inbox** as shower (leak): Unicode emoji 🚿 (shower).
+- shrimp (×1): **to the Inbox** as shrimp (npe): Unicode emoji 🦐 (shrimp).
+- shuffle tracks button (×1): **to the Inbox** as shuffle tracks button (race): Unicode emoji 🔀 (shuffle tracks button).
+- shushing face (×1): **to the Inbox** as shushing face (leak): Unicode emoji 🤫 (shushing face).
+- sign of the horns (×1): **to the Inbox** as sign of the horns (npe): CLDR short name of 🤘.
+- singer (×1): **to the Inbox** as singer (leak): CLDR short name of the 🧑‍🎤 person-singer ZWJ emoji.
+- six o’clock (×1): **to the Inbox** as six o’clock (race): CLDR short name of 🕕.
+- six-thirty (×1): **to the Inbox** as six-thirty (heisenbug): CLDR short name of 🕡.
+- skateboard (×1): **to the Inbox** as skateboard (npe): CLDR short name of 🛹.
+- skier (×1): **to the Inbox** as skier (leak): CLDR short name of ⛷️.
+- skis (×1): **to the Inbox** as skis (leak): CLDR short name of 🎿.
+- skull and crossbones (×1): **to the Inbox** as skull and crossbones (npe): CLDR short name of ☠️.
+- skunk (×1): **to the Inbox** as skunk (race): CLDR short name of 🦨.
+- sled (×1): **to the Inbox** as sled (race): CLDR short name of 🛷.
+- sleeping face (×1): **to the Inbox** as sleeping face (npe): CLDR short name of 😴.
+- sleepy face (×1): **to the Inbox** as sleepy face (race): CLDR short name of 😪.
+- slightly frowning face (×1): **to the Inbox** as slightly frowning face (leak): CLDR short name of 🙁.
+- slightly smiling face (×1): **to the Inbox** as slightly smiling face (npe): CLDR short name of 🙂.
+- slot machine (×1): **to the Inbox** as slot machine (npe): CLDR short name of 🎰.
+- sloth (×1): **to the Inbox** as sloth (race): CLDR short name of 🦥.
+- small airplane (×1): **to the Inbox** as small airplane (race): CLDR short name of 🛩️.
+- small blue diamond (×1): **to the Inbox** as small blue diamond (race): CLDR short name of 🔹.
+- small orange diamond (×1): **to the Inbox** as small orange diamond (heisenbug): CLDR short name of 🔸.
+- smiling cat with heart-eyes (×1): **to the Inbox** as smiling cat with heart-eyes (leak): CLDR short name of 😻.
+- smiling face (×1): **to the Inbox** as smiling face (npe): CLDR short name of ☺️.
+- smiling face with halo (×1): **to the Inbox** as smiling face with halo (leak): CLDR short name of 😇.
+- smiling face with hearts (×1): **to the Inbox** as smiling face with hearts (leak): CLDR short name of 🥰.
+- smiling face with horns (×1): **to the Inbox** as smiling face with horns (leak): CLDR short name of 😈.
+- smiling face with open hands (×1): not an answer: Not a CLDR name; 🤗 is 'hugging face'.
+- smiling face with smiling eyes (×1): **to the Inbox** as smiling face with smiling eyes (npe): CLDR short name of the Unicode emoji 😊 (U+1F60A).
+- smiling face with tear (×1): **to the Inbox** as smiling face with tear (leak): CLDR short name of the Unicode emoji 🥲 (U+1F972, Emoji 13.0).
+- smirking face (×1): **to the Inbox** as smirking face (npe): CLDR short name of the Unicode emoji 😏 (U+1F60F).
+- snail (×1): **to the Inbox** as snail (npe): CLDR short name of the Unicode emoji 🐌 (U+1F40C).
+- sneezing face (×1): **to the Inbox** as sneezing face (npe): CLDR short name of the Unicode emoji 🤧 (U+1F927).
+- snow-capped mountain (×1): **to the Inbox** as snow-capped mountain (leak): CLDR short name of the Unicode emoji 🏔 (U+1F3D4).
+- snowboarder (×1): **to the Inbox** as snowboarder (npe): CLDR short name of the Unicode emoji 🏂 (U+1F3C2).
+- snowflake (×1): **to the Inbox** as snowflake (off-by-one): CLDR short name of the Unicode emoji ❄ (U+2744).
+- snowman (×1): **to the Inbox** as snowman (off-by-one): CLDR short name of the Unicode emoji ☃ (U+2603).
+- snowman without snow (×1): **to the Inbox** as snowman without snow (race): CLDR short name of the Unicode emoji ⛄ (U+26C4).
+- soap (×1): **to the Inbox** as soap (leak): CLDR short name of the Unicode emoji 🧼 (U+1F9FC).
+- socks (×1): **to the Inbox** as socks (leak): CLDR short name of the Unicode emoji 🧦 (U+1F9E6).
+- soft ice cream (×1): **to the Inbox** as soft ice cream (npe): CLDR short name of the Unicode emoji 🍦 (U+1F366).
+- softball (×1): **to the Inbox** as softball (race): CLDR short name of the Unicode emoji 🥎 (U+1F94E, Emoji 13.0).
+- spade suit (×1): **to the Inbox** as spade suit (npe): CLDR short name of the Unicode emoji ♠ (U+2660).
+- spaghetti (×1): **to the Inbox** as spaghetti (npe): CLDR short name of the Unicode emoji 🍝 (U+1F35D).
+- sparkle (×1): **to the Inbox** as sparkle (leak): CLDR short name of the Unicode emoji ❇ (U+2747).
+- sparkler (×1): **to the Inbox** as sparkler (leak): CLDR short name of the Unicode emoji 🎇 (U+1F387).
+- sparkling heart (×1): **to the Inbox** as sparkling heart (npe): CLDR short name of the Unicode emoji 💖 (U+1F496).
+- speak-no-evil monkey (×1): **to the Inbox** as speak-no-evil monkey (npe): CLDR short name of the Unicode emoji 🙊 (U+1F64A).
+- speaker high volume (×1): **to the Inbox** as speaker high volume (npe): CLDR short name of the Unicode emoji 🔊 (U+1F50A).
+- speaker low volume (×1): **to the Inbox** as speaker low volume (leak): CLDR short name of the Unicode emoji 🔈 (U+1F508).
+- speaker medium volume (×1): **to the Inbox** as speaker medium volume (leak): CLDR short name of the Unicode emoji 🔉 (U+1F509).
+- speaking head (×1): **to the Inbox** as speaking head (leak): CLDR short name of the Unicode emoji 🗣 (U+1F5E3).
+- speech balloon (×1): **to the Inbox** as speech balloon (npe): CLDR short name of the Unicode emoji 💬 (U+1F4AC).
+- speedboat (×1): **to the Inbox** as speedboat (race): 🚤 is a Unicode emoji with CLDR short name "speedboat".
+- spider (×1): **to the Inbox** as spider (npe): 🕷 is a Unicode emoji with CLDR short name "spider".
+- spider web (×1): **to the Inbox** as spider web (leak): 🕸 is a Unicode emoji with CLDR short name "spider web".
+- spiral calendar (×1): **to the Inbox** as spiral calendar (race): 🗓 is a Unicode emoji with CLDR short name "spiral calendar".
+- spiral notepad (×1): **to the Inbox** as spiral notepad (heisenbug): 🗒 is a Unicode emoji with CLDR short name "spiral notepad".
+- spiral shell (×1): **to the Inbox** as spiral shell (leak): 🐚 is a Unicode emoji with CLDR short name "spiral shell".
+- sponge (×1): **to the Inbox** as sponge (race): 🧽 is a Unicode emoji with CLDR short name "sponge".
+- spoon (×1): **to the Inbox** as spoon (leak): 🥄 is a Unicode emoji with CLDR short name "spoon".
+- sport utility vehicle (×1): **to the Inbox** as sport utility vehicle (race): 🚙 is a Unicode emoji with CLDR short name "sport utility vehicle".
+- sports medal (×1): **to the Inbox** as sports medal (leak): 🏅 is a Unicode emoji with CLDR short name "sports medal".
+- spouting whale (×1): **to the Inbox** as spouting whale (leak): 🐳 is a Unicode emoji with CLDR short name "spouting whale".
+- squid (×1): **to the Inbox** as squid (leak): 🦑 is a Unicode emoji with CLDR short name "squid".
+- squinting face with tongue (×1): **to the Inbox** as squinting face with tongue (race): 😝 is a Unicode emoji with CLDR short name "squinting face with tongue".
+- stadium (×1): **to the Inbox** as stadium (race): 🏟 is a Unicode emoji with CLDR short name "stadium".
+- star (×1): **to the Inbox** as star (npe): ⭐ is a Unicode emoji with CLDR short name "star".
+- star and crescent (×1): **to the Inbox** as star and crescent (heisenbug): ☪ is a Unicode emoji with CLDR short name "star and crescent".
+- star of David (×1): **to the Inbox** as star of David (race): ✡ is a Unicode emoji with CLDR short name "star of David".
+- star-struck (×1): **to the Inbox** as star-struck (leak): 🤩 is a Unicode emoji with CLDR short name "star-struck".
+- station (×1): **to the Inbox** as station (race): 🚉 is a Unicode emoji with CLDR short name "station".
+- steaming bowl (×1): **to the Inbox** as steaming bowl (leak): 🍜 is a Unicode emoji with CLDR short name "steaming bowl".
+- stethoscope (×1): **to the Inbox** as stethoscope (race): 🩺 is a Unicode emoji with CLDR short name "stethoscope".
+- stop button (×1): **to the Inbox** as stop button (race): ⏹ is a Unicode emoji with CLDR short name "stop button".
+- stop sign (×1): **to the Inbox** as stop sign (leak): 🛑 is a Unicode emoji with CLDR short name "stop sign".
+- stopwatch (×1): **to the Inbox** as stopwatch (leak): ⏱ is a Unicode emoji with CLDR short name "stopwatch".
+- straight ruler (×1): **to the Inbox** as straight ruler (leak): 📏 is a Unicode emoji with CLDR short name "straight ruler".
+- strawberry (×1): **to the Inbox** as strawberry (npe): Unicode emoji 🍓 with CLDR short name "strawberry".
+- student (×1): **to the Inbox** as student (npe): Unicode emoji 🧑‍🎓 with CLDR short name "student".
+- studio microphone (×1): **to the Inbox** as studio microphone (leak): Unicode emoji 🎙️ with CLDR short name "studio microphone".
+- stuffed flatbread (×1): **to the Inbox** as stuffed flatbread (race): Unicode emoji 🥙 with CLDR short name "stuffed flatbread".
+- sun (×1): **to the Inbox** as sun (off-by-one): Unicode emoji ☀️ with CLDR short name "sun".
+- sun behind cloud (×1): **to the Inbox** as sun behind cloud (npe): Unicode emoji ⛅ with CLDR short name "sun behind cloud".
+- sun behind large cloud (×1): **to the Inbox** as sun behind large cloud (leak): Unicode emoji 🌥️ with CLDR short name "sun behind large cloud".
+- sun behind rain cloud (×1): **to the Inbox** as sun behind rain cloud (leak): Unicode emoji 🌦️ with CLDR short name "sun behind rain cloud".
+- sun behind small cloud (×1): **to the Inbox** as sun behind small cloud (leak): Unicode emoji 🌤️ with CLDR short name "sun behind small cloud".
+- sun with face (×1): **to the Inbox** as sun with face (leak): Unicode emoji 🌞 with CLDR short name "sun with face".
+- sunflower (×1): **to the Inbox** as sunflower (npe): Unicode emoji 🌻 with CLDR short name "sunflower".
+- sunrise (×1): **to the Inbox** as sunrise (npe): Unicode emoji 🌅 with CLDR short name "sunrise".
+- sunrise over mountains (×1): **to the Inbox** as sunrise over mountains (leak): Unicode emoji 🌄 with CLDR short name "sunrise over mountains".
+- sunset (×1): **to the Inbox** as sunset (npe): Unicode emoji 🌇 with CLDR short name "sunset".
+- superhero (×1): **to the Inbox** as superhero (npe): Unicode emoji 🦸 with CLDR short name "superhero".
+- supervillain (×1): already added to the Inbox earlier in this run: Unicode emoji 🦹 with CLDR short name "supervillain".
+- sushi (×1): **to the Inbox** as sushi (off-by-one): Unicode emoji 🍣 with CLDR short name "sushi".
+- suspension railway (×1): **to the Inbox** as suspension railway (race): Unicode emoji 🚟 with CLDR short name "suspension railway".
+- swan (×1): **to the Inbox** as swan (leak): Unicode emoji 🦢 with CLDR short name "swan".
+- sweat droplets (×1): **to the Inbox** as sweat droplets (npe): Unicode emoji 💦 with CLDR short name "sweat droplets".
+- synagogue (×1): **to the Inbox** as synagogue (leak): Unicode emoji 🕍 with CLDR short name "synagogue".
+- syringe (×1): **to the Inbox** as syringe (npe): Unicode emoji 💉 with CLDR short name "syringe".
+- t-shirt (×1): **to the Inbox** as t-shirt (npe): Unicode emoji 👕 with CLDR short name "t-shirt".
+- takeout box (×1): **to the Inbox** as takeout box (race): Unicode emoji 🥡 with CLDR short name "takeout box".
+- tamale (×1): **to the Inbox** as tamale (race): Unicode emoji 🫔 with CLDR short name "tamale".
+- tanabata tree (×1): **to the Inbox** as tanabata tree (leak): Unicode emoji U+1F38B, CLDR short name "tanabata tree".
+- tangerine (×1): **to the Inbox** as tangerine (npe): Unicode emoji U+1F34A, CLDR short name "tangerine".
+- taxi (×1): **to the Inbox** as taxi (npe): Unicode emoji U+1F695, CLDR short name "taxi".
+- teacher (×1): already added to the Inbox earlier in this run: ZWJ-sequence emoji (person with school), CLDR short name "teacher".
+- teacup without handle (×1): **to the Inbox** as teacup without handle (leak): Unicode emoji U+1F375, CLDR short name "teacup without handle".
+- teapot (×1): **to the Inbox** as teapot (npe): Unicode emoji U+1FADF... see note: teapot is U+1FAD6, CLDR short name "teapot".
+- tear-off calendar (×1): **to the Inbox** as tear-off calendar (race): Unicode emoji U+1F4C6, CLDR short name "tear-off calendar".
+- teddy bear (×1): **to the Inbox** as teddy bear (npe): Unicode emoji U+1F9F8, CLDR short name "teddy bear".
+- telephone (×1): **to the Inbox** as telephone (npe): Unicode emoji U+260E, CLDR short name "telephone".
+- telephone receiver (×1): **to the Inbox** as telephone receiver (leak): Unicode emoji U+1F4DE, CLDR short name "telephone receiver".
+- telescope (×1): **to the Inbox** as telescope (npe): Unicode emoji U+1F52D, CLDR short name "telescope".
+- television (×1): **to the Inbox** as television (npe): Unicode emoji U+1F4FA, CLDR short name "television".
+- ten o’clock (×1): **to the Inbox** as ten o’clock (leak): Unicode emoji U+1F559, CLDR short name "ten o’clock".
+- ten-thirty (×1): **to the Inbox** as ten-thirty (race): Unicode emoji U+1F565, CLDR short name "ten-thirty".
+- tennis (×1): **to the Inbox** as tennis (npe): Unicode emoji U+1F3BE, CLDR short name "tennis".
+- tent (×1): **to the Inbox** as tent (npe): Unicode emoji U+26FA, CLDR short name "tent".
+- test tube (×1): **to the Inbox** as test tube (leak): Unicode emoji U+1F9EA, CLDR short name "test tube".
+- thermometer (×1): **to the Inbox** as thermometer (leak): Unicode emoji U+1F321, CLDR short name "thermometer".
+- thong sandal (×1): **to the Inbox** as thong sandal (race): Unicode emoji U+1FA74, CLDR short name "thong sandal".
+- thought balloon (×1): **to the Inbox** as thought balloon (leak): Unicode emoji U+1F4AD, CLDR short name "thought balloon".
+- thread (×1): **to the Inbox** as thread (leak): Unicode emoji U+1F9F5, CLDR short name "thread".
+- three o’clock (×1): **to the Inbox** as three o’clock (leak): Unicode emoji U+1F552, CLDR short name "three o’clock".
+- three-thirty (×1): **to the Inbox** as three-thirty (race): Unicode emoji U+1F55E, CLDR short name "three-thirty".
+- thumbs down (×1): **to the Inbox** as thumbs down (npe): Unicode emoji U+1F44E, CLDR short name "thumbs down".
+- ticket (×1): **to the Inbox** as ticket (leak): Unicode emoji U+1F3AB, CLDR short name "ticket".
+- tiger (×1): **to the Inbox** as tiger (npe): CLDR short name for 🐅 (tiger), a Unicode emoji.
+- tiger face (×1): **to the Inbox** as tiger face (npe): CLDR short name for 🐯, a Unicode emoji.
+- timer clock (×1): **to the Inbox** as timer clock (race): CLDR short name for ⏲ (U+23F2), a Unicode emoji.
+- tired face (×1): **to the Inbox** as tired face (npe): CLDR short name for 😫, a Unicode emoji.
+- toilet (×1): **to the Inbox** as toilet (npe): CLDR short name for 🚽, a Unicode emoji.
+- tomato (×1): **to the Inbox** as tomato (npe): CLDR short name for 🍅, a Unicode emoji.
+- tongue (×1): **to the Inbox** as tongue (npe): CLDR short name for 👅, a Unicode emoji.
+- toolbox (×1): **to the Inbox** as toolbox (leak): CLDR short name for 🧰, a Unicode emoji.
+- tooth (×1): **to the Inbox** as tooth (leak): CLDR short name for 🦷, a Unicode emoji.
+- toothbrush (×1): **to the Inbox** as toothbrush (leak): CLDR short name for 🪥, a Unicode emoji.
+- top hat (×1): **to the Inbox** as top hat (npe): CLDR short name for 🎩, a Unicode emoji.
+- tornado (×1): **to the Inbox** as tornado (leak): CLDR short name for 🌪 (cloud with tornado), a Unicode emoji.
+- trackball (×1): **to the Inbox** as trackball (race): CLDR short name for 🖲, a Unicode emoji from Emoji 1.0.
+- tractor (×1): **to the Inbox** as tractor (leak): CLDR short name for 🚜, a Unicode emoji.
+- trade mark (×1): **to the Inbox** as trade mark (leak): CLDR short name for ™ (U+2122), a Unicode emoji.
+- train (×1): **to the Inbox** as train (npe): CLDR short name for 🚆, a Unicode emoji.
+- tram (×1): **to the Inbox** as tram (leak): CLDR short name for 🚊, a Unicode emoji.
+- tram car (×1): **to the Inbox** as tram car (race): CLDR short name for 🚋, a Unicode emoji.
+- treasure chest (×1): not an answer: Unicode has no treasure chest emoji; a chest-like one would be 🧰 toolbox or 💰 money bag.
+- triangular flag (×1): **to the Inbox** as triangular flag (race): CLDR short name for 🚩, a Unicode emoji.
+- triangular ruler (×1): **to the Inbox** as triangular ruler (leak): CLDR short name for 📐, a Unicode emoji.
+- troll (×1): **to the Inbox** as troll (race): CLDR short name for 🧌, a Unicode emoji added in Emoji 15.0.
+- trolleybus (×1): **to the Inbox** as trolleybus (race): CLDR short name for 🚎, a Unicode emoji.
+- tropical drink (×1): **to the Inbox** as tropical drink (leak): CLDR short name for 🍹, a Unicode emoji.
+- tropical fish (×1): **to the Inbox** as tropical fish (npe): CLDR short name for 🐠, a Unicode emoji.
+- trumpet (×1): **to the Inbox** as trumpet (npe): Trumpet is the CLDR name of the 🎺 emoji.
+- tulip (×1): **to the Inbox** as tulip (npe): Tulip is the CLDR name of the 🌷 emoji.
+- tumbler glass (×1): **to the Inbox** as tumbler glass (leak): Tumbler glass is the CLDR name of the 🥃 emoji.
+- turkey (×1): **to the Inbox** as turkey (npe): Turkey is the CLDR name of the 🦃 emoji.
+- turtle (×1): **to the Inbox** as turtle (npe): Turtle is the CLDR name of the 🐢 emoji.
+- twelve o’clock (×1): **to the Inbox** as twelve o’clock (leak): Twelve o’clock is the CLDR name of the 🕛 emoji.
+- twelve-thirty (×1): **to the Inbox** as twelve-thirty (race): Twelve-thirty is the CLDR name of the 🕧 emoji.
+- two hearts (×1): **to the Inbox** as two hearts (npe): Two hearts is the CLDR name of the 💕 emoji.
+- two o’clock (×1): **to the Inbox** as two o’clock (race): Two o’clock is the CLDR name of the 🕑 emoji.
+- two-hump camel (×1): **to the Inbox** as two-hump camel (leak): Two-hump camel is the CLDR name of the 🐫 emoji.
+- two-thirty (×1): **to the Inbox** as two-thirty (race): Two-thirty is the CLDR name of the 🕝 emoji.
+- umbrella (×1): **to the Inbox** as umbrella (npe): Umbrella is the CLDR name of the ☂️ emoji.
+- umbrella on ground (×1): **to the Inbox** as umbrella on ground (race): Umbrella on ground is the CLDR name of the ⛱️ emoji.
+- umbrella with rain drops (×1): **to the Inbox** as umbrella with rain drops (leak): Umbrella with rain drops is the CLDR name of the ☔ emoji.
+- unamused face (×1): **to the Inbox** as unamused face (npe): Unamused face is the CLDR name of the 😒 emoji.
+- unlocked (×1): **to the Inbox** as unlocked (leak): Unlocked is the CLDR name of the 🔓 emoji.
+- up arrow (×1): **to the Inbox** as up arrow (npe): Up arrow is the CLDR name of the ⬆️ emoji.
+- up-down arrow (×1): **to the Inbox** as up-down arrow (leak): Up-down arrow is the CLDR name of the ↕️ emoji.
+- up-left arrow (×1): **to the Inbox** as up-left arrow (leak): Up-left arrow is the CLDR name of the ↖️ emoji.
+- up-right arrow (×1): **to the Inbox** as up-right arrow (leak): Up-right arrow is the CLDR name of the ↗️ emoji.
+- upside-down face (×1): **to the Inbox** as upside-down face (npe): Upside-down face is the CLDR name of the 🙃 emoji.
+- upwards button (×1): **to the Inbox** as upwards button (leak): Upwards button is the CLDR name of the 🔼 emoji.
+- vampire (×1): already added to the Inbox earlier in this run: Vampire is the CLDR name of the 🧛 emoji.
+- vertical traffic light (×1): **to the Inbox** as vertical traffic light (leak): Vertical traffic light is the CLDR name of the 🚦 emoji.
+- vibration mode (×1): **to the Inbox** as vibration mode (race): Vibration mode is the CLDR name of the 📳 emoji.
+- victory hand (×1): **to the Inbox** as victory hand (npe): CLDR name of ✌️ (U+270C), a standard Unicode emoji.
+- video camera (×1): **to the Inbox** as video camera (npe): CLDR name of 🎥 (U+1F3A5), a standard Unicode emoji.
+- videocassette (×1): **to the Inbox** as videocassette (leak): CLDR name of 📼 (U+1F4FC), a standard Unicode emoji.
+- violin (×1): **to the Inbox** as violin (npe): CLDR name of 🎻 (U+1F3BB), a standard Unicode emoji.
+- volleyball (×1): **to the Inbox** as volleyball (npe): CLDR name of 🏐 (U+1F3D0), a standard Unicode emoji.
+- vulcan salute (×1): **to the Inbox** as vulcan salute (leak): CLDR name of 🖖 (U+1F596), a standard Unicode emoji.
+- waffle (×1): **to the Inbox** as waffle (leak): CLDR name of 🧇 (U+1F9C7), a standard Unicode emoji.
+- waning crescent moon (×1): **to the Inbox** as waning crescent moon (leak): CLDR name of 🌘 (U+1F318), a standard Unicode emoji.
+- waning gibbous moon (×1): **to the Inbox** as waning gibbous moon (leak): CLDR name of 🌖 (U+1F316), a standard Unicode emoji.
+- wastebasket (×1): **to the Inbox** as wastebasket (leak): CLDR name of 🗑 (U+1F5D1), a standard Unicode emoji.
+- watch (×1): **to the Inbox** as watch (npe): CLDR name of ⌚ (U+231A), a standard Unicode emoji.
+- water buffalo (×1): **to the Inbox** as water buffalo (leak): CLDR name of 🐃 (U+1F403), a standard Unicode emoji.
+- water closet (×1): **to the Inbox** as water closet (leak): CLDR name of 🚾 (U+1F6BE), a standard Unicode emoji.
+- water wave (×1): **to the Inbox** as water wave (npe): CLDR name of 🌊 (U+1F30A), a standard Unicode emoji.
+- waxing crescent moon (×1): **to the Inbox** as waxing crescent moon (leak): CLDR name of 🌒 (U+1F312), a standard Unicode emoji.
+- waxing gibbous moon (×1): **to the Inbox** as waxing gibbous moon (leak): CLDR name of 🌔 (U+1F314), a standard Unicode emoji.
+- weary cat (×1): **to the Inbox** as weary cat (leak): CLDR name of 🙀 (U+1F640), a standard Unicode emoji.
+- weary face (×1): **to the Inbox** as weary face (npe): CLDR name of 😩 (U+1F629), a standard Unicode emoji.
+- wedding (×1): **to the Inbox** as wedding (leak): CLDR name of 💒 (U+1F492), a standard Unicode emoji.
+- whale (×1): **to the Inbox** as whale (leak): CLDR name of 🐋 (U+1F40B), a standard Unicode emoji.
+- wheel of dharma (×1): **to the Inbox** as wheel of dharma (race): CLDR name of ☸️ (U+2638), a standard Unicode emoji.
+- wheelchair symbol (×1): **to the Inbox** as wheelchair symbol (leak): CLDR name of ♿ (U+267F), a standard Unicode emoji.
+- white cane (×1): **to the Inbox** as white cane (race): CLDR name of 🦯 (U+1F9AF), a standard Unicode emoji.
+- white circle (×1): **to the Inbox** as white circle (leak): CLDR name of ⚪ (U+26AA), a standard Unicode emoji.
+- white exclamation mark (×1): **to the Inbox** as white exclamation mark (race): CLDR name of ❕ (U+2755), a standard Unicode emoji.
+- white flag (×1): **to the Inbox** as white flag (npe): Unicode emoji U+1F3F3 FE0F, CLDR name "white flag".
+- white flower (×1): **to the Inbox** as white flower (race): Unicode emoji U+1F4AE, CLDR name "white flower".
+- white heart (×1): **to the Inbox** as white heart (npe): Unicode emoji U+1F90D, CLDR name "white heart".
+- white large square (×1): **to the Inbox** as white large square (leak): Unicode emoji U+2B1C, CLDR name "white large square".
+- white medium square (×1): **to the Inbox** as white medium square (race): Unicode emoji U+25FB, CLDR name "white medium square".
+- white medium-small square (×1): **to the Inbox** as white medium-small square (heisenbug): Unicode emoji U+25FD, CLDR name "white medium-small square".
+- white question mark (×1): **to the Inbox** as white question mark ornament (leak): Unicode emoji U+2754, CLDR name "white question mark ornament".
+- white small square (×1): **to the Inbox** as white small square (heisenbug): Unicode emoji U+25AB, CLDR name "white small square".
+- white square button (×1): **to the Inbox** as white square button (race): Unicode emoji U+1F533, CLDR name "white square button".
+- wind chime (×1): **to the Inbox** as wind chime (leak): Unicode emoji U+1F390, CLDR name "wind chime".
+- wind face (×1): **to the Inbox** as wind face (race): Unicode emoji U+1F32C FE0F, CLDR name "wind face".
+- window (×1): **to the Inbox** as window (leak): Unicode emoji U+1FA9F, CLDR name "window".
+- winking face with tongue (×1): **to the Inbox** as winking face with tongue (npe): Unicode emoji U+1F61C, CLDR name "winking face with tongue".
+- woman (×1): **to the Inbox** as woman (off-by-one): Unicode emoji U+1F469, CLDR name "woman".
+- woman and man holding hands (×1): **to the Inbox** as woman and man holding hands (npe): Unicode emoji U+1F46B, CLDR name "woman and man holding hands".
+- woman artist (×1): the model's name 'artist' is already in the bank: ZWJ sequence 👩‍🎨 is the woman variant of the artist emoji, which counts as its base.
+- woman astronaut (×1): the model's name 'astronaut' is already in the bank: ZWJ sequence 👩‍🚀 is the woman variant of the astronaut emoji, which counts as its base.
+- woman bald (×1): the model's name 'person bald' is already in the bank: ZWJ sequence 👩‍🦲 is the woman variant of the "person: bald" emoji, which counts as its base.
+- woman beard (×1): the model's name 'bearded person' is already in the bank: ZWJ sequence 🧔‍♀️ is the woman variant of the bearded person emoji, which counts as its base.
+- woman biking (×1): the model's name 'person biking' is already in the bank: ZWJ sequence 🚴‍♀️ is the woman variant of the person biking emoji, which counts as its base.
+- woman blond hair (×1): the model's name 'person: blond hair' is already in the bank: ZWJ sequence 👱‍♀️ is the woman variant of the "person: blond hair" emoji, which counts as its base.
+- woman bouncing ball (×1): the model's name 'person bouncing ball' is already in the bank: ZWJ sequence ⛹️‍♀️ is the woman variant of the person bouncing ball emoji, which counts as its base.
+- woman bowing (×1): the model's name 'person bowing' is already in the bank: ZWJ sequence 🙇‍♀️ is the woman variant of the person bowing emoji, which counts as its base.
+- woman cartwheeling (×1): the model's name 'person cartwheeling' is already in the bank: ZWJ sequence 🤸‍♀️ is the woman variant of the person cartwheeling emoji, which counts as its base.
+- woman climbing (×1): the model's name 'person climbing' is already in the bank: ZWJ sequence 🧗‍♀️ is the woman variant of the person climbing emoji, which counts as its base.
+- woman construction worker (×1): **to the Inbox** as woman construction worker (npe): Unicode emoji 👷‍♀️ with CLDR name 'woman construction worker', a gender variant of construction worker.
+- woman cook (×1): **to the Inbox** as woman cook (npe): Unicode emoji 👩‍🍳 with CLDR name 'woman cook'.
+- woman curly hair (×1): **to the Inbox** as woman: curly hair (leak): Unicode emoji 👩‍🦱 with CLDR name 'woman: curly hair'.
+- woman dancing (×1): **to the Inbox** as woman dancing (npe): Unicode emoji 💃 with CLDR name 'woman dancing'.
+- woman detective (×1): **to the Inbox** as woman detective (leak): Unicode emoji 🕵️‍♀️ with CLDR name 'woman detective'.
+- woman elf (×1): **to the Inbox** as woman elf (leak): Unicode emoji 🧝‍♀️ with CLDR name 'woman elf'.
+- woman facepalming (×1): **to the Inbox** as woman facepalming (npe): Unicode emoji 🤦‍♀️ with CLDR name 'woman facepalming'.
+- woman factory worker (×1): **to the Inbox** as woman factory worker (leak): Unicode emoji 👩‍🏭 with CLDR name 'woman factory worker'.
+- woman fairy (×1): **to the Inbox** as woman fairy (leak): Unicode emoji 🧚‍♀️ with CLDR name 'woman fairy'.
+- woman farmer (×1): **to the Inbox** as woman farmer (leak): Unicode emoji 👩‍🌾 with CLDR name 'woman farmer'.
+- woman feeding baby (×1): **to the Inbox** as woman feeding baby (race): Unicode emoji 👩‍🍼 with CLDR name 'woman feeding baby'.
+- woman firefighter (×1): **to the Inbox** as woman firefighter (npe): Unicode emoji 👩‍🚒 with CLDR name 'woman firefighter'.
+- woman frowning (×1): **to the Inbox** as woman frowning (leak): Unicode emoji 🙍‍♀️ with CLDR name 'woman frowning'.
+- woman genie (×1): **to the Inbox** as woman genie (race): Unicode emoji 🧞‍♀️ with CLDR name 'woman genie'.
+- woman gesturing NO (×1): **to the Inbox** as woman gesturing NO (race): Unicode emoji 🙅‍♀️ with CLDR name 'woman gesturing NO'.
+- woman gesturing OK (×1): **to the Inbox** as woman gesturing OK (npe): Unicode emoji 🙆‍♀️ with CLDR name 'woman gesturing OK'.
+- woman getting haircut (×1): **to the Inbox** as woman getting haircut (race): Unicode emoji 💇‍♀️ with CLDR name 'woman getting haircut'.
+- woman getting massage (×1): **to the Inbox** as woman getting massage (race): Unicode emoji 💆‍♀️ with CLDR name 'woman getting massage'.
+- woman golfing (×1): **to the Inbox** as woman golfing (leak): Unicode emoji 🏌️‍♀️ with CLDR name 'woman golfing'.
+- woman guard (×1): **to the Inbox** as woman guard (race): Unicode emoji 💂‍♀️ with CLDR name 'woman guard'.
+- woman health worker (×1): **to the Inbox** as woman health worker (race): Unicode emoji 👩‍⚕️ with CLDR name 'woman health worker'.
+- woman in lotus position (×1): **to the Inbox** as woman in lotus position (leak): Unicode emoji 🧘‍♀️ with CLDR name 'woman in lotus position'.
+- woman in manual wheelchair (×1): **to the Inbox** as woman in manual wheelchair (leak): Unicode emoji 👩‍🦽 with CLDR name 'woman in manual wheelchair'.
+- woman in manual wheelchair facing right (×1): **to the Inbox** as woman in manual wheelchair facing right (heisenbug): Directional ZWJ variant 👩‍🦽‍➡️ added in a later Emoji release, a distinct named emoji rather than a skin or gender variant.
+- woman in motorized wheelchair (×1): **to the Inbox** as woman in motorized wheelchair (race): Unicode emoji 👩‍🦼 with CLDR name 'woman in motorized wheelchair'.
+- woman in motorized wheelchair facing right (×1): **to the Inbox** as woman in motorized wheelchair facing right (race): Unicode emoji ZWJ sequence 👩‍🦼➡️ with a CLDR name, a facing-right variant of woman in motorized wheelchair.
+- woman in steamy room (×1): **to the Inbox** as woman in steamy room (leak): Unicode emoji 🧖‍♀️ (Emoji 5.0) with this CLDR name.
+- woman in tuxedo (×1): **to the Inbox** as woman in tuxedo (race): Unicode emoji 🤵‍♀️ (Emoji 13.0) with this CLDR name.
+- woman judge (×1): **to the Inbox** as woman judge (npe): Unicode emoji 👩‍⚖️ (Emoji 4.0) with this CLDR name.
+- woman juggling (×1): **to the Inbox** as woman juggling (leak): Unicode emoji 🤹‍♀️ (Emoji 12.0) with this CLDR name.
+- woman kneeling (×1): **to the Inbox** as woman kneeling (leak): Unicode emoji 🧎‍♀️ (Emoji 12.0) with this CLDR name.
+- woman kneeling facing right (×1): **to the Inbox** as woman kneeling facing right (race): Unicode emoji 🧎‍♀️‍➡️, a facing-right variant of woman kneeling with this CLDR name.
+- woman lifting weights (×1): **to the Inbox** as woman lifting weights (npe): Unicode emoji 🏋️‍♀️ (Emoji 4.0) with this CLDR name.
+- woman mage (×1): **to the Inbox** as woman mage (leak): Unicode emoji 🧙‍♀️ (Emoji 5.0) with this CLDR name.
+- woman mechanic (×1): **to the Inbox** as woman mechanic (leak): Unicode emoji 👩‍🔧 (Emoji 8.0) with this CLDR name.
+- woman mountain biking (×1): **to the Inbox** as woman mountain biking (leak): Unicode emoji 🚵‍♀️ (Emoji 4.0) with this CLDR name.
+- woman office worker (×1): **to the Inbox** as woman office worker (leak): Unicode emoji 👩‍💼 (Emoji 4.0) with this CLDR name.
+- woman pilot (×1): **to the Inbox** as woman pilot (npe): Unicode emoji 👩‍✈️ (Emoji 4.0) with this CLDR name.
+- woman playing handball (×1): **to the Inbox** as woman playing handball (leak): Unicode emoji 🤾‍♀️ (Emoji 3.0) with this CLDR name.
+- woman playing water polo (×1): **to the Inbox** as woman playing water polo (leak): Unicode emoji 🤽‍♀️ (Emoji 3.0) with this CLDR name.
+- woman police officer (×1): **to the Inbox** as woman police officer (npe): Unicode emoji 👮‍♀️ (Emoji 4.0) with this CLDR name.
+- woman pouting (×1): **to the Inbox** as woman pouting (leak): Unicode emoji 🙎‍♀️ (Emoji 4.0) with this CLDR name.
+- woman raising hand (×1): **to the Inbox** as woman raising hand (leak): Unicode emoji 🙋‍♀️ (Emoji 4.0) with this CLDR name.
+- woman red hair (×1): **to the Inbox** as woman: red hair (leak): Unicode emoji 👩‍🦰 (Emoji 11.0) whose CLDR name is "woman: red hair".
+- woman rowing boat (×1): **to the Inbox** as woman rowing boat (leak): Unicode emoji 🚣‍♀️ (Emoji 4.0) with this CLDR name.
+- woman running (×1): **to the Inbox** as woman running (npe): Unicode emoji 🏃‍♀️ (Emoji 4.0) with this CLDR name.
+- woman running facing right (×1): **to the Inbox** as woman running facing right (race): Unicode emoji 🏃‍♀️‍➡️ (Emoji 15.0), a facing-right variant of woman running with this CLDR name.
+- woman scientist (×1): **to the Inbox** as woman scientist (leak): Unicode emoji 👩‍🔬 (Emoji 8.0) with this CLDR name.
+- woman shrugging (×1): **to the Inbox** as woman shrugging (leak): Unicode emoji 🤷‍♀️ (Emoji 11.0) with this CLDR name.
+- woman singer (×1): **to the Inbox** as woman singer (leak): Unicode emoji 👩‍🎤 (Emoji 8.0) with this CLDR name.
+- woman standing (×1): **to the Inbox** as woman standing (leak): Gender variant of the standing person emoji 🧍 (Emoji 12.0), which counts as its base emoji.
+- woman student (×1): **to the Inbox** as woman student (npe): Profession ZWJ emoji 👩‍🎓 in Unicode Emoji 4.0, a gender variant of student.
+- woman superhero (×1): **to the Inbox** as woman superhero (leak): Gender variant of the superhero emoji 🦸 (Emoji 11.0).
+- woman supervillain (×1): **to the Inbox** as woman supervillain (race): Gender variant of the supervillain emoji 🦹 (Emoji 11.0).
+- woman surfing (×1): **to the Inbox** as woman surfing (leak): Gender variant of the person surfing emoji 🏄 (Emoji 4.0).
+- woman swimming (×1): **to the Inbox** as woman swimming (leak): Gender variant of the person swimming emoji 🏊 (Emoji 4.0).
+- woman teacher (×1): **to the Inbox** as woman teacher (npe): Profession ZWJ emoji 👩‍🏫 in Unicode Emoji 4.0, a gender variant of teacher.
+- woman technologist (×1): **to the Inbox** as woman technologist (npe): Profession ZWJ emoji 👩‍💻 in Unicode Emoji 4.0, a gender variant of technologist.
+- woman tipping hand (×1): **to the Inbox** as woman tipping hand (leak): Gender variant of the person tipping hand emoji 💁 (information desk person).
+- woman vampire (×1): **to the Inbox** as woman vampire (leak): Gender variant of the vampire emoji 🧛 (Emoji 5.0).
+- woman walking (×1): **to the Inbox** as woman walking (leak): Gender variant of the person walking emoji 🚶 (Emoji 4.0).
+- woman walking facing right (×1): **to the Inbox** as woman walking facing right (heisenbug): Directional ZWJ variant of the person walking emoji added in Emoji 15.1, counting as its base.
+- woman wearing turban (×1): **to the Inbox** as woman wearing turban (race): Gender variant of the person wearing turban emoji 👳 (Emoji 4.0).
+- woman white hair (×1): **to the Inbox** as woman: white hair (race): Gender variant of the person: white hair emoji 🧑‍🦳 (Emoji 11.0), with the CLDR name using a colon.
+- woman with veil (×1): **to the Inbox** as woman with veil (leak): Gender variant of the person with veil emoji 👰 (Emoji 4.0).
+- woman with white cane (×1): **to the Inbox** as woman with white cane (race): Gender variant of the person with white cane emoji 🧑‍🦯 (Emoji 12.1).
+- woman with white cane facing right (×1): **to the Inbox** as woman with white cane facing right (heisenbug): Directional ZWJ variant of the person with white cane emoji added in Emoji 15.1, counting as its base.
+- woman zombie (×1): **to the Inbox** as woman zombie (leak): Gender variant of the zombie emoji 🧟 (Emoji 5.0).
+- woman’s boot (×1): **to the Inbox** as woman’s boot (leak): Single-codepoint emoji 👢 (U+1F462) with CLDR name "woman’s boot".
+- woman’s clothes (×1): **to the Inbox** as woman’s clothes (leak): Single-codepoint emoji 👚 (U+1F45A) with CLDR name "woman’s clothes".
+- woman’s hat (×1): **to the Inbox** as woman’s hat (leak): Single-codepoint emoji 👒 (U+1F452) with CLDR name "woman’s hat".
+- woman’s sandal (×1): **to the Inbox** as woman’s sandal (leak): Single-codepoint emoji 👡 (U+1F461) with CLDR name "woman’s sandal".
+- women holding hands (×1): **to the Inbox** as women holding hands (leak): Single-codepoint emoji 👭 (U+1F46D) with CLDR name "women holding hands".
+- women with bunny ears (×1): **to the Inbox** as women with bunny ears (race): ZWJ variant of the people with bunny ears emoji 👯 (Emoji 4.0), counting as its base.
+- women wrestling (×1): **to the Inbox** as women wrestling (leak): ZWJ variant of the people wrestling emoji 🤼 (Emoji 4.0), counting as its base.
+- women’s room (×1): **to the Inbox** as women's room (leak): 🚺 is the CLDR emoji named "women's room".
+- wood (×1): **to the Inbox** as wood (leak): 🪵 is the CLDR emoji named "wood" (Emoji 13.0).
+- woozy face (×1): **to the Inbox** as woozy face (leak): 🥴 is the CLDR emoji named "woozy face".
+- worm (×1): **to the Inbox** as worm (race): 🪱 is the CLDR emoji named "worm" (Emoji 15.0).
+- worried face (×1): **to the Inbox** as worried face (npe): 😟 is the CLDR emoji named "worried face".
+- wrench (×1): **to the Inbox** as wrench (npe): 🔧 is the CLDR emoji named "wrench".
+- writing hand (×1): **to the Inbox** as writing hand (leak): ✍ is the CLDR emoji named "writing hand".
+- x-ray (×1): **to the Inbox** as x-ray (race): 🩻 is the CLDR emoji named "x-ray" (Emoji 15.0).
+- yarn (×1): **to the Inbox** as yarn (leak): 🧶 is the CLDR emoji named "yarn".
+- yellow circle (×1): **to the Inbox** as yellow circle (leak): 🟡 is the CLDR emoji named "yellow circle".
+- yellow heart (×1): **to the Inbox** as yellow heart (npe): 💛 is the CLDR emoji named "yellow heart".
+- yellow square (×1): **to the Inbox** as yellow square (leak): 🟨 is the CLDR emoji named "yellow square".
+- yen banknote (×1): **to the Inbox** as yen banknote (leak): 💴 is the CLDR emoji named "yen banknote".
+- zany face (×1): **to the Inbox** as zany face (leak): 🤪 is the CLDR emoji named "zany face".
+- zipper-mouth face (×1): **to the Inbox** as zipper-mouth face (npe): 🤐 is the CLDR emoji named "zipper-mouth face".
+
+## etc-file · Name a file in /etc
+
+- devfs.conf (×1): **in the Inbox only: still rejected in play until promoted**
+- freebsd-update.conf (×1): **in the Inbox only: still rejected in play until promoted**
+- manpaths (×1): **in the Inbox only: still rejected in play until promoted**
+- nsmb.conf (×1): **in the Inbox only: still rejected in play until promoted**
+- paths (×1): **in the Inbox only: still rejected in play until promoted**
+- src.conf (×1): **in the Inbox only: still rejected in play until promoted**
+- Makefile (×1): **to the Inbox** as Makefile (leak): FreeBSD's base system ships /etc/Makefile, a top-level file used to install and configure system files.
+- a.out (×1): not an answer: a.out is the default name of compiler output, not a file in /etc.
+- acct (×1): **to the Inbox** (judge unsure) as acct (heisenbug): I don't recognise a base-system /etc/acct file; accounting data normally lives under /var/account.
+- afpovertcp (×1): **to the Inbox** (judge unsure) as afpovertcp (heisenbug): I don't recognise this as a base-system /etc file; it may be a legacy Apple networking config.
+- ar (×1): not an answer: ar is the archiver tool, not a configuration file in /etc.
+- bluetooth.device.conf (×1): not an answer: It lives in the nested /etc/bluetooth/ subdirectory, which the prompt excludes.
+- bluetooth.hosts (×1): not an answer: It lives in the nested /etc/bluetooth/ subdirectory, which the prompt excludes.
+- bluetooth.protocols (×1): not an answer: It lives in the nested /etc/bluetooth/ subdirectory, which the prompt excludes.
+- boot.config (×1): not an answer: On BSD systems boot.config sits at the filesystem root, not in /etc.
+- core (×1): not an answer: Core dumps are written to the working directory; there is no /etc/core file.
+- devfs.rules (×1): **to the Inbox** as devfs.rules (heisenbug): FreeBSD's base system ships /etc/devfs.rules as a top-level device permissions file.
+- device.hints (×1): not an answer: On FreeBSD device.hints lives under /boot, not /etc.
+- dir (×1): not an answer: dir is a generic command or directory name, not a file in /etc.
+- elf (×1): not an answer: elf is an executable file format, not a file in /etc.
+- eui64 (×1): not an answer: eui64 is an address format, not a file in /etc.
+- fbtab (×1): **to the Inbox** as fbtab (heisenbug): Solaris ships /etc/fbtab, a top-level framebuffer device permissions file.
+- forward (×1): not an answer: The sendmail-style forward file is per-user (~/.forward), not in /etc.
+- fs (×1): not an answer: fs is a generic term; the real file is /etc/fstab, not /etc/fs.
+- hesiod.conf (×1): **to the Inbox** as hesiod.conf (heisenbug): The Hesiod resolver library ships /etc/hesiod.conf as a top-level configuration file.
+- hosts.lpd (×1): **to the Inbox** as hosts.lpd (heisenbug): BSD line printer daemon systems use the top-level /etc/hosts.lpd access file.
+- intro (×1): not an answer: intro is a man-page section name, not a file in /etc.
+- kern_loader (×1): not an answer: kern_loader is not a standard file in /etc.
+- libmap.conf (×1): **to the Inbox** as libmap.conf (heisenbug): FreeBSD's base system ships /etc/libmap.conf, a top-level shared library mapping file.
+- link (×1): not an answer: link is a command or system call, not a file in /etc.
+- make.conf (×1): **to the Inbox** as make.conf (race): FreeBSD's base system ships /etc/make.conf, a top-level build configuration file.
+- mount.conf (×1): **to the Inbox** (judge unsure) as mount.conf (race): I can't confirm a top-level /etc/mount.conf shipped by a base system or core package, so it goes to review.
+- pbm (×1): not an answer: No known /etc file of this name in a base system or core package; it looks like a netpbm-style format name, not a config file.
+- pf.os (×1): **to the Inbox** as pf.os (heisenbug): OpenBSD ships /etc/pf.os, the passive OS fingerprint database used by pf.
+- portindex (×1): not an answer: No known top-level /etc file by this name; port indexes live under the ports tree, not /etc.
+- quota.user (×1): not an answer: The quota.user and quota.group files live at the root of each quota-enabled filesystem, not in /etc.
+- rctl.conf (×1): **to the Inbox** as rctl.conf (heisenbug): FreeBSD's rctl(8) reads resource-limit rules from the top-level /etc/rctl.conf.
+- regdomain (×1): not an answer: Wireless regulatory domain is set via files like /etc/default/crda or kernel parameters, not a top-level /etc/regdomain.
+- resolver (×1): **to the Inbox** as resolver (leak): macOS ships /etc/resolver/, a top-level directory holding per-domain resolver configuration files.
+- stab (×1): not an answer: No known /etc file named stab in a base system; the name matches a symbol-table debug term, not a config file.
+- style.Makefile (×1): not an answer: A Makefile style file belongs to a BSD source-tree or docs package, not a top-level /etc file.
+- style.mdoc (×1): not an answer: mdoc style guidance is a documentation file in the mandoc or BSD man sources, not in /etc.
+- update-services (×1): not an answer: update-services is a command-style name, not a top-level /etc file shipped by the base system.
+
+## game-company · Name a video game company
+
+- Bergsala (×1): **in the Inbox only: still rejected in play until promoted**
+- Bigpoint (×1): **in the Inbox only: still rejected in play until promoted**
+- General Entertainment (×1): **in the Inbox only: still rejected in play until promoted**
+- InnoGames (×1): **in the Inbox only: still rejected in play until promoted**
+- Netbabyworld (×1): **in the Inbox only: still rejected in play until promoted**
+- Nitrome (×1): **in the Inbox only: still rejected in play until promoted**
+- Nixxes Software (×1): **in the Inbox only: still rejected in play until promoted**
+- Owlcat Games (×1): **in the Inbox only: still rejected in play until promoted**
+- Panic Button (×1): **in the Inbox only: still rejected in play until promoted**
+- Peak Games (×1): **in the Inbox only: still rejected in play until promoted**
+- Playdead (×1): **in the Inbox only: still rejected in play until promoted**
+- Playrix (×1): **in the Inbox only: still rejected in play until promoted**
+- Re Logic (×1): **in the Inbox only: still rejected in play until promoted**
+- Robinson Technologies (×1): **in the Inbox only: still rejected in play until promoted**
+- Shōeisha (×1): **in the Inbox only: still rejected in play until promoted**
+- The Behemoth (×1): **in the Inbox only: still rejected in play until promoted**
+- VG Entertainment (×1): **in the Inbox only: still rejected in play until promoted**
+- World Forge (×1): **in the Inbox only: still rejected in play until promoted**
+- 1 Up Studio (×1): **to the Inbox** (judge unsure) as 1Up Studio (heisenbug): Possibly a real small developer, but I can't confirm it.
+- 100% Pascal sensei (×1): not an answer: A joke, not a company.
+- 1047 Games (×1): **to the Inbox** (judge unsure) as 1047 Games (race): Possibly a real indie studio, but I can't confirm it.
+- 17 Bit (×1): **to the Inbox** (judge unsure) as 17-BIT (race): Likely a real indie developer, but I can't confirm the details.
+- 1993 European Grand Prix (×1): not an answer: A racing game title from 1993, not a company.
+- 2011 PlayStation Network outage (×1): not an answer: An event, not a company.
+- 2015 (×1): not an answer: A year, not a company.
+- 2020 Ubisoft sexual misconduct litigation and accusations (×1): not an answer: An event, not a company.
+- 21st Street Games (×1): **to the Inbox** (judge unsure) as 21st Street Games (heisenbug): Possibly a real games company, but I can't confirm it.
+- 22cans (×1): **to the Inbox** (judge unsure) as 22cans (heisenbug): Possibly a real indie studio, but I can't confirm it.
+- 4J Studios (×1): **to the Inbox** as 4J Studios (leak): A real UK studio known for console ports of Minecraft.
+- 4mm Games (×1): **to the Inbox** (judge unsure) as 4mm Games (heisenbug): Possibly a real games company, but I can't confirm it.
+- 8 4 (×1): not an answer: Not a company name; likely a level reference.
+- 8Realms (×1): **to the Inbox** (judge unsure) as 8Realms (heisenbug): Possibly a real games studio, but I can't confirm it.
+- ABA Games (×1): **to the Inbox** (judge unsure) as ABA Games (race): Possibly a real mobile game developer, but I can't confirm it.
+- Aardman Animations (×1): **to the Inbox** (judge unsure) as Aardman Animations (race): A real studio, but mainly animation; I'm unsure how much it made games.
+- Abaddon Books (×1): not an answer: A book publisher, not a video game company.
+- Abby Howard (×1): not an answer: A person, not a company.
+- Abema (×1): not an answer: A streaming service, not a game company.
+- Absurd Ventures (×1): **to the Inbox** (judge unsure) as Absurd Ventures (heisenbug): Possibly a real indie developer, but I can't confirm it.
+- Ace of Diamond (×1): not an answer: A manga or anime title, not a company.
+- Ace of Spades (×1): not an answer: A game title, not a company.
+- Actual Entertainment (×1): **to the Inbox** (judge unsure) as Actual Entertainment (heisenbug): I don't recognise this name well enough to judge.
+- Adam Saltsman (×1): not an answer: A person, not a company.
+- AdventureQuest (×1): not an answer: A game franchise, not a company.
+- AdventureQuest Worlds (×1): not an answer: A game title, not a developer or publisher.
+- Aftershock PC (×1): **to the Inbox** (judge unsure) as Aftershock PC (race): I can't confirm whether this is a developer or publisher.
+- Agatha Christie's Great Detectives Poirot and Marple (×1): not an answer: A game title, not a company.
+- Age 12 (×1): not an answer: Not a known video game company.
+- Aidan Strong (×1): not an answer: A person, not a company.
+- AirG Inc. (×1): **to the Inbox** (judge unsure) as AirG Inc. (leak): A Korean company I can't confirm as a game developer or publisher.
+- Airship Syndicate (×1): **to the Inbox** (judge unsure) as Airship Syndicate (race): I believe it is a game studio but can't confirm the details.
+- Airtight Games (×1): **to the Inbox** as Airtight Games (race): A real US video game developer, known for Murdered: Soul Suspect.
+- Aladdin Deck Enhancer (×1): not an answer: A card product, not a company.
+- Alcachofa Soft (×1): **to the Inbox** as Alcachofa Soft (race): A real Spanish video game developer.
+- Aldnoah (×1): not an answer: An anime franchise, not a company.
+- Alec Holowka (×1): not an answer: A person, not a company.
+- Alex Seropian (×1): not an answer: A person, not a company.
+- Aliasworlds Entertainment (×1): **to the Inbox** (judge unsure) as Aliasworlds Entertainment (race): I don't recognise this name well enough to judge it.
+- Alice & Smith (×1): **to the Inbox** (judge unsure) as Alice & Smith (race): I don't recognise this name well enough to judge it.
+- Alien Rampage (×1): not an answer: A game title, not a company.
+- Allods Team (×1): **to the Inbox** as Allods Team (race): A real Russian developer of Allods Online.
+- AlphaSim (×1): **to the Inbox** (judge unsure) as AlphaSim (race): I don't recognise this as a game company.
+- Alvion (×1): **to the Inbox** (judge unsure) as Alvion (race): I don't recognise this name well enough to judge it.
+- Ameba (×1): **to the Inbox** (judge unsure) as Ameba (leak): CyberAgent's Ameba is mainly a blogging platform, and I can't confirm it counts as a game company.
+- AmnesiaGames (×1): **to the Inbox** (judge unsure) as AmnesiaGames (leak): I can't tell whether this is a studio or a fan name.
+- Andreas Thorstensson (×1): not an answer: A person, not a company.
+- André Young (×1): not an answer: A person, not a company.
+- Andy Schatz (×1): not an answer: A person, not a company.
+- Anime Limited (×1): not an answer: A UK anime distributor, not a video game company.
+- Anino Games (×1): **to the Inbox** (judge unsure) as Anino Games (race): I can't confirm this as a known developer, so it goes to review.
+- Antaeus Cinema Line (×1): not an answer: Reads as a film or media label, not a game developer or publisher.
+- Apex Computer Productions (×1): **to the Inbox** (judge unsure) as Apex Computer Productions (race): I believe this was a small 1980s-90s games developer but can't confirm it, so it goes to review.
+- Aphelion (×1): **to the Inbox** (judge unsure) as Aphelion (heisenbug): Could be a studio or a game title; I can't tell which, so it goes to review.
+- Apocalypse Hotel (×1): not an answer: A game title, not a company.
+- Apple v. Epic Games (×1): not an answer: A lawsuit, not a company.
+- Aquapet (×1): not an answer: A game title, not a company.
+- Arcade Archives (×1): not an answer: A re-release series label, not a developer or publisher.
+- Archetype Entertainment (×1): **to the Inbox** (judge unsure) as Archetype Entertainment (race): Possibly a games company, but I can't confirm it, so it goes to review.
+- Archimage (×1): not an answer: A game title, not a company.
+- Argonaut Games (×1): **to the Inbox** as Argonaut Games (leak): UK developer (formerly Argonaut Software, makers of Starglider and Croc).
+- Ari Gibson (×1): not an answer: A person, not a company.
+- Armature Studio (×1): **to the Inbox** (judge unsure) as Armature Studio (race): I believe this was a games developer but can't confirm it, so it goes to review.
+- Art Data Interactive (×1): **to the Inbox** (judge unsure) as Art Data Interactive (race): Possibly a games developer, but I can't confirm it, so it goes to review.
+- Asher Vollmer (×1): not an answer: A person, not a company.
+- Asobu (×1): **to the Inbox** (judge unsure) as Asobu (race): Possibly a Japanese games company, but I can't confirm it, so it goes to review.
+- Asphere Innovations (×1): **to the Inbox** (judge unsure) as Asphere Innovations (heisenbug): I can't tell whether this is a games company, so it goes to review.
+- Ateam Inc. (×1): **to the Inbox** as Ateam Inc. (race): Japanese game developer, known for titles such as Fork Garden.
+- Athena (×1): **to the Inbox** as Athena (leak): Japanese developer and publisher Athena Co., Ltd., known for the Athena arcade game.
+- Atod (×1): **to the Inbox** (judge unsure) as Atod (heisenbug): I don't recognise this name, so it goes to review.
+- Atomic Games (×1): **to the Inbox** as Atomic Games (race): US wargame developer known for the Close Combat series.
+- AudioGaming (×1): not an answer: A game audio production company, not a developer or publisher.
+- Audiokinetic (×1): not an answer: A middleware company (Wwise), not a developer or publisher.
+- Auroch Digital (×1): **to the Inbox** as Auroch Digital (race): UK developer based in Sheffield, known for titles such as Hunted and Rocket Science.
+- Avantgarden (×1): **to the Inbox** (judge unsure) as Avantgarden (heisenbug): I don't recognise this as a games company, so it goes to review.
+- Avatar Reality (×1): **to the Inbox** (judge unsure) as Avatar Reality (race): Possibly a VR or avatar software company, but I can't confirm it is a game developer or publisher.
+- Awem (×1): **to the Inbox** (judge unsure) as Awem (heisenbug): I don't recognise this as a game developer or publisher.
+- B2B Games (×1): **to the Inbox** (judge unsure) as B2B Games (race): May be a gambling-game studio, but I can't confirm it as a game developer or publisher.
+- Backbone Entertainment (×1): **to the Inbox** as Backbone Entertainment (leak): A real game developer that made titles such as Ripple and Yelling Monkeys.
+- BanG Dream! (×1): not an answer: A franchise, not a company.
+- Bandcamp (×1): not an answer: A music retail and hosting platform, not a game company.
+- Bang! Howdy (×1): **to the Inbox** (judge unsure) as Bang! Howdy (heisenbug): I can't confirm this as a real game developer or publisher.
+- Banishers: Ghosts of New Eden (×1): not an answer: A game title, not a company.
+- Banjo Kazooie (×1): not an answer: A game franchise, not a company.
+- Barking Lizards Technologies (×1): **to the Inbox** (judge unsure) as Barking Lizards Technologies (race): Possibly a game studio, but I don't recognise it well enough to confirm.
+- Bart Bonte (×1): not an answer: A person's name, not a company.
+- Battle (×1): not an answer: A generic word, not a company.
+- Battlefront (×1): not an answer: A game franchise, not a company.
+- Battletoads (×1): not an answer: A game franchise, not a company.
+- Beachhead Studio (×1): **to the Inbox** (judge unsure) as Beachhead Studio (race): Possibly a game studio, but I can't confirm it from memory.
+- Beatshapers (×1): **to the Inbox** (judge unsure) as Beatshapers (heisenbug): I don't recognise this as a game developer or publisher.
+- Bee Card (×1): **to the Inbox** (judge unsure) as Bee Card (heisenbug): I can't tell whether this is a company, a game, or something else.
+- Bee and PuppyCat (×1): not an answer: A game and animated series, not a company.
+- Behdad Sami (×1): not an answer: A person's name, not a company.
+- Bemani (×1): **to the Inbox** (judge unsure) as Bemani (race): A music-game label within Konami, which may not count as a company in its own right.
+- Benjamin Rivers (×1): not an answer: A person's name, not a company.
+- Bennett Foddy (×1): not an answer: A person's name, not a company.
+- Berserk (×1): not an answer: A manga franchise, not a company.
+- Best Student Council (×1): **to the Inbox** (judge unsure) as Best Student Council (heisenbug): I don't recognise this as a game developer or publisher.
+- BetaDwarf (×1): **to the Inbox** as BetaDwarf (race): A real game developer, known for titles such as Dwarf Fortress-style projects and Ludus-era games.
+- Betrayal at Falador (×1): not an answer: It is a RuneScape quest, not a video game company.
+- Beyblade Burst (×1): not an answer: It is a franchise, which the prompt excludes.
+- Beyblade X (×1): not an answer: It is a franchise, which the prompt excludes.
+- Beyond the Labyrinth (×1): not an answer: It is a game title, not a company.
+- Beyond: Two Souls (×1): not an answer: It is a game title, not a company.
+- Big Red Software (×1): **to the Inbox** (judge unsure) as Big Red Software (race): I cannot confirm whether this developer exists, so it goes to review.
+- Bigbig Studios (×1): **to the Inbox** (judge unsure) as BigBig Studios (race): I believe this is a developer, but I cannot confirm it, so it goes to review.
+- Bignic (×1): **to the Inbox** (judge unsure) as Bignic (heisenbug): I do not recognise this name, so it goes to review.
+- Binchō tan (×1): **to the Inbox** (judge unsure) as Binchō tan (heisenbug): I do not recognise this as a company, so it goes to review.
+- Birthday (×1): not an answer: It is not a company name.
+- Bit Corporation (×1): **to the Inbox** as Bit Corporation (race): It was a Japanese game developer and publisher, active in the 1980s and 1990s.
+- Bit Managers (×1): **to the Inbox** as Bit Managers (race): It is a Spanish video game developer.
+- Bittomo × Heroine Kirameki Powers! (×1): not an answer: It is a title, not a company.
+- Black Hole Entertainment (×1): **to the Inbox** as Black Hole Entertainment (race): It is an Australian video game developer.
+- Black Ops Entertainment (×1): **to the Inbox** as Black Ops Entertainment (leak): It is a video game developer that worked on Call of Duty titles.
+- Black Widow Games (×1): **to the Inbox** (judge unsure) as Black Widow Games (race): I cannot confirm this developer, so it goes to review.
+- Blackbird Interactive (×1): **to the Inbox** as Blackbird Interactive (leak): It is a Canadian video game developer, known for Homeworld and Dungeon Siege III.
+- Blackfish Publishing (×1): **to the Inbox** (judge unsure) as Blackfish Publishing (heisenbug): I cannot confirm this publisher, so it goes to review.
+- Blendo Games (×1): **to the Inbox** as Blendo Games (race): It is an indie video game developer, founded by Brendon Chung.
+- Blitzchung controversy (×1): not an answer: It is an event, not a company.
+- BlizzCon (×1): not an answer: It is a convention, not a company.
+- Blizzard Albany (×1): **to the Inbox** as Blizzard Albany (leak): It is a studio of Blizzard Entertainment, located in Albany, New York.
+- Blizzard Boston (×1): **to the Inbox** as Blizzard Boston (leak): It is a studio of Blizzard Entertainment, located in Boston.
+- Blue Planet Software (×1): **to the Inbox** (judge unsure) as Blue Planet Software (race): I cannot confirm this developer, so it goes to review.
+- Blue Sky Rangers (×1): **to the Inbox** (judge unsure) as Blue Sky Rangers (race): I cannot confirm this developer, so it goes to review.
+- Blue Tea Games (×1): **to the Inbox** as Blue Tea Games (race): Real indie studio that has released games on PC and mobile.
+- Blue Wizard Digital (×1): **to the Inbox** as Blue Wizard Digital (race): Real indie game developer.
+- BlueSky Software (×1): **to the Inbox** as BlueSky Software (race): Real game developer, active in the 1990s.
+- Bnetd (×1): not an answer: Battle.net server emulator, a software project rather than a company.
+- Boffo Games (×1): **to the Inbox** as Boffo Games (race): Real indie game developer.
+- Bonfire Studios (×1): **to the Inbox** (judge unsure) as Bonfire Studios (heisenbug): Unfamiliar name; cannot confirm it is a game studio.
+- Bonjour Sweet Love Patisserie (×1): not an answer: A game title, not a company.
+- Bonnie Ross (×1): not an answer: A person, not a company.
+- Boomzap Entertainment (×1): **to the Inbox** as Boomzap Entertainment (race): Real game developer and publisher known for casual and hidden-object games.
+- Boss Game Studios (×1): **to the Inbox** (judge unsure) as Boss Game Studios (heisenbug): Unfamiliar name; cannot confirm it is a game studio.
+- Bossa Games (×1): **to the Inbox** as Bossa Studios (race): Real UK developer of Surgeon Simulator; the usual name is Bossa Studios.
+- Bottle Rocket (×1): not an answer: Best known as a Wes Anderson film, not a company.
+- BottleRocket Entertainment (×1): **to the Inbox** (judge unsure) as BottleRocket Entertainment (heisenbug): Unfamiliar name; cannot confirm it is a game company.
+- Brad Wardell (×1): not an answer: A person, not a company.
+- Brainwash Gang (×1): **to the Inbox** (judge unsure) as Brainwash Gang (heisenbug): Unfamiliar name; cannot confirm it is a game studio.
+- Brainy Studio (×1): **to the Inbox** (judge unsure) as Brainy Studio (heisenbug): Unfamiliar name; cannot confirm it is a game studio.
+- Brandon Sheffield (×1): not an answer: A person, not a company.
+- Bravo Team (×1): not an answer: A game title, not a company.
+- Brian Fargo (×1): not an answer: A person, not a company.
+- Brian Mitsoda (×1): not an answer: A person, not a company.
+- Brianna Wu (×1): not an answer: A person, not a company.
+- Bright Star Technology (×1): **to the Inbox** (judge unsure) as Bright Star Technology (heisenbug): Unfamiliar name; cannot confirm it is a game company.
+- Broken Rules (×1): **to the Inbox** (judge unsure) as Broken Rules (heisenbug): Unfamiliar name; cannot confirm it is a game studio.
+- Brownies (×1): not an answer: A dessert, not a company.
+- Bubble Bobble Part 2 (×1): not an answer: A game title, not a company.
+- Buddy Daddies (×1): not an answer: Anime and manga title, not a company.
+- Bugdom (×1): not an answer: Game franchise, not a company.
+- Bulldog Interactive (×1): **to the Inbox** (judge unsure) as Bulldog Interactive (race): Possibly a game developer, but I cannot confirm it.
+- Bungo and Alchemist (×1): not an answer: Media franchise title (Bungou to Alchemist), not a company.
+- Busou Shinki (×1): not an answer: Game and figure franchise, not a company.
+- CAM Entertainment (×1): **to the Inbox** (judge unsure) as CAM Entertainment (race): Possibly a Japanese game developer, but I cannot confirm it.
+- CBE Software (×1): **to the Inbox** (judge unsure) as CBE Software (race): Possibly a software developer, but I cannot confirm it is a game company.
+- CD Projekt Red Boston (×1): **to the Inbox** (judge unsure) as CD Projekt Red Boston (race): Possibly a studio branch of CD Projekt, but I cannot confirm it.
+- CIMA: The Enemy (×1): not an answer: Game title, not a company.
+- Cacoma Knight in Bizyland (×1): not an answer: Game title, not a company.
+- Camouflaj (×1): **to the Inbox** as Camouflaj (leak): US developer of Republique and Marvel's Iron Man VR.
+- Campo Santo (×1): **to the Inbox** as Campo Santo (leak): US developer of Firewatch and In Other Waters.
+- Canaan (×1): **to the Inbox** (judge unsure) as Canaan (race): Could be a game studio, but I do not recognise it as one.
+- Canalside Studios (×1): **to the Inbox** (judge unsure) as Canalside Studios (race): Possibly a game studio, but I cannot confirm it.
+- Capcom Coin Op (×1): **to the Inbox** as Capcom Coin-Op (leak): Arcade division of Capcom, a real game company.
+- Capcom U.S.A. Inc. v. Data East Corp. (×1): not an answer: Court case, not a company.
+- Captain N: The Game Master (×1): not an answer: TV series title, not a company.
+- Capybara Games (×1): **to the Inbox** as Capybara Games (leak): Canadian developer of Super Time Force and Below.
+- Cardfight!! Vanguard (×1): not an answer: Card game franchise, not a company.
+- Career Soft (×1): **to the Inbox** (judge unsure) as Career Soft (race): Possibly a game developer, but I cannot confirm it.
+- Carmine Guida (×1): not an answer: Person, not a company.
+- Carnival Phantasm (×1): not an answer: Anime and game franchise, not a company.
+- Casey Muratori (×1): not an answer: Person, not a company.
+- Catacomb (×1): not an answer: Game title, not a company.
+- Catacomb 3 D (×1): not an answer: Game title, not a company.
+- Catacomb Abyss (×1): not an answer: A 1992 id Software game title, not a company.
+- Cate Archer (×1): not an answer: A fictional character from No One Lives Forever, not a company.
+- Celestial Games (×1): **to the Inbox** (judge unsure) as Celestial Games (race): Possibly a small developer or publisher, but I cannot confirm it.
+- Cellufun (×1): **to the Inbox** (judge unsure) as Cellufun (race): Possibly a mobile game studio, but I cannot confirm it.
+- Charles Games (×1): **to the Inbox** (judge unsure) as Charles Games (heisenbug): I do not recognise this name well enough to judge it.
+- Chartboost (×1): not an answer: A mobile ad and marketing platform, not a game developer or publisher.
+- Cheetah Mobile (×1): **to the Inbox** as Cheetah Mobile (leak): A Chinese internet company that published mobile games alongside its apps.
+- Chibig (×1): **to the Inbox** (judge unsure) as Chibig (race): Possibly a Japanese game developer, but I cannot confirm it.
+- Chimera Entertainment (×1): **to the Inbox** (judge unsure) as Chimera Entertainment (race): Possibly a game company, but I cannot confirm it.
+- Choice Provisions (×1): **to the Inbox** (judge unsure) as Choice Provisions (race): Unclear whether this is a game company or a different kind of business.
+- Choice of Games (×1): **to the Inbox** as Choice of Games (race): Choice of Games LLC is a real publisher of interactive text fiction.
+- Chouseishin Gransazer (×1): not an answer: A Japanese tokusatsu TV series, not a company.
+- Chris Avellone (×1): not an answer: A person, not a company.
+- Christian Whitehead (×1): not an answer: A person, not a company.
+- Christine Love (×1): not an answer: A person, not a company.
+- Christopher Bell (×1): not an answer: A person, not a company.
+- Christopher Taylor (×1): not an answer: A person, not a company.
+- Chromatic Games (×1): **to the Inbox** (judge unsure) as Chromatic Games (race): Possibly an indie game studio, but I cannot confirm it.
+- Cine Bazar (×1): **to the Inbox** (judge unsure) as Cine Bazar (heisenbug): I do not recognise this name well enough to judge it.
+- Cipher Prime (×1): **to the Inbox** as Cipher Prime (leak): Cipher Prime Studios is a real indie game developer based in Philadelphia.
+- Circle Studio (×1): **to the Inbox** (judge unsure) as Circle Studio (race): Possibly a game studio, but I cannot confirm it.
+- Classic Series (×1): not an answer: A generic product line label, not a company.
+- Cliff Bleszinski (×1): not an answer: A person, not a company.
+- Climax Graphics (×1): **to the Inbox** as Climax Graphics (race): Climax Graphics is a real Japanese video game developer.
+- Cloudgine (×1): **to the Inbox** (judge unsure) as Cloudgine (race): Possibly a game developer, but I cannot confirm it.
+- Cluster Edge (×1): **to the Inbox** (judge unsure) as Cluster Edge (heisenbug): I do not recognise this as a game developer or publisher.
+- Coalition for App Fairness (×1): not an answer: It is an advocacy group about app store competition, not a game company.
+- Codeminion (×1): **to the Inbox** (judge unsure) as Codeminion (heisenbug): I do not recognise this as a game developer or publisher.
+- Collavier Corporation (×1): **to the Inbox** (judge unsure) as Collavier Corporation (heisenbug): I am not sure whether this is a game developer or publisher.
+- Comic Party (×1): not an answer: It is a game title, not a company.
+- Commander Keen in Keen Dreams (×1): not an answer: It is a game title, not a company.
+- Compile Maru (×1): not an answer: It does not match a known game company; Compile is a real developer but this name is not one.
+- Conker (×1): not an answer: It is a game franchise, not a company.
+- Control Vision (×1): **to the Inbox** (judge unsure) as Control Vision (heisenbug): I do not recognise this as a game developer or publisher.
+- Cooking Mama Limited (×1): **to the Inbox** as Cooking Mama Limited (race): It is the developer of the Cooking Mama series.
+- Corpse Killer (×1): not an answer: It is a game title, not a company.
+- Cotton 100% (×1): not an answer: It is a game title, not a company.
+- Craneballs Studio (×1): **to the Inbox** (judge unsure) as Craneballs Studio (heisenbug): I do not recognise this as a game developer or publisher.
+- Crazy Monkey Studios (×1): **to the Inbox** (judge unsure) as Crazy Monkey Studios (race): I believe it is a mobile game developer but cannot confirm it.
+- Creative Assembly Sofia (×1): **to the Inbox** as Creative Assembly Sofia (race): It is a studio of Creative Assembly, the Sega-owned developer, based in Sofia.
+- CreativeForge Games (×1): **to the Inbox** (judge unsure) as CreativeForge Games (race): I believe it is a game studio but cannot confirm it.
+- Critical Gameplay (×1): **to the Inbox** (judge unsure) as Critical Gameplay (heisenbug): I do not recognise this as a game developer or publisher.
+- Cro Mag Rally (×1): not an answer: It is a game title, not a company.
+- Croket! (×1): not an answer: It is a game title, not a company.
+- Crunchfish (×1): not an answer: It is a touch-technology company, not a game developer or publisher.
+- Crystal Tools (×1): not an answer: It is a game development tool suite, not a company.
+- Crytek USA (×1): **to the Inbox** as Crytek USA (race): It is the US studio of Crytek, the developer of the Crysis series.
+- Cubis 2 (×1): not an answer: It is a game title, not a company.
+- CyberAgent (×1): **to the Inbox** as CyberAgent (race): It is a Japanese internet company whose subsidiaries develop and publish games.
+- CyberFight (×1): **to the Inbox** (judge unsure) as CyberFight (race): I believe it is a Japanese game developer but cannot confirm it.
+- CyberFight Festival 2021 (×1): not an answer: This is an event name, not a developer or publisher.
+- CyberFight Festival 2022 (×1): not an answer: This is an event name, not a developer or publisher.
+- CyberFlix (×1): **to the Inbox** (judge unsure) as CyberFlix (race): Possibly a defunct adventure-game developer, but I cannot confirm it.
+- Cyberlore (×1): **to the Inbox** (judge unsure) as Cyberlore (race): I cannot confirm this as a game company.
+- Cyclone Studios (×1): **to the Inbox** (judge unsure) as Cyclone Studios (race): Possibly a game studio, but I cannot confirm it.
+- Cypic (×1): **to the Inbox** (judge unsure) as Cypic (heisenbug): I do not recognise this name as a game company.
+- DC Studios (×1): not an answer: This is a film and TV studio, not a video game developer.
+- DDT Pro Wrestling (×1): not an answer: This is a wrestling promotion, not a video game company.
+- DICE (×1): **to the Inbox** as DICE (npe): DICE (Digital Illusions CE) is the Swedish developer of the Battlefield series.
+- DMM (×1): **to the Inbox** as DMM (npe): DMM is a Japanese company that develops and publishes games through DMM Games.
+- DR Studios (×1): **to the Inbox** (judge unsure) as DR Studios (heisenbug): I do not recognise this name as a game company.
+- DSI Games (×1): **to the Inbox** as DSI Games (race): DSI Games was a Dutch developer and publisher, notably of Nintendo DS titles.
+- Daiei Film (×1): not an answer: This is a Japanese film company, not a video game company.
+- Daisuke Amaya (×1): not an answer: This is a person, not a company.
+- Dan Paladin (×1): not an answer: This is a person's name, not a company.
+- Dangerous Dave (×1): not an answer: This is a game franchise, not a company.
+- Dangerous Dave in the Haunted Mansion (×1): not an answer: This is a game title, not a company.
+- Daniel James (×1): not an answer: This is a person's name, not a company.
+- Dark Energy Digital (×1): **to the Inbox** (judge unsure) as Dark Energy Digital (race): Possibly a UK game developer, but I cannot confirm it.
+- Dark Gathering (×1): **to the Inbox** (judge unsure) as Dark Gathering (heisenbug): I do not recognise this name as a game company.
+- Datcroft Games (×1): **to the Inbox** (judge unsure) as Datcroft Games (heisenbug): I do not recognise this name as a game company.
+- David Braben (×1): not an answer: This is a person, not a company.
+- David Cage (×1): not an answer: This is a person, not a company.
+- David Kazi (×1): not an answer: This is a person's name, not a company.
+- David Szymanski (×1): not an answer: This is a person's name, not a company.
+- Debbie Bestwick (×1): not an answer: A person, not a company.
+- Deca Games (×1): **to the Inbox** (judge unsure) as Deca Games (race): Possibly a real indie studio, but I cannot confirm it.
+- Decima (×1): not an answer: The name of Guerrilla Games' engine, not a company.
+- Deck Nine (×1): **to the Inbox** as Deck Nine (leak): Deck Nine is a real American game developer (Life Is Strange: Before the Storm).
+- Deconstructeam (×1): **to the Inbox** as Deconstructeam (heisenbug): Deconstructeam is a real Spanish indie studio (Gods Will Be Watching).
+- Delta Tao Software (×1): **to the Inbox** (judge unsure) as Delta Tao Software (race): Possibly a real software developer, but I cannot confirm it makes games.
+- Deltora Quest (×1): not an answer: A book and game franchise, not a company.
+- Delusional Monthly Magazine (×1): not an answer: A magazine, not a video game company.
+- Demis Hassabis (×1): not an answer: A person, not a company.
+- Demonware (×1): **to the Inbox** as Demonware (leak): Demonware is a real game online-services developer owned by Activision.
+- Denki (×1): **to the Inbox** (judge unsure) as Denki (race): Possibly a Japanese game developer, but I cannot confirm it.
+- Derek Paxton (×1): not an answer: A person, not a company.
+- Derek Yu (×1): not an answer: A person (creator of Spelunky), not a company.
+- Desire (×1): not an answer: A game title, not a company.
+- Destination Games (×1): **to the Inbox** (judge unsure) as Destination Games (race): Possibly a real games company, but I cannot confirm it.
+- Detention (×1): not an answer: A game title, not a company.
+- Detroit: Become Human (×1): not an answer: A game title, not a company.
+- Development of The Last of Us (×1): not an answer: Page text about a game, not a company.
+- Development of The Last of Us Part II (×1): not an answer: Page text about a game, not a company.
+- Devotion (×1): not an answer: A game title, not a company.
+- DigiFX Interactive (×1): **to the Inbox** (judge unsure) as DigiFX Interactive (race): Possibly a real interactive media company, but I cannot confirm it.
+- Digic Pictures (×1): not an answer: A CG animation studio, not a video game developer or publisher.
+- Digital Anvil (×1): **to the Inbox** as Digital Anvil (leak): Digital Anvil was a real developer, Chris Roberts' studio that made Freelancer.
+- Digital Cybercherries (×1): **to the Inbox** (judge unsure) as Digital Cybercherries (heisenbug): Possibly a real game developer, but I cannot confirm it.
+- Digital Devil Story (×1): not an answer: A game franchise, not a company.
+- Digital Illusions Canada (×1): **to the Inbox** as Digital Illusions Canada (race): Canadian studio linked to DICE (Digital Illusions CE), which made the Battlefield series.
+- Digital Legends (×1): **to the Inbox** (judge unsure) as Digital Legends (race): Possibly a real developer, but I can't verify it.
+- Digital Praise (×1): **to the Inbox** (judge unsure) as Digital Praise (race): Possibly a faith-based software or game publisher, but I can't verify it.
+- DigitalMania (×1): **to the Inbox** (judge unsure) as DigitalMania (heisenbug): Not recognised; could be a small studio or a made-up name.
+- DigixArt (×1): **to the Inbox** (judge unsure) as DigixArt (race): Possibly a French indie studio, but I can't verify it.
+- Dimple Entertainment (×1): **to the Inbox** (judge unsure) as Dimple Entertainment (heisenbug): Not recognised; could be a small studio or a made-up name.
+- Dingo Inc. (×1): **to the Inbox** (judge unsure) as Dingo Inc. (heisenbug): Not recognised; could be a small studio or a joke.
+- Directive 8020 (×1): not an answer: A game title (Supermassive Games), not a company.
+- Disk Original Group (×1): **to the Inbox** (judge unsure) as Disk Original Group (heisenbug): Not recognised; could be a small developer or a made-up name.
+- Diskworld (×1): not an answer: Misspelling of Discworld, a book series, not a company.
+- Disney Games Group (×1): **to the Inbox** (judge unsure) as Disney Games Group (race): Disney had game publishing units, but I can't confirm this exact name.
+- Divi Dead (×1): **to the Inbox** (judge unsure) as Divi Dead (heisenbug): Probably a game title rather than a company, but I'm not sure.
+- Dlala Studios (×1): **to the Inbox** (judge unsure) as Dlala Studios (race): Possibly a small indie studio, but I can't verify it.
+- Doctor Who: The Eternity Clock (×1): not an answer: A game title, not a company.
+- Doctor Who: Worlds in Time (×1): not an answer: A game title, not a company.
+- Don't Toy with Me, Miss Nagatoro (×1): not an answer: A manga or anime title, not a company.
+- Donald Mustard (×1): not an answer: A person's name, which is not accepted.
+- Donkey Kong (×1): not an answer: A franchise, not a company.
+- Doraemon Story of Seasons (×1): not an answer: A game title, not a company.
+- Double Eleven (×1): **to the Inbox** (judge unsure) as Double Eleven (race): Possibly a Japanese game developer, but I can't verify it.
+- Double Switch (×1): not an answer: A game title, not a company.
+- DoubleBear Productions (×1): **to the Inbox** (judge unsure) as DoubleBear Productions (race): Possibly a real game developer, but I can't verify it.
+- Dragon Collection (×1): **to the Inbox** (judge unsure) as Dragon Collection (race): Possibly a Japanese game company, but I'm not sure of its role.
+- DragonFable (×1): not an answer: A game title, not a company.
+- Dragonfly (×1): not an answer: A generic word, not a named game company.
+- Dramatic Infinity 2024 (×1): **to the Inbox** (judge unsure) as Dramatic Infinity 2024 (heisenbug): Not recognised as a known game company.
+- Dramatic Infinity 2025 (×1): **to the Inbox** (judge unsure) as Dramatic Infinity 2025 (heisenbug): Not recognised as a known game company.
+- Dramatic Infinity 2026 (×1): **to the Inbox** (judge unsure) as Dramatic Infinity 2026 (heisenbug): Not recognised as a known game company.
+- Draugen (×1): not an answer: A game title (developed by Red Thread Games), not a company.
+- Dreadlocks (×1): not an answer: A hairstyle, not a company.
+- DreamFactory (×1): not an answer: A API-generation software company, not a video game developer or publisher.
+- DreamForge Intertainment (×1): **to the Inbox** as DreamForge Intertainment (race): A real 1990s video game developer.
+- DreamRift (×1): **to the Inbox** (judge unsure) as DreamRift (heisenbug): Not recognised as a known game company.
+- Dreamatrix Game Studios (×1): **to the Inbox** (judge unsure) as Dreamatrix Game Studios (heisenbug): Not recognised as a known game company.
+- Dreamfall Chapters (×1): not an answer: A game title, not a company.
+- Dreamloop Games (×1): **to the Inbox** (judge unsure) as Dreamloop Games (race): Not recognised with confidence as a known game company.
+- Dreams (×1): not an answer: A game title (Media Molecule), not a company.
+- Drinkbox Studios (×1): **to the Inbox** as Drinkbox Studios (npe): Canadian developer of Guacamelee and Severed.
+- Dungeon People (×1): **to the Inbox** (judge unsure) as Dungeon People (heisenbug): Not recognised as a known game company.
+- Duran Duboi (×1): not an answer: A joke name mixing Duran Duran and Dubois, not a company.
+- Dustborn (×1): not an answer: A game title, not a company.
+- Dynamo Games (×1): **to the Inbox** (judge unsure) as Dynamo Games (race): Not recognised as a known game company.
+- EA Bright Light (×1): **to the Inbox** (judge unsure) as EA Bright Light (race): Possibly an EA studio, but not confidently recognised.
+- EA Mobile (×1): **to the Inbox** as EA Mobile (npe): Electronic Arts' mobile games division.
+- EA Montreal (×1): **to the Inbox** as EA Montreal (npe): Electronic Arts studio in Montreal.
+- EA Pacific (×1): **to the Inbox** as EA Pacific (leak): Former Electronic Arts development studio.
+- ENVER (×1): **to the Inbox** (judge unsure) as ENVER (heisenbug): Not recognised as a known game company.
+- EVE Burst Error (×1): not an answer: A joke mixing EVE with a computing term, not a company.
+- Edge of Reality (×1): **to the Inbox** as Edge of Reality (heisenbug): Canadian video game developer that worked on licensed titles.
+- Edmark (×1): **to the Inbox** as Edmark (heisenbug): Educational software developer and publisher that made children's learning games.
+- Edmund McMillen (×1): not an answer: A person (Super Meat Boy co-creator), not a company.
+- Eidos Hungary (×1): **to the Inbox** (judge unsure) as Eidos Hungary (race): Possibly an Eidos-affiliated studio, but I can't confirm it existed.
+- Eipix Entertainment (×1): **to the Inbox** (judge unsure) as Eipix Entertainment (race): Possibly a real game developer, but I can't confirm it from memory.
+- Eirik Suhrke (×1): not an answer: A person (Norwegian game developer), not a company.
+- Eisen Flügel (×1): **to the Inbox** (judge unsure) as Eisen Flügel (heisenbug): I don't recognise this name as a game company.
+- Elephant Games (×1): **to the Inbox** as Elephant Games (race): A real developer and publisher of casual hidden-object games.
+- Elixir Studios (×1): **to the Inbox** as Elixir Studios (leak): A real, now-defunct British developer known for Republic: The Revolution.
+- Elsinore Multimedia (×1): **to the Inbox** (judge unsure) as Elsinore Multimedia (race): Possibly a real early game company, but I can't confirm it.
+- Enigmo (×1): not an answer: A puzzle game title, not a company.
+- Epic Citadel (×1): not an answer: A technology demo by Epic Games, not a company.
+- Epic Games Store (×1): not an answer: A digital storefront, which the prompt excludes as a retailer.
+- Epic Games v. Apple (×1): not an answer: A lawsuit, not a company.
+- Epic Games v. Google (×1): not an answer: A lawsuit, not a company.
+- Eric Barone (×1): not an answer: A person (ConcernedApe, Stardew Valley creator), not a company.
+- Eutechnyx (×1): **to the Inbox** as Eutechnyx (race): A real UK developer known for racing games.
+- Evolution Championship Series (×1): not an answer: A fighting-game tournament organiser, not a developer or publisher.
+- Exient (×1): **to the Inbox** (judge unsure) as Exient (race): Possibly a real mobile game developer, but I can't confirm it.
+- Exis Interactive (×1): **to the Inbox** (judge unsure) as Exis Interactive (heisenbug): I don't recognise this name as a game company.
+- Exist Archive (×1): not an answer: A game title, not a company.
+- Expelled from Paradise (×1): not an answer: A game title, not a company.
+- FC Machida Zelvia (×1): not an answer: A football club, not a video game company.
+- FOG Inc. (×1): **to the Inbox** (judge unsure) as FOG Inc. (heisenbug): I don't recognise this name as a game company.
+- FTX Games (×1): not an answer: FTX was a crypto exchange, not a video game company.
+- Factor 5 (×1): **to the Inbox** as Factor 5 (leak): A real, now-defunct German developer known for the Rogue Squadron games.
+- Failbetter Games (×1): **to the Inbox** as Failbetter Games (race): A real UK studio known for Fallen London and Sunless Sea.
+- FarSight Studios (×1): **to the Inbox** (judge unsure) as FarSight Studios (race): Possibly a real game developer, but I can't confirm it from memory.
+- Farbs (×1): not an answer: Looks like a nickname or joke, not a known game company.
+- Fate/Apocrypha (×1): not an answer: A game franchise title, not a company.
+- Fate/Grand Order – Absolute Demonic Front: Babylonia (×1): not an answer: A game title, not a company.
+- Fate/Grand Order: Final Singularity Grand Temple of Time: Solomon (×1): not an answer: A game title, not a company.
+- Fate/Hollow Ataraxia (×1): not an answer: A game title, not a company.
+- Fate/Prototype (×1): not an answer: A game title, not a company.
+- Fate/Stay Night (×1): not an answer: A game franchise title, not a company.
+- Fate/Stay Night: Heaven's Feel (×1): not an answer: A game route title, not a company.
+- Fate/Stay Night: Heaven's Feel I. Presage Flower (×1): not an answer: A game route title, not a company.
+- Fate/Stay Night: Heaven's Feel II. Lost Butterfly (×1): not an answer: A game route title, not a company.
+- Fate/Stay Night: Heaven's Feel III. Spring Song (×1): not an answer: A game route title, not a company.
+- Fate/Stay Night: Unlimited Blade Works (×1): not an answer: A game route title, not a company.
+- Fate/Tiger Colosseum (×1): not an answer: A game title, not a company.
+- Fate/Zero (×1): not an answer: A franchise title, not a company.
+- Fate/stay tune (×1): not an answer: A game or franchise title, not a company.
+- Feargus Urquhart (×1): not an answer: A person, not a company.
+- Feline Fuelled Games (×1): **to the Inbox** (judge unsure) as Feline Fuelled Games (race): Possibly a small indie studio, but I don't recognise it.
+- Fifth Season (×1): **to the Inbox** (judge unsure) as Fifth Season (race): Could be a developer name, but I don't recognise it as one.
+- Figure 17 (×1): **to the Inbox** (judge unsure) as Figure 17 (race): Might be a studio name, but I can't confirm it.
+- FinBlade (×1): **to the Inbox** (judge unsure) as FinBlade (race): Unclear whether this is a game or a studio; I can't confirm it.
+- Final Fantasy Record Keeper (×1): not an answer: A game title, not a company.
+- Final Fantasy XIII 2 (×1): not an answer: A game title, not a company.
+- Fire Emblem (×1): not an answer: A game franchise, not a company.
+- Fire Maple Games (×1): **to the Inbox** (judge unsure) as Fire Maple Games (race): Possibly a game developer, but I can't confirm it.
+- Firebrand Games (×1): **to the Inbox** (judge unsure) as Firebrand Games (race): I believe a studio by this name exists but cannot confirm its games or history.
+- Fireproof Studios (×1): **to the Inbox** as Fireproof Games (npe): Fireproof Games is the UK studio behind The Room series, and this guess is a near variant of its name.
+- Flagship (×1): the model's name 'Flagship Studios' is already in the bank: Flagship Studios was a US developer of Hellgate: London and Mutant Year Zero-era titles.
+- Flazm (×1): **to the Inbox** (judge unsure) as Flazm (heisenbug): I do not recognise this name as a game developer or publisher.
+- Flix Interactive (×1): **to the Inbox** (judge unsure) as Flix Interactive (race): I cannot confirm that this company made or published video games.
+- ForgeLight (×1): **to the Inbox** (judge unsure) as ForgeLight (race): This is probably a game engine name rather than a company, but I cannot confirm it.
+- Forgotten Empires (×1): **to the Inbox** as Forgotten Empires (race): Forgotten Empires is the studio that develops Age of Empires titles.
+- Fortnite (×1): not an answer: Fortnite is a game, not a company.
+- Fortyfive (×1): **to the Inbox** (judge unsure) as Fortyfive (heisenbug): I do not recognise this as a video game company.
+- Four Door Lemon (×1): **to the Inbox** (judge unsure) as Four Door Lemon (heisenbug): I cannot tell whether this is a game studio or a joke name.
+- Fox Engine (×1): not an answer: Fox Engine is Konami's game engine, not a company.
+- Fox Video Games (×1): **to the Inbox** as Fox Video Games (race): Fox Video Games was a 1980s-90s publishing label of 20th Century Fox.
+- Frag Dolls (×1): not an answer: Frag Dolls is a gaming group and esports team, not a developer or publisher.
+- Free Fall Associates (×1): **to the Inbox** (judge unsure) as Free Fall Associates (race): I believe this was a small software company, but I cannot confirm it made games.
+- Free Lives (×1): **to the Inbox** (judge unsure) as Free Lives (race): I cannot confirm whether this is a game developer.
+- Free to Play (×1): not an answer: Free to play is a business model, not a company.
+- Frima Studio (×1): **to the Inbox** as Frima Studio (race): Frima Studio is a Quebec-based game developer known for mobile and console work.
+- From Yellow to Orange (×1): not an answer: This is a phrase, not a company.
+- Frozen Codebase (×1): not an answer: This looks like an invented or joke name, not a real company.
+- Full Fat (×1): **to the Inbox** (judge unsure) as Full Fat (race): I believe a UK developer by this name existed but cannot confirm its work.
+- Full Metal Daemon: Muramasa (×1): not an answer: This is a game title, not a company.
+- Fullbright (×1): **to the Inbox** as The Fullbright Company (race): The Fullbright Company is the developer of Gone Home.
+- FunOrb (×1): **to the Inbox** (judge unsure) as FunOrb (heisenbug): I do not recognise this name as a game company.
+- Future Card Buddyfight (×1): not an answer: This is a trading card game title, not a company.
+- G (×1): not an answer: A single letter is not a named company.
+- G Mode (×1): **to the Inbox** as G Mode (race): G Mode was a Japanese mobile game developer and publisher.
+- GDEV (×1): **to the Inbox** as GDEV (race): GDEV is a listed game company that owns and publishes mobile and online games.
+- GKIDS (×1): not an answer: GKIDS is a film distributor for animation, not a video game company.
+- Gabriel Entertainment (×1): **to the Inbox** (judge unsure) as Gabriel Entertainment (race): I do not recognise this as a video game company.
+- Gaikai (×1): not an answer: Gaikai was a cloud game streaming platform, not a developer or publisher.
+- Gakuen Idolmaster (×1): not an answer: This is a game title, not a company.
+- Gakuen Utopia Manabi Straight! (×1): not an answer: This is a game title, not a company.
+- Gala Inc. (×1): **to the Inbox** (judge unsure) as Gala Inc. (race): I cannot tell whether this is a video game company.
+- Game Boy Player (×1): not an answer: This is a hardware accessory for the GameCube, not a company.
+- Game Genie (×1): not an answer: This is a cheat device, not a company.
+- Game Over (×1): not an answer: This is a game-ending phrase, not a company.
+- Game Refuge (×1): **to the Inbox** (judge unsure) as Game Refuge (race): I cannot tell whether this is a real video game studio.
+- Game Republic (×1): **to the Inbox** as Game Republic (race): The Game Republic was a Japanese developer known for titles such as Genji.
+- Game Technology Solutions (×1): **to the Inbox** (judge unsure) as Game Technology Solutions (race): I cannot tell whether this is a video game company.
+- GameSim (×1): **to the Inbox** (judge unsure) as GameSim (race): I cannot tell whether this is a video game developer or publisher.
+- Gameforge (×1): **to the Inbox** as Gameforge (leak): Gameforge is a German company that develops and publishes online games.
+- Gamelab (×1): **to the Inbox** (judge unsure) as Gamelab (race): I cannot tell whether this is a video game developer.
+- Gameloft Barcelona (×1): **to the Inbox** as Gameloft Barcelona (race): Gameloft Barcelona was a studio of the Gameloft developer and publisher.
+- Gameloft Montreal (×1): **to the Inbox** as Gameloft Montreal (race): Gameloft Montreal is a studio of the Gameloft developer and publisher.
+- Gamenauts (×1): **to the Inbox** (judge unsure) as Gamenauts (race): I cannot tell whether this is a video game studio.
+- Gamerizon (×1): **to the Inbox** (judge unsure) as Gamerizon (heisenbug): I do not recognise this name as a video game company.
+- Games Distillery (×1): **to the Inbox** (judge unsure) as Games Distillery (heisenbug): I do not recognise this name as a video game company.
+- Gamious (×1): **to the Inbox** (judge unsure) as Gamious (heisenbug): I do not recognise this name as a video game company.
+- Gamsole (×1): **to the Inbox** (judge unsure) as Gamsole (heisenbug): I do not recognise this name as a video game company.
+- Gamtec (×1): **to the Inbox** (judge unsure) as Gamtec (heisenbug): I do not recognise this name as a video game company.
+- Ganbare Pro Wrestling (×1): not an answer: A game title, not a developer or publisher.
+- Gangan Comics (×1): not an answer: A manga magazine imprint, not a video game company.
+- GarageGames (×1): **to the Inbox** as GarageGames (leak): Real game developer and Torque engine maker, co-founded by Jeff Tunnell and Mark Frohnmayer.
+- Gareth Damian Martin (×1): not an answer: An individual person, not a company.
+- GaruGaku (×1): **to the Inbox** (judge unsure) as GaruGaku (heisenbug): Not recognised as a known game company; needs review.
+- Gary Carr (×1): not an answer: An individual person, not a company.
+- Gaslamp Games (×1): **to the Inbox** as Gaslamp Games (race): Real independent developer of Dungeons of Dredmor and Dungeons 3.
+- Gazelle (×1): not an answer: Not a known video game developer or publisher.
+- Gekkō no Carnevale (×1): not an answer: A game title, not a company.
+- General Computer Corporation (×1): **to the Inbox** as General Computer Corporation (heisenbug): Defunct American developer of arcade and console games, known as GCC.
+- Genius Factor Games (×1): **to the Inbox** (judge unsure) as Genius Factor Games (heisenbug): Not recognised as a known game company; needs review.
+- George Fan (×1): not an answer: An individual person, not a company.
+- Gerda: A Flame in Winter (×1): not an answer: A game title, not a company.
+- Giant Sparrow (×1): **to the Inbox** as Giant Sparrow (race): Real developer of The Unfinished Swan and What Remains of Edith Finch.
+- Giant Squid (×1): **to the Inbox** as Giant Squid (race): Real developer of Abzû and The Pathless.
+- Gift (×1): not an answer: A word or game title, not a company.
+- Girl Friend Beta (×1): not an answer: A game title, not a company.
+- Girls × Heroine (×1): not an answer: A game title, not a company.
+- Givro Corporation (×1): **to the Inbox** (judge unsure) as Givro Corporation (heisenbug): Not recognised as a known game company; needs review.
+- Glenn Corpes (×1): not an answer: An individual person, not a company.
+- Glitchers (×1): **to the Inbox** (judge unsure) as Glitchers (heisenbug): Could be a studio or a game title; not recognised, needs review.
+- GlyphX (×1): **to the Inbox** (judge unsure) as GlyphX (race): Possibly a games studio, but not confidently recognised; needs review.
+- Go (×1): not an answer: A board game or programming language, not a company.
+- Go Shiina (×1): not an answer: An individual person, not a company.
+- God Bless DDT 2024 (×1): not an answer: A game title, not a company.
+- Godannar (×1): **to the Inbox** (judge unsure) as Godannar (race): I don't recognise this as a video game developer or publisher, so it needs reviewer checking.
+- Godus (×1): not an answer: Godus is a game title (by 22cans), not a company.
+- GolemLabs (×1): **to the Inbox** (judge unsure) as GolemLabs (race): I can't confirm a video game company by this name.
+- Good Smile Company (×1): **to the Inbox** (judge unsure) as Good Smile Company (leak): Known mainly for figures; I can't confirm it has developed or published video games.
+- Grace Bruxner (×1): not an answer: This is an individual person, not a company.
+- Grand Knights History (×1): not an answer: This is a game title, not a company.
+- Gray Matter (×1): **to the Inbox** as Gray Matter Interactive (race): Gray Matter Interactive Studios was a defunct developer, credited with Return to Castle Wolfenstein's single-player game.
+- Greenheart Games (×1): **to the Inbox** as Greenheart Games (leak): Indie developer of Going Medieval and Sawmill.
+- Greg Lobanov (×1): not an answer: This is an individual person, not a company.
+- Greg Wohlwend (×1): not an answer: This is an individual person, not a company.
+- Grey Alien Games (×1): **to the Inbox** (judge unsure) as Grey Alien Games (race): I don't recognise this studio well enough to confirm it.
+- Grey Dog Software (×1): **to the Inbox** (judge unsure) as Grey Dog Software (race): I'm not certain whether this is a video game developer or publisher.
+- Grip Digital (×1): **to the Inbox** (judge unsure) as Grip Digital (race): I'm not certain whether this is a video game publisher.
+- Groove Media (×1): **to the Inbox** (judge unsure) as Groove Media (race): Could be a media company rather than a game developer; I can't tell.
+- Ground Zero: Texas (×1): not an answer: This is a game title, not a company.
+- Grubby Hands Limited (×1): **to the Inbox** (judge unsure) as Grubby Hands Limited (race): I don't recognise this company, so I can't confirm it.
+- Grumpyface Studios (×1): **to the Inbox** (judge unsure) as Grumpyface Studios (race): I can't confirm this studio's games from memory.
+- Guerilla Tea (×1): not an answer: Not a known video game company; it appears to be a misspelling or joke, not a real developer.
+- Guild Software (×1): **to the Inbox** (judge unsure) as Guild Software (leak): I can't confirm a video game developer by this name.
+- Guild Wars 2 (×1): not an answer: This is a game title, not a company.
+- Guillaume de Fondaumière (×1): not an answer: This is an individual person, not a company.
+- Guilty Crown (×1): not an answer: This is an anime and game title, not a company.
+- GunCon (×1): not an answer: This is a light-gun peripheral, not a company.
+- Gunsmith Cats (×1): not an answer: This is a manga and anime title, not a company.
+- Gurren Lagann (×1): not an answer: This is an anime title, not a company.
+- Guyver: The Bioboosted Armor (×1): not an answer: It is a game or franchise title, not a company.
+- H2O (×1): **to the Inbox** (judge unsure) as H2O (heisenbug): I cannot confirm which H2O studio, if any, this refers to.
+- HOYO MiX (×1): **to the Inbox** (judge unsure) as HOYO-MiX (race): It is HoYoverse's in-house music division, which may not count as a developer or publisher itself.
+- HTC Vive (×1): not an answer: It is a VR headset product, and HTC is a hardware company.
+- Hacka Doll (×1): not an answer: It is a game title, not a company.
+- Half Minute Hero (×1): not an answer: It is a game title, not a company.
+- Half Minute Hero: The Second Coming (×1): not an answer: It is a game title, not a company.
+- Hangame (×1): **to the Inbox** as Hangame (race): Hangame is NHN's Korean online game portal, which operated and published games.
+- Hap Inc. (×1): **to the Inbox** (judge unsure) as Hap Inc. (heisenbug): I do not recognise this company well enough to judge it.
+- Happinet (×1): **to the Inbox** (judge unsure) as Happinet (race): Happinet is a Japanese distributor that also publishes some games, but it may be classed as a retailer or distributor instead.
+- Hardlight (×1): **to the Inbox** (judge unsure) as Hardlight (race): I am not certain which VR or game studio this refers to.
+- Harmony Gold USA (×1): not an answer: It is an animation and TV licensing company, not a game developer or publisher.
+- Harmony: The Fall of Reverie (×1): not an answer: It is a game title, not a company.
+- Harvest Moon 3D: A New Beginning (×1): not an answer: It is a game title, not a company.
+- Harvest Moon DS (×1): not an answer: It is a game title, not a company.
+- Harvest Moon DS: Island of Happiness (×1): not an answer: It is a game title, not a company.
+- Harvest Moon DS: Sunshine Islands (×1): not an answer: It is a game title, not a company.
+- Harvest Moon: Animal Parade (×1): not an answer: It is a game title, not a company.
+- Harvest Moon: Back to Nature (×1): not an answer: It is a game title, not a company.
+- Harvest Moon: Hero of Leaf Valley (×1): not an answer: It is a game title, not a company.
+- Harvest Moon: Magical Melody (×1): not an answer: It is a game title, not a company.
+- Harvest Moon: The Tale of Two Towns (×1): not an answer: It is a game title, not a company.
+- Harvest Moon: Tree of Tranquility (×1): not an answer: It is a game title, not a company.
+- Havok (×1): not an answer: Havok is a physics middleware vendor, not a game developer or publisher.
+- Haze (×1): not an answer: It is a game title, not a company.
+- Headfirst Productions (×1): **to the Inbox** (judge unsure) as Headfirst Productions (race): A studio name I can't confidently place, so it goes to review.
+- Heart Machine (×1): **to the Inbox** as Heart Machine (npe): Los Angeles indie studio behind Hyper Light Drifter.
+- Heatwave Interactive (×1): **to the Inbox** (judge unsure) as Heatwave Interactive (race): Possibly a real developer, but I can't confirm it, so it goes to review.
+- Heavy Rain (×1): not an answer: A game title, not a company.
+- Herotopia (×1): not an answer: A toy and media franchise, not a video game company.
+- Hexage (×1): **to the Inbox** (judge unsure) as Hexage (race): Possibly a real mobile game developer, but I can't confirm it, so it goes to review.
+- Hi Rez Studios (×1): **to the Inbox** as Hi-Rez Studios (npe): Developer and publisher of Smite and Paladins.
+- Hidden Agenda (×1): not an answer: A game title, not a company.
+- Hideo Yoshizawa (×1): not an answer: An individual person, not a company.
+- Hidetaka Miyazaki (×1): not an answer: An individual person, not a company.
+- Himitsu no AiPri (×1): not an answer: A game title, not a company.
+- HipSoft (×1): **to the Inbox** (judge unsure) as HipSoft (race): Possibly a real game developer, but I can't confirm it, so it goes to review.
+- Hiro Matsuoka (×1): not an answer: An individual person, not a company.
+- Hiroshi Ono (×1): not an answer: An individual person, not a company.
+- Hiroyuki Goto (×1): not an answer: An individual person, not a company.
+- Hitcents (×1): **to the Inbox** (judge unsure) as Hitcents (race): Possibly a real game developer, but I can't confirm it, so it goes to review.
+- Hobonichi (×1): not an answer: A stationery company, not a video game company.
+- Holistic Design (×1): **to the Inbox** (judge unsure) as Holistic Design (heisenbug): Possibly a real game developer, but I can't confirm it, so it goes to review.
+- Homecoming Servers (×1): not an answer: A fan-run game server project, not a company.
+- Hot Wheels Let's Race (×1): not an answer: A game title, not a company.
+- Hothouse Creations (×1): **to the Inbox** as Hothouse Creations (race): UK developer known for Amiga-era games such as Gods.
+- House House (×1): **to the Inbox** as House House (race): Japanese studio behind Untitled Goose Game and Pome.
+- House of Tales (×1): **to the Inbox** (judge unsure) as House of Tales (heisenbug): Possibly a real game developer, but I can't confirm it, so it goes to review.
+- Houseparty (×1): not an answer: A video chat app, not a game company.
+- Hudson Soft HuC6280 (×1): the model's name 'Hudson Soft' is already in the bank: Hudson Soft is a real Japanese game publisher; HuC6280 is a chip, not part of the company name.
+- Hulu Japan (×1): not an answer: Hulu Japan is a Japanese video streaming service, not a game company.
+- Human Code (×1): **to the Inbox** (judge unsure) as Human Code (heisenbug): I do not recognise this as a game developer or publisher.
+- Hummer Team (×1): **to the Inbox** (judge unsure) as Hummer Team (heisenbug): I am not certain whether this is a game developer.
+- HuneX (×1): **to the Inbox** (judge unsure) as HuneX (heisenbug): I am not certain whether this is a game developer.
+- HyperDevbox Japan (×1): **to the Inbox** (judge unsure) as HyperDevbox Japan (heisenbug): I am not certain whether this is a game developer.
+- Hypixel Studios (×1): **to the Inbox** as Hypixel Studios (leak): Hypixel Studios is the game developer behind Hytale and the Hypixel Minecraft server network.
+- Hypnotix (×1): not an answer: Hypnotix is an IPTV streaming app, not a game company.
+- I Dream of Mimi (×1): not an answer: This is a game title, not a company.
+- I Parry Everything (×1): not an answer: This is a game title, not a company.
+- I.O. Entertainment (×1): **to the Inbox** (judge unsure) as I.O. Entertainment (heisenbug): I am not certain whether this is a game developer or publisher.
+- ICE Software (×1): **to the Inbox** (judge unsure) as ICE Software (heisenbug): I am not certain whether this is a game developer.
+- IDog (×1): **to the Inbox** (judge unsure) as IDog (heisenbug): This may be a game or product name rather than a company.
+- IEntertainment Network (×1): **to the Inbox** (judge unsure) as IEntertainment Network (heisenbug): I am not certain whether this is a game developer or publisher.
+- IQue (×1): **to the Inbox** as iQue (race): iQue was a Nintendo-linked Chinese company that published and sold games and the iQue Player console.
+- ISOTX (×1): **to the Inbox** (judge unsure) as ISOTX (heisenbug): I am not certain whether this is a game developer.
+- Iceflake Studios (×1): **to the Inbox** (judge unsure) as Iceflake Studios (heisenbug): I am not certain whether this is a game developer.
+- Ideaworks Game Studio (×1): **to the Inbox** as Ideaworks Game Studio (race): Ideaworks Game Studio was a mobile and casual game developer.
+- Idol × Warrior Miracle Tunes! (×1): not an answer: This is a game title, not a company.
+- Iguana Entertainment (×1): **to the Inbox** as Iguana Entertainment (race): Iguana Entertainment was a US game developer known for the Turok games, now defunct.
+- IllFonic (×1): **to the Inbox** as IllFonic (race): IllFonic is a game developer known for the Friday the 13th game.
+- Illumination (×1): not an answer: Illumination is an animation film studio, not a game company.
+- Illusion Labs (×1): **to the Inbox** (judge unsure) as Illusion Labs (heisenbug): I am not certain whether this is a game developer.
+- Illwinter Game Design (×1): **to the Inbox** as Illwinter Game Design (heisenbug): Illwinter Game Design is a Swedish game developer known for Dominions and Vikings.
+- Image Space Incorporated (×1): **to the Inbox** as Image Space Incorporated (race): Image Space Incorporated is the developer of the rFactor racing simulator series.
+- Immortal (×1): not an answer: This is a game title, not a company.
+- Imperial Theatre (×1): **to the Inbox** (judge unsure) as Imperial Theatre (leak): Not sure whether this is a game developer or a theatre company.
+- Inazuma Eleven (×1): not an answer: This is a game franchise, not a company.
+- Inazuma Eleven GO (×1): not an answer: This is a game franchise entry, not a company.
+- Inazuma Eleven: Ares (×1): not an answer: This is a game title, not a company.
+- Inazuma Eleven: Orion no Kokuin (×1): not an answer: This is a game title, not a company.
+- Incinerator Studios (×1): **to the Inbox** (judge unsure) as Incinerator Studios (leak): I cannot confirm this as a known developer or publisher.
+- Increpare (×1): not an answer: This is the online handle of an individual developer, and individual people are excluded.
+- Indigo Prophecy (×1): not an answer: This is a game title (Fahrenheit), not a company.
+- Industrial Toys (×1): **to the Inbox** (judge unsure) as Industrial Toys (leak): I do not recognise this name well enough to judge it.
+- Infamous Adventures (×1): **to the Inbox** (judge unsure) as Infamous Adventures (heisenbug): I do not recognise this name well enough to judge whether it is a company.
+- Infamous Quests (×1): **to the Inbox** (judge unsure) as Infamous Quests (heisenbug): I do not recognise this name well enough to judge whether it is a company.
+- Infinite Dreams Inc. (×1): **to the Inbox** (judge unsure) as Infinite Dreams Inc. (leak): I cannot confirm this as a known developer or publisher.
+- Infinite Undiscovery (×1): not an answer: This is a game title, not a company.
+- Infinity Engine (×1): not an answer: This is a game engine, not a company.
+- Infinity Plus Two (×1): **to the Inbox** (judge unsure) as Infinity Plus Two (heisenbug): I do not recognise this name well enough to judge whether it is a company.
+- Information Global Service (×1): **to the Inbox** as Information Global Service (race): IGS is a Taiwanese maker of arcade game hardware and games.
+- Inkle (×1): **to the Inbox** as Inkle (leak): Inkle is a UK narrative game developer known for 80 Days and Sorcery!.
+- Innocent Life: A Futuristic Harvest Moon (×1): not an answer: This is a game title, not a company.
+- Inscape (×1): **to the Inbox** (judge unsure) as Inscape (leak): I do not recognise this name well enough to judge it.
+- InstantAction (×1): **to the Inbox** (judge unsure) as InstantAction (leak): I do not recognise this name well enough to judge it.
+- Interior Night (×1): not an answer: This is a game title, not a company.
+- Investigate North (×1): not an answer: This is a game title, not a company.
+- Invictus Games (×1): not an answer: This is a sporting event, not a company.
+- Invincible King Tri Zenon (×1): not an answer: This is a game title, not a company.
+- Invoke Studios (×1): **to the Inbox** (judge unsure) as Invoke Studios (leak): I cannot confirm this as a known developer or publisher.
+- Iron Realms Entertainment (×1): **to the Inbox** as Iron Realms Entertainment (race): Real game developer behind the Achaea text MUD and related titles.
+- Ironclad Games (×1): **to the Inbox** as Ironclad Games (leak): Real developer of Sins of a Solar Empire.
+- Isotope 244 (×1): **to the Inbox** (judge unsure) as Isotope 244 (race): Possibly a small game studio, but I cannot confirm it.
+- J Cart (×1): **to the Inbox** (judge unsure) as J Cart (heisenbug): I cannot identify this as a game company.
+- Jack of All Games (×1): **to the Inbox** as Jack of All Games (leak): Real video game publisher and distributor, formerly owned by Take-Two.
+- Jade Raymond (×1): not an answer: A person, not a company.
+- Japão Brasil Network Television (×1): not an answer: A television network, not a game company.
+- Jason D. Anderson (×1): not an answer: A person, not a company.
+- Jason Jones (×1): not an answer: A person (Bungie co-founder), not a company.
+- Jason Rohrer (×1): not an answer: A person (indie developer), not a company.
+- Jellyvision (×1): **to the Inbox** as Jellyvision (leak): Real game developer of You Don't Know Jack.
+- Jenova Chen (×1): not an answer: A person, not a company.
+- Jens Bergensten (×1): not an answer: A person (Mojang), not a company.
+- Jessica Mak (×1): not an answer: A person, not a company.
+- Jingai Makyō (×1): not an answer: A game title, not a company.
+- Jogcon (×1): not an answer: A PlayStation controller accessory, not a company.
+- John Baez (×1): not an answer: A mathematician, not a company.
+- John Clowder (×1): not an answer: A person, not a company.
+- Johnny Two Shoes (×1): not an answer: A character or nickname, not a company.
+- Jonas Eneroth (×1): not an answer: A person, not a company.
+- Jonatan Söderström (×1): not an answer: A person (Mojang), not a company.
+- Jonathan Blow (×1): not an answer: A person, not a company.
+- Jordan Magnuson (×1): not an answer: A person, not a company.
+- Jorudan (×1): not an answer: A Japanese route-search software company, not a game company.
+- Joseph Staten (×1): not an answer: A person, not a company.
+- Josh Holmes (×1): not an answer: A person's name, and individual people are not accepted.
+- Josh Sawyer (×1): not an answer: A game designer's name, and individual people are not accepted.
+- Joymax (×1): **to the Inbox** as Joymax (race): Joymax is a South Korean online game developer and publisher, known for Silkroad Online.
+- Julian Eggebrecht (×1): not an answer: A game developer's name, and individual people are not accepted.
+- Junction Point Studios (×1): **to the Inbox** as Junction Point Studios (race): Junction Point Studios was a defunct American game developer, known for Epic Mickey.
+- Junebud (×1): **to the Inbox** (judge unsure) as Junebud (heisenbug): I do not recognise this as a game company.
+- Juno Morrow (×1): not an answer: Reads as a person's name, and individual people are not accepted.
+- Jupiter Corporation (×1): **to the Inbox** (judge unsure) as Jupiter Corporation (heisenbug): I believe a Japanese game company of this name existed but cannot confirm it.
+- Jusant (×1): not an answer: This is a game title, not a company.
+- Just Add Water (×1): **to the Inbox** (judge unsure) as Just Add Water (race): I think this may be a UK game studio but cannot confirm it.
+- K2 (×1): **to the Inbox** (judge unsure) as K2 (heisenbug): Too ambiguous to tell whether it names a game company.
+- KID (×1): **to the Inbox** as KID (race): KID (Kid Corporation) was a Japanese video game developer active in the 1980s and 1990s.
+- KW Studios (×1): **to the Inbox** (judge unsure) as KW Studios (heisenbug): I do not recognise this as a game company.
+- Kadokawa Shoten (×1): **to the Inbox** as Kadokawa (leak): Kadokawa is a Japanese publisher whose group includes a video game publishing arm.
+- Kaitō Royale (×1): not an answer: This is a game title, not a company.
+- Kamen Rider Gaim (×1): not an answer: This is a TV series title, not a company.
+- Kamisama Minarai: Himitsu no Cocotama (×1): not an answer: This is a game title, not a company.
+- Kan Gao (×1): not an answer: A game designer's name, and individual people are not accepted.
+- Kara Stone (×1): not an answer: A person's name, and individual people are not accepted.
+- Karl Hörnell (×1): not an answer: A person's name, and individual people are not accepted.
+- Karoliina Korppoo (×1): not an answer: A person's name, and individual people are not accepted.
+- Kashimashi: Girl Meets Girl (×1): not an answer: This is a game title, not a company.
+- Katsuhiro Harada (×1): not an answer: A game director's name, and individual people are not accepted.
+- Kazuaki Kishida (×1): not an answer: A person's name, and individual people are not accepted.
+- Keiichi Okabe (×1): not an answer: A composer's name, and individual people are not accepted.
+- Keiji Muto Grand Final Pro Wrestling "Last" Love (×1): not an answer: This is a game title, not a company.
+- Keita Takahashi (×1): not an answer: This is a person, the designer of Katamari Damacy, not a company.
+- Kendo Rage (×1): not an answer: This is a game title, not a company.
+- Kenichiro Takaki (×1): not an answer: This is a person, not a company.
+- Kenji Yamada (×1): not an answer: This is a person, not a company.
+- Kenneth Young (×1): not an answer: This is a person, not a company.
+- Kenzo Tsujimoto (×1): not an answer: This is a person, not a company.
+- Kerberos Productions (×1): **to the Inbox** (judge unsure) as Kerberos Productions (heisenbug): I cannot confirm this as a game developer or publisher.
+- Kheops Studio (×1): **to the Inbox** (judge unsure) as Kheops Studio (heisenbug): I believe this is a French game studio but cannot confirm it.
+- Kian Bashiri (×1): not an answer: This is a person, not a company.
+- Kids Web Services (×1): **to the Inbox** (judge unsure) as Kids Web Services (heisenbug): I cannot confirm this as a game developer or publisher.
+- Kids on Site (×1): **to the Inbox** (judge unsure) as Kids on Site (heisenbug): I believe this is a children's game developer but cannot confirm it.
+- Kiki Wolfkill (×1): not an answer: This is a person, not a company.
+- Kikokugai: The Cyber Slayer (×1): not an answer: This is a game title, not a company.
+- Killer Instinct (×1): not an answer: This is a game franchise, not a company.
+- Killzone (×1): not an answer: This is a game franchise, not a company.
+- Kim Taek jin (×1): not an answer: This is a person, not a company.
+- Kinesoft (×1): **to the Inbox** (judge unsure) as Kinesoft (heisenbug): I cannot confirm this as a game developer or publisher.
+- King Art Games (×1): **to the Inbox** as King Art Games (race): King Art Games is a German adventure game developer, known for The Book of Unwritten Tales.
+- King of Kings (×1): not an answer: This is a game title, not a company.
+- King's Raid: Successors of the Will (×1): not an answer: This is a game title, not a company.
+- KingsIsle Entertainment (×1): **to the Inbox** as KingsIsle Entertainment (leak): KingsIsle Entertainment is the developer of the MMO Wizard101 and Pirate101.
+- Kingsoft GmbH (×1): **to the Inbox** as Kingsoft GmbH (race): Kingsoft is a real game publisher, and this is a German subsidiary of it.
+- Kinoko Nasu (×1): not an answer: This is a person, the writer of Fate/stay night, not a company.
+- Kira Kira Happy Hirake! Cocotama (×1): not an answer: This is a game title, not a company.
+- Kirby Café (×1): not an answer: A Nintendo restaurant themed on a franchise, not a game developer or publisher.
+- Kiro'o Games (×1): **to the Inbox** (judge unsure) as Kiro'o Games (race): I can't confirm this studio's existence or activity, so it goes to review.
+- Kitfox Games (×1): **to the Inbox** as Kitfox Games (leak): Independent developer of Moon Hunters and Boyfriend Dungeon.
+- Kitty Horrorshow (×1): **to the Inbox** (judge unsure) as Kitty Horrorshow (heisenbug): Appears to be a game title, and I can't confirm whether it is also a company.
+- Kixeye (×1): **to the Inbox** as KIXEYE (leak): Real US social and browser game developer behind Backyard Monsters and Clash of Titans.
+- Kobojo (×1): **to the Inbox** as Kobojo (race): Montreal-based mobile game developer and publisher.
+- Kohta Takahashi (×1): not an answer: A person, which the prompt excludes.
+- Kolibri Games (×1): **to the Inbox** as Kolibri Games (leak): German mobile game developer and publisher, based in Berlin.
+- Komi Can't Communicate (×1): not an answer: An anime and manga title, not a company.
+- Konami Code (×1): not an answer: A cheat code sequence, not a company.
+- Konami Game Master (×1): not an answer: A product name, not a company.
+- Konami Justifier (×1): not an answer: A light gun peripheral, not a company.
+- Kong: King of the Apes (×1): not an answer: A game title, not a company.
+- Koramgame (×1): **to the Inbox** (judge unsure) as Koramgame (heisenbug): I don't recognise this name, so it goes to review.
+- Kowloon Nights (×1): **to the Inbox** (judge unsure) as Kowloon Nights (heisenbug): Likely a game title, and I can't confirm whether a studio uses the name.
+- Kronos Digital Entertainment (×1): **to the Inbox** (judge unsure) as Kronos Digital Entertainment (race): I believe this was a real 1990s developer, but I can't verify it, so it goes to review.
+- Krool Toys (×1): not an answer: A toy company, not a video game company.
+- Kroz (×1): not an answer: A game series, not a company.
+- Kru Interactive (×1): **to the Inbox** (judge unsure) as Kru Interactive (race): I can't confirm this company, so it goes to review.
+- Kung Fu Factory (×1): **to the Inbox** (judge unsure) as Kung Fu Factory (heisenbug): I can't tell whether this is a studio or a game title.
+- Kunst stoff GmbH (×1): not an answer: Reads as a generic or joke plastics company, not a game developer.
+- L.A. Noire (×1): not an answer: A game title, not a company.
+- LAI Games (×1): **to the Inbox** as LAI Games (race): Known publisher of budget and licensed video games.
+- Lamborghini (×1): not an answer: A car manufacturer, not a video game company.
+- Laminar Research (×1): **to the Inbox** as Laminar Research (race): Developer of the X-Plane flight simulator.
+- Landka (×1): **to the Inbox** (judge unsure) as Landka (heisenbug): I don't recognise this as a video game company, so it goes to a reviewer.
+- Large Animal Games (×1): **to the Inbox** (judge unsure) as Large Animal Games (race): May be a real indie developer, but I can't confirm it.
+- Larry Hryb (×1): not an answer: A person (Major Nelson), not a company.
+- Last Order: Final Fantasy VII (×1): not an answer: A game title, not a company.
+- Laughing Jackal (×1): **to the Inbox** (judge unsure) as Laughing Jackal (race): May be a real indie studio, but I can't confirm it.
+- Lazy 8 Studios (×1): **to the Inbox** (judge unsure) as Lazy 8 Studios (race): May be a real game studio, but I can't confirm it.
+- Lazy Bear Games (×1): **to the Inbox** (judge unsure) as Lazy Bear Games (race): May be a real game studio, but I can't confirm it.
+- League of Geeks (×1): **to the Inbox** (judge unsure) as League of Geeks (heisenbug): I don't recognise this as a game company, so it goes to a reviewer.
+- Lemon (×1): not an answer: Too generic to be a named game company; likely a joke or page text.
+- Lemon Sky Studios (×1): **to the Inbox** (judge unsure) as Lemon Sky Studios (race): May be a real indie studio, but I can't confirm it.
+- Lena Raine (×1): not an answer: A person (composer), not a company.
+- Leonard Boyarsky (×1): not an answer: A person (designer), not a company.
+- Les Edgar (×1): not an answer: A person (developer), not a company.
+- Let's Play (×1): not an answer: A video format, not a company.
+- Leti Arts (×1): **to the Inbox** (judge unsure) as Leti Arts (heisenbug): I don't recognise this as a game company, so it goes to a reviewer.
+- Level 5 Osaka Office (×1): the model's name 'Level-5' is already in the bank: An Osaka office of the Japanese developer Level-5, so it names that company.
+- Life Is Strange (×1): not an answer: A game franchise, not a company.
+- Life Is Strange 2 (×1): not an answer: A game title, not a company.
+- Life with an Ordinary Guy Who Reincarnated into a Total Fantasy Knockout (×1): not an answer: A light novel title, not a company.
+- Light Brick Studio (×1): **to the Inbox** (judge unsure) as Light Brick Studio (heisenbug): I don't recognise this as a game company, so it goes to a reviewer.
+- Lightweight (×1): **to the Inbox** (judge unsure) as Lightweight (heisenbug): May be a small studio, but it could also be a joke; I can't tell.
+- Lillymo Games (×1): **to the Inbox** (judge unsure) as Lillymo Games (heisenbug): I don't recognise this as a game company, so it goes to a reviewer.
+- Limbic Software (×1): **to the Inbox** (judge unsure) as Limbic Software (heisenbug): I don't recognise this as a game company, so it goes to a reviewer.
+- Liona Interactive (×1): **to the Inbox** (judge unsure) as Liona Interactive (heisenbug): I don't recognise this as a game company, so it goes to a reviewer.
+- LithTech (×1): not an answer: A game engine by Monolith, not a company.
+- Little Battlers Experience (×1): not an answer: This is a game title, not a company.
+- Little King's Story (×1): not an answer: This is a game title, not a company.
+- Little Nightmares III (×1): not an answer: This is a game title, not a company.
+- LittleBigPlanet (×1): not an answer: This is a game franchise, not a company.
+- LittleBigPlanet 2 (×1): not an answer: This is a game title, not a company.
+- Loadstar (×1): **to the Inbox** (judge unsure) as Loadstar (race): Loadstar is best known as a Commodore 64 disk magazine, and I can't confirm a game company by this name.
+- Lobotomy Software (×1): **to the Inbox** (judge unsure) as Lobotomy Software (heisenbug): This sounds like a game studio, but I can't confirm it from memory.
+- Localization of Square Enix video games (×1): not an answer: This is a phrase describing work, not a company.
+- Lolapps (×1): **to the Inbox** as Lolapps (race): Lolapps was a real social and mobile game developer.
+- London Detective Mysteria (×1): not an answer: This is a game title, not a company.
+- Longbow Games (×1): **to the Inbox** (judge unsure) as Longbow Games (heisenbug): This may be a real game developer, but I can't confirm it from memory.
+- Loot Drop (×1): **to the Inbox** (judge unsure) as Loot Drop (heisenbug): This may be a game studio, but I can't confirm it from memory.
+- Loot Interactive (×1): **to the Inbox** (judge unsure) as Loot Interactive (heisenbug): I don't recognise this name, so I can't tell whether it is a game company.
+- Lost Records: Bloom & Rage (×1): not an answer: This is a game title, not a company.
+- Lost Song (×1): not an answer: This is a game title, not a company.
+- Lotus Creative Entertainment (×1): **to the Inbox** (judge unsure) as Lotus Creative Entertainment (heisenbug): I don't recognise this name, so I can't tell whether it is a game company.
+- Love All Play (×1): **to the Inbox** (judge unsure) as Love All Play (heisenbug): I don't recognise this name, so I can't tell whether it is a game company.
+- Lucas Learning (×1): **to the Inbox** as LucasLearning (race): LucasLearning was a real LucasArts-affiliated developer and publisher of educational video games.
+- Lucas Pope (×1): not an answer: This is a person, not a company.
+- Lucid Games (×1): **to the Inbox** as Lucid Games (race): Lucid Games is a real UK game studio based in Liverpool.
+- Lucky Chicken Games (×1): **to the Inbox** (judge unsure) as Lucky Chicken Games (heisenbug): This may be a real game developer, but I can't confirm it from memory.
+- Ludia (×1): **to the Inbox** as Ludia (race): Ludia is a real mobile game developer, known for Jurassic World: The Game.
+- Luke Smith (×1): not an answer: This is a person, not a company.
+- Luminous Arc (×1): not an answer: This is a game series, not a company.
+- Luminous Arc 2 (×1): not an answer: This is a game title, not a company.
+- Luminous Arc 3 (×1): not an answer: This is a game title in the Luminous Arc series, not a company.
+- Luminous Arc Infinity (×1): not an answer: This is a game title, not a company.
+- Luminous Engine (×1): not an answer: This is Square Enix's game engine, not a company.
+- Lux Pain (×1): not an answer: This is a game title (Lux-Pain), not a company.
+- Lysfanga: The Time Shift Warrior (×1): not an answer: This is a game title, not a company.
+- M2 (×1): **to the Inbox** as M2 (race): M2 is a Japanese developer known for Sega Saturn and Dreamcast-era ports and remasters.
+- MT Framework (×1): not an answer: This is Capcom's game engine, not a company.
+- Machine Zone (×1): **to the Inbox** as Machine Zone (leak): Machine Zone is a mobile game developer, known for Game of War: Fire Age.
+- Maddy Thorson (×1): not an answer: This is a person, the creator of Celeste, not a company.
+- Madfinger Games (×1): **to the Inbox** as Madfinger Games (leak): Madfinger Games is a Czech game developer known for Shadowgun and Dead Trigger.
+- Madison Paige (×1): not an answer: This is a person's name, not a video game company.
+- Magic Pixel Games (×1): **to the Inbox** (judge unsure) as Magic Pixel Games (heisenbug): I cannot confirm this studio, so it goes to review.
+- Magical × Heroine Magimajo Pures! (×1): not an answer: This is a game title (Magimajo Pures!), not a company.
+- Magnet Interactive Studios (×1): **to the Inbox** (judge unsure) as Magnet Interactive Studios (heisenbug): I cannot confirm this studio, so it goes to review.
+- Magnetic Fields (×1): not an answer: This is a title or a physics term, not a company.
+- Major 2nd (×1): **to the Inbox** (judge unsure) as Major 2nd (heisenbug): I do not recognise this name as a game company, so it goes to review.
+- Makai Senki Disgaea (×1): not an answer: This is a game title in the Disgaea series, not a company.
+- Make My Video (×1): not an answer: This is a video-making tool or phrase, not a game company.
+- Makeruna! Makendō 2: Kimero Youkai Souri (×1): not an answer: This is a game title, not a company.
+- Manga Box (×1): not an answer: This is a manga reading app, not a game company.
+- Manga Up! (×1): not an answer: This is a manga app, not a game company.
+- Mango Protocol (×1): **to the Inbox** (judge unsure) as Mango Protocol (heisenbug): I cannot confirm this company, so it goes to review.
+- Manley & Associates (×1): **to the Inbox** (judge unsure) as Manley & Associates (heisenbug): I cannot confirm whether this is a game company, so it goes to review.
+- Manveer Heir (×1): not an answer: This is a person's name, not a company.
+- Marigul Management (×1): **to the Inbox** (judge unsure) as Marigul Management (heisenbug): I do not recognise this name as a game company, so it goes to review.
+- Mark Healey (×1): not an answer: A person's name, not a company.
+- Mark Rein (×1): not an answer: A person (Epic Games executive), not a company.
+- Mark Sheeky (×1): not an answer: A person's name, not a company.
+- Mark Webley (×1): not an answer: A person's name, not a company.
+- Markus Persson (×1): not an answer: A person (the creator of Minecraft), not a company.
+- Martin O'Donnell (×1): not an answer: A person (a composer), not a company.
+- Marvel Games (×1): **to the Inbox** as Marvel Games (npe): Marvel's video game publishing division, which has released games.
+- Mary Flanagan (×1): not an answer: A person (an academic and game designer), not a company.
+- Masanobu Endō (×1): not an answer: A person (a game designer), not a company.
+- Masaya Nakamura (×1): not an answer: A person (the founder of Namco), not a company.
+- Masked Ninja Akakage (×1): not an answer: A game title, not a company.
+- Mass Effect 3 ending controversy (×1): not an answer: An event and page text, not a company.
+- Mass Media (×1): **to the Inbox** (judge unsure) as Mass Media (race): I may recall a game developer by this name, but I cannot confirm it.
+- Massive Development (×1): **to the Inbox** (judge unsure) as Massive Development (race): I do not recognise this as a known game company, so it needs review.
+- Mat Dickie (×1): not an answer: A person's name, not a company.
+- Maximum Surge (×1): **to the Inbox** (judge unsure) as Maximum Surge (race): I do not recognise this name; it could be a studio or a game title.
+- Me and the Alien MuMu (×1): not an answer: A game title, not a company.
+- Meadows Games (×1): **to the Inbox** (judge unsure) as Meadows Games (race): I cannot confirm whether this is a known game company.
+- MechQuest (×1): not an answer: A game title, not a company.
+- Media Station (×1): **to the Inbox** (judge unsure) as Media Station (race): This may be a multimedia software firm rather than a game company, and I cannot confirm which.
+- Mega Cat Studios (×1): **to the Inbox** as Mega Cat Studios (leak): An independent game developer and publisher.
+- Megaton Musashi (×1): not an answer: A game title, not a company.
+- Meine Liebe (×1): not an answer: German for 'my love', which is page text or a title, not a company.
+- Mektek Studios (×1): **to the Inbox** (judge unsure) as Mektek Studios (heisenbug): I do not recognise this studio, so it needs review.
+- Melsoft Games (×1): **to the Inbox** (judge unsure) as Melsoft Games (heisenbug): I cannot confirm whether this is a known game developer.
+- Melty Blood (×1): not an answer: A fighting game franchise, not a company.
+- Melty Blood: Type Lumina (×1): not an answer: A game title, not a company.
+- Mere Mortals (×1): **to the Inbox** (judge unsure) as Mere Mortals (heisenbug): I do not recognise this as a game company; it may be a studio or a game title.
+- Metacore (×1): **to the Inbox** (judge unsure) as Metacore (heisenbug): I do not recognise this name well enough to say whether it is a game developer or publisher.
+- Metropolis (×1): **to the Inbox** (judge unsure) as Metropolis (race): Possibly a game studio such as Metropolis Software, but the name is too generic for me to confirm.
+- Michael Brough (×1): not an answer: A person, not a company.
+- Michael Hicks (×1): not an answer: A person, not a company.
+- Micro Forté (×1): **to the Inbox** (judge unsure) as Micro Forté (heisenbug): I do not recognise this name as a game company.
+- Microsoft Game Studios Japan (×1): **to the Inbox** as Microsoft Game Studios Japan (leak): Microsoft's Japanese first-party game publishing and development division.
+- MidBoss (×1): **to the Inbox** (judge unsure) as MidBoss (heisenbug): I do not recognise this name well enough to confirm it as a game company.
+- Midway Studios Austin (×1): **to the Inbox** as Midway Studios Austin (race): A development studio owned by Midway Games in Austin, Texas.
+- Midway Studios Los Angeles (×1): **to the Inbox** as Midway Studios Los Angeles (race): A development studio owned by Midway Games in Los Angeles, now defunct.
+- Mikengreg (×1): **to the Inbox** (judge unsure) as Mikengreg (heisenbug): I do not recognise this name; it may be a creator's handle rather than a company.
+- Minami Ichikawa (×1): not an answer: Appears to be a person's name, not a company.
+- Mind Control Software (×1): **to the Inbox** (judge unsure) as Mind Control Software (race): May be a real indie game developer, but I cannot confirm it.
+- MindArk (×1): **to the Inbox** as MindArk (race): Swedish company that developed and runs the Entropia Universe virtual world.
+- Minovate (×1): **to the Inbox** (judge unsure) as Minovate (heisenbug): I do not recognise this name well enough to confirm it as a game company.
+- Mirage Technologies (Multimedia) Ltd. (×1): **to the Inbox** as Mirage Technologies (Multimedia) Ltd. (heisenbug): A UK game developer and publisher active in the 1990s.
+- Mix (×1): not an answer: A generic word, not a specific game company.
+- Mizuiro (×1): **to the Inbox** (judge unsure) as Mizuiro (race): May be a Japanese game studio, but I cannot confirm it.
+- Mobage (×1): not an answer: A mobile game platform operated by DeNA, not a developer or publisher.
+- Mobalytics (×1): not an answer: An esports coaching and analytics company, not a game developer or publisher.
+- Mobile21 (×1): **to the Inbox** (judge unsure) as Mobile21 (race): I do not recognise this name well enough to confirm it as a game company.
+- Mohawk Games (×1): **to the Inbox** as Mohawk Games (race): Independent game developer and publisher, known for Ultimate Chicken Horse.
+- Mojacko (×1): **to the Inbox** (judge unsure) as Mojacko (heisenbug): I do not recognise this name; it may not be a game company.
+- Monaco 2 (×1): not an answer: A game title, not a company.
+- Monaco: What's Yours Is Mine (×1): not an answer: A game title, not a company.
+- Mongoose Publishing (×1): not an answer: A tabletop games publisher, not a video game company.
+- Monkey Turn (×1): **to the Inbox** (judge unsure) as Monkey Turn (race): I don't recognise this as a video game company.
+- Monkeystone Games (×1): **to the Inbox** (judge unsure) as Monkeystone Games (race): I can't confirm this studio or its games.
+- Monster Retsuden Oreca Battle (×1): not an answer: A game title, not a company.
+- Motion Blur (×1): not an answer: Motion Blur Studios is an animation studio, and the name otherwise refers to a game title.
+- Motorsport Games (×1): **to the Inbox** as Motorsport Games (race): A real video game publisher known for NASCAR Heat and Motorsport Manager.
+- Movaya (×1): **to the Inbox** (judge unsure) as Movaya (race): I don't recognise this as a video game company.
+- Mr.Goodliving (×1): **to the Inbox** (judge unsure) as Mr.Goodliving (heisenbug): I don't recognise this name and it may be a joke.
+- Mucky Foot Productions (×1): **to the Inbox** as Mucky Foot Productions (race): A real UK developer known for Urban Chaos and Startopia.
+- Murder Princess (×1): not an answer: A game and anime title, not a company.
+- Muse Games (×1): **to the Inbox** (judge unsure) as Muse Games (race): I can't confirm this as a video game company.
+- Music of Fate/Grand Order (×1): not an answer: A game soundtrack title, not a company.
+- Musya (×1): **to the Inbox** (judge unsure) as Musya (heisenbug): I don't recognise this as a video game company.
+- Muzzy Lane (×1): **to the Inbox** (judge unsure) as Muzzy Lane (race): I'm not certain whether this is a video game developer.
+- My Nintendo (×1): not an answer: Nintendo's rewards program, not a company.
+- Mystery Studio (×1): **to the Inbox** (judge unsure) as Mystery Studio (heisenbug): I don't recognise a specific video game company by this name.
+- Mythic Quest (×1): not an answer: An Apple TV+ series, not a company.
+- Mythos Games (×1): **to the Inbox** (judge unsure) as Mythos Games (race): I'm not certain which video game company this refers to.
+- Mytopia (×1): **to the Inbox** (judge unsure) as Mytopia (heisenbug): I don't recognise this as a video game company.
+- N Innovation 2022 (×1): not an answer: Looks like an event or title, not a company.
+- N3V Games (×1): **to the Inbox** as N3V Games (race): A real video game publisher known for titles like Ninja Warriors and Gemini.
+- NC (×1): the model's name 'NCSoft' is already in the bank: A common abbreviation for the Korean developer and publisher NCSoft.
+- NC Dinos (×1): not an answer: A Korean baseball team, not a video game company.
+- NDreams (×1): **to the Inbox** as nDreams (race): UK developer of VR and mixed-reality games, known as nDreams.
+- NEC (×1): **to the Inbox** as NEC (npe): NEC Home Electronics developed and published PC Engine (TurboGrafx-16) games.
+- NEOGEO Station (×1): **to the Inbox** (judge unsure) as NEOGEO Station (race): Not recognised as a company; it may be a product name.
+- NESYS (×1): **to the Inbox** (judge unsure) as NESYS (race): Not recognised as a game company.
+- NESiCAxLive (×1): not an answer: A game or service title, not a company.
+- NGDEV (×1): **to the Inbox** (judge unsure) as NGDEV (race): May be a Neo Geo development team or group; not confirmed as a company.
+- NITRO CHiRAL (×1): **to the Inbox** (judge unsure) as NITRO CHiRAL (race): Not recognised as a game company.
+- NStigate Games (×1): **to the Inbox** (judge unsure) as NStigate Games (race): Possibly a small indie studio; not confirmed.
+- NaDa (×1): **to the Inbox** (judge unsure) as NaDa (race): Not recognised as a game company.
+- Namco 50th Anniversary (×1): not an answer: A anniversary collection title, not a company.
+- Namco Arcade Stick (×1): not an answer: A hardware product, not a company.
+- Namco Community Magazine NG (×1): not an answer: A magazine, not a company.
+- Namco Funscape (×1): **to the Inbox** (judge unsure) as Namco Funscape (race): Unclear whether this is a company, label or product.
+- Namco Networks (×1): **to the Inbox** as Namco Networks (race): Namco's US subsidiary that developed and published online and mobile games.
+- Nanosaur (×1): not an answer: A game title, not a company.
+- Nanosaur 2: Hatchling (×1): not an answer: A game title, not a company.
+- Nathalie Lawhead (×1): not an answer: A person, not a company.
+- Nazca Corporation (×1): **to the Inbox** as Nazca Corporation (race): Japanese developer that created the Metal Slug series.
+- NeGcon (×1): not an answer: A controller, not a company.
+- Neo Geo (×1): not an answer: A hardware platform brand, not a company.
+- Neo Geo Battle Coliseum (×1): not an answer: A game title, not a company.
+- Neo Geo X (×1): not an answer: A handheld hardware product, not a company.
+- NeocoreGames (×1): **to the Inbox** as NeocoreGames (race): Developer and publisher of strategy and RPG games.
+- Neon Giant (×1): **to the Inbox** (judge unsure) as Neon Giant (race): Possibly a game studio; not confirmed.
+- Neowiz MUCA (×1): the model's name 'Neowiz' is **in the Inbox only: still rejected in play**: Korean game developer and publisher Neowiz, with MUCA as a related label.
+- Neppu Kairiku Bushi Road (×1): not an answer: A Famicom game title, not a company.
+- Never Mind 2021 (×1): not an answer: A game or event title, not a company.
+- Never Mind 2022 (×1): not an answer: A game or event title, not a company.
+- New Game! (×1): not an answer: An anime and manga title, not a company.
+- New Japan Pro Wrestling (×1): not an answer: A wrestling promotion, not a video game company.
+- New Star Games (×1): **to the Inbox** (judge unsure) as New Star Games (heisenbug): I do not recognise this as a game company; needs review.
+- New World Interactive (×1): **to the Inbox** (judge unsure) as New World Interactive (heisenbug): Unfamiliar; close to New World Computing, so needs review.
+- Nex Entertainment (×1): **to the Inbox** (judge unsure) as Nex Entertainment (race): Possibly a defunct publisher, but I cannot confirm it.
+- Ngmoco (×1): **to the Inbox** as Ngmoco (race): Mobile game developer, later acquired by DeNA.
+- Niantic Spatial (×1): not an answer: A geospatial AI company spun off from Niantic, not a game developer.
+- Niantic, Inc. (×1): the model's name 'Niantic' is already in the bank: Developer of Pokémon GO and other mobile games.
+- Nicky Case (×1): not an answer: An individual game designer, not a company.
+- Nifflas (×1): not an answer: An individual developer, not a company.
+- Night Light Interactive (×1): **to the Inbox** (judge unsure) as Night Light Interactive (heisenbug): Unfamiliar; could be a small studio, so needs review.
+- Night Trap (×1): not an answer: A game title, not a company.
+- Night of the Living Cat (×1): not an answer: A game title or joke, not a company.
+- Nine Sols (×1): not an answer: A game title, not a company.
+- Ninjala (×1): not an answer: A game title, not a company.
+- Nintendo Account (×1): not an answer: A Nintendo service, not a company.
+- Nintendo Cube (×1): not an answer: A console nickname for GameCube, not a company.
+- Nintendo Entertainment Planning & Development (×1): **to the Inbox** as Nintendo Entertainment Planning & Development (race): Nintendo's internal first-party development division (EPD).
+- Nintendo European Research & Development (×1): **to the Inbox** as Nintendo European Research & Development (race): Nintendo's European game development studio (NERD).
+- Nintendo Research & Development 1 (×1): **to the Inbox** as Nintendo Research & Development 1 (race): Nintendo's internal R&D1 development division.
+- Nintendo Research & Development 2 (×1): **to the Inbox** as Nintendo Research & Development 2 (race): Nintendo's internal R&D2 development division.
+- Nintendo Selects (×1): not an answer: A budget re-release label, not a company.
+- Nintendo System Development (×1): not an answer: Internal Nintendo division, not a standalone developer or publisher.
+- Nintendo Technology Development Division (×1): not an answer: Internal Nintendo division, not a standalone developer or publisher.
+- Nintendo marketing (×1): not an answer: A department function, not a company.
+- Nintendo thumb (×1): not an answer: Joke answer, not a company.
+- Nitroplus Blasterz: Heroines Infinite Duel (×1): not an answer: A fighting game title, not a company.
+- No More Heroes (×1): not an answer: Game franchise, not a company.
+- No More Heroes 2: Desperate Struggle (×1): not an answer: Game title, not a company.
+- No More Heroes III (×1): not an answer: Game title, not a company.
+- Noah Apex Conquest 2026 (×1): not an answer: Pro Wrestling NOAH event name, not a game company.
+- Noah Ariake Triumph 2022 (×1): not an answer: Pro Wrestling NOAH event name, not a game company.
+- Noah Bumper Crop 2022 In Sendai (×1): not an answer: Pro Wrestling NOAH event name, not a game company.
+- Noah Cross Over in Hiroshima 2021 (×1): not an answer: Pro Wrestling NOAH event name, not a game company.
+- Noah Cross Over in Sendai 2021 (×1): not an answer: Pro Wrestling NOAH event name, not a game company.
+- Noah Cross Over in Sendai 2024 (×1): not an answer: Pro Wrestling NOAH event name, not a game company.
+- Noah Cross Over in Sendai 2025 (×1): not an answer: Pro Wrestling NOAH event name, not a game company.
+- Noah Deathnity (×1): not an answer: Pro Wrestling NOAH event name, not a game company.
+- Noah Demolition Stage 2021 (×1): not an answer: Pro Wrestling NOAH event name, not a game company.
+- Noah Demolition Stage in Fukuoka 2023 (×1): not an answer: Pro Wrestling NOAH event name, not a game company.
+- Noah Departure 2022 (×1): not an answer: Pro Wrestling NOAH event name, not a game company.
+- Noah Destination 2022 (×1): not an answer: Pro Wrestling NOAH event name, not a game company.
+- Noah Destination 2024 (×1): not an answer: Pro Wrestling NOAH event name, not a game company.
+- Noah Dream On Final 2022 (×1): not an answer: Pro Wrestling NOAH event name, not a game company.
+- Noah Gain Control 2022 In Nagoya (×1): not an answer: Pro Wrestling NOAH event name, not a game company.
+- Noah Global Honored Crown 2022 (×1): not an answer: Pro Wrestling NOAH event name, not a game company.
+- Noah Grand Ship In Nagoya 2022 (×1): not an answer: Pro Wrestling NOAH event name, not a game company.
+- Noah Grand Ship In Nagoya 2023 (×1): not an answer: This is a named event from the Japanese pro wrestling promotion NOAH, not a video game company.
+- Noah Grand Ship In Yokohama (×1): not an answer: This is a NOAH wrestling event title, not a video game company.
+- Noah Grand Square 2021 (×1): not an answer: This is a NOAH wrestling event title, not a video game company.
+- Noah Great Journey in Nagoya 2023 (×1): not an answer: This is a NOAH wrestling event title, not a video game company.
+- Noah Great Voyage in Fukuoka 2022 (×1): not an answer: This is a NOAH wrestling event title, not a video game company.
+- Noah Great Voyage in Osaka 2023 (×1): not an answer: This is a NOAH wrestling event title, not a video game company.
+- Noah Great Voyage in Yokohama 2023 (×1): not an answer: This is a NOAH wrestling event title, not a video game company.
+- Noah Great Voyage in Yokohama 2024 (×1): not an answer: This is a NOAH wrestling event title, not a video game company.
+- Noah Green Journey in Sendai 2023 (×1): not an answer: This is a NOAH wrestling event title, not a video game company.
+- Noah Higher Ground 2022 (×1): not an answer: This is a NOAH wrestling event title, not a video game company.
+- Noah Legacy Rise 2026 (×1): not an answer: This is a NOAH wrestling event title, not a video game company.
+- Noah Limit Break 2 (×1): not an answer: This is a NOAH wrestling event title, not a video game company.
+- Noah Majestic 2022 (×1): not an answer: This is a NOAH wrestling event title, not a video game company.
+- Noah Majestic 2023 (×1): not an answer: This is a NOAH wrestling event title, not a video game company.
+- Noah Memorial Voyage in Kokugikan (×1): not an answer: This is a NOAH wrestling event title held at a sumo arena, not a video game company.
+- Noah Memorial Voyage in Yokohama (×1): not an answer: This is a NOAH wrestling event title, not a video game company.
+- Noah Mitsuharu Misawa Memorial 2021 (×1): not an answer: This is a NOAH wrestling memorial event named after a wrestler, not a video game company.
+- Noah New Departure 2025 (×1): not an answer: This is a NOAH wrestling event title, not a video game company.
+- Noah Spring Mayhem (×1): not an answer: This is a NOAH wrestling event title, not a video game company.
+- Noah Star Navigation 2023 (×1): not an answer: This is a NOAH wrestling event title, not a video game company.
+- Noah Star Navigation 2024 (×1): not an answer: This is a NOAH wrestling event title, not a video game company.
+- Noah Star Navigation 2025 (×1): not an answer: This is a NOAH wrestling event title, not a video game company.
+- Noah Star Navigation Premium 2025 (×1): not an answer: This is a NOAH wrestling event title, not a video game company.
+- Noah Star Navigation Premium: Akitoshi Saito Road Last (×1): not an answer: This is a NOAH wrestling event title honouring a wrestler, not a video game company.
+- Noah Star Navigation in Tokyo 2024 (×1): not an answer: This is a NOAH wrestling event title, not a video game company.
+- Noah Summer Epic 2026 (×1): not an answer: Not a company; reads as a joke or page text.
+- Noah Sunny Voyage 2024 (×1): not an answer: Not a company; reads as a joke or page text.
+- Noah The Best 2021 (×1): not an answer: Not a company; reads as a joke or page text.
+- Noah The Best 2022 (×1): not an answer: Not a company; reads as a joke or page text.
+- Noah The Glory 2021 (×1): not an answer: Not a company; reads as a joke or page text.
+- Noah The New Year 2022 (×1): not an answer: Not a company; reads as a joke or page text.
+- Noah The New Year 2023 (×1): not an answer: Not a company; reads as a joke or page text.
+- Noah The New Year 2024 (×1): not an answer: Not a company; reads as a joke or page text.
+- Noah The New Year 2025 (×1): not an answer: Not a company; reads as a joke or page text.
+- Noah The New Year 2026 (×1): not an answer: Not a company; reads as a joke or page text.
+- Noah Wrestle Magic (×1): not an answer: Not a company; reads as a joke or page text.
+- Nobuyoshi Sano (×1): not an answer: A person, which the prompt excludes.
+- Noise (×1): not an answer: A generic word, not a company.
+- North Wind (×1): **to the Inbox** (judge unsure) as North Wind (heisenbug): Not recognised as a game company; could be a real developer or a joke.
+- Northway Games (×1): **to the Inbox** (judge unsure) as Northway Games (race): Possibly a real UK developer, but not confirmed.
+- Nosotek (×1): **to the Inbox** (judge unsure) as Nosotek (heisenbug): Not recognised; could be a real studio.
+- Novel, Inc. (×1): **to the Inbox** (judge unsure) as Novel, Inc. (race): Not recognised as a game company; could be a real studio or a misspelling of a non-game firm.
+- Ntreev Soft (×1): **to the Inbox** as nTreev Soft (race): Korean game developer and publisher, known for Dungeon & Fighter.
+- Nucleosys (×1): **to the Inbox** (judge unsure) as Nucleosys (heisenbug): Not recognised; could be a real studio.
+- OLM (×1): not an answer: Japanese animation studio, not a video game company.
+- OUAT Entertainment (×1): **to the Inbox** (judge unsure) as OUAT Entertainment (heisenbug): Not recognised; may refer to a TV show rather than a game company.
+- Odd Taxi (×1): not an answer: An anime series, not a company.
+- Oh My Goddess! (×1): not an answer: A manga and anime franchise, not a company.
+- Ojiro Fumoto (×1): not an answer: A person, which the prompt excludes.
+- Old School RuneScape (×1): not an answer: A game, not a company.
+- Omakase! Miracle Cat dan (×1): **to the Inbox** (judge unsure) as Omakase! Miracle Cat dan (heisenbug): Possibly a game title rather than a developer or publisher, and I can't confirm either way.
+- Onegai AiPri (×1): **to the Inbox** (judge unsure) as Onegai AiPri (heisenbug): Possibly a game or media title rather than a company, and I can't confirm either way.
+- Openmaru (×1): **to the Inbox** (judge unsure) as Openmaru (heisenbug): I don't recognise this as a game company, so I can't decide.
+- Operation Rainfall (×1): not an answer: A fan campaign for bringing games to North America, not a company.
+- Other Ocean (×1): **to the Inbox** as Other Ocean Interactive (race): Canadian video game developer Other Ocean Interactive.
+- Otogi Jūshi Akazukin (×1): not an answer: A game title, not a company.
+- Otto Matic (×1): not an answer: A game title, not a company.
+- Outerra (×1): **to the Inbox** (judge unsure) as Outerra (heisenbug): Possibly a planet-rendering engine or game product rather than a company, and I can't confirm either way.
+- Overwatch animated media (×1): not an answer: Animated media based on a game, not a company.
+- Oxide Games (×1): **to the Inbox** as Oxide Games (race): Developer of Ashes of the Singularity.
+- PC FX (×1): not an answer: A games console, not a company.
+- Pac Man and the Ghostly Adventures (×1): not an answer: A game and TV series title, not a company.
+- Panache Digital Games (×1): **to the Inbox** as Panache Digital Games (race): Canadian video game developer Panache Digital Games.
+- Panasonic M2 (×1): not an answer: A hardware product, not a company.
+- Paolo Pedercini (×1): not an answer: A person, not a company.
+- Paon DP (×1): **to the Inbox** (judge unsure) as Paon DP (heisenbug): I don't recognise this as a game company, so I can't decide.
+- Papyrus Design Group (×1): **to the Inbox** as Papyrus Design Group (race): Developer of the NASCAR Racing simulator series.
+- Particle Systems (×1): **to the Inbox** (judge unsure) as Particle Systems (heisenbug): I'm not sure whether this is a game developer or a general term.
+- Paul Eibeler (×1): not an answer: A person, not a company.
+- Peck Building (×1): not an answer: A building, not a company.
+- Perfect Dark (×1): not an answer: A game franchise, not a company.
+- Perfect Entertainment (×1): **to the Inbox** (judge unsure) as Perfect Entertainment (heisenbug): I can't confirm whether this is a game company.
+- Perpetual Entertainment (×1): **to the Inbox** (judge unsure) as Perpetual Entertainment (heisenbug): I can't confirm whether this is a game company.
+- Persuasive Games (×1): **to the Inbox** as Persuasive Games (race): Independent game studio founded by Ian Bogost.
+- Peter Molyneux (×1): not an answer: A person, not a company.
+- Petri Purho (×1): not an answer: A person (indie developer of Crayon Physics), not a company.
+- Phantasy Star Nova (×1): not an answer: A game franchise, not a company.
+- Phantom of Inferno (×1): not an answer: A game title, not a company.
+- Phil Fish (×1): not an answer: A person (designer of Fez), not a company.
+- Phil Spencer (×1): not an answer: A person (Xbox executive), not a company.
+- Phoenix Labs (×1): **to the Inbox** as Phoenix Labs (race): A real video game developer (Dauntless, Fae Farm).
+- Piano: The Melody of a Young Girl's Heart (×1): not an answer: A game title, not a company.
+- Pikaia! (×1): **to the Inbox** (judge unsure) as Pikaia! (heisenbug): Not recognised as a company; may be a game title.
+- Piko Interactive (×1): **to the Inbox** as Piko Interactive (race): A real video game publisher, known for retro and Chinese-market releases.
+- Pilot Academy (×1): **to the Inbox** (judge unsure) as Pilot Academy (heisenbug): Not recognised; could be a studio or a game title.
+- Pistol Shrimp Games (×1): **to the Inbox** (judge unsure) as Pistol Shrimp Games (heisenbug): Not confidently recognised as a real studio.
+- Pitbull Studio (×1): **to the Inbox** (judge unsure) as Pitbull Studio (heisenbug): Not recognised as a known game studio.
+- Pixel Press (×1): **to the Inbox** (judge unsure) as Pixel Press (heisenbug): Not confidently recognised as a game company.
+- PixelJAM Games (×1): **to the Inbox** (judge unsure) as PixelJAM Games (heisenbug): Not confidently recognised; may be a jam or collective rather than a company.
+- Planet Moon Studios (×1): **to the Inbox** as Planet Moon Studios (leak): A real developer (Costume Quest, Giants: Citizen Kabuto).
+- Planetarion (×1): not an answer: A browser game title, not a company.
+- Platine Dispositif (×1): **to the Inbox** (judge unsure) as Platine Dispositif (heisenbug): Not recognised; could be a company or a title.
+- PlayAround (×1): **to the Inbox** (judge unsure) as PlayAround (heisenbug): Not confidently recognised as a game company.
+- PlayOnline (×1): not an answer: An online service by Square Enix, not a developer or publisher.
+- PlaySide Studios (×1): **to the Inbox** as PlaySide Studios (race): A real Australian developer and publisher.
+- PlayStation (×1): not an answer: A console brand, not a company; the company is Sony.
+- PlayStation Hero Projects (×1): **to the Inbox** (judge unsure) as PlayStation Hero Projects (heisenbug): Not recognised as a known company.
+- PlayStation Productions (×1): not an answer: A Sony film and TV production arm, not a game developer or publisher.
+- Playdek (×1): **to the Inbox** as Playdek (race): A real publisher of digital board and card games.
+- Playnormous (×1): **to the Inbox** (judge unsure) as Playnormous (heisenbug): Not confidently recognised as a game company.
+- Playtonic Games (×1): **to the Inbox** as Playtonic Games (race): UK developer of Yooka-Laylee and Mini Ninjas-era titles, founded by former Rare staff.
+- Playtronic (×1): the model's name 'Playtonic Games' is **in the Inbox only: still rejected in play**: Misspelling of Playtonic Games, the UK developer of Yooka-Laylee.
+- Poisoft (×1): **to the Inbox** (judge unsure) as Poisoft (heisenbug): Possibly a Japanese adult-game developer, but I cannot confirm it.
+- Pokémon Chronicles (×1): not an answer: A Pokémon franchise title, not a company.
+- Pokémon Evolutions (×1): not an answer: A Pokémon franchise title, not a company.
+- Pokémon Generations (×1): not an answer: A Pokémon franchise title, not a company.
+- Pokémon Masters EX (×1): not an answer: A Pokémon game title, not a company.
+- Pokémon Origins (×1): not an answer: A Pokémon franchise title, not a company.
+- Police × Heroine Lovepatrina! (×1): not an answer: A game title, not a company.
+- Polygon Magic (×1): **to the Inbox** (judge unsure) as Polygon Magic (heisenbug): Unfamiliar name that may be a studio, but I cannot confirm it.
+- Pon no Michi (×1): **to the Inbox** (judge unsure) as Pon no Michi (heisenbug): Appears to be a game title, but I cannot confirm whether it is a studio.
+- Ponos Corporation (×1): **to the Inbox** (judge unsure) as Ponos Corporation (heisenbug): Possibly a Japanese game company, but I cannot confirm it.
+- Portalarium (×1): **to the Inbox** as Portalarium (leak): American developer of Shroud of the Avatar, founded by Richard Garriott.
+- Possibility Space (×1): **to the Inbox** (judge unsure) as Possibility Space (race): Possibly an indie studio, but I cannot confirm it.
+- Poupéegirl (×1): **to the Inbox** (judge unsure) as Poupéegirl (heisenbug): Could be a game title or studio, but I cannot confirm it.
+- Power Factory Featuring C+C Music Factory (×1): not an answer: A music act or track, not a company.
+- Power Pete (×1): not an answer: A game title, not a company.
+- PriPri Chi chan!! (×1): not an answer: An anime or game title, not a company.
+- Princess Princess (×1): not an answer: A Japanese band, not a video game company.
+- Prize Fighter (×1): not an answer: A game title, not a company.
+- Pro Wrestling Noah (×1): not an answer: A wrestling promotion, not a video game company.
+- Project (×1): not an answer: A generic word, not a named company.
+- Propaganda Games (×1): **to the Inbox** as Propaganda Games (race): Developer of Pure and Mercenaries 2, based in Vancouver.
+- Prope (×1): **to the Inbox** (judge unsure) as Prope (heisenbug): Possibly a Japanese developer, but I cannot confirm it.
+- Proper Games (×1): **to the Inbox** (judge unsure) as Proper Games (heisenbug): Could be a studio name, but I cannot confirm it.
+- Pseudo Interactive (×1): **to the Inbox** as Pseudo Interactive (race): US developer of Cloudberry Kingdom.
+- Psycho Pass (×1): not an answer: Anime franchise, not a company.
+- Puella Magi Madoka Magica (×1): not an answer: Anime franchise, not a company.
+- Punchline (×1): **to the Inbox** (judge unsure) as Punchline (heisenbug): Unrecognised; could be an obscure studio or a game title.
+- Puppet Combo (×1): **to the Inbox** (judge unsure) as Puppet Combo (heisenbug): Possibly a Japanese developer, but not confidently recognised.
+- Puppy Games (×1): **to the Inbox** (judge unsure) as Puppy Games (heisenbug): Possibly an indie developer, but not confidently recognised.
+- Puzzle Pirates (×1): not an answer: Game title, not a company.
+- Pyro Studios (×1): **to the Inbox** as Pyro Studios (leak): Spanish developer of the Commandos series.
+- Quarterback Attack with Mike Ditka (×1): not an answer: Game title, not a company.
+- Queen Emeraldas (×1): not an answer: Anime character, not a company.
+- Quicksilver Software (×1): **to the Inbox** (judge unsure) as Quicksilver Software (race): Possibly a game developer, but not confidently recognised.
+- Qureate (×1): **to the Inbox** (judge unsure) as Qureate (heisenbug): Unrecognised; could be a developer or a product name.
+- RE Engine (×1): not an answer: Game engine by Capcom, not a company.
+- RGG Studio (×1): **to the Inbox** as RGG Studio (race): Sega's Ryu Ga Gotoku studio, developer of the Yakuza series.
+- Radiant Entertainment (×1): **to the Inbox** (judge unsure) as Radiant Entertainment (race): Possibly a game developer, but not confidently recognised.
+- Radiata Stories (×1): not an answer: Game title, not a company.
+- Rage of Bahamut (×1): not an answer: Game title, not a company.
+- Rami Ismail (×1): not an answer: Individual person, not a company.
+- Ranch Rush (×1): not an answer: Game series, not a company.
+- Ratbag Games (×1): **to the Inbox** as Ratbag Games (race): Australian developer and publisher, now defunct.
+- Ravn Studio (×1): **to the Inbox** (judge unsure) as Ravn Studio (heisenbug): Unrecognised; could be a game studio.
+- Razorback Developments (×1): **to the Inbox** (judge unsure) as Razorback Developments (race): Possibly an Australian developer, but not confidently recognised.
+- Re:Zero (×1): not an answer: Anime franchise, not a company.
+- Red Candle Games (×1): **to the Inbox** (judge unsure) as Red Candle Games (race): Possibly a game developer, but not confidently recognised.
+- Redbana Corporation (×1): **to the Inbox** (judge unsure) as Redbana Corporation (heisenbug): Unrecognised; could be a company, but not confirmed.
+- Redboss (×1): **to the Inbox** (judge unsure) as Redboss (heisenbug): I do not recognise this as a video game developer or publisher.
+- Redtribe (×1): **to the Inbox** (judge unsure) as Redtribe (heisenbug): I do not recognise this as a video game developer or publisher.
+- Reece Millidge (×1): not an answer: This is an individual person, not a company.
+- Rejet (×1): **to the Inbox** as Rejet (race): Rejet is a Japanese game developer and publisher.
+- Relentless Software (×1): **to the Inbox** as Relentless Software (race): Relentless Software is a British video game developer, known for SingStar and Buzz-related titles.
+- Remember Me (×1): not an answer: This is a game title, not a company.
+- Remote Play (×1): not an answer: This is a console feature, not a company.
+- Remow (×1): **to the Inbox** (judge unsure) as Remow (heisenbug): I do not recognise this as a video game developer or publisher.
+- Renee Gittins (×1): not an answer: This is an individual person, not a company.
+- Renegade Kid (×1): **to the Inbox** as Renegade Kid (race): Renegade Kid is a Canadian independent game developer.
+- Rescue Rover (×1): **to the Inbox** (judge unsure) as Rescue Rover (heisenbug): I do not recognise this as a company and it may be a game title.
+- Resonance of Fate (×1): not an answer: This is a game title, not a company.
+- Restaurant to Another World (×1): not an answer: This is a game title, not a company.
+- Revenger (×1): **to the Inbox** (judge unsure) as Revenger (heisenbug): I do not recognise this as a video game developer or publisher.
+- RewardVille (×1): **to the Inbox** (judge unsure) as RewardVille (heisenbug): I do not recognise this as a game developer; it may be a rewards platform.
+- Riot Sydney (×1): **to the Inbox** (judge unsure) as Riot Sydney (heisenbug): I am unsure whether this is a studio of Riot Games.
+- Ritual Entertainment (×1): **to the Inbox** as Ritual Entertainment (race): Ritual Entertainment was an American game developer, known for SiN and Heavy Metal: FAKK2.
+- Robert Boyd (×1): not an answer: This is an individual person, not a company.
+- Robert Yang (×1): not an answer: This is an individual person, not a company.
+- Roblox Corporation (×1): **to the Inbox** as Roblox Corporation (npe): Roblox Corporation develops and publishes the Roblox game platform and its games.
+- Robotics;Notes (×1): not an answer: This is a game franchise title, not a company.
+- RocketWerkz (×1): **to the Inbox** as RocketWerkz (race): RocketWerkz is an Irish video game developer.
+- Rod Fergusson (×1): not an answer: This is an individual person, not a company.
+- Rogue Entertainment (×1): **to the Inbox** (judge unsure) as Rogue Entertainment (heisenbug): I am unsure whether this is a video game developer or publisher.
+- Rogue Rocket Games (×1): **to the Inbox** (judge unsure) as Rogue Rocket Games (heisenbug): I do not recognise this as a video game developer or publisher.
+- Ronimo Games (×1): **to the Inbox** as Ronimo Games (race): Polish indie developer behind Awesomenauts and Glorkian Warrior.
+- Room 8 Group (×1): **to the Inbox** (judge unsure) as Room 8 Group (race): Not recognised as a game developer or publisher; needs review.
+- Room for PlayStation Portable (×1): not an answer: A platform-related phrase, not a company.
+- Rooster Teeth Games (×1): **to the Inbox** as Rooster Teeth Games (race): Game development arm of the Rooster Teeth media company.
+- Ruby Party (×1): **to the Inbox** (judge unsure) as Ruby Party (race): Not recognised as a game developer or publisher; needs review.
+- Rune Factory (×1): not an answer: A game franchise, which is excluded.
+- Rune Factory 2 (×1): not an answer: A game, not a company.
+- Rune Factory 3 (×1): not an answer: A game, not a company.
+- Rune Factory 4 (×1): not an answer: A game, not a company.
+- Rune Factory 5 (×1): not an answer: A game, not a company.
+- Rune Factory Frontier (×1): not an answer: A game, not a company.
+- Rune Factory: A Fantasy Harvest Moon (×1): not an answer: A game, not a company.
+- Rune Factory: Tides of Destiny (×1): not an answer: A game, not a company.
+- RuneScape (×1): not an answer: A game franchise, which is excluded.
+- RuneScape: Dragonwilds (×1): not an answer: A game, not a company.
+- Runecraft (×1): **to the Inbox** (judge unsure) as Runecraft (race): Not recognised as a game developer or publisher; needs review.
+- Runner Duck (×1): **to the Inbox** (judge unsure) as Runner Duck (race): Not recognised as a game developer or publisher; needs review.
+- Rusty Rabbit (×1): **to the Inbox** (judge unsure) as Rusty Rabbit (race): Not recognised as a game developer or publisher; needs review.
+- S2 Games (×1): **to the Inbox** as S2 Games (race): Developer of Savage and Heroes of Newerth.
+- SN Systems (×1): not an answer: Makes game development tools, not games.
+- SOOP Corp. (×1): not an answer: A streaming platform company, not a developer or publisher.
+- SYBO (×1): **to the Inbox** as SYBO (race): Danish mobile developer and publisher of Subway Surfers.
+- Saber Porto (×1): not an answer: Looks like a misspelling of Saber Interactive, not a company in its own right.
+- Sackboy (×1): not an answer: A character from LittleBigPlanet, not a company.
+- Saffire (×1): **to the Inbox** (judge unsure) as Saffire (race): Possibly a game company, but not confidently recognised; needs review.
+- Saint October (×1): **to the Inbox** (judge unsure) as Saint October (race): I don't recognise this as a known video game developer or publisher, so it goes to a reviewer.
+- Sakevisual (×1): **to the Inbox** (judge unsure) as Sakevisual (race): I'm not certain whether this is a game company, so it goes to a reviewer.
+- Sakura Note: Ima ni Tsunagaru Mirai (×1): not an answer: This is a game title, not a company.
+- Sanritsu Denki (×1): **to the Inbox** (judge unsure) as Sanritsu Denki (race): I believe this is a Japanese game maker, but I can't confirm it, so it goes to a reviewer.
+- Santa Cruz Games (×1): **to the Inbox** (judge unsure) as Santa Cruz Games (race): I can't confirm whether this company made or published video games, so it goes to a reviewer.
+- Sarbakan (×1): **to the Inbox** (judge unsure) as Sarbakan (heisenbug): I don't recognise this name, so it goes to a reviewer.
+- Satoru Kōsaki (×1): not an answer: This is an individual person, not a company.
+- Savage Entertainment (×1): **to the Inbox** as Savage Entertainment (leak): A US game developer known for the Savage series of strategy games.
+- Saxxy Awards (×1): not an answer: This is an awards event, not a company.
+- Saya no Uta: The Song of Saya (×1): not an answer: This is a game title, not a company.
+- School Live! (×1): not an answer: This is a game title, not a company.
+- Science Saru (×1): not an answer: This is an animation studio, not a video game company.
+- Scott Cawthon (×1): not an answer: This is an individual person, not a company.
+- Scott Jennings (×1): not an answer: This is an individual person, not a company.
+- Screen Burn (×1): **to the Inbox** (judge unsure) as Screen Burn (race): I don't recognise this as a video game company, so it goes to a reviewer.
+- ScubaVenture: The Search for Pirate's Treasure (×1): not an answer: This is a game title, not a company.
+- Scum of the Brave (×1): not an answer: This is a game title, not a company.
+- Sea of Solitude (×1): not an answer: This is a game title, not a company.
+- Seattle Mariners (×1): not an answer: This is a baseball team, not a video game company.
+- Second Sight (×1): not an answer: This is a game title, not a company.
+- Secret Lab (×1): not an answer: This is a gaming chair maker, not a video game developer or publisher.
+- Secret × Heroine Phantomirage! (×1): not an answer: This is a game title, not a company.
+- Sega AM1 (×1): **to the Inbox** as Sega AM1 (race): An internal game development division of Sega.
+- Sega AM2 (×1): **to the Inbox** as Sega AM2 (race): An internal game development division of Sega.
+- Sega AM3 (×1): **to the Inbox** as Sega AM3 (race): An internal game development division of Sega.
+- Sega Heroes (×1): **to the Inbox** (judge unsure) as Sega Heroes (race): I can't confirm whether this is a Sega-named developer or a game title.
+- Sega Racing Studio (×1): **to the Inbox** as Sega Racing Studio (race): A Sega-owned internal racing game developer.
+- Sega Sports R&D (×1): **to the Inbox** as Sega Sports R&D (race): Sega's sports game development division, which made the NFL 2K series.
+- Sega Studios San Francisco (×1): **to the Inbox** as Sega Studios San Francisco (race): A Sega-owned game development studio in San Francisco.
+- Sega Technical Institute (×1): **to the Inbox** as Sega Technical Institute (leak): Sega's 1990s Redwood City developer, known for early Sonic the Hedgehog titles.
+- Sega v. Accolade (×1): not an answer: A court case, not a company.
+- SegaSoft (×1): **to the Inbox** as SegaSoft (leak): Sega's 1990s US online and publishing subsidiary.
+- SegaWorld London (×1): not an answer: An entertainment venue, not a developer or publisher.
+- Sensory Sweep Studios (×1): **to the Inbox** (judge unsure) as Sensory Sweep Studios (race): I can't confirm that this developer exists.
+- Serellan (×1): **to the Inbox** (judge unsure) as Serellan (heisenbug): I don't recognise this name as a game company.
+- Serious Games Interactive (×1): **to the Inbox** as Serious Games Interactive (race): A Copenhagen-based game developer.
+- Seven Lights (×1): **to the Inbox** (judge unsure) as Seven Lights (heisenbug): I don't recognise this name as a game company.
+- Sewer Shark (×1): not an answer: A game title, not a company.
+- Shadow Knights (×1): **to the Inbox** (judge unsure) as Shadow Knights (heisenbug): This looks like a game title, and I can't confirm a company by this name.
+- Shanghai Hippo Animation (×1): **to the Inbox** (judge unsure) as Shanghai Hippo Animation (heisenbug): I can't confirm whether this is a game developer or only an animation studio.
+- Shichisei Tōshin Guyferd (×1): not an answer: An anime title, not a company.
+- Shield of Straw (×1): not an answer: A manga title, not a company.
+- Shiki Jitsu (×1): **to the Inbox** (judge unsure) as Shiki Jitsu (heisenbug): I can't confirm whether this is a company or a title.
+- Shinji Hosoe (×1): not an answer: An individual person, not a company.
+- Shinkansen Henkei Robo Shinkalion (×1): not an answer: An anime and toy franchise, not a company.
+- Shiny Entertainment (×1): **to the Inbox** as Shiny Entertainment (npe): David Perry's studio, known for Earthworm Jim, later absorbed into Interplay and EA.
+- Showroom (×1): **to the Inbox** (judge unsure) as Showroom (heisenbug): This is too generic to identify, and I don't recognise it as a game company.
+- Siactro (×1): **to the Inbox** (judge unsure) as Siactro (heisenbug): I don't recognise this name.
+- Sickhead Games (×1): **to the Inbox** (judge unsure) as Sickhead Games (race): I believe this is an indie studio, but I can't confirm it.
+- Side Quest (×1): **to the Inbox** (judge unsure) as Side Quest (heisenbug): This could be a VR app or store rather than a developer, and I can't confirm.
+- Sigil Games Online (×1): **to the Inbox** as Sigil Games Online (heisenbug): Sony Online Entertainment's MMO studio behind Vanguard, now defunct.
+- Signal Studios (×1): **to the Inbox** (judge unsure) as Signal Studios (race): Possibly a real game studio, but I cannot confirm it.
+- Silicon Dreams Studio (×1): **to the Inbox** (judge unsure) as Silicon Dreams Studio (heisenbug): Possibly a real UK game developer, but I cannot confirm it.
+- Silicon Sisters (×1): **to the Inbox** (judge unsure) as Silicon Sisters (race): Possibly a real game developer, but I cannot confirm it.
+- Silver Style Entertainment (×1): **to the Inbox** (judge unsure) as Silver Style Entertainment (race): Possibly a real game company, but I cannot confirm it.
+- SilverBirch Studios (×1): **to the Inbox** (judge unsure) as SilverBirch Studios (heisenbug): Possibly a real game studio, but I cannot confirm it.
+- Silverback Productions (×1): not an answer: Known as a documentary and film production company, not a game company.
+- Silverball Studios (×1): **to the Inbox** (judge unsure) as Silverball Studios (heisenbug): Possibly a real game studio, but I cannot confirm it.
+- Simian Squared (×1): **to the Inbox** (judge unsure) as Simian Squared (race): Possibly a real UK indie developer, but I cannot confirm it.
+- Simogo (×1): **to the Inbox** as Simogo (race): Swedish indie developer of Year Walk and Device 6.
+- Simulmondo (×1): **to the Inbox** as Simulmondo (heisenbug): Italian developer and publisher of video games.
+- Siobhan Reddy (×1): not an answer: A person, not a company.
+- Six Invitational (×1): not an answer: A Rainbow Six esports tournament, not a company.
+- Sixteen Tons Entertainment (×1): **to the Inbox** (judge unsure) as Sixteen Tons Entertainment (race): Possibly a real game publisher, but I cannot confirm it.
+- Size Five Games (×1): **to the Inbox** (judge unsure) as Size Five Games (heisenbug): Possibly a real indie developer, but I cannot confirm it.
+- Sjoerd De Jong (×1): not an answer: A person, not a company.
+- Ska Studios (×1): **to the Inbox** (judge unsure) as Ska Studios (race): Possibly a real game studio, but I cannot confirm it.
+- Sketchfab (×1): not an answer: A 3D model hosting platform, not a game company.
+- Skygoblin (×1): **to the Inbox** (judge unsure) as Skygoblin (heisenbug): Possibly a real indie developer, but I cannot confirm it.
+- Slam City with Scottie Pippen (×1): not an answer: A game title, not a company.
+- Slingshot Cartel (×1): **to the Inbox** (judge unsure) as Slingshot Cartel (heisenbug): Possibly a real game studio, but I cannot confirm it.
+- Slordax: The Unknown Enemy (×1): not an answer: A game title, not a company.
+- Small Rockets (×1): **to the Inbox** (judge unsure) as Small Rockets (race): Possibly a real game studio, but I cannot confirm it.
+- Smash Box controller (×1): not an answer: A hardware controller, not a company.
+- Smile of the Arsnotoria (×1): not an answer: Nonsense or a joke, not a company.
+- Smule (×1): **to the Inbox** (judge unsure) as Smule (race): Smule is a social music app developer, and I can't confirm it counts as a video game company.
+- Snack World (×1): not an answer: Snack World is a game franchise, not a company.
+- SnapDragon Games (×1): **to the Inbox** (judge unsure) as SnapDragon Games (heisenbug): I don't recognise this studio well enough to confirm it.
+- Sniper Elite (×1): not an answer: Sniper Elite is a game franchise, not a company.
+- Snowdrop (×1): not an answer: Snowdrop is a game engine, not a company.
+- Snowman (×1): not an answer: Snowman is a generic word, not a named video game company.
+- SockMonkey Studios (×1): **to the Inbox** (judge unsure) as SockMonkey Studios (heisenbug): I don't recognise this studio well enough to confirm it.
+- Softalk (×1): not an answer: Softalk was a magazine, not a video game company.
+- Sokpop Collective (×1): **to the Inbox** (judge unsure) as Sokpop Collective (race): I believe this is an indie developer collective but can't confirm it.
+- Solaris Books (×1): not an answer: Solaris Books is a book publisher, not a video game company.
+- Solid Clouds (×1): **to the Inbox** (judge unsure) as Solid Clouds (heisenbug): I don't recognise this studio well enough to confirm it.
+- Soma Games (×1): **to the Inbox** (judge unsure) as Soma Games (race): I can't confirm this as a video game developer.
+- Songyee Yoon (×1): not an answer: This is a person's name, not a company.
+- Sonic Powered (×1): **to the Inbox** (judge unsure) as Sonic Powered (heisenbug): I can't confirm this as an established game company.
+- Sonic Team (×1): **to the Inbox** as Sonic Team (npe): Sonic Team is Sega's internal video game development studio.
+- Sony Depthsensing Solutions (×1): not an answer: This Sony subsidiary makes depth sensors, not video games.
+- Soup2Nuts (×1): not an answer: Soup2Nuts is a video production company, not a game company.
+- Source 2 (×1): not an answer: Source 2 is a game engine, not a company.
+- Southend Interactive (×1): **to the Inbox** (judge unsure) as Southend Interactive (race): I believe this is a small indie studio but can't confirm it.
+- Spark Unlimited (×1): **to the Inbox** as Spark Unlimited (race): Spark Unlimited was a video game developer known for Lost Planet 2 and Turning Point: Fall of Liberty.
+- Special FX Software (×1): **to the Inbox** (judge unsure) as Special FX Software (race): I believe this was a game developer, but I can't confirm it.
+- Spiderweb Software (×1): **to the Inbox** as Spiderweb Software (race): Spiderweb Software is an indie developer known for the Exile and Geneforge series.
+- Spiral Knights (×1): not an answer: Spiral Knights is a game, not a company.
+- Spry Fox (×1): **to the Inbox** as Spry Fox (race): Spry Fox is an indie developer known for Triple Town and Cubis.
+- Squanch Games (×1): **to the Inbox** as Squanch Games (race): Squanch Games is an indie developer known for Trover Saves the Universe and Rick and Morty: Virtual Rick-ality.
+- Square Enix Image Studio Division (×1): **to the Inbox** (judge unsure) as Square Enix Image Studio Division (heisenbug): I can't confirm this as a studio rather than an internal division of Square Enix.
+- Square Enix Montreal (×1): **to the Inbox** as Square Enix Montreal (race): A real Square Enix studio in Montreal that developed mobile and puzzle titles such as Hitman GO.
+- St (×1): not an answer: Fragment, not a company name.
+- Star Blazers: Space Battleship Yamato 2199 (×1): not an answer: Anime series title, not a company.
+- Star Ocean (×1): not an answer: Game franchise, not a company.
+- Star Ocean: Anamnesis (×1): not an answer: Game title, not a company.
+- Star Ocean: Blue Sphere (×1): not an answer: Game title, not a company.
+- Star Ocean: Integrity and Faithlessness (×1): not an answer: Game title, not a company.
+- Star Ocean: The Divine Force (×1): not an answer: Game title, not a company.
+- Star Ocean: The Last Hope (×1): not an answer: Game title, not a company.
+- Star Ocean: The Second Story (×1): not an answer: Game title, not a company.
+- Star Ocean: Till the End of Time (×1): not an answer: Game title, not a company.
+- Star Wars: Battlefront (×1): not an answer: Game franchise, not a company.
+- Starship Group (×1): **to the Inbox** (judge unsure) as Starship Group (heisenbug): I don't recognise this name as a developer or publisher.
+- Start the Party! (×1): not an answer: Game title, not a company.
+- State of Play (×1): not an answer: Sony showcase event, not a company.
+- Station (×1): not an answer: Generic word, not a named company.
+- Steam Frame (×1): not an answer: Valve hardware product, not a company.
+- Steel Angel Kurumi (×1): not an answer: Anime title, not a company.
+- Steel Wool Studios (×1): **to the Inbox** as Steel Wool Studios (race): A real indie game studio.
+- Steins;Gate Drama CD Alpha, Beta, and Gamma (×1): not an answer: Drama CD title, not a company.
+- Stellar Dawn (×1): **to the Inbox** (judge unsure) as Stellar Dawn (heisenbug): I don't recognise this as a game studio or a known company.
+- Stepico Games (×1): **to the Inbox** (judge unsure) as Stepico Games (heisenbug): I don't recognise this studio name.
+- Steve Jackson (×1): not an answer: Person's name, not a company.
+- Steve Polge (×1): not an answer: Person's name, not a company.
+- Sting (×1): **to the Inbox** (judge unsure) as Sting (race): Possibly a Swedish game developer (Sting Entertainment), but I can't confirm it.
+- Stormling Studios (×1): **to the Inbox** (judge unsure) as Stormling Studios (heisenbug): I don't recognise this studio, so I can't confirm it.
+- Story of Seasons (×1): not an answer: A game franchise, not a company.
+- Story of Seasons: Trio of Towns (×1): not an answer: A single game, not a company.
+- Storytaco (×1): **to the Inbox** (judge unsure) as Storytaco (heisenbug): I don't recognise this studio, so I can't confirm it.
+- Straandlooper (×1): **to the Inbox** (judge unsure) as Straandlooper (heisenbug): I don't recognise this studio, so I can't confirm it.
+- Strauss Zelnick (×1): not an answer: A person (Take-Two CEO), not a company.
+- Streum On Studio (×1): **to the Inbox** (judge unsure) as Streum On Studio (race): Possibly a Japanese indie developer, but I can't confirm it.
+- Studio 33 (×1): **to the Inbox** (judge unsure) as Studio 33 (heisenbug): I don't recognise this studio, so I can't confirm it.
+- Studio Alex (×1): **to the Inbox** (judge unsure) as Studio Alex (heisenbug): I don't recognise this studio, so I can't confirm it.
+- Studio FOW (×1): **to the Inbox** (judge unsure) as Studio FOW (heisenbug): I don't recognise this studio, so I can't confirm it.
+- Studio Ghibli (×1): not an answer: An animation studio that has not developed or published video games.
+- Studio Oleomingus (×1): **to the Inbox** (judge unsure) as Studio Oleomingus (heisenbug): I don't recognise this studio, so I can't confirm it.
+- Studio Roqovan (×1): **to the Inbox** (judge unsure) as Studio Roqovan (heisenbug): I don't recognise this studio, so I can't confirm it.
+- Studio Élan (×1): **to the Inbox** (judge unsure) as Studio Élan (heisenbug): I don't recognise this studio, so I can't confirm it.
+- Subatomic Studios (×1): **to the Inbox** (judge unsure) as Subatomic Studios (heisenbug): I don't recognise this studio, so I can't confirm it.
+- Sugoi Hebereke (×1): not an answer: A game title in the Hebereke series, not a company.
+- Sulake (×1): **to the Inbox** as Sulake (race): Finnish developer and operator of the Habbo social game.
+- Suleputer (×1): **to the Inbox** (judge unsure) as Suleputer (heisenbug): I don't recognise this name and it may not be real.
+- Summer Eternal (×1): **to the Inbox** (judge unsure) as Summer Eternal (heisenbug): I don't recognise this name, so I can't tell whether it is a company or a game.
+- Summer Time Rendering (×1): not an answer: A manga and anime title, not a company.
+- Super Game Boy (×1): not an answer: A hardware accessory, not a company.
+- Super Nintendo World (×1): not an answer: A theme park area, not a company.
+- Super Robot Wars Original Generation: Divine Wars (×1): not an answer: A single game, not a company.
+- Super Sonico (×1): not an answer: A fictional character, not a company.
+- Supermono Studios (×1): **to the Inbox** (judge unsure) as Supermono Studios (race): I don't recognise this studio, so I can't confirm it as a game company.
+- Superscape (×1): **to the Inbox** (judge unsure) as Superscape (race): Superscape was a UK 3D software firm, but I can't confirm it made or published games.
+- Supersonic Software (×1): **to the Inbox** (judge unsure) as Supersonic Software (race): I believe a UK game developer of this name existed, but I'm not certain of its details.
+- Supreme Warrior (×1): not an answer: This reads as a game title, not a company.
+- Suzak Inc. (×1): **to the Inbox** (judge unsure) as Suzak Inc. (race): I don't recognise this company, so I can't confirm it as a game developer or publisher.
+- Sweet Baby Inc. (×1): **to the Inbox** (judge unsure) as Sweet Baby Inc. (race): This is a real narrative consultancy tied to game development, but I'm unsure whether it counts as a developer or publisher.
+- Sweet Dreams! 2023 (×1): not an answer: This is an event or title with a year, not a company.
+- Sweet Dreams! 2024 (×1): not an answer: This is an event or title with a year, not a company.
+- Swift v. Zynga (×1): not an answer: This is a legal case name, not a company.
+- Symphonic Odysseys (×1): **to the Inbox** (judge unsure) as Symphonic Odysseys (heisenbug): I don't recognise this name and can't tell whether it is a company or a title.
+- Synergy Inc. (×1): **to the Inbox** (judge unsure) as Synergy Inc. (heisenbug): This generic name could match a game company, but I can't identify a specific one.
+- Synthetic Dimensions (×1): **to the Inbox** (judge unsure) as Synthetic Dimensions (heisenbug): I don't recognise this name, so I can't confirm it as a game company.
+- SystemSoft Alpha (×1): **to the Inbox** as System Soft Alpha (heisenbug): This is a Japanese game developer, active on PC-98 and other platforms.
+- THQ Nordic Mobile (×1): **to the Inbox** (judge unsure) as THQ Nordic Mobile (race): This may be a mobile division of THQ Nordic, but I can't confirm it as a distinct company.
+- TV Asahi (×1): not an answer: This is a television broadcaster, not a game company.
+- TX Digital Illusions (×1): not an answer: This appears to be a garbled form of Digital Illusions CE, not a real company.
+- Taito of Brazil (×1): **to the Inbox** (judge unsure) as Taito of Brazil (race): A regional Taito subsidiary may have existed, but I can't confirm it.
+- Taiyō ni Hoero! (×1): not an answer: This is a game title, not a company.
+- Takahashi Meijin (×1): not an answer: This is a person, not a company.
+- Takashi Nishiyama (×1): not an answer: This is a person, not a company.
+- Takashi Takeuchi (×1): not an answer: This is a person, not a company.
+- Takeru (×1): not an answer: This is a personal name, not a company.
+- Takumi Corporation (×1): **to the Inbox** (judge unsure) as Takumi Corporation (race): This may be a Japanese game developer, but I'm not certain of its work.
+- Tale of Tales (×1): **to the Inbox** as Tale of Tales (race): This is a Belgian indie developer known for The Path and Sunset.
+- Tamagotchi! (×1): not an answer: This is a toy franchise, not a company.
+- Tamatem Games (×1): **to the Inbox** (judge unsure) as Tamatem Games (heisenbug): I don't recognise this as a known developer or publisher.
+- Targem Games (×1): **to the Inbox** as Targem Games (race): Targem Games is a real Russian video game developer and publisher.
+- Tarn Adams (×1): not an answer: A person (co-creator of Dwarf Fortress), not a company.
+- Team Arcana (×1): **to the Inbox** (judge unsure) as Team Arcana (heisenbug): I don't recognise this as a known games company.
+- Team Hoi (×1): **to the Inbox** (judge unsure) as Team Hoi (heisenbug): I don't recognise this as a known games company.
+- Team Silent (×1): **to the Inbox** (judge unsure) as Team Silent (race): Team Silent was Konami's internal Silent Hill development team, so it may not count as a company.
+- Team6 Game Studios (×1): **to the Inbox** (judge unsure) as Team6 Game Studios (heisenbug): I don't recognise this as a known games company.
+- TeamTNT (×1): not an answer: A cybercrime group, not a video game company.
+- Tearaway (×1): not an answer: A video game title, not a company.
+- Tearaway Unfolded (×1): not an answer: A video game title, not a company.
+- Telecomsoft (×1): **to the Inbox** as Telecomsoft (leak): Telecomsoft was a British software company that published games in the 1980s, later known as Firebird.
+- Tell Me Why (×1): not an answer: A video game title, not a company.
+- Temmie Chang (×1): not an answer: A person (a game designer), not a company.
+- Terraglyph Interactive Studios (×1): **to the Inbox** (judge unsure) as Terraglyph Interactive Studios (heisenbug): I don't recognise this as a known games company.
+- Terry Cavanagh (×1): not an answer: A person (a game developer), not a company.
+- The Apothecary Diaries (×1): not an answer: An anime and manga series, not a company.
+- The Arcade (×1): **to the Inbox** (judge unsure) as The Arcade (heisenbug): I can't tell whether this is a games company or a generic term.
+- The Astronauts (×1): **to the Inbox** as The Astronauts (leak): The Astronauts is a real Polish video game developer, known for The Vanishing of Ethan Carter.
+- The Awesome Adventures of Captain Spirit (×1): not an answer: A video game title, not a company.
+- The Case Files of Lord El Melloi II (×1): not an answer: An anime and light novel series, not a company.
+- The Casting of Frank Stone (×1): not an answer: A video game title, not a company.
+- The Cat and the Dragon (×1): **to the Inbox** (judge unsure) as The Cat and the Dragon (heisenbug): I can't tell whether this is a games company, a game or something else.
+- The Collective (×1): **to the Inbox** (judge unsure) as The Collective (race): There may be a games studio by this name, but I can't confirm it.
+- The Dark Pictures (×1): not an answer: A game series from Supermassive Games, not a company.
+- The Dark Pictures Anthology: House of Ashes (×1): not an answer: A video game title, not a company.
+- The Dark Pictures Anthology: Little Hope (×1): not an answer: This is a game title, not a company.
+- The Dark Pictures Anthology: Man of Medan (×1): not an answer: This is a game title, not a company.
+- The Dark Pictures Anthology: The Devil in Me (×1): not an answer: This is a game title, not a company.
+- The Dark Pictures: Switchback VR (×1): not an answer: This is a game title, not a company.
+- The Familiar of Zero (×1): not an answer: This is an anime and light novel franchise, not a company.
+- The Faraway Paladin (×1): not an answer: This is an anime and light novel franchise, not a company.
+- The Game Bakers (×1): **to the Inbox** (judge unsure) as The Game Bakers (race): I believe this is a small game studio, but I cannot confirm it, so a reviewer should check.
+- The Garden of Sinners (×1): not an answer: This is an anime and visual novel franchise, not a company.
+- The Gender of Mona Lisa (×1): not an answer: This is not a real company name; it looks like a joke or page text.
+- The Great Muta Final "Bye Bye (×1): not an answer: This refers to a wrestler's farewell, not a video game company.
+- The Inpatient (×1): not an answer: This is a game title, not a company.
+- The King of Fighters (×1): not an answer: This is a game franchise, not a company.
+- The King of Fighters XI (×1): not an answer: This is a game title, not a company.
+- The Logic Factory (×1): **to the Inbox** (judge unsure) as The Logic Factory (heisenbug): I do not recognise this name, so I cannot tell whether it is a game developer.
+- The Lost Crown of Queen Anne (×1): not an answer: This is a game title, not a company.
+- The Most Heretical Last Boss Queen (×1): not an answer: This is an anime and light novel title, not a company.
+- The Nomad Soul (×1): not an answer: This is a game title, not a company.
+- The Odd Gentlemen (×1): **to the Inbox** as The Odd Gentlemen (race): The Odd Gentlemen is a real video game developer, known for Quadrilateral Cowboy.
+- The Omni Group (×1): not an answer: This is a Mac software company known for OmniFocus, not a video game company.
+- The Quarry (×1): not an answer: This is a game title, not a company.
+- The Quintessential Quintuplets (×1): not an answer: This is an anime and manga title, not a company.
+- The Sandbox (×1): not an answer: This is a generic term or game genre, not a company.
+- The Thousand Musketeers (×1): not an answer: This appears to be a game title, not a company.
+- Theatrix Interactive (×1): **to the Inbox** (judge unsure) as Theatrix Interactive (race): I believe this was a multimedia and educational game developer, but I am not certain, so a reviewer should check.
+- Thecatamites (×1): not an answer: This looks like a joke or page text, not a company.
+- Thing Trunk (×1): **to the Inbox** (judge unsure) as Thing Trunk (heisenbug): I don't recognise this as a game developer or publisher, so it needs review.
+- Think Garage (×1): **to the Inbox** (judge unsure) as Think Garage (race): I'm not certain whether this is a game studio, so it needs review.
+- Third Wire (×1): **to the Inbox** (judge unsure) as Third Wire (heisenbug): I don't recognise this name, so it needs review.
+- Thunder Lotus Games (×1): **to the Inbox** as Thunder Lotus Games (race): Real indie studio behind Jotun, Sunless Skies and Spiritfarer.
+- Thunderbolt Fantasy (×1): not an answer: This is a game title, not a company.
+- Tiger Style (×1): **to the Inbox** (judge unsure) as Tiger Style (leak): I think this may be a studio, but I'm not certain, so it needs review.
+- Tigon Studios (×1): **to the Inbox** (judge unsure) as Tigon Studios (race): I'm not sure whether this is a game developer, so it needs review.
+- Tiles of the Dragon (×1): not an answer: This is not a company name.
+- Tiltfactor Lab (×1): **to the Inbox** as Tiltfactor Laboratory (heisenbug): Dartmouth-based game design lab that has developed and published games.
+- Tim Rogers (×1): not an answer: This is a person, not a company.
+- Tim Schafer (×1): not an answer: This is a person, not a company.
+- Tim Sweeney (×1): not an answer: This is a person, not a company.
+- TimeSplitters (×1): not an answer: This is a game franchise, not a company.
+- TimeSplitters 2 (×1): not an answer: This is a game title, not a company.
+- TimeSplitters: Future Perfect (×1): not an answer: This is a game title, not a company.
+- Tinpo (×1): **to the Inbox** (judge unsure) as Tinpo (heisenbug): I don't recognise this name, so it needs review.
+- TinyCo (×1): **to the Inbox** as TinyCo (race): Mobile game developer known for Tiny Pets and Tiny Zoo.
+- Titan (×1): **to the Inbox** (judge unsure) as Titan (leak): Too generic to tell whether this is a specific game company, so it needs review.
+- To Heart (×1): not an answer: This is a visual novel franchise, not a company.
+- To Heart 2 (×1): not an answer: This is a game title, not a company.
+- Toby Fox (×1): not an answer: This is a person, not a company.
+- Today's Menu for the Emiya Family (×1): not an answer: This is a title from the Fate franchise, not a company.
+- Toei Animation (×1): **to the Inbox** (judge unsure) as Toei Animation (race): Mainly an anime studio, and I'm not sure whether it counts as a game developer or publisher, so it needs review.
+- Toei Company (×1): **to the Inbox** (judge unsure) as Toei Company (race): Mainly a film and TV company, and I'm not sure whether it has published games, so it needs review.
+- Toei Kyoto Studio Park (×1): not an answer: This is a theme park, not a game company.
+- Toho (×1): not an answer: Toho is a Japanese film and entertainment company, not primarily a video game developer or publisher.
+- Toho Animation Studio (×1): not an answer: This is Toho's animation arm, not a video game company.
+- Toho Cinemas (×1): not an answer: This is a movie theatre chain.
+- Toho International (×1): not an answer: This is Toho's film distribution arm, not a video game company.
+- Toho Studios (×1): not an answer: This is a film studio, not a video game company.
+- Toho strikes (×1): not an answer: This is not a company name; it reads as a phrase or joke.
+- TohoScope (×1): not an answer: This is a widescreen film process, not a company.
+- Toio (×1): not an answer: This is a Sony toy and robotics product line, not a video game company.
+- Toka (×1): **to the Inbox** (judge unsure) as Toka (race): I do not recognise this as a video game developer or publisher, so a reviewer should check it.
+- Tokimeki Memorial Only Love (×1): not an answer: This is a game title, not a company.
+- Tokyo Eiga (×1): not an answer: This is a film-related name (Japanese for Tokyo film), not a video game company.
+- Tokyo Joshi Pro Wrestling (×1): not an answer: This is a wrestling promotion, not a video game company.
+- Tokyo Laboratory (×1): **to the Inbox** (judge unsure) as Tokyo Laboratory (race): I cannot tell whether this is a video game studio, so a reviewer should check it.
+- Tokyo Takarazuka Theater (×1): not an answer: This is a theatre, not a video game company.
+- Tokyo Verdy (×1): not an answer: This is a football club, not a video game company.
+- Tom Clancy's Splinter Cell: Remake (×1): not an answer: This is a game title, which is excluded as a franchise or product.
+- Tomb Raider (×1): not an answer: This is a game franchise, which is excluded.
+- Tomica Bond Combination Earth Granner (×1): not an answer: This is a toy or game product name, not a company.
+- Tomoko Namba (×1): not an answer: This is a person, which is excluded.
+- Tomorrow Corporation (×1): **to the Inbox** as Tomorrow Corporation (race): This is an indie studio that made Little Inferno and Stephen's Sausage Roll.
+- Tomy (×1): **to the Inbox** as TOMY (race): This Japanese toy company made LCD and handheld electronic games, so it counts as a video game publisher.
+- Tonbo! (×1): **to the Inbox** (judge unsure) as Tonbo! (heisenbug): I do not recognise this name, so I cannot tell whether it is a game company or a title.
+- Tono to Inu (×1): **to the Inbox** (judge unsure) as Tono to Inu (heisenbug): I do not recognise this name, so I cannot tell whether it is a game company or a title.
+- Tooth and Tail (×1): not an answer: This is a game title, not a company.
+- Torn Banner Studios (×1): **to the Inbox** as Torn Banner Studios (race): This is the developer of the game Mordhau.
+- Totally Games (×1): **to the Inbox** as Totally Games (race): Real LucasArts-affiliated studio founded by Larry Holland, known for the X-Wing series.
+- Touch! Generations (×1): not an answer: A Nintendo DS game brand, not a company.
+- Touken Ranbu (×1): not an answer: A game franchise, not a company.
+- Trauma Studios (×1): **to the Inbox** (judge unsure) as Trauma Studios (race): I believe this is a game developer, but I cannot confirm it well enough to accept it.
+- Travian Games (×1): **to the Inbox** as Travian Games (race): Real German developer and publisher of the browser strategy game Travian.
+- Travis Strikes Again: No More Heroes (×1): not an answer: A game title, not a company.
+- Treasury of British Comics (×1): not an answer: A comics compilation product, not a company.
+- Trecision (×1): **to the Inbox** (judge unsure) as Trecision (race): I believe this may be a Japanese game developer, but I cannot confirm it.
+- Tree Men Games (×1): **to the Inbox** (judge unsure) as Tree Men Games (race): I believe this may be an indie game studio, but I cannot confirm it.
+- Triangle Studios (×1): **to the Inbox** (judge unsure) as Triangle Studios (race): I may recognise this as a game developer, but I cannot confirm it.
+- Tribute Games (×1): **to the Inbox** as Tribute Games (race): Real Canadian indie studio that developed Mighty Switch Force and TMNT: Shredder's Revenge.
+- Trickstar Games (×1): **to the Inbox** (judge unsure) as Trickstar Games (race): I do not recognise this name well enough to judge it.
+- Trickster Arts (×1): **to the Inbox** (judge unsure) as Trickster Arts (race): I do not recognise this name well enough to judge it.
+- Tsukihime (×1): not an answer: A visual novel title, not a company.
+- Turbo Tape Games (×1): **to the Inbox** (judge unsure) as Turbo Tape Games (race): I do not recognise this name well enough to judge it.
+- TurboGrafx 16 Mini (×1): not an answer: A hardware product, not a company.
+- Turbulenz (×1): **to the Inbox** as Turbulenz (race): Real game technology company behind the Turbulenz WebGL game engine.
+- Twilight (×1): not an answer: Ambiguous word, not a named game company.
+- Twin Mirror (×1): not an answer: A game title, not a company.
+- Twisted Pixel Games (×1): **to the Inbox** as Twisted Pixel Games (race): Real Texas developer known for The Maw, Wilson's Heart and Gunstar Heroes-era work.
+- Tyler Glaiel (×1): not an answer: A person, not a company.
+- Typhoon Studios (×1): **to the Inbox** (judge unsure) as Typhoon Studios (race): I may recognise this as a game studio, but I cannot confirm it.
+- Tōru Iwatani (×1): not an answer: A person (Pac-Man's creator), not a company.
+- UDraw GameTablet (×1): not an answer: A hardware accessory, not a company.
+- Uber Entertainment (×1): **to the Inbox** as Uber Entertainment (race): Real Vancouver developer of Super Monday Night Combat and Loadout.
+- UbiArt Framework (×1): not an answer: Ubisoft's internal game engine, not a company.
+- Ubisoft Anvil (×1): not an answer: Ubisoft's internal game engine, not a company.
+- Ubisoft Barcelona (×1): **to the Inbox** as Ubisoft Barcelona (race): A Ubisoft video game development studio in Barcelona.
+- Ubisoft Connect (×1): not an answer: Ubisoft's account and platform service, not a company.
+- Ubisoft Montpellier (×1): **to the Inbox** as Ubisoft Montpellier (race): A Ubisoft video game development studio in Montpellier, known for Rayman.
+- Ubisoft Quebec (×1): **to the Inbox** as Ubisoft Quebec (race): A Ubisoft video game development studio in Quebec.
+- Ubisoft Singapore (×1): **to the Inbox** as Ubisoft Singapore (race): A Ubisoft video game development studio in Singapore.
+- Ubisoft Toronto (×1): **to the Inbox** as Ubisoft Toronto (race): A Ubisoft video game development studio in Toronto, known for Watch Dogs.
+- Ubisoft+ (×1): not an answer: A subscription service, not a company.
+- Uken Games (×1): **to the Inbox** (judge unsure) as Uken Games (race): Possibly a mobile game developer, but I cannot confirm it.
+- Under the Waves (×1): not an answer: A game title, not a company.
+- Unity Technologies (×1): **to the Inbox** (judge unsure) as Unity Technologies (npe): A real company, but it makes game engine software rather than developing or publishing games.
+- Universe (×1): not an answer: Not a company name.
+- Unreal Engine (×1): not an answer: A game engine made by Epic Games, not a company.
+- Until Dawn (×1): not an answer: A game title, not a company.
+- Until Dawn: Rush of Blood (×1): not an answer: A game title, not a company.
+- Ustwo (×1): **to the Inbox** as ustwo games (race): A real game developer, known for Monument Valley.
+- Utawarerumono (×1): not an answer: A game franchise, not a company.
+- V.R.T.O. (×1): **to the Inbox** (judge unsure) as V.R.T.O. (heisenbug): I do not recognise this as a company.
+- VD dev (×1): **to the Inbox** (judge unsure) as VD dev (heisenbug): Possibly a small indie studio, but I cannot confirm it.
+- VIS Entertainment (×1): **to the Inbox** (judge unsure) as VIS Entertainment (race): Possibly a real game developer, but I cannot confirm it.
+- VOGL (×1): not an answer: An OpenGL debugging tool, not a company.
+- Valhalla Knights (×1): not an answer: A game franchise, not a company.
+- Valhalla Knights 2 (×1): not an answer: A game title, not a company.
+- Valhalla Knights 3 (×1): not an answer: A game title, not a company.
+- Valhalla Knights: Eldar Saga (×1): not an answer: This is a game title, not a company.
+- Valkyrie Drive (×1): not an answer: This is a game title, not a company.
+- Valkyrie Profile (×1): not an answer: This is a game franchise, not a company.
+- Valkyrie Profile 2: Silmeria (×1): not an answer: This is a game title, not a company.
+- Valkyrie Profile: Covenant of the Plume (×1): not an answer: This is a game title, not a company.
+- Valve Anti Cheat (×1): not an answer: This is a software product from Valve, not a company.
+- Valve Index (×1): not an answer: This is a hardware product, not a company.
+- Vampyr (×1): not an answer: This is a game title, not a company.
+- Vavel Games (×1): **to the Inbox** (judge unsure) as Vavel Games (race): I do not recognise this name, so a reviewer should check whether it is a real game company.
+- VectorCell (×1): **to the Inbox** (judge unsure) as VectorCell (race): I do not recognise this name with confidence, so a reviewer should check whether it is a real game company.
+- Vektor Grafix (×1): **to the Inbox** (judge unsure) as Vektor Grafix (race): I do not recognise this name with confidence, so a reviewer should check whether it is a real game company.
+- Venture Arctic (×1): **to the Inbox** (judge unsure) as Venture Arctic (race): I do not recognise this name, so a reviewer should check whether it is a real game company.
+- Viacom NEXT (×1): **to the Inbox** (judge unsure) as Viacom NEXT (race): This may be a division of Viacom that published games, but I cannot confirm it, so a reviewer should check.
+- Vicious Cycle Software (×1): **to the Inbox** as Vicious Cycle Software (race): This is a real American video game developer.
+- Victor Entertainment (×1): **to the Inbox** as Victor Entertainment (leak): This is a real Japanese entertainment company that published video games.
+- Victor Interactive Software (×1): **to the Inbox** as Victor Interactive Software (leak): This is a real Japanese video game developer and publisher.
+- Vid Kidz (×1): **to the Inbox** (judge unsure) as Vid Kidz (race): I may have seen this as a game developer, but I cannot confirm it, so a reviewer should check.
+- Vince Zampella (×1): not an answer: This is an individual person, not a company.
+- Virtual Playground (×1): **to the Inbox** (judge unsure) as Virtual Playground (race): I do not recognise this name with confidence, so a reviewer should check whether it is a real game company.
+- Viva Piñata (×1): not an answer: This is a game title, not a company.
+- Vlambeer (×1): **to the Inbox** as Vlambeer (race): This is a real independent game developer, known for Nuclear Throne and Ridiculous Fishing.
+- WB Games Montréal (×1): **to the Inbox** as WB Games Montréal (npe): This is a real Warner Bros. video game studio.
+- WB Games New York (×1): **to the Inbox** as WB Games New York (leak): This was a real Warner Bros. video game studio.
+- WMS Industries (×1): **to the Inbox** as WMS Industries (leak): This is the real arcade game company behind Williams and Midway titles.
+- Walking with Dinosaurs (×1): not an answer: This is a TV series and game title, not a company.
+- War of Legends (×1): **to the Inbox** (judge unsure) as War of Legends (race): Appears to be a game title, and I can't confirm a developer or publisher by this name.
+- Wars (×1): not an answer: A generic word, not a named video game company.
+- Wave!! (×1): **to the Inbox** as Wave!! (race): Wave!! (Wave Inc.) is a Japanese visual novel and adult game developer.
+- Waver Velvet (×1): **to the Inbox** (judge unsure) as Waver Velvet (heisenbug): I don't recognise this as a developer or publisher.
+- Wedding Peach (×1): not an answer: A game title, not a company.
+- Welcome to the Outcast's Restaurant! (×1): not an answer: Game or page text, not a company.
+- Whirled (×1): **to the Inbox** (judge unsure) as Whirled (heisenbug): Possibly a platform or product name, and I can't confirm it as a developer or publisher.
+- Whore of the Orient (×1): not an answer: A game title, not a company.
+- WildWorks (×1): **to the Inbox** as WildWorks (leak): WildWorks is the developer of Animal Jam and other online games.
+- Wildfire Games (×1): **to the Inbox** as Wildfire Games (race): Wildfire Games is the volunteer group that develops the open-source strategy game 0 A.D.
+- Wildlife Tycoon: Venture Africa (×1): not an answer: A game title, not a company.
+- William Pellen (×1): not an answer: A person, not a company.
+- William Pugh (×1): not an answer: A person, not a company.
+- WisdomTools Enterprises (×1): **to the Inbox** (judge unsure) as WisdomTools Enterprises (heisenbug): I don't recognise this as a game developer or publisher.
+- Witch on the Holy Night (×1): not an answer: A game title, not a company.
+- Wizarbox (×1): **to the Inbox** (judge unsure) as Wizarbox (heisenbug): I'm not certain whether this is a game studio, so I can't confirm it.
+- Wizard Video (×1): **to the Inbox** (judge unsure) as Wizard Video (race): Possibly an early video game publisher, but I can't confirm it.
+- Wonder Eggs (×1): not an answer: A title (anime or game), not a company.
+- Wooga (×1): **to the Inbox** as Wooga (race): Wooga is a German mobile game developer known for Diamond Dash.
+- WorkJam (×1): not an answer: A workforce software company, not a game company.
+- World Championship Rugby (×1): not an answer: A game title, not a company.
+- World Conquest Zvezda Plot (×1): not an answer: A game title, not a company.
+- Wrestle Odyssey (×1): not an answer: A game title, not a company.
+- Wrestle Odyssey 2 (×1): not an answer: A game title, not a company.
+- Wrestle Peter Pan 2021 (×1): not an answer: A game title, not a company.
+- Wrestle Peter Pan 2022 (×1): not an answer: This is a game title with a year, not a company.
+- Wrestle Peter Pan 2023 (×1): not an answer: This is a game title with a year, not a company.
+- Wrestle Peter Pan 2024 (×1): not an answer: This is a game title with a year, not a company.
+- Wrestle Peter Pan 2025 (×1): not an answer: This is a game title with a year, not a company.
+- Wrestle Peter Pan 2026 (×1): not an answer: This is a game title with a year, not a company.
+- Wrestle Princess I (×1): not an answer: This is a game title in a series, not a company.
+- Wrestle Princess II (×1): not an answer: This is a game title in a series, not a company.
+- Wrestle Princess III (×1): not an answer: This is a game title in a series, not a company.
+- Wrestle Princess IV (×1): not an answer: This is a game title in a series, not a company.
+- Wrestle Princess V (×1): not an answer: This is a game title in a series, not a company.
+- Wrestle Princess VI (×1): not an answer: This is a game title in a series, not a company.
+- Wrestle Princess VII (×1): not an answer: This is a game title in a series, not a company.
+- Wrestle Sekigahara (×1): not an answer: This is a game title, not a company.
+- Wrestle Universe (×1): not an answer: This is a wrestling streaming service, not a video game company.
+- XGen Studios (×1): **to the Inbox** (judge unsure) as XGen Studios (race): I cannot confirm whether this studio develops or publishes video games.
+- XLink Kai (×1): not an answer: This is a multiplayer emulation service and software, not a game company.
+- XMG Studio (×1): **to the Inbox** (judge unsure) as XMG Studio (race): I do not recognise this studio and cannot confirm it is a game company.
+- XOR Corporation (×1): **to the Inbox** (judge unsure) as XOR Corporation (race): I do not recognise this company and cannot confirm it is a game company.
+- XS Software (×1): **to the Inbox** (judge unsure) as XS Software (race): I do not recognise this company and cannot confirm it is a game company.
+- Xam'd: Lost Memories (×1): not an answer: This is a game title, not a company.
+- Xbox Entertainment Studios (×1): not an answer: This is Microsoft's TV and film division, not a video game company.
+- Xona Games (×1): **to the Inbox** (judge unsure) as Xona Games (race): I do not recognise this company and cannot confirm it is a game company.
+- Yo kai Watch (×1): not an answer: This is a game franchise, not a company.
+- Yo kai Watch Shadowside (×1): not an answer: This is a game title, not a company.
+- Yo kai Watch! (×1): not an answer: This is a game franchise, not a company.
+- YoYo Games (×1): **to the Inbox** as YoYo Games (npe): Developer of the GameMaker engine and games, a real video game company.
+- Yoko Taro (×1): not an answer: A person (game director), not a company.
+- Yokohama DeNA BayStars (×1): not an answer: A baseball team, not a video game company.
+- Yoo Jung hyun (×1): not an answer: Appears to be a person's name, not a company.
+- You Can't Be in a Rom Com with Your Childhood Friends! (×1): not an answer: A title, not a company.
+- You and Me and Her: A Love Story (×1): not an answer: A game title, not a company.
+- Young Horses (×1): **to the Inbox** as Young Horses (race): Independent US developer of Bugsnax.
+- Yu Gi Oh! 5D's (×1): not an answer: A series entry, not a company.
+- Yu Gi Oh! Trading Card Game (×1): not an answer: A game, not a company.
+- Yullaby (×1): **to the Inbox** (judge unsure) as Yullaby (heisenbug): I do not recognise this as a video game company.
+- Yuu Miyake (×1): not an answer: Appears to be a person's name, not a company.
+- Z2 (×1): **to the Inbox** (judge unsure) as Z2 (race): I cannot confirm whether this is a video game developer.
+- ZUN (×1): not an answer: A person (creator of Touhou), not a company.
+- Zach Gage (×1): not an answer: A person (game designer), not a company.
+- Zeebo Inc. (×1): **to the Inbox** as Zeebo Inc. (race): Company behind the Zeebo games console.
+- ZeniMax v. Oculus (×1): not an answer: A legal case, not a company.
+- ZeptoLab (×1): **to the Inbox** as ZeptoLab (race): Developer of Cut the Rope.
+- Zimag (×1): **to the Inbox** (judge unsure) as Zimag (heisenbug): I do not recognise this as a video game company.
+- Zinkia Entertainment (×1): **to the Inbox** (judge unsure) as Zinkia Entertainment (leak): Known mainly for animation (Pocoyo), and I am unsure of its video game work.
+- Zoids Wild (×1): not an answer: A franchise entry, not a company.
+- Zoink (×1): **to the Inbox** as Zoink (race): Swedish developer of Stick It to the Man.
+- Zono (×1): **to the Inbox** (judge unsure) as Zono (heisenbug): I do not recognise this as a video game company.
+- Zoobles! (×1): not an answer: A franchise/toy line, not a company.
+- Zoom (×1): not an answer: A video conferencing company, not a video game company.
+- Zoonami (×1): **to the Inbox** (judge unsure) as Zoonami (leak): I cannot confirm whether this is a video game company.
+- Zoë Quinn (×1): not an answer: Zoë Quinn is a person (a game developer), not a company.
+- Zynga Eugene (×1): not an answer: Zynga is a real company, but 'Zynga Eugene' is not a company name; it appears to be a joke or a person's name attached to one.
+- Zynga with Friends (×1): not an answer: This is a phrase or product title, not the name of a developer or publisher.
+
+## gui-widget · Name a GUI widget
+
+- Header Control (×1): **in the Inbox only: still rejected in play until promoted**
+- IP Address Control (×1): **in the Inbox only: still rejected in play until promoted**
+- Month Calendar (×1): **in the Inbox only: still rejected in play until promoted**
+- Property Sheet (×1): **in the Inbox only: still rejected in play until promoted**
+- Rebar (×1): **in the Inbox only: still rejected in play until promoted**
+- Skip link (×1): **in the Inbox only: still rejected in play until promoted**
+- Task Dialog (×1): **in the Inbox only: still rejected in play until promoted**
+- meter (×1): **in the Inbox only: still rejected in play until promoted**
+- treegrid (×1): **in the Inbox only: still rejected in play until promoted**
+- windowsplitter (×1): **in the Inbox only: still rejected in play until promoted**
+- AI Disclaimer (×1): not an answer: A page or legal notice, not a GUI control.
+- About (×1): not an answer: A generic word for an info dialog, not a named widget.
+- Airtable (×1): not an answer: A commercial product, not a GUI widget.
+- Animation (×1): not an answer: A visual effect, not a widget.
+- Astro (×1): not an answer: A web framework, which the prompt excludes.
+- Blog (×1): not an answer: A website section, not a widget.
+- Button group (×1): **to the Inbox** as Button group (npe): A named control that groups buttons, as in Bootstrap and Material UI.
+- Changelog (×1): not an answer: A document, not a widget.
+- Cloudflare Pages (×1): not an answer: A hosting product, not a widget.
+- ComboBoxEx (×1): **to the Inbox** as ComboBoxEx (race): The extended combo box common control in the Windows Common Controls library.
+- Components (×1): not an answer: A generic term, not a named widget.
+- Consumer Health Privacy (×1): not an answer: A privacy law or policy, not a widget.
+- Contribute (×1): not an answer: A verb or page link, not a widget.
+- Dark (×1): not an answer: A theme or colour mode, not a widget.
+- Date and Time Picker (×1): **to the Inbox** as Date and time picker (npe): A named input control, as in the Windows DateTimePicker and Material UI.
+- Date input (×1): **to the Inbox** as Date input (npe): The HTML input type=date form control.
+- Design systems (×1): not an answer: A design concept, not a widget.
+- Empty state (×1): not an answer: A UI pattern, not a widget.
+- File (×1): not an answer: Too generic to be a named widget, and file dialogs or menus are not named this.
+- File upload (×1): **to the Inbox** as File upload (npe): The HTML input type=file control.
+- Flat Scroll Bar (×1): **to the Inbox** as Flat scroll bar (race): The flat scroll bar control in the Win32 API (FlatSB).
+- Footer (×1): not an answer: A page region, not a widget.
+- Form (×1): not an answer: A container of controls rather than a single named widget.
+- Header (×1): not an answer: A page region, not a widget.
+- Heading (×1): not an answer: A text element, not a widget.
+- Hero (×1): not an answer: A web layout pattern (hero banner), not a named GUI widget.
+- High contrast (×1): not an answer: An accessibility display mode or theme, not a widget.
+- Hot Key (×1): **to the Inbox** as Hot Key (race): The Win32 HotKey common control (msctls_hotkey32) for entering keyboard shortcuts.
+- Iain Bean (×1): not an answer: A person's name, not a GUI element.
+- Image (×1): **to the Inbox** as Image (npe): Image display widgets such as Flutter's Image or Windows Forms' PictureBox-style image controls.
+- Image List (×1): **to the Inbox** (judge unsure) as Image List (race): A Win32 ImageList is a real common-control object, but it is non-visual, so it may not count as a widget.
+- Instrument Sans (×1): not an answer: A typeface, not a GUI widget.
+- Instrument Serif (×1): not an answer: A typeface, not a GUI widget.
+- JetBrains Mono (×1): not an answer: A monospaced font, not a GUI widget.
+- Light (×1): not an answer: A generic word with no named widget meaning.
+- Microsoft 2026 (×1): not an answer: Not a GUI widget.
+- Navigation (×1): not an answer: A generic term; the named control is NavigationView or navigation bar, not 'Navigation'.
+- Pagefind (×1): not an answer: A static-site search library, not a GUI widget.
+- Previous Versions (×1): **to the Inbox** as Previous Versions (race): The Previous Versions tab in the Windows file properties dialog.
+- Privacy (×1): not an answer: A generic word or page text, not a widget.
+- Quote (×1): not an answer: Not a named GUI widget.
+- Rich Edit (×1): **to the Inbox** as Rich Edit (race): The Win32 Rich Edit control (RICHEDIT class) for formatted text editing.
+- Stack (×1): **to the Inbox** as Stack (leak): Flutter's Stack is a named layout widget that overlays children.
+- Static Control (×1): **to the Inbox** as Static Control (race): The Win32 STATIC control class used for labels, icons and bitmaps.
+- SysLink (×1): **to the Inbox** as SysLink (race): The Windows SysLink common control, a hyperlink-capable label.
+- Tailwind (×1): not an answer: A CSS framework, not a GUI widget.
+- Terms of Use (×1): not an answer: Page text, not a widget.
+- The Component Gallery (×1): not an answer: A documentation page title, not a widget.
+- Topic (×1): not an answer: A generic word, not a named GUI widget.
+- Trademarks (×1): not an answer: Page text, not a widget.
+- Video (×1): not an answer: A generic media term or HTML media element, not a named GUI widget.
+- Visually hidden (×1): not an answer: A CSS technique for hiding content visually while keeping it accessible, not a widget.
+- changing directories (×1): not an answer: A shell or filesystem action, not a GUI element.
+- description list (×1): not an answer: An HTML document-structure element (dl), not an interactive GUI control.
+- dialog-modal (×1): the model's name 'Modal dialog' is already in the bank: A modal dialog box is a standard named GUI window element.
+- feed (×1): **to the Inbox** (judge unsure) as Feed (race): An ARIA feed role for scrolling article lists, which is borderline as a GUI widget.
+- grid (×1): **to the Inbox** as Grid (npe): A grid or data grid is a standard named GUI table-style control.
+- landmarks (×1): not an answer: ARIA landmarks are page regions for assistive technology, not widgets.
+- menu-button (×1): **to the Inbox** as Menu button (leak): A button that opens a dropdown menu is a named GUI control, as in the ARIA menu button pattern.
+- ordered list (×1): not an answer: An HTML document-structure element (ol), not a GUI control.
+- signing in (×1): not an answer: A user action or page text, not a GUI widget.
+- slider-multithumb (×1): **to the Inbox** as Multi-thumb slider (race): A slider with multiple thumbs, as in range sliders, is a named variant of the slider control.
+- this puppeteer script (×1): not an answer: A piece of code or page text, not a GUI element.
+
+## isp · Name an internet service provider
+
+- Afrihost (×1): **in the Inbox only: still rejected in play until promoted**
+- BIGLOBE (×1): **in the Inbox only: still rejected in play until promoted**
+- Bahnhof (×1): **in the Inbox only: still rejected in play until promoted**
+- CityFibre (×1): **in the Inbox only: still rejected in play until promoted**
+- Cogeco (×1): **in the Inbox only: still rejected in play until promoted**
+- Converge ICT (×1): **in the Inbox only: still rejected in play until promoted**
+- Distributel (×1): **in the Inbox only: still rejected in play until promoted**
+- Fibertel (×1): **in the Inbox only: still rejected in play until promoted**
+- IAsiaWorks (×1): **in the Inbox only: still rejected in play until promoted**
+- MWEB (×1): **in the Inbox only: still rejected in play until promoted**
+- Merit Network (×1): **in the Inbox only: still rejected in play until promoted**
+- Nayatel (×1): **in the Inbox only: still rejected in play until promoted**
+- NetCologne (×1): **in the Inbox only: still rejected in play until promoted**
+- So net (×1): **in the Inbox only: still rejected in play until promoted**
+- TekSavvy (×1): **in the Inbox only: still rejected in play until promoted**
+- Travel Wifi (×1): **in the Inbox only: still rejected in play until promoted**
+- Universo Online (×1): **in the Inbox only: still rejected in play until promoted**
+- WiscNet (×1): **in the Inbox only: still rejected in play until promoted**
+- XS4ALL (×1): **in the Inbox only: still rejected in play until promoted**
+- 263 (×1): **to the Inbox** (judge unsure) as 263 (heisenbug): I can't identify a provider by this name.
+- 2degrees (×1): **to the Inbox** as 2degrees (leak): New Zealand telco that sells broadband internet access.
+- AARNet (×1): **to the Inbox** as AARNet (race): Australian Academic and Research Network, which provides internet access to research and education institutions.
+- ARNES (×1): **to the Inbox** as ARNES (heisenbug): Slovenian academic network that provides internet access to schools and research bodies.
+- ASAHI Net (×1): **to the Inbox** as Asahi Net (leak): Japanese internet service provider.
+- AT&T Communications (×1): the model's name 'AT&T' is already in the bank: AT&T has sold consumer and business internet access.
+- ATM Mobilis (×1): **to the Inbox** as ATM Mobilis (race): Algerian mobile operator (Algérie Télécom Mobilis) that sells internet access.
+- ATOM Myanmar (×1): **to the Inbox** (judge unsure) as ATOM Myanmar (heisenbug): I can't confirm this as a known internet provider.
+- Access Communications (×1): **to the Inbox** (judge unsure) as Access Communications (heisenbug): The name is generic and I can't pin down a specific internet provider.
+- Actcom (×1): **to the Inbox** as Actcom (heisenbug): Israeli internet service provider.
+- Active 24 (×1): **to the Inbox** (judge unsure) as Active 24 (heisenbug): I can't confirm this as an internet access provider rather than a hosting company.
+- Advanced Network and Services (×1): **to the Inbox** as Advanced Network and Services (race): US ANS, which ran the NSFNET backbone and sold internet access.
+- Algar Telecom (×1): **to the Inbox** as Algar Telecom (race): Brazilian telecom company that sells internet access.
+- All inkl (×1): not an answer: A web hosting company, which is excluded.
+- Allente (×1): not an answer: A satellite TV provider, not an internet service provider.
+- Amis (×1): **to the Inbox** (judge unsure) as Amis (heisenbug): I can't identify an internet provider by this name.
+- Arminco (×1): **to the Inbox** (judge unsure) as Arminco (heisenbug): I don't recognise this as an internet provider.
+- Asian Vision (×1): **to the Inbox** (judge unsure) as Asian Vision (heisenbug): The name is generic and I can't identify a specific internet provider.
+- Asiatech Data Transmission (×1): **to the Inbox** as Asiatech Data Transmission (heisenbug): Iranian internet service provider.
+- Atlantic (×1): **to the Inbox** (judge unsure) as Atlantic (heisenbug): Too generic to identify a single internet provider.
+- Atruvia (×1): not an answer: A German cooperative bank IT services firm, not an internet provider.
+- Avantel (×1): **to the Inbox** as Avantel (race): Mexican telecom company that provides internet access.
+- Axtel (×1): **to the Inbox** as Axtel (race): Mexican telecom company that provides internet access.
+- AzQTel (×1): **to the Inbox** as AzQTel (race): Azerbaijani internet service provider.
+- BELNET (×1): **to the Inbox** as BELNET (heisenbug): Belgian national research and education network that provides internet access.
+- BH Telecom (×1): **to the Inbox** as BH Telecom (race): Bosnian telecom operator that sells internet access in Bosnia and Herzegovina.
+- BT Business and Public Sector (×1): **to the Inbox** (judge unsure) as BT Business and Public Sector (race): A division of BT Group, not a standalone provider, and its ISP role is unclear.
+- BT Enterprise (×1): **to the Inbox** (judge unsure) as BT Enterprise (race): Likely a BT business-customer brand, not a separate ISP, and I cannot confirm it.
+- BT Ireland (×1): **to the Inbox** as BT Ireland (race): Irish arm of BT that sold internet access to consumers and businesses.
+- BT Italia (×1): **to the Inbox** (judge unsure) as BT Italia (race): Italian subsidiary of BT; I cannot confirm it sold internet access.
+- Banglalion (×1): **to the Inbox** as Banglalion (race): Bangladeshi ISP and wireless broadband provider.
+- Bayan Telecommunications (×1): **to the Inbox** as Bayan Telecommunications (race): Philippine telecom and internet service provider, known as Bayantel.
+- Beeline (×1): **to the Inbox** as Beeline (leak): Russian mobile and internet provider, part of VEON, with a Beeline brand in several countries.
+- Bell Aliant (×1): **to the Inbox** as Bell Aliant (race): Canadian telecom company that provided internet service in Atlantic Canada and rural areas.
+- Bezeq (×1): **to the Inbox** as Bezeq (leak): Israeli telecom incumbent that sold internet access, including through its ISP businesses.
+- Bouygues Telecom (×1): **to the Inbox** as Bouygues Telecom (leak): French operator that sells home and mobile internet access, including its Bbox service.
+- Bragatel (×1): **to the Inbox** (judge unsure) as Bragatel (race): I do not recognise this name as an internet provider and cannot confirm it.
+- Brasil Online (×1): **to the Inbox** (judge unsure) as Brasil Online (race): I think this was an early Brazilian ISP, but I am not certain enough to confirm it.
+- Bredbandsbolaget (×1): **to the Inbox** as Bredbandsbolaget (race): Swedish broadband internet provider, also known as Bredband2 and Bolaget.
+- Broadband for the Rural North (×1): **to the Inbox** as Broadband for the Rural North (race): Community-owned UK ISP (B4RN) providing fibre internet to rural areas.
+- Burgeo Broadcasting System (×1): **to the Inbox** (judge unsure) as Burgeo Broadcasting System (race): I do not recognise this as a named internet provider and cannot confirm it.
+- CIK Telecom (×1): **to the Inbox** (judge unsure) as CIK Telecom (race): I cannot confirm whether this is an internet provider.
+- Cable Axion (×1): **to the Inbox** (judge unsure) as Cable Axion (race): I do not recognise this name and cannot confirm it as an internet provider.
+- Cablelink (×1): **to the Inbox** (judge unsure) as Cablelink (race): Several cable companies use this name, and I cannot confirm which, if any, was an ISP.
+- Caiway (×1): **to the Inbox** as Caiway (race): Dutch internet and cable provider.
+- CallPlus (×1): **to the Inbox** as CallPlus (race): New Zealand telecom company that sold internet access, including DSL broadband.
+- Camtel (×1): **to the Inbox** as Camtel (race): Cameroon's state-owned telecom operator that provides internet access.
+- Canal Digital (×1): **to the Inbox** (judge unsure) as Canal Digital (race): Nordic pay-TV brand that may have offered internet, but I cannot confirm that it was an ISP.
+- Captive Audience (×1): **to the Inbox** (judge unsure) as Captive Audience (race): I cannot tell whether this is a hospitality or venue internet provider or something else.
+- Cariaccess Communications (×1): **to the Inbox** (judge unsure) as Cariaccess Communications (race): I do not recognise this name and cannot confirm it as an internet provider.
+- Casema (×1): **to the Inbox** as Casema (leak): Dutch cable operator that sold internet access to consumers, later absorbed into Ziggo.
+- Caspian Telecom (×1): **to the Inbox** (judge unsure) as Caspian Telecom (race): I cannot confirm a telecom of this name as an internet provider.
+- Celcom (×1): **to the Inbox** as Celcom (leak): Malaysian mobile operator that sold internet access to consumers and businesses.
+- CelcomDigi (×1): **to the Inbox** as CelcomDigi (race): Malaysian telco formed by merging Celcom and Digi, selling internet access.
+- Cell C (×1): **to the Inbox** as Cell C (leak): South African mobile operator that sells mobile internet access.
+- Centracom (×1): **to the Inbox** (judge unsure) as Centracom (race): I do not recognise this as an internet provider.
+- Chebucto Community Net (×1): **to the Inbox** as Chebucto Community Net (race): Halifax, Nova Scotia community ISP that sold dial-up and internet access.
+- China Mobile (×1): **to the Inbox** as China Mobile (npe): Major Chinese mobile operator that sells internet access to consumers.
+- China Mobile Tietong (×1): **to the Inbox** as China Mobile Tietong (race): China Mobile's fixed-line broadband subsidiary that sold internet access.
+- China Netcom (×1): **to the Inbox** as China Netcom (leak): Defunct Chinese telecom that sold internet access before merging into China Unicom in 2008.
+- China Telecommunications Corporation (×1): **to the Inbox** as China Telecommunications Corporation (leak): Formal corporate name of China Telecom, a major internet access provider.
+- China Unicom (×1): **to the Inbox** as China Unicom (npe): Major Chinese telecom operator that sells internet access.
+- Chorus Limited (×1): **to the Inbox** as Chorus (race): New Zealand network operator that sells wholesale internet access to ISPs and businesses.
+- Cityline (×1): **to the Inbox** (judge unsure) as Cityline (race): I cannot confirm a Cityline that sold internet access.
+- Claro Brasil (×1): **to the Inbox** as Claro Brasil (leak): Brazilian arm of América Movil's Claro, selling mobile and fixed internet access.
+- Cogent Communications (×1): **to the Inbox** as Cogent Communications (leak): US provider that sells internet access to businesses and consumers.
+- Com Hem (×1): **to the Inbox** as Com Hem (race): Swedish cable operator that sells internet access to households.
+- Cool Ideas (×1): **to the Inbox** (judge unsure) as Cool Ideas (race): I do not recognise this as an internet provider.
+- Craig Wireless (×1): **to the Inbox** (judge unsure) as Craig Wireless (race): I cannot confirm a Craig Wireless that sold internet access.
+- Crnogorski Telekom (×1): **to the Inbox** as Crnogorski Telekom (race): Montenegrin telecom that sells internet access, also known as Crnogorski Telekom (Montenegro Telecom).
+- Cyber Internet Services (×1): **to the Inbox** (judge unsure) as Cyber Internet Services (race): I cannot confirm a provider of this name.
+- CyberBunker (×1): not an answer: Bulletproof web hosting provider, which is excluded as a web host.
+- Cyberia (×1): **to the Inbox** as Cyberia (race): Early UK dial-up ISP of the 1990s, now defunct.
+- DEMOS (×1): **to the Inbox** (judge unsure) as DEMOS (race): I cannot confirm a DEMOS that sold internet access.
+- DNA Oyj (×1): **to the Inbox** as DNA (race): Finnish telecom operator that sells internet access to consumers and businesses.
+- Daisy Group (×1): **to the Inbox** as Daisy Group (race): UK telecom group that sells internet access to businesses, formerly including the ISP Thus.
+- Dataphone (×1): **to the Inbox** (judge unsure) as Dataphone (heisenbug): Could be an obscure ISP, but the name is also used for card payment terminals, and I can't confirm which.
+- Delta (×1): **to the Inbox** (judge unsure) as Delta (leak): Too generic to place; there may be a Delta ISP, but I can't identify a specific one.
+- Dery Telecom (×1): **to the Inbox** (judge unsure) as Dery Telecom (heisenbug): I don't recognise this company well enough to confirm it sells internet access.
+- Dhiraagu (×1): **to the Inbox** as Dhiraagu (leak): Maldives telecom operator that sells internet access to consumers and businesses.
+- Digi Communications (×1): **to the Inbox** as Digi Communications (race): Romanian telecom group whose Digi brand sells internet access.
+- Digiweb (×1): **to the Inbox** as Digiweb (race): Irish internet service provider.
+- Djezzy (×1): **to the Inbox** as Djezzy (race): Algerian mobile operator that sells mobile internet access to consumers.
+- Du (×1): **to the Inbox** as du (leak): UAE telecom provider (Emirates Integrated Telecommunications) that sells internet access.
+- Dutakom Wibawa Putra (×1): **to the Inbox** (judge unsure) as Dutakom Wibawa Putra (heisenbug): Possibly an Indonesian internet provider, but I can't verify it.
+- EBOX (×1): **to the Inbox** as EBOX (leak): Canadian internet service provider based in Quebec.
+- EDPnet (×1): **to the Inbox** as EDPnet (leak): Dutch internet service provider from the 1990s.
+- ETAPA (×1): **to the Inbox** as ETAPA (race): Ecuadorian municipal utility in Cuenca whose telecom arm sells internet access.
+- EWorld (×1): **to the Inbox** as eWorld (leak): Apple's 1990s consumer online service, which provided dial-up internet access.
+- Eastern Communications (×1): **to the Inbox** (judge unsure) as Eastern Communications (race): Possibly an Egyptian telecom or ISP, but the name is generic and I can't confirm it.
+- EasyCall (×1): **to the Inbox** (judge unsure) as EasyCall (heisenbug): I don't recognise a specific ISP by this name.
+- EasyDNS (×1): not an answer: A DNS and domain hosting provider, not an internet access provider.
+- Econet Global (×1): **to the Inbox** (judge unsure) as Econet Global (race): Linked to Econet Wireless in Zimbabwe, which sells internet, but I can't confirm this exact entity.
+- EdgeUno (×1): **to the Inbox** (judge unsure) as EdgeUno (race): Possibly a Latin American fibre or internet provider, but I can't confirm its consumer access business.
+- Edzcom (×1): **to the Inbox** (judge unsure) as Edzcom (heisenbug): I don't recognise this name well enough to judge it.
+- Eir (×1): **to the Inbox** as eir (race): Irish telecom (formerly eircom) that sells internet access.
+- ElasticHosts (×1): not an answer: A cloud hosting provider, which the prompt excludes.
+- Elisa (×1): **to the Inbox** as Elisa (race): Finnish telecom operator that sells internet access.
+- Elisa Saunalahti (×1): **to the Inbox** as Elisa Saunalahti (race): Finnish ISP (Saunalahti) that later merged into Elisa.
+- Elta Kabel (×1): **to the Inbox** (judge unsure) as Elta Kabel (heisenbug): Possibly a German cable TV and internet provider, but I can't verify it.
+- Embratel (×1): **to the Inbox** as Embratel (race): Embratel is a major Brazilian telecom that sold internet access, though it was better known as a long-distance carrier.
+- Epifora (×1): **to the Inbox** (judge unsure) as Epifora (heisenbug): I don't recognise this as an internet service provider.
+- Etisalat Egypt (×1): **to the Inbox** as Etisalat Egypt (leak): Etisalat Misr is the Egyptian arm of the UAE telecom, selling internet access in Egypt.
+- Everus Communications (×1): **to the Inbox** (judge unsure) as Everus Communications (heisenbug): I can't confirm this company sold internet access.
+- EzerNet (×1): **to the Inbox** (judge unsure) as EzerNet (heisenbug): I don't recognise this as an internet service provider.
+- Farice (×1): not an answer: Farice is an Icelandic submarine cable operator that does not sell internet access to consumers or businesses.
+- Fiducia IT (×1): **to the Inbox** (judge unsure) as Fiducia IT (heisenbug): I don't recognise this as an internet service provider.
+- First Media (×1): **to the Inbox** as First Media (leak): First Media is an Indonesian cable and internet provider.
+- Fonus Mobile (×1): **to the Inbox** (judge unsure) as Fonus Mobile (heisenbug): I can't confirm this as an internet service provider.
+- Freenet AG (×1): **to the Inbox** as freenet AG (leak): freenet is a major German internet service provider.
+- French Data Network (×1): **to the Inbox** as French Data Network (race): FDN is an early French non-profit ISP founded in 1992.
+- GMO Internet (×1): **to the Inbox** as GMO Internet (race): GMO Internet is a Japanese company that has offered ISP access alongside hosting and domains.
+- GWI (×1): **to the Inbox** as GWI (heisenbug): GWI (Great Works Internet) is a Maine, US internet service provider.
+- Get AS (×1): **to the Inbox** (judge unsure) as Get AS (heisenbug): I don't recognise this as an internet service provider.
+- Giganews (×1): **to the Inbox** (judge unsure) as Giganews (race): Giganews was a Usenet access provider, which may not count as an internet service provider.
+- Global Capacity (×1): **to the Inbox** (judge unsure) as Global Capacity (heisenbug): I can't confirm this company sold internet access to consumers or businesses.
+- Global OnLine Japan (×1): **to the Inbox** (judge unsure) as Global OnLine Japan (heisenbug): I believe a Japanese ISP by this name existed, but I can't confirm it.
+- Global Village Telecom (×1): **to the Inbox** (judge unsure) as Global Village Telecom (heisenbug): I can't confirm this as an internet service provider.
+- Globe Telecom (×1): **to the Inbox** as Globe Telecom (npe): Globe Telecom is a Philippine telecom that sells internet access.
+- Glocalnet (×1): **to the Inbox** (judge unsure) as Glocalnet (heisenbug): I can't confirm this as an internet service provider.
+- Golden Telecom (×1): **to the Inbox** as Golden Telecom (race): Golden Telecom was a Russian provider of internet and telecom services.
+- GrenoblIX (×1): not an answer: GrenoblIX is an internet exchange point in Grenoble, not a provider selling access.
+- Guifi (×1): **to the Inbox** as guifi.net (race): guifi.net is a community wireless network in Catalonia that provides internet access.
+- HT Eronet (×1): **to the Inbox** (judge unsure) as HT Eronet (heisenbug): I can't confirm this as an internet service provider.
+- Haut Débit Radio Régional (×1): **to the Inbox** (judge unsure) as Haut Débit Radio Régional (heisenbug): This sounds like a regional French wireless broadband provider, but I can't confirm it.
+- Hellas Online (×1): **to the Inbox** as Hellas Online (race): Greek ISP (Hellas On Line) that sold consumer and business internet access.
+- Herotel (×1): **to the Inbox** as Herotel (race): South African ISP that sold internet access to consumers and businesses.
+- Hive (×1): **to the Inbox** as Hive (leak): UK home broadband provider (Hive, from British Gas) that sold internet access.
+- Hot (×1): **to the Inbox** (judge unsure) as Hot (leak): Possibly Israel's HOT cable/internet provider, but the bare word is too ambiguous to confirm.
+- Hurricane Electric (×1): **to the Inbox** as Hurricane Electric (leak): US internet backbone and transit provider that also sells IPv6 and internet connectivity.
+- ICELL Network (×1): **to the Inbox** (judge unsure) as ICELL Network (race): Cannot identify a known ISP by this name.
+- ICONZ (×1): **to the Inbox** as ICONZ (race): New Zealand ISP (Iconz) that sold internet access.
+- IDM (×1): **to the Inbox** (judge unsure) as IDM (heisenbug): Too generic an acronym to identify a specific ISP.
+- ISPANZ (×1): not an answer: It is the Internet Service Providers Association of New Zealand, a trade body rather than a provider.
+- Ihug (×1): **to the Inbox** as ihug (race): New Zealand ISP (ihug) that sold consumer and business internet access.
+- Ilevo (×1): **to the Inbox** (judge unsure) as Ilevo (heisenbug): Cannot identify a known ISP by this name.
+- Infolink (×1): **to the Inbox** (judge unsure) as Infolink (race): Several unrelated companies use this name; cannot confirm an ISP.
+- Information To Every One (×1): **to the Inbox** (judge unsure) as Information To Every One (heisenbug): Cannot identify a known ISP by this name.
+- Intelig Telecom (×1): **to the Inbox** (judge unsure) as Intelig Telecom (race): Brazilian telecom operator, but unclear whether it sold consumer internet access as an ISP.
+- Internet Group (×1): **to the Inbox** (judge unsure) as Internet Group (race): Too generic a name to identify a specific ISP.
+- Internet Initiative Japan (×1): **to the Inbox** as Internet Initiative Japan (leak): Japanese ISP (IIJ) that sold internet access to consumers and businesses.
+- Internet Service Providers Association (×1): not an answer: A generic trade association name, not a provider.
+- Internex Online (×1): **to the Inbox** (judge unsure) as Internex Online (heisenbug): Cannot confirm a specific ISP by this name.
+- Inukshuk Wireless (×1): **to the Inbox** as Inukshuk Wireless (heisenbug): Canadian wireless ISP that sold internet access.
+- Ionos (×1): **to the Inbox** as IONOS (leak): The former 1&1 company sold DSL internet access in Germany; the hosting brand alone would be excluded.
+- Irish Broadband (×1): **to the Inbox** as Irish Broadband (race): Irish ISP that sold broadband internet access.
+- Japan Computer Access Network (×1): **to the Inbox** (judge unsure) as Japan Computer Access Network (heisenbug): Cannot identify a known ISP by this name.
+- Jaring (×1): **to the Inbox** as JARING (race): Malaysia's government-backed ISP (Jaringan Rangkaian Malaysia) that sold internet access.
+- Jazz (×1): **to the Inbox** as Jazz (leak): Pakistani mobile operator that sells mobile internet access to consumers.
+- K Telecom (×1): **to the Inbox** (judge unsure) as K Telecom (race): Too ambiguous to identify a specific ISP.
+- KPNQwest (×1): **to the Inbox** as KPNQwest (leak): Dutch ISP formed as a joint venture of KPN and Qwest, now defunct.
+- KSC Commercial Internet (×1): **to the Inbox** (judge unsure) as KSC Commercial Internet (race): I cannot confirm this as a named internet service provider.
+- Kabelnoord (×1): **to the Inbox** as Kabelnoord (race): Dutch regional cable operator that sold internet access to consumers.
+- Libya Telecom & Technology (×1): **to the Inbox** as Libya Telecom & Technology (race): Libyan telecom company that sells internet access to consumers and businesses.
+- Lightwire Limited (×1): **to the Inbox** (judge unsure) as Lightwire Limited (race): I cannot confirm this as a named internet service provider.
+- Link3 (×1): **to the Inbox** (judge unsure) as Link3 (race): I cannot confirm this as a named internet service provider.
+- Logicworks (×1): not an answer: Managed cloud and hosting provider, which the prompt excludes.
+- Look Communications (×1): **to the Inbox** (judge unsure) as Look Communications (race): I cannot confirm this as a named internet service provider.
+- Lyon Internet Exchange (×1): not an answer: An internet exchange point, not a service provider selling access.
+- Lyse AS (×1): **to the Inbox** as Lyse AS (race): Norwegian energy company that also sells broadband internet access.
+- M&H Company (×1): **to the Inbox** (judge unsure) as M&H Company (race): I cannot confirm this as a named internet service provider.
+- M1 (×1): **to the Inbox** as M1 (leak): Singapore telecom operator that sells internet access to consumers and businesses.
+- MDS America (×1): **to the Inbox** (judge unsure) as MDS America (race): I cannot confirm this as a named internet service provider.
+- MEO (×1): **to the Inbox** as MEO (leak): Portuguese telecom brand that sells internet access.
+- MNSi Telecom (×1): **to the Inbox** (judge unsure) as MNSi Telecom (race): I cannot confirm this as a named internet service provider.
+- MSN Dial Up Internet Access (×1): **to the Inbox** as MSN Dial-up Internet Access (npe): Microsoft's MSN dial-up internet service sold to consumers.
+- MTN Group (×1): **to the Inbox** as MTN Group (npe): African telecom group that sells mobile and fixed internet access.
+- Matrix Business Technologies (×1): **to the Inbox** (judge unsure) as Matrix Business Technologies (race): I cannot confirm this as a named internet service provider.
+- MaximaTelecom (×1): **to the Inbox** (judge unsure) as MaximaTelecom (race): I cannot confirm this as a named internet service provider.
+- Maxis Communications (×1): **to the Inbox** as Maxis Communications (leak): Malaysian telecom operator that sells internet access.
+- McColo (×1): not an answer: Hosting provider, which the prompt excludes.
+- Miranda (×1): **to the Inbox** (judge unsure) as Miranda (heisenbug): I cannot identify this as a named internet service provider.
+- Miss (×1): not an answer: Not a named internet service provider.
+- Mobile TeleSystems (×1): **to the Inbox** as Mobile TeleSystems (leak): Russian mobile operator (MTS) that sells internet access.
+- Mobinnet (×1): **to the Inbox** as Mobinnet (race): Iranian internet service provider.
+- Mountain Cablevision (×1): **to the Inbox** (judge unsure) as Mountain Cablevision (race): Possibly a small regional US cable operator, but I can't confirm it sold internet access.
+- Movistar Argentina (×1): **to the Inbox** as Movistar Argentina (leak): Telefónica's Movistar brand sold internet access in Argentina.
+- Mozcom (×1): **to the Inbox** (judge unsure) as Mozcom (race): Possibly an African or Mozambican ISP, but I can't confirm it.
+- Mu Space (×1): not an answer: Mu Space is a satellite and space company, not an internet service provider.
+- MyRepublic (×1): **to the Inbox** as MyRepublic (leak): Singapore-based ISP that also operated in New Zealand and Australia.
+- Mytel (×1): **to the Inbox** as Mytel (race): Myanmar mobile operator that sold mobile internet access to consumers.
+- NBN Co (×1): **to the Inbox** (judge unsure) as NBN Co (leak): Australia's national broadband network operator is wholesale-only, so it may not count as selling access to consumers or businesses.
+- NET (×1): not an answer: Too generic to be a named internet service provider.
+- NLnet Foundation (×1): not an answer: A Dutch foundation that funds internet projects, not an ISP.
+- NOS (×1): **to the Inbox** as NOS (race): Portuguese telecom NOS sells internet access to consumers and businesses.
+- NTL Ireland (×1): the model's name 'NTL' is already in the bank: NTL's Irish operation sold cable internet access in Ireland.
+- NTT Inc. (×1): the model's name 'NTT' is already in the bank: Japanese telecom NTT, renamed NTT Inc. in 2025, sells internet access.
+- NTT Plala (×1): **to the Inbox** as NTT Plala (race): Plala was NTT's Japanese ISP brand.
+- Nando (×1): **to the Inbox** (judge unsure) as Nando (race): I don't recognise this as an ISP and can't tell what it refers to.
+- Nate Communications (×1): not an answer: Nate is a Korean web portal run by SK Communications, not an ISP.
+- National Capital FreeNet (×1): **to the Inbox** as National Capital FreeNet (race): Ottawa's community network provided free and low-cost internet access to residents.
+- NetSmart (×1): **to the Inbox** (judge unsure) as NetSmart (race): Netsmart is best known as a health software company, and I can't confirm an ISP by this name.
+- Networx BG (×1): **to the Inbox** (judge unsure) as Networx BG (race): I don't recognise this name and can't tell whether it was an ISP.
+- Neuf Cegetel (×1): **to the Inbox** as Neuf Cegetel (leak): French ISP that was later merged into SFR.
+- Nexfibre (×1): **to the Inbox** (judge unsure) as Nexfibre (race): A UK fibre network joint venture that may be wholesale-only, so I can't tell if it counts.
+- NextGenTel (×1): **to the Inbox** as NextGenTel (heisenbug): Norwegian ISP that sold broadband internet access.
+- Nifty Corporation (×1): the model's name 'Nifty' is **in the Inbox only: still rejected in play**: Japanese ISP and online service provider Nifty sold internet access.
+- Nodo50 (×1): **to the Inbox** as Nodo50 (heisenbug): Spanish nonprofit network that provided internet access in Madrid.
+- Nord Trøndelag Elektrisitetsverk (×1): **to the Inbox** (judge unsure) as Nord Trøndelag Elektrisitetsverk (heisenbug): A Norwegian utility that I believe also sold broadband, but I can't confirm it.
+- Northcom Group (×1): **to the Inbox** (judge unsure) as Northcom Group (race): I don't recognise this as an ISP and can't tell what it refers to.
+- Northwestel (×1): **to the Inbox** as Northwestel (leak): Northern Canadian telecom, a Bell subsidiary, that sells internet access in Yukon and the Northwest Territories.
+- Nova (×1): **to the Inbox** (judge unsure) as Nova (npe): Nova is a common name, and I cannot tell which provider, if any, is meant.
+- Novus Entertainment (×1): **to the Inbox** (judge unsure) as Novus Entertainment (race): I may recall a Minnesota cable and internet operator by this name, but I am not sure enough to confirm it.
+- Nowo (×1): **to the Inbox** (judge unsure) as Nowo (race): I do not recognise this as an internet service provider.
+- OTE Group (×1): **to the Inbox** as OTE Group (leak): Greece's incumbent telecom operator, which sells internet access there.
+- Ohio Public Library Information Network (×1): **to the Inbox** (judge unsure) as Ohio Public Library Information Network (heisenbug): OPLIN provides internet access to Ohio libraries, but it is a state-funded consortium and may not count as selling access.
+- Oi (×1): **to the Inbox** as Oi (leak): Brazilian telecom operator, formerly Telemar, that sells internet access.
+- Oleane (×1): **to the Inbox** as Oleane (heisenbug): Early French internet service provider from the 1990s.
+- Olé (×1): **to the Inbox** (judge unsure) as Olé (race): I cannot identify an internet service provider by this name.
+- Omantel (×1): **to the Inbox** as Omantel (race): Oman's national telecom operator, which provides internet access.
+- On Telecoms (×1): **to the Inbox** (judge unsure) as On Telecoms (race): I may recognise a small telecom by this name, but I cannot confirm it sells internet access.
+- One Maryland Inter County Broadband Network (×1): **to the Inbox** (judge unsure) as One Maryland Inter County Broadband Network (heisenbug): A Maryland state broadband network that carries internet traffic, but it may be wholesale middle-mile infrastructure rather than an ISP selling to consumers or businesses.
+- One NZ (×1): **to the Inbox** as One NZ (leak): New Zealand telecom, formerly Vodafone NZ, that sells internet access.
+- Ontera (×1): **to the Inbox** (judge unsure) as Ontera (race): I cannot identify an internet service provider by this name.
+- Ooredoo Algeria (×1): **to the Inbox** as Ooredoo Algeria (race): Algerian operator of the Ooredoo group that offers mobile and internet services.
+- OpNet (×1): **to the Inbox** (judge unsure) as OpNet (race): The name is ambiguous, and I cannot confirm an ISP by this name.
+- Open Computer Network (×1): **to the Inbox** as Open Computer Network (race): OCN, the Japanese ISP run by NTT Communications.
+- OpenWeb (×1): **to the Inbox** (judge unsure) as OpenWeb (npe): The name is better known for other things, and I cannot confirm an ISP by this name.
+- Openreach (×1): not an answer: BT's wholesale network infrastructure arm that sells access to other ISPs, not an ISP selling to consumers or businesses.
+- Optimus Clix (×1): **to the Inbox** (judge unsure) as Optimus Clix (race): I cannot confirm an internet service provider by this name.
+- Optimus Comunicações (×1): **to the Inbox** as Optimus Comunicações (race): Portuguese telecom operator that offered internet access.
+- Orange Belgium (×1): **to the Inbox** as Orange Belgium (leak): Belgian mobile and internet provider, formerly Mobistar.
+- Orange Group (×1): **to the Inbox** as Orange Group (leak): France's Orange, a major telecom group that sells internet access.
+- Orcon Limited (×1): the model's name 'Orcon' is **in the Inbox only: still rejected in play**: New Zealand internet service provider.
+- Oslonett (×1): **to the Inbox** (judge unsure) as Oslonett (race): I may recall an Oslo-area ISP by this name, but I am not sure enough to confirm it.
+- Otenet (×1): **to the Inbox** as Otenet (race): Otenet is a real Greek internet service provider.
+- Ozone Wireless (×1): **to the Inbox** (judge unsure) as Ozone Wireless (race): I can't confirm a well-known ISP by this name.
+- PJSC VimpelCom (×1): **to the Inbox** as VimpelCom (race): VimpelCom (Beeline) is a Russian operator that sells internet access.
+- PLDT (×1): **to the Inbox** as PLDT (leak): PLDT is a Philippine telecom company that sells internet access.
+- PRQ (×1): **to the Inbox** as PRQ (race): PRQ is a Dutch business internet service provider.
+- PTCL (×1): **to the Inbox** as PTCL (leak): Pakistan Telecommunication Company Limited is a national ISP and telecom.
+- Parasat Cable Television (×1): **to the Inbox** (judge unsure) as Parasat Cable Television (race): I can't tell whether this is a real internet provider.
+- Pars Online (×1): **to the Inbox** as Pars Online (race): Pars Online is an Iranian internet service provider.
+- Partner Communications Company (×1): **to the Inbox** as Partner Communications (leak): Partner Communications is an Israeli operator that sells internet access.
+- Persona Communications (×1): **to the Inbox** (judge unsure) as Persona Communications (race): I can't confirm this as an internet provider.
+- Peterstar (×1): **to the Inbox** (judge unsure) as Peterstar (race): I believe this was a Scandinavian telecom or ISP, but I'm not sure.
+- PlanHub (×1): not an answer: PlanHub is construction planning software, not an ISP.
+- PowerTech Information Systems (×1): **to the Inbox** (judge unsure) as PowerTech Information Systems (heisenbug): I can't tell whether this is an internet provider.
+- Project Chapleau (×1): **to the Inbox** (judge unsure) as Project Chapleau (heisenbug): I can't tell whether this is an internet provider.
+- Pulsant (×1): not an answer: Pulsant is a UK hosting and cloud provider, which the rules exclude.
+- QSC AG (×1): **to the Inbox** as QSC AG (race): QSC AG is a German telecom that sold DSL and internet access.
+- Quicksilver (×1): not an answer: Quicksilver is not an internet service provider.
+- Quik Internet (NZ) Ltd (×1): **to the Inbox** (judge unsure) as Quik Internet (NZ) Ltd (race): I believe this was a New Zealand ISP, but I'm not certain.
+- RELCOM (×1): **to the Inbox** as RELCOM (race): RELCOM was an early Russian internet service provider.
+- Raajjé Online (×1): **to the Inbox** (judge unsure) as Raajjé Online (race): I can't confirm this as an internet provider.
+- Railway Information Systems (×1): not an answer: This sounds like a rail IT system, not an internet provider.
+- Red Link Communications (×1): **to the Inbox** (judge unsure) as Red Link Communications (heisenbug): I can't tell whether this is an internet provider.
+- Rogers Xfinity Internet (×1): the model's name 'Rogers' is already in the bank: Rogers is a real Canadian ISP; Xfinity is Comcast's brand, not Rogers'.
+- Rush Communications Ltd. (×1): **to the Inbox** (judge unsure) as Rush Communications Ltd. (race): I can't confirm this as an internet provider.
+- SFR (×1): **to the Inbox** as SFR (leak): SFR is a French telecom that sells internet access.
+- SMS.ac, Inc. (×1): **to the Inbox** (judge unsure) as SMS.ac, Inc. (heisenbug): Obscure name I cannot place as an internet access seller.
+- SSi Canada (×1): **to the Inbox** (judge unsure) as SSi Canada (heisenbug): Possibly a Canadian dial-up or ISP brand, but I cannot confirm it.
+- Sabanet (×1): **to the Inbox** (judge unsure) as Sabanet (heisenbug): Possibly a regional ISP, but I cannot confirm it.
+- Salamfone (×1): **to the Inbox** (judge unsure) as Salamfone (heisenbug): Possibly a regional telecom or ISP, but I cannot confirm it.
+- SaskTel (×1): **to the Inbox** as SaskTel (race): Saskatchewan's provincial telecom, which sells internet access to consumers and businesses.
+- Scarlet (×1): **to the Inbox** as Scarlet (race): Belgian internet service provider brand that sold broadband access.
+- Seaside Communications (×1): **to the Inbox** (judge unsure) as Seaside Communications (heisenbug): Possibly a small regional ISP, but I cannot confirm it.
+- Selectel (×1): not an answer: Russian cloud and hosting provider, which the rules exclude.
+- Sepanta (×1): **to the Inbox** (judge unsure) as Sepanta (heisenbug): Possibly an Iranian ISP, but I cannot confirm it.
+- Sercomtel (×1): **to the Inbox** as Sercomtel (race): Brazilian telecom in Londrina that sold internet access.
+- Serious Tubes Networks (×1): **to the Inbox** (judge unsure) as Serious Tubes Networks (heisenbug): Unfamiliar name that may be a joke or invented; I cannot verify it.
+- Shatel (×1): **to the Inbox** as Shatel (race): Iranian internet service provider.
+- Simba Telecom (×1): **to the Inbox** (judge unsure) as Simba Telecom (heisenbug): Possibly an African telecom or ISP, but I cannot confirm it.
+- Sky Cable (×1): **to the Inbox** as Sky Cable (race): Philippine cable operator that sells TV and internet access.
+- Sky Cable Corporation (×1): **to the Inbox** as Sky Cable Corporation (race): Full name of the Philippine cable operator Sky Cable.
+- Slingshot (×1): **to the Inbox** as Slingshot (race): New Zealand internet service provider.
+- Smart Communications (×1): **to the Inbox** as Smart Communications (race): Philippine telecom (Smart) that sells mobile and broadband internet access.
+- Socket (×1): **to the Inbox** (judge unsure) as Socket (heisenbug): Possibly a UK or other ISP named Socket, but I cannot confirm it.
+- SoftBank Group (×1): **to the Inbox** as SoftBank (race): Japanese company whose SoftBank BB arm ran the Yahoo! BB internet service.
+- Softdisk (×1): not an answer: Software publisher and magazine, not an internet provider.
+- Source Cable (×1): **to the Inbox** (judge unsure) as Source Cable (heisenbug): Possibly a cable or ISP company, but I cannot confirm it.
+- Special Communications Organization (×1): **to the Inbox** (judge unsure) as Special Communications Organization (heisenbug): Possibly a Saudi state telecom that provided internet, but I cannot confirm it.
+- StarText (×1): **to the Inbox** (judge unsure) as StarText (heisenbug): Possibly a regional ISP, but I cannot confirm it.
+- Start Network (×1): **to the Inbox** (judge unsure) as Start Network (heisenbug): Possibly a regional ISP, but I cannot confirm it.
+- Strato AG (×1): not an answer: German web host, which the rules exclude, though it also sold some DSL access.
+- Streamtech (×1): **to the Inbox** (judge unsure) as Streamtech (heisenbug): I don't recognise this as a named internet service provider, so a reviewer should check it.
+- Sunbeach (×1): **to the Inbox** (judge unsure) as Sunbeach (heisenbug): I'm not certain whether this is a named internet service provider, so a reviewer should check it.
+- Sunrise LLC (×1): **to the Inbox** as Sunrise (leak): Sunrise is a Swiss internet and telecom provider, though the 'LLC' suffix doesn't match its usual company name.
+- Svyazinvest (×1): not an answer: A Russian state telecom holding company that owned stakes in operators but did not itself sell internet access.
+- Syrian Telecom (×1): **to the Inbox** as Syrian Telecom (leak): Syrian Telecommunications Establishment is Syria's state provider of fixed-line internet access.
+- Syriatel (×1): **to the Inbox** as Syriatel (race): Syriatel is a Syrian mobile operator that sells mobile internet to consumers.
+- Síminn (×1): **to the Inbox** as Síminn (leak): Síminn is an Icelandic telecom company that sold internet access to consumers.
+- Sýn (×1): **to the Inbox** as Sýn (heisenbug): Sýn is the Icelandic company formed from Vodafone Iceland, which sold internet and mobile access.
+- TIM Brasil (×1): **to the Inbox** as TIM Brasil (race): TIM Brasil is a Brazilian mobile operator that sells mobile internet to consumers.
+- TIME dotCom (×1): **to the Inbox** as TIME dotCom (race): TIME dotCom is a Malaysian internet service provider.
+- TM Net (×1): **to the Inbox** as TM Net (race): TM Net is Telekom Malaysia's internet access brand.
+- TTNET (×1): **to the Inbox** as TTNET (race): TTNET is the internet service brand of Turkish operator Türk Telekom.
+- TV Rey (×1): **to the Inbox** (judge unsure) as TV Rey (heisenbug): I don't recognise this as a named internet service provider, so a reviewer should check it.
+- TVTEL (×1): **to the Inbox** (judge unsure) as TVTEL (heisenbug): I'm not certain whether this is a named internet service provider, so a reviewer should check it.
+- Tbaytel (×1): **to the Inbox** as Tbaytel (heisenbug): Tbaytel is the Thunder Bay Telephone company in Canada, which sells internet access.
+- TelOne Zimbabwe (×1): **to the Inbox** as TelOne Zimbabwe (race): TelOne is Zimbabwe's state fixed-line operator, which provides internet access.
+- Telcom (×1): **to the Inbox** (judge unsure) as Telcom (heisenbug): This generic name fits many telecom companies, so a reviewer should check which one is meant.
+- Tele2 (×1): **to the Inbox** as Tele2 (npe): Tele2 is a Swedish and Baltic telecom company that sells internet access.
+- TeleBarbados (×1): **to the Inbox** (judge unsure) as TeleBarbados (heisenbug): I'm not certain whether this is a named internet service provider, so a reviewer should check it.
+- Telecel Zimbabwe (×1): **to the Inbox** as Telecel Zimbabwe (heisenbug): Telecel Zimbabwe is a mobile operator that sold mobile internet access.
+- Telecom Argentina (×1): **to the Inbox** as Telecom Argentina (npe): Telecom Argentina is a major Argentine provider of internet access, including through its Fibertel brand.
+- Telecom Personal (×1): **to the Inbox** as Telecom Personal (race): Telecom Personal is the Argentine mobile brand of Telecom Argentina and sells mobile internet.
+- Telefónica Germany (×1): **to the Inbox** as Telefónica Germany (race): Telefónica Germany, which operates as O2, sold DSL and mobile internet access to consumers.
+- Telefônica Brasil (×1): **to the Inbox** as Telefônica Brasil (race): Telefônica Brasil, which operates as Vivo, is a Brazilian provider of internet access.
+- Telekom Deutschland (×1): **to the Inbox** as Telekom Deutschland (npe): Telekom Deutschland is Deutsche Telekom's German arm, which sells internet access such as T-DSL.
+- Telemach (×1): **to the Inbox** as Telemach (race): Slovenian and Bosnian telecom that sells internet access to consumers.
+- Telenet Group (×1): **to the Inbox** as Telenet Group (leak): Belgian telecom and ISP selling internet access to consumers and businesses.
+- Telenor (×1): **to the Inbox** as Telenor (npe): Norwegian telecom that sells internet access to consumers and businesses.
+- Telenor Denmark (×1): **to the Inbox** as Telenor Denmark (race): Danish subsidiary of Telenor that sold internet access.
+- Telenor Myanmar (×1): **to the Inbox** as Telenor Myanmar (race): Mobile operator that sold mobile internet access to consumers in Myanmar.
+- Telenor Pakistan (×1): **to the Inbox** as Telenor Pakistan (race): Mobile operator that sold mobile internet access to consumers in Pakistan.
+- Telenordia (×1): **to the Inbox** as Telenordia (heisenbug): Swedish Telenor subsidiary that provided internet access, now defunct.
+- Telesphere (×1): **to the Inbox** (judge unsure) as Telesphere (heisenbug): Possibly a 1990s US dial-up ISP, but I cannot confirm it.
+- Telia Company (×1): **to the Inbox** as Telia Company (leak): Nordic and Baltic telecom that sells internet access to consumers and businesses.
+- Telinea (×1): **to the Inbox** (judge unsure) as Telinea (race): I do not recognise this as an ISP, so it needs review.
+- Telkom (×1): **to the Inbox** as Telkom (leak): South African telecom that sells internet access, including ADSL and fibre.
+- Telkom Indonesia (×1): **to the Inbox** as Telkom Indonesia (race): Indonesian state telecom that sells internet access through IndiHome and Telkomsel.
+- Telkomcel (×1): **to the Inbox** as Telkomcel (heisenbug): Timor-Leste mobile operator that sells mobile internet access.
+- Telmex (×1): **to the Inbox** as Telmex (leak): Mexican telecom that sells internet access, including the Infinitum service.
+- Telus Communications (×1): **to the Inbox** as Telus Communications (leak): Canadian telecom that sells internet access to consumers and businesses.
+- Terra (×1): **to the Inbox** as Terra (race): Spanish portal and ISP from Terra Networks that sold internet access.
+- Tessellis (×1): **to the Inbox** (judge unsure) as Tessellis (heisenbug): Possibly an Australian ISP, but I cannot confirm it.
+- Texas (×1): not an answer: A US state, not an internet service provider.
+- The Planet Internet Services (×1): **to the Inbox** (judge unsure) as The Planet Internet Services (heisenbug): Possibly an ISP, but I cannot confirm which company it refers to.
+- Timor Telecom (×1): **to the Inbox** as Timor Telecom (heisenbug): Timor-Leste telecom that sells mobile and internet access.
+- Totality Corporation (×1): **to the Inbox** (judge unsure) as Totality Corporation (heisenbug): Possibly a US ISP, but I cannot confirm it.
+- Transworld Associates (×1): **to the Inbox** as Transworld Associates (heisenbug): Pakistani ISP that sells internet access.
+- Troms Kraft (×1): **to the Inbox** as Troms Kraft (heisenbug): Norwegian utility that ran Troms Kraft Telekom, an ISP selling internet access.
+- Tuenti Argentina (×1): **to the Inbox** (judge unsure) as Tuenti Argentina (heisenbug): Possibly a Telefónica mobile or internet brand, but I cannot confirm it.
+- Tune Talk (×1): **to the Inbox** as Tune Talk (heisenbug): Malaysian mobile virtual network operator that sells mobile data to consumers.
+- TurkNet (×1): **to the Inbox** as TurkNet (race): Turkish ISP, a Türk Telekom subsidiary that sells broadband to consumers.
+- Turkcell (×1): **to the Inbox** as Turkcell (leak): Turkish mobile operator that also sells internet access, including fixed broadband via Superonline.
+- Télébec (×1): **to the Inbox** as Télébec (race): Quebec telephone company that once sold internet access as Télébec Internet.
+- Télédiffusion d'Algérie (×1): not an answer: Algerian state broadcaster, not an internet service provider.
+- Télésonique (×1): **to the Inbox** (judge unsure) as Télésonique (race): Not recognised as an ISP; needs review.
+- Türk Telekom (×1): **to the Inbox** as Türk Telekom (leak): Turkey's largest incumbent telecom, selling internet access to consumers and businesses.
+- Türksat (×1): **to the Inbox** (judge unsure) as Türksat (race): Turkish satellite operator that has sold satellite internet, but unclear whether it counts as an ISP.
+- U Mobile (×1): **to the Inbox** as U Mobile (race): Malaysian mobile operator selling mobile internet access to consumers.
+- U9 Myanmar (×1): **to the Inbox** (judge unsure) as U9 Myanmar (race): Not recognised; may be a Myanmar internet provider, needs review.
+- UPC Netherlands (×1): **to the Inbox** as UPC Netherlands (race): Dutch cable operator (UPC Nederland, Liberty Global) selling internet access.
+- UPC Romania (×1): **to the Inbox** as UPC Romania (race): Romanian arm of the UPC cable group, selling internet access.
+- UPC Switzerland (×1): **to the Inbox** as UPC Switzerland (race): Swiss cable operator (UPC Schweiz) selling internet access.
+- Ucom (×1): **to the Inbox** as Ucom (race): Armenian ISP and telecom operator selling internet access.
+- Ufone (×1): **to the Inbox** as Ufone (race): Pakistani telecom operator (PTCL group) selling mobile and broadband internet.
+- Unifi (×1): **to the Inbox** as Unifi (leak): Malaysian broadband brand of Telekom Malaysia selling home internet.
+- Unifi Mobile (×1): **to the Inbox** as Unifi Mobile (race): Mobile service from Telekom Malaysia selling mobile internet access.
+- Uninett (×1): **to the Inbox** as Uninett (race): Norwegian network company that provided internet access to universities and research institutions (now Sikt).
+- United Internet (×1): **to the Inbox** as United Internet (leak): German group owning ISPs such as 1&1 that sell internet access.
+- Uralsvyazinform (×1): **to the Inbox** as Uralsvyazinform (race): Russian regional telecom operator selling internet access in the Urals.
+- Vancouver Community Network (×1): **to the Inbox** as Vancouver Community Network (race): Vancouver community ISP (free-net) providing internet access to residents.
+- Veon (×1): **to the Inbox** (judge unsure) as Veon (race): Telecom holding company whose mobile operators sell internet access; unclear if it counts directly.
+- Videocon Group (×1): not an answer: Indian electronics conglomerate, not an internet service provider.
+- Vidéotron (×1): **to the Inbox** as Vidéotron (leak): Quebec cable company selling internet access to consumers.
+- ViewQwest (×1): **to the Inbox** as ViewQwest (race): Singapore ISP selling broadband internet access.
+- Virgin Media Ireland (×1): **to the Inbox** as Virgin Media Ireland (race): Irish cable ISP (formerly UPC Ireland) selling internet access.
+- Vivo (×1): **to the Inbox** as Vivo (npe): Vivo is a Brazilian mobile and broadband provider run by Telefônica Brasil.
+- Vivodi Telecom (×1): **to the Inbox** (judge unsure) as Vivodi Telecom (race): Not recognised with confidence as an internet service provider.
+- Vodacom (×1): **to the Inbox** as Vodacom (npe): Vodacom is a South African mobile operator that sells internet access.
+- Vodafone Iceland (×1): **to the Inbox** as Vodafone Iceland (race): Vodafone Iceland is an Icelandic operator selling mobile and home internet.
+- Vodafone Ireland (×1): **to the Inbox** as Vodafone Ireland (race): Vodafone Ireland sells broadband and mobile internet to consumers and businesses.
+- Vodafone Portugal (×1): **to the Inbox** as Vodafone Portugal (race): Vodafone Portugal, formerly Optimus, sells internet access in Portugal.
+- Vodafone Turkey (×1): **to the Inbox** as Vodafone Turkey (race): Vodafone Turkey, formerly Telsim, sells mobile and fixed internet in Turkey.
+- Vortex (×1): **to the Inbox** (judge unsure) as Vortex (heisenbug): Too generic to match a specific internet provider with confidence.
+- Vox Telecom (×1): **to the Inbox** as Vox Telecom (leak): Vox Telecom is a South African telecom and internet service provider.
+- Wateen (×1): **to the Inbox** as Wateen (leak): Wateen Telecom is a Pakistani operator offering broadband and mobile internet.
+- Wi tribe (×1): **to the Inbox** as Wi-tribe (race): Wi-tribe is a Pakistani broadband internet service provider.
+- Wind Hellas (×1): **to the Inbox** as Wind Hellas (race): Wind Hellas was a Greek telecom and internet provider, now Nova.
+- Wind Telecomunicazioni (×1): **to the Inbox** as Wind Telecomunicazioni (race): Wind Telecomunicazioni was an Italian operator selling internet access, now part of WindTre.
+- Wind Tre (×1): **to the Inbox** as WindTre (race): WindTre is an Italian operator selling mobile and fixed internet.
+- Wireless Nomad (×1): **to the Inbox** (judge unsure) as Wireless Nomad (heisenbug): Not recognised with confidence as a named internet service provider.
+- World NET (×1): **to the Inbox** as WorldNet (race): WorldNet was AT&T's dial-up internet service, now defunct.
+- WorldCall (×1): **to the Inbox** as WorldCall (race): WorldCall Telecom is a Pakistani internet and telecom service provider.
+- Xfone (×1): **to the Inbox** as Xfone (heisenbug): Xfone was a UK telecom and internet service provider, later part of NTS.
+- Xplore Inc. (×1): **to the Inbox** (judge unsure) as Xplore Inc. (heisenbug): Not recognised with confidence as an internet service provider.
+- Xtra (×1): **to the Inbox** as Xtra (race): Xtra was a New Zealand internet service brand, now part of Spark.
+- YTL Communications (×1): **to the Inbox** as YTL Communications (race): YTL Communications is a Malaysian telecom and broadband internet provider.
+- Ya (×1): not an answer: Not a named internet service provider; it is a short word or search-brand fragment.
+- Ygnition (×1): **to the Inbox** (judge unsure) as Ygnition (heisenbug): Not recognised with confidence as an internet service provider.
+- YouSee (×1): **to the Inbox** as YouSee (race): YouSee is a Danish cable and internet service provider.
+- Zong (×1): **to the Inbox** as Zong (race): Zong is a Pakistani mobile operator, a China Mobile subsidiary, that sells mobile internet.
+- Ålcom (×1): **to the Inbox** (judge unsure) as Ålcom (heisenbug): I don't recognise this as a known ISP, and it may be a variant of Alcom or a play on Comcast, so a reviewer should check where it was found.
+
+## java-stdlib-class · Name a Java standard library class
+
+- AbstractMap.SimpleEntry (×1): **in the Inbox only: still rejected in play until promoted**
+- Base64.Encoder (×1): **in the Inbox only: still rejected in play until promoted**
+- Locale.Builder (×1): **in the Inbox only: still rejected in play until promoted**
+- Map.Entry (×1): **in the Inbox only: still rejected in play until promoted**
+- AbstractMap.SimpleImmutableEntry (×1): **to the Inbox** as AbstractMap.SimpleImmutableEntry (race): Public static nested class of java.util.AbstractMap, an immutable Map.Entry implementation.
+- Base64.Decoder (×1): **to the Inbox** as Base64.Decoder (heisenbug): Public static nested class of java.util.Base64 that decodes Base64 data.
+- Calendar.Builder (×1): **to the Inbox** as Calendar.Builder (heisenbug): Public static nested class of java.util.Calendar, added in Java 8 for constructing calendar instances.
+- Character.isValidCodePoint (×1): not an answer: A static method of java.lang.Character, not a class or interface.
+- Classes and Interfaces (×1): not an answer: Documentation heading text, not a class.
+- Collections Framework Documentation (×1): not an answer: Documentation title, not a class.
+- Collections Framework Tutorial (×1): not an answer: Tutorial title, not a class.
+- ConcurrentModificationException (×1): not an answer: An exception class, which is excluded.
+- Copyright (×1): not an answer: Page text, not a class.
+- Description (×1): not an answer: Generic word, not a Java class.
+- Description | (×1): not an answer: Page text with table debris, not a Java class.
+- DuplicateFormatFlagsException (×1): not an answer: An exception class, which is excluded.
+- EmptyStackException (×1): not an answer: An exception class, which is excluded.
+- FormatFlagsConversionMismatchException (×1): not an answer: An exception class, which is excluded.
+- FormatProcessor (×1): **to the Inbox** as FormatProcessor (heisenbug): Public class java.util.FormatProcessor, a preview API in JDK 21 and 22 for string templates.
+- Formattable.formatTo (×1): not an answer: A method of the Formattable interface, not a class or interface.
+- Formatter.BigDecimalLayoutForm (×1): **to the Inbox** as Formatter.BigDecimalLayoutForm (heisenbug): Public nested enum of java.util.Formatter describing BigDecimal layout forms.
+- FormatterClosedException (×1): not an answer: An exception class, which is excluded.
+- IllegalFormatCodePointException (×1): not an answer: An exception class, which is excluded.
+- IllegalFormatConversionException (×1): not an answer: An exception class, which is excluded.
+- IllegalFormatException (×1): not an answer: An exception class, which is excluded.
+- IllegalFormatFlagsException (×1): not an answer: An exception class, which is excluded.
+- IllegalFormatPrecisionException (×1): not an answer: An exception class, which is excluded.
+- IllegalFormatWidthException (×1): not an answer: An exception class, which is excluded.
+- IllformedLocaleException (×1): not an answer: An exception class, which is excluded.
+- InputMismatchException (×1): not an answer: It is an exception class (NoSuchElementException subclass), which is excluded.
+- InvalidPropertiesFormatException (×1): not an answer: It is an exception class (IOException subclass), which is excluded.
+- Java SE Documentation (×1): not an answer: This is documentation page text, not a class.
+- Locale.Category (×1): **to the Inbox** as Locale.Category (leak): It is a public nested enum in java.util.Locale.
+- Locale.FilteringMode (×1): **to the Inbox** as Locale.FilteringMode (heisenbug): It is a public nested enum in java.util.Locale (Java 8+).
+- Locale.IsoCountryCode (×1): **to the Inbox** as Locale.IsoCountryCode (heisenbug): It is a public nested enum in java.util.Locale (Java 9+).
+- Locale.LanguageRange (×1): **to the Inbox** as Locale.LanguageRange (race): It is a public static nested class in java.util.Locale (Java 8+).
+- MissingFormatArgumentException (×1): not an answer: It is an exception class (IllegalFormatException subclass), which is excluded.
+- MissingFormatWidthException (×1): not an answer: It is an exception class (IllegalFormatException subclass), which is excluded.
+- MissingResourceException (×1): not an answer: It is an exception class (RuntimeException subclass), which is excluded.
+- New (×1): not an answer: This is a UI label or page text, not a class.
+- NoSuchElementException (×1): not an answer: It is an exception class (RuntimeException subclass), which is excluded.
+- Other versions (×1): not an answer: This is page navigation text, not a class.
+- Overview (×1): not an answer: This is page navigation text, not a class.
+- PREVIEW (×1): not an answer: This is a page label, not a class.
+- Preview (×1): not an answer: This is a page label, not a class.
+- PrimitiveIterator.OfDouble (×1): **to the Inbox** as PrimitiveIterator.OfDouble (heisenbug): It is a public nested interface in java.util.PrimitiveIterator.
+- PrimitiveIterator.OfInt (×1): **to the Inbox** as PrimitiveIterator.OfInt (race): It is a public nested interface in java.util.PrimitiveIterator.
+- PrimitiveIterator.OfLong (×1): **to the Inbox** as PrimitiveIterator.OfLong (heisenbug): It is a public nested interface in java.util.PrimitiveIterator.
+- RFC 4647 Matching of Language Tags (×1): not an answer: This is a specification title, not a class.
+- Related Packages (×1): not an answer: This is page navigation text, not a class.
+- Related Packages | (×1): not an answer: This is page navigation text, not a class.
+- Report a bug or suggest an enhancement (×1): not an answer: This is page link text, not a class.
+- ResourceBundle.Control (×1): **to the Inbox** as ResourceBundle.Control (leak): It is a public static nested class in java.util.ResourceBundle.
+- ResourceBundle.getBundle (×1): not an answer: This is a static method, not a class or interface.
+- SEARCH (×1): not an answer: Not a Java class or interface; it is a constant-style word.
+- ServiceConfigurationError (×1): not an answer: It extends Error, so it is excluded as an error.
+- ServiceLoader.Provider (×1): **to the Inbox** as ServiceLoader.Provider (race): Public nested interface java.util.ServiceLoader.Provider, added in Java 9.
+- Skip navigation links (×1): not an answer: This is javadoc HTML page text, not a class.
+- Spliterator.OfDouble (×1): **to the Inbox** as Spliterator.OfDouble (heisenbug): Public nested interface java.util.Spliterator.OfDouble.
+- Spliterator.OfInt (×1): **to the Inbox** as Spliterator.OfInt (heisenbug): Public nested interface java.util.Spliterator.OfInt.
+- Spliterator.OfLong (×1): **to the Inbox** as Spliterator.OfLong (heisenbug): Public nested interface java.util.Spliterator.OfLong.
+- Spliterator.OfPrimitive (×1): **to the Inbox** as Spliterator.OfPrimitive (heisenbug): Public nested interface java.util.Spliterator.OfPrimitive.
+- Spliterators.AbstractDoubleSpliterator (×1): **to the Inbox** as Spliterators.AbstractDoubleSpliterator (heisenbug): Public static abstract class nested in java.util.Spliterators.
+- Spliterators.AbstractIntSpliterator (×1): **to the Inbox** as Spliterators.AbstractIntSpliterator (heisenbug): Public static abstract class nested in java.util.Spliterators.
+- Spliterators.AbstractLongSpliterator (×1): **to the Inbox** as Spliterators.AbstractLongSpliterator (heisenbug): Public static abstract class nested in java.util.Spliterators.
+- Spliterators.AbstractSpliterator (×1): **to the Inbox** as Spliterators.AbstractSpliterator (race): Public static abstract class nested in java.util.Spliterators.
+- StringTemplate (×1): **to the Inbox** as StringTemplate (race): Public interface java.lang.StringTemplate, a Java 21 preview API later withdrawn.
+- StringTemplate.Processor (×1): **to the Inbox** as StringTemplate.Processor (heisenbug): Public nested interface in java.lang.StringTemplate, part of the Java 21 preview API.
+- TooManyListenersException (×1): not an answer: It extends Exception, so it is excluded as an exception.
+- Tree (×1): not an answer: No Java SE class named Tree; com.sun.source.tree.Tree belongs to jdk.compiler, not Java SE.
+- UnknownFormatConversionException (×1): not an answer: It extends IllegalFormatException, an exception, so it is excluded.
+- UnknownFormatFlagsException (×1): not an answer: It extends IllegalFormatException, an exception, so it is excluded.
+- Use (×1): not an answer: Not a Java class or interface; it is a common word.
+- calendar fields (×1): not an answer: These are constants or concepts, not a class.
+- documentation redistribution policy (×1): not an answer: This is legal text from Java documentation, not a class.
+- java.base (×1): not an answer: It is a module, not a class or interface.
+- java.logging (×1): not an answer: It is a module, not a class or interface.
+- java.prefs (×1): not an answer: It is a module, not a class or interface.
+- java.util.concurrent (×1): not an answer: It is a package, not a class or interface.
+- java.util.function (×1): not an answer: This is a package name, not a public class or interface.
+- java.util.jar (×1): not an answer: This is a package name, not a public class or interface.
+- java.util.logging (×1): not an answer: This is a package name, not a public class or interface.
+- java.util.prefs (×1): not an answer: This is a package name, not a public class or interface.
+- java.util.regex (×1): not an answer: This is a package name, not a public class or interface.
+- java.util.spi (×1): not an answer: This is a package name, not a public class or interface.
+- java.util.stream (×1): not an answer: This is a package name, not a public class or interface.
+- java.util.zip (×1): not an answer: This is a package name, not a public class or interface.
+- license terms (×1): not an answer: This is a phrase about licensing, not a Java class or interface.
+
+## javascript-builtin · Name a JavaScript built-in
+
+- drop (×1): **in the Inbox only: still rejected in play until promoted**
+- Symbol.dispose (×1): **to the Inbox** (judge unsure) as Symbol.dispose (race): A well-known Symbol from the Explicit Resource Management proposal, but I can't confirm it is in the ECMAScript spec yet rather than only a proposal or Node/TypeScript addition.
+- chunks (×1): not an answer: Not a JavaScript built-in; it is a generic word or a user-defined naming convention.
+- constructor (×1): not an answer: A property name on built-in prototypes, not a named built-in object, function, or method.
+- take (×1): the model's name 'Iterator.prototype.take' is **in the Inbox only: still rejected in play**: Iterator helper method added in ES2025 that returns an iterator yielding at most a given number of values.
+- toArray (×1): the model's name 'Iterator.prototype.toArray' is **in the Inbox only: still rejected in play**: Iterator helper method added in ES2025 that collects an iterator's remaining values into an array.
+- windows (×1): not an answer: Not an ECMAScript built-in; window is a browser global and windows is a plural or an operating system.
+
+## keyboard-key · Name a keyboard key
+
+- DATA/TALK (×1): **in the Inbox only: still rejected in play until promoted**
+- DO (×1): **in the Inbox only: still rejected in play until promoted**
+- Greek (×1): **in the Inbox only: still rejected in play until promoted**
+- HOLD SCREEN (×1): **in the Inbox only: still rejected in play until promoted**
+- NEXT SCREEN (×1): **in the Inbox only: still rejected in play until promoted**
+- PREV SCREEN (×1): **in the Inbox only: still rejected in play until promoted**
+- REMOVE (×1): **in the Inbox only: still rejected in play until promoted**
+- ACK (×1): not an answer: ASCII acknowledge control character, not a keyboard key.
+- Alt / Option (×1): the model's name 'Alt' is already in the bank: Alt is a named modifier key, and Apple labels the same key Option.
+- Any key (×1): not an answer: Prompt wording from the game, not a named key.
+- BEL (×1): not an answer: ASCII bell control character; no keyboard key is named BEL.
+- BS (×1): the model's name 'Backspace' is already in the bank: BS is the ASCII abbreviation for the Backspace key.
+- Break/Pause (×1): the model's name 'Pause/Break' is already in the bank: Pause/Break is a standard named key on PC keyboards.
+- CAN (×1): not an answer: ASCII cancel control character, not a keyboard key.
+- CR (×1): not an answer: Carriage return control character; the Enter key sends it, but CR is not the key's name.
+- Chapter 2 (×1): not an answer: Page text, not a key name.
+- Chapter 4 (×1): not an answer: Page text, not a key name.
+- Compose Character (×1): **to the Inbox** (judge unsure) as Compose Character (npe): Probably a label for the Compose key, but I cannot confirm this exact name, so it goes to review.
+- Contextual (×1): not an answer: Not a key name; the key is usually called Menu or Context Menu.
+- Control Character Mnemonic (×1): not an answer: A description of control characters, not a key.
+- DC1 (×1): not an answer: ASCII device control 1 character, not a keyboard key.
+- DC2 (×1): not an answer: ASCII device control 2 character, not a keyboard key.
+- DC3 (×1): not an answer: ASCII device control 3 character, not a keyboard key.
+- DC4 (×1): not an answer: ASCII device control 4 character, not a keyboard key.
+- DLE (×1): not an answer: ASCII data link escape control character, not a keyboard key.
+- Dead keys (×1): not an answer: A category of key behaviour, not a single named key.
+- DeepL (×1): not an answer: A translation product, not a keyboard key.
+- EM (×1): not an answer: ASCII end of medium control character, not a keyboard key.
+- ENQ (×1): not an answer: ASCII enquiry control character, not a keyboard key.
+- EOT (×1): not an answer: ASCII end of transmission control character, not a keyboard key.
+- ETB (×1): not an answer: ASCII end of transmission block control character, not a keyboard key.
+- ETX (×1): not an answer: ASCII end of text control character, not a keyboard key.
+- Editing (×1): not an answer: It names a group of editing keys, not a single named key.
+- Emacs (×1): not an answer: It is an editor program, not a keyboard key.
+- Enter/Return (×1): the model's name 'Enter' is already in the bank: This is the Enter key under its two common names.
+- Enter/Return Carriage return (×1): the model's name 'Enter' is already in the bank: It names the Enter key, with an added description of its ASCII function.
+- FF (×1): not an answer: FF is the ASCII form feed control code and is not a key.
+- FS (×1): not an answer: FS is the ASCII file separator control code and is not a key.
+- Figure 3-1 (×1): not an answer: It is a figure reference from page text, not a key.
+- Figure 3-2 (×1): not an answer: It is a figure reference from page text, not a key.
+- For more guidance (×1): not an answer: It is page text, not a key.
+- Front + G (×1): not an answer: It is a key combination, which is excluded.
+- Front + ⇧ Shift + G (×1): not an answer: It is a key combination, which is excluded.
+- GS (×1): not an answer: GS is the ASCII group separator control code and is not a key.
+- Google Translate (×1): not an answer: It is a web service, and I know of no keyboard key by this name.
+- Group A (×1): not an answer: It is not a recognised keyboard key name.
+- HT (×1): the model's name 'Tab' is already in the bank: HT is the ASCII horizontal tab code, which is the Tab key's control character.
+- Host Transmit Speed (×1): not an answer: It is a communications term, not a key.
+- INSERT HERE (×1): not an answer: It is page text or a joke, not a key.
+- If the keyboard output buffer is full (×1): not an answer: It is a sentence of page text, not a key.
+- Incompatible Timesharing System (×1): not an answer: It is an operating system, not a key.
+- Jargon File (×1): not an answer: It is a reference work, not a key.
+- Jargon File entry (×1): not an answer: It is a reference work entry, not a key.
+- Jargon File entry on the space-cadet keyboard (×1): not an answer: It is a reference work entry, not a key.
+- Key (×1): not an answer: It is a generic word, not a named key.
+- Key pressed (×1): not an answer: It is an event description, not a named key.
+- Keyboard (×1): not an answer: It is the device itself, not a key.
+- Keyboard layout (×1): not an answer: A keyboard layout is a mapping of keys, not a key.
+- Keyboard mapping (×1): not an answer: A keyboard mapping is a configuration concept, not a key.
+- Keyboard shortcut (×1): not an answer: A shortcut is a key combination, which the prompt excludes.
+- Keyboard technology (×1): not an answer: This is a general category, not a named key.
+- Knight keyboard (×1): not an answer: A whole keyboard device, not a named key.
+- LF (×1): **to the Inbox** (judge unsure) as LF (leak): LF is usually the line-feed control code, though some historical terminals may have had a Line Feed key, so a reviewer should check.
+- LLM translation guideline (×1): not an answer: This is not a keyboard key.
+- Language input (×1): not an answer: This is a general input concept, not a named key.
+- Lisp machine (×1): not an answer: A Lisp machine is a computer, not a key.
+- Lisp machines (×1): not an answer: Lisp machines are computers, not a key.
+- Lock (×1): not an answer: Too vague to name a specific key; the real keys are Caps Lock and Scroll Lock.
+- Lock keys (×1): not an answer: This is a category of keys, not a single named key.
+- MIT CADR (×1): not an answer: CADR is a Lisp machine, not a key.
+- Massachusetts Institute of Technology (×1): not an answer: This is an institution, not a key.
+- Microsoft (×1): not an answer: This is a company, not a key.
+- Misc (×1): not an answer: This is not a named key.
+- Modifier keys (×1): not an answer: This is a category of keys, not a single named key.
+- NAK (×1): not an answer: NAK is an ASCII control character, not a key.
+- NUL (×1): not an answer: NUL is a control character produced by a key combination, not a named key.
+- Name on Legend Strip (×1): not an answer: This is not a keyboard key.
+- Navigation keys (×1): not an answer: This is a group of keys, not a single named key.
+- Numeric keypad (×1): not an answer: This is a section of the keyboard, not a single named key.
+- PF1 (×1): **to the Inbox** as PF1 (race): PF1 is a Program Function key on IBM 3270 and DEC terminal keyboards.
+- PF2 (×1): **to the Inbox** as PF2 (race): PF2 is a Program Function key on IBM 3270 and DEC terminal keyboards.
+- PF3 (×1): **to the Inbox** as PF3 (race): PF3 is a Program Function key on IBM 3270 and DEC terminal keyboards.
+- PF4 (×1): **to the Inbox** as PF4 (race): Named PF key on IBM and DEC terminal keypads (PF1-PF4).
+- Page Up/Page Down (×1): **to the Inbox** as Page Up / Page Down (off-by-one): Two real named navigation keys given together.
+- Power management keys (×1): not an answer: A category of keys, not one named key.
+- RS (×1): not an answer: ASCII Record Separator control character, not a key.
+- SI (×1): not an answer: ASCII Shift In control character, not a key.
+- SO (×1): not an answer: ASCII Shift Out control character, not a key.
+- SOH (×1): not an answer: ASCII Start of Heading control character, not a key.
+- STX (×1): not an answer: ASCII Start of Text control character, not a key.
+- SUB (×1): not an answer: ASCII Substitute control character, not a key.
+- SYN (×1): not an answer: ASCII Synchronous Idle control character, not a key.
+- Shift + G (×1): not an answer: A key combination, not a single key.
+- Space Cadet (×1): not an answer: Names a keyboard, not a key on it.
+- Space-cadet Keyboard and Lisp Machine Keyboards (×1): not an answer: Names keyboards, not a key.
+- Symbolics (×1): not an answer: A company name, not a key.
+- Symbolics keyboard (×1): not an answer: A keyboard, not a key.
+- Table 2-1 (×1): not an answer: Page text reference, not a key.
+- Table 3-1 (×1): not an answer: Page text reference, not a key.
+- Table 3-2 (×1): not an answer: Page text reference, not a key.
+- Table 3-3 (×1): not an answer: Page text reference, not a key.
+- Table 3-4 (×1): not an answer: Page text reference, not a key.
+- Table 3-5 (×1): not an answer: Page text reference, not a key.
+- The Lisp keyboards (×1): not an answer: Refers to keyboards, not a key.
+- Top + G (×1): not an answer: A key combination, not a single key.
+- US (×1): not an answer: A keyboard layout name or ASCII Unit Separator, not a key.
+- VT (×1): not an answer: ASCII Vertical Tab control character, not a key.
+- View (×1): not an answer: A menu or page-view command, not a keyboard key.
+- Wikipedia:Translation (×1): not an answer: A Wikipedia page title, not a keyboard key.
+- adding a topic (×1): not an answer: Wiki page text, not a keyboard key.
+- bucky bits (×1): not an answer: A collective term for the Control/Meta/Super modifier bits, not one named key.
+- chording (×1): not an answer: An input technique for pressing keys together, not a key.
+- citation needed (×1): not an answer: Wiki template text, not a keyboard key.
+- computer science (×1): not an answer: An academic field, not a keyboard key.
+- copyright attribution (×1): not an answer: Wiki page text, not a keyboard key.
+- discuss (×1): not an answer: Wiki page text, not a keyboard key.
+- dubious (×1): not an answer: Wiki page text, not a keyboard key.
+- edit summary (×1): not an answer: A wiki editing field, not a keyboard key.
+- gamma (×1): not an answer: A Greek letter, not a key on standard keyboards.
+- interlanguage link (×1): not an answer: Wiki page text, not a keyboard key.
+- main category (×1): not an answer: Wiki page text, not a keyboard key.
+- modifier keys (×1): not an answer: A category of keys, not a single named key.
+- or (×1): not an answer: A logical operator or English word, not a keyboard key.
+- roman numeral (×1): not an answer: A numbering system, not a keyboard key.
+- talk page (×1): not an answer: Wiki page text, not a keyboard key.
+- the corresponding article (×1): not an answer: Wiki page text, not a keyboard key.
+
+## killed-by-google · Name a Google product that was shut down
+
+- Aardvark (×1): **in the Inbox only: still rejected in play until promoted**
+- Areo (×1): **in the Inbox only: still rejected in play until promoted**
+- Bump! (×1): **in the Inbox only: still rejected in play until promoted**
+- CallJoy (×1): **in the Inbox only: still rejected in play until promoted**
+- Chromebook Pixel (×1): **in the Inbox only: still rejected in play until promoted**
+- Chromecast Audio (×1): **in the Inbox only: still rejected in play until promoted**
+- Field Trip (×1): **in the Inbox only: still rejected in play until promoted**
+- Game Builder (×1): **in the Inbox only: still rejected in play until promoted**
+- Google Audio Ads (×1): **in the Inbox only: still rejected in play until promoted**
+- Google Duo (×1): **in the Inbox only: still rejected in play until promoted**
+- Google One Pass (×1): **in the Inbox only: still rejected in play until promoted**
+- Google Site Search (×1): **in the Inbox only: still rejected in play until promoted**
+- Google Spotlight Stories (×1): **in the Inbox only: still rejected in play until promoted**
+- Google Toolbar (×1): **in the Inbox only: still rejected in play until promoted**
+- Kormo Jobs (×1): **in the Inbox only: still rejected in play until promoted**
+- Nexus Player (×1): **in the Inbox only: still rejected in play until promoted**
+- Postini (×1): **in the Inbox only: still rejected in play until promoted**
+- Revolv (×1): **in the Inbox only: still rejected in play until promoted**
+- Songza (×1): **in the Inbox only: still rejected in play until promoted**
+- Sparrow (×1): **in the Inbox only: still rejected in play until promoted**
+- Threadit (×1): **in the Inbox only: still rejected in play until promoted**
+- Timeful (×1): **in the Inbox only: still rejected in play until promoted**
+- Trusted Contacts (×1): **in the Inbox only: still rejected in play until promoted**
+- YouTube Go (×1): **in the Inbox only: still rejected in play until promoted**
+- AdSense (mobile app) (×1): **to the Inbox** (judge unsure) as AdSense (mobile app) (race): I believe Google retired the AdSense mobile app, but I can't confirm it is on the Killed by Google or Wikipedia lists.
+- AdSense for Feeds (×1): **to the Inbox** as AdSense for Feeds (race): A Google ad program for RSS feeds that Google discontinued, though few players would recall it.
+- Android @ Home (×1): **to the Inbox** (judge unsure) as Android@Home (heisenbug): A 2009 Google home-automation initiative that was never a shipped product, and I'm unsure it counts as a discontinued product.
+- Android Auto for phone screens (×1): **to the Inbox** as Android Auto for phone screens (leak): Google ended this phone-screen mode of Android Auto, replacing it with the built-in Android Auto experience.
+- Android Instant Apps (×1): **to the Inbox** as Android Instant Apps (leak): Google deprecated and shut down the Android Instant Apps platform.
+- AngularJS (×1): **to the Inbox** as AngularJS (npe): Google's JavaScript framework, which reached end of life and support ended in 2021.
+- Apture (×1): **to the Inbox** as Apture (race): A link-enrichment service Google acquired in 2012 and then shut down.
+- Backup and Sync (×1): **to the Inbox** as Backup and Sync (leak): Google's desktop backup client, discontinued in 2021 and replaced by Drive for desktop.
+- Blog Compass (×1): **to the Inbox** (judge unsure) as Blog Compass (heisenbug): I don't recognise this as a Google product.
+- BufferBox (×1): **to the Inbox** (judge unsure) as BufferBox (heisenbug): I don't recognise this as a Google product.
+- Chatbase (×1): not an answer: Chatbase is a third-party chatbot builder, not a Google product.
+- ChromeOS (×1): not an answer: ChromeOS is still running and was not shut down.
+- Conversational Actions (×1): **to the Inbox** as Conversational Actions (leak): Google's Actions on Google platform for conversational apps, which it discontinued in 2023.
+- Dark Web Reports (×1): **to the Inbox** (judge unsure) as Dark Web Reports (race): I believe Google's dark web report feature was discontinued, but I can't confirm it on the Killed by Google or Wikipedia lists.
+- Data Saver Extension for Chrome (×1): **to the Inbox** as Data Saver Extension for Chrome (leak): Google's Chrome data-compression extension, which it removed and discontinued.
+- Doppl (×1): **to the Inbox** (judge unsure) as Doppl (race): I'm not sure Google's Doppl virtual try-on app has been shut down.
+- Dragonfly (×1): **to the Inbox** as Dragonfly (heisenbug): Google's internal censored search project for China, which was cancelled and never publicly launched.
+- Duplex on the Web (×1): **to the Inbox** (judge unsure) as Duplex on the Web (race): Google's web-automation feature for Duplex, and I'm unsure whether it was shut down.
+- Encrypted Search (×1): **to the Inbox** (judge unsure) as Encrypted Search (race): I'm not sure this names a specific discontinued Google product.
+- Enhanced 404 Pages (×1): **to the Inbox** (judge unsure) as Enhanced 404 Pages (heisenbug): I don't recognise this as a named Google product.
+- Expeditions (×1): **to the Inbox** as Google Expeditions (leak): Google's AR and VR classroom app, which it discontinued in 2021.
+- Fabric (×1): not an answer: Fabric was a Twitter product, not a Google one.
+- Firebase Studio (×1): **to the Inbox** (judge unsure) as Firebase Studio (race): I'm not sure Google has shut down Firebase Studio, and it may have been renamed rather than removed.
+- Firebase Test Lab (×1): not an answer: Firebase Test Lab is still running.
+- Fitbit Coach (×1): **to the Inbox** (judge unsure) as Fitbit Coach (race): I'm not sure whether Fitbit Coach was discontinued or only changed.
+- Fitstar Yoga (×1): **to the Inbox** as Fitstar Yoga (heisenbug): Fitbit-owned Fitstar app line, discontinued by Fitbit (Google) around 2019.
+- Focals by North (×1): **to the Inbox** (judge unsure) as Focals by North (race): Smart glasses from North, which Google acquired in 2020; whether the line itself is listed as a Google discontinuation is unclear.
+- Follow Your World (×1): **to the Inbox** (judge unsure) as Follow Your World (heisenbug): Not recognised as a named Google product; needs review.
+- Freebase (×1): **to the Inbox** as Freebase (race): Metaweb knowledge base acquired by Google, shut down in 2016.
+- G Suite (Legacy Free Edition) (×1): **to the Inbox** as G Suite (Legacy Free Edition) (heisenbug): Google discontinued the legacy free edition of G Suite in 2022; the wider product was renamed to Workspace, but this tier was ended.
+- G Suite Training (×1): **to the Inbox** (judge unsure) as G Suite Training (heisenbug): Not confidently recognised as a discontinued Google product; needs review.
+- Gizmo5 (×1): **to the Inbox** as Gizmo5 (heisenbug): VoIP service acquired by Google in 2009 and wound down in favour of Google Voice.
+- Glass Enterprise Edition (×1): **to the Inbox** as Glass Enterprise Edition (race): Enterprise line of Google Glass, discontinued in 2023.
+- Glass OS (×1): **to the Inbox** as Glass OS (heisenbug): Operating system for Google Glass, discontinued along with the hardware.
+- Google Blog Search API (×1): **to the Inbox** as Google Blog Search API (heisenbug): Google's blog search API, retired in 2012-2013.
+- Google Cache (×1): **to the Inbox** as Google Cache (leak): Google's cached-page links, removed in 2024.
+- Google Chart API (×1): **to the Inbox** as Google Chart API (race): Chart-generation API, deprecated in 2012 and shut down in 2019.
+- Google Chrome Apps (×1): **to the Inbox** as Google Chrome Apps (race): Chrome packaged apps platform, deprecated in 2020 and ended on desktop in 2022.
+- Google Click-to-Call (×1): **to the Inbox** as Google Click-to-Call (heisenbug): AdWords feature letting users call businesses from ads, discontinued in the early 2010s.
+- Google Cloud Connect (×1): **to the Inbox** as Google Cloud Connect (heisenbug): Plugin syncing Microsoft Office documents to Google Docs, discontinued in 2013.
+- Google Cloud Messaging (GCM) (×1): **to the Inbox** (judge unsure) as Google Cloud Messaging (GCM) (race): Retired in favour of Firebase Cloud Messaging, so it may count as a rename rather than a shutdown.
+- Google Cloud Prediction API (×1): **to the Inbox** as Google Cloud Prediction API (heisenbug): Machine-learning prediction API, shut down in 2018.
+- Google Commerce Search (×1): **to the Inbox** (judge unsure) as Google Commerce Search (heisenbug): Not confidently recognised as a discontinued Google product; needs review.
+- Google Contributor (×1): **to the Inbox** as Google Contributor (heisenbug): Ad-free site-support program, discontinued around 2016.
+- Google Crisis Map (×1): **to the Inbox** as Google Crisis Map (heisenbug): Disaster-information map service, later discontinued in favour of Crisis Response.
+- Google Currents (2019) (×1): the model's name 'Google Currents' is already in the bank: Google's content-reader app, shut down in 2019.
+- Google Earth Browser Plug-in (×1): **to the Inbox** as Google Earth Browser Plug-in (heisenbug): NPAPI browser plug-in, discontinued in 2015 as browsers dropped NPAPI.
+- Google Earth Pro (×1): not an answer: Still available as a desktop app, so it has not been shut down.
+- Google Flu Vaccine Finder (×1): **to the Inbox** (judge unsure) as Google Flu Vaccine Finder (heisenbug): Google.org flu tool whose shutdown date is not confidently known; needs review.
+- Google Gemini (CLI and Code Assist) (×1): not an answer: Still running or renamed, so it does not count as a shutdown.
+- Google Glass Explorer Edition (×1): **to the Inbox** as Google Glass Explorer Edition (npe): The Explorer Edition was a discontinued variant of Google Glass, which Google ended.
+- Google Home Max (×1): **to the Inbox** as Google Home Max (leak): Google's large smart speaker was discontinued in 2019 or 2020.
+- Google Image Swirl (×1): **to the Inbox** as Google Image Swirl (heisenbug): A Google Labs image-browsing experiment that Google shut down around 2011.
+- Google Jules (×1): **to the Inbox** (judge unsure) as Google Jules (race): Google's AI coding agent; I cannot tell whether it has been shut down as of 2026.
+- Google Maps Coordinate (×1): **to the Inbox** as Google Maps Coordinate (leak): A field-team management tool that Google discontinued around 2016.
+- Google My Business (app) (×1): not an answer: The app was replaced by Google Business Profile, which is a rename rather than a shutdown.
+- Google My Maps (×1): not an answer: Still running.
+- Google Nearby Notifications (×1): **to the Inbox** (judge unsure) as Google Nearby Notifications (race): A Nearby API feature I believe was deprecated, but I cannot confirm its shutdown status.
+- Google News & Weather (×1): not an answer: Renamed and split into Google News and Weather rather than discontinued.
+- Google Notification Widget (Mr. Jingles) (×1): **to the Inbox** (judge unsure) as Google Notification Widget (Mr. Jingles) (heisenbug): I do not recognise this as a named Google product.
+- Google Now (×1): **to the Inbox** as Google Now (npe): The Android predictive card service that Google replaced with Google Assistant and Discover.
+- Google Photos Print (×1): **to the Inbox** (judge unsure) as Google Photos Print (race): A Google Photos printing service I cannot confirm as a discontinued product.
+- Google Pinyin IME (×1): **to the Inbox** as Google Pinyin IME (leak): Google's Pinyin input method editor, which Google discontinued on its platforms.
+- Google Play Edition (×1): **to the Inbox** as Google Play Edition (leak): A line of Android phones sold through Google Play that was discontinued around 2016.
+- Google Play Movies & TV (×1): not an answer: Rebranded as Google TV rather than shut down.
+- Google Play Newsstand (×1): **to the Inbox** as Google Play Newsstand (leak): Google's magazine and news app that was shut down in 2018 and folded into Google News.
+- Google Portfolios (×1): **to the Inbox** (judge unsure) as Google Portfolios (race): I cannot confirm this as a named Google product that was discontinued.
+- Google Public Alerts (×1): **to the Inbox** (judge unsure) as Google Public Alerts (race): A Google disaster-alert service I cannot confirm as discontinued.
+- Google Public Service Search (×1): **to the Inbox** (judge unsure) as Google Public Service Search (heisenbug): I cannot confirm this as a named Google product or its shutdown.
+- Google Radio Automation (×1): **to the Inbox** as Google Radio Automation (heisenbug): A broadcast-automation product for radio stations that Google discontinued around 2011.
+- Google Real-Time Search (×1): **to the Inbox** as Google Real-Time Search (race): Google's live social-media search feature that was discontinued in 2011.
+- Google Realtime API (×1): **to the Inbox** (judge unsure) as Google Realtime API (heisenbug): A Google Drive collaboration API I believe was deprecated, but I cannot confirm its shutdown.
+- Google Rebang (×1): **to the Inbox** (judge unsure) as Google Rebang (heisenbug): I do not recognise this as a named Google product.
+- Google Refine (×1): **to the Inbox** as Google Refine (leak): Google's data-cleaning tool that Google dropped in 2012 and that continues as OpenRefine.
+- Google Related (×1): **to the Inbox** (judge unsure) as Google Related (heisenbug): I cannot confirm this as a named Google product or its discontinuation.
+- Google Ride Finder (×1): **to the Inbox** as Google Ride Finder (heisenbug): A Google Maps feature for finding taxis and ride services that Google retired around 2014.
+- Google Shared Stuff (×1): **to the Inbox** as Google Shared Stuff (heisenbug): A short-lived Google sharing experiment from the early 2010s that Google shut down.
+- Google Shopping Mobile App (×1): **to the Inbox** (judge unsure) as Google Shopping Mobile App (heisenbug): I cannot confirm a discontinued standalone app by this exact name.
+- Google Sites (Classic) (×1): **to the Inbox** (judge unsure) as Google Sites (Classic) (npe): Classic Sites was replaced by the new Google Sites, which still runs, so it may fall under the renamed or still-running exclusion.
+- Google Specialized Search (×1): **to the Inbox** (judge unsure) as Google Specialized Search (heisenbug): I cannot confirm a Google product by this name.
+- Google Street View (standalone app) (×1): **to the Inbox** (judge unsure) as Google Street View (standalone app) (race): The standalone app was folded into Google Maps, which may count as a merge rather than a discontinuation.
+- Google Trader (×1): **to the Inbox** (judge unsure) as Google Trader (race): I recall a Google classifieds service under a similar name, but cannot confirm it was discontinued under this name.
+- Google URL Shortener (×1): **to the Inbox** as Google URL Shortener (npe): The goo.gl link shortener was shut down in March 2019.
+- Google Video Player (×1): **to the Inbox** as Google Video Player (race): A downloadable player for Google Video that was retired along with the service.
+- Google Wallet Card (×1): **to the Inbox** as Google Wallet Card (race): The prepaid physical Google Wallet debit card was discontinued in 2018.
+- Google Web APIs (×1): **to the Inbox** as Google Web APIs (race): Google's SOAP-based Web APIs were deprecated and then shut down.
+- Grand Central (×1): not an answer: Grand Central was renamed to Google Voice, which is still running.
+- Hangouts on Air (×1): **to the Inbox** as Hangouts on Air (race): Google discontinued Hangouts on Air in favour of YouTube Live.
+- Hello (×1): **to the Inbox** (judge unsure) as Hello (npe): Google had a messaging app called Hello, but the bare word is too generic to confirm this guess.
+- Loon (×1): **to the Inbox** as Project Loon (race): Alphabet's high-altitude balloon internet project was shut down in 2021.
+- Material Gallery (×1): **to the Inbox** (judge unsure) as Material Gallery (heisenbug): I cannot confirm a discontinued Google product by this name.
+- Measure (×1): **to the Inbox** (judge unsure) as Measure (heisenbug): The bare word is too generic and I cannot confirm a discontinued Google product by this name.
+- Message Center (×1): **to the Inbox** (judge unsure) as Message Center (heisenbug): I cannot confirm a discontinued Google product by this name.
+- Needlebase (×1): **to the Inbox** as Needlebase (heisenbug): Google acquired the data-scraping tool Needlebase and shut it down around 2012.
+- Noop Programming Language (×1): **to the Inbox** (judge unsure) as Noop Programming Language (heisenbug): I cannot identify a Google programming language by this name, and it may be a joke.
+- On2 Flix Cloud (×1): **to the Inbox** (judge unsure) as On2 Flix Cloud (race): On2 was acquired by Google, but I cannot confirm that Flix Cloud was a Google product that was discontinued.
+- Personal Blocklist (×1): **to the Inbox** as Personal Blocklist (race): A Google Search feature that let users block sites from their results, retired around 2012.
+- Pie (×1): not an answer: Pie is the codename of an Android release, not a discontinued Google product.
+- Pigeon Transit (×1): **to the Inbox** (judge unsure) as Pigeon Transit (heisenbug): I cannot confirm a discontinued Google product by this name.
+- Pixate (×1): **to the Inbox** (judge unsure) as Pixate (heisenbug): Pixate was a mobile prototyping tool, but I cannot confirm it was a Google product that Google discontinued.
+- Pixel Pass (×1): **to the Inbox** (judge unsure) as Pixel Pass (race): Google subscription bundle; unclear whether it was shut down.
+- Pixel Studio (×1): not an answer: Still-running Pixel image editor, not discontinued.
+- Playground AR (×1): **to the Inbox** (judge unsure) as Playground AR (heisenbug): Unsure whether this Google AR product existed or was shut down.
+- Polymer (×1): **to the Inbox** as Polymer (leak): Google's web components library, discontinued in favour of Lit.
+- Posts on Google (×1): **to the Inbox** (judge unsure) as Posts on Google (race): Google Business Profile posts feature; unsure whether it was removed.
+- Punchd (×1): **to the Inbox** (judge unsure) as Punchd (heisenbug): Unsure of this name and whether Google shut it down.
+- Real Estate On Google Maps (×1): **to the Inbox** as Real Estate on Google Maps (race): Google Maps real estate listings feature, removed in 2019.
+- Reply (×1): **to the Inbox** (judge unsure) as Reply (heisenbug): Too generic to identify a specific Google product.
+- Save to Google Chrome Extension (×1): **to the Inbox** (judge unsure) as Save to Google Chrome Extension (race): Unsure whether this Google extension existed or was shut down.
+- Science Journal (×1): **to the Inbox** (judge unsure) as Science Journal (race): Google's Science Journal app; unsure whether it was discontinued.
+- SlickLogin (×1): **to the Inbox** (judge unsure) as SlickLogin (heisenbug): Unsure of this name.
+- Socratic (×1): **to the Inbox** as Socratic (race): Google's homework-help app, since discontinued.
+- SoundStage (×1): **to the Inbox** (judge unsure) as SoundStage (heisenbug): Unsure of this name.
+- Steam for Chromebooks (×1): **to the Inbox** (judge unsure) as Steam for Chromebooks (race): Valve's Steam on Chromebooks; unsure whether Google shut it down.
+- Streams (×1): **to the Inbox** (judge unsure) as Streams (heisenbug): Too generic to identify a specific Google product.
+- Swift for TensorFlow (×1): **to the Inbox** as Swift for TensorFlow (heisenbug): Google's archived Swift machine-learning project.
+- Tables by A120 (×1): **to the Inbox** (judge unsure) as Tables by A120 (heisenbug): Unsure of this name.
+- Tenor API (×1): **to the Inbox** (judge unsure) as Tenor API (race): Google-owned GIF API; unsure whether it was shut down.
+- Tez (×1): not an answer: Renamed to Google Pay, not shut down.
+- Tilt Brush (×1): **to the Inbox** as Tilt Brush (npe): Google's VR painting app, discontinued.
+- Together (×1): **to the Inbox** (judge unsure) as Together (heisenbug): Too generic to identify a specific Google product.
+- Urchin (×1): **to the Inbox** as Urchin (race): Acquired web analytics software that Google discontinued in favour of Google Analytics.
+- VR180 Creator (×1): **to the Inbox** (judge unsure) as VR180 Creator (race): Google's VR video tool; unsure whether it was shut down.
+- Web Hosting in Google Drive (×1): **to the Inbox** (judge unsure) as Web Hosting in Google Drive (race): Unsure whether this Drive feature existed or was removed.
+- Wildfire Interactive (×1): **to the Inbox** (judge unsure) as Wildfire Interactive (race): Acquired company; unsure whether a product under this name was shut down.
+- Word Lens (×1): **to the Inbox** as Word Lens (leak): Quest Visual's Word Lens app was acquired by Google and folded into Google Translate, with the standalone app discontinued.
+- Works with Nest API (×1): the model's name 'Works with Nest' is already in the bank: Google's Works with Nest developer program and API were shut down in 2023 and replaced by Google Home APIs.
+- Writely (×1): not an answer: Writely was renamed and merged into Google Docs rather than shut down.
+- YouTube Community Contributions (×1): **to the Inbox** as YouTube Community Contributions (race): A YouTube feature for viewer-contributed captions and translations that Google discontinued.
+- YouTube Messages (×1): **to the Inbox** as YouTube Messages (leak): YouTube's private messaging feature, which Google removed.
+- YouTube Stories (×1): **to the Inbox** as YouTube Stories (leak): YouTube's short-lived Stories feature, which Google discontinued.
+- YouTube Streams (×1): **to the Inbox** (judge unsure) as YouTube Streams (race): I can't confirm a discontinued YouTube product by this exact name.
+- YouTube VR (SteamVR) (×1): **to the Inbox** (judge unsure) as YouTube VR (SteamVR) (race): I'm unsure whether the SteamVR version of YouTube VR was discontinued as a separate product.
+- YouTube Video Annotations (×1): **to the Inbox** as YouTube Video Annotations (leak): YouTube's video annotations overlay feature, which Google retired in January 2019.
+- YouTube Video Editor (×1): **to the Inbox** as YouTube Video Editor (leak): YouTube's browser-based video editing tool, which Google discontinued.
+- YouTube for Nintendo 3DS (×1): **to the Inbox** as YouTube for Nintendo 3DS (race): The YouTube app for the Nintendo 3DS, which Google stopped supporting.
+- YouTube for PS Vita (×1): **to the Inbox** as YouTube for PS Vita (race): The YouTube app for the PlayStation Vita, which Google stopped supporting.
+- YouTube for Wii (×1): **to the Inbox** as YouTube for Wii (race): The YouTube channel for the Nintendo Wii, which Google discontinued.
+- Your News Update (×1): **to the Inbox** (judge unsure) as Your News Update (race): I don't recognise this as a Google product, so I can't verify it.
+- Zeitgeist (×1): not an answer: Google Zeitgeist is an annual trends review that is still published, so it is not discontinued.
+- ZygoteBody (×1): not an answer: ZygoteBody is an anatomy product from Zygote, a company unrelated to Google.
+- Zync Render (×1): **to the Inbox** (judge unsure) as Zync Render (race): Google acquired Zync, but I'm unsure whether Zync Render was actually discontinued.
+- fflick (×1): **to the Inbox** (judge unsure) as fflick (heisenbug): I don't recognise this as a Google product, so I can't verify it.
+- qpx-express-API (×1): **to the Inbox** as QPX Express API (heisenbug): Google's QPX Express flight-search API, which was shut down in 2018.
+- reCAPTCHA Mailhide (×1): **to the Inbox** (judge unsure) as reCAPTCHA Mailhide (race): I'm unsure whether reCAPTCHA Mailhide has been discontinued.
+- uWeave (×1): **to the Inbox** (judge unsure) as uWeave (heisenbug): I don't recognise this as a Google product, so I can't verify it.
+
+## mobile-network-standard · Name a mobile network standard
+
+- 5G RedCap (×1): **in the Inbox only: still rejected in play until promoted**
+- CDMA2000 1X Advanced (×1): **in the Inbox only: still rejected in play until promoted**
+- CSD (×1): **in the Inbox only: still rejected in play until promoted**
+- DC-HSDPA (×1): **in the Inbox only: still rejected in play until promoted**
+- DataTAC (×1): **in the Inbox only: still rejected in play until promoted**
+- IEEE 802.16e (×1): **in the Inbox only: still rejected in play until promoted**
+- Mobitex (×1): **in the Inbox only: still rejected in play until promoted**
+- RTMI (×1): **in the Inbox only: still rejected in play until promoted**
+- WiBro (×1): **in the Inbox only: still rejected in play until promoted**
+- iBurst (×1): **in the Inbox only: still rejected in play until promoted**
+- /doc (×1): not an answer: A file path or command, not a network standard.
+- 0G 1G (×1): **to the Inbox** (judge unsure) as 0G 1G (leak): Combines two generation labels into one guess, and 0G falls outside the accepted 1G-6G range.
+- 0G radio telephones (×1): **to the Inbox** (judge unsure) as 0G radio telephones (race): Describes pre-cellular mobile radio telephones generally, not a single named standard, and 0G is outside the accepted range.
+- 1xEV-DO Revision A (×1): **to the Inbox** as 1xEV-DO Revision A (race): CDMA2000 1xEV-DO Revision A is a named 3G mobile data standard from 3GPP2.
+- 2.9G (×1): not an answer: No such generation exists; it is not a recognised standard.
+- 2G transitional (×1): not an answer: A descriptive phrase, not a named standard.
+- 3.9G/3.95G (×1): **to the Inbox** (judge unsure) as 3.9G/3.95G (race): Informal marketing labels for pre-4G/LTE-era generations, not a single named standard.
+- 3G transitional (×1): not an answer: A descriptive phrase, not a named standard.
+- 3GPP (×1): not an answer: The 3rd Generation Partnership Project is a standards body, not a standard itself.
+- 3GPP family (×1): **to the Inbox** (judge unsure) as 3GPP family (npe): Refers to the 3GPP body's group of standards rather than one named standard.
+- 3GPP2 (×1): not an answer: The 3rd Generation Partnership Project 2 is a standards body, not a standard itself.
+- 3GPP2 family (×1): **to the Inbox** (judge unsure) as 3GPP2 family (race): Refers to the 3GPP2 body's group of standards rather than one named standard.
+- 4.9G (×1): not an answer: No such generation exists; it is not a recognised standard.
+- 4G/4.5G (×1): **to the Inbox** (judge unsure) as 4G/4.5G (leak): Combines 4G with a marketing label for LTE-Advanced, so it is not one named standard.
+- AMPS family (×1): the model's name 'AMPS' is already in the bank: AMPS is an accepted 1G analog cellular standard, and this guess refers to its family of variants.
+- AMTS (×1): **to the Inbox** (judge unsure) as AMTS (race): Acronym with several meanings, including a maritime telecom system, so I cannot confirm a mobile network standard.
+- Ameritech (×1): not an answer: A telephone company (carrier), which is not accepted.
+- Analog (×1): not an answer: A generic term for pre-digital cellular, not a named standard.
+- Autotel (×1): **to the Inbox** (judge unsure) as Autotel (heisenbug): I do not recognise this as a named mobile network standard.
+- Bell Laboratories (×1): not an answer: A research organisation, not a network standard.
+- CDMA2000 1xEV-DO Release 0 (×1): **to the Inbox** as CDMA2000 1xEV-DO Release 0 (race): A named 3G mobile data standard, the first release of 1xEV-DO.
+- CDMA2000 1xEV-DO Revision A (×1): **to the Inbox** as CDMA2000 1xEV-DO Revision A (race): A named 3G mobile data standard, the Revision A release of 1xEV-DO.
+- CT1 (×1): not an answer: A cordless telephone standard rather than a mobile network standard.
+- CT2 (×1): **to the Inbox** (judge unsure) as CT2 (race): A cordless telephone standard that was used for telepoint services, so it is borderline for a mobile network.
+- Cellular network (×1): not an answer: A generic description of the category, not a named standard.
+- Cellular networks (×1): not an answer: A generic category, not a named standard.
+- Channel access methods (×1): not an answer: A generic technical concept, not a named network standard.
+- Channel access methods FDMA OFDMA (×1): not an answer: Page heading text listing techniques, not a network standard.
+- Chicago (×1): not an answer: A city, not a mobile network standard.
+- Comparison of standards (×1): not an answer: Page text, not a standard.
+- DECT (×1): not an answer: A cordless telephony standard, not a cellular or mobile data network standard.
+- DECT-2020 (×1): **to the Inbox** (judge unsure) as DECT-2020 (race): ETSI's DECT-2020 New Radio is a 5G-related local-area standard, and I'm unsure whether it counts as a mobile network standard.
+- Digital (×1): not an answer: A generic word, not a named standard.
+- EDGE/EGPRS (×1): the model's name 'EDGE' is already in the bank: EDGE (EGPRS) is a 2.5G cellular data standard.
+- ETSI (×1): not an answer: A standards body, not a network standard.
+- ETSI family (×1): not an answer: A standards body grouping, not a network standard.
+- EV-DO Revision B (×1): **to the Inbox** as EV-DO Revision B (leak): CDMA2000 EV-DO Revision B is a 3G cellular data standard.
+- EV-DO Revision C (×1): **to the Inbox** as EV-DO Revision C (heisenbug): A named 3GPP2 EV-DO revision, though it was never widely deployed.
+- FDMA (×1): not an answer: A channel access technique, not a network standard.
+- FOMA (×1): **to the Inbox** as FOMA (race): NTT DoCoMo's W-CDMA-based 3G cellular service in Japan.
+- France Télécom (×1): not an answer: A carrier, not a standard.
+- Frequency bands (×1): not an answer: Generic page text, not a standard.
+- Frequency bands GSM (×1): not an answer: Page heading text, not a standard name.
+- GSM / 3GPP family (×1): the model's name 'GSM' is already in the bank: It names GSM, but reads like a table heading, so I can't tell whether GSM was meant.
+- GSM /3GPP family (×1): the model's name 'GSM' is already in the bank: It names GSM, but reads like a table heading, so I can't tell whether GSM was meant.
+- HSPA HSDPA (×1): the model's name 'HSPA' is already in the bank: High Speed Packet Access is a 3.5G cellular data standard, and HSDPA is its downlink component.
+- HSPA+ DC-HSDPA (×1): the model's name 'HSPA+' is already in the bank: HSPA+ is an evolved 3.5G cellular standard, and DC-HSDPA is its dual-carrier feature.
+- HiperMAN (×1): not an answer: An ETSI metropolitan fixed wireless standard, not a mobile network standard.
+- IEEE (×1): not an answer: A standards body, not a network standard.
+- IEEE 802.16m (×1): **to the Inbox** as IEEE 802.16m (race): WirelessMAN-Advanced is a mobile broadband standard, the basis of WiMAX 2, and it is not Wi-Fi.
+- IEEE family (×1): not an answer: A standards body's family of standards, not a specific named mobile network standard.
+- IMS (×1): **to the Inbox** (judge unsure) as IMS (race): IP Multimedia Subsystem is a 3GPP core-network service framework rather than a radio or generation standard, so it is a borderline category call.
+- IMS VoLTE (×1): **to the Inbox** (judge unsure) as IMS VoLTE (heisenbug): Voice over LTE is a GSMA/3GPP voice service running over LTE, a borderline fit for a network standard.
+- IMTS (×1): **to the Inbox** as IMTS (race): Improved Mobile Telephone Service was a real pre-cellular US mobile radio telephony system.
+- ISBN (×1): not an answer: International Standard Book Number, not a network standard.
+- List of mobile phone generations (×1): not an answer: A Wikipedia list article, not a standard.
+- MCS-L1 and MCS-L2 (×1): **to the Inbox** (judge unsure) as MCS-L1 and MCS-L2 (heisenbug): I cannot confidently identify these as a named mobile network standard or generation.
+- MIMO (×1): not an answer: A multi-antenna technique, not a network standard.
+- MTA (×1): not an answer: Not a recognised mobile network standard.
+- MTS (×1): **to the Inbox** as MTS (race): Mobile Telephone System was a real pre-cellular US mobile telephone service.
+- Mobile WiMAX (×1): **to the Inbox** as Mobile WiMAX (race): The IEEE 802.16e-based mobile broadband standard, a 4G candidate, not a Wi-Fi standard.
+- Mobile WiMAX IEEE 802.16e (×1): **to the Inbox** as Mobile WiMAX (IEEE 802.16e) (race): Mobile WiMAX is specified as IEEE 802.16e, a real mobile broadband standard.
+- Mobile broadband (×1): not an answer: A generic concept, not a named standard.
+- Mobile telecommunications (×1): not an answer: A generic field, not a named standard.
+- Mobile telephony (×1): not an answer: A generic concept, not a named standard.
+- Motorola DynaTAC (×1): not an answer: A phone model, which the question excludes.
+- Multimedia Broadcast Multicast Service (×1): **to the Inbox** (judge unsure) as Multimedia Broadcast Multicast Service (heisenbug): MBMS is a 3GPP broadcast service on cellular networks, a borderline fit for a network standard.
+- NGMN Alliance (×1): not an answer: An industry organisation, not a standard.
+- NTT (×1): not an answer: A carrier company, which the question excludes.
+- Nippon Telegraph and Telephone (×1): not an answer: A carrier company, which the question excludes.
+- Nordic countries (×1): not an answer: A group of countries, not a standard.
+- OFDMA (×1): not an answer: A multiple-access technique used within standards, not a standard itself.
+- Osmocom (×1): not an answer: An open-source project implementing GSM, not a standard.
+- Other (×1): not an answer: A placeholder, not a standard.
+- Part of a series on the (×1): not an answer: Page text, not a standard.
+- Push-to-talk (×1): not an answer: A call feature, not a network standard or generation.
+- Related articles (×1): not an answer: Page text, not a network standard.
+- SDMA (×1): not an answer: Space-division multiple access is a channel-access technique, not a named network standard.
+- SSMA (×1): not an answer: Spread-spectrum multiple access is a technique, not a named network standard.
+- SSMA CDMA (×1): not an answer: Page table header describing CDMA, not a separate standard.
+- STDMA (×1): not an answer: Self-organizing TDMA is used in maritime AIS, not cellular networks.
+- Spectral efficiency comparison table (×1): not an answer: Page text, not a network standard.
+- Subpages of this template (×1): not an answer: Page text, not a network standard.
+- TDMA (×1): **to the Inbox** as TDMA (npe): Time-division multiple access, the basis of 2G standards such as IS-136 (D-AMPS).
+- TDMA STDMA (×1): not an answer: Page text combining two access techniques, not a standard.
+- Telecommunication portal (×1): not an answer: Page text, not a network standard.
+- Telecommunication portal Telephones portal (×1): not an answer: Page text, not a network standard.
+- Telephones portal (×1): not an answer: Page text, not a network standard.
+- Template:Cellular network standards/doc (×1): not an answer: Wiki template page, not a network standard.
+- UMTS UTRA-FDD / W-CDMA FOMA (×1): not an answer: Concatenated page text; UMTS alone would be accepted but this string is not a single standard.
+- UTRA-FDD / W-CDMA (×1): the model's name 'W-CDMA' is already in the bank: W-CDMA is the 3G air interface of UMTS, the UTRA-FDD radio standard.
+- UTRA-TDD HCR / TD-CDMA (×1): **to the Inbox** as TD-CDMA (race): TD-CDMA is the high-chip-rate UTRA-TDD 3G standard.
+- UTRA-TDD LCR / TD-SCDMA (×1): the model's name 'TD-SCDMA' is already in the bank: TD-SCDMA is the low-chip-rate UTRA-TDD 3G standard developed in China.
+- ViLTE (×1): not an answer: Video calling over LTE is a service profile, not a network standard or generation.
+- ViNR (×1): not an answer: Not a recognised standard; likely a mangled form of VoNR, which is a voice service profile.
+- VoLTE (×1): not an answer: Voice over LTE is a voice service profile on LTE, not a network standard or generation.
+- VoNR (×1): not an answer: Voice over NR is a voice service profile on 5G NR, not a network standard or generation.
+- Wi-Fi Calling (×1): not an answer: A Wi-Fi-based calling feature, explicitly excluded.
+- WiDEN (×1): **to the Inbox** (judge unsure) as WiDEN (heisenbug): Possibly a Motorola iDEN-derived wireless technology, but I cannot confirm it is a cellular standard.
+- Wireless network technologies (×1): not an answer: Page text, not a network standard.
+- a series (×1): not an answer: Generic phrase and page text, not a named mobile network standard.
+- cellular network (×1): not an answer: Generic category, not a specific named standard or generation.
+- create (×1): not an answer: A verb, not a network standard.
+- documentation (×1): not an answer: A general noun, not a network standard.
+- land mobile radio systems (×1): not an answer: A private radio category (LMR), not a cellular or mobile data standard.
+- mirror (×1): not an answer: Not a network standard.
+- mobile telecommunications (×1): not an answer: Generic umbrella term, not a named standard.
+- navbox (×1): not an answer: A Wikipedia navigation template, not a network standard.
+- parameter (×1): not an answer: A programming term, not a network standard.
+- purge (×1): not an answer: A verb for deleting or clearing, not a network standard.
+- radio telephones (×1): not an answer: Generic historical phrase, not a specific named standard.
+- roaming (×1): not an answer: A service feature, not a network standard.
+- table with the collapsible attribute (×1): not an answer: An HTML or wiki markup description, not a network standard.
+- transcluded (×1): not an answer: A wiki-markup term, not a network standard.
+- view (×1): not an answer: A generic noun, such as a database view, not a network standard.
+
+## pda · Name a PDA or handheld computer
+
+- Casio FX 702P (×1): **in the Inbox only: still rejected in play until promoted**
+- Casio FX 850P (×1): **in the Inbox only: still rejected in play until promoted**
+- Sharp PC 1211 (×1): **in the Inbox only: still rejected in play until promoted**
+- Sharp PC 1251 (×1): **in the Inbox only: still rejected in play until promoted**
+- Sharp PC 1403 (×1): **in the Inbox only: still rejected in play until promoted**
+- Microwriter (×1): **to the Inbox** as Microwriter (race): Named 1970s chorded handheld word-processing device sold as a portable text-entry computer.
+- Pocket computer (×1): not an answer: A generic product category, not a named device or line.
+- Sharp PC 1350 (×1): **to the Inbox** as Sharp PC-1350 (race): Named Sharp pocket computer in the PC-13xx BASIC pocket computer line.
+- Sharp PC 1401 (×1): **to the Inbox** as Sharp PC-1401 (heisenbug): Named Sharp pocket computer model from the PC-14xx BASIC pocket computer line.
+- Sharp PC 1600 (×1): **to the Inbox** as Sharp PC-1600 (heisenbug): Named Sharp palmtop/pocket computer model from the late 1980s.
+- Sharp PC 3000 (×1): **to the Inbox** (judge unsure) as Sharp PC 3000 (heisenbug): I do not recognise a Sharp PC-3000 device, so a reviewer should check where it was found.
+- Sharp PC E220 (×1): **to the Inbox** as Sharp PC-E220 (heisenbug): Named Sharp BASIC pocket computer in the PC-E series.
+- Sharp PC E500S (×1): **to the Inbox** as Sharp PC-E500S (race): Named variant of the Sharp PC-E500 pocket computer.
+
+## soviet-computer · Name a Soviet or Eastern Bloc computer
+
+- Elektronika 85 (×1): **in the Inbox only: still rejected in play until promoted**
+- Elektronika MS 1502 (×1): **in the Inbox only: still rejected in play until promoted**
+- Elektronika SS BIS (×1): **in the Inbox only: still rejected in play until promoted**
+- Irisha (×1): **in the Inbox only: still rejected in play until promoted**
+- 64-bit (×1): not an answer: A word describing word size, not a named computer.
+- Afghanistan (×1): not an answer: A country, not a computer.
+- American national anthem (×1): not an answer: A song, not a computer.
+- Angela Merkel (×1): not an answer: A person, not a computer.
+- Argon (×1): **to the Inbox** (judge unsure) as Argon (race): I don't recognise a Soviet or Eastern Bloc machine by this name, so a reviewer should check.
+- Armenia (×1): not an answer: A country, not a computer.
+- Bulgaria (×1): not an answer: A country, not a computer.
+- CUM-1 (×1): **to the Inbox** (judge unsure) as CUM-1 (race): I can't place this designation as a Soviet or Eastern Bloc computer, so a reviewer should check.
+- CoCom (×1): not an answer: The Western export-control committee, not a computer.
+- Comecon (×1): not an answer: The Soviet-bloc economic organisation, not a computer.
+- Cuba (×1): not an answer: A country, not a computer.
+- Czechoslovakia (×1): not an answer: A country, not a computer.
+- ECL (×1): not an answer: Emitter-coupled logic, a circuit family, not a computer.
+- ES 5066 (×1): **to the Inbox** as ES 5066 (race): A model in the Soviet-era ES EVM mainframe series.
+- ES 7186 (×1): **to the Inbox** (judge unsure) as ES 7186 (race): I can't confirm this ES model number, so a reviewer should check.
+- ES 8607 (×1): **to the Inbox** (judge unsure) as ES 8607 (race): I can't confirm this ES model number, so a reviewer should check.
+- East Germany (×1): not an answer: A country, not a computer.
+- Eastern Bloc (×1): not an answer: A political grouping, not a computer.
+- Elektronika BK (×1): **to the Inbox** as Elektronika BK (npe): The Soviet BK home computer line, such as the BK-0010.
+- GVS-100 (×1): **to the Inbox** (judge unsure) as GVS-100 (race): I don't recognise this designation, so a reviewer should check.
+- Historical Overview of the ES Computers (×1): not an answer: A document title, not a computer.
+- History of computer hardware in Eastern Bloc countries (×1): not an answer: A historical article title, not a computer.
+- History of computing in the Soviet Union (×1): not an answer: A historical article title, not a computer.
+- Hrazdan (×1): **to the Inbox** as Hrazdan (race): The Armenian-built Hrazdan computer series of the Soviet era.
+- Hungary (×1): not an answer: A country, not a computer.
+- IBM (×1): not an answer: A Western company whose machines were not designed or built in the Soviet Union or Eastern Bloc.
+- Iskra (×1): **to the Inbox** as Iskra (race): Iskra 226 was a computer built by Iskra Delta in Yugoslavia, a country usually counted as part of the Eastern Bloc.
+- JSTOR (×1): not an answer: A digital library of academic journals, not a computer.
+- KVM-1 (×1): **to the Inbox** (judge unsure) as KVM-1 (heisenbug): I believe this may be a Soviet computer, but I cannot confirm it.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance banner text, not a computer.
+- List of Soviet computer systems (×1): not an answer: A Wikipedia list article, not a computer.
+- MIPS (×1): not an answer: A Western processor architecture, not a Soviet or Eastern Bloc computer.
+- Microsha (×1): **to the Inbox** as Microsha (race): A distinct Soviet ZX Spectrum-compatible home computer.
+- Minsk Production Group for Computing Machinery (×1): not an answer: A manufacturer organisation, not a computer.
+- Moscow (×1): not an answer: A city, not a computer.
+- NII EVM (×1): not an answer: A research institute, not a computer.
+- OS ES (×1): not an answer: An operating system for ES EVM machines, not a computer.
+- OS/360 (×1): not an answer: An IBM operating system, not a Soviet or Eastern Bloc computer.
+- Operating Systems of ES EVM (×1): not an answer: A category of software, not a computer.
+- PS-3000 (×1): **to the Inbox** as PS-3000 (heisenbug): A Soviet-bloc process-control computer in the PS series.
+- Penza (×1): not an answer: A city, not a computer.
+- Penza Electronic Computer Factory (×1): not an answer: A factory, not a computer.
+- Penza Scientific Research Institute of Computer Machinery (×1): not an answer: A research institute, not a computer.
+- Pioneers of Soviet Computing (×1): not an answer: A book or article title, not a computer.
+- Poland (×1): not an answer: A country, not a computer.
+- Promina (×1): **to the Inbox** (judge unsure) as Promina (heisenbug): I do not recognise this as a computer name.
+- Radon (×1): **to the Inbox** as Radon (race): Radon was a Soviet computer series from the 1960s.
+- Riad (×1): **to the Inbox** as Ryad (race): Ryad (also spelled Riad) was a Soviet IBM System/360-compatible computer family used in the ES EVM line.
+- Romania (×1): not an answer: A country, not a computer.
+- Russian (×1): not an answer: A language or nationality, not a computer.
+- SVS (×1): **to the Inbox** (judge unsure) as SVS (heisenbug): Possibly a Soviet computing system name, but I cannot confirm a specific named machine.
+- Scientific Research Center for Electronic Computer Machinery (×1): not an answer: This names a research organisation, not a computer.
+- Sneg (×1): **to the Inbox** as Sneg (race): Sneg was a Soviet computer built at the Institute of Precision Mechanics and Computer Engineering in the 1960s.
+- Soviet Union (×1): not an answer: This is a country, not a computer.
+- System/360 (×1): not an answer: This is an IBM Western mainframe family, not a Soviet or Eastern Bloc machine.
+- System/370 (×1): not an answer: This is an IBM Western mainframe family, not a Soviet or Eastern Bloc machine.
+- TTL (×1): not an answer: This is a logic circuit family, not a computer.
+- UM (×1): **to the Inbox** (judge unsure) as UM (heisenbug): Too short to identify; it may be a Soviet UM-series machine, but I cannot confirm.
+- Vesna (×1): **to the Inbox** (judge unsure) as Vesna (heisenbug): May be a Soviet computer name, but I cannot confirm a specific machine.
+- Yerevan (×1): **to the Inbox** (judge unsure) as Yerevan (heisenbug): Could refer to an Armenian Soviet-era computer, but I cannot confirm a specific named machine.
+- Yerevan Computer Research and Development Institute (×1): not an answer: This names a research institute, not a computer.
+- adding citations to reliable sources (×1): not an answer: This is Wikipedia maintenance page text, not a computer.
+- books (×1): not an answer: This is not a computer.
+- disassembling (×1): not an answer: This is an activity, not a computer.
+- electronics (×1): not an answer: This is a field of study, not a computer.
+- improve this article (×1): not an answer: This is Wikipedia page text, not a computer.
+- kIPS (×1): not an answer: This is a unit of speed, not a computer.
+- mainframe computers (×1): not an answer: This is a category, not a named computer.
+- more citations (×1): not an answer: This is Wikipedia page text, not a computer.
+- needs update (×1): not an answer: This is Wikipedia page text, not a computer.
+- news (×1): not an answer: This is not a computer.
+- newspapers (×1): not an answer: This is not a computer.
+- operating system (×1): not an answer: This is software, not a computer.
+- removed (×1): not an answer: This is Wikipedia page text, not a computer.
+- reverse engineering (×1): not an answer: This is an activity, not a computer.
+- romanized (×1): not an answer: A word describing text transliteration, not a computer.
+- ru (×1): not an answer: The ISO country code for Russia, not a computer.
+- scholar (×1): **to the Inbox** (judge unsure) as Scholar (heisenbug): I do not recognise a Soviet or Eastern Bloc computer by this name, so a reviewer should check where it was found.
+- secret command (×1): not an answer: A phrase for a hidden instruction, not a computer.
+
+## sql-keyword · Name a SQL keyword
+
+- CORRESPONDING (×1): **in the Inbox only: still rejected in play until promoted**
+- DEFINE (×1): **in the Inbox only: still rejected in play until promoted**
+- DESCRIBE (×1): **in the Inbox only: still rejected in play until promoted**
+- DIAGNOSTICS (×1): **in the Inbox only: still rejected in play until promoted**
+- DYNAMIC (×1): **in the Inbox only: still rejected in play until promoted**
+- FAIL (×1): **in the Inbox only: still rejected in play until promoted**
+- INDEXED (×1): **in the Inbox only: still rejected in play until promoted**
+- INDICATOR (×1): **in the Inbox only: still rejected in play until promoted**
+- LSN (×1): **in the Inbox only: still rejected in play until promoted**
+- MATCH_RECOGNIZE (×1): **in the Inbox only: still rejected in play until promoted**
+- MEASURES (×1): **in the Inbox only: still rejected in play until promoted**
+- PATTERN (×1): **in the Inbox only: still rejected in play until promoted**
+- PERMUTE (×1): **in the Inbox only: still rejected in play until promoted**
+- RAISE (×1): **in the Inbox only: still rejected in play until promoted**
+- SQLEXCEPTION (×1): **in the Inbox only: still rejected in play until promoted**
+- SQLSTATE (×1): **in the Inbox only: still rejected in play until promoted**
+- SQLWARNING (×1): **in the Inbox only: still rejected in play until promoted**
+- SUBSET (×1): **in the Inbox only: still rejected in play until promoted**
+- SYSTEM_TIME (×1): **in the Inbox only: still rejected in play until promoted**
+- WHENEVER (×1): **in the Inbox only: still rejected in play until promoted**
+- ABS (×1): not an answer: A numeric function, not a keyword or clause.
+- ACCORDING (×1): **to the Inbox** as ACCORDING (race): A non-reserved SQL standard word used in SQL/XML clauses such as ACCORDING TO.
+- ACOS (×1): not an answer: An arithmetic function name.
+- ADA (×1): **to the Inbox** as ADA (race): A reserved word in the SQL-92 standard's keyword list.
+- ALLOCATE (×1): **to the Inbox** as ALLOCATE (race): A reserved SQL keyword used in embedded SQL statements such as ALLOCATE DESCRIPTOR and ALLOCATE CURSOR.
+- ALTER { SYSTEM | SESSION } (×1): **to the Inbox** as ALTER SYSTEM (leak): A multi-word statement form (ALTER SYSTEM or ALTER SESSION) defined by Oracle and PostgreSQL.
+- ANY_VALUE (×1): not an answer: An aggregate function name in BigQuery and Spanner.
+- ARE (×1): **to the Inbox** (judge unsure) as ARE (race): I am not sure whether ARE appears in the standard or an engine's keyword list.
+- ARRAY_AGG (×1): not an answer: An aggregate function name.
+- ARRAY_​MAX_​CARDINALITY (×1): not an answer: A function name from the SQL:2016 standard's array support.
+- ASIN (×1): not an answer: An arithmetic function name.
+- ATAN (×1): not an answer: An arithmetic function name.
+- AVG (×1): not an answer: An aggregate function name.
+- About (×1): not an answer: Page navigation text, not a keyword.
+- About PostgreSQL (×1): not an answer: A documentation page heading, not a keyword.
+- Appendix C. SQL Key Words (×1): not an answer: A documentation section heading, not a keyword.
+- B.7. Julian Dates (×1): not an answer: A documentation section heading, not a keyword.
+- BASE64 (×1): not an answer: An encoding function name such as TO_BASE64, not a keyword.
+- BEGIN_FRAME (×1): **to the Inbox** (judge unsure) as BEGIN_FRAME (heisenbug): I cannot place this as a keyword in the standard or a major engine.
+- BEGIN_PARTITION (×1): **to the Inbox** (judge unsure) as BEGIN_PARTITION (heisenbug): I cannot place this as a keyword in the standard or a major engine.
+- BERNOULLI (×1): **to the Inbox** as BERNOULLI (race): A sampling method keyword in TABLESAMPLE BERNOULLI, defined by the SQL standard and used by PostgreSQL.
+- BIGINT (×1): not an answer: A data type name.
+- BINARY (×1): **to the Inbox** as BINARY (leak): A reserved word in the SQL standard, also used in MySQL's CAST syntax.
+- BINARY(N) (×1): not an answer: A data type form.
+- BIT (×1): not an answer: A data type name.
+- BIT_LENGTH (×1): not an answer: It is a function name, which is excluded.
+- BLOB (×1): not an answer: It is a data type name, which is excluded.
+- BLOCKED (×1): not an answer: It is not a SQL keyword or clause.
+- BOM (×1): not an answer: A byte order mark is not a SQL keyword.
+- BOOLEAN (×1): not an answer: It is a data type name, which is excluded.
+- BTRIM (×1): not an answer: It is a function name, which is excluded.
+- BY (×1): **to the Inbox** as BY (npe): BY is a reserved SQL keyword used in GROUP BY, ORDER BY and PARTITION BY.
+- CARDINALITY (×1): not an answer: It is primarily a function name, which is excluded.
+- CASCADED (×1): **to the Inbox** as CASCADED (race): CASCADED is a non-reserved SQL keyword used in WITH CASCADED CHECK OPTION.
+- CATALOG_NAME (×1): **to the Inbox** as CATALOG_NAME (heisenbug): CATALOG_NAME is a non-reserved SQL keyword naming a diagnostic information item.
+- CEIL (×1): not an answer: It is a function name, which is excluded.
+- CEILING (×1): not an answer: It is a function name, which is excluded.
+- CHAINING (×1): not an answer: It is not a SQL keyword or clause.
+- CHAR (×1): not an answer: It is a data type name, which is excluded.
+- CHAR(N) (×1): not an answer: It is a data type declaration, which is excluded.
+- CHARACTER (×1): not an answer: It is a data type name, which is excluded.
+- CHARACTERS (×1): **to the Inbox** as CHARACTERS (heisenbug): CHARACTERS is a non-reserved SQL keyword used as a length unit in CHARACTER_LENGTH.
+- CHARACTER_LENGTH (×1): not an answer: It is a function name, which is excluded.
+- CHARACTER_SET_NAME (×1): **to the Inbox** as CHARACTER_SET_NAME (heisenbug): CHARACTER_SET_NAME is a non-reserved SQL keyword naming a diagnostic information item.
+- CHARACTER_SET_SCHEMA (×1): **to the Inbox** as CHARACTER_SET_SCHEMA (heisenbug): CHARACTER_SET_SCHEMA is a non-reserved SQL keyword naming a diagnostic information item.
+- CHARACTER_​SET_​CATALOG (×1): **to the Inbox** as CHARACTER_SET_CATALOG (heisenbug): The guess contains zero-width spaces, but it is the non-reserved SQL keyword CHARACTER_SET_CATALOG.
+- CHAR_LENGTH (×1): not an answer: It is a function name, which is excluded.
+- CLASSIFIER (×1): not an answer: It is a function name in row pattern matching, which is excluded.
+- CLASS_ORIGIN (×1): **to the Inbox** as CLASS_ORIGIN (heisenbug): CLASS_ORIGIN is a non-reserved SQL keyword naming a diagnostic information item.
+- CLOB (×1): not an answer: It is a data type name, which is excluded.
+- COALESCE (×1): not an answer: It is a function name (a value-expression special form), which the rules exclude.
+- COBOL (×1): not an answer: It is a programming language, not an SQL keyword or clause.
+- COLLATION_CATALOG (×1): **to the Inbox** as COLLATION_CATALOG (heisenbug): A non-reserved keyword in the SQL standard, used as a GET DIAGNOSTICS and information-schema item name.
+- COLLATION_NAME (×1): **to the Inbox** as COLLATION_NAME (heisenbug): A non-reserved keyword in the SQL standard, used as a GET DIAGNOSTICS and information-schema item name.
+- COLLATION_SCHEMA (×1): **to the Inbox** as COLLATION_SCHEMA (heisenbug): A non-reserved keyword in the SQL standard, used as a GET DIAGNOSTICS and information-schema item name.
+- COLLECT (×1): not an answer: It is the name of a set function (aggregate), which the rules exclude.
+- COLUMN_NAME (×1): **to the Inbox** as COLUMN_NAME (heisenbug): A non-reserved keyword in the SQL standard, used as a GET DIAGNOSTICS condition item name.
+- COMMAND_FUNCTION (×1): **to the Inbox** as COMMAND_FUNCTION (heisenbug): A non-reserved keyword in the SQL standard, used as a GET DIAGNOSTICS condition item name.
+- COMMAND_​FUNCTION_​CODE (×1): **to the Inbox** as COMMAND_FUNCTION_CODE (heisenbug): A non-reserved keyword in the SQL standard, used as a GET DIAGNOSTICS condition item name.
+- CONDITION (×1): **to the Inbox** as CONDITION (race): A reserved word in MySQL (used in DECLARE ... CONDITION) and a keyword in the SQL standard's condition handling.
+- CONDITION_NUMBER (×1): **to the Inbox** as CONDITION_NUMBER (heisenbug): A non-reserved keyword in the SQL standard, used as a GET DIAGNOSTICS item name.
+- CONNECT (×1): **to the Inbox** as CONNECT (npe): A reserved SQL keyword in the SQL standard, used in the CONNECT statement.
+- CONNECTION_NAME (×1): **to the Inbox** as CONNECTION_NAME (heisenbug): A non-reserved keyword in the SQL standard, used as a GET DIAGNOSTICS item name.
+- CONSTRAINT_CATALOG (×1): **to the Inbox** as CONSTRAINT_CATALOG (heisenbug): A non-reserved keyword in the SQL standard, used as a GET DIAGNOSTICS and information-schema item name.
+- CONSTRAINT_NAME (×1): **to the Inbox** as CONSTRAINT_NAME (leak): A non-reserved keyword in the SQL standard, used as a GET DIAGNOSTICS and information-schema item name.
+- CONSTRAINT_SCHEMA (×1): **to the Inbox** as CONSTRAINT_SCHEMA (heisenbug): A non-reserved keyword in the SQL standard, used as a GET DIAGNOSTICS and information-schema item name.
+- CONSTRUCTOR (×1): **to the Inbox** as CONSTRUCTOR (race): A reserved keyword in the SQL standard, used in user-defined type constructor methods.
+- CONTAINS (×1): **to the Inbox** as CONTAINS (leak): A reserved keyword in the SQL standard and in SQL Server, used as a predicate.
+- CONTROL (×1): **to the Inbox** (judge unsure) as CONTROL (leak): It may be a reserved word in some engines (such as SQL Server or DB2) used as a permission keyword, but I cannot confirm its status.
+- CONVERT (×1): not an answer: It is a function name (for example in SQL Server and MySQL), which the rules exclude.
+- COPARTITION (×1): **to the Inbox** (judge unsure) as COPARTITION (heisenbug): It may be a keyword from the SQL:2016 polymorphic table function syntax, but I cannot confirm it.
+- CORR (×1): not an answer: It is a set function (aggregate) name, which the rules exclude.
+- COS (×1): not an answer: It is a math function name, which the rules exclude.
+- COSH (×1): not an answer: It is a math function name, which the rules exclude.
+- COUNT (×1): not an answer: It is a function name, which the rules exclude.
+- COVAR_POP (×1): not an answer: Aggregate function name, which the rules exclude.
+- COVAR_SAMP (×1): not an answer: Aggregate function name, which the rules exclude.
+- CUME_DIST (×1): not an answer: Window function name, which the rules exclude.
+- CURRENT_CATALOG (×1): **to the Inbox** as CURRENT_CATALOG (race): SQL standard reserved word for the current catalog value.
+- CURRENT_DATE (×1): **to the Inbox** as CURRENT_DATE (npe): SQL standard reserved keyword for the current date value.
+- CURRENT_PATH (×1): **to the Inbox** as CURRENT_PATH (race): SQL standard reserved keyword for the SQL path value.
+- CURRENT_ROLE (×1): **to the Inbox** as CURRENT_ROLE (leak): SQL standard reserved keyword for the current role value.
+- CURRENT_SCHEMA (×1): **to the Inbox** as CURRENT_SCHEMA (leak): SQL standard keyword for the current schema, also a keyword in PostgreSQL.
+- CURRENT_TIME (×1): **to the Inbox** as CURRENT_TIME (npe): SQL standard reserved keyword for the current time value.
+- CURRENT_TIMESTAMP (×1): **to the Inbox** as CURRENT_TIMESTAMP (npe): SQL standard reserved keyword for the current timestamp value.
+- CURRENT_USER (×1): **to the Inbox** as CURRENT_USER (npe): SQL standard reserved keyword for the current user value.
+- CURRENT_​DEFAULT_​TRANSFORM_​GROUP (×1): **to the Inbox** as CURRENT_DEFAULT_TRANSFORM_GROUP (heisenbug): SQL:1999 reserved word for the default transform group, used with user-defined types.
+- CURRENT_​TRANSFORM_​GROUP_​FOR_​TYPE (×1): **to the Inbox** as CURRENT_TRANSFORM_GROUP_FOR_TYPE (heisenbug): SQL:1999 reserved word for the transform group of a type, used with user-defined types.
+- CURSOR_NAME (×1): **to the Inbox** as CURSOR_NAME (heisenbug): Non-reserved SQL standard word naming a diagnostics item for cursors.
+- Code of Conduct (×1): not an answer: Page text, not a SQL keyword.
+- Community (×1): not an answer: Page text, not a SQL keyword.
+- Contact (×1): not an answer: Page text, not a SQL keyword.
+- DATALINK (×1): not an answer: Data type name, which the rules exclude.
+- DATE (×1): not an answer: Data type name, which the rules exclude.
+- DATETIME_​INTERVAL_​CODE (×1): **to the Inbox** as DATETIME_INTERVAL_CODE (heisenbug): Non-reserved SQL standard word naming a diagnostics item for datetime intervals.
+- DATETIME_​INTERVAL_​PRECISION (×1): **to the Inbox** as DATETIME_INTERVAL_PRECISION (heisenbug): Non-reserved SQL standard word naming a diagnostics item for interval precision.
+- DB (×1): not an answer: Not a SQL keyword or clause in the standard or a major engine.
+- DEC (×1): not an answer: Abbreviation of the DECIMAL data type, which the rules exclude.
+- DECFLOAT (×1): not an answer: Data type name, which the rules exclude.
+- DECIMAL (×1): not an answer: Data type name, which the rules exclude.
+- DEFINED (×1): not an answer: Not a SQL keyword in the standard or major engines; DEFINE is the keyword, not DEFINED.
+- DEGREE (×1): **to the Inbox** (judge unsure) as DEGREE (race): Possibly a non-reserved SQL standard keyword, but I cannot confirm it.
+- DENSE_RANK (×1): not an answer: A window function name, which the rules exclude.
+- DEREF (×1): **to the Inbox** as DEREF (race): Reserved SQL standard keyword for dereferencing REF values.
+- DERIVED (×1): not an answer: Derived tables are a concept, not a keyword in the standard or major engines.
+- DESCRIPTOR (×1): **to the Inbox** as DESCRIPTOR (race): SQL standard keyword used in ALLOCATE and GET DESCRIPTOR statements.
+- DETERMINISTIC (×1): **to the Inbox** as DETERMINISTIC (leak): SQL standard keyword in routine characteristics such as NOT DETERMINISTIC.
+- DISCONNECT (×1): **to the Inbox** as DISCONNECT (race): Reserved SQL standard keyword for the DISCONNECT statement.
+- DISPATCH (×1): not an answer: Not a SQL keyword in the standard or major engines.
+- DLNEWCOPY (×1): not an answer: A DATALINK function in SQL/MED and DB2, so it is a function name.
+- DLPREVIOUSCOPY (×1): not an answer: A DATALINK function in SQL/MED and DB2, so it is a function name.
+- DLURLCOMPLETE (×1): not an answer: A DATALINK function in SQL/MED and DB2, so it is a function name.
+- DLURLCOMPLETEONLY (×1): not an answer: A DATALINK function in SQL/MED and DB2, so it is a function name.
+- DLURLCOMPLETEWRITE (×1): not an answer: A DATALINK function in SQL/MED and DB2, so it is a function name.
+- DLURLPATH (×1): not an answer: A DATALINK function in SQL/MED and DB2, so it is a function name.
+- DLURLPATHONLY (×1): not an answer: A DATALINK function in SQL/MED and DB2, so it is a function name.
+- DLURLPATHWRITE (×1): not an answer: A DATALINK function in SQL/MED and DB2, so it is a function name.
+- DLURLSCHEME (×1): not an answer: A DATALINK function in SQL/MED and DB2, so it is a function name.
+- DLURLSERVER (×1): not an answer: A DATALINK function in SQL/MED and DB2, so it is a function name.
+- DLVALUE (×1): not an answer: A DATALINK constructor function in SQL/MED and DB2, so it is a function name.
+- DOUBLE (×1): not an answer: A data type name (DOUBLE PRECISION), which the rules exclude.
+- DYNAMIC_FUNCTION (×1): **to the Inbox** as DYNAMIC_FUNCTION (heisenbug): Condition information item name for GET DIAGNOSTICS in the SQL standard.
+- DYNAMIC_​FUNCTION_​CODE (×1): **to the Inbox** as DYNAMIC_FUNCTION_CODE (heisenbug): Condition information item name for GET DIAGNOSTICS in the SQL standard; the guess contains zero-width spaces that are not part of the name.
+- Developers (×1): not an answer: Ordinary word, not a SQL keyword.
+- Documentation (×1): not an answer: Ordinary word, not a SQL keyword.
+- Download (×1): not an answer: Not a keyword in the SQL standard or any major engine; it is an ordinary word.
+- ELEMENT (×1): **to the Inbox** as ELEMENT (race): Reserved word in the SQL standard, used in the ELEMENT function and array/multiset syntax.
+- END-EXEC (×1): **to the Inbox** as END-EXEC (race): Reserved word in the SQL standard that terminates embedded SQL in host-language programs.
+- END_FRAME (×1): **to the Inbox** as END_FRAME (heisenbug): Window frame keyword defined in SQL:2011 for specifying the end of a frame.
+- END_PARTITION (×1): **to the Inbox** as END_PARTITION (heisenbug): Window frame keyword in SQL:2011 for frame exclusion and partition boundaries.
+- EQUALS (×1): **to the Inbox** (judge unsure) as EQUALS (race): Unsure whether EQUALS appears as a reserved word in the SQL standard or a major engine's keyword list.
+- EVERY (×1): **to the Inbox** as EVERY (race): Set quantifier in the SQL standard, alongside ANY and SOME, used in quantified comparison predicates.
+- EXCEPTION (×1): **to the Inbox** as EXCEPTION (npe): Keyword introducing the exception-handling section in Oracle PL/SQL and PostgreSQL PL/pgSQL.
+- EXP (×1): not an answer: Exponential function name, which the rules exclude.
+- EXTRACT (×1): **to the Inbox** as EXTRACT (npe): Reserved keyword in SQL-92 and later for extracting datetime fields, despite its function-like form.
+- FILE (×1): **to the Inbox** as FILE (race): Non-reserved keyword in MySQL, used as a privilege in GRANT FILE statements.
+- FINAL (×1): **to the Inbox** as FINAL (race): Keyword in SQL:2016 row pattern recognition (MEASURES and FINAL semantics), also used in Oracle MATCH_RECOGNIZE.
+- FINISH (×1): not an answer: Not a keyword in the SQL standard or any major engine.
+- FIRST_VALUE (×1): not an answer: Window function name, which the rules exclude.
+- FLAG (×1): **to the Inbox** (judge unsure) as FLAG (race): Unsure whether FLAG is a keyword of the SQL standard, such as in its flagger conformance settings.
+- FLOAT (×1): not an answer: Data type name, which the rules exclude.
+- FLOOR (×1): not an answer: Numeric function name, which the rules exclude.
+- FORTRAN (×1): **to the Inbox** (judge unsure) as FORTRAN (heisenbug): Unsure whether a language name in the standard's module-language clause counts as a SQL keyword.
+- FOUND (×1): **to the Inbox** as FOUND (race): Reserved word in SQL-92 used in the WHENEVER NOT FOUND condition clause.
+- FRAME_ROW (×1): **to the Inbox** (judge unsure) as FRAME_ROW (heisenbug): Unsure whether FRAME_ROW is a token in the SQL:2011 window frame grammar or only a grammar nonterminal.
+- FREE (×1): **to the Inbox** as FREE (race): Reserved word in the SQL standard, used in the FREE LOCATOR statement.
+- FS (×1): not an answer: Not a keyword in the SQL standard or any major engine.
+- FULFILL (×1): not an answer: Not a SQL keyword in the standard or any major engine.
+- FUSION (×1): not an answer: Multiset aggregate function name in SQL:2003, which the rules exclude.
+- GENERAL (×1): **to the Inbox** (judge unsure) as GENERAL (race): Unsure whether GENERAL appears as a keyword in the SQL standard or a major engine.
+- GET (×1): **to the Inbox** as GET (npe): GET is a reserved word in SQL:2003 and MySQL 8.0, used in GET DIAGNOSTICS.
+- GO (×1): not an answer: GO is a client-side batch separator in SQL Server tools, not a keyword of the SQL language.
+- GOTO (×1): **to the Inbox** as GOTO (npe): GOTO is a reserved keyword in T-SQL (SQL Server) for control flow.
+- GRANTED (×1): **to the Inbox** as GRANTED (race): GRANTED is a non-reserved keyword in PostgreSQL and SQL standard grant syntax (GRANTED BY).
+- GREATEST (×1): not an answer: GREATEST is a function name, which the prompt excludes.
+- GROUP (×1): **to the Inbox** as GROUP (off-by-one): GROUP is a reserved keyword and the first word of the GROUP BY clause.
+- HEX (×1): not an answer: HEX is a function name (MySQL, SQLite), which the prompt excludes.
+- HIERARCHY (×1): **to the Inbox** as HIERARCHY (race): HIERARCHY is a non-reserved keyword in the SQL standard, as in WITH HIERARCHY OPTION for structured types.
+- Home (×1): not an answer: Home is not a SQL keyword; it reads as page or UI text.
+- ID (×1): not an answer: ID is a conventional identifier name, not a keyword in the SQL standard or a major engine.
+- IMMEDIATELY (×1): not an answer: The keyword is IMMEDIATE (as in INITIALLY IMMEDIATE); IMMEDIATELY is not a keyword.
+- IMPLEMENTATION (×1): **to the Inbox** (judge unsure) as IMPLEMENTATION (race): I cannot confirm IMPLEMENTATION as a keyword in the standard or a major engine.
+- INITIAL (×1): **to the Inbox** as INITIAL (race): INITIAL is a non-reserved keyword in Oracle, used in storage clauses such as STORAGE (INITIAL ...).
+- INSTANCE (×1): **to the Inbox** (judge unsure) as INSTANCE (race): I cannot confirm INSTANCE as a SQL keyword in the standard or a major engine.
+- INSTANTIABLE (×1): **to the Inbox** as INSTANTIABLE (race): INSTANTIABLE is a keyword in the SQL standard for structured types (NOT INSTANTIABLE).
+- INT (×1): not an answer: INT is a data type name, which the prompt excludes.
+- INTEGER (×1): not an answer: INTEGER is a data type name, which the prompt excludes.
+- INTEGRITY (×1): not an answer: INTEGRITY is not a keyword in the SQL standard or a major engine.
+- INTERSECTION (×1): not an answer: The set operator keyword is INTERSECT; INTERSECTION is not a keyword.
+- INTERVAL (×1): **to the Inbox** (judge unsure) as INTERVAL (off-by-one): INTERVAL is a reserved keyword for interval literals but also a data type name, so the exclusion is unclear.
+- JOIN ON ROW(a, b) = ROW(c, d) (×1): not an answer: This is an SQL fragment, not a named keyword or clause.
+- JSON (×1): not an answer: JSON is primarily a data type name, which the prompt excludes.
+- JSON_ARRAY (×1): not an answer: JSON_ARRAY is a function name, which the prompt excludes.
+- JSON_ARRAYAGG (×1): not an answer: JSON_ARRAYAGG is a function name, which the prompt excludes.
+- JSON_DEPTH (×1): not an answer: JSON_DEPTH is a function name, which the prompt excludes.
+- JSON_EXISTS (×1): not an answer: It is an SQL/JSON function name, and function names are excluded.
+- JSON_LENGTH (×1): not an answer: It is a MySQL function name, which is excluded.
+- JSON_OBJECT (×1): not an answer: It is an SQL/JSON constructor function name, which is excluded.
+- JSON_OBJECTAGG (×1): not an answer: It is an aggregate function name, which is excluded.
+- JSON_QUERY (×1): not an answer: It is a function name in SQL Server and Oracle, which is excluded.
+- JSON_SCALAR (×1): not an answer: It is an SQL/JSON function name, which is excluded.
+- JSON_SERIALIZE (×1): not an answer: It is an SQL/JSON function name, which is excluded.
+- JSON_TABLE (×1): not an answer: It is a table function name as used in engines, and function names are excluded.
+- JSON_TABLE_PRIMITIVE (×1): **to the Inbox** (judge unsure) as JSON_TABLE_PRIMITIVE (heisenbug): I do not recognise this name as a documented SQL keyword or clause.
+- JSON_TYPE (×1): not an answer: It is a MySQL function name, which is excluded.
+- JSON_VALUE (×1): not an answer: It is an SQL/JSON function name, which is excluded.
+- KEY_MEMBER (×1): not an answer: It is not a keyword in the standard or major engines.
+- KEY_TYPE (×1): not an answer: It is not a keyword in the standard or major engines.
+- Key Word (×1): not an answer: It is the prompt's own phrase, not a SQL keyword.
+- LAG (×1): not an answer: It is a window function name, which is excluded.
+- LAST_VALUE (×1): not an answer: It is a window function name, which is excluded.
+- LEAD (×1): not an answer: It is a window function name, which is excluded.
+- LEAST (×1): not an answer: It is a function name, which is excluded.
+- LENGTH (×1): not an answer: It is a function name, which is excluded.
+- LIBRARY (×1): **to the Inbox** as LIBRARY (race): It is a non-reserved keyword in Oracle, used in CREATE LIBRARY.
+- LIKE_REGEX (×1): **to the Inbox** as LIKE_REGEX (leak): It is the regex predicate keyword defined in the SQL:2008 standard and onward.
+- LINK (×1): **to the Inbox** (judge unsure) as LINK (race): It appears in Oracle's DATABASE LINK but I cannot tell if it counts as a standalone keyword.
+- LISTAGG (×1): not an answer: It is an aggregate function name, which is excluded.
+- LN (×1): not an answer: It is a natural logarithm function name, which is excluded.
+- LOCALTIME (×1): **to the Inbox** as LOCALTIME (leak): It is a reserved SQL standard datetime keyword, alongside LOCALTIMESTAMP.
+- LOCALTIMESTAMP (×1): **to the Inbox** as LOCALTIMESTAMP (leak): Niladic SQL datetime special value defined in the standard and supported by major engines, like CURRENT_TIMESTAMP.
+- LOCATOR (×1): **to the Inbox** as LOCATOR (heisenbug): Non-reserved SQL standard keyword used in AS LOCATOR for LOB locators.
+- LOG (×1): not an answer: LOG is a function name, not a keyword or clause.
+- LOG10 (×1): not an answer: LOG10 is a function name.
+- LOWER (×1): not an answer: LOWER is a string function name.
+- LPAD (×1): not an answer: LPAD is a string function name.
+- LTRIM (×1): not an answer: LTRIM is a string function name.
+- License (×1): not an answer: Not a SQL term; it is a software licence word.
+- MAP (×1): **to the Inbox** as MAP (leak): Non-reserved SQL standard keyword used in MAP ordering for user-defined types.
+- MATCH_NUMBER (×1): not an answer: MATCH_NUMBER() is a row-pattern function, not a keyword or clause.
+- MAX (×1): not an answer: MAX is an aggregate function name.
+- MEMBER (×1): **to the Inbox** as MEMBER (race): Reserved SQL standard keyword used in the MEMBER OF multiset predicate.
+- MERGE_ACTION (×1): not an answer: MERGE_ACTION is an engine function, not a keyword or clause.
+- MESSAGE_LENGTH (×1): **to the Inbox** as MESSAGE_LENGTH (heisenbug): Condition information item name for GET DIAGNOSTICS, listed as a non-reserved standard keyword.
+- MESSAGE_OCTET_LENGTH (×1): **to the Inbox** as MESSAGE_OCTET_LENGTH (heisenbug): Condition information item name for GET DIAGNOSTICS, listed as a non-reserved standard keyword.
+- MESSAGE_TEXT (×1): **to the Inbox** as MESSAGE_TEXT (race): Condition information item name for GET DIAGNOSTICS, listed as a non-reserved standard keyword.
+- MIN (×1): not an answer: MIN is an aggregate function name.
+- MOD (×1): **to the Inbox** (judge unsure) as MOD (leak): Functions as a MySQL reserved operator keyword as well as a function, so the reviewer should decide.
+- MODIFIES (×1): **to the Inbox** as MODIFIES (heisenbug): Reserved SQL standard keyword used in MODIFIES SQL DATA routine characteristics.
+- MODULE (×1): **to the Inbox** as MODULE (race): Reserved SQL standard keyword for SQL module definitions.
+- MULTISET (×1): **to the Inbox** as MULTISET (heisenbug): Reserved SQL:2003 keyword used in MULTISET constructors and operators.
+- MUMPS (×1): not an answer: MUMPS is a programming language, not a SQL term.
+- Menu (×1): not an answer: Not a SQL term; it is a user-interface word.
+- NAMESPACE (×1): **to the Inbox** as NAMESPACE (heisenbug): Non-reserved SQL standard keyword used in XMLNAMESPACES declarations.
+- NCHAR (×1): not an answer: NCHAR is a data type name, which the prompt excludes.
+- NCLOB (×1): not an answer: A data type name (national character large object), which the prompt excludes.
+- NESTING (×1): **to the Inbox** (judge unsure) as NESTING (race): I can't confirm it as a named SQL keyword in the standard or a major engine, so it goes to review.
+- NIL (×1): not an answer: A Lisp empty-list term, not a SQL keyword.
+- NO (×1): **to the Inbox** as NO (npe): A SQL keyword used in clauses such as NO ACTION and NO CYCLE.
+- NORMALIZE (×1): **to the Inbox** as NORMALIZE (race): A non-reserved keyword in the SQL standard's Unicode normalization syntax, though it is also used as a function name.
+- NORMALIZED (×1): **to the Inbox** as NORMALIZED (heisenbug): A keyword in the standard's IS [NOT] NORMALIZED predicate.
+- NTH_VALUE (×1): not an answer: A window function name, which the prompt excludes.
+- NTILE (×1): not an answer: A window function name, which the prompt excludes.
+- NULLABLE (×1): not an answer: Metadata terminology (e.g. JDBC column flags), not a SQL keyword or clause.
+- NULLIF (×1): not an answer: A conditional expression function name, which the prompt excludes.
+- NULL_ORDERING (×1): not an answer: Not a SQL keyword; null ordering is set through NULLS FIRST/LAST clauses.
+- NUMBER (×1): not an answer: An Oracle data type name, which the prompt excludes.
+- NUMERIC (×1): not an answer: A data type name, which the prompt excludes.
+- OCCURRENCE (×1): **to the Inbox** as OCCURRENCE (heisenbug): A non-reserved keyword used in the standard's regex occurrence arguments.
+- OCCURRENCES_REGEX (×1): not an answer: A regex function name, which the prompt excludes.
+- OCTETS (×1): **to the Inbox** (judge unsure) as OCTETS (heisenbug): Possibly a standard keyword in character-length units, but I can't confirm it, so it goes to review.
+- OCTET_LENGTH (×1): not an answer: A string function name, which the prompt excludes.
+- OF (×1): **to the Inbox** as OF (off-by-one): A reserved SQL keyword, as in FOR UPDATE OF.
+- ON NULL (×1): **to the Inbox** as ON NULL (leak): A multi-word clause used in JSON constructors and Oracle's DEFAULT ON NULL.
+- ONE (×1): **to the Inbox** as ONE (race): A non-reserved keyword in the standard's ONE ROW PER MATCH clause.
+- OPEN (×1): **to the Inbox** as OPEN (npe): A reserved SQL keyword for the OPEN cursor statement.
+- ORDER (×1): **to the Inbox** as ORDER (off-by-one): A reserved keyword, as in the ORDER BY clause.
+- ORDERING (×1): **to the Inbox** as ORDERING (race): A standard keyword used in user-defined type ordering definitions such as CREATE ORDERING FOR.
+- OVERFLOW (×1): **to the Inbox** as OVERFLOW (race): A keyword in the ON OVERFLOW clause of LISTAGG in the standard and major engines such as Oracle.
+- OVERLAY (×1): not an answer: A string function name, which the prompt excludes.
+- PAD (×1): **to the Inbox** as PAD (race): Non-reserved SQL standard keyword, used in collation definitions such as NO PAD and PAD SPACE.
+- PARAMETER_MODE (×1): not an answer: Column name in INFORMATION_SCHEMA.PARAMETERS, not a keyword.
+- PARAMETER_NAME (×1): not an answer: Column name in INFORMATION_SCHEMA.PARAMETERS, not a keyword.
+- PARAMETER_​ORDINAL_​POSITION (×1): not an answer: Column name in INFORMATION_SCHEMA.PARAMETERS, not a keyword.
+- PARAMETER_​SPECIFIC_​CATALOG (×1): not an answer: Column name in INFORMATION_SCHEMA.PARAMETERS, not a keyword.
+- PARAMETER_​SPECIFIC_​NAME (×1): not an answer: Column name in INFORMATION_SCHEMA.PARAMETERS, not a keyword.
+- PARAMETER_​SPECIFIC_​SCHEMA (×1): not an answer: Column name in INFORMATION_SCHEMA.PARAMETERS, not a keyword.
+- PASCAL (×1): **to the Inbox** as PASCAL (race): Reserved word in SQL-92 as an embedded-language name alongside COBOL and FORTRAN.
+- PASS (×1): **to the Inbox** (judge unsure) as PASS (heisenbug): Possibly a non-reserved standard keyword, but I cannot confirm it.
+- PASSTHROUGH (×1): **to the Inbox** (judge unsure) as PASSTHROUGH (heisenbug): Possibly a non-reserved standard keyword, but I cannot confirm it.
+- PAST (×1): **to the Inbox** (judge unsure) as PAST (heisenbug): Unclear whether it appears in the standard or a major engine's keyword list.
+- PER (×1): not an answer: Not a keyword in the SQL standard or major engines.
+- PERCENT (×1): **to the Inbox** as PERCENT (race): Keyword in the standard's non-reserved list and in T-SQL's TOP n PERCENT clause.
+- PERCENTILE_CONT (×1): not an answer: Ordered-set aggregate function name, excluded by the rules.
+- PERCENTILE_DISC (×1): not an answer: Ordered-set aggregate function name, excluded by the rules.
+- PERCENT_RANK (×1): not an answer: Window function name, excluded by the rules.
+- PERMISSION (×1): not an answer: Not a keyword in the standard or major engines; the standard uses PRIVILEGES.
+- PIPE (×1): **to the Inbox** (judge unsure) as PIPE (race): PIPE ROW is an Oracle PL/SQL statement, but I cannot tell whether PIPE alone counts.
+- PLI (×1): **to the Inbox** as PLI (heisenbug): Reserved word in SQL-92 as the PL/I embedded-language name.
+- PORTION (×1): **to the Inbox** as PORTION (heisenbug): Keyword in the SQL:2011 temporal clause FOR PORTION OF.
+- POSITION (×1): not an answer: Built-in function name (POSITION(... IN ...)), excluded by the rules.
+- POSITION_REGEX (×1): not an answer: Function name, excluded by the rules.
+- POWER (×1): not an answer: Function name, excluded by the rules.
+- PRECEDES (×1): **to the Inbox** as PRECEDES (race): Period predicate keyword in SQL:2011 (A PRECEDES B, IMMEDIATELY PRECEDES).
+- PREV (×1): not an answer: Navigation function in MATCH_RECOGNIZE, not a keyword, and excluded as a function name.
+- PRIVATE (×1): not an answer: Not a reserved or non-reserved keyword in the SQL standard or major engines.
+- PRUNE (×1): not an answer: Not a SQL keyword; partition pruning is a concept, not a keyword.
+- PTF (×1): not an answer: An abbreviation for polymorphic table function, which is a concept, not a keyword.
+- PUBLIC (×1): **to the Inbox** as PUBLIC (npe): Reserved word in the SQL standard, used as in GRANT ... TO PUBLIC.
+- PostgreSQL 19 (×1): not an answer: A product version, not a SQL keyword.
+- PostgreSQL 19 Released! (×1): not an answer: A news headline, not a SQL keyword.
+- Prev (×1): not an answer: Not a SQL keyword in the standard or major engines.
+- Purchase (×1): not an answer: Not a SQL keyword; it is a common business word.
+- QUERY (×1): not an answer: Not a reserved SQL keyword; it names the general concept of a statement.
+- QUOTE (×1): not an answer: Not a SQL keyword; quoting is done with delimiters and the q-quote syntax.
+- RANK (×1): **to the Inbox** (judge unsure) as RANK (npe): Reserved in the SQL standard and MySQL 8, but it is also the name of a window function, which is excluded.
+- REAL (×1): not an answer: A data type name, which is excluded.
+- RECOVERY (×1): **to the Inbox** (judge unsure) as RECOVERY (race): Appears as an option in SQL Server's SET RECOVERY clause, but I am not sure it counts as a keyword.
+- REGR_AVGX (×1): not an answer: A linear regression aggregate function name, which is excluded.
+- REGR_AVGY (×1): not an answer: A linear regression aggregate function name, which is excluded.
+- REGR_COUNT (×1): not an answer: A linear regression aggregate function name, which is excluded.
+- REGR_INTERCEPT (×1): not an answer: A linear regression aggregate function name, which is excluded.
+- REGR_R2 (×1): not an answer: A linear regression aggregate function name, which is excluded.
+- REGR_SLOPE (×1): not an answer: A linear regression aggregate function name, which is excluded.
+- REGR_SXX (×1): not an answer: A linear regression aggregate function name, which is excluded.
+- REGR_SXY (×1): not an answer: A linear regression aggregate function name, which is excluded.
+- REGR_SYY (×1): not an answer: A linear regression aggregate function name, which is excluded.
+- REQUIRING (×1): not an answer: Not a SQL keyword in the standard or major engines.
+- RESTORE (×1): **to the Inbox** as RESTORE (npe): A reserved keyword in Transact-SQL, used for the RESTORE statement.
+- RESULT (×1): **to the Inbox** as RESULT (leak): A reserved word in the SQL standard, used in RESULT sets for procedures.
+- RETURNED_CARDINALITY (×1): **to the Inbox** as RETURNED_CARDINALITY (heisenbug): A GET DIAGNOSTICS condition information item and nonreserved keyword in the SQL standard.
+- RETURNED_LENGTH (×1): **to the Inbox** as RETURNED_LENGTH (heisenbug): A GET DIAGNOSTICS condition information item and nonreserved keyword in the SQL standard.
+- RETURNED_SQLSTATE (×1): **to the Inbox** as RETURNED_SQLSTATE (race): A GET DIAGNOSTICS condition information item and nonreserved keyword in the SQL standard.
+- RETURNED_​OCTET_​LENGTH (×1): **to the Inbox** as RETURNED_OCTET_LENGTH (heisenbug): A GET DIAGNOSTICS condition information item in the SQL standard; the guess contains stray zero-width spaces.
+- ROUTINE_CATALOG (×1): **to the Inbox** as ROUTINE_CATALOG (heisenbug): A condition information item name in the SQL standard's diagnostics area.
+- ROUTINE_NAME (×1): **to the Inbox** as ROUTINE_NAME (heisenbug): A condition information item name in the SQL standard's diagnostics area.
+- ROUTINE_SCHEMA (×1): **to the Inbox** as ROUTINE_SCHEMA (heisenbug): A condition information item name in the SQL standard's diagnostics area.
+- ROW_COUNT (×1): **to the Inbox** as ROW_COUNT (race): A GET DIAGNOSTICS statement information item in the SQL standard, though it is also a MySQL function name.
+- ROW_NUMBER (×1): not an answer: A window function name, which the prompt excludes.
+- RPAD (×1): not an answer: A string function name, which the prompt excludes.
+- RTRIM (×1): not an answer: A string function name, which the prompt excludes.
+- RUNNING (×1): **to the Inbox** as RUNNING (race): A nonreserved keyword in SQL:2016 row pattern recognition, used as RUNNING in MEASURES.
+- RelHint (×1): not an answer: A class name in Apache Calcite, not an SQL keyword or clause.
+- SCALE (×1): **to the Inbox** as SCALE (race): A nonreserved SQL standard keyword, used as a dynamic SQL descriptor item.
+- SCHEMA_NAME (×1): **to the Inbox** as SCHEMA_NAME (heisenbug): A condition information item name in the SQL standard's diagnostics area.
+- SCOPE (×1): **to the Inbox** as SCOPE (race): A reserved SQL standard keyword used in reference scope clauses.
+- SCOPE_CATALOG (×1): **to the Inbox** as SCOPE_CATALOG (heisenbug): A nonreserved SQL standard keyword for reference type scope descriptor items.
+- SCOPE_NAME (×1): **to the Inbox** as SCOPE_NAME (heisenbug): A nonreserved SQL standard keyword for reference type scope descriptor items.
+- SCOPE_SCHEMA (×1): **to the Inbox** as SCOPE_SCHEMA (heisenbug): A nonreserved SQL standard keyword for reference type scope descriptor items.
+- SECTION (×1): **to the Inbox** as SECTION (race): A nonreserved SQL standard keyword, as in embedded SQL DECLARE SECTION.
+- SEEK (×1): **to the Inbox** (judge unsure) as SEEK (heisenbug): I cannot place this as an SQL keyword in the standard or a major engine.
+- SELECTIVE (×1): **to the Inbox** (judge unsure) as SELECTIVE (heisenbug): I cannot place this as an SQL keyword in the standard or a major engine.
+- SELF (×1): **to the Inbox** as SELF (race): A keyword in SQL standard method specifications (SELF AS RESULT) and in Oracle object types.
+- SEMANTICS (×1): **to the Inbox** (judge unsure) as SEMANTICS (heisenbug): I cannot place this as an SQL keyword in the standard or a major engine.
+- SENSITIVE (×1): **to the Inbox** as SENSITIVE (race): A reserved SQL standard keyword for cursor sensitivity, alongside INSENSITIVE and ASENSITIVE.
+- SERVER_NAME (×1): **to the Inbox** as SERVER_NAME (race): Nonreserved SQL standard keyword used in SQL/MED and GET DIAGNOSTICS.
+- SIN (×1): not an answer: Trigonometric function, not a keyword.
+- SINH (×1): not an answer: Hyperbolic function, not a keyword.
+- SIZE (×1): **to the Inbox** as SIZE (race): Reserved word in the SQL-92 standard's keyword list.
+- SMALLINT (×1): not an answer: Data type name, which is excluded.
+- SORT_DIRECTION (×1): **to the Inbox** (judge unsure) as SORT_DIRECTION (race): I can't confirm it is a standard or major-engine SQL keyword.
+- SPACE (×1): **to the Inbox** as SPACE (race): Reserved word in the SQL-92 standard's keyword list.
+- SPECIFIC (×1): **to the Inbox** as SPECIFIC (race): Reserved SQL keyword used in CREATE FUNCTION ... SPECIFIC names.
+- SPECIFICTYPE (×1): **to the Inbox** as SPECIFICTYPE (heisenbug): Reserved SQL:2003 keyword for user-defined type specifiers.
+- SPECIFIC_NAME (×1): **to the Inbox** as SPECIFIC_NAME (heisenbug): Nonreserved SQL standard condition item in GET DIAGNOSTICS.
+- SQLCODE (×1): **to the Inbox** as SQLCODE (race): Reserved word in the SQL-92 standard, used for error codes.
+- SQLERROR (×1): **to the Inbox** as SQLERROR (race): Reserved SQL-92 keyword used in WHENEVER SQLERROR.
+- SQRT (×1): not an answer: Square root function, not a keyword.
+- STATE (×1): **to the Inbox** (judge unsure) as STATE (npe): I can't confirm whether STATE is a standard or major-engine SQL keyword.
+- STATIC (×1): **to the Inbox** as STATIC (race): Reserved SQL:2003 keyword for static method dispatch.
+- STDDEV_POP (×1): not an answer: Aggregate function, not a keyword.
+- STDDEV_SAMP (×1): not an answer: Aggregate function, not a keyword.
+- STRUCTURE (×1): **to the Inbox** (judge unsure) as STRUCTURE (race): I can't confirm whether STRUCTURE is a standard or major-engine SQL keyword.
+- STYLE (×1): **to the Inbox** (judge unsure) as STYLE (heisenbug): I don't recognise STYLE as a SQL keyword in any standard or major engine.
+- SUBCLASS_ORIGIN (×1): **to the Inbox** as SUBCLASS_ORIGIN (heisenbug): Nonreserved SQL standard condition item in GET DIAGNOSTICS.
+- SUBMULTISET (×1): **to the Inbox** as SUBMULTISET (heisenbug): Reserved SQL:2003 keyword for the SUBMULTISET OF multiset predicate.
+- SUBSTRING (×1): not an answer: Function name, which is excluded even though it appears in SQL-92's reserved list.
+- SUBSTRING_REGEX (×1): not an answer: Regex function name, not a keyword.
+- SUCCEEDS (×1): **to the Inbox** as SUCCEEDS (heisenbug): Reserved SQL:2003 keyword for period predicates such as SUCCEEDS.
+- SUM (×1): not an answer: Aggregate function, not a keyword.
+- Section 4.1.1 (×1): not an answer: A section reference from a document, not a SQL keyword.
+- Section 7.3.2 (×1): not an answer: A section reference from a document, not a SQL keyword.
+- TABLE_NAME (×1): not an answer: A column name in information_schema, not a SQL keyword or clause.
+- TAN (×1): not an answer: A mathematical function name, which is excluded.
+- TANH (×1): not an answer: A mathematical function name, which is excluded.
+- TEXT (×1): not an answer: A data type name, which is excluded.
+- THROUGH (×1): not an answer: Not a keyword in the SQL standard or major engine keyword lists as far as I know.
+- TIME (×1): not an answer: A data type name, which is excluded.
+- TIMESTAMP (×1): not an answer: A data type name, which is excluded.
+- TIMEZONE_HOUR (×1): **to the Inbox** as TIMEZONE_HOUR (race): A reserved datetime field keyword in the SQL standard, used in EXTRACT.
+- TIMEZONE_MINUTE (×1): **to the Inbox** as TIMEZONE_MINUTE (race): A reserved datetime field keyword in the SQL standard, used in EXTRACT.
+- TOKEN (×1): not an answer: Not a SQL keyword in the standard or major engines.
+- TOP_LEVEL_COUNT (×1): not an answer: A status or column name, not a SQL keyword.
+- TRANSACTIONS_​COMMITTED (×1): not an answer: A status or counter name, not a SQL keyword.
+- TRANSACTIONS_​ROLLED_​BACK (×1): not an answer: A status or counter name, not a SQL keyword.
+- TRANSACTION_ACTIVE (×1): not an answer: A status or column name, not a SQL keyword.
+- TRANSLATE (×1): not an answer: A string function name, which is excluded.
+- TRANSLATE_REGEX (×1): not an answer: A function name, which is excluded.
+- TRANSLATION (×1): **to the Inbox** as TRANSLATION (heisenbug): A reserved word in SQL-92, also used in CREATE TRANSLATION.
+- TRIGGER_CATALOG (×1): not an answer: An information_schema column name, not a keyword.
+- TRIGGER_NAME (×1): not an answer: An information_schema column name, not a keyword.
+- TRIGGER_SCHEMA (×1): not an answer: An information_schema column name, not a keyword.
+- TRIM (×1): not an answer: A string function name, which is excluded.
+- TRIM_ARRAY (×1): not an answer: A function name, which is excluded.
+- Table C.1 (×1): not an answer: A table reference from a document, not a SQL keyword.
+- UNDER (×1): **to the Inbox** as UNDER (race): Reserved word in SQL:2003 and later for structured types (CREATE TYPE ... UNDER supertype).
+- UNLINK (×1): **to the Inbox** (judge unsure) as UNLINK (heisenbug): Possibly a SQL/MED DATALINK-related keyword, but I cannot confirm it in the standard or a major engine.
+- UNMATCHED (×1): **to the Inbox** as UNMATCHED (race): Used in the MATCH_RECOGNIZE clause as WITH UNMATCHED ROWS (ROWS PER MATCH).
+- UNNAMED (×1): not an answer: Not a SQL keyword in the standard or a major engine.
+- UNNEST (×1): **to the Inbox** as UNNEST (race): Table-expansion keyword in SQL:2016 and in engines such as BigQuery and Trino.
+- UNTYPED (×1): not an answer: Not a SQL keyword; it reads as a programming-language term.
+- UPPER (×1): not an answer: A string function, and function names are excluded.
+- URI (×1): not an answer: Not a SQL keyword; it is a web identifier term.
+- USAGE (×1): **to the Inbox** as USAGE (leak): A privilege keyword used in GRANT/REVOKE in the standard and in PostgreSQL.
+- USER_​DEFINED_​TYPE_​CATALOG (×1): not an answer: An INFORMATION_SCHEMA column name, not a keyword.
+- USER_​DEFINED_​TYPE_​CODE (×1): not an answer: An INFORMATION_SCHEMA column name, not a keyword.
+- USER_​DEFINED_​TYPE_​NAME (×1): not an answer: An INFORMATION_SCHEMA column name, not a keyword.
+- USER_​DEFINED_​TYPE_​SCHEMA (×1): not an answer: An INFORMATION_SCHEMA column name, not a keyword.
+- UTF16 (×1): not an answer: A character set or encoding name, not a keyword.
+- UTF32 (×1): not an answer: A character set or encoding name, not a keyword.
+- UTF8 (×1): not an answer: A character set or encoding name, not a keyword.
+- Up (×1): not an answer: Not a SQL keyword.
+- VALUE_OF (×1): not an answer: Not a SQL keyword in the standard or a major engine.
+- VARBINARY (×1): not an answer: A data type name, which is excluded.
+- VARCHAR (×1): not an answer: A data type name, which is excluded.
+- VAR_POP (×1): not an answer: An aggregate function name, which is excluded.
+- VAR_SAMP (×1): not an answer: An aggregate function name, which is excluded.
+- VERSIONING (×1): **to the Inbox** as VERSIONING (race): Non-reserved keyword in WITH SYSTEM VERSIONING (SQL:2011 temporal tables, MariaDB).
+- WIDTH_BUCKET (×1): not an answer: A function name, which is excluded.
+- XML (×1): **to the Inbox** (judge unsure) as XML (npe): Mainly a data type name, which is excluded, though it also appears as a keyword in SQL/XML syntax.
+- XMLAGG (×1): **to the Inbox** as XMLAGG (heisenbug): A reserved SQL/XML keyword in the SQL standard (SQL/XML aggregate), listed as a keyword, not an ordinary function name.
+- XMLATTRIBUTES (×1): **to the Inbox** as XMLATTRIBUTES (heisenbug): A SQL/XML keyword in the standard, used in XMLELEMENT to specify attributes.
+- XMLBINARY (×1): **to the Inbox** as XMLBINARY (heisenbug): A SQL/XML keyword in the standard's SQL/XML reserved-word list.
+- XMLCAST (×1): **to the Inbox** as XMLCAST (race): A SQL/XML keyword in the standard for casting between XML and SQL types.
+- XMLCOMMENT (×1): **to the Inbox** as XMLCOMMENT (heisenbug): A SQL/XML keyword in the standard for constructing XML comments.
+- XMLCONCAT (×1): **to the Inbox** as XMLCONCAT (heisenbug): A SQL/XML keyword in the standard for concatenating XML values.
+- XMLDECLARATION (×1): **to the Inbox** (judge unsure) as XMLDECLARATION (heisenbug): I do not recognise this as a standard or engine SQL keyword, so it goes to review.
+- XMLDOCUMENT (×1): **to the Inbox** as XMLDOCUMENT (heisenbug): A SQL/XML keyword in the standard for constructing XML documents.
+- XMLELEMENT (×1): **to the Inbox** as XMLELEMENT (race): A SQL/XML keyword in the standard for constructing XML elements.
+- XMLEXISTS (×1): **to the Inbox** as XMLEXISTS (race): A SQL/XML keyword in the standard for XQuery existence predicates.
+- XMLFOREST (×1): **to the Inbox** as XMLFOREST (heisenbug): A SQL/XML keyword in the standard for building a forest of XML elements.
+- XMLITERATE (×1): **to the Inbox** as XMLITERATE (heisenbug): A SQL/XML keyword in the standard's SQL/XML reserved-word list.
+- XMLNAMESPACES (×1): **to the Inbox** as XMLNAMESPACES (race): A SQL/XML keyword in the standard for declaring XML namespaces.
+- XMLPARSE (×1): **to the Inbox** as XMLPARSE (race): A SQL/XML keyword in the standard for parsing text into XML.
+- XMLPI (×1): **to the Inbox** as XMLPI (heisenbug): A SQL/XML keyword in the standard for constructing XML processing instructions.
+- XMLQUERY (×1): **to the Inbox** as XMLQUERY (heisenbug): A SQL/XML keyword in the standard for XQuery expressions.
+- XMLROOT (×1): **to the Inbox** as XMLROOT (heisenbug): A SQL/XML keyword in the standard for setting an XML root node's properties.
+- XMLSCHEMA (×1): **to the Inbox** as XMLSCHEMA (heisenbug): A SQL/XML keyword in the standard's SQL/XML reserved-word list.
+- XMLSERIALIZE (×1): **to the Inbox** as XMLSERIALIZE (race): A SQL/XML keyword in the standard for serializing XML to a string.
+- XMLTABLE (×1): **to the Inbox** as XMLTABLE (race): A SQL/XML keyword in the standard for mapping XML into a relational table.
+- XMLTEXT (×1): **to the Inbox** as XMLTEXT (heisenbug): A SQL/XML keyword in the standard for constructing XML text nodes.
+- XMLVALIDATE (×1): **to the Inbox** as XMLVALIDATE (heisenbug): A SQL/XML keyword in the standard's SQL/XML reserved-word list.
+- Your account (×1): not an answer: Page text, not a SQL keyword.
+- a", "b (×1): not an answer: Not a SQL keyword; a stray quoted string.
+- a", "d (×1): not an answer: Not a SQL keyword; a stray quoted string.
+- compile-time options (×1): not an answer: A SQLite pragma topic (PRAGMA compile_options), not a SQL keyword or clause.
+- devel (×1): not an answer: Not a SQL keyword; it is a common word or a joke answer.
+- f(1, 2) (×1): not an answer: A function call example, not a keyword or clause.
+- f(1, 2, 3, 4) (×1): not an answer: A function call example, not a keyword or clause.
+- f(1, 2, 3, 4, 5) (×1): not an answer: A function call example, not a keyword or clause.
+- f(1, 2, DEFAULT, 4) (×1): not an answer: A call-argument pattern that uses the DEFAULT keyword, not a keyword itself.
+- f(1, DEFAULT, 3) (×1): not an answer: A call-argument pattern that uses the DEFAULT keyword, not a keyword itself.
+- f(1, DEFAULT, 3, DEFAULT, DEFAULT) (×1): not an answer: A call-argument pattern that uses the DEFAULT keyword, not a keyword itself.
+- f(c => 3, d => 1) (×1): not an answer: Named-argument call notation, not a keyword.
+- f(c => 3, d => 1, a => 0) (×1): not an answer: Named-argument call notation, not a keyword.
+- keyword (×1): not an answer: A generic word about keywords, not a named SQL keyword or clause.
+- sqlite3_keyword_check (×1): not an answer: A SQLite C API function, which the prompt excludes.
+- sqlite3_keyword_count (×1): not an answer: A SQLite C API function, which the prompt excludes.
+- sqlite3_keyword_name (×1): not an answer: A SQLite C API function, which the prompt excludes.
+- this form (×1): not an answer: Page text or a phrase, not a SQL keyword.
+
+## volunteer-computing · Name a volunteer computing project
+
+- LODA (×1): **in the Inbox only: still rejected in play until promoted**
+- Ramanujan Machine (×1): **in the Inbox only: still rejected in play until promoted**
+- Active (×1): not an answer: Generic status word, not a named volunteer computing project.
+- Active hosts (×1): not an answer: A BOINC statistics metric, not a named project or platform.
+- Active users (×1): not an answer: A BOINC statistics metric, not a named project or platform.
+- Alpha (×1): not an answer: Generic term for a release stage, not a project.
+- Android (×1): not an answer: An operating system, not a volunteer computing project.
+- Antiviral Drug (×1): not an answer: A category of medicine, not a project.
+- Archived (×1): not an answer: Generic status word, not a named project.
+- Astropulse (×1): **to the Inbox** as AstroPulse (race): A BOINC-based volunteer project searching for pulsars, run alongside SETI@home.
+- AutoDock (×1): not an answer: A molecular docking software suite, not a volunteer computing project (though it has been used in volunteer projects, it is not one itself).
+- Average performance (×1): not an answer: A BOINC statistics concept, not a named project.
+- BBC Climate Change Experiment (×1): **to the Inbox** as BBC Climate Change Experiment (race): A volunteer climate-modelling project run by the BBC using BOINC-style distributed computing on home PCs.
+- BOINC Credit System (×1): not an answer: A feature of the BOINC platform, not a project or platform itself.
+- BOINC Credit System#Cobblestones (×1): not an answer: A wiki section anchor about BOINC credit, not a project or platform.
+- BOINC client–server technology (×1): not an answer: A technical architecture of BOINC, not a named project or platform.
+- Beijing (×1): not an answer: A city, not a volunteer computing project.
+- Belo Horizonte (×1): not an answer: A city, not a volunteer computing project.
+- Beta (×1): not an answer: Generic term for a release stage, not a project.
+- Brazil (×1): not an answer: A country, not a volunteer computing project.
+- Brazilian (×1): not an answer: A demonym, not a volunteer computing project.
+- Broad Institute (×1): not an answer: A research institute, not a volunteer computing project.
+- Bubonic Plague (×1): not an answer: A disease, not a volunteer computing project.
+- CNRS (×1): not an answer: A French national research agency, not a volunteer computing project.
+- COVID-19 (×1): not an answer: A disease, not a volunteer computing project.
+- COVID-19 pandemic (×1): not an answer: An event, not a volunteer computing project.
+- CPU (×1): not an answer: A hardware component, not a volunteer computing project.
+- Capsid protein (×1): not an answer: A viral structural protein, not a volunteer computing project.
+- Chiba Cancer Center Research Institute (×1): not an answer: A research institution, not a volunteer computing project.
+- Chiba University (×1): not an answer: A university, not a volunteer computing project.
+- Colombia (×1): not an answer: A country.
+- Computational Biology Research Group (×1): not an answer: A generic research group name, not a named volunteer computing project.
+- Dengue (×1): not an answer: A disease, not a project.
+- Developer (×1): not an answer: A job title, not a project.
+- Development status (×1): not an answer: A software metadata field, not a project.
+- Discovering Dengue Drugs (×1): the model's name 'Discovering Dengue Drugs – Together' is already in the bank: A World Community Grid volunteer computing project searching for dengue drugs.
+- Décrypthon (×1): **to the Inbox** as Décrypthon (race): A French volunteer computing initiative that ran on World Community Grid.
+- Ebola (×1): not an answer: A disease, not a project.
+- Ebola virus disease (×1): not an answer: A disease, not a project.
+- Energy & Environmental Science (×1): not an answer: A scientific journal, not a project.
+- FIOCRUZ-Minas (×1): not an answer: A research institution, not a volunteer computing project.
+- Filariasis (×1): not an answer: A disease, not a project.
+- Fiocruz (×1): not an answer: A research institution, not a volunteer computing project.
+- Fox01 (×1): **to the Inbox** (judge unsure) as Fox01 (heisenbug): Not a name I can place as a volunteer computing project, so it goes to review.
+- French National Center for Scientific Research (×1): not an answer: A research organisation (CNRS), not a volunteer computing project.
+- Galveston (×1): not an answer: A place name.
+- Grid MP (×1): not an answer: A commercial enterprise grid platform, not one where volunteers donate spare cycles.
+- HIV (×1): not an answer: A virus, not a project.
+- Harvard University (×1): not an answer: A university, not a volunteer computing project.
+- Helicase (×1): not an answer: An enzyme, not a project.
+- Help Fight Childhood Cancer (×1): **to the Inbox** as Help Fight Childhood Cancer (race): A World Community Grid volunteer computing project on childhood cancer.
+- Hepatitis C (×1): not an answer: A disease, not a project.
+- Hyper-threading (×1): not an answer: A CPU technology, not a volunteer computing project.
+- IBM (×1): not an answer: A company, not a project; it ran World Community Grid but is not itself a project.
+- Illinois (×1): not an answer: A U.S. state, not a computing project.
+- Influenza Antiviral Drug Search (×1): **to the Inbox** as Influenza Antiviral Drug Search (race): A former World Community Grid volunteer computing project.
+- Infórium University (×1): not an answer: Not a real volunteer computing project; no such project is known.
+- Initial release (×1): not an answer: A software release term, not a project.
+- Institute for Systems Biology (×1): not an answer: A research institute, not a volunteer computing project.
+- Internet (×1): not an answer: A network, not a volunteer computing project.
+- Krembil Research Institute (×1): not an answer: A research institute, not a volunteer computing project.
+- Kryptos@Home (×1): **to the Inbox** (judge unsure) as Kryptos@Home (heisenbug): Possibly a distributed cryptography project, but I cannot confirm it.
+- Leishmaniasis (×1): not an answer: A disease, not a computing project.
+- Linux (×1): not an answer: An operating system, not a volunteer computing project.
+- List of volunteer computing projects (×1): not an answer: A Wikipedia page title, not a project.
+- MRSA (×1): not an answer: A bacterium, not a computing project.
+- Mac OS (×1): not an answer: An operating system, not a volunteer computing project.
+- Malaria (×1): not an answer: A disease, not a computing project.
+- Medellín (×1): not an answer: A city, not a computing project.
+- Microsoft Windows (×1): not an answer: An operating system, not a volunteer computing project.
+- Mycobacterium tuberculosis (×1): not an answer: A bacterium, not a computing project.
+- Nature Nanotechnology (×1): not an answer: A journal, not a computing project.
+- Nutritious Rice for the World (×1): **to the Inbox** as Nutritious Rice for the World (race): A former World Community Grid volunteer computing project.
+- ODLK1 (×1): **to the Inbox** (judge unsure) as ODLK1 (heisenbug): Possibly a World Community Grid project, but I cannot confirm it.
+- Official website (×1): not an answer: Generic page text, not a project.
+- Ontario (×1): not an answer: A Canadian province, not a computing project.
+- Ontario Cancer Institute (×1): not an answer: A research institute, not a volunteer computing project.
+- Operating system (×1): not an answer: A generic category of software, not a volunteer computing project.
+- PRDM14 (×1): not an answer: A human gene, not a volunteer computing project.
+- Plasmodium (×1): not an answer: A genus of parasites, not a volunteer computing project.
+- Platform (×1): not an answer: A generic word, not a named project.
+- Q-Chem (×1): not an answer: Quantum chemistry software, not a volunteer computing project.
+- Ram Samudrala (×1): not an answer: A person (a computational biologist), not a project.
+- Raspberry Pi OS (×1): not an answer: An operating system, not a volunteer computing project.
+- Saccharomyces cerevisiae (×1): not an answer: Baker's yeast, an organism, not a project.
+- Scripps Research (×1): not an answer: An research institute, not a project; it hosted FightAIDS@Home but is not itself the project.
+- Scripps Research Institute (×1): not an answer: An research institute, not a project; it hosted FightAIDS@Home but is not itself the project.
+- Severe acute respiratory syndrome coronavirus 2 (×1): not an answer: A virus, not a volunteer computing project, though projects such as Folding@home studied it.
+- Simons Foundation (×1): not an answer: A funding organisation, not a volunteer computing project.
+- Smash Childhood Cancer (×1): **to the Inbox** (judge unsure) as Smash Childhood Cancer (heisenbug): I cannot confirm whether this is a volunteer computing project; it may be a research or fundraising effort.
+- Stable release (×1): not an answer: A software release term, not a project.
+- TFLOPS (×1): not an answer: A unit of computing performance, not a project.
+- TThrottle (×1): not an answer: Not a recognised volunteer computing project; it reads as a joke or misspelling.
+- Technology (×1): not an answer: A generic word, not a named project.
+- Terminated or inactive (×1): not an answer: A status label from project pages, not a project.
+- Texas (×1): not an answer: A US state, not a project.
+- The Scripps Research Institute (×1): not an answer: An research institute, not a project; it hosted FightAIDS@Home but is not itself the project.
+- The University of Texas (×1): not an answer: A university, not a project.
+- The University of Texas Medical Branch (×1): not an answer: A medical school, not a project.
+- Toronto (×1): not an answer: A city, not a project.
+- Total hosts (×1): not an answer: A statistics label from project pages, not a project.
+- Total users (×1): not an answer: A statistics label from project pages, not a project.
+- Tsinghua University (×1): not an answer: A university, not a volunteer computing project.
+- Tuberculosis (×1): not an answer: A disease, not a project.
+- Type (×1): not an answer: Not a project; a generic word.
+- University Health Network (×1): not an answer: A hospital network, not a volunteer computing project.
+- University of Antioquia (×1): not an answer: A university, not a volunteer computing project.
+- University of California San Diego (×1): not an answer: A university, not a volunteer computing project.
+- University of Chicago (×1): not an answer: A university, not a volunteer computing project.
+- University of Texas (×1): not an answer: A university system, not a volunteer computing project.
+- University of Virginia (×1): not an answer: A university, not a volunteer computing project.
+- University of Washington (×1): not an answer: A university; it hosts projects but is not one.
+- VGTU@Home (×1): **to the Inbox** as VGTU@Home (heisenbug): A BOINC volunteer computing project run by Vilnius Gediminas Technical University.
+- Volunteer computing (×1): not an answer: The general category, not a named instance.
+- Wayback Machine (×1): not an answer: An web archive, not a computing volunteer project.
+- Website (×1): not an answer: Generic term, not a project.
+- West Nile (×1): not an answer: A virus, not a project.
+- West Nile virus (×1): not an answer: A virus, not a project.
+- World community (×1): not an answer: A vague phrase, not a named project; the name is World Community Grid, which was not given.
+- X-ray crystallography (×1): not an answer: A technique, not a project.
+- XtremLab (×1): **to the Inbox** (judge unsure) as XtremLab (heisenbug): A volunteer-hosted Internet availability measurement project; unclear whether it donates processing power.
+- Yellow Fever (×1): not an answer: A disease, not a project.
+- Zika virus (×1): not an answer: A virus, not a project.
+- bacterium (×1): not an answer: An organism type, not a project.
+- benchmarks (×1): not an answer: Generic term, not a project.
+- binding affinity (×1): not an answer: A chemical concept, not a project.
+- bioavailable (×1): not an answer: A pharmacology term, not a project.
+- biomarkers (×1): not an answer: A biological concept, not a volunteer computing project.
+- breed (×1): not an answer: A generic word, not a volunteer computing project.
+- cancer (×1): not an answer: A disease, not a volunteer computing project.
+- chemotherapy treatment (×1): not an answer: A medical treatment, not a volunteer computing project.
+- citation needed (×1): not an answer: Wikipedia page text, not a project.
+- crop yields (×1): not an answer: An agricultural measure, not a project.
+- dengue (×1): not an answer: A disease, not a volunteer computing project.
+- dengue fever (×1): not an answer: A disease, not a volunteer computing project.
+- disease (×1): not an answer: A generic concept, not a project.
+- diseases (×1): not an answer: A generic concept, not a project.
+- dock (×1): not an answer: A generic word, not a volunteer computing project.
+- dynamic frequency scaling (×1): not an answer: A CPU power technique, not a project.
+- electronic structure (×1): not an answer: A chemistry concept, not a project.
+- energy storage (×1): not an answer: A generic concept, not a project.
+- farmers (×1): not an answer: A group of people, not a project.
+- flaviviridae (×1): not an answer: A virus family, not a project.
+- graphene (×1): not an answer: A material, not a project.
+- graphics processing units (×1): not an answer: Hardware, not a project.
+- https://www.cs.toronto.edu/~juris/jlab/wcg.html (×1): not an answer: A URL to a web page, not a project name.
+- human genome (×1): not an answer: A scientific project, not a volunteer computing one.
+- human microbiome (×1): not an answer: A biological concept, not a project.
+- iThena (×1): **to the Inbox** (judge unsure) as iThena (heisenbug): I do not recognise this as a volunteer computing project, so it needs review.
+- influenza (×1): not an answer: A disease, not a volunteer computing project.
+- interval (×1): not an answer: A generic word, not a project.
+- macOS (×1): not an answer: An operating system, not a volunteer computing project.
+- macromolecules (×1): not an answer: A general science term, not a named volunteer computing project.
+- malaria (×1): **to the Inbox** (judge unsure) as malaria (npe): A disease name that could be a shortened reference to a volunteer project, but I cannot confirm one by this name.
+- malnutrition (×1): not an answer: A disease or condition, not a named volunteer computing project.
+- molecular mechanics (×1): not an answer: A computational chemistry method, not a named volunteer computing project.
+- muscular dystrophy (×1): not an answer: A disease name, not a named volunteer computing project.
+- mycolic acids (×1): not an answer: A class of lipid molecules, not a named volunteer computing project.
+- neuroblastoma (×1): not an answer: A cancer type, not a named volunteer computing project.
+- neuromuscular diseases (×1): not an answer: A category of diseases, not a named volunteer computing project.
+- nutrients (×1): not an answer: A generic biology term, not a named volunteer computing project.
+- osteopontin (×1): not an answer: A protein, not a named volunteer computing project.
+- pediatric cancers (×1): not an answer: A general disease category, not a named volunteer computing project.
+- performance per watt (×1): not an answer: A hardware efficiency metric, not a volunteer computing project.
+- pest (×1): not an answer: A generic word for a pest, not a volunteer computing project.
+- phonons (×1): not an answer: A physics concept, not a volunteer computing project.
+- power management (×1): not an answer: A computing feature category, not a volunteer computing project.
+- protease (×1): not an answer: A class of enzymes, not a volunteer computing project.
+- protease inhibitor (×1): not an answer: A class of drugs, not a volunteer computing project.
+- proteins (×1): not an answer: A generic biology term, not a named volunteer computing project.
+- protein–protein interactions (×1): not an answer: A biological concept, not a named volunteer computing project.
+- rice (×1): **to the Inbox** (judge unsure) as rice (leak): A crop that could be a shortened reference to a volunteer project, but I cannot confirm a project by this name.
+- rice crop yields (×1): not an answer: An agricultural research topic, not a named volunteer computing project.
+- schistosomiasis (×1): not an answer: A parasitic disease, not a named volunteer computing project.
+- smallpox (×1): not an answer: A disease name, not a named volunteer computing project.
+- solar cells (×1): **to the Inbox** (judge unsure) as solar cells (leak): A generic device term that could loosely match a volunteer project's topic, but I cannot confirm a project by this name.
+- solar energy (×1): **to the Inbox** (judge unsure) as solar energy (leak): A generic energy term that could loosely match a volunteer project's topic, but I cannot confirm a project by this name.
+- solid tumors (×1): not an answer: A medical condition, not a volunteer computing project.
+- strains (×1): not an answer: A generic word for variants of organisms or software, not a project.
+- system tray (×1): not an answer: An operating-system UI element, not a project.
+- tissue microarrays (×1): not an answer: A laboratory technique, not a project.
+- tuberculosis (×1): not an answer: A disease, not a project.
+- virtual screening (×1): not an answer: A drug-discovery technique, not a named project.
+- volunteer computing (×1): not an answer: The general category itself, not a named instance.
+- water purification (×1): not an answer: A water-treatment process, not a volunteer computing project.
+- www .worldcommunitygrid .org (×1): the model's name 'World Community Grid' is already in the bank: A BOINC-based volunteer computing project run by IBM and partners, donating spare processing power.
+- yellow fever (×1): not an answer: A disease, not a project.
+
+## windows-command · Name a Windows command
+
+- CSVDE (×1): **in the Inbox only: still rejected in play until promoted**
+- CURL (×1): **in the Inbox only: still rejected in play until promoted**
+- Csvde (×1): **in the Inbox only: still rejected in play until promoted**
+- DELPROF (×1): **in the Inbox only: still rejected in play until promoted**
+- DSACLs (×1): **in the Inbox only: still rejected in play until promoted**
+- DSAdd (×1): **in the Inbox only: still rejected in play until promoted**
+- DSGet (×1): **in the Inbox only: still rejected in play until promoted**
+- DSMod (×1): **in the Inbox only: still rejected in play until promoted**
+- DSMove (×1): **in the Inbox only: still rejected in play until promoted**
+- DSQuery (×1): **in the Inbox only: still rejected in play until promoted**
+- DSREGCMD (×1): **in the Inbox only: still rejected in play until promoted**
+- DSRM (×1): **in the Inbox only: still rejected in play until promoted**
+- DevCon (×1): **in the Inbox only: still rejected in play until promoted**
+- Djoin (×1): **in the Inbox only: still rejected in play until promoted**
+- Dsacls (×1): **in the Inbox only: still rejected in play until promoted**
+- Dsadd (×1): **in the Inbox only: still rejected in play until promoted**
+- Dsamain (×1): **in the Inbox only: still rejected in play until promoted**
+- Dsget (×1): **in the Inbox only: still rejected in play until promoted**
+- Dsmod (×1): **in the Inbox only: still rejected in play until promoted**
+- Dsmove (×1): **in the Inbox only: still rejected in play until promoted**
+- Dsquery (×1): **in the Inbox only: still rejected in play until promoted**
+- Dsrm (×1): **in the Inbox only: still rejected in play until promoted**
+- ESENTUTL (×1): **in the Inbox only: still rejected in play until promoted**
+- Esentutl (×1): **in the Inbox only: still rejected in play until promoted**
+- FLTMC (×1): **in the Inbox only: still rejected in play until promoted**
+- FltMC (×1): **in the Inbox only: still rejected in play until promoted**
+- Ldifde (×1): **in the Inbox only: still rejected in play until promoted**
+- NLTEST (×1): **in the Inbox only: still rejected in play until promoted**
+- Nltest (×1): **in the Inbox only: still rejected in play until promoted**
+- POWERCFG (×1): **in the Inbox only: still rejected in play until promoted**
+- Powercfg (×1): **in the Inbox only: still rejected in play until promoted**
+- REAgentC (×1): **in the Inbox only: still rejected in play until promoted**
+- RMTSHARE (×1): **in the Inbox only: still rejected in play until promoted**
+- Rcp (×1): **in the Inbox only: still rejected in play until promoted**
+- Reagentc (×1): **in the Inbox only: still rejected in play until promoted**
+- Redircmp (×1): **in the Inbox only: still rejected in play until promoted**
+- Redirusr (×1): **in the Inbox only: still rejected in play until promoted**
+- Repadmin (×1): **in the Inbox only: still rejected in play until promoted**
+- SLMGR (×1): **in the Inbox only: still rejected in play until promoted**
+- SSH (×1): **in the Inbox only: still rejected in play until promoted**
+- SUBINACL (×1): **in the Inbox only: still rejected in play until promoted**
+- Scp (×1): **in the Inbox only: still rejected in play until promoted**
+- Sftp (×1): **in the Inbox only: still rejected in play until promoted**
+- Ssh (×1): **in the Inbox only: still rejected in play until promoted**
+- TAR (×1): **in the Inbox only: still rejected in play until promoted**
+- TLIST (×1): **in the Inbox only: still rejected in play until promoted**
+- Tar (×1): **in the Inbox only: still rejected in play until promoted**
+- W32TM (×1): **in the Inbox only: still rejected in play until promoted**
+- W32tm (×1): **in the Inbox only: still rejected in play until promoted**
+- WINGET (×1): **in the Inbox only: still rejected in play until promoted**
+- WINRM (×1): **in the Inbox only: still rejected in play until promoted**
+- WPEUTIL (×1): **in the Inbox only: still rejected in play until promoted**
+- Winget (×1): **in the Inbox only: still rejected in play until promoted**
+- XCACLS (×1): **in the Inbox only: still rejected in play until promoted**
+- ssh-keygen (×1): **in the Inbox only: still rejected in play until promoted**
+- A categorized list (×1): not an answer: This is page text, not a command name.
+- ADDUSERS (×1): **to the Inbox** as ADDUSERS (leak): ADDUSERS.exe is a built-in Windows Server command-line tool for bulk user creation from a file.
+- AI Disclaimer (×1): not an answer: This is page text, not a command.
+- AccessChk (×1): **to the Inbox** (judge unsure) as AccessChk (race): It is a command-line tool from Microsoft's Sysinternals suite, not shipped with Windows, so membership depends on how the 'built-in' rule applies.
+- Addinutil (×1): **to the Inbox** as AddInUtil (heisenbug): AddInUtil.exe is a built-in .NET Framework command-line utility shipped with Windows.
+- AppInstaller (×1): not an answer: App Installer is a GUI app package, not a command-line program.
+- Applaunch (×1): **to the Inbox** (judge unsure) as Applaunch (race): I do not recognise a Windows command by this name, so it needs a reviewer.
+- Aspnet_Compiler (×1): **to the Inbox** as aspnet_compiler (race): aspnet_compiler.exe is a command-line tool shipped with the .NET Framework on Windows.
+- Atbroker (×1): **to the Inbox** (judge unsure) as Atbroker (heisenbug): atbroker.exe is a built-in Windows assistive-technology broker, but it is mostly launched as a background service, so it is unclear whether it counts as a command.
+- Bash (×1): **to the Inbox** (judge unsure) as Bash (npe): It is a Unix shell, and the Windows bash.exe is a WSL launcher, so it is unclear whether it counts.
+- Blog (×1): not an answer: This is a word for a website, not a command.
+- Break3 (×1): not an answer: The cmd built-in is 'break', and there is no known command named 'Break3'.
+- CHANGEPK (×1): **to the Inbox** as changepk (race): changepk.exe is a built-in Windows command-line tool for changing the product key in Remote Desktop Services mode.
+- CON (×1): not an answer: CON is a reserved device name, not a command, although it is used as an argument to copy.
+- CSCcmd (×1): **to the Inbox** as CSCcmd (heisenbug): cscCmd.exe is a built-in Windows command-line tool for managing Offline Files.
+- Certoc (×1): **to the Inbox** as certoc (heisenbug): certoc.exe is a built-in Windows command-line certificate operations tool.
+- Certreq2 (×1): **to the Inbox** (judge unsure) as Certreq2 (race): The known Windows tool is certreq, and I cannot confirm a 'certreq2' command.
+- Click the Layout tab (×1): not an answer: This is page text, not a command.
+- Click the Options tab (×1): not an answer: This is page text, not a command.
+- Cluadmin (×1): not an answer: cluadmin.exe is the Cluster Administrator GUI program, not a command-line tool.
+- Cluster (×1): **to the Inbox** as cluster (leak): cluster.exe is a built-in Windows command-line utility for managing server clusters.
+- Cmdl32 (×1): **to the Inbox** as cmdl32 (heisenbug): cmdl32.exe is a built-in Windows Connection Manager command-line dialer shipped in System32.
+- Colorcpl (×1): not an answer: colorcpl.exe is a GUI Color Management control panel applet, not a command-line tool.
+- Command-line reference A-Z (×1): not an answer: This is the title of a documentation page, not a command.
+- ComputerDefaults (×1): not an answer: This is not a known command-line program or built-in command of the Windows command prompt.
+- ConfigSecurityPolicy (×1): **to the Inbox** as ConfigSecurityPolicy (race): ConfigSecurityPolicy.exe is a Windows security-policy configuration command-line tool.
+- Conhost (×1): **to the Inbox** as conhost (leak): conhost.exe is the Windows console host, a built-in executable that accepts command-line arguments.
+- Consumer Health Privacy (×1): not an answer: This is a policy or page title, not a Windows command.
+- Contribute (×1): not an answer: This is a Microsoft Office-era GUI application, not a command.
+- Control (×1): **to the Inbox** as control (npe): control.exe is a built-in command that opens Control Panel and accepts arguments.
+- Convert2 (×1): **to the Inbox** (judge unsure) as Convert2 (race): I don't recognise this name as a Windows command; the built-in one is convert.exe.
+- Coreinfo (×1): **to the Inbox** as Coreinfo (race): Coreinfo is a Microsoft Sysinternals command-line tool for displaying CPU and NUMA topology on Windows.
+- Cprofile (×1): not an answer: cProfile is a Python profiling module, not a Windows command.
+- Csc (×1): **to the Inbox** as csc (leak): csc.exe is the C# compiler that ships with the .NET Framework on Windows and runs from the command prompt.
+- Cscript (×1): **to the Inbox** as cscript (leak): cscript.exe is the built-in command-line host for Windows Script Host.
+- CustomShellHost (×1): **to the Inbox** (judge unsure) as CustomShellHost (race): I'm not sure this is a Windows command-line program, so it goes to review.
+- DU (×1): **to the Inbox** as du (leak): du.exe is a Microsoft Sysinternals command-line disk usage tool for Windows.
+- Dark (×1): not an answer: dark.exe is the WiX Toolset decompiler, a third-party open-source tool, not a built-in.
+- DataSvcUtil (×1): **to the Inbox** as DataSvcUtil (heisenbug): DataSvcUtil.exe is a Microsoft .NET command-line client-code generator for WCF Data Services.
+- Desktopimgdownldr (×1): **to the Inbox** as desktopimgdownldr (heisenbug): desktopimgdownldr.exe is a built-in Windows command-line tool that downloads lock-screen images.
+- DeviceCredentialDeployment (×1): **to the Inbox** (judge unsure) as DeviceCredentialDeployment (heisenbug): I'm not certain this is a command-line Windows executable, so it goes to review.
+- Dfscmd (×1): **to the Inbox** as dfscmd (heisenbug): dfscmd is a Windows command-line tool for managing Distributed File System.
+- Dfsvc (×1): not an answer: dfsvc.exe is the ClickOnce deployment host service, not a command-line tool.
+- Dirquota (×1): **to the Inbox** as dirquota (heisenbug): dirquota.exe is a Windows Server command-line tool for managing File Server Resource Manager quotas.
+- Diskedit (×1): **to the Inbox** (judge unsure) as Diskedit (race): DiskEdit is a disk editor I associate with third-party tools, so I can't confirm a built-in Windows version.
+- DisplaySwitch (×1): **to the Inbox** as DisplaySwitch (race): DisplaySwitch.exe is a built-in Windows program that accepts command-line switches such as /extend and /clone.
+- Dsdbutil (×1): **to the Inbox** as dsdbutil (heisenbug): dsdbutil.exe is a built-in Active Directory database maintenance command-line tool on Windows Server.
+- Dsmgmt (×1): **to the Inbox** as dsmgmt (heisenbug): dsmgmt.exe is a built-in Directory Services Management command-line tool on Windows Server.
+- EXPLORER (×1): not an answer: explorer.exe is the GUI shell, which the rules exclude.
+- Eudcedit (×1): not an answer: eudcedit.exe is the End-User Defined Character Editor, a GUI program.
+- Eventquery.vbs (×1): **to the Inbox** as Eventquery.vbs (race): A built-in Windows Server VBScript that queries the event log, run from the command prompt via cscript.
+- Eventtriggers (×1): **to the Inbox** as Eventtriggers (race): A built-in Windows command-line tool (eventtriggers.exe) for displaying and managing event triggers.
+- Eventvwr (×1): not an answer: Event Viewer is a GUI program, not a command-line tool.
+- Exit3 (×1): not an answer: Not a Windows command; it looks like a mangled form of the exit built-in.
+- Explorer (×1): not an answer: explorer.exe is the GUI shell, not a command-line program.
+- Extexport (×1): **to the Inbox** (judge unsure) as Extexport (heisenbug): I can't confirm this as a shipped Windows command-line tool.
+- Extrac32 (×1): **to the Inbox** as Extrac32 (race): A built-in Windows command-line tool (extrac32.exe) for extracting CAB archives.
+- FOR /F (×1): the model's name 'FOR' is already in the bank: The built-in cmd.exe FOR command, here with its /F file-parsing option.
+- Feature description (×1): not an answer: Descriptive phrase, not a command.
+- Feature/functionality (×1): not an answer: Descriptive phrase, not a command.
+- Filescrn (×1): **to the Inbox** (judge unsure) as Filescrn (heisenbug): I believe filescrn is a GUI File Server Resource Manager component, but I'm not certain enough to rule it out.
+- Format2 (×1): not an answer: Not a Windows command; likely a variant of format.
+- Gettype (×1): not an answer: A programming-language function (VB, PHP, .NET), not a Windows command.
+- Gpscript (×1): **to the Inbox** as Gpscript (heisenbug): A built-in Windows executable (gpscript.exe) that runs Group Policy scripts and can be invoked from the command line.
+- Hashgen (×1): **to the Inbox** (judge unsure) as Hashgen (heisenbug): I don't recognise this as a Windows command.
+- Help1 (×1): not an answer: Not a Windows command; the built-in is help.
+- Helpctr (×1): not an answer: helpctr.exe is the GUI Help and Support Center.
+- Hh (×1): not an answer: hh.exe is the HTML Help viewer, a GUI program.
+- High contrast (×1): not an answer: An accessibility display setting, not a command.
+- How-to (×1): not an answer: A generic phrase, not a command.
+- IEXPRESS (×1): **to the Inbox** as IExpress (race): A built-in Windows tool (iexpress.exe) for building self-extracting packages, which also runs with command-line switches.
+- IFMEMBER (×1): **to the Inbox** as IfMember (heisenbug): A Windows Server resource-kit command-line tool (ifmember.exe) that checks group membership.
+- IMEWDBLD (×1): **to the Inbox** (judge unsure) as IMEWDBLD (heisenbug): I believe this is an IME dictionary builder, but I can't confirm it's a command-line tool.
+- INUSE (×1): **to the Inbox** (judge unsure) as INUSE (heisenbug): I can't confirm this as a shipped Windows command.
+- Ie4uinit (×1): **to the Inbox** as Ie4uinit (heisenbug): A built-in Windows command-line tool (ie4uinit.exe) for refreshing Internet Explorer and shell settings.
+- Iediagcmd (×1): **to the Inbox** as iediagcmd (heisenbug): IEDiagCmd.exe is a built-in Windows command-line diagnostics tool for Internet Explorer.
+- Ieexec (×1): **to the Inbox** as ieexec (race): ieexec.exe is a command-line launcher that ships with the .NET Framework SDK.
+- Ilasm (×1): **to the Inbox** as ilasm (race): ilasm.exe is the .NET IL Assembler, a command-line tool shipped with the .NET Framework on Windows.
+- In Screen Buffer Size (×1): not an answer: This is output label text, not a command.
+- In Window Size (×1): not an answer: This is output label text, not a command.
+- Infdefaultinstall (×1): **to the Inbox** as infdefaultinstall (heisenbug): infdefaultinstall.exe is a built-in Windows command-line tool that runs the default install section of an INF file.
+- Installutil (×1): **to the Inbox** as InstallUtil (race): InstallUtil.exe is a .NET Framework command-line tool shipped with Windows.
+- Internal (×1): not an answer: There is no Windows command by this name; it is an ordinary word.
+- Inuse (×1): not an answer: There is no Windows command by this name.
+- Iscsicpl (×1): not an answer: iscsicpl.exe is a GUI control panel applet, which is excluded.
+- Ismserv (×1): not an answer: ismserv.exe is a background service binary, not a command-prompt command.
+- Jsc (×1): **to the Inbox** as jsc (race): jsc.exe is the JScript .NET compiler, a command-line tool shipped with the .NET Framework.
+- LGPO (×1): not an answer: LGPO is a Microsoft Security Compliance Toolkit utility, not shipped with Windows.
+- Last updated on 2016-08-31 (×1): not an answer: This is page text, not a command.
+- Ldp (×1): not an answer: ldp.exe is a GUI Active Directory tool, which is excluded.
+- Light (×1): not an answer: There is no Windows command by this name.
+- MBR2GPT (×1): **to the Inbox** as MBR2GPT (race): mbr2gpt.exe is a built-in Windows command-line tool that converts disks from MBR to GPT.
+- MSINFO32 (×1): not an answer: msinfo32 is the System Information GUI program, which is excluded.
+- MSTSC (×1): not an answer: mstsc is the Remote Desktop Connection GUI program, which is excluded.
+- Mavinject (×1): **to the Inbox** as Mavinject (heisenbug): mavinject.exe is a built-in Windows command-line tool for App-V DLL injection.
+- May 2021 (×1): not an answer: This is a date, not a command.
+- Microsoft 2026 (×1): not an answer: This is page text, not a command.
+- Microsoft.Workflow.Compiler (×1): **to the Inbox** as Microsoft.Workflow.Compiler (heisenbug): Microsoft.Workflow.Compiler.exe is a .NET Framework command-line workflow compiler shipped with Windows.
+- Mmc (×1): not an answer: mmc.exe is the Microsoft Management Console GUI, which is excluded.
+- Mount (×1): not an answer: mount is a Unix command with no built-in Windows command-prompt equivalent.
+- MpCmdRun (×1): **to the Inbox** as MpCmdRun (leak): Command-line utility for Microsoft Defender, shipped with Windows and run from the command prompt.
+- Mqsvc (×1): not an answer: mqsvc.exe is the Message Queuing service host, not a command-prompt command.
+- Mqtgsvc (×1): not an answer: mqtgsvc.exe is the Message Queuing Triggers service host, not a command-prompt command.
+- Msbuild (×1): **to the Inbox** as MSBuild (npe): MSBuild.exe is a command-line build platform that ships with Windows' .NET Framework.
+- Msconfig (×1): not an answer: System Configuration is a GUI program, not a command-line tool.
+- Msdt (×1): **to the Inbox** (judge unsure) as MSDT (leak): msdt.exe is a Windows diagnostic host that can be invoked with arguments, but it is mainly a GUI tool and I am not certain it fits.
+- Msedge (×1): not an answer: Microsoft Edge is a GUI browser, not a command-prompt command.
+- Mshta (×1): **to the Inbox** as MSHTA (leak): mshta.exe is the built-in Microsoft HTML Application host, run from the command prompt.
+- Msinfo32 (×1): not an answer: System Information is primarily a GUI program, not a command-line tool.
+- Msoxmled (×1): not an answer: msoxmled.exe is a command-line validator that ships with Microsoft Office, not Windows.
+- Mstsc (×1): **to the Inbox** as MSTSC (npe): mstsc.exe is the built-in Remote Desktop client, launchable from the command prompt with switches.
+- NMBIND (×1): **to the Inbox** (judge unsure) as NMBIND (heisenbug): I do not recognise this as a known Windows command-line tool.
+- NTDSUtil (×1): **to the Inbox** as NTDSUtil (leak): ntdsutil.exe is the built-in command-line tool for managing Active Directory databases.
+- NTRIGHTS (×1): **to the Inbox** as NTRIGHTS (race): ntrights.exe is a Windows command-line tool for assigning user rights, from the Resource Kit.
+- NVSPBIND (×1): **to the Inbox** as NVSPBIND (race): nvspbind.exe is a Windows command-line tool for managing network protocol bindings, from the Resource Kit.
+- Net computer (×1): **to the Inbox** (judge unsure) as net computer (heisenbug): It is an obscure, legacy net.exe subcommand for domain computer accounts, and I am not sure it still exists.
+- Net group (×1): **to the Inbox** as net group (leak): A documented net.exe subcommand for managing domain groups from the command prompt.
+- Net localgroup (×1): **to the Inbox** as net localgroup (leak): A documented net.exe subcommand for managing local groups from the command prompt.
+- Net print (×1): **to the Inbox** as net print (race): A documented net.exe subcommand for managing print jobs and shared printers.
+- Net session (×1): **to the Inbox** as net session (leak): A documented net.exe subcommand for listing or disconnecting server sessions.
+- Net share (×1): **to the Inbox** as net share (npe): A documented net.exe subcommand for creating and managing network shares.
+- Net view (×1): **to the Inbox** as net view (npe): A documented net.exe subcommand for listing computers and shared resources on the network.
+- Netdiag (×1): **to the Inbox** as NETDIAG (race): netdiag.exe is a Windows command-line network diagnostic tool from the support tools.
+- New and deprecated functionality (×1): not an answer: This is a documentation section heading, not a command.
+- Ngen (×1): **to the Inbox** as NGen (leak): ngen.exe is the Native Image Generator command-line tool shipped with the .NET Framework on Windows.
+- Ngentask (×1): **to the Inbox** (judge unsure) as ngentask (heisenbug): I don't recognise this as a built-in Windows command; it may be a variant of ngen.exe, which is a .NET tool.
+- Nlb (×1): **to the Inbox** (judge unsure) as NLB (race): Network Load Balancing has command-line tooling, but I can't confirm that 'nlb' is a built-in command name.
+- Nlbmgr (×1): not an answer: Network Load Balancing Manager (nlbmgr.exe) is a GUI program, which the prompt excludes.
+- Ntdsutil (×1): already added to the Inbox earlier in this run: Built-in command-line tool for Active Directory Domain Services administration on Windows Server.
+- Odbcconf (×1): **to the Inbox** as Odbcconf (race): Built-in command-line utility (odbcconf.exe) for configuring ODBC drivers and data sources.
+- OfflineScannerShell (×1): **to the Inbox** (judge unsure) as OfflineScannerShell (heisenbug): I believe this is a Microsoft Defender offline scanner component, but I'm not sure it is a user-facing command-line program.
+- OneDriveStandaloneUpdater (×1): not an answer: It is an installed OneDrive updater executable, not a built-in command of the command prompt.
+- PORTQRY (×1): **to the Inbox** as PortQry (heisenbug): Microsoft's command-line port query tool for Windows, though it is a downloadable utility rather than a built-in command.
+- PRINTBRM (×1): **to the Inbox** as PrintBrm (race): Built-in command-line Printer Migration utility (printbrm.exe) shipped with Windows.
+- Pagefileconfig.vbs (×1): **to the Inbox** as Pagefileconfig.vbs (heisenbug): Built-in Windows Server VBScript for managing the page file, run from the command prompt via cscript.
+- Pcalua (×1): **to the Inbox** as Pcalua (heisenbug): Built-in command-line launcher (pcalua.exe) for the Program Compatibility Assistant.
+- Pcwrun (×1): **to the Inbox** (judge unsure) as Pcwrun (heisenbug): I think this is a Program Compatibility troubleshooter runner, but I can't confirm whether it is a command-line program.
+- Perfmon (×1): not an answer: Performance Monitor (perfmon.exe) is a GUI program that opens an MMC console.
+- PowerShell (×1): not an answer: PowerShell is excluded by the prompt, which rules out PowerShell cmdlets and shells.
+- PowerShell_Ise (×1): not an answer: PowerShell ISE is a GUI scripting environment, and PowerShell tools are excluded.
+- Presentationhost (×1): not an answer: It is a WPF host process for browser-hosted apps, not a user-facing command-line program.
+- Previous Versions (×1): not an answer: This is a GUI tab in file properties, not a command.
+- PrintBrm (×1): already added to the Inbox earlier in this run: Built-in command-line Printer Migration utility (printbrm.exe) shipped with Windows.
+- Privacy (×1): not an answer: This is a settings category name, not a command.
+- Prncnfg.vbs (×1): **to the Inbox** as Prncnfg.vbs (heisenbug): Built-in Windows printer administration VBScript, run via cscript from the command prompt.
+- Prndrvr.vbs (×1): **to the Inbox** as Prndrvr.vbs (heisenbug): Built-in Windows printer administration VBScript for managing printer drivers.
+- Prnjobs.vbs (×1): **to the Inbox** as Prnjobs.vbs (heisenbug): Built-in Windows printer administration VBScript for managing print jobs.
+- Prnmngr.vbs (×1): **to the Inbox** as Prnmngr.vbs (heisenbug): Built-in Windows printer administration VBScript for managing printers.
+- Prnport.vbs (×1): **to the Inbox** as Prnport.vbs (heisenbug): Built-in Windows printer administration VBScript for managing printer ports.
+- Prnqctl.vbs (×1): **to the Inbox** as Prnqctl.vbs (heisenbug): Built-in Windows printer administration VBScript for controlling print queues.
+- ProcDump (×1): **to the Inbox** as ProcDump (race): Microsoft Sysinternals command-line crash-dump tool run from the Windows command prompt.
+- Provlaunch (×1): **to the Inbox** (judge unsure) as Provlaunch (heisenbug): I don't recognise this as a Windows command-line program, so it needs review.
+- PsExec (×1): **to the Inbox** as PsExec (leak): Microsoft Sysinternals command-line tool for running processes on remote systems.
+- PsFile (×1): **to the Inbox** as PsFile (heisenbug): Microsoft Sysinternals command-line tool that lists files opened remotely.
+- PsGetSid (×1): **to the Inbox** as PsGetSid (heisenbug): Microsoft Sysinternals command-line tool that displays SIDs for accounts.
+- PsInfo (×1): **to the Inbox** as PsInfo (race): Microsoft Sysinternals command-line tool that reports system information.
+- PsKill (×1): **to the Inbox** as PsKill (race): Microsoft Sysinternals command-line tool that terminates processes.
+- PsList (×1): **to the Inbox** as PsList (race): Microsoft Sysinternals command-line tool that lists running processes.
+- PsLogList (×1): **to the Inbox** as PsLogList (heisenbug): Microsoft Sysinternals command-line tool that dumps event logs.
+- PsLoggedOn (×1): **to the Inbox** as PsLoggedOn (heisenbug): Microsoft Sysinternals command-line tool that shows logged-on users.
+- PsPasswd (×1): **to the Inbox** as PsPasswd (heisenbug): Microsoft Sysinternals command-line tool for changing account passwords.
+- PsPing (×1): **to the Inbox** as PsPing (race): Microsoft Sysinternals command-line tool for network latency and reachability testing.
+- PsService (×1): **to the Inbox** as PsService (race): Microsoft Sysinternals command-line tool for querying and controlling services.
+- PsShutdown (×1): **to the Inbox** as PsShutdown (race): Microsoft Sysinternals command-line tool for shutting down or rebooting machines.
+- PsSuspend (×1): **to the Inbox** as PsSuspend (heisenbug): Microsoft Sysinternals command-line tool that suspends processes.
+- Psr (×1): not an answer: psr.exe (Problem Steps Recorder) is a built-in but GUI program, which the prompt excludes.
+- Pubprn.vbs (×1): **to the Inbox** as Pubprn.vbs (heisenbug): Built-in Windows Script Host script run from the command prompt via cscript to publish printers.
+- Query Process (×1): **to the Inbox** as query process (race): Subcommand of the built-in query.exe command-line utility.
+- Query Session (×1): **to the Inbox** as query session (race): Subcommand of the built-in query.exe command-line utility.
+- Query TermServer (×1): **to the Inbox** as query termserver (heisenbug): Subcommand of the built-in query.exe command-line utility.
+- Query User (×1): **to the Inbox** as query user (leak): Subcommand of the built-in query.exe command-line utility.
+- RASDIAL (×1): **to the Inbox** as rasdial (race): Built-in Windows command-line utility for dialing and disconnecting remote access connections.
+- RASPHONE (×1): not an answer: rasphone.exe is a built-in but GUI phone book program, which the prompt excludes.
+- REGEDIT (×1): not an answer: regedit.exe is a built-in GUI registry editor, which the prompt excludes.
+- RUN (×1): not an answer: No such command exists; Run is a GUI dialog (Win+R).
+- Rasautou (×1): **to the Inbox** as Rasautou (race): rasautou.exe is a built-in Windows command-line tool for the remote access auto-dialer.
+- Rasdial (×1): already added to the Inbox earlier in this run: rasdial.exe is a built-in Windows command-line tool for dialing and disconnecting RAS connections.
+- Rdrleakdiag (×1): **to the Inbox** as Rdrleakdiag (heisenbug): rdrleakdiag.exe is a Microsoft command-line tool for diagnosing resource leaks, shipped with Windows.
+- Recover1 (×1): not an answer: The real command is recover; Recover1 is not a Windows command.
+- Reference (×1): not an answer: Reference is not a Windows command.
+- Regasm (×1): **to the Inbox** as Regasm (leak): regasm.exe is the .NET Assembly Registration Tool, a command-line program shipped with Windows.
+- Regedit (×1): not an answer: regedit is a GUI registry editor, which the prompt excludes.
+- Register-cimprovider (×1): **to the Inbox** as Register-CimProvider (race): Register-CimProvider.exe is a built-in Windows command-line tool for registering CIM providers.
+- Regsvcs (×1): **to the Inbox** as Regsvcs (leak): regsvcs.exe is the .NET Services Installation Tool, a command-line program shipped with Windows.
+- Rem2 (×1): not an answer: The real command is rem; Rem2 is not a Windows command.
+- Rendom (×1): not an answer: Rendom is not a Windows command.
+- Reset (×1): not an answer: reset is not a built-in Windows command-prompt command.
+- Rsm (×1): **to the Inbox** as Rsm (race): rsm.exe is the built-in Removable Storage Manager command-line tool in Windows.
+- Rss (×1): not an answer: Rss is not a Windows command.
+- Runexehelper (×1): **to the Inbox** (judge unsure) as Runexehelper (heisenbug): I do not recognise RunExeHelper as a documented Windows command-line program.
+- Runonce (×1): **to the Inbox** as Runonce (leak): runonce.exe is a built-in Windows command-line program that processes RunOnce entries.
+- Runscripthelper (×1): **to the Inbox** (judge unsure) as Runscripthelper (heisenbug): I believe runscripthelper.exe may be a Windows tool, but I cannot confirm it is a command-prompt program.
+- SHORTCUT (×1): not an answer: SHORTCUT is not a Windows command.
+- SIGCHECK (×1): not an answer: Sigcheck is a Sysinternals third-party tool, not built into Windows.
+- SS64 (×1): not an answer: SS64 is a reference website, not a command.
+- SS64.com (×1): not an answer: SS64.com is a website, not a command.
+- START-RUN (×1): not an answer: START-RUN is not a Windows command; the real ones are start and Start-Process.
+- STREAMS (×1): not an answer: Streams is a Sysinternals third-party tool, not built into Windows.
+- STRINGS (×1): not an answer: Strings is a Sysinternals third-party tool, not built into Windows.
+- SYSMON (×1): not an answer: Sysmon is a Sysinternals third-party tool, not built into Windows.
+- ScriptRunner (×1): **to the Inbox** (judge unsure) as ScriptRunner (race): ScriptRunner.exe may be a Windows System32 helper for App-V or Group Policy, but I can't confirm it is a command-line tool.
+- Scriptrunner (×1): already added to the Inbox earlier in this run: Same program as ScriptRunner; Windows command names are case-insensitive, so the status is the same, but I can't confirm it is a command-line tool.
+- Set2 (×1): **to the Inbox** (judge unsure) as Set2 (heisenbug): I don't recognise this as a Windows command, so I can't judge it.
+- SetObjectSecurity (×1): **to the Inbox** (judge unsure) as SetObjectSecurity (heisenbug): This looks like a WMI or API method name rather than a command-prompt program, but I'm not certain.
+- Setres (×1): **to the Inbox** (judge unsure) as Setres (heisenbug): I'm not sure whether this is a Windows or resource-kit command-line tool.
+- SettingSyncHost (×1): **to the Inbox** as SettingSyncHost (race): SettingSyncHost.exe is a built-in Windows 8+ System32 command-line program for syncing settings, invoked with options such as -Refresh.
+- ShellRunAs (×1): **to the Inbox** (judge unsure) as ShellRunAs (heisenbug): I don't recognise this as a Windows command, so I can't judge it.
+- Sigverif (×1): not an answer: sigverif.exe is a Windows GUI program (File Signature Verification) and the prompt excludes GUI programs.
+- Start | RUN (×1): not an answer: This is two words, not one command: start is a cmd built-in, but run is not a command-prompt command, and the Run dialog is a GUI feature.
+- Stordiag (×1): **to the Inbox** as Stordiag (heisenbug): stordiag.exe is a built-in Windows storage diagnostics command-line tool in System32.
+- Storrept (×1): **to the Inbox** (judge unsure) as Storrept (heisenbug): storrept.exe may be a Windows storage report command-line tool, but I can't confirm it.
+- Syncappvpublishingserver (×1): **to the Inbox** as SyncAppvPublishingServer (heisenbug): SyncAppvPublishingServer.exe is a built-in Windows App-V System32 command-line program that is run with arguments from the command prompt.
+- TOUCH (×1): not an answer: touch is a Unix command and is not built into Windows or MS-DOS.
+- Terms of Use (×1): not an answer: This is page text, not a command.
+- Trademarks (×1): not an answer: This is page text, not a command.
+- Ttdinject (×1): **to the Inbox** as ttdinject (heisenbug): ttdinject.exe is a command-line Time Travel Debugging tool shipped with Windows.
+- Tttracer (×1): **to the Inbox** as tttracer (heisenbug): tttracer.exe is a command-line Time Travel Debugging tracer shipped with Windows.
+- Uddiconfig (×1): **to the Inbox** (judge unsure) as Uddiconfig (heisenbug): I recognise uddi-related Windows tooling but cannot confirm a uddiconfig command exists.
+- Umount (×1): not an answer: umount is a Unix command; Windows uses mountvol instead.
+- Unregmp2 (×1): **to the Inbox** as unregmp2 (heisenbug): unregmp2.exe is a command-line Windows Media Player reset tool shipped with Windows.
+- VBC (×1): **to the Inbox** as VBC (race): vbc.exe is the Visual Basic command-line compiler shipped with the Windows .NET Framework.
+- VMConnect (×1): not an answer: vmconnect is a GUI Hyper-V connection program, which the prompt excludes.
+- Vbc (×1): already added to the Inbox earlier in this run: vbc.exe is the Visual Basic command-line compiler shipped with the Windows .NET Framework.
+- Verclsid (×1): **to the Inbox** as verclsid (heisenbug): verclsid.exe is a command-line Windows system tool that verifies shell extension CLSIDs.
+- WHOIS (×1): not an answer: whois is not built into Windows or MS-DOS; it is a third-party tool.
+- WINDIFF (×1): not an answer: WinDiff is a GUI file-comparison tool from the Resource Kit, not a command-prompt program.
+- WINMGMT (×1): **to the Inbox** as winmgmt (leak): winmgmt.exe is the built-in command-line interface to the WMI service in System32.
+- WPR (×1): **to the Inbox** as wpr (leak): wpr.exe is the Windows Performance Recorder command-line tool, with a GUI companion.
+- WT (×1): **to the Inbox** (judge unsure) as wt (race): wt.exe launches the Windows Terminal app, a GUI program that accepts command-line arguments, so it is borderline.
+- WUAUCLT (×1): **to the Inbox** as wuauclt (race): wuauclt.exe is the command-line client for the Windows Update agent.
+- WUSA (×1): **to the Inbox** as wusa (leak): wusa.exe is the built-in Windows Update Standalone Installer, run from the command prompt.
+- Wab (×1): not an answer: wab.exe is the Windows Address Book, a GUI program.
+- Wbemtest (×1): not an answer: wbemtest.exe is a GUI WMI test tool.
+- Websites (×1): not an answer: This is a plural noun for web pages, not a Windows command.
+- Windows & Windows Server (×1): not an answer: This names product families, not a command.
+- Windows 7 (×1): not an answer: This is an operating system version, not a command.
+- Windows 8 (×1): not an answer: This is an operating system version, not a command.
+- Windows Server 2003 (×1): not an answer: This is an operating system version, not a command.
+- Windows Server 2003 R2 (×1): not an answer: This is an operating system version, not a command.
+- Windows Server 2008 (×1): not an answer: This is an operating system version, not a command.
+- Windows Server 2008 R2 (×1): not an answer: This is an operating system version, not a command.
+- Windows Vista (×1): not an answer: This is an operating system version, not a command.
+- Windows XP (×1): not an answer: This is an operating system version, not a command.
+- Winpop (×1): not an answer: WinPopup is a GUI messaging program, and its command-line counterpart is net send.
+- Wlbs (×1): **to the Inbox** as wlbs (race): wlbs.exe is the command-line control utility for Windows Network Load Balancing.
+- Wlrmdr (×1): not an answer: wlrmdr.exe is the Windows Logon Reminder, a GUI dialog program rather than a command.
+- WorkFolders (×1): **to the Inbox** (judge unsure) as WorkFolders (race): Work Folders is a sync feature, and I cannot confirm a command-line program with this name.
+- Wscript (×1): **to the Inbox** as wscript (leak): wscript.exe is the built-in Windows Script Host command-line host.
+- Wsreset (×1): **to the Inbox** as wsreset (race): wsreset.exe is a built-in System32 utility that resets the Windows Store cache and can be run from the command prompt.
+- Wuauclt (×1): already added to the Inbox earlier in this run: wuauclt.exe is the command-line client for the Windows Update agent.
+- Xwizard (×1): **to the Inbox** as Xwizard (heisenbug): xwizard.exe is a built-in Windows system executable (Extensible Wizards Host Process) that can be run from the command prompt.
+- changing directories (×1): not an answer: This describes an action rather than naming a command; the command itself is cd.
+- computer (×1): not an answer: No Windows command-prompt command is called computer; it is a general word or a GUI label.
+- group (×1): not an answer: There is no standalone group command; group operations go through net localgroup, which is a subcommand form.
+- locale (×1): not an answer: locale is a Unix/Linux command; Windows uses chcp or the Region settings instead.
+- msedge_proxy (×1): **to the Inbox** (judge unsure) as msedge_proxy (heisenbug): I believe msedge_proxy.exe is an internal Edge helper binary, but I cannot confirm it or whether it is a command-line tool.
+- msedgewebview2 (×1): not an answer: msedgewebview2.exe is a WebView2 runtime process, not a command-prompt program or built-in command.
+- odbcad32 (×1): not an answer: odbcad32.exe is the ODBC Data Source Administrator, a GUI program, which the prompt excludes.
+- setupugc (×1): **to the Inbox** (judge unsure) as setupugc (heisenbug): I do not recognise setupugc as a documented Windows command or program, so I cannot confirm it.
+- signing in (×1): not an answer: This is a phrase describing an action, not the name of a command.
+- user (×1): not an answer: There is no standalone user command; net user is the real command and user is only its subcommand.
+- write (×1): not an answer: write.exe is a GUI launcher for WordPad, which the prompt excludes.
+- wt (×1): already added to the Inbox earlier in this run: wt.exe is Microsoft's Windows Terminal launcher, which is run from the command prompt with command-line arguments.

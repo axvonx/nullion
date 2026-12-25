@@ -183,3 +183,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/browser-extension.md: 0.
 - Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-25 07:42 UTC (Sonnet; its 10 unsure to Opus, which answered 10; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (88): Yahoo Axis, Google Sidewiki, NordPass, Keeper, 7TV, AIPRM, Angular DevTools, Apollo Client Devtools, Augmented Steam, Avast SafePrice, Awesome Screenshot, BTRoblox, ChatGPT for Google, ChatZilla, Classic Theme Restorer, Coinbase Wallet, Compose AI, Coupert, DeArrow, DeepL, Download Statusbar, Fakespot, Fasterfox, FireShot, FlashGot, FrankerFaceZ, GoFullPage, Google Translate, HARPA AI, ImTranslator, Image Downloader, Immersive Translate, InvisibleHand, JSON Formatter, JSONView, Karma, Keepa, Keplr, Lightshot, Loom, Mate Translate, MaxAI, Merlin, MetaMask, ModHeader, Monica, Nimbus Screenshot, OKX Wallet, Old Reddit Redirect, Phantom, QuillBot, Rabby, Rakuten, Reddit Enhancement Suite, RetailMeNot, Rikaikun, RoPro, ScrapBook, Screencastify, Sider, Simple Translate, SingleFile, Social Fixer, Solflare, StumbleUpon Toolbar, Tactiq, Teleparty, The Camelizer, Toucan, TronLink, Unhook, Video Speed Controller, Volume Master, WebChatGPT, WhatFont, Yomitan, Zhongwen, axe DevTools, AllPeers, CoScripter, Firesheep, Google Browser Sync, LibX, Morning Coffee, Operator, Stop Tony Meow, uProxy, Ubiquity.
+- Folded into an existing answer as an alias (1): Yomichan -> Yomitan.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/browser-extension.md: 3.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
