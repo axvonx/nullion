@@ -63,6 +63,7 @@ if a.titles:  # the titles page: only what the owner accepted, one version per l
         if _l not in _acc: raise SystemExit(f'--titles: {_l} has no accepted version in SETTLED')
         if _acc[_l] not in wanted[_l]: raise SystemExit(f'--titles: {_l}/{_acc[_l]} is accepted but not built')
     # every version's code stays in (some borrow a sibling's: jit/y3t reads jit/a3d), but only the accepted one is shown
+ENDLESS = json.loads((d / 'props3t/critters/endless.json').read_text())  # the 24 layers that only Endless has: name, who it counts with it, its own critters (props3t/critters/manifest.py)
 assets, js = {}, [(d / 'palettes.js').read_text(), (d / 'engine.js').read_text(), (d / 'grade.js').read_text()]  # palettes.js: the muted layer palettes; grade.js: the in-game grade and effects
 # Textured versions (<v>3t.js, see THREE-PORT.md) render with three.js through three/kit.js. Both are inlined as
 # blob modules: Lavish serves the page sandboxed (opaque origin), where importing a sibling file is a CORS request
@@ -117,6 +118,7 @@ if a.props3t:
         if not pf.exists() and not cf.exists(): raise SystemExit(f'--props3t: {layer} has neither {pf.name} nor {cf.name}')
         if pf.exists(): js.append(f'// ==== props3t/{layer}.js ====\n' + pf.read_text())
         if cf.exists(): js.append(f'// ==== props3t/{layer}.critters.js ====\n' + cf.read_text())
+        if layer in ENDLESS and cf.exists(): js.append(f"{{ const V = '{layer}/{_acc[layer]}', S = P3.seats[V]; for (const s of P3.PROP_SEATS?.[V] ?? []) {{ if (S.some((q) => q.id === s.id)) throw new Error('two seats called ' + s.id); S.push(s); }} }}")  # its props' seats join its critters' routes here (a Daily layer's critters.js does it itself)
         if a.play: # the critter page's drawings, who they are, and where they stand
             import subprocess, tempfile
             with tempfile.TemporaryDirectory() as td:
@@ -131,6 +133,8 @@ if a.props3t:
             if not measure: js.append('window.SP_MEASURED = ' + json.dumps(_have['m']) + ';')
             js.append((d / 'props3t' / f'{layer}.play.js').read_text())
             js.append((d / 'phone.js').read_text())  # the upright phone's shot of each finished room (window.P3PHONE)
+            _ph = d / 'props3t' / f'{layer}.phone.js'  # an Endless layer's own, in a file of its own: P3PHONE.views[layer] = { ... }, as in phone.js
+            if _ph.exists(): js.append(f'// ==== props3t/{_ph.name} ====\n' + _ph.read_text())
     _ts = json.loads((d / 'titles-settled.json').read_text())['titles']
     js.append('window.SP_MODE = "props"; window.SP_TITLE = ' + json.dumps({k: v for k, v in _ts.items() if v}) + ';')
     if a.critters: js.append('window.SP_CRITTERS = true;')
@@ -142,7 +146,12 @@ if a.props3t: js.append((d / 'full.js').read_text())  # fullscreen (owner, 2026-
 # The props kit (props/0*-3*.js) is always in, since every version's "In the game, new props" pass uses it; each built
 # layer's own props (props/layers/<layer>.js: materials, 4-5 models, a map per version) come with it; the props section
 # itself (props/90-page.js) only on the full page or with --props.
-if a.play: js.append('{ const window_ = window;\n' + re.sub(r'^export ', '', (d / 'ideas/lib/roll.js').read_text(), flags=re.M) + '\n' + (d / 'play.js').read_text() + '}')
+if a.play:
+    _roll, _pl = re.sub(r'^export ', '', (d / 'ideas/lib/roll.js').read_text(), flags=re.M), (d / 'play.js').read_text()
+    if layer in ENDLESS:  # dealt alone (ideas/lib/roll-endless.js); its own critters are the game's, read from the page
+        if _pl.count('own = MINE[layer]') != 1: raise SystemExit('play.js no longer takes a layer\'s own critters from MINE in the one place build.py knows')
+        _pl = _pl.replace('own = MINE[layer]', 'own = OWN'); _roll = 'window.SP_ROLL = (() => {\n' + _roll + '\nreturn { rng, pick, STEPS, GUESTS, QUIET }; })();\n' + (d / 'ideas/lib/roll-endless.js').read_text()
+    js.append('{ const window_ = window;\n' + _roll + '\n' + _pl + '}')
 for f in sorted((d / 'props').glob('*.js')):
     if f.name.startswith('9') and not a.props: continue  # the props section: settled (owner, 2026-12-21), off the page; --props for its check
     js.append(f'// ==== props/{f.name} ====\n' + f.read_text())
@@ -166,7 +175,7 @@ if a.only and not a.index:
     page = f'{head}<body{" class=play-page" if a.play else ""}>\n<div id="err"></div>\n{bundle}\n{frag}\n</body></html>'
     pathlib.Path(a.out).write_text(page)
     if a.play:
-        _T = [('application', 'Application'), ('runtime', 'Runtime'), ('libraries', 'Libraries'), ('userspace', 'Userspace'), ('kernel', 'Kernel'), ('drivers', 'Drivers'), ('firmware', 'Firmware'), ('ring-1', 'Ring \u22121'), ('ring-2', 'Ring \u22122'), ('ring-3', 'Ring \u22123')]
+        _T = [('application', 'Application'), ('runtime', 'Runtime'), ('libraries', 'Libraries'), ('userspace', 'Userspace'), ('kernel', 'Kernel'), ('drivers', 'Drivers'), ('firmware', 'Firmware'), ('ring-1', 'Ring \u22121'), ('ring-2', 'Ring \u22122'), ('ring-3', 'Ring \u22123')] + [(l, e['name']) for l, e in ENDLESS.items()]
         _T = [t for t in _T if (d / 'props3t' / f'{t[0]}.play.js').exists() and ((d / f'layer-{t[0]}.html').exists() or t[0] in wanted)]
         (d / 'layers.html').write_text((d / 'play-shell.html').read_text().replace('/*LAYERS*/', json.dumps(_T, ensure_ascii=False)[1:-1]))  # the tabs: one page, a file for each layer beside it (layer-<layer>.html)
     print('built', a.out, len(page), 'bytes')

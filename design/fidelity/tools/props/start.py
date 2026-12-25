@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
-"""start.py <layer>: begins a daily layer on the layers page (LAYERS.md). It stops when the layer cannot start, writes props3t/<layer>.play.js with places the
+"""start.py <layer>: begins a layer, daily or Endless, on the layers page (LAYERS.md, LAYERS-ENDLESS.md). It stops when the layer cannot start, writes props3t/<layer>.play.js with places the
 finder proposes, builds layer-<layer>.html, and lists what is there and what is still to be made. It never touches a play.js that exists."""
 import json, pathlib, re, subprocess, sys
 F = pathlib.Path(__file__).resolve().parents[2]
 if len(sys.argv) != 2: raise SystemExit(__doc__)
 layer = sys.argv[1]; play = F / 'props3t' / f'{layer}.play.js'; T = F / 'tools/props'
 if play.exists(): raise SystemExit(f'{layer}: {play.name} is there already. Work on it, or run placefind.mjs for new places.')
-NEAR = json.loads(re.search(r'(?:^|[ {])' + re.escape(repr(layer) if '-' in layer else layer) + r': (\[[^\]]*\])', re.search(r'NEAR = \{(.*?)\};', (F / 'ideas/lib/roll.js').read_text(), re.S)[1])[1].replace("'", '"'))
+E = json.loads((F / 'props3t/critters/endless.json').read_text()).get(layer) # a layer that only Endless has
+NEAR = [layer] if E else json.loads(re.search(r'(?:^|[ {])' + re.escape(repr(layer) if '-' in layer else layer) + r': (\[[^\]]*\])', re.search(r'NEAR = \{(.*?)\};', (F / 'ideas/lib/roll.js').read_text(), re.S)[1])[1].replace("'", '"'))
 M = json.loads((F / 'props3t/critters/manifest.json').read_text())
-if layer not in M or layer == 'pool': raise SystemExit(f'{layer}: not a daily layer')
+if layer not in M or layer == 'pool': raise SystemExit(f'{layer}: no such layer')
 g = (F / 'grade.js').read_text(); m = re.search(r'"' + re.escape(layer) + r'": \{ version: "([^"]+)"', g[g.index('const SETTLED'):])
 if not m: raise SystemExit(f'{layer}: no accepted scene')
 vid = m[1]; scene = (F / 'scenes' / f'{vid}.js').read_text()
@@ -19,10 +20,10 @@ key = lambda p: NAMED.get(p['critter'], p['critter'].replace('@', '-'))
 lost = [p['critter'] for p in P if p['choice'] != 'Keep apart' and not any(c['k'] == key(p) for l, C in M.items() if l != 'pool' for c in C)]
 if lost: raise SystemExit(f'pairs whose critter is in no layer: {lost}')
 pairs = [p for p in P if key(p) in who and p['choice'] != 'Keep apart' and who[key(p)]['l'] in NEAR]
-mine = re.search(r"'?" + re.escape(layer) + r"'?: (\{(?: '[^']+': \{[^}]*\},?)+ \})", (F / 'play.js').read_text())
-if not mine: raise SystemExit(f'{layer}: its own critters are not in MINE (play.js)')
-mine = ', '.join(f"'{k}': {{ day: 1 }}" for k in re.findall(r"'([^']+)': \{ name", mine[1]))
-title = {'ring-2': 'Ring \\u22122', 'ring-3': 'Ring \\u22123', 'ring-1': 'Ring \\u22121'}.get(layer, layer.capitalize())
+mine = None if E else re.search(r"'?" + re.escape(layer) + r"'?: (\{(?: '[^']+': \{[^}]*\},?)+ \})", (F / 'play.js').read_text())
+if not mine and not E: raise SystemExit(f'{layer}: its own critters are not in MINE (play.js)')
+mine = ', '.join(f"'{k}': {{ day: 1 }}" for k in (E['own'] if E else re.findall(r"'([^']+)': \{ name", mine[1])))
+title = {'ring-2': 'Ring \\u22122', 'ring-3': 'Ring \\u22123', 'ring-1': 'Ring \\u22121'}.get(layer, E['name'] if E else layer.capitalize())
 stub = lambda spots: f"""// {layer} on the layers page (see application.play.js): where critters stand, who walks, and the props that wake up or are come to.
 {{
 const VID = '{vid}';
@@ -48,6 +49,7 @@ try:
 except BaseException:
     play.unlink(missing_ok=True); raise
 print(r.stdout); print(f'{layer}: scene {vid}; {len(who)} critters may turn up ({sum(c["l"] == layer for c in M[layer])} live here); layer-{layer}.html is built')
+if E: print('  who may turn up: ' + ', '.join(f"{c['name']} ({c['r']}{', from ' + c['l'] if c['l'] != layer else ''})" for c in M[layer] if not c.get('prop'))); print('  the game\'s own: ' + ', '.join(E['own']))
 print('  props in 3D: ' + ('there, ' + props.name if props.exists() else f'NONE. Make them first or side by side (BRIEF-PROPS.md): props3t/{layer}.js'))
 print('  pairs to make: ' + ('; '.join(f"{p['prop']} and {key(p)} ({p['choice'].lower()})" for p in pairs) or 'none settled'))
 print(f'  next: LAYERS.md, step 3; then  python3 tools/props/check.py {layer}')
