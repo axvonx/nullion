@@ -59,6 +59,11 @@ rooms are designed and approved: `design/fidelity/LAYERS.md`. True Endless, debu
 - **Clear of the edges:** a window narrower than the picture (16:10) cuts its sides, so rooms with their name near one lean that way
   (`LEAN`); places that stood behind the answer box are moved aside in the game's wide picture only (`ASIDE` in the workshop's
   `props3t-kit.js`). `dive/safecheck.mjs` lists what is still hidden.
+- **The phone's lens** (owner, 2026-12-25: "less super duper wide angle so it's a flatter frame and look"; strength B of three): each daily room's `cam` in
+  `phone.js` is about 1.6 times as long as the first shots, the eye further back, so the middle of the room keeps its size. `behind` mirrors the floor,
+  walls and roof past where the room ends and hides what would now stand before the lens. A way down is still seen from the view it was built for (`cam.fall`)
+  and draws back into the shot over its last stretch (`landing`; `fall.from` where a ceiling is in the way). Endless's own rooms keep the wide lens so far.
+  To look: `phone/lens.mjs`, `phone/check.mjs`, `dive/wayphone.mjs`; then pack, and bake the stills.
 - **Upright phones and tablets** (higher than 1.1 times their width) have their own shot of each room. The picture covers the whole screen; the approved shot is framed in its top 74 % (`SP_FRAMED`, `phone.js`) and the same lens sees more floor below, behind the answer box (`pictureFor` in `dive.ts`; it once ended there, a dark band in every fall). When the page gets lower at the same width (a keyboard, the browser's bars) the picture stays as it is and only its bottom is cut.
 - **Reduced motion** cuts straight to the new depth.
 - **The end of Endless** plays from the Landauer room's own hole. The page measures where it is with the camera that draws it (`SP_HOLE`), `Dive.hole`
