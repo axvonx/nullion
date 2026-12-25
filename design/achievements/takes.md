@@ -14,6 +14,8 @@ Card: Bit Flip is light; an Error is the picture itself failing. Kin of the Erro
 | X4 Half painted over | `e_train`, a train display | The old picture stays under the new | tiles of other achievements' chips | partly: hard to recognise at this size |
 | X5 What is behind | `e_shop`, a shopping centre screen | The machine shows through | it stands beside the player's own pointer, the page round it in wrong colours | yes |
 
+The owner said yes, with two notes. "Just try to minimize the amount it legitimately obscures text in other achievements [...] if the glitches from the achivement go on other achievement's text for longer than two seconds, it stops, and there's a cooldown momentarily before it does it again (with jitter so it doesn't look like a looping animation)": `3d/src/guard.js`, pure, its numbers in `GUARD`; it counts the visitor at the pointer too. "make the "not unlocked" form less deterministic [...] give them more randomness and sporadicity": every wait and shape in `error.js` comes from a dice (`play`, `turn`), waits with a long tail (`wait`); `error.html?seed=7` fixes it. Checks: `3d/tools/guard.mjs` (longest cover), `3d/tools/chance.mjs` (flashes, and a sheet of 20 moments). The version before is in `archive/error-1/`.
+
 Not literal: at the pointer a page cannot read its own pixels, so the wrong colours there are the browser's filters on what is beneath. Source: `3d/src/error.js`, `3d/src/error.html`; `node build.mjs` writes `error-next.html` (and `next.html` only with `--index`).
 
 ## G2, G with real light

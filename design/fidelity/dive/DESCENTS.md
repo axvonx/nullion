@@ -33,6 +33,11 @@ how near the hole is: they set nearness 50, and the hole 18 lower on the wide pi
 **Polish, state:** the files in `ways/` carry it as it lands (2026-12-25: Drivers, Firmware, the three rings, Runtime, Libraries, Userspace, Kernel, Bytecode and Dynamic linker done; Browser's clouds and the JIT compiler's flames being redone), and the owner said "Good" to all
 eleven shown and "we can settle these then". The nine daily ones are packed. System call entry (`water`) and virtual file system (`roots`) are picked too.
 
+**Paused 2026-12-25 10:40 (usage limit).** Half done in `.lavish/fidelity/dive/`: Browser's clouds and the JIT compiler's flames being redone (`ways/browser.js`,
+`ways/jit.js`: may be mid-edit); System scheduler and architecture (`ways/kernel-sched.js`, `art/ways-kernel-arch/`); bus fabric and VMM only just started.
+Waiting for the owner: `ways-landed-2.html` (memory management, block layer). After those: application, ept, smram, me-minix-user, me-minix-kern,
+microcode, uarch, rtl, cmos, litho, bandgap, landauer. Before pushing the polished daily: time every way on a quiet Mac (`live.mjs`), target 18 ms a picture.
+
 **Later:** extend the taller rooms and the usual fall to the other daily rooms, filling floors that run thin below the
 frame (Application's brick, Libraries' carpet, Userspace's road, Kernel's floor); measure live speed with `live.mjs`
 (on 2026-12-24 one dive ran at 53 and 20 pictures a second with 12 GB locked by the system); the overnight batch.
