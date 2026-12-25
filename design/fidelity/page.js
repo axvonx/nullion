@@ -102,29 +102,29 @@ function visPreData(d, n, mask, v) {
   }
 }
 /** Add a W x H x 3 field to a finer frame, blended between its pixels, times k; where `mask` is set, times km. Only where the field has something. */
-function addSmooth(d, w, h, a, k, mask = null, km = k) {
-  const X0 = new Int32Array(w), AX = new Float32Array(w), lo = new Int32Array(H).fill(W), hi = new Int32Array(H).fill(-1), W3 = W * 3;
-  for (let y = 0; y < H; y++) { const r = y * W3; let x = 0; while (x < W3 && !a[r + x]) x++; if (x === W3) continue; lo[y] = (x / 3) | 0; x = W3 - 1; while (!a[r + x]) x--; hi[y] = (x / 3) | 0; }
-  for (let x = 0; x < w; x++) { const fx = Math.max(0, Math.min(W - 1.001, ((x + 0.5) * W) / w - 0.5)); X0[x] = fx | 0; AX[x] = fx - X0[x]; }
+function addSmooth(d, w, h, a, k, mask = null, km = k, gw = W, gh = H) {
+  const X0 = new Int32Array(w), AX = new Float32Array(w), lo = new Int32Array(gh).fill(gw), hi = new Int32Array(gh).fill(-1), W3 = gw * 3;
+  for (let y = 0; y < gh; y++) { const r = y * W3; let x = 0; while (x < W3 && !a[r + x]) x++; if (x === W3) continue; lo[y] = (x / 3) | 0; x = W3 - 1; while (!a[r + x]) x--; hi[y] = (x / 3) | 0; }
+  for (let x = 0; x < w; x++) { const fx = Math.max(0, Math.min(gw - 1.001, ((x + 0.5) * gw) / w - 0.5)); X0[x] = fx | 0; AX[x] = fx - X0[x]; }
   for (let y = 0; y < h; y++) {
-    const fy = Math.max(0, Math.min(H - 1.001, ((y + 0.5) * H) / h - 0.5)), y0 = fy | 0, ay = fy - y0, l = Math.min(lo[y0], lo[y0 + 1]) - 1, r = Math.max(hi[y0], hi[y0 + 1]); if (r < 0) continue;
+    const fy = Math.max(0, Math.min(gh - 1.001, ((y + 0.5) * gh) / h - 0.5)), y0 = fy | 0, ay = fy - y0, l = Math.min(lo[y0], lo[y0 + 1]) - 1, r = Math.max(hi[y0], hi[y0 + 1]); if (r < 0) continue;
     for (let x = 0; x < w; x++) {
       const x0 = X0[x]; if (x0 < l) continue; if (x0 > r) break;
-      const j = (y0 * W + x0) * 3, n = j + W3, ax = AX[x], bx = 1 - ax, by = 1 - ay, p = (y * w + x) * 4, s = mask && mask[y * w + x] ? km : k;
+      const j = (y0 * gw + x0) * 3, n = j + W3, ax = AX[x], bx = 1 - ax, by = 1 - ay, p = (y * w + x) * 4, s = mask && mask[y * w + x] ? km : k;
       const q0 = (a[j] * bx + a[j + 3] * ax) * by + (a[n] * bx + a[n + 3] * ax) * ay, q1 = (a[j + 1] * bx + a[j + 4] * ax) * by + (a[n + 1] * bx + a[n + 4] * ax) * ay, q2 = (a[j + 2] * bx + a[j + 5] * ax) * by + (a[n + 2] * bx + a[n + 5] * ax) * ay;
       if (q0) d[p] = d[p] + q0 * s; if (q1) d[p + 1] = d[p + 1] + q1 * s; if (q2) d[p + 2] = d[p + 2] + q2 * s;
     }
   }
 }
 /** A gaussian over a W x H x 3 field, across then down, in place; only round what is not black. */
-function blurField(a, BK) {
-  const { r, k } = BK, b = new Float32Array(a.length), W3 = W * 3, row = new Float64Array(W3), some = new Uint8Array(H);
-  for (let y = 0; y < H; y++) { const o = y * W3; let any = false;
-    for (let x = 0; x < W; x++) { const s = o + x * 3, c0 = a[s], c1 = a[s + 1], c2 = a[s + 2]; if (!c0 && !c1 && !c2) continue; if (!any) { any = true; row.fill(0); }
-      for (let t = Math.min(W - 1, x + r); t >= 0 && t >= x - r; t--) { const q = k[x - t + r], i = t * 3; row[i] += c0 * q; row[i + 1] += c1 * q; row[i + 2] += c2 * q; } }
+function blurField(a, BK, gw = W, gh = H) {
+  const { r, k } = BK, b = new Float32Array(a.length), W3 = gw * 3, row = new Float64Array(W3), some = new Uint8Array(gh);
+  for (let y = 0; y < gh; y++) { const o = y * W3; let any = false;
+    for (let x = 0; x < gw; x++) { const s = o + x * 3, c0 = a[s], c1 = a[s + 1], c2 = a[s + 2]; if (!c0 && !c1 && !c2) continue; if (!any) { any = true; row.fill(0); }
+      for (let t = Math.min(gw - 1, x + r); t >= 0 && t >= x - r; t--) { const q = k[x - t + r], i = t * 3; row[i] += c0 * q; row[i + 1] += c1 * q; row[i + 2] += c2 * q; } }
     if (any) { some[y] = 1; b.set(row, o); } }
-  for (let y = 0; y < H; y++) { let any = false;
-    for (let n = -r; n <= r; n++) { const yy = y + n; if (yy < 0 || yy >= H || !some[yy]) continue; if (!any) { any = true; row.fill(0); } const q = k[n + r], o = yy * W3; for (let i = 0; i < W3; i++) row[i] += b[o + i] * q; }
+  for (let y = 0; y < gh; y++) { let any = false;
+    for (let n = -r; n <= r; n++) { const yy = y + n; if (yy < 0 || yy >= gh || !some[yy]) continue; if (!any) { any = true; row.fill(0); } const q = k[n + r], o = yy * W3; for (let i = 0; i < W3; i++) row[i] += b[o + i] * q; }
     if (any) a.set(row, y * W3); else a.fill(0, y * W3, (y + 1) * W3); }
 }
 const BKS = new Map();
@@ -159,14 +159,14 @@ function visPost(canvas, mask, v, rim = null, fx = null) {
 }
 /** visPost for a finer frame: the glow is the same size in the picture, so it is blurred at the game's size and blended
  * up; the outline is `width` of the finer pixels. */
-function visPostHi(canvas, mask, v, width, rim = null, fx = null) {
+function visPostHi(canvas, mask, v, width, rim = null, fx = null, gw = W, gh = H) { // gw x gh: the glow’s own grid, a game pixel each
   const w = canvas.width, h = canvas.height, g = canvas.getContext('2d', { willReadFrequently: true }), img = g.getImageData(0, 0, w, h), d = img.data;
   if (v.bloom > 0) {
-    const BK = bkernel(v.radius), a = new Float32Array(W * H * 3), n = new Uint16Array(W * H), cx = Int32Array.from({ length: w }, (_, x) => Math.floor((x * W) / w));
-    for (let y = 0, i = 0; y < h; y++) { const yy = Math.floor((y * H) / h) * W; for (let x = 0; x < w; x++, i++) { const j = yy + cx[x]; n[j]++; if (mask[i]) { const s = mask[i] === 2 ? v.critter : 1; for (let c = 0; c < 3; c++) a[j * 3 + c] += (d[i * 4 + c] / 255) * s; } } }
-    for (let j = 0; j < W * H; j++) for (let c = 0; c < 3; c++) if (a[j * 3 + c]) a[j * 3 + c] /= n[j];
-    blurField(a, BK);
-    addSmooth(d, w, h, a, v.bloom * 255, mask, 0.37 * v.bloom * 255);
+    const BK = bkernel(v.radius), a = new Float32Array(gw * gh * 3), n = new Uint16Array(gw * gh), cx = Int32Array.from({ length: w }, (_, x) => Math.floor((x * gw) / w));
+    for (let y = 0, i = 0; y < h; y++) { const yy = Math.floor((y * gh) / h) * gw; for (let x = 0; x < w; x++, i++) { const j = yy + cx[x]; n[j]++; if (mask[i]) { const s = mask[i] === 2 ? v.critter : 1; for (let c = 0; c < 3; c++) a[j * 3 + c] += (d[i * 4 + c] / 255) * s; } } }
+    for (let j = 0; j < gw * gh; j++) for (let c = 0; c < 3; c++) if (a[j * 3 + c]) a[j * 3 + c] /= n[j];
+    blurField(a, BK, gw, gh);
+    addSmooth(d, w, h, a, v.bloom * 255, mask, 0.37 * v.bloom * 255, gw, gh);
   }
   if (v.outline > 0 && width > 0) {
     const src = v.oc === 'own' || rim ? d.slice() : null, rows = new Uint8Array(h); for (let y = 0; y < h; y++) if (mask.subarray(y * w, (y + 1) * w).some((q) => q)) rows.fill(1, Math.max(0, y - width), Math.min(h, y + width + 1));
@@ -751,8 +751,28 @@ function layerSection(host, layer, ids) {
     P3FX.post(layer, c, hi.fx);
     return { canvas: c, fx: null };
   }
+  /** The upright phone's shot (phone.js): the same room and day at the same moment through a camera of its own, w x h drawn pixels.
+   * Returns { canvas, fx } like paintHi. o: { outline, view } (view: another shot than the layer's own, to try one). */
+  function paintPhone(t, w, h, o = {}) {
+    if (st.stage !== 'p3') throw new Error(`${st.id}: the phone's shot is of the props page only`);
+    const r = R[st.id], P = r.sc.thumbs[st.shot], shot = window.P3PHONE.shot(layer, w, h, o.view), G0 = gradeFor(layer, st.id), G = { ...G0, adj: { ...G0.adj, dim: 0 } };
+    if (Object.values(G.fx).some((f) => f.region?.mode === 'mat')) throw new Error(`${st.id}: the phone's shot has no materials for its grade (${gradeText(G)})`);
+    let hi; window.SP_PHONE = shot; try { r.draw('p3', P, t); hi = T3.lastHi(); } finally { window.SP_PHONE = undefined; }
+    if (!hi || hi.w !== w || hi.h !== h) throw new Error(`${st.id}: asked for ${w}x${h}, got ${hi?.w}x${hi?.h}`);
+    const d = hi.data, v = visFor(layer); visPreData(d, w * h, hi.prop, v);
+    const c = (r.phCv ??= document.createElement('canvas')); if (c.width !== w || c.height !== h) { c.width = w; c.height = h; }
+    c.getContext('2d', { willReadFrequently: true }).putImageData(new ImageData(d, w, h), 0, 0);
+    if (!gradePlain(G)) { // as paintHi: the grade's dither, snapped to the colours drawn so far
+      const { set, arr } = (r.phPal ??= { set: new Uint8Array(1 << 21), arr: [] }); let last = -1;
+      for (let i = 0; i < w * h; i++) { const q = (d[i * 4] << 16) | (d[i * 4 + 1] << 8) | d[i * 4 + 2]; if (q !== last) { last = q; if (!(set[q >> 3] & (1 << (q & 7)))) { set[q >> 3] |= 1 << (q & 7); arr.push([d[i * 4], d[i * 4 + 1], d[i * 4 + 2]]); } } }
+      gradeSize(w, h, shot.grain); try { applyGrade(c, G, { t, mask: null, palette: arr, mat: null }); } finally { gradeSize(W, H); }
+    }
+    if (hi.prop) visPostHi(c, hi.prop, v, o.outline ?? 1, rimFor(layer), hi.fx, Math.round(w / shot.grain), Math.round(h / shot.grain));
+    window.SP_PHONE = shot; try { P3FX.post(layer, c, hi.fx); } finally { window.SP_PHONE = undefined; }
+    r.phHi = hi; return { canvas: c, fx: null };
+  }
   return {
-    R, st, show, renderGrade, paintHi, repaint: () => paint(st.t ?? 0), paintAt: (t) => paint(t),
+    R, st, show, renderGrade, paintHi, paintPhone, repaint: () => paint(st.t ?? 0), paintAt: (t) => paint(t),
     refreshProps: () => { if (PROPS) { renderProps(); visRender(); } }, // the thumbnails again (visibility changed)
     /** for the checker: the last grade's regions and notes, and the material map the scoped effects used */
     gradeDebug: () => ({ grade: lastGrade, mat: lastMat && { ramp: lastMat.ramp.slice(), names: lastMat.names } }),

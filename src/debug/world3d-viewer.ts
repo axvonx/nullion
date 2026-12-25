@@ -16,14 +16,18 @@ const NAMES: Partial<Record<string, [string, number, number]>> = {
   'libraries>userspace': ['Libraries to Userspace', 8, 11],
   'userspace>kernel': ['Userspace to Kernel', 13, 16],
   'kernel>drivers': ['Kernel to Drivers', 20, 23],
+  'drivers>firmware': ['Drivers to Firmware', 28, 33],
+  'firmware>ring-1': ['Firmware to Ring −1', 39, 44],
+  'ring-2>ring-3': ['Ring −2 to Ring −3, a perfect day', 78, 91],
 };
+const ANSWER: Record<number, { tier: TierId; frames: number }> = { 3: { tier: 'leak', frames: 3 }, 5: { tier: 'race', frames: 5 }, 13: { tier: 'bitflip', frames: 13 } };
 /** What there is to watch, by group. */
 function dives(): Map<string, Dive[]> {
   const out = new Map<string, Dive[]>();
   for (const c of CROSSINGS) {
     const [group, from, to] = NAMES[c.pair.join('>')]!;
     if (!out.has(group)) out.set(group, []);
-    out.get(group)!.push({ name: c.name, from, to, tier: 'leak', frames: 3, id: c.id });
+    out.get(group)!.push({ name: c.name, from, to, ...ANSWER[to - from]!, id: c.id });
   }
   out.set('The usual fall', [
     { name: 'Libraries to Userspace', from: 8, to: 11, tier: 'leak', frames: 3, id: '' },
@@ -38,7 +42,7 @@ function dives(): Map<string, Dive[]> {
 }
 
 /** A small panel over the game: pick a dive, play it again, and watch it slowly. */
-export function mountViewer(scene: Scene, world: { style: 'fall' | 'own'; picked: string; park(): void }) {
+export function mountViewer(scene: Scene, world: { style: 'fall' | 'own'; picked: string; park(): void; have(from: number, to: number): Promise<void> }) {
   const box = document.createElement('div');
   box.id = 'dive-viewer';
   box.style.cssText = 'position:fixed;left:12px;bottom:12px;z-index:9999;display:flex;flex-wrap:wrap;gap:6px;align-items:center;max-width:min(420px,calc(100vw - 24px));padding:8px;background:#10131fee;border:1px solid #3a4160;border-radius:6px;font:13px system-ui,sans-serif;color:#dfe5f5';
@@ -64,8 +68,14 @@ export function mountViewer(scene: Scene, world: { style: 'fall' | 'own'; picked
     for (const d of list) g.append(new Option(d.name, String(all.push(d) - 1)));
     pick.append(g);
   }
-  const play = () => {
+  let turn = 0;
+  const play = async () => {
     const d = all[Number(pick.value)]!;
+    const mine = ++turn;
+    again.textContent = 'Loading…'; // a deep room is fetched the first time it is asked for
+    await world.have(d.from, d.to);
+    if (mine !== turn) return; // another was picked meanwhile
+    again.textContent = 'Play';
     if (clock.speed === 0) clock.speed = last;
     world.style = d.id ? 'own' : 'fall';
     world.picked = d.id;
@@ -74,7 +84,7 @@ export function mountViewer(scene: Scene, world: { style: 'fall' | 'own'; picked
     scene.diveTo(d.to, d.tier, d.frames, false);
   };
   pick.onchange = () => {
-    play();
+    void play();
     pick.blur();
     mark();
   };
@@ -90,14 +100,15 @@ export function mountViewer(scene: Scene, world: { style: 'fall' | 'own'; picked
     pause.textContent = clock.speed === 0 ? 'Go on' : 'Pause';
   };
   const hide = button('Hide', 'Hide this panel (H brings it back)', () => { box.hidden = true; box.style.display = 'none'; });
-  box.append(pick, button('Play', 'Play this dive again (R)', play), ...speeds.map(([, b]) => b), pause, step, hide);
+  const again = button('Play', 'Play this dive again (R)', () => void play());
+  box.append(pick, again, ...speeds.map(([, b]) => b), pause, step, hide);
   document.body.append(box);
   mark();
   addEventListener('keydown', (e) => {
     if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement || e.metaKey || e.ctrlKey) return;
     if (e.key === 'p') pause.click();
     else if (e.key === '.') step.click();
-    else if (e.key === 'r') play();
+    else if (e.key === 'r') void play();
     else if (e.key === 'h') box.style.display = box.style.display === 'none' ? 'flex' : 'none';
   });
 }

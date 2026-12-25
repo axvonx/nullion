@@ -83,11 +83,12 @@ P3C.layer = (layer, d) => {
 /** The light of a critter shown as its model, in the scene itself: what its drawing would have painted round it on the picture (owner, 2026-12-24: the ones that mainly glow become models, "with the glow rebuilt").
  * Round all of it: every part again, a little larger and inside out, so that only the rim shows, dithered. From one spot: a round of light behind it, turned to the eye. */
 const BAY = 'float b2(vec2 p) { p = mod(floor(p), 2.0); return p.x * 2.0 + p.y * 3.0 - 4.0 * p.x * p.y; } float bay(vec2 p) { return (b2(p) * 4.0 + b2(floor(p / 2.0)) + 0.5) / 16.0; }\n';
+const GH = { value: 85 }; // half the picture's height, for a line never thinner than a pixel
 function light(THREE, band, tone, round) {
-  const U = { gR: { value: 0 }, gP: { value: 1 }, gK: { value: 0 } }, m = new THREE.MeshBasicMaterial({ side: round ? THREE.DoubleSide : THREE.BackSide }); m.userData = { band, prop: true, critter: true, own: true, flat: 0xffffff }; DONE.add(m); studio(m, tone);
+  const U = { gR: { value: 0 }, gP: { value: 1 }, gK: { value: 0 }, gH: GH }, m = new THREE.MeshBasicMaterial({ side: round ? THREE.DoubleSide : THREE.BackSide }); m.userData = { band, prop: true, critter: true, own: true, flat: 0xffffff }; DONE.add(m); studio(m, tone);
   const put = round ? 'vG = position.xy; vec4 gv = modelViewMatrix * vec4(0.0, 0.0, 0.0, 1.0); gv.xy += position.xy * gR; gv.z -= gP; gl_Position = projectionMatrix * gv;' // gP here: how far behind its spot it stands
-    : 'vec4 gv = modelViewMatrix * vec4(position, 1.0); float px = -gv.z / (projectionMatrix[1][1] * 85.0); gv.xyz += normalize(normalMatrix * normal) * max(gR, gP * px); gl_Position = projectionMatrix * gv;'; // never thinner than gP pixels
-  const cut = round ? 'float gq = length(vG); if (gq > 1.0 || bay(gl_FragCoord.xy) >= gK * (1.0 - gq) * 1.3) discard;' : 'if (bay(gl_FragCoord.xy) >= gK) discard;', vh = 'uniform float gR, gP; varying vec2 vG;\n', fh = 'uniform float gK; varying vec2 vG;\n' + BAY, had = m.onBeforeCompile;
+    : 'vec4 gv = modelViewMatrix * vec4(position, 1.0); float px = -gv.z / (projectionMatrix[1][1] * gH); gv.xyz += normalize(normalMatrix * normal) * max(gR, gP * px); gl_Position = projectionMatrix * gv;'; // never thinner than gP pixels
+  const cut = round ? 'float gq = length(vG); if (gq > 1.0 || bay(gl_FragCoord.xy) >= gK * (1.0 - gq) * 1.3) discard;' : 'if (bay(gl_FragCoord.xy) >= gK) discard;', vh = 'uniform float gR, gP, gH; varying vec2 vG;\n', fh = 'uniform float gK; varying vec2 vG;\n' + BAY, had = m.onBeforeCompile;
   m.onBeforeCompile = (s) => { had(s); Object.assign(s.uniforms, U); s.vertexShader = vh + s.vertexShader.replace('#include <project_vertex>', '#include <project_vertex>\n' + put); s.fragmentShader = fh + s.fragmentShader.replace('void main() {', 'void main() { ' + cut); if (!s.vertexShader.includes('gv =') || !s.fragmentShader.includes('discard')) throw new Error('critters: the shader has no place for their glow'); };
   m.customProgramCacheKey = () => 'glow ' + round;
   m.userData.idAs = new THREE.ShaderMaterial({ side: m.side, uniforms: { ...U, band: { value: 0 } }, vertexShader: vh + 'void main() { ' + put + ' }', fragmentShader: 'uniform float band; ' + fh + 'void main() { ' + cut + ' gl_FragColor = vec4(0.5, 0.5, 1.0, band / 255.0); }' });
@@ -164,18 +165,18 @@ function buildForm(layer, k, o, THREE, band, alt = false) {
  * A spot is { px: [x, y] } on an open floor, the pixel where its front edge stands, or { at: [x, y, z] } the middle of a surface; `room` [along x, high, along z]
  * is the clear space there and `w`, `h` the most pixels it may fill. It is as large as fits all of these. */
 function stand(spot, floor, camera, THREE, live, size, step = 0, dx = 0, dy = 0) {
-  const c = camera.position, b = live.box, F = live.foot, y0 = spot.at ? spot.at[1] : spot.floor ?? floor, p = new THREE.Vector3();
-  if (spot.at) p.set(spot.at[0], y0, -spot.at[2]); else { const d = new THREE.Vector3(((spot.px[0] + dx) / 300) * 2 - 1, 1 - ((spot.px[1] + dy) / 170) * 2, 0.5).unproject(camera).sub(c), s = (y0 - c.y) / d.y; if (!(s > 0)) throw new Error(`critters: ${spot.id} is not on the floor`); p.copy(c).addScaledVector(d, s); }
+  const { w: VW, h: VH } = P3.view(), c = camera.position, b = live.box, F = live.foot, y0 = spot.at ? spot.at[1] : spot.floor ?? floor, p = new THREE.Vector3();
+  if (spot.at) p.set(spot.at[0], y0, -spot.at[2]); else { const d = new THREE.Vector3(((spot.px[0] + dx) / VW) * 2 - 1, 1 - ((spot.px[1] + dy) / VH) * 2, 0.5).unproject(camera).sub(c), s = (y0 - c.y) / d.y; if (!(s > 0)) throw new Error(`critters: ${spot.id} is not on the floor`); p.copy(c).addScaledVector(d, s); }
   const to = Math.atan2(c.x - p.x, c.z - p.z), a0 = Math.atan2(camera.matrixWorld.elements[8], camera.matrixWorld.elements[10]), yaw = a0 + (live.flat ? 0 : 0.5 * (to - a0 - yawOf(live.o))), // half towards the eye, half square to the picture: these lenses are wide, and what turns fully to the eye near a side comes out slanted
     cy = Math.cos(yaw), sy = Math.sin(yaw), H = F.hull.map(([x, z]) => [x * cy + z * sy, z * cy - x * sy]), ex = (f) => [Math.min(...H.map(f)), Math.max(...H.map(f))], X = ex((q) => q[0]), Z = ex((q) => q[1]);
-  const pxm = (q) => (camera.projectionMatrix.elements[5] * 85) / -q.clone().applyMatrix4(camera.matrixWorldInverse).z, fit = Math.min(spot.w / (b[1] - b[0]), spot.h / (b[3] - b[2])) * size; let u = fit / pxm(p);
+  const pxm = (q) => (camera.projectionMatrix.elements[5] * (VH / 2)) / -q.clone().applyMatrix4(camera.matrixWorldInverse).z, fit = Math.min(spot.w / (b[1] - b[0]), spot.h / (b[3] - b[2])) * size; let u = fit / pxm(p);
   if (spot.room) u = Math.min(u, spot.room[0] / Math.max(0.05, X[1] - X[0]), spot.room[1] / (F.top - F.low), spot.room[2] / Math.max(0.05, Z[1] - Z[0]));
   if (spot.at) p.set(p.x - u * (X[0] + X[1]) / 2, 0, p.z - u * (Z[0] + Z[1]) / 2); // the footprint in the middle of the surface
   else { const f = [Math.sin(to), Math.cos(to)], n = [f[1], -f[0]], A = ex((q) => q[0] * f[0] + q[1] * f[1]), S = ex((q) => q[0] * n[0] + q[1] * n[1]), m = (S[0] + S[1]) / 2; p.x -= u * (A[1] * f[0] + m * n[0]); p.z -= u * (A[1] * f[1] + m * n[1]); } // its front edge on the pixel
   p.y = y0 - F.low * u + 0.002;
-  let x0 = 999, x1 = -999, t0 = 999, t1 = -999; for (const [x, z] of H) for (const y of [F.low, F.top]) { const q = new THREE.Vector3(p.x + x * u, p.y + y * u, p.z + z * u).project(camera), a = (q.x + 1) * 150, e = (1 - q.y) * 85; x0 = Math.min(x0, a); x1 = Math.max(x1, a); t0 = Math.min(t0, e); t1 = Math.max(t1, e); }
-  let e0 = x0, e1 = x1; if (F.card) for (const x of [-F.card, F.card]) { const a = (new THREE.Vector3(p.x + x * cy * u, p.y, p.z - x * sy * u).project(camera).x + 1) * 150; e0 = Math.min(e0, a + 4); e1 = Math.max(e1, a - 4); }
-  const inX = Math.max(0, 5 - e0) - Math.max(0, e1 - 295), inY = -Math.max(0, t1 - 167); if (spot.px && step < 4 && (Math.abs(inX) > 0.5 || inY < -0.5)) return stand(spot, floor, camera, THREE, live, size, step + 1, dx + inX, dy + inY); // near the picture's edge it stands further in
+  let x0 = 999, x1 = -999, t0 = 999, t1 = -999; for (const [x, z] of H) for (const y of [F.low, F.top]) { const q = new THREE.Vector3(p.x + x * u, p.y + y * u, p.z + z * u).project(camera), a = (q.x + 1) * (VW / 2), e = (1 - q.y) * (VH / 2); x0 = Math.min(x0, a); x1 = Math.max(x1, a); t0 = Math.min(t0, e); t1 = Math.max(t1, e); }
+  let e0 = x0, e1 = x1; if (F.card) for (const x of [-F.card, F.card]) { const a = (new THREE.Vector3(p.x + x * cy * u, p.y, p.z - x * sy * u).project(camera).x + 1) * (VW / 2); e0 = Math.min(e0, a + 4); e1 = Math.max(e1, a - 4); }
+  const inX = Math.max(0, 5 - e0) - Math.max(0, e1 - (VW - 5)), inY = -Math.max(0, t1 - (VH - 3)); if (spot.px && step < 4 && (Math.abs(inX) > 0.5 || inY < -0.5)) return stand(spot, floor, camera, THREE, live, size, step + 1, dx + inX, dy + inY); // near the picture's edge it stands further in
   return { at: [p.x, p.y, -p.z], yaw: yaw / (Math.PI / 180), u, px: { x: (x0 + x1) / 2, y: t1, w: x1 - x0, h: t1 - t0 } };
 }
 /** A critter that walks goes somewhere (owner, 2026-12-24: "why doesn't the possum walk though? it just stays in place. make animals that should move, do so across the screen").
@@ -186,35 +187,39 @@ function stand(spot, floor, camera, THREE, live, size, step = 0, dx = 0, dy = 0)
  *   side, not   the side of the places it belongs to (their first letter); the critter that has this floor to itself
  * It starts at its place, goes along its lane, out of sight at the end (past the picture's edge, or behind something) and comes in again at the other end. Two on one day have a lane each. */
 function walkOn(e, L, S, live, camera, THREE, size, t) {
-  const W = L.walk, w = live.walk, c = (e.walk_ ??= (() => {
+  const W = P3.view().walk ?? L.walk, w = live.walk, { w: VW, h: VH } = P3.view(), c = (e.walk_ ??= (() => {
     const free = W.lanes.filter((l) => !S.out.some((q) => q !== e && !q.gone && q.ev !== 'leave' && (q.lane === l.id || q.k === l.not))), lane = (!S.solo && free.find((l) => l.side && l.side === e.spot?.[0])) || free[0]; if (!lane) throw new Error(`critters: no lane left for ${e.k}`); e.lane = lane.id;
     const y = L.floor, at = (x) => new THREE.Vector3(x, y, -lane.z), ndc = (x) => at(x).project(camera).x, u = stand(W.like, y, camera, THREE, live, size).u, reach = Math.max(-live.box[0], live.box[1], -live.box.full[0], live.box.full[1]) * u, xOf = (q) => (q - ndc(0)) / (ndc(1) - ndc(0));
-    const [a, b] = lane.x ?? [xOf(-1) - reach * 1.1, xOf(1) + reach * 1.1], spot = S.solo || !e.spot ? null : L.spots.find((s) => s.id === e.spot), x0 = spot?.px && !lane.x ? xOf(spot.px[0] / 150 - 1) : a + (b - a) * (lane.start ?? 0.3);
+    const [a, b] = lane.x ?? [xOf(-1) - reach * 1.1, xOf(1) + reach * 1.1], spot = S.solo || !e.spot ? null : L.spots.find((s) => s.id === e.spot), x0 = spot?.px && !lane.x && W === L.walk ? xOf(spot.px[0] / 150 - 1) : a + (b - a) * (lane.start ?? 0.3);
     return { lane, u, a, b, x0, step: w.d(1) - w.d(0) }; })());
   const T = Math.max(0, t - (e.at ?? 0)) * (w.pace ?? 1) / live.o.secs, gone = (Math.floor(T) * c.step + w.d(T % 1) - w.d(0)) * c.u, r = c.lane.r ?? 0, len = c.b - c.a, span = r ? 2 * (len + Math.PI * r) : len, s = (((c.x0 - c.a + gone) % span) + span) % span;
   let x = c.a + s, z = c.lane.z - r, a = 0; // a: which way it goes, 0 = to the right, turning away from the eye
   if (r && s > len) { const h = Math.PI * r, q = s - len; if (q < h) { a = q / r; x = c.b + r * Math.sin(a); z = c.lane.z - r * Math.cos(a); } else if (q < h + len) { a = Math.PI; x = c.b - (q - h); z = c.lane.z + r; } else { a = (q - len) / r; x = c.a + r * Math.sin(a); z = c.lane.z - r * Math.cos(a); } }
-  const p = new THREE.Vector3(x, L.floor, -z), q = p.clone().project(camera), m = (camera.projectionMatrix.elements[5] * 85) / -p.clone().applyMatrix4(camera.matrixWorldInverse).z * c.u, B = live.box;
-  e.px = { x: (q.x + 1) * 150 + m * (B[0] + B[1]) / 2, y: (1 - q.y) * 85 - m * Math.min(0, B[2]) * 0.5, w: m * (B[1] - B[0]), h: m * (B[3] - B[2]) };
+  const p = new THREE.Vector3(x, L.floor, -z), q = p.clone().project(camera), m = (camera.projectionMatrix.elements[5] * (VH / 2)) / -p.clone().applyMatrix4(camera.matrixWorldInverse).z * c.u, B = live.box;
+  e.px = { x: (q.x + 1) * (VW / 2) + m * (B[0] + B[1]) / 2, y: (1 - q.y) * (VH / 2) - m * Math.min(0, B[2]) * 0.5, w: m * (B[1] - B[0]), h: m * (B[3] - B[2]) };
   return { u: c.u, path: () => ({ at: [x, L.floor + 0.002, z], yaw: live.flat ? 0 : (a - (w.heading ?? 0)) * 180 / Math.PI }) };
 }
 P3.choose = ({ vid, layer, items, seats, camera, t, THREE, scene, kit }) => {
   const L = P3C.L[layer], S = P3C.state[layer]; if (!L || L.vid !== vid) return null;
-  const show = {}; L.cur = {};
+  const show = {}, ph = globalThis.SP_PHONE ?? null; L.cur = {}; GH.value = ph ? ph.h / 2 / ph.grain : 85;
+  for (const e of S.out) { const at = ph ? ph.key : ''; if ((e.view_ ?? '') !== at) { e.view_ = at; e.at_ = e.walk_ = null; e.lane = undefined; } } // each picture has its own places
+  if (ph?.dress && !scene.userData.phoneDress) for (const m of (scene.userData.phoneDress = ph.dress({ ...kit, THREE }))) { m.castShadow = m.receiveShadow = true; scene.add(m); } // what only the upright shot needs for them to stand on
+  for (const m of scene.userData.phoneDress ?? []) m.visible = !!ph;
   if (L.dress && !scene.userData.p3dress) { scene.userData.p3dress = true; for (const m of L.dress({ ...kit, THREE })) { m.castShadow = m.receiveShadow = true; scene.add(m); } } // what the scene needs for them to stand on
   for (const e of S.out) {
     if (e.ev && t - e.ev0 >= DUR[e.ev]) { if (e.ev === 'leave') e.gone = true; if (e.ev === 'sleep') e.asleep = true; e.ev = null; }
     if (e.gone || (e.ev === 'arrive' && t < e.ev0)) continue;
+    if (ph && !ph.takes(e, S, L)) continue; // the upright shot has fewer places: the rest of the day stays home there
     if (L.mine?.[e.k]) { const n = S.solo ? 9 : L.mine[e.k].day ?? 1, a = seats.filter((s) => s.mount === 'roam' && s.only?.includes(e.k)); show[e.k] = Array.isArray(n) ? a.filter((s) => n.includes(s.id)) : a.slice(0, Math.min(n, items[e.k].inst.length)); continue; } // the game's own keep their routes
     const live0 = L.live[e.k]?.[0], live = (asModel(e.k) && live0?.alt) || live0; if (!live) throw new Error(`critters: ${e.k} is not built`);
     if (live.walk) { if (e.form !== live) { e.form = live; e.walk_ = null; } const p = walkOn(e, L, S, live, camera, THREE, (e.big ?? 1) * (L.size?.[e.k] ?? 1), t); live.outer.scale.setScalar(p.u); L.cur[e.k] = e; show[e.k] = [{ id: e.lane, mount: 'roam', path: p.path }]; continue; }
-    const spot = L.own?.[e.k] ?? L.spots.find((s) => s.id === e.spot); if (!spot) throw new Error(`critters: no spot ${e.spot}`);
+    const spot = ph ? ph.spot(e) : L.own?.[e.k] ?? L.spots.find((s) => s.id === e.spot); if (!spot) throw new Error(`critters: no spot ${e.spot}`);
     if (e.form !== live) { e.form = live; e.at_ = null; }
     const p = (e.at_ ??= stand(spot, L.floor, camera, THREE, live, (e.big ?? 1) * (L.size?.[e.k] ?? 1)));
     live.outer.scale.setScalar(p.u); L.cur[e.k] = e; e.px = p.px;
     show[e.k] = [{ id: spot.id, mount: 'roam', path: () => ({ at: p.at, yaw: p.yaw }) }];
   }
-  for (const [sid, id] of Object.entries(S.props ?? {})) { const s = seats.find((x) => x.id === sid); if (!s || !items[id]) throw new Error(`props: ${sid} ${id}`); (show[id] ??= []).push(s); }
+  for (const [sid, id] of Object.entries(S.props ?? {})) { const s0 = seats.find((x) => x.id === sid), s = ph ? ph.seat(s0, id) : s0; if (s === null) continue; if (!s || !items[id]) throw new Error(`props: ${sid} ${id}`); (show[id] ??= []).push(s); }
   S.out = S.out.filter((e) => !e.gone); return show;
 };
 /** A drawing as a prop: at rest, its creature parts away. For a pair's prop and for critters that became props. */

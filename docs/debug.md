@@ -70,23 +70,27 @@ version is built (owner, 2026-12-24: small camera moves only; the 3D world repla
 so there is no lasting way to mix them). `src/debug/world3d.ts` sets `Scene.backdrop`, which only a debug build does.
 
 - It needs the dev server and the built layer pages in `.lavish/fidelity/` (not in git): each room is that page in a
-  hidden frame. Until a room has loaded (about 20 s for all six), the 2D world shows.
-- Options: `&day3d=N` (which day's critters), `&phone=crop|pan|whole` (upright screens), `&rooms=N` (how many rooms load
-  at the start, default 6; `0` is the 2D world, for comparing), `&warm=N` (how often they are drawn while loading).
+  hidden frame. Until a room has loaded (about 20 s for all six), the 2D world shows. The dev server hands `.lavish/`
+  out as it is and doesn't watch it (`vite.config.ts`, `workshop`), so reload the page after rebuilding a room.
+- Options: `&day3d=N` (which day's critters), `&phone=shot|crop|pan|whole` (upright screens; `shot`, the
+  default, is each room's own upright framing from `phone.js`), `&rooms=N` (how many rooms load at the start, default 6;
+  `0` is the 2D world, for comparing), `&warm=N` (how often they are drawn while loading). The panel fetches a deeper
+  room when a dive asks for it and lets go of the one unused for longest (`Dive.have`): ten at once fill a 16 GB Mac.
 - **Rooms are taller than their approved picture** (owner, 2026-12-24): the approved picture is the arrival view, and each
   frame of depth slides the lens down into the room's own floor (`window.SP_DOWN` in `three/kit.js`; `ZONE` rows by the
   last frame, larger steps first). Depth still decides when a room changes.
 - **The usual fall** (`blend`): both rooms slide up, each one's colours drift to the other's, then the new room comes
   through along a wide uneven front, its lit things last.
 - **One-offs** (`src/debug/world3d-crossings.ts`): made for one pair, and played only as the last crossing of a fall. The
-  ways down are real 3D in the arriving room's own scene (`dive/descents.js`, loaded into the room's page): the camera
-  sinks from high above to exactly the approved eye. The gate stands in the kernel's scene (`window.SP_GATE`). The first
+  ways down are real 3D in the arriving room's own scene (the kit in `dive/descents.js`, then that room's file in
+  `dive/ways/`): the camera sinks from high above to exactly the approved eye, on phones to the upright shot. The first
   of each pair plays unless the panel picks another; `&dive=fall` plays the usual fall everywhere. Endless has other
   rooms in between, so a pair's one-off does not carry over to it.
 - **The panel** at the bottom left picks a dive, plays it again (R) and slows it: 1, ½, ¼, ⅒, pause (P), one picture on
   (.), hide (H). It drives one clock for the game and the rooms (`world3d-clock.ts`); `&noviewer` leaves it out.
 - `design/fidelity/dive/`: `drive.mjs` plays and films real days, `film.sh` makes the film, `stall.mjs` lists every
   pause over 100 ms, `exact.mjs` films single dives picture by picture on that clock, so no film stutters (it says nothing about real speed;
-  don't edit a page's files meanwhile, the dev server reloads), `tall.mjs` draws rooms at any slide or moment of a way
+  don't edit `src/` meanwhile, the dev server reloads; `PHONE=390x844` films an upright phone), `way.mjs` films one way
+  down from its room's page alone, `tall.mjs` draws rooms at any slide or moment of a way
   down, `arrive.mjs` fails if an approved picture changed or a way down does not end on it, `prof.mjs` says what the long frames do. All run through `tools/props/slot.sh`, one at a time:
   two together starve each other.

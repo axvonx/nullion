@@ -1,6 +1,6 @@
 import { execFileSync } from 'node:child_process';
-import { readdirSync, readFileSync } from 'node:fs';
-import { resolve } from 'node:path';
+import { createReadStream, existsSync, readdirSync, readFileSync } from 'node:fs';
+import { extname, resolve, sep } from 'node:path';
 import { configDefaults, defineConfig, type Plugin } from 'vitest/config';
 import { parseWritingFile } from './src/data/writing-format';
 
@@ -112,6 +112,35 @@ function siteText(): Plugin {
   };
 }
 
+/**
+ * The art workshop (.lavish/, tens of thousands of files, rooms of 3 MB each) goes out as it is on disk. Watching it and
+ * parsing its pages took the dev server to 4 GB and down while rooms were being rebuilt (2026-12-24).
+ */
+function workshop(): Plugin {
+  const root = resolve(import.meta.dirname, '.lavish');
+  const TYPES: Record<string, string> = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.png': 'image/png', '.jpg': 'image/jpeg', '.mp4': 'video/mp4', '.svg': 'image/svg+xml' };
+  return {
+    name: 'nullion-workshop',
+    apply: 'serve',
+    config: () => ({ server: { watch: { ignored: ['**/.lavish/**'] } } }),
+    configureServer(server) {
+      server.middlewares.use((req, res, next) => {
+        const path = decodeURIComponent((req.url ?? '').split('?')[0]!);
+        if (!path.startsWith('/.lavish/')) return next();
+        const file = resolve(import.meta.dirname, `.${path}`);
+        const type = TYPES[extname(file)];
+        if (!file.startsWith(root + sep) || !type || !existsSync(file)) {
+          res.statusCode = 404;
+          return res.end(`no such workshop file: ${path}`);
+        }
+        res.setHeader('Content-Type', type);
+        res.setHeader('Cache-Control', 'no-store');
+        createReadStream(file).on('error', (e) => res.destroy(e)).pipe(res);
+      });
+    },
+  };
+}
+
 // base './' so the build works from any GitHub Pages path (user.github.io/nullion/ or a custom domain).
 const pkg = JSON.parse(readFileSync(new URL('./package.json', import.meta.url), 'utf8')) as { version: string };
 
@@ -135,7 +164,7 @@ export default defineConfig({
   base: './',
   // The version lives in package.json only, the bank's in git; src/version.ts is where the code reads them.
   define: { __APP_VERSION__: JSON.stringify(pkg.version), __BANK_VERSION__: JSON.stringify(bankVersion()) },
-  plugins: [manualFiles(), writingFiles(), siteText()],
+  plugins: [manualFiles(), writingFiles(), siteText(), workshop()],
   // Worktrees under .claude/worktrees are whole checkouts: without this, every test runs once per worktree (and the
   // pipeline's obvious-list check, which wants exactly one verdict, fails).
   test: { environment: 'node', exclude: [...configDefaults.exclude, '.claude/**'] },

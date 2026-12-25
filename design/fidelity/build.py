@@ -130,6 +130,7 @@ if a.props3t:
             _mf = d / 'props3t/critters/measured' / f'{layer}.json'; _have = json.loads(_mf.read_text()) if _mf.exists() else {}; measure = None if _have.get('key') == _key else (_mf, _key)
             if not measure: js.append('window.SP_MEASURED = ' + json.dumps(_have['m']) + ';')
             js.append((d / 'props3t' / f'{layer}.play.js').read_text())
+            js.append((d / 'phone.js').read_text())  # the upright phone's shot of each finished room (window.P3PHONE)
     _ts = json.loads((d / 'titles-settled.json').read_text())['titles']
     js.append('window.SP_MODE = "props"; window.SP_TITLE = ' + json.dumps({k: v for k, v in _ts.items() if v}) + ';')
     if a.critters: js.append('window.SP_CRITTERS = true;')

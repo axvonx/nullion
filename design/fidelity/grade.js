@@ -301,9 +301,9 @@ function adjPixel(c, a) {
 // The frame size the grade runs at: the game's (W x H) unless the page's pixel size sets a finer one for a version
 // that can draw finer (3T). GS: frame pixels per game pixel; settings given in game pixels scale by it.
 let GW = W, GH = H, GS = 1, BW = Math.ceil(W / 4), BH = Math.ceil(H / 4);
-function gradeSize(w, h) {
-  if (!(Number.isInteger(w) && Number.isInteger(h) && w >= W && h >= H)) throw new Error(`grade size ${w}x${h}: want whole numbers at least the game's ${W}x${H}`);
-  GW = w; GH = h; GS = w / W; BW = Math.ceil(w / 4); BH = Math.ceil(h / 4);
+function gradeSize(w, h, gs = null) { // gs: for a frame of another shape (the phone's), its pixels per game pixel
+  if (!(Number.isInteger(w) && Number.isInteger(h) && (gs || (w >= W && h >= H)))) throw new Error(`grade size ${w}x${h}: want whole numbers at least the game's ${W}x${H}`);
+  GW = w; GH = h; GS = gs ?? w / W; BW = Math.ceil(w / 4); BH = Math.ceil(h / 4);
 }
 function lowRes(src, pick) { // 4x4 blocks: average of the colour times pick(r,g,b)
   const out = new Float32Array(BW * BH * 3), n = new Float32Array(BW * BH);

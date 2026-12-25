@@ -374,7 +374,7 @@ FX.post = (layer, canvas, fx) => {
   const a = FX.active[layer]; if (!a?.c || !fx || window.SP_FX_OFF) return;
   const w = canvas.width, h = canvas.height; if (fx.length !== w * h) throw new Error(`props fx: a mask of ${fx.length} for a ${w}x${h} frame`);
   const g = canvas.getContext('2d', { willReadFrequently: true }), img = g.getImageData(0, 0, w, h);
-  W = w; H = h; Q = w / 300;
+  W = w; H = h; Q = globalThis.SP_PHONE?.grain ?? w / 300;
   try { a.fx.post?.({ d: img.data, src: img.data.slice(), fx, now: now(), p: a.p ?? 0, text: a.c.name }, a.c); } finally { W = 300; H = 170; Q = 1; }
   g.putImageData(img, 0, 0);
 };

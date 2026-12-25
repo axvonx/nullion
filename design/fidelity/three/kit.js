@@ -43,7 +43,7 @@ let S2STYLE = 'grey', RICHDIM = 0.74;
 // setRichDim(v): the rich dim's light, 0.3..1 (1 = no dim); the props page's visibility panel sets it per layer
 export function setRichDim(v) { if (!(v >= 0.3 && v <= 1)) throw new Error(`three kit: rich dim ${v}, want 0.3..1`); RICHDIM = v; }
 // what the page asks for now, for a scene whose own shader finds its colours (Libraries' room; frame()'s `exact`)
-export const asked = () => ({ style: S2STYLE, dim: RICHDIM, depth: KDEPTH, scale: SCALE });
+export const asked = () => ({ style: S2STYLE, dim: RICHDIM, depth: KDEPTH, scale: globalThis.SP_PHONE?.scale ?? SCALE }); // the phone's shot: how much finer a pixel sees than the approved picture's (phone.js)
 export function setS2Style(s) { if (s !== 'grey' && s !== 'rich') throw new Error(`three kit: S2 style ${s}, want grey or rich`); S2STYLE = s; }
 
 // ---- palette: bands of colours the post pass may use -------------------------------------------------------------------
@@ -431,8 +431,14 @@ function stage(scale = 1) {
 const SCALED = new Map();
 function scaledStage(scale) {
   if (SCALED.has(scale)) return SCALED.get(scale);
-  const base = stage(1), w = Math.round(W * scale), h = Math.round(H * scale);
+  const w = Math.round(W * scale), h = Math.round(H * scale);
   if (Math.abs(w / h - W / H) > 0.01) throw new Error(`three kit: scale ${scale} changes the frame's shape (${w}x${h})`);
+  return sizedStage(scale, w, h);
+}
+// the same for any size (key: the scale, or the phone's 'w x h': its upright shot has a camera and a shape of its own)
+function sizedStage(scale, w, h) {
+  if (SCALED.has(scale)) return SCALED.get(scale);
+  const base = stage(1);
   const nearest = { magFilter: THREE.NearestFilter, minFilter: THREE.NearestFilter };
   const rtColor = new THREE.WebGLRenderTarget(w, h, { ...nearest, type: THREE.HalfFloatType });
   rtColor.depthTexture = new THREE.DepthTexture(w, h); rtColor.depthTexture.type = THREE.UnsignedIntType;
@@ -494,7 +500,9 @@ function idsFor(pal, T) {
 // o: { fl (pass flags), pal (from palette()), mask (Uint8Array W*H: 1 = leave that pixel alone), spread, grain, edge,
 //      crease, ao, s2 (override: true/false; default fl.s2) }. Returns the frame time in ms.
 export function frame(scene, camera, img, o) {
-  const S = stage(SCALE), { r, post } = S, fl = o.fl ?? {}, sw = S.w ?? W, sh = S.h ?? H;
+  // the phone's upright shot (phone.js): the same scene through another camera, at its own size. Only the finer frame (lastHi) is made; img stays as it is
+  const phone = globalThis.SP_PHONE ?? null; if (phone) camera = phone.camera;
+  const S = phone ? sizedStage(`${phone.w}x${phone.h}`, phone.w, phone.h) : stage(SCALE), { r, post } = S, fl = o.fl ?? {}, sw = S.w ?? W, sh = S.h ?? H;
   // a game pixel's finer source: the finer pixel at its centre (identity at scale 1); rows of the targets run bottom-up
   const cx = (x) => (sw === W ? x : Math.min(sw - 1, Math.floor(((x + 0.5) * sw) / W))), cy = (y) => (sh === H ? y : Math.min(sh - 1, Math.floor(((y + 0.5) * sh) / H)));
   const CX = (S.cx ??= Int32Array.from({ length: W }, (_, x) => cx(x))), CY = (S.cy ??= Int32Array.from({ length: H }, (_, y) => cy(y)));
@@ -542,9 +550,9 @@ export function frame(scene, camera, img, o) {
     const ib = readId();
     PROPMASK = new Uint8Array(W * H); FXMASK = new Uint8Array(W * H);
     for (let y = 0, i = 0; y < H; y++) for (let x = 0, o = (sh - 1 - CY[y]) * sw; x < W; x++, i++) { const a = ib[(o + CX[x]) * 4 + 3]; PROPMASK[i] = a >= 128 ? 2 : a >= 64 ? 1 : 0; FXMASK[i] = a & 32 ? (a >= 64 ? 1 : 2) : 0; }
-    if (sw !== W) { hiProp = new Uint8Array(sw * sh); hiFx = new Uint8Array(sw * sh); for (let y = 0; y < sh; y++) for (let x = 0; x < sw; x++) { const a = ib[((sh - 1 - y) * sw + x) * 4 + 3], i = y * sw + x; hiProp[i] = a >= 128 ? 2 : a >= 64 ? 1 : 0; hiFx[i] = a & 32 ? (a >= 64 ? 1 : 2) : 0; } } // 1 a prop, 2 a critter; fx: 1 a marked prop, 2 an indicator
+    if (phone || sw !== W) { hiProp = new Uint8Array(sw * sh); hiFx = new Uint8Array(sw * sh); for (let y = 0; y < sh; y++) for (let x = 0; x < sw; x++) { const a = ib[((sh - 1 - y) * sw + x) * 4 + 3], i = y * sw + x; hiProp[i] = a >= 128 ? 2 : a >= 64 ? 1 : 0; hiFx[i] = a & 32 ? (a >= 64 ? 1 : 2) : 0; } } // 1 a prop, 2 a critter; fx: 1 a marked prop, 2 an indicator
   }
-  if (TARGET) { // the band of every pixel, as the engine's ramp id
+  if (TARGET && !phone) { // the band of every pixel, as the engine's ramp id
     const map = idsFor(o.pal, TARGET), ramp = TARGET.F.ramp, mask = o.mask, ib = readId();
     for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
       const i = y * W + x; if (mask?.[i]) continue;
@@ -554,6 +562,10 @@ export function frame(scene, camera, img, o) {
   }
   if (!only) r.readRenderTargetPixels(S.rtOut, 0, 0, sw, sh, S.buf);
   r.setRenderTarget(null);
+  if (phone) {
+    const hd = new Uint8ClampedArray(sw * sh * 4); for (let y = 0; y < sh; y++) hd.set(S.buf.subarray((sh - 1 - y) * sw * 4, (sh - y) * sw * 4), y * sw * 4);
+    HI = { w: sw, h: sh, data: hd, prop: hiProp, fx: hiFx, lo: null }; PROPMASK = FXMASK = null; return performance.now() - t0; // its masks are the finer frame's: the game-size ones belong to the approved picture
+  }
   const d = img.data, mask = o.mask;
   if (sw !== W) { // keep the finer frame for the page, top row first; the game-size img takes each pixel's centre
     const hd = new Uint8ClampedArray(sw * sh * 4);

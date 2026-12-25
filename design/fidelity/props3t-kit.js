@@ -33,7 +33,9 @@ const MOUNTS = new Set(['floor', 'wall', 'hang', 'table', 'shelf', 'roam']);
 // individual; a species takes count routes (the mix's and the solo view alike), and never counts against the cursor lane
 // (the game's critters cross the whole screen). rare: n puts a species in the day's mix on about 1 day in n (the game's
 // alternate species, its rarer critters); seen alone it is always there.
-const DEG = Math.PI / 180, W = 300, H = 170;
+const DEG = Math.PI / 180, W = 300, H = 170, WIDE = { w: W, h: H };
+/** The picture being furnished: the approved 300 x 170, or the phone's upright shot with its own camera (phone.js). */
+P3.view = () => globalThis.SP_PHONE ?? WIDE;
 P3.LANE = [128, 172];
 P3.FILL = 0.28; P3.fill = {}; // the props' fill: a share of each material's own colour it glows with (P3.fill[versionId] overrides) // the cursor's lane: the game's middle, kept calm (props never stand in it in the mix)
 P3.def = (id, d) => {
@@ -144,6 +146,7 @@ P3.project = (vid, pts) => {
   return pts.map((p) => { const v = c.K.V(...p), d = v.distanceTo(c.camera.position); v.project(c.camera); return [Math.round(((v.x + 1) / 2) * W), Math.round(((1 - v.y) / 2) * H), Math.round(d * 10) / 10]; });
 };
 P3.furnish = (vid, scene, camera, t, kit) => {
+  const view = P3.view(); if (view.camera) camera = view.camera;
   const layer = vid.split('/')[0], seats = P3.seats[vid];
   if (!seats) throw new Error(`props: no seats for ${vid} (P3.seat in props3t/${layer}.js)`);
   const B = built(scene, vid, layer, kit), THREE = kit.K.THREE, want = window.SP_PROP?.[layer] ?? '*';
@@ -173,7 +176,7 @@ P3.furnish = (vid, scene, camera, t, kit) => {
         const v = (corner[c] ??= new THREE.Vector3()).set(c & 1 ? b.max.x : b.min.x, c & 2 ? b.max.y : b.min.y, c & 4 ? b.max.z : b.min.z);
         if (v.clone().applyMatrix4(camera.matrixWorldInverse).z > -camera.near) behind = true;
         v.project(camera);
-        const sx = ((v.x + 1) / 2) * W, sy = ((1 - v.y) / 2) * H;
+        const sx = ((v.x + 1) / 2) * view.w, sy = ((1 - v.y) / 2) * view.h;
         x0 = Math.min(x0, sx); y0 = Math.min(y0, sy); x1 = Math.max(x1, sx); y1 = Math.max(y1, sy);
       }
     });
