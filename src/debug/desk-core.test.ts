@@ -54,13 +54,13 @@ describe('prompt desk', () => {
     const v = await desk.judge(q(ib.id), ib.name);
     expect(v.kind).toBe('rejected');
     if (v.kind === 'rejected') expect(v.inbox).toContainEqual({ name: ib.name, suggested: ib.suggested });
-  }, 30_000); // loads the whole bank: ~3-4 s under the full suite, over the 5 s default when the machine is busy
+  }, 120_000); // loads the whole bank: ~2 s alone, far longer under the full suite on a busy machine (2026-12-24)
 
   it('a rejected guess that is another category’s answer names that category, drafts included', async () => {
     const v = await desk.judge(q('malware-family'), 'ransomware');
     expect(v.kind).toBe('rejected');
     if (v.kind === 'rejected') expect(v.elsewhere.map((e) => e.id)).toContain('malware-type');
-  });
+  }, 120_000); // reads every other category too
 
   it('a different model is rejected, not scored as its neighbour (GitHub #7)', async () => {
     // Apple never made a Macintosh 256K; its neighbour Macintosh 128K is an answer. (Real models broke this test twice

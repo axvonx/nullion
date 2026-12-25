@@ -21,7 +21,7 @@ describe('answer bank files', () => {
   it('every approved category builds an answer set (one Bit Flip, no ambiguous keys)', async () => {
     const terms = await loadBankTerms(BANK_QUESTIONS.map((q) => q.id));
     expect(() => buildAnswerSet('bank', 'Bank', terms, BANK_QUESTIONS)).not.toThrow();
-  }, 30_000); // loads the whole bank: ~3-4 s under the full suite, over the 5 s default when the machine is busy
+  }, 120_000); // loads the whole bank: ~2 s alone, but it passed 30 s under the full suite on a busy machine (2026-12-24)
 
   it('every pick of an approved category has its quip (owner, 2026-12-14: "they should all have quips")', () => {
     // A pick without a note reveals with a generic tier line. Draft the missing ones with
@@ -113,7 +113,8 @@ describe('answer phrasings never land on the wrong answer (src/core/match.ts)', 
     expect(landed / tried).toBeGreaterThan(0.95);
     // Every approved answer, matched once per phrasing: ~1.4s locally, 4-9s on a GitHub runner (it timed out at the
     // 5s default on a slow runner, 2026-12-02). The budget grows with the bank; the checks above stay exact.
-  }, 30_000);
+    // 2026-12-24: ~10 s alone after the sweep, and several times that beside other suites.
+  }, 120_000);
 
   it('a Windows version answers without "Windows" (lead: line; owner playtest 2026-12-21, "3.5" was rejected)', async () => {
     const { withBankStrip } = await import('./bank');
