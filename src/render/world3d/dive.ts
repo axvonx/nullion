@@ -62,8 +62,9 @@ const BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5].map((v) => 
 /** The camera at the foot of a room. */
 const BOTTOM: Nudge = { x: 0, y: -MOVE.sink, z: MOVE.push };
 /** Rooms that stand at once: this one, those ahead, and as many behind as fit. Each costs memory. */
-const KEEP = { wide: 5, phone: 3 };
-const AHEAD = { wide: 3, phone: 1 };
+const KEEP = { wide: 5, phone: 4 };
+/** A one-off way down plays only into a room that stands. With one ahead, a phone had none on any fall further than the next room (owner, 2026-12-25). Each room is some 30 MB. */
+const AHEAD = { wide: 3, phone: 2 };
 /** The deepest a single answer goes from the top (13 frames) is four rooms on. */
 const STILLS_AHEAD = 4;
 /** A picture that takes this long, on and on, means the machine can't carry the rooms: stills from then on. */
@@ -189,6 +190,7 @@ export class Dive implements Backdrop {
   /** A reaction or a dive is playing, or the camera is on its way: rooms wait with their long steps until it is over, and the reveal has opened. */
   private moving = false;
   private movedAt = -Infinity;
+  held = false;
   entering = false;
   /** The planned dive under way. */
   private route: Route | undefined;
@@ -264,6 +266,12 @@ export class Dive implements Backdrop {
     return Math.round((zoneOf(p.id) - LAP) * this.px) + this.high;
   }
 
+  /** Go on building while the world is covered and not drawn (the intro's black). */
+  unseen() {
+    this.moving = false; // as last drawn, it may have been in the middle of a fall
+    this.tend();
+  }
+
   /** Build the next room that is missing, one at a time, and let go of what is over the limit. */
   private tend() {
     // the stills a fall could pass through, on their way before it starts
@@ -299,7 +307,7 @@ export class Dive implements Backdrop {
 
   /** Nothing plays, and what a landing sets off (the reveal opening, its badges flying to the stack) is over. */
   private get settled() {
-    return !this.moving && performance.now() - this.movedAt >= LANDED_MS;
+    return !this.held && !this.moving && performance.now() - this.movedAt >= LANDED_MS;
   }
 
   /** A moment when a long step is not seen: nobody types and nothing plays. */

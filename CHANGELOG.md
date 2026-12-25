@@ -9,6 +9,9 @@ player-facing release notes, when they exist, live in `writing/`.
 ## Unreleased
 
 - World, on phones: while the camera falls, shadows and the critters drawn as flat pictures stand still, so the fall is smoother. (patch)
+- Intro: the rooms are built while it waits for a key or the button, no longer while its film runs, so it plays smoothly. (patch)
+- World, on phones: two rooms ahead stand instead of one, so more falls end in their own way down. (patch)
+- World: a machine that was given still pictures for a week tries the rooms again as soon as the game has a new version. (patch)
 
 ## 0.34.2-alpha — 2026-12-25
 
