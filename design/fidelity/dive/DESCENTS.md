@@ -4,6 +4,27 @@ Owner, 2026-12-24: "not so much zooming in, but maybe ideas like going undergrou
 have an implication of going down … prototype 3 total layer transitions with a few variants each". The code is
 `descents.js` (eight ways) and the gate in `scenes/kernel/z6-3t.js`; the player is `src/debug/world3d-crossings.ts`.
 
+## Settled (owner, 2026-12-24, on the page: "settled")
+
+- Libraries → Userspace: **Down through the floors**. Userspace → Kernel: **Down the shaft, a gate below**. Kernel →
+  Drivers: **Down the gear train**. The other six are to be archived.
+- The usual fall is smooth enough: the other rooms work the same way (taller rooms, colour-first blend).
+- Upright phones use the moved shots in all six rooms.
+
+**Next, in order** (paused for a reboot; nothing below is started):
+
+1. Archive the six unpicked ways (`WAYS` in `descents.js`, `CROSSINGS`, the gate in `z6-3t.js`), keep the three picks.
+2. Merge the phone shots: `../phone/` holds `phone.js` and `shared.patch` (its changes to shared files, against commit
+   c5de177ed). `patch -p1` it onto the workshop, check `phone/same.mjs`, then delete `.lavish/fidelity-phone`.
+3. Extend the taller rooms and the usual fall to the other daily rooms; fill floors that run thin below the frame
+   (Application's brick, Libraries' carpet, Userspace's road, Kernel's floor).
+4. Measure live speed with `live.mjs` on a freshly started Mac: on 2026-12-24 the same dive ran at 53 and 20 pictures a
+   second with 12 GB of the 16 locked by the system, so the numbers say nothing yet.
+5. Then one-offs for Firmware → Ring −1 and the perfect-day fall into Ring −3, and the overnight batch of other layers.
+
+To start again: `npm run dev -- --port 5199 --strictPort`, then http://localhost:5199/?world=3d. The page is
+`.lavish/fidelity/dive.html`; its films, reference pictures and sheets are beside it in `dive/` (not in git).
+
 **Card.** One continuous sink in the arriving room's own 3D scene, colours and pixels, ending on the approved view. The
 middle column stays clear for the cursor. Something must pass close by, or it does not feel like falling.
 
