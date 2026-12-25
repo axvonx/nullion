@@ -29,6 +29,9 @@ Endless and True Endless still use the drawn 2D world (`docs/world.md`), which o
   down into the room's floor (`ZONE`). Whole depths always rest inside one room.
 - **The usual fall** (`blend`): both rooms slide up, their colours drift together, the new one comes through along a wide
   uneven front, its lit things last. **One-offs** play only as the last crossing of a fall, and only if the room below is warm.
+- **One clock** (`Dive.plan`): when the cursor sets off, the camera works out its whole way and how long it takes; the cursor's
+  depth, the layer's crossing sound, the landing and the reveal all follow it, so the reveal never opens before the room is
+  there (owner, 2026-12-25). `dive.test.ts` pins this from every depth for every tier.
 - **The camera never waits** for a stopped clock (Ring −2's, or a reaction's): a fall that stopped would leave two rooms
   half dissolved.
 - **Upright phones** have their own shot of each room; the picture fills 74 % of the height and fades behind the answer box (the first screen has no box there: its floor goes on to the edge).

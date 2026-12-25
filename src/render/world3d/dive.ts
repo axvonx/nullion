@@ -1,7 +1,8 @@
+import { enforce } from '../../core/enforce';
 import type { LayerId } from '../../core/layers';
 import { layerIndexAt, layersFor } from '../../core/modes';
 import type { StackMode } from '../../core/layers';
-import type { Backdrop, BackdropHit } from '../scene';
+import type { Backdrop, BackdropHit, Passage } from '../scene';
 import { CROSSINGS, type Crossing } from './crossings';
 import type { Framing } from './files';
 import { PIC_H, PIC_W, Room, STILL, StillRoom, type Nudge, type RoomHooks } from './room';
@@ -39,6 +40,9 @@ const FALL = { least: 190, more: 1.9 };
 const GATHER = 0.4;
 /** The change between two rooms goes slower than the fall around it, or it is over before it is seen. */
 const BLEND_PACE = 0.55;
+/** Seconds in which a dive gathers speed, and comes to rest. */
+const SET_OFF = 0.22;
+const SETTLE = 0.3;
 /** Upright phones: the share of the screen the picture fills; the answer box has the rest. */
 const PHONE_AREA = 0.74;
 const PHONE_DARK = '#07070b';
@@ -85,6 +89,15 @@ class Place {
   }
 }
 
+/** A dive worked out in advance: its stretches in order, each at one speed, eased at both ends. */
+interface Route extends Passage {
+  readonly end: number;
+  /** The one-off it plays, and the room it leads out of. */
+  readonly own: { crossing: Crossing; out: number } | undefined;
+  /** Where the camera is, `p` of the way through. */
+  at(p: number): number;
+}
+
 export interface DiveOptions extends RoomHooks {
   /** Which day's critters are about. */
   day: number;
@@ -120,6 +133,8 @@ export class Dive implements Backdrop {
   private floor = 1;
   /** Whether there is a floor to show: a living room draws its own, a still only fits the shape it was taken in. */
   private ground = false;
+  /** The planned dive under way. */
+  private route: Route | undefined;
   /** Seconds this fall has been under way. */
   private fell = 0;
   /** Asked for by `have`: kept standing whatever else is wanted. */
@@ -247,7 +262,72 @@ export class Dive implements Backdrop {
     return i + 0.5 + 0.5 * (depth - (next - 1));
   }
 
-  draw(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; mode: StackMode }): boolean {
+  /** `spot` the other way round. Through a change of rooms the next layer's first frame is reached half way: from there its room is the one in view. */
+  private depthAt(at: number): number {
+    const { stack } = this;
+    const i = Math.min(Math.floor(at), stack.length - 1);
+    const from = stack[i]!.from;
+    const next = stack[i + 1]?.from;
+    const l = at - i;
+    const back = (k: number) => (k <= 0 ? 0 : -EASE_FRAMES * Math.log(1 - k));
+    if (next === undefined) return from + back(Math.min(0.999, l * 2));
+    if (l > 0.5) return next - 1 + Math.min(1, (l - 0.5) / 0.25);
+    const last = next - 1 - from;
+    return last > 0 ? from + Math.min(last, back(l * 2 * (1 - Math.exp(-last / EASE_FRAMES)))) : from;
+  }
+
+  get arrived(): boolean {
+    if (this.falling || this.at < 0) return false;
+    const r = this.place(Math.floor(this.at)).room;
+    return !r || r.shows(this.restTop);
+  }
+  /** The row the picture belongs at while the camera stands. */
+  private restTop = 0;
+
+  plan(to: number, least: number): Passage {
+    const { stack } = this;
+    const a = this.at < 0 ? this.spot(0) : this.at;
+    const end = this.spot(to);
+    enforce(end >= a - 1e-6, `world: a dive goes down, not from ${a} to ${end}`);
+    const last = Math.floor(end) - 1; // only the last crossing of a fall is a one-off
+    const way = last >= Math.floor(a) ? this.oneOff(last) : undefined;
+    const legs: { from: number; to: number; w: number; own: boolean }[] = [];
+    const leg = (from: number, upTo: number, w: number, own = false) => {
+      if (upTo > from) legs.push({ from, to: upTo, w, own });
+    };
+    for (let i = Math.floor(a); i <= Math.floor(end); i++) {
+      const s = Math.max(a, i);
+      const mid = Math.min(end, i + 0.5);
+      leg(s, mid, (mid - s) * 2 * zoneOf(stack[i]!.id));
+      const s2 = Math.max(a, i + 0.5);
+      const e2 = Math.min(end, i + 1);
+      if (way && i === last) leg(s2, e2, way.seconds, true);
+      else leg(s2, e2, ((e2 - s2) * 2 * REACH) / BLEND_PACE);
+    }
+    // the usual falls share a speed that grows with how far there is to go; a one-off takes its own time
+    const rows = legs.reduce((n, l) => n + (l.own ? 0 : l.w), 0);
+    const usual = Math.log(1 + (rows * FALL.more) / FALL.least) / FALL.more;
+    const secs = legs.map((l) => (l.own ? l.w : (l.w / rows) * usual));
+    const sum = secs.reduce((n, s) => n + s, 0);
+    const T = Math.max(least / 1000, sum + (SET_OFF + SETTLE) / 2);
+    // the share of the way covered after `t` seconds: gathering speed, steady, coming to rest
+    const top = 1 / (T - (SET_OFF + SETTLE) / 2);
+    const done = (t: number) => (t < SET_OFF ? (top * t * t) / (2 * SET_OFF) : t > T - SETTLE ? 1 - (top * (T - t) ** 2) / (2 * SETTLE) : top * (t - SET_OFF / 2));
+    const at = (p: number): number => {
+      if (p >= 1 || sum === 0) return end;
+      let left = done(clamp01(p) * T) * sum;
+      for (const [k, l] of legs.entries()) {
+        if (left <= secs[k]!) return l.from + (l.to - l.from) * (left / secs[k]!);
+        left -= secs[k]!;
+      }
+      return end;
+    };
+    const route: Route = { ms: T * 1000, end, own: way && { crossing: way, out: last }, at, depth: (p) => (p >= 1 ? to : Math.min(to, this.depthAt(at(p)))) };
+    this.route = route;
+    return route;
+  }
+
+  draw(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; mode: StackMode; dive?: { way: Passage; p: number } | undefined }): boolean {
     if (f.mode !== 'daily') return false;
     const phone = upright(f.W, f.H);
     if ((phone ? 'phone' : 'wide') !== this.framing) {
@@ -273,21 +353,30 @@ export class Dive implements Backdrop {
   }
 
   /** The world in the top `area` rows of the canvas. */
-  private paint(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean }, area: number) {
+  private paint(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; dive?: { way: Passage; p: number } | undefined }, area: number) {
     const { stack } = this;
     const t0 = performance.now();
-    const want = this.spot(f.depth);
+    const { route } = this;
+    const riding = route !== undefined && f.dive?.way === route;
+    // a planned dive that has landed: exactly there, in the frame the cursor lands
+    if (route && !riding) {
+      if (this.at >= 0 && this.spot(f.depth) === route.end) this.at = route.end;
+      this.route = undefined;
+    }
+    // under reduced motion the camera cuts to where the cursor is going
+    const want = riding ? route.end : this.spot(f.reduced ? this.opts.goal() : f.depth);
     if (this.at < 0) this.at = want;
+    if (riding) this.at = route.at(f.dive!.p);
     const here = Math.floor(this.at);
 
     // the camera follows, quicker the further it has to go, so one layer is a clear step and three are a fall
     const gap = want - this.at;
     this.falling = gap !== 0;
     this.fell = gap === 0 ? 0 : this.fell + f.dt;
-    const crossing = f.reduced ? undefined : this.crossingFor(here);
+    const crossing = f.reduced ? undefined : riding ? (route.own?.out === here ? route.own.crossing : undefined) : this.crossingFor(here);
     this.entering = crossing !== undefined && gap !== 0;
     if (f.reduced) this.at = want;
-    else if (gap !== 0) {
+    else if (gap !== 0 && !riding) {
       // (also while a reaction holds the world still: a fall that stopped would leave two rooms half dissolved)
       // in picture rows, so a fall keeps one speed through rooms and between them
       const rows = Math.abs(this.rows(want) - this.rows(this.at));
@@ -327,6 +416,7 @@ export class Dive implements Backdrop {
     if (t <= 0) {
       const q = clamp01(local * 2);
       const top = Math.round(zoneOf(old.id) * q * px);
+      this.restTop = top;
       old.room?.draw(w, h, { x: 0, y: -MOVE.sink * q, z: MOVE.push * q }, top, now, f.frozen, gap !== 0);
       // the living picture is a moment behind the lens: at rest it is exactly there
       old.paint(ctx, x, y, gap === 0 && old.room ? old.room.picTop : top, w, h);
@@ -396,8 +486,12 @@ export class Dive implements Backdrop {
 
   /** The one-off out of room i, if there is one: only as the last crossing of a fall (owner, 2026-12-24), the usual fall before it. */
   private crossingFor(i: number): Crossing | undefined {
+    return Math.floor(this.spot(this.opts.goal())) === i + 1 ? this.oneOff(i) : undefined;
+  }
+
+  /** The one-off from room i to the next, if it can play. */
+  private oneOff(i: number): Crossing | undefined {
     if (this.style === 'fall') return undefined;
-    if (Math.floor(this.spot(this.opts.goal())) !== i + 1) return undefined;
     const from = this.stack[i]?.id, to = this.stack[i + 1]?.id;
     const mine = CROSSINGS.filter((c) => c.pair[0] === from && c.pair[1] === to);
     const way = mine.find((c) => c.id === this.picked) ?? mine[0];

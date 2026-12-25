@@ -74,6 +74,8 @@ export class Room {
   /** The room as last drawn, at the size asked for, and the row of the whole tall room at its top, in its pixels. */
   readonly pic = document.createElement('canvas');
   picTop = 0;
+  /** The picture is of a way down into the room, not of the room. */
+  private picWay = false;
   /** The floor under the bottom view, drawn once: where a fall leaves the room. */
   below: { pic: HTMLCanvasElement; top: number } | undefined;
   /** The way down being taken into this room, and the share of a picture the room above has risen on it. */
@@ -174,6 +176,11 @@ export class Room {
     this.warm = true;
   }
 
+  /** Whether the picture is of the room itself from row `top`. */
+  shows(top: number): boolean {
+    return !this.picWay && this.picTop === top;
+  }
+
   private get kind() {
     return this.framing === 'phone' ? ('phone' as const) : ('hi' as const);
   }
@@ -260,13 +267,16 @@ export class Room {
       this.settle(w, h);
     }
     const same = this.pic.width === w && this.pic.height === h;
-    if (same && ((hold && !moving) || now - this.drawnAt < 1000 / this.rate(moving) - 1)) return;
+    // a held world still gets the picture of where the camera came to rest
+    const old = this.picTop !== top || this.picWay !== !!this.way;
+    if (same && ((hold && !moving && !old) || now - this.drawnAt < 1000 / this.rate(moving) - 1)) return;
     this.drawnAt = now;
     const layer = this.layer;
     const t0 = clock();
     if (!same) {
       this.now(w, h, n, top, this.pic);
       this.picTop = top;
+      this.picWay = !!this.way;
       this.look(w, h, top);
       this.weigh(clock() - t0);
       return;
@@ -286,6 +296,7 @@ export class Room {
     if (b.w === w && b.h === h) {
       this.take(r, w, h, this.pic);
       this.picTop = b.top;
+      this.picWay = b.way;
       if (b.way) this.gone = this.win!.SP_GONE ?? 0;
       this.look(w, h, b.top);
     }

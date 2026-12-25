@@ -112,14 +112,26 @@ export interface BackdropHit {
   h: number;
 }
 
+/** A dive as the backdrop's camera takes it, worked out before it starts: the one clock of the cursor, the room, the landing and the reveal. */
+export interface Passage {
+  /** How long it takes. */
+  readonly ms: number;
+  /** The depth the camera is at, `p` of the way through (0 to 1): a layer's first frame once its room is the one in view. */
+  depth(p: number): number;
+}
+
 /** Draws the whole world in place of the 2D layers: the daily's 3D rooms (src/render/world3d/). */
 export interface Backdrop {
   /** It is playing an entrance of its own. */
   readonly entering: boolean;
+  /** At rest, with a picture of where it stands (not one from the way there). */
+  readonly arrived: boolean;
+  /** Work out a dive to a depth, `least` ms long or longer. */
+  plan(to: number, least: number): Passage;
   /** What is at a point of the canvas, if anything. */
   hit(sx: number, sy: number): BackdropHit | undefined;
   /** Paint the world for this frame over the whole canvas. False: not ready for this depth, the 2D world draws. */
-  draw(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; mode: StackMode }): boolean;
+  draw(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; mode: StackMode; dive?: { way: Passage; p: number } | undefined }): boolean;
 }
 
 interface Reaction {
@@ -151,6 +163,8 @@ interface Dive {
   onLand?: () => void;
   /** Set on the first frame the cursor moves (a Works-on-my-machine dive waits out its hang first). */
   moving?: boolean;
+  /** The backdrop's camera sets this dive's length and pace. */
+  way?: Passage;
   pop?: { text: string; tier: TierId };
 }
 
@@ -358,6 +372,8 @@ export class Scene {
    * Cleared when the reveal closes, retaken on the next one.
    */
   private revealStill: Uint8ClampedArray | undefined;
+  /** The still shows the room itself, not the way there. */
+  private revealStillArrived = false;
   /** Outside the black region the reveal shows the world refreshed at most every FLICKER_FLOOR_MS, never per frame. */
   private revealLive: Uint8ClampedArray | undefined;
   private revealLiveAt = -Infinity;
@@ -733,6 +749,7 @@ export class Scene {
       }
       this.vignetteCfg = next;
       this.revealStill = undefined; // retaken on the reveal's first frame
+      this.revealStillArrived = false;
       this.revealLive = undefined;
       this.revealCacheValid = false;
     } else if (!this.vignette.on) {
@@ -913,7 +930,7 @@ export class Scene {
     const settled = !cfg.blob && v.on && a >= 1;
     // Once the reveal vignette has settled, reuse the cached backdrop between 250ms FLICKER_FLOOR_MS ticks
     // (and indefinitely under reduced motion): 1 drawImage instead of 2 full-screen getImageData/putImageData passes.
-    if (settled && this.revealCacheValid && (reduced || now - this.revealLiveAt < FLICKER_FLOOR_MS)) {
+    if (settled && this.revealCacheValid && (!this.backdropOn || this.revealStillArrived) && (reduced || now - this.revealLiveAt < FLICKER_FLOOR_MS)) {
       ctx.drawImage(this.revealCache, 0, 0);
       this.revealQuantizedThisFrame = true;
       return;
@@ -922,6 +939,13 @@ export class Scene {
     const img = ctx.getImageData(0, 0, W, H);
     const d = img.data;
     // Blocks sample copies (the still and the floored live frame) while the buffer is rewritten in place.
+    // A backdrop's picture can be a frame or two behind its camera: the still is taken anew until it shows the place itself.
+    const late = this.backdropOn && this.backdrop !== undefined && !this.revealStillArrived;
+    if (late) {
+      this.revealStill = undefined;
+      this.revealCacheValid = false;
+      this.revealStillArrived = this.backdrop!.arrived;
+    }
     if (!this.revealStill || this.revealStill.length !== d.length) this.revealStill = new Uint8ClampedArray(d);
     const still = this.revealStill;
     // The world behind the reveal updates at most 4 times a second (none under reduced motion: it stays still).
@@ -1209,6 +1233,10 @@ export class Scene {
 
   private beginMoving(d: Dive) {
     d.moving = true;
+    if (this.backdropOn && this.backdrop && !reducedMotion()) {
+      d.way = this.backdrop.plan(d.to, d.dur);
+      d.dur = d.way.ms;
+    }
     if (d.react === 'womm') {
       // Lock all z-layers together at the moment WOMM's forced scroll starts.
       this.wommBound = true;
@@ -1328,7 +1356,7 @@ export class Scene {
       const p = Math.min(1, (now - dv.start) / dv.dur);
       // WOMM forces a rigid linear-ish scroll with no playful overshoot.
       const ease = dv.react === 'womm' || reduced ? easeOutCubic(p) : easeOutBack(p);
-      this.depth = Math.max(0, dv.from + (dv.to - dv.from) * ease);
+      this.depth = dv.way ? dv.way.depth(p) : Math.max(0, dv.from + (dv.to - dv.from) * ease);
       if (p >= 1) this.land(dv, now);
     } else {
       this.depth += (this.target - this.depth) * (1 - Math.exp(-dt * 2.5));
@@ -1428,7 +1456,7 @@ export class Scene {
   /** Layer bands with their critters, the boundaries between them, and the rain. */
   private drawWorld(f: Frame) {
     const { dt, reduced, W, H, ctx, stack, kernelIdx, layerIdx, worldFrozen, camY, band, art } = f;
-    this.backdropOn = this.backdrop?.draw(ctx, { W, H, depth: this.depth, dt, frozen: this.fx.freeze || this.fx.hang, reduced, mode: this.stackMode }) ?? false;
+    this.backdropOn = this.backdrop?.draw(ctx, { W, H, depth: this.depth, dt, frozen: this.fx.freeze || this.fx.hang, reduced, mode: this.stackMode, dive: this.dive?.way && { way: this.dive.way, p: Math.min(1, (f.now - this.dive.start) / this.dive.dur) } }) ?? false;
     if (this.backdropOn) {
       this.subPx = 0; // the backdrop moves its own picture: the canvas itself stays put
       sound.setHum(null);
