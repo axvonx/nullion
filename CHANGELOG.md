@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.34.4-alpha — 2026-12-25
+
 - World, on phones: the daily's ten rooms are seen through a longer lens from further back, a flatter picture; a way down draws back into it as it lands. (patch)
 
 ## 0.34.3-alpha — 2026-12-25
