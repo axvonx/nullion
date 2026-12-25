@@ -617,6 +617,7 @@ function shadowsDue(scene, meshes) {
 //      crease, ao, s2 (override: true/false; default fl.s2) }. Returns the frame time in ms.
 export function frame(scene, camera, img, o) {
   if (SHOT?.again) { const job = SHOT.again.shift(); if (!job) throw new Error('three kit: the scene drew more frames the second time'); unpack(job); complete(job, img); return 0; }
+  if (SHOT?.upTo && SHOT.upTo !== 'shaders') return 0;
   // the phone's upright shot (phone.js): the same scene through another camera, at its own size. Only the finer frame (lastHi) is made; img stays as it is
   const phone = globalThis.SP_PHONE ?? null; if (phone) camera = phone.camera;
   const S = phone ? sizedStage(`${phone.w}x${phone.h}`, phone.w, phone.h) : stage(SCALE), { r, post } = S, fl = o.fl ?? {}, sw = S.w ?? W, sh = S.h ?? H;
@@ -627,6 +628,7 @@ export function frame(scene, camera, img, o) {
   // the dive's small camera move (metres: x right, y up, z ahead; owner, 2026-12-24: small moves only). Set by the game's trial alone; the layers page never asks for one
   // a way down into the room may stand in its scene and say where the eye is (dive/descents.js)
   const nudge = globalThis.SP_STAGE?.(scene, camera, o.pal) ?? globalThis.SP_NUDGE, at0 = nudge && camera.position.clone();
+  if (SHOT?.upTo) return 0;
   if (nudge) { camera.translateX(nudge.x); camera.translateY(nudge.y); camera.translateZ(-nudge.z); camera.updateMatrixWorld(); }
   // the room is taller than its approved picture (owner, 2026-12-24): the lens slides down by so many picture pixels, the eye stays put
   const down = globalThis.SP_DOWN || 0, vw = camera.view;
@@ -694,7 +696,8 @@ function unpackInto(P, buf) {
 }
 /** Hand a picture's shaders to the driver without drawing it: draw() is run, and frame() only compiles. The driver works beside the page where it can (KHR_parallel_shader_compile);
  * compiled() says when all are done. Then settle() takes one shader's list of inputs in, which is quick once it is done (false: nothing left): a picture drawn after that compiles nothing on the page's own time. */
-export function compile(draw) { if (SHOT) throw new Error('three kit: a picture inside a picture'); SHOT = { compile: true, jobs: [] }; try { draw(); } finally { SHOT = null; } }
+/** upTo: do only the building before it, for a task of its own: 'critters' (the world and its props), 'way' (and today's critters), 'shaders' (and what a way down stands in the scene). */
+export function compile(draw, upTo = null) { if (SHOT) throw new Error('three kit: a picture inside a picture'); SHOT = { compile: true, upTo, jobs: [] }; try { draw(); } finally { SHOT = null; } }
 const SEEN = new WeakSet();
 export const compiled = () => stage().r.info.programs.every((p) => p.isReady());
 export function settle() { const p = stage().r.info.programs.find((q) => !SEEN.has(q)); if (!p) return false; SEEN.add(p); p.getUniforms(); p.getAttributes(); return true; }
@@ -715,6 +718,8 @@ export function shoot(draw, later = false) {
 }
 /** Whether a scene is only being run again to paint on its finished frame (the props need not be furnished for it). */
 export const again = () => !!SHOT?.again;
+/** What a picture that is only being built stops before (compile's upTo), or null. */
+export const upTo = () => SHOT?.upTo ?? null;
 const PROPOF = Uint8Array.from({ length: 256 }, (_, a) => (a >= 128 ? 2 : a >= 64 ? 1 : 0)), FXOF = Uint8Array.from({ length: 256 }, (_, a) => (a & 32 ? (a >= 64 ? 1 : 2) : 0)); // 1 a prop, 2 a critter; fx: 1 a marked prop, 2 an indicator
 // the drawn pixels of a job, turned the right way up: lastHi(), the masks, and (img given) the game-size frame
 function complete(job, img) {

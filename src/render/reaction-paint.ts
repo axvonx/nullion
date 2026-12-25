@@ -29,6 +29,8 @@ export interface ReactionPaintFrame {
   pages: number[];
   /** The picture shows where the world came to rest: a leak copies its props from it. */
   settled: boolean;
+  /** A 3D room is acting the leak out with its own props: no flat copies. */
+  real: boolean;
 }
 
 /**
@@ -111,6 +113,10 @@ export class ReactionPaint {
       });
     }
     // Memory leak: a few props are copied and the copies linger, drifting off like the cursor's smear, then fade.
+    if (f.real) {
+      this.leakPending = false;
+      this.leaks.length = 0;
+    }
     if (this.leakPending && f.settled) {
       this.leakPending = false;
       if (this.leakShot.width !== W || this.leakShot.height !== H) {

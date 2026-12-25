@@ -1,5 +1,7 @@
 import { enforce } from '../../core/enforce';
 import type { LayerId } from '../../core/layers';
+import type { ManualRarity } from '../../game/manual';
+import type { Cheer } from '../scene';
 import { CROSSINGS } from './crossings';
 import { still, type Framing, type RoomSource } from './files';
 
@@ -21,6 +23,15 @@ const MOVING_SHARE = 1.8;
 const SHADOW_EVERY = 1 / 12;
 /** Moments of its loops a room is drawn at before anyone sees it, so that what takes long the first time is over. */
 const WARM_AT = [0.17, 0.5, 0.83];
+
+/** The room's own marks and moments (the workshop's props3t-fx.js), as the owner settled them (2026-12-22), each a run of its effects. */
+const CHEERS: Record<Cheer, readonly (readonly [trigger: string, option: string])[]> = {
+  found: [['caught', 'shutter'], ['rarity', 'pillar'], ['photo', 'card']],
+  'new-layer': [['newlayer', 'blink']],
+  again: [['again', 'wobble']],
+  hint: [['hint', 'glint']],
+};
+const POINTED = { new: ['unseen', 'sheenline'], logged: ['hover', 'brackets'] } as const;
 
 /** The camera's small move within a room, in metres. */
 export interface Nudge { x: number; y: number; z: number }
@@ -53,7 +64,15 @@ export interface RoomWindow extends Window {
     /** Have all a picture from here needs built and compiled, in short steps. */
     warm(kind: 'hi' | 'phone', t: number, w: number, h: number, o: Record<string, unknown>): Promise<unknown>;
   }>;
-  P3: { boxes: Record<string, Record<string, { box: [number, number, number, number]; behind: boolean; critter: boolean }>> };
+  /** What its props should be acting out (props3t-react.js); `done`: it happened before anyone looked. */
+  P3R: { want: { leak?: boolean; flip?: boolean; done?: boolean } };
+  P3FX: {
+    active: Record<string, unknown>;
+    rarity: string;
+    play(layer: string, trigger: string, option: string, key: string): void;
+    stop(layer: string): void;
+  };
+  P3: { sets: Record<string, { items: Record<string, unknown> }>; boxes: Record<string, Record<string, { box: [number, number, number, number]; behind: boolean; critter: boolean }>> };
 }
 
 /** Somebody or something to click, in pixels of the room's picture. */
@@ -90,6 +109,12 @@ export class Room {
   /** When it was last looked at. */
   used = performance.now();
   seen: Seen[] = [];
+  /** What its props act out. */
+  want: { leak: boolean; flip: boolean; done: boolean } = { leak: false, flip: false, done: false };
+  /** What the pointer is on, the moment being played, and the mark now on for the pointer. */
+  private pointed: { key: string; logged: boolean } | undefined;
+  private moment: { key: string; left: (readonly [string, string])[]; done: (() => void) | undefined } | undefined;
+  private marked = '';
   /** Its page, once open. */
   win: RoomWindow | undefined;
   private readonly el: HTMLIFrameElement;
@@ -165,6 +190,14 @@ export class Room {
     await ahead(0);
     if (this.closed) return;
     if (this.failed) throw this.failed;
+    // the marks have materials of their own: one of each kind now, not at the first touch
+    const some = Object.entries(win.P3.boxes[this.id] ?? {}).find(([, b]) => !b.behind && !b.critter)?.[0];
+    for (const [trigger, option] of some ? [CHEERS.found[1]!, POINTED.logged] : []) {
+      win.P3FX.play(this.id, trigger, option, some!);
+      await ahead(0);
+      if (this.closed) return;
+    }
+    win.P3FX.stop(this.id);
     const { w, h } = size();
     this.now(w, h, STILL, 0, this.pic);
     this.picTop = 0;
@@ -276,6 +309,8 @@ export class Room {
     const old = this.picTop !== top || this.picWay !== !!this.way;
     if (same && ((hold && !moving && !old) || now - this.drawnAt < 1000 / this.rate(moving) - 1)) return;
     this.drawnAt = now;
+    this.mark();
+    this.win!.P3R.want = this.want;
     const layer = this.layer;
     const t0 = clock();
     if (!same) {
@@ -289,6 +324,46 @@ export class Room {
     const way = !!this.way;
     const job = this.posed(h, n, top, () => layer.begin(this.kind, this.win!.performance.now() / 1000, w, h, this.opts()));
     this.begun = { job, top, way, ms: clock() - t0, w, h };
+  }
+
+  point(at: { key: string; logged: boolean } | undefined) {
+    this.pointed = at;
+  }
+
+  get cheering(): boolean {
+    return this.moment !== undefined;
+  }
+
+  cheer(key: string, what: Cheer, rarity: ManualRarity, done?: () => void) {
+    if (what === 'hint' && (this.moment || this.pointed)) return; // never over something the player asked for
+    this.moment?.done?.();
+    this.win!.P3FX.stop(this.id);
+    this.win!.P3FX.rarity = rarity;
+    this.moment = { key, left: [...CHEERS[what]], done };
+  }
+
+  /** Put the right mark on for the next picture: the moment's next part once the last is over, else the pointer's. */
+  private mark() {
+    const { P3FX, P3 } = this.win!;
+    const there = (key: string) => key in (P3.sets[this.id]?.items ?? {}); // it may have left
+    const m = this.moment;
+    if (m) {
+      this.marked = '';
+      if (P3FX.active[this.id]) return;
+      const next = there(m.key) ? m.left.shift() : undefined;
+      if (next) return P3FX.play(this.id, next[0], next[1], m.key);
+      this.moment = undefined;
+      m.done?.();
+    }
+    const p = this.pointed && there(this.pointed.key) ? this.pointed : undefined;
+    const mark = p ? `${p.key}|${p.logged}` : '';
+    if (mark === this.marked) return;
+    this.marked = mark;
+    if (p) {
+      const [trigger, option] = POINTED[p.logged ? 'logged' : 'new'];
+      P3FX.play(this.id, trigger, option, p.key);
+    }
+    else P3FX.stop(this.id);
   }
 
   /** Take the picture that was begun: always, or the room's next one would come out of order. */

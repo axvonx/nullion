@@ -3,7 +3,9 @@ import type { LayerId } from '../../core/layers';
 import { layerIndexAt, layersFor } from '../../core/modes';
 import type { StackMode } from '../../core/layers';
 import type { Box } from '../collectibles';
-import type { Backdrop, BackdropHit, Passage } from '../scene';
+import type { ManualRarity } from '../../game/manual';
+import type { RoomReaction } from '../reaction-fx';
+import type { Backdrop, BackdropHit, Cheer, Passage } from '../scene';
 import { CROSSINGS, type Crossing } from './crossings';
 import type { Framing } from './files';
 import { PIC_H, PIC_W, Room, STILL, StillRoom, type Nudge, type RoomHooks } from './room';
@@ -33,6 +35,8 @@ const zoneOf = (id: LayerId) => ZONE[id] ?? ZONE_USUAL;
 const EASE_FRAMES = 7;
 /** Rows both rooms slide while one gives way to the next: the old one to its bare floor, the new one down from its ceiling. */
 const REACH = 124;
+/** A window narrower than the picture cuts its sides; these rooms have their name near one, and lean to it: -1 keeps all of the left, 1 all of the right. */
+const LEAN: Partial<Record<LayerId, number>> = { userspace: -0.35, drivers: -0.35 };
 /** Rows of the picture under the bottom view that are kept ready, and how much of them the view already shows. */
 const LAP = 40;
 /** The fall's top speed: picture rows a second, and how much the distance still to go adds. */
@@ -63,6 +67,9 @@ const STILLS_AHEAD = 4;
 const TOO_SLOW_MS = 100;
 /** Rooms that failed before the stills take over for good. */
 const MOST_FAILED = 2;
+
+/** Rooms that act tier reactions out with their own props. Kernel alone until the owner has judged it (2026-12-25). */
+const ACTS: ReadonlySet<LayerId> = new Set(['kernel']);
 
 const clamp01 = (v: number) => Math.max(0, Math.min(1, v));
 const smooth = (v: number) => { const k = clamp01(v); return k * k * (3 - 2 * k); };
@@ -330,7 +337,7 @@ export class Dive implements Backdrop {
     return route;
   }
 
-  draw(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; mode: StackMode; dive?: { way: Passage; p: number } | undefined }): boolean {
+  draw(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; mode: StackMode; react?: RoomReaction | undefined; dive?: { way: Passage; p: number } | undefined }): boolean {
     if (f.mode !== 'daily') return false;
     const phone = upright(f.W, f.H);
     if ((phone ? 'phone' : 'wide') !== this.framing) {
@@ -340,6 +347,7 @@ export class Dive implements Backdrop {
     const area = phone ? Math.round(f.H * PHONE_AREA) : f.H;
     ctx.fillStyle = PHONE_DARK;
     ctx.fillRect(0, 0, f.W, f.H);
+    this.act(f.reduced ? undefined : f.react);
     this.paint(ctx, f, area);
     if (phone) {
       // the picture fills what is above the answer box and fades out behind it; at the top of the stack its floor goes on to the screen's edge
@@ -353,6 +361,48 @@ export class Dive implements Backdrop {
     }
     this.tend();
     return true;
+  }
+
+  /** Tell the rooms which reaction to act out: a leak where the camera stands, a flip also in the room it is falling to, which is found turned over. */
+  private act(react: RoomReaction | undefined) {
+    const here = Math.max(0, Math.floor(this.at));
+    for (const [id, room] of this.rooms) {
+      const i = this.stack.findIndex((l) => l.id === id);
+      const on = ACTS.has(id) ? react : undefined;
+      const was = room.want;
+      const leak = on === 'leak' && i === here && (!this.falling || was.leak);
+      const flip = on === 'flip' && (i === here || (this.falling && i > here));
+      if (was.leak !== leak || was.flip !== flip) room.want = { leak, flip, done: flip && (this.falling || i !== here) };
+    }
+  }
+
+  acts(what: RoomReaction | undefined): boolean {
+    const id = this.at < 0 ? undefined : this.stack[Math.floor(this.at)]!.id;
+    return what !== undefined && id !== undefined && ACTS.has(id) && this.places.get(id)?.room !== undefined;
+  }
+
+  /** The room in view, while nothing is falling. */
+  private get facing(): Room | undefined {
+    return this.at < 0 || this.at % 1 > 0.5 ? undefined : this.places.get(this.stack[Math.floor(this.at)]!.id)?.room;
+  }
+
+  seen(): BackdropHit[] {
+    const room = this.facing;
+    return (room?.seen ?? []).map((s) => ({ key: s.key, layer: room!.id, x: s.x + this.origin.x, y: s.y + this.origin.y, w: s.w, h: s.h }));
+  }
+
+  point(at: BackdropHit | undefined, logged: boolean) {
+    for (const [id, room] of this.rooms) room.point(at?.layer === id ? { key: at.key, logged } : undefined);
+  }
+
+  get cheering(): boolean {
+    return this.facing?.cheering ?? false;
+  }
+
+  cheer(at: BackdropHit, what: Cheer, rarity: ManualRarity, done?: () => void) {
+    const room = this.rooms.get(at.layer);
+    if (room) room.cheer(at.key, what, rarity, done);
+    else done?.();
   }
 
   /** The world in the top `area` rows of the canvas. */
@@ -403,7 +453,8 @@ export class Dive implements Backdrop {
     this.wide = w;
     this.high = h;
     const px = h / PIC_H; // drawn pixels to a picture row
-    const x = Math.round((f.W - w) / 2);
+    const lean = (k: number) => LEAN[stack[k]?.id ?? stack[i]!.id] ?? 0;
+    const x = Math.round(((f.W - w) / 2) * (1 + lean(i) + (lean(i + 1) - lean(i)) * smooth(local * 2 - 1)));
     const y = Math.round((area - h) / 2);
     this.origin = { x, y };
     const now = performance.now();

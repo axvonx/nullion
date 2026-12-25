@@ -12,6 +12,7 @@ queue current").
 2. **Achievements:** the look (G2, your brightness) and an Error rarity, for the perfect day only, are settled. Still yours: the names and ticks on `REVIEW-achievements.md`.
 3. **The words** of the new Field Manual pages and the Endless sign are an agent's, for you to rewrite: `npm run writing:report -- --pages`.
 4. **Sounds for the 3D daily, round 2** (`.lavish/sound3d/index.html`): ten sounds rebuilt as quiet background details at the game's own level; judge each, the level itself, and whether the other ten follow.
+5. **Daily polish** (branch `daily-polish`, not merged): judge the 3D Memory leak and Bit Flip in Kernel, the smaller pixels and the longer wait for the reveal; before and after in `.lavish/daily-polish/before-after.html`. A yes on the two reactions starts the other five and the other rooms.
 
 ## Review sheets, most important first
 

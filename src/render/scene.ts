@@ -8,14 +8,14 @@ import { FONT, SEAM_H, hash, type Art, type Band } from './art-common';
 import { LAYER_ART_V4, ensureWorldV4, prewarmNextBand, setActiveTopicV4, setEntityWarp } from './art-v4';
 import { type Box, Collectibles, type ManualTarget } from './collectibles';
 import { CritterSystem } from './critters';
-import { MANUAL_RARITIES, entryForCast, manualEntryById, manualStore } from '../game/manual';
+import { MANUAL_RARITIES, entryForCast, manualEntryById, manualStore, type ManualRarity } from '../game/manual';
 import { tagsForQuestion } from './v4/topics';
 import { FAR_F } from './v4/place';
 import type { WorldSpecV4 } from './v4/world';
 import { quantizeRow, snapColor } from './palettes';
 import { LAYER_ART } from '../layers';
 import { SPRITES, drawSprite, type Sprite } from './sprites';
-import { LEAD_MS, bufferBlock, NO_REACTION, REACTION_MS, WOMM, FLICKER_FLOOR_MS, LANDING_GRACE_MS, reactionAlive, reactionFrame, type ReactionFrame } from './reaction-fx';
+import { LEAD_MS, bufferBlock, NO_REACTION, REACTION_MS, WOMM, FLICKER_FLOOR_MS, LANDING_GRACE_MS, reactionAlive, reactionFrame, roomReaction, type ReactionFrame, type RoomReaction } from './reaction-fx';
 import { drawNullionBanner } from './nullion-banner';
 import { ReactionPaint } from './reaction-paint';
 import { BAYER16, get2d, type Surface } from './surface';
@@ -112,6 +112,8 @@ export interface BackdropHit {
   h: number;
 }
 
+/** A first sighting, a known thing new to this layer, one logged here before, and the now-and-then hint at one that isn't. */
+export type Cheer = 'found' | 'new-layer' | 'again' | 'hint';
 /** A dive as the backdrop's camera takes it, worked out before it starts: the one clock of the cursor, the room, the landing and the reveal. */
 export interface Passage {
   /** How long it takes. */
@@ -132,8 +134,18 @@ export interface Backdrop {
   things(): readonly Box[];
   /** What is at a point of the canvas, if anything. */
   hit(sx: number, sy: number): BackdropHit | undefined;
+  /** Everybody and everything in view. */
+  seen(): readonly BackdropHit[];
+  /** What the pointer is on, marked in the room itself: brackets round it, or a sheen over it while it isn't logged here. */
+  point(at: BackdropHit | undefined, logged: boolean): void;
+  /** A moment of one of its things, played in the room itself; `done` once it is over (or another took its place). */
+  cheer(at: BackdropHit, what: Cheer, rarity: ManualRarity, done?: () => void): void;
+  /** Such a moment is playing. */
+  readonly cheering: boolean;
+  /** Whether the room in view acts this reaction out itself, so the flat version stays off. */
+  acts(what: RoomReaction | undefined): boolean;
   /** Paint the world for this frame over the whole canvas. False: not ready for this depth, the 2D world draws. */
-  draw(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; mode: StackMode; dive?: { way: Passage; p: number } | undefined }): boolean;
+  draw(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; mode: StackMode; react?: RoomReaction | undefined; dive?: { way: Passage; p: number } | undefined }): boolean;
 }
 
 interface Reaction {
@@ -314,6 +326,10 @@ export class Scene {
   backdrop: Backdrop | undefined;
   /** The backdrop drew this frame's world, so the 2D world's own finish (palette, scanlines, ambience) stays off it. */
   private backdropOn = false;
+  /** What the room should be acting out now. */
+  private roomReaction: RoomReaction | undefined;
+  /** The hint slot already spent (see drawManualOverlay). */
+  private hinted = -1;
   private dive: Dive | undefined;
   private queue: Dive[] = [];
   private queueAt = 0;
@@ -537,9 +553,13 @@ export class Scene {
         : res.isNewLayer
           ? text('world.toast.new-layer', { name: entry.name })
           : text('world.toast.already-seen');
-      // A first sighting takes a snapshot: the prop's pixels as they are now, framed like a photo.
-      if (fresh) this.snapProp(hit, now);
       this.manualToasts = this.manualToasts.filter((t) => t.key !== key);
+      // In a 3D room the moment plays in the room: shutter, beam and photo card, a blink, or a shake of the head (owner, 2026-12-22).
+      const inRoom = this.backdropOn && !reducedMotion() ? this.backdrop?.hit(pt.x, pt.y) : undefined;
+      if (inRoom) {
+        this.backdrop!.cheer(inRoom, res.isNewEntry ? 'found' : res.isNewLayer ? 'new-layer' : 'again', entry.rarity, fresh ? () => this.onSnapLanded?.(hit.entryId) : undefined);
+        if (repeat) return;
+      } else if (fresh) this.snapProp(hit, now); // a first sighting takes a snapshot: the prop's pixels as they are now, framed like a photo
       this.manualToasts.push({
         key,
         x: hit.x + hit.w / 2,
@@ -560,6 +580,36 @@ export class Scene {
     const hit = this.vignette.on ? undefined : this.backdrop?.hit(x, y);
     const found = hit && entryForCast(hit.key, hit.layer);
     return hit && found ? { x: hit.x, y: hit.y, w: hit.w, h: hit.h, entryId: found.entry.id, layer: found.layer } : undefined;
+  }
+
+  /**
+   * The Field Manual's marks in a 3D room are part of the room (owner, 2026-12-22: "rework critter-related UI into more
+   * diegetic components"): brackets, sheen and the hint's glint are the backdrop's. The one flat thing left is a known
+   * thing's name, on a small see-through pill.
+   */
+  private roomMarks(hit: ManualTarget | undefined, now: number, pill: (cx: number, y: number, text: string, border: string, ink: string, ground: string) => void) {
+    const world = this.backdrop!;
+    const logged = hit !== undefined && manualStore.hasLayer(hit.entryId, hit.layer);
+    world.point(hit && world.hit(this.hoverScene!.x, this.hoverScene!.y), logged);
+    if (hit) {
+      const entry = manualEntryById(hit.entryId);
+      enforce(entry, `${hit.entryId} has no Field Manual entry`);
+      if (manualStore.isFound(entry.id) && !world.cheering && !this.manualToasts.some((t) => t.key === `${entry.id}|${hit.layer}`)) {
+        pill(hit.x + hit.w / 2, hit.y > 18 ? hit.y - 15 : hit.y + hit.h + 5, entry.name, 'rgba(235, 230, 214, 0.3)', '#ebe6d6', 'rgba(12, 11, 18, 0.55)');
+      }
+      return;
+    }
+    // Now and then a hint: a sheen and a glint on something not logged here yet, less often once the player knows.
+    const slot = Math.floor(now / 7000);
+    if (this.vignette.on || this.rf.banner || this.dive || slot === this.hinted || now % 7000 < 1000) return;
+    this.hinted = slot;
+    if (hash(slot * 53 + 11) >= (manualStore.foundCount() < 3 ? 0.55 : 0.22)) return;
+    const fresh = world.seen().filter((s) => {
+      const e = entryForCast(s.key, s.layer);
+      return e && !manualStore.hasLayer(e.entry.id, e.layer) && s.y > 28 && s.y + s.h < this.H - 46 && s.x > 16 && s.x + s.w < this.W - 16;
+    });
+    const pick = fresh[Math.floor(hash(slot * 97 + 7) * fresh.length)];
+    if (pick) world.cheer(pick, 'hint', 'common');
   }
 
   /** Copy a prop's pixels off the frame for its snapshot (see the catch-toast pass in drawOverlays). */
@@ -1421,6 +1471,7 @@ export class Scene {
     this.fx.jiggle = rf.jiggle;
     this.fx.flip = rf.flip;
     this.paint.advance(act, rel);
+    this.roomReaction = reduced ? undefined : roomReaction(act, rel);
     // Works on my machine and Ring −2 freeze the entire world clock (props, rain, cursor blink/brackets/sway, bubbles, ambience).
     const worldFrozen = frozen || this.fx.freeze || this.fx.hang;
     sound.setAmbienceFrozen(worldFrozen);
@@ -1458,7 +1509,7 @@ export class Scene {
   /** Layer bands with their critters, the boundaries between them, and the rain. */
   private drawWorld(f: Frame) {
     const { dt, reduced, W, H, ctx, stack, kernelIdx, layerIdx, worldFrozen, camY, band, art } = f;
-    this.backdropOn = this.backdrop?.draw(ctx, { W, H, depth: this.depth, dt, frozen: this.fx.freeze || this.fx.hang, reduced, mode: this.stackMode, dive: this.dive?.way && { way: this.dive.way, p: Math.min(1, (f.now - this.dive.start) / this.dive.dur) } }) ?? false;
+    this.backdropOn = this.backdrop?.draw(ctx, { W, H, depth: this.depth, dt, frozen: this.fx.freeze || this.fx.hang, reduced, mode: this.stackMode, react: this.roomReaction, dive: this.dive?.way && { way: this.dive.way, p: Math.min(1, (f.now - this.dive.start) / this.dive.dur) } }) ?? false;
     if (this.backdropOn) {
       this.subPx = 0; // the backdrop moves its own picture: the canvas itself stays put
       for (const reaction of this.backdrop!.things()) this.collectibles.addProp({ reaction });
@@ -1542,6 +1593,7 @@ export class Scene {
       reactionStart: this.reaction?.start,
       pages: this.rf.pages,
       settled: !this.backdropOn || this.backdrop!.arrived,
+      real: this.backdropOn && this.backdrop!.acts(this.roomReaction),
     });
 
     // 3c. Title-screen background reflections: mini "nullion" ghosts, localized palette drops, tears, voids, drips.
@@ -2098,14 +2150,14 @@ export class Scene {
     const W = this.W;
     const H = this.H;
 
-    const drawPill = (cx: number, y: number, text: string, borderCol: string, textCol: string) => {
+    const drawPill = (cx: number, y: number, text: string, borderCol: string, textCol: string, ground = 'rgba(12, 10, 18, 0.94)') => {
       ctx.font = FONT;
       const tw = Math.ceil(ctx.measureText(text).width);
       const pw = tw + 8;
       const ph = 11;
       const px = Math.max(4, Math.min(W - pw - 4, Math.round(cx - pw / 2)));
       const py = Math.max(4, Math.min(H - ph - 4, Math.round(y)));
-      ctx.fillStyle = 'rgba(12, 10, 18, 0.94)';
+      ctx.fillStyle = ground;
       ctx.fillRect(px, py, pw, ph);
       ctx.fillStyle = borderCol;
       ctx.fillRect(px, py, pw, 1);
@@ -2131,7 +2183,8 @@ export class Scene {
     };
 
     const hit = this.hoverScene ? this.specimenAt(this.hoverScene.x, this.hoverScene.y) : undefined;
-    if (hit) {
+    if (this.backdropOn && !reduced) this.roomMarks(hit, now, drawPill);
+    else if (hit) {
       const entry = manualEntryById(hit.entryId);
       if (entry) {
         const found = manualStore.isFound(entry.id);

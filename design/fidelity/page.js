@@ -266,7 +266,7 @@ function makeRenderer(id) {
     /** The props page's scene at a finer size (T3's scale or SP_PHONE, set by the caller), without the game-size frame: nothing drawn in the engine is seen under it.
      * later: do not wait for the graphics chip. Returns { ready(), finish() -> T3.lastHi() }, its `lo` and `md` set when the scene painted on its frame afterwards. */
     /** Build what this picture needs and hand its shaders to the driver; nothing is drawn. */
-    prime(P, t) { tune(); const fl = STAGE.p3.flags, ex = sc.render(F, fl, P, t); T3.compile(() => sc.postSnap.call(sc, { width: W, height: H, data: new Uint8ClampedArray(W * H * 4) }, fl, P, t, ex, sc)); },
+    prime(P, t, upTo) { tune(); const fl = STAGE.p3.flags, ex = sc.render(F, fl, P, t); T3.compile(() => sc.postSnap.call(sc, { width: W, height: H, data: new Uint8ClampedArray(W * H * 4) }, fl, P, t, ex, sc), upTo); },
     fine(P, t, later, mats) {
       tune();
       if (!id.endsWith('3t') || sc.post) throw new Error(`${id}: a finer frame is for a three.js scene`);
@@ -481,7 +481,7 @@ function layerSection(host, layer, ids) {
     for (const b of sec.querySelectorAll('.stages button')) b.classList.toggle('on', b.dataset.stage === st.stage);
     if (prevId !== st.id || !sec.querySelector('.shot')) { renderShots(); renderAbout(); if (prevId !== st.id) renderGrade(); }
     else for (const [k, f] of [...sec.querySelectorAll('.shot')].entries()) f.classList.toggle('on', k === st.shot);
-    if (window.SP_GAME) return R[st.id].prime(R[st.id].sc.thumbs[st.shot], st.t ?? 0); // the room is built and its shaders are on their way; nothing is drawn
+    if (window.SP_GAME) return R[st.id].prime(R[st.id].sc.thumbs[st.shot], st.t ?? 0, 'critters'); // the room and its props are built (who is out today is worked out from their sizes); warm() does the rest, a step at a time
     return paint(st.t ?? 0);
   }
   // the layer's grade for the in-game passes: a preset with sliders, effects each with an on switch and sliders (warps
@@ -833,8 +833,10 @@ function layerSection(host, layer, ids) {
   async function warm(kind, t, w, h, o = {}) {
     if (kind !== 'hi' && kind !== 'phone') throw new Error(`warm: ${kind}, want hi or phone`);
     const ask = { SP_NUDGE: window.SP_NUDGE, SP_DOWN: window.SP_DOWN, SP_DESCENT: window.SP_DESCENT, SP_PHONE: kind === 'phone' ? window.P3PHONE.shot(layer, w, h, o.view) : undefined }, r = R[st.id], P = r.sc.thumbs[st.shot], rest = () => new Promise((k) => setTimeout(k, 0));
+    const build = (upTo) => { const had = Object.fromEntries([...Object.keys(ask), 'SP_GONE'].map((k) => [k, window[k]])); Object.assign(window, ask); T3.setScale(kind === 'hi' && w > W ? w / W : 1); try { r.prime(P, t, upTo); } finally { T3.setScale(1); Object.assign(window, had); } };
+    await rest(); build('critters');
     await rest(); if (P3.sets[layer]) while (P3.fetch(layer, P3.sets[layer], 1)) await rest();
-    const had = Object.fromEntries([...Object.keys(ask), 'SP_GONE'].map((k) => [k, window[k]])); Object.assign(window, ask); T3.setScale(kind === 'hi' && w > W ? w / W : 1); try { r.prime(P, t); } finally { T3.setScale(1); Object.assign(window, had); }
+    for (const upTo of ['way', 'shaders', null]) { await rest(); build(upTo); }
     await rest(); while (!T3.compiled()) await new Promise((k) => setTimeout(k, 10));
     for (let t0 = performance.now(); T3.settle();) if (performance.now() - t0 > 4) { await rest(); t0 = performance.now(); }
     await rest();

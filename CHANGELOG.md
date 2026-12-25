@@ -15,6 +15,10 @@ player-facing release notes, when they exist, live in `writing/`.
 - Memory leak, Race condition and Heisenbug copy and shake the 3D rooms' own props again, instead of random squares of the picture. (patch)
 - The rooms' colours, glow and outlines are worked out by the graphics chip instead of the page, so they take a fraction of the time they did (all rooms but Ring −2). (patch)
 - The rooms' shadows are kept between pictures and drawn again only when something that casts one has moved. (patch)
+- In Kernel, Memory leak stacks real copies of every prop and critter until the reveal closes, and Bit Flip turns the whole room upside down. (minor)
+- Pointing at things, logging them and hints happen inside the 3D rooms: a rainbow sheen on what is new, brackets, shutter, a beam in the rarity's colour, a photo card, a shake of the head. (minor)
+- Fewer props and critters stand behind the answer box, and the Userspace and Drivers signs are whole on 16:10 screens. (patch)
+- Rooms are built in smaller steps, so building the next ones holds up the one you are in for less time. (patch)
 
 ## 0.29.0-alpha — 2026-12-25
 

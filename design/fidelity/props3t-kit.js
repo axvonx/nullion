@@ -156,12 +156,20 @@ P3.project = (vid, pts) => {
   const c = P3.cams?.[vid]; if (!c) throw new Error(`P3.project: ${vid} has not been furnished yet`);
   return pts.map((p) => { const v = c.K.V(...p), d = v.distanceTo(c.camera.position); v.project(c.camera); return [Math.round(((v.x + 1) / 2) * W), Math.round(((1 - v.y) / 2) * H), Math.round(d * 10) / 10]; });
 };
+/** The game's wide picture: places that stood behind the answer box, or past the sides of a 16:10 window, moved sideways by so many of the picture's 300 pixels, and [.., back] so many metres away from the eye where there is no room beside them (owner, 2026-12-25: "keep signs and props clear
+ * of the edges and the answer box"). dive/safecheck.mjs lists who still is. The workshop's pages keep the approved places. */
+const ASIDE = { libraries: { l3: [0, 1.7], r1: 20 }, runtime: { l4: [44, 1.3] }, userspace: { 'under-el': -16, r1: -14, r3: -8 }, kernel: { r2: -10 }, drivers: { r3: -14, rock: -14 }, firmware: { r1: [0, 1.1] }, 'ring-1': { l3: [-26, 4] }, 'ring-2': { l2: -28, pool: 9 }, 'ring-3': { l3: -30, r2: 24, east: -12 } };
+/** How far aside a place goes, in metres of the scene: [x, z], level, square to the line of sight. */
+P3.aside = (layer, id, at, camera, THREE) => {
+  const to = window.SP_GAME && !globalThis.SP_PHONE && !window.SP_ASIDE_OFF ? ASIDE[layer]?.[id] : null; if (!to) return null; const [dx, far] = [to].flat().concat(0); const view = P3.view(), p = new THREE.Vector3(at[0], at[1], -at[2]).applyMatrix4(camera.matrixWorldInverse), m = (dx * -p.z) / (camera.projectionMatrix.elements[0] * (view.w / 2)), e = camera.matrixWorld.elements, l = Math.hypot(e[0], e[2]);
+  return [(m * e[0] + far * e[2]) / l, (m * e[2] - far * e[0]) / l]; // away from the eye, level: right turned a quarter
+};
 P3.furnish = (vid, scene, camera, t, kit) => {
   if (kit.K.again?.()) return; // the scene only paints on its finished frame (three/kit.js shoot)
   const view = P3.view(); if (view.camera) camera = view.camera;
   const layer = vid.split('/')[0], seats = P3.seats[vid];
   if (!seats) throw new Error(`props: no seats for ${vid} (P3.seat in props3t/${layer}.js)`);
-  const B = (P3.sets[layer] = built(scene, vid, layer, kit)); if (window.SP_GAME) P3.fetch(layer, B);
+  const B = (P3.sets[layer] = built(scene, vid, layer, kit)); if (kit.K.upTo?.() === 'critters') return; if (window.SP_GAME) P3.fetch(layer, B);
   const THREE = kit.K.THREE, want = window.SP_PROP?.[layer] ?? '*';
   const show = {}; // prop id -> [seat, ...] (one per individual)
   const own = P3.choose?.({ vid, layer, items: B.items, seats, camera, t, K: kit.K, THREE, scene, kit }); // the layers page says who is out (props3t-critters.js)
@@ -181,10 +189,10 @@ P3.furnish = (vid, scene, camera, t, kit) => {
     it.inst.forEach((n, k) => {
       const s = ss[k]; n.pivot.visible = !!s; if (!s) return;
       const p = s.mount === 'roam' ? s.path(t) : s;
-      n.pivot.position.copy(kit.K.V(...p.at)); n.pivot.scale.setScalar(s.scale ?? 1); n.pivot.rotation.set(0, (p.yaw ?? 0) * DEG, 0);
+      n.pivot.position.copy(kit.K.V(...p.at)); const aside = s.mount === 'roam' ? null : P3.aside(layer, s.id, p.at, camera, THREE); if (aside) { n.pivot.position.x += aside[0]; n.pivot.position.z += aside[1]; } n.pivot.scale.setScalar(s.scale ?? 1); n.pivot.rotation.set(0, (p.yaw ?? 0) * DEG, 0);
       n.tick?.(t);
       n.pivot.updateMatrixWorld(true);
-      const b = boxOf(THREE, n.pivot);
+      const b = boxOf(THREE, n.pivot.children[0]);
       for (let c = 0; c < 8; c++) {
         const v = (corner[c] ??= new THREE.Vector3()).set(c & 1 ? b.max.x : b.min.x, c & 2 ? b.max.y : b.min.y, c & 4 ? b.max.z : b.min.z);
         if (v.clone().applyMatrix4(camera.matrixWorldInverse).z > -camera.near) behind = true;
