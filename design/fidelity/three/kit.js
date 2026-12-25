@@ -499,6 +499,9 @@ export function frame(scene, camera, img, o) {
   const cx = (x) => (sw === W ? x : Math.min(sw - 1, Math.floor(((x + 0.5) * sw) / W))), cy = (y) => (sh === H ? y : Math.min(sh - 1, Math.floor(((y + 0.5) * sh) / H)));
   const CX = (S.cx ??= Int32Array.from({ length: W }, (_, x) => cx(x))), CY = (S.cy ??= Int32Array.from({ length: H }, (_, y) => cy(y)));
   HI = null;
+  // the dive's small camera move (metres: x right, y up, z ahead; owner, 2026-12-24: small moves only). Set by the game's trial alone; the layers page never asks for one
+  const nudge = globalThis.SP_NUDGE, at0 = nudge && camera.position.clone();
+  if (nudge) { camera.translateX(nudge.x); camera.translateY(nudge.y); camera.translateZ(-nudge.z); camera.updateMatrixWorld(); }
   const t0 = performance.now();
   const meshes = [];
   scene.traverseVisible((m) => { if (m.isMesh) meshes.push(m); });
@@ -518,6 +521,7 @@ export function frame(scene, camera, img, o) {
   r.setRenderTarget(S.rtId); r.setClearColor(0x808080, 0); r.render(scene, camera);
   scene.fog = fog;
   for (const m of meshes) m.material = m.userData.mat;
+  if (nudge) { camera.position.copy(at0); camera.updateMatrixWorld(); }
   const U = post.uniforms;
   U.tPal.value = o.pal.tex; U.invProj.value.copy(camera.projectionMatrixInverse);
   for (const k of ['spread', 'grain', 'edge', 'crease', 'ao']) if (o[k] !== undefined) U[k].value = o[k];

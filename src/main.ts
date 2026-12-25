@@ -287,6 +287,7 @@ async function boot() {
   }
   // Debug: ?perf=1 measures the scene's frame time and prints it into the page title (read by headless runs).
   if (DEBUG && new URLSearchParams(location.search).has('perf')) (await import('./debug/perf')).measureFrames(scene);
+  if (DEBUG && new URLSearchParams(location.search).get('world') === '3d') scene.backdrop = (await import('./debug/world3d')).mountWorld3d({ scene, game: () => game });
   scene.markStarted();
   if (playIntro) {
     // Marked as seen before it plays; where that can't be kept it doesn't play, rather than play on every visit.

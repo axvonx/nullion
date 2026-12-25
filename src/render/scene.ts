@@ -102,6 +102,12 @@ export const FORM_STYLE: Record<CursorForm, { fill: string; outline: string; alp
   bit: { fill: '#ffffff', outline: '#000000', alpha: 1, blink: false },
 };
 
+/** Draws the whole world in place of the 2D layers (the 3D rooms' dive, a debug build's trial: src/debug/world3d.ts). */
+export interface Backdrop {
+  /** Paint the world for this frame over the whole canvas. False: not ready for this depth, the 2D world draws. */
+  draw(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; mode: StackMode }): boolean;
+}
+
 interface Reaction {
   tier: TierId;
   start: number;
@@ -274,6 +280,10 @@ export class Scene {
   private depth = 0;
   /** The camera's depth: follows the cursor with a slight lag, so a dive visibly leads. */
   private cam = 0;
+  /** Set only by a debug build. */
+  backdrop: Backdrop | undefined;
+  /** The backdrop drew this frame's world, so the 2D world's own finish (palette, scanlines, ambience) stays off it. */
+  private backdropOn = false;
   private dive: Dive | undefined;
   private queue: Dive[] = [];
   private queueAt = 0;
@@ -922,7 +932,7 @@ export class Scene {
     const outerDim = cfg.blob ? 0.05 : 0.12;
     const dimScale = 1 - outerDim;
     const alpha16 = (cfg.blob ? cfg.blobAlpha * a : a) * 16;
-    const quantised = look('palette') === 'per-layer';
+    const quantised = look('palette') === 'per-layer' && !this.backdropOn;
     const dither = look('dither') === 'bayer';
     const halfBs = bs >> 1;
     let li = layerIndexAtWorldY(camY, this.stackMode);
@@ -1391,6 +1401,12 @@ export class Scene {
   /** Layer bands with their critters, the boundaries between them, and the rain. */
   private drawWorld(f: Frame) {
     const { dt, reduced, W, H, ctx, stack, kernelIdx, layerIdx, worldFrozen, camY, band, art } = f;
+    this.backdropOn = this.backdrop?.draw(ctx, { W, H, depth: this.depth, dt, frozen: worldFrozen, reduced, mode: this.stackMode }) ?? false;
+    if (this.backdropOn) {
+      this.subPx = 0; // the backdrop moves its own picture: the canvas itself stays put
+      sound.setHum(null);
+      return;
+    }
     // 1. Layer bands (+ living biosphere critters).
     takeHums(); // drop any left over from drawing outside this pass
     let hum: HumAt | null = null;
@@ -1448,9 +1464,9 @@ export class Scene {
   private drawEffects(f: Frame) {
     const { now, dt, reduced, surf, layer, dv, worldFrozen, act } = f;
     // 3a. Subtle per-layer ambient particles (on artTime, so frozen states hold them still; off under reduced motion).
-    this.drawAmbience(layer.id, reduced);
+    if (!this.backdropOn) this.drawAmbience(layer.id, reduced);
     this.soundCues.draw(this.ctx, reduced, performance.now());
-    this.setpieceEvents(layer.id, reduced || worldFrozen);
+    if (!this.backdropOn) this.setpieceEvents(layer.id, reduced || worldFrozen);
 
     // 3b. Speedlines on big dives (>= 5 frames: Race, Heisenbug, Bit Flip).
     if (dv && dv.moving && dv.to - dv.from >= 5 && !reduced && !worldFrozen) {
@@ -1525,7 +1541,7 @@ export class Scene {
     const { now, reduced, W, H, ctx, surf, stack, kernelIdx, layerIdx, layer, camY } = f;
     // 5. Color depth: quantize each row by the layer it shows, so the next layer's palette visibly approaches.
     // Skipped when drawRevealBuffer already fused palette quantization into its single pass this frame.
-    if (look('palette') === 'per-layer' && !this.revealQuantizedThisFrame) {
+    if (look('palette') === 'per-layer' && !this.revealQuantizedThisFrame && !this.backdropOn) {
       const firstLi = layerIndexAtWorldY(camY, this.stackMode);
       const lastLi = layerIndexAtWorldY(camY + H - 1, this.stackMode);
       let needsQuant = false;
@@ -1561,7 +1577,7 @@ export class Scene {
 
     // 6. Ghosting: two VMs sharing one screen. The echo is of the clean previous frame, so it doesn't feed back
     // into itself and smear into noise. Only allocate & blit `prev` while in ring-1 with ghosting on.
-    const ghost = layer.id === 'ring-1' && look('ghosting') === 'on' && !reduced;
+    const ghost = layer.id === 'ring-1' && look('ghosting') === 'on' && !reduced && !this.backdropOn;
     if (ghost) {
       if (this.prev.width !== W || this.prev.height !== H) {
         this.prev.width = W;
@@ -1585,7 +1601,7 @@ export class Scene {
     // 7. Scanlines (softened/skipped in 1-bit Ring −3 so crisp white verticals don't zebra-stripe).
     const sl = look('scanlines');
     const isOneBit = LAYER_ART[layer.id].palette === 'onebit';
-    if (sl === 'always' || (sl === 'auto' && layerIdx >= kernelIdx && !isOneBit)) {
+    if (sl === 'always' || (sl === 'auto' && layerIdx >= kernelIdx && !isOneBit && !this.backdropOn)) {
       const pat = this.getScanlinePattern(isOneBit);
       if (pat) {
         ctx.fillStyle = pat;

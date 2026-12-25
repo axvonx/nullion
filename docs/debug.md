@@ -62,3 +62,17 @@ search, pins and the Now diff all come from the registry.
 
 Scenes: named starting states (a set of entry values plus where the game is, e.g. "Endless · 1 ♥ · Ring −1"),
 saved from the Now diff and loadable as links. They need small game entry points (start at round N, set hearts).
+
+## The 3D dive trial (`?world=3d`)
+
+A trial of the dive through the finished 3D rooms, to settle its feel and the framing across screens before the real
+version is built (owner, 2026-12-24: small camera moves only; the 3D world replaces the 2D one once all layers are done,
+so there is no lasting way to mix them). `src/debug/world3d.ts` sets `Scene.backdrop`, which only a debug build does.
+
+- It needs the dev server and the built layer pages in `.lavish/fidelity/` (not in git): each room is that page in a
+  hidden frame. Until a room has loaded (about 20 s for all six), the 2D world shows.
+- Options: `&day3d=N` (which day's critters), `&phone=crop|pan|whole` (upright screens), `&rooms=N` (how many rooms load
+  at the start, default 6; `0` is the 2D world, for comparing), `&warm=N` (how often they are drawn while loading).
+- `design/fidelity/dive/`: `drive.mjs` plays and films real days, `film.sh` makes the film, `stall.mjs` lists every
+  pause over 100 ms, `prof.mjs` says what the long frames do. All run through `tools/props/slot.sh`, one at a time:
+  two together starve each other.
