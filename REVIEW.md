@@ -6,6 +6,17 @@ them by hand. Tick or delete items as they're done; tell Claude which ones passe
 re-running the pipeline). Claude keeps this file current as part of every task (`docs/review-sheets.md`, "Keep the
 queue current").
 
+## Waiting from the night of 2026-12-25 (start page: `.lavish/morning/index.html`)
+
+1. **The 3D daily's push and its version bump** (minor): everything is committed, nothing is pushed.
+2. **Ways down** (`.lavish/fidelity/going-down-2.html`): three each for the six open layer changes, the four deep rooms' phone shots, the sign in
+   front of Endless. Runtime, Libraries and Ring −2 keep the usual fall until picked.
+3. **Slow devices:** still pictures of the 3D rooms instead of the old 2D world (built that way).
+4. **The 24 Endless rooms** (`.lavish/fidelity/endless-rooms.html`).
+5. **Achievements** (`.lavish/achievements/index.html`): three looks, and whether the face may stop being the tier's icon.
+6. **Sixteen critter ideas** (`.lavish/fidelity/ideas/night/index.html`) for the eight Endless layers with the fewest.
+7. **The words** of the new Field Manual pages and the Endless sign are an agent's, for you to rewrite: `npm run writing:report -- --pages`.
+
 ## Review sheets, most important first
 
 1. **`REVIEW-womm.md`: Works on my machine re-picked krillion-style across all 222 approved categories (2026-12-08).**
