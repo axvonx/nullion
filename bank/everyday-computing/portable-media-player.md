@@ -9,8 +9,8 @@ id: portable-media-player · domain: everyday-computing · status: approved
 - iPod Touch | Apple iPod touch | Touch ipod | Apple iTouch (auto)
 
 ## Works on my machine
-- Rockbox
-  note: not a player, the firmware that made your player better than its maker did. it also runs Doom, naturally.
+- Zune | Zune 30 | Zune 4, 8, 16 | Zune 80, 120 | Microsoft Zune | Zune 80 | Zune 120 | Project Argo | Argo | Toshiba 1089 | Microsoft argo
+  note: welcome to the social.
 
 ## Null pointer exception
 - iPod Nano | nano | Apple iPod nano | Apple Nano (auto)
@@ -18,7 +18,7 @@ id: portable-media-player · domain: everyday-computing · status: approved
 - iPod Mini (auto)
 - Creative Zen | Zen | ZEN V | ZEN Vision W | ZEN Vision:M | Zen (portable media player) | ZEN Vision | Creative Zen Xtra | Creative Zen Xtreme | Creative Zen Micro | Creative Zen Stone | Zen Micro | Creative jukebox zen | Nomad Jukebox Zen | Nomad Zen | Nomad zen nx | Creative Zen Nano Plus | Nomad Jukebox Zen NX | Nomad Jukebox Zen Xtra | Zen Touch | Zen Neeon | Zen Micro Photo | Zen Sleek | Zen Nano Plus | Zen Portable Media Center | Creative zen touch | Creative NOMAD Jukebox Zen | NOMAD Jukebox Zen series | Creative NOMAD Jukebox Zen series | ZEN Stone | Creative ZEN Mozaic | Creative ZEN X-Fi 2 | Creative ZEN X-Fi 3 | Creative ZEN Vision:M | Creative ZVM | Creative ZEN X-Fi Style | Creative ZEN V (auto)
 - Walkman | Walkman A Series | Walkman E Series | Walkman F Series | Walkman S Series | Walkman X series | Walkman Z Series | Walkman ZX Series | Walkman DD series | Sony Walkman | Sony NW-A810 | MD Walkman | MiniDisc Walkman | Cassette Walkman | Sony Walkman Professional | Walkman Professional | Sony MZ-R series | Sony Walkman NW-A series | Sony Walkman NW-ZX series | Walkman Cassette | Sony MZ-R | Sony NW-A | TPS-L2 | Soundabout | Sony's Walkman | Video Walkman (auto)
-- Zune | Zune 30 | Zune 4, 8, 16 | Zune 80, 120 | Microsoft Zune | Zune 80 | Zune 120 | Project Argo | Argo | Toshiba 1089 | Microsoft argo (auto)
+- Rockbox (auto)
 
 ## Memory leak
 - Yoto | Yoto (audio player) (auto)

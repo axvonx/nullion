@@ -9,6 +9,10 @@ id: bus-standard · domain: hardware-security-history · status: approved
 - VGA | Video Graphics Array | D-Sub 15 | IBM VGA | IBM Video Graphics Array (auto)
 - Parallel port | LPT | LPT port (auto)
 
+## Works on my machine
+- Magic School Bus
+  note: takes chances, makes mistakes, no DMA.
+
 ## Null pointer exception
 - I2C | I²C | IIC | I2C bus | Inter-Integrated Circuit | i-squared-c | Philips I²C | Two-Wire Interface | Two-Wire Serial Interface (auto)
 - PCI | PCI Local Bus | Peripheral Component Interconnect | Conventional PCI | PCI 32-bit/33 MHz | PCI-32/33 | PCI bus | Parallel PCI | PCI Conventional | PCI Local (auto)

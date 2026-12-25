@@ -8,7 +8,7 @@ id: linux-sysctl-key · domain: os-systems · status: approved
 
 ## Works on my machine
 - kernel.sysrq | /proc/sys/kernel/sysrq
-  note: set it to 1 before the machine hangs. the hang is when you remember.
+  note: Raising Elephants Is So Utterly Boring.
 
 ## Null pointer exception
 - kernel.pid_max | /proc/sys/kernel/pid_max | pid_max (auto)

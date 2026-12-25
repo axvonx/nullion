@@ -5,10 +5,6 @@ id: linux-device-node · domain: os-systems · status: approved
 ## Off-by-one
 - /dev/null | null | The null device | Unix null device (auto)
 
-## Works on my machine
-- /dev/full
-  note: Every write fails with ENOSPC, for testing how programs handle a full disk.
-
 ## Null pointer exception
 - /dev/sda | /dev/sdb | /dev/sdc | sda | sdb (auto)
 - /dev/console | console (auto)
@@ -40,6 +36,7 @@ id: linux-device-node · domain: os-systems · status: approved
 - /dev/stderr (auto)
 - /dev/stdin (auto)
 - /dev/stdout (auto)
+- /dev/full (auto)
 
 ## Memory leak
 - /dev/uinput | uinput | /dev/input/uinput (auto)

@@ -8,6 +8,10 @@ id: image-filter · domain: data-graphics-algorithms · status: approved
 - pixelate (auto)
 - high-pass filter | high pass | HPF | low-cut filter | bass-cut filter | Hi pass filter (auto)
 
+## Works on my machine
+- Valencia
+  note: that's Instagram. we meant convolution.
+
 ## Null pointer exception
 - Gaussian blur | Gaussian filter | Gaussian smoothing | Gaussian blurring (auto)
 - median filter | median blur | median filtering | median smoothing | Rank filter | rank (auto)

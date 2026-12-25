@@ -7,6 +7,8 @@ id: logging-library · domain: languages-tools · status: approved
 - Python logging module | logging module | python logging | logging (auto)
 
 ## Works on my machine
+- Lincoln Logs
+  note: made of wood. no CVE yet.
 
 ## Null pointer exception
 - Monolog (auto)

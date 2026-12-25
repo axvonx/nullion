@@ -9,10 +9,6 @@ id: apple-macintosh-model · domain: hardware-security-history · status: approv
 - Mac Pro | Apple Mac Pro | Cheese grater Mac | Cheese grater Mac Pro (auto)
 - MacBook (auto)
 
-## Works on my machine
-- Macintosh SE/30
-  note: everyone's favourite compact Mac, a 68030 in a 9-inch box since 1989; you and every retro collector on eBay.
-
 ## Null pointer exception
 - Macintosh SE | Mac SE (auto)
 - Macintosh Classic | Mac Classic | Apple Mac Classic (auto)
@@ -38,6 +34,7 @@ id: apple-macintosh-model · domain: hardware-security-history · status: approv
 - iMac with Retina 5K display | iMac Retina 5K (auto)
 - MacBook Neo (auto)
 - 12-inch MacBook | Retina MacBook (auto)
+- Macintosh SE/30 (auto)
 
 ## Memory leak
 - Xserve | Apple Xserve (auto)

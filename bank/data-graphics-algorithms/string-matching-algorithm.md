@@ -6,6 +6,8 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 - Brute Force algorithm | Naive algorithm | brute force | naive search (auto)
 
 ## Works on my machine
+- Ctrl+F
+  note: O(n), give or take.
 
 ## Null pointer exception
 - Rabin-Karp | Rabin–Karp algorithm | Rabin-Karp algorithm | Karp-Rabin | Rabin–Karp string matching | Karp-Rabin string matching | Rabin–Karp string-search algorithm (auto)

@@ -6,8 +6,8 @@ id: wiki · domain: everyday-computing · status: approved
 - Wikipedia | en.wikipedia | Wikipedia.org | English Wikipedia | Chinese Wikipedia | on the Chinese Wikipedia | Bambara Wikipedia | Bhojpuri Wikipedia | Gujarati Wikipedia | Russian Wikipedia | Wikipedia, the free encyclopedia | The free encyclopedia | Wikipedia, the free encyclopedia that anyone can edit | The free encyclopedia that anyone can edit | Wikipedia, the free encyclopaedia | Free encyclopedia that anyone can edit (auto)
 
 ## Works on my machine
-- WikiWikiWeb | c2.com | Ward's Wiki | c2 wiki | the original wiki | Ward Cunningham's wiki
-  note: Ward Cunningham, 1995, named after the Wiki Wiki shuttle at Honolulu airport. you and every wiki's About page.
+- WikiLeaks
+  note: not that kind of wiki.
 
 ## Null pointer exception
 - Fandom | Wikia | Fandom wikis (auto)
@@ -37,6 +37,7 @@ id: wiki · domain: everyday-computing · status: approved
 - ArchWiki (auto)
 - Rosetta Code (auto)
 - Trilium Notes | Trilium (auto)
+- WikiWikiWeb | c2.com | Ward's Wiki | c2 wiki | the original wiki | Ward Cunningham's wiki (auto)
 
 ## Memory leak
 - Wikivoyage | English Wikivoyage | Wikioyage (auto)

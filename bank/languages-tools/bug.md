@@ -15,8 +15,10 @@ id: bug · domain: languages-tools · status: approved
 - Infinite recursion (auto)
 
 ## Works on my machine
+- feature
+  note: closed: works as intended
 - heisenbug
-  note: The bug that vanishes when you try to observe it — everyone's favorite jargon pick (and our 8-frame tier!).
+  note: you found one. now it's gone.
 
 ## Null pointer exception
 - race condition | data race

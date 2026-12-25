@@ -6,6 +6,10 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - SGD | Stochastic Gradient Descent | gradient descent | Polyak SGD | GradientDescentOptimizer | MomentumOptimizer | mini-batch SGD | Gradient descent in machine learning | Incremental gradient descent | Gradient with momentum | Steepest descent (auto)
 - Adam | Adaptive Moment Estimation | Optimistic Adam v2 | optax.optimistic_adam_v2 (auto)
 
+## Works on my machine
+- graduate student descent
+  note: slow, expensive, converges eventually.
+
 ## Null pointer exception
 - AdamW | Adam with decoupled weight decay (auto)
 - Adagrad | Adaptive Gradient (auto)

@@ -6,6 +6,10 @@ id: historical-cipher · domain: hardware-security-history · status: approved
 - Caesar cipher | caesar | Caesar shift | ROT13 | Caesar code | Shift cipher | Caesar's code | Caesar cypher | ROT3 | Caesarean cipher | Rotation cipher | Shift cypher | Progressive Caesar cipher | ROT cipher (auto)
 - Enigma | Enigma machine | Enigma cipher | Schreibende Enigma | Enigma Uhr | Enigma cypher | Spanish Enigma (auto)
 
+## Works on my machine
+- Pig Latin
+  note: ixnay.
+
 ## Null pointer exception
 - Affine cipher | affine | Affine code | Affine cypher | Multiplicative cipher (auto)
 - Simple substitution | simple substitution cipher | Monoalphabetic substitution | substitution cipher | monoalphabetic cipher | Substitution cypher (auto)

@@ -5,10 +5,6 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 ## Off-by-one
 - long multiplication | column multiplication | grade-school multiplication | Schoolbook long multiplication | Schoolbook multiplication (auto)
 
-## Works on my machine
-- Harvey-van der Hoeven algorithm
-  note: O(n log n), as conjectured. it pays off somewhere past 2^(1729^12) bits, so do tell us about your inputs.
-
 ## Null pointer exception
 - Karatsuba | Karatsuba algorithm | Karatsuba multiplication | Karatsuba method | Polynomial Karatsuba | Karatsuba-Ofman algorithm | Karatsuba–Ofman multiplication over GF(2) (auto)
 - Shift-and-add multiplication | shift-add multiplication (auto)
@@ -16,6 +12,7 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 - Russian peasant multiplication | Russian peasant | peasant multiplication | Russian multiplication | doubling and halving (auto)
 - Shift-and-add algorithm | Shift-and-add algorithms (auto)
 - grid method | Box method | matrix method | Box multiplication | Grid multiplication (auto)
+- Harvey-van der Hoeven algorithm (auto)
 
 ## Memory leak
 - Trachtenberg system | Trachtenberg | Trachtenberg speed system (auto)

@@ -16,8 +16,10 @@ id: programming-language · domain: languages-tools · status: approved
 - Py (auto)
 
 ## Works on my machine
+- HTML
+  note: it's markup, dude
 - Brainfuck | bf
-  note: The 8-command Turing tarpit everyone types to be clever.
+  note: eight characters. zero mercy.
 
 ## Null pointer exception
 - Go | golang

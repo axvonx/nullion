@@ -8,8 +8,10 @@ id: lock · domain: os-systems · status: approved
 - semaphore | struct semaphore | unnamed semaphore | Semaphore (programming)
 
 ## Works on my machine
-- RCU | read-copy-update
-  note: Not technically a lock, which is why everyone says it.
+- deadlock
+  note: two locks walk into a bar. neither leaves.
+- padlock
+  note: wrong kind of lock.
 
 ## Null pointer exception
 - read-write lock | rwlock | readers-writer lock | reader-writer lock | shared-exclusive lock | std::shared_mutex | rw_lock | struct rwlock | Read/write lock pattern | rwlock_t
@@ -34,6 +36,7 @@ id: lock · domain: os-systems · status: approved
 - Inode lock (auto)
 - Page table lock (auto)
 - Sleeping lock | Sleeping locks (auto)
+- RCU | read-copy-update (auto)
 
 ## Memory leak
 - recursive mutex | reentrant lock | reentrant mutex | recursive lock | ReentrantLock | std::recursive_mutex

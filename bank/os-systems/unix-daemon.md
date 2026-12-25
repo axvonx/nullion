@@ -8,6 +8,10 @@ id: unix-daemon · domain: os-systems · status: approved
 - httpd | apache | apache httpd | apache2 | apache2-bin | apache http server | Apache webserver | Apache server | Apache WWW Server | Apache http | A patchy server (auto)
 - nginx | nginx server | engine x (auto)
 
+## Works on my machine
+- Maxwell's demon
+  note: sorts molecules, not mail.
+
 ## Null pointer exception
 - nfsd | nfs daemon | nfs server | rpc.nfsd (auto)
 - tftpd | tftp daemon | in.tftpd | tftpd-hpa (auto)

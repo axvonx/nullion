@@ -7,6 +7,8 @@ id: profiler · domain: languages-tools · status: approved
 - Valgrind | valgrind tools | valgrind suite (auto)
 
 ## Works on my machine
+- FBI profiler
+  note: wrong kind of profiling.
 
 ## Null pointer exception
 - perf | Perf (Linux) | linux perf | perf tools | perf_events | Performance Counters for Linux (auto)

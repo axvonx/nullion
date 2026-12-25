@@ -8,10 +8,6 @@ id: software-metric · domain: languages-tools · status: approved
 - error rate (auto)
 - Lines of code (LOC) | Number of lines of code (auto)
 
-## Works on my machine
-- Weissman score
-  note: invented for HBO's Silicon Valley, so the only codebase it has ever measured is Pied Piper's. middle-out not included.
-
 ## Null pointer exception
 - cyclomatic complexity | McCabe complexity | cyclomatic | cyclomatic number | Cyclometric complexity | McCabe Measure | McCabe Cyclomatic Complexity | Cyclomatic Complexity Number | McCabe Metric (auto)
 - function points | function point | FP (auto)
@@ -91,6 +87,7 @@ id: software-metric · domain: languages-tools · status: approved
 - Maintainability rating (auto)
 - Requirements coverage (auto)
 - Time to first byte (TTFB) | time to first byte | TTFB (auto)
+- Weissman score (auto)
 
 ## Memory leak
 - Cumulative Layout Shift (CLS) | Cumulative Layout Shift (auto)

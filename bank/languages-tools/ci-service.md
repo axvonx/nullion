@@ -6,6 +6,10 @@ id: ci-service · domain: languages-tools · status: approved
 - GitHub Actions | GitHub Actions CI | GH Actions | GHA (auto)
 - Jenkins | Jenkins CI | Jenkins server (auto)
 
+## Works on my machine
+- works on my machine
+  note: the build passes. on one machine.
+
 ## Null pointer exception
 - Travis CI | Travis (auto)
 - TeamCity | JetBrains TeamCity (auto)

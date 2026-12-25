@@ -6,6 +6,10 @@ id: emulator · domain: everyday-computing · status: approved
 - DOSBox | DOSBox Emulator | DOSBox Staging | js-dos | JsDOSBox | jDosbox (auto)
 - Virtual PC | Connectix Virtual PC (auto)
 
+## Works on my machine
+- Wine
+  note: Wine Is Not an Emulator. it says so in the name.
+
 ## Null pointer exception
 - PCSX2 | PlayStation 2 emulator | PS2 emulator (auto)
 - Mupen64Plus | M64P (auto)

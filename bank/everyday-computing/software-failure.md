@@ -13,8 +13,8 @@ id: software-failure · domain: everyday-computing · status: approved
 - Healthcare.gov launch failure | Obamacare website (auto)
 
 ## Works on my machine
-- Mars Pathfinder priority inversion | Mars Pathfinder
-  note: every RTOS lecture's favourite slide. fixed from Earth by switching on priority inheritance in VxWorks.
+- Windows Vista
+  note: it got better. eventually.
 
 ## Null pointer exception
 - Shellshock | Shellshock (software bug) | CVE-2014-6271 | Bashdoor (auto)
@@ -74,6 +74,7 @@ id: software-failure · domain: everyday-computing · status: approved
 - Excel COVID-19 case loss (auto)
 - Windows 95 49.7 day bug | 49.7 day bug (auto)
 - Y2K22 Exchange bug | Microsoft Exchange Y2K22 bug | Y2K22 bug (auto)
+- Mars Pathfinder priority inversion | Mars Pathfinder (auto)
 
 ## Memory leak
 - Qantas Flight 72 | QF72 | Qantas 72 | Qantas Airlines Flight 72 | Qantas Airways Flight 72 | QFA72 (auto)

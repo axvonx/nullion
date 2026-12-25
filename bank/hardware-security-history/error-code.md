@@ -6,6 +6,8 @@ id: error-code · domain: hardware-security-history · status: approved
 - parity bit | parity | parity check | odd parity | even parity | check bit | Parity checking | Parity checking bit (auto)
 
 ## Works on my machine
+- 404
+  note: wrong kind of error code.
 
 ## Null pointer exception
 - cyclic redundancy check | CRC | cyclic redundancy code | cyclical redundancy check | Cyclical redundancy checking | CRC check (auto)

@@ -9,8 +9,8 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 - neural network | artificial neural network | ANN (auto)
 
 ## Works on my machine
-- goal-oriented action planning | GOAP
-  note: STRIPS with a shotgun: Jeff Orkin's planner for the soldiers of F.E.A.R., 2005. you have also watched the GDC talk.
+- cheating
+  note: the oldest game AI technique.
 
 ## Null pointer exception
 - minimax | min-max | saddle point | Maxmin | Minimax search (auto)
@@ -58,6 +58,7 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 - Path following (auto)
 - occupancy map | occupancy grid (auto)
 - Tactical waypoints (auto)
+- goal-oriented action planning | GOAP (auto)
 
 ## Memory leak
 - negamax (auto)

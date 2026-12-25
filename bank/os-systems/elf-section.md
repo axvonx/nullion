@@ -7,8 +7,8 @@ id: elf-section · domain: os-systems · status: approved
 - .data (auto)
 
 ## Works on my machine
-- .note.GNU-stack
-  note: an empty section whose absence makes your stack executable. the linker has been warning you about it since binutils 2.39.
+- the shelf
+  note: Elf on the Shelf. sure.
 
 ## Null pointer exception
 - .symtab | symbol table (auto)
@@ -33,6 +33,7 @@ id: elf-section · domain: os-systems · status: approved
 - .sbss (auto)
 - .sdata (auto)
 - .stack (auto)
+- .note.GNU-stack (auto)
 
 ## Memory leak
 - .group (auto)

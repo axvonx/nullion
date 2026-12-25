@@ -6,10 +6,6 @@ id: parser-generator · domain: languages-tools · status: approved
 - Bison | GNU Bison (auto)
 - yacc | Berkeley Yacc | Byacc | Yet Another Compiler Compiler (auto)
 
-## Works on my machine
-- Lemon | Lemon parser generator | Lemon parser
-  note: the parser generator that builds SQLite's SQL parser, so it really is on your machine. several times over.
-
 ## Null pointer exception
 - ANTLR | ANTLR4 | ANother Tool for Language Recognition | ANTLR v4 IntelliJ plugin | intellij-plugin-v4 (auto)
 - tree-sitter | Tree-sitter (parser generator) (auto)
@@ -20,6 +16,7 @@ id: parser-generator · domain: languages-tools · status: approved
 - Lrama (auto)
 - peg/leg (auto)
 - CSLY (auto)
+- Lemon | Lemon parser generator | Lemon parser (auto)
 
 ## Memory leak
 - Lark | Lark parser (auto)

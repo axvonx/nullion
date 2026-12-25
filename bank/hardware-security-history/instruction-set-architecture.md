@@ -8,7 +8,7 @@ id: instruction-set-architecture · domain: hardware-security-history · status:
 
 ## Works on my machine
 - IA-64 | Itanium | Itanium (IA-64) | Intel Itanium Processor Core
-  note: Intel's famously doomed VLIW Itanium architecture — everyone's favorite trivia flex.
+  note: the Itanic.
 
 ## Null pointer exception
 - Motorola 68000 | M68k | 68k | 68000 | Motorola 68000 series | MC68000 | 680x0 | Motorola 68000 family | 68000 Family | Motorola 68020 | 68020 | Motorola 68030 | 68030 | Motorola 68040 | 68040 | Motorola 68060 | 68060 | motorola 68k | M68000 | Motorola 680x0 | M680x0 | 68000 series (auto)

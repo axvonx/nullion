@@ -8,8 +8,8 @@ id: classic-ai-program · domain: hardware-security-history · status: approved
 - Watson | IBM Watson | DeepQA | Watson Jeopardy (auto)
 
 ## Works on my machine
-- Mark V. Shaney | Mark V Shaney
-  note: a Markov chain that posted to net.singles in the 1980s, and some readers took it for a person; your chatbot's grandfather, and also a pun.
+- HAL 9000
+  note: I'm sorry, Dave.
 
 ## Null pointer exception
 - Stockfish | stockfish chess (auto)
@@ -38,6 +38,7 @@ id: classic-ai-program · domain: hardware-security-history · status: approved
 - SpamAssassin | Apache SpamAssassin (auto)
 - WolframAlpha (auto)
 - Babel Fish | AltaVista Babel Fish (auto)
+- Mark V. Shaney | Mark V Shaney (auto)
 
 ## Memory leak
 - ACL2 | A Computational Logic for Applicative Common Lisp (auto)

@@ -16,7 +16,9 @@ id: python-stdlib-module · domain: languages-tools · status: approved
 
 ## Works on my machine
 - this
-  note: Imports the Zen of Python — the Easter egg module everyone remembers.
+  note: Beautiful is better than ugly.
+- antigravity
+  note: import antigravity. you're flying!
 
 ## Null pointer exception
 - collections | _collectionsmodule (auto)

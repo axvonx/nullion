@@ -16,8 +16,8 @@ id: design-pattern · domain: languages-tools · status: approved
 - Promise | Future | Deferred (auto)
 
 ## Works on my machine
-- curiously recurring template pattern | CRTP
-  note: a class inheriting from a template of itself, named by Jim Coplien in 1995. curious, recurring, and somehow still in your codebase.
+- God object
+  note: one class to rule them all.
 
 ## Null pointer exception
 - bridge | Bridge pattern | Bridge design pattern | Pimpl | Pimpl idiom | Design Pattern - Bridge (auto)
@@ -113,6 +113,7 @@ id: design-pattern · domain: languages-tools · status: approved
 - Test Double (auto)
 - Post/Redirect/Get | PRG (auto)
 - Model 2 | MVC 2 (auto)
+- curiously recurring template pattern | CRTP (auto)
 
 ## Memory leak
 - double-checked locking | DCL | Double check locking | Double-checked locking optimisation | Double-Checked Locking Optimization (auto)

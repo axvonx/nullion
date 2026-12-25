@@ -8,10 +8,6 @@ id: linux-system-call · domain: os-systems · status: approved
 - read | sys_read (auto)
 - write | sys_write (auto)
 
-## Works on my machine
-- futex
-  note: Fast Userspace Mutex — the first deep-sounding Linux syscall everyone reaches for.
-
 ## Null pointer exception
 - access (auto)
 - alarm (auto)
@@ -104,6 +100,7 @@ id: linux-system-call · domain: os-systems · status: approved
 - readdir (auto)
 - syscall (auto)
 - execv (auto)
+- futex (auto)
 
 ## Memory leak
 - seccomp | secure computing (auto)

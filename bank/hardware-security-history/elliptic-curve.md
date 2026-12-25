@@ -6,6 +6,10 @@ id: elliptic-curve · domain: hardware-security-history · status: approved
 - Curve25519 | x25519 | 0x00,0x1C-1D | 25519 | Cv25519 | Wei25519 (auto)
 - P-256 | secp256r1 | prime256v1 | NIST P256 (auto)
 
+## Works on my machine
+- bell curve
+  note: normal, not elliptic.
+
 ## Null pointer exception
 - secp256k1 | K-256 | y^2 = x^3 + 7 (auto)
 - P-521 | secp521r1 | NIST P521 (auto)

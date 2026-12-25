@@ -7,8 +7,8 @@ id: terminal-emulator · domain: languages-tools · status: approved
 - PuTTY | putty terminal (auto)
 
 ## Works on my machine
-- st | suckless st | simple terminal | st-rs-git | st-rs | https://codeberg.org/ideasman42/st-rs
-  note: configured by editing config.h and recompiling, which is the suckless way of saying no.
+- Terminator | terminator terminal
+  note: I'll be back. (it's a real terminal emulator, too.)
 
 ## Null pointer exception
 - Guake | Guake terminal (auto)
@@ -44,6 +44,7 @@ id: terminal-emulator · domain: languages-tools · status: approved
 - eDEX-UI | eDEX (auto)
 - Termius | https://termius.com (auto)
 - Minicom (auto)
+- st | suckless st | simple terminal | st-rs-git | st-rs | https://codeberg.org/ideasman42/st-rs (auto)
 
 ## Memory leak
 - Console2 (auto)
@@ -63,7 +64,6 @@ id: terminal-emulator · domain: languages-tools · status: approved
 - GNOME Console | kgx (auto)
 - QTermWidget | qtermwidget6 (auto)
 - kmscon (auto)
-- Terminator | terminator terminal (auto)
 - Contour | contour-terminal (auto)
 - Terminology | Enlightenment Terminology (auto)
 - libvterm | emacs-libvterm (auto)

@@ -6,10 +6,6 @@ id: time-series-database · domain: data-graphics-algorithms · status: approved
 - InfluxDB | Influx | InfluxDB 3 | InfluxDB Cloud (auto)
 - Prometheus | Prometheus (software) | Prometheus TSDB | prom (auto)
 
-## Works on my machine
-- kdb+ | kdb
-  note: the 'obscure' pick that holds tick data on trading floors worldwide. now read Arthur Whitney's C.
-
 ## Null pointer exception
 - Graphite | Graphite (software) (auto)
 - OpenTSDB (auto)
@@ -23,6 +19,7 @@ id: time-series-database · domain: data-graphics-algorithms · status: approved
 - RRDtool | rrd | Round Robin Database (auto)
 - Amazon Managed Service for Prometheus | Amazon Managed Prometheus (auto)
 - RedisTimeSeries | https://oss.redislabs.com/redistimeseries (auto)
+- kdb+ | kdb (auto)
 
 ## Memory leak
 - KairosDB (auto)

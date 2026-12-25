@@ -10,7 +10,9 @@ id: software-license · domain: languages-tools · status: approved
 
 ## Works on my machine
 - WTFPL | Do What The Fuck You Want To Public License
-  note: The permissive joke license everyone reaches for after MIT and GPL.
+  note: do what the f*** you want.
+- Beerware | Beerware License
+  note: if you meet them some day, you owe them a beer.
 
 ## Null pointer exception
 - CC BY | CC-BY-1.0 | CC-BY-2.0 | CC-BY-2.5 | CC-BY-3.0 | CC-BY-4.0 | Creative Commons Attribution 4.0 (auto)
@@ -25,7 +27,6 @@ id: software-license · domain: languages-tools · status: approved
 - BSD 3-Clause | New BSD | Modified BSD | BSD-3-Clause-Clear | BSD-3-Clause-Attribution | BSD-3-Clause-LBNL | BSD-3-Clause-HP | BSD-3-Clause-Sun | BSD 3-Clause "New" or "Revised" License | BSD 3-Clause Sun Microsystems | BSD with attribution | BSD License (auto)
 - LGPL | GNU Lesser General Public License | LGPL-2.0 | LGPL-2.1 | LGPL-3.0 | LGPL-2.1-only | LGPL-2.1-or-later | LGPL-3.0-only | LGPL-3.0-or-later | GNU LGPLv3 | LGPLv3 | GNU LGPLv2.1 | LGPLv2.1 | GNU Lesser General Public License v2.0 | GNU Lesser GPL 2.0 | GNU Lesser General Public License v2.1 only | GNU Lesser General Public License v2.1 or later | GNU Lesser General Public License v3.0 only | GNU Lesser General Public License v3.0 or later | GNU Lesser General Public License v2.1 | GNU Lesser General Public License version 2.1 | GNU Lesser General Public License v3.0 | GNU Lesser General Public License version 3 | GNU Library General Public License v2 only | GNU Library General Public License v2 or later | GNU Library General Public License v2 | GNU Library General Public License version 2 | GNU LGPL (auto)
 - AGPL | GNU Affero General Public License | AGPL-1.0 | AGPL-3.0 | AGPL-3.0-only | AGPL-3.0-or-later | GNU AGPLv3 | AGPLv3 | GNU Affero General Public License v3.0 only | GNU Affero General Public License v3.0 or later | GNU AGPL | Affero General Public License v1.0 or later | Affero General Public License | Affero GPL | GNU Affero GPL | Affero General Public Licence | Affero License | Affero GNU Public License (auto)
-- Beerware | Beerware License (auto)
 - CC BY-NC | CC-BY-NC-1.0 | CC-BY-NC-2.0 | CC-BY-NC-2.5 | CC-BY-NC-3.0 | CC-BY-NC-4.0 (auto)
 - CC BY-SA | CC-BY-SA-1.0 | CC-BY-SA-2.0 | CC-BY-SA-2.5 | CC-BY-SA-3.0 | CC-BY-SA-4.0 | Creative Commons Attribution-ShareAlike 4.0 (auto)
 - OpenSSL License | OpenSSL | OpenSSL-standalone (auto)

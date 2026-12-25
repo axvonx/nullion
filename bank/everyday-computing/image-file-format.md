@@ -7,10 +7,6 @@ id: image-file-format · domain: everyday-computing · status: approved
 - JPEG | JPEG File Interchange Format | JPG | Joint Photographic Experts Group | JFIF | Softseal JPEG | image/vnd.sealedmedia.softseal.jpg | JPEG Image | JPE file | Jaypeg | Image/jpeg | ISO 10918-1 | JPG file | T.81 | JPEG photo | JPEG picture | JPEG photograph | JPEG pic | JPEG pix (auto)
 - GIF | Graphics Interchange Format | Softseal GIF | image/vnd.sealedmedia.softseal.gif | CompuServe GIF | Graphic interchange format | Image/gif | Graphics Interchangeable Format (auto)
 
-## Works on my machine
-- XBM | X BitMap
-  note: an image format you can #include. it's literally C source; the compiler is your viewer.
-
 ## Null pointer exception
 - SVG | Scalable Vector Graphics | svgz | Scalar Vector Graphics | Image/svg+xml (auto)
 - WebP | Google WebP image format | Image/webp | WebP 2 (auto)
@@ -24,6 +20,7 @@ id: image-file-format · domain: everyday-computing · status: approved
 - RAW (auto)
 - OS/2 Icon (ICO) | OS/2 Icon (auto)
 - D-GRAPH (auto)
+- XBM | X BitMap (auto)
 
 ## Memory leak
 - WMF | Windows Metafile | Windows Metafile (WMF) | Metafile (auto)

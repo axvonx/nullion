@@ -6,10 +6,6 @@ id: test-framework · domain: languages-tools · status: approved
 - JUnit | JUnit 5 | JUnit 4 (auto)
 - Jest | jest.js (auto)
 
-## Works on my machine
-- QuickCheck | Haskell QuickCheck
-  note: you wrote one property and let it find the bug, then shrink it down to the most embarrassing possible counterexample.
-
 ## Null pointer exception
 - MSTest | Visual Studio Unit Testing (auto)
 - Vitest | vitest.js (auto)
@@ -52,6 +48,7 @@ id: test-framework · domain: languages-tools · status: approved
 - MOxUnit (auto)
 - PRUnit (auto)
 - Speclj (auto)
+- QuickCheck | Haskell QuickCheck (auto)
 
 ## Memory leak
 - Hspec | hspec-core (auto)

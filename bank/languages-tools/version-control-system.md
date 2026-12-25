@@ -6,14 +6,15 @@ id: version-control-system · domain: languages-tools · status: approved
 - git | Git SCM | the stupid content tracker (auto)
 
 ## Works on my machine
-- Darcs
-  note: a theory of patches so elegant it once took exponential time to merge them.
+- final_final_v2
+  note: the most widely used version control system on earth.
 
 ## Null pointer exception
 - CVS | Concurrent Versions System | Concurrent Versioning System (auto)
 - Subversion | svn | Apache Subversion (auto)
 - Mercurial | Mercurial SCM | hg (auto)
 - Dolt (auto)
+- Darcs (auto)
 
 ## Memory leak
 - PVCS | Polytron Version Control System | PVCS Version Manager | Serena PVCS Version Manager (auto)

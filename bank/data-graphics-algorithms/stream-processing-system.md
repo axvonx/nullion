@@ -7,6 +7,8 @@ id: stream-processing-system · domain: data-graphics-algorithms · status: appr
 - Apache Flink | Flink (auto)
 
 ## Works on my machine
+- Netflix
+  note: wrong kind of streaming.
 
 ## Null pointer exception
 - Apache Storm | Storm | Twitter Storm (auto)

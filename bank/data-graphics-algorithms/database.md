@@ -14,7 +14,7 @@ id: database · domain: data-graphics-algorithms · status: approved
 
 ## Works on my machine
 - Microsoft Excel | Excel
-  note: Not a database, says every DBA; the database half the world actually runs on, says everyone else.
+  note: the world's most popular database. tragically.
 
 ## Null pointer exception
 - Amazon Aurora | Aurora (auto)

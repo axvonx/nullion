@@ -10,8 +10,8 @@ id: unix-signal · domain: os-systems · status: approved
 - SIGABRT | ABRT | SIGIOT | IOT (auto)
 
 ## Works on my machine
-- SIGSTKFLT | STKFLT
-  note: stack fault on coprocessor: defined, documented, and listed as unused in signal(7). a signal nobody sends, from a player who clearly reads man pages for fun.
+- smoke signal
+  note: unreliable delivery.
 
 ## Null pointer exception
 - SIGALRM | ALRM (auto)
@@ -29,6 +29,7 @@ id: unix-signal · domain: os-systems · status: approved
 - SIGCONT | CONT (auto)
 - SIGSTOP | STOP (auto)
 - SIGTRAP | TRAP | trace trap (auto)
+- SIGSTKFLT | STKFLT (auto)
 
 ## Race condition
 - SIGLIBRT | LIBRT (auto)

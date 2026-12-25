@@ -5,10 +5,6 @@ id: combinatorial-optimization-heuristic · domain: data-graphics-algorithms · 
 ## Off-by-one
 - greedy algorithm | greedy heuristic (auto)
 
-## Works on my machine
-- firefly algorithm
-  note: fireflies flashing at each other until they find the optimum. the metaheuristic zoo always has room for one more animal.
-
 ## Null pointer exception
 - hill climbing | Hill-climbing optimization (auto)
 - simulated annealing (auto)
@@ -33,6 +29,7 @@ id: combinatorial-optimization-heuristic · domain: data-graphics-algorithms · 
 - Earliest due date (EDD) | earliest due date (auto)
 - Best-fit bin packing (auto)
 - Backtracking Search Algorithm | BSA (auto)
+- firefly algorithm (auto)
 
 ## Memory leak
 - Differential Evolution (auto)

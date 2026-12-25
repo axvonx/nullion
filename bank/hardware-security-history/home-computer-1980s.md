@@ -7,10 +7,6 @@ id: home-computer-1980s · domain: hardware-security-history · status: approved
 - Apple II | apple2 | Apple ][ | Apple IIe | Apple II Plus | Apple IIc Plus | Apple //e | Apple II family | Apple // family | Apple II Computer | Apple Two | Apple II series (auto)
 - Macintosh Plus | Mac Plus (auto)
 
-## Works on my machine
-- Jupiter Ace
-  note: Forth instead of BASIC in 1982: a bold choice, and the market answered in reverse Polish.
-
 ## Null pointer exception
 - VIC-20 | vic10 | Commodore VIC-20 | VC-20 | VIC-1001 | Commodore VC-20 | Commodore VIC-1001 (auto)
 - Apple Macintosh 128K | mac128 | Mac 128K | Macintosh 128K | Macintosh | Apple Macintosh | Original Macintosh | Original Macintosh 128K | Original Apple Macintosh | First Macintosh (auto)
@@ -41,6 +37,7 @@ id: home-computer-1980s · domain: hardware-security-history · status: approved
 - Amiga 2000 (auto)
 - TRS-80 Model 4 (auto)
 - Atari 1200XL | 1200XL (auto)
+- Jupiter Ace (auto)
 
 ## Memory leak
 - Apple I | apple1 | Apple Computer 1 | 666.66 | Apple I Computer (auto)

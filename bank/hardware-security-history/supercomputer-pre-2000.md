@@ -7,8 +7,8 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 - Deep Blue | IBM Deep Blue (auto)
 
 ## Works on my machine
-- ILLIAC IV | ILLIAC 4 | Illiac Four
-  note: planned with 256 processors, delivered with 64, years late and well over budget. the most supercomputer thing about it.
+- Deep Thought
+  note: answer: 42. build time: 7.5 million years.
 
 ## Null pointer exception
 - Cray Y-MP | Cray Y-MP/832 | Y-MP/832 | Cray Y-MP C916/1024 | Y-MP C916/161024, | Cray Y-MP C916/256 | Y-MP C916/16256, | Cray Y-MP C916/512 | Y-MP C916/16512, (auto)
@@ -27,6 +27,7 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 - Cray SV1 | SV1 (auto)
 - Beowulf | Beowulf cluster | Beowulf class (auto)
 - Cray XMS (auto)
+- ILLIAC IV | ILLIAC 4 | Illiac Four (auto)
 
 ## Heisenbug
 - Tera MTA | Cray MTA (auto)

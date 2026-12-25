@@ -10,6 +10,10 @@ id: timekeeping-bug · domain: everyday-computing · status: approved
 - Year 2000 leap year problem (auto)
 - Year 1000 problem | Y1K bug (auto)
 
+## Works on my machine
+- daylight saving time
+  note: not a bug. a policy. somehow worse.
+
 ## Null pointer exception
 - Excel 1900 leap year bug | Excel 1900 date bug | Excel leap year bug (auto)
 - GPS week number rollover | GPS week rollover | 1999 GPS week rollover | 2019 GPS week rollover | GPS rollover | GPS WNRO | Global Positioning System week number rollover | WNRO | Garmin GPS week rollover | iPhone 5 GPS rollover bug (auto)

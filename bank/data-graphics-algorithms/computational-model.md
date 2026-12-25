@@ -6,8 +6,8 @@ id: computational-model · domain: data-graphics-algorithms · status: approved
 - Turing machine | Turing machines | TM model | Deterministic Turing machine | TM (auto)
 
 ## Works on my machine
-- Langton's ant
-  note: about 10,000 steps of chaos, then it starts building a highway. relatable.
+- PowerPoint
+  note: Turing-complete. sadly.
 
 ## Null pointer exception
 - finite automaton | finite-state machine | deterministic finite automaton | finite automata | finite state automaton | FSM | DFA | deterministic finite automata (auto)
@@ -41,6 +41,7 @@ id: computational-model · domain: data-graphics-algorithms · status: approved
 - Fork–join model (auto)
 - UML state machine | UML statechart (auto)
 - Life-like cellular automaton (auto)
+- Langton's ant (auto)
 
 ## Memory leak
 - Lindenmayer system | L-system | L-systems | Lindenmayer systems | Graftal | Graftals (auto)

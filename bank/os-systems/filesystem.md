@@ -5,10 +5,6 @@ id: filesystem · domain: os-systems · status: approved
 ## Off-by-one
 - NTFS | New Technology File System | NTFS-3G | NT File System (auto)
 
-## Works on my machine
-- ReiserFS | Reiser3
-  note: The balanced-tree Linux filesystem everyone remembers for its infamous history.
-
 ## Null pointer exception
 - Ceph | Ceph distributed file system (auto)
 - ext2 | ext2fs | Second Extended File System | E2fs (auto)
@@ -36,6 +32,7 @@ id: filesystem · domain: os-systems · status: approved
 - ext | first extended file system (auto)
 - DFS (auto)
 - Extended file system (auto)
+- ReiserFS | Reiser3 (auto)
 
 ## Memory leak
 - SquashFS (auto)

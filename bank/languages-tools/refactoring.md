@@ -12,6 +12,10 @@ id: refactoring · domain: languages-tools · status: retired
 - rename field (auto)
 - replace magic literal | Replace Magic Number with Symbolic Constant | magic number | extract constant | replace magic number | Replace Magic Number with Constant (auto)
 
+## Works on my machine
+- rewrite it in Rust
+  note: the borrow checker approves. your manager doesn't.
+
 ## Null pointer exception
 - move method | Move Function | move fn (auto)
 - extract class | extract object | split class (auto)

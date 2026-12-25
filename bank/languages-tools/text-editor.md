@@ -12,6 +12,8 @@ id: text-editor · domain: languages-tools · status: approved
 - vi | Visual editor | vi editor | 2bsd-vi | Vi (text editor) (auto)
 
 ## Works on my machine
+- Microsoft Word
+  note: close enough. no it isn't.
 - ed | GNU ed | Ed (text editor)
   note: ed is the standard text editor.
 

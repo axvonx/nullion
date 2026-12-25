@@ -15,8 +15,10 @@ id: chatbot · domain: everyday-computing · status: approved
 - JARVIS | Just A Rather Very Intelligent System (auto)
 
 ## Works on my machine
-- Tay | Tay (chatbot)
-  note: Microsoft pulled it within a day in 2016. you've remembered it longer than it lasted.
+- Clippy
+  note: It looks like you're trying to name a chatbot.
+- SmarterChild | SmarterChild bot
+  note: still waiting on your reply.
 
 ## Null pointer exception
 - Cleverbot (auto)
@@ -57,6 +59,7 @@ id: chatbot · domain: everyday-computing · status: approved
 - OpenClaw | Clawdbot | Moltbot | Clawd (auto)
 - Muse Spark (auto)
 - Claude Cowork | Cowork (auto)
+- Tay | Tay (chatbot) (auto)
 
 ## Memory leak
 - Chai AI | Chai Research (auto)
@@ -70,7 +73,6 @@ id: chatbot · domain: everyday-computing · status: approved
 - Genspark | Genspark AI (auto)
 
 ## Race condition
-- SmarterChild | SmarterChild bot (auto)
 - GigaChat (auto)
 - Brave Leo | Leo AI (auto)
 - Pi | Inflection Pi (auto)

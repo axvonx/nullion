@@ -8,8 +8,8 @@ id: file-sharing · domain: everyday-computing · status: approved
 - µTorrent | uTorrent | Micro Torrent | MuTorrent (auto)
 
 ## Works on my machine
-- Freenet | Hyphanet | Freenet project
-  note: renamed Hyphanet in 2023, so even the name went underground.
+- sneakernet
+  note: never underestimate a station wagon full of tapes.
 
 ## Null pointer exception
 - Gnutella | Gnutella network | Gnutella protocol (auto)
@@ -32,6 +32,7 @@ id: file-sharing · domain: everyday-computing · status: approved
 - LocalSend (auto)
 - Kademlia (auto)
 - Kazaa Lite (auto)
+- Freenet | Hyphanet | Freenet project (auto)
 
 ## Memory leak
 - Vuze | Azureus (auto)

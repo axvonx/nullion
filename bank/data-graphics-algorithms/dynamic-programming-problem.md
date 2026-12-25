@@ -10,10 +10,6 @@ id: dynamic-programming-problem · domain: data-graphics-algorithms · status: a
 - longest increasing subsequence | LIS (auto)
 - Fibonacci sequence | Fibonacci numbers | fib (auto)
 
-## Works on my machine
-- egg dropping problem | egg dropping puzzle | egg drop problem | egg drop
-  note: two eggs, 100 floors, 14 drops. the interview question that taught a generation to break eggs on the job.
-
 ## Null pointer exception
 - subset sum | sum of subset | subset sum dynamic | subset sum problem | Multiple subset sum | SSP (auto)
 - sequence alignment | sequence alignment problem (auto)
@@ -64,6 +60,7 @@ id: dynamic-programming-problem · domain: data-graphics-algorithms · status: a
 - Count Number of Ways to Cover a Distance (auto)
 - Maximum Sum Rectangle in a 2D Matrix | Maximum Sum Rectangle (auto)
 - Minimum Insertions to Form a Palindrome | Minimum Insertions to Make a Palindrome | Minimum insertions for palindrome (auto)
+- egg dropping problem | egg dropping puzzle | egg drop problem | egg drop (auto)
 
 ## Memory leak
 - integer partition | Partition of an integer | Partition of a number | Partition of numbers | Partitions of an integer (auto)

@@ -6,8 +6,8 @@ id: microprocessor · domain: hardware-security-history · status: approved
 - Pentium 4 | Pentium IV | Intel Pentium 4 | Intel Pentium IV | Intel Pentium IV Processor (auto)
 
 ## Works on my machine
-- Transputer | INMOS Transputer | Transputer T2/T4/T8
-  note: INMOS bet the 1980s on parallelism and occam. the 2000s agreed, just with someone else's chips.
+- potato chip
+  note: crunchy, but no ALU.
 
 ## Null pointer exception
 - Z80 | Zilog Z80 | Z80a | Sharp LH0080 | Zilog Z80A | NEC D780C | D780C | NEC 780C | Zilog Z80B | Mostek MK3880 | NEC μPD780C | SGS Z8400 (auto)
@@ -60,6 +60,7 @@ id: microprocessor · domain: hardware-security-history · status: approved
 - Athlon (K7) (auto)
 - Nova Lake | Intel Nova Lake | NVL (auto)
 - AMD Strix Halo | Strix Halo (auto)
+- Transputer | INMOS Transputer | Transputer T2/T4/T8 (auto)
 
 ## Memory leak
 - Xtensa | Tensilica Xtensa (auto)

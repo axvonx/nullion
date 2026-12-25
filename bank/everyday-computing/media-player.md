@@ -8,13 +8,16 @@ id: media-player · domain: everyday-computing · status: approved
 - Windows Media Player | Windows Media Player (2022) | WMP | Media Player Windows | Windows Media Player Legacy | Microsoft Windows Media Player | wmplayer | wmplayer.exe | Microsoft Media Player (auto)
 - CD Player | Compact Disc player | Compact disc players (auto)
 
+## Works on my machine
+- Winamp | Nullsoft Winamp | Winamp Lite | Winamp Pro
+  note: it really whips the llama's ass.
+
 ## Null pointer exception
 - MPlayer | MPlayer movie player | MPlayer - The Movie Player for Linux | MPlayer - The Movie Player (auto)
 - mpv | Mpv (media player) | mpv player (auto)
 - Amarok | Amarok (software) | amarok player | Amarok 2 (auto)
 - Totem | GNOME Videos | totem player | GNOME Totem | Videos app | GNOME Video Player | Totem Video Player (auto)
 - macOS Music | Music app | Apple Music app (auto)
-- Winamp | Nullsoft Winamp | Winamp Lite | Winamp Pro (auto)
 - foobar2000 | foobar | foo2k | fb2k | f2k (auto)
 - QuickTime Player | QuickTime | Apple QuickTime Player | Quicktime player by apple (auto)
 - Kodi | Kodi (software) | XBMC | Kodi media center | XBMC media center | Xbox Media Center | Kodi Entertainment Center (auto)

@@ -5,10 +5,6 @@ id: hypervisor · domain: hardware-security-history · status: approved
 ## Off-by-one
 - VirtualBox | vbox | Oracle VirtualBox | Oracle VM VirtualBox | Sun VirtualBox | Sun xVM VirtualBox | InnoTek VirtualBox | VM VirtualBox (auto)
 
-## Works on my machine
-- bhyve | FreeBSD bhyve
-  note: the FreeBSD answer. bonus point if you said it 'beehive' out loud.
-
 ## Null pointer exception
 - Parallels Desktop | Parallels | Parallels Desktop for Mac (auto)
 - VMware Workstation | VMware Workstation Pro | Workstation Pro | VMware Workstation 5.5 | VMware Workstation 6.0 | VMware Workstation 7.0 and 8.0 | VMware (auto)
@@ -26,6 +22,7 @@ id: hypervisor · domain: hardware-security-history · status: approved
 - Proxmox Virtual Environment | PVE (auto)
 - Microsoft Hyper-V Server (auto)
 - Proxmox VE | Proxmox (auto)
+- bhyve | FreeBSD bhyve (auto)
 
 ## Memory leak
 - Windows Virtual PC | Virtual PC | Microsoft Virtual PC | Connectix Virtual PC | Virtual PC 2007 (auto)

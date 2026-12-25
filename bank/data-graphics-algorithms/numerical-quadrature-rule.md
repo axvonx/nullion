@@ -5,10 +5,6 @@ id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: app
 ## Off-by-one
 - trapezoidal rule | trapezoid rule | trapezium rule | trapezoidal | trapezoid | Composite trapezoidal rule | Composite trapezoid method | Composite trapezium rule | Composite Trapezoid Rule (auto)
 
-## Works on my machine
-- tanh–sinh quadrature | tanh-sinh quadrature | Double-exponential quadrature | Double Exponential Integration
-  note: Takahasi and Mori's 1974 change of variables, still mpmath's default. endpoint singularities fear you, apparently.
-
 ## Null pointer exception
 - Gauss–Legendre quadrature | Gauss-Legendre quadrature | Gauss–Legendre | Legendre quadrature (auto)
 - Simpson's rule | Simpson rule | Simpson's | Simpson quadrature | Simpson's 1/3 rule | Composite Simpson's rule | Simpson formula | Simpson's formula | Simpson's formulas | Simpson formulas (auto)
@@ -18,6 +14,7 @@ id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: app
 - Rectangle rule | left Riemann sum | right Riemann sum (auto)
 - Riemann sum (auto)
 - Adaptive Simpson's method | Adaptive Simpson quadrature (auto)
+- tanh–sinh quadrature | tanh-sinh quadrature | Double-exponential quadrature | Double Exponential Integration (auto)
 
 ## Race condition
 - Sobol' sequence | LPτ sequence | Sobol (auto)

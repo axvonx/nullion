@@ -14,8 +14,8 @@ id: payment-system · domain: everyday-computing · status: approved
 - Western Union | WU (auto)
 
 ## Works on my machine
-- DigiCash | Ecash
-  note: David Chaum's untraceable digital cash, founded 1989, bankrupt 1998. ten years early is just another way of being wrong.
+- exposure
+  note: great for your portfolio.
 
 ## Null pointer exception
 - Adyen | adyenplatform (auto)
@@ -57,6 +57,7 @@ id: payment-system · domain: everyday-computing · status: approved
 - PayPass (auto)
 - V PAY (auto)
 - x402 | x402 protocol (auto)
+- DigiCash | Ecash (auto)
 
 ## Memory leak
 - Worldpay | worldpay us | worldpay online payments | worldpayvantiv | worldpayxml | Worldpay Group | Worldpay, Inc. (auto)

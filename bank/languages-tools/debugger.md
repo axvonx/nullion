@@ -6,8 +6,10 @@ id: debugger · domain: languages-tools · status: approved
 - gdb | gdb-multiarch | GNU Debugger (auto)
 
 ## Works on my machine
-- SoftICE
-  note: the kernel debugger of choice for people whose bug was the license check.
+- printf
+  note: the debugger everyone actually uses.
+- rubber duck
+  note: quack.
 
 ## Null pointer exception
 - Firebug | firefox-firebug (auto)
@@ -30,6 +32,7 @@ id: debugger · domain: languages-tools · status: approved
 - Debugging Tools for Windows | Windows Debugging Tools (auto)
 - Dr. Watson | drwtsn32 | Doctor Watson | Dr.watson postmortem debugger | Drwtsn32.exe | Dwwin.exe | Drwatson.exe | Dwwin (auto)
 - ndb (auto)
+- SoftICE (auto)
 
 ## Memory leak
 - cgdb (auto)

@@ -5,10 +5,6 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
 ## Off-by-one
 - Huffman coding | Huffman (auto)
 
-## Works on my machine
-- PAQ | PAQ8
-  note: Matt Mahoney's context mixer: top of the ratio leaderboards, decompression measured in coffee breaks.
-
 ## Null pointer exception
 - Burrows-Wheeler transform | bwt | block-sorting compression | Burrows-wheeler | BW transform | BWT transform | BSLDCA | Block-sorting Lossless Data Compression Algorithm (auto)
 - Lempel-Ziv (auto)
@@ -27,6 +23,7 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
 - dictionary coder (auto)
 - LZW | Lempel-Ziv-Welch | x-compress | Ziv-Lempel-Welch | Lempel-Ziv-Welch data compression | LZW compression (auto)
   note: The GIF/TIFF dictionary coder everyone remembers from the Unisys patent drama.
+- PAQ | PAQ8 (auto)
 
 ## Memory leak
 - byte-pair encoding | BPE | digram coding | Byte pair compression (auto)

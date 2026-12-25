@@ -7,6 +7,8 @@ id: web-server · domain: languages-tools · status: approved
 - Apache httpd | apache24 | Apache | Apache HTTP Server | apache2 | httpd | Apache webserver (auto)
 
 ## Works on my machine
+- waiter
+  note: serves requests. expects tips.
 
 ## Null pointer exception
 - Caddy | caddy-custom | Caddy Server (auto)

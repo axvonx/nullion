@@ -11,8 +11,8 @@ id: x86-instruction · domain: hardware-security-history · status: approved
 - OR | bitwise or (auto)
 
 ## Works on my machine
-- LOADALL
-  note: undocumented, it loaded the entire 286 CPU state in one go, and HIMEM.SYS used it to reach memory above 1 MB anyway.
+- HCF
+  note: halt and catch fire. undocumented, sadly.
 
 ## Null pointer exception
 - AND | bitwise and (auto)
@@ -49,6 +49,7 @@ id: x86-instruction · domain: hardware-security-history · status: approved
 - PUSHA | PUSHAD | push all (auto)
 - PUSHF | PUSHFD | PUSHFQ | push flags (auto)
 - REP | REPE | REPNE | REPNZ | REPZ (auto)
+- LOADALL (auto)
 
 ## Memory leak
 - RDTSC | read time stamp counter (auto)

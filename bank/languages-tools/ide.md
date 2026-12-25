@@ -12,6 +12,8 @@ id: ide · domain: languages-tools · status: approved
 - Visual Studio Community | VS Community (auto)
 
 ## Works on my machine
+- Notepad
+  note: the IDE of last resort.
 
 ## Null pointer exception
 - NetBeans | Apache NetBeans (auto)

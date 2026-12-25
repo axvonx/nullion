@@ -7,10 +7,6 @@ id: win32-api-function · domain: hardware-security-history · status: approved
 - Sleep | sleep function (auto)
 - ShowWindow (auto)
 
-## Works on my machine
-- PulseEvent
-  note: Microsoft's own docs call it unreliable and say not to use it. you found the function that ships with a warning label instead of a use case.
-
 ## Null pointer exception
 - WaitForSingleObject (auto)
 - CreateEvent | CreateEventA | CreateEventW (auto)
@@ -304,6 +300,7 @@ id: win32-api-function · domain: hardware-security-history · status: approved
 - GetDiskFreeSpace | GetDiskFreeSpaceA | GetDiskFreeSpaceW (auto)
 - RemoveDirectory | RemoveDirectoryA | RemoveDirectoryW (auto)
 - SetFileAttributes | SetFileAttributesA | SetFileAttributesW (auto)
+- PulseEvent (auto)
 
 ## Memory leak
 - getaddrinfo (auto)

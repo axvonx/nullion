@@ -19,8 +19,8 @@ id: testing-technique · domain: languages-tools · status: approved
 - API testing (auto)
 
 ## Works on my machine
-- mutation testing | mutation analysis | mutation test
-  note: breaks your code on purpose to see if your tests notice. they usually don't.
+- Testing in production | TiP
+  note: everyone has a test environment. some also have a production one.
 
 ## Null pointer exception
 - sanity testing (auto)
@@ -101,6 +101,7 @@ id: testing-technique · domain: languages-tools · status: approved
 - Visual regression testing | Screenshot testing (auto)
 - Concurrency testing | Concurrent testing (auto)
 - Static application security testing | SAST (auto)
+- mutation testing | mutation analysis | mutation test (auto)
 
 ## Memory leak
 - symbolic execution | symbolic execution testing | symbolic evaluation | symbex (auto)
@@ -121,7 +122,6 @@ id: testing-technique · domain: languages-tools · status: approved
 - Hardware-in-the-loop testing | Hardware-in-the-loop simulation | HIL (auto)
 - Synthetic monitoring (auto)
 - Destructive testing (auto)
-- Testing in production | TiP (auto)
 - change impact analysis | impact analysis (auto)
 
 ## Heisenbug

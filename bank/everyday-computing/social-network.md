@@ -14,8 +14,8 @@ id: social-network · domain: everyday-computing · status: approved
 - Snapchat (auto)
 
 ## Works on my machine
-- The WELL | Whole Earth 'Lectronic Link
-  note: dial-up from Sausalito, 1985, still running and still paid. you own your own words, and this pick.
+- Google+ | G+
+  note: it had circles.
 
 ## Null pointer exception
 - Badoo (auto)
@@ -35,7 +35,6 @@ id: social-network · domain: everyday-computing · status: approved
 - Clubhouse | Clubhouse (app) | Clubhouse: Social audio (auto)
 - Weibo | Sina Weibo | Weibo.com (auto)
 - Orkut | Orkut.com (auto)
-- Google+ | G+ (auto)
 - Mastodon | Mastodon (social network) | Mastodon Social | Hometown | Mastodon Glitch Edition | Mastodon Glitch Edition (glitch-soc) (auto)
 - Vine | Vine (service) | Vine.co | Vine app (auto)
 - Last.fm | Audioscrobbler (auto)
@@ -80,6 +79,7 @@ id: social-network · domain: everyday-computing · status: approved
 - Zalo (auto)
 - tbh (auto)
 - Neighbors (auto)
+- The WELL | Whole Earth 'Lectronic Link (auto)
 
 ## Memory leak
 - Loopt (auto)

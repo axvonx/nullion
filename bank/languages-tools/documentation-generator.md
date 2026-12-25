@@ -7,6 +7,8 @@ id: documentation-generator · domain: languages-tools · status: approved
 - Javadoc | javadocs | Maven Javadoc Plugin (auto)
 
 ## Works on my machine
+- the source code
+  note: self-documenting, allegedly.
 
 ## Null pointer exception
 - Sphinx | sphinx documentation generator | sphinx-doc (auto)

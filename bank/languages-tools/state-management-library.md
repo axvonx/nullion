@@ -6,8 +6,8 @@ id: state-management-library · domain: languages-tools · status: approved
 - Redux | Redux.js | React Redux | Redux Kotlin | Redux.NET | flutter_redux (auto)
 
 ## Works on my machine
-- The Elm Architecture | Elm Architecture
-  note: a pattern, not a library; Redux credits it as inspiration, so you're one npm install away from being right.
+- global variables
+  note: state management, technically.
 
 ## Null pointer exception
 - TanStack Query | React Query | Vue Query | Tanstack (auto)
@@ -25,6 +25,7 @@ id: state-management-library · domain: languages-tools · status: approved
 - GetX (auto)
 - BLoC | Business Logic Component (auto)
 - rebloc (auto)
+- The Elm Architecture | Elm Architecture (auto)
 
 ## Memory leak
 - Relay | Relay Modern (auto)

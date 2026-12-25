@@ -14,8 +14,8 @@ id: removable-storage · domain: everyday-computing · status: approved
 - DVD+R (auto)
 
 ## Works on my machine
-- Flexplay
-  note: the DVD that went unreadable 48 hours after you opened the bag. removable storage that removed itself.
+- the save icon
+  note: a 3.5-inch floppy, to anyone under 30.
 
 ## Null pointer exception
 - DVD+RW (auto)
@@ -28,6 +28,7 @@ id: removable-storage · domain: everyday-computing · status: approved
 - BD-R | Blu-ray Disc Recordable (auto)
 - Compact Disc Digital Audio (CD-DA) | Compact Disc Digital Audio (auto)
 - PlayStation CD (auto)
+- Flexplay (auto)
 
 ## Memory leak
 - Video CD | CD Video | VCD | Video Compact Disc | White Book | Compact Disc Digital Video | CDDV | CD Movies | VCD-Video (auto)

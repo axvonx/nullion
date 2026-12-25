@@ -6,6 +6,10 @@ id: unix-shell · domain: os-systems · status: approved
 - bash | Bourne Again shell | GNU bash | Born Again Shell | GNU Bourne-Again SHell | GNU Born-Again Shell (auto)
 - sh | Bourne shell | Bourne | POSIX sh | jsh (auto)
 
+## Works on my machine
+- seashell
+  note: hold it to your ear and you can hear $PATH.
+
 ## Null pointer exception
 - dash | Debian Almquist shell | Debian shell (auto)
 - ash | Almquist shell | Almquist | busybox ash | busybox sh | A Shell (auto)

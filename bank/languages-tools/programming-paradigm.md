@@ -9,8 +9,8 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - imperative programming | imperative (auto)
 
 ## Works on my machine
-- literate programming
-  note: Knuth wrote TeX this way. you once wrote a README.
+- vibe coding
+  note: the paradigm of not reading the diff.
 
 ## Null pointer exception
 - declarative programming | declarative (auto)
@@ -40,6 +40,7 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - Object-based programming | Object-based (auto)
 - Service-oriented programming | Service-oriented (auto)
 - Message passing (auto)
+- literate programming (auto)
 
 ## Memory leak
 - constraint programming | constraint (auto)

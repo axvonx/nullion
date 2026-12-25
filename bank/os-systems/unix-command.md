@@ -14,7 +14,7 @@ id: unix-command · domain: os-systems · status: approved
 - mkdir | Make directory (auto)
 - printf | Std::printf | gprintf (auto)
 - pwd | print working directory | gpwd (auto)
-- rm | rm -rf | grm (auto)
+- rm | grm (auto)
 - rmdir | Remove directory | grmdir (auto)
 - sleep | gsleep (auto)
 - sort | gsort (auto)
@@ -36,8 +36,10 @@ id: unix-command · domain: os-systems · status: approved
 - zip (auto)
 
 ## Works on my machine
-- yes
-  note: Repeatedly prints 'y' forever — the classic cheeky one-word Unix trivia pick.
+- sl
+  note: choo choo. you meant ls.
+- rm -rf /
+  note: please don't.
 
 ## Null pointer exception
 - base64 | gbase64 (auto)
@@ -219,6 +221,7 @@ id: unix-command · domain: os-systems · status: approved
 - rcp (auto)
 - zgrep (auto)
 - lspci (auto)
+- yes (auto)
 
 ## Memory leak
 - hardlink (auto)

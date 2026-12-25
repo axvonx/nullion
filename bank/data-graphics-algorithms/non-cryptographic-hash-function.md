@@ -7,6 +7,10 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - MurmurHash | MurmurHash1 | MurmurHash2 | MurmurHash3 | PMurHash | Murmur | Murmur3 | Murmur2 | MurmurHash2_160 | PMurHash32 | MurmurHash64A | MurmurHash64B (auto)
   note: Austin Appleby's fast hash — the first non-crypto name almost every engineer thinks of.
 
+## Works on my machine
+- hashtag
+  note: a hash, yes. a function, no.
+
 ## Null pointer exception
 - CRC64 (auto)
 - Rabin-Karp rolling hash | rolling hash | polynomial rolling hash | Rabin-Karp hash | Rolling hashing (auto)

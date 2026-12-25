@@ -6,10 +6,6 @@ id: gpu-microarchitecture · domain: hardware-security-history · status: approv
 - Ampere | NVIDIA Ampere | Ampere architecture (auto)
 - Turing | NVIDIA Turing | Turing architecture (auto)
 
-## Works on my machine
-- Larrabee | Intel Larrabee | Intel Larrabee GPU
-  note: a GPU made of x86 cores that shipped as neither. Xeon Phi got the cores; you get the trivia point.
-
 ## Null pointer exception
 - RDNA 2 | Navi 2x (auto)
 - RDNA 3 | Navi 3X (auto)
@@ -34,6 +30,7 @@ id: gpu-microarchitecture · domain: hardware-security-history · status: approv
 - Mali (auto)
 - Xe (auto)
 - Arm Mali (auto)
+- Larrabee | Intel Larrabee | Intel Larrabee GPU (auto)
 
 ## Memory leak
 - Feynman | NVIDIA Feynman | Nvidia feynmann (auto)

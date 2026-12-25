@@ -7,6 +7,8 @@ id: socket-address-family · domain: os-systems · status: approved
 - AF_INET | IPv4 | PF_INET | inet | Internet | Internet Protocol version 4 | IP Version 4 | Internet protocol version four (auto)
 
 ## Works on my machine
+- Addams Family
+  note: snap snap.
 
 ## Null pointer exception
 - AF_INET6 | IPv6 | PF_INET6 | inet6 | AF_INET6 (IPv6) | Internet Protocol version 6 | IP version 6 | IPng | IP Next Generation | IP Version Six | Internet protocol version six | Internet Protocol Next Generation (auto)

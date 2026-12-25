@@ -7,6 +7,8 @@ id: monitoring-system · domain: os-systems · status: approved
 - Grafana | Grafana Labs (auto)
 
 ## Works on my machine
+- angry users
+  note: the most reliable alerting system ever deployed.
 
 ## Null pointer exception
 - Icinga | icinga2 | Icinga Web 2 (auto)

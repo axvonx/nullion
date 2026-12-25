@@ -13,8 +13,8 @@ lead: windows, windows nt
 - Windows 7 | Win7 (auto)
 
 ## Works on my machine
-- Longhorn
-  note: naming the Windows that never shipped: bold. it was reset in 2004 and came back as Vista, which is its own punchline.
+- Windows 9
+  note: skipped. too many programs checked for "Windows 9".
 
 ## Null pointer exception
 - Windows Mobile | WinMo | Windows Smartphone | Microsoft Windows Mobile | Win Mobile | MS Windows Mobile (auto)
@@ -36,6 +36,7 @@ lead: windows, windows nt
 - Windows Phone | Winphone | Microsoft Windows Phone (auto)
 - Windows NT | WinNT | Windows NT Server (auto)
 - Windows 3.11 | WFW (auto)
+- Longhorn (auto)
 
 ## Memory leak
 - Windows 10 Mobile | W10M | Windows Phone 10 | Microsoft Windows 10 Mobile | Windows 10 for phone | Windows 10 on smartphones and small tablets | Windows 10 for smartphones and small tablets | Windows 10 for phones and small tablets | Windows 10 for phones and small devices | Windows 10 for Phones | Windows 10 Phone | WP10 (auto)

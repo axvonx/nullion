@@ -16,9 +16,9 @@ id: operating-system · domain: os-systems · status: approved
 
 ## Works on my machine
 - TempleOS
-  note: Terry Davis's 64-bit Ring-0 HolyC OS — the internet's favorite 'obscure' OS pick.
-- Plan 9 | plan 9 from bell labs
-  note: everything is a file, including your bid for obscurity. named after Ed Wood's Plan 9 from Outer Space, so the cult following was always the plan.
+  note: 640x480, 16 colours, as commanded.
+- Emacs
+  note: a great operating system, lacking only a decent editor.
 
 ## Null pointer exception
 - FreeBSD
@@ -133,6 +133,7 @@ id: operating-system · domain: os-systems · status: approved
 - Omarchy (auto)
 - IX (auto)
 - SUNIX (auto)
+- Plan 9 | plan 9 from bell labs (auto)
 
 ## Memory leak
 - OpenBSD

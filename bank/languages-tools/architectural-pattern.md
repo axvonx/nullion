@@ -13,8 +13,8 @@ id: architectural-pattern · domain: languages-tools · status: approved
 - REST | Representational State Transfer | Restful | REST Architecture (auto)
 
 ## Works on my machine
-- strangler fig pattern | Strangler pattern | Strangler fig
-  note: Fowler named it in 2004 after vines he saw in Queensland's rainforests. your legacy monolith is the tree, and it is still standing.
+- big ball of mud
+  note: the most widely deployed architecture in the world.
 
 ## Null pointer exception
 - model–view–presenter | MVP (auto)
@@ -96,6 +96,7 @@ id: architectural-pattern · domain: languages-tools · status: approved
 - Shared-everything architecture (auto)
 - Decompose by subdomain (auto)
 - Data lakehouse | lakehouse (auto)
+- strangler fig pattern | Strangler pattern | Strangler fig (auto)
 
 ## Memory leak
 - passive view | Passive View pattern (auto)

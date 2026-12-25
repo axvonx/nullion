@@ -18,8 +18,8 @@ id: network-protocol · domain: os-systems · status: approved
 - WebSocket | WebSocket API | RFC 6455 (auto)
 
 ## Works on my machine
-- Gopher
-  note: The University of Minnesota's menu-driven document protocol from 1991, the early web's rival.
+- IP over Avian Carriers | IPoAC | RFC 1149 | Internet Protocol over Avian Carriers
+  note: high latency. excellent throughput.
 
 ## Null pointer exception
 - BGP | Border Gateway Protocol | BGP-4 | RFC 1771 | Multiprotocol BGP (auto)
@@ -100,8 +100,8 @@ id: network-protocol · domain: os-systems · status: approved
 - Wi-Fi Direct | Wi-Fi P2P (auto)
 - Wi-Fi Protected Access | WPA (auto)
 - DICOM | Digital Imaging and Communications in Medicine | Digital Imaging & Communications in Medicine | ISO 12052 (auto)
-- IP over Avian Carriers | IPoAC | RFC 1149 | Internet Protocol over Avian Carriers (auto)
 - Simple Mail Access Protocol | SMAP (auto)
+- Gopher (auto)
 
 ## Memory leak
 - CoAP | Constrained Application Protocol (auto)

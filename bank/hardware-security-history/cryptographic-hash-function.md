@@ -9,6 +9,10 @@ id: cryptographic-hash-function · domain: hardware-security-history · status: 
 - SHA-2 | Secure Hash Algorithm 2 (auto)
 - Secure Hash Algorithms | SHA (auto)
 
+## Works on my machine
+- hash browns
+  note: salted, but not secure.
+
 ## Null pointer exception
 - SHA-512 | SHA2-512 (auto)
 - SHA-3 | Keccak | keccak1600 | Secure Hash Algorithm 3 | FIPS 202 (auto)

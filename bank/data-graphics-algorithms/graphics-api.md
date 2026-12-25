@@ -8,10 +8,6 @@ id: graphics-api · domain: data-graphics-algorithms · status: approved
 - OpenGL ES | GLES | OpenGL ES 2.0 | GLES2 | opengles2 | OpenGL for Embedded Systems | OGLES (auto)
 - Canvas 2D API | HTML5 Canvas element | Canvas API (auto)
 
-## Works on my machine
-- Glide | 3dfx Glide | Glide API
-  note: 3dfx's Voodoo-only API. the card's in a drawer, the wrapper's in your emulator.
-
 ## Null pointer exception
 - Metal | Apple Metal | Metal 4 | Metal API (auto)
 - CUDA | NVIDIA CUDA | CUDA C | Compute Unified Device Architecture | Nvidia Compute Unified Device Architecture | Cuda nvidia | Nvidia cuda platform | Cuda platform | Cuda framework | Nvidia cuda framework | Cuda nvidia framework | Cuda nvidia platform (auto)
@@ -25,6 +21,7 @@ id: graphics-api · domain: data-graphics-algorithms · status: approved
 - raylib (auto)
 - SFML | Simple and Fast Multimedia Library (auto)
 - LWJGL | Lightweight Java Game Library (auto)
+- Glide | 3dfx Glide | Glide API (auto)
 
 ## Memory leak
 - WebGPU | wgpu | WebGPU API (auto)

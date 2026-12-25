@@ -6,10 +6,6 @@ id: complexity-class · domain: data-graphics-algorithms · status: approved
 - P | polynomial time | PTIME | P-complete | polynomial complexity class | Complexity class P (auto)
 - NP | non-deterministic polynomial time | NP-complete | nondeterministic polynomial | nondeterministic polynomial complexity class | Class NP | Complexity class NP (auto)
 
-## Works on my machine
-- MIP* | MIP with quantum provers
-  note: Multi-prover interactive proofs with entangled provers, shown in 2020 to equal RE.
-
 ## Null pointer exception
 - coNP | coNP-complete (auto)
 - PSPACE | polynomial space | PSPACE-complete (auto)
@@ -17,6 +13,7 @@ id: complexity-class · domain: data-graphics-algorithms · status: approved
 - SO (auto)
 - CSPACE (auto)
 - P^NP (auto)
+- MIP* | MIP with quantum provers (auto)
 
 ## Memory leak
 - CSL | context-sensitive languages (auto)

@@ -9,6 +9,10 @@ id: it-outage · domain: everyday-computing · status: approved
 - Dyn DDoS | 2016 Dyn DDoS | DDoS attacks on Dyn | Dyn | Dyn outage | Dyn DNS attack | Dyn cyberattack | 2016 Dyn attack | October 2016 Dyn cyberattack | 2016 Dyn cyberattack | DDoS attack on Dyn (auto)
 - Fail Whale | Twitter Fail Whale | Twitter outage | Twitter over capacity | X | X x (auto)
 
+## Works on my machine
+- Y2K
+  note: the outage that famously didn't happen.
+
 ## Null pointer exception
 - 2017 AWS S3 outage | AWS S3 outage | S3 outage | AWS outage | Amazon S3 outage | AWS S3 outage 2017 (auto)
 - Fastly outage | Fastly | Fastly 2021 | 2021 Fastly outage (auto)

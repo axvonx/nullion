@@ -10,8 +10,8 @@ id: display-technology · domain: everyday-computing · status: approved
 - LED (auto)
 
 ## Works on my machine
-- Nixie tube | Nixie | nixie display
-  note: obsoleted by LEDs in the 1970s, yet still glowing on every maker's desk as a clock.
+- Retina
+  note: that's marketing.
 
 ## Null pointer exception
 - E Ink | Electronic paper | e-paper | Digital paper | Electronic ink | E Ink Carta | E Ink Gallery | E Ink Kaleido | E Ink Pearl | E Ink Spectra | E Ink Triton | Electric paper | Ink | Electronic paper (e-paper) | Electronic paper technology (auto)
@@ -30,6 +30,7 @@ id: display-technology · domain: everyday-computing · status: approved
 - 7-segment (auto)
 - Laser projection | Laser | laser projector (auto)
 - 9-segment | Nine-segment (auto)
+- Nixie tube | Nixie | nixie display (auto)
 
 ## Memory leak
 - Hologram (auto)

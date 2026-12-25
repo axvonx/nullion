@@ -10,8 +10,8 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 - Bootstrap | Twitter Bootstrap | Bootstrap CSS (auto)
 
 ## Works on my machine
-- MooTools
-  note: it extended Array.prototype so thoroughly that TC39 had to rename flatten to flat. smooshgate, 2018.
+- Vanilla JS
+  note: 0 bytes, and still the fastest framework.
 
 ## Null pointer exception
 - AngularJS | Angular.js | Angular | Angular 2 | Angular 17 | Angular 1 | AngularJS 1 (auto)
@@ -35,6 +35,7 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 - Element UI (auto)
 - Semi Design (auto)
 - Ionic | Ionic Framework (auto)
+- MooTools (auto)
 
 ## Memory leak
 - Nuxt | Nuxt.js (auto)

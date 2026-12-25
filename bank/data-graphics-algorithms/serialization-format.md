@@ -7,10 +7,6 @@ id: serialization-format · domain: data-graphics-algorithms · status: approved
 - JSON | JavaScript Object Notation | json file | ECMA-404
 - XML | eXtensible Markup Language | xml file | STD 67 | XML Specification | Extended markup language (auto)
 
-## Works on my machine
-- S-expressions | S-expression | sexp | Lisp s-expression | Canonical S-expressions
-  note: JSON with more parentheses, fewer commas and about four decades' head start.
-
 ## Null pointer exception
 - TSV | tab-separated values | .tab | Tab delimited | Tabulator-separated values (auto)
 - JSON Lines | JSONL | NDJSON | newline-delimited JSON (auto)
@@ -40,6 +36,7 @@ id: serialization-format · domain: data-graphics-algorithms · status: approved
 - EDI | Electronic Data Interchange (auto)
 - multipart/form-data | form-data (auto)
 - GGUF (auto)
+- S-expressions | S-expression | sexp | Lisp s-expression | Canonical S-expressions (auto)
 
 ## Memory leak
 - Cap'n Proto | Capnp (auto)

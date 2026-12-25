@@ -5,10 +5,6 @@ id: linux-kernel-config-option · domain: os-systems · status: approved
 ## Off-by-one
 - swap | swap space | swap partition | CONFIG_SWAP (auto)
 
-## Works on my machine
-- Magic SysRq key | SysRq
-  note: Raising Elephants Is So Utterly Boring: the REISUB chord you reach for once nothing else on the machine responds.
-
 ## Null pointer exception
 - zswap | compressed swap cache | compressed swap (auto)
 - ext2 | second extended filesystem | ext2fs | CONFIG_EXT2_FS | E2fs (auto)
@@ -141,6 +137,7 @@ id: linux-kernel-config-option · domain: os-systems · status: approved
 - blk-throttle | block I/O throttling (auto)
 - CONFIG_CGROUP_SCHED | cgroup CPU controller (auto)
 - CONFIG_MEMCG | memory cgroup (auto)
+- Magic SysRq key | SysRq (auto)
 
 ## Memory leak
 - epoll | CONFIG_EPOLL (auto)

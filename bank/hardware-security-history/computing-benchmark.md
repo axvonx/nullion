@@ -7,8 +7,8 @@ id: computing-benchmark · domain: hardware-security-history · status: approved
 - 3DMark | 3DMark Time Spy | Futuremark 3DMark (auto)
 
 ## Works on my machine
-- Dhrystone | Dhrystone benchmark | Dhrystone MIPS
-  note: a pun on Whetstone with no floating point, last revised in 1988 and still quoted in microcontroller datasheets; nostalgia measured in DMIPS.
+- Can it run Crysis
+  note: the only benchmark that matters.
 
 ## Null pointer exception
 - LINPACK | LINPACK benchmarks | linpack benchmark | Rmax (auto)
@@ -97,6 +97,7 @@ id: computing-benchmark · domain: hardware-security-history · status: approved
 - IntelBurnTest (auto)
 - SPECworkstation (auto)
 - SPECjvm2008 (auto)
+- Dhrystone | Dhrystone benchmark | Dhrystone MIPS (auto)
 
 ## Memory leak
 - YCSB | Yahoo Cloud Serving Benchmark | ycsb benchmark (auto)

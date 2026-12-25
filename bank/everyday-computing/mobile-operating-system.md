@@ -6,10 +6,6 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 - iOS | iPhone OS | Apple iOS | original iPhone OS | iOS 10 | iOS 11 | iOS 12 | iOS 13 | iOS 14 | iOS 15 | iOS 16 | iOS 17 | iOS 18 | iOS 26 | iOS 4 | iOS 5 | iOS 6 | iOS 7 | iOS 8 | iOS 9 | iPhone OS 2 | iPhone OS 3 | iOS 27 | OS X iPhone | Apple iPhone OS | Apple iPhone Operating System (auto)
 - Android | Android (operating system) | Google Android | Android OS | Android 3.0 Honeycomb | Android 3.0 | Android 4.0 Ice Cream Sandwich | Android 4.0 | Android 5.0 Lollipop | Android 7.0 Nougat | Android 8.0 Oreo | Android Go | Android 14 | Google's Android | Android platform (auto)
 
-## Works on my machine
-- Newton OS
-  note: egg freckles. the handwriting recognition got better; the jokes never did.
-
 ## Null pointer exception
 - iPadOS | iPadOS 27 | Apple iPadOS (auto)
 - Windows Mobile | Windows Mobile 2003 | Windows Mobile 5.0 | Windows Mobile 6.0 | Windows Mobile 6.1 | Windows Mobile 6.5 | WinMo | Windows Embedded Handheld | Windows Mobile 5 | Windows Mobile 6 | Microsoft Windows Mobile | Win Mobile | MS Windows Mobile | Pocket PC 2003 Second Edition | Smartphone 2002 (auto)
@@ -20,6 +16,7 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 - HarmonyOS | HarmonyOS 5 | Huawei HarmonyOS | HMOS | HongMeng OS | HongMeng | Huawei Ark OS (auto)
 - Windows CE | Windows CE 5.0 | Windows Embedded CE 6.0 | Windows Embedded Compact 7 | Pocket PC | Pocket PC 2000 | Pocket PC 2002 | Windows Embedded CE | Windows CE 4.2 | Windows Pocket PC 2000 | Windows Pocket PC 2002 | Windows CE 1.0 | Windows CE 2.0 | Windows CE 3.0 | Windows CE 2.1 | Windows CE 2.11 | Windows CE 2.12 | WinCE | Windows Embedded Compact | Microsoft Windows CE | Pegasus | Microsoft Chelan | Windows Chelan | Windows Embedded Compact 4.2 | Windows Embedded Compact 3.0 | Windows Embedded Compact 3 | Windows Embedded Compact 2.0 (auto)
 - /e/ | /e/ (operating system) | eelo (auto)
+- Newton OS (auto)
 
 ## Memory leak
 - Fire OS | Amazon Fire OS (auto)

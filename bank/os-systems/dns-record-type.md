@@ -6,10 +6,6 @@ id: dns-record-type · domain: os-systems · status: approved
 - A | address | IPv4 address | IPv4 address record | address record | A record (auto)
 - CNAME | canonical name | alias | alias record | CNAME record | Canonical name record | Canonical domain name (auto)
 
-## Works on my machine
-- LOC | location | geo location | LOC record
-  note: RFC 1876's record for a host's latitude, longitude and altitude.
-
 ## Null pointer exception
 - SOA | start of authority | start of authority record | SOA record | SOA Resource Record (auto)
 - SRV | service | service locator | service record | SRV record | service locator record | SRV resource record (auto)
@@ -19,6 +15,7 @@ id: dns-record-type · domain: os-systems · status: approved
 - PTR | pointer | reverse | reverse pointer | PTR record (auto)
 - TXT | text | text record | TXT record (auto)
 - SPF | sender policy framework | SPF record | Sender Policy Framework record (auto)
+- LOC | location | geo location | LOC record (auto)
 
 ## Memory leak
 - HTTPS | HTTPS binding | HTTPS RR | HTTPS record (auto)

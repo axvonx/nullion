@@ -7,6 +7,8 @@ id: quantum-algorithm · domain: data-graphics-algorithms · status: approved
 - Grover's algorithm | Grover | Grover's | Grover algorithm | Grover's search algorithm | quantum search algorithm | Grover database search algorithm | Grover search algorithm (auto)
 
 ## Works on my machine
+- quantum bogosort
+  note: destroy every universe where the list isn't sorted.
 
 ## Null pointer exception
 - quantum Fourier transform | QFT (auto)

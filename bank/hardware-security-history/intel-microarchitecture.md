@@ -7,8 +7,8 @@ id: intel-microarchitecture · domain: hardware-security-history · status: appr
 - Core | Intel Core microarchitecture (auto)
 
 ## Works on my machine
-- Cannon Lake | CNL
-  note: Intel's 10nm debut shipped in essentially one chip, the Core i3-8121U, graphics fused off. a microarchitecture in the strictly technical sense.
+- Lake Tahoe
+  note: a real lake. Intel hasn't used it yet.
 
 ## Null pointer exception
 - Alder Lake | ADL | Intel Alder Lake (auto)
@@ -39,6 +39,7 @@ id: intel-microarchitecture · domain: hardware-security-history · status: appr
 - Haswell | HSW | Intel Haswell (auto)
 - Sapphire Rapids | SPR (auto)
 - Nova Lake | NVL (auto)
+- Cannon Lake | CNL (auto)
 
 ## Memory leak
 - Meteor Lake | MTL | Intel Meteor Lake | Meteor Lake-H | Meteor Lake-PS | Meteor Lake-U15 | Meteor Lake-U9 (auto)

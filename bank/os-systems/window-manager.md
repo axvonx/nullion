@@ -7,8 +7,8 @@ id: window-manager · domain: os-systems · status: approved
 - Compiz | compiz wm | compiz fusion (auto)
 
 ## Works on my machine
-- ratpoison
-  note: a window manager named for killing the mouse. presumably you typed this without touching yours.
+- Windows
+  note: manages windows. technically.
 
 ## Null pointer exception
 - bspwm | bspwm wm | binary space partitioning window manager (auto)
@@ -30,6 +30,7 @@ id: window-manager · domain: os-systems · status: approved
 - dwm | dwm wm | dynamic window manager | sxmo-dwm (auto)
 - Niri (auto)
 - subtle (auto)
+- ratpoison (auto)
 
 ## Memory leak
 - Way Cooler (auto)

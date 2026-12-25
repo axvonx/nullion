@@ -6,10 +6,6 @@ id: disassembler · domain: hardware-security-history · status: approved
 - Ghidra | NSA Ghidra (auto)
 - IDA Pro | IDA | Interactive Disassembler | IDA Freeware | http://www.datarescue.be/idafreeware/freeida43.exe | IDA Free | http://www.themel.com/idafree.zip (auto)
 
-## Works on my machine
-- radare2 | r2 | radare
-  note: a hex editor that grew into a framework of one-letter commands. you'll be fluent right after you stop appending ? to every one of them.
-
 ## Null pointer exception
 - javap | Java Class File Disassembler (auto)
 - ILSpy (auto)
@@ -31,6 +27,7 @@ id: disassembler · domain: hardware-security-history · status: approved
 - OllyDbg | Olly (auto)
 - JustDecompile | Telerik JustDecompile (auto)
 - Bytecode Viewer | BCV (auto)
+- radare2 | r2 | radare (auto)
 
 ## Memory leak
 - RetDec | Retargetable Decompiler (auto)

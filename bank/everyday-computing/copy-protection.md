@@ -7,10 +7,6 @@ id: copy-protection · domain: everyday-computing · status: approved
 - Steamworks | Steam/Steamworks (auto)
 - DVD region code | DVD regional code (auto)
 
-## Works on my machine
-- Lenslok
-  note: a plastic lens held up to your TV to unscramble a code, famously fussy about screen size. Elite players remember. nobody fondly.
-
 ## Null pointer exception
 - Advanced Access Content System | AACS (auto)
 - SafeDisc | Macrovision SafeDisc | SafeDisk (auto)
@@ -43,6 +39,7 @@ id: copy-protection · domain: everyday-computing · status: approved
 - Uplay | Ubisoft Connect | Ubisoft Game Launcher (auto)
 - EA Online Pass | Online pass (auto)
 - Activation Lock | iCloud Activation Lock (auto)
+- Lenslok (auto)
 
 ## Race condition
 - FlexNet Publisher | FlexNet | FlexLM (auto)

@@ -6,10 +6,6 @@ id: memory-consistency-model · domain: os-systems · status: approved
 - sequential consistency | sequential memory consistency | Lamport sequential consistency | sequential consistency model | SC | Sequentially consistent (auto)
 - strict consistency (auto)
 
-## Works on my machine
-- Alpha memory model | DEC Alpha memory model | DEC Alpha
-  note: the reason Linux carried smp_read_barrier_depends(): the one CPU that could reorder dependent loads. pointer chasing was never the same.
-
 ## Null pointer exception
 - Java memory model | JMM | JSR-133 | Java memory model JSR-133 (auto)
 - x86-TSO | Total store order | total store ordering | x86 total store ordering (auto)
@@ -24,6 +20,7 @@ id: memory-consistency-model · domain: os-systems · status: approved
 - weak ordering | Weak Memory Ordering (WMO) | WMO | Weak consistency (auto)
 - release-acquire model | Acquire release (auto)
 - RC11 | Repaired C11 (auto)
+- Alpha memory model | DEC Alpha memory model | DEC Alpha (auto)
 
 ## Memory leak
 - ARMv7 (auto)

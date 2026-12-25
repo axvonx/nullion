@@ -8,8 +8,8 @@ id: web-attack · domain: hardware-security-history · status: approved
 - SQL injection | SQLi | SQL inject | SQL injection attack | Sql insertion attack | SQLIA | Structured Query Language injection (auto)
 
 ## Works on my machine
-- Slowloris
-  note: taking down Apache by never quite finishing your sentence. RSnake, 2009.
+- Bobby Tables
+  note: we call him little Bobby Tables.
 
 ## Null pointer exception
 - path traversal | directory traversal | dot-dot-slash | Improper Limitation of a Pathname to a Restricted Directory (auto)
@@ -51,6 +51,7 @@ id: web-attack · domain: hardware-security-history · status: approved
 - Regular expression denial of service | ReDoS | Inefficient Regular Expression Complexity | Regular expression Denial of Service - ReDoS (auto)
 - Reflected DOM injection (auto)
 - Web parameter tampering | parameter tampering (auto)
+- Slowloris (auto)
 
 ## Memory leak
 - mass assignment | autobinding (auto)

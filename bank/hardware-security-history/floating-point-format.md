@@ -6,8 +6,8 @@ id: floating-point-format · domain: hardware-security-history · status: approv
 - binary64 | Double-precision floating-point format | double | double precision | IEEE 754 double | IEEE double | fp64 | IEEE 754 binary64 | float64 | f64 | 64-bit floating point number | 64-bit floating point | 64-bit float | Double float | Real*8 | Double precision float | 64-bit floating-point format | 64-bit binary floating-point format | Double data type (auto)
 
 ## Works on my machine
-- x87 extended | X87 | x87 80-bit extended precision | 80x87 | x87 extended precision | extended
-  note: 80 bits, an explicit integer bit, and the reason your double gives different answers at -O0 and -O2.
+- root beer float
+  note: IEEE 754 doesn't cover ice cream.
 
 ## Null pointer exception
 - binary32 | Single-precision floating-point format | single | single precision | IEEE 754 single | IEEE single | fp32 | IEEE 754 binary32 | float32 | f32 | 32-bit floating point number | 32-bit float | Single precision float | 32-bit floating-point format | 32-bit binary floating-point format | Single data type | Single float | IEEE 754 binary32 (single precision) | 32-bit floating point (auto)
@@ -15,6 +15,7 @@ id: floating-point-format · domain: hardware-security-history · status: approv
 - MXFP4 (auto)
 - NVFP4 | NVIDIA FP4 (auto)
 - FP4 | float4 (auto)
+- x87 extended | X87 | x87 80-bit extended precision | 80x87 | x87 extended precision | extended (auto)
 
 ## Memory leak
 - bfloat16 | Bfloat16 floating-point format | bf16 | brain float | brain floating point | brain float16 | bfloat16 (HIP_R_16BF) | HIP_R_16BF (auto)

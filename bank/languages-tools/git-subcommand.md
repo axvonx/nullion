@@ -20,8 +20,8 @@ id: git-subcommand · domain: languages-tools · status: approved
 - help | git-help (auto)
 
 ## Works on my machine
-- rerere | git-rerere
-  note: Reuse Recorded Resolution — the 'hidden gem' git command every blog post recommends.
+- gud
+  note: skill issue.
 
 ## Null pointer exception
 - bisect | git-bisect (auto)
@@ -43,6 +43,7 @@ id: git-subcommand · domain: languages-tools · status: approved
 - stage | git-stage (auto)
 - switch | git-switch (auto)
 - worktree | git-worktree (auto)
+- rerere | git-rerere (auto)
 
 ## Memory leak
 - difftool | git-difftool (auto)

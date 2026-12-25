@@ -6,6 +6,10 @@ id: package-manager · domain: languages-tools · status: approved
 - npm | Node Package Manager (auto)
 - pip | pip3 | Pyinstall | Python pip (auto)
 
+## Works on my machine
+- UPS
+  note: delivers packages. no lockfile.
+
 ## Null pointer exception
 - Composer | PHP Composer (auto)
 - dnf | dnf5 | Dandified Yum (auto)

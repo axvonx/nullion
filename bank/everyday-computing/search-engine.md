@@ -7,12 +7,11 @@ id: search-engine · domain: everyday-computing · status: approved
 - Bing | Microsoft Bing | bing.com (auto)
 
 ## Works on my machine
-- Archie
-  note: the first search engine, McGill, 1990: archive minus the v. it indexed FTP listings, because there was no web to search yet.
+- Ask Jeeves | Ask.com | Ask | Jeeves | Ask Search | Ask.com Search
+  note: he retired in 2006.
 
 ## Null pointer exception
 - Baidu | Baidu Search | Baidu.com (auto)
-- Ask Jeeves | Ask.com | Ask | Jeeves | Ask Search | Ask.com Search (auto)
 - DuckDuckGo | DDG | duckduckgo.com (auto)
 - Yahoo Search | Yahoo (auto)
 - Google Scholar | Scholar | Google Scholar Search (auto)
@@ -26,6 +25,7 @@ id: search-engine · domain: everyday-computing · status: approved
 - WebCrawler | WebCrawler Search (auto)
 - Indeed (auto)
 - Not Evil (auto)
+- Archie (auto)
 
 ## Memory leak
 - Kagi | Kagi Search | kagi.com (auto)

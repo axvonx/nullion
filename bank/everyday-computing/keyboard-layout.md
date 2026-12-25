@@ -5,12 +5,15 @@ id: keyboard-layout · domain: everyday-computing · status: approved
 ## Off-by-one
 - QWERTY | QWERTY layout | US QWERTY | UK QWERTY | Spanish QWERTY | Italian QWERTY | US keyboard layout | American keyboard | US layout | US | US ANSI QWERTY | US ANSI-standard QWERTY keyboard | QWERTY keyboard | QWERTYUIOP | Qwerty keyboards (auto)
 
+## Works on my machine
+- Dvorak | Dvorak keyboard layout | Dvorak layout | Dvorak Simplified Keyboard | DSK | Dvorak-Dealey | Dvorak left-handed | United States-Dvorak | United States-Dvorak for left hand | United States-Dvorak for right hand | Capewell-Dvorak | Dvorak French | dvorak_fr | german_dvorak_imp | prog_dvorak_prime
+  note: and you've told everyone you use it.
+
 ## Null pointer exception
 - AZERTY | French AZERTY | AZERTY layout | French | AZERTY keyboard | AZERTY (AFNOR) (auto)
 - Colemak | Colemak layout | colemak_wide | Persian (Farsi) Colemak | Persian Standard Colemak (auto)
 - QWERTZ | German keyboard layout | German QWERTZ | QWERTZ layout | Swiss German | German | QWERTZU | QWERTZUIOP | QWERTZ (German) (auto)
 - Programmer Dvorak | Dvorak-programmer (auto)
-- Dvorak | Dvorak keyboard layout | Dvorak layout | Dvorak Simplified Keyboard | DSK | Dvorak-Dealey | Dvorak left-handed | United States-Dvorak | United States-Dvorak for left hand | United States-Dvorak for right hand | Capewell-Dvorak | Dvorak French | dvorak_fr | german_dvorak_imp | prog_dvorak_prime (auto)
 - UK layout | United Kingdom (auto)
 - British English (auto)
 - Spanish (auto)

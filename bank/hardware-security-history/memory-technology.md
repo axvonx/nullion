@@ -13,8 +13,8 @@ id: memory-technology · domain: hardware-security-history · status: approved
 - cache memory | CPU cache | processor cache | Cache | L1 cache | L2 cache | central processing unit cache | Level 1 cache | Level 2 cache | CPU memory cache | L3 cache | Internal cache | First-level cache | Second-level cache | Secondary cache | Level 3 cache | L4 cache | On-chip cache (auto)
 
 ## Works on my machine
-- NVRAM | non-volatile RAM
-  note: a category, not a technology, and on Intel Macs the thing you reset by holding four keys at once.
+- download more RAM
+  note: downloadmoreram.com is still up.
 
 ## Null pointer exception
 - persistent memory | non-volatile memory
@@ -41,6 +41,7 @@ id: memory-technology · domain: hardware-security-history · status: approved
 - DIMM | dual in-line memory module | 184-pin DIMM | DIMM 184-pin | 240-pin DIMM | DIMM 240-pin | 288-pin DIMM | DIMM 288-pin | UDIMM | UDIMMs | unbuffered DIMM (auto)
 - 3D NAND | V-NAND (auto)
 - SO-DIMM | Small outline DIMM | MicroDIMM | DDR4 SO-DIMM | 260-pin used for SO-DIMM DDR4 SDRAM | DDR5 SO-DIMM | 262-pin used for SO-DIMM DDR5 SDRAM | DDR2 SO-DIMM | A 200-pin PC2-5300 DDR2 SO-DIMM | DDR3 SO-DIMM | A 204-pin PC3-10600 DDR3 SO-DIMM | 72-pin SO-DIMM | The original 72-pin SO-DIMM (auto)
+- NVRAM | non-volatile RAM (auto)
 
 ## Memory leak
 - High Bandwidth Memory | HBM | HBM2 | HBM3 | HBM ram (auto)

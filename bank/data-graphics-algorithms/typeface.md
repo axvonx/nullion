@@ -16,6 +16,8 @@ id: typeface · domain: data-graphics-algorithms · status: approved
 ## Works on my machine
 - Papyrus | Papyrus (typeface) | Papyrus MT | Papyrus Condensed | Papyrus Condensed 13.0d1e2
   note: James Cameron sends his regards.
+- Wingdings | Wingdings 3 | NY33Q | Microsoft Wingdings
+  note: you can't read this quip either.
 
 ## Null pointer exception
 - Cascadia Code | Cascadia Mono | Cascadia Code NF | Cascadia Code PL | Cascadia Mono NF | Cascadia Mono PL | Cascadia (auto)
@@ -138,7 +140,6 @@ id: typeface · domain: data-graphics-algorithms · status: approved
 - Terminal | Terminal (typeface) (auto)
 - MS Serif | Microsoft Serif | Tms Rmn (auto)
 - Droid Fallback (auto)
-- Wingdings | Wingdings 3 | NY33Q | Microsoft Wingdings (auto)
 - Noto | Noto fonts (auto)
 - Old English Text MT | Old English Text (auto)
 - Berkeley Mono (auto)

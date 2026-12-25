@@ -12,8 +12,8 @@ id: web-browser · domain: everyday-computing · status: approved
 - DuckDuckGo | DDG (auto)
 
 ## Works on my machine
-- Lynx | Lynx (web browser) | Lynx browser
-  note: no images, no JavaScript, still maintained since 1992; the browser for people who think the web peaked at text.
+- Google
+  note: that's a search engine. ask your parents.
 
 ## Null pointer exception
 - Netscape Navigator | Netscape | Netscape (web browser) | Mosaic NetScape (auto)
@@ -28,6 +28,7 @@ id: web-browser · domain: everyday-computing · status: approved
 - Arc | Arc Browser (auto)
 - Waterfox | Waterfox Classic (auto)
 - Responsively App | Responsively (auto)
+- Lynx | Lynx (web browser) | Lynx browser (auto)
 
 ## Memory leak
 - Opera Mobile (auto)

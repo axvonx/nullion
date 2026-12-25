@@ -5,6 +5,10 @@ id: javascript-engine · domain: languages-tools · status: approved
 ## Off-by-one
 - V8 | V8 JavaScript engine | Google V8 | v8 engine | Chrome V8 | V8 js (auto)
 
+## Works on my machine
+- Java
+  note: Java is to JavaScript as car is to carpet.
+
 ## Null pointer exception
 - SpiderMonkey | Mozilla SpiderMonkey | Firefox SpiderMonkey (auto)
 - JavaScriptCore | JSCore | JSC | WebKit JavaScriptCore | Safari JSC | SquirrelFish (auto)

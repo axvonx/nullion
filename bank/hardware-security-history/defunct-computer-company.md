@@ -8,8 +8,8 @@ id: defunct-computer-company · domain: hardware-security-history · status: app
 - Hewlett-Packard | Hewlett-Packard Company (auto)
 
 ## Works on my machine
-- Symbolics | Symbolics Inc | Symbolics Lisp Machines
-  note: the Lisp machines are gone, but symbolics.com was the first .com ever registered, in 1985; your nostalgia has a domain name.
+- Apple
+  note: nearly. 1997 was close.
 
 ## Null pointer exception
 - 3Com | 3Com Corporation | 3Com Corp (auto)
@@ -46,6 +46,7 @@ id: defunct-computer-company · domain: hardware-security-history · status: app
 - Memorex (auto)
 - Commodore USA (auto)
 - Cypress Semiconductor | Cypress (auto)
+- Symbolics | Symbolics Inc | Symbolics Lisp Machines (auto)
 
 ## Memory leak
 - Adaptec (auto)
