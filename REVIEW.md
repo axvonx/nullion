@@ -11,6 +11,7 @@ queue current").
 1. **Landauer limit:** Whole is picked; a slider for how near the black hole sits is being made, for you to set.
 2. **Achievements** (`.lavish/achievements/index.html`): G with the colours lighting along the chip's edges is being built, as you asked.
 3. **The words** of the new Field Manual pages and the Endless sign are an agent's, for you to rewrite: `npm run writing:report -- --pages`.
+4. **Sounds for the 3D daily, round 1** (`.lavish/sound3d/index.html`): twenty sounds with a direction per layer; pick keep, change or drop, how processed they should be, and whether the game may load recorded files.
 
 ## Review sheets, most important first
 
