@@ -4455,6 +4455,28 @@
    "id": "trusting-trust-bytecode",
    "webp": "ideas/h9/trusting-trust-bytecode.webp",
    "how": ""
+  },
+  {
+   "k": "eight-teeth-bytecode",
+   "name": "The byte with eight teeth",
+   "r": "common",
+   "l": "bytecode",
+   "a": [],
+   "src": "ideas/night/sketches.js",
+   "id": "eight-teeth-bytecode",
+   "webp": "ideas/night/eight-teeth-bytecode.webp",
+   "how": "Bytecode: each instruction's code is one byte, eight bits, and the interpreter works through them one after another."
+  },
+  {
+   "k": "cafe-babe-bytecode",
+   "name": "Cafe babe",
+   "r": "legendary",
+   "l": "bytecode",
+   "a": [],
+   "src": "ideas/night/sketches.js",
+   "id": "cafe-babe-bytecode",
+   "webp": "ideas/night/cafe-babe-bytecode.webp",
+   "how": "0xCAFEBABE: every compiled Java class file begins with these four bytes, so the virtual machine knows what it is looking at."
   }
  ],
  "jit": [
@@ -4537,6 +4559,28 @@
    "id": "leshy-runtime--grand",
    "webp": "ideas/g0/leshy-runtime--grand.webp",
    "how": "Polymorphism: the same call can be made on different kinds of thing, and each kind answers in its own way. Each of his shapes stands for one kind. The call here is always speak(); what comes back depends on what he is at that moment, and the caller never has to change."
+  },
+  {
+   "k": "own-rails-jit",
+   "name": "The just-in-time train",
+   "r": "uncommon",
+   "l": "jit",
+   "a": [],
+   "src": "ideas/night/sketches.js",
+   "id": "own-rails-jit",
+   "webp": "ideas/night/own-rails-jit.webp",
+   "how": "Just-in-time compilation: machine code is made while the program is already running, a moment before it is needed."
+  },
+  {
+   "k": "light-lifter-jit",
+   "name": "The strength reducer",
+   "r": "common",
+   "l": "jit",
+   "a": [],
+   "src": "ideas/night/sketches.js",
+   "id": "light-lifter-jit",
+   "webp": "ideas/night/light-lifter-jit.webp",
+   "how": "Strength reduction: a compiler replaces a costly operation with a cheaper one that gives the same answer, such as x << 3 for x * 8."
   }
  ],
  "linker": [
@@ -4616,6 +4660,28 @@
    "id": "half-second-linker",
    "webp": "ideas/h14/half-second-linker.webp",
    "how": ""
+  },
+  {
+   "k": "too-short-linker",
+   "name": "glibc, too short for the ride",
+   "r": "common",
+   "l": "linker",
+   "a": [],
+   "src": "ideas/night/sketches.js",
+   "id": "too-short-linker",
+   "webp": "ideas/night/too-short-linker.webp",
+   "how": "version `GLIBC_2.34' not found: a program built on a newer system asks for a newer C library than this machine has, and the dynamic linker refuses to start it."
+  },
+  {
+   "k": "one-man-band-linker",
+   "name": "The static one-man band",
+   "r": "uncommon",
+   "l": "linker",
+   "a": [],
+   "src": "ideas/night/sketches.js",
+   "id": "one-man-band-linker",
+   "webp": "ideas/night/one-man-band-linker.webp",
+   "how": "Static linking: every library a program uses is copied into the program itself, so it runs without any others."
   }
  ],
  "kernel-entry": [

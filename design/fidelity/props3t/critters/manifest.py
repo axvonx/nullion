@@ -52,10 +52,9 @@ for layer, near in LAYERS.items():
             f = L[0]
         out[layer].append(dict(k=c['k'], name=c['n'], r=c['r'], l=c['l'], a=c['a'], src=f, id=sk, webp=c['s'], how=MEANS.get(c['k'], ''), **({'prop': True} if asprop else {})))
 # two more for each of eight thin Endless layers (ideas/night/, owner 2026-12-25: yes to all sixteen). They come in here, after everybody's lists are made: in no Daily layer, not in the pool the Daily draw takes from, and not with a neighbour.
-NIGHT_WAIT = {'bytecode', 'jit', 'linker'} # not yet: others are filming in these rooms
 for c in json.load(open('ideas/night/cast.json')):
     if c['layer'] in DAILY or c['layer'] not in ENDLESS: raise SystemExit(f"{c['id']}: {c['layer']} is no Endless layer")
-    if c['layer'] not in NIGHT_WAIT: out[c['layer']].append(dict(k=c['id'], name=c['name'], r=c['rarity'], l=c['layer'], a=[], src='ideas/night/sketches.js', id=c['id'], webp=f"ideas/night/{c['id']}.webp", how=c['means']))
+    out[c['layer']].append(dict(k=c['id'], name=c['name'], r=c['rarity'], l=c['layer'], a=[], src='ideas/night/sketches.js', id=c['id'], webp=f"ideas/night/{c['id']}.webp", how=c['means']))
 if bad: raise SystemExit('nothing written, the drawing of these is not known:\n' + '\n'.join(sorted(set(bad))))
 W = {'manifest.json': {**out, 'pool': [{q: c[q] for q in 'krla'} for c in R if c['k'] not in PROPS]}, 'endless.json': ENDLESS}
 for f, v in W.items():

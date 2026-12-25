@@ -12,8 +12,8 @@ const PAIRS = {
     } },
 };
 P3C.layer('bytecode', { vid: VID, title: 'Bytecode', solo: 'r1', glow: 0.8, gain: 1.05, floor: 0, critters: window.SP_ROSTER['bytecode'], pairs: PAIRS, still: {}, mine: { 'crit-bytecode': { day: ['node0'], takes: ['l1'] }, 'crit-opcodebyte': { day: 1, takes: ['r1'] } }, // the game's own hop about on floors of their own, and nobody stands there that day
-  size: { 'nan-moth-microcode': 0.9, 'trusting-trust-bytecode': 0.85, 'hat-toad-bytecode': 0.9 },
-  tone: { ramp: ['#1c1018', '#8c6048', '#fce4b0'], keep: 0.82 },
+  size: { 'nan-moth-microcode': 0.9, 'trusting-trust-bytecode': 0.85, 'hat-toad-bytecode': 0.9, 'cafe-babe-bytecode': 1.14 }, // the cup: the steam over it counts as its height
+  tone: { ramp: ['#1c1018', '#8c6048', '#fce4b0'], keep: 0.82, keepOf: { 'cafe-babe-bytecode': 1 } }, // its steam spells CA FE BA BE: at the room's own share the letters went grey
   spots: [ // by eye: three on each side of the cursor's lane (x 128 to 172), on the boards and the runner
     { id: 'l1', px: [94, 134], w: 42, h: 29 }, { id: 'l2', px: [32, 146], w: 44, h: 31 }, { id: 'l3', px: [84, 166], w: 46, h: 33 },
     { id: 'r1', px: [196, 132], w: 40, h: 28 }, { id: 'r2', px: [262, 142], w: 44, h: 30 }, { id: 'r3', px: [212, 166], w: 46, h: 33 } ] });
