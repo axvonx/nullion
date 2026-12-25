@@ -36,8 +36,9 @@ eleven shown and "we can settle these then". The nine daily ones are packed. Sys
 **State, 2026-12-25 10:45.** Memory management (`hatch`) and the block layer (`pipes`) are picked as built. Browser's clouds and the JIT
 compiler's flames, redone, are "Good" too: every picked way so far is polished. Scheduler (`plates`) and interrupts (`trains`) are
 picked as built; the interrupts room itself takes 20-25 ms a picture wide and needs speeding up. PCI Express (`slices`) and
-virtual devices (`shadow`) are picked as built; `vmm.js` hides the room's beams through a getter on `visible`, which packing must keep. EPT (`tables`) is picked as built;
-SMRAM (`chest`) is being revised: "Make the ropes … detach and go up again". Being built: me-minix-user, me-minix-kern, microcode, uarch, rtl, cmos, litho, bandgap,
+virtual devices (`shadow`) are picked as built; `vmm.js` hides the room's beams through a getter on `visible`, which packing must keep. EPT (`tables`) and SMRAM (`chest`, whose
+ropes let go and go up again, as the owner asked) are settled. Waiting for the owner's pick: microcode (`blocks`) and uarch (`chute`), on `ways-landed-8.html`.
+Being built: me-minix-user, me-minix-kern, rtl, cmos, litho, bandgap,
 landauer, application (in `ways-endless/`, so it is not packed). **The `daily-polish` branch (another session) changes the kit, the page and the dive's timing: don't pack
 before it is merged, and copy its sources into the workshop first.** After the merge, copy from `design/fidelity` into the workshop: `page.js`, `build.py`,
 `props3t-{kit,critters,react}.js`, `three/kit.js`, `dive/{finishcheck,begincost,reactshot,safecheck}.mjs`; rebuild, repack (both sides packed `public/world`), then check
