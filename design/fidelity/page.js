@@ -832,7 +832,7 @@ function layerSection(host, layer, ids) {
    * to build or compile. SP_NUDGE, SP_DOWN and SP_DESCENT are read when it is called (a way down has lamps of its own, so shaders of its own). */
   async function warm(kind, t, w, h, o = {}) {
     if (kind !== 'hi' && kind !== 'phone') throw new Error(`warm: ${kind}, want hi or phone`);
-    const ask = { SP_NUDGE: window.SP_NUDGE, SP_DOWN: window.SP_DOWN, SP_DESCENT: window.SP_DESCENT, SP_PHONE: kind === 'phone' ? window.P3PHONE.shot(layer, w, h, o.view) : undefined }, r = R[st.id], P = r.sc.thumbs[st.shot], rest = () => new Promise((k) => setTimeout(k, 0));
+    const ask = { SP_NUDGE: window.SP_NUDGE, SP_DOWN: window.SP_DOWN, SP_DESCENT: window.SP_DESCENT, SP_PHONE: kind === 'phone' ? window.P3PHONE.shot(layer, w, h, o.view) : undefined }, r = R[st.id], P = r.sc.thumbs[st.shot], rest = async () => { await new Promise((k) => setTimeout(k, 0)); await window.SP_REST?.(); }; // the game says when a step may run
     const build = (upTo) => { const had = Object.fromEntries([...Object.keys(ask), 'SP_GONE'].map((k) => [k, window[k]])); Object.assign(window, ask); T3.setScale(kind === 'hi' && w > W ? w / W : 1); try { r.prime(P, t, upTo); } finally { T3.setScale(1); Object.assign(window, had); } };
     await rest(); build('critters');
     await rest(); if (P3.sets[layer]) while (P3.fetch(layer, P3.sets[layer], 1)) await rest();

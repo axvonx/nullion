@@ -144,8 +144,8 @@ export interface Backdrop {
   readonly cheering: boolean;
   /** Whether the room in view acts this reaction out itself, so the flat version stays off. */
   acts(what: RoomReaction | undefined): boolean;
-  /** Paint the world for this frame over the whole canvas. False: not ready for this depth, the 2D world draws. */
-  draw(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; mode: StackMode; react?: RoomReaction | undefined; dive?: { way: Passage; p: number } | undefined }): boolean;
+  /** Paint the world for this frame over the whole canvas. False: not ready for this depth, the 2D world draws. `busy`: a reaction or a dive is playing, so a long step would show. */
+  draw(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; mode: StackMode; react?: RoomReaction | undefined; dive?: { way: Passage; p: number } | undefined; busy?: boolean }): boolean;
 }
 
 interface Reaction {
@@ -1512,7 +1512,7 @@ export class Scene {
   /** Layer bands with their critters, the boundaries between them, and the rain. */
   private drawWorld(f: Frame) {
     const { dt, reduced, W, H, ctx, stack, kernelIdx, layerIdx, worldFrozen, camY, band, art } = f;
-    this.backdropOn = this.backdrop?.draw(ctx, { W, H, depth: this.depth, dt, frozen: this.fx.freeze || this.fx.hang, reduced, mode: this.stackMode, react: this.roomReaction, dive: this.dive?.way && { way: this.dive.way, p: Math.min(1, (f.now - this.dive.start) / this.dive.dur) } }) ?? false;
+    this.backdropOn = this.backdrop?.draw(ctx, { W, H, depth: this.depth, dt, frozen: this.fx.freeze || this.fx.hang, reduced, mode: this.stackMode, react: this.roomReaction, busy: this.diving || (this.reaction !== undefined && !this.vignette.on), dive: this.dive?.way && { way: this.dive.way, p: Math.min(1, (f.now - this.dive.start) / this.dive.dur) } }) ?? false;
     if (this.backdropOn) {
       this.subPx = 0; // the backdrop moves its own picture: the canvas itself stays put
       for (const reaction of this.backdrop!.things()) this.collectibles.addProp({ reaction });

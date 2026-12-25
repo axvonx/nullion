@@ -345,6 +345,7 @@ const SOLIDS = [
 ];
 const solidDist = (S, x, z) => S.r ? Math.hypot(Math.max(S.r[0] - x, 0, x - S.r[1]), Math.max(S.r[2] - z, 0, z - S.r[3])) : Math.hypot(x - S.d[0], z - S.d[1]) - S.d[2];
 function checkPaths() {
+  if (window.SP_GAME) return; // the workshop's check
   for (let i = 0; i < 480; i++) {
     const t = (i / 480) * TP, pts = [];
     for (const side of [-1, 1]) { const w = wispAt(t, side); pts.push(['wisp', w.x, w.y, w.z, WISP_R + 0.1, 1.5]); if (Math.hypot(w.x + 2, w.y - 8.2, w.z - 27) < 6.9 + WISP_R + 0.4 || Math.hypot(w.x + 2, w.z - 27) < 1) throw new Error('ring-1/z3t: a wisp reaches the armillary rings'); }
