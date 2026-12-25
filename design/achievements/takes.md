@@ -1,5 +1,21 @@
 # Achievements: references and takes
 
+## An Error rarity above Bit Flip (sketch, `error.html`)
+
+The owner (2026-12-25): "seven off by ones and a perfect day are both equally ridiculously improbable. They're interesting as concepts, but to work in game would require some kind of "error" rarity above bit flip here [...] I'm only half sure we'd do that. It'd have to be something truly interesting though, like a completely different effect that's a black glitching box (covering the background) when not unlocked and turns into a glitching mess when unlocked, almost 'eating' into the background and having fourth wall break effects of teleporting to the user's cursor every now and then and back"
+
+Card: Bit Flip is light; an Error is the picture itself failing. Kin of the Error critters (`.lavish/fidelity/ideas/g6`): jumps of 1, 2, 4 or 8 steps (and on, doubling), a rainbow copy left behind, red and cyan edges, DEADBEEF in the empty place. From the title: the black hole with its blue line.
+
+| Take | Seen in | Rule | Applied | Landed |
+|---|---|---|---|---|
+| X1 Wrong width | `e_driver`, a faulty graphics driver | One picture becomes thin copies side by side, lines missing | its body: an old chip read 16 pixels at a time, every third line gone | yes |
+| X2 Along the rows | `e_corrupted`, a spoilt file | Damage runs along rows, ends in steps, colours are wrong after it | how it eats, tile by tile, out of the real pixels, and heals | yes; on plain board it is only a dark block |
+| X3 One word over and over | `e_text`, a magnetised text screen | Memory that fails fills with one thing | the lower part of the body, and the place it leaves | yes |
+| X4 Half painted over | `e_train`, a train display | The old picture stays under the new | tiles of other achievements' chips | partly: hard to recognise at this size |
+| X5 What is behind | `e_shop`, a shopping centre screen | The machine shows through | it stands beside the player's own pointer, the page round it in wrong colours | yes |
+
+Not literal: at the pointer a page cannot read its own pixels, so the wrong colours there are the browser's filters on what is beneath. Source: `3d/src/error.js`, `3d/src/error.html`; `node build.mjs` writes `error-next.html` (and `next.html` only with `--index`).
+
 ## G2, G with real light
 
 The owner (2026-12-25), on the hybrids: "ah, by the hybridization, I think we should tilt more towards the direction of G. put it on a chip, in the background with the PCB, and just apply those color changes to it with the rainbow circling around it. no more framing or anything, the cursor stays the same (just like G before, literally just pull up G and make these modifications to it and add one extra sample on this page for it) and just make it G but with the colors lighting up along the edges and glowing"
@@ -24,7 +40,7 @@ The room's own light is about a fifth lower than in G, in all seven tiers. `arch
 
 The owner, on this: "works great, the light is just a little bright but if you give me sliders (plural, one per rarity, since i do like the astounding brightness of bit flip) I can fine tune and we can wrap up and close out"
 
-The page is now G2 alone with five sliders; the older looks and their pictures are in `archive/round-5/`. The numbers live in `3d/src/light.js` (100 is the brightness the owner saw); type the picks in there and run `node build.mjs`, which writes `next.html` beside the page. The strip dims to 40 % of its colour at 0, so it still reads as lit.
+The page is now G2 alone with five sliders; the older looks and their pictures are in `archive/round-5/`. The numbers live in `3d/src/light.js` (100 is the brightness the owner saw); type the picks in there and run `node build.mjs --index`, which writes `next.html` beside the page. The strip dims to 40 % of its colour at 0, so it still reads as lit.
 
 ## The hybrid of D and G
 

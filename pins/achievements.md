@@ -30,4 +30,4 @@ Nothing is in the game.
 **What is on the list is separate from how it looks** (owner, 2026-12-25): "seven off by ones and a perfect day are both equally ridiculously improbable.
 They're interesting as concepts, but to work in game would require some kind of "error" rarity above bit flip". Their idea for it, "only half sure we'd do
 that": a black glitching box when locked; unlocked, a glitching mess "almost 'eating' into the background", which now and then jumps to the player's cursor
-and back. Being sketched on `.lavish/achievements/error.html`; not decided.
+and back. Sketched on `.lavish/achievements/error.html`; not decided.

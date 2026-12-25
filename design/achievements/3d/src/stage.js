@@ -115,7 +115,7 @@ export function mountStage(canvas, make) {
       const s = made.shot(w / h); cam.fov = s.fov; cam.aspect = w / h; cam.near = 4; cam.far = 900; cam.position.set(...s.eye); cam.lookAt(...s.look); cam.updateProjectionMatrix(); cam.updateMatrixWorld(); },
     frame(t, es) { made.tick(t, es); globalThis.SP_PHONE = { camera: cam, w, h };
       try { Kit.frame(scene, cam, blank, { pal: PAL, fl: {}, s2: false, spread: 0.05, grain: 0.02, edge: 0.6, crease: 0.22, ao: 0.4 }); } finally { globalThis.SP_PHONE = undefined; }
-      const im = g.createImageData(w, h), d = im.data; d.set(Kit.lastHi().data); if (made.lamps) lampLight(scene, cam, w, h, d, keep); for (let i = 0; i < d.length; i += 4) if (d[i] === vd[0] && d[i + 1] === vd[1] && d[i + 2] === vd[2]) d[i + 3] = 0; g.putImageData(im, 0, 0); },
+      const im = (this.im = g.createImageData(w, h)), d = im.data; d.set(Kit.lastHi().data); if (made.lamps) lampLight(scene, cam, w, h, d, keep); for (let i = 0; i < d.length; i += 4) if (d[i] === vd[0] && d[i + 1] === vd[1] && d[i + 2] === vd[2]) d[i + 3] = 0; g.putImageData(im, 0, 0); },
     where(p) { const v = new THREE.Vector3(...p).project(cam); return [((v.x + 1) / 2) * w * px, ((1 - v.y) / 2) * h * px]; } };
 }
 

@@ -24,7 +24,7 @@ export const soldered = (glowing) => (items, cols, lb = 0, W = CELL_W) => (scene
     const lamp = new THREE.PointLight(new THREE.Color(MID(tier)).lerp(new THREE.Color('#ffffff'), 0.4), 0, 2.2, 0.6); lamp.position.set(0, 0, 0.8); c.add(lamp); return { shine, cur, gh, chip, home, lamp, k, pulses, r, bits: burst(c, tier, k, [0, -0.1, 0.5], i) }; });
   return { lamps: glowing, cursors: all.map((c) => c.cur), tick(t, es) { all.forEach((c, i) => { const e = es[i], DROP = 0.3; c.chip.visible = e >= 0; c.gh.visible = e < DROP * 0.8; const u = clamp(e / DROP); c.chip.position.set(0, 1.5 * (1 - u) ** 1.4, 1.8 * (1 - u * u)); flyIn(c.cur, c.home, e - 0.34, { front: 1.4 }); const q = e - 0.34 - LAND; c.lamp.intensity = q > 0 ? 0.6 + c.k * 0.08 + 2.2 * (1 - S(0, 0.6, q)) : 0; c.bits(q); c.shine?.tick(q);
       for (const [m, dx, dy, o, L] of c.pulses) { const v = q < 0 ? -1 : q < 0.5 ? q / 0.5 : ((t * 0.5 + hash2(o * 90 | 0, i + dx) * 3) % 3) / 0.6; m.visible = v >= 0 && v < 1; const d = c.r + LEN + clamp(v) * L; m.position.set(dx ? dx * d : o, dx ? o : dy * d, 0.005); } }); },
-    shot: (a) => fit({ look: [0, 0, 0], w: TW - 0.02, h: TH, pitch: 0.2, fov: 4.5 }, a), foot: (i) => { const [x, y] = place(i, n, cols, W, HH); return [x, y - HH / 2 + lb - 0.04, 0.05]; } };
+    shot: (a) => fit({ look: [0, 0, 0], w: TW - 0.02, h: TH, pitch: 0.2, fov: 4.5 }, a), mid: (i) => { const [x, y] = place(i, n, cols, W, HH); return [x, y + lb / 2, 0]; }, foot: (i) => { const [x, y] = place(i, n, cols, W, HH); return [x, y - HH / 2 + lb - 0.04, 0.05]; } };
 };
 export default soldered(false);
 export const cell = { w: CELL_W, h: H };
