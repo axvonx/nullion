@@ -1,5 +1,5 @@
 # Name a cartridge enhancement chip or mapper
-id: cartridge-chip · domain: hardware-security-history · status: draft
+id: cartridge-chip · domain: hardware-security-history · status: approved
 > A named enhancement chip, mapper or lockout chip in a game cartridge (Super FX, SA-1, MMC3, DSP-1, VRC6, CIC), any console, but not bare iNES mapper numbers, sound-only chips, or console system boards.
 
 ## Off-by-one

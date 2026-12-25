@@ -1,5 +1,5 @@
 # Name a barcode type
-id: barcode-symbology · domain: everyday-computing · status: draft
+id: barcode-symbology · domain: everyday-computing · status: approved
 > A named barcode or 2D code symbology (QR code, UPC, EAN, Code 128, Data Matrix, PDF417, MaxiCode, POSTNET), with variants as aliases, but not RFID or NFC technologies.
 
 ## Off-by-one

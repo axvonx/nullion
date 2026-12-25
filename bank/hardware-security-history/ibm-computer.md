@@ -1,5 +1,5 @@
 # Name an IBM computer
-id: ibm-computer · domain: hardware-security-history · status: draft
+id: ibm-computer · domain: hardware-security-history · status: approved
 > A computer system or line made by IBM (IBM PC, System/360, AS/400, IBM 701, 1401, 7030 Stretch, PCjr, Deep Blue), but not IBM software, peripherals or ThinkPads made after the 2005 Lenovo sale.
 
 ## Off-by-one

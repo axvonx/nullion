@@ -1,5 +1,5 @@
 # Name an Apple product that isn't a Mac
-id: apple-product · domain: everyday-computing · status: draft
+id: apple-product · domain: everyday-computing · status: approved
 > Any Apple hardware product line other than a Mac (iPhone, iPod, iPad, Apple Watch, Newton, Apple II), accessories and peripherals included, current or historical, but not Macintosh models, software or services.
 
 ## Off-by-one

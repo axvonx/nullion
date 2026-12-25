@@ -1,5 +1,5 @@
 # Name a cloud storage or file sync service
-id: cloud-storage · domain: everyday-computing · status: draft
+id: cloud-storage · domain: everyday-computing · status: approved
 > A cloud storage or file sync service or tool (Dropbox, Google Drive, OneDrive, iCloud, Mega, Syncthing, Nextcloud), hosted or self-hosted, current or defunct, but not one-click file lockers like Megaupload or RapidShare, or peer-to-peer file-sharing networks.
 
 ## Off-by-one

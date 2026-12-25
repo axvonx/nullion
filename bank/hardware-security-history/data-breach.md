@@ -1,5 +1,5 @@
 # Name a data breach
-id: data-breach · domain: hardware-security-history · status: draft
+id: data-breach · domain: hardware-security-history · status: approved
 > A named data breach, leak of personal data or large credential dump (Equifax, Yahoo, Target, Ashley Madison, OPM, MOVEit), by the victim organization or the incident's name, but not malware outbreaks, outages or data misuse without a breach.
 
 ## Off-by-one

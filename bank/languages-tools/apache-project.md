@@ -1,5 +1,5 @@
 # Name an Apache Software Foundation project
-id: apache-project · domain: languages-tools · status: draft
+id: apache-project · domain: languages-tools · status: approved
 > A project of the Apache Software Foundation, top-level, incubating or retired (Apache HTTP Server, Kafka, Spark, Hadoop, Tomcat, Wave), but not non-ASF software that merely uses the Apache License.
 
 ## Off-by-one

@@ -1,5 +1,5 @@
 # Name a tech company founder or CEO
-id: tech-business-person · domain: hardware-security-history · status: draft
+id: tech-business-person · domain: hardware-security-history · status: approved
 > A real founder, co-founder or CEO of a technology company (Steve Jobs, Bill Gates, Jensen Huang, Lisa Su, Jack Tramiel), current or historical, but not pure investors or venture capitalists, or fictional characters.
 
 ## Off-by-one

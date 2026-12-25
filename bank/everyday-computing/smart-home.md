@@ -1,5 +1,5 @@
 # Name a smart home device or platform
-id: smart-home · domain: everyday-computing · status: draft
+id: smart-home · domain: everyday-computing · status: approved
 > A smart home device line, platform or protocol, all three kinds counting (Amazon Alexa, Philips Hue, Nest, HomeKit, Home Assistant, Zigbee, X10), current or historical, but not general-purpose computers or phones, or appliances with no network control.
 
 ## Off-by-one

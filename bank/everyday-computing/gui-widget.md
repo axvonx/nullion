@@ -1,5 +1,5 @@
 # Name a GUI widget
-id: gui-widget · domain: everyday-computing · status: draft
+id: gui-widget · domain: everyday-computing · status: approved
 > A named graphical user-interface control or element (button, checkbox, slider, drop-down list, combo box, tree view, ribbon, toast, pie menu), with synonyms as aliases, but not toolkit or framework names.
 
 ## Off-by-one

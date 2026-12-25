@@ -1,5 +1,5 @@
 # Name a .NET class
-id: dotnet-class · domain: languages-tools · status: draft
+id: dotnet-class · domain: languages-tools · status: approved
 > A public type in the .NET base class library (Console, List, Dictionary, StringBuilder, HttpClient, Span), with or without its namespace, but not exception types, or WinForms, WPF, ASP.NET or other app-framework types.
 
 ## Off-by-one

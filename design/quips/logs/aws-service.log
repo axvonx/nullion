@@ -1,0 +1,11 @@
+--- opus call, 23s, exit 0, prompt 12306 chars, stdout 3891 chars
+tenth of a ban, named after Banbury, where the paper sheets were printed."},
+{"cid": "java-exception", "name": "ThreadDeath", "note": "Thread.stop() killed threads by throwing this inside them, wherever they were, locks and all. Deprecated since Java 1.2; since JDK 20 stop() just throws UnsupportedOperationException."},
+{"cid": "java-stdlib-class", "name": "StringBufferInputStream", "note": "Deprecated in JDK 1.1 for keeping only the low 8 bits of every char, then left in the JDK for decades, still doing it."},
+{"cid": "javascript-builtin", "name": "blink", "note": "ECMAScript still specifies a string method that wraps text in Netscape's <blink> tag, years after Firefox 23 stopped blinking in 2013."},
+{"cid": "keyboard-key", "name": "Coffee", "note": "In the Linux kernel's input headers, KEY_SCREENLOCK is just an alias for KEY_COFFEE, code 152: you lock the screen because you're off to get one."},
+{"cid": "keyboard-key", "name": "Hyper", "note": "Last seen on a Lisp machine keyboard, and in the dotfiles of someone who remapped Caps Lock and needs you to know."},
+{"cid": "killed-by-google", "name": "GOOG-411", "note": "Free directory assistance from 2007 to 2010, with a catch Marissa Mayer said aloud: Google wanted callers' voices to train its speech recognition."},
+{"cid": "mobile-network-standard", "name": "IEEE 802.20", "note": "The IEEE suspended its working group in 2006 amid complaints about how it was run. The standard arrived in 2008, and almost nobody deployed it."}
+]
+stderr: usage: 8482 in, 2437 out

@@ -1,5 +1,5 @@
 # Name a Windows stop code (BSOD)
-id: windows-bug-check · domain: os-systems · status: draft
+id: windows-bug-check · domain: os-systems · status: approved
 > A Windows bug check (stop code) by its symbolic name (IRQL_NOT_LESS_OR_EQUAL, CRITICAL_PROCESS_DIED, DPC_WATCHDOG_VIOLATION), with its hex code as an alias, but not general Windows error codes or HRESULTs.
 
 ## Off-by-one

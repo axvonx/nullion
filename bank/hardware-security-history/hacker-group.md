@@ -1,5 +1,5 @@
 # Name a hacker group
-id: hacker-group · domain: hardware-security-history · status: draft
+id: hacker-group · domain: hardware-security-history · status: approved
 > A named hacking collective, hacktivist group or state-sponsored threat actor (Anonymous, LulzSec, Lazarus Group, Fancy Bear, Chaos Computer Club, The 414s), with tracker aliases (APT28 = Fancy Bear), but not individual hackers or malware families.
 
 ## Off-by-one

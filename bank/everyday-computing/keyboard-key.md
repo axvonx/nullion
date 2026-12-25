@@ -1,5 +1,5 @@
 # Name a keyboard key
-id: keyboard-key · domain: everyday-computing · status: draft
+id: keyboard-key · domain: everyday-computing · status: approved
 > Any named key on a computer keyboard, current or historical (Enter, Escape, Print Screen, SysRq, AltGr, Compose, Hyper, F13-F24, keypad, media and IME keys such as Henkan), but not key combinations, keyboard layouts or switches.
 
 ## Off-by-one

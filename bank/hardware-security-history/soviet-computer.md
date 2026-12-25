@@ -1,5 +1,5 @@
 # Name a Soviet or Eastern Bloc computer
-id: soviet-computer · domain: hardware-security-history · status: draft
+id: soviet-computer · domain: hardware-security-history · status: approved
 > A computer designed or built in the Soviet Union or Eastern Bloc (Elektronika 60, BESM, Elbrus, Setun, Pravetz 82, Robotron KC 85), mainframes to home computers, ZX Spectrum clones only with a distinct named design, but not Western machines merely sold there.
 
 ## Off-by-one

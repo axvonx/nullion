@@ -1,5 +1,5 @@
 # Name a Windows command
-id: windows-command · domain: os-systems · status: draft
+id: windows-command · domain: os-systems · status: approved
 > A command-line program or built-in command of the Windows or MS-DOS command prompt (dir, ipconfig, chkdsk, robocopy, bcdedit, icacls), but not PowerShell cmdlets, GUI programs or third-party tools.
 
 ## Off-by-one

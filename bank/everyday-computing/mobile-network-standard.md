@@ -1,5 +1,5 @@
 # Name a mobile network standard
-id: mobile-network-standard · domain: everyday-computing · status: draft
+id: mobile-network-standard · domain: everyday-computing · status: approved
 > A cellular or mobile data network standard or generation (GSM, LTE, 5G, EDGE, UMTS, CDMA, AMPS, NMT), with generations 1G-6G accepted, but not Wi-Fi standards, carriers or phone models.
 
 ## Off-by-one

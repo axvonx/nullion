@@ -1,5 +1,5 @@
 # Name an electronic component
-id: electronic-component · domain: hardware-security-history · status: draft
+id: electronic-component · domain: hardware-security-history · status: approved
 > A type of discrete electronic component (resistor, capacitor, transistor, diode, relay, vacuum tube, Nixie tube), passive or active, but not generic words like chip, named integrated circuits like the 555, or whole circuit boards.
 
 ## Off-by-one

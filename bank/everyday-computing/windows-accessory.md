@@ -1,5 +1,5 @@
 # Name a program that came with Windows
-id: windows-accessory · domain: everyday-computing · status: draft
+id: windows-accessory · domain: everyday-computing · status: approved
 > Any program bundled with a Microsoft Windows release, current or removed (Notepad, Paint, Minesweeper, Space Cadet Pinball, HyperTerminal, Cardfile), including bundled games and accessories, but not admin console snap-ins, drivers, frameworks (DirectX) or Windows versions.
 
 ## Off-by-one

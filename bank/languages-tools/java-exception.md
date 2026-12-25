@@ -1,5 +1,5 @@
 # Name a Java exception or error
-id: java-exception · domain: languages-tools · status: draft
+id: java-exception · domain: languages-tools · status: approved
 > Any Throwable subclass in the public Java SE / JDK API (NullPointerException, OutOfMemoryError, ConcurrentModificationException), by simple name, but not exceptions from third-party libraries, Spring or Android.
 
 ## Off-by-one

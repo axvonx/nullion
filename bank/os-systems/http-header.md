@@ -1,5 +1,5 @@
 # Name an HTTP header
-id: http-header · domain: os-systems · status: draft
+id: http-header · domain: os-systems · status: approved
 > Any HTTP request or response header field in the IANA registry or documented by MDN, including well-known X- headers MDN lists (X-Forwarded-For), but not pseudo-headers' values or vendor-internal headers.
 
 ## Off-by-one

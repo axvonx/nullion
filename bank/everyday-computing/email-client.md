@@ -1,5 +1,5 @@
 # Name an email client or service
-id: email-client · domain: everyday-computing · status: draft
+id: email-client · domain: everyday-computing · status: approved
 > An email client program or webmail service, current or historical (Outlook, Gmail, Thunderbird, Eudora, Pine, mutt, Hotmail, RocketMail), but not mail servers or mailing-list software.
 
 ## Off-by-one

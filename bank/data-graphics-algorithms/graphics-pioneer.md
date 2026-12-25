@@ -1,5 +1,5 @@
 # Name a computer graphics pioneer
-id: graphics-pioneer · domain: data-graphics-algorithms · status: draft
+id: graphics-pioneer · domain: data-graphics-algorithms · status: approved
 > A real person who created landmark computer graphics techniques, hardware or CGI (Ed Catmull, Ivan Sutherland, Bui Tuong Phong, Pierre Bézier, Jim Blinn), but not traditional animators, executives known only for business roles, or fictional characters.
 
 ## Off-by-one

@@ -1,5 +1,5 @@
 # Name a browser extension
-id: browser-extension · domain: everyday-computing · status: draft
+id: browser-extension · domain: everyday-computing · status: approved
 > A named web browser extension or add-on with a notable user base (uBlock Origin, Grammarly, NoScript, Greasemonkey, Dark Reader, SponsorBlock), for any browser, current or historical, but not browsers themselves or plugins like Flash or Java.
 
 ## Off-by-one

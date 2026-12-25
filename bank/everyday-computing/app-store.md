@@ -1,5 +1,5 @@
 # Name an app store or game store
-id: app-store · domain: everyday-computing · status: draft
+id: app-store · domain: everyday-computing · status: approved
 > A named digital storefront for apps or games (App Store, Google Play, Steam, GOG, itch.io, F-Droid, Cydia, Ovi Store), current or closed, but not language package managers or Linux distribution repositories.
 
 ## Off-by-one

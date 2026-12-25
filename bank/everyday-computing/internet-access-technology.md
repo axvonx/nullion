@@ -1,5 +1,5 @@
 # Name an internet access technology
-id: internet-access-technology · domain: everyday-computing · status: draft
+id: internet-access-technology · domain: everyday-computing · status: approved
 > A way of connecting homes or businesses to the internet (dial-up, DSL, cable, fibre, ISDN, satellite, Starlink), wireless and cellular access included, but not individual internet service providers, or application protocols.
 
 ## Off-by-one

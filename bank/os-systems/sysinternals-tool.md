@@ -1,5 +1,5 @@
 # Name a Sysinternals tool
-id: sysinternals-tool · domain: os-systems · status: draft
+id: sysinternals-tool · domain: os-systems · status: approved
 > A tool in Microsoft's Sysinternals suite (Process Explorer, Process Monitor, Autoruns, PsExec, Sysmon, ZoomIt), current or retired, but not built-in Windows tools or other Microsoft utilities.
 
 ## Off-by-one

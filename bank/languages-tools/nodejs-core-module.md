@@ -1,5 +1,5 @@
 # Name a Node.js core module
-id: nodejs-core-module · domain: languages-tools · status: draft
+id: nodejs-core-module · domain: languages-tools · status: approved
 > A built-in module of Node.js (fs, http, path, crypto, child_process, worker_threads), with or without the node: prefix, deprecated ones like punycode included, but not npm packages or globals like process.
 
 ## Off-by-one

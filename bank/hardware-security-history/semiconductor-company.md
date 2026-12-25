@@ -1,5 +1,5 @@
 # Name a semiconductor company still in business
-id: semiconductor-company · domain: hardware-security-history · status: draft
+id: semiconductor-company · domain: hardware-security-history · status: approved
 > A semiconductor designer or manufacturer still operating today (Intel, AMD, NVIDIA, TSMC, Qualcomm, NXP, Renesas, Padauk), but not defunct chipmakers, distributors or companies that only assemble devices.
 
 ## Off-by-one

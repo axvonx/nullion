@@ -1,5 +1,5 @@
 # Name a program that came with a Mac
-id: mac-bundled-app · domain: everyday-computing · status: draft
+id: mac-bundled-app · domain: everyday-computing · status: approved
 > A program Apple shipped with the Mac OS or bundled on new Macs (Safari, TextEdit, MacPaint, HyperCard, Stickies, GarageBand), iLife apps included, current or historical, but not third-party apps or Apple apps sold only separately, like Final Cut Pro.
 
 ## Off-by-one

@@ -1,5 +1,5 @@
 # Name a job scheduler or workload manager
-id: job-scheduler · domain: os-systems · status: draft
+id: job-scheduler · domain: os-systems · status: approved
 > A job scheduler, batch system or workload manager that runs jobs at set times or across clusters (cron, Slurm, Windows Task Scheduler, Airflow, HTCondor, Control-M), workflow orchestrators included, but not OS CPU schedulers or CI/CD services.
 
 ## Off-by-one

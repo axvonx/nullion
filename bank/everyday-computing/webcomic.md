@@ -1,5 +1,5 @@
 # Name a webcomic
-id: webcomic · domain: everyday-computing · status: draft
+id: webcomic · domain: everyday-computing · status: approved
 > A comic first published on the web (xkcd, Penny Arcade, Homestuck, Questionable Content, Dinosaur Comics), current or ended, but not print comics or newspaper strips that later had web versions, like Dilbert.
 
 ## Off-by-one

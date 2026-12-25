@@ -1,5 +1,5 @@
 # Name an e-reader
-id: e-reader · domain: everyday-computing · status: draft
+id: e-reader · domain: everyday-computing · status: approved
 > Any named product line of dedicated e-book readers or e-paper notetakers (Kindle, Kobo, Nook, reMarkable, Sony Reader, Rocket eBook), current or historical, but not individual models, general-purpose tablets, or e-book apps.
 
 ## Off-by-one

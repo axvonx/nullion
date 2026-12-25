@@ -1,5 +1,5 @@
 # Name an MS-DOS game
-id: dos-game · domain: everyday-computing · status: draft
+id: dos-game · domain: everyday-computing · status: approved
 > A video game with an MS-DOS release (Doom, Wolfenstein 3D, Prince of Persia, Commander Keen, Alley Cat), multiplatform games included, commercial, shareware or freeware, but not Windows-only games or DOS-era games never released for DOS.
 
 ## Off-by-one

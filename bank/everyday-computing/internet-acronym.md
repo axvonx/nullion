@@ -1,5 +1,5 @@
 # Name an internet slang acronym
-id: internet-acronym · domain: everyday-computing · status: draft
+id: internet-acronym · domain: everyday-computing · status: approved
 > An acronym or initialism coined or popularised online (LOL, BRB, AFK, TL;DR, RTFM, YMMV), but not emoticons, technical acronyms like HTTP, or everyday abbreviations with no online usage.
 
 ## Off-by-one

@@ -1,5 +1,5 @@
 # Name an Apple framework
-id: apple-framework · domain: languages-tools · status: draft
+id: apple-framework · domain: languages-tools · status: approved
 > A public Apple developer framework or API technology (SwiftUI, UIKit, AppKit, Core Data, Metal, Grand Central Dispatch), current or deprecated, but not private frameworks, apps, or programming languages like Swift.
 
 ## Off-by-one

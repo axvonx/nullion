@@ -1,0 +1,256 @@
+{
+ "file-extension": [
+  {
+   "name": "exe",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": ".exe (Wikipedia Category:Filename extensions (article titles))"
+  },
+  {
+   "name": "ipa",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".ipa (Wikipedia Category:Filename extensions (article titles))"
+  },
+  {
+   "name": "pkg",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".pkg (Wikipedia Category:Filename extensions (article titles))"
+  },
+  {
+   "name": "properties",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".properties (Wikipedia Category:Filename extensions (article titles))"
+  },
+  {
+   "name": "com",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "COM file (Wikipedia Category:Filename extensions (article titles))"
+  },
+  {
+   "name": "ccd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites CloneCD Control File (Wikipedia Category:Filename extensions (article titles))"
+  },
+  {
+   "name": "deb",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Deb (file format) (Wikipedia Category:Filename extensions (article titles))"
+  },
+  {
+   "name": "mex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MEX file (Wikipedia Category:Filename extensions (article titles))"
+  },
+  {
+   "name": "manifest",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Manifest file (Wikipedia Category:Filename extensions (article titles))"
+  },
+  {
+   "name": "php",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "PHP (Wikipedia Category:Filename extensions (article titles))"
+  },
+  {
+   "name": "prc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PRC (file format) (Wikipedia Category:Filename extensions (article titles))"
+  },
+  {
+   "name": "qcow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Qcow (Wikipedia Category:Filename extensions (article titles))"
+  },
+  {
+   "name": "vmdk",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "VMDK (Wikipedia Category:Filename extensions (article titles))"
+  },
+  {
+   "name": "sys",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ANSI.SYS (Wikipedia Category:Device drivers (article titles))"
+  },
+  {
+   "name": "out",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "A.out (Wikipedia Category:Executable file formats (article titles))"
+  },
+  {
+   "name": "cmd",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "CMD file (CP/M) (Wikipedia Category:Executable file formats (article titles))"
+  },
+  {
+   "name": "nlm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites NetWare Loadable Module (Wikipedia Category:Executable file formats (article titles))"
+  },
+  {
+   "name": "o",
+   "aliases": [
+    "obj"
+   ],
+   "judge": "race",
+   "evidence": "Mach-O (Wikipedia Category:Executable file formats (article titles))"
+  },
+  {
+   "name": "pif",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Program information file (Wikipedia Category:Executable file formats (article titles))"
+  },
+  {
+   "name": "dll",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "DLL hell (Wikipedia Category:Computer libraries (article titles))"
+  },
+  {
+   "name": "so",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SOAtest (Wikipedia Category:Computer libraries (article titles))"
+  },
+  {
+   "name": "a",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "A.out (Wikipedia Category:Executable file formats (article titles))"
+  },
+  {
+   "name": "ko",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Loadable kernel module (Wikipedia Category:Device drivers (article titles))"
+  },
+  {
+   "name": "vxd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VxD (Wikipedia Category:Device drivers (article titles))"
+  },
+  {
+   "name": "adf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Amiga Disk File (Wikipedia Category:Archive formats (article titles))"
+  },
+  {
+   "name": "apk",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apk (file format) (Wikipedia Category:Archive formats (article titles))"
+  },
+  {
+   "name": "app",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "App.net (Wikipedia Category:Computer libraries (article titles))"
+  },
+  {
+   "name": "dmg",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites Apple Disk Image (Wikipedia Category:Archive formats (article titles))"
+  },
+  {
+   "name": "cab",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites Cabinet (file format) (Wikipedia Category:Archive formats (article titles))"
+  },
+  {
+   "name": "ear",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EAR (file format) (Wikipedia Category:Archive formats (article titles))"
+  },
+  {
+   "name": "img",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "IMG (file format) (Wikipedia Category:Archive formats (article titles))"
+  },
+  {
+   "name": "ipsw",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IPSW (Wikipedia Category:Archive formats (article titles))"
+  },
+  {
+   "name": "jar",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "AppJar (Wikipedia Category:Computer libraries (article titles))"
+  },
+  {
+   "name": "phar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PHAR (file format) (Wikipedia Category:Archive formats (article titles))"
+  },
+  {
+   "name": "rpm",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "RPM Package Manager (Wikipedia Category:Archive formats (article titles))"
+  },
+  {
+   "name": "vhd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VHD (file format) (Wikipedia Category:Archive formats (article titles))"
+  },
+  {
+   "name": "war",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WAR (file format) (Wikipedia Category:Archive formats (article titles))"
+  },
+  {
+   "name": "wim",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Windows Imaging Format (Wikipedia Category:Archive formats (article titles))"
+  },
+  {
+   "name": "xap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XAP (file format) (Wikipedia Category:Archive formats (article titles))"
+  },
+  {
+   "name": "xpi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites XPInstall (Wikipedia Category:Archive formats (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "com",
+  "dmg",
+  "deb"
+ ],
+ "bitflip_candidates": [
+  "nlm",
+  "vxd",
+  "pif"
+ ]
+}

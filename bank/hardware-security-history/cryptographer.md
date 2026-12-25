@@ -1,5 +1,5 @@
 # Name a cryptographer
-id: cryptographer · domain: hardware-security-history · status: draft
+id: cryptographer · domain: hardware-security-history · status: approved
 > A real person whose notable work was designing or breaking ciphers or cryptographic systems (Alan Turing, Whitfield Diffie, Ron Rivest, Joan Clarke, Marian Rejewski), pseudonymous ones like Satoshi Nakamoto included, but not people known only for using ciphers, like the Zodiac Killer.
 
 ## Off-by-one

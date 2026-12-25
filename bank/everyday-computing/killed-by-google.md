@@ -1,5 +1,5 @@
 # Name a Google product that was shut down
-id: killed-by-google · domain: everyday-computing · status: draft
+id: killed-by-google · domain: everyday-computing · status: approved
 > Any Google product, service or hardware line that Google discontinued (Google Reader, Google+, Stadia, Picasa, Orkut, Jaiku), as listed by Killed by Google or Wikipedia, but not ones merely renamed or still running.
 
 ## Off-by-one

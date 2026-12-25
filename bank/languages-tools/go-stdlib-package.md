@@ -1,5 +1,5 @@
 # Name a Go standard library package
-id: go-stdlib-package · domain: languages-tools · status: draft
+id: go-stdlib-package · domain: languages-tools · status: approved
 > A package in the Go standard library, by import path or leaf name (fmt, net/http, encoding/json, sync, context, unsafe), but not internal/ or vendor/ packages, golang.org/x modules, or third-party packages.
 
 ## Off-by-one

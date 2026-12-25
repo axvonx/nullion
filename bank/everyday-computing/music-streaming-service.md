@@ -1,5 +1,5 @@
 # Name a music streaming service
-id: music-streaming-service · domain: everyday-computing · status: draft
+id: music-streaming-service · domain: everyday-computing · status: approved
 > A named music streaming or online music service, current or defunct (Spotify, Apple Music, Pandora, Tidal, Grooveshark, Rdio, Turntable.fm), but not internet radio stations, music stores without streaming or file-sharing networks.
 
 ## Off-by-one

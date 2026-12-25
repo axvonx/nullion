@@ -1,0 +1,167 @@
+{
+ "file-extension": [
+  {
+   "name": ".bat",
+   "aliases": [
+    "bat",
+    "batch file"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Batch file (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": ".sh",
+   "aliases": [
+    "sh",
+    "shell script"
+   ],
+   "judge": "npe",
+   "evidence": "Shell script (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": ".py",
+   "aliases": [
+    "py"
+   ],
+   "judge": "npe",
+   "evidence": "unverified: no line names it; the filter cites Python (programming language) (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": ".js",
+   "aliases": [
+    "js"
+   ],
+   "judge": "npe",
+   "evidence": "Asm.js (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": ".vbs",
+   "aliases": [
+    "vbs"
+   ],
+   "judge": "leak",
+   "evidence": "unverified: no line names it; the filter cites VBScript (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": ".ps1",
+   "aliases": [
+    "ps1"
+   ],
+   "judge": "leak",
+   "evidence": "unverified: no line names it; the filter cites PowerShell (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": ".pl",
+   "aliases": [
+    "pl"
+   ],
+   "judge": "leak",
+   "evidence": "unverified: no line names it; the filter cites Perl (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": ".php",
+   "aliases": [
+    "php"
+   ],
+   "judge": "npe",
+   "evidence": "CakePHP (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": ".lua",
+   "aliases": [
+    "lua"
+   ],
+   "judge": "leak",
+   "evidence": "Lua (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": ".rb",
+   "aliases": [
+    "rb"
+   ],
+   "judge": "leak",
+   "evidence": "unverified: no line names it; the filter cites Ruby (programming language) (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": ".ts",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ArkTS (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": ".ini",
+   "aliases": [
+    "ini"
+   ],
+   "judge": "off-by-one",
+   "evidence": "INI file (Wikipedia Category:Configuration files (article titles))"
+  },
+  {
+   "name": ".inf",
+   "aliases": [
+    "inf"
+   ],
+   "judge": "leak",
+   "evidence": "Autorun.inf (Wikipedia Category:Configuration files (article titles))"
+  },
+  {
+   "name": ".toml",
+   "aliases": [
+    "toml"
+   ],
+   "judge": "leak",
+   "evidence": "TOML (Wikipedia Category:Configuration files (article titles))"
+  },
+  {
+   "name": ".json",
+   "aliases": [
+    "json"
+   ],
+   "judge": "npe",
+   "evidence": "JSON Patch (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": ".yaml",
+   "aliases": [
+    "yaml"
+   ],
+   "judge": "leak",
+   "evidence": "YAML (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  {
+   "name": ".xml",
+   "aliases": [
+    "xml"
+   ],
+   "judge": "npe",
+   "evidence": "XMLHttpRequest (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": ".properties",
+   "aliases": [
+    "properties"
+   ],
+   "judge": "race",
+   "evidence": ".properties (Wikipedia Category:Configuration files (article titles))"
+  },
+  {
+   "name": ".plist",
+   "aliases": [
+    "plist",
+    "property list"
+   ],
+   "judge": "race",
+   "evidence": "Property list (Wikipedia Category:Data serialization formats (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  ".vbs",
+  ".ps1",
+  ".toml"
+ ],
+ "bitflip_candidates": [
+  ".properties",
+  ".inf",
+  ".plist"
+ ]
+}

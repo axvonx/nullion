@@ -1,5 +1,5 @@
 # Name a unit of information
-id: information-unit · domain: everyday-computing · status: draft
+id: information-unit · domain: everyday-computing · status: approved
 > A unit of information (bit, byte, nibble, kibibyte, shannon, qubit), each SI and binary prefixed unit counting separately, but not data rates like Mbps, or specific file or disk sizes.
 
 ## Off-by-one

@@ -1,5 +1,5 @@
 # Name a type of online scam
-id: online-scam · domain: everyday-computing · status: draft
+id: online-scam · domain: everyday-computing · status: approved
 > A type of fraud or con run online, by phone or by text (phishing, 419 scam, catfishing, tech support scam, pig butchering, SIM swapping), but not specific named fraud incidents or fraudsters.
 
 ## Off-by-one

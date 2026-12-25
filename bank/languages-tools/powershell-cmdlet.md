@@ -1,5 +1,5 @@
 # Name a PowerShell cmdlet
-id: powershell-cmdlet · domain: languages-tools · status: draft
+id: powershell-cmdlet · domain: languages-tools · status: approved
 > A cmdlet shipped with PowerShell 7 or Windows PowerShell 5.1 and their in-box Windows modules (Get-ChildItem, Get-Process, Where-Object, Invoke-WebRequest, Test-NetConnection), built-in aliases like gci mapping to it, but not Azure or other add-on module cmdlets.
 
 ## Off-by-one

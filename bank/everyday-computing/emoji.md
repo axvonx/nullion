@@ -1,5 +1,5 @@
 # Name an emoji
-id: emoji · domain: everyday-computing · status: draft
+id: emoji · domain: everyday-computing · status: approved
 > A Unicode emoji, by its glyph or its CLDR short name (😂 face with tears of joy, 👍 thumbs up, 🗿 moai, 🫠 melting face), skin-tone and gender variants counting as their base emoji, but not text emoticons or kaomoji, or app-specific stickers.
 
 ## Off-by-one

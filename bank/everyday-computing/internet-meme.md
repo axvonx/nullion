@@ -1,5 +1,5 @@
 # Name an internet meme
-id: internet-meme · domain: everyday-computing · status: draft
+id: internet-meme · domain: everyday-computing · status: approved
 > A named image, phrase, video or joke that spread online (Rickroll, Doge, Nyan Cat, Distracted Boyfriend, Leeroy Jenkins), current or historical, viral videos included once they became a meme, but not hateful or slur-based memes, or posts that never spread.
 
 ## Off-by-one

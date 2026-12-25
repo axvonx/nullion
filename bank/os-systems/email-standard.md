@@ -1,5 +1,5 @@
 # Name an email standard or anti-spam scheme
-id: email-standard · domain: os-systems · status: draft
+id: email-standard · domain: os-systems · status: approved
 > An email protocol, format, authentication or anti-spam standard or technique (SMTP, IMAP, POP3, SPF, DKIM, DMARC, greylisting), but not email clients, mail servers, or email providers.
 
 ## Off-by-one

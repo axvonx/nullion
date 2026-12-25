@@ -1,5 +1,5 @@
 # Name an ARM instruction
-id: arm-instruction · domain: hardware-security-history · status: draft
+id: arm-instruction · domain: hardware-security-history · status: approved
 > An ARM, Thumb or AArch64 instruction mnemonic (MOV, LDR, BL, CMP, ADRP, CSEL, WFI), conditional forms like BEQ counting as aliases of their base mnemonic, but not register names, assembler directives, or other ISAs' instructions.
 
 ## Off-by-one

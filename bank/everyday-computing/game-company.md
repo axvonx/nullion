@@ -1,5 +1,5 @@
 # Name a video game company
-id: game-company · domain: everyday-computing · status: draft
+id: game-company · domain: everyday-computing · status: approved
 > A video game developer or publisher, current or defunct (Nintendo, Sega, Atari, Electronic Arts, id Software, LucasArts), but not individual people, game franchises or retailers.
 
 ## Off-by-one

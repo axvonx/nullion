@@ -1,5 +1,5 @@
 # Name a smartwatch or fitness tracker line
-id: wearable · domain: everyday-computing · status: draft
+id: wearable · domain: everyday-computing · status: approved
 > Any named product line of smartwatches, fitness trackers or wrist computers (Apple Watch, Fitbit, Pebble, Oura, Casio Databank), rings and bands included, current or historical, but not individual models or versions, headsets, or watch OSes like Wear OS.
 
 ## Off-by-one

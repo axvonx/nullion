@@ -1,5 +1,5 @@
 # Name a Java standard library class
-id: java-stdlib-class · domain: languages-tools · status: draft
+id: java-stdlib-class · domain: languages-tools · status: approved
 > A public class or interface in the Java SE standard library (String, ArrayList, HashMap, Optional, StringBuilder, java.awt.Robot), by simple or fully qualified name, but not exceptions or errors (Throwable subclasses), or jdk.internal and sun.misc classes.
 
 ## Off-by-one

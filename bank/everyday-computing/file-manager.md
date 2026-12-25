@@ -1,5 +1,5 @@
 # Name a file manager
-id: file-manager · domain: everyday-computing · status: draft
+id: file-manager · domain: everyday-computing · status: approved
 > A program for browsing and managing files and folders (File Explorer, Finder, Nautilus, Total Commander, Norton Commander, ranger), graphical, dual-pane or terminal, but not program launchers like Program Manager, or cloud storage apps.
 
 ## Off-by-one

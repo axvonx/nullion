@@ -1,5 +1,5 @@
 # Name a machine translation system
-id: machine-translation · domain: everyday-computing · status: draft
+id: machine-translation · domain: everyday-computing · status: approved
 > A machine translation product, service or system (Google Translate, DeepL, Babel Fish, SYSTRAN, Apertium, METEO), rule-based, statistical or neural, but not general chatbots or LLMs that can also translate, or human translation services.
 
 ## Off-by-one

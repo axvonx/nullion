@@ -1,5 +1,5 @@
 # Name an antivirus program
-id: antivirus · domain: everyday-computing · status: draft
+id: antivirus · domain: everyday-computing · status: approved
 > A named antivirus or anti-malware product, current or historical (Norton, McAfee, Avast, Windows Defender, ClamAV, Dr Solomon's), with vendor names as aliases, but not rogue antivirus, firewalls or enterprise EDR platforms.
 
 ## Off-by-one

@@ -1,5 +1,5 @@
 # Name a dating app or site
-id: dating-app · domain: everyday-computing · status: draft
+id: dating-app · domain: everyday-computing · status: approved
 > An online dating app or website (Tinder, Bumble, Hinge, Match.com, Grindr, OkCupid), current or defunct, but not general social networks, messaging apps, or offline matchmaking services.
 
 ## Off-by-one

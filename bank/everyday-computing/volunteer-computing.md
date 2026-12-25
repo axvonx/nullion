@@ -1,5 +1,5 @@
 # Name a volunteer computing project
-id: volunteer-computing · domain: everyday-computing · status: draft
+id: volunteer-computing · domain: everyday-computing · status: approved
 > A project or platform where volunteers donate their computers' spare processing power (SETI@home, Folding@home, BOINC, GIMPS, distributed.net), current or ended, but not human crowdsourcing like Zooniverse or Foldit, or paid cloud computing.
 
 ## Off-by-one

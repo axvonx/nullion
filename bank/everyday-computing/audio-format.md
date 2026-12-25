@@ -1,5 +1,5 @@
 # Name an audio file format or codec
-id: audio-format · domain: everyday-computing · status: draft
+id: audio-format · domain: everyday-computing · status: approved
 > Any audio file format, container or audio codec, current or historical (MP3, FLAC, Ogg, Opus, ATRAC, aptX, MIDI), with codec and container names aliased where one implies the other, but not video codecs or general compression algorithms.
 
 ## Off-by-one

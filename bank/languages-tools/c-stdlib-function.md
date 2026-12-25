@@ -1,5 +1,5 @@
 # Name a C standard library function
-id: c-stdlib-function · domain: languages-tools · status: draft
+id: c-stdlib-function · domain: languages-tools · status: approved
 > A function or function-like macro of the ISO C standard library (printf, malloc, memcpy, qsort, setjmp, strtok), but not POSIX-only functions, system calls or compiler builtins.
 
 ## Off-by-one

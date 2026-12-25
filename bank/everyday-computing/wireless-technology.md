@@ -1,5 +1,5 @@
 # Name a wireless technology (not cellular)
-id: wireless-technology · domain: everyday-computing · status: draft
+id: wireless-technology · domain: everyday-computing · status: approved
 > A non-cellular wireless communication technology or standard (Wi-Fi, Bluetooth, NFC, Zigbee, IrDA, LoRa, RFID), wireless charging like Qi included, but not cellular standards like LTE or 5G, or broadcast radio and TV.
 
 ## Off-by-one

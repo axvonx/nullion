@@ -1,5 +1,5 @@
 # Name a JavaScript built-in
-id: javascript-builtin · domain: languages-tools · status: draft
+id: javascript-builtin · domain: languages-tools · status: approved
 > A built-in object, function or method defined by the ECMAScript spec (Array, Promise, JSON, parseInt, Proxy, Array.prototype.flat), deprecated ones like escape included, but not DOM, browser or Node.js APIs like fetch or document, or keywords.
 
 ## Off-by-one

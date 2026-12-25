@@ -1,5 +1,5 @@
 # Name a GUI toolkit
-id: gui-toolkit · domain: languages-tools · status: draft
+id: gui-toolkit · domain: languages-tools · status: approved
 > A native or desktop GUI toolkit or framework (Qt, GTK, Tkinter, Swing, WinForms, wxWidgets, Dear ImGui), cross-platform ones like Flutter included, but not web front-end libraries like React, or individual widgets.
 
 ## Off-by-one

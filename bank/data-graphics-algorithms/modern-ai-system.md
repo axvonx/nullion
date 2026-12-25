@@ -1,5 +1,5 @@
 # Name an AI system from 2012 on
-id: modern-ai-system · domain: data-graphics-algorithms · status: draft
+id: modern-ai-system · domain: data-graphics-algorithms · status: approved
 > A named AI model or system from 2012 on with a Wikipedia article (ChatGPT, AlphaGo, Stable Diffusion, AlexNet, AlphaFold, Tay), chatbots included, but not AI companies, research labs, or general techniques like transformers.
 
 ## Off-by-one

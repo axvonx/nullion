@@ -1,5 +1,5 @@
 # Name a certificate authority
-id: certificate-authority · domain: hardware-security-history · status: draft
+id: certificate-authority · domain: hardware-security-history · status: approved
 > A public TLS certificate authority or CA brand (Let's Encrypt, DigiCert, VeriSign, Comodo, GlobalSign, StartCom), current, renamed or distrusted, former names as aliases, but not certificate standards, PKI software, or private enterprise CAs.
 
 ## Off-by-one

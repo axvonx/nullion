@@ -1,5 +1,5 @@
 # Name a file in /etc
-id: etc-file · domain: os-systems · status: draft
+id: etc-file · domain: os-systems · status: approved
 > A top-level file or directory in a Unix or Linux /etc shipped by the base system or core packages (passwd, shadow, hosts, fstab, sudoers, nsswitch.conf), but not files nested under a package's own subdirectory.
 
 ## Off-by-one

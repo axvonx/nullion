@@ -1,5 +1,5 @@
 # Name a Microsoft Office program
-id: office-program · domain: everyday-computing · status: draft
+id: office-program · domain: everyday-computing · status: approved
 > An application that shipped as part of Microsoft Office or Microsoft 365 (Word, Excel, PowerPoint, Outlook, Access, FrontPage), current or discontinued, Mac-only ones like Entourage included, but not Microsoft Works, add-ins, or other Microsoft software.
 
 ## Off-by-one

@@ -1,5 +1,5 @@
 # Name an npm command
-id: npm-command · domain: languages-tools · status: draft
+id: npm-command · domain: languages-tools · status: approved
 > A subcommand of the npm CLI (install, run, init, publish, ci, audit), current or removed, with built-in aliases like i, but not npm packages, npx, or scripts defined in package.json.
 
 ## Off-by-one

@@ -1,5 +1,5 @@
 # Name a Ruby gem
-id: ruby-gem · domain: languages-tools · status: draft
+id: ruby-gem · domain: languages-tools · status: approved
 > A gem published on RubyGems.org with a notable download count (rails, rake, bundler, rspec, devise, nokogiri), but not Ruby standard library modules, class names inside a gem, or low-download gems.
 
 ## Off-by-one

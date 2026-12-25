@@ -1,5 +1,5 @@
 # Name a self-hosted app
-id: self-hosted-app · domain: os-systems · status: draft
+id: self-hosted-app · domain: os-systems · status: approved
 > An app you run on your own server, like those listed by awesome-selfhosted (Nextcloud, Plex, Jellyfin, Home Assistant, Pi-hole, Vaultwarden), but not hosted-only SaaS services, operating systems, or general server daemons like nginx.
 
 ## Off-by-one

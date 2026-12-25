@@ -1,5 +1,5 @@
 # Name a personal computer from the 1970s
-id: personal-computer-1970s · domain: hardware-security-history · status: draft
+id: personal-computer-1970s · domain: hardware-security-history · status: approved
 > A personal or home computer first released between 1970 and 1979 (Altair 8800, Apple II, Commodore PET, TRS-80, IMSAI 8080), kits included, but not minicomputers, mainframes, or machines first released in 1980 or later.
 
 ## Off-by-one

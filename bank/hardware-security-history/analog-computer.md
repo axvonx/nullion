@@ -1,5 +1,5 @@
 # Name an analog computer or mechanical calculating device
-id: analog-computer · domain: hardware-security-history · status: draft
+id: analog-computer · domain: hardware-security-history · status: approved
 > An analog computer or mechanical calculating device or aid (abacus, slide rule, Antikythera mechanism, differential analyser, Norden bombsight, Curta), any era, but not electronic digital computers or electronic calculators.
 
 ## Off-by-one
@@ -120,6 +120,7 @@ id: analog-computer · domain: hardware-security-history · status: draft
 
 ## Bit Flip
 - FERMIAC | Monte Carlo trolley
+  note: With ENIAC down for its move in 1947, Enrico Fermi had this brass trolley built to roll out neutron paths by hand, Monte Carlo style, across scale drawings.
 
 ## Inbox
 - Calculus ratiocinator (suggested: heisenbug)

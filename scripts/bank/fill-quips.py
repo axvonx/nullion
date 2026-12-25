@@ -7,7 +7,7 @@ Usage: python3 -I scripts/bank/fill-quips.py draft [<id>...] [--jobs J]   # appr
        python3 -I scripts/bank/fill-quips.py apply [--dry-run]
 
 draft: Opus writes one line per pick in batches. A Bit Flip's note is its story, from the Opus Bit Flip judge's
-`famous_for` (design/bitflip/<id>.json) where it has one; a Works on my machine note is a quip aimed at the player,
+`famous_for` (design/bitflip/<id>.json) or its pick record (mined/<id>/pins.json) where it has one; a Works on my machine note is a quip aimed at the player,
 taken verbatim from REVIEW-womm.md when that sheet already quips the same pick. Drafts go to design/quips/drafts.json
 (cid -> name -> {tier, note, from}).
 apply: writes each draft through bankedit (owner=True, noted=...), so only a pick that still has no note gains one.
@@ -68,9 +68,13 @@ def womm_sheet_quips() -> dict[tuple[str, str], str]:
 
 
 def judge_story(cid: str, name: str) -> str | None:
+    """The judge's story for a Bit Flip: design/bitflip/ (bitflip-review.py), else the pipeline's own pick record
+    (mined/<id>/pins.json), which is what REVIEW-picks.md showed the owner for a draft (2026-12-24)."""
     p = REPO / "design" / "bitflip" / f"{cid}.json"
     if not p.exists():
-        return None
+        pins = REPO / "scripts" / "bank" / "mined" / cid / "pins.json"
+        b = (json.loads(pins.read_text()).get("bitflip") or {}) if pins.exists() else {}
+        return b.get("why") if b.get("name") == name else None
     d = json.loads(p.read_text())
     j = d.get("judge") or {}
     for c in j.get("contenders") or []:

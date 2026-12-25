@@ -1,5 +1,5 @@
 # Name an Android version
-id: android-version · domain: everyday-computing · status: draft
+id: android-version · domain: everyday-computing · status: approved
 > A release of Android by its dessert name or internal codename (Cupcake, KitKat, Oreo, Pie, Quince Tart, Petit Four), version numbers like Android 12 as aliases, but not Android forks like LineageOS, or manufacturer skins like One UI.
 
 ## Off-by-one

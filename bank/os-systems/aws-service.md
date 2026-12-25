@@ -1,5 +1,5 @@
 # Name an AWS service
-id: aws-service · domain: os-systems · status: draft
+id: aws-service · domain: os-systems · status: approved
 > A named Amazon Web Services product or service, current or retired (EC2, S3, Lambda, DynamoDB, Route 53, Glacier, Braket), with "Amazon X" and "AWS X" aliases, but not features inside a service or third-party marketplace products.
 
 ## Off-by-one

@@ -1,5 +1,5 @@
 # Name a PHP function
-id: php-function · domain: languages-tools · status: draft
+id: php-function · domain: languages-tools · status: approved
 > A function documented in the php.net manual, core or bundled extensions (strlen, explode, str_replace, htmlspecialchars, levenshtein, mysql_query), removed ones included, but not language constructs like echo or isset, or class methods.
 
 ## Off-by-one

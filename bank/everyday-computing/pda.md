@@ -1,5 +1,5 @@
 # Name a PDA or handheld computer
-id: pda · domain: everyday-computing · status: draft
+id: pda · domain: everyday-computing · status: approved
 > A named personal digital assistant or handheld computer device or line (PalmPilot, Apple Newton, Psion Organiser, iPAQ, Sharp Zaurus, HP Jornada), but not smartphones after 2007 or the operating systems they ran.
 
 ## Off-by-one

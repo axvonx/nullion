@@ -1,5 +1,5 @@
 # Name a SQL keyword
-id: sql-keyword · domain: languages-tools · status: draft
+id: sql-keyword · domain: languages-tools · status: approved
 > A reserved or non-reserved keyword or clause of SQL as defined by the standard or a major engine (SELECT, GROUP BY, HAVING, LATERAL, QUALIFY), multi-word clauses as one answer, but not function names (COUNT) or data type names.
 
 ## Off-by-one

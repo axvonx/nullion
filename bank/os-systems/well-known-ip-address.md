@@ -1,5 +1,5 @@
 # Name a well-known IP address
-id: well-known-ip-address · domain: os-systems · status: draft
+id: well-known-ip-address · domain: os-systems · status: approved
 > A well-known IPv4 or IPv6 address or reserved range (127.0.0.1, 192.168.0.1, 8.8.8.8, 1.1.1.1, ::1, 169.254.0.0/16), public DNS resolvers, router defaults and RFC-reserved blocks included, but not arbitrary addresses with no known use, or port numbers.
 
 ## Off-by-one

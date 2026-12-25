@@ -1,5 +1,5 @@
 # Name a screensaver
-id: screensaver · domain: everyday-computing · status: draft
+id: screensaver · domain: everyday-computing · status: approved
 > A named screensaver program or module, current or historical (3D Pipes, Mystify, Flying Toasters, Flurry, Electric Sheep, Johnny Castaway), but not screensaver frameworks or desktop wallpapers.
 
 ## Off-by-one

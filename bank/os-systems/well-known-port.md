@@ -1,5 +1,5 @@
 # Name a well-known port number
-id: well-known-port · domain: os-systems · status: draft
+id: well-known-port · domain: os-systems · status: approved
 > A TCP or UDP port number in the system range (0-1023), or a widely known registered port (3306, 5432, 3389, 6379, 8080), named by its number with its service as an alias, but not arbitrary vendor registrations.
 
 ## Off-by-one

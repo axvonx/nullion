@@ -1,5 +1,5 @@
 # Name a video game made before 1980
-id: early-video-game · domain: everyday-computing · status: draft
+id: early-video-game · domain: everyday-computing · status: approved
 > A video game first released or played before 1980 (Pong, Spacewar!, Tennis for Two, Space Invaders, Colossal Cave Adventure), arcade, home, mainframe or PLATO, dated by first release, but not electromechanical games or games first released in 1980 or later.
 
 ## Off-by-one

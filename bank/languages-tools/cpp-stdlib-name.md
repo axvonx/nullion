@@ -1,5 +1,5 @@
 # Name a C++ standard library component
-id: cpp-stdlib-name · domain: languages-tools · status: draft
+id: cpp-stdlib-name · domain: languages-tools · status: approved
 > A class, function or object declared in a C++ standard library header (vector, cout, unique_ptr, string_view, optional, std::function), with or without std::, but not names inherited from C like printf or malloc, or language keywords.
 
 ## Off-by-one
