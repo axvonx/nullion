@@ -18,6 +18,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real book, but no own article known; only author Ousterhout has one."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Ousterhout's widely recommended design book."
   }
  ],
  "Accelerate": [
@@ -30,6 +37,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Lookup is the physics topic; no own article known for the book."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Forsgren, Humble and Kim's widely cited software delivery book."
   }
  ],
  "Advanced Compiler Design and Implementation": [
@@ -42,6 +56,22 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real book, but no own Wikipedia article known or found."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Muchnick's standard compiler optimisation reference."
+  }
+ ],
+ "Agile Estimating and Planning": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Mike Cohn's widely recommended book."
   }
  ],
  "Agile Software Development, Principles, Patterns, and Practices": [
@@ -54,6 +84,22 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real Martin book, but no own article known or found."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Robert C. Martin's well-known book."
+  }
+ ],
+ "Algorithms": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Sedgewick and Wayne's well-known textbook is titled exactly Algorithms."
   }
  ],
  "Algorithms to Live By": [
@@ -75,6 +121,22 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Popular book, but no own Wikipedia article known; fame makes no exception."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Sweigart's popular published Python book."
+  }
+ ],
+ "Building Microservices": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Sam Newman's well-known O'Reilly book."
   }
  ],
  "But How Do It Know?": [
@@ -87,6 +149,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real Scott book, but no own article known or found."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "J. Clark Scott's well-known explanatory book on computers."
   }
  ],
  "Computability and Logic": [
@@ -99,6 +168,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Logic textbook; no own Wikipedia article known or found."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Boolos and Jeffrey's standard computability textbook."
   }
  ],
  "Computer Lib/Dream Machines": [
@@ -120,6 +196,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real textbook, but no own Wikipedia article known or found."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Kurose and Ross networking textbook."
   }
  ],
  "Computer Networks": [
@@ -132,6 +215,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Lookup finds only the journal; no article known for Tanenbaum's book."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Tanenbaum's textbook; scope explicitly includes it."
   }
  ],
  "Computer Power and Human Reason": [
@@ -153,6 +243,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real textbook, but no own Wikipedia article known or found."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Szeliski's well-known computer vision textbook."
   }
  ],
  "Computers and Thought": [
@@ -165,6 +262,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real AI anthology, but no own article found; the award is separate."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Classic 1963 AI anthology by Feigenbaum and Feldman."
   }
  ],
  "Continuous Delivery": [
@@ -177,6 +281,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Article covers the practice, not the Humble and Farley book."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Humble and Farley's well-known book."
   }
  ],
  "Cybernetics: Or Control and Communication in the Animal and the Machine": [
@@ -201,6 +312,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Generic title shared by several books; no own article known."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Aho, Hopcroft and Ullman textbook with exactly this title."
   }
  ],
  "Effective C++": [
@@ -213,6 +331,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real book, but no own Wikipedia article known; covered under Scott Meyers."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Scott Meyers's classic C++ book."
   }
  ],
  "Eloquent JavaScript": [
@@ -225,6 +350,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real book, but no own Wikipedia article known."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Haverbeke's well-known published JavaScript book."
   }
  ],
  "Engineering a Compiler": [
@@ -237,6 +369,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real textbook, but no own Wikipedia article known or found."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Cooper and Torczon compiler textbook."
   }
  ],
  "Expert C Programming": [
@@ -248,6 +387,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-25 11:44 UTC",
+   "why": "Real van der Linden book; cannot tell whether it has its own article."
+  },
+  {
+   "first_why": "Real van der Linden book; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 15:03 UTC",
    "why": "Real van der Linden book; cannot tell whether it has its own article."
   }
  ],
@@ -261,6 +410,16 @@
    "verdict": "unsure",
    "when": "2026-12-25 11:44 UTC",
    "why": "Notable Beck book; cannot tell own article from redirect to extreme programming."
+  },
+  {
+   "first_why": "Real Beck book; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Notable Beck book; cannot tell own article from redirect to extreme programming."
   }
  ],
  "Facts and Fallacies of Software Engineering": [
@@ -273,6 +432,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real Glass book, but no own article known or found."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Robert Glass's well-known book."
   }
  ],
  "Fluent Python": [
@@ -285,6 +451,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real book, but no own Wikipedia article known."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Ramalho's well-known Python book."
   }
  ],
  "Fluid Concepts and Creative Analogies": [
@@ -306,6 +479,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real textbook, but no own article known; covered under its author, MacKay."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "MacKay's widely cited textbook."
   }
  ],
  "JavaScript: The Definitive Guide": [
@@ -317,6 +497,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-25 11:44 UTC",
+   "why": "Real book; cannot tell whether it has its own Wikipedia article."
+  },
+  {
+   "first_why": "Real O'Reilly book; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 15:03 UTC",
    "why": "Real book; cannot tell whether it has its own Wikipedia article."
   }
  ],
@@ -330,6 +520,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real book, but no own Wikipedia article known."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Barski's published Lisp book."
   }
  ],
  "Learn You a Haskell for Great Good!": [
@@ -342,6 +539,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real book, but no own Wikipedia article known."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Popular Haskell book, published in print."
   }
  ],
  "Learning Python": [
@@ -354,6 +558,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real book, but no own Wikipedia article known."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Scope explicitly includes it."
   }
  ],
  "Linux Device Drivers": [
@@ -366,6 +577,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real O'Reilly book, but no own Wikipedia article known or found."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Well-known O'Reilly book on Linux drivers."
   }
  ],
  "Modern Compiler Implementation in ML": [
@@ -378,6 +596,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real textbook, but no own Wikipedia article known or found."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Appel's well-known compiler textbook."
   }
  ],
  "Operating Systems: Three Easy Pieces": [
@@ -390,6 +615,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real textbook, but no own Wikipedia article known or found."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Widely taught operating systems textbook, also printed."
   }
  ],
  "Pattern Languages of Program Design": [
@@ -402,6 +634,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Book series from PLoP conferences; no own article known."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Addison-Wesley PLoPD volumes, widely cited patterns book series."
   }
  ],
  "Pattern Recognition and Machine Learning": [
@@ -414,6 +653,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real textbook, but no own Wikipedia article known or found."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Bishop's standard machine learning textbook."
   }
  ],
  "Patterns of Enterprise Application Architecture": [
@@ -425,6 +671,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-25 11:44 UTC",
+   "why": "Notable Fowler book; cannot tell own article from redirect to author."
+  },
+  {
+   "first_why": "Real Fowler book; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 15:03 UTC",
    "why": "Notable Fowler book; cannot tell own article from redirect to author."
   }
  ],
@@ -438,6 +694,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real textbook, but no own Wikipedia article known."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Scott's widely taught textbook."
   }
  ],
  "Programming in Lua": [
@@ -450,6 +713,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real book, but no own article known; only the language has one."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Ierusalimschy's standard Lua book."
   }
  ],
  "Programming in Scala": [
@@ -462,6 +732,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real book, but no own article known; only the language has one."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Standard Scala book by Odersky and coauthors."
   }
  ],
  "Purely Functional Data Structures": [
@@ -474,6 +751,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Wikipedia covers the topic, not Okasaki's book, in its own article."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Okasaki's well-known functional data structures book."
   }
  ],
  "Python Crash Course": [
@@ -486,6 +770,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Popular book, but no own Wikipedia article known; fame makes no exception."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Matthes's bestselling Python introduction."
   }
  ],
  "Rapid Development": [
@@ -498,6 +789,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real McConnell book, but no own article known or found."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Steve McConnell's well-known software project book."
   }
  ],
  "Reinforcement Learning: An Introduction": [
@@ -510,6 +808,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real textbook, but no own Wikipedia article known or found."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Sutton and Barto's standard textbook."
   }
  ],
  "Release It!": [
@@ -522,6 +827,25 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real Nygard book, but no own article known or found."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Michael Nygard's well-known production software book."
+  }
+ ],
+ "Scrum: The Art of Doing Twice the Work in Half the Time": [
+  {
+   "first_why": "Jeff Sutherland's book leans toward general business management.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "reject",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "the precision check: Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering."
   }
  ],
  "Site Reliability Engineering": [
@@ -534,6 +858,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Article covers the discipline, not the Google book."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Google's O'Reilly SRE book has exactly this title."
   }
  ],
  "Smalltalk Best Practice Patterns": [
@@ -546,6 +877,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real Beck book, but no own Wikipedia article known."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Kent Beck's well-known Smalltalk book."
   }
  ],
  "Software Architecture in Practice": [
@@ -558,6 +896,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real textbook, but no own article known or found."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Bass, Clements and Kazman's standard textbook."
   }
  ],
  "Software Craftsmanship": [
@@ -570,6 +915,22 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Article covers the software craftsmanship topic, not McBreen's book."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Pete McBreen's well-known book, Software Craftsmanship: The New Imperative."
+  }
+ ],
+ "Software Engineering": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Sommerville's well-known textbook is titled exactly Software Engineering."
   }
  ],
  "Software Engineering: A Practitioner's Approach": [
@@ -582,6 +943,22 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Title leads to author Roger Pressman's article; author article does not count."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Pressman's standard software engineering textbook."
+  }
+ ],
+ "Software Estimation: Demystifying the Black Art": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Steve McConnell's well-known estimation book."
   }
  ],
  "Software Tools": [
@@ -593,6 +970,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-25 11:44 UTC",
+   "why": "Notable Kernighan and Plauger book; own article unclear."
+  },
+  {
+   "first_why": "Real Kernighan and Plauger book; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 15:03 UTC",
    "why": "Notable Kernighan and Plauger book; own article unclear."
   }
  ],
@@ -606,6 +993,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real Tanenbaum textbook, but no own Wikipedia article known or found."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Tanenbaum's computer organization textbook."
   }
  ],
  "Structured Design": [
@@ -618,6 +1012,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Lookup leads to the structured analysis topic article, not the book."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Yourdon and Constantine's classic design book."
   }
  ],
  "Structured Programming": [
@@ -630,6 +1031,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Article covers the paradigm, not the Dahl-Dijkstra-Hoare book."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Dahl, Dijkstra and Hoare's classic 1972 book."
   }
  ],
  "Superintelligence: Paths, Dangers, Strategies": [
@@ -642,6 +1050,18 @@
    "verdict": "accept",
    "when": "2026-12-25 11:44 UTC",
    "why": "Own article; explanatory book whose main subject is artificial intelligence."
+  }
+ ],
+ "The Annotated C# Standard": [
+  {
+   "first_why": "Annotated standard book; standards documents are out, and fame is modest.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Real Morgan Kaufmann book by Jagger, Perry and Sestoft; annotated commentary on C#, not bare standard."
   }
  ],
  "The Annotated Turing": [
@@ -663,6 +1083,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real book, but no own Wikipedia article known."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Well-known O'Reilly book by Boswell and Foucher."
   }
  ],
  "The Computer and the Brain": [
@@ -684,6 +1111,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real textbook, but no own Wikipedia article known or found."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Classic 1974 algorithms textbook by Aho, Hopcroft and Ullman."
   }
  ],
  "The Design and Implementation of the FreeBSD Operating System": [
@@ -696,6 +1130,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real book, but no own Wikipedia article known or found."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "McKusick's well-known FreeBSD internals book."
   }
  ],
  "The Design of the UNIX Operating System": [
@@ -717,6 +1158,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real book, but no own article known or found."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Kim, Humble, Debois and Willis book, widely recommended."
   }
  ],
  "The Elements of Computing Systems": [
@@ -741,6 +1189,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real textbook, but no own Wikipedia article known or found."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Widely cited statistical learning textbook."
   }
  ],
  "The Go Programming Language": [
@@ -753,6 +1208,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real book, but no own article known; title points to the language."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Donovan and Kernighan's Go book."
   }
  ],
  "The Java Programming Language": [
@@ -765,6 +1227,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real book, but no own article known; title points to the language."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Arnold and Gosling's Java book."
   }
  ],
  "The Little Schemer": [
@@ -777,6 +1246,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Lookup leads only to author Daniel P. Friedman's article, which does not count."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Well-known Scheme book by Friedman and Felleisen."
   }
  ],
  "The Nature of Code": [
@@ -789,6 +1265,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real Shiffman book, but no own article known or found."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Daniel Shiffman's well-known programming book, published in print."
   }
  ],
  "The Psychology of Computer Programming": [
@@ -801,6 +1284,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Title leads to author Gerald Weinberg's article; author article does not count."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Gerald Weinberg's classic 1971 book."
   }
  ],
  "The Science of Programming": [
@@ -813,6 +1303,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real textbook, but no own Wikipedia article known or found by lookup."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "David Gries's well-known book on program correctness."
   }
  ],
  "Understanding the Linux Kernel": [
@@ -825,6 +1322,22 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real O'Reilly book, but no own Wikipedia article known or found."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Well-known O'Reilly kernel book by Bovet and Cesati."
+  }
+ ],
+ "User Stories Applied": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Mike Cohn's widely recommended book."
   }
  ],
  "What Computers Can't Do": [
@@ -837,6 +1350,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Title leads to article on Dreyfus's views, not the book itself."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Dreyfus's famous book critiquing AI."
   }
  ],
  "Windows Internals": [
@@ -849,6 +1369,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Real book series, but no own Wikipedia article known or found."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Scope explicitly includes it."
   }
  ],
  "Writing Solid Code": [
@@ -860,6 +1387,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-25 11:44 UTC",
+   "why": "Real Maguire book; cannot tell whether it has its own article."
+  },
+  {
+   "first_why": "Real Maguire book; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 15:03 UTC",
    "why": "Real Maguire book; cannot tell whether it has its own article."
   }
  ],
@@ -873,6 +1410,13 @@
    "verdict": "reject",
    "when": "2026-12-25 11:44 UTC",
    "why": "Book series; no own Wikipedia article known."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.)",
+   "verdict": "accept",
+   "when": "2026-12-25 15:03 UTC",
+   "why": "Kyle Simpson's published JavaScript book series."
   }
  ]
 }

@@ -106,6 +106,7 @@ id: macos-command · domain: os-systems · status: draft
 - kextunload (auto)
 - instruments (auto)
 - atos (auto)
+- rosetta (auto)
 
 ## Heisenbug
 - aa | yaa | Apple Archive (auto)
@@ -179,6 +180,7 @@ id: macos-command · domain: os-systems · status: draft
 - vtool (auto)
 - bitcode_strip (auto)
 - xar (auto)
+- metal (auto)
 
 ## Bit Flip
 - bless
@@ -187,5 +189,5 @@ id: macos-command · domain: os-systems · status: draft
 - asystem (suggested: heisenbug)
 - sudo_mdm (suggested: heisenbug)
 - natpmp (suggested: heisenbug)
-- rosetta (suggested: race)
 - swift-build (suggested: heisenbug)
+- installer_app (suggested: heisenbug)

@@ -1,0 +1,102 @@
+{
+ "Handbook of Automated Reasoning": {
+  "member": true,
+  "why": "Real published two-volume reference (Elsevier/MIT Press) in Wikipedia's CS books category; heisenbug tier fits.",
+  "tier_ok": true
+ },
+ "Reversing: Secrets of Reverse Engineering": {
+  "member": true,
+  "why": "Real Wiley book by Eldad Eilam, listed in Wikipedia CS and software engineering book categories; niche.",
+  "tier_ok": true
+ },
+ "Information Theory, Inference, and Learning Algorithms": {
+  "member": true,
+  "why": "Real MacKay textbook (Cambridge), well known in ML/information theory; counts as CS field book. Specialist rather than deep-internals, but heisenbug is tolerable.",
+  "tier_ok": true
+ },
+ "Thinking in Java": {
+  "member": true,
+  "why": "Bruce Eckel's well-known programming book; Wikipedia article and three category lines.",
+  "tier_ok": true
+ },
+ "Learning Python": {
+  "member": true,
+  "why": "Mark Lutz's O'Reilly book; scope spec names it explicitly as In.",
+  "tier_ok": true
+ },
+ "Modern Operating Systems": {
+  "member": true,
+  "why": "Tanenbaum's textbook; in scope spec and Wikipedia category. The alias is a variant of the same entry.",
+  "tier_ok": true
+ },
+ "How to Solve it by Computer": {
+  "member": true,
+  "why": "Dromey's published CS book, in Wikipedia CS books category; obscure but real.",
+  "tier_ok": true
+ },
+ "Gödel, Escher, Bach": {
+  "member": true,
+  "why": "Named explicitly in scope spec as In; Wikipedia article exists.",
+  "tier_ok": true
+ },
+ "How to Design Programs": {
+  "member": true,
+  "why": "Well-known HtDP textbook, in three Wikipedia categories; spec lists it at race tier.",
+  "tier_ok": true
+ },
+ "The Design of the UNIX Operating System": {
+  "member": true,
+  "why": "Maurice Bach's classic Prentice Hall book on the UNIX kernel; real and well known to systems people. Race tier is plausible.",
+  "tier_ok": true
+ },
+ "Programming in Scala": {
+  "member": true,
+  "why": "Odersky et al., Artima; the standard Scala book, real and well known. Heisenbug is too deep, since Scala developers broadly know it; race fits better.",
+  "tier_ok": false
+ },
+ "Artificial Unintelligence: How Computers Misunderstand the World": {
+  "member": true,
+  "why": "Meredith Broussard's MIT Press book, in the Wikipedia CS books category. It is an explanatory book on computing for general readers; obscure, so a deep tier is fine.",
+  "tier_ok": true
+ },
+ "Concepts, Techniques, and Models of Computer Programming": {
+  "member": true,
+  "why": "Van Roy and Haridi's MIT Press textbook, in three Wikipedia categories; specialist-level.",
+  "tier_ok": true
+ },
+ "Introduction to Algorithms": {
+  "member": true,
+  "why": "CLRS, named in the scope spec, which lists it at npe tier.",
+  "tier_ok": true
+ },
+ "Computability and Logic": {
+  "member": true,
+  "why": "Boolos, Burgess and Jeffrey's Cambridge textbook; real and a classic in logic and computability. Deep tier is plausible.",
+  "tier_ok": true
+ },
+ "Computer Architecture: A Quantitative Approach": {
+  "member": true,
+  "why": "Hennessy and Patterson's classic textbook, familiar to systems and architecture people. Npe is too common; leak fits better.",
+  "tier_ok": false
+ },
+ "Engineering a Compiler": {
+  "member": true,
+  "why": "Cooper and Torczon's real compiler textbook (Morgan Kaufmann), widely used. It is the main modern alternative to the Dragon Book, so race fits better than heisenbug.",
+  "tier_ok": false
+ },
+ "Pattern Languages of Program Design": {
+  "member": true,
+  "why": "Real PLoP conference-proceedings book series (Addison-Wesley), known to patterns specialists; deep tier is plausible.",
+  "tier_ok": true
+ },
+ "The Psychology of Computer Programming": {
+  "member": true,
+  "why": "Weinberg's classic software engineering book; real and well known among practitioners. Race is plausible.",
+  "tier_ok": true
+ },
+ "Computer Vision: Algorithms and Applications": {
+  "member": true,
+  "why": "Richard Szeliski's Springer textbook, the standard computer vision text; real, and well known in the field. Race fits better than heisenbug.",
+  "tier_ok": false
+ }
+}

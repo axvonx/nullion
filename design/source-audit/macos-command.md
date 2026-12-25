@@ -1,6 +1,6 @@
 # Source audit: macos-command (Name a Mac-only Terminal command (one that ships with macOS and isn't standard on Linux))
 
-Status draft, 169 tiered answers, scope spec: yes.
+Status draft, 171 tiered answers, scope spec: yes.
 Missing members are only those no bank name or alias matches; sources are checked (exists, size, names new to the bank).
 
 ## network · ~8 in bank · 10 verified missing
@@ -17,17 +17,17 @@ Missing: authorizationdb, openssl, requirement, keychain, trustd, sudo_mdm
 - ✓ github `herrbischoff/awesome-macos-command-line README.md`: a file (1461 bytes) naming 0 of the missing: needs an extract regex to harvest
 - ✓ github `tldr-pages/tldr pages/osx`: 377 entries, 78 already in the bank, 299 new, 21% of it already in the tiers. New: accessorysensormgrd, adprivacyd, aerospace, aiac, airportd, alwaysonexclavesd, amfid, apachectl, apfsd, appinstalld
 
-## developer and diagnostic tools · ~25 in bank · 6 verified missing
+## developer and diagnostic tools · ~26 in bank · 5 verified missing
 
-Missing: nm, lsof, swift-build, lipo-info, metal, top
+Missing: nm, lsof, swift-build, lipo-info, top
 
 - ✓ github `herrbischoff/awesome-macos-command-line README.md`: a file (1461 bytes) naming 0 of the missing: needs an extract regex to harvest
 - ✓ github `tldr-pages/tldr pages/osx`: 377 entries, 78 already in the bank, 299 new, 21% of it already in the tiers; lists 1 of the missing (top). New: accessorysensormgrd, adprivacyd, aerospace, aiac, airportd, alwaysonexclavesd, amfid, apachectl, apfsd, appinstalld
 - ✓ github `apple-oss-distributions/system_cmds`: 59 entries, 18 already in the bank, 41 new, 30% of it already in the tiers. New: GCoreFrameworkTests, ac, accton, arch, at, atrun, chpass, cpuctl, dmesg, dynamic pager
 
-## software, installation and kernel extensions · ~17 in bank · 5 verified missing
+## software, installation and kernel extensions · ~18 in bank · 4 verified missing
 
-Missing: pax, rosetta, installer_app, bom, mas
+Missing: pax, installer_app, bom, mas
 
 - ✓ github `herrbischoff/awesome-macos-command-line README.md`: a file (1461 bytes) naming 0 of the missing: needs an extract regex to harvest
 - ✓ github `tldr-pages/tldr pages/osx`: 377 entries, 78 already in the bank, 299 new, 21% of it already in the tiers; lists 1 of the missing (mas). New: accessorysensormgrd, adprivacyd, aerospace, aiac, airportd, alwaysonexclavesd, amfid, apachectl, apfsd, appinstalld

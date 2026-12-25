@@ -274,7 +274,7 @@
 | compiler | Name a compiler | languages-tools | approved | 492 | 490 | 10 |
 | compiler-optimization | Name a compiler optimization | languages-tools | approved | 195 | 194 | 0 |
 | cpp-stdlib-name | Name a C++ standard library component | languages-tools | approved | 379 | 378 | 0 |
-| cs-book | Name a famous book about computer science or programming | languages-tools | draft | 150 | 148 | 72 |
+| cs-book | Name a famous book about computer science or programming | languages-tools | draft | 215 | 213 | 6 |
 | css-framework | Name a CSS framework | languages-tools | approved | 222 | 220 | 7 |
 | debugger | Name a debugger | languages-tools | approved | 163 | 160 | 1 |
 | dependency-injection-framework | Name a dependency injection framework | languages-tools | approved | 222 | 221 | 2 |
@@ -370,7 +370,7 @@
 | linux-tracing-tool | Name a Linux tracing tool | os-systems | approved | 291 | 281 | 3 |
 | lock | Name a type of lock | os-systems | approved | 176 | 69 | 2 |
 | macho-load-command | Name a Mach-O load command | os-systems | retired | 0 | 0 | 7 |
-| macos-command | Name a Mac-only Terminal command (one that ships with macOS and isn't standard on Linux) | os-systems | draft | 169 | 168 | 5 |
+| macos-command | Name a Mac-only Terminal command (one that ships with macOS and isn't standard on Linux) | os-systems | draft | 171 | 170 | 5 |
 | memory-allocator | Name a memory allocator | os-systems | approved | 141 | 140 | 1 |
 | memory-consistency-model | Name a memory consistency model | os-systems | approved | 95 | 94 | 0 |
 | microsoft-api | Name a Windows or .NET API or framework | os-systems | approved | 198 | 197 | 1 |

@@ -251,11 +251,81 @@ Bit Flip:
 | search | done | 1 |
 | report | pending |  |
 
+## macos-command
+_Name a Mac-only Terminal command (one that ships with macOS and isn't standard on Linux)_
+
+Works on my machine:
+- [ ] caffeinate
+- [ ] say
+- [ ] pbcopy
+- [ ] mdfind
+- [ ] other: 
+
+Bit Flip:
+- [ ] SafeEjectGPU
+- [ ] wait4path
+- [ ] SystemStarter
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 27 |
+| harvest | done | 7 |
+| filter | done | 70 |
+| compare | done | 0 |
+| escalate | done | 10 |
+| merge | done | 25 |
+| aliases | done | 19 |
+| recall | failed | 27 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## macos-command
+_Name a Mac-only Terminal command (one that ships with macOS and isn't standard on Linux)_
+
+Works on my machine:
+- [ ] caffeinate
+- [ ] say
+- [ ] pbcopy
+- [ ] mdfind
+- [ ] other: 
+
+Bit Flip:
+- [ ] SafeEjectGPU
+- [ ] wait4path
+- [ ] SystemStarter
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 27 |
+| harvest | done | 7 |
+| filter | done | 70 |
+| compare | done | 0 |
+| escalate | done | 10 |
+| merge | done | 25 |
+| aliases | done | 19 |
+| recall | failed | 36 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
 ## Pipeline report
 
-Generated 2026-12-25 11:49 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
+Generated 2026-12-25 15:05 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
-**INCOMPLETE RUN: stage recall failed: GATE FAILED: head recall: head 17/24 well-known probe answers playable (71%, bar 80% for claude-sonnet-5-5); all depths 137/140 (98%); 2 Inbox-only, 1 added to the Inbox; misses: asystem, sudo_mdm, natpmp, rosetta, swift-build, lipo-info (design/recall/macos-command-probe.md): below 80%; promote the**
+**INCOMPLETE RUN: stage recall failed: GATE FAILED: head recall: head 18/24 well-known probe answers playable (75%, bar 80% for claude-sonnet-5-5); all depths 139/141 (99%); 2 Inbox-only, 0 added to the Inbox; 2 already rejected, not counted: natpmp, swift-build; misses: asystem, sudo_mdm, installer_app, lipo-info (design/recall/macos-co**
 
 Needs a human look:
 - scripts/bank/plans/macos-command.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -267,9 +337,9 @@ Needs a human look:
 |---|---|---|
 | filter kept | PASS | pass A kept 116, pass B kept 96 of 1363 harvested lines |
 | obvious coverage | PASS | 24/24 obvious answers accepted |
-| head recall | FAIL | head 17/24 well-known probe answers playable (71%, bar 80% for claude-sonnet-5-5); all depths 137/140 (98%); 2 Inbox-only, 1 added to the Inbox; misses: asystem, sudo_mdm, natpmp, rosetta, swift-build, lipo-info (design/recall/macos-command-probe.md): below 80%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall |
-| answer count | PASS | 169 tiered answers (roadmap admission test: at least 40) |
-| overlap with existing categories | WARN | unix-command: 70/169 (41%) already score there, e.g. diskutil, open, pbcopy, say, airport (a near-duplicate day: keep it only as a deliberate narrower or sibling category) |
+| head recall | FAIL | head 18/24 well-known probe answers playable (75%, bar 80% for claude-sonnet-5-5); all depths 139/141 (99%); 2 Inbox-only, 0 added to the Inbox; 2 already rejected, not counted: natpmp, swift-build; misses: asystem, sudo_mdm, installer_app, lipo-info (design/recall/macos-command-probe.md): below 80%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall |
+| answer count | PASS | 171 tiered answers (roadmap admission test: at least 40) |
+| overlap with existing categories | WARN | unix-command: 70/171 (41%) already score there, e.g. diskutil, open, pbcopy, say, airport (a near-duplicate day: keep it only as a deliberate narrower or sibling category) |
 | picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
 | source kinds the card promises | PASS | every promised kind has a source, or the card promises none |
 
@@ -281,13 +351,13 @@ Needs a human look:
 | Works on my machine | 0 | 0 |
 | Null pointer exception | 15 | 15 |
 | Memory leak | 23 | 23 |
-| Race condition | 55 | 55 |
-| Heisenbug | 71 | 71 |
+| Race condition | 56 | 56 |
+| Heisenbug | 72 | 72 |
 | Bit Flip | 1 | 0 |
 
 Inbox (never accepted in play): 5.
 
-Source gaps (report only, adopting a source is the owner's call): 34 listed answers the bank lacks; 20 proposed sources exist (design/source-audit/macos-command.md).
+Source gaps (report only, adopting a source is the owner's call): 32 listed answers the bank lacks; 20 proposed sources exist (design/source-audit/macos-command.md).
 
 ### Preliminary picks (confirm or swap)
 
@@ -333,7 +403,7 @@ Bit Flip:
 | escalate | done | 10 |
 | merge | done | 25 |
 | aliases | done | 19 |
-| recall | failed | 27 |
+| recall | failed | 36 |
 | links | pending |  |
 | precision | pending |  |
 | search | pending |  |

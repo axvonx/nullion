@@ -527,6 +527,11 @@ OVERRIDES: dict[str, list[tuple[str, str]]] = {
     # plan source riscv/riscv-isa-manual (design/source-audit/riscv-extension.md); the extensions are defined by the
     # RISC-V specifications. The filter kept the names from memory, so no line-level evidence exists.
     "riscv-extension": [S("RISC-V specifications", "https://riscv.org/specifications/")],
+    # The filter kept every name from memory; 42 of 47 were then found in the text of these and four more pages
+    # (design/source-audit/system-sound-names.md, 2026-12-25).
+    "system-sound": [S("TidBITS Talk: macOS alert sound names", "https://talk.tidbits.com/t/apples-magic-sound-file-renaming/26805"),
+                     S("Winaero: Windows 11 sounds", "https://winaero.com/where-to-download-windows-11-sounds"),
+                     S("Wikipedia: Macintosh startup", "https://en.wikipedia.org/wiki/Macintosh_startup")],
 }
 
 

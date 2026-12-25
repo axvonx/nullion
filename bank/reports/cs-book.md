@@ -221,6 +221,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/cs-book.md: 58.
 - Left for you in the Inbox: 6 (6 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-25 15:03 UTC (Sonnet; its 2 unsure to Opus, which answered 2; precision check 9/10; flagged (rejected): Scrum: The Art of Doing Twice the Work in Half the Time (Sutherland's book is real, but it is a general business and management book, not mainly about CS, programming or software engineering.))
+
+- Accepted into their suggested tiers as (auto), no source names them (65): The Science of Programming, Data Structures and Algorithms, The Design and Analysis of Computer Algorithms, Information Theory, Inference, and Learning Algorithms, Purely Functional Data Structures, Computability and Logic, Computer Networks, Engineering a Compiler, Modern Compiler Implementation in ML, Advanced Compiler Design and Implementation, Computer Networking: A Top-Down Approach, Structured Computer Organization, The Design and Implementation of the FreeBSD Operating System, Linux Device Drivers, Understanding the Linux Kernel, Operating Systems: Three Easy Pieces, Windows Internals, Pattern Recognition and Machine Learning, The Elements of Statistical Learning, Reinforcement Learning: An Introduction, Computers and Thought, Computer Vision: Algorithms and Applications, What Computers Can't Do, Learning Python, The Java Programming Language, The Go Programming Language, The Little Schemer, Learn You a Haskell for Great Good!, Land of Lisp, Programming in Lua, Programming in Scala, Programming Language Pragmatics, Fluent Python, Python Crash Course, Automate the Boring Stuff with Python, Eloquent JavaScript, You Don't Know JS, Structured Design, A Philosophy of Software Design, The Art of Readable Code, Software Craftsmanship, Pattern Languages of Program Design, Smalltalk Best Practice Patterns, Effective C++, Structured Programming, Rapid Development, Accelerate, The DevOps Handbook, Site Reliability Engineering, Continuous Delivery, Release It!, Agile Software Development, Principles, Patterns, and Practices, Software Engineering: A Practitioner's Approach, Facts and Fallacies of Software Engineering, The Psychology of Computer Programming, Agile Estimating and Planning, User Stories Applied, Software Estimation: Demystifying the Black Art, Software Architecture in Practice, Building Microservices, But How Do It Know?, The Nature of Code, The Annotated C# Standard, Algorithms, Software Engineering.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/cs-book.md: 1.
+- Left for you in the Inbox: 6 (6 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## cs-book
 _Name a famous book about computer science or programming_
 
@@ -258,11 +266,50 @@ Bit Flip:
 | search | done | 1 |
 | report | pending |  |
 
+## cs-book
+_Name a famous book about computer science or programming_
+
+Works on my machine:
+- [ ] Structure and Interpretation of Computer Programs
+- [ ] Compilers: Principles, Techniques, and Tools
+- [ ] The Mythical Man-Month
+- [ ] Gödel, Escher, Bach
+- [ ] other: 
+
+Bit Flip:
+- [ ] The Preparation of Programs for an Electronic Digital Computer
+- [ ] A Commentary on the UNIX Operating System
+- [ ] Why's (poignant) Guide to Ruby
+- [ ] Jewels of Stringology
+- [ ] Calendrical Calculations
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 51 |
+| harvest | done | 0 |
+| filter | done | 128 |
+| compare | done | 0 |
+| escalate | done | 11 |
+| merge | done | 47 |
+| aliases | done | 20 |
+| recall | failed | 12 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+20/20 sampled answers are members (100%); 16/20 also have an acceptable tier. Not members: none.
+
 ## Pipeline report
 
-Generated 2026-12-25 11:48 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage recall failed: GATE FAILED: head recall: head 25/34 well-known probe answers playable (74%, bar 80% for claude-sonnet-5-5); all depths 84/154 (55%); 69 Inbox-only, 1 added to the Inbox; misses: The Science of Programming, Data Structures and Algorithms, The Design and Analysis of Computer Algorithms, Information T**
+Generated 2026-12-25 15:05 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/cs-book.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -274,8 +321,10 @@ Needs a human look:
 |---|---|---|
 | filter kept | PASS | pass A kept 113, pass B kept 116 of 1159 harvested lines |
 | obvious coverage | PASS | 37/37 obvious answers accepted |
-| head recall | FAIL | head 25/34 well-known probe answers playable (74%, bar 80% for claude-sonnet-5-5); all depths 84/154 (55%); 69 Inbox-only, 1 added to the Inbox; misses: The Science of Programming, Data Structures and Algorithms, The Design and Analysis of Computer Algorithms, Information Theory, Inference, and Learning Algorithms, Purely Functional Data Structures, Computability and Logic, Computer Networks, Engineering a Compiler, Modern Compiler Implementation in ML, Advanced Compiler Design and Implementation, Computer Networking: A Top-Down Approach, Structured Computer Organization ... (design/recall/cs-book-probe.md): below 80%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall |
-| answer count | PASS | 150 tiered answers (roadmap admission test: at least 40) |
+| head recall | PASS | head 32/34 well-known probe answers playable (94%, bar 80% for claude-sonnet-5-5); all depths 149/155 (96%); 6 Inbox-only, 0 added to the Inbox; 1 already rejected, not counted: Scrum: The Art of Doing Twice the Work in Half the Time; misses: JavaScript: The Definitive Guide, Patterns of Enterprise Application Architecture, Extreme Programming Explained, Software Tools, Writing Solid Code, Expert C Programming (design/recall/cs-book-probe.md) |
+| link coverage | WARN | 83/215 answers have an article (3 found now) (39%); score.py looks up the rest itself |
+| precision | PASS | 20/20 sampled answers are members (100%), 16/20 with acceptable tier |
+| answer count | PASS | 215 tiered answers (roadmap admission test: at least 40) |
 | overlap with existing categories | PASS | no existing category shares 10% of its answers |
 | picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
 | source kinds the card promises | PASS | every promised kind has a source, or the card promises none |
@@ -287,14 +336,14 @@ Needs a human look:
 | Off-by-one | 2 | 2 |
 | Works on my machine | 1 | 0 |
 | Null pointer exception | 26 | 26 |
-| Memory leak | 24 | 24 |
-| Race condition | 52 | 52 |
-| Heisenbug | 44 | 44 |
+| Memory leak | 30 | 30 |
+| Race condition | 77 | 77 |
+| Heisenbug | 78 | 78 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 72.
+Inbox (never accepted in play): 6.
 
-Source gaps (report only, adopting a source is the owner's call): 82 listed answers the bank lacks; 15 proposed sources exist (design/source-audit/cs-book.md).
+Source gaps (report only, adopting a source is the owner's call): 17 listed answers the bank lacks; 15 proposed sources exist (design/source-audit/cs-book.md).
 
 ### Preliminary picks (confirm or swap)
 
@@ -341,9 +390,9 @@ Bit Flip:
 | compare | done | 0 |
 | escalate | done | 11 |
 | merge | done | 47 |
-| aliases | done | 20 |
-| recall | failed | 12 |
-| links | pending |  |
-| precision | pending |  |
-| search | pending |  |
-| report | pending |  |
+| aliases | done | 42 |
+| recall | done | 15 |
+| links | done | 0 |
+| precision | done | 11 |
+| search | done | 2 |
+| report | running |  |
