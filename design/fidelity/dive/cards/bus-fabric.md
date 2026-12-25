@@ -1,0 +1,6 @@
+# The way down into PCI Express (bus-fabric): card
+What is sent over PCI Express is cut up, a piece to each lane; every lane has its own length, so the pieces come in at different moments; at the end they are lined up again and it is whole. The verb is "cut, race, and be whole again".
+1. In eight slices (built): a globe drops through a harp of wires and comes out as eight rounds. Each rolls down its own trough of one great bulkhead, out of step, its coast no longer matching its neighbour's. At a gate they wait for the last one, clap together, and the whole globe goes into the pipe: a lump runs along the room's own pipe to the wheel.
+2. The handshake (sketch): before anything is sent, both ends agree on how many lanes and how fast. Two hands as big as houses find each other, finger by finger.
+3. Down the twisted pair (sketch): one bit is two wires saying the opposite. You fall between two strands that wind round each other, a light on each, always mirrored.
+Key: dark teal plate, one bright magenta and white thing. Neighbours: the gear train (inside, brass, wheels in place) and the pins of a lock (inside, brass, springs). This one is the face of a wall with nothing behind you, the thing travels with you, and there is no roof: the wall is the room's own and simply goes on up.

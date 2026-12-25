@@ -1,0 +1,9 @@
+# The way down into Microcode: card
+One machine instruction is a single order. Inside the chip it sets off a fixed row of small steps, read from a store one line after another, and each line pulls some of the machine's levers. The verb is "one tips, all follow".
+1. One block tumbles, then all (built, `ways/microcode.js`): the old toy ladder of wooden blocks, each as big as a house, hung in the night over a moonlit sea. MUL tips over; under it load, add, shift, add, shift, store turn by themselves, dark wood to pale face. The seven windows on each block are cut like the shutters round the lens in the room. The last block sets off the bays of the lantern room's dome: they turn the same way, stand on edge, and you drop between them.
+2. Over the drum of the music box (sketch): you roll down the front of a great pinned drum; the row of pins at the comb lifts its teeth, row after row.
+3. Dolls within dolls (sketch): the greatest comes apart and there is a smaller one in it, and another, down to the one that does not open.
+Key: rose. Dark blocks, one pale one at a time. The column of the cursor stays clear: the ladder hangs left of it, the moon and its road right of it. It differs from the ways before it in space (open air over water), motion (a turn that runs down a chain by itself), light and entry (sheets that turn on edge; no hole, no hatch).
+Parts: `dome` puts a copy in the place of the room's own dome, beam and ribs until the eye is under it, and darkens to the room's own dark before they change places; `blocks` is the rest. The sea's swell, the moon's road and the low clouds shrink away before the end, as the approved room has none.
+On the phone the eye stands right at the panes, so two glazing rails step aside while it falls.
+References for the surfaces: jacob0 (blocks, tapes), jacob1 (how it tumbles), mbox0 (drum and comb). Licences in refs.json.
