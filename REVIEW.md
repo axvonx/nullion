@@ -8,7 +8,6 @@ queue current").
 
 ## Waiting since 2026-12-25
 
-0. **Field Manual as a card cabinet:** approve the design, `docs/superpowers/specs/2026-12-25-field-guide-cabinet-design.md` (three open questions and five calls in it). Nothing is built until you do.
 1. **Endless in 3D** is online since 0.33.0-alpha, with the way you picked into every room; the 24 new ways use the usual fall's sounds until theirs are made (item 4). Phones: the blank lower quarter and the "not an upright picture" crash are fixed, checked on emulated phones and tablets only. If anything odd is left on your own phone, the model, browser and message are what's needed.
 2. **Achievements:** the look (G2, your brightness) and an Error rarity, for the perfect day only, are settled. Still yours: the names and ticks on `REVIEW-achievements.md`, which has 16 new ideas since 2026-12-25.
 3. **The words** of the new Field Manual pages (now Endless's too) are an agent's, for you to rewrite: `npm run writing:report -- --pages`.
