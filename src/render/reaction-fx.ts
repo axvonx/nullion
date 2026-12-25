@@ -32,10 +32,11 @@ export const NULLION_BANNER = { topAt: 750, bottomAt: 1050, sparkDur: 360, clima
  *   2750 ms (freeze):    right before the high note & inversion, snaps dead still in place — hung, no gray yet (700 ms)
  *   3450 ms (gray):      washes out into "Not Responding" grayscale and drops the banner (600 ms)
  *   4050 ms (hourglass): reveals the hourglass cursor (800 ms)
+ *   4400 ms (right):     a 3D room's props, stuck halfway through turning over since the freeze, fall back onto their feet
  *   4850 ms (LEAD_MS):   forces a rigid, z-layer-bound +1 stack frame scroll
  * Never strobes; under reduced motion jiggle is 0.
  */
-export const WOMM = { jiggle: [700, 2750], freeze: 2750, gray: 3450, hourglass: 4050 } as const;
+export const WOMM = { jiggle: [700, 2750], freeze: 2750, gray: 3450, hourglass: 4050, right: 4400 } as const;
 
 /** Heisenbug's glitch tints the screen from here on (a held tint, never a blink of inversion). */
 export const TEASE_AT = 480;
@@ -121,14 +122,16 @@ export const LEAD_MS: Record<TierId, number> = {
 export const within = (t: number, [a, b]: readonly [number, number]) => t >= a && t < b;
 
 /** The tier reactions a room can act out with its own props (props3t-react.js in the workshop). */
-export type RoomReaction = 'leak' | 'flip';
+export type RoomReaction = 'leak' | 'flip' | 'hop' | 'tip' | 'right' | 'drop' | 'race' | 'watch';
 
-/** Which reaction a room acts out at this moment: a Memory leak all along; in the Bit Flip cascade the leak first, then the flip with the inversion; Works on my machine copies the cascade until it freezes. */
+const ROOM_ACTS: Partial<Record<TierId, RoomReaction>> = { 'off-by-one': 'hop', npe: 'drop', race: 'race', heisenbug: 'watch' };
+
+/** Which reaction a room acts out at this moment: a Memory leak all along; in the Bit Flip cascade the leak first, then the flip with the inversion; Works on my machine copies the cascade until it freezes, then its flip stops dead halfway (`tip`), hangs there a moment longer than the banner that hides it, and falls back (`right`); the other four act one thing all along. */
 export function roomReaction(act: TierId | undefined, rel: number): RoomReaction | undefined {
   if (act === 'leak') return 'leak';
   if (act === 'bitflip') return rel < CASCADE.leakAt ? undefined : rel < CASCADE.invert[0] ? 'leak' : 'flip';
-  if (act === 'womm') return rel >= CASCADE.leakAt && rel < WOMM.freeze ? 'leak' : undefined;
-  return undefined;
+  if (act === 'womm') return rel < CASCADE.leakAt ? undefined : rel < WOMM.freeze ? 'leak' : rel < WOMM.right ? 'tip' : 'right';
+  return act && ROOM_ACTS[act];
 }
 
 export type CursorPose = 'own' | 'flipped' | 'hourglass';

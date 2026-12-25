@@ -8,10 +8,11 @@ queue current").
 
 ## Waiting since 2026-12-25
 
-1. **Ways down:** the polished daily ones are approved and in the game. Every Endless room has the way you picked, and you greenlit bringing them into the game: being built.
-2. **Achievements:** the look (G2, your brightness) and an Error rarity, for the perfect day only, are settled. Still yours: the names and ticks on `REVIEW-achievements.md`.
-3. **The words** of the new Field Manual pages and the Endless sign are an agent's, for you to rewrite: `npm run writing:report -- --pages`.
-4. **Sounds for the 3D daily, round 3** (`.lavish/sound3d/editor.html`): three new ways down to edit in the sound editor (off the ledge, the winding stair, the lock pins); the shaft and the ice are done. The vault door, rings and furnace come next, as real set pieces. Six small sounds are approved; still open: whether the other ten follow.
+1. **Five reactions in Kernel:** films of Off-by-one, Works on my machine, Null pointer exception, Race condition and Heisenbug (`.lavish/daily-polish/five.html`): keep, change or drop each. No other room gets any until you have judged them; built on branch `daily-polish`, not merged.
+2. **Ways down:** the polished daily ones are approved and in the game. Every Endless room has the way you picked, and you greenlit bringing them into the game: being built.
+3. **Achievements:** the look (G2, your brightness) and an Error rarity, for the perfect day only, are settled. Still yours: the names and ticks on `REVIEW-achievements.md`.
+4. **The words** of the new Field Manual pages and the Endless sign are an agent's, for you to rewrite: `npm run writing:report -- --pages`.
+5. **Sounds for the 3D daily, round 3** (`.lavish/sound3d/editor.html`): three new ways down to edit in the sound editor (off the ledge, the winding stair, the lock pins); the shaft and the ice are done. The vault door, rings and furnace come next, as real set pieces. Six small sounds are approved; still open: whether the other ten follow.
 
 ## Review sheets, most important first
 

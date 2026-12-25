@@ -1,3 +1,4 @@
+import type { RoomReaction } from '../reaction-fx';
 import { enforce } from '../../core/enforce';
 import type { LayerId } from '../../core/layers';
 import type { ManualRarity } from '../../game/manual';
@@ -36,6 +37,8 @@ const POINTED = { new: ['unseen', 'sheenline'], logged: ['hover', 'brackets'] } 
 /** The camera's small move within a room, in metres. */
 export interface Nudge { x: number; y: number; z: number }
 export const STILL: Nudge = { x: 0, y: 0, z: 0 };
+/** What a room's props should be acting out (props3t-react.js); `done`: it happened before anyone looked. */
+export type RoomWant = { [K in Exclude<RoomReaction, 'right'>]?: boolean } & { done?: boolean };
 export interface Way { name: string; t: number }
 interface Painted { canvas: HTMLCanvasElement; fx: HTMLCanvasElement | null }
 /** A picture in the making (page.js): begun, then taken once the graphics chip has it. */
@@ -67,7 +70,7 @@ export interface RoomWindow extends Window {
     warm(kind: 'hi' | 'phone', t: number, w: number, h: number, o: Record<string, unknown>): Promise<unknown>;
   }>;
   /** What its props should be acting out (props3t-react.js); `done`: it happened before anyone looked. */
-  P3R: { want: { leak?: boolean; flip?: boolean; done?: boolean } };
+  P3R: { want: RoomWant };
   P3FX: {
     active: Record<string, unknown>;
     rarity: string;
@@ -112,7 +115,10 @@ export class Room {
   used = performance.now();
   seen: Seen[] = [];
   /** What its props act out. */
-  want: { leak: boolean; flip: boolean; done: boolean } = { leak: false, flip: false, done: false };
+  want: RoomWant = {};
+  /** The world stands frozen but the props' own act goes on: pictures are taken, all at the one moment. */
+  through = false;
+  private stoodAt = 0;
   /** What the pointer is on, the moment being played, and the mark now on for the pointer. */
   private pointed: { key: string; logged: boolean } | undefined;
   private moment: { key: string; left: (readonly [string, string])[]; done: (() => void) | undefined } | undefined;
@@ -327,11 +333,13 @@ export class Room {
     const same = this.pic.width === w && this.pic.height === h;
     // a held world still gets the picture of where the camera came to rest
     const old = this.picTop !== top || this.picWay !== !!this.way;
-    if (same && ((hold && !moving && !old) || now - this.drawnAt < 1000 / this.rate(moving) - 1)) return;
+    const still = hold && this.through;
+    if (same && ((hold && !moving && !old && !still) || now - this.drawnAt < 1000 / this.rate(moving) - 1)) return;
     this.drawnAt = now;
     this.mark();
     this.win!.P3R.want = this.want;
     const layer = this.layer;
+    if (!still) this.stoodAt = this.win!.performance.now() / 1000;
     const t0 = clock();
     if (!same) {
       this.now(w, h, n, top, this.pic);
@@ -342,7 +350,7 @@ export class Room {
       return;
     }
     const way = !!this.way;
-    const job = this.posed(h, n, top, () => layer.begin(this.kind, this.win!.performance.now() / 1000, w, h, this.opts()));
+    const job = this.posed(h, n, top, () => layer.begin(this.kind, this.stoodAt, w, h, this.opts()));
     this.begun = { job, top, way, ms: clock() - t0, w, h };
   }
 

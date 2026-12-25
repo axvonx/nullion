@@ -14,11 +14,16 @@ describe('what a 3D room acts out', () => {
     expect(told('leak')).toEqual(['leak', 'leak', 'leak', 'leak', 'leak']);
     expect(told('bitflip')).toEqual([undefined, 'leak', 'leak', 'flip', 'flip']);
   });
-  it('gives nothing away in Works on my machine: the same as Bit Flip until it freezes, never turned over', () => {
-    expect(told('womm')).toEqual([undefined, 'leak', 'leak', undefined, undefined]);
+  it('gives nothing away in Works on my machine: the same as Bit Flip until it freezes, then the flip sticks halfway and falls back', () => {
+    expect(told('womm')).toEqual([undefined, 'leak', 'leak', 'tip', 'right']);
+    // the banner covers the room until the hourglass: the stuck flip must still hang there once it is gone, and be over before the dive
+    expect(WOMM.right - WOMM.hourglass).toBeGreaterThanOrEqual(300);
+    expect(WOMM.right).toBeLessThan(LEAD_MS.womm);
+    expect(roomReaction('womm', WOMM.right - 1)).toBe('tip');
+    expect(roomReaction('womm', WOMM.right)).toBe('right');
   });
-  it('leaves the other tiers and no reaction to the flat versions', () => {
-    for (const tier of ['off-by-one', 'npe', 'race', 'heisenbug'] as const) expect(told(tier).every((r) => r === undefined)).toBe(true);
+  it('gives each of the other tiers one act all along, and none without a reaction', () => {
+    for (const [tier, act] of [['off-by-one', 'hop'], ['npe', 'drop'], ['race', 'race'], ['heisenbug', 'watch']] as const) expect(told(tier).every((r) => r === act)).toBe(true);
     expect(roomReaction(undefined, 0)).toBeUndefined();
   });
 });

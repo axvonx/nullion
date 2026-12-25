@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- In Kernel, the other five rarities are acted out by the room's own props too: Off-by-one, Works on my machine, Null pointer exception, Race condition and Heisenbug. (minor)
+
 ## 0.30.1-alpha — 2026-12-25
 
 - The ways down between the daily's rooms take as long as they were made to again (2 to 4.4 s), so their detail and sound have room. (patch)

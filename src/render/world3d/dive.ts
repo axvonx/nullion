@@ -8,7 +8,7 @@ import type { RoomReaction } from '../reaction-fx';
 import type { Backdrop, BackdropHit, Cheer, Passage } from '../scene';
 import { CROSSINGS, type Crossing } from './crossings';
 import type { Framing } from './files';
-import { PIC_H, PIC_W, Room, STILL, StillRoom, type Nudge, type RoomHooks } from './room';
+import { PIC_H, PIC_W, Room, STILL, StillRoom, type Nudge, type RoomHooks, type RoomWant } from './room';
 
 /**
  * The daily's world in 3D: one room per layer, and the camera going down through them (owner, 2026-12-24).
@@ -72,6 +72,10 @@ const MOST_FAILED = 2;
 
 /** Rooms that act tier reactions out with their own props. Kernel alone until the owner has judged it (2026-12-25). */
 const ACTS: ReadonlySet<LayerId> = new Set(['kernel']);
+/** Reactions that belong to the room they began in; the others are found done in the room the camera falls to. */
+const STAYS: ReadonlySet<RoomReaction> = new Set(['leak', 'tip', 'watch']);
+/** Those that go on while the world stands frozen (Works on my machine). */
+const THROUGH_FREEZE: ReadonlySet<RoomReaction> = new Set(['tip', 'right']);
 
 const clamp01 = (v: number) => Math.max(0, Math.min(1, v));
 const smooth = (v: number) => { const k = clamp01(v); return k * k * (3 - 2 * k); };
@@ -396,9 +400,11 @@ export class Dive implements Backdrop {
       const i = this.stack.findIndex((l) => l.id === id);
       const on = ACTS.has(id) ? react : undefined;
       const was = room.want;
-      const leak = on === 'leak' && i === here && (!this.falling || was.leak);
-      const flip = on === 'flip' && (i === here || (this.falling && i > here));
-      if (was.leak !== leak || was.flip !== flip) room.want = { leak, flip, done: flip && (this.falling || i !== here) };
+      room.through = on !== undefined && THROUGH_FREEZE.has(on);
+      const asked = on === 'right' ? undefined : on;
+      const now = asked === undefined ? undefined : STAYS.has(asked) ? (i === here && (!this.falling || was[asked]) ? asked : undefined) : i === here || (this.falling && i > here) ? asked : undefined;
+      const before = (Object.keys(was) as (keyof RoomWant)[]).find((k) => k !== 'done');
+      if (before !== now) room.want = now ? { [now]: true, done: !STAYS.has(now) && (this.falling || i !== here) } : {};
     }
   }
 

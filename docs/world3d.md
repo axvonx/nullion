@@ -45,7 +45,13 @@ Endless and True Endless still use the drawn 2D world (`docs/world.md`), which o
   flat thing is a known thing's name. Reduced motion keeps the flat versions. Its sound rings and sound icons are not in use: nothing
   in these rooms makes a sound yet.
 - **Reactions acted out by the room** (`props3t-react.js`, `ACTS` in `dive.ts`): a Memory leak stacks copies of everything on itself
-  and frees them from the top down when the reveal closes; Bit Flip turns everything over, and back. Kernel only, until the owner has
+  and frees them from the top down when the reveal closes; Bit Flip turns everything over, and back. The other five (2026-12-25, waiting for
+  the owner): Off-by-one hops each prop into its neighbour's place and the last one past the end (`hop`); Works on my machine
+  starts the flip, sticks halfway through the freeze (the room draws on at one held moment, `Room.through`) and drops back at
+  `WOMM.right` (`tip`, `right`); Null pointer opens a lit-edged black square under each prop, which falls in (`drop`); Race
+  condition makes two of each, which dash for one place (`race`); Heisenbug dims the lamps and sweeps one across, and what it
+  has just left has moved (`watch`; it borrows a lamp the room has, since a new one would rebuild every material). While a room
+  acts, the flat voids and jiggle of that tier are left out. Pictures: `dive/reactshot.mjs`. Kernel only, until the owner has
   judged them; elsewhere the flat versions act on the real props. `dive/reactshot.mjs` takes pictures of both.
 - **Clear of the edges:** a window narrower than the picture (16:10) cuts its sides, so rooms with their name near one lean that way
   (`LEAN`); places that stood behind the answer box are moved aside in the game's wide picture only (`ASIDE` in the workshop's
