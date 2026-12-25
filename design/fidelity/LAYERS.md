@@ -1,6 +1,6 @@
 # Adding a layer to the layers page
 
-Application, Runtime, Firmware and Ring −1 are finished and approved (owner, 2026-12-24: "everything else looks good though, greenlit and closing out for these layers"). So is Userspace (owner, same day: "yes, looks good, slightly too outlined but otherwise no complaints"). So are Drivers, Ring −2 and Ring −3 (owner, same day: "I looked at lavish, all looks good") and Kernel ("looks splendid"). They are the baseline. Libraries, the last of the daily ten, is finished and waits for the owner's look.
+Application, Runtime, Firmware and Ring −1 are finished and approved (owner, 2026-12-24: "everything else looks good though, greenlit and closing out for these layers"). So is Userspace (owner, same day: "yes, looks good, slightly too outlined but otherwise no complaints"). So are Drivers, Ring −2 and Ring −3 (owner, same day: "I looked at lavish, all looks good") and Kernel ("looks splendid"). They are the baseline. So is Libraries (owner, same day: "libraries look great, closing out"): the daily ten are done.
 
 Work in `/Users/axvon/nullion/.lavish/fidelity` (not in git); the tracked copy is `design/fidelity/`. Before the first layer read `design/fidelity/README.md` (the parts on the layers page), the heads of `props3t-critters.js` and `props3t/application.play.js`, and `docs/art-process/README.md`.
 
@@ -45,7 +45,7 @@ The finder proposes; a person or agent looks. On the four finished layers its pl
 - `check.py <layer> --full` finds nothing, or what it finds is an intended act, written into `tools/props/accepted.json` with its reason. An agent writes there only what it has looked at, and names it in its report.
 - Every settled pair wakes and goes back; everything that should walk crosses the scene.
 - The pictures of days 1 to 8 have been looked at against the owner's words above.
-- `readers.py` has been run and its result reported, good or bad. For comparison, seen at one second's glance: Application 18 of 44, Runtime 5 of 31, Firmware 0 of 12, Ring −1 1 of 23, Userspace 8 and 9 of 21. Most were still understood after a whole loop and the name.
+- `readers.py` has been run and its result reported, good or bad. For comparison, seen at one second's glance: Application 18 of 44, Runtime 5 of 31, Firmware 0 of 12, Ring −1 1 of 23, Userspace 8 and 9 of 21, Libraries 6 of 26. Most were still understood after a whole loop and the name.
 - No browser is left running: `pgrep -fl 'user-data-dir=/private/tmp/nslot'` prints nothing.
 
 ## Several layers at once
