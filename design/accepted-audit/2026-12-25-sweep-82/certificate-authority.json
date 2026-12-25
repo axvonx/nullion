@@ -1,0 +1,43 @@
+{
+ "since": "4382b320f",
+ "new": 42,
+ "flags": [
+  {
+   "name": "Cybertrust Japan / JCSI",
+   "v": "same",
+   "why": "Same CA with its JCSI abbreviation appended",
+   "of": "Cybertrust Japan"
+  },
+  {
+   "name": "Deutsche Telekom Security",
+   "v": "same",
+   "why": "Same company, full name versus short form",
+   "of": "Telekom Security"
+  },
+  {
+   "name": "Government of Hong Kong",
+   "v": "same",
+   "why": "CCADB owner label for the Hongkong Post CA",
+   "of": "Hongkong Post"
+  },
+  {
+   "name": "Government of Turkey",
+   "v": "same",
+   "why": "CCADB owner label for the Kamu SM CA",
+   "of": "Kamu SM"
+  },
+  {
+   "name": "Krajowa Izba Rozliczeniowa S.A. (KIR)",
+   "v": "same",
+   "why": "Same CA with legal suffix and abbreviation",
+   "of": "Krajowa Izba Rozliczeniowa"
+  },
+  {
+   "name": "Telia Company",
+   "v": "same",
+   "why": "Same company, full name versus short form",
+   "of": "Telia"
+  }
+ ],
+ "applied": true
+}

@@ -1,12 +1,4 @@
 {
- "Ammeter shunt": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Resistor",
-   "text": "ammeter shunt",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-25"
-  }
- ],
  "Antifuse": [
   {
    "source": "https://en.wikipedia.org/wiki/Resistor",
@@ -221,9 +213,7 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called GDT, gas discharge arrester, gas tube arrester",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
-  }
- ],
- "Gas-filled tube": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/Resistor",
    "text": "Gas-filled tubes",
@@ -1466,6 +1456,14 @@
   {
    "source": "https://en.wikipedia.org/wiki/Resistor",
    "text": "An array of axial-lead resistors",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "shunt resistor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resistor",
+   "text": "ammeter shunt",
    "via": "gap-finds.py lists",
    "when": "2026-12-25"
   }

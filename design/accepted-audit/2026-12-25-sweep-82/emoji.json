@@ -1,0 +1,19 @@
+{
+ "since": "4382b320f",
+ "new": 713,
+ "flags": [
+  {
+   "name": "person walking facing right",
+   "v": "same",
+   "why": "Direction ZWJ variant; scope scores ZWJ sequences as their base emoji",
+   "of": "person walking"
+  },
+  {
+   "name": "person with white cane facing right",
+   "v": "same",
+   "why": "Direction ZWJ variant; scope scores ZWJ sequences as their base emoji",
+   "of": "person with white cane"
+  }
+ ],
+ "applied": true
+}

@@ -11,30 +11,17 @@ id: barcode-symbology · domain: everyday-computing · status: approved
 - EAN-13 | EAN | International Article Number | EAN-8 | EAN-2 | EAN-5 | JAN | EAN13Reader | European Article Number | Bookland | ISBN barcode (auto)
 - Code 128 | GS1-128 | Code 128A | Code 128B | Code 128C (auto)
 - Code 39 | Code 3 of 9 | Code 39 Extended | LOGMARS | Code39Reader | Code3Of9Extended | Extended Code 39 | Trioptic Code 39 (auto)
+- ARTag (auto)
 
 ## Memory leak
 - PDF417 | MicroPDF417 | Portable Data File 417 | Compact PDF417 (auto)
 - Aztec Code | Aztec | Aztec Rune | Aztec barcode | Aztec Runes (auto)
 - Code 49 (auto)
-- ARTag (auto)
-- AprilTag (auto)
 - ArUco (auto)
 
 ## Race condition
 - High Capacity Color Barcode | HCCB | Microsoft Tag (auto)
 - GS1 DataBar | RSS | Reduced Space Symbology | DataBar14 | DataBar Limited | DataBar Expanded | GS1 DataBar Coupon | RSS-14 | DataBar | GS1 DataBar Omnidirectional | DataBar Omnidirectional | GS1 DataBar Stacked (auto)
-- ArrayTag (auto)
-- BeeTagg (auto)
-- Bull's-eye barcode | Bull's-eye code (auto)
-- Chameleon Code (auto)
-- ColorCode (auto)
-- EZcode (auto)
-- Korean 3 of 5 (auto)
-- NEC 2 of 5 (auto)
-- PM-code (auto)
-- PaperByte (auto)
-- PosiCode (auto)
-- mCode (auto)
 
 ## Heisenbug
 - Codablock F | Codablock (auto)
@@ -90,7 +77,6 @@ id: barcode-symbology · domain: everyday-computing · status: approved
 - CPC Binary (auto)
 - Intacta Code (auto)
 - Bokode (auto)
-- COOP 2 of 5 (auto)
 - CP Code (auto)
 - Chinese 2 of 5 (auto)
 - Compact Matrix Code (auto)
@@ -105,6 +91,19 @@ id: barcode-symbology · domain: everyday-computing · status: approved
 - Snowflake Code (auto)
 - TopoTag (auto)
 - VOICEYE (auto)
+- AprilTag (auto)
+- ArrayTag (auto)
+- BeeTagg (auto)
+- Bull's-eye barcode | Bull's-eye code (auto)
+- Chameleon Code (auto)
+- ColorCode (auto)
+- EZcode (auto)
+- Korean 3 of 5 (auto)
+- NEC 2 of 5 | COOP 2 of 5 (auto)
+- PM-code (auto)
+- PaperByte (auto)
+- PosiCode (auto)
+- mCode (auto)
 
 ## Bit Flip
 - KarTrak ACI

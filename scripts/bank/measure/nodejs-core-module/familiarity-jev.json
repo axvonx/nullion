@@ -194,5 +194,53 @@
  "_http_server": {
   "score": 2.8,
   "confidence": 0.0
+ },
+ "_linklist": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "freelist": {
+  "score": 0.19,
+  "confidence": 0.94
+ },
+ "quic": {
+  "score": 0.66,
+  "confidence": 0.72
+ },
+ "_stream_readable": {
+  "score": 1.29,
+  "confidence": 0.62
+ },
+ "_stream_writable": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "_stream_duplex": {
+  "score": 1.32,
+  "confidence": 0.62
+ },
+ "_stream_transform": {
+  "score": 2.32,
+  "confidence": 0.5
+ },
+ "_stream_passthrough": {
+  "score": 1.58,
+  "confidence": 0.52
+ },
+ "_stream_wrap": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "_tls_common": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "_tls_wrap": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "smalloc": {
+  "score": 0.26,
+  "confidence": 0.86
  }
 }

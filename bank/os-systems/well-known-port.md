@@ -149,6 +149,7 @@ id: well-known-port · domain: os-systems · status: approved
 - 50 | re-mail-ck (auto)
 - 156 | sqlsrv (auto)
 - 630 | rda | Remote Data Access (auto)
+- 47808 | BACnet (auto)
 
 ## Race condition
 - 3128 | Squid proxy | Squid | squid-http (auto)
@@ -228,8 +229,6 @@ id: well-known-port · domain: os-systems · status: approved
 - 108 | snagas (auto)
 - 266 | sst | SCSI on ST (auto)
 - 655 | tinc (auto)
-- DNP3 | 20000 (auto)
-- Source engine | 27015 (auto)
 
 ## Heisenbug
 - 543 | klogin (auto)
@@ -718,8 +717,6 @@ id: well-known-port · domain: os-systems · status: approved
 - 9090 | websm | zeus-admin (auto)
 - 901 | samba-swat | SWAT (auto)
 - 126 | unitary (auto)
-- 47808 | BACnet (auto)
-- 300 | tacacss (auto)
 
 ## Bit Flip
 - 33434 | traceroute

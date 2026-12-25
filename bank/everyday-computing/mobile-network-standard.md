@@ -27,24 +27,12 @@ id: mobile-network-standard · domain: everyday-computing · status: approved
 - 5G SA | Standalone 5G (auto)
 
 ## Memory leak
-- Autoradiopuhelin | ARP (auto)
-- AMR radiotelephone network | AMR (auto)
 - WiMAX | Worldwide Interoperability for Microwave Access | IEEE 802.16e | IEEE 802.16m | Mobile WiMAX (auto)
-- 5G RedCap | NR RedCap | NR-Light (auto)
-- CDMA2000 1X Advanced (auto)
 
 ## Race condition
 - GSM-R | GSM for Railways | Global System for Mobile Communications – Railway | GSM-Railway | Global System for Mobile Communication – Railway (auto)
 - NB-IoT | Narrowband IoT | LTE Cat NB1 | LTE Cat NB2 (auto)
 - HSDPA | High-Speed Downlink Packet Access | DC-HSDPA (auto)
-- PDC | Personal Digital Cellular (auto)
-- D-AMPS | IS-136 | IS-54 | TDMA (auto)
-- 5G NSA | Non-standalone 5G (auto)
-- C-V2X | Cellular V2X | Cellular Vehicle-to-Everything (auto)
-- CSD | Circuit Switched Data (auto)
-- HSCSD | High Speed Circuit Switched Data (auto)
-- LTE-R | LTE for Railways (auto)
-- TD-CDMA | UTRA-TDD HCR / TD-CDMA (auto)
 
 ## Heisenbug
 - Radiocom 2000 (auto)
@@ -95,6 +83,18 @@ id: mobile-network-standard · domain: everyday-computing · status: approved
 - WiBro (auto)
 - XGP (auto)
 - iBurst | HC-SDMA (auto)
+- Autoradiopuhelin | ARP (auto)
+- AMR radiotelephone network | AMR (auto)
+- 5G RedCap | NR RedCap | NR-Light (auto)
+- CDMA2000 1X Advanced (auto)
+- PDC | Personal Digital Cellular (auto)
+- D-AMPS | IS-136 | IS-54 | TDMA (auto)
+- 5G NSA | Non-standalone 5G (auto)
+- C-V2X | Cellular V2X | Cellular Vehicle-to-Everything (auto)
+- CSD | Circuit Switched Data (auto)
+- HSCSD | High Speed Circuit Switched Data (auto)
+- LTE-R | LTE for Railways (auto)
+- TD-CDMA | UTRA-TDD HCR / TD-CDMA (auto)
 
 ## Bit Flip
 - IEEE 802.20 | MBWA

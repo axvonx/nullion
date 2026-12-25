@@ -950,5 +950,565 @@
  "rel_ops": {
   "score": 0.51,
   "confidence": 0.76
+ },
+ "std::println": {
+  "score": 0.86,
+  "confidence": 0.6
+ },
+ "std::put_time": {
+  "score": 1.41,
+  "confidence": 0.72
+ },
+ "std::random_device": {
+  "score": 1.88,
+  "confidence": 0.68
+ },
+ "std::recursive_mutex": {
+  "score": 1.73,
+  "confidence": 0.6
+ },
+ "std::regex_match": {
+  "score": 2.23,
+  "confidence": 0.63
+ },
+ "std::regex_replace": {
+  "score": 1.74,
+  "confidence": 0.61
+ },
+ "std::setfill": {
+  "score": 1.68,
+  "confidence": 0.64
+ },
+ "std::setprecision": {
+  "score": 3.03,
+  "confidence": 0.36
+ },
+ "std::setw": {
+  "score": 3.03,
+  "confidence": 0.4
+ },
+ "std::stoi": {
+  "score": 3.15,
+  "confidence": 0.35
+ },
+ "std::uniform_int_distribution": {
+  "score": 1.64,
+  "confidence": 0.64
+ },
+ "std::uniform_real_distribution": {
+  "score": 1.38,
+  "confidence": 0.74
+ },
+ "std::wcout": {
+  "score": 2.17,
+  "confidence": 0.55
+ },
+ "std::system_error": {
+  "score": 2.04,
+  "confidence": 0.64
+ },
+ "char_traits": {
+  "score": 1.41,
+  "confidence": 0.66
+ },
+ "enable_shared_from_this": {
+  "score": 1.46,
+  "confidence": 0.65
+ },
+ "ios_base": {
+  "score": 1.09,
+  "confidence": 0.71
+ },
+ "iota": {
+  "score": 2.01,
+  "confidence": 0.66
+ },
+ "reduce": {
+  "score": 1.78,
+  "confidence": 0.38
+ },
+ "partial_sum": {
+  "score": 1.47,
+  "confidence": 0.7
+ },
+ "adjacent_difference": {
+  "score": 1.05,
+  "confidence": 0.76
+ },
+ "packaged_task": {
+  "score": 1.08,
+  "confidence": 0.76
+ },
+ "once_flag": {
+  "score": 1.46,
+  "confidence": 0.66
+ },
+ "monostate": {
+  "score": 1.07,
+  "confidence": 0.66
+ },
+ "move_only_function": {
+  "score": 0.89,
+  "confidence": 0.72
+ },
+ "std::chrono::milliseconds": {
+  "score": 2.34,
+  "confidence": 0.57
+ },
+ "std::chrono::seconds": {
+  "score": 2.36,
+  "confidence": 0.56
+ },
+ "std::endl": {
+  "score": 4.66,
+  "confidence": 0.45
+ },
+ "wstring": {
+  "score": 3.03,
+  "confidence": 0.4
+ },
+ "ostringstream": {
+  "score": 2.56,
+  "confidence": 0.6
+ },
+ "istringstream": {
+  "score": 2.82,
+  "confidence": 0.5
+ },
+ "std::boolalpha": {
+  "score": 1.39,
+  "confidence": 0.7
+ },
+ "std::call_once": {
+  "score": 1.41,
+  "confidence": 0.68
+ },
+ "std::chrono::duration_cast": {
+  "score": 1.46,
+  "confidence": 0.68
+ },
+ "std::chrono::high_resolution_clock": {
+  "score": 2.1,
+  "confidence": 0.63
+ },
+ "std::chrono::steady_clock": {
+  "score": 2.27,
+  "confidence": 0.6
+ },
+ "std::chrono::system_clock": {
+  "score": 2.23,
+  "confidence": 0.6
+ },
+ "std::chrono::time_point": {
+  "score": 2.06,
+  "confidence": 0.64
+ },
+ "std::fixed": {
+  "score": 2.21,
+  "confidence": 0.57
+ },
+ "std::flush": {
+  "score": 2.37,
+  "confidence": 0.54
+ },
+ "std::getline": {
+  "score": 3.92,
+  "confidence": 0.36
+ },
+ "std::hex": {
+  "score": 2.7,
+  "confidence": 0.47
+ },
+ "std::is_same": {
+  "score": 2.06,
+  "confidence": 0.62
+ },
+ "std::to_string": {
+  "score": 4.2,
+  "confidence": 0.48
+ },
+ "multiset": {
+  "score": 2.86,
+  "confidence": 0.5
+ },
+ "basic_string": {
+  "score": 1.81,
+  "confidence": 0.48
+ },
+ "clog": {
+  "score": 1.84,
+  "confidence": 0.44
+ },
+ "unique_lock": {
+  "score": 2.26,
+  "confidence": 0.56
+ },
+ "scoped_lock": {
+  "score": 2.0,
+  "confidence": 0.64
+ },
+ "jthread": {
+  "score": 1.44,
+  "confidence": 0.7
+ },
+ "promise": {
+  "score": 1.9,
+  "confidence": 0.52
+ },
+ "atomic_flag": {
+  "score": 1.33,
+  "confidence": 0.68
+ },
+ "greater": {
+  "score": 2.38,
+  "confidence": 0.56
+ },
+ "logic_error": {
+  "score": 1.67,
+  "confidence": 0.62
+ },
+ "invalid_argument": {
+  "score": 2.55,
+  "confidence": 0.54
+ },
+ "mt19937": {
+  "score": 2.12,
+  "confidence": 0.67
+ },
+ "numeric_limits": {
+  "score": 2.78,
+  "confidence": 0.5
+ },
+ "std::bernoulli_distribution": {
+  "score": 1.06,
+  "confidence": 0.8
+ },
+ "std::conditional": {
+  "score": 1.15,
+  "confidence": 0.75
+ },
+ "std::decay": {
+  "score": 1.31,
+  "confidence": 0.68
+ },
+ "std::default_random_engine": {
+  "score": 1.57,
+  "confidence": 0.66
+ },
+ "std::enable_if": {
+  "score": 1.92,
+  "confidence": 0.64
+ },
+ "std::filesystem::create_directories": {
+  "score": 1.87,
+  "confidence": 0.55
+ },
+ "std::filesystem::current_path": {
+  "score": 1.54,
+  "confidence": 0.66
+ },
+ "std::filesystem::directory_entry": {
+  "score": 1.49,
+  "confidence": 0.69
+ },
+ "std::filesystem::directory_iterator": {
+  "score": 1.49,
+  "confidence": 0.69
+ },
+ "std::filesystem::exists": {
+  "score": 2.34,
+  "confidence": 0.6
+ },
+ "std::filesystem::file_size": {
+  "score": 1.72,
+  "confidence": 0.6
+ },
+ "std::filesystem::remove_all": {
+  "score": 1.81,
+  "confidence": 0.57
+ },
+ "std::format_to": {
+  "score": 1.28,
+  "confidence": 0.74
+ },
+ "std::from_chars": {
+  "score": 1.37,
+  "confidence": 0.72
+ },
+ "std::is_base_of": {
+  "score": 1.68,
+  "confidence": 0.6
+ },
+ "std::is_integral": {
+  "score": 2.04,
+  "confidence": 0.44
+ },
+ "std::mt19937_64": {
+  "score": 1.53,
+  "confidence": 0.66
+ },
+ "std::normal_distribution": {
+  "score": 1.68,
+  "confidence": 0.62
+ },
+ "equal_to": {
+  "score": 1.56,
+  "confidence": 0.64
+ },
+ "bad_optional_access": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "bad_variant_access": {
+  "score": 0.98,
+  "confidence": 0.76
+ },
+ "bad_function_call": {
+  "score": 1.1,
+  "confidence": 0.44
+ },
+ "chrono::duration": {
+  "score": 2.12,
+  "confidence": 0.64
+ },
+ "filesystem::path": {
+  "score": 2.16,
+  "confidence": 0.66
+ },
+ "u8string": {
+  "score": 0.88,
+  "confidence": 0.72
+ },
+ "std::basic_stacktrace": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "std::chrono::hh_mm_ss": {
+  "score": 0.81,
+  "confidence": 0.72
+ },
+ "std::chrono::year_month_day": {
+  "score": 0.84,
+  "confidence": 0.73
+ },
+ "std::chrono::zoned_time": {
+  "score": 1.06,
+  "confidence": 0.74
+ },
+ "std::copyable_function": {
+  "score": 0.44,
+  "confidence": 0.81
+ },
+ "std::discrete_distribution": {
+  "score": 0.92,
+  "confidence": 0.8
+ },
+ "std::filesystem::copy_file": {
+  "score": 1.87,
+  "confidence": 0.55
+ },
+ "std::filesystem::filesystem_error": {
+  "score": 1.35,
+  "confidence": 0.7
+ },
+ "std::filesystem::recursive_directory_iterator": {
+  "score": 1.13,
+  "confidence": 0.75
+ },
+ "std::format_error": {
+  "score": 0.89,
+  "confidence": 0.73
+ },
+ "std::format_string": {
+  "score": 1.12,
+  "confidence": 0.76
+ },
+ "std::format_to_n": {
+  "score": 0.73,
+  "confidence": 0.76
+ },
+ "std::formatted_size": {
+  "score": 0.73,
+  "confidence": 0.75
+ },
+ "std::formatter": {
+  "score": 1.18,
+  "confidence": 0.74
+ },
+ "std::generator": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "hive": {
+  "score": 1.11,
+  "confidence": 0.44
+ },
+ "std::integral_constant": {
+  "score": 0.99,
+  "confidence": 0.72
+ },
+ "std::invoke_result": {
+  "score": 0.87,
+  "confidence": 0.74
+ },
+ "owner_less": {
+  "score": 0.38,
+  "confidence": 0.8
+ },
+ "polymorphic_allocator": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "scoped_allocator_adaptor": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "monotonic_buffer_resource": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "osyncstream": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "bad_weak_ptr": {
+  "score": 0.94,
+  "confidence": 0.72
+ },
+ "nested_exception": {
+  "score": 0.67,
+  "confidence": 0.74
+ },
+ "type_index": {
+  "score": 1.38,
+  "confidence": 0.68
+ },
+ "std::use_facet": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "std::views::drop": {
+  "score": 0.84,
+  "confidence": 0.78
+ },
+ "std::views::iota": {
+  "score": 1.16,
+  "confidence": 0.74
+ },
+ "std::views::join": {
+  "score": 0.77,
+  "confidence": 0.76
+ },
+ "std::views::split": {
+  "score": 0.86,
+  "confidence": 0.76
+ },
+ "std::views::zip": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ "std::void_t": {
+  "score": 0.94,
+  "confidence": 0.77
+ },
+ "std::is_trivially_copyable": {
+  "score": 1.47,
+  "confidence": 0.63
+ },
+ "std::ispanstream": {
+  "score": 1.48,
+  "confidence": 0.58
+ },
+ "std::make_format_args": {
+  "score": 0.79,
+  "confidence": 0.76
+ },
+ "std::mersenne_twister_engine": {
+  "score": 1.36,
+  "confidence": 0.68
+ },
+ "std::minstd_rand": {
+  "score": 0.96,
+  "confidence": 0.76
+ },
+ "std::quoted": {
+  "score": 1.21,
+  "confidence": 0.76
+ },
+ "std::ranges::subrange": {
+  "score": 1.16,
+  "confidence": 0.74
+ },
+ "std::ranges::to": {
+  "score": 0.89,
+  "confidence": 0.75
+ },
+ "std::remove_reference": {
+  "score": 1.49,
+  "confidence": 0.6
+ },
+ "std::seed_seq": {
+  "score": 0.85,
+  "confidence": 0.77
+ },
+ "std::smatch": {
+  "score": 1.15,
+  "confidence": 0.8
+ },
+ "std::spanstream": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "std::stacktrace": {
+  "score": 1.17,
+  "confidence": 0.7
+ },
+ "std::stacktrace_entry": {
+  "score": 0.76,
+  "confidence": 0.73
+ },
+ "std::timed_mutex": {
+  "score": 1.32,
+  "confidence": 0.7
+ },
+ "std::true_type": {
+  "score": 1.36,
+  "confidence": 0.66
+ },
+ "std::underlying_type": {
+  "score": 1.38,
+  "confidence": 0.66
+ },
+ "std::vformat": {
+  "score": 0.76,
+  "confidence": 0.76
+ },
+ "std::views::filter": {
+  "score": 1.21,
+  "confidence": 0.74
+ },
+ "std::views::reverse": {
+  "score": 1.14,
+  "confidence": 0.74
+ },
+ "std::views::take": {
+  "score": 1.15,
+  "confidence": 0.76
+ },
+ "std::views::transform": {
+  "score": 1.46,
+  "confidence": 0.68
+ },
+ "std::ws": {
+  "score": 0.94,
+  "confidence": 0.74
+ },
+ "std::pmr::memory_resource": {
+  "score": 1.28,
+  "confidence": 0.7
+ },
+ "inplace_vector": {
+  "score": 0.76,
+  "confidence": 0.64
  }
 }

@@ -17,7 +17,8 @@ id: office-program · domain: everyday-computing · status: approved
 - Forms | Microsoft Forms (auto)
 - Delve | Office Delve | Microsoft Delve (auto)
 - InterConnect | Microsoft InterConnect (auto)
-- Microsoft Equation Editor | Equation Editor (auto)
+- Power Apps (auto)
+- Power Automate | Microsoft Flow (auto)
 
 ## Memory leak
 - FrontPage | Microsoft FrontPage | MS FrontPage (auto)
@@ -29,19 +30,17 @@ id: office-program · domain: everyday-computing · status: approved
 - Office Document Imaging | Microsoft Office Document Imaging | MODI | Document Imaging (auto)
 - Lists | Microsoft Lists (auto)
 - SharePoint Designer | Microsoft SharePoint Designer (auto)
+- Microsoft Equation Editor | Equation Editor (auto)
+- Whiteboard | Microsoft Whiteboard (auto)
+- Microsoft Query | MS Query (auto)
+- Microsoft Organization Chart | Org Chart (auto)
 
 ## Race condition
 - Sway | Microsoft Sway (auto)
 - Viva Engage | Yammer (auto)
 - Clipchamp | Microsoft Clipchamp (auto)
 - Document Scanning | Office Document Scanning | Microsoft Office Document Scanning (auto)
-- Whiteboard | Microsoft Whiteboard (auto)
-- Microsoft Office Accounting | Microsoft Office Small Business Accounting (auto)
-- Microsoft Office Diagnostics (auto)
-- Office Telemetry Dashboard | Telemetry Dashboard (auto)
-- Office Telemetry Log | Telemetry Log (auto)
-- Power Apps (auto)
-- Power Automate | Microsoft Flow (auto)
+- Kaizala | Microsoft Kaizala (auto)
 
 ## Heisenbug
 - Clip Organizer | Microsoft Clip Organizer | Clip Gallery (auto)
@@ -56,9 +55,6 @@ id: office-program · domain: everyday-computing · status: approved
 - Schedule+ | Microsoft Schedule+ | Schedule Plus (auto)
 - Bookings | Microsoft Bookings (auto)
 - Stream | Microsoft Stream (auto)
-- Kaizala | Microsoft Kaizala (auto)
-- Microsoft Query | MS Query (auto)
-- Microsoft Organization Chart | Org Chart (auto)
 - Office Shortcut Bar | Shortcut Bar (auto)
 - Spreadsheet Compare (auto)
 - Database Compare (auto)
@@ -72,6 +68,10 @@ id: office-program · domain: everyday-computing · status: approved
 - Microsoft Designer | Designer (auto)
 - Microsoft Direct Mail Manager (auto)
 - Project Gallery (auto)
+- Microsoft Office Accounting | Microsoft Office Small Business Accounting (auto)
+- Microsoft Office Diagnostics (auto)
+- Office Telemetry Dashboard | Telemetry Dashboard (auto)
+- Office Telemetry Log | Telemetry Log (auto)
 
 ## Bit Flip
 - SharePoint Workspace | Microsoft SharePoint Workspace | Groove | Office Groove | Microsoft Groove | Microsoft Office Groove

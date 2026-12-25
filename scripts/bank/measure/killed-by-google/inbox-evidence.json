@@ -533,7 +533,7 @@
    "when": "2026-12-25"
   }
  ],
- "Google Earth Browser Plug-in": [
+ "Google Earth Plugin": [
   {
    "source": "https://github.com/codyogden/killedbygoogle/graveyard.json",
    "text": "Google Earth Browser Plug-in",
@@ -611,6 +611,14 @@
    "under": "named by claude-opus-5-6-r1; also called Hash Code",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
+  }
+ ],
+ "Google Hello": [
+  {
+   "source": "https://github.com/codyogden/killedbygoogle/graveyard.json",
+   "text": "Hello",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "Google Image Labeler": [
@@ -711,10 +719,18 @@
    "when": "2026-12-25"
   }
  ],
- "Google Pinyin IME": [
+ "Google Pinyin": [
   {
    "source": "https://github.com/codyogden/killedbygoogle/graveyard.json",
    "text": "Google Pinyin IME",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Google Pixel Pass": [
+  {
+   "source": "https://github.com/codyogden/killedbygoogle/graveyard.json",
+   "text": "Pixel Pass",
    "via": "gap-finds.py lists",
    "when": "2026-12-25"
   }
@@ -897,6 +913,14 @@
    "when": "2026-12-24"
   }
  ],
+ "Google Tables": [
+  {
+   "source": "https://github.com/codyogden/killedbygoogle/graveyard.json",
+   "text": "Tables by A120",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "Google Toolbar": [
   {
    "source": "github:codyogden/killedbygoogle graveyard.json",
@@ -981,14 +1005,6 @@
   {
    "source": "https://github.com/codyogden/killedbygoogle/graveyard.json",
    "text": "Hangouts on Air",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-25"
-  }
- ],
- "Hello": [
-  {
-   "source": "https://github.com/codyogden/killedbygoogle/graveyard.json",
-   "text": "Hello",
    "via": "gap-finds.py lists",
    "when": "2026-12-25"
   }
@@ -1138,14 +1154,6 @@
   {
    "source": "https://github.com/codyogden/killedbygoogle/graveyard.json",
    "text": "Pixate",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-25"
-  }
- ],
- "Pixel Pass": [
-  {
-   "source": "https://github.com/codyogden/killedbygoogle/graveyard.json",
-   "text": "Pixel Pass",
    "via": "gap-finds.py lists",
    "when": "2026-12-25"
   }
@@ -1430,14 +1438,6 @@
    "when": "2026-12-25"
   }
  ],
- "Tables by A120": [
-  {
-   "source": "https://github.com/codyogden/killedbygoogle/graveyard.json",
-   "text": "Tables by A120",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-25"
-  }
- ],
  "Tangi": [
   {
    "source": "url:https://en.wikipedia.org/wiki/Area_120",
@@ -1569,7 +1569,7 @@
    "when": "2026-12-25"
   }
  ],
- "Wildfire Interactive": [
+ "Wildfire by Google": [
   {
    "source": "https://github.com/codyogden/killedbygoogle/graveyard.json",
    "text": "Wildfire Interactive",

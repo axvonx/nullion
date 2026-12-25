@@ -602,7 +602,13 @@
    "when": "2026-12-24"
   }
  ],
- "Mowin' Man": [
+ "Mowing Man": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
   {
    "source": "url:https://en.wikipedia.org/wiki/After_Dark_(software)",
    "under": "a list naming it",
@@ -614,14 +620,6 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Lawnmower Man, Mowin Man, Mowing Man",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
-  }
- ],
- "Mowing Man": [
-  {
-   "source": "model memory",
-   "under": "memory.json (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "Nature": [
@@ -822,9 +820,7 @@
    "under": "named by claude-opus-5-6-r1; also called SETI at home, SETI@home screensaver",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
-  }
- ],
- "SETI@home Screensaver": [
+  },
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",

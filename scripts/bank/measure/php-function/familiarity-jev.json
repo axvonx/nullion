@@ -3858,5 +3858,377 @@
  "ob_iconv_handler": {
   "score": 0.24,
   "confidence": 0.88
+ },
+ "hash_hmac": {
+  "score": 1.94,
+  "confidence": 0.67
+ },
+ "idn_to_ascii": {
+  "score": 1.06,
+  "confidence": 0.76
+ },
+ "json_last_error": {
+  "score": 1.84,
+  "confidence": 0.56
+ },
+ "ldap_connect": {
+  "score": 1.52,
+  "confidence": 0.71
+ },
+ "mysqli_fetch_assoc": {
+  "score": 2.33,
+  "confidence": 0.62
+ },
+ "mysqli_real_escape_string": {
+  "score": 2.6,
+  "confidence": 0.52
+ },
+ "ngettext": {
+  "score": 1.53,
+  "confidence": 0.68
+ },
+ "opendir": {
+  "score": 2.18,
+  "confidence": 0.64
+ },
+ "openssl_encrypt": {
+  "score": 2.33,
+  "confidence": 0.61
+ },
+ "passthru": {
+  "score": 1.96,
+  "confidence": 0.5
+ },
+ "pg_connect": {
+  "score": 1.67,
+  "confidence": 0.64
+ },
+ "pg_query": {
+  "score": 1.78,
+  "confidence": 0.68
+ },
+ "posix_getpid": {
+  "score": 1.48,
+  "confidence": 0.67
+ },
+ "posix_kill": {
+  "score": 0.86,
+  "confidence": 0.7
+ },
+ "readline": {
+  "score": 2.59,
+  "confidence": 0.47
+ },
+ "simplexml_load_file": {
+  "score": 2.06,
+  "confidence": 0.68
+ },
+ "snmpget": {
+  "score": 1.33,
+  "confidence": 0.71
+ },
+ "snmpwalk": {
+  "score": 1.22,
+  "confidence": 0.71
+ },
+ "socket_bind": {
+  "score": 1.5,
+  "confidence": 0.7
+ },
+ "socket_create": {
+  "score": 1.74,
+  "confidence": 0.62
+ },
+ "socket_select": {
+  "score": 1.17,
+  "confidence": 0.76
+ },
+ "spl_object_hash": {
+  "score": 1.34,
+  "confidence": 0.73
+ },
+ "lcg_value": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "easter_date": {
+  "score": 1.1,
+  "confidence": 0.78
+ },
+ "jdtogregorian": {
+  "score": 0.81,
+  "confidence": 0.74
+ },
+ "token_get_all": {
+  "score": 1.45,
+  "confidence": 0.7
+ },
+ "xml_parser_create": {
+  "score": 1.12,
+  "confidence": 0.8
+ },
+ "set_magic_quotes_runtime": {
+  "score": 0.77,
+  "confidence": 0.72
+ },
+ "call_user_method": {
+  "score": 0.76,
+  "confidence": 0.76
+ },
+ "collator_compare": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "collator_create": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "dom_import_simplexml": {
+  "score": 0.91,
+  "confidence": 0.78
+ },
+ "grapheme_strlen": {
+  "score": 1.05,
+  "confidence": 0.8
+ },
+ "gzencode": {
+  "score": 1.77,
+  "confidence": 0.6
+ },
+ "gzopen": {
+  "score": 1.57,
+  "confidence": 0.68
+ },
+ "locale_get_default": {
+  "score": 0.75,
+  "confidence": 0.78
+ },
+ "msgfmt_format_message": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "normalizer_normalize": {
+  "score": 0.89,
+  "confidence": 0.74
+ },
+ "numfmt_create": {
+  "score": 1.01,
+  "confidence": 0.77
+ },
+ "numfmt_format": {
+  "score": 1.14,
+  "confidence": 0.77
+ },
+ "transliterator_transliterate": {
+  "score": 0.87,
+  "confidence": 0.8
+ },
+ "xmlwriter_open_memory": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "zip_open": {
+  "score": 0.79,
+  "confidence": 0.8
+ },
+ "mysql_real_escape_string": {
+  "score": 2.86,
+  "confidence": 0.44
+ },
+ "error_reporting": {
+  "score": 3.87,
+  "confidence": 0.32
+ },
+ "exec": {
+  "score": 2.98,
+  "confidence": 0.57
+ },
+ "iterator_to_array": {
+  "score": 1.83,
+  "confidence": 0.68
+ },
+ "mail": {
+  "score": 3.46,
+  "confidence": 0.22
+ },
+ "mysqli_connect": {
+  "score": 3.01,
+  "confidence": 0.44
+ },
+ "password_hash": {
+  "score": 3.21,
+  "confidence": 0.34
+ },
+ "password_verify": {
+  "score": 2.7,
+  "confidence": 0.51
+ },
+ "random_bytes": {
+  "score": 2.43,
+  "confidence": 0.56
+ },
+ "scandir": {
+  "score": 2.8,
+  "confidence": 0.53
+ },
+ "set_error_handler": {
+  "score": 2.24,
+  "confidence": 0.62
+ },
+ "set_exception_handler": {
+  "score": 1.86,
+  "confidence": 0.66
+ },
+ "shell_exec": {
+  "score": 2.47,
+  "confidence": 0.62
+ },
+ "spl_autoload_register": {
+  "score": 2.36,
+  "confidence": 0.6
+ },
+ "system": {
+  "score": 2.89,
+  "confidence": 0.44
+ },
+ "trigger_error": {
+  "score": 1.96,
+  "confidence": 0.66
+ },
+ "simplexml_load_string": {
+  "score": 1.91,
+  "confidence": 0.68
+ },
+ "split": {
+  "score": 2.44,
+  "confidence": 0.5
+ },
+ "class_implements": {
+  "score": 1.22,
+  "confidence": 0.76
+ },
+ "debug_backtrace": {
+  "score": 2.08,
+  "confidence": 0.64
+ },
+ "error_log": {
+  "score": 3.16,
+  "confidence": 0.36
+ },
+ "escapeshellarg": {
+  "score": 1.64,
+  "confidence": 0.63
+ },
+ "ftp_connect": {
+  "score": 1.6,
+  "confidence": 0.66
+ },
+ "gettext": {
+  "score": 2.34,
+  "confidence": 0.6
+ },
+ "hash": {
+  "score": 3.28,
+  "confidence": 0.27
+ },
+ "libxml_use_internal_errors": {
+  "score": 0.7,
+  "confidence": 0.75
+ },
+ "bindtextdomain": {
+  "score": 0.69,
+  "confidence": 0.76
+ },
+ "bzcompress": {
+  "score": 1.1,
+  "confidence": 0.78
+ },
+ "exif_read_data": {
+  "score": 1.34,
+  "confidence": 0.76
+ },
+ "finfo_open": {
+  "score": 1.35,
+  "confidence": 0.72
+ },
+ "ftp_get": {
+  "score": 1.41,
+  "confidence": 0.72
+ },
+ "ftp_login": {
+  "score": 1.61,
+  "confidence": 0.66
+ },
+ "ftp_put": {
+  "score": 1.63,
+  "confidence": 0.66
+ },
+ "gzcompress": {
+  "score": 1.67,
+  "confidence": 0.65
+ },
+ "hash_equals": {
+  "score": 1.73,
+  "confidence": 0.61
+ },
+ "imap_open": {
+  "score": 1.52,
+  "confidence": 0.66
+ },
+ "json_validate": {
+  "score": 2.22,
+  "confidence": 0.55
+ },
+ "ldap_bind": {
+  "score": 1.18,
+  "confidence": 0.77
+ },
+ "ldap_search": {
+  "score": 1.39,
+  "confidence": 0.72
+ },
+ "mime_content_type": {
+  "score": 1.38,
+  "confidence": 0.74
+ },
+ "odbc_connect": {
+  "score": 1.5,
+  "confidence": 0.7
+ },
+ "odbc_exec": {
+  "score": 1.29,
+  "confidence": 0.74
+ },
+ "opcache_reset": {
+  "score": 1.0,
+  "confidence": 0.7
+ },
+ "openssl_random_pseudo_bytes": {
+  "score": 1.55,
+  "confidence": 0.65
+ },
+ "pcntl_fork": {
+  "score": 1.29,
+  "confidence": 0.68
+ },
+ "pcntl_signal": {
+  "score": 0.88,
+  "confidence": 0.72
+ },
+ "proc_open": {
+  "score": 2.11,
+  "confidence": 0.64
+ },
+ "sem_acquire": {
+  "score": 0.75,
+  "confidence": 0.73
+ },
+ "shmop_open": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "sodium_crypto_secretbox": {
+  "score": 0.69,
+  "confidence": 0.76
  }
 }

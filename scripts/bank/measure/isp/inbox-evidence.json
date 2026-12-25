@@ -241,6 +241,12 @@
    "under": "named by claude-opus-5-6-r1; also called Broadband for the Rural North",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Internet service providers by country",
+   "text": "Broadband for the Rural North",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "BELNET": [
@@ -445,14 +451,6 @@
    "when": "2026-12-06"
   }
  ],
- "Broadband for the Rural North": [
-  {
-   "source": "wiki:Category:Internet service providers by country",
-   "text": "Broadband for the Rural North",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-25"
-  }
- ],
  "Burgeo Broadcasting System": [
   {
    "source": "wiki:Category:Internet service providers by country",
@@ -649,9 +647,7 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "China Telecommunications Corporation": [
+  },
   {
    "source": "wiki:Category:Internet service providers by country",
    "text": "China Telecommunications Corporation",
@@ -1226,7 +1222,7 @@
    "when": "2026-12-25"
   }
  ],
- "GWI": [
+ "GWI.net": [
   {
    "source": "wiki:Category:Internet service providers by country",
    "text": "GWI",
@@ -1314,7 +1310,7 @@
    "when": "2026-12-06"
   }
  ],
- "Greenlight": [
+ "Greenlight Networks": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Greenlight Community Broadband, Greenlight Wilson, Wilson Greenlight",
@@ -1394,14 +1390,6 @@
    "when": "2026-12-06"
   }
  ],
- "Hurricane Electric": [
-  {
-   "source": "wiki:Category:Internet service providers by country",
-   "text": "Hurricane Electric",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-25"
-  }
- ],
  "IAsiaWorks": [
   {
    "source": "batch-00.txt line 550",
@@ -1456,14 +1444,12 @@
    "under": "named by claude-opus-5-5-r1; also called IIJmio, Internet Initiative Japan",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
-  }
- ],
- "Infinitum": [
+  },
   {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Telmex, Telmex Infinitum",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
+   "source": "wiki:Category:Internet service providers by country",
+   "text": "Internet Initiative Japan",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "Infolink": [
@@ -1534,14 +1520,6 @@
   {
    "source": "wiki:Category:Internet service providers by country",
    "text": "Internet Group",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-25"
-  }
- ],
- "Internet Initiative Japan": [
-  {
-   "source": "wiki:Category:Internet service providers by country",
-   "text": "Internet Initiative Japan",
    "via": "gap-finds.py lists",
    "when": "2026-12-25"
   }
@@ -2025,14 +2003,6 @@
    "when": "2026-12-06"
   }
  ],
- "NTT Plala": [
-  {
-   "source": "wiki:Category:Internet service providers by country",
-   "text": "NTT Plala",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-25"
-  }
- ],
  "NYNEX": [
   {
    "source": "batch-00.txt line 593",
@@ -2230,6 +2200,12 @@
    "under": "named by claude-opus-5-5-r1; also called Open Computer Network",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Internet service providers by country",
+   "text": "Open Computer Network",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "OTE Group": [
@@ -2309,14 +2285,6 @@
   {
    "source": "wiki:Category:Internet service providers by country",
    "text": "OpNet",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-25"
-  }
- ],
- "Open Computer Network": [
-  {
-   "source": "wiki:Category:Internet service providers by country",
-   "text": "Open Computer Network",
    "via": "gap-finds.py lists",
    "when": "2026-12-25"
   }
@@ -2478,20 +2446,18 @@
    "under": "named by claude-opus-5-5-r1; also called NTT Plala",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Internet service providers by country",
+   "text": "NTT Plala",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "PowerTech Information Systems": [
   {
    "source": "wiki:Category:Internet service providers by country",
    "text": "PowerTech Information Systems",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-25"
-  }
- ],
- "Project Chapleau": [
-  {
-   "source": "wiki:Category:Internet service providers by country",
-   "text": "Project Chapleau",
    "via": "gap-finds.py lists",
    "when": "2026-12-25"
   }
@@ -3084,9 +3050,7 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Telenet Belgium",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
-  }
- ],
- "Telenet Group": [
+  },
   {
    "source": "wiki:Category:Internet service providers by country",
    "text": "Telenet Group",
@@ -3196,6 +3160,12 @@
    "text": "Telmex",
    "via": "gap-finds.py lists",
    "when": "2026-12-25"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Telmex, Telmex Infinitum",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Telus": [
@@ -3546,6 +3516,12 @@
    "text": "Veon",
    "via": "gap-finds.py lists",
    "when": "2026-12-25"
+  },
+  {
+   "source": "wiki:Category:Internet service providers by country",
+   "text": "PJSC VimpelCom",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "Vertel": [
@@ -3592,14 +3568,6 @@
   {
    "source": "wiki:Category:Internet service providers by country",
    "text": "ViewQwest",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-25"
-  }
- ],
- "VimpelCom": [
-  {
-   "source": "wiki:Category:Internet service providers by country",
-   "text": "PJSC VimpelCom",
    "via": "gap-finds.py lists",
    "when": "2026-12-25"
   }
@@ -3823,20 +3791,18 @@
    "when": "2026-12-25"
   }
  ],
- "Xplore Inc.": [
-  {
-   "source": "wiki:Category:Internet service providers by country",
-   "text": "Xplore Inc.",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-25"
-  }
- ],
  "Xplornet": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "wiki:Category:Internet service providers by country",
+   "text": "Xplore Inc.",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "Xtra": [
@@ -3922,14 +3888,6 @@
   {
    "source": "wiki:Category:Internet service providers by country",
    "text": "Du",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-25"
-  }
- ],
- "eWorld": [
-  {
-   "source": "wiki:Category:Internet service providers by country",
-   "text": "EWorld",
    "via": "gap-finds.py lists",
    "when": "2026-12-25"
   }

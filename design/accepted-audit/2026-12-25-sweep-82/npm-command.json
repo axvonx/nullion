@@ -1,0 +1,12 @@
+{
+ "since": "4382b320f",
+ "new": 4,
+ "flags": [
+  {
+   "name": "build",
+   "v": "out",
+   "why": "Scope's Out list explicitly names build as a package.json script name, despite the old npm build command."
+  }
+ ],
+ "applied": true
+}

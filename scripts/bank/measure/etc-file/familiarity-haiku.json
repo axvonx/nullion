@@ -34,5 +34,59 @@
  },
  "shrc": {
   "score": 0.0
+ },
+ "environment": {
+  "score": 3.0
+ },
+ "apt": {
+  "score": 2.0
+ },
+ "system": {
+  "score": 1.0
+ },
+ "system-release": {
+  "score": 2.0
+ },
+ "issue.net": {
+  "score": 1.0
+ },
+ "default": {
+  "score": 2.0
+ },
+ "paths": {
+  "score": 2.0
+ },
+ "modules": {
+  "score": 3.0
+ },
+ "filesystems": {
+  "score": 2.0
+ },
+ "bash_completion": {
+  "score": 2.0
+ },
+ "env.d": {
+  "score": 1.0
+ },
+ "minor_perm": {
+  "score": 0.0
+ },
+ "name_to_major": {
+  "score": 0.0
+ },
+ "path_to_inst": {
+  "score": 0.0
+ },
+ "paths.d": {
+  "score": 1.0
+ },
+ "fbtab": {
+  "score": 0.0
+ },
+ "pf.os": {
+  "score": 0.0
+ },
+ "rctl.conf": {
+  "score": 0.0
  }
 }

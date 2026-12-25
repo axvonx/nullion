@@ -219,14 +219,6 @@
    "when": "2026-12-25"
   }
  ],
- "Pagefileconfig.vbs": [
-  {
-   "source": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/cc754340(v=ws.11)",
-   "text": "Pagefileconfig.vbs",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-25"
-  }
- ],
  "PortQry": [
   {
    "source": "https://ss64.com/nt/",
@@ -239,62 +231,6 @@
   {
    "source": "https://ss64.com/nt/",
    "text": "PRINTBRM",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-25"
-  }
- ],
- "Prncnfg.vbs": [
-  {
-   "source": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/cc754340(v=ws.11)",
-   "text": "Prncnfg.vbs",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-25"
-  }
- ],
- "Prndrvr.vbs": [
-  {
-   "source": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/cc754340(v=ws.11)",
-   "text": "Prndrvr.vbs",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-25"
-  }
- ],
- "Prnjobs.vbs": [
-  {
-   "source": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/cc754340(v=ws.11)",
-   "text": "Prnjobs.vbs",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-25"
-  }
- ],
- "Prnmngr.vbs": [
-  {
-   "source": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/cc754340(v=ws.11)",
-   "text": "Prnmngr.vbs",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-25"
-  }
- ],
- "Prnport.vbs": [
-  {
-   "source": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/cc754340(v=ws.11)",
-   "text": "Prnport.vbs",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-25"
-  }
- ],
- "Prnqctl.vbs": [
-  {
-   "source": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/cc754340(v=ws.11)",
-   "text": "Prnqctl.vbs",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-25"
-  }
- ],
- "Pubprn.vbs": [
-  {
-   "source": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/cc754340(v=ws.11)",
-   "text": "Pubprn.vbs",
    "via": "gap-finds.py lists",
    "when": "2026-12-25"
   }
@@ -1244,6 +1180,14 @@
    "when": "2026-12-24"
   }
  ],
+ "pagefileconfig": [
+  {
+   "source": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/cc754340(v=ws.11)",
+   "text": "Pagefileconfig.vbs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "pkgmgr": [
   {
    "source": "model memory",
@@ -1287,6 +1231,62 @@
    "when": "2026-12-25"
   }
  ],
+ "prncnfg": [
+  {
+   "source": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/cc754340(v=ws.11)",
+   "text": "Prncnfg.vbs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "prndrvr": [
+  {
+   "source": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/cc754340(v=ws.11)",
+   "text": "Prndrvr.vbs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "prnjobs": [
+  {
+   "source": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/cc754340(v=ws.11)",
+   "text": "Prnjobs.vbs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "prnmngr": [
+  {
+   "source": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/cc754340(v=ws.11)",
+   "text": "Prnmngr.vbs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "prnport": [
+  {
+   "source": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/cc754340(v=ws.11)",
+   "text": "Prnport.vbs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "prnqctl": [
+  {
+   "source": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/cc754340(v=ws.11)",
+   "text": "Prnqctl.vbs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "pubprn": [
+  {
+   "source": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/cc754340(v=ws.11)",
+   "text": "Pubprn.vbs",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
  "pulist": [
   {
    "source": "model memory",
@@ -1295,23 +1295,7 @@
    "when": "2026-12-24"
   }
  ],
- "query process": [
-  {
-   "source": "https://ss64.com/nt/",
-   "text": "Query Process",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-25"
-  }
- ],
- "query session": [
-  {
-   "source": "https://ss64.com/nt/",
-   "text": "Query Session",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-25"
-  }
- ],
- "query termserver": [
+ "qappsrv": [
   {
    "source": "https://ss64.com/nt/",
    "text": "Query TermServer",
@@ -1319,10 +1303,26 @@
    "when": "2026-12-25"
   }
  ],
- "query user": [
+ "qprocess": [
+  {
+   "source": "https://ss64.com/nt/",
+   "text": "Query Process",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "quser": [
   {
    "source": "https://ss64.com/nt/",
    "text": "Query User",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "qwinsta": [
+  {
+   "source": "https://ss64.com/nt/",
+   "text": "Query Session",
    "via": "gap-finds.py lists",
    "when": "2026-12-25"
   }

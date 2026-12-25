@@ -22,10 +22,11 @@ A function or function-like macro defined by the ISO C standard library, as decl
 - Names added in later ISO revisions (snprintf, aligned_alloc, thrd_create, memset_explicit).
 - Optional Annex K functions (strcpy_s, fopen_s) only because the ISO standard specifies them.
 - Deprecated or removed functions that an ISO revision once defined (gets).
+- Functions C23 took in from POSIX: strdup, strndup, memccpy, gmtime_r, localtime_r.
 - Float, long, and wide variants listed in the standard (sinf, sinl, wcscmp).
 
 ## Out
-- POSIX-only functions (fork, read, write, open, strdup, pthread_create, getline in pre-C23 reading).
+- POSIX-only functions (fork, read, write, open, pthread_create, getline in pre-C23 reading).
 - System calls and OS APIs (mmap, ioctl, socket, select).
 - Compiler builtins and intrinsics (__builtin_expect, __builtin_memcpy).
 - GNU, BSD, or MSVC extensions (asprintf, strlcpy, _snprintf, alloca).

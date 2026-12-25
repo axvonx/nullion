@@ -1,0 +1,22 @@
+{
+ "since": "4382b320f",
+ "new": 4,
+ "flags": [
+  {
+   "name": "300",
+   "v": "out",
+   "why": "Port 300 has no IANA-assigned service; only unofficial vendor use"
+  },
+  {
+   "name": "DNP3",
+   "v": "out",
+   "why": "A protocol name, not a port number; its port is 20000"
+  },
+  {
+   "name": "Source engine",
+   "v": "out",
+   "why": "A game engine, not a port number; its servers use 27015"
+  }
+ ],
+ "applied": true
+}

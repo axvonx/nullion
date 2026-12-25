@@ -187,20 +187,6 @@
    "when": "2026-12-06"
   }
  ],
- "GNU/Linux interjection": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called GNU plus Linux, I'd just like to interject for a moment",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called GNU plus Linux, GNU/Linux copypasta",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
  "Girl Dinner": [
   {
    "source": "model memory",
@@ -299,7 +285,7 @@
    "when": "2026-12-06"
   }
  ],
- "How do I exit Vim": [
+ "How to exit Vim": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called :q!, exiting Vim",
@@ -321,6 +307,18 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called GNU plus Linux, I'd just like to interject for a moment",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called GNU plus Linux, GNU/Linux copypasta",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Insanity Wolf": [

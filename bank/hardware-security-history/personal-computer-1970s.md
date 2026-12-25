@@ -14,20 +14,6 @@ id: personal-computer-1970s · domain: hardware-security-history · status: appr
 - Commodore PET | PET 2001 | PET | CBM PET | Commodore PET 2001 (auto)
 - TRS-80 | TRS-80 Model I | Radio Shack TRS-80 | Trash-80 | TRS-80 Model 1 (auto)
 
-## Memory leak
-- NEC PC-8001 | PC-8001 (auto)
-
-## Race condition
-- Altair 680 (auto)
-- Poly-88 | Polymorphic Systems Poly-88 (auto)
-- OSI Superboard II | Superboard II (auto)
-- Vector 1 | Vector Graphic 1 (auto)
-- Intertec Superbrain | Superbrain (auto)
-- Compucolor 8001 (auto)
-- Digital Group Z80 System (auto)
-- Elektor SC/MP (auto)
-- Intel SDK-80 (auto)
-
 ## Heisenbug
 - Mark-8 (auto)
 - SWTPC 6800 | SWTPC | Southwest Technical Products 6800 (auto)
@@ -52,7 +38,7 @@ id: personal-computer-1970s · domain: hardware-security-history · status: appr
 - APF Imagination Machine | APF MP-1000 (auto)
 - Nascom 2 (auto)
 - Intel SDK-85 | SDK-85 (auto)
-- Interact Home Computer | Interact (auto)
+- Interact Home Computer | Interact | Interact Model One (auto)
 - ABC 80 | Luxor ABC 80 (auto)
 - Zenith Z-89 | Heathkit H89 | Z-89 (auto)
 - KIM-1 | MOS Technology KIM-1 | MOS KIM-1 | Commodore KIM-1 (auto)
@@ -87,7 +73,6 @@ id: personal-computer-1970s · domain: hardware-security-history · status: appr
 - Heathkit ET-3400 | ET-3400 (auto)
 - Jolt (auto)
 - Sord M200 (auto)
-- Interact Model One (auto)
 - Sharp MZ-40K | MZ-40K (auto)
 - Byt-8 (auto)
 - DREAM 6800 (auto)
@@ -99,6 +84,16 @@ id: personal-computer-1970s · domain: hardware-security-history · status: appr
 - Smoke Signal Chieftain | Chieftain (auto)
 - Toshiba EX-80 (auto)
 - Xitan Alpha 1 (auto)
+- NEC PC-8001 | PC-8001 (auto)
+- Altair 680 (auto)
+- Poly-88 | Polymorphic Systems Poly-88 (auto)
+- OSI Superboard II | Superboard II (auto)
+- Vector 1 | Vector Graphic 1 (auto)
+- Intertec Superbrain | Superbrain (auto)
+- Compucolor 8001 (auto)
+- Digital Group Z80 System (auto)
+- Elektor SC/MP (auto)
+- Intel SDK-80 (auto)
 
 ## Bit Flip
 - Micral N | Micral

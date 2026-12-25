@@ -654,5 +654,53 @@
  "text/template/parse": {
   "score": 1.22,
   "confidence": 0.63
+ },
+ "net/http/cookiejar": {
+  "score": 1.92,
+  "confidence": 0.6
+ },
+ "net/http/httptrace": {
+  "score": 1.44,
+  "confidence": 0.69
+ },
+ "debug/buildinfo": {
+  "score": 1.28,
+  "confidence": 0.72
+ },
+ "go/doc/comment": {
+  "score": 1.81,
+  "confidence": 0.37
+ },
+ "math/bits": {
+  "score": 1.79,
+  "confidence": 0.56
+ },
+ "syscall/js": {
+  "score": 1.05,
+  "confidence": 0.78
+ },
+ "image/color/palette": {
+  "score": 1.41,
+  "confidence": 0.74
+ },
+ "time/tzdata": {
+  "score": 0.93,
+  "confidence": 0.66
+ },
+ "crypto/mlkem/mlkemtest": {
+  "score": 0.26,
+  "confidence": 0.9
+ },
+ "debug/plan9obj": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "mime/quotedprintable": {
+  "score": 1.22,
+  "confidence": 0.74
+ },
+ "testing/cryptotest": {
+  "score": 1.12,
+  "confidence": 0.42
  }
 }

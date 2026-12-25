@@ -30,3 +30,7 @@ Lines inbox-triage.py judged not answers (Sonnet, then Opus on what Sonnet was u
 - XMLTEXT (suggested: heisenbug) — SQL/XML function name.
 - XMLVALIDATE (suggested: heisenbug) — SQL/XML function name.
 - CURRENT_USER (suggested: npe) — the precision check: Reserved in the appendix and kwlist.h, but it is a niladic function, and the scope excludes function names even when reserved.
+
+## 2026-12-25, taken out of play by accepted-audit.py
+
+- MOD — Function name (modulo); scope excludes functions even when reserved

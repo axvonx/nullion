@@ -439,14 +439,6 @@
    "when": "2026-12-24"
   }
  ],
- "Hrazdan": [
-  {
-   "source": "https://en.wikipedia.org/wiki/ES_EVM",
-   "text": "Hrazdan",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-25"
-  }
- ],
  "Independent I-100": [
   {
    "source": "model memory",
@@ -557,9 +549,7 @@
    "under": "named by claude-opus-5-6-r1; also called Lvov PC-01, PK-01 Lvov, Львов ПК-01",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
-  }
- ],
- "Lviv PS-01": [
+  },
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
@@ -607,20 +597,18 @@
    "when": "2026-12-06"
   }
  ],
- "Microsha": [
-  {
-   "source": "https://en.wikipedia.org/wiki/ES_EVM",
-   "text": "Microsha",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-25"
-  }
- ],
  "Mikrosha": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/ES_EVM",
+   "text": "Microsha",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "Moskva": [
@@ -793,6 +781,14 @@
   {
    "source": "https://en.wikipedia.org/wiki/ES_EVM",
    "text": "Radon",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Razdan": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ES_EVM",
+   "text": "Hrazdan",
    "via": "gap-finds.py lists",
    "when": "2026-12-25"
   }

@@ -88,3 +88,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - War of Legends (suggested: race) — A game title, not a company.
 - Wave!! (suggested: race) — Surfing anime and multimedia franchise, not a company
 - Whirled (suggested: heisenbug) — A social gaming website by Three Rings, not a company.
+
+## 2026-12-25, taken out of play by accepted-audit.py
+
+- Black Widow Games — Neil Manke's Half-Life modding group; modding groups are excluded
+- Critical Gameplay — Lindsay Grace's collection of experimental games, not a company

@@ -1,0 +1,19 @@
+{
+ "since": "4382b320f",
+ "new": 62,
+ "flags": [
+  {
+   "name": "Alibaba Cloud SchedulerX",
+   "v": "same",
+   "why": "Same Alibaba product with vendor prefix; players would type SchedulerX",
+   "of": "SchedulerX"
+  },
+  {
+   "name": "Redwood RunMyJobs",
+   "v": "same",
+   "why": "Same Redwood product with vendor prefix; players would type RunMyJobs",
+   "of": "RunMyJobs"
+  }
+ ],
+ "applied": true
+}

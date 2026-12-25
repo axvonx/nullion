@@ -27,26 +27,6 @@
    "when": "2026-12-24"
   }
  ],
- "build": [
-  {
-   "source": "url:https://github.com/npm/cli/tree/v6.14.18/lib",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  },
-  {
-   "source": "url:https://github.com/npm/cli/tree/v8.19.4/lib/commands",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called npm build",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
  "bundle": [
   {
    "source": "model memory",

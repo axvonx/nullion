@@ -1,0 +1,12 @@
+{
+ "since": "4382b320f",
+ "new": 48,
+ "flags": [
+  {
+   "name": "Gatekeeper",
+   "v": "out",
+   "why": "macOS code-signing and notarization enforcement, not a malware scanner; XProtect is the antivirus"
+  }
+ ],
+ "applied": true
+}

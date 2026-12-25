@@ -688,14 +688,6 @@
    "when": "2026-12-25"
   }
  ],
- "AWS Private Certificate Authority": [
-  {
-   "source": "https://docs.aws.amazon.com/",
-   "text": "AWS Private Certificate Authority",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-25"
-  }
- ],
  "AWS PrivateLink": [
   {
    "source": "model memory",
@@ -1017,14 +1009,6 @@
    "when": "2026-12-06"
   }
  ],
- "Amazon Application Recovery Controller": [
-  {
-   "source": "https://docs.aws.amazon.com/",
-   "text": "Amazon Application Recovery Controller",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-25"
-  }
- ],
  "Amazon Augmented AI": [
   {
    "source": "https://docs.aws.amazon.com/",
@@ -1109,14 +1093,6 @@
    "when": "2026-12-24"
   }
  ],
- "Amazon EC2 Image Builder": [
-  {
-   "source": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/compute-services.html",
-   "text": "Amazon EC2 Image Builder",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-25"
-  }
- ],
  "Amazon EKS Anywhere": [
   {
    "source": "url:https://docs.aws.amazon.com/whitepapers/latest/aws-overview/compute-services.html",
@@ -1193,14 +1169,6 @@
    "when": "2026-12-25"
   }
  ],
- "Amazon Managed Service for Apache Flink": [
-  {
-   "source": "https://docs.aws.amazon.com/",
-   "text": "Amazon Managed Service for Apache Flink",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-25"
-  }
- ],
  "Amazon Mobile Analytics": [
   {
    "source": "model memory",
@@ -1243,14 +1211,6 @@
    "when": "2026-12-25"
   }
  ],
- "Amazon PartyRock": [
-  {
-   "source": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/machine-learning.html",
-   "text": "Amazon PartyRock",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-25"
-  }
- ],
  "Amazon Q": [
   {
    "source": "model memory",
@@ -1264,6 +1224,12 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "Amazon Application Recovery Controller",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "Amazon SageMaker Studio Lab": [
@@ -1272,14 +1238,6 @@
    "under": "named by claude-opus-5-6-r1; also called SageMaker Studio Lab, Studio Lab",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
-  }
- ],
- "Amazon Simple Workflow Service": [
-  {
-   "source": "https://docs.aws.amazon.com/",
-   "text": "Amazon Simple Workflow Service",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-25"
   }
  ],
  "Amazon Sumerian": [
@@ -1298,7 +1256,7 @@
    "when": "2026-12-25"
   }
  ],
- "Amazon WorkSpaces Secure Browser": [
+ "Amazon WorkSpaces Web": [
   {
    "source": "https://docs.aws.amazon.com/",
    "text": "Amazon WorkSpaces Secure Browser",
@@ -1366,6 +1324,22 @@
   {
    "source": "https://docs.aws.amazon.com/",
    "text": "Amazon GameLift Servers",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Image Builder": [
+  {
+   "source": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/compute-services.html",
+   "text": "Amazon EC2 Image Builder",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Kinesis Data Analytics": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "Amazon Managed Service for Apache Flink",
    "via": "gap-finds.py lists",
    "when": "2026-12-25"
   }
@@ -1438,6 +1412,20 @@
    "under": "named by claude-opus-5-6-r1; also called Amazon PartyRock, PartyRock Amazon Bedrock Playground",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
+  },
+  {
+   "source": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/machine-learning.html",
+   "text": "Amazon PartyRock",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Private CA": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "AWS Private Certificate Authority",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "QuickSight": [
@@ -1494,6 +1482,14 @@
   {
    "source": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/machine-learning.html",
    "text": "Amazon SageMaker AI",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
+  }
+ ],
+ "Simple Workflow Service": [
+  {
+   "source": "https://docs.aws.amazon.com/",
+   "text": "Amazon Simple Workflow Service",
    "via": "gap-finds.py lists",
    "when": "2026-12-25"
   }

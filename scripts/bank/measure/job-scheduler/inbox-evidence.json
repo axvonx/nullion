@@ -31,14 +31,6 @@
    "when": "2026-12-24"
   }
  ],
- "Alibaba Cloud SchedulerX": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called SchedulerX",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
  "Amazon EventBridge Scheduler": [
   {
    "source": "model memory",
@@ -731,14 +723,6 @@
    "when": "2026-12-06"
   }
  ],
- "Redwood RunMyJobs": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Redwood, RunMyJobs",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
  "Run:ai": [
   {
    "source": "github:cncf/landscape landscape.yml",
@@ -757,6 +741,12 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Redwood, Redwood RunMyJobs",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Redwood, RunMyJobs",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
   }
@@ -801,6 +791,12 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called Alibaba SchedulerX",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SchedulerX",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
   }

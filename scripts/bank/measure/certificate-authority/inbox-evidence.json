@@ -351,9 +351,7 @@
    "under": "named by claude-opus-5-6-r1; also called JCSI, SecureSign",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
-  }
- ],
- "Cybertrust Japan / JCSI": [
+  },
   {
    "source": "https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
    "text": "Cybertrust Japan / JCSI",
@@ -367,14 +365,6 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Deutsche Telekom Security": [
-  {
-   "source": "https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
-   "text": "Deutsche Telekom Security GmbH",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-25"
   }
  ],
  "Digital Signature Trust": [
@@ -547,28 +537,12 @@
    "when": "2026-12-24"
   }
  ],
- "Government of Hong Kong": [
-  {
-   "source": "https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
-   "text": "Government of Hong Kong",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-25"
-  }
- ],
  "Government of Taiwan GRCA": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Government of Turkey": [
-  {
-   "source": "https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
-   "text": "Government of Turkey",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-25"
   }
  ],
  "HARICA": [
@@ -585,6 +559,12 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
+   "text": "Government of Hong Kong",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "India CCA": [
@@ -627,6 +607,12 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
+   "text": "Government of Turkey",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "Krajowa Izba Rozliczeniowa": [
@@ -647,9 +633,7 @@
    "under": "named by claude-opus-5-6-r1; also called KIR, Szafir",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
-  }
- ],
- "Krajowa Izba Rozliczeniowa S.A. (KIR)": [
+  },
   {
    "source": "https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
    "text": "Krajowa Izba Rozliczeniowa S.A",
@@ -945,6 +929,12 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
+   "text": "Deutsche Telekom Security GmbH",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-25"
   }
  ],
  "Telia": [
@@ -953,9 +943,7 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Telia Company": [
+  },
   {
    "source": "https://ccadb.my.salesforce-sites.com/mozilla/CACertificatesInFirefoxReport",
    "text": "Telia Company",

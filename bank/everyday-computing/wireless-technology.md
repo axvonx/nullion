@@ -13,7 +13,7 @@ id: wireless-technology · domain: everyday-computing · status: approved
 - Bluetooth Low Energy | BLE | Bluetooth LE | Bluetooth Smart | Bluetooth 4.0 LE | Wibree (auto)
 - Qi | Qi (standard) | Inductive charging | Qi wireless charging | Qi charging | wireless charging | Qi2 (auto)
 - Wi-Fi Direct | Wi-Fi P2P (auto)
-- Consumer IR (auto)
+- Microwave transmission | Microwave link | Microwave point-to-point link (auto)
 
 ## Memory leak
 - LoRaWAN | Long Range Wide Area Network (auto)
@@ -21,8 +21,8 @@ id: wireless-technology · domain: everyday-computing · status: approved
 - Z-Wave (auto)
 - Thread | Thread (network protocol) | Thread protocol | Thread network | Thread Group (auto)
 - WiMAX | IEEE 802.16 | 802.16 | WiBro | Worldwide Interoperability for Microwave Access (auto)
-- Microwave transmission | Microwave link | Microwave point-to-point link (auto)
-- APRS | Automatic Packet Reporting System (auto)
+- MIFARE (auto)
+- ISO 15693 | ISO/IEC 15693 (auto)
 
 ## Race condition
 - Free-space optical communication | Free-space optics | FSO | Optical wireless communications | Optical wireless (auto)
@@ -34,19 +34,7 @@ id: wireless-technology · domain: everyday-computing · status: approved
 - 6LoWPAN | IPv6 over Low-Power Wireless Personal Area Networks (auto)
 - D-STAR | Digital Smart Technologies for Amateur Radio (auto)
 - Digital mobile radio | DMR (auto)
-- EPC Gen2 | EPCglobal Gen2 (auto)
-- Visible light communication | VLC (auto)
-- MIFARE (auto)
-- TETRA | Terrestrial Trunked Radio (auto)
-- FT8 (auto)
 - Radioteletype | RTTY (auto)
-- CIPURSE (auto)
-- Calypso (auto)
-- Enhanced ShockBurst | ESB (auto)
-- NEC infrared protocol | NEC IR (auto)
-- Project 25 | APCO Project 25 (auto)
-- SIRC | Sony Infrared Control (auto)
-- iCLASS (auto)
 
 ## Heisenbug
 - Rezence | A4WP | Rezence (wireless charging standard) (auto)
@@ -96,7 +84,6 @@ id: wireless-technology · domain: everyday-computing · status: approved
 - RF4CE | Radio Frequency for Consumer Electronics (auto)
 - ISO 14443 | ISO/IEC 14443 (auto)
 - TransferJet (auto)
-- ISO 15693 | ISO/IEC 15693 (auto)
 - ISO 18000 | ISO/IEC 18000 (auto)
 - Ingenu RPMA | RPMA | Ingenu | Random Phase Multiple Access (auto)
 - Telensa (auto)
@@ -125,6 +112,19 @@ id: wireless-technology · domain: everyday-computing · status: approved
 - Wize (auto)
 - dPMR | Digital Private Mobile Radio (auto)
 - io-homecontrol (auto)
+- Consumer IR (auto)
+- APRS | Automatic Packet Reporting System (auto)
+- EPC Gen2 | EPCglobal Gen2 (auto)
+- Visible light communication | VLC (auto)
+- TETRA | Terrestrial Trunked Radio (auto)
+- FT8 (auto)
+- CIPURSE (auto)
+- Calypso (auto)
+- Enhanced ShockBurst | ESB (auto)
+- NEC infrared protocol | NEC IR (auto)
+- Project 25 | APCO Project 25 (auto)
+- SIRC | Sony Infrared Control (auto)
+- iCLASS (auto)
 
 ## Bit Flip
 - ALOHAnet | ALOHA

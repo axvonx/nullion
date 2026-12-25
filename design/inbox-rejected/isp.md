@@ -30,3 +30,9 @@ Lines inbox-triage.py judged not answers (Sonnet, then Opus on what Sonnet was u
 - The Planet Internet Services (suggested: heisenbug) — The Planet was a web and dedicated server host.
 - Totality Corporation (suggested: heisenbug) — Managed IT services firm, not an access provider.
 - Uninett (suggested: race) — State research and education network, not a retail internet seller.
+
+## 2026-12-25, taken out of play by accepted-audit.py
+
+- eWorld — Apple's online service, not a seller of internet access
+- Hurricane Electric — Backbone transit and colocation carrier without retail access customers, like Cogent
+- Project Chapleau — Wireless broadband trial project in Chapleau, Ontario, not a company selling access

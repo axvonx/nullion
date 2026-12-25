@@ -1274,5 +1274,393 @@
  "Get-SecureRandom": {
   "score": 0.53,
   "confidence": 0.74
+ },
+ "New-WinEvent": {
+  "score": 1.57,
+  "confidence": 0.57
+ },
+ "Optimize-Volume": {
+  "score": 1.92,
+  "confidence": 0.5
+ },
+ "Register-PackageSource": {
+  "score": 1.36,
+  "confidence": 0.7
+ },
+ "Register-ScheduledJob": {
+  "score": 1.87,
+  "confidence": 0.53
+ },
+ "Remove-Printer": {
+  "score": 1.66,
+  "confidence": 0.55
+ },
+ "Repair-Volume": {
+  "score": 1.74,
+  "confidence": 0.56
+ },
+ "Resize-Partition": {
+  "score": 2.21,
+  "confidence": 0.56
+ },
+ "Set-MpPreference": {
+  "score": 1.59,
+  "confidence": 0.61
+ },
+ "Start-MpScan": {
+  "score": 1.74,
+  "confidence": 0.57
+ },
+ "Update-MpSignature": {
+  "score": 2.24,
+  "confidence": 0.56
+ },
+ "Remove-AppxPackage": {
+  "score": 1.84,
+  "confidence": 0.54
+ },
+ "Get-MpComputerStatus": {
+  "score": 1.55,
+  "confidence": 0.62
+ },
+ "Get-StoragePool": {
+  "score": 1.34,
+  "confidence": 0.63
+ },
+ "Get-NetEventSession": {
+  "score": 0.85,
+  "confidence": 0.7
+ },
+ "Get-DeliveryOptimizationStatus": {
+  "score": 0.79,
+  "confidence": 0.68
+ },
+ "Export-StartLayout": {
+  "score": 0.84,
+  "confidence": 0.7
+ },
+ "Get-WindowsUpdateLog": {
+  "score": 1.79,
+  "confidence": 0.55
+ },
+ "Repair-WindowsImage": {
+  "score": 1.89,
+  "confidence": 0.48
+ },
+ "Set-WinHomeLocation": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "Set-WinSystemLocale": {
+  "score": 0.81,
+  "confidence": 0.68
+ },
+ "Set-WinUserLanguageList": {
+  "score": 0.81,
+  "confidence": 0.7
+ },
+ "Start-ThreadJob": {
+  "score": 2.07,
+  "confidence": 0.63
+ },
+ "Start-BitsTransfer": {
+  "score": 2.17,
+  "confidence": 0.62
+ },
+ "Unregister-ScheduledTask": {
+  "score": 1.79,
+  "confidence": 0.56
+ },
+ "Get-NetIPAddress": {
+  "score": 2.47,
+  "confidence": 0.64
+ },
+ "Get-BitLockerVolume": {
+  "score": 1.36,
+  "confidence": 0.66
+ },
+ "Get-PnpDevice": {
+  "score": 1.77,
+  "confidence": 0.55
+ },
+ "Confirm-SecureBootUEFI": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "Disable-WindowsErrorReporting": {
+  "score": 1.0,
+  "confidence": 0.66
+ },
+ "Export-Counter": {
+  "score": 1.22,
+  "confidence": 0.68
+ },
+ "Get-AppLockerPolicy": {
+  "score": 1.21,
+  "confidence": 0.7
+ },
+ "Get-AppxPackageManifest": {
+  "score": 0.9,
+  "confidence": 0.74
+ },
+ "Get-AppxProvisionedPackage": {
+  "score": 1.31,
+  "confidence": 0.66
+ },
+ "Get-MpThreatDetection": {
+  "score": 1.69,
+  "confidence": 0.57
+ },
+ "Get-PSReadLineKeyHandler": {
+  "score": 0.81,
+  "confidence": 0.71
+ },
+ "Get-PSReadLineOption": {
+  "score": 1.07,
+  "confidence": 0.71
+ },
+ "Get-PackageProvider": {
+  "score": 1.53,
+  "confidence": 0.63
+ },
+ "Get-PrintJob": {
+  "score": 1.67,
+  "confidence": 0.56
+ },
+ "Get-ScheduledJob": {
+  "score": 1.9,
+  "confidence": 0.52
+ },
+ "Get-Tpm": {
+  "score": 1.37,
+  "confidence": 0.65
+ },
+ "Get-WinSystemLocale": {
+  "score": 0.97,
+  "confidence": 0.52
+ },
+ "Get-WinUserLanguageList": {
+  "score": 0.9,
+  "confidence": 0.68
+ },
+ "Get-WindowsCapability": {
+  "score": 1.47,
+  "confidence": 0.63
+ },
+ "Import-Counter": {
+  "score": 1.24,
+  "confidence": 0.63
+ },
+ "Initialize-Disk": {
+  "score": 2.16,
+  "confidence": 0.54
+ },
+ "Mount-WindowsImage": {
+  "score": 1.53,
+  "confidence": 0.6
+ },
+ "New-JobTrigger": {
+  "score": 1.01,
+  "confidence": 0.62
+ },
+ "Get-CimInstance": {
+  "score": 2.69,
+  "confidence": 0.72
+ },
+ "Get-WinEvent": {
+  "score": 3.0,
+  "confidence": 0.78
+ },
+ "Add-AppxPackage": {
+  "score": 1.66,
+  "confidence": 0.6
+ },
+ "Add-Printer": {
+  "score": 2.13,
+  "confidence": 0.52
+ },
+ "Compress-Archive": {
+  "score": 2.83,
+  "confidence": 0.67
+ },
+ "Expand-Archive": {
+  "score": 2.94,
+  "confidence": 0.68
+ },
+ "Install-Module": {
+  "score": 3.09,
+  "confidence": 0.7
+ },
+ "Start-ScheduledTask": {
+  "score": 2.38,
+  "confidence": 0.62
+ },
+ "Start-Transcript": {
+  "score": 1.95,
+  "confidence": 0.65
+ },
+ "Stop-Transcript": {
+  "score": 1.23,
+  "confidence": 0.68
+ },
+ "Get-NetAdapter": {
+  "score": 2.66,
+  "confidence": 0.72
+ },
+ "Resolve-DnsName": {
+  "score": 2.87,
+  "confidence": 0.72
+ },
+ "Get-Disk": {
+  "score": 2.55,
+  "confidence": 0.6
+ },
+ "Get-Volume": {
+  "score": 2.35,
+  "confidence": 0.6
+ },
+ "Add-PrinterDriver": {
+  "score": 1.68,
+  "confidence": 0.57
+ },
+ "Add-VpnConnection": {
+  "score": 1.71,
+  "confidence": 0.58
+ },
+ "Add-WindowsCapability": {
+  "score": 1.59,
+  "confidence": 0.6
+ },
+ "Clear-Disk": {
+  "score": 1.79,
+  "confidence": 0.48
+ },
+ "Clear-DnsClientCache": {
+  "score": 2.29,
+  "confidence": 0.55
+ },
+ "Disable-PnpDevice": {
+  "score": 1.16,
+  "confidence": 0.68
+ },
+ "Disable-WindowsOptionalFeature": {
+  "score": 1.49,
+  "confidence": 0.64
+ },
+ "Enable-BitLocker": {
+  "score": 1.9,
+  "confidence": 0.51
+ },
+ "Enable-WindowsOptionalFeature": {
+  "score": 1.82,
+  "confidence": 0.52
+ },
+ "Find-Package": {
+  "score": 2.1,
+  "confidence": 0.62
+ },
+ "Format-Volume": {
+  "score": 1.88,
+  "confidence": 0.51
+ },
+ "Get-BitsTransfer": {
+  "score": 1.47,
+  "confidence": 0.6
+ },
+ "Get-Counter": {
+  "score": 2.46,
+  "confidence": 0.66
+ },
+ "Get-DnsClientServerAddress": {
+  "score": 1.83,
+  "confidence": 0.5
+ },
+ "Get-NetFirewallRule": {
+  "score": 2.18,
+  "confidence": 0.55
+ },
+ "Get-NetRoute": {
+  "score": 2.25,
+  "confidence": 0.58
+ },
+ "Get-NetTCPConnection": {
+  "score": 2.49,
+  "confidence": 0.65
+ },
+ "Get-Package": {
+  "score": 2.51,
+  "confidence": 0.62
+ },
+ "Get-Partition": {
+  "score": 2.23,
+  "confidence": 0.57
+ },
+ "Get-PhysicalDisk": {
+  "score": 2.15,
+  "confidence": 0.55
+ },
+ "Get-Printer": {
+  "score": 2.4,
+  "confidence": 0.62
+ },
+ "Get-ScheduledTask": {
+  "score": 2.5,
+  "confidence": 0.68
+ },
+ "Get-SmbShare": {
+  "score": 2.05,
+  "confidence": 0.51
+ },
+ "Get-WindowsOptionalFeature": {
+  "score": 1.47,
+  "confidence": 0.66
+ },
+ "Install-Package": {
+  "score": 2.96,
+  "confidence": 0.68
+ },
+ "Invoke-CimMethod": {
+  "score": 1.62,
+  "confidence": 0.63
+ },
+ "Mount-DiskImage": {
+  "score": 1.79,
+  "confidence": 0.55
+ },
+ "New-NetFirewallRule": {
+  "score": 1.95,
+  "confidence": 0.45
+ },
+ "New-NetIPAddress": {
+  "score": 1.93,
+  "confidence": 0.48
+ },
+ "New-Partition": {
+  "score": 2.09,
+  "confidence": 0.52
+ },
+ "New-ScheduledTaskAction": {
+  "score": 1.1,
+  "confidence": 0.68
+ },
+ "New-ScheduledTaskTrigger": {
+  "score": 1.3,
+  "confidence": 0.67
+ },
+ "New-SelfSignedCertificate": {
+  "score": 1.82,
+  "confidence": 0.53
+ },
+ "Register-ScheduledTask": {
+  "score": 2.21,
+  "confidence": 0.56
+ },
+ "Set-PSReadLineKeyHandler": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "Set-PSReadLineOption": {
+  "score": 1.17,
+  "confidence": 0.7
  }
 }

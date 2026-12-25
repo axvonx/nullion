@@ -105,6 +105,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Digital Reader 1000": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
  "Energy Sistem eReader": [
   {
    "source": "model memory",
@@ -595,14 +603,6 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Zhangyue iReader, iReader Ocean, iReader Smart, 掌阅 iReader",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
-  }
- ],
- "iRex DR1000": [
-  {
-   "source": "model memory",
-   "under": "memory.json (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "mooInk": [

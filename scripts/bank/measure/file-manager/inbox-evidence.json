@@ -145,6 +145,12 @@
    "under": "named by claude-opus-5-5-r1; also called RISC OS Filer",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Filer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Filestash": [
@@ -329,20 +335,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called QSpace Pro",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
- "RISC OS Filer": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/File_manager",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Filer",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
   }

@@ -41,27 +41,13 @@ id: sysinternals-tool · domain: os-systems · status: approved
 - WinObj | winobj.exe (auto)
 - Filemon | File Monitor | NTFilmon (auto)
 - Regmon | Registry Monitor (auto)
+- CPUMon (auto)
+- PMon (auto)
+- MoveFile (auto)
 
 ## Memory leak
 - BlueScreen | blue screen screen saver (auto)
 - LoadOrder (auto)
-- CPUMon (auto)
-- DLLView (auto)
-- FAT32 for Windows NT 4.0 (auto)
-- NTFS for Windows 98 | NTFSWin (auto)
-- NTFSDOS (auto)
-- PMon (auto)
-- PsUptime (auto)
-
-## Race condition
-- MoveFile (auto)
-- Chkdskx (auto)
-- Formatx (auto)
-- Fundelete (auto)
-- NTCrash | NTCrash2 (auto)
-- Netstatp (auto)
-- Tokenmon (auto)
-- VxDMon (auto)
 
 ## Heisenbug
 - Ctrl2cap (auto)
@@ -109,6 +95,18 @@ id: sysinternals-tool · domain: os-systems · status: approved
 - ListEnt (auto)
 - PageDefrag (auto)
 - TDIMon (auto)
+- DLLView (auto)
+- FAT32 for Windows NT 4.0 (auto)
+- NTFS for Windows 98 | NTFSWin (auto)
+- NTFSDOS (auto)
+- PsUptime (auto)
+- Chkdskx (auto)
+- Formatx (auto)
+- Fundelete (auto)
+- NTCrash | NTCrash2 (auto)
+- Netstatp (auto)
+- Tokenmon (auto)
+- VxDMon (auto)
 
 ## Bit Flip
 - NotMyFault

@@ -30,25 +30,10 @@ id: information-unit · domain: everyday-computing · status: approved
 - megabit | mbit | megabits (auto)
 - terabit | tbit (auto)
 
-## Memory leak
-- megaword (auto)
-
 ## Race condition
 - quebibyte | QiB | quebi (auto)
-- zettabit (auto)
-- crumb | tydbit (auto)
-- decle (auto)
-- doublet (auto)
-- kiloword (auto)
-- millishannon | mSh (auto)
-- nickel | nickle (auto)
-- octaword | oword | double quadword (auto)
-- octlet (auto)
-- paragraph (auto)
-- quadlet (auto)
-- septet (auto)
-- sextet (auto)
-- tetrabyte (auto)
+- tribit | triad (auto)
+- cobit (auto)
 
 ## Heisenbug
 - hextet | Hexadectet (auto)
@@ -73,7 +58,6 @@ id: information-unit · domain: everyday-computing · status: approved
 - pebibyte | PiB | pebi (auto)
 - halfword (auto)
 - longword (auto)
-- tribit | triad (auto)
 - yottabit (auto)
 - ronnabit (auto)
 - quettabit (auto)
@@ -83,7 +67,6 @@ id: information-unit · domain: everyday-computing · status: approved
 - yobibit | Yibit (auto)
 - centiban (auto)
 - chawmp (auto)
-- cobit (auto)
 - dynner (auto)
 - hexaword (auto)
 - ququart (auto)
@@ -93,6 +76,21 @@ id: information-unit · domain: everyday-computing · status: approved
 - XMMWORD (auto)
 - YMMWORD (auto)
 - ZMMWORD (auto)
+- megaword (auto)
+- zettabit (auto)
+- crumb | tydbit (auto)
+- decle (auto)
+- doublet (auto)
+- kiloword (auto)
+- millishannon | mSh (auto)
+- nickel | nickle (auto)
+- octaword | oword | double quadword (auto)
+- octlet (auto)
+- paragraph (auto)
+- quadlet (auto)
+- septet (auto)
+- sextet (auto)
+- tetrabyte (auto)
 
 ## Bit Flip
 - deciban

@@ -58,9 +58,13 @@ id: modern-ai-system · domain: data-graphics-algorithms · status: approved
 - Genie | Genie (world model) (auto)
 - AutoGPT (auto)
 - Eugene Goostman | Goostman (auto)
-- Apple Intelligence (auto)
 - FaceApp (auto)
 - Prisma (auto)
+- Nano Banana | Gemini 2.5 Flash Image (auto)
+- YOLO | You Only Look Once (auto)
+- CLIP | Contrastive Language-Image Pretraining (auto)
+- EfficientNet (auto)
+- Inception | GoogLeNet (auto)
 
 ## Memory leak
 - GPT-5 | Generative Pre-Trained Transformer 5 | GPT-5.0 | ChatGPT 5 (auto)
@@ -89,10 +93,11 @@ id: modern-ai-system · domain: data-graphics-algorithms · status: approved
 - Claude Mythos | Mythos | Anthropic Mythos | Anthropic Claude Mythos | Claude Mythos Preview | Mythos AI (auto)
 - Muse Spark (auto)
 - GPT-OSS (auto)
-- Claude Code (auto)
-- Cursor (auto)
-- Nano Banana | Gemini 2.5 Flash Image (auto)
-- Tabnine (auto)
+- Apple Intelligence (auto)
+- DeepFace (auto)
+- MobileNet (auto)
+- Seedance (auto)
+- Watson Assistant | IBM Watson Assistant | Watson Conversation (auto)
 
 ## Race condition
 - GPT-5.1 | OpenAI GPT-5.1 (auto)
@@ -120,16 +125,9 @@ id: modern-ai-system · domain: data-graphics-algorithms · status: approved
 - Apertus | Apertus (LLM) (auto)
 - Amália | Amália (LLM) (auto)
 - Alice AI | Alice AI (AI model family) (auto)
-- Watson Health | IBM Watson Health (auto)
-- YOLO | You Only Look Once (auto)
-- CLIP | Contrastive Language-Image Pretraining (auto)
-- AIVA | Artificial Intelligence Virtual Artist (auto)
 - ChatGPT Atlas | OpenAI Atlas (auto)
-- DeepFace (auto)
-- EfficientNet (auto)
-- Inception | GoogLeNet (auto)
-- MobileNet (auto)
-- Seedance (auto)
+- Claude Code (auto)
+- Tabnine (auto)
 
 ## Heisenbug
 - GPT-J (auto)
@@ -203,12 +201,14 @@ id: modern-ai-system · domain: data-graphics-algorithms · status: approved
 - Viv | Viv (software) (auto)
 - Google Neural Machine Translation | GNMT (auto)
 - GPT-5.3-Codex (auto)
-- Watson Assistant | IBM Watson Assistant | Watson Conversation (auto)
 - Woebot (auto)
 - DuerOS (auto)
 - Pluribus (auto)
 - Cepheus (auto)
 - DeepStack (auto)
+- Cursor (auto)
+- Watson Health | IBM Watson Health (auto)
+- AIVA | Artificial Intelligence Virtual Artist (auto)
 
 ## Bit Flip
 - GPT-4Chan

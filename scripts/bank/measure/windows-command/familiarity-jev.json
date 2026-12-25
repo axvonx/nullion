@@ -1150,5 +1150,561 @@
  "kill": {
   "score": 2.01,
   "confidence": 0.33
+ },
+ "command.com": {
+  "score": 2.92,
+  "confidence": 0.43
+ },
+ "curl": {
+  "score": 3.41,
+  "confidence": 0.34
+ },
+ "wsl": {
+  "score": 3.29,
+  "confidence": 0.48
+ },
+ "MSTSC": {
+  "score": 2.95,
+  "confidence": 0.63
+ },
+ "csvde": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "fixmbr": {
+  "score": 1.41,
+  "confidence": 0.62
+ },
+ "iisreset": {
+  "score": 1.91,
+  "confidence": 0.5
+ },
+ "powercfg": {
+  "score": 1.85,
+  "confidence": 0.54
+ },
+ "scp": {
+  "score": 1.38,
+  "confidence": 0.58
+ },
+ "sftp": {
+  "score": 2.46,
+  "confidence": 0.42
+ },
+ "ssh": {
+  "score": 2.75,
+  "confidence": 0.08
+ },
+ "sudo": {
+  "score": 1.08,
+  "confidence": 0.6
+ },
+ "winget": {
+  "score": 2.75,
+  "confidence": 0.62
+ },
+ "WinRM": {
+  "score": 1.63,
+  "confidence": 0.58
+ },
+ "ADDUSERS": {
+  "score": 1.79,
+  "confidence": 0.4
+ },
+ "cluster": {
+  "score": 1.37,
+  "confidence": 0.52
+ },
+ "MpCmdRun": {
+  "score": 1.17,
+  "confidence": 0.7
+ },
+ "MSDT": {
+  "score": 0.74,
+  "confidence": 0.63
+ },
+ "NTDSUtil": {
+  "score": 0.82,
+  "confidence": 0.68
+ },
+ "winmgmt": {
+  "score": 1.47,
+  "confidence": 0.62
+ },
+ "wpr": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "wusa": {
+  "score": 1.76,
+  "confidence": 0.53
+ },
+ "uptime": {
+  "score": 1.25,
+  "confidence": 0.6
+ },
+ "bootrec": {
+  "score": 1.77,
+  "confidence": 0.54
+ },
+ "CheckNetIsolation": {
+  "score": 0.93,
+  "confidence": 0.68
+ },
+ "appcmd": {
+  "score": 0.8,
+  "confidence": 0.74
+ },
+ "bootsect": {
+  "score": 0.98,
+  "confidence": 0.66
+ },
+ "delprof": {
+  "score": 1.25,
+  "confidence": 0.62
+ },
+ "devcon": {
+  "score": 1.11,
+  "confidence": 0.69
+ },
+ "djoin": {
+  "score": 1.34,
+  "confidence": 0.63
+ },
+ "dsacls": {
+  "score": 1.35,
+  "confidence": 0.62
+ },
+ "dsadd": {
+  "score": 1.33,
+  "confidence": 0.6
+ },
+ "dsget": {
+  "score": 1.42,
+  "confidence": 0.58
+ },
+ "dsmod": {
+  "score": 1.44,
+  "confidence": 0.62
+ },
+ "dsmove": {
+  "score": 1.33,
+  "confidence": 0.61
+ },
+ "dsquery": {
+  "score": 1.4,
+  "confidence": 0.6
+ },
+ "dsregcmd": {
+  "score": 0.9,
+  "confidence": 0.68
+ },
+ "dsrm": {
+  "score": 1.3,
+  "confidence": 0.54
+ },
+ "fixboot": {
+  "score": 1.47,
+  "confidence": 0.58
+ },
+ "ImageX": {
+  "score": 1.01,
+  "confidence": 0.62
+ },
+ "ipv6": {
+  "score": 2.2,
+  "confidence": 0.36
+ },
+ "ldifde": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "lock": {
+  "score": 1.35,
+  "confidence": 0.33
+ },
+ "logon": {
+  "score": 2.38,
+  "confidence": 0.28
+ },
+ "map": {
+  "score": 1.25,
+  "confidence": 0.4
+ },
+ "nltest": {
+  "score": 1.43,
+  "confidence": 0.6
+ },
+ "ocsetup": {
+  "score": 1.01,
+  "confidence": 0.64
+ },
+ "pkgmgr": {
+  "score": 1.58,
+  "confidence": 0.6
+ },
+ "rcp": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "repadmin": {
+  "score": 0.84,
+  "confidence": 0.6
+ },
+ "scanreg": {
+  "score": 1.66,
+  "confidence": 0.54
+ },
+ "sconfig": {
+  "score": 1.07,
+  "confidence": 0.48
+ },
+ "slmgr": {
+  "score": 1.72,
+  "confidence": 0.57
+ },
+ "ssh-add": {
+  "score": 0.83,
+  "confidence": 0.68
+ },
+ "ssh-keygen": {
+  "score": 2.14,
+  "confidence": 0.37
+ },
+ "tar": {
+  "score": 1.34,
+  "confidence": 0.6
+ },
+ "tlist": {
+  "score": 1.24,
+  "confidence": 0.39
+ },
+ "w32tm": {
+  "score": 1.4,
+  "confidence": 0.6
+ },
+ "wpeinit": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "wpeutil": {
+  "score": 0.78,
+  "confidence": 0.6
+ },
+ "changepk": {
+  "score": 1.1,
+  "confidence": 0.64
+ },
+ "DisplaySwitch": {
+  "score": 1.23,
+  "confidence": 0.67
+ },
+ "Eventquery.vbs": {
+  "score": 1.13,
+  "confidence": 0.61
+ },
+ "Eventtriggers": {
+  "score": 1.37,
+  "confidence": 0.53
+ },
+ "Extrac32": {
+  "score": 1.34,
+  "confidence": 0.54
+ },
+ "MBR2GPT": {
+  "score": 1.1,
+  "confidence": 0.68
+ },
+ "NTRIGHTS": {
+  "score": 2.4,
+  "confidence": 0.5
+ },
+ "NVSPBIND": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "NETDIAG": {
+  "score": 2.11,
+  "confidence": 0.48
+ },
+ "NLB": {
+  "score": 1.08,
+  "confidence": 0.5
+ },
+ "Odbcconf": {
+  "score": 1.03,
+  "confidence": 0.7
+ },
+ "PrintBrm": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "rasdial": {
+  "score": 1.7,
+  "confidence": 0.56
+ },
+ "Rasautou": {
+  "score": 0.99,
+  "confidence": 0.52
+ },
+ "Register-CimProvider": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Rsm": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "ScriptRunner": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "wuauclt": {
+  "score": 1.5,
+  "confidence": 0.57
+ },
+ "wlbs": {
+  "score": 0.89,
+  "confidence": 0.56
+ },
+ "wsreset": {
+  "score": 1.6,
+  "confidence": 0.62
+ },
+ "sleep": {
+  "score": 2.62,
+  "confidence": 0.31
+ },
+ "tee": {
+  "score": 1.43,
+  "confidence": 0.5
+ },
+ "power": {
+  "score": 2.78,
+  "confidence": 0.05
+ },
+ "dosshell": {
+  "score": 1.33,
+  "confidence": 0.61
+ },
+ "dpath": {
+  "score": 0.71,
+  "confidence": 0.63
+ },
+ "copype": {
+  "score": 2.47,
+  "confidence": 0.13
+ },
+ "cvt": {
+  "score": 0.85,
+  "confidence": 0.56
+ },
+ "diruse": {
+  "score": 1.51,
+  "confidence": 0.22
+ },
+ "drvload": {
+  "score": 1.03,
+  "confidence": 0.64
+ },
+ "dsamain": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "esentutl": {
+  "score": 0.96,
+  "confidence": 0.51
+ },
+ "fltmc": {
+  "score": 0.84,
+  "confidence": 0.6
+ },
+ "forcedos": {
+  "score": 0.68,
+  "confidence": 0.65
+ },
+ "hcsdiag": {
+  "score": 0.88,
+  "confidence": 0.57
+ },
+ "instsrv": {
+  "score": 1.27,
+  "confidence": 0.61
+ },
+ "ipsec6": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "lfnfor": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "linkd": {
+  "score": 1.19,
+  "confidence": 0.57
+ },
+ "listsvc": {
+  "score": 0.97,
+  "confidence": 0.54
+ },
+ "MdmDiagnosticsTool": {
+  "score": 0.55,
+  "confidence": 0.75
+ },
+ "Mavinject": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "NMBIND": {
+  "score": 0.92,
+  "confidence": 0.55
+ },
+ "PortQry": {
+  "score": 1.58,
+  "confidence": 0.58
+ },
+ "Rdrleakdiag": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "Setres": {
+  "score": 0.97,
+  "confidence": 0.51
+ },
+ "Stordiag": {
+  "score": 1.05,
+  "confidence": 0.46
+ },
+ "Storrept": {
+  "score": 1.21,
+  "confidence": 0.42
+ },
+ "SyncAppvPublishingServer": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "ttdinject": {
+  "score": 0.46,
+  "confidence": 0.81
+ },
+ "tttracer": {
+  "score": 2.55,
+  "confidence": 0.14
+ },
+ "Uddiconfig": {
+  "score": 1.42,
+  "confidence": 0.26
+ },
+ "unregmp2": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "verclsid": {
+  "score": 0.98,
+  "confidence": 0.53
+ },
+ "setupugc": {
+  "score": 0.36,
+  "confidence": 0.81
+ },
+ "oclist": {
+  "score": 1.01,
+  "confidence": 0.48
+ },
+ "oscdimg": {
+  "score": 0.92,
+  "confidence": 0.68
+ },
+ "pulist": {
+  "score": 1.02,
+  "confidence": 0.47
+ },
+ "reagentc": {
+  "score": 1.02,
+  "confidence": 0.65
+ },
+ "redircmp": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "redirusr": {
+  "score": 1.09,
+  "confidence": 0.47
+ },
+ "rmtshare": {
+  "score": 1.59,
+  "confidence": 0.56
+ },
+ "sdbinst": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "showacls": {
+  "score": 1.33,
+  "confidence": 0.61
+ },
+ "subinacl": {
+  "score": 1.28,
+  "confidence": 0.6
+ },
+ "timethis": {
+  "score": 0.89,
+  "confidence": 0.55
+ },
+ "xcacls": {
+  "score": 1.81,
+  "confidence": 0.5
+ },
+ "CSCcmd": {
+  "score": 0.99,
+  "confidence": 0.48
+ },
+ "certoc": {
+  "score": 0.99,
+  "confidence": 0.52
+ },
+ "dfscmd": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "dirquota": {
+  "score": 1.19,
+  "confidence": 0.6
+ },
+ "dsdbutil": {
+  "score": 1.03,
+  "confidence": 0.62
+ },
+ "dsmgmt": {
+  "score": 0.93,
+  "confidence": 0.66
+ },
+ "Filescrn": {
+  "score": 0.8,
+  "confidence": 0.58
+ },
+ "Hashgen": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "IfMember": {
+  "score": 0.84,
+  "confidence": 0.57
+ },
+ "INUSE": {
+  "score": 1.25,
+  "confidence": 0.4
+ },
+ "Ie4uinit": {
+  "score": 0.58,
+  "confidence": 0.71
+ },
+ "iediagcmd": {
+  "score": 0.87,
+  "confidence": 0.57
+ },
+ "infdefaultinstall": {
+  "score": 0.26,
+  "confidence": 0.89
  }
 }

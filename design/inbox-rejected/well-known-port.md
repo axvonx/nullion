@@ -53,3 +53,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - 4460 (suggested: heisenbug) — the precision check: NTS-KE is in nmap-services and Wikipedia's list, but it is a niche registered port above 1023, not widely known.
 - 6112 (suggested: race) — the precision check: Listed as dtspcd and Battle.net (Wikipedia, nmap), but a niche registered port outside the widely known set.
 - 8200 (suggested: heisenbug) — the precision check: Vault's application default; the Wikipedia list and nmap (trivnet1) show the number, but it is below the widely-known bar for registered ports.
+
+## 2026-12-25, taken out of play by accepted-audit.py
+
+- 300 | tacacss — Port 300 has no IANA-assigned service; only unofficial vendor use
+- DNP3 | 20000 — A protocol name, not a port number; its port is 20000
+- Source engine | 27015 — A game engine, not a port number; its servers use 27015

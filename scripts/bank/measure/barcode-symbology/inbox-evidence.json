@@ -132,20 +132,6 @@
    "when": "2026-12-24"
   }
  ],
- "COOP 2 of 5": [
-  {
-   "source": "github:bwipp/postscriptbarcode src",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Code 2 of 5 COOP, Coop 2 of 5",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
  "CP Code": [
   {
    "source": "model memory",
@@ -306,6 +292,18 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called NEC 2/5",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:bwipp/postscriptbarcode src",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Code 2 of 5 COOP, Coop 2 of 5",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
   }

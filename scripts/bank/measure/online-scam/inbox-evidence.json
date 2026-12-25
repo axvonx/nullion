@@ -1,12 +1,4 @@
 {
- "AI voice cloning scam": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called AI voice scam, voice clone scam, voice cloning scam",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
  "Ad fraud": [
   {
    "source": "url:https://en.wikipedia.org/wiki/Ad_fraud",
@@ -39,6 +31,12 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called approval scam, token approval scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called approval phishing",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
   }
@@ -219,9 +217,7 @@
    "under": "named by claude-opus-5-6-r1; also called airdrop scam, crypto airdrop scam",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
-  }
- ],
- "Fake airdrop scam": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called airdrop scam",
@@ -275,20 +271,10 @@
    "under": "named by claude-opus-5-6-r1; also called crypto honeypot, honeypot contract, honeypot token",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
-  }
- ],
- "Honeypot token": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called honeypot scam",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
- "Ice phishing": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called approval phishing",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
   }
@@ -339,6 +325,18 @@
    "under": "named by claude-opus-5-6-r1; also called one ring phone scam, wangiri, wangiri fraud",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Phone_fraud",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called one ring scam, one-ring scam",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Payroll diversion": [
@@ -371,9 +369,7 @@
    "under": "named by claude-opus-5-5-r1; also called premium-rate number scam",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
-  }
- ],
- "Premium-rate number scam": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called IRSF, international revenue share fraud, premium rate fraud",
@@ -537,32 +533,10 @@
    "under": "named by claude-opus-5-5-r1; also called AI voice scam, voice clone scam",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
-  }
- ],
- "Wallet drainer": [
-  {
-   "source": "url:https://dfpi.ca.gov/crypto-scams/",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
   },
   {
    "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called crypto drainer, drainer scam, wallet drainer scam",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
- "Wangiri": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Phone_fraud",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called one ring scam, one-ring scam",
+   "under": "named by claude-opus-5-6-r1; also called AI voice scam, voice clone scam, voice cloning scam",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
   }

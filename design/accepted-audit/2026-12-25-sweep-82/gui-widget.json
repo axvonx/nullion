@@ -1,0 +1,60 @@
+{
+ "since": "4382b320f",
+ "new": 78,
+ "flags": [
+  {
+   "name": "Checklist box",
+   "v": "same",
+   "why": "Variant wording for a list box with checkable items",
+   "of": "checked list box"
+  },
+  {
+   "name": "Control menu",
+   "v": "same",
+   "why": "Windows control menu is the older name for the system menu",
+   "of": "system menu"
+  },
+  {
+   "name": "Event calendar",
+   "v": "same",
+   "why": "Both name the calendar view showing scheduled events",
+   "of": "Scheduler"
+  },
+  {
+   "name": "Expander",
+   "v": "same",
+   "why": "Toolkit name for the same show/hide disclosure widget",
+   "of": "disclosure triangle"
+  },
+  {
+   "name": "Hotkey control",
+   "v": "same",
+   "why": "Same Windows hot key control, spelled differently",
+   "of": "Hot Key"
+  },
+  {
+   "name": "Image List",
+   "v": "out",
+   "why": "Non-visual image collection used by other controls, not seen or operated"
+  },
+  {
+   "name": "Meter",
+   "v": "same",
+   "why": "Meter and gauge name the same value-in-range display",
+   "of": "gauge"
+  },
+  {
+   "name": "Month calendar",
+   "v": "same",
+   "why": "Windows name for the ordinary calendar widget",
+   "of": "calendar"
+  },
+  {
+   "name": "Pull-down button",
+   "v": "same",
+   "why": "Apple's name for a button that opens a menu",
+   "of": "Menu button"
+  }
+ ],
+ "applied": true
+}

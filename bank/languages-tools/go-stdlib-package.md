@@ -123,15 +123,11 @@ id: go-stdlib-package · domain: languages-tools · status: approved
 - hash/adler32 | adler32 (auto)
 - index/suffixarray | suffixarray (auto)
 - net/http/cookiejar | cookiejar (auto)
-- net/http/httptrace | httptrace (auto)
 
 ## Race condition
 - encoding/ascii85 | ascii85 (auto)
 - crypto/hkdf | hkdf (auto)
-- debug/buildinfo | buildinfo (auto)
-- go/doc/comment (auto)
-- math/bits (auto)
-- syscall/js (auto)
+- net/http/httptrace | httptrace (auto)
 
 ## Heisenbug
 - go/build/constraint | constraint (auto)
@@ -187,6 +183,10 @@ id: go-stdlib-package · domain: languages-tools · status: approved
 - debug/plan9obj (auto)
 - mime/quotedprintable (auto)
 - testing/cryptotest (auto)
+- debug/buildinfo | buildinfo (auto)
+- go/doc/comment (auto)
+- math/bits (auto)
+- syscall/js (auto)
 
 ## Bit Flip
 - compress/lzw | lzw

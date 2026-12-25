@@ -22,3 +22,13 @@ Lines inbox-triage.py judged not answers (Sonnet, then Opus on what Sonnet was u
 - The Gold Sheet: Pro Football Analyst (suggested: heisenbug) — Football handicapping and statistics software, not a game
 - Titanic: Adventure Out of Time | Titanic (suggested: heisenbug) — Released for Windows and Macintosh, with no DOS version.
 - Tower FRA (suggested: heisenbug) — Categorised under cancelled DOS games; only the Amiga version was released.
+
+## 2026-12-25, taken out of play by accepted-audit.py
+
+- Deuteros — Released only for Amiga and Atari ST, never for DOS
+- Dizzy Down the Rapids — Released for Amiga, Atari ST and 8-bit computers, with no DOS version
+- Dazzeloids — Windows 3.x and Macintosh CD-ROM only, with no DOS version
+- NIRA Intense Import Drag Racing — 2000 Windows-only drag racing game, no MS-DOS release
+- Total Extreme Wrestling — Windows-only wrestling management series from the 2000s; no DOS release
+- Urban Runner — Coktel Vision's 1996 game was released for Windows only, no DOS version
+- Widget Workshop — Maxis released it only for Windows 3.x and Macintosh, with no DOS version

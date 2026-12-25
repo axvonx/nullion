@@ -1262,5 +1262,489 @@
  "TupleExtensions": {
   "score": 0.88,
   "confidence": 0.74
+ },
+ "Matrix4x4": {
+  "score": 1.53,
+  "confidence": 0.66
+ },
+ "MethodCallExpression": {
+  "score": 0.98,
+  "confidence": 0.74
+ },
+ "NameValueCollection": {
+  "score": 2.08,
+  "confidence": 0.62
+ },
+ "NamedPipeClientStream": {
+  "score": 1.55,
+  "confidence": 0.66
+ },
+ "NamedPipeServerStream": {
+  "score": 1.61,
+  "confidence": 0.65
+ },
+ "NetworkCredential": {
+  "score": 2.0,
+  "confidence": 0.64
+ },
+ "Ping": {
+  "score": 3.05,
+  "confidence": 0.57
+ },
+ "ProcessStartInfo": {
+  "score": 2.4,
+  "confidence": 0.63
+ },
+ "PropertyInfo": {
+  "score": 2.71,
+  "confidence": 0.52
+ },
+ "RandomNumberGenerator": {
+  "score": 2.77,
+  "confidence": 0.44
+ },
+ "ReadOnlyCollection": {
+  "score": 2.07,
+  "confidence": 0.64
+ },
+ "SslStream": {
+  "score": 1.92,
+  "confidence": 0.52
+ },
+ "StackFrame": {
+  "score": 1.41,
+  "confidence": 0.66
+ },
+ "Utf8JsonWriter": {
+  "score": 1.67,
+  "confidence": 0.62
+ },
+ "WebClient": {
+  "score": 3.51,
+  "confidence": 0.23
+ },
+ "X509Certificate2": {
+  "score": 1.86,
+  "confidence": 0.53
+ },
+ "XmlNode": {
+  "score": 2.54,
+  "confidence": 0.58
+ },
+ "ZipArchive": {
+  "score": 2.25,
+  "confidence": 0.64
+ },
+ "SpanLineEnumerator": {
+  "score": 0.34,
+  "confidence": 0.85
+ },
+ "Unsafe": {
+  "score": 1.5,
+  "confidence": 0.62
+ },
+ "ConditionalWeakTable": {
+  "score": 0.72,
+  "confidence": 0.74
+ },
+ "ReadOnlySequence": {
+  "score": 1.5,
+  "confidence": 0.6
+ },
+ "SearchValues": {
+  "score": 0.95,
+  "confidence": 0.66
+ },
+ "ActivitySource": {
+  "score": 1.39,
+  "confidence": 0.68
+ },
+ "AsyncTaskMethodBuilder": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ "GZipStream": {
+  "score": 2.38,
+  "confidence": 0.65
+ },
+ "IPEndPoint": {
+  "score": 2.66,
+  "confidence": 0.64
+ },
+ "JsonArray": {
+  "score": 1.98,
+  "confidence": 0.43
+ },
+ "JsonDocument": {
+  "score": 2.69,
+  "confidence": 0.52
+ },
+ "JsonElement": {
+  "score": 2.68,
+  "confidence": 0.51
+ },
+ "JsonNode": {
+  "score": 2.16,
+  "confidence": 0.63
+ },
+ "JsonObject": {
+  "score": 2.52,
+  "confidence": 0.42
+ },
+ "LambdaExpression": {
+  "score": 1.85,
+  "confidence": 0.5
+ },
+ "MemberInfo": {
+  "score": 1.73,
+  "confidence": 0.56
+ },
+ "MethodInfo": {
+  "score": 2.77,
+  "confidence": 0.51
+ },
+ "ObservableCollection": {
+  "score": 2.74,
+  "confidence": 0.53
+ },
+ "Quaternion": {
+  "score": 1.31,
+  "confidence": 0.66
+ },
+ "RSA": {
+  "score": 3.0,
+  "confidence": 0.37
+ },
+ "StackTrace": {
+  "score": 3.05,
+  "confidence": 0.38
+ },
+ "Vector2": {
+  "score": 2.28,
+  "confidence": 0.3
+ },
+ "Vector3": {
+  "score": 2.14,
+  "confidence": 0.34
+ },
+ "XDocument": {
+  "score": 2.5,
+  "confidence": 0.56
+ },
+ "XElement": {
+  "score": 3.02,
+  "confidence": 0.44
+ },
+ "XmlDocument": {
+  "score": 3.06,
+  "confidence": 0.55
+ },
+ "XmlReader": {
+  "score": 2.86,
+  "confidence": 0.5
+ },
+ "XmlWriter": {
+  "score": 2.44,
+  "confidence": 0.6
+ },
+ "RuntimeHelpers": {
+  "score": 0.85,
+  "confidence": 0.73
+ },
+ "BitOperations": {
+  "score": 1.49,
+  "confidence": 0.64
+ },
+ "AssemblyLoadContext": {
+  "score": 1.25,
+  "confidence": 0.7
+ },
+ "FrozenDictionary": {
+  "score": 1.41,
+  "confidence": 0.69
+ },
+ "Assembly": {
+  "score": 3.29,
+  "confidence": 0.17
+ },
+ "Debug": {
+  "score": 4.38,
+  "confidence": 0.43
+ },
+ "Enumerable": {
+  "score": 3.86,
+  "confidence": 0.25
+ },
+ "Hashtable": {
+  "score": 3.7,
+  "confidence": 0.26
+ },
+ "IPAddress": {
+  "score": 3.55,
+  "confidence": 0.48
+ },
+ "JsonSerializer": {
+  "score": 3.82,
+  "confidence": 0.33
+ },
+ "MD5": {
+  "score": 3.71,
+  "confidence": 0.26
+ },
+ "Process": {
+  "score": 4.24,
+  "confidence": 0.48
+ },
+ "SHA256": {
+  "score": 3.82,
+  "confidence": 0.35
+ },
+ "SmtpClient": {
+  "score": 2.75,
+  "confidence": 0.5
+ },
+ "XmlSerializer": {
+  "score": 3.2,
+  "confidence": 0.54
+ },
+ "ZipFile": {
+  "score": 2.32,
+  "confidence": 0.62
+ },
+ "ConcurrentDictionary": {
+  "score": 2.93,
+  "confidence": 0.57
+ },
+ "Activity": {
+  "score": 2.04,
+  "confidence": 0.35
+ },
+ "Aes": {
+  "score": 2.57,
+  "confidence": 0.48
+ },
+ "ArrayList": {
+  "score": 3.89,
+  "confidence": 0.3
+ },
+ "BigInteger": {
+  "score": 2.91,
+  "confidence": 0.46
+ },
+ "DataSet": {
+  "score": 3.81,
+  "confidence": 0.32
+ },
+ "DataTable": {
+  "score": 3.84,
+  "confidence": 0.37
+ },
+ "Debugger": {
+  "score": 3.48,
+  "confidence": 0.17
+ },
+ "DeflateStream": {
+  "score": 2.11,
+  "confidence": 0.67
+ },
+ "Dns": {
+  "score": 2.76,
+  "confidence": 0.59
+ },
+ "Expression": {
+  "score": 3.15,
+  "confidence": 0.33
+ },
+ "FieldInfo": {
+  "score": 1.68,
+  "confidence": 0.61
+ },
+ "FileSystemWatcher": {
+  "score": 2.17,
+  "confidence": 0.67
+ },
+ "Utf8JsonReader": {
+  "score": 1.78,
+  "confidence": 0.57
+ },
+ "SocketsHttpHandler": {
+  "score": 1.21,
+  "confidence": 0.74
+ },
+ "MemoryMappedFile": {
+  "score": 1.57,
+  "confidence": 0.64
+ },
+ "Barrier": {
+  "score": 1.57,
+  "confidence": 0.6
+ },
+ "MemoryPool": {
+  "score": 1.85,
+  "confidence": 0.52
+ },
+ "PipeReader": {
+  "score": 1.43,
+  "confidence": 0.68
+ },
+ "AesGcm": {
+  "score": 1.61,
+  "confidence": 0.62
+ },
+ "BitArray": {
+  "score": 2.16,
+  "confidence": 0.64
+ },
+ "BlockingCollection": {
+  "score": 1.55,
+  "confidence": 0.68
+ },
+ "BrotliStream": {
+  "score": 1.39,
+  "confidence": 0.66
+ },
+ "Complex": {
+  "score": 2.22,
+  "confidence": 0.52
+ },
+ "ConcurrentBag": {
+  "score": 1.91,
+  "confidence": 0.66
+ },
+ "ConcurrentQueue": {
+  "score": 2.12,
+  "confidence": 0.66
+ },
+ "ConcurrentStack": {
+  "score": 1.91,
+  "confidence": 0.52
+ },
+ "CookieContainer": {
+  "score": 1.17,
+  "confidence": 0.7
+ },
+ "CryptoStream": {
+  "score": 1.94,
+  "confidence": 0.66
+ },
+ "DynamicMethod": {
+  "score": 1.04,
+  "confidence": 0.74
+ },
+ "ECDsa": {
+  "score": 1.82,
+  "confidence": 0.54
+ },
+ "EventSource": {
+  "score": 1.95,
+  "confidence": 0.48
+ },
+ "HMACSHA256": {
+  "score": 2.22,
+  "confidence": 0.6
+ },
+ "HttpListener": {
+  "score": 1.65,
+  "confidence": 0.61
+ },
+ "ILGenerator": {
+  "score": 0.76,
+  "confidence": 0.74
+ },
+ "InternalsVisibleToAttribute": {
+  "score": 1.2,
+  "confidence": 0.72
+ },
+ "JsonSerializerOptions": {
+  "score": 2.18,
+  "confidence": 0.62
+ },
+ "KeyedCollection": {
+  "score": 1.2,
+  "confidence": 0.74
+ },
+ "BinaryExpression": {
+  "score": 1.15,
+  "confidence": 0.69
+ },
+ "CallerMemberNameAttribute": {
+  "score": 1.42,
+  "confidence": 0.68
+ },
+ "Channel": {
+  "score": 2.4,
+  "confidence": 0.26
+ },
+ "ConfiguredTaskAwaitable": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "ConstructorInfo": {
+  "score": 1.54,
+  "confidence": 0.62
+ },
+ "DbConnection": {
+  "score": 2.59,
+  "confidence": 0.58
+ },
+ "DefaultInterpolatedStringHandler": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "ExpressionVisitor": {
+  "score": 1.29,
+  "confidence": 0.72
+ },
+ "JsonPropertyNameAttribute": {
+  "score": 1.83,
+  "confidence": 0.55
+ },
+ "MethodImplAttribute": {
+  "score": 0.95,
+  "confidence": 0.74
+ },
+ "ParallelEnumerable": {
+  "score": 1.36,
+  "confidence": 0.72
+ },
+ "ParameterExpression": {
+  "score": 0.8,
+  "confidence": 0.73
+ },
+ "ParameterInfo": {
+  "score": 1.62,
+  "confidence": 0.62
+ },
+ "Partitioner": {
+  "score": 1.48,
+  "confidence": 0.67
+ },
+ "Queryable": {
+  "score": 2.43,
+  "confidence": 0.52
+ },
+ "Rfc2898DeriveBytes": {
+  "score": 0.83,
+  "confidence": 0.76
+ },
+ "TaskAwaiter": {
+  "score": 1.71,
+  "confidence": 0.56
+ },
+ "TypeBuilder": {
+  "score": 0.9,
+  "confidence": 0.72
+ },
+ "XAttribute": {
+  "score": 1.88,
+  "confidence": 0.5
+ },
+ "XPathNavigator": {
+  "score": 0.77,
+  "confidence": 0.78
+ },
+ "XslCompiledTransform": {
+  "score": 0.84,
+  "confidence": 0.78
  }
 }
