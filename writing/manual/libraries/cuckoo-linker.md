@@ -9,6 +9,7 @@ Squeezes into the nest first and takes the worm meant for the smaller chick.
 
 ## Sightings
 - libraries · cast:cuckoo-linker
+- linker · cast:cuckoo-linker
 
 ## Rumour
 the big chick in the nest answers first

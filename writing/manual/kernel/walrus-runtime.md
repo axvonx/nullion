@@ -9,6 +9,7 @@ Shoves the scattered blocks up against one another until the gaps between them m
 
 ## Sightings
 - kernel · cast:walrus-runtime
+- kernel-mm · cast:walrus-runtime
 
 ## Rumour
 something heavy is tidying the kernel floor

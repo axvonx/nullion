@@ -9,6 +9,7 @@ Hop together on the tick and sit still between ticks, except for the one that is
 
 ## Sightings
 - ring-3 · cast:tick-striders-rtl
+- rtl · cast:tick-striders-rtl
 
 ## Rumour
 three hop as one, nearly

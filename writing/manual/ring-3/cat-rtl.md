@@ -10,6 +10,7 @@ Wobbles on a post between 0 and 1 for longer than is polite, then drops to one s
 
 ## Sightings
 - ring-3 · cast:cat-rtl
+- rtl · cast:cat-rtl
 
 ## Bugs
 Offers no opinion on which side until it has landed.

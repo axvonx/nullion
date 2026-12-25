@@ -9,6 +9,8 @@ Strolls hot across a row of crooked blocks and leaves them straight.
 
 ## Sightings
 - ring-3 · cast:salamander-litho
+- litho · cast:salamander-litho
+- bandgap · cast:salamander-litho
 
 ## Rumour
 follow the warm footprints to the tidy row

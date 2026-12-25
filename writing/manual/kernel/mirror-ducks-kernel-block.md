@@ -9,6 +9,7 @@ Two ducks that copy whatever lands on either one until they match again.
 
 ## Sightings
 - kernel · cast:mirror-ducks-kernel-block
+- kernel-block · cast:mirror-ducks-kernel-block
 
 ## Bugs
 Also copies mistakes, promptly and in full.

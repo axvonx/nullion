@@ -9,6 +9,7 @@ Peers at a house on one side of a wall and draws the same house on the other.
 
 ## Sightings
 - kernel · cast:pantograph-me-minix-kern
+- me-minix-kern · cast:pantograph-me-minix-kern
 
 ## Rumour
 something is tracing pictures over the wall

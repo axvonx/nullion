@@ -9,6 +9,8 @@ Wedges itself in the only doorway while three wind-up toys wait behind it for a 
 
 ## Sightings
 - kernel · cast:sch-sofa-kernel-sched
+- kernel-sched · cast:sch-sofa-kernel-sched
+- kernel-arch · cast:sch-sofa-kernel-sched
 
 ## Bugs
 Is nearly through, and has been for some time.

@@ -10,6 +10,7 @@ Swallows a 1 and grows one more tile of skin.
 
 ## Sightings
 - ring-3 · cast:la-hide-landauer
+- landauer · cast:la-hide-landauer
 
 ## Bugs
 Accepts writes; reads are still under discussion.

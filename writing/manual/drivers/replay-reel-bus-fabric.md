@@ -9,6 +9,7 @@ Sends a parcel down the line and holds a spare on its head until word comes back
 
 ## Sightings
 - drivers · cast:replay-reel-bus-fabric
+- bus-fabric · cast:replay-reel-bus-fabric
 
 ## Rumour
 one courier on the drivers floor never parts with the only copy

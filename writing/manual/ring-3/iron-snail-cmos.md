@@ -9,6 +9,7 @@ Takes a spark on its shell, leads it down the iron plates and carries on unharme
 
 ## Sightings
 - ring-3 · cast:iron-snail-cmos
+- cmos · cast:iron-snail-cmos
 
 ## Rumour
 lightning weather does not bother this one

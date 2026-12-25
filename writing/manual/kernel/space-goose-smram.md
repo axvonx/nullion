@@ -9,8 +9,11 @@ Takes a spark from above in the number that sets her neck length and finds herse
 
 ## Sightings
 - kernel · cast:space-goose-smram
+- kernel-mm · cast:space-goose-smram
 - ring-2 · cast:space-goose-smram
+- smram · cast:space-goose-smram
 - ring-3 · cast:space-goose-smram
+- uarch · cast:space-goose-smram
 
 ## Bugs
 Three was a perfectly good length.

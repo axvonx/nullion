@@ -9,6 +9,7 @@ Sends one figure out of its door as the other goes in.
 
 ## Sightings
 - ring-3 · cast:weather-house-cmos
+- cmos · cast:weather-house-cmos
 
 ## Rumour
 when one steps out, the other stays home

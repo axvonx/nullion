@@ -9,6 +9,7 @@ Comes apart into three hoppers and stacks itself back into one.
 
 ## Sightings
 - ring-3 · cast:three-bead-tumbler-microcode
+- microcode · cast:three-bead-tumbler-microcode
 
 ## Rumour
 one toy, or three, depending on when you look

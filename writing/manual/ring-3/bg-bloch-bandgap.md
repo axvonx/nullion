@@ -9,6 +9,8 @@ Glides through a row of beads without touching one, until it meets the crooked o
 
 ## Sightings
 - ring-3 · cast:bg-bloch-bandgap
+- bandgap · cast:bg-bloch-bandgap
+- landauer · cast:bg-bloch-bandgap
 
 ## Rumour
 slips past every bead that stands in line

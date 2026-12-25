@@ -9,6 +9,7 @@ Wipes the 1 off its board and fans away the heat that comes off.
 
 ## Sightings
 - ring-3 · cast:slate-puff-landauer
+- landauer · cast:slate-puff-landauer
 
 ## Bugs
 Has tried wiping very gently.

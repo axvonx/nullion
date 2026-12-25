@@ -10,6 +10,7 @@ Raises its lid, looks left and right, and snaps shut again.
 
 ## Sightings
 - ring-2 · cast:peek-chest-smram
+- smram · cast:peek-chest-smram
 
 ## Rumour
 a chest with someone inside

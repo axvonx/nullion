@@ -9,6 +9,7 @@ Hovers low over a ledge and the current runs; flies off and it stops.
 
 ## Sightings
 - ring-3 · cast:hover-gate-cmos
+- cmos · cast:hover-gate-cmos
 
 ## Rumour
 works the switch without ever landing

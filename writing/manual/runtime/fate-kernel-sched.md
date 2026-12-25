@@ -11,6 +11,8 @@ Weaves herself out of golden thread, spins a length, measures it, cuts it and co
 - runtime · cast:fate-kernel-sched
 - userspace · cast:fate-kernel-sched
 - kernel · cast:fate-kernel-sched
+- kernel-sched · cast:fate-kernel-sched
+- kernel-arch · cast:fate-kernel-sched
 
 ## Bugs
 Is made of the same material as the work.

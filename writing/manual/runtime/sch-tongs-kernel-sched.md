@@ -10,6 +10,10 @@ Two workers each grip what the other needs and stay locked until one is removed 
 ## Sightings
 - runtime · cast:sch-tongs-kernel-sched
 - kernel · cast:sch-tongs-kernel-sched
+- kernel-entry · cast:sch-tongs-kernel-sched
+- kernel-vfs · cast:sch-tongs-kernel-sched
+- kernel-sched · cast:sch-tongs-kernel-sched
+- kernel-arch · cast:sch-tongs-kernel-sched
 
 ## Bugs
 Both report that the other one started it.

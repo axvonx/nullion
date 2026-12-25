@@ -9,6 +9,8 @@ Passes a squeeze along its coils from one end to the other and stays where it is
 
 ## Sightings
 - ring-3 · cast:coil-bandgap
+- bandgap · cast:coil-bandgap
+- landauer · cast:coil-bandgap
 
 ## Rumour
 the ripple travels; the spring does not

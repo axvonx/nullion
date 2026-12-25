@@ -9,6 +9,7 @@ Leaves its back half behind, walks on at half the width and picks the rest up ag
 
 ## Sightings
 - drivers · cast:centipede-bus-fabric
+- bus-fabric · cast:centipede-bus-fabric
 
 ## Bugs
 Reports for duty as eight and hopes nobody ordered sixteen.

@@ -10,6 +10,7 @@ Stretches out of its vault for a strawberry and sets off the alarm.
 
 ## Sightings
 - ring-2 · cast:tortoise-smram
+- smram · cast:tortoise-smram
 
 ## Bugs
 Knows the rule and has seen the strawberry.

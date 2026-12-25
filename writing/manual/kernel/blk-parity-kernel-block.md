@@ -9,6 +9,7 @@ Three white dice and one blue one that shows their total, so that any die that p
 
 ## Sightings
 - kernel · cast:blk-parity-kernel-block
+- kernel-block · cast:blk-parity-kernel-block
 
 ## Rumour
 pop a die and watch the rest do the sums

@@ -9,6 +9,7 @@ Swims up from the dark, a fish the catalogue had written off.
 
 ## Sightings
 - ring-3 · cast:coelacanth-microcode
+- microcode · cast:coelacanth-microcode
 
 ## Bugs
 Was declared extinct by people who had not looked down here.

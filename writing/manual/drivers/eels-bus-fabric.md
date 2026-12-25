@@ -9,6 +9,7 @@ Swim as mirror images, and when a bolt knocks both alike the gap between them st
 
 ## Sightings
 - drivers · cast:eels-bus-fabric
+- bus-fabric · cast:eels-bus-fabric
 
 ## Rumour
 measure the space between them, not where they are

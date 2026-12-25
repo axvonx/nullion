@@ -10,6 +10,7 @@ Runs a light round itself and goes out when the unconnected cell in its middle i
 
 ## Sightings
 - ring-3 · cast:evolved-circuit-rtl
+- rtl · cast:evolved-circuit-rtl
 
 ## Bugs
 Passes every review except the one by hand.

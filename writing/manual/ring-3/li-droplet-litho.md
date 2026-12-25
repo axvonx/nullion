@@ -9,6 +9,8 @@ Falls, is slapped flat and bursts into violet light.
 
 ## Sightings
 - ring-3 · cast:li-droplet-litho
+- litho · cast:li-droplet-litho
+- bandgap · cast:li-droplet-litho
 
 ## Rumour
 a bead of metal having a very short day

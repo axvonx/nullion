@@ -9,6 +9,8 @@ Bumps into a wall twice and on the third try is on the other side, as surprised 
 
 ## Sightings
 - ring-3 · cast:wall-ghost-bandgap
+- bandgap · cast:wall-ghost-bandgap
+- landauer · cast:wall-ghost-bandgap
 
 ## Rumour
 if at first it bumps, wait

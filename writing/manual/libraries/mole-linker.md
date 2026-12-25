@@ -9,6 +9,7 @@ Surfaces from a different hole each time, as a die dictates.
 
 ## Sightings
 - libraries · cast:mole-linker
+- linker · cast:mole-linker
 
 ## Bugs
 Now and then forgets where it lives as well.

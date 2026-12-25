@@ -9,6 +9,7 @@ Spits out any card that lacks a seal and plays the sealed one with pleasure.
 
 ## Sightings
 - userspace · cast:barrel-organ-me-minix-user
+- me-minix-user · cast:barrel-organ-me-minix-user
 
 ## Bugs
 Judges the seal, not the music.

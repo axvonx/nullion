@@ -4,6 +4,7 @@ import { layerIndexAt, layersFor, rulesFor } from '../../core/modes';
 import type { Layer, StackMode } from '../../core/layers';
 import type { Box } from '../collectibles';
 import type { ManualRarity } from '../../game/manual';
+import type { HoleSpot, HoleWake } from '../black-hole';
 import type { RoomReaction } from '../reaction-fx';
 import type { Backdrop, BackdropHit, Cheer, Passage } from '../scene';
 import { crossingInto, type Crossing } from './crossings';
@@ -28,7 +29,7 @@ const MOVE = { sink: 0.22, push: 0.2 };
  * of depth slides the lens down into the room's own floor, `zone` picture rows by its last frame. All ten rooms were
  * already built that far (tall.mjs). Deep layers have more frames, so more room.
  */
-const ZONE: Partial<Record<LayerId, number>> = { 'ring-1': 84, 'ring-2': 72 };
+const ZONE: Partial<Record<LayerId, number>> = { 'ring-1': 84, 'ring-2': 72, landauer: 8 }; // landauer: its hole stays in the picture, the end of a run plays there
 const ZONE_USUAL = 60;
 const zoneOf = (id: LayerId) => ZONE[id] ?? ZONE_USUAL;
 /** Early frames move the lens further than late ones, or layers of 16 or 33 frames would hardly move at all. */
@@ -71,6 +72,11 @@ const STILLS_AHEAD = 4;
 const TOO_SLOW_MS = 100;
 /** Rooms that failed before the stills take over for good. */
 const MOST_FAILED = 2;
+
+/** The hole of a room's still picture at its approved view, as the room measures its own (SP_HOLE): shares of its width, height, height. The living room says for itself. */
+export const STILL_HOLE: Partial<Record<LayerId, Record<Framing, { x: number; y: number; r: number }>>> = {
+  landauer: { wide: { x: 0.5, y: 93 / 170, r: 50 / 170 }, phone: { x: 0.497, y: 0.493, r: 0.16 } },
+};
 
 /** Rooms that act tier reactions out with their own props. Kernel alone until the owner has judged it (2026-12-25). */
 const ACTS: ReadonlySet<LayerId> = new Set(['kernel']);
@@ -139,6 +145,13 @@ export class Dive implements Backdrop {
   private origin = { x: 0, y: 0 };
   private failures = 0;
   private off: boolean;
+  /** What Endless's finale asks of the hole in view. */
+  private woken: HoleWake | undefined;
+  /** The view's own slide down (Scene.setViewShift), and whether it is moving. */
+  private shift = 0;
+  private sliding = false;
+  /** The row of the tall room at the picture's top, as last painted. */
+  private topShown = 0;
   private busy = false;
   /** The camera is on its way. */
   private falling = false;
@@ -373,7 +386,7 @@ export class Dive implements Backdrop {
     return route;
   }
 
-  draw(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; mode: StackMode; react?: RoomReaction | undefined; dive?: { way: Passage; p: number } | undefined; busy?: boolean }): boolean {
+  draw(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; mode: StackMode; react?: RoomReaction | undefined; dive?: { way: Passage; p: number } | undefined; busy?: boolean; shift?: number }): boolean {
     if (f.mode !== this.opts.mode) return false;
     const phone = upright(f.W, f.H);
     if ((phone ? 'phone' : 'wide') !== this.framing) {
@@ -384,8 +397,10 @@ export class Dive implements Backdrop {
     ctx.fillStyle = PHONE_DARK;
     ctx.fillRect(0, 0, f.W, f.H);
     this.act(f.reduced ? undefined : f.react);
+    this.sliding = (f.shift ?? 0) !== this.shift;
+    this.shift = f.shift ?? 0;
     this.paint(ctx, f, area);
-    this.moving = this.falling || f.busy === true;
+    this.moving = this.falling || f.busy === true || this.shift !== 0 || this.woken !== undefined;
     if (phone) {
       // the picture fills what is above the answer box and fades out behind it; at the top of the stack its floor goes on to the screen's edge
       if (this.at === 0) this.floor = this.ground ? 1 : 0;
@@ -417,6 +432,20 @@ export class Dive implements Backdrop {
   acts(what: RoomReaction | undefined): boolean {
     const id = this.at < 0 ? undefined : this.stack[Math.floor(this.at)]!.id;
     return what !== undefined && id !== undefined && ACTS.has(id) && this.places.get(id)?.room !== undefined;
+  }
+
+  hole(): HoleSpot | undefined {
+    if (this.at < 0 || this.at % 1 > 0.5) return undefined;
+    const p = this.place(Math.floor(this.at));
+    const { x, y } = this.origin;
+    const own = p.room?.hole;
+    const at = own ?? STILL_HOLE[p.id]?.[this.framing];
+    return at && { x: x + at.x * this.wide, y: y + at.y * this.high + (own ? p.room!.picTop : 0) - this.topShown, r: at.r * this.high, by: own ? 'room' : 'still' };
+  }
+
+  wake(w: HoleWake | undefined) {
+    this.woken = w;
+    for (const [id, room] of this.rooms) room.wake = STILL_HOLE[id] && w;
   }
 
   /** The room in view, while nothing is falling. */
@@ -506,11 +535,12 @@ export class Dive implements Backdrop {
     const low = Math.round(zoneOf(old.id) * px);
     if (t <= 0) {
       const q = clamp01(local * 2);
-      const top = Math.round(zoneOf(old.id) * q * px);
+      const top = Math.round(zoneOf(old.id) * q * px) - Math.round(this.shift);
       this.restTop = top;
-      old.room?.draw(w, h, { x: 0, y: -MOVE.sink * q, z: MOVE.push * q }, top, now, f.frozen, gap !== 0);
+      old.room?.draw(w, h, { x: 0, y: -MOVE.sink * q, z: MOVE.push * q }, top, now, f.frozen, gap !== 0 || this.sliding || this.woken !== undefined);
       // the living picture is a moment behind the lens: at rest it is exactly there
-      old.paint(ctx, x, y, gap === 0 && old.room ? old.room.picTop : top, w, h);
+      this.topShown = gap === 0 && !this.sliding && old.room ? old.room.picTop : top;
+      old.paint(ctx, x, y, this.topShown, w, h);
       // the first screen on upright screens shows the floor below the picture too: drawn once, for this very size
       if (phone && this.at === 0 && old.room && !old.room.belowFrom(w, h)) old.room.drawBelow(w, h, h - Math.round(LAP * px), STILL);
       this.ground = !!old.room?.belowFrom(w, h) || Math.abs(w / h - STILL_SHAPE) < 0.03;

@@ -9,6 +9,7 @@ Smudges one card with an X, and the X spreads down the row.
 
 ## Sightings
 - ring-3 · cast:unknown-stain-rtl
+- rtl · cast:unknown-stain-rtl
 
 ## Bugs
 Cannot say what it was before, which is the point.

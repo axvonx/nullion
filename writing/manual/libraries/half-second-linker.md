@@ -9,6 +9,7 @@ A beetle in an ant mask helps carry the key, then quietly fits a tooth of its ow
 
 ## Sightings
 - libraries · cast:half-second-linker
+- linker · cast:half-second-linker
 
 ## Bugs
 Flawless teamwork apart from the timing.

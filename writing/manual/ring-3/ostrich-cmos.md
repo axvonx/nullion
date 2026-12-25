@@ -9,6 +9,7 @@ Lowers its head when the lamp comes on and raises it when the lamp goes off.
 
 ## Sightings
 - ring-3 · cast:ostrich-cmos
+- rtl · cast:ostrich-cmos
 
 ## Rumour
 look for the bird that disagrees with a lamp

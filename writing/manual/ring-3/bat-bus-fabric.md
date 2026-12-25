@@ -9,6 +9,7 @@ Hangs from the pipe between two chips, listening, and bins its note when the new
 
 ## Sightings
 - ring-3 · cast:bat-bus-fabric
+- uarch · cast:bat-bus-fabric
 
 ## Rumour
 hangs upside down and hears everything on the line

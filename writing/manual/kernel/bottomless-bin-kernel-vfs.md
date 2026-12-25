@@ -9,6 +9,8 @@ Swallows any amount of paper, tips itself over and shows nothing inside.
 
 ## Sightings
 - kernel · cast:bottomless-bin-kernel-vfs
+- kernel-entry · cast:bottomless-bin-kernel-vfs
+- kernel-vfs · cast:bottomless-bin-kernel-vfs
 
 ## Bugs
 Accepts all complaints.

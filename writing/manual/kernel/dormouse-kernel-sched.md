@@ -9,6 +9,8 @@ Sleeps over a teacup until a letter arrives, deals with it, and goes straight ba
 
 ## Sightings
 - kernel · cast:dormouse-kernel-sched
+- kernel-sched · cast:dormouse-kernel-sched
+- kernel-arch · cast:dormouse-kernel-sched
 
 ## Rumour
 post a letter near the teacup

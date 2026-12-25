@@ -9,6 +9,8 @@ Sneezes, and keeps the whole mess inside its own hood.
 
 ## Sightings
 - ring-3 · cast:bunny-suit-litho
+- litho · cast:bunny-suit-litho
+- bandgap · cast:bunny-suit-litho
 
 ## Bugs
 Protects the wafer from the bunny, not the other way round.

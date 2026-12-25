@@ -10,6 +10,7 @@ Watches the tray of blocks and plucks out a big one when the rest no longer fit.
 ## Sightings
 - userspace · cast:heron-kernel
 - kernel · cast:heron-kernel
+- kernel-mm · cast:heron-kernel
 
 ## Rumour
 the biggest block on a full tray should worry

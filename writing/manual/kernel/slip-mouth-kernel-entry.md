@@ -9,6 +9,7 @@ Refuses a request politely, with a numbered slip from its mouth that says why.
 
 ## Sightings
 - kernel · cast:slip-mouth-kernel-entry
+- kernel-entry · cast:slip-mouth-kernel-entry
 
 ## Bugs
 Thirteen is not an insult, only permission denied.

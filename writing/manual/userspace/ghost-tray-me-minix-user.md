@@ -10,6 +10,7 @@ A cloud lowers a disc into the open tray, and the machine takes it for its own.
 
 ## Sightings
 - userspace · cast:ghost-tray-me-minix-user
+- me-minix-user · cast:ghost-tray-me-minix-user
 
 ## Rumour
 a disc arrives with no hand to carry it

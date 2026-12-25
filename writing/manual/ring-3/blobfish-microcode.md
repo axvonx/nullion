@@ -10,6 +10,7 @@ Holds the firm shape of a fish that goes soft higher up the stack.
 
 ## Sightings
 - ring-3 · cast:blobfish-microcode
+- microcode · cast:blobfish-microcode
 
 ## Bugs
 Takes no changes, only plasters.

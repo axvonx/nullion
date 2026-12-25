@@ -9,6 +9,7 @@ Runs until its sand is gone, then waits for a hand from above to say what happen
 
 ## Sightings
 - kernel · cast:sandglass-runner-me-minix-kern
+- me-minix-kern · cast:sandglass-runner-me-minix-kern
 
 ## Rumour
 the one who turns the glass lives upstairs

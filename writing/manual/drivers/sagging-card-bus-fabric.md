@@ -9,6 +9,7 @@ Droops under its own three fans and rests its weight on a little yellow post.
 
 ## Sightings
 - drivers · cast:sagging-card-bus-fabric
+- bus-fabric · cast:sagging-card-bus-fabric
 
 ## Bugs
 Gains a fan with every generation and no extra screws.

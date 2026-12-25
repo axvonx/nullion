@@ -10,6 +10,7 @@ Leaves a pink drip on every tile it has written on.
 
 ## Sightings
 - ring-1 · cast:b6-ept-chalk-ept
+- ept · cast:b6-ept-chalk-ept
 
 ## Rumour
 follow the pink drips

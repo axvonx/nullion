@@ -10,6 +10,7 @@ Keels over, is fetched into the watching kennel and trots out again as good as n
 
 ## Sightings
 - userspace · cast:tin-comeback-mouse-me-minix-user
+- me-minix-user · cast:tin-comeback-mouse-me-minix-user
 
 ## Bugs
 Remembers nothing about last time, which may be why it happens again.

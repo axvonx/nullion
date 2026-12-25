@@ -31,7 +31,7 @@ for (const f of fs.readdirSync(D).filter((f) => /^in-\d+\.json$/.test(f)).sort()
       unsure: w.unsure,
       later,
       entry: {
-        id: c.key, name: w.name, manTag: w.tag, kind: 'critter', rarity: c.rarity, status: 'preliminary', blurb: w.blurb, note: w.note,
+        id: c.key, name: w.name, manTag: w.tag, kind: c.kind ?? 'critter', rarity: c.rarity, status: 'preliminary', blurb: w.blurb, note: w.note,
         sightings: c.rooms.map((layer) => ({ layer, castKey: c.key })),
         ...(w.bugs ? { bugs: w.bugs } : {}), ...(w.rumour ? { rumour: w.rumour } : {}), ...(now.length ? { seeAlso: now } : {}),
       },

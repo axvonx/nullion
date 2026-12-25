@@ -10,6 +10,7 @@ Holds the second cart at the barrier until the first has finished.
 
 ## Sightings
 - ring-3 · cast:finish-first-door-microcode
+- uarch · cast:finish-first-door-microcode
 
 ## Rumour
 no overtaking past these pickets

@@ -9,6 +9,8 @@ Holds a no-entry shutter over its ear and hears a knock only after lifting it.
 
 ## Sightings
 - kernel · cast:arch-shutter-kernel-arch
+- kernel-arch · cast:arch-shutter-kernel-arch
+- me-minix-kern · cast:arch-shutter-kernel-arch
 
 ## Bugs
 Heard one knock and has no idea there were three.

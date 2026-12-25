@@ -9,6 +9,8 @@ Hops the same number of times for every chick on the ring, stops to be wound up 
 
 ## Sightings
 - kernel · cast:round-robin-kernel-sched
+- kernel-sched · cast:round-robin-kernel-sched
+- kernel-arch · cast:round-robin-kernel-sched
 
 ## Rumour
 it goes round in circles, very evenly

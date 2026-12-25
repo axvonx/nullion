@@ -9,6 +9,7 @@ Starts in either of two hollows, always ends in the one marked 0, and warms on t
 
 ## Sightings
 - ring-3 · cast:la-tweezer-landauer
+- landauer · cast:la-tweezer-landauer
 
 ## Rumour
 wherever it begins, it finishes on zero

@@ -9,8 +9,11 @@ Pecks one row of bricks over and over until bricks in the rows beside it turn ov
 
 ## Sightings
 - kernel · cast:rowhammer-ept
+- kernel-mm · cast:rowhammer-ept
 - ring-1 · cast:rowhammer-ept
+- ept · cast:rowhammer-ept
 - ring-2 · cast:rowhammer-ept
+- smram · cast:rowhammer-ept
 
 ## Bugs
 Has not touched the bricks in question and can prove it.

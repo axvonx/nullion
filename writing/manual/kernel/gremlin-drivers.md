@@ -10,7 +10,9 @@ Jams whatever machine is nearest, and when noticed vanishes into his own goggles
 
 ## Sightings
 - kernel · cast:gremlin-drivers
+- kernel-block · cast:gremlin-drivers
 - drivers · cast:gremlin-drivers
+- bus-fabric · cast:gremlin-drivers
 - firmware · cast:gremlin-drivers
 
 ## Bugs

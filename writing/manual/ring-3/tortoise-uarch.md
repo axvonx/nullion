@@ -9,6 +9,7 @@ Shares one body between two heads, so one can eat while the other dozes.
 
 ## Sightings
 - ring-3 · cast:tortoise-uarch
+- uarch · cast:tortoise-uarch
 
 ## Rumour
 one head is asleep; the other has not stopped

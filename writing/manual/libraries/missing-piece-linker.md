@@ -10,6 +10,7 @@ Tries every side of itself against the slot and fits none of them.
 
 ## Sightings
 - libraries · cast:missing-piece-linker
+- linker · cast:missing-piece-linker
 
 ## Rumour
 a green jigsaw piece looking for its place

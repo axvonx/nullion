@@ -9,6 +9,7 @@ Sits corked and whole while its beads get out anyway.
 
 ## Sightings
 - ring-3 · cast:cm-leak-cmos
+- cmos · cast:cm-leak-cmos
 
 ## Rumour
 closed, it says, over the dripping

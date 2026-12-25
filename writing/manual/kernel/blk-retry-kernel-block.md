@@ -9,6 +9,7 @@ Knocks on a sleeping drive, watches the dial, knocks again and finally marks it 
 
 ## Sightings
 - kernel · cast:blk-retry-kernel-block
+- kernel-block · cast:blk-retry-kernel-block
 
 ## Rumour
 someone is knocking on a drive with one eye on the time

@@ -9,6 +9,7 @@ Stops dead over a tiny number and gets out a magnifying glass.
 
 ## Sightings
 - ring-3 · cast:fine-work-cabinet-microcode
+- microcode · cast:fine-work-cabinet-microcode
 
 ## Rumour
 give it a very small number and wait

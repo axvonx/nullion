@@ -9,6 +9,7 @@ Carries a bent peg on its wheel, mended with a plaster that falls off every nigh
 
 ## Sightings
 - ring-3 · cast:snail-microcode
+- microcode · cast:snail-microcode
 
 ## Bugs
 The peg underneath is still bent.

@@ -9,6 +9,7 @@ Drifts near the fire and shakes harder the closer it gets.
 
 ## Sightings
 - ring-3 · cast:jellyfish-landauer
+- landauer · cast:jellyfish-landauer
 
 ## Bugs
 Has never been cold enough to stop.

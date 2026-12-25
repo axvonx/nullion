@@ -9,6 +9,8 @@ Refits its wheels to whatever track comes next and rolls on as before.
 
 ## Sightings
 - kernel · cast:gauge-crab-kernel-vfs
+- kernel-entry · cast:gauge-crab-kernel-vfs
+- kernel-vfs · cast:gauge-crab-kernel-vfs
 
 ## Rumour
 the rails change and the trolley does not mind

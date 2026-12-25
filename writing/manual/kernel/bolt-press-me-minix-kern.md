@@ -9,6 +9,7 @@ Catches a bolt and folds it into an ordinary letter for a driver to read.
 
 ## Sightings
 - kernel · cast:bolt-press-me-minix-kern
+- me-minix-kern · cast:bolt-press-me-minix-kern
 
 ## Rumour
 a bolt goes in and post comes out

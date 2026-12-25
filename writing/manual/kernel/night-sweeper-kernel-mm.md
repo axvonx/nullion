@@ -9,6 +9,7 @@ Dozes until the crumbs pile up, sweeps the floor clear and dozes off again.
 
 ## Sightings
 - kernel · cast:night-sweeper-kernel-mm
+- kernel-mm · cast:night-sweeper-kernel-mm
 
 ## Rumour
 make a mess and wait for the dome to open its eyes
