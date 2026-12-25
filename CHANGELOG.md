@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- The nine ways down between the daily's rooms have more texture and detail: furnished floors, a real clockwork, clear ice, a shaft with level numbers. (patch)
+
 ## 0.29.0-alpha — 2026-12-25
 
 - The Field Manual takes in the 3D rooms: 279 new pages (their words are an agent's, for now), pages for every prop that stands in a room, plates of everything as the rooms show it, and three more rarities: epic, legendary and error. The Daily volume lists what the rooms hold and whatever you have already logged. (minor)

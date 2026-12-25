@@ -13,7 +13,7 @@
         "application/z4-3t"
       ],
       "parts": [
-        "start.5f46b651ba.js",
+        "start.cf7ca9d37c.js",
         "application-1.f188b25e81.js",
         "phone.22d32a2a92.js",
         "application-3.09b97a4522.js",
@@ -32,7 +32,7 @@
         "runtime/z4-3t"
       ],
       "parts": [
-        "start.5f46b651ba.js",
+        "start.cf7ca9d37c.js",
         "runtime-1.e02f3f4b9b.js",
         "phone.22d32a2a92.js",
         "runtime-3.09b97a4522.js",
@@ -40,7 +40,7 @@
         "full.845c783017.js",
         "runtime-6.1a56b85b68.js"
       ],
-      "way": "way-runtime.8d56b6b022.js"
+      "way": "way-runtime.12023b3d42.js"
     },
     "libraries": {
       "versions": [
@@ -53,7 +53,7 @@
         "libraries/y-3t"
       ],
       "parts": [
-        "start.5f46b651ba.js",
+        "start.cf7ca9d37c.js",
         "libraries-1.252d890cad.js",
         "phone.22d32a2a92.js",
         "libraries-3.09b97a4522.js",
@@ -61,7 +61,7 @@
         "full.845c783017.js",
         "libraries-6.75fc7b4da4.js"
       ],
-      "way": "way-libraries.6bd65d6326.js"
+      "way": "way-libraries.4ac8fa2c27.js"
     },
     "userspace": {
       "versions": [
@@ -73,7 +73,7 @@
         "userspace/a3t"
       ],
       "parts": [
-        "start.5f46b651ba.js",
+        "start.cf7ca9d37c.js",
         "userspace-1.d0af3f883d.js",
         "phone.22d32a2a92.js",
         "userspace-3.09b97a4522.js",
@@ -81,7 +81,7 @@
         "full.845c783017.js",
         "userspace-6.b7065ce13b.js"
       ],
-      "way": "way-userspace.2d208fc293.js"
+      "way": "way-userspace.03bfbab2a6.js"
     },
     "kernel": {
       "versions": [
@@ -94,7 +94,7 @@
         "kernel/z6-3t"
       ],
       "parts": [
-        "start.5f46b651ba.js",
+        "start.cf7ca9d37c.js",
         "kernel-1.8e2fc5b74a.js",
         "phone.22d32a2a92.js",
         "kernel-3.09b97a4522.js",
@@ -102,7 +102,7 @@
         "full.845c783017.js",
         "kernel-6.ad564a8ec6.js"
       ],
-      "way": "way-kernel.908b06c9f3.js"
+      "way": "way-kernel.59a587f78b.js"
     },
     "drivers": {
       "versions": [
@@ -113,7 +113,7 @@
         "drivers/z5-3t"
       ],
       "parts": [
-        "start.5f46b651ba.js",
+        "start.cf7ca9d37c.js",
         "drivers-1.0dc6f2c806.js",
         "phone.22d32a2a92.js",
         "drivers-3.09b97a4522.js",
@@ -121,7 +121,7 @@
         "full.845c783017.js",
         "drivers-6.86ccdf8647.js"
       ],
-      "way": "way-drivers.21261fafc6.js"
+      "way": "way-drivers.02317b852c.js"
     },
     "firmware": {
       "versions": [
@@ -133,7 +133,7 @@
         "firmware/a3t"
       ],
       "parts": [
-        "start.5f46b651ba.js",
+        "start.cf7ca9d37c.js",
         "firmware-1.98de613ed5.js",
         "phone.22d32a2a92.js",
         "firmware-3.09b97a4522.js",
@@ -141,7 +141,7 @@
         "full.845c783017.js",
         "firmware-6.928254946a.js"
       ],
-      "way": "way-firmware.fcdcff8013.js"
+      "way": "way-firmware.91063c36f0.js"
     },
     "ring-1": {
       "versions": [
@@ -151,7 +151,7 @@
         "ring-1/z3t"
       ],
       "parts": [
-        "start.5f46b651ba.js",
+        "start.cf7ca9d37c.js",
         "ring-1-1.29c5af6907.js",
         "phone.22d32a2a92.js",
         "ring-1-3.09b97a4522.js",
@@ -159,7 +159,7 @@
         "full.845c783017.js",
         "ring-1-6.b764eb4df6.js"
       ],
-      "way": "way-ring-1.ed86c108ca.js"
+      "way": "way-ring-1.3e2a81852d.js"
     },
     "ring-2": {
       "versions": [
@@ -171,7 +171,7 @@
         "ring-2/a3t"
       ],
       "parts": [
-        "start.5f46b651ba.js",
+        "start.cf7ca9d37c.js",
         "ring-2-1.b31e132110.js",
         "phone.22d32a2a92.js",
         "ring-2-3.09b97a4522.js",
@@ -179,7 +179,7 @@
         "full.845c783017.js",
         "ring-2-6.1020dcf583.js"
       ],
-      "way": "way-ring-2.19286aced8.js"
+      "way": "way-ring-2.2ac058fc18.js"
     },
     "ring-3": {
       "versions": [
@@ -190,7 +190,7 @@
         "ring-3/z6-3t"
       ],
       "parts": [
-        "start.5f46b651ba.js",
+        "start.cf7ca9d37c.js",
         "ring-3-1.ada1934b42.js",
         "phone.22d32a2a92.js",
         "ring-3-3.09b97a4522.js",
@@ -198,7 +198,7 @@
         "full.845c783017.js",
         "ring-3-6.214a346269.js"
       ],
-      "way": "way-ring-3.f1e44c0497.js"
+      "way": "way-ring-3.6d89ffc1d6.js"
     }
   },
   "stills": {
