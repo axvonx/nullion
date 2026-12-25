@@ -3,6 +3,7 @@ import { MAX_DEPTH, PROMPTS_PER_DAY } from '../core/layers';
 import { TIERS, byTier, isTierId, type TierId } from '../core/tiers';
 import { InvalidRecord, type Codec, type Store } from '../storage';
 import type { Game } from './game';
+import { recordRounds, roundsProblem, type RoundRecord } from './round-record';
 
 /**
  * Lifetime stats. One compact record per finished daily game, kept apart from the daily save (which prunes old days).
@@ -13,6 +14,8 @@ export interface DayResult {
   d: number;
   /** The tier of each round's answer, or null for a missed round. */
   t: (TierId | null)[];
+  /** Each round's prompt, answer and rejected guesses (2026-12-25; absent on older records). */
+  r?: RoundRecord[];
 }
 
 interface StatsFile {
@@ -59,6 +62,11 @@ export const STATS_CODEC: Codec<StatsFile> = {
         sum += TIERS[t as TierId].frames;
       }
       if (sum !== r.d) return bad(`#${k}: depth does not match tiers`);
+      if (r.r !== undefined) {
+        const why = roundsProblem(r.r);
+        if (why) return bad(`#${k}: ${why}`);
+        if (r.r.length !== r.t.length || r.r.some((x, i) => (x.t ?? null) !== r.t![i])) return bad(`#${k}: rounds do not match tiers`);
+      }
     }
     return j as StatsFile;
   },
@@ -112,7 +120,7 @@ export function finishDaily(store: Store, game: Game): StatsOutcome {
   const file: StatsFile = got.kind === 'ok' ? got.value : { v: 1, days: {} };
   const id = String(game.puzzle);
   if (!file.days[id]) {
-    file.days[id] = { d: game.depth, t: game.rounds.map((r) => r.locked?.entry.tier ?? null) };
+    file.days[id] = { d: game.depth, t: game.rounds.map((r) => r.locked?.entry.tier ?? null), r: recordRounds(game.rounds) };
     // Unavailable storage: no stats section (an expected condition). Full: this session still shows what it has.
     if (rec.write(file) === 'unavailable') return { kind: 'none' };
   }

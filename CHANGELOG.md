@@ -10,6 +10,10 @@ player-facing release notes, when they exist, live in `writing/`.
 
 - Every room of the daily acts out all seven rarities with its own props (it was Memory leak and Bit Flip, in Kernel only), and what they did to the room stays 1.75 s after the reveal closes, when there is time to look at it. (minor)
 
+## 0.31.0-alpha — 2026-12-25
+
+- Finished days and Endless runs keep each round's prompt, answer and rejected guesses, so achievements and old end cards can look back at them; days already played keep only their tiers. (minor)
+
 ## 0.30.1-alpha — 2026-12-25
 
 - The ways down between the daily's rooms take as long as they were made to again (2 to 4.4 s), so their detail and sound have room. (patch)

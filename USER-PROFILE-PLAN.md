@@ -105,7 +105,8 @@ Like stats, which are recomputed from per-day records and never stored, achievem
 - **Revives:** none until playtests show runs ending in frustration; then at most one per run, and a revived run is
   marked.
 - **Run log keeps answers now:** `RunResult` gains each round's prompt, answers and tiers (a save-format change, minor
-  bump), so past runs can become tapes later; the tapes UI waits.
+  bump), so past runs can become tapes later; the tapes UI waits. **Built 2026-12-25**, for days too, with the
+  rejected guesses (`src/game/round-record.ts`).
 - **Machine unlocks:** not this round; the list keeps a reward slot that says "a machine", and its conditions are
   decided when a second machine is being drawn.
 - **Fast-dive:** one quick-jump mechanism with the Landauer limit as its first stop is the lead, not final until the
