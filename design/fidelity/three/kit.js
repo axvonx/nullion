@@ -582,7 +582,7 @@ export const compiled = () => stage().r.info.programs.every((p) => p.isReady());
 export function settle() { const p = stage().r.info.programs.find((q) => !SEEN.has(q)); if (!p) return false; SEEN.add(p); p.getUniforms(); p.getAttributes(); return true; }
 export function shoot(draw, later = false) {
   if (SHOT) throw new Error('three kit: a picture inside a picture');
-  const jobs = [], scale = SCALE; SHOT = { later, jobs }; try { draw(); } finally { SHOT = null; }
+  const jobs = [], scale = SCALE; SHOT = { later, jobs }; try { draw(); } finally { SHOT = null; } const left = globalThis.SP_LEFT;
   if (!jobs.length) throw new Error('three kit: the scene drew no frame');
   let done = false;
   return {
@@ -590,8 +590,8 @@ export function shoot(draw, later = false) {
     finish(again = null) {
       if (done) throw new Error('three kit: this picture is finished already'); done = true;
       if (!again) { if (jobs.length > 1) throw new Error('three kit: a scene that draws several frames must be run again'); unpack(jobs[0]); complete(jobs[0], null); return HI; }
-      if (SHOT) throw new Error('three kit: a picture inside a picture'); const was = SCALE; SCALE = scale; SHOT = { again: jobs.slice() };
-      try { again(); if (SHOT.again.length) throw new Error('three kit: the scene drew fewer frames the second time'); } finally { SHOT = null; SCALE = was; } return HI;
+      if (SHOT) throw new Error('three kit: a picture inside a picture'); const was = SCALE; SCALE = scale; SHOT = { again: jobs.slice() }; const now = globalThis.SP_LEFT; globalThis.SP_LEFT = left;
+      try { again(); if (SHOT.again.length) throw new Error('three kit: the scene drew fewer frames the second time'); } finally { SHOT = null; SCALE = was; globalThis.SP_LEFT = now; } return HI;
     },
   };
 }

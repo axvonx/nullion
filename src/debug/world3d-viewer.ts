@@ -13,11 +13,14 @@ interface Dive {
   id: string;
 }
 const NAMES: Partial<Record<string, [string, number, number]>> = {
+  'application>runtime': ['Application to Runtime', 1, 4],
+  'runtime>libraries': ['Runtime to Libraries', 4, 7],
   'libraries>userspace': ['Libraries to Userspace', 8, 11],
   'userspace>kernel': ['Userspace to Kernel', 13, 16],
   'kernel>drivers': ['Kernel to Drivers', 20, 23],
   'drivers>firmware': ['Drivers to Firmware', 28, 33],
   'firmware>ring-1': ['Firmware to Ring −1', 39, 44],
+  'ring-1>ring-2': ['Ring −1 to Ring −2', 56, 59],
   'ring-2>ring-3': ['Ring −2 to Ring −3, a perfect day', 78, 91],
 };
 const ANSWER: Record<number, { tier: TierId; frames: number }> = { 3: { tier: 'leak', frames: 3 }, 5: { tier: 'race', frames: 5 }, 13: { tier: 'bitflip', frames: 13 } };

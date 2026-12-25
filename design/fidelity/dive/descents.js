@@ -58,7 +58,7 @@ window.SP_WAYS_KIT = { K, THREE, hash2, tnoise, TAU, cl, sm, part, kit, run, X0,
 // ways: { id: { name, seconds, open, top, ease, hole?, until?, hang?, build(c, w) } }.
 window.SP_ADD = (room, stuff, ways) => { STUFF[room] = stuff; for (const [id, w] of Object.entries(ways)) { WAYS[`${room}/${id}`] = w; SP_WAYS[`${room}/${id}`] = { name: w.name, seconds: w.seconds }; } };
 window.SP_STAGE = (scene, cam, pal) => {
-  let S = sets.get(scene); const ask = window.SP_DESCENT; if (!S && !ask) return null; if (!S) sets.set(scene, (S = new Map()));
+  window.SP_LEFT = 0; let S = sets.get(scene); const ask = window.SP_DESCENT; if (!S && !ask) return null; if (!S) sets.set(scene, (S = new Map()));
   for (const s of S.values()) { s.root.visible = false; for (const [m, was] of s.roof ?? []) m.visible = was; } if (!ask) return null;
   const w = WAYS[ask.name], layer = ask.name.split('/')[0], F = STUFF[layer]; if (!w) throw new Error(`descents: no way down called ${ask.name}`);
   // the phone's upright shot looks through another lens (phone.js): the built part turns with it, its middle column under the cursor
@@ -79,6 +79,6 @@ window.SP_STAGE = (scene, cam, pal) => {
   const near = s.c.lamps.map((p) => [Math.abs(p[1] - e), p]).sort((a, b) => a[0] - b[0]), gone = sm(part(t, 0.72, 0.97));
   s.lights.forEach((l, i) => { const p = near[i]?.[1]; l.intensity = p ? F.bright * (1 - gone) * cl(1.6 - near[i][0] / 260) : 0; if (p) l.position.set((p[0] - mid) * s.k, p[1] * s.k, -F.D - p[2] * s.k); });
   s.soft.position.set(0, e * s.k + 0.25, -0.2); s.soft.intensity = F.haze * (1 - gone);
-  window.SP_GONE = ((start - e) * f * 170) / (F.f * tall); nudge.y = e * s.k; return nudge;
+  window.SP_GONE = ((start - e) * f * 170) / (F.f * tall); window.SP_LEFT = e; nudge.y = e * s.k; return nudge; // SP_LEFT: picture rows still to sink, for a scene that paints on its frame
 };
 }

@@ -23,7 +23,7 @@ One card a room in `cards/`: the takes, their sources and what each way shows. P
 | Into | Ours first | The other two |
 |---|---|---|
 | Runtime | off the edge of the square (`ledge`) | slides, organ |
-| Libraries | see the card | |
+| Libraries | the winding stair (`stair`) | cars, oak |
 | Firmware | the pins of a lock (`pins`) | tube, rope |
 | Ring −1 | the great rings (`rings`) | plain, cabinet |
 | Ring −2 | the wall of clocks (`clocks`) | deep, bells |
