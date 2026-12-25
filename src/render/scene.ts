@@ -6,16 +6,16 @@ import { look, reducedMotion } from '../looks';
 import { enforce } from '../core/enforce';
 import { FONT, SEAM_H, hash, type Art, type Band } from './art-common';
 import { LAYER_ART_V4, ensureWorldV4, prewarmNextBand, setActiveTopicV4, setEntityWarp } from './art-v4';
-import { Collectibles, type ManualTarget } from './collectibles';
+import { type Box, Collectibles, type ManualTarget } from './collectibles';
 import { CritterSystem } from './critters';
-import { MANUAL_RARITIES, entryForCast, manualEntryById, manualStore } from '../game/manual';
+import { MANUAL_RARITIES, entryForCast, manualEntryById, manualStore, type ManualRarity } from '../game/manual';
 import { tagsForQuestion } from './v4/topics';
 import { FAR_F } from './v4/place';
 import type { WorldSpecV4 } from './v4/world';
 import { quantizeRow, snapColor } from './palettes';
 import { LAYER_ART } from '../layers';
 import { SPRITES, drawSprite, type Sprite } from './sprites';
-import { LEAD_MS, bufferBlock, NO_REACTION, REACTION_MS, WOMM, FLICKER_FLOOR_MS, LANDING_GRACE_MS, reactionAlive, reactionFrame, type ReactionFrame } from './reaction-fx';
+import { LEAD_MS, bufferBlock, NO_REACTION, REACTION_MS, WOMM, FLICKER_FLOOR_MS, LANDING_GRACE_MS, reactionAlive, reactionFrame, roomReaction, type ReactionFrame, type RoomReaction } from './reaction-fx';
 import { drawNullionBanner } from './nullion-banner';
 import { ReactionPaint } from './reaction-paint';
 import { BAYER16, get2d, type Surface } from './surface';
@@ -112,14 +112,40 @@ export interface BackdropHit {
   h: number;
 }
 
+/** A first sighting, a known thing new to this layer, one logged here before, and the now-and-then hint at one that isn't. */
+export type Cheer = 'found' | 'new-layer' | 'again' | 'hint';
+/** A dive as the backdrop's camera takes it, worked out before it starts: the one clock of the cursor, the room, the landing and the reveal. */
+export interface Passage {
+  /** How long it takes. */
+  readonly ms: number;
+  /** The depth the camera is at, `p` of the way through (0 to 1): a layer's first frame once its room is the one in view. */
+  depth(p: number): number;
+}
+
 /** Draws the whole world in place of the 2D layers: the daily's 3D rooms (src/render/world3d/). */
 export interface Backdrop {
   /** It is playing an entrance of its own. */
   readonly entering: boolean;
+  /** At rest, with a picture of where it stands (not one from the way there). */
+  readonly arrived: boolean;
+  /** Work out a dive to a depth, `least` ms long or longer. */
+  plan(to: number, least: number): Passage;
+  /** Where its props and critters stand in the picture, in scene pixels: what a tier reaction acts on. */
+  things(): readonly Box[];
   /** What is at a point of the canvas, if anything. */
   hit(sx: number, sy: number): BackdropHit | undefined;
+  /** Everybody and everything in view. */
+  seen(): readonly BackdropHit[];
+  /** What the pointer is on, marked in the room itself: brackets round it, or a sheen over it while it isn't logged here. */
+  point(at: BackdropHit | undefined, logged: boolean): void;
+  /** A moment of one of its things, played in the room itself; `done` once it is over (or another took its place). */
+  cheer(at: BackdropHit, what: Cheer, rarity: ManualRarity, done?: () => void): void;
+  /** Such a moment is playing. */
+  readonly cheering: boolean;
+  /** Whether the room in view acts this reaction out itself, so the flat version stays off. */
+  acts(what: RoomReaction | undefined): boolean;
   /** Paint the world for this frame over the whole canvas. False: not ready for this depth, the 2D world draws. */
-  draw(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; mode: StackMode }): boolean;
+  draw(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; mode: StackMode; react?: RoomReaction | undefined; dive?: { way: Passage; p: number } | undefined }): boolean;
 }
 
 interface Reaction {
@@ -151,6 +177,8 @@ interface Dive {
   onLand?: () => void;
   /** Set on the first frame the cursor moves (a Works-on-my-machine dive waits out its hang first). */
   moving?: boolean;
+  /** The backdrop's camera sets this dive's length and pace. */
+  way?: Passage;
   pop?: { text: string; tier: TierId };
 }
 
@@ -298,6 +326,12 @@ export class Scene {
   backdrop: Backdrop | undefined;
   /** The backdrop drew this frame's world, so the 2D world's own finish (palette, scanlines, ambience) stays off it. */
   private backdropOn = false;
+  /** What the room should be acting out now. */
+  private roomReaction: RoomReaction | undefined;
+  /** The hint slot already spent (see drawManualOverlay). */
+  private hinted = -1;
+  /** No hint before this moment. */
+  private hintFrom = 0;
   private dive: Dive | undefined;
   private queue: Dive[] = [];
   private queueAt = 0;
@@ -358,6 +392,8 @@ export class Scene {
    * Cleared when the reveal closes, retaken on the next one.
    */
   private revealStill: Uint8ClampedArray | undefined;
+  /** The still shows the room itself, not the way there. */
+  private revealStillArrived = false;
   /** Outside the black region the reveal shows the world refreshed at most every FLICKER_FLOOR_MS, never per frame. */
   private revealLive: Uint8ClampedArray | undefined;
   private revealLiveAt = -Infinity;
@@ -519,9 +555,13 @@ export class Scene {
         : res.isNewLayer
           ? text('world.toast.new-layer', { name: entry.name })
           : text('world.toast.already-seen');
-      // A first sighting takes a snapshot: the prop's pixels as they are now, framed like a photo.
-      if (fresh) this.snapProp(hit, now);
       this.manualToasts = this.manualToasts.filter((t) => t.key !== key);
+      // In a 3D room the moment plays in the room: shutter, beam and photo card, a blink, or a shake of the head (owner, 2026-12-22).
+      const inRoom = this.backdropOn && !reducedMotion() ? this.backdrop?.hit(pt.x, pt.y) : undefined;
+      if (inRoom) {
+        this.backdrop!.cheer(inRoom, res.isNewEntry ? 'found' : res.isNewLayer ? 'new-layer' : 'again', entry.rarity, fresh ? () => this.onSnapLanded?.(hit.entryId) : undefined);
+        if (repeat) return;
+      } else if (fresh) this.snapProp(hit, now); // a first sighting takes a snapshot: the prop's pixels as they are now, framed like a photo
       this.manualToasts.push({
         key,
         x: hit.x + hit.w / 2,
@@ -542,6 +582,37 @@ export class Scene {
     const hit = this.vignette.on ? undefined : this.backdrop?.hit(x, y);
     const found = hit && entryForCast(hit.key, hit.layer);
     return hit && found ? { x: hit.x, y: hit.y, w: hit.w, h: hit.h, entryId: found.entry.id, layer: found.layer } : undefined;
+  }
+
+  /**
+   * The Field Manual's marks in a 3D room are part of the room (owner, 2026-12-22: "rework critter-related UI into more
+   * diegetic components"): brackets, sheen and the hint's glint are the backdrop's. The one flat thing left is a known
+   * thing's name, on a small see-through pill.
+   */
+  private roomMarks(hit: ManualTarget | undefined, now: number, pill: (cx: number, y: number, text: string, border: string, ink: string, ground: string) => void) {
+    const world = this.backdrop!;
+    const logged = hit !== undefined && manualStore.hasLayer(hit.entryId, hit.layer);
+    world.point(hit && world.hit(this.hoverScene!.x, this.hoverScene!.y), logged);
+    if (hit) {
+      const entry = manualEntryById(hit.entryId);
+      enforce(entry, `${hit.entryId} has no Field Manual entry`);
+      if (manualStore.isFound(entry.id) && !world.cheering && !this.manualToasts.some((t) => t.key === `${entry.id}|${hit.layer}`)) {
+        pill(hit.x + hit.w / 2, hit.y > 18 ? hit.y - 15 : hit.y + hit.h + 5, entry.name, 'rgba(235, 230, 214, 0.3)', '#ebe6d6', 'rgba(12, 11, 18, 0.55)');
+      }
+      return;
+    }
+    // Now and then a hint: a sheen and a glint on something not logged here yet, less often once the player knows.
+    const slot = Math.floor(now / 7000);
+    if (this.vignette.on || this.dive) this.hintFrom = now + 4000; // the room has its own ending to play first
+    if (now < this.hintFrom || this.rf.banner || slot === this.hinted || now % 7000 < 1000) return;
+    this.hinted = slot;
+    if (hash(slot * 53 + 11) >= (manualStore.foundCount() < 3 ? 0.55 : 0.22)) return;
+    const fresh = world.seen().filter((s) => {
+      const e = entryForCast(s.key, s.layer);
+      return e && !manualStore.hasLayer(e.entry.id, e.layer) && s.y > 28 && s.y + s.h < this.H - 46 && s.x > 16 && s.x + s.w < this.W - 16;
+    });
+    const pick = fresh[Math.floor(hash(slot * 97 + 7) * fresh.length)];
+    if (pick) world.cheer(pick, 'hint', 'common');
   }
 
   /** Copy a prop's pixels off the frame for its snapshot (see the catch-toast pass in drawOverlays). */
@@ -570,7 +641,7 @@ export class Scene {
       this.H = 0;
       return;
     }
-    const scale = pixelScale(vw, vh);
+    const scale = pixelScale(vw, vh, window.devicePixelRatio);
     const nextW = Math.ceil(vw / scale);
     // One spare row below the viewport: the sub-pixel slide moves the canvas up by under a scene pixel.
     const rows = Math.ceil(vh / scale);
@@ -664,7 +735,7 @@ export class Scene {
     const vh = window.innerHeight;
     const key = `${this.stackMode}|${this.worldSeed}|${this.scatterSeed}|${W}|${vw}|${vh}|${this.uiReserveRightCss}|${activeEvents().join(',')}`;
     if (this.cachedWorldSpec && key === this.cachedWorldSpecKey) return this.cachedWorldSpec;
-    const scale = pixelScale(vw, vh);
+    const scale = pixelScale(vw, vh, window.devicePixelRatio);
     const cx = Math.round(W / 2);
     // The console card is 520 CSS px wide at most, zoomed with the page on big screens.
     const consoleHalf = Math.ceil(Math.min(520 * uiZoom(), vw - 32) / 2 / scale) + 3;
@@ -714,7 +785,7 @@ export class Scene {
     },
   ) {
     if (on) {
-      const scale = pixelScale(window.innerWidth, window.innerHeight);
+      const scale = pixelScale(window.innerWidth, window.innerHeight, window.devicePixelRatio);
       const next = {
         span: opts?.span ? { top: Math.floor(opts.span.top / scale) - SPAN_PAD, bottom: Math.ceil(opts.span.bottom / scale) + SPAN_PAD } : null,
         maxBlock: opts?.maxBlock ?? 8,
@@ -733,6 +804,7 @@ export class Scene {
       }
       this.vignetteCfg = next;
       this.revealStill = undefined; // retaken on the reveal's first frame
+      this.revealStillArrived = false;
       this.revealLive = undefined;
       this.revealCacheValid = false;
     } else if (!this.vignette.on) {
@@ -847,7 +919,7 @@ export class Scene {
 
   /** The cursor's brackets exactly as last drawn (at rest before that), in CSS pixels of the (zoomed) page: for lining things up with them. */
   bracketsCss(): { top: number; bottom: number; left: number; right: number } {
-    const scale = pixelScale(window.innerWidth, window.innerHeight);
+    const scale = pixelScale(window.innerWidth, window.innerHeight, window.devicePixelRatio);
     const form = this.formFor(layersFor(this.stackMode)[layerIndexAt(this.depth, this.stackMode)]!.id);
     const m = this.mark ?? { ...markCenter(SPRITES[form], Math.round(this.W / 2), Math.round(this.cursorY)), rx: MARK_RX, ry: MARK_RY };
     const left = this.canvas.getBoundingClientRect().left;
@@ -856,7 +928,7 @@ export class Scene {
 
   /** The room the cursor's bracket mark may take at rest, every form, edge and lean included, in CSS pixels of the (zoomed) page: the HUD frames it with the reveal's text. */
   markCss(): { top: number; bottom: number; left: number; right: number } {
-    const scale = pixelScale(window.innerWidth, window.innerHeight);
+    const scale = pixelScale(window.innerWidth, window.innerHeight, window.devicePixelRatio);
     const form = this.formFor(layersFor(this.stackMode)[layerIndexAt(this.depth, this.stackMode)]!.id);
     const m = markExtentY(form, this.cursorY);
     const x = markExtentX(form, Math.round(this.W / 2));
@@ -884,7 +956,7 @@ export class Scene {
         y: toCss(rect.top + (sceneY / this.H) * rect.height),
       };
     }
-    const scale = pixelScale(window.innerWidth, window.innerHeight);
+    const scale = pixelScale(window.innerWidth, window.innerHeight, window.devicePixelRatio);
     return { x: toCss(sceneX * scale), y: toCss(sceneY * scale) };
   }
 
@@ -913,7 +985,7 @@ export class Scene {
     const settled = !cfg.blob && v.on && a >= 1;
     // Once the reveal vignette has settled, reuse the cached backdrop between 250ms FLICKER_FLOOR_MS ticks
     // (and indefinitely under reduced motion): 1 drawImage instead of 2 full-screen getImageData/putImageData passes.
-    if (settled && this.revealCacheValid && (reduced || now - this.revealLiveAt < FLICKER_FLOOR_MS)) {
+    if (settled && this.revealCacheValid && (!this.backdropOn || this.revealStillArrived) && (reduced || now - this.revealLiveAt < FLICKER_FLOOR_MS)) {
       ctx.drawImage(this.revealCache, 0, 0);
       this.revealQuantizedThisFrame = true;
       return;
@@ -922,6 +994,13 @@ export class Scene {
     const img = ctx.getImageData(0, 0, W, H);
     const d = img.data;
     // Blocks sample copies (the still and the floored live frame) while the buffer is rewritten in place.
+    // A backdrop's picture can be a frame or two behind its camera: the still is taken anew until it shows the place itself.
+    const late = this.backdropOn && this.backdrop !== undefined && !this.revealStillArrived;
+    if (late) {
+      this.revealStill = undefined;
+      this.revealCacheValid = false;
+      this.revealStillArrived = this.backdrop!.arrived;
+    }
     if (!this.revealStill || this.revealStill.length !== d.length) this.revealStill = new Uint8ClampedArray(d);
     const still = this.revealStill;
     // The world behind the reveal updates at most 4 times a second (none under reduced motion: it stays still).
@@ -1088,7 +1167,7 @@ export class Scene {
    */
   triggerTitleGlitch(ev: TitleGlitchEvent, keepOut: readonly { left: number; top: number; right: number; bottom: number }[] = []) {
     // The ghosts keep off the cursor's bracket and the given screen areas (the HUD's start card), in scene px.
-    const scale = pixelScale(window.innerWidth, window.innerHeight);
+    const scale = pixelScale(window.innerWidth, window.innerHeight, window.devicePixelRatio);
     const c = this.canvas.getBoundingClientRect();
     const form = this.formFor(layersFor(this.stackMode)[layerIndexAt(this.depth, this.stackMode)]!.id);
     const mx = markExtentX(form, Math.round(this.W / 2));
@@ -1209,6 +1288,10 @@ export class Scene {
 
   private beginMoving(d: Dive) {
     d.moving = true;
+    if (this.backdropOn && this.backdrop && !reducedMotion()) {
+      d.way = this.backdrop.plan(d.to, d.dur);
+      d.dur = d.way.ms;
+    }
     if (d.react === 'womm') {
       // Lock all z-layers together at the moment WOMM's forced scroll starts.
       this.wommBound = true;
@@ -1328,7 +1411,7 @@ export class Scene {
       const p = Math.min(1, (now - dv.start) / dv.dur);
       // WOMM forces a rigid linear-ish scroll with no playful overshoot.
       const ease = dv.react === 'womm' || reduced ? easeOutCubic(p) : easeOutBack(p);
-      this.depth = Math.max(0, dv.from + (dv.to - dv.from) * ease);
+      this.depth = dv.way ? dv.way.depth(p) : Math.max(0, dv.from + (dv.to - dv.from) * ease);
       if (p >= 1) this.land(dv, now);
     } else {
       this.depth += (this.target - this.depth) * (1 - Math.exp(-dt * 2.5));
@@ -1391,6 +1474,7 @@ export class Scene {
     this.fx.jiggle = rf.jiggle;
     this.fx.flip = rf.flip;
     this.paint.advance(act, rel);
+    this.roomReaction = reduced ? undefined : roomReaction(act, rel);
     // Works on my machine and Ring −2 freeze the entire world clock (props, rain, cursor blink/brackets/sway, bubbles, ambience).
     const worldFrozen = frozen || this.fx.freeze || this.fx.hang;
     sound.setAmbienceFrozen(worldFrozen);
@@ -1428,9 +1512,10 @@ export class Scene {
   /** Layer bands with their critters, the boundaries between them, and the rain. */
   private drawWorld(f: Frame) {
     const { dt, reduced, W, H, ctx, stack, kernelIdx, layerIdx, worldFrozen, camY, band, art } = f;
-    this.backdropOn = this.backdrop?.draw(ctx, { W, H, depth: this.depth, dt, frozen: this.fx.freeze || this.fx.hang, reduced, mode: this.stackMode }) ?? false;
+    this.backdropOn = this.backdrop?.draw(ctx, { W, H, depth: this.depth, dt, frozen: this.fx.freeze || this.fx.hang, reduced, mode: this.stackMode, react: this.roomReaction, dive: this.dive?.way && { way: this.dive.way, p: Math.min(1, (f.now - this.dive.start) / this.dive.dur) } }) ?? false;
     if (this.backdropOn) {
       this.subPx = 0; // the backdrop moves its own picture: the canvas itself stays put
+      for (const reaction of this.backdrop!.things()) this.collectibles.addProp({ reaction });
       sound.setHum(null);
       return;
     }
@@ -1510,6 +1595,8 @@ export class Scene {
       jiggle: this.fx.jiggle,
       reactionStart: this.reaction?.start,
       pages: this.rf.pages,
+      settled: !this.backdropOn || this.backdrop!.arrived,
+      real: this.backdropOn && this.backdrop!.acts(this.roomReaction),
     });
 
     // 3c. Title-screen background reflections: mini "nullion" ghosts, localized palette drops, tears, voids, drips.
@@ -2066,14 +2153,14 @@ export class Scene {
     const W = this.W;
     const H = this.H;
 
-    const drawPill = (cx: number, y: number, text: string, borderCol: string, textCol: string) => {
+    const drawPill = (cx: number, y: number, text: string, borderCol: string, textCol: string, ground = 'rgba(12, 10, 18, 0.94)') => {
       ctx.font = FONT;
       const tw = Math.ceil(ctx.measureText(text).width);
       const pw = tw + 8;
       const ph = 11;
       const px = Math.max(4, Math.min(W - pw - 4, Math.round(cx - pw / 2)));
       const py = Math.max(4, Math.min(H - ph - 4, Math.round(y)));
-      ctx.fillStyle = 'rgba(12, 10, 18, 0.94)';
+      ctx.fillStyle = ground;
       ctx.fillRect(px, py, pw, ph);
       ctx.fillStyle = borderCol;
       ctx.fillRect(px, py, pw, 1);
@@ -2099,7 +2186,8 @@ export class Scene {
     };
 
     const hit = this.hoverScene ? this.specimenAt(this.hoverScene.x, this.hoverScene.y) : undefined;
-    if (hit) {
+    if (this.backdropOn && !reduced) this.roomMarks(hit, now, drawPill);
+    else if (hit) {
       const entry = manualEntryById(hit.entryId);
       if (entry) {
         const found = manualStore.isFound(entry.id);

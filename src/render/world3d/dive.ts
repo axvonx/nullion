@@ -1,7 +1,11 @@
+import { enforce } from '../../core/enforce';
 import type { LayerId } from '../../core/layers';
 import { layerIndexAt, layersFor } from '../../core/modes';
 import type { StackMode } from '../../core/layers';
-import type { Backdrop, BackdropHit } from '../scene';
+import type { Box } from '../collectibles';
+import type { ManualRarity } from '../../game/manual';
+import type { RoomReaction } from '../reaction-fx';
+import type { Backdrop, BackdropHit, Cheer, Passage } from '../scene';
 import { CROSSINGS, type Crossing } from './crossings';
 import type { Framing } from './files';
 import { PIC_H, PIC_W, Room, STILL, StillRoom, type Nudge, type RoomHooks } from './room';
@@ -31,6 +35,8 @@ const zoneOf = (id: LayerId) => ZONE[id] ?? ZONE_USUAL;
 const EASE_FRAMES = 7;
 /** Rows both rooms slide while one gives way to the next: the old one to its bare floor, the new one down from its ceiling. */
 const REACH = 124;
+/** A window narrower than the picture cuts its sides; these rooms have their name near one, and lean to it: -1 keeps all of the left, 1 all of the right. */
+const LEAN: Partial<Record<LayerId, number>> = { userspace: -0.35, drivers: -0.35 };
 /** Rows of the picture under the bottom view that are kept ready, and how much of them the view already shows. */
 const LAP = 40;
 /** The fall's top speed: picture rows a second, and how much the distance still to go adds. */
@@ -39,6 +45,11 @@ const FALL = { least: 190, more: 1.9 };
 const GATHER = 0.4;
 /** The change between two rooms goes slower than the fall around it, or it is over before it is seen. */
 const BLEND_PACE = 0.55;
+/** Seconds in which a dive gathers speed, and comes to rest. */
+const SET_OFF = 0.22;
+const SETTLE = 0.3;
+/** The largest share of the picture a thing may cover and still be shaken or copied by a reaction. */
+const MOST_OF = 0.12;
 /** Upright phones: the share of the screen the picture fills; the answer box has the rest. */
 const PHONE_AREA = 0.74;
 const PHONE_DARK = '#07070b';
@@ -56,6 +67,9 @@ const STILLS_AHEAD = 4;
 const TOO_SLOW_MS = 100;
 /** Rooms that failed before the stills take over for good. */
 const MOST_FAILED = 2;
+
+/** Rooms that act tier reactions out with their own props. Kernel alone until the owner has judged it (2026-12-25). */
+const ACTS: ReadonlySet<LayerId> = new Set(['kernel']);
 
 const clamp01 = (v: number) => Math.max(0, Math.min(1, v));
 const smooth = (v: number) => { const k = clamp01(v); return k * k * (3 - 2 * k); };
@@ -83,6 +97,15 @@ class Place {
     if (r.below && r.below.pic.width === w && r.below.pic.height === h) g.drawImage(r.below.pic, x, y + r.below.top - top);
     g.drawImage(r.pic, x, y + r.picTop - top);
   }
+}
+
+/** A dive worked out in advance: its stretches in order, each at one speed, eased at both ends. */
+interface Route extends Passage {
+  readonly end: number;
+  /** The one-off it plays, and the room it leads out of. */
+  readonly own: { crossing: Crossing; out: number } | undefined;
+  /** Where the camera is, `p` of the way through. */
+  at(p: number): number;
 }
 
 export interface DiveOptions extends RoomHooks {
@@ -120,6 +143,8 @@ export class Dive implements Backdrop {
   private floor = 1;
   /** Whether there is a floor to show: a living room draws its own, a still only fits the shape it was taken in. */
   private ground = false;
+  /** The planned dive under way. */
+  private route: Route | undefined;
   /** Seconds this fall has been under way. */
   private fell = 0;
   /** Asked for by `have`: kept standing whatever else is wanted. */
@@ -247,7 +272,72 @@ export class Dive implements Backdrop {
     return i + 0.5 + 0.5 * (depth - (next - 1));
   }
 
-  draw(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; mode: StackMode }): boolean {
+  /** `spot` the other way round. Through a change of rooms the next layer's first frame is reached half way: from there its room is the one in view. */
+  private depthAt(at: number): number {
+    const { stack } = this;
+    const i = Math.min(Math.floor(at), stack.length - 1);
+    const from = stack[i]!.from;
+    const next = stack[i + 1]?.from;
+    const l = at - i;
+    const back = (k: number) => (k <= 0 ? 0 : -EASE_FRAMES * Math.log(1 - k));
+    if (next === undefined) return from + back(Math.min(0.999, l * 2));
+    if (l > 0.5) return next - 1 + Math.min(1, (l - 0.5) / 0.25);
+    const last = next - 1 - from;
+    return last > 0 ? from + Math.min(last, back(l * 2 * (1 - Math.exp(-last / EASE_FRAMES)))) : from;
+  }
+
+  get arrived(): boolean {
+    if (this.falling || this.at < 0) return false;
+    const r = this.place(Math.floor(this.at)).room;
+    return !r || r.shows(this.restTop);
+  }
+  /** The row the picture belongs at while the camera stands. */
+  private restTop = 0;
+
+  plan(to: number, least: number): Passage {
+    const { stack } = this;
+    const a = this.at < 0 ? this.spot(0) : this.at;
+    const end = this.spot(to);
+    enforce(end >= a - 1e-6, `world: a dive goes down, not from ${a} to ${end}`);
+    const last = Math.floor(end) - 1; // only the last crossing of a fall is a one-off
+    const way = last >= Math.floor(a) ? this.oneOff(last) : undefined;
+    const legs: { from: number; to: number; w: number; own: boolean }[] = [];
+    const leg = (from: number, upTo: number, w: number, own = false) => {
+      if (upTo > from) legs.push({ from, to: upTo, w, own });
+    };
+    for (let i = Math.floor(a); i <= Math.floor(end); i++) {
+      const s = Math.max(a, i);
+      const mid = Math.min(end, i + 0.5);
+      leg(s, mid, (mid - s) * 2 * zoneOf(stack[i]!.id));
+      const s2 = Math.max(a, i + 0.5);
+      const e2 = Math.min(end, i + 1);
+      if (way && i === last) leg(s2, e2, way.seconds, true);
+      else leg(s2, e2, ((e2 - s2) * 2 * REACH) / BLEND_PACE);
+    }
+    // the usual falls share a speed that grows with how far there is to go; a one-off takes its own time
+    const rows = legs.reduce((n, l) => n + (l.own ? 0 : l.w), 0);
+    const usual = Math.log(1 + (rows * FALL.more) / FALL.least) / FALL.more;
+    const secs = legs.map((l) => (l.own ? l.w : (l.w / rows) * usual));
+    const sum = secs.reduce((n, s) => n + s, 0);
+    const T = Math.max(least / 1000, sum + (SET_OFF + SETTLE) / 2);
+    // the share of the way covered after `t` seconds: gathering speed, steady, coming to rest
+    const top = 1 / (T - (SET_OFF + SETTLE) / 2);
+    const done = (t: number) => (t < SET_OFF ? (top * t * t) / (2 * SET_OFF) : t > T - SETTLE ? 1 - (top * (T - t) ** 2) / (2 * SETTLE) : top * (t - SET_OFF / 2));
+    const at = (p: number): number => {
+      if (p >= 1 || sum === 0) return end;
+      let left = done(clamp01(p) * T) * sum;
+      for (const [k, l] of legs.entries()) {
+        if (left <= secs[k]!) return l.from + (l.to - l.from) * (left / secs[k]!);
+        left -= secs[k]!;
+      }
+      return end;
+    };
+    const route: Route = { ms: T * 1000, end, own: way && { crossing: way, out: last }, at, depth: (p) => (p >= 1 ? to : Math.min(to, this.depthAt(at(p)))) };
+    this.route = route;
+    return route;
+  }
+
+  draw(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; mode: StackMode; react?: RoomReaction | undefined; dive?: { way: Passage; p: number } | undefined }): boolean {
     if (f.mode !== 'daily') return false;
     const phone = upright(f.W, f.H);
     if ((phone ? 'phone' : 'wide') !== this.framing) {
@@ -257,6 +347,7 @@ export class Dive implements Backdrop {
     const area = phone ? Math.round(f.H * PHONE_AREA) : f.H;
     ctx.fillStyle = PHONE_DARK;
     ctx.fillRect(0, 0, f.W, f.H);
+    this.act(f.reduced ? undefined : f.react);
     this.paint(ctx, f, area);
     if (phone) {
       // the picture fills what is above the answer box and fades out behind it; at the top of the stack its floor goes on to the screen's edge
@@ -272,22 +363,73 @@ export class Dive implements Backdrop {
     return true;
   }
 
+  /** Tell the rooms which reaction to act out: a leak where the camera stands, a flip also in the room it is falling to, which is found turned over. */
+  private act(react: RoomReaction | undefined) {
+    const here = Math.max(0, Math.floor(this.at));
+    for (const [id, room] of this.rooms) {
+      const i = this.stack.findIndex((l) => l.id === id);
+      const on = ACTS.has(id) ? react : undefined;
+      const was = room.want;
+      const leak = on === 'leak' && i === here && (!this.falling || was.leak);
+      const flip = on === 'flip' && (i === here || (this.falling && i > here));
+      if (was.leak !== leak || was.flip !== flip) room.want = { leak, flip, done: flip && (this.falling || i !== here) };
+    }
+  }
+
+  acts(what: RoomReaction | undefined): boolean {
+    const id = this.at < 0 ? undefined : this.stack[Math.floor(this.at)]!.id;
+    return what !== undefined && id !== undefined && ACTS.has(id) && this.places.get(id)?.room !== undefined;
+  }
+
+  /** The room in view, while nothing is falling. */
+  private get facing(): Room | undefined {
+    return this.at < 0 || this.at % 1 > 0.5 ? undefined : this.places.get(this.stack[Math.floor(this.at)]!.id)?.room;
+  }
+
+  seen(): BackdropHit[] {
+    const room = this.facing;
+    return (room?.seen ?? []).map((s) => ({ key: s.key, layer: room!.id, x: s.x + this.origin.x, y: s.y + this.origin.y, w: s.w, h: s.h }));
+  }
+
+  point(at: BackdropHit | undefined, logged: boolean) {
+    for (const [id, room] of this.rooms) room.point(at?.layer === id ? { key: at.key, logged } : undefined);
+  }
+
+  get cheering(): boolean {
+    return this.facing?.cheering ?? false;
+  }
+
+  cheer(at: BackdropHit, what: Cheer, rarity: ManualRarity, done?: () => void) {
+    const room = this.rooms.get(at.layer);
+    if (room) room.cheer(at.key, what, rarity, done);
+    else done?.();
+  }
+
   /** The world in the top `area` rows of the canvas. */
-  private paint(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean }, area: number) {
+  private paint(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; dive?: { way: Passage; p: number } | undefined }, area: number) {
     const { stack } = this;
     const t0 = performance.now();
-    const want = this.spot(f.depth);
+    const { route } = this;
+    const riding = route !== undefined && f.dive?.way === route;
+    // a planned dive that has landed: exactly there, in the frame the cursor lands
+    if (route && !riding) {
+      if (this.at >= 0 && this.spot(f.depth) === route.end) this.at = route.end;
+      this.route = undefined;
+    }
+    // under reduced motion the camera cuts to where the cursor is going
+    const want = riding ? route.end : this.spot(f.reduced ? this.opts.goal() : f.depth);
     if (this.at < 0) this.at = want;
+    if (riding) this.at = route.at(f.dive!.p);
     const here = Math.floor(this.at);
 
     // the camera follows, quicker the further it has to go, so one layer is a clear step and three are a fall
     const gap = want - this.at;
     this.falling = gap !== 0;
     this.fell = gap === 0 ? 0 : this.fell + f.dt;
-    const crossing = f.reduced ? undefined : this.crossingFor(here);
+    const crossing = f.reduced ? undefined : riding ? (route.own?.out === here ? route.own.crossing : undefined) : this.crossingFor(here);
     this.entering = crossing !== undefined && gap !== 0;
     if (f.reduced) this.at = want;
-    else if (gap !== 0) {
+    else if (gap !== 0 && !riding) {
       // (also while a reaction holds the world still: a fall that stopped would leave two rooms half dissolved)
       // in picture rows, so a fall keeps one speed through rooms and between them
       const rows = Math.abs(this.rows(want) - this.rows(this.at));
@@ -311,7 +453,8 @@ export class Dive implements Backdrop {
     this.wide = w;
     this.high = h;
     const px = h / PIC_H; // drawn pixels to a picture row
-    const x = Math.round((f.W - w) / 2);
+    const lean = (k: number) => LEAN[stack[k]?.id ?? stack[i]!.id] ?? 0;
+    const x = Math.round(((f.W - w) / 2) * (1 + lean(i) + (lean(i + 1) - lean(i)) * smooth(local * 2 - 1)));
     const y = Math.round((area - h) / 2);
     this.origin = { x, y };
     const now = performance.now();
@@ -327,6 +470,7 @@ export class Dive implements Backdrop {
     if (t <= 0) {
       const q = clamp01(local * 2);
       const top = Math.round(zoneOf(old.id) * q * px);
+      this.restTop = top;
       old.room?.draw(w, h, { x: 0, y: -MOVE.sink * q, z: MOVE.push * q }, top, now, f.frozen, gap !== 0);
       // the living picture is a moment behind the lens: at rest it is exactly there
       old.paint(ctx, x, y, gap === 0 && old.room ? old.room.picTop : top, w, h);
@@ -385,6 +529,13 @@ export class Dive implements Backdrop {
     return s && { key: s.key, layer: p.id, x: s.x + this.origin.x, y: s.y + this.origin.y, w: s.w, h: s.h };
   }
 
+  /** What a reaction can act on: everyone and everything in view that is not most of the picture. None while rooms change. */
+  things(): Box[] {
+    if (this.at < 0 || this.at % 1 > 0.5) return [];
+    const seen = this.places.get(this.stack[Math.floor(this.at)]!.id)?.room?.seen ?? [];
+    return seen.filter((s) => s.w * s.h < this.wide * this.high * MOST_OF).map((s) => ({ x: Math.round(s.x + this.origin.x), y: Math.round(s.y + this.origin.y), w: Math.round(s.w), h: Math.round(s.h) }));
+  }
+
   /** Picture rows from the top of the stack to a camera place. */
   private rows(at: number): number {
     const { stack } = this;
@@ -396,8 +547,12 @@ export class Dive implements Backdrop {
 
   /** The one-off out of room i, if there is one: only as the last crossing of a fall (owner, 2026-12-24), the usual fall before it. */
   private crossingFor(i: number): Crossing | undefined {
+    return Math.floor(this.spot(this.opts.goal())) === i + 1 ? this.oneOff(i) : undefined;
+  }
+
+  /** The one-off from room i to the next, if it can play. */
+  private oneOff(i: number): Crossing | undefined {
     if (this.style === 'fall') return undefined;
-    if (Math.floor(this.spot(this.opts.goal())) !== i + 1) return undefined;
     const from = this.stack[i]?.id, to = this.stack[i + 1]?.id;
     const mine = CROSSINGS.filter((c) => c.pair[0] === from && c.pair[1] === to);
     const way = mine.find((c) => c.id === this.picked) ?? mine[0];

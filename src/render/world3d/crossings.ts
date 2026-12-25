@@ -9,7 +9,7 @@ export interface Crossing {
   id: string;
   name: string;
   pair: readonly [LayerId, LayerId];
-  /** How long it takes. */
+  /** How long it takes (shortened 2026-12-25, when the reveal began to wait for the room: they were 2 to 4.4 s). */
   seconds: number;
   /** What the arriving room is asked to draw at progress t; it tells how far the old room has risen itself (`window.SP_GONE`). */
   pose(t: number): { way: { name: string; t: number } };
@@ -19,13 +19,13 @@ const way = (pair: readonly [LayerId, LayerId], id: string, name: string, second
 
 /** One for each pair of rooms, all the owner's picks (2026-12-25 the last six). While several wait for a pick, the first of a pair plays unless another is picked in the debug viewer. */
 export const CROSSINGS: readonly Crossing[] = [
-  way(['application', 'runtime'], 'ledge', 'Off the edge of the square', 2),
-  way(['runtime', 'libraries'], 'stair', 'Down the winding stair', 2.1),
-  way(['libraries', 'userspace'], 'floors', 'Down through the floors', 2.4),
-  way(['userspace', 'kernel'], 'shaft', 'Down the shaft, a gate below', 2.9),
-  way(['kernel', 'drivers'], 'train', 'Down the gear train', 2.5),
-  way(['drivers', 'firmware'], 'pins', 'Down the pins of a lock', 2.8),
-  way(['firmware', 'ring-1'], 'rings', 'Down through the great rings', 3.3),
-  way(['ring-1', 'ring-2'], 'clocks', 'Down the wall of clocks', 3.6),
-  way(['ring-2', 'ring-3'], 'ice', 'Down through the stopped ice', 4.4),
+  way(['application', 'runtime'], 'ledge', 'Off the edge of the square', 1.4),
+  way(['runtime', 'libraries'], 'stair', 'Down the winding stair', 1.5),
+  way(['libraries', 'userspace'], 'floors', 'Down through the floors', 1.6),
+  way(['userspace', 'kernel'], 'shaft', 'Down the shaft, a gate below', 1.8),
+  way(['kernel', 'drivers'], 'train', 'Down the gear train', 1.7),
+  way(['drivers', 'firmware'], 'pins', 'Down the pins of a lock', 1.8),
+  way(['firmware', 'ring-1'], 'rings', 'Down through the great rings', 2),
+  way(['ring-1', 'ring-2'], 'clocks', 'Down the wall of clocks', 2.1),
+  way(['ring-2', 'ring-3'], 'ice', 'Down through the stopped ice', 2.4),
 ];

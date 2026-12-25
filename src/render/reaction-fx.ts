@@ -120,6 +120,17 @@ export const LEAD_MS: Record<TierId, number> = {
 
 export const within = (t: number, [a, b]: readonly [number, number]) => t >= a && t < b;
 
+/** The tier reactions a room can act out with its own props (props3t-react.js in the workshop). */
+export type RoomReaction = 'leak' | 'flip';
+
+/** Which reaction a room acts out at this moment: a Memory leak all along; in the Bit Flip cascade the leak first, then the flip with the inversion; Works on my machine copies the cascade until it freezes. */
+export function roomReaction(act: TierId | undefined, rel: number): RoomReaction | undefined {
+  if (act === 'leak') return 'leak';
+  if (act === 'bitflip') return rel < CASCADE.leakAt ? undefined : rel < CASCADE.invert[0] ? 'leak' : 'flip';
+  if (act === 'womm') return rel >= CASCADE.leakAt && rel < WOMM.freeze ? 'leak' : undefined;
+  return undefined;
+}
+
 export type CursorPose = 'own' | 'flipped' | 'hourglass';
 
 export interface NullionBannerState {

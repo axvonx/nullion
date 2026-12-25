@@ -164,9 +164,9 @@ function buildForm(layer, k, o, THREE, band, alt = false) {
  * (owner, 2026-12-24: "are the critters being overlaid on top of the world or do they physically live in it? ... it should be changed to the latter").
  * A spot is { px: [x, y] } on an open floor, the pixel where its front edge stands, or { at: [x, y, z] } the middle of a surface; `room` [along x, high, along z]
  * is the clear space there and `w`, `h` the most pixels it may fill. It is as large as fits all of these. */
-function stand(spot, floor, camera, THREE, live, size, step = 0, dx = 0, dy = 0) {
+function stand(spot, floor, camera, THREE, live, size, layer, step = 0, dx = 0, dy = 0) {
   const { w: VW, h: VH } = P3.view(), c = camera.position, b = live.box, F = live.foot, y0 = spot.at ? spot.at[1] : spot.floor ?? floor, p = new THREE.Vector3();
-  if (spot.at) p.set(spot.at[0], y0, -spot.at[2]); else { const d = new THREE.Vector3(((spot.px[0] + dx) / VW) * 2 - 1, 1 - ((spot.px[1] + dy) / VH) * 2, 0.5).unproject(camera).sub(c), s = (y0 - c.y) / d.y; if (!(s > 0)) throw new Error(`critters: ${spot.id} is not on the floor`); p.copy(c).addScaledVector(d, s); }
+  if (spot.at) { p.set(spot.at[0], y0, -spot.at[2]); const q = P3.aside(layer, spot.id, spot.at, camera, THREE); if (q) p.set(p.x + q[0], y0, p.z + q[1]); } else { const d = new THREE.Vector3(((spot.px[0] + dx) / VW) * 2 - 1, 1 - ((spot.px[1] + dy) / VH) * 2, 0.5).unproject(camera).sub(c), s = (y0 - c.y) / d.y; if (!(s > 0)) throw new Error(`critters: ${spot.id} is not on the floor`); p.copy(c).addScaledVector(d, s); }
   const to = Math.atan2(c.x - p.x, c.z - p.z), a0 = Math.atan2(camera.matrixWorld.elements[8], camera.matrixWorld.elements[10]), yaw = a0 + (live.flat ? 0 : 0.5 * (to - a0 - yawOf(live.o))), // half towards the eye, half square to the picture: these lenses are wide, and what turns fully to the eye near a side comes out slanted
     cy = Math.cos(yaw), sy = Math.sin(yaw), H = F.hull.map(([x, z]) => [x * cy + z * sy, z * cy - x * sy]), ex = (f) => [Math.min(...H.map(f)), Math.max(...H.map(f))], X = ex((q) => q[0]), Z = ex((q) => q[1]);
   const pxm = (q) => (camera.projectionMatrix.elements[5] * (VH / 2)) / -q.clone().applyMatrix4(camera.matrixWorldInverse).z, fit = Math.min(spot.w / (b[1] - b[0]), spot.h / (b[3] - b[2])) * size; let u = fit / pxm(p);
@@ -176,7 +176,7 @@ function stand(spot, floor, camera, THREE, live, size, step = 0, dx = 0, dy = 0)
   p.y = y0 - F.low * u + 0.002;
   let x0 = 999, x1 = -999, t0 = 999, t1 = -999; for (const [x, z] of H) for (const y of [F.low, F.top]) { const q = new THREE.Vector3(p.x + x * u, p.y + y * u, p.z + z * u).project(camera), a = (q.x + 1) * (VW / 2), e = (1 - q.y) * (VH / 2); x0 = Math.min(x0, a); x1 = Math.max(x1, a); t0 = Math.min(t0, e); t1 = Math.max(t1, e); }
   let e0 = x0, e1 = x1; if (F.card) for (const x of [-F.card, F.card]) { const a = (new THREE.Vector3(p.x + x * cy * u, p.y, p.z - x * sy * u).project(camera).x + 1) * (VW / 2); e0 = Math.min(e0, a + 4); e1 = Math.max(e1, a - 4); }
-  const inX = Math.max(0, 5 - e0) - Math.max(0, e1 - (VW - 5)), inY = -Math.max(0, t1 - (VH - 3)); if (spot.px && step < 4 && (Math.abs(inX) > 0.5 || inY < -0.5)) return stand(spot, floor, camera, THREE, live, size, step + 1, dx + inX, dy + inY); // near the picture's edge it stands further in
+  const inX = Math.max(0, 5 - e0) - Math.max(0, e1 - (VW - 5)), inY = -Math.max(0, t1 - (VH - 3)); if (spot.px && step < 4 && (Math.abs(inX) > 0.5 || inY < -0.5)) return stand(spot, floor, camera, THREE, live, size, layer, step + 1, dx + inX, dy + inY); // near the picture's edge it stands further in
   return { at: [p.x, p.y, -p.z], yaw: yaw / (Math.PI / 180), u, px: { x: (x0 + x1) / 2, y: t1, w: x1 - x0, h: t1 - t0 } };
 }
 /** A critter that walks goes somewhere (owner, 2026-12-24: "why doesn't the possum walk though? it just stays in place. make animals that should move, do so across the screen").
@@ -217,7 +217,7 @@ P3.choose = ({ vid, layer, items, seats, camera, t, THREE, scene, kit }) => {
     if (live.walk) { if (e.form !== live) { e.form = live; e.walk_ = null; } const p = walkOn(e, L, S, live, camera, THREE, (e.big ?? 1) * (L.size?.[e.k] ?? 1), t); live.outer.scale.setScalar(p.u); L.cur[e.k] = e; show[e.k] = [{ id: e.lane, mount: 'roam', path: p.path }]; continue; }
     const spot = ph ? ph.spot(e) : L.own?.[e.k] ?? L.spots.find((s) => s.id === e.spot); if (!spot) throw new Error(`critters: no spot ${e.spot}`);
     if (e.form !== live) { e.form = live; e.at_ = null; }
-    const p = (e.at_ ??= stand(spot, L.floor, camera, THREE, live, (e.big ?? 1) * (L.size?.[e.k] ?? 1)));
+    const p = (e.at_ ??= stand(spot, L.floor, camera, THREE, live, (e.big ?? 1) * (L.size?.[e.k] ?? 1), layer));
     live.outer.scale.setScalar(p.u); L.cur[e.k] = e; e.px = p.px;
     show[e.k] = [{ id: spot.id, mount: 'roam', path: () => ({ at: p.at, yaw: p.yaw }) }];
   }
