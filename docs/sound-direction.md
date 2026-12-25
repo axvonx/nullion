@@ -52,7 +52,8 @@ an answer's tier reaction -20.
   C A G D C) and lands on C, most of them low, each in its own material; the ring or note after the landing is the only thing left sounding. Not a strict rule:
   "it doesn't necessarily have to end on a strict C for some". On Endless's first five: "make the last notes C"; so new ways end on C, and what
   differs is the material and the run before it, which keeps off C until then (loom C A G E D A, books A G E D C A, pipes E D A, plates
-  A G E D C A G E, blocks E D C A G E D).
+  A G E D C A G E, blocks E D C A G E D). On the next five: "yes to all five, no edits". Each last C is that way's own object (a crate set down,
+  a frame springing open, a clay pot, a drop into a vessel, a struck root): asked for a clean C, five makers made nearly the same sine.
 - **Timing:** read event times off the film by decoding it straight through; `ffmpeg -ss` can land a frame late.
 
 ## How a layer gets its sound

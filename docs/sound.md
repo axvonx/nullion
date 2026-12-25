@@ -113,8 +113,8 @@ pixel glyph pops out of the thing that made it and floats up for about a second.
 
 ## The ways down: finished recordings
 
-The daily's nine ways down between rooms (`src/render/world3d/crossings.ts`) and, so far, five of Endless's (loom, books,
-pipes, plates, blocks; its other ways take the usual fall's sounds) are the only sounds in the game that are recordings
+The daily's nine ways down between rooms (`src/render/world3d/crossings.ts`) and, so far, ten of Endless's (loom, books,
+pipes, plates, blocks, parcels, window, throat, water, roots; its other ways take the usual fall's sounds) are the only sounds in the game that are recordings
 (owner, 2026-12-25; the direction is in `docs/sound-direction.md`, "How loud"). Each is one mix, timed to its pictures and with its room's echo in it: `src/audio/ways/<id>.flac`, listed in `ways.json`, read by
 `src/audio/ways.ts`, played by `playWay` in `src/audio/sound.ts`.
 

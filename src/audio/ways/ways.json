@@ -44,15 +44,40 @@
     "seconds": 4.4,
     "to": "ring-3"
   },
+  "parcels": {
+    "mid": 2.093,
+    "seconds": 3.4,
+    "to": "browser"
+  },
+  "window": {
+    "mid": 2.493,
+    "seconds": 4.2,
+    "to": "application"
+  },
   "harness": {
     "mid": 2.043,
     "seconds": 3.3,
     "to": "bytecode"
   },
+  "throat": {
+    "mid": 2.093,
+    "seconds": 3.4,
+    "to": "jit"
+  },
   "books": {
     "mid": 2.093,
     "seconds": 3.4,
     "to": "linker"
+  },
+  "water": {
+    "mid": 2.343,
+    "seconds": 3.9,
+    "to": "kernel-entry"
+  },
+  "roots": {
+    "mid": 2.193,
+    "seconds": 3.6,
+    "to": "kernel-vfs"
   },
   "pipes": {
     "mid": 2.193,

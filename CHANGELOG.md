@@ -8,7 +8,7 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
-- Endless: the ways down into Bytecode, the dynamic linker, the block layer, the scheduler and microcode have sounds of their own, each falling to a low C. (minor)
+- Endless: ten ways down have sounds of their own, each ending on C: into the browser, the application, Bytecode, the JIT compiler, the dynamic linker, the system call entry, the virtual file system, the block layer, the scheduler and microcode. (minor)
 
 ## 0.33.1-alpha — 2026-12-25
 
