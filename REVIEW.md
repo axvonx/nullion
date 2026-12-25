@@ -6,15 +6,11 @@ them by hand. Tick or delete items as they're done; tell Claude which ones passe
 re-running the pipeline). Claude keeps this file current as part of every task (`docs/review-sheets.md`, "Keep the
 queue current").
 
-## Waiting from the night of 2026-12-25 (start page: `.lavish/morning/index.html`)
+## Waiting since 2026-12-25
 
-1. **The 3D daily's push and its version bump** (minor): everything is committed, nothing is pushed.
-2. **Slow devices:** still pictures of the 3D rooms instead of the old 2D world (built that way).
-3. **Achievements** (`.lavish/achievements/index.html`): three looks, and whether the face may stop being the tier's icon.
-4. **The words** of the new Field Manual pages and the Endless sign are an agent's, for you to rewrite: `npm run writing:report -- --pages`.
-
-Answered that morning: the ways down, the phone shots and the sign; 23 of the 24 Endless rooms are good, Landauer is being reworked (no title, much
-less in it, a massive black hole); all sixteen critter ideas are a yes and being built.
+1. **Landauer limit's room:** three versions with a much bigger black hole, no name, far less in it (`layer-landauer.html`, `-z6`, `-z7` in `.lavish/fidelity/`).
+2. **Achievements** (`.lavish/achievements/index.html`): the hybrid of D and G is being built.
+3. **The words** of the new Field Manual pages and the Endless sign are an agent's, for you to rewrite: `npm run writing:report -- --pages`.
 
 ## Review sheets, most important first
 
