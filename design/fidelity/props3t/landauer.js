@@ -2,7 +2,7 @@
 // as furniture (owner: "props should never grow tiny, when too small, just make the model itself logically larger"). A prop stays in its place and has no face (owner, 2026-12-24).
 // The owner wants this room much quieter and the hole massive beside everything (2026-12-25): so at most one of these is there on a day, set down on the one piece of rock among today's visitors, no larger than they are.
 // Before that they hung on chains from the ship (tools/props/work/landauer/before-2026-12-25). Where the rock is: `room` in the scene (scenes/landauer/z5-3t.js).
-// Dark iron takes the disk's red; glass and bits are the lone bit's blue; what is hot is the disk's own orange. The game's lone bit and its horizon are the scene itself.
+// Dark iron takes the disk's red, and its edges are a good step lighter than that, because the hole's red ring hangs right behind it (the owner's height, 2026-12-25); glass and bits are the lone bit's blue; what is hot is the disk's own orange. The game's lone bit and its horizon are the scene itself.
 {
 const K = T3, { THREE, box, V } = K, VID = window.SP_ORDER.landauer[0], ROOM = SCENES[VID].room, PI = Math.PI;
 const at = (m, x, y, z) => { m.position.copy(V(x, y, z)); return m; };
@@ -18,7 +18,7 @@ const rod = (a, b, r, m, seg = 8, r1 = r) => { const A = V(...a), D = V(...b).su
 const smooth = (a, b, v) => { const k = Math.max(0, Math.min(1, (v - a) / (b - a))); return k * k * (3 - 2 * k); };
 const mod = (a, n) => ((a % n) + n) % n;
 const quiet = (o) => { o.traverse((m) => { m.userData.noShadow = true; }); return o; };
-const pal = (M) => ({ iron: M('rock', { colour: '#7c4a3c', fill: 0.22 }), ironHi: M('rock', { colour: '#a86848', fill: 0.22 }), ironLo: M('rock', { colour: '#4a2620', fill: 0.24 }), edge: M('rock', { colour: '#e09860', fill: 0.27 }), dark: M('void', { colour: '#03040a', fill: 0 }), brass: M('lamp', { colour: '#c08840', fill: 0.2 }),
+const pal = (M) => ({ iron: M('rock', { colour: '#7c4a3c', fill: 0.22 }), ironHi: M('rock', { colour: '#d09468', fill: 0.4 }), ironLo: M('rock', { colour: '#4a2620', fill: 0.24 }), edge: M('rock', { colour: '#ffd0a0', fill: 0.46 }), dark: M('void', { colour: '#03040a', fill: 0 }), brass: M('lamp', { colour: '#c08840', fill: 0.2 }),
   glass: M('kt', { colour: '#4a90c0', fill: 0.34 }), glassHi: M('bit', { colour: '#8cc8e8', fill: 0.5 }), blue: M('bit', { colour: '#000000', emissive: '#4ca8d6' }), white: M('bit', { colour: '#000000', emissive: '#e6f8ff' }), hot: M('lamp', { colour: '#000000', emissive: '#f2922a' }), hotHi: M('lamp', { colour: '#000000', emissive: '#fff0c8' }), ember: M('rock', { colour: '#000000', emissive: '#dc5a1a' }) });
 /** Sets a thing down: its parts are drawn from their own foot (y 0). */
 const stand = (parts, tick) => ({ obj: group(parts), tick });

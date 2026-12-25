@@ -8,8 +8,8 @@ queue current").
 
 ## Waiting since 2026-12-25
 
-1. **Polished ways down:** nothing to do yet; before and after films of all thirteen come on one page when the last is done.
-2. **Achievements:** the look (G2, your brightness) and an Error rarity above Bit Flip are settled. Still yours: the names and ticks on `REVIEW-achievements.md`, and which achievements are Errors (advice: only the perfect day).
+1. **Ways down, as they land** (`.lavish/fidelity/ways-landed-1.html`): eleven polished ones, before and after, and the two new Endless rooms. Browser and JIT compiler follow.
+2. **Achievements:** the look (G2, your brightness) and an Error rarity, for the perfect day only, are settled. Still yours: the names and ticks on `REVIEW-achievements.md`.
 3. **The words** of the new Field Manual pages and the Endless sign are an agent's, for you to rewrite: `npm run writing:report -- --pages`.
 4. **Sounds for the 3D daily, round 2** (`.lavish/sound3d/index.html`): ten sounds rebuilt as quiet background details at the game's own level; judge each, the level itself, and whether the other ten follow.
 

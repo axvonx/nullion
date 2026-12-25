@@ -30,7 +30,7 @@ identical". Unpicked ones in `unpicked/2026-12-25/`. From here on one built way 
 way, the daily's too, gets "texture and polish" (`POLISH-BRIEF.md`), shown all at once when all of it is done. Landauer's room: Whole, with a slider for
 how near the hole is: they set nearness 50, and the hole 18 lower on the wide picture and 42 on the phone.
 
-**Polish, state:** the files in `ways/` carry it as it lands (Drivers, Firmware and the three rings so far, 2026-12-25), but the game does not: don't pack until
+**Polish, state:** the files in `ways/` carry it as it lands (2026-12-25: Drivers, Firmware, the three rings, Runtime, Libraries, Userspace, Kernel, Bytecode and Dynamic linker done; Browser's clouds and the JIT compiler's flames being redone), but the game does not: don't pack until
 the owner has seen before and after.
 
 **Later:** extend the taller rooms and the usual fall to the other daily rooms, filling floors that run thin below the
