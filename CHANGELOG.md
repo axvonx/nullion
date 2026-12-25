@@ -9,6 +9,9 @@ player-facing release notes, when they exist, live in `writing/`.
 ## Unreleased
 
 - The nine ways down between the daily's rooms have sounds of their own, made from real recordings to fit what is on screen: a cable car, a book the size of a stair, hidden gears, lock springs, splitting ice and the rest. They replace the plunge and landing sounds there, and Settings links to the recordings' makers. (minor)
+
+## 0.30.1-alpha — 2026-12-25
+
 - The ways down between the daily's rooms take as long as they were made to again (2 to 4.4 s), so their detail and sound have room. (patch)
 
 ## 0.30.0-alpha — 2026-12-25
