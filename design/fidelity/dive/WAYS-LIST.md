@@ -15,3 +15,7 @@ room · name · kind of space · what moves · light and colour · how the room 
 - bytecode · Down through the great loom · inside a loom · cards, cords, cloth · warm wood · by the mill
 - jit · Down the furnace's throat · brick furnace · burning cards, dripping metal · dark to orange · by the opened roof
 - linker · Between the closing books · between colossal books · books closing like a zip · leather, then iron · by the opened roof
+- kernel-entry · Down with the water · a canal lock under the open dusk sky, then its drain · the water sinks with you, then swirls away · wet green and grey, lamps · through the drain in the lock's floor
+- kernel-vfs · Down the roots · inside dark earth, among the roots of one great tree · a light runs down the forks to the one it wants · violet-black earth, pale roots, amber · through the soil over the brick vault
+- kernel-mm · Down the hatch · open air high over a night harbour in a cavern · cranes lower numbered boxes onto the lit deck of a ship beneath you, growing · teal night, one warm deck · by the ship's own hatch
+- kernel-block · Where the pipes join · a dry dark forest of copper and glass pipes, no walls · glowing slugs race down past you; pipe joins pipe, forty to three · night blue, copper, teal, amber and violet slugs · along the last three pipes, over the chutes
