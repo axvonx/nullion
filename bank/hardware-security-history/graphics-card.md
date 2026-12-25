@@ -1560,7 +1560,7 @@ id: graphics-card · domain: hardware-security-history · status: approved
 
 ## Bit Flip
 - PC Weasel 2000
-  note: An ISA card that poses as the PC's video adapter but never drives a monitor, turning the text screen into a serial console instead.
+  note: A card that poses as the PC's video adapter but never drives a monitor, turning the text screen into a serial console instead.
 
 ## Inbox
 - Radeon RX Vega 64 Liquid (suggested: race)

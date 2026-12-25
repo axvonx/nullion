@@ -1,5 +1,5 @@
 # Name an AMD CPU microarchitecture
-id: amd-microarchitecture · domain: hardware-security-history · status: draft
+id: amd-microarchitecture · domain: hardware-security-history · status: approved
 > An AMD CPU microarchitecture or core or die codename (Zen, Zen 2, Bulldozer, K8, Jaguar, Barton, Thuban), any era, but not GPU architectures like RDNA, or product brands like Ryzen or Athlon.
 
 ## Off-by-one
@@ -154,6 +154,7 @@ id: amd-microarchitecture · domain: hardware-security-history · status: draft
 
 ## Bit Flip
 - Agena | Agena FX
+  note: The first Phenoms shipped in 2007 with a TLB bug, erratum 298, whose BIOS workaround cost noticeable performance until the B3 stepping fixed it in silicon.
 
 ## Inbox
 - Seattle (suggested: heisenbug)

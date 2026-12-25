@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { formatLocalDate, puzzleNumber, EPOCH } from '../core/day';
 import { parseIndex } from './bank-format';
 import {
-  CLUSTER_GAP, CURATION, FIRST_CLASS, HARD_MIN, MAX_HARD, MAX_PER_DOMAIN, MIN_DAYS_AHEAD, OPENER_MAX, SCHEDULE_DAYS_AHEAD, extendSchedule,
+  CLUSTER_GAP, CURATION, FIRST_CLASS, HARD_MIN, MAX_HARD, MAX_PER_DOMAIN, MIN_DAYS_AHEAD, OPENER_MAX, SCHEDULE_DAYS_AHEAD, extendSchedule, scheduleDaysAhead,
   formatSchedule, liveCuration, parseClusters, parseEntry, parseReserved, parseSchedule, parseThemes, rotation, themesOn, eventsOn,
 } from './schedule';
 
@@ -30,7 +30,7 @@ describe('daily schedule', () => {
       // Regenerate: today and earlier stay frozen, the future is rescheduled from the current approved pool.
       const current = parseSchedule(readFileSync(schedulePath, 'utf8'));
       const curation = liveCuration(themesText(), readFileSync(new URL('entry.md', bankDir), 'utf8'), clustersText(), new Set(approved.map((r) => r.id)), dayOf);
-      const next = extendSchedule(current, approved, today, today + SCHEDULE_DAYS_AHEAD, curation);
+      const next = extendSchedule(current, approved, today, today + scheduleDaysAhead(approved, parseReserved(themesText())), curation);
       writeFileSync(schedulePath, formatSchedule(next, dateOf));
     }
     const s = parseSchedule(readFileSync(schedulePath, 'utf8'));
@@ -53,6 +53,16 @@ describe('daily schedule', () => {
     // A reserved category plays only on a day that pins it, so one that no day pins would never be asked.
     const pinned = new Set([...parseThemes(themesText())].filter(([when]) => !/^\d{2}$/.test(when) && !when.includes('..')).flatMap(([, t]) => t.ids));
     for (const id of reserved) expect(pinned.has(id), `bank/themes.md reserves ${id}, which no day pins`).toBe(true);
+  });
+
+  it('a regeneration reaches far enough to ask every category, however long the first-class lane is', () => {
+    expect(scheduleDaysAhead(realShaped)).toBe(SCHEDULE_DAYS_AHEAD);
+    const long = [...realShaped, ...Array.from({ length: 68 }, (_, i) => ({ id: `n${i}`, domain: FIRST }))]; // 90 in the lane
+    const days = scheduleDaysAhead(long);
+    expect(days).toBeGreaterThanOrEqual(90);
+    const asked = new Set([...extendSchedule(new Map(), long, 0, days).values()].flat());
+    expect(long.filter((c) => !asked.has(c.id))).toEqual([]);
+    expect(scheduleDaysAhead(long, new Set(long.filter((c) => c.id.startsWith('n')).map((c) => c.id)))).toBe(SCHEDULE_DAYS_AHEAD);
   });
 
   it('frozen rows survive regeneration; the future honours cooldown and the domain cap', () => {

@@ -1921,7 +1921,7 @@ id: system-on-chip · domain: hardware-security-history · status: approved
 
 ## Bit Flip
 - Sony Handheld Engine
-  note: Inside the 2004 PlayStation Portable: one chip with two MIPS R4000-based cores, Allegrex for games and the Media Engine for video, plus the GPU and its embedded DRAM.
+  note: Sony's own ARM chip, announced in July 2003 for a single family of machines: its CLIÉ handhelds.
 
 ## Inbox
 - BOOM (Berkeley Out-of-Order Machine) | BOOM (suggested: heisenbug)

@@ -1,5 +1,5 @@
 # Name a game that was released for phones (feature phone, iOS or Android), including ports
-id: mobile-game · domain: everyday-computing · status: draft
+id: mobile-game · domain: everyday-computing · status: approved
 > A video game released on mobile phones (Angry Birds, Candy Crush Saga, Flappy Bird, Pokémon Go, Snake), feature-phone games included, cross-platform games only if they had a phone release, but not browser-only or handheld-console-only games.
 
 ## Off-by-one
@@ -35,6 +35,7 @@ id: mobile-game · domain: everyday-computing · status: draft
 
 ## Works on my machine
 - Raid: Shadow Legends
+  note: and nobody even paid you to mention it.
 
 ## Null pointer exception
 - Akinator (auto)
@@ -1056,3 +1057,4 @@ id: mobile-game · domain: everyday-computing · status: draft
 
 ## Bit Flip
 - Boyfriend Maker
+  note: Apple pulled this dating sim, rated for ages 4 and up, from the App Store in 2012 after its chatbot boyfriend sent players sexual and disturbing replies.

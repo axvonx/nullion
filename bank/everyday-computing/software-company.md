@@ -1,5 +1,5 @@
 # Name a company known mainly for its software
-id: software-company · domain: everyday-computing · status: draft
+id: software-company · domain: everyday-computing · status: approved
 > A company, current or defunct, known mainly for making software (Microsoft, Adobe, Oracle, Canonical, Borland, Lotus), game studios and publishers like EA included, but not firms known mainly for hardware or online services, like Apple or Google.
 
 ## Off-by-one
@@ -1985,6 +1985,7 @@ id: software-company · domain: everyday-computing · status: draft
 
 ## Bit Flip
 - Wisdom Tree
+  note: Its unlicensed SNES game Super 3D Noah's Ark ran on the Wolfenstein 3D engine and only booted with an official cartridge plugged into its top.
 
 ## Inbox
 - Geoff. Brayford & Associates (suggested: heisenbug)

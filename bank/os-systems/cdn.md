@@ -1,5 +1,5 @@
 # Name a CDN (content delivery network) provider or service
-id: cdn · domain: os-systems · status: draft
+id: cdn · domain: os-systems · status: approved
 > A content delivery network or CDN service (Cloudflare, Akamai, Fastly, CloudFront, jsDelivr, Netflix Open Connect), commercial, public or in-house, current or defunct, but not general cloud providers or web hosts.
 
 ## Off-by-one
@@ -148,6 +148,7 @@ id: cdn · domain: os-systems · status: draft
 
 ## Bit Flip
 - CoralCDN | Coral Content Distribution Network | Coral Cache
+  note: From 2004, adding .nyud.net to a URL's hostname sent it through Michael Freedman's peer-to-peer CDN, a popular way to reach sites flattened by Slashdot.
 
 ## Inbox
 - GlobalConnect | GlobalConnect CDN (suggested: heisenbug)

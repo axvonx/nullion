@@ -1,5 +1,5 @@
 # Name an internet company from the late-1990s dot-com bubble (founded or IPO'd 1995-2001), whether it crashed or survived
-id: dot-com-company · domain: everyday-computing · status: draft
+id: dot-com-company · domain: everyday-computing · status: approved
 > An internet business founded or taken public in the 1995-2001 dot-com bubble (Pets.com, Webvan, GeoCities, Netscape, eToys, Kozmo.com), failed or surviving, but not hardware makers, or companies founded after 2001.
 
 ## Off-by-one
@@ -451,6 +451,7 @@ id: dot-com-company · domain: everyday-computing · status: draft
 
 ## Bit Flip
 - Pixelon
+  note: Blew about $16 million on its 1999 iBash launch party in Las Vegas, then learned that its founder, "Michael Fenne", was really the fugitive con man David Kim Stanley.
 
 ## Inbox
 - Pizza.com (suggested: heisenbug)

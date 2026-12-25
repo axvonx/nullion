@@ -403,7 +403,7 @@ id: microprocessor · domain: hardware-security-history · status: approved
 - OPD Mini Processor (auto)
 - ELVEES Multicore | Multicore (auto)
 - SPARClite (auto)
-- Sony Handheld Engine | Allegrex (auto)
+- Sony Handheld Engine (auto)
 - AMD Chagall (auto)
 - AMD Colfax (auto)
 - AMD Fire Range (auto)
@@ -915,3 +915,4 @@ id: microprocessor · domain: hardware-security-history · status: approved
 - ARM Cortex-A7 MPCore (suggested: race)
 - Intel PXA271 (suggested: race)
 - Intel PXA272 (suggested: race)
+- Allegrex

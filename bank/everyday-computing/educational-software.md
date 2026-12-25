@@ -1,5 +1,5 @@
 # Name a classic educational game or learning program (like Oregon Trail or Duolingo)
-id: educational-software · domain: everyday-computing · status: draft
+id: educational-software · domain: everyday-computing · status: approved
 > A program, app or game made mainly to teach (The Oregon Trail, Mavis Beacon Teaches Typing, Reader Rabbit, Number Munchers, Duolingo), edutainment included, but not general-purpose games or reference works like encyclopedias.
 
 ## Off-by-one
@@ -12,6 +12,7 @@ id: educational-software · domain: everyday-computing · status: draft
 
 ## Works on my machine
 - I.M. Meen
+  note: grammar homework from the studio behind two of the CD-i Zelda games. you came for the memes, not the commas.
 
 ## Null pointer exception
 - Carmen Sandiego | Where in the World Is Carmen Sandiego? | Where in the U.S.A. Is Carmen Sandiego? | Where in Time Is Carmen Sandiego? | Where in Europe Is Carmen Sandiego? | Where in Space Is Carmen Sandiego? | Where in America's Past Is Carmen Sandiego? | Where in North Dakota Is Carmen Sandiego? | Where on Google Earth is Carmen Sandiego? | Carmen Sandiego Math Detective | Carmen Sandiego Word Detective | Carmen Sandiego's Great Chase Through Time | Where in the USA Is Carmen Sandiego? | Carmen Sandiego Adventures in Math | Carmen Sandiego Returns (auto)
@@ -525,6 +526,7 @@ id: educational-software · domain: everyday-computing · status: draft
 
 ## Bit Flip
 - Rocky's Boots
+  note: Warren Robinett, who hid his name in Atari's Adventure, co-designed this 1982 Apple II game, reusing Adventure's room-to-room style to teach logic gates.
 
 ## Inbox
 - The Market Trail (suggested: heisenbug)

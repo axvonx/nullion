@@ -1,0 +1,66 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "594ad290814ab6a1",
+ "rejected": [
+  {
+   "guess": "dtrace",
+   "verdict": "scope-out",
+   "why": "It ships with macOS and isn't standard on Linux, so it passes the prompt's parenthetical, but the scope excludes it for its Solaris origin and use on other systems."
+  },
+  {
+   "guess": "brew",
+   "verdict": "fair",
+   "why": "Homebrew is a third-party install and does not ship with macOS, which the prompt requires."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Built-in Mac commands that a Linux box lacks, with Homebrew correctly excluded."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Limits to base-install Darwin system utilities, so would reject swift, xcodebuild, instruments, ibtool and Rez."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "On macOS but not on Linux, with uncertainty about facts rather than meaning."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "narrower",
+   "note": "Thinks of how-to Terminal tricks, so would reject developer items such as swift, lldb and xcodebuild."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "swift",
+   "objection": "All four readings: a cross-platform language toolchain that also runs on Linux, not a Mac-only command."
+  },
+  {
+   "answer": "xcodebuild",
+   "objection": "Engineer and gamer: it needs a full Xcode download, so it is not part of the base macOS install."
+  },
+  {
+   "answer": "lldb",
+   "objection": "CS student and developer: a cross-platform debugger in common use on Linux."
+  },
+  {
+   "answer": "instruments",
+   "objection": "Engineer: part of Xcode rather than macOS."
+  },
+  {
+   "answer": "Rez",
+   "objection": "Engineer: a developer-tools resource compiler, not part of the base system."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The parenthetical defines Mac-only as merely \"not standard on Linux\", which admits dtrace, while the scope requires Apple-specific tools (and swift in the bank fails that test).",
+ "reword": "Name an Apple-specific Terminal command (one that ships with macOS)",
+ "sourcing": "curated",
+ "sourcing_why": "The commands are real and listed in macOS man pages and tool directories, but deciding which are Apple-specific and including removed ones requires assembly from several sources.",
+ "structure": "fine"
+}

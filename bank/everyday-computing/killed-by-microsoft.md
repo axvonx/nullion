@@ -1,5 +1,5 @@
 # Name a Microsoft product, service or device that Microsoft has discontinued (any Windows version, app, game, console or gadget)
-id: killed-by-microsoft · domain: everyday-computing · status: draft
+id: killed-by-microsoft · domain: everyday-computing · status: approved
 > A Microsoft product, service or named feature that was discontinued (Internet Explorer, Zune, Windows Phone, Clippy, Encarta, Kinect), but not ones still sold or supported, or Windows versions that only reached end of support.
 
 ## Off-by-one
@@ -20,6 +20,7 @@ id: killed-by-microsoft · domain: everyday-computing · status: draft
 
 ## Works on my machine
 - Microsoft Bob | Bob
+  note: dead in about a year, survived by Comic Sans, which was drawn for it and missed the deadline.
 
 ## Null pointer exception
 - Windows 98 | Win98 | Windows 98 Second Edition | Windows 98 SE (auto)
@@ -565,6 +566,7 @@ id: killed-by-microsoft · domain: everyday-computing · status: draft
 
 ## Bit Flip
 - Z-80 SoftCard | SoftCard | Microsoft SoftCard
+  note: Microsoft's first hardware product, in 1980, was a card that put a Z80 in the Apple II so it could run CP/M software.
 
 ## Inbox
 - Surface Pro (1st generation) | Surface Pro 1 | Surface Pro 2 | Surface Pro 3 | Surface Pro 4 | Surface Pro 6 | Surface Pro 7 | Surface Pro 8 | Surface Pro 9 | Surface Pro 10 (suggested: race)

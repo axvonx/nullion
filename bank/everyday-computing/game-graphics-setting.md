@@ -1,5 +1,5 @@
 # Name a graphics setting in a PC game's video options menu (e.g. anti-aliasing, V-Sync)
-id: game-graphics-setting · domain: everyday-computing · status: draft
+id: game-graphics-setting · domain: everyday-computing · status: approved
 > A graphics option found in PC game settings menus (anti-aliasing, V-Sync, ray tracing, motion blur, DLSS, anisotropic filtering), named techniques and upscalers included, but not display resolutions, hardware specs or performance overlays.
 
 ## Off-by-one
@@ -156,6 +156,7 @@ id: game-graphics-setting · domain: everyday-computing · status: draft
 
 ## Bit Flip
 - TressFX
+  note: AMD's hair simulation debuted in 2013's Tomb Raider, spending GPU time on thousands of individually simulated strands on Lara Croft's head.
 
 ## Inbox
 - SMAA T2x (suggested: heisenbug)

@@ -276,7 +276,7 @@ id: wiki · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - Susning.nu
-  note: Sweden's largest early wiki, started by Lars Aronsson in 2001, shut off public editing in April 2004 because vandalism and spam had become unmanageable.
+  note: Sweden's largest early wiki, started by Lars Aronsson in 2001, shut off public editing in April 2004 because of vandalism.
 
 ## Inbox
 - Taiwan.md (suggested: race)

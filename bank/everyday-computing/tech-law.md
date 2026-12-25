@@ -1,5 +1,5 @@
 # Name a piece of legislation about computers or the internet
-id: tech-law · domain: everyday-computing · status: draft
+id: tech-law · domain: everyday-computing · status: approved
 > A statute, regulation, directive or bill about computers, data or the internet, from any country (GDPR, DMCA, COPPA, Section 230, CFAA), failed bills like SOPA included, but not court cases, company terms of service, or adages called laws (Moore's law).
 
 ## Off-by-one
@@ -249,3 +249,4 @@ id: tech-law · domain: everyday-computing · status: draft
 
 ## Bit Flip
 - Hessian Data Protection Act | Hessisches Datenschutzgesetz
+  note: Passed by the German state of Hesse in 1970, it is widely regarded as the world's first data protection law, 48 years before GDPR took effect.

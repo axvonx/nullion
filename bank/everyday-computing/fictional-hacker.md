@@ -1,5 +1,5 @@
 # Name a fictional hacker or programmer
-id: fictional-hacker · domain: everyday-computing · status: draft
+id: fictional-hacker · domain: everyday-computing · status: approved
 > A fictional character whose hacking or programming defines them, in film, TV, books or games (Neo, Elliot Alderson, Lisbeth Salander, Zero Cool, Hiro Protagonist), but not AIs, robots or computers, all-round geniuses like Tony Stark, or real people.
 
 ## Off-by-one
@@ -121,6 +121,7 @@ id: fictional-hacker · domain: everyday-computing · status: draft
 
 ## Bit Flip
 - Barbara Gordon | Oracle
+  note: After the Joker paralysed her in The Killing Joke (1988), Kim Yale and John Ostrander brought Batgirl back as the hacker Oracle in Suicide Squad #23 (1989).
 
 ## Inbox
 - Kenji Koiso (suggested: race)

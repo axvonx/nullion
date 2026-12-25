@@ -894,7 +894,7 @@ id: defunct-computer-company · domain: hardware-security-history · status: app
 
 ## Bit Flip
 - Foonly
-  note: Its F-1, a one-off PDP-10-compatible machine built for Triple-I, rendered much of the CGI in Disney's 1982 film Tron.
+  note: Its F-1, a one-off PDP-10-compatible machine built for Triple-I, rendered some of the CGI in Disney's 1982 film Tron.
 
 ## Inbox
 - Eyetech (suggested: heisenbug)

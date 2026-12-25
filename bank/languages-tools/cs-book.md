@@ -1,5 +1,5 @@
 # Name a famous book about computer science or programming
-id: cs-book · domain: languages-tools · status: draft
+id: cs-book · domain: languages-tools · status: approved
 > A well-known published computer science or programming book (The C Programming Language, SICP, The Art of Computer Programming, Design Patterns, The Mythical Man-Month), by title or nickname like K&R, but not novels, papers or online-only tutorials.
 
 ## Off-by-one
@@ -15,6 +15,7 @@ id: cs-book · domain: languages-tools · status: draft
 
 ## Works on my machine
 - A Commentary on the UNIX Operating System | Lions' Commentary | Lions book
+  note: you are not expected to understand this. for years you were barely allowed to photocopy it.
 
 ## Null pointer exception
 - Programming Perl | Camel Book | Camel Book Perl (auto)
@@ -230,6 +231,7 @@ id: cs-book · domain: languages-tools · status: draft
 
 ## Bit Flip
 - The Preparation of Programs for an Electronic Digital Computer | Wilkes Wheeler Gill
+  note: Wilkes, Wheeler and Gill published it in 1951, generally regarded as the first book on programming, and it already came with a subroutine library, the one built for Cambridge's EDSAC.
 
 ## Inbox
 - JavaScript: The Definitive Guide (suggested: leak)

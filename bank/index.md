@@ -2,7 +2,7 @@
 
 <!-- Generated from the category files by `npm run bank:index`; CI fails if it is stale. Edit the category files, not this. -->
 
-392 categories: 64 draft, 304 approved, 24 retired.
+392 categories: 41 draft, 327 approved, 24 retired.
 
 | id | prompt | domain | status | answers | unconfirmed | inbox |
 |---|---|---|---|---|---|---|
@@ -88,7 +88,7 @@
 | cloud-storage | Name a cloud storage or file sync service | everyday-computing | approved | 132 | 131 | 0 |
 | collaboration-tool | Name a team collaboration app (e.g. team chat, a task board, project tracker or shared workspace) | everyday-computing | draft | 258 | 257 | 0 |
 | common-password | Name a common password | everyday-computing | draft | 9366 | 9364 | 5 |
-| computer-component | Name a physical component or part found inside a desktop computer case | everyday-computing | draft | 222 | 221 | 63 |
+| computer-component | Name a physical component or part found inside a desktop computer case | everyday-computing | approved | 222 | 221 | 63 |
 | computer-film | Name a film or TV series about computers or hackers | everyday-computing | draft | 202 | 201 | 20 |
 | computer-port | Name a computer port or connector | everyday-computing | approved | 257 | 255 | 2 |
 | console-accessory | Name a video game controller or accessory | everyday-computing | draft | 182 | 181 | 9 |
@@ -97,22 +97,22 @@
 | display-resolution | Name a display resolution | everyday-computing | draft | 80 | 78 | 2 |
 | display-technology | Name a display technology | everyday-computing | approved | 194 | 192 | 0 |
 | dos-game | Name an MS-DOS game | everyday-computing | approved | 2282 | 2281 | 10 |
-| dot-com-company | Name an internet company from the late-1990s dot-com bubble (founded or IPO'd 1995-2001), whether it crashed or survived | everyday-computing | draft | 438 | 437 | 7 |
+| dot-com-company | Name an internet company from the late-1990s dot-com bubble (founded or IPO'd 1995-2001), whether it crashed or survived | everyday-computing | approved | 438 | 437 | 7 |
 | e-reader | Name an e-reader | everyday-computing | approved | 118 | 117 | 0 |
 | early-video-game | Name a video game made before 1980 | everyday-computing | approved | 204 | 203 | 2 |
-| educational-software | Name a classic educational game or learning program (like Oregon Trail or Duolingo) | everyday-computing | draft | 510 | 508 | 9 |
+| educational-software | Name a classic educational game or learning program (like Oregon Trail or Duolingo) | everyday-computing | approved | 510 | 508 | 9 |
 | electronic-toy | Name an electronic toy | everyday-computing | draft | 160 | 159 | 7 |
 | email-client | Name an email client or service | everyday-computing | approved | 206 | 205 | 0 |
 | emoji | Name an emoji | everyday-computing | approved | 1704 | 1703 | 6 |
 | emoticon | Name an emoticon | everyday-computing | draft | 0 | 0 | 0 |
 | emulator | Name an emulator | everyday-computing | approved | 290 | 288 | 43 |
-| fictional-hacker | Name a fictional hacker or programmer | everyday-computing | draft | 108 | 107 | 42 |
-| file-extension | Name a file extension for programs, installers or system files (like .exe) | everyday-computing | draft | 1425 | 1424 | 2 |
+| fictional-hacker | Name a fictional hacker or programmer | everyday-computing | approved | 108 | 107 | 42 |
+| file-extension | Name a file extension for programs, installers or system files (like .exe) | everyday-computing | approved | 1425 | 1424 | 2 |
 | file-manager | Name a file manager | everyday-computing | approved | 130 | 128 | 0 |
 | file-sharing | Name a file-sharing network or program | everyday-computing | approved | 209 | 207 | 3 |
 | game-company | Name a video game company | everyday-computing | approved | 2045 | 2043 | 8 |
 | game-developer | Name a video game designer or programmer | everyday-computing | draft | 395 | 394 | 3 |
-| game-graphics-setting | Name a graphics setting in a PC game's video options menu (e.g. anti-aliasing, V-Sync) | everyday-computing | draft | 143 | 142 | 24 |
+| game-graphics-setting | Name a graphics setting in a PC game's video options menu (e.g. anti-aliasing, V-Sync) | everyday-computing | approved | 143 | 142 | 24 |
 | gui-widget | Name a GUI widget | everyday-computing | approved | 189 | 187 | 0 |
 | image-file-format | Name an image file format | everyday-computing | approved | 773 | 772 | 47 |
 | information-unit | Name a unit of information | everyday-computing | approved | 83 | 82 | 0 |
@@ -125,14 +125,14 @@
 | keyboard-key | Name a keyboard key | everyday-computing | approved | 366 | 364 | 1 |
 | keyboard-layout | Name a keyboard layout | everyday-computing | approved | 368 | 366 | 20 |
 | killed-by-google | Name a Google product that was shut down | everyday-computing | approved | 293 | 292 | 7 |
-| killed-by-microsoft | Name a Microsoft product, service or device that Microsoft has discontinued (any Windows version, app, game, console or gadget) | everyday-computing | draft | 550 | 548 | 28 |
+| killed-by-microsoft | Name a Microsoft product, service or device that Microsoft has discontinued (any Windows version, app, game, console or gadget) | everyday-computing | approved | 550 | 548 | 28 |
 | mac-bundled-app | Name a program that came with a Mac | everyday-computing | approved | 115 | 113 | 0 |
 | machine-translation | Name a machine translation system | everyday-computing | approved | 131 | 130 | 1 |
 | macos-version | Name a macOS or classic Mac OS version | everyday-computing | draft | 97 | 95 | 14 |
 | malware-type | Name a type of malware | everyday-computing | approved | 98 | 97 | 0 |
 | map-software | Name a map app or GIS program | everyday-computing | approved | 699 | 698 | 3 |
 | media-player | Name a media player | everyday-computing | approved | 232 | 230 | 1 |
-| mobile-game | Name a game that was released for phones (feature phone, iOS or Android), including ports | everyday-computing | draft | 1041 | 1039 | 0 |
+| mobile-game | Name a game that was released for phones (feature phone, iOS or Android), including ports | everyday-computing | approved | 1041 | 1039 | 0 |
 | mobile-network-standard | Name a mobile network standard | everyday-computing | approved | 85 | 84 | 3 |
 | mobile-operating-system | Name a smartphone or mobile operating system | everyday-computing | approved | 109 | 108 | 4 |
 | music-software | Name a music-making program | everyday-computing | approved | 404 | 403 | 2 |
@@ -149,22 +149,22 @@
 | screensaver | Name a screensaver | everyday-computing | approved | 198 | 197 | 2 |
 | search-engine | Name a search engine | everyday-computing | approved | 436 | 434 | 4 |
 | smart-home | Name a smart home device or platform | everyday-computing | approved | 270 | 269 | 1 |
-| smartphone-line | Name a smartphone product line or series (e.g. iPhone, Galaxy), current or discontinued | everyday-computing | draft | 153 | 151 | 8 |
+| smartphone-line | Name a smartphone product line or series (e.g. iPhone, Galaxy), current or discontinued | everyday-computing | approved | 153 | 151 | 8 |
 | social-network | Name a social network, current or dead | everyday-computing | approved | 631 | 629 | 4 |
-| software-company | Name a company known mainly for its software | everyday-computing | draft | 1972 | 1971 | 1 |
+| software-company | Name a company known mainly for its software | everyday-computing | approved | 1972 | 1971 | 1 |
 | software-easter-egg | Name a software Easter egg | everyday-computing | draft | 52 | 50 | 84 |
 | software-failure | Name a software failure | everyday-computing | approved | 156 | 154 | 0 |
 | spreadsheet-function | Name a spreadsheet function | everyday-computing | approved | 519 | 518 | 0 |
 | streaming-device | Name a TV streaming box or media player device | everyday-computing | draft | 85 | 84 | 12 |
-| system-sound | Name a built-in Mac or Windows alert sound | everyday-computing | draft | 47 | 45 | 35 |
+| system-sound | Name a built-in Mac or Windows alert sound | everyday-computing | approved | 47 | 45 | 35 |
 | tech-conference | Name a tech conference or trade show | everyday-computing | approved | 825 | 824 | 4 |
 | tech-flop | Name a tech product flop | everyday-computing | draft | 202 | 201 | 34 |
-| tech-law | Name a piece of legislation about computers or the internet | everyday-computing | draft | 236 | 235 | 0 |
+| tech-law | Name a piece of legislation about computers or the internet | everyday-computing | approved | 236 | 235 | 0 |
 | timekeeping-bug | Name a timekeeping bug | everyday-computing | approved | 80 | 78 | 3 |
 | top-level-domain | Name a top-level domain | everyday-computing | approved | 1576 | 1574 | 14 |
 | traffic-takedown | Name a site taken down by its own traffic | everyday-computing | retired | 0 | 0 | 0 |
 | vaporware | Name a piece of vaporware | everyday-computing | draft | 150 | 149 | 9 |
-| video-calling | Name an app or service used to make voice or video calls over the internet | everyday-computing | draft | 128 | 127 | 37 |
+| video-calling | Name an app or service used to make voice or video calls over the internet | everyday-computing | approved | 128 | 127 | 37 |
 | video-game-console | Name a video game console | everyday-computing | approved | 727 | 725 | 22 |
 | volunteer-computing | Name a volunteer computing project | everyday-computing | approved | 201 | 200 | 1 |
 | wearable | Name a smartwatch or fitness tracker line | everyday-computing | approved | 156 | 155 | 1 |
@@ -178,7 +178,7 @@
 | 6502-instruction | Name a 6502 instruction | hardware-security-history | draft | 89 | 87 | 0 |
 | aapi-computing-pioneer | Name an Asian American or Pacific Islander computing pioneer | hardware-security-history | approved | 170 | 169 | 9 |
 | acpi-table | Name an ACPI table | hardware-security-history | approved | 101 | 100 | 7 |
-| amd-microarchitecture | Name an AMD CPU microarchitecture | hardware-security-history | draft | 141 | 140 | 17 |
+| amd-microarchitecture | Name an AMD CPU microarchitecture | hardware-security-history | approved | 141 | 140 | 17 |
 | analog-computer | Name an analog computer or mechanical calculating device | hardware-security-history | approved | 150 | 149 | 1 |
 | apple-macintosh-model | Name an Apple Macintosh model | hardware-security-history | approved | 242 | 241 | 10 |
 | arcade-system-board | Name an arcade system board | hardware-security-history | draft | 82 | 81 | 5 |
@@ -196,7 +196,7 @@
 | classic-ai-program | Name an AI program from before 2012 | hardware-security-history | approved | 407 | 405 | 3 |
 | computer-pre-1960 | Name a computer built before 1960 | hardware-security-history | draft | 137 | 136 | 7 |
 | computing-benchmark | Name a computing benchmark | hardware-security-history | approved | 510 | 507 | 12 |
-| cpu-register | Name a register found inside a CPU (a named register on any processor architecture) | hardware-security-history | draft | 344 | 343 | 22 |
+| cpu-register | Name a register found inside a CPU (a named register on any processor architecture) | hardware-security-history | approved | 344 | 343 | 22 |
 | cpu-side-channel-attack | Name a CPU side-channel attack | hardware-security-history | approved | 150 | 149 | 4 |
 | cpu-socket | Name a CPU socket | hardware-security-history | approved | 97 | 96 | 0 |
 | cryptographer | Name a cryptographer | hardware-security-history | approved | 388 | 387 | 0 |
@@ -232,14 +232,14 @@
 | logic-gate | Name a logic gate | hardware-security-history | retired | 0 | 0 | 7 |
 | malware-family | Name a famous piece of malware (like WannaCry or Stuxnet) | hardware-security-history | approved | 1266 | 1264 | 3 |
 | memory-technology | Name a computer memory technology | hardware-security-history | approved | 165 | 162 | 9 |
-| microprocessor | Name a microprocessor | hardware-security-history | approved | 873 | 871 | 23 |
+| microprocessor | Name a microprocessor | hardware-security-history | approved | 873 | 871 | 24 |
 | penetration-testing-tool | Name a penetration testing tool | hardware-security-history | approved | 2397 | 2396 | 100 |
 | personal-computer-1970s | Name a personal computer from the 1970s | hardware-security-history | approved | 88 | 87 | 0 |
 | post-quantum-signature-scheme | Name a post-quantum signature scheme | hardware-security-history | approved | 113 | 112 | 3 |
 | pre-iphone-phone | Name a mobile phone from before the iPhone | hardware-security-history | draft | 407 | 406 | 22 |
 | public-key-encryption-scheme | Name a public-key encryption scheme | hardware-security-history | retired | 0 | 0 | 7 |
 | riscv-extension | Name a RISC-V extension | hardware-security-history | approved | 156 | 155 | 0 |
-| robot | Name a real, physical robot (a specific built machine or model, not a fictional character or a software bot) | hardware-security-history | draft | 198 | 197 | 0 |
+| robot | Name a real, physical robot (a specific built machine or model, not a fictional character or a software bot) | hardware-security-history | approved | 198 | 197 | 0 |
 | semiconductor-company | Name a semiconductor company still in business | hardware-security-history | approved | 208 | 207 | 0 |
 | sigint-codename | Name a leaked NSA or GCHQ program codename | hardware-security-history | approved | 254 | 253 | 31 |
 | simd-extension | Name a SIMD extension | hardware-security-history | approved | 109 | 107 | 1 |
@@ -274,7 +274,7 @@
 | compiler | Name a compiler | languages-tools | approved | 492 | 490 | 10 |
 | compiler-optimization | Name a compiler optimization | languages-tools | approved | 195 | 194 | 0 |
 | cpp-stdlib-name | Name a C++ standard library component | languages-tools | approved | 379 | 378 | 0 |
-| cs-book | Name a famous book about computer science or programming | languages-tools | draft | 215 | 213 | 6 |
+| cs-book | Name a famous book about computer science or programming | languages-tools | approved | 215 | 213 | 6 |
 | css-framework | Name a CSS framework | languages-tools | approved | 222 | 220 | 7 |
 | debugger | Name a debugger | languages-tools | approved | 163 | 160 | 1 |
 | dependency-injection-framework | Name a dependency injection framework | languages-tools | approved | 222 | 221 | 2 |
@@ -300,7 +300,7 @@
 | markup-language | Name a markup language | languages-tools | approved | 346 | 345 | 1 |
 | nodejs-core-module | Name a Node.js core module | languages-tools | approved | 63 | 61 | 0 |
 | npm-command | Name an npm command | languages-tools | approved | 75 | 74 | 0 |
-| open-source-developer | Name a person who created or leads a well-known free or open-source software project | languages-tools | draft | 524 | 523 | 1 |
+| open-source-developer | Name a person who created or leads a well-known free or open-source software project | languages-tools | approved | 524 | 523 | 1 |
 | orm | Name an ORM | languages-tools | approved | 167 | 166 | 1 |
 | package-manager | Name a package manager | languages-tools | approved | 227 | 225 | 1 |
 | parser-generator | Name a parser generator | languages-tools | approved | 205 | 204 | 3 |
@@ -333,12 +333,12 @@
 | web-api | Name a Web API | languages-tools | draft | 183 | 182 | 2 |
 | web-framework | Name a web framework | languages-tools | approved | 286 | 285 | 0 |
 | web-server | Name a web server | languages-tools | approved | 165 | 163 | 0 |
-| android-permission | Name an Android manifest permission (e.g. INTERNET or android.permission.CAMERA) | os-systems | draft | 783 | 782 | 10 |
+| android-permission | Name an Android manifest permission (e.g. INTERNET or android.permission.CAMERA) | os-systems | approved | 783 | 782 | 10 |
 | aws-service | Name an AWS service | os-systems | approved | 322 | 321 | 7 |
 | backup-tool | Name a backup tool | os-systems | draft | 199 | 198 | 3 |
 | bgp-path-attribute | Name a BGP path attribute | os-systems | retired | 0 | 0 | 7 |
 | cache-replacement-policy | Name a cache replacement policy | os-systems | approved | 118 | 117 | 0 |
-| cdn | Name a CDN (content delivery network) provider or service | os-systems | draft | 135 | 134 | 34 |
+| cdn | Name a CDN (content delivery network) provider or service | os-systems | approved | 135 | 134 | 34 |
 | cpu-scheduling-algorithm | Name a CPU scheduling algorithm | os-systems | retired | 0 | 0 | 7 |
 | dhcp-option | Name a DHCP option | os-systems | retired | 0 | 0 | 7 |
 | dns-record-type | Name a DNS record type | os-systems | approved | 94 | 93 | 0 |
@@ -352,7 +352,7 @@
 | filesystem | Name a filesystem | os-systems | approved | 252 | 251 | 3 |
 | http-header | Name an HTTP header | os-systems | approved | 243 | 242 | 0 |
 | http-status-code | Name an HTTP status code | os-systems | approved | 64 | 62 | 0 |
-| identity-provider | Name an enterprise identity, directory or single sign-on software product or service (not a protocol) | os-systems | draft | 211 | 210 | 0 |
+| identity-provider | Name an enterprise identity, directory or single sign-on software product or service (not a protocol) | os-systems | approved | 211 | 210 | 0 |
 | ieee-802-standard | Name an IEEE 802 standard | os-systems | approved | 436 | 435 | 21 |
 | job-scheduler | Name a job scheduler or workload manager | os-systems | approved | 126 | 125 | 0 |
 | kubernetes-resource-kind | Name a Kubernetes resource kind | os-systems | approved | 85 | 84 | 0 |
@@ -370,7 +370,7 @@
 | linux-tracing-tool | Name a Linux tracing tool | os-systems | approved | 291 | 281 | 3 |
 | lock | Name a type of lock | os-systems | approved | 176 | 69 | 2 |
 | macho-load-command | Name a Mach-O load command | os-systems | retired | 0 | 0 | 7 |
-| macos-command | Name a Mac-only Terminal command (one that ships with macOS and isn't standard on Linux) | os-systems | draft | 171 | 170 | 5 |
+| macos-command | Name a Mac-only Terminal command (one that ships with macOS and isn't standard on Linux) | os-systems | approved | 171 | 170 | 5 |
 | memory-allocator | Name a memory allocator | os-systems | approved | 141 | 140 | 1 |
 | memory-consistency-model | Name a memory consistency model | os-systems | approved | 95 | 94 | 0 |
 | microsoft-api | Name a Windows or .NET API or framework | os-systems | approved | 198 | 197 | 1 |
@@ -397,4 +397,4 @@
 | windows-command | Name a Windows command | os-systems | approved | 429 | 427 | 0 |
 | windows-kernel-object-type | Name a Windows kernel object type | os-systems | retired | 0 | 0 | 7 |
 | windows-service | Name a Windows service | os-systems | draft | 356 | 355 | 6 |
-| windows-system-file | Name a file that ships with Windows or MS-DOS (a core system file such as a DLL, EXE, driver, boot or config file) | os-systems | draft | 1062 | 1060 | 3 |
+| windows-system-file | Name a file that ships with Windows or MS-DOS (a core system file such as a DLL, EXE, driver, boot or config file) | os-systems | approved | 1062 | 1060 | 3 |

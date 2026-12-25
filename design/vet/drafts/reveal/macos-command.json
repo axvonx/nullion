@@ -1,0 +1,118 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "b0d4c5d0276f7e0e",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "swift",
+     "why": "Runs on Linux too, and on a Mac it needs the developer tools."
+    },
+    {
+     "answer": "lldb",
+     "why": "A standard debugger on Linux, so it isn't Mac-only."
+    },
+    {
+     "answer": "xcodebuild",
+     "why": "Needs a full Xcode install, so it doesn't really ship with macOS."
+    },
+    {
+     "answer": "instruments",
+     "why": "Came with Xcode, not macOS, and has been replaced by xctrace."
+    },
+    {
+     "answer": "xctrace",
+     "why": "Only works once Xcode is installed."
+    },
+    {
+     "answer": "airport",
+     "why": "Apple has removed it, so it no longer works on a current Mac."
+    },
+    {
+     "answer": "srm",
+     "why": "Gone from recent macOS, and Linux can install it."
+    },
+    {
+     "answer": "SetFile",
+     "why": "Comes with the developer tools, not the base system."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "swift",
+     "why": "A cross-platform compiler toolchain, not a Darwin system utility, and not in the base install."
+    },
+    {
+     "answer": "lldb",
+     "why": "A cross-platform LLVM debugger that is common on Linux."
+    },
+    {
+     "answer": "xar",
+     "why": "A portable archiver that also builds on Linux, so it isn't Darwin-specific."
+    },
+    {
+     "answer": "xcodebuild",
+     "why": "Requires Xcode, so it's outside the base install."
+    },
+    {
+     "answer": "instruments",
+     "why": "Part of Xcode, not macOS, and now retired."
+    },
+    {
+     "answer": "Rez",
+     "why": "A developer-tools resource compiler, not part of the base system."
+    },
+    {
+     "answer": "nicl",
+     "why": "Removed along with NetInfo years ago, so it doesn't ship now."
+    },
+    {
+     "answer": "srm",
+     "why": "No longer ships, and it isn't Darwin-specific."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "swift",
+     "why": "That's a programming language that also runs on Linux."
+    },
+    {
+     "answer": "lldb",
+     "why": "A debugger you can use on Linux too."
+    },
+    {
+     "answer": "xcodebuild",
+     "why": "Seems to come with the Xcode download, not with macOS."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "swift",
+     "why": "That's Apple's programming language, not a Terminal trick, and Linux has it too."
+    },
+    {
+     "answer": "lldb",
+     "why": "A programmer's debugger that Linux also uses."
+    },
+    {
+     "answer": "xcodebuild",
+     "why": "You have to download Xcode first, so it isn't built into the Mac."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

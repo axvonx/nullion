@@ -128,4 +128,4 @@ id: wireless-technology · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - ALOHAnet | ALOHA
-  note: It linked the Hawaiian islands by radio packets in 1971, and its habit of transmitting, colliding and retrying at random helped inspire Ethernet.
+  note: It put University of Hawaii terminals on the air by radio packets in 1971, and its habit of transmitting, colliding and retrying at random helped inspire Ethernet.

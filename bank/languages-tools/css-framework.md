@@ -238,7 +238,7 @@ id: css-framework · domain: languages-tools · status: approved
 
 ## Bit Flip
 - Yet Another Multicolumn Layout | YAML
-  note: Dirk Jesse's 2005 framework predates Blueprint CSS (2007) as one of the first reusable CSS layout frameworks, yet lost its acronym to a data format.
+  note: Dirk Jesse's 2005 framework predates Blueprint CSS (2007) as one of the first reusable CSS layout frameworks. The acronym was already taken.
 
 ## Inbox
 - FONG (suggested: heisenbug)

@@ -1,5 +1,5 @@
 # Name a real, physical robot (a specific built machine or model, not a fictional character or a software bot)
-id: robot · domain: hardware-security-history · status: draft
+id: robot · domain: hardware-security-history · status: approved
 > A real, built robot or robot line (Roomba, ASIMO, Spot, Curiosity, Unimate, Shakey), industrial, research, consumer or space, planetary rovers included, but not fictional robots, unmanned aerial drones, or software bots.
 
 ## Off-by-one
@@ -211,3 +211,4 @@ id: robot · domain: hardware-security-history · status: draft
 
 ## Bit Flip
 - PrOP-M
+  note: The first rover to survive a landing on Mars, in 1971, was a tethered Soviet box that walked on skis; its lander, Mars 3, went silent within two minutes of touchdown and it never took a step.

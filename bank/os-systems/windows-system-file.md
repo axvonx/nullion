@@ -1,5 +1,5 @@
 # Name a file that ships with Windows or MS-DOS (a core system file such as a DLL, EXE, driver, boot or config file)
-id: windows-system-file · domain: os-systems · status: draft
+id: windows-system-file · domain: os-systems · status: approved
 > A file or folder that Windows or MS-DOS itself ships or creates (explorer.exe, svchost.exe, pagefile.sys, System32, AUTOEXEC.BAT, Thumbs.db), any version, but not files of apps under Program Files or of third-party software.
 
 ## Off-by-one
@@ -19,6 +19,7 @@ id: windows-system-file · domain: os-systems · status: draft
 
 ## Works on my machine
 - comic.ttf
+  note: drawn with a cartoon dog's speech bubbles in mind, sentenced to life on the office fridge.
 
 ## Null pointer exception
 - attrib.exe | attrib (auto)
@@ -1077,6 +1078,7 @@ id: windows-system-file · domain: os-systems · status: draft
 
 ## Bit Flip
 - pentnt.exe | pentnt
+  note: Windows NT shipped it to test for the Pentium's infamous FDIV division bug; if your chip failed, it could switch to emulating floating point in software.
 
 ## Inbox
 - msdos.ini (suggested: heisenbug)

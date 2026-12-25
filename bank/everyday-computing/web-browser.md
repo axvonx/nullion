@@ -701,7 +701,7 @@ id: web-browser · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - Erwise
-  note: Written by four Helsinki University of Technology students and released in April 1992, it was the first widely available graphical web browser, a year before Mosaic.
+  note: Written by four Helsinki University of Technology students and released in April 1992, it was the first web browser for the X Window System, a year before Mosaic.
 
 ## Inbox
 - LibreLynx Lite (suggested: heisenbug)

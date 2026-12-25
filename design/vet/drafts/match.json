@@ -458,5 +458,24 @@
   "richard hendricks": "npe",
   "sombra": "npe",
   "zero cool": "npe"
+ },
+ "macos-command": {
+  "brew": null,
+  "caffeinate": "npe",
+  "defaults": "npe",
+  "defaults write": "npe",
+  "diskutil": "npe",
+  "dtrace": null,
+  "hdiutil": "npe",
+  "ioreg": "npe",
+  "launchctl": "npe",
+  "open": "off-by-one",
+  "otool": "npe",
+  "pbcopy": "npe",
+  "pbpaste": "npe",
+  "purge": "heisenbug",
+  "say": "npe",
+  "softwareupdate": "npe",
+  "xcrun": "npe"
  }
 }

@@ -1,5 +1,5 @@
 # Name a smartphone product line or series (e.g. iPhone, Galaxy), current or discontinued
-id: smartphone-line · domain: everyday-computing · status: draft
+id: smartphone-line · domain: everyday-computing · status: approved
 > Any named product line of smartphones (iPhone, Galaxy, Pixel, BlackBerry, Lumia, Xperia), current or historical, pre-iPhone smartphones included, but not individual models or versions, feature phones, tablets, or mobile operating systems.
 
 ## Off-by-one
@@ -13,6 +13,7 @@ id: smartphone-line · domain: everyday-computing · status: draft
 
 ## Works on my machine
 - N-Gage | Nokia N-Gage
+  note: to change games, you took out the battery. to take a call, you held a taco to your ear.
 
 ## Null pointer exception
 - Xperia | Sony Xperia | Sony Ericsson Xperia (auto)
@@ -168,6 +169,7 @@ id: smartphone-line · domain: everyday-computing · status: draft
 
 ## Bit Flip
 - PadFone | Asus PadFone
+  note: The 2012 Asus original slid into a tablet shell with no processor of its own, so the phone ran the tablet, and a keyboard dock could then turn the pair into a laptop.
 
 ## Inbox
 - Librem | Librem 5 (suggested: heisenbug)

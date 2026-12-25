@@ -1,5 +1,5 @@
 # Name an Android manifest permission (e.g. INTERNET or android.permission.CAMERA)
-id: android-permission · domain: os-systems · status: draft
+id: android-permission · domain: os-systems · status: approved
 > An Android manifest permission (CAMERA, INTERNET, ACCESS_FINE_LOCATION, SYSTEM_ALERT_WINDOW, WAKE_LOCK), with or without the android.permission. prefix and in any case, deprecated ones included, but not app-defined custom permissions.
 
 ## Off-by-one
@@ -796,6 +796,7 @@ id: android-permission · domain: os-systems · status: draft
 
 ## Bit Flip
 - BRICK
+  note: Early Android really defined this permission, documented as: Required to be able to disable the device (very dangerous!).
 
 ## Inbox
 - HOLD_PERMISSION (suggested: heisenbug)
