@@ -3,7 +3,7 @@ import type { LayerId } from '../core/layers';
 import made from './ways/ways.json';
 
 /**
- * The recorded sounds of the daily's ways down (docs/sound.md, "The ways down"): one finished recording each, made to
+ * The recorded sounds of the ways down, all of the daily's and some of Endless's (docs/sound.md, "The ways down"): one finished recording each, made to
  * that way's pictures (src/render/world3d/crossings.ts). Written by the workshop; `seconds` is the length of crossing a
  * recording was made for, so a change of a crossing's length fails `ways.test.ts` until its sound is made again.
  */

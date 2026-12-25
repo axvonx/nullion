@@ -113,9 +113,9 @@ pixel glyph pops out of the thing that made it and floats up for about a second.
 
 ## The ways down: finished recordings
 
-The daily's nine ways down between rooms (`src/render/world3d/crossings.ts`) are the only sounds in the game that are
-recordings (owner, 2026-12-25; the direction is in `docs/sound-direction.md`, "How loud"). Each is one mix, timed to
-its pictures and with its room's echo in it: `src/audio/ways/<id>.flac`, listed in `ways.json`, read by
+The daily's nine ways down between rooms (`src/render/world3d/crossings.ts`) and, so far, five of Endless's (loom, books,
+pipes, plates, blocks; its other ways take the usual fall's sounds) are the only sounds in the game that are recordings
+(owner, 2026-12-25; the direction is in `docs/sound-direction.md`, "How loud"). Each is one mix, timed to its pictures and with its room's echo in it: `src/audio/ways/<id>.flac`, listed in `ways.json`, read by
 `src/audio/ways.ts`, played by `playWay` in `src/audio/sound.ts`.
 
 - **Lined up by the middle.** `Dive.plan` says when the way is half over and the recording's own middle (`mid`) is put
@@ -125,10 +125,13 @@ its pictures and with its room's echo in it: `src/audio/ways/<id>.flac`, listed 
   other rooms first keeps its plunge and crossing sounds up to there; the tier's reaction always plays.
 - **It bypasses the compressor** (it is already at the game's level) and follows mute and volume. The reveal lets it ring;
   "Unwind further" fades it.
+- **Fetched per stack.** `wantWays` gets the ids of the stack on screen, first met first: a daily player never downloads
+  Endless's.
 - **When it can't be had** (offline, still pictures, reduced motion, sound off) the usual synthesised sounds play.
 - **A crossing's length and its recording belong together:** `ways.test.ts` fails when `seconds` in `crossings.ts` is not
   what the recording was made for. The mixes and the tool that refits them to a new length (`retime.py`: hits move, ticks
-  close up, swells are squeezed at pitch) are in `.lavish/sound3d/src/round3/` (local only; start at `HANDOFF.md`).
+  close up, swells are squeezed at pitch) are in `.lavish/sound3d/src/round3/` (local only; start at `HANDOFF.md`),
+  Endless's in `round5/`.
 - **Credits:** `public/sound-credits.txt`, linked from the foot of Settings, names every recording used. CC0 and CC BY only.
 
 ## Background noise: what is acceptable

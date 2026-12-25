@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- Endless: the ways down into Bytecode, the dynamic linker, the block layer, the scheduler and microcode have sounds of their own, each falling to a low C. (minor)
+
 ## 0.33.0-alpha — 2026-12-25
 
 - Endless is open again, in 3D: 33 rooms, a way down of its own into each, all seven rarities acted out in each, and its end plays at the last room's black hole. (minor)

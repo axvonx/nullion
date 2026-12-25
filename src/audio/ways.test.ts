@@ -1,17 +1,20 @@
 import { existsSync } from 'node:fs';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { LAYERS } from '../core/layers';
-import { crossingInto } from '../render/world3d/crossings';
+import { CROSSINGS, crossingInto } from '../render/world3d/crossings';
 import { SoundEngine } from './sound';
 import { WAY_SOUNDS } from './ways';
 
-const RECORDED = Object.keys(WAY_SOUNDS).length;
+const ALL = Object.keys(WAY_SOUNDS);
+const RECORDED = ALL.length;
 
 describe('the ways down, as recordings', () => {
-  it('has one for every way of the daily, made for the length and the room it has now', () => {
-    const daily = LAYERS.slice(1).map((l) => crossingInto(l.id)!); // the ways into Endless's own rooms take the usual fall's sounds until theirs are made
+  it('has one for every way of the daily and some of Endless, made for the length and the room it has now', () => {
+    for (const l of LAYERS.slice(1)) expect(WAY_SOUNDS, l.id).toHaveProperty(crossingInto(l.id)!.id);
+    // Endless's own ways without a recording take the usual fall's sounds until theirs are made.
+    const recorded = CROSSINGS.filter((c) => WAY_SOUNDS[c.id]);
     // A crossing's length changed? Its recording is timed to the picture: make it again (docs/sound.md, "The ways down").
-    expect(Object.entries(WAY_SOUNDS).map(([id, w]) => [id, w.seconds, w.to])).toEqual(daily.map((c) => [c.id, c.seconds, c.into]));
+    expect(Object.entries(WAY_SOUNDS).map(([id, w]) => [id, w.seconds, w.to])).toEqual(recorded.map((c) => [c.id, c.seconds, c.into]));
     for (const id of Object.keys(WAY_SOUNDS)) expect(existsSync(`src/audio/ways/${id}.flac`), id).toBe(true);
   });
 });
@@ -46,7 +49,7 @@ describe('playing one', () => {
 
   it('lines the middle of the recording up with the middle of the way', async () => {
     const { e, started, read } = await engine();
-    e.wantWays();
+    e.wantWays(ALL);
     await vi.waitFor(() => expect(read).toHaveBeenCalledTimes(RECORDED));
     await Promise.resolve();
     const { mid } = WAY_SOUNDS.ledge!;
@@ -58,16 +61,28 @@ describe('playing one', () => {
     expect(started[1]![1]).toBeCloseTo(0.3);
   });
 
+  it("fetches only the stack's own, and the rest when another stack asks", async () => {
+    const { e, read } = await engine();
+    e.wantWays(['ledge', 'stair', 'a way without a recording']);
+    await vi.waitFor(() => expect(read).toHaveBeenCalledTimes(2));
+    await Promise.resolve();
+    expect(e.playWay('harness', 1)).toBe(false);
+    e.wantWays(['ledge', 'harness']);
+    await vi.waitFor(() => expect(read).toHaveBeenCalledTimes(3));
+    await Promise.resolve();
+    expect(e.playWay('harness', 1)).toBe(true);
+  });
+
   it('leaves the usual sounds to it when a recording is missing or sound is off', async () => {
     const warn = vi.spyOn(console, 'warn').mockImplementation(() => {});
     const missing = await engine(false);
-    missing.e.wantWays();
+    missing.e.wantWays(ALL);
     await vi.waitFor(() => expect(warn).toHaveBeenCalledTimes(RECORDED));
     expect(missing.e.playWay('ledge', 1)).toBe(false);
     warn.mockRestore();
     const off = await engine();
     off.e.setMode('off');
-    off.e.wantWays();
+    off.e.wantWays(ALL);
     await Promise.resolve();
     expect(off.read).not.toHaveBeenCalled(); // and nothing is fetched
     expect(off.e.playWay('ledge', 1)).toBe(false);

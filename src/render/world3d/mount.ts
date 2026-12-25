@@ -1,6 +1,8 @@
 import type { StackMode } from '../../core/layers';
+import { layersFor } from '../../core/modes';
 import { sound } from '../../audio/sound';
 import type { Scene } from '../scene';
+import { crossingInto } from './crossings';
 import { Dive } from './dive';
 import { PACKED, type RoomSource } from './files';
 
@@ -47,6 +49,7 @@ export function mountWorld(scene: Scene, mode: StackMode, day: number, o: MountO
     },
   });
   scene.backdrop = dive;
-  if (!still) sound.wantWays(); // a still picture takes the usual falls
+  // a still picture takes the usual falls
+  if (!still) sound.wantWays(layersFor(mode).flatMap((l) => crossingInto(l.id)?.id ?? []));
   return dive;
 }

@@ -43,5 +43,30 @@
     "mid": 2.593,
     "seconds": 4.4,
     "to": "ring-3"
+  },
+  "harness": {
+    "mid": 2.043,
+    "seconds": 3.3,
+    "to": "bytecode"
+  },
+  "books": {
+    "mid": 2.093,
+    "seconds": 3.4,
+    "to": "linker"
+  },
+  "pipes": {
+    "mid": 2.193,
+    "seconds": 3.6,
+    "to": "kernel-block"
+  },
+  "plates": {
+    "mid": 2.393,
+    "seconds": 4.0,
+    "to": "kernel-sched"
+  },
+  "blocks": {
+    "mid": 2.443,
+    "seconds": 4.1,
+    "to": "microcode"
   }
 }

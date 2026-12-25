@@ -359,8 +359,10 @@ export class SoundEngine {
   private volume: VolumeLevel = 3;
   /** The ways down as recordings, by id, once they are here (`wantWays`). */
   private readonly ways = new Map<string, AudioBuffer>();
-  private waysWanted = false;
-  private waysAsked = false;
+  private waysWanted: string[] = [];
+  /** How many of them have been asked for. */
+  private waysAsked = 0;
+  private waysFetching = false;
   /** What the recordings play through: they are finished sounds, so no compressor. */
   private recorded: GainNode | null = null;
   mode: SoundMode = 'full';
@@ -401,7 +403,7 @@ export class SoundEngine {
     if (!this.enabled) this.stopReactions();
     if (!this.ambienceEnabled) this.stopHum();
     this.applyMasterGain();
-    this.fetchWays();
+    void this.fetchWays();
   }
 
   setEnabled(on: boolean) {
@@ -1649,28 +1651,28 @@ export class SoundEngine {
     };
   }
 
-  /** The daily's rooms are on: fetch the recordings of their ways down, one after another, once sound is on. */
-  wantWays() {
-    this.waysWanted = true;
-    this.fetchWays();
+  /** The rooms are on: fetch the recordings of these ways down (crossing ids, the first met first), one after another, once sound is on. */
+  wantWays(ids: readonly string[]) {
+    this.waysWanted.push(...ids.filter((id) => WAY_SOUNDS[id] && !this.waysWanted.includes(id)));
+    void this.fetchWays();
   }
 
-  private fetchWays() {
-    if (!this.waysWanted || this.waysAsked || !this.enabled || typeof OfflineAudioContext === 'undefined') return;
-    this.waysAsked = true;
-    void (async () => {
-      const reader = new OfflineAudioContext(2, 1, 44100); // reads them without waiting for the first tap
-      for (const [id, w] of Object.entries(WAY_SOUNDS)) {
-        try {
-          const got = await fetch(w.url);
-          if (!got.ok) throw new Error(`${got.status}`);
-          this.ways.set(id, await reader.decodeAudioData(await got.arrayBuffer()));
-        } catch (e) {
-          // offline, or a browser that can't read it: that way down keeps the usual dive, crossing and landing sounds
-          console.warn(`sound: no recording for the way '${id}': ${String(e)}`);
-        }
+  private async fetchWays() {
+    if (this.waysFetching || !this.enabled || typeof OfflineAudioContext === 'undefined') return;
+    this.waysFetching = true;
+    const reader = new OfflineAudioContext(2, 1, 44100); // reads them without waiting for the first tap
+    for (; this.waysAsked < this.waysWanted.length; this.waysAsked++) {
+      const id = this.waysWanted[this.waysAsked]!;
+      try {
+        const got = await fetch(WAY_SOUNDS[id]!.url);
+        if (!got.ok) throw new Error(`${got.status}`);
+        this.ways.set(id, await reader.decodeAudioData(await got.arrayBuffer()));
+      } catch (e) {
+        // offline, or a browser that can't read it: that way down keeps the usual dive, crossing and landing sounds
+        console.warn(`sound: no recording for the way '${id}': ${String(e)}`);
       }
-    })();
+    }
+    this.waysFetching = false;
   }
 
   /** The recordings are finished at the game's level for the default volume. */
