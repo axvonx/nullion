@@ -2,7 +2,7 @@ import type { LayerId } from '../../core/layers';
 import { layerIndexAt, layersFor } from '../../core/modes';
 import type { StackMode } from '../../core/layers';
 import type { Backdrop, BackdropHit } from '../scene';
-import { CROSSINGS, type Crossing, usualWay } from './crossings';
+import { CROSSINGS, type Crossing } from './crossings';
 import type { Framing } from './files';
 import { PIC_H, PIC_W, Room, STILL, StillRoom, type Nudge, type RoomHooks } from './room';
 
@@ -385,7 +385,8 @@ export class Dive implements Backdrop {
     if (this.style === 'fall') return undefined;
     if (Math.floor(this.spot(this.opts.goal())) !== i + 1) return undefined;
     const from = this.stack[i]?.id, to = this.stack[i + 1]?.id;
-    const way = CROSSINGS.find((c) => c.pair[0] === from && c.pair[1] === to && c.id === this.picked) ?? usualWay(from, to);
+    const mine = CROSSINGS.filter((c) => c.pair[0] === from && c.pair[1] === to);
+    const way = mine.find((c) => c.id === this.picked) ?? mine[0];
     return way && this.place(i + 1).room?.warm ? way : undefined;
   }
 
