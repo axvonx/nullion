@@ -2,9 +2,6 @@
  "_doc": "Drafts the owner has held: build.py drafts skips them and refuses them by name. Remove a line to release it (owner, 2026-12-05: hold vet-flagged prompts until their reword is decided).",
  "held": {
   "emoticon": "2026-12-24: the game's matcher drops punctuation, so most answers (:-) ;) <3) have no key; held with vim-command until a category can match symbols (design/symbol-matching.md). Its reword is approved.",
-  "software-company": "prompt vet 2026-12-05: reads differently from its proposal; owner decides the reword (REVIEW-categories.md vet: line)",
-  "system-sound": "prompt vet 2026-12-05: reads differently from its proposal; owner decides the reword (REVIEW-categories.md vet: line)",
-  "tech-law": "prompt vet 2026-12-05: reads differently from its proposal; owner decides the reword (REVIEW-categories.md vet: line)",
   "vim-command": "owner, 2026-12-05: the game's matcher drops punctuation, so 32 answers ($ % . / ~ @) have no key and 24 collide (:x/x, D/:d); held until a category can match symbols (design/symbol-matching.md)"
  }
 }

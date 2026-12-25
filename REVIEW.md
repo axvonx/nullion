@@ -25,14 +25,13 @@ queue current").
    borderlines fair (`design/bitflip/membership-drafts-2026-12-06.json`). Tell Claude when done: it applies swaps and
    flips the ticked ones to approved. **Not on it:** 15 drafts below the head-recall bar and 10 with plan or
    obvious-list failures (stopped drafts; Claude's question in the session).
-3. **`REVIEW-categories.md`: round 4, 166 new category proposals (2026-12-05), 75 ticked, 25 held.** Aimed at the repeat
+3. **`REVIEW-categories.md`: round 4, 166 new category proposals (2026-12-05), 99 ticked, 1 held.** Aimed at the repeat
    target (a 100-day gap, about 700 approved), the everyday-computing lane (52 of the 100) and the platform peers the
    Linux/x86 trenches lack. Tick, then tell Claude: it builds the ticked ones. Round 2's 45 and the 77 unheld
    round-4 drafts are built or stopped (2026-12-06: their picks are sheet 1). **Prompt vet (2026-12-05):** 25 of the 100 ticked prompts read differently
-   from their proposal and are **held (unticked)** until you decide their reword: each has a `vet:` line under its
-   risks with the suggested prompt, and a `held` line; re-tick to build (Claude releases it from
-   `scripts/bank/held.json`, which `build.py drafts` respects). `system-sound`, `tech-law` and
-   `software-company` are the worst. The scope draft takes the vet's rulings either way.
+   from their proposal and were held. **All decided (owner, 2026-12-24):** 24 are released with a reword and building
+   (`tech-law`, `software-company` and `system-sound` with shorter wordings than the vet's). Only `emoticon` stays held,
+   its reword approved, until a category can match symbols (`design/symbol-matching.md`). Nothing here waits on you.
 4. **`REVIEW-prompts.md`: how players read the 222 approved prompts (2026-12-05).** A read-only pass
    (`scripts/bank/vet.py`): simulated players read each prompt cold, the game's matcher scored their guesses, each
    player saw the reveal, and Sonnet judged everything against the scope. Section 1 is the 40 highest-risk prompts,

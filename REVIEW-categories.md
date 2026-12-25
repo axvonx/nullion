@@ -276,7 +276,7 @@ through the pipeline (`build.py drafts`, Sonnet).
   - calendar: GDC week (March)
   - peer-of: —
   - from: everyday-b
-- [ ] **25. Name a software company, current or defunct** · `software-company` · everyday-computing · entry 1 · ~250 answers
+- [x] **25. Name a software company, current or defunct** · `software-company` · everyday-computing · entry 1 · ~250 answers
   - head: Microsoft, Adobe, Oracle, Salesforce, Autodesk
   - tail: Borland → Lotus → Ashton-Tate → WordPerfect Corporation → Novell → Netscape → Corel → Symantec → Infocom → Brøderbund → MicroPro → VisiCorp → Be Inc. → General Magic → Red Hat → Atlassian → Software Arts
   - Bit Flip: Digital Research (why: CP/M's maker, which famously missed the IBM PC deal that went to Microsoft) · Works on my machine: none
@@ -284,7 +284,7 @@ through the pipeline (`build.py drafts`, Sonnet).
   - why: the business history of computing; head everyone knows
   - risks: scope fuzz (Apple, Google, game studios: Accepts should say mainly sold software); overlaps defunct-computer-company on mixed hardware/software firms
   - vet: 6 sensible guesses turned away (Google, Wind River, Canonical, EA, Activision, Ubisoft); read as another question by tech-savvy gamer and hobbyist who is not a programmer. The prompt does not say whether hardware, internet or platform giants and game companies count, so many sensible guesses (Google, EA, Wind River, Canonical) would be rejected or are undefined. Reword: "Name a company whose main business is making or selling software (current or defunct)". Rulings for the scope draft: `design/vet/round-4/proposals-REVIEW-categories/report.md` (build.draft_scope reads them).
-  - held (2026-12-05): unticked until you decide the reword above (owner: hold flagged prompts before they build). Re-tick, with the reword or without, and Claude releases it from `scripts/bank/held.json` to build it.
+  - released (owner, 2026-12-24, reworded to "Name a company known mainly for its software"; was held 2026-12-05).
   - calendar: —
   - peer-of: —
   - from: everyday-b
@@ -533,7 +533,7 @@ through the pipeline (`build.py drafts`, Sonnet).
   - peer-of: —
   - from: everyday-b
   - overlap.py: cross-tags: operating-system 3/22: Copland, Taligent, Cairo
-- [ ] **48. Name a system alert sound** · `system-sound` · everyday-computing · entry 2 · ~90 answers
+- [x] **48. Name a system alert sound** · `system-sound` · everyday-computing · entry 2 · ~90 answers
   - head: The Microsoft Sound, tada, Mac startup chime, Ding, Chord
   - tail: Basso → Funk → Glass → Hero → Ping → Purr → Submarine → Tink → Frog → Bottle → Quack → Wild Eep → Droplet → Indigo → Monkey → Simple Beep → Chimes → Logjam
   - Bit Flip: Sosumi (why: rare AND a story: named "so sue me" after Apple Corps sued Apple Computer over music; it got past the lawyers by pretending to be Japanese) · Works on my machine: The Microsoft Sound (why: the insider fact that Brian Eno composed it, so "the Brian Eno one" gets typed)
@@ -541,7 +541,7 @@ through the pipeline (`build.py drafts`, Sonnet).
   - why: everyone knows the sounds and few know their names; fits the game's sound language
   - risks: names are file names, so the source is a directory listing per OS version (stable but manual); startup chimes of consoles are out of scope unless named
   - vet: 10 sensible guesses turned away (BEL, \a, POST beep, system bell, Tri-tone, Pixie Dust); read as another question by systems, hardware or embedded engineer, CS student who reads textbooks. The prompt 'Name a system alert sound' is open to generic terms (beep, bell, BEL, POST beep) and mobile/Linux sounds, while the proposal only accepts named sound files from macOS, Windows and classic Mac OS. Reword: "Name a built-in alert sound shipped with macOS, Mac OS or Windows (e.g. a sound's file or scheme name)". Rulings for the scope draft: `design/vet/round-4/proposals-REVIEW-categories/report.md` (build.draft_scope reads them).
-  - held (2026-12-05): unticked until you decide the reword above (owner: hold flagged prompts before they build). Re-tick, with the reword or without, and Claude releases it from `scripts/bank/held.json` to build it.
+  - released (owner, 2026-12-24, reworded to "Name a built-in Mac or Windows alert sound"; was held 2026-12-05).
   - calendar: —
   - peer-of: —
   - from: peers-os
@@ -572,7 +572,7 @@ through the pipeline (`build.py drafts`, Sonnet).
   - mined: Management systems · 664 members · head 26734 · covered 23%
   - from: mined-a
   - overlap.py: cross-tags: instant-messenger 4/21: Slack, Microsoft Teams, Mattermost, Zulip
-- [ ] **51. Name a law about computers or the internet** · `tech-law` · everyday-computing · entry 2 · ~120 answers
+- [x] **51. Name a law about computers or the internet** · `tech-law` · everyday-computing · entry 2 · ~120 answers
   - head: GDPR, DMCA, COPPA, HIPAA, Section 230
   - tail: CFAA → ECPA → CAN-SPAM Act → SOPA → PIPA → CCPA → Digital Markets Act → Digital Services Act → ePrivacy Directive → Investigatory Powers Act → Online Safety Act → KOSA → Patriot Act → Communications Decency Act → TAKE IT DOWN Act
   - Bit Flip: Computer Misuse Act 1990 (why: passed because two men read Prince Philip's Prestel mailbox and were acquitted, since hacking wasn't yet a crime) · Works on my machine: none
@@ -580,7 +580,7 @@ through the pipeline (`build.py drafts`, Sonnet).
   - why: entry-2 heads from cookie banners and takedowns; stories in how each law was provoked
   - risks: companion to pending tech-court-case (statutes vs cases); bills that never passed (SOPA) need an explicit yes; country spread
   - vet: 5 sensible guesses turned away (Amdahl's law, Metcalfe's law, Kryder's law, Gustafson's law, Brooks's law); read as another question by web or app developer, systems, hardware or embedded engineer, CS student who reads textbooks. The prompt 'a law about computers or the internet' is read by most players as named laws and adages of computing (Moore's, Amdahl's, Conway's), while the proposal intends only legislation, so most typed answers would be rejected. Reword: "Name a piece of legislation about computers or the internet (a statute, act, or regulation)". Rulings for the scope draft: `design/vet/round-4/proposals-REVIEW-categories/report.md` (build.draft_scope reads them).
-  - held (2026-12-05): unticked until you decide the reword above (owner: hold flagged prompts before they build). Re-tick, with the reword or without, and Claude releases it from `scripts/bank/held.json` to build it.
+  - released (owner, 2026-12-24, reworded to "Name a piece of legislation about computers or the internet"; was held 2026-12-05).
   - calendar: May 25 (GDPR in force); Jan 18 (SOPA blackout, 2012)
   - peer-of: —
   - mined: Internet law · 83 members · head 2769 · covered 0%
