@@ -42,7 +42,7 @@ function set(change, from = null) {
 function size() {
   const s = get(), dpr = window.devicePixelRatio, dw = Math.round(innerWidth * dpr), dh = Math.round(innerHeight * dpr);
   const full = s.fit === 'fill' ? Math.max(dw, (dh * W) / H) : Math.min(dw, (dh * W) / H);
-  if (!s.px || layer === 'libraries') return { w: W, h: H, k: full / W, dpr, dw, dh };
+  if (!s.px) return { w: W, h: H, k: full / W, dpr, dw, dh };
   const w = Math.max(W, s.fit === 'fill' ? Math.ceil(full / s.px) : Math.floor(full / s.px));
   return { w, h: Math.round((H * w) / W), k: s.px, dpr, dw, dh };
 }
@@ -64,7 +64,7 @@ function show(l) {
   const was = layer; if (was && was !== l) P3FX.stop(was);
   window.SP_PROP[l] = '*'; // the day's mix, whatever was picked alone on its card
   layer = l; last = -Infinity; el.hidden = false; window.SP_FULL_ON = true; document.documentElement.style.overflow = 'hidden';
-  el.querySelector('.f-layer').value = l; msg.textContent = l === 'libraries' ? 'Libraries is still drawn at 300 × 170: its room is not 3D yet.' : '';
+  el.querySelector('.f-layer').value = l; msg.textContent = '';
   el.querySelector('.f-real').hidden = !!document.fullscreenElement; wake();
   if (!was) requestAnimationFrame(loopFull);
 }

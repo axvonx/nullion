@@ -202,7 +202,8 @@ function rampTex(depth) {
 
 // ---- the bands of what stands in the room (the room is band 0, matched by its own shader) -------------------------------------------
 const R = { wood: K.ramp('#2c0c04', '#a05828', '#f0b870'), brass: K.ramp('#2c1c08', '#b88428', '#fff0a8'), paper: K.ramp('#4c3820', '#d8c498', '#fffbe8'), leather: K.ramp('#200808', '#8c3020', '#e08868'), cloth: K.ramp('#180c2c', '#5a48a0', '#b8b0f0'), iron: K.ramp('#14100c', '#5c5450', '#b8b0a8'), glass: K.ramp('#0c1c2c', '#3c7a9c', '#c8f0ff'), enamel: K.ramp('#303444', '#e4e8f0', '#ffffff'), green: K.ramp('#04140c', '#2c7048', '#98d8a0'), glow: K.ramp('#3c1c08', '#e89030', '#fff0b0') };
-const CRIT = ['#5fd3e0', '#7ee0a1', '#f5d76e', '#ff9f43', '#c58bff'].map((c) => K.ramp('#' + [1, 3, 5].map((i) => Math.round(parseInt(c.slice(i, i + 2), 16) * 0.3).toString(16).padStart(2, '0')).join(''), c, '#ffffff', 5));
+// the critters' own colours, from the game's bookworms: three bodies and the covers of the books on their heads
+const CRIT = ['#e6c785', '#7ec8e3', '#d990a8', '#c0392b', '#2e6fb7', '#2f8f5b'].map((c) => K.ramp('#' + [1, 3, 5].map((i) => Math.round(parseInt(c.slice(i, i + 2), 16) * 0.3).toString(16).padStart(2, '0')).join(''), c, '#ffffff', 5));
 const BANDS = [{ name: 'room', ramp: 'tan', ramps: [RAMPS.tan], cool: false }, ...Object.entries(R).map(([name, r]) => ({ name, ramp: 'tan', ramps: [r], cool: false, s2s: 0.86 })), { name: 'critter', ramp: 'tan', ramps: [...CRIT, ['#141018', '#2a2430']], cool: false, s2s: 0.86 }];
 
 // ---- the hall ------------------------------------------------------------------------------------------------------------------------

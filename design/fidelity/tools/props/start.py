@@ -12,7 +12,7 @@ if layer not in M or layer == 'pool': raise SystemExit(f'{layer}: not a daily la
 g = (F / 'grade.js').read_text(); m = re.search(r'"' + re.escape(layer) + r'": \{ version: "([^"]+)"', g[g.index('const SETTLED'):])
 if not m: raise SystemExit(f'{layer}: no accepted scene')
 vid = m[1]; scene = (F / 'scenes' / f'{vid}.js').read_text()
-if not re.search(r'\bTHREE\b|\bT3\.', scene): raise SystemExit(f'{layer}: its accepted scene {vid} is drawn by engine.js, not three.js. Critters cannot stand in it as on the other layers (props3t-bridge.js draws a few into it): settle first how it goes on.')
+if not re.search(r'\bTHREE\b|\bT3\.', scene): raise SystemExit(f'{layer}: its accepted scene {vid} is drawn by engine.js, not three.js. Critters cannot stand in it as on the other layers: settle first how it goes on.')
 props = F / 'props3t' / f'{layer}.js'; P = json.loads((F / 'ideas/props-critters.json').read_text())['pairs']; who = {c['k']: c for c in M[layer]}
 NAMED = {'hermit@userspace+2': 'hermit-container'} # a picture of a drawing with several, filed under its own name in the manifest
 key = lambda p: NAMED.get(p['critter'], p['critter'].replace('@', '-'))

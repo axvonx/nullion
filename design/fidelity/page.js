@@ -362,7 +362,7 @@ function layerSection(host, layer, ids) {
         const stg = st.stage === 'props3d' ? 'props' : st.stage;
         ex = r.draw(stg, r.sc.thumbs[st.shot], t, undim && stg === 'props' ? NO_DIM : undefined);
         if (window.SP_MASK_ONLY) return; // blinkcheck.mjs only asks where things are (T3.lastPropMask)
-        if (stg === 'p3') { pmask = (layer === 'libraries' ? P3B : T3).lastPropMask(); visPre(r.main, pmask, visFor(layer)); } // Libraries is engine.js's: its critters come through props3t-bridge.js
+        if (stg === 'p3') { pmask = T3.lastPropMask(); visPre(r.main, pmask, visFor(layer)); }
         if (G && stg === 'p3') { // the props page (round 18, owner: "don't wash everything out during color grading"): the kit
           // already dimmed the set piece without its props, so the grade adds no darkening of its own, and it re-snaps to the
           // colours the kit drew (the scene's source ramps hold only the grey dim, which shifted hues)
@@ -399,7 +399,7 @@ function layerSection(host, layer, ids) {
       out = hc;
     } else {
       if (live) gr = applyGrade(src, G, { t, mask, palette, mat });
-      if (st.stage === 'p3') { visPost(src, pmask, visFor(layer), rimFor(layer), (layer === 'libraries' ? P3B : T3).lastFxMask()); P3FX.post(layer, src, (layer === 'libraries' ? P3B : T3).lastFxMask()); }
+      if (st.stage === 'p3') { visPost(src, pmask, visFor(layer), rimFor(layer), T3.lastFxMask()); P3FX.post(layer, src, T3.lastFxMask()); }
       if (pw < W) { // coarser: the scene's own effects layer joins the frame, then the frame is averaged down and re-snapped
         const g2 = src.getContext('2d', { willReadFrequently: true }); g2.imageSmoothingEnabled = true; g2.drawImage(fxc, 0, 0, W, H);
         const lo = coarsen(g2.getImageData(0, 0, W, H).data, pw, pxHeight(pw), palette, G.keep);
@@ -723,12 +723,11 @@ function layerSection(host, layer, ids) {
   new IntersectionObserver((es) => { visible = es[0].isIntersecting; }).observe(viewer);
   const animating = () => visible && st.t === null && st.stage !== 'today' && STAGE[st.stage].flags.motion;
   /** The same picture as paint() for the props page, drawn w pixels wide (fullscreen, owner 2026-12-22): the scene is
-   * rendered at that size, then graded, lit up and outlined there. Returns { canvas, fx (a canvas to lay over it, or null) }.
-   * Libraries is engine.js's and has one size, the game's. */
+   * rendered at that size, then graded, lit up and outlined there. Returns { canvas, fx (a canvas to lay over it, or null) }. */
   function paintHi(t, w, o) {
     if (st.stage !== 'p3') throw new Error(`${st.id}: fullscreen draws the props page only`);
     const r = R[st.id], P = r.sc.thumbs[st.shot];
-    if (w <= W || layer === 'libraries') { paint(t); return { canvas: cv, fx: fxv }; }
+    if (w <= W) { paint(t); return { canvas: cv, fx: fxv }; }
     const G0 = gradeFor(layer, st.id), G = { ...G0, adj: { ...G0.adj, dim: 0 } }, live = !gradePlain(G);
     let hi; T3.setScale(w / W);
     try { r.draw('p3', P, t); hi = T3.lastHi(); } finally { T3.setScale(1); }

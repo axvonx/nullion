@@ -1,26 +1,20 @@
-// Libraries' critters in 3D (libraries/y, the long room; drawn through props3t-bridge.js, since the room is engine.js's,
-// not three.js): the game's bookworm blobs (src/layers/libraries.ts critters; Field Manual "Bookworm Blob",
+// Libraries' critters in 3D (libraries/y-3t, the long room): the game's bookworm blobs (src/layers/libraries.ts critters; Field Manual "Bookworm Blob",
 // writing/manual/libraries/crit-bookworm.md: "A quiet scholar that hops softly between bookshelves and pauses to read
 // footnotes"). The sprite, kept: a squarish blob, two dark eyes, a hardcover book lying flat on its head, wider than the
 // blob by a pixel each side (coloured cover over and under a cream page block, the upper page row a shade darker); body
 // and cover colours by variant (count 3 shows the first three: tan under red, blue under blue, pink under green); the
 // book drops onto the head a pixel when it perches. The motion, kept: Hop + Perch, the layer's own softer timing (a sine
 // arc of 0.85-1.15 s, a pause of 0.6-1.2 s); at one spot of each loop it stays longer and looks down to read.
-// Size: 0.83 m wide and tall with its book (the hall's metres are P3B.S per engine unit): about 24 px near, 8 far.
+// Size: 0.83 m wide and tall with its book (4.5 m to a unit of the hall): about 24 px near, 8 far.
 // Routes: three loops of spots on the floor boards and runner, one near on the right of the runner, one near on its
 // left, one far down the hall, left of the sunlit patch. checkRoutes() throws at load if one reaches a wall, the ladder's travel, the trolley,
 // another blob, leaves the frame of the accepted shot, or lets the beam's veil repaint it (more than 0.7 units of sunlit
 // air in front of it: the veil then lifts its pixels to the beam's own ramp).
 {
-const VID = 'libraries/y', K = T3, { THREE, V, box } = K, S = P3B.S;
+const VID = 'libraries/y-3t', K = T3, { THREE, V, box } = K, S = 4.5;
 const SC = SCENES[VID];
 if (!SC) throw new Error(`libraries critters: ${VID} is not built`);
-const L = SC.lib, G = L.geom(SC.thumbs[0]); // the accepted shot
-// the blobs' ramps join the room's, after its own (their ids unchanged), at the room's full light in the in-game pass
-for (const [n, r] of Object.entries(SC.critterRamps)) {
-  if (SC.ramps[n]) throw new Error(`libraries critters: the room already has a ramp ${n}`);
-  SC.ramps[n] = r; SC.s2[n] = 1;
-}
+const L = SCENES['libraries/a2'].lib, G = L.geom(SC.thumbs[0]); // the accepted shot
 const hash = (a, b) => { let h = (a * 374761393 + b * 668265263) | 0; h = Math.imul(h ^ (h >>> 13), 1274126177); return ((h ^ (h >>> 16)) >>> 0) / 4294967296; };
 const sstep = (a, b, x) => { const u = Math.min(1, Math.max(0, (x - a) / (b - a))); return u * u * (3 - 2 * u); };
 const lerpAng = (a, b, u) => a + (((b - a) % 360 + 540) % 360 - 180) * u;
@@ -34,7 +28,7 @@ const TOP = BH * 1.1 + 2 * COVER + PAGE;                  // its height, stretch
 // ---- routes: loops of perch spots on the floor, in engine units (X right, Z down the hall) ------------------------------
 const LOOPS = [
   { spots: [[0.14, 1.08], [0.36, 0.98], [0.52, 1.09], [0.3, 1.11]], read: 2 },     // near, right of the lane
-  { spots: [[-0.66, 1.34], [-0.55, 1.58], [-0.36, 1.36], [-0.5, 1.16]], read: 1 }, // nearer on the left of the runner
+  { spots: [[-0.66, 1.34], [-0.55, 1.58], [-0.36, 1.36], [-0.5, 1.3]], read: 1 }, // nearer on the left of the runner
   { spots: [[-0.62, 2.9], [-0.34, 2.55], [-0.08, 2.85], [-0.36, 3.2]], read: 3 },  // far, left of the sun's patch
 ];
 // yaw (degrees; 0 faces the eye, + turns the front to the right): toward the eye, turned toward the way it goes
@@ -91,10 +85,8 @@ function checkRoutes() {
 checkRoutes();
 
 // ---- the blob ----------------------------------------------------------------------------------------------------------
-// [body ramp, cover ramp, body colour, cover colour] by variant: in the room the sprite's colours are the rgb4 ramps of
-// scenes/libraries/y.js; the two hex colours are the sprite's own, which the inspector (full colour) shows
-const VARIANTS = [['tan', 'red', '#e6c785', '#c0392b'], ['blue', 'sea', '#7ec8e3', '#2e6fb7'], ['pink', 'green', '#d990a8', '#2f8f5b'],
-  ['mint', 'plum', '#8fd694', '#8e44ad'], ['lilac', 'amber', '#c5a3ff', '#d68910']];
+// [body colour, cover colour] by variant, the sprite's own; the three out are the first three
+const VARIANTS = [['#e6c785', '#c0392b'], ['#7ec8e3', '#2e6fb7'], ['#d990a8', '#2f8f5b']];
 function rounded(w, h, d, r, m) { // a soft box standing on y = 0
   const s = new THREE.Shape(), x = w / 2 - r;
   s.moveTo(-x, r); s.lineTo(x, r); s.lineTo(x, h - r); s.lineTo(-x, h - r); s.lineTo(-x, r);
@@ -106,26 +98,23 @@ P3.def('crit-bookworm', {
   layer: 'libraries', name: 'Bookworm blob with a hardback on its head', game: 'Bookworm Blob', mount: 'roam', count: 3,
   how: 'A soft square blob with two dark eyes and a hardback lying flat on its head, cream pages between coloured covers; it hops quietly about the boards and runner, settles with the book slumped low, and at one spot looks down to read.',
   build({ M, k }) {
-    const [bn, cn, bc, cc] = VARIANTS[k % VARIANTS.length];
-    const mat = (name, colour) => M(name, { colour });
-    // every mesh carries the engine's tone (props3t-bridge.js): where on its ramp it sits before the room's light
-    const toned = (m, tone) => { m.userData.tone = tone; return m; };
-    const body = mat('critter-' + bn, bc), cover = mat('critter-' + cn, cc), pages = mat('critter-page', '#fff5d6'), ink = mat('critter-ink', '#000000');
+    const [bc, cc] = VARIANTS[k % VARIANTS.length];
+    const body = M('critter', { colour: bc }), cover = M('critter', { colour: cc }), pages = M('paper', { colour: '#fff5d6' }), ink = M('critter', { colour: '#141018', fill: 0 });
     const obj = new THREE.Group(), blob = new THREE.Group(), head = new THREE.Group(), book = new THREE.Group();
     obj.add(blob, head); head.add(book);
-    blob.add(toned(rounded(BW, BH, BD, ROUND, body), 0.4));
+    blob.add(rounded(BW, BH, BD, ROUND, body));
     // eyes: two ink ovals standing proud of the flat front
     const eyes = [-0.115, 0.115].map((x) => {
-      const e = toned(new THREE.Mesh(new THREE.SphereGeometry(1, 12, 8), ink), 0);
+      const e = new THREE.Mesh(new THREE.SphereGeometry(1, 12, 8), ink);
       e.scale.set(0.058, 0.078, 0.035); e.position.copy(V(x, 0.3, -BD / 2)); blob.add(e); return e;
     });
     // the book: origin at the underside of its lower cover, spine on the left
     const kx = KW / 2, kz = KD / 2, pageTop = COVER + PAGE, mid = COVER + PAGE * 0.5;
-    book.add(toned(box(-kx, kx, 0, COVER, -kz, kz, cover), 0.4));
-    book.add(toned(box(-kx, kx, pageTop, pageTop + COVER, -kz, kz, cover), 0.3));   // the upper face catches the light: a lower tone keeps it its colour
-    book.add(toned(box(-kx, -kx + 0.08, COVER - 0.005, pageTop + 0.005, -kz, kz, cover), 0.34)); // spine
-    book.add(toned(box(-kx + 0.075, kx - 0.04, COVER - 0.005, mid, -kz + 0.035, kz - 0.035, pages), 0.5));
-    book.add(toned(box(-kx + 0.075, kx - 0.04, mid, pageTop + 0.005, -kz + 0.035, kz - 0.035, pages), 0.3));
+    book.add(box(-kx, kx, 0, COVER, -kz, kz, cover));
+    book.add(box(-kx, kx, pageTop, pageTop + COVER, -kz, kz, cover));   // the upper face catches the light: a lower tone keeps it its colour
+    book.add(box(-kx, -kx + 0.08, COVER - 0.005, pageTop + 0.005, -kz, kz, cover)); // spine
+    book.add(box(-kx + 0.075, kx - 0.04, COVER - 0.005, mid, -kz + 0.035, kz - 0.035, pages));
+    book.add(box(-kx + 0.075, kx - 0.04, mid, pageTop + 0.005, -kz + 0.035, kz - 0.035, pages));
     const tick = (t) => {
       const s = state(k, t);
       let sy; // the body's height: stretched in the air, squashed on landing, sagging a little at rest
@@ -148,6 +137,6 @@ P3.def('crit-bookworm', {
 P3.seat(VID, LOOPS.map((_, k) => ({
   id: 'worm-' + k, mount: 'roam', only: ['crit-bookworm'],
   label: ['hops about the boards near you, right of the runner', 'hops about the boards left of the runner', 'hops far down the hall, at the edge of the sun’s patch'][k],
-  path: (t) => { const s = state(k, t); return { at: [s.X * S, -G.hf * S + s.y, s.Z * S], yaw: s.yaw }; },
-})));
+  path: (t) => { const s = state(k, t); return { at: [s.X * S, s.y, s.Z * S], yaw: s.yaw }; },
+})).concat(P3.PROP_SEATS?.[VID] ?? [])); // and the props' (props3t/libraries.js)
 }

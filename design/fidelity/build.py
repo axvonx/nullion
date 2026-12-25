@@ -68,7 +68,7 @@ assets, js = {}, [(d / 'palettes.js').read_text(), (d / 'engine.js').read_text()
 # blob modules: Lavish serves the page sandboxed (opaque origin), where importing a sibling file is a CORS request
 # its server refuses, and that killed the whole page. The kit's `./three.module.js` import is rewritten to the blob.
 import os
-if a.props3t or any(v.endswith('3t') for vs in wanted.values() for v in vs):  # props and critters are three.js objects, also in a canvas set piece (Libraries, through the bridge)
+if a.props3t or any(v.endswith('3t') for vs in wanted.values() for v in vs):  # props and critters are three.js objects
     three_src = (d / 'three' / 'three.module.min.js').read_text()
     kit_src = (d / 'three' / 'kit.js').read_text()
     spec = "'./three.module.js'"
@@ -94,7 +94,6 @@ js.append((d / 'titles-kit.js').read_text())  # the title lettering kit (window.
 js.append((d / 'props3t-kit.js').read_text())  # props as three.js objects on seats (window.P3); a scene's paint calls P3.furnish in props mode
 js.append((d / 'props3t-fx.js').read_text())  # the in-world indicators for props and critters (window.P3FX), after the kit
 if a.play: js.append((d / 'props3t-critters.js').read_text())
-js.append((d / 'props3t-bridge.js').read_text())  # critters in a canvas set piece (window.P3B: Libraries), after those
 for layer, vs in wanted.items():
     assets[layer] ={'now': uri(d / 'scenes' / layer / 'now.jpg', 900), 'versions': {}}
     for v in vs:

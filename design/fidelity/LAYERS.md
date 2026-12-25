@@ -1,6 +1,6 @@
 # Adding a layer to the layers page
 
-Application, Runtime, Firmware and Ring −1 are finished and approved (owner, 2026-12-24: "everything else looks good though, greenlit and closing out for these layers"). So is Userspace (owner, same day: "yes, looks good, slightly too outlined but otherwise no complaints"). So are Drivers, Ring −2 and Ring −3 (owner, same day: "I looked at lavish, all looks good") and Kernel ("looks splendid"). They are the baseline. Left of the daily ten: Libraries. The order is under Decided.
+Application, Runtime, Firmware and Ring −1 are finished and approved (owner, 2026-12-24: "everything else looks good though, greenlit and closing out for these layers"). So is Userspace (owner, same day: "yes, looks good, slightly too outlined but otherwise no complaints"). So are Drivers, Ring −2 and Ring −3 (owner, same day: "I looked at lavish, all looks good") and Kernel ("looks splendid"). They are the baseline. Libraries, the last of the daily ten, is finished and waits for the owner's look.
 
 Work in `/Users/axvon/nullion/.lavish/fidelity` (not in git); the tracked copy is `design/fidelity/`. Before the first layer read `design/fidelity/README.md` (the parts on the layers page), the heads of `props3t-critters.js` and `props3t/application.play.js`, and `docs/art-process/README.md`.
 
@@ -56,8 +56,8 @@ The finder proposes; a person or agent looks. On the four finished layers its pl
 
 ## Known about the six
 
-- **Libraries:** its accepted scene (`libraries/y`) was drawn by `engine.js`. `scenes/libraries/y-3t.js` is the same room as geometry, with y's rules for materials and light in its shader; `SETTLED` in `grade.js` still names `libraries/y` until the owner has approved the 3D one. `tools/props/work/libpage.py` builds the page that shows both (`libraries-3d.html`). Then: `SETTLED`, `libraries.critters.js` off `props3t-bridge.js`, `start.py libraries`.
-- **How long they took (2026-12-24):** Userspace alone 17 minutes; four side by side: Ring −2 21, Ring −3 57, Drivers 60, Kernel 90. The long ones waited for the four browser slots and for the readers, and Drivers and Kernel went back once for things that overlapped (20 to 25 minutes each), which `check.py` now finds by itself. Two agents at a time would wait less.
+- **Libraries:** its scene is `scenes/libraries/y-3t.js`: the approved long room as geometry, with the old picture's rules for materials and light in its shader (owner on the 3D room, 2026-12-24: "yep, looks good to me, all OK, go right on ahead"). Nothing on the layers page is drawn by `engine.js` any more, and `props3t-bridge.js` is gone. The shot has books at the left and nothing to stand on, so `dress` puts a reading table there. One of the game's own walkers may name prop seats it needs free (`mine: { ..., clears: [...] }`): the bookworm hops about where the catalogue stands.
+- **How long they took (2026-12-24):** Userspace alone 17 minutes; Libraries, once its room was 3D, 13; four side by side: Ring −2 21, Ring −3 57, Drivers 60, Kernel 90. The long ones waited for the four browser slots and for the readers, and Drivers and Kernel went back once for things that overlapped (20 to 25 minutes each), which `check.py` now finds by itself. Two agents at a time would wait less.
 - **A prop with two critters** (Kernel's sweeper cart, Ring −3's phantom wall): `play.js` lets only one of them come on a day.
 - **A pair's `pose`** must set back every size it multiplies: some drawings set only one axis each moment (the padlock woke without eyes).
 - **Kernel's hedgehog** is the owner's v2, with the disk arm and yellow strap (`ideas/a5/sketches.js`); the manifest named v1 until this day.

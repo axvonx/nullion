@@ -25,7 +25,7 @@ function out(n) {
   let o, least; for (let swap = 0; swap < 9; swap++) { o = at(0); least = clashes(o); for (let q = 1; least && q < 60; q++) { const p = at(q), c = clashes(p); if (c < least) { o = p; least = c; } } // places are dealt again while two would stand in each other's picture
     if (!least) break; const bad = o.findLast((e) => o.some((f) => clashes([e, f]))), k = list.indexOf(bad.k); if (list.length > 3) list.splice(k, 1); else list[k] = common(swap + 1); } // no way to stand them: the later one stays home, a common one comes when three would not be left
   if (least) throw new Error(`day ${n}: no places without an overlap`);
-  const clear = new Set(o.flatMap((e) => (L.own?.[e.k] ?? L.spots.find((s) => s.id === e.spot))?.clears ?? []));
+  const clear = new Set(o.flatMap((e) => (L.own?.[e.k] ?? L.mine?.[e.k] ?? L.spots.find((s) => s.id === e.spot))?.clears ?? []));
   const mix = P3.mix(L.vid, layer, n), taken = new Set(list.map((k) => L.pairs[k]?.prop)), pr = {};
   for (const [s, id] of Object.entries(mix)) if (P3.defs[id].mount !== 'roam' && !taken.has(id) && !clear.has(s) && !o.some((e) => CLASH.has(`${e.k}@${e.spot}|${id}:${s}`))) pr[s] = id; // a prop that is awake today does not also stand there asleep
   return { o, pr };

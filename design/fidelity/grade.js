@@ -73,7 +73,7 @@ const SETTLED = { // round 14 queue (2026-12-22): all 34 accepted: the owner's p
   "bytecode": { version: "bytecode/y3t", shot: 5, mark: "accept", grade: null },
   "jit": { version: "jit/y3t", shot: 0, mark: "accept", grade: null },
   "runtime": { version: "runtime/z4-3t", shot: 0, mark: "accept", grade: null },
-  "libraries": { version: "libraries/y", shot: 0, mark: "accept", grade: null },
+  "libraries": { version: "libraries/y-3t", shot: 0, mark: "accept", grade: null },
   "linker": { version: "linker/z6-3t", shot: 0, mark: "accept", grade: null },
   "userspace": { version: "userspace/a3t", shot: 0, mark: "accept", grade: null },
   "kernel": { version: "kernel/z6-3t", shot: 0, mark: "accept", grade: null },

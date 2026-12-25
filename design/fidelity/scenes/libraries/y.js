@@ -27,7 +27,7 @@ const RAMPS = {
   plaster: ['#000000', '#550000', '#aa5500', '#ffaa55', '#ffffaa'],
 };
 
-// ---- the bookworm blobs' colours (props3t/libraries.critters.js, drawn by props3t-bridge.js): the game sprite's body and
+// ---- the bookworm blobs' colours (props3t/libraries.critters.js, now in the 3D room, y-3t): the game sprite's body and
 // cover colours as rgb4 ramps, step 3 of 5 the colour itself. Used by the critters alone, never dimmed, and
 // added to the room's ramps only on the props page (props3t/libraries.critters.js): the graded passes re-snap the frame to
 // every ramp colour the scene holds, so merely listing these changed the accepted card.
@@ -331,7 +331,6 @@ SCENES[NAME] = {
     const ex = A2.render.call(this, F, flags, P, t);
     if (ov) for (let i = 0; i < W * H; i++) if (F.ramp[i] === c.ramp[i] && F.tone[i] === c.tone[i] && c.Zb[i]) { F.ramp[i] = ov.ramp[i]; F.tone[i] = ov.tone[i]; F.spec[i] = ov.spec[i]; }
     drawTitle(F, ex);
-    if (window.SP_MODE === 'props') P3B.paint(NAME, this, F, ex, t);
     return ex;
   },
   post(F, flags, P, t, ex) {
