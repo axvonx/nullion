@@ -320,3 +320,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/image-file-format.md: 88.
 - Left for you in the Inbox: 72 (40 unsure, 0 proposed aliases, 32 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-25 05:12 UTC (Sonnet; its 2 unsure to Opus, which answered 2; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): WinFax SPD.
+- Folded into an existing answer as an alias (17): Adobe DNG (Digital Negative) -> DNG, BSB (Maptech/NOAA BSB) -> BSB, BT (VTP .bt) -> BT, Spot DIMAP -> DIMAP, CUT (Dr. Halo) -> CUT, ERMapper ERS -> ER Mapper Raster, HF2/HFZ -> HF2, Laughing Dog Screen Maker COM file -> Laughing Dog Screen Maker, Daylon Leveller Heightfield -> Leveller, NWT_GRD/NWT_GRC -> NWT_GRD, Nokia Logo Manager bitmap (NOL) -> Nokia Operator Logo (NOL), PDS3 -> PDS, PDS4 -> PDS, PRF -> PHOTOMOD Raster File, TGA (Truevision TARGA) -> TGA, CUR (Windows cursor) -> CUR, ICO (Windows icon) -> ICO.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/image-file-format.md: 7.
+- Left for you in the Inbox: 47 (22 unsure, 0 proposed aliases, 25 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

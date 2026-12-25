@@ -150,6 +150,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:43 UTC",
    "why": "No source; I cannot confirm a 4.3BSD-Alpha snapshot was ever named."
+  },
+  {
+   "first_why": "Pre-release snapshot of 4.3BSD; it may not count as its own name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "No source; I cannot confirm a 4.3BSD-Alpha snapshot was ever named."
   }
  ],
  "4BSD": [
@@ -300,6 +310,14 @@
    "verdict": "not asked",
    "when": "2026-12-22 21:43 UTC",
    "why": ""
+  },
+  {
+   "of": "Academic Operating System",
+   "outcome": "aliased to Academic Operating System",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "IBM's AOS for RT PC is the Academic Operating System."
   }
  ],
  "AOS Lite": [
@@ -391,6 +409,14 @@
    "verdict": "alias",
    "when": "2026-12-22 21:43 UTC",
    "why": "Later name of Atari Unix (Atari System V)."
+  },
+  {
+   "of": "Atari Unix",
+   "outcome": "aliased to Atari Unix",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Later name of Atari Unix (Atari System V)."
   }
  ],
  "ATOS": [
@@ -457,6 +483,14 @@
    "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
    "verdict": "alias",
    "when": "2026-12-22 21:43 UTC",
+   "why": "Later name of AVM/EF per the source."
+  },
+  {
+   "of": "AVM/EF",
+   "outcome": "aliased to AVM/EF",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Later name of AVM/EF per the source."
   }
  ],
@@ -1013,6 +1047,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 21:43 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:23 UTC",
+   "why": ""
   }
  ],
  "BRL Unix": [
@@ -1131,6 +1172,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 21:43 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:23 UTC",
+   "why": ""
   }
  ],
  "Baget RTOS": [
@@ -1213,6 +1261,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 21:43 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "BeIA is a distinct appliance OS, not BeOS R5."
   }
  ],
  "Beelzebub": [
@@ -1595,6 +1650,13 @@
    "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
    "verdict": "not asked",
    "when": "2026-12-22 21:43 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:23 UTC",
    "why": ""
   }
  ],
@@ -2005,6 +2067,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 21:43 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Several systems named Cosmos; in-play one may not be Olivetti's."
   }
  ],
  "Cougar": [
@@ -2215,6 +2284,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:43 UTC",
    "why": "Probably NTT's DIPS mainframe operating system; listed in Eylenburg's OS family tree."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it."
   }
  ],
  "DISPAK": [
@@ -2290,6 +2366,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 21:43 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Series/3 DMS may differ from the 1130's Disk Monitor System."
   }
  ],
  "DNX RTOS": [
@@ -2713,6 +2796,14 @@
    "verdict": "not asked",
    "when": "2026-12-22 21:43 UTC",
    "why": ""
+  },
+  {
+   "of": "Event Driven Executive",
+   "outcome": "aliased to Event Driven Executive",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Bracket expands EDX, IBM's Event Driven Executive."
   }
  ],
  "EIEX": [
@@ -2785,6 +2876,14 @@
    "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
    "verdict": "alias",
    "when": "2026-12-22 21:43 UTC",
+   "why": "Later name of the CCI Unix TC/IX"
+  },
+  {
+   "of": "TC/IX",
+   "outcome": "aliased to TC/IX",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Later name of the CCI Unix TC/IX"
   }
  ],
@@ -3143,6 +3242,14 @@
    "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
    "verdict": "alias",
    "when": "2026-12-22 21:43 UTC",
+   "why": "Fiasco.OC kernel with its L4Re runtime; a variant of Fiasco"
+  },
+  {
+   "of": "Fiasco",
+   "outcome": "aliased to Fiasco",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Fiasco.OC kernel with its L4Re runtime; a variant of Fiasco"
   }
  ],
@@ -3738,6 +3845,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:43 UTC",
    "why": "IBM time-sharing mainframe operating system (RAX)"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: Wikipedia describes it as an IBM time-sharing service/system; the source line says only 'Operating system', and the name denotes a service offering rather than a named OS as people say it. Unclear that it is a distinct OS, so rejected."
   }
  ],
  "IBM System/3 DMS": [
@@ -3789,6 +3903,16 @@
    "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
    "verdict": "unsure",
    "when": "2026-12-22 21:43 UTC",
+   "why": "Cannot confirm a System/3 DMS operating system; SCP was the System/3 OS"
+  },
+  {
+   "first_why": "IBM System/3 DMS: obscure disk management system; unclear if standalone OS",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Cannot confirm a System/3 DMS operating system; SCP was the System/3 OS"
   }
  ],
@@ -4263,6 +4387,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:43 UTC",
    "why": "Single-system-image cluster operating system"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: Kerrighed is a clustering system/single-system-image layer for Linux (a patch/extension), not a complete OS or kernel in its own right."
   }
  ],
  "KiddieOS": [
@@ -4680,6 +4811,13 @@
    "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
    "verdict": "not asked",
    "when": "2026-12-22 21:43 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: proposed as an alias of TempleOS (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:23 UTC",
    "why": ""
   }
  ],
@@ -5816,6 +5954,14 @@
    "verdict": "alias",
    "when": "2026-12-22 21:43 UTC",
    "why": "Source says it is a later name of XDOS."
+  },
+  {
+   "of": "XDOS",
+   "outcome": "aliased to XDOS",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Source says it is a later name of XDOS."
   }
  ],
  "NanOS": [
@@ -5998,6 +6144,17 @@
    "verdict": "alias",
    "when": "2026-12-22 21:43 UTC",
    "why": "Source lists it as a later name of WPS."
+  },
+  {
+   "first_why": "Later name of WPS; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "WPS",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Source lists it as a later name of WPS."
   }
  ],
  "OKL4": [
@@ -6150,6 +6307,14 @@
    "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
    "verdict": "alias",
    "when": "2026-12-22 21:43 UTC",
+   "why": "Source lists it as a later name of PS/8."
+  },
+  {
+   "of": "PS/8",
+   "outcome": "aliased to PS/8",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Source lists it as a later name of PS/8."
   }
  ],
@@ -6593,6 +6758,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 21:43 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: proposed as an alias of Haiku (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:23 UTC",
+   "why": ""
   }
  ],
  "OpenCatamount": [
@@ -6762,6 +6934,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 21:43 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Siemens Plattenbetriebssystem is unrelated to Proxmox Backup Server."
   }
  ],
  "PC-BLIS": [
@@ -6861,6 +7040,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 21:43 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Hitachi's Primary OS is not Pearl."
   }
  ],
  "PS/8": [
@@ -7449,6 +7635,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 21:43 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:23 UTC",
+   "why": ""
   }
  ],
  "RC 4000 Monitor System": [
@@ -7552,6 +7745,17 @@
    "verdict": "alias",
    "when": "2026-12-22 21:43 UTC",
    "why": "This combined line names RISC OS 5, maintained by RISC OS Open."
+  },
+  {
+   "first_why": "Combined name; RISC OS 5 and RISC OS Open merged",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "RISC OS 5",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "This combined line names RISC OS 5, maintained by RISC OS Open."
   }
  ],
  "RISC OS 6": [
@@ -7599,6 +7803,13 @@
    "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
    "verdict": "not asked",
    "when": "2026-12-22 21:43 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:23 UTC",
    "why": ""
   }
  ],
@@ -8131,6 +8342,17 @@
    "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
    "verdict": "alias",
    "when": "2026-12-22 21:43 UTC",
+   "why": "SEPP is the program product name of IBM VM/SE"
+  },
+  {
+   "first_why": "SEPP is an IBM VM/SE variant; unclear whether it counts separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VM/SE",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
    "why": "SEPP is the program product name of IBM VM/SE"
   }
  ],
@@ -9142,6 +9364,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 21:43 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: proposed as an alias of TempleOS (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:23 UTC",
+   "why": ""
   }
  ],
  "TomOS": [
@@ -9452,6 +9681,13 @@
    "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
    "verdict": "not asked",
    "when": "2026-12-22 21:43 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:23 UTC",
    "why": ""
   }
  ],
@@ -10075,6 +10311,17 @@
    "verdict": "alias",
    "when": "2026-12-22 21:43 UTC",
    "why": "Workbench 2 is AmigaOS 2.x"
+  },
+  {
+   "first_why": "Amiga Workbench version; ambiguous as an OS.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "AmigaOS 2",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Workbench 2 is AmigaOS 2.x"
   }
  ],
  "Workbench 3": [
@@ -10120,6 +10367,17 @@
    "run": "precision check 5/6; flagged (stayed in the Inbox): DIPS (Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.)",
    "verdict": "alias",
    "when": "2026-12-22 21:43 UTC",
+   "why": "Workbench 3 is AmigaOS 3.x"
+  },
+  {
+   "first_why": "Amiga Workbench version; ambiguous as an OS.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "AmigaOS 3",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Workbench 3 is AmigaOS 3.x"
   }
  ],

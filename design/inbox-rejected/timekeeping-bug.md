@@ -76,3 +76,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Buddhist calendar year bug (suggested: race) — Generic offset issue class, no single named bug.
 - Heisei 100 problem (suggested: race) — Known one is Showa 100 problem; Heisei 100 not established.
 - Hijri date parsing bug (suggested: race) — Generic calendar parsing bug with no specific named event.
+
+## 2026-12-25
+
+- 2024 leap day bug (suggested: heisenbug) — the precision check: Describes a set of occurrences (NZ fuel pumps, payment outages) on one leap day, not a distinct named bug; generic occurrence label.
+- Domain/OS 1997 date bug (suggested: heisenbug) — the precision check: Not sure it exists as a named bug; Apollo Domain/OS 'year 1997' clock overflow is not something I can confirm. Memory-only evidence.

@@ -216,3 +216,46 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - IE-15 (suggested: heisenbug) — Soviet terminal; its discrete-logic CPU has no named ISA
 - mpk1839 (suggested: heisenbug) — Soviet K1839 kit implementing VAX-compatible architecture; an implementation, not own ISA
 - RSP (suggested: race) — N64 coprocessor chip implementing a MIPS subset; an implementation
+
+## 2026-12-25
+
+- CSIRAC (suggested: race) — the precision check: A specific computer machine, not a named ISA; the Wikipedia article is about the machine.
+- Oak DSP Core (suggested: heisenbug) — the precision check: No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.
+- BESM-1 (suggested: heisenbug) — the precision check: A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.
+- CARDIAC (suggested: heisenbug) — the precision check: A cardboard teaching aid simulating a computer, not a hardware processor ISA; no source line, memory only.
+- CDNA (suggested: race) — the precision check: AMD GPU microarchitecture (Wikipedia graphics microarchitectures category), not an ISA; the Wikipedia article match is Complementary DNA.
+- Elbrus-1 (suggested: heisenbug) — the precision check: Names a specific machine/CPU model; the architecture is Elbrus (the e2k ISA is the later VLIW one), so this is an implementation rather than the ISA name.
+- Harris RTX2000 (suggested: heisenbug) — the precision check: This is a specific chip, a Harris stack-machine microprocessor, so it is an implementation rather than an ISA name. The scope spec excludes chips named for one implementation. The ISA would be the RTX/Forth stack ISA, which is not what this name denotes.
+- J1 (suggested: heisenbug) — the precision check: The J1 is a specific Forth soft-core CPU implementation, and the name is ambiguous. There is no source line, and the Wikipedia page is a disambiguation page. Not clearly a named ISA.
+- MESM (suggested: heisenbug) — the precision check: MESM is a single early Soviet computer machine (Wikipedia article about the machine), not a named ISA family; it is a specific system instance.
+- Minsk-22 (suggested: race) — the precision check: A specific Soviet computer model from memory only; no ISA evidence, and unsure it has a distinct named ISA. Reject.
+- Minsk-32 (suggested: race) — the precision check: A computer model in the Minsk family, a machine rather than a named ISA; from memory only, with no ISA-level evidence.
+- Novix NC4016 (suggested: race) — the precision check: NC4016 is a specific chip (Novix Forth processor), a single implementation rather than a named ISA; out per scope.
+- Odra 1204 (suggested: race) — the precision check: Odra 1204 is a specific computer model (ICL/Elliott-derived machine), not clearly a named ISA; from memory only, unsure it counts as an ISA.
+- RDNA (suggested: npe) — the precision check: RDNA is a GPU microarchitecture (Wikipedia Category:Graphics microarchitectures), not a processor ISA, so it is out of scope as a microarchitecture.
+- TMS320C2000 (suggested: race) — the precision check: C2000 is a DSP/MCU product line whose ISA is C28x; this is a family/chip-line name and an alias of C28x, with no source line. Not kept as a distinct ISA name.
+- VideoCore IV QPU (suggested: heisenbug) — the precision check: Names one GPU implementation (VideoCore IV's QPU shader core) rather than a general ISA name; it is a core/chip-specific entry with no source.
+- μPD7720 (suggested: heisenbug) — the precision check: A specific NEC DSP chip (uPD7720); the ISA is a chip-specific implementation with no separate named architecture. Treated as a chip, not an ISA name.
+- ASC 15 (suggested: heisenbug) — the precision check: A transistorized computer system from a Wikipedia category, not a named ISA.
+- BCL Molecular (suggested: heisenbug) — the precision check: A minicomputer product from a category list, not a named ISA.
+- BESM (suggested: race) — the precision check: A Soviet computer series from a mainframe category; machine family, not named as an ISA.
+- Bendix G-15 (suggested: heisenbug) — the precision check: A specific computer model, not a named ISA.
+- Bendix G-20 (suggested: heisenbug) — the precision check: A specific computer model, not a named ISA.
+- Bull Gamma 60 (suggested: heisenbug) — the precision check: A specific mainframe model, not a named ISA.
+- Burroughs B1000 series (suggested: leak) — the precision check: A computer series; the product line, not an ISA name.
+- CDC 8600 (suggested: heisenbug) — the precision check: A specific mainframe machine (never produced), named for one implementation rather than an ISA; out of scope per chip/model rule.
+- CER 22 (suggested: heisenbug) — the precision check: A single transistorized computer model with no evidence of a separately named ISA, and it is not in the comparison source line.
+- ELXSI (suggested: heisenbug) — the precision check: A company and its machine line (System 6400) rather than a named ISA; the only evidence is a category article and no ISA listing.
+- UNIVAC 418 (suggested: heisenbug) — the precision check: A specific transistorized computer model, not a named ISA; machine instance rather than architecture.
+- Capricorn (suggested: heisenbug) — the precision check: HP's Capricorn is a chip name rather than a named ISA; Wikipedia has only a disambiguation page, so existence as an ISA is unverified.
+- DDP-516 (suggested: heisenbug) — the precision check: Names a specific Honeywell minicomputer model (DDP-516/H316), a machine rather than an ISA name; the MAME source line is a CPU core for that machine.
+- Gigatron (suggested: heisenbug) — the precision check: Gigatron TTL computer is a specific machine built from TTL logic; its 'vCPU' is a virtual machine, not a processor ISA name; Wikipedia hit is a namesake.
+- hphybrid (suggested: heisenbug) — the precision check: hphybrid is a MAME core directory name, not the architecture's name. It covers the HP 'Hybrid' processors (a real HP 2100-derived architecture), but that is an alias of the directory name, not an expert-used name for the ISA.
+- i750 (suggested: heisenbug) — the precision check: Intel i750 is a video processor (DVI chipset family), not clearly a named ISA; the Wikipedia article may be a namesake, and I'm unsure it counts as an ISA.
+- KS0164 (suggested: heisenbug) — the precision check: Samsung KS0164 is a wavetable sound chip with an embedded CPU core. MAME lists it, but it's a chip and not a named ISA, so I'm unsure it counts.
+- nuon (suggested: race) — the precision check: Nuon is a console and media chip platform (VM Labs). The MAME core covers that CPU, but the evidence shows only a disambiguation page, and no distinct named ISA is confirmed. Unsure it is an ISA name.
+- rw5000 (suggested: heisenbug) — the precision check: Rockwell RW5000 is a calculator chip family in MAME; the lowercase directory name is a chip/implementation, not a clearly named ISA, so not accepted.
+- sigma2 (suggested: heisenbug) — the precision check: MAME's sigma2 is a CPU core for Sigma Electronics-era hardware; I can't confirm it is a named ISA, so rejected as unsure.
+- sonix16 (suggested: heisenbug) — the precision check: MAME's sonix16 is not a recognised standalone named ISA; I can't confirm it exists as one, and it looks like an implementation core name.
+- µPD177x | upd177x (suggested: heisenbug) — the precision check: The µPD177x is a chip family name (NEC 4-bit MCUs) taken from a MAME directory name. It is not clearly a named ISA, and the evidence is only the MAME listing.
+- v620 (suggested: heisenbug) — the precision check: I can't confirm that v620 is an ISA. The Wikipedia match is a Motorola Mobility product list, a namesake. The MAME directory entry looks like a chip or board name, and the evidence doesn't show an ISA.

@@ -28,3 +28,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-22
 
 - Fractional FFT | Fractional fast Fourier transform (suggested: race) — Fractional Fourier transform is a different transform, not a DFT FFT.
+
+## 2026-12-25
+
+- Greengard-Lee NUFFT (suggested: heisenbug) — the precision check: This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.

@@ -37,26 +37,6 @@
    "when": "2026-12-22"
   }
  ],
- "Appropriate Byte Counting": [
-  {
-   "source": "https://www.rfc-editor.org/rfc/rfc5681",
-   "text": "RFC 3465",
-   "via": "authority-finds.py (tcp-congestion-control-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "local:refs/rfc-index.xml",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called ABC, RFC 3465",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Astraea": [
   {
    "source": "model memory",
@@ -93,14 +73,6 @@
    "text": "BBRv1 [ 44 ]",
    "via": "authority-finds.py (tcp-congestion-control-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "BBR Tsunami": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Tsunami, tcp_tsunami",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "BBR nanqinlang": [
@@ -288,6 +260,12 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Coupled, Linked Increases Algorithm, MPTCP coupled, RFC 6356, mptcp_coupled",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "claude-sonnet-5-5",
+   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
+   "when": "2026-12-21"
   }
  ],
  "Layered TCP": [
@@ -320,14 +298,6 @@
    "under": "named by claude-opus-5-6-r1; also called Multipath PCC",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "MPTCP LIA": [
-  {
-   "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
   }
  ],
  "MaxNet": [
@@ -626,22 +596,6 @@
    "under": "named by claude-opus-5-6-r1; also called TCP Vegas-A",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Vegas-A [ 39 ]": [
-  {
-   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8271918/table/sensors-21-04510-t001",
-   "text": "Vegas-A [ 39 ]",
-   "via": "authority-finds.py (tcp-congestion-control-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Vegas-V [ 40 ]": [
-  {
-   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8271918/table/sensors-21-04510-t001",
-   "text": "Vegas-V [ 40 ]",
-   "via": "authority-finds.py (tcp-congestion-control-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "XCP": [

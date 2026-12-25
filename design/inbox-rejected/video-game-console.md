@@ -192,3 +192,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - PocketStation — PlayStation memory card peripheral, an accessory
 - Turbo Touch 360 — Triax Turbo Touch 360 is a controller accessory
+
+## 2026-12-25
+
+- 3D Gamate (suggested: heisenbug) — the precision check: Listed on Arcadia 2001 and 1292 APVS pages as a clone/variant; not a distinct console on its own, likely a 3D-glasses accessory/variant. Unsure it is a real console.
+- Allied Leisure Name of the Game (suggested: race) — the precision check: No source; I'm unsure it exists as a console. Allied Leisure made arcade games and Pong-style units, and 'Name of the Game' sounds like a game title, not a console.
+- Rowtron (suggested: heisenbug) — the precision check: Listed on the 1292 Advanced Programmable Video System page as a rebrand of that console, so an alias/variant of another console.

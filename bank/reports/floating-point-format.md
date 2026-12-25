@@ -212,3 +212,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (3): Applesoft BASIC floating point -> Microsoft Binary Format, Commodore BASIC 40-bit float -> Microsoft Binary Format, Commodore BASIC floating point -> Microsoft Binary Format.
 - Rejected to design/inbox-rejected/floating-point-format.md: 4.
 - Left for you in the Inbox: 21 (3 unsure, 3 proposed aliases, 15 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-25 05:16 UTC (Sonnet; its 0 unsure to Opus, which answered 0; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Microsoft Binary Floating-Point (MSFP).
+- Folded into an existing answer as an alias (11): IEEE 754 binary32 (single precision) -> binary32, bfloat16 (HIP_R_16BF) -> bfloat16, FP6 E2M3 (HIP_R_6F_E2M3) -> FP6 E2M3, FP6 E3M2 (HIP_R_6F_E3M2) -> FP6 E3M2, FP8 E4M3 (HIP_R_8F_E4M3) -> FP8 E4M3, FP8 E4M3 FNUZ (HIP_R_8F_E4M3_FNUZ) -> FP8 E4M3FNUZ, FP8 E5M2 (HIP_R_8F_E5M2) -> FP8 E5M2, FP8 E5M2 FNUZ (HIP_R_8F_E5M2_FNUZ) -> FP8 E5M2FNUZ, Atari BASIC BCD floating point -> Atari BCD floating point, BBC BASIC 40-bit float -> BBC BASIC floating point, TMS320C4x 40-bit extended -> TMS320C3x floating point.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (1): binary80 -> x87 extended.
+- Rejected to design/inbox-rejected/floating-point-format.md: 0.
+- Left for you in the Inbox: 11 (0 unsure, 4 proposed aliases, 7 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

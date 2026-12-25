@@ -481,4 +481,3 @@ id: test-framework · domain: languages-tools · status: approved
 ## Inbox
 - FIT (Framework for Integrated Test) | Framework for integrated test (suggested: heisenbug)
 - STAF (Software Testing Automation Framework) | Software Testing Automation Framework (suggested: heisenbug)
-- Solaris Test Framework (suggested: heisenbug)

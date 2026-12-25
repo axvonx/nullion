@@ -1041,20 +1041,6 @@
    "when": "2026-12-06"
   }
  ],
- "GreyNoise": [
-  {
-   "source": "github:edoardottt/awesome-hacker-search-engines README.md",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Grey Noise",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Grokker": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_search_engines",
@@ -1350,14 +1336,6 @@
    "text": "LeapFish",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Lens.org": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called The Lens",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "LetSearch.ru": [
@@ -2430,6 +2408,12 @@
    "source": "wiki:Category:Scholarly search services",
    "text": "The Lens",
    "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called The Lens",
+   "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
  ],

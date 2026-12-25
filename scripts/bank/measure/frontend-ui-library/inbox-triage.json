@@ -9,6 +9,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:42 UTC",
    "why": "Auto Trader UI kit; cannot confirm it ships as an installable library."
+  },
+  {
+   "first_why": "AT UIKIT is obscure; unclear whether it ships as a library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "Auto Trader UI kit; cannot confirm it ships as an installable library."
   }
  ],
  "AWS Cloudscape Design System": [
@@ -30,6 +40,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:42 UTC",
    "why": "Adjust design system; no known public component package."
+  },
+  {
+   "first_why": "Adjust Atlas is a design system; unclear if it ships a library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "Adjust design system; no known public component package."
   }
  ],
  "Adobe Spectrum": [
@@ -39,6 +59,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 03:42 UTC",
+   "why": "Adobe Spectrum is the design system behind React Spectrum."
+  },
+  {
+   "of": "React Spectrum",
+   "outcome": "aliased to React Spectrum",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:20 UTC",
    "why": "Adobe Spectrum is the design system behind React Spectrum."
   }
  ],
@@ -79,6 +107,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:42 UTC",
    "why": "Styleguide; unclear whether it ships code as a library."
+  },
+  {
+   "first_why": "Appear Here Styleguide is obscure; library status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "Styleguide; unclear whether it ships code as a library."
   }
  ],
  "Arco Design": [
@@ -99,6 +137,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 03:42 UTC",
+   "why": "Unknown design system; no evidence about a shipped library."
+  },
+  {
+   "first_why": "Arena by Dravensoft is obscure; library status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
    "why": "Unknown design system; no evidence about a shipped library."
   }
  ],
@@ -148,6 +196,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 03:42 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:20 UTC",
+   "why": ""
   }
  ],
  "AutoGuru Overdrive": [
@@ -168,6 +223,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-23 03:42 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:20 UTC",
    "why": ""
   }
  ],
@@ -243,6 +305,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:42 UTC",
    "why": "Google's JavaScript library for building block-editor interfaces in the browser."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "the precision check: Blockly is a JavaScript library for visual block-based programming editors, not a UI building library for components, rendering, state or styling. It is a niche editor widget rather than a UI framework."
   }
  ],
  "Blueprint.js": [
@@ -341,6 +410,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 03:42 UTC",
+   "why": "Buzzvil design system; no known shipped component library."
+  },
+  {
+   "first_why": "Buzzvil Design System obscure; unclear if library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
    "why": "Buzzvil design system; no known shipped component library."
   }
  ],
@@ -489,6 +568,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:42 UTC",
    "why": "Finnish government toolbox; unclear which artifact or whether it ships a library."
+  },
+  {
+   "first_why": "Finland Toolbox is a government design system; library status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "Finnish government toolbox; unclear which artifact or whether it ships a library."
   }
  ],
  "Firefox Acorn Design System": [
@@ -500,6 +589,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 03:42 UTC",
+   "why": "Firefox Acorn components live in Firefox; not clearly an installable library."
+  },
+  {
+   "first_why": "Firefox Acorn is a real design system; shipped as library unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
    "why": "Firefox Acorn components live in Firefox; not clearly an installable library."
   }
  ],
@@ -564,6 +663,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:42 UTC",
    "why": "Unknown design system; no evidence of a shipped library."
+  },
+  {
+   "first_why": "Foyer Design System obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "Unknown design system; no evidence of a shipped library."
   }
  ],
  "Fresh": [
@@ -584,6 +693,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 03:42 UTC",
+   "why": "FutureLearn pattern library; unclear whether it is installable code."
+  },
+  {
+   "first_why": "FutureLearn Pattern Library obscure; unclear if installable.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
    "why": "FutureLearn pattern library; unclear whether it is installable code."
   }
  ],
@@ -614,6 +733,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 03:42 UTC",
+   "why": "GoodBarber design system; no known public library."
+  },
+  {
+   "first_why": "GoodBarber Design System obscure; unclear if library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
    "why": "GoodBarber design system; no known public library."
   }
  ],
@@ -663,6 +792,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:42 UTC",
    "why": "Ambiguous name; cannot confirm which design system or whether it ships a library."
+  },
+  {
+   "first_why": "Haus is a design system; the name is ambiguous and the details are unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "Ambiguous name; cannot confirm which design system or whether it ships a library."
   }
  ],
  "Headless UI": [
@@ -703,6 +842,14 @@
    "verdict": "alias",
    "when": "2026-12-23 03:42 UTC",
    "why": "Turbo is the Hotwire component; counted with Hotwire."
+  },
+  {
+   "of": "Hotwire",
+   "outcome": "aliased to Hotwire",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "Turbo is the Hotwire component; counted with Hotwire."
   }
  ],
  "IBM Northstar": [
@@ -714,6 +861,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 03:42 UTC",
+   "why": "IBM Northstar web standards; unclear whether it shipped as a library."
+  },
+  {
+   "first_why": "IBM Northstar is an internal design system; unclear if it ships as a library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
    "why": "IBM Northstar web standards; unclear whether it shipped as a library."
   }
  ],
@@ -727,6 +884,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:42 UTC",
    "why": "Intuit Harmony seems internal; library status unknown."
+  },
+  {
+   "first_why": "Intuit Harmony is a design system; library status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "Intuit Harmony seems internal; library status unknown."
   }
  ],
  "JB Design System": [
@@ -738,6 +905,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 03:42 UTC",
+   "why": "Unknown owner; no evidence of an installable library."
+  },
+  {
+   "first_why": "JB Design System obscure; unclear if it's an installable library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
    "why": "Unknown owner; no evidence of an installable library."
   }
  ],
@@ -872,6 +1049,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:42 UTC",
    "why": "Cannot identify which Mesh design system this is, or whether it ships code."
+  },
+  {
+   "first_why": "Mesh Design System is obscure; unclear if it's a library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "Cannot identify which Mesh design system this is, or whether it ships code."
   }
  ],
  "Meta Astryx": [
@@ -883,6 +1070,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 03:42 UTC",
+   "why": "Unknown name, with no source beyond the list entry."
+  },
+  {
+   "first_why": "Meta Astryx not recognizable; can't confirm it exists.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
    "why": "Unknown name, with no source beyond the list entry."
   }
  ],
@@ -904,6 +1101,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 03:42 UTC",
+   "why": "Cannot confirm Mixpanel publishes an installable component library."
+  },
+  {
+   "first_why": "Mixpanel Design System is likely internal; library status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
    "why": "Cannot confirm Mixpanel publishes an installable component library."
   }
  ],
@@ -1001,6 +1208,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:42 UTC",
    "why": "British Gas Nucleus; unclear whether it ships as an installable library."
+  },
+  {
+   "first_why": "British Gas Nucleus is a design system; obscure, unverified as library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "British Gas Nucleus; unclear whether it ships as an installable library."
   }
  ],
  "Okta Odyssey Design System": [
@@ -1052,6 +1269,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 03:42 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:20 UTC",
+   "why": ""
   }
  ],
  "Paradigm": [
@@ -1063,6 +1287,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 03:42 UTC",
+   "why": "Mail.ru Paradigm may be only a Figma design system; library status unknown."
+  },
+  {
+   "first_why": "Mail.ru Paradigm is a design system; library status unclear, name ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
    "why": "Mail.ru Paradigm may be only a Figma design system; library status unknown."
   }
  ],
@@ -1084,6 +1318,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 03:42 UTC",
+   "why": "Cannot identify this design system or confirm a code library."
+  },
+  {
+   "first_why": "Persona Design System obscure; library status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
    "why": "Cannot identify this design system or confirm a code library."
   }
  ],
@@ -1176,6 +1420,14 @@
    "verdict": "alias",
    "when": "2026-12-23 03:42 UTC",
    "why": "Primer React is GitHub's Primer React implementation, same design system."
+  },
+  {
+   "of": "Primer",
+   "outcome": "aliased to Primer",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "Primer React is GitHub's Primer React implementation, same design system."
   }
  ],
  "Pusher Chameleon": [
@@ -1229,6 +1481,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:42 UTC",
    "why": "Historical browser-side JavaScript rendering library for SVG/VML interface graphics; fits rendering scope."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "the precision check: Raphaël is a vector graphics/drawing library, not a UI-building library (components, rendering, state, styling). Out of scope."
   }
  ],
  "Ray by WeWork": [
@@ -1450,6 +1709,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 03:42 UTC",
+   "why": "Cannot confirm a Teambition Clarity library; may be confused with VMware Clarity."
+  },
+  {
+   "first_why": "Clarity Design is a Teambition design system; unclear whether it ships as a library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
    "why": "Cannot confirm a Teambition Clarity library; may be confused with VMware Clarity."
   }
  ],

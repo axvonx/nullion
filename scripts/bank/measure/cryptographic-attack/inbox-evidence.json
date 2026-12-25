@@ -430,20 +430,6 @@
    "when": "2026-12-22"
   }
  ],
- "Lucky Microseconds": [
-  {
-   "source": "model memory",
-   "under": "claude-haiku-5-5",
-   "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
-   "when": "2026-12-21"
-  },
-  {
-   "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
-  }
- ],
  "MOV attack": [
   {
    "source": "model memory",
@@ -732,14 +718,6 @@
    "when": "2026-12-06"
   }
  ],
- "Wang's attack": [
-  {
-   "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
-  }
- ],
  "Zero-correlation linear cryptanalysis": [
   {
    "source": "model memory",
@@ -807,14 +785,6 @@
    "under": "named by claude-opus-5-6-r1; also called Rozycki's clock method",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "compression oracle attack": [
-  {
-   "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
   }
  ],
  "correlation power analysis": [

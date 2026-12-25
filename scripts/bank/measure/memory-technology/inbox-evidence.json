@@ -25,6 +25,18 @@
    "under": "named by claude-opus-5-5-r1; also called V-NAND, vertical NAND",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Flash_memory",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called 3D NAND, vertical NAND",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "3D-RAM": [
@@ -32,14 +44,6 @@
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called 3DRAM",
    "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "72-pin SO-DIMM": [
-  {
-   "source": "https://en.wikipedia.org/wiki/DIMM",
-   "text": "The original 72-pin SO-DIMM",
-   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -133,14 +137,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Non-volatile_memory",
    "text": "CBRAM",
-   "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "CRAM": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Template:Data_storage",
-   "text": "CRAM",
    "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
@@ -283,14 +279,6 @@
    "when": "2026-12-22"
   }
  ],
- "DDR2 SO-DIMM": [
-  {
-   "source": "https://en.wikipedia.org/wiki/DIMM",
-   "text": "A 200-pin PC2-5300 DDR2 SO-DIMM",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "DDR2-1066": [
   {
    "source": "https://en.wikipedia.org/wiki/DIMM",
@@ -358,36 +346,12 @@
    "when": "2026-12-22"
   }
  ],
- "DDR3 SO-DIMM": [
-  {
-   "source": "https://en.wikipedia.org/wiki/DIMM",
-   "text": "A 204-pin PC3-10600 DDR3 SO-DIMM",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "DDR3L-RS": [
   {
    "source": "https://en.wikipedia.org/wiki/DDR3L-RS",
    "text": "DDR3L-RS",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "DDR4 SO-DIMM": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Memory_module",
-   "text": "260-pin used for SO-DIMM DDR4 SDRAM",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "DDR5 SO-DIMM": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Memory_module",
-   "text": "262-pin used for SO-DIMM DDR5 SDRAM",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "DDR6 SDRAM": [
@@ -681,14 +645,6 @@
    "when": "2026-12-22"
   }
  ],
- "Fast Page Mode DRAM": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Memory_module",
-   "text": "fast page mode DRAM",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "FeFET memory": [
   {
    "source": "https://en.wikipedia.org/wiki/Template:Memory_types",
@@ -723,33 +679,6 @@
    "under": "named by claude-opus-5-6-r1; also called FTJ, FTJ memory",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Floating-gate MOS memory": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Computer_memory",
-   "text": "MOS memory floating-gate",
-   "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Non-volatile_memory",
-   "text": "MOS memory floating-gate",
-   "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Dynamic_random-access_memory",
-   "text": "MOS memory floating-gate",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Floating-gate MOSFET": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "Floating-gate transistor": [
@@ -1155,20 +1084,6 @@
    "when": "2026-12-06"
   }
  ],
- "MicroDIMM": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/DIMM",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Micro-DIMM",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Millipede memory": [
   {
    "source": "https://en.wikipedia.org/wiki/Template:Memory_types",
@@ -1339,14 +1254,6 @@
    "when": "2026-12-07"
   }
  ],
- "Processor registers": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Computer_memory",
-   "text": "Processor registers",
-   "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "Programmable metallization cell": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_memory",
@@ -1463,17 +1370,13 @@
    "text": "RIMM",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "RIMM (184-pin)": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/Memory_module",
    "text": "RIMM 184-pin",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "RIMM (Rambus Inline Memory Module)": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/DIMM",
    "text": "Rambus in-line memory module",
@@ -1642,6 +1545,42 @@
    "text": "SO-DIMM",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/DIMM",
+   "text": "The original 72-pin SO-DIMM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/DIMM",
+   "text": "A 200-pin PC2-5300 DDR2 SO-DIMM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/DIMM",
+   "text": "A 204-pin PC3-10600 DDR3 SO-DIMM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Memory_module",
+   "text": "260-pin used for SO-DIMM DDR4 SDRAM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Memory_module",
+   "text": "262-pin used for SO-DIMM DDR5 SDRAM",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Micro-DIMM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "SONOS": [
@@ -1682,6 +1621,12 @@
   {
    "source": "https://en.wikipedia.org/wiki/Non-volatile_memory",
    "text": "Spin-transfer torque",
+   "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Computer_memory",
+   "text": "Spin-transfer torque magnetic RAM",
    "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
@@ -1746,14 +1691,6 @@
    "under": "named by claude-opus-5-5-r1; also called SLC",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Spin-transfer torque magnetic RAM": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Computer_memory",
-   "text": "Spin-transfer torque magnetic RAM",
-   "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
-   "when": "2026-12-06"
   }
  ],
  "Storage tube": [
@@ -1900,20 +1837,6 @@
    "text": "Specification for DIMMs",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "V-NAND": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Flash_memory",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called 3D NAND, vertical NAND",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "WRAM": [

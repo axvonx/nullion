@@ -247,3 +247,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/programming-paradigm.md: 103.
 - Left for you in the Inbox: 10 (10 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-25 05:22 UTC (Sonnet; its 0 unsure to Opus, which answered 0; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Tuple spaces.
+- Folded into an existing answer as an alias (4): Petri nets -> Petri net, ACP -> Algebra of communicating processes, Interactive -> Interactive programming, Linda -> Tuple spaces.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/programming-paradigm.md: 5.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

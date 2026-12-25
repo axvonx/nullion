@@ -31,3 +31,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-23
 
 - AmpereOne (suggested: race) — AmpereOne is the SoC family; the core is Ampere-1 (ampere1), a separate answer
+
+## 2026-12-25
+
+- Cortex-M42 (suggested: heisenbug) — the precision check: Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified.

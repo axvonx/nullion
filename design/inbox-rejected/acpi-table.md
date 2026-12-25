@@ -46,3 +46,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - _RBW (suggested: heisenbug) — AML object name, not a table.
 - _RDI (suggested: heisenbug) — AML object name, not a table.
 - _RNG (suggested: heisenbug) — AML object name, not a table.
+
+## 2026-12-25
+
+- FIDT (suggested: heisenbug) — the precision check: FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.
+- OSDT (suggested: heisenbug) — the precision check: No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.
+- ACPI RAS2 Feature Table | 5.2.21. ACPI RAS2 Feature Table (suggested: race) — the precision check: Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.
+- Non-HDAudio Link Table (suggested: heisenbug) — the precision check: Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.

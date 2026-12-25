@@ -1,12 +1,4 @@
 {
- "AOCO": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called AOCS, Greenplum AOCO, append-optimized column-oriented",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "AgateDB": [
   {
    "source": "model memory",
@@ -138,14 +130,6 @@
    "when": "2026-12-07"
   }
  ],
- "FairCom DB": [
-  {
-   "source": "https://en.wikipedia.org/wiki/ISAM",
-   "text": "FairCom DB [ 5 ]",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "FlashStore": [
   {
    "source": "model memory",
@@ -154,42 +138,12 @@
    "when": "2026-12-21"
   }
  ],
- "HashKV": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Hekaton": [
   {
    "source": "https://en.wikipedia.org/wiki/Hekaton_%28database%29",
    "text": "Hekaton (database)",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Hydra": [
-  {
-   "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Hydra",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Hypercore": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called TimescaleDB Hypercore",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "ISAM": [
@@ -226,14 +180,6 @@
    "text": "InfinityDB",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "InfluxDB IOx": [
-  {
-   "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
   }
  ],
  "Infobright": [
@@ -362,14 +308,6 @@
    "when": "2026-12-21"
   }
  ],
- "Nitro": [
-  {
-   "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
-  }
- ],
  "OrioleDB": [
   {
    "source": "model memory",
@@ -440,14 +378,6 @@
    "under": "named by claude-opus-5-6-r1; also called Queue for MySQL",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "RRDtool": [
-  {
-   "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
   }
  ],
  "Raima": [
@@ -652,14 +582,6 @@
    "when": "2026-12-06"
   }
  ],
- "TinyCDB": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "TokuFT": [
   {
    "source": "model memory",
@@ -802,6 +724,12 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called FairCom c-tree, c-treeACE",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/ISAM",
+   "text": "FairCom DB [ 5 ]",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "cdb": [
@@ -810,28 +738,6 @@
    "text": "Library for creating and reading constant databases",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "cstore_fdw": [
-  {
-   "source": "github:dhamaniasad/awesome-postgres README.md",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called cstore",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "freecdb": [
-  {
-   "source": "https://en.wikipedia.org/wiki/DBM_(computing)",
-   "text": "freecdb",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "goleveldb": [
@@ -874,42 +780,12 @@
    "when": "2026-12-22"
   }
  ],
- "ndbm": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/DBM_(computing)",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called new dbm",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "pblIsam GPL implementation written in C [ 11 ]": [
-  {
-   "source": "https://en.wikipedia.org/wiki/ISAM",
-   "text": "pblIsam GPL implementation written in C [ 11 ]",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "solidDB for MySQL": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called solidDB, solidDB storage engine",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "whippet-db": [
-  {
-   "source": "https://github.com/pditommaso/awesome-db",
-   "text": "whippet-db",
-   "via": "authority-finds.py (storage-engine.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ]
 }

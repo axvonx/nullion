@@ -209,14 +209,6 @@
    "when": "2026-12-06"
   }
  ],
- "ECR": [
-  {
-   "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
-  }
- ],
  "ECT": [
   {
    "source": "https://github.com/sshailabh/awesome-template-engine",
@@ -799,7 +791,13 @@
    "when": "2026-12-06"
   }
  ],
- "Spark": [
+ "Spark View Engine": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Spark",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
   {
    "source": "github:fffaraz/awesome-cpp README.md",
    "under": "a list naming it",
@@ -815,14 +813,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Spark View Engine",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Spark View Engine": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Spark",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }

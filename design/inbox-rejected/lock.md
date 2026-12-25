@@ -35,3 +35,13 @@ Lines removed as not types of lock. Move one back to the bank's Inbox to rescue 
 ## 2026-12-23, taken out of play by accepted-audit.py
 
 - turnstile — Solaris turnstile is a sleep queue for blocked threads, not a lock
+
+## 2026-12-25
+
+- Data Locking (suggested: race) — the precision check: Generic granularity concept (lock data vs code) from Oracle docs; duplicates the idea of fine-grained locking rather than a named kind of lock.
+- Consul lock (suggested: race) — the precision check: A binding/usage of a distributed lock recipe in Consul (session-based KV lock) rather than a distinct named kind; alias of distributed lock.
+- Redisson lock (suggested: race) — the precision check: A library's binding of a Redis-based distributed lock (Redlock-like); an alias of distributed lock/Redlock, not a new kind.
+- lck_mtx (suggested: heisenbug) — the precision check: XNU's lck_mtx_t is a plain binding of a generic mutex in the Darwin kernel, so it counts as an alias of mutex.
+- rename_lock (suggested: heisenbug) — the precision check: Linux VFS rename_lock is a specific seqlock instance (a variable), not a kind of lock.
+- runqueue lock (suggested: race) — the precision check: A specific instance (rq->lock) guarding one scheduler structure, not a named kind of lock.
+- zone lock (suggested: race) — the precision check: A specific field (zone->lock) guarding one Linux memory zone, an instance rather than a kind.

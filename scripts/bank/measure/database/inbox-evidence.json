@@ -273,13 +273,6 @@
    "when": "2026-12-06"
   }
  ],
- "Apache Hive": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Apache HugeGraph": [
   {
    "source": "unknown",
@@ -481,13 +474,6 @@
   }
  ],
  "BadgerDB": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "BagelDB": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
@@ -1766,14 +1752,6 @@
    "when": "2026-12-06"
   }
  ],
- "GNU recutils": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Recutils",
-   "text": "Toolset for using plain text files as a database",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "GT.M": [
   {
    "source": "unknown",
@@ -2129,13 +2107,6 @@
    "when": "2026-12-06"
   }
  ],
- "Hawkular Metrics": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "HaystackDB": [
   {
    "source": "https://dbdb.io/browse",
@@ -2171,13 +2142,6 @@
   {
    "source": "https://dbdb.io/browse",
    "text": "HerdDB",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Heroic": [
-  {
-   "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -2762,7 +2726,7 @@
    "when": "2026-12-06"
   }
  ],
- "Linter SQL RDBMS 10": [
+ "Linter SQL RDBMS": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_relational_database_management_systems",
    "text": "Linter SQL RDBMS 10",
@@ -4385,14 +4349,6 @@
    "when": "2026-12-06"
   }
  ],
- "Sesame": [
-  {
-   "source": "https://dbdb.io/browse",
-   "text": "Sesame",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "ShardingSphere": [
   {
    "source": "https://dbdb.io/browse",
@@ -4669,14 +4625,6 @@
    "when": "2026-12-06"
   }
  ],
- "TAO": [
-  {
-   "source": "https://en.wikipedia.org/wiki/TAO_%28software%29",
-   "text": "TAO (software)",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "TDSQL": [
   {
    "source": "https://dbdb.io/browse",
@@ -4743,14 +4691,6 @@
   {
    "source": "https://dbdb.io/browse",
    "text": "TensorBase",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Tera": [
-  {
-   "source": "https://dbdb.io/browse",
-   "text": "Tera",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -5312,13 +5252,6 @@
    "source": "https://dbdb.io/browse",
    "text": "VertexDB",
    "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "VictoriaLogs": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
  ],

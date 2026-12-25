@@ -122,3 +122,14 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-24, taken out of play by accepted-audit.py
 
 - STANAG-4591 — STANAG 4591 is the MELPe speech codec, which is audio
+
+## 2026-12-25
+
+- AV_CODEC_ID_ARBC (suggested: heisenbug) — the precision check: FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.
+- AV_CODEC_ID_ARGO (suggested: heisenbug) — the precision check: This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.
+- AV_CODEC_ID_FMVC (suggested: heisenbug) — the precision check: FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).
+- JPEG XL Animated | AV_CODEC_ID_JPEGXL_ANIM (suggested: race) — the precision check: Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.
+- AV_CODEC_ID_MTS2 (suggested: heisenbug) — the precision check: FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).
+- AV_CODEC_ID_MV30 (suggested: heisenbug) — the precision check: FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.
+- AV_CODEC_ID_MVDV (suggested: heisenbug) — the precision check: FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).
+- AV_CODEC_ID_MVHA (suggested: heisenbug) — the precision check: FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.

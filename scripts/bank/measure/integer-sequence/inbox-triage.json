@@ -34,6 +34,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 23:08 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:10 UTC",
+   "why": ""
   }
  ],
  "A001262": [
@@ -1191,6 +1198,14 @@
    "verdict": "alias",
    "when": "2026-12-22 23:08 UTC",
    "why": "Same thing as the Carmichael function, phrased as a sequence."
+  },
+  {
+   "of": "Carmichael function",
+   "outcome": "aliased to Carmichael function",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Same thing as the Carmichael function, phrased as a sequence."
   }
  ],
  "Catalan pseudoprime": [
@@ -1213,6 +1228,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:08 UTC",
    "why": "Named pseudoprime sequence, like Carmichael numbers."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider."
   }
  ],
  "Catalan pseudoprimes": [
@@ -1379,6 +1401,14 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Williams numbers (The source line 'Williams' resolves to a disambiguation page, so it is unclear which sense is meant; no article or evidence for a sequence called Williams numbers.); Prime triplets (Duplicate: a plural, inflection-only variant of 'Prime triplet', which is already an entry.); Prime quadruplets (Plural/inflection variant of Prime quadruplet, an alias not a new entry.)",
    "verdict": "alias",
    "when": "2026-12-22 23:08 UTC",
+   "why": "Same as the Dedekind psi function."
+  },
+  {
+   "of": "Dedekind psi function",
+   "outcome": "aliased to Dedekind psi function",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Same as the Dedekind psi function."
   }
  ],
@@ -1594,6 +1624,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:08 UTC",
    "why": "Infinite binary word, an OEIS sequence like Thue-Morse."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings."
   }
  ],
  "Fibonomial coefficients": [
@@ -1683,6 +1720,16 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Williams numbers (The source line 'Williams' resolves to a disambiguation page, so it is unclear which sense is meant; no article or evidence for a sequence called Williams numbers.); Prime triplets (Duplicate: a plural, inflection-only variant of 'Prime triplet', which is already an entry.); Prime quadruplets (Plural/inflection variant of Prime quadruplet, an alias not a new entry.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:08 UTC",
+   "why": "Unclear label from a MathWorld pseudoprime list; cannot identify it."
+  },
+  {
+   "first_why": "Obscure pseudoprime test label; unclear name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Unclear label from a MathWorld pseudoprime list; cannot identify it."
   }
  ],
@@ -1832,6 +1879,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:08 UTC",
    "why": "Named binary sequence construction from telecom, like de Bruijn or Gold sequences"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category."
   }
  ],
  "Jordan's totient function": [
@@ -1868,6 +1922,13 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Williams numbers (The source line 'Williams' resolves to a disambiguation page, so it is unclear which sense is meant; no article or evidence for a sequence called Williams numbers.); Prime triplets (Duplicate: a plural, inflection-only variant of 'Prime triplet', which is already an entry.); Prime quadruplets (Plural/inflection variant of Prime quadruplet, an alias not a new entry.)",
    "verdict": "not asked",
    "when": "2026-12-22 23:08 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:10 UTC",
    "why": ""
   }
  ],
@@ -2025,6 +2086,13 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Williams numbers (The source line 'Williams' resolves to a disambiguation page, so it is unclear which sense is meant; no article or evidence for a sequence called Williams numbers.); Prime triplets (Duplicate: a plural, inflection-only variant of 'Prime triplet', which is already an entry.); Prime quadruplets (Plural/inflection variant of Prime quadruplet, an alias not a new entry.)",
    "verdict": "not asked",
    "when": "2026-12-22 23:08 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:10 UTC",
    "why": ""
   }
  ],
@@ -2194,6 +2262,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:08 UTC",
    "why": "Prime quadruplets are a named prime-related sequence of integers."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Plural/inflection variant of Prime quadruplet, an alias not a new entry."
   }
  ],
  "Prime triplet": [
@@ -2215,6 +2290,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:08 UTC",
    "why": "Prime triplets are a named prime-related sequence of integers."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Duplicate: a plural, inflection-only variant of 'Prime triplet', which is already an entry."
   }
  ],
  "Prime-counting function": [
@@ -2233,6 +2315,14 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Williams numbers (The source line 'Williams' resolves to a disambiguation page, so it is unclear which sense is meant; no article or evidence for a sequence called Williams numbers.); Prime triplets (Duplicate: a plural, inflection-only variant of 'Prime triplet', which is already an entry.); Prime quadruplets (Plural/inflection variant of Prime quadruplet, an alias not a new entry.)",
    "verdict": "alias",
    "when": "2026-12-22 23:08 UTC",
+   "why": "Same pi(n) sequence under another name."
+  },
+  {
+   "of": "Prime-counting function",
+   "outcome": "aliased to Prime-counting function",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Same pi(n) sequence under another name."
   }
  ],
@@ -2541,6 +2631,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 23:08 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:10 UTC",
+   "why": ""
   }
  ],
  "Sum of partition numbers": [
@@ -2561,6 +2658,13 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Williams numbers (The source line 'Williams' resolves to a disambiguation page, so it is unclear which sense is meant; no article or evidence for a sequence called Williams numbers.); Prime triplets (Duplicate: a plural, inflection-only variant of 'Prime triplet', which is already an entry.); Prime quadruplets (Plural/inflection variant of Prime quadruplet, an alias not a new entry.)",
    "verdict": "not asked",
    "when": "2026-12-22 23:08 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:10 UTC",
    "why": ""
   }
  ],
@@ -2695,6 +2799,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:08 UTC",
    "why": "Williams numbers (b-1)·b^n-1 are a named integer family."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: The source line 'Williams' resolves to a disambiguation page, so it is unclear which sense is meant; no article or evidence for a sequence called Williams numbers."
   }
  ],
  "Williams primes": [
@@ -2897,6 +3008,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 23:08 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:10 UTC",
+   "why": ""
   }
  ],
  "prime gaps": [
@@ -2915,6 +3033,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 23:08 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:10 UTC",
+   "why": ""
   }
  ],
  "sum of divisors (sigma)": [
@@ -2930,6 +3055,13 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Williams numbers (The source line 'Williams' resolves to a disambiguation page, so it is unclear which sense is meant; no article or evidence for a sequence called Williams numbers.); Prime triplets (Duplicate: a plural, inflection-only variant of 'Prime triplet', which is already an entry.); Prime quadruplets (Plural/inflection variant of Prime quadruplet, an alias not a new entry.)",
    "verdict": "not asked",
    "when": "2026-12-22 23:08 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:10 UTC",
    "why": ""
   }
  ]

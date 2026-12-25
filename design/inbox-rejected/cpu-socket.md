@@ -39,3 +39,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Socket FP5 | Socket Fr5 (suggested: race) — FP5 is a soldered BGA package with no socket.
 - Socket FP6 | Socket Fr6 (suggested: race) — FP6 is a soldered BGA package with no socket.
+
+## 2026-12-25
+
+- PGA168 (suggested: heisenbug) — the precision check: A package-type name with a pin count, not a named socket; out of scope under the scope spec.
+- PGA68 (suggested: heisenbug) — the precision check: A package-type name with a pin count, not a named socket; out of scope under the scope spec.

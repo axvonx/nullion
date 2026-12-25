@@ -131,11 +131,11 @@ id: web-attack · domain: hardware-security-history · status: approved
 - TIME attack (auto)
 - H2.CL request smuggling (auto)
 - H2.TE request smuggling (auto)
-- HTTP request tunnelling | HTTP/2 request tunnelling (auto)
+- HTTP request tunnelling | HTTP/2 request tunnelling | Non-blind request tunnelling using HEAD requests (auto)
 - HTTP response smuggling (auto)
 - HTTP/2 CONTINUATION flood (auto)
 - PKCE downgrade attack (auto)
-- Pause-based desync | Pause-based desync attacks (auto)
+- Pause-based desync | Pause-based desync attacks | Server-side pause-based desync (auto)
 - Rosetta Flash (auto)
 - Triple Handshake attack (auto)
 - Web cache entanglement (auto)
@@ -145,7 +145,7 @@ id: web-attack · domain: hardware-security-history · status: approved
 - Relative Path Overwrite | RPO (auto)
 - Scroll-to-text fragment leak (auto)
 - Blind request tunnelling (auto)
-- CL.0 request smuggling (auto)
+- CL.0 request smuggling | CL.0 | Testing for CL.0 vulnerabilities (auto)
 - Client-side pause-based desync (auto)
 - Pause-based CL.0 desync | Testing for pause-based CL.0 vulnerabilities (auto)
 - Carding (auto)
@@ -172,7 +172,7 @@ id: web-attack · domain: hardware-security-history · status: approved
 - Cross-site timing attack (auto)
 - 0.CL request smuggling (auto)
 - Browser-powered request smuggling (auto)
-- Client-side cache poisoning (auto)
+- Client-side cache poisoning | Client-side cache poisoning with a redirect (auto)
 - HTTP/2 request splitting (auto)
 - TE.TE | TE.TE vulnerabilities (auto)
 - Blind XPath Injection (auto)
@@ -218,12 +218,3 @@ id: web-attack · domain: hardware-security-history · status: approved
 ## Bit Flip
 - JSON hijacking
   note: In 2006 Jeremiah Grossman showed that a malicious site could steal a logged-in user's Gmail contact list via JSON hijacking, which is why Google prefixes JSON responses with unparseable guards like while(1); or )]}'.
-
-## Inbox
-- Access token injection (suggested: race)
-- Filejacking (suggested: heisenbug)
-- Frame counting (suggested: leak)
-- Client-side cache poisoning with a redirect (suggested: heisenbug)
-- Non-blind request tunnelling using HEAD requests (suggested: heisenbug)
-- Server-side pause-based desync (suggested: heisenbug)
-- CL.0 | Testing for CL.0 vulnerabilities (suggested: race)

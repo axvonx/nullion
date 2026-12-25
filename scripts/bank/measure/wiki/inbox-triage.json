@@ -18,6 +18,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:08 UTC",
    "why": "Unknown tool; cannot tell if wiki-model"
+  },
+  {
+   "first_why": "AgentsKB is obscure; unclear it is a wiki.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Unknown tool; cannot tell if wiki-model"
   }
  ],
  "AmuseWiki": [
@@ -111,6 +121,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:08 UTC",
    "why": "Unknown tool; wiki status unknown"
+  },
+  {
+   "first_why": "ChatCrystal is obscure; wiki status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Unknown tool; wiki status unknown"
   }
  ],
  "Coda": [
@@ -135,6 +155,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:08 UTC",
    "why": "Ambiguous name; cannot identify the tool"
+  },
+  {
+   "first_why": "Cog is a vague name; unclear which tool and whether wiki.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Ambiguous name; cannot identify the tool"
   }
  ],
  "Cotoami": [
@@ -146,6 +176,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 01:08 UTC",
+   "why": "Chat-style idea-linking tool; wiki model unclear"
+  },
+  {
+   "first_why": "Cotoami is an obscure knowledge-graph tool; wiki status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Chat-style idea-linking tool; wiki model unclear"
   }
  ],
@@ -227,6 +267,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 01:08 UTC",
+   "why": "Possibly an AI team docs tool; cannot confirm"
+  },
+  {
+   "first_why": "Falconer is a knowledge tool; unclear wiki status.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Possibly an AI team docs tool; cannot confirm"
   }
  ],
@@ -358,6 +408,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:08 UTC",
    "why": "Several namesakes; wiki status unknown"
+  },
+  {
+   "first_why": "Obscure note tool; wiki status unknown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Several namesakes; wiki status unknown"
   }
  ],
  "IWE": [
@@ -382,6 +442,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:08 UTC",
    "why": "Note app; linked-page model unclear"
+  },
+  {
+   "first_why": "IdeaFlow is an outliner/knowledge tool, not clearly a wiki.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Note app; linked-page model unclear"
   }
  ],
  "KeepRule": [
@@ -393,6 +463,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 01:08 UTC",
+   "why": "Unknown tool"
+  },
+  {
+   "first_why": "Obscure; wiki status unknown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Unknown tool"
   }
  ],
@@ -406,6 +486,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:08 UTC",
    "why": "Unknown tool"
+  },
+  {
+   "first_why": "Obscure knowledge tool; wiki status unknown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Unknown tool"
   }
  ],
  "Kuku": [
@@ -417,6 +507,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 01:08 UTC",
+   "why": "Unknown tool; name ambiguous"
+  },
+  {
+   "first_why": "Obscure knowledge tool; wiki status unknown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Unknown tool; name ambiguous"
   }
  ],
@@ -472,6 +572,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:08 UTC",
    "why": "Unknown tool; Wikipedia article is a keyboard instrument"
+  },
+  {
+   "first_why": "Memotron is an obscure knowledge tool; wiki status unknown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Unknown tool; Wikipedia article is a keyboard instrument"
   }
  ],
  "MindBase": [
@@ -484,6 +594,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:08 UTC",
    "why": "Unknown tool"
+  },
+  {
+   "first_why": "Obscure knowledge base; wiki status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Unknown tool"
   }
  ],
  "Mindwork": [
@@ -495,6 +615,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 01:08 UTC",
+   "why": "Unknown tool"
+  },
+  {
+   "first_why": "Obscure knowledge tool; wiki status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Unknown tool"
   }
  ],
@@ -535,6 +665,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:08 UTC",
    "why": "Unknown tool"
+  },
+  {
+   "first_why": "Nodus is an obscure knowledge tool; wiki status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Unknown tool"
   }
  ],
  "Notejoy": [
@@ -558,6 +698,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 01:08 UTC",
+   "why": "Article is an assistive-tech site; the knowledge tool is unidentified."
+  },
+  {
+   "first_why": "OATS is obscure; wiki status unknown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Article is an assistive-tech site; the knowledge tool is unidentified."
   }
  ],
@@ -634,6 +784,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:08 UTC",
    "why": "Linked-note app; unclear whether it follows the wiki model."
+  },
+  {
+   "first_why": "Obscure note tool; wiki status unknown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Linked-note app; unclear whether it follows the wiki model."
   }
  ],
  "Rumin (Beta)": [
@@ -642,6 +802,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-23 01:08 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:15 UTC",
    "why": ""
   }
  ],
@@ -697,6 +864,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:08 UTC",
    "why": "Unknown tool; the article is the Greek letter."
+  },
+  {
+   "first_why": "Sigma is a knowledge tool; wiki status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Unknown tool; the article is the Greek letter."
   }
  ],
  "SilverBullet": [
@@ -736,6 +913,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:08 UTC",
    "why": "Unknown tool, no source for its wiki status."
+  },
+  {
+   "first_why": "Obscure; wiki status unknown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Unknown tool, no source for its wiki status."
   }
  ],
  "Stroll": [
@@ -748,6 +935,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:08 UTC",
    "why": "Unknown tool, no source for its wiki status."
+  },
+  {
+   "first_why": "Stroll is an obscure knowledge tool; wiki status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Unknown tool, no source for its wiki status."
   }
  ],
  "SwarmVault": [
@@ -759,6 +956,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 01:08 UTC",
+   "why": "Unknown tool, no source for its wiki status."
+  },
+  {
+   "first_why": "SwarmVault is obscure; wiki status unknown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Unknown tool, no source for its wiki status."
   }
  ],
@@ -782,6 +989,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:08 UTC",
    "why": "2026 open knowledge base; wiki model and fame unverifiable"
+  },
+  {
+   "first_why": "Taiwan.md is an open knowledge base; wiki status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "2026 open knowledge base; wiki model and fame unverifiable"
   }
  ],
  "The Graph OS": [
@@ -794,6 +1011,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:08 UTC",
    "why": "Unknown graph tool, no source for its wiki status."
+  },
+  {
+   "first_why": "Obscure graph tool; wiki status unknown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Unknown graph tool, no source for its wiki status."
   }
  ],
  "ThoughtDAG": [
@@ -805,6 +1032,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 01:08 UTC",
+   "why": "Unknown tool, no source for its wiki status."
+  },
+  {
+   "first_why": "Obscure thought tool; wiki status unknown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Unknown tool, no source for its wiki status."
   }
  ],
@@ -831,6 +1068,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:08 UTC",
    "why": "Unknown tool, no source for its wiki status."
+  },
+  {
+   "first_why": "Obscure; wiki status unknown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Unknown tool, no source for its wiki status."
   }
  ],
  "TopicDB": [
@@ -854,6 +1101,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 01:08 UTC",
+   "why": "Unknown tool, no source for its wiki status."
+  },
+  {
+   "first_why": "Obscure; wiki status unknown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Unknown tool, no source for its wiki status."
   }
  ],
@@ -1062,6 +1319,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:08 UTC",
    "why": "Unknown tool; the article is the religious term."
+  },
+  {
+   "first_why": "Exegesis is an obscure knowledge tool; wiki status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Unknown tool; the article is the religious term."
   }
  ],
  "hecat": [
@@ -1086,6 +1353,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:08 UTC",
    "why": "Unknown CLI tool, no source for its wiki status."
+  },
+  {
+   "first_why": "Unknown tool; can't confirm it is a wiki-style knowledge base.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Unknown CLI tool, no source for its wiki status."
   }
  ],
  "mindlib": [
@@ -1098,6 +1375,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:08 UTC",
    "why": "Unknown tool, no source for its wiki status."
+  },
+  {
+   "first_why": "Unknown knowledge-management tool; unclear whether wiki-like.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Unknown tool, no source for its wiki status."
   }
  ],
  "notegraph": [
@@ -1109,6 +1396,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 01:08 UTC",
+   "why": "Unknown tool, no source for its wiki status."
+  },
+  {
+   "first_why": "Unknown note-graph tool; wiki model unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Unknown tool, no source for its wiki status."
   }
  ],
@@ -1133,6 +1430,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 01:08 UTC",
+   "why": "Unknown tool; the article is a Honduran town."
+  },
+  {
+   "first_why": "Tela is ambiguous; the knowledge-management tool is unverified as a wiki.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Unknown tool; the article is a Honduran town."
   }
  ],

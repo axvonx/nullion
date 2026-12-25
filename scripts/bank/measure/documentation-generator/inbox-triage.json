@@ -228,6 +228,16 @@
    "verdict": "unsure",
    "when": "2026-12-24 17:49 UTC",
    "why": "Unknown tool name; it could be a list description rather than a named generator."
+  },
+  {
+   "first_why": "Obscure REST API visualizer; descriptive name, unclear if a named generator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:19 UTC",
+   "why": "Unknown tool name; it could be a list description rather than a named generator."
   }
  ],
  "Groc": [
@@ -309,6 +319,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:49 UTC",
    "why": "Java tool that generates Javadoc-style HTML API change documentation; Wikipedia lists it as a documentation generator."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:19 UTC",
+   "why": "the precision check: Listed in Wikipedia's Documentation generators category, but JDiff only compares and reports differences between two Javadoc API versions; it does not build reference documentation from source comments. It is a diff tool, not a documentation generator in the scope's sense. Tier is plausible if it were kept."
   }
  ],
  "JSDuck": [
@@ -399,6 +416,16 @@
    "verdict": "unsure",
    "when": "2026-12-24 17:49 UTC",
    "why": "Unverified listed tool; the Wikipedia hit is the Latin phrase."
+  },
+  {
+   "first_why": "Notabene is an API documentation tool, but unclear it generates from source.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:19 UTC",
+   "why": "Unverified listed tool; the Wikipedia hit is the Latin phrase."
   }
  ],
  "OCamldoc": [
@@ -449,6 +476,16 @@
    "run": "precision check 9/9",
    "verdict": "unsure",
    "when": "2026-12-24 17:49 UTC",
+   "why": "Ambiguous acronym; no source shows which tool it names."
+  },
+  {
+   "first_why": "OST is an ambiguous name; possibly a docs tool, unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:19 UTC",
    "why": "Ambiguous acronym; no source shows which tool it names."
   }
  ],

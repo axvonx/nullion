@@ -86,3 +86,23 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-24, taken out of play by accepted-audit.py
 
 - ColorADD — Colorblind color-identification code, not a color space
+
+## 2026-12-25
+
+- Hunt | colour.XYZ_to_Hunt (suggested: race) — the precision check: colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.
+- Kim 2009 | colour.XYZ_to_Kim2009 (suggested: heisenbug) — the precision check: colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.
+- D-Log (suggested: race) — the precision check: DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.
+- FOGRA52 (suggested: heisenbug) — the precision check: FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.
+- GRACoL (suggested: race) — the precision check: A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.
+- Hunt model (suggested: heisenbug) — the precision check: A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.
+- Linear sRGB (suggested: off-by-one) — the precision check: Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.
+- ISCC–NBS (suggested: race) — the precision check: A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.
+- Adobe RGB (1998) linear | a98_rgb_linear (suggested: race) — the precision check: Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.
+- CAM16-JMh (suggested: heisenbug) — the precision check: A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.
+- Display P3 Linear (suggested: leak) — the precision check: Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.
+- iCAM06 (suggested: race) — the precision check: iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.
+- OKLrCh (suggested: heisenbug) — the precision check: Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.
+- Linear ProPhoto RGB | prophoto-linear (suggested: race) — the precision check: Linear-light variant of ProPhoto RGB; an alias or variant of another answer.
+- Linear Rec. 2020 | rec2020-linear (suggested: race) — the precision check: Linear-light variant of Rec. 2020; an alias or variant of another answer.
+- CRPC6 (suggested: heisenbug) — the precision check: A CGATS 21 reference printing condition (characterization dataset), not a color space or encoding; akin to the excluded profile names. Evidence is a model suggestion and source lines reading 'None'.
+- GRACoL 2006 (suggested: race) — the precision check: Kept from memory; a print specification and characterization dataset used through ICC profiles, not a color space.

@@ -389,6 +389,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:33 UTC",
    "why": "Linux-in-flash loader that kexecs the target OS, like Petitboot; listed among bootloaders"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: LinuxBoot is a firmware runtime that uses a Linux kernel as the boot payload in place of UEFI DXE; it is firmware, not a loader. It is listed in the Wikipedia comparison, but the scope puts firmware out. Tier would be heisenbug-level if kept."
   }
  ],
  "Luma3DS": [
@@ -446,6 +453,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:33 UTC",
    "why": "NetBSD's boot loader (bootxx/boot) is a real named loader"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: Generic description of NetBSD's boot stage, not a distinct named loader; its real names are bootxx/boot (bootxx_ffsv1), so this is a prose-like label and a variant of other names."
   }
  ],
  "OS2LDR": [
@@ -582,6 +596,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:33 UTC",
    "why": "SYSBOOT.EXE is OpenVMS's secondary bootstrap that loads the VMS executive"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: Not a known bootloader by that name; the only evidence is a CONFIG.SYS namesake article. Unsure it exists as a loader, so reject."
   }
  ],
  "Simpleboot": [
@@ -687,6 +708,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:33 UTC",
    "why": "Ventoy is a boot-media tool but listed in Comparison of bootloaders; it contains GRUB2-based loader"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: Ventoy is a tool that creates bootable USB drives and multiboots ISO images, though it is listed on Wikipedia's Comparison of bootloaders. Under the scope it falls under installers, live images and rescue tooling, so it is not a loader itself. Its tier of Memory leak is also too common for such an entry."
   }
  ],
  "XBL": [
@@ -738,6 +766,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:33 UTC",
    "why": "3DS boot-time hack that loads the next-stage payload at power-on"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: arm9loaderhax is a 3DS custom firmware exploit that hijacks the ARM9 boot chain. It is a hack and not a loader that boots an operating system, so it is out of scope. I cannot confirm it exists as a named loader."
   }
  ],
  "boot-132": [
@@ -759,6 +794,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:33 UTC",
    "why": "Installed as 3DS FIRM; loads boot.firm payload as the next boot stage"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: boot9strap is a 3DS custom firmware installer/payload loaded by exploit, effectively custom firmware, not an OS bootloader; not clearly a loader by the scope."
   }
  ],
  "fusée": [

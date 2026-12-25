@@ -108,7 +108,7 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - CJCSG (auto)
 - DICING (auto)
 - A5/GMR-2 | GMR-2 (auto)
-- KW-26 (auto)
+- KW-26 | ROMULUS (auto)
 - A2U2 (auto)
 - BMGL (auto)
 - Draco (auto)
@@ -132,7 +132,8 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - CipherSaber (auto)
 - A5/GMR-1 | GMR-1 (auto)
 - Geheimschreiber | T52 | Siemens T52 (auto)
-- Hagelin M-209 (auto)
+- Hagelin M-209 | M-209 (auto)
+- Hagelin CX-52 | CX-52 (auto)
 
 ## Bit Flip
 - Content Scramble System | CSS cipher
@@ -140,15 +141,4 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 
 ## Inbox
 - TSC-4 (suggested: heisenbug)
-- BEAN (suggested: heisenbug)
-- Dasta (suggested: heisenbug)
-- Fasta (suggested: heisenbug)
-- Hagelin C-36 (suggested: heisenbug)
-- Hagelin C-38 (suggested: heisenbug)
-- Hagelin C-52 (suggested: heisenbug)
-- Hagelin CD-57 (suggested: heisenbug)
-- Hagelin CX-52 (suggested: heisenbug)
 - KG-84 (suggested: heisenbug)
-- Masta (suggested: heisenbug)
-- Pasta (suggested: heisenbug)
-- WG-7 (suggested: heisenbug)

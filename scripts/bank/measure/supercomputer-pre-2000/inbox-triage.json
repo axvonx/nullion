@@ -103,6 +103,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:17 UTC",
    "why": "Model of the CDC 6000 supercomputer series, delivered in 1960s"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: CDC 6400 was a general-purpose member of the CDC 6000 series, not a machine called a supercomputer; only the 6600 (and 7600) was. Wikipedia covers it under CDC 6000 series. No source line names it."
   }
  ],
  "CDC Cyber": [
@@ -398,6 +405,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 02:17 UTC",
    "why": "Announced 1999; unclear whether first delivery came before 2000"
+  },
+  {
+   "first_why": "VPP5000 delivered around 1999-2000; date borderline and distinct from VPP500.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Announced 1999; unclear whether first delivery came before 2000"
   }
  ],
  "GRAPE-1": [
@@ -619,6 +636,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:17 UTC",
    "why": "Scalable ccNUMA system on TOP500, basis of ASCI Blue Mountain, 1996."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: SGI Origin 2000 (1996) is a scalable ccNUMA server line, not usually called a supercomputer in the sense of fastest-available machine; ASCI Blue Mountain was built from it but that is a separate installation. Listed on the Cray page only as a Cray-related product."
   }
  ],
  "PACE": [
@@ -721,6 +745,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:17 UTC",
    "why": "1996 ccNUMA system on TOP500 lists; ASCI Blue Mountain was built from it"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Origin 2000 is a ccNUMA server line (1996), listed on the Cray page as a product; not generally called a supercomputer by design. Borderline, but a server family; out as server."
   }
  ],
  "STARAN": [
@@ -753,6 +784,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:17 UTC",
    "why": "Goodyear massively parallel associative processor (1972), precursor of the Goodyear MPP."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: STARAN (Goodyear, 1972) is an associative array processor, not usually called a supercomputer; the evidence line only names it without that classification."
   }
  ],
  "Shenwei I": [

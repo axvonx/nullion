@@ -7,6 +7,13 @@
    "verdict": "alias",
    "when": "2026-12-23 00:47 UTC",
    "why": "Variant of merge sort; variants count as the base answer."
+  },
+  {
+   "outcome": "left: proposed as an alias of merge sort (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "AA-sort": [
@@ -53,6 +60,13 @@
    "verdict": "alias",
    "when": "2026-12-23 00:47 UTC",
    "why": "BlockQuicksort is a quicksort variant."
+  },
+  {
+   "outcome": "left: proposed as an alias of quicksort (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "CRadix sort": [
@@ -63,6 +77,13 @@
    "verdict": "alias",
    "when": "2026-12-23 00:47 UTC",
    "why": "CRadix is a cache-efficient radix sort variant."
+  },
+  {
+   "outcome": "left: proposed as an alias of radix sort (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "Cole's parallel merge sort": [
@@ -73,6 +94,13 @@
    "verdict": "alias",
    "when": "2026-12-23 00:47 UTC",
    "why": "Cole's parallel merge sort is a merge sort variant."
+  },
+  {
+   "outcome": "left: proposed as an alias of merge sort (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "Columnsort": [
@@ -101,6 +129,13 @@
    "verdict": "alias",
    "when": "2026-12-23 00:47 UTC",
    "why": "External merge sort is a merge sort variant."
+  },
+  {
+   "outcome": "left: proposed as an alias of merge sort (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "Fredman": [
@@ -183,6 +218,13 @@
    "verdict": "alias",
    "when": "2026-12-23 00:47 UTC",
    "why": "Hyperquicksort is a parallel quicksort variant."
+  },
+  {
+   "outcome": "left: proposed as an alias of quicksort (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "IPS4o": [
@@ -232,6 +274,13 @@
    "verdict": "alias",
    "when": "2026-12-23 00:47 UTC",
    "why": "K-way merge sort is a merge sort variant."
+  },
+  {
+   "outcome": "left: proposed as an alias of merge sort (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "LCP merge sort": [
@@ -242,6 +291,13 @@
    "verdict": "alias",
    "when": "2026-12-23 00:47 UTC",
    "why": "LCP merge sort is a merge sort variant for strings."
+  },
+  {
+   "outcome": "left: proposed as an alias of merge sort (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "LearnedSort": [
@@ -274,6 +330,13 @@
    "verdict": "alias",
    "when": "2026-12-23 00:47 UTC",
    "why": "Onesweep is a GPU radix sort variant."
+  },
+  {
+   "outcome": "left: proposed as an alias of radix sort (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "Parallel sorting by regular sampling": [
@@ -332,6 +395,13 @@
    "verdict": "alias",
    "when": "2026-12-23 00:47 UTC",
    "why": "Randomized Shellsort is a Shell sort variant."
+  },
+  {
+   "outcome": "left: proposed as an alias of shell sort (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "Reif": [
@@ -496,6 +566,14 @@
    "verdict": "alias",
    "when": "2026-12-23 00:47 UTC",
    "why": "Jugé's adaptive variant of ShiversSort."
+  },
+  {
+   "of": "ShiversSort",
+   "outcome": "aliased to ShiversSort",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Jugé's adaptive variant of ShiversSort."
   }
  ],
  "address calculation sort": [
@@ -515,6 +593,13 @@
    "verdict": "alias",
    "when": "2026-12-23 00:47 UTC",
    "why": "k-way merge sort is a merge sort variant."
+  },
+  {
+   "outcome": "left: proposed as an alias of merge sort (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "balanced merge sort": [
@@ -525,6 +610,13 @@
    "verdict": "alias",
    "when": "2026-12-23 00:47 UTC",
    "why": "Balanced merge sort is a merge sort variant."
+  },
+  {
+   "outcome": "left: proposed as an alias of merge sort (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "blitsort": [
@@ -574,6 +666,13 @@
    "verdict": "alias",
    "when": "2026-12-23 00:47 UTC",
    "why": "Dual-pivot quicksort is a quicksort variant."
+  },
+  {
+   "outcome": "left: proposed as an alias of quicksort (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "flat_stable_sort": [
@@ -593,6 +692,13 @@
    "verdict": "alias",
    "when": "2026-12-23 00:47 UTC",
    "why": "Forward radix sort is a radix sort variant."
+  },
+  {
+   "outcome": "left: proposed as an alias of radix sort (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "list insertion sort": [
@@ -603,6 +709,13 @@
    "verdict": "alias",
    "when": "2026-12-23 00:47 UTC",
    "why": "List insertion sort is an insertion sort variant."
+  },
+  {
+   "outcome": "left: proposed as an alias of insertion sort (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "melsort": [
@@ -646,6 +759,13 @@
    "verdict": "alias",
    "when": "2026-12-23 00:47 UTC",
    "why": "Poplar sort is a smoothsort-like heap variant."
+  },
+  {
+   "outcome": "left: proposed as an alias of smoothsort (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "rotate merge sort": [
@@ -656,6 +776,13 @@
    "verdict": "alias",
    "when": "2026-12-23 00:47 UTC",
    "why": "Rotate merge sort is an in-place merge sort variant."
+  },
+  {
+   "outcome": "left: proposed as an alias of merge sort (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "rotatesort": [

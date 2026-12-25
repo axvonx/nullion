@@ -437,10 +437,4 @@ id: python-stdlib-module · domain: languages-tools · status: approved
   note: Python's built-in indentation checker that flags ambiguous mixed tabs and spaces.
 
 ## Inbox
-- EasyDialogs (suggested: heisenbug)
-- imgfile (suggested: heisenbug)
-- urllib2 (suggested: leak)
 - Dialog (suggested: race)
-- cl | cl Documented as obsolete since Python 2.0 or earlier (suggested: heisenbug)
-- compiler (suggested: race)
-- hotshot (suggested: heisenbug)

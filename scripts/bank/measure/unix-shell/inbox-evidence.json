@@ -133,26 +133,10 @@
    "when": "2026-12-07"
   }
  ],
- "KornShell (ksh)": [
-  {
-   "source": "https://en.wikipedia.org/wiki/KornShell",
-   "text": "kornshell .com",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "KornShell 88 (ksh88)": [
   {
    "source": "https://en.wikipedia.org/wiki/KornShell",
    "text": "ksh88 man page",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "KornShell 93 (ksh93)": [
-  {
-   "source": "https://en.wikipedia.org/wiki/KornShell",
-   "text": "github .com /ksh93 /ksh",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -303,14 +287,6 @@
    "when": "2026-12-07"
   }
  ],
- "YSH (Oil shell)": [
-  {
-   "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
-   "text": "Gradually Upgrading Shell to YSH",
-   "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Zoidberg": [
   {
    "source": "model memory",
@@ -349,9 +325,7 @@
    "text": "dgsh",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "dgsh (Directed Graph Shell)": [
+  },
   {
    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
    "text": "https://www.spinellis.gr/sw/dgsh/",
@@ -387,6 +361,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ksh": [
+  {
+   "source": "https://en.wikipedia.org/wiki/KornShell",
+   "text": "kornshell .com",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ksh2020": [
@@ -429,6 +411,12 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/KornShell",
+   "text": "github .com /ksh93 /ksh",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "lash": [
@@ -507,6 +495,14 @@
    "under": "named by claude-opus-5-5-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "ysh": [
+  {
+   "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+   "text": "Gradually Upgrading Shell to YSH",
+   "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ]
 }

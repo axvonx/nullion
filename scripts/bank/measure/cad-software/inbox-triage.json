@@ -40,6 +40,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:02 UTC",
    "why": "Block-based 3D design for printing, like Tinkercad"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:09 UTC",
+   "why": "the precision check: Block-based 3D modeling tool for beginners, closer to a toy/art tool than precise engineering CAD, though listed in the Wikipedia CAD category; similar to Tinkercad it could count, but it is weak. Leaning out."
   }
  ],
  "3DEXPERIENCE": [
@@ -145,6 +152,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:02 UTC",
    "why": "Historical CAD system listed in the history of CAD"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:09 UTC",
+   "why": "the precision check: Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject."
   }
  ],
  "Advance Steel": [
@@ -329,6 +343,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 19:02 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:09 UTC",
+   "why": ""
   }
  ],
  "CLO3D": [
@@ -351,6 +372,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:02 UTC",
    "why": "Apparel 3D CAD for precise garment models; physical things, not excluded by scope"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:09 UTC",
+   "why": "the precision check: Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject."
   }
  ],
  "CR-2000": [
@@ -484,6 +512,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:02 UTC",
    "why": "Separate design automation product generating SolidWorks models"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:09 UTC",
+   "why": "the precision check: Design automation add-on for SOLIDWORKS (configurator/rules engine), not itself a CAD program; borderline, treated as an add-on tool. Tier would be heisenbug-ish."
   }
  ],
  "Dune 3D": [
@@ -671,6 +706,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:02 UTC",
    "why": "Unknown name listed on CAD pages; cannot verify product or vendor"
+  },
+  {
+   "first_why": "Geopter is listed but obscure; unverified as CAD.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:09 UTC",
+   "why": "Unknown name listed on CAD pages; cannot verify product or vendor"
   }
  ],
  "Gerber AccuMark": [
@@ -717,6 +762,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:02 UTC",
    "why": "Mesher with built-in scripted CAD geometry engine"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:09 UTC",
+   "why": "the precision check: Finite-element mesh generator; although it has a built-in CAD-ish geometry module, it is primarily a CAE meshing tool, i.e. analysis pre-processing rather than a CAD program."
   }
  ],
  "Graitec": [
@@ -776,6 +828,16 @@
    "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:02 UTC",
+   "why": "Ambiguous acronym on kernel page; vendor or product unclear"
+  },
+  {
+   "first_why": "KCM is a vendor/kernel; ambiguous name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:09 UTC",
    "why": "Ambiguous acronym on kernel page; vendor or product unclear"
   }
  ],
@@ -872,6 +934,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:02 UTC",
    "why": "Builds anatomical 3D models for implant design; Wikipedia CAD category"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:09 UTC",
+   "why": "the precision check: Listed in the Wikipedia CAD category, but Mimics is medical image segmentation/3D reconstruction software, not a tool for designing precise models of physical things; borderline, leaning out of scope."
   }
  ],
  "MatrixGold": [
@@ -1019,6 +1088,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:02 UTC",
    "why": "Unknown listed item; cannot confirm it is a CAD system or kernel"
+  },
+  {
+   "first_why": "Overdrive is a listed kernel, obscure and ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:09 UTC",
+   "why": "Unknown listed item; cannot confirm it is a CAD system or kernel"
   }
  ],
  "PASSAT": [
@@ -1030,6 +1109,16 @@
    "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:02 UTC",
+   "why": "Unknown listed item; cannot confirm what PASSAT is"
+  },
+  {
+   "first_why": "PASSAT is a geometry kernel (Wikipedia list), but obscure; owner should confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:09 UTC",
    "why": "Unknown listed item; cannot confirm what PASSAT is"
   }
  ],
@@ -1170,6 +1259,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:02 UTC",
    "why": "Structural modeling and design front end, not pure analysis"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:09 UTC",
+   "why": "the precision check: Structural analysis and design software (CAE), primarily analysis rather than precise drawing/modeling; out as pure analysis tool. Tier would be race."
   }
  ],
  "STEPEngine": [
@@ -1213,6 +1309,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:02 UTC",
    "why": "Raster-to-vector CAD drawing tool; Wikipedia CAD category"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:09 UTC",
+   "why": "the precision check: In Wikipedia CAD category, but it is a raster-to-vector conversion tool, not a program for designing models; borderline. Treated as a converter, not CAD. Tier would be race at best."
   }
  ],
  "Seamly2D": [
@@ -1335,6 +1438,16 @@
    "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): CLO3D (Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.); ATMOS (Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.)",
    "verdict": "unsure",
    "when": "2026-12-22 19:02 UTC",
+   "why": "Unknown listed item; cannot confirm what TECHTRAN is"
+  },
+  {
+   "first_why": "TECHTRAN is a historical CAD/kernel; obscure, unclear category fit.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:09 UTC",
    "why": "Unknown listed item; cannot confirm what TECHTRAN is"
   }
  ],

@@ -89,3 +89,12 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Slate (suggested: heisenbug) — Generic word from a PRISM page list, not a codename.
 - TROJAN SPIRIT (suggested: heisenbug) — Army satellite communications system, not an NSA/GCHQ surveillance program.
 - VORTEX (suggested: heisenbug) — SIGINT satellite revealed in press reporting, not an NSA/GCHQ document leak.
+
+## 2026-12-25
+
+- Olympic Games | Operation Olympic Games (suggested: race) — the precision check: Operation Olympic Games (Stuxnet) was exposed by journalism (Sanger), not leaked documents; it is a US/Israeli operation and the Stuxnet malware is researcher-named. Out of scope.
+- Unified Targeting Tool (suggested: heisenbug) — the precision check: A plain descriptive name for an NSA database query tool, not a codename; it surfaced via a Wikipedia article rather than as a leaked codename.
+- SKIDROWE (suggested: heisenbug) — the precision check: No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.
+- ASTRAL PROJECTION (suggested: heisenbug) — the precision check: Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.
+- BANYAN (suggested: heisenbug) — the precision check: The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.
+- Shifting Shadow (suggested: heisenbug) — the precision check: I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.

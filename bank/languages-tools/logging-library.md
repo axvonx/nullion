@@ -175,10 +175,4 @@ id: logging-library · domain: languages-tools · status: approved
   note: Stanford's NanoLog, by Stephen Yang, Seo Jin Park and John Ousterhout and presented at USENIX ATC 2018, logs with a median latency of about 7 nanoseconds by extracting static log text at compile time and formatting messages later, offline.
 
 ## Inbox
-- Pulse | https://github.com/kean/Pulse (suggested: race)
-- slog-logrus (suggested: race)
-- slog-multi (suggested: heisenbug)
-- slog-zap (suggested: race)
-- slog-zerolog (suggested: race)
 - logging (Ruby gem) | logging gem (suggested: leak)
-- Napier (suggested: heisenbug)

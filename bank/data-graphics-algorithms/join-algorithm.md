@@ -124,8 +124,6 @@ id: join-algorithm · domain: data-graphics-algorithms · status: approved
   note: NPRR (Ngo, Porat, Ré and Rudra, PODS 2012) was the first join algorithm proven worst-case optimal, running in time matching the AGM output-size bound, which every traditional pairwise join plan can miss by a polynomial factor.
 
 ## Inbox
-- AdaptJoin (suggested: race)
 - DINER (Double Index Nested-Loop Reactive join) | Double index nested-loop reactive join (suggested: heisenbug)
-- Lookup join (suggested: leak)
 - Slam join (suggested: heisenbug)
 - merge-sparse join (suggested: heisenbug)

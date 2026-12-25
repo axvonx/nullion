@@ -144,14 +144,6 @@
    "when": "2026-12-07"
   }
  ],
- "Babai's algorithm": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called quasipolynomial graph isomorphism",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Bernstein-Nanongkai-Wulff-Nilsen algorithm": [
   {
    "source": "model memory",
@@ -194,9 +186,7 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called LCA by binary lifting, binary lifting LCA, jump pointers",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Binary lifting (LCA)": [
+  },
   {
    "source": "https://github.com/cp-algorithms/cp-algorithms/src/graph",
    "text": "lca_binary_lifting",
@@ -300,9 +290,7 @@
    "under": "named by claude-opus-5-5-r1; also called Chazelle's MST algorithm, soft heap MST",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Chazelle's minimum spanning tree algorithm": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Chazelle's MST, Chazelle's algorithm",
@@ -322,14 +310,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called CNM algorithm, fast greedy modularity",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Cole-Vishkin algorithm": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Cole-Vishkin coloring, Cole-Vishkin colouring, deterministic coin tossing",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -355,14 +335,6 @@
    "under": "Wikipedia Category:Graph algorithms (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Conflict-based search": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called CBS",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "Connected-component labeling": [
@@ -703,9 +675,7 @@
    "under": "named by claude-opus-5-6-r1; also called Havlak loop finding, Havlak-Tarjan",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Havlak's loop nesting algorithm": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called Havlak's algorithm",
@@ -940,7 +910,7 @@
    "when": "2026-12-07"
   }
  ],
- "Kruskal's algorithm (with DSU)": [
+ "Kruskal's algorithm": [
   {
    "source": "https://github.com/cp-algorithms/cp-algorithms/src/graph",
    "text": "mst_kruskal_with_dsu",
@@ -1034,14 +1004,6 @@
    "when": "2026-12-07"
   }
  ],
- "MPM algorithm (Malhotra–Pramodh Kumar–Maheshwari)": [
-  {
-   "source": "https://github.com/cp-algorithms/cp-algorithms/src/graph",
-   "text": "mpm",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Malhotra-Kumar-Maheshwari blocking flow algorithm": [
   {
    "source": "https://xlinux.nist.gov/dads/ui.html",
@@ -1053,6 +1015,12 @@
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Malhotra, Pramodh-Kumar and Maheshwari algorithm, Malhotra-Pramodh Kumar-Maheshwari",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/cp-algorithms/cp-algorithms/src/graph",
+   "text": "mpm",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -1070,14 +1038,6 @@
    "text": "Marlena",
    "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Matula–Beck smallest-last coloring": [
-  {
-   "source": "https://networkx.org/documentation/stable/reference/algorithms/",
-   "text": "strategy_smallest_last",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "MaxCliqueDyn": [
@@ -1136,15 +1096,6 @@
    "when": "2026-12-06"
   }
  ],
- "Nearest neighbour algorithm": [
-  {
-   "source": "batch-00.txt line 209",
-   "text": "Nearest neighbour algorithm",
-   "under": "Wikipedia Category:Graph algorithms (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Orlin's algorithm": [
   {
    "source": "model memory",
@@ -1183,20 +1134,6 @@
    "text": "Prüfer coding",
    "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "QuickSI": [
-  {
-   "source": "github:RapidsAtHKUST/SubgraphMatching README.md",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Quick SI",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "Reach-based routing": [
@@ -1361,14 +1298,6 @@
    "when": "2026-12-22"
   }
  ],
- "Ullmann's algorithm": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Ullman's algorithm, Ullmann subgraph isomorphism, Ullmann subgraph isomorphism algorithm",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "VF2++": [
   {
    "source": "https://networkx.org/documentation/stable/reference/algorithms/",
@@ -1411,14 +1340,6 @@
    "under": "named by claude-opus-5-6-r1; also called Pons-Latapy algorithm, Walktrap algorithm",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Warnsdorff's rule": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_algorithms",
-   "text": "Warnsdorff's rule",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "Weisfeiler-Lehman graph hash": [

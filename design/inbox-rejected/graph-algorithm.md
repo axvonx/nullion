@@ -303,3 +303,14 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Second-best minimum spanning tree | second_best_mst (suggested: race) — Problem name; the algorithm itself is unnamed.
 - Strong orientation (suggested: race) — A graph concept or problem, not a named algorithm.
 - Tree painting (suggested: race) — A competitive-programming task, not a named algorithm.
+
+## 2026-12-25
+
+- Nearest neighbour algorithm (suggested: leak) — the precision check: Wikipedia article is about the TSP heuristic (a TSP approximation, not a graph property/path algorithm per scope: TSP is out); the Category:Graph algorithms listing is a loose fit. Scope excludes TSP without a named graph algorithm.
+- Warnsdorff's rule (suggested: race) — the precision check: Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.
+- Matula–Beck smallest-last coloring | strategy_smallest_last (suggested: heisenbug) — the precision check: Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.
+- Babai's algorithm (suggested: race) — the precision check: Babai's quasipolynomial algorithm solves graph isomorphism, a decision problem, not a path, tree, flow, matching or other computed graph property. 'Babai's algorithm' is also ambiguous, since it commonly refers to the nearest-plane lattice algorithm. Unsure it fits.
+- Cole-Vishkin algorithm (suggested: heisenbug) — the precision check: Real distributed symmetry-breaking/coloring algorithm, but it is a coloring/distributed technique, not computing a path, tree, flow, matching or standard graph property; coloring problems are out of scope.
+- Conflict-based search (suggested: heisenbug) — the precision check: CBS is a multi-agent pathfinding algorithm. It is real, but it produces collision-free paths for several agents on a graph and is usually classed as AI planning. Borderline; it is a path algorithm on a graph, so I lean false only because it is a planner and not a graph property algorithm.
+- QuickSI (suggested: heisenbug) — the precision check: QuickSI is a subgraph isomorphism algorithm. It is real, but it is a pattern matching or search algorithm, not a path, tree, flow or matching algorithm. Unsure it fits the accepted outputs.
+- Ullmann's algorithm (suggested: race) — the precision check: Ullmann's algorithm is a real subgraph isomorphism algorithm, but the output is a pattern match, not a graph property, path, tree, flow or matching. Excluded for the same reason as QuickSI.

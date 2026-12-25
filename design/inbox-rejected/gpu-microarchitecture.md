@@ -134,3 +134,16 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Trident (suggested: race) — Trident is a company, not an architecture.
 - Velocity 100 (suggested: race) — Velocity 100 is a product (card), not an architecture.
 - Velocity 200 (suggested: race) — Velocity 200 is a product (card), not an architecture.
+
+## 2026-12-25
+
+- Apple9 (suggested: race) — the precision check: This is a Metal feature-set family label (Apple GPU family 9), not a vendor architecture name. It is a variant of the Apple G-series entries and would be an alias, and there is no source.
+- Photon (suggested: heisenbug) — the precision check: Not sure it exists as a PowerVR architecture; no source names it, and PowerVR's generations are Series/Rogue/Photon-era is uncertain. Photon is the name of Imagination's CXT ray tracing architecture level but is not a standalone generation name I can confirm.
+- Sudi (suggested: heisenbug) — the precision check: Moore Threads' architecture is named MUSA generations (Sudi is a Moore Threads GPU/chip name, not confirmed as an architecture); no source line; only a disambiguation page. Unsure it exists as an architecture.
+- TrueGPU (suggested: heisenbug) — the precision check: Lisuan's TrueGPU is a marketing/brand name for its GPU line (G100) rather than a confirmed architecture name; unsure it names a generation.
+- VSA-100 (suggested: race) — the precision check: VSA-100 is a specific chip (Voodoo4/5 silicon, Napalm), not a named architecture family; a chip die rather than the architecture.
+- Ventus (suggested: heisenbug) — the precision check: Ventus GPGPU is a research/open-source RISC-V GPGPU project; no source line and only a disambiguation page. Unsure it is a named architecture, so rejected.
+- Voodoo2 (suggested: npe) — the precision check: Voodoo2 is a specific graphics card product (SST-2 chipset generation), listed in Wikipedia Category:Graphics cards; it is a product, not an architecture name. The 3dfx architecture family is Voodoo.
+- Voodoo Banshee (suggested: leak) — the precision check: Voodoo Banshee is a specific product/chip (a card line), not a named architecture generation; the scope excludes SKUs and single chips.
+- Voodoo3 (suggested: leak) — the precision check: Voodoo3 is a product line (cards/SKUs) from 3dfx rather than an architecture name. Scope names Voodoo as a legacy design family, so the generic Voodoo would count but a numbered product line is a product.
+- Rendition Vérité V1000 | Vérité V1000 (suggested: race) — the precision check: V1000 is a specific chip/product; the architecture family is Vérité, so this is a die/SKU rather than the architecture name.

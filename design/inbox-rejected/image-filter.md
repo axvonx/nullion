@@ -63,3 +63,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Cartoon (suggested: leak) — Generic effect name, no specific named algorithm.
 - Auto-box (suggested: heisenbug) — Shader preset that picks integer box scaling, not a distinct algorithm.
+
+## 2026-12-25
+
+- Interleaved gradient noise (suggested: heisenbug) — the precision check: A noise function (Jimenez) used for dithering/sampling in real-time rendering, not an image filter itself; no source evidence.
+- Farid horizontal | farid_h (suggested: heisenbug) — the precision check: scikit-image function farid_h is an API binding for the Farid-Simoncelli derivative filter; the named kind is Farid, and farid_h/horizontal is a variant/function name, not a separate entry.
+- Hysteresis thresholding (suggested: race) — the precision check: Thresholding step of Canny, a thresholding technique rather than a convolution, edge-preserving or edge-detecting filter; scikit-image lists it as an API function.
+- Ridge filter | Ridge (suggested: leak) — the precision check: Listed on Kernel (image processing) as a ridge/edge-detection kernel, but that is a generic kernel description. Ridge detection is a generic task, not a distinct named algorithm. Also the evidence is only a namesake Wikipedia article.
+- Radial blur (suggested: npe) — the precision check: Generic blur description (Photoshop effect), no named algorithm; falls under the generic blur exclusion.

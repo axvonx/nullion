@@ -34,3 +34,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - QVCS (suggested: heisenbug) — QVCS is a proprietary non-git version control system.
 - QVCS Enterprise (suggested: heisenbug) — QVCS Enterprise is a non-git version control system.
 - The Librarian (suggested: heisenbug) — The Librarian is a legacy VCS for VMS, not git hosting.
+
+## 2026-12-25
+
+- GitTorrent (suggested: heisenbug) — the precision check: GitTorrent is a decentralized P2P protocol/prototype for distributing git repos, not a hosting service.

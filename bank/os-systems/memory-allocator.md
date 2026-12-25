@@ -116,7 +116,7 @@ id: memory-allocator · domain: os-systems · status: approved
 - lwIP mem pools (auto)
 - rlsf (auto)
 - kalloc (auto)
-- nano-malloc | newlib nano-malloc (auto)
+- nano-malloc | newlib nano-malloc | picolibc malloc (auto)
 - AllocSet (auto)
 - FreeRTOS heap_5 | heap_5 (auto)
 - Kingsley malloc (auto)
@@ -158,4 +158,3 @@ id: memory-allocator · domain: os-systems · status: approved
 
 ## Inbox
 - lockfree-malloc (suggested: heisenbug)
-- picolibc malloc (suggested: race)

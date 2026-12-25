@@ -147,7 +147,7 @@ id: orm · domain: languages-tools · status: approved
 - Joist (auto)
 - Mito (auto)
 - Norm (auto)
-- Spot2 (auto)
+- Spot2 | Spot (auto)
 - Sutando (auto)
 - Toucan (auto)
 - CakePHP ORM (auto)
@@ -155,7 +155,7 @@ id: orm · domain: languages-tools · status: approved
 - SubSonic (auto)
 - Castor (auto)
 - Cycle ORM (auto)
-- DevExpress XPO (auto)
+- DevExpress XPO | XPO (auto)
 - ODB (auto)
 - Orange ORM (auto)
 - Piccolo (auto)
@@ -185,7 +185,4 @@ id: orm · domain: languages-tools · status: approved
   note: The JDO 2.0 spec (JSR 243) failed its first JCP Executive Committee ballot in early 2005, during the vendor fight over EJB 3/JPA, and passed only on a re-vote.
 
 ## Inbox
-- CakePHP (suggested: leak)
 - go-store (suggested: heisenbug)
-- Spot (suggested: heisenbug)
-- XPO (suggested: race)

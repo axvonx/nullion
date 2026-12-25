@@ -1539,6 +1539,26 @@
    "title": "Reactive programming",
    "wikidata": []
   },
+  "Relational model": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "lead": "The <b>relational model</b> (<b>RM</b>) is an approach to managing data using a structure and language consistent with first-order predicate logic, first described in 1969 by English computer scientist Edgar F. Codd, where all data are represented in terms of tuples, grouped into relations. A database organized in terms of the relational model is a relational database.",
+   "missing": false,
+   "qid": "Q755662",
+   "redirects": {
+    "Relational Model": [
+     "Redirects from other capitalisations"
+    ],
+    "Relational attribute": [],
+    "Relational data model": [],
+    "Relational database model": [],
+    "Relational model of database management": []
+   },
+   "title": "Relational model",
+   "wikidata": [
+    "RM"
+   ]
+  },
   "Reversible computing": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3054,6 +3074,34 @@
    "redirect": false,
    "to": "Quipper"
   },
+  "Relational attribute": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Relational model"
+  },
+  "Relational data model": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Relational model"
+  },
+  "Relational database model": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Relational model"
+  },
+  "Relational model of database management": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Relational model"
+  },
   "Reversible Circuit": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3116,6 +3164,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Combinatory logic"
+  },
+  "SKI calculus": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "SKI combinator calculus"
   },
   "Service Package Interpreter": {
    "disambiguation": false,

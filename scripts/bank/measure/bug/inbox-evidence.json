@@ -61,22 +61,6 @@
    "when": "2026-12-22"
   }
  ],
- "Clipping": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2; also called clipping bug, clipping glitch, noclip glitch",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Copy-paste bug": [
-  {
-   "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
-  }
- ],
  "Cupertino effect": [
   {
    "source": "https://en.wikipedia.org/wiki/Cupertino_effect",
@@ -91,14 +75,6 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "Desync": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called desynchronization",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "Dirty read": [
@@ -269,34 +245,16 @@
    "when": "2026-12-21"
   }
  ],
- "Metastability": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called metastable state",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Misaligned access": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called unaligned access",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Misaligned pointer": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called misaligned access, unaligned access",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Missing break statement": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called accidental fallthrough, missing break, switch fallthrough",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -305,14 +263,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r2, claude-opus-5-6-r1; also called memory ordering bug, missing barrier",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Missing unlock": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r2; also called lock leak",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -333,20 +283,6 @@
    "when": "2026-12-21"
   }
  ],
- "Overrun screw": [
-  {
-   "source": "local:refs/foldoc-Dictionary.txt",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-r1; also called overrun",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Paper cut bug": [
   {
    "source": "https://en.wikipedia.org/wiki/Paper_cut_bug",
@@ -355,46 +291,12 @@
    "when": "2026-12-07"
   }
  ],
- "Phantom read": [
-  {
-   "source": "local:src/postgres/doc/src/sgml/mvcc.sgml",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Isolation_(database_systems)",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called phantom",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Poison message": [
   {
    "source": "https://en.wikipedia.org/wiki/Poison_message",
    "text": "Computing issue where sending a message fails too many times",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Precedence lossage": [
-  {
-   "source": "local:refs/foldoc-Dictionary.txt",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-r1; also called precedence loss",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "Reference count leak": [
@@ -411,32 +313,6 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "Rowhammer": [
-  {
-   "source": "wiki:Category:Computer memory",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "wiki:Category:Data quality",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "wiki:Row hammer",
-   "under": "its own article",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called row hammer",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "Runtime error": [
@@ -507,14 +383,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called SEU, single event upset",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Split brain": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called split-brain",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -706,20 +574,6 @@
    "when": "2026-12-22"
   }
  ],
- "memory smash": [
-  {
-   "source": "local:refs/foldoc-Dictionary.txt",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-r1; also called memory stomp, smash the stack",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "obi-wan error": [
   {
    "source": "local:refs/foldoc-Dictionary.txt",
@@ -742,46 +596,12 @@
    "when": "2026-12-06"
   }
  ],
- "secondary damage": [
-  {
-   "source": "local:refs/foldoc-Dictionary.txt",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "thundering herd": [
   {
    "source": "model memory",
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "truncation error": [
-  {
-   "source": "wiki:Category:Numerical analysis",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "wiki:Truncation error",
-   "under": "its own article",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2; also called integer truncation",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "use-after-return": [

@@ -47,3 +47,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - RetroShare (suggested: race) — Communication application that uses a DHT, not a DHT itself
 - Tox | Tox instant messenger (suggested: race) — Instant messenger that uses a DHT for discovery, not a DHT itself
 - Twister (suggested: heisenbug) — Microblogging application built on a DHT, not a DHT itself
+
+## 2026-12-25
+
+- Chimera (suggested: race) — the precision check: Listed in Wikipedia's Distributed data storage category, but the evidence is only a disambiguation page, and I know of no DHT named Chimera. Likely a namesake.
+- HyperDex (suggested: race) — the precision check: HyperDex is a real distributed key-value store, but it uses hyperspace hashing with a coordinator, not a DHT ring. It is not usually called a DHT, so it is out of scope. If kept, leak would fit better than race.
+- Ulysses (suggested: heisenbug) — the precision check: Ulysses is a butterfly-based overlay proposed for P2P (Kumar et al.) with logarithmic diameter, but I am unsure it is a DHT as such, and nothing confirms it exists as one. The Wikipedia hit is a namesake.
+- rrDHT (suggested: heisenbug) — the precision check: No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified.

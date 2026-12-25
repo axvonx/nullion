@@ -20,6 +20,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:03 UTC",
    "why": "2–3 heap is a named heap data structure."
+  },
+  {
+   "outcome": "left: clashes with a tiered name",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Takaoka's named heap structure, distinct from 2–3 trees."
   }
  ],
  "Activation record": [
@@ -32,6 +39,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:03 UTC",
    "why": "Stack frame: a named runtime record structure on the call stack."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/5",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Alias of call stack frame/stack frame; a single instance of a call's frame, not a distinct data structure kind; no source."
   }
  ],
  "Annoy": [
@@ -41,6 +55,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:03 UTC",
    "why": "Annoy is a known tree-based approximate nearest neighbor index structure."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/5",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: A library (Approximate Nearest Neighbors Oh Yeah), a tool, not a named kind; the underlying structure is random projection trees."
   }
  ],
  "Augmented red-black tree": [
@@ -118,6 +139,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:03 UTC",
    "why": "Real inverted-index variant from IR literature (Glimpse-style block addressing)."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/5",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: No source line and no article; not a recognized named data structure, unsure it exists."
   }
  ],
  "Block availability map": [
@@ -208,6 +236,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:03 UTC",
    "why": "JVM run-time constant pool and literal pool are named compiler/runtime tables."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/5",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: A per-class table of constants in class files and object files, not a recognized data structure design. It is closer to a file-format section, which the scope excludes. The only evidence is a Java class file article."
   }
  ],
  "DDSketch": [
@@ -249,6 +284,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:03 UTC",
    "why": "IBM OS control block; named system table like a process table."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/5",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: IBM mainframe DCB is a control block describing a dataset (a struct for one file's access), more an API/system struct than a recognized data-structure kind."
   }
  ],
  "Dexel": [
@@ -300,6 +342,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 23:03 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: proposed as an alias of binary tree (a confirmed line: the owner applies); not asked again",
+   "run": "precision check 5/5",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:10 UTC",
+   "why": ""
   }
  ],
  "Edge-weighted graph": [
@@ -332,6 +381,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:03 UTC",
    "why": "NIST DADS lists edge-weighted graph as a named structure."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/5",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: A graph variant (a property of a graph), listed on NIST DADS; not a distinct named data structure, just a weighted graph. Tier 'leak' would be too high anyway."
   }
  ],
  "Elias-Fano": [
@@ -364,6 +420,14 @@
    "verdict": "not asked",
    "when": "2026-12-22 23:03 UTC",
    "why": ""
+  },
+  {
+   "of": "enfilade",
+   "outcome": "aliased to enfilade",
+   "run": "precision check 5/5",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Bracket names Project Xanadu, where the enfilade data structure originated."
   }
  ],
  "EnumMap": [
@@ -376,6 +440,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:03 UTC",
    "why": "A specialized array-backed map design, like the in-scope LinkedHashMap."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/5",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Java class binding; a plain binding of a generic map specialized for enum keys, not a recognized design name; source line is None."
   }
  ],
  "Exception table": [
@@ -418,6 +489,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:03 UTC",
    "why": "Devicetree is categorized as a data structure; FDT is its flattened form."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/5",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: A hardware description format/blob (Devicetree), effectively a file format, not a data structure design; 'fdt' is the lib directory name."
   }
  ],
  "Flexible array member": [
@@ -459,6 +537,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:03 UTC",
    "why": "Wikipedia describes the AI frame as a data structure."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/5",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Bare 'Frame' is a disambiguation page and too generic; the AI frame is a knowledge representation concept, ambiguous with stack frame, so not a clear named structure answer."
   }
  ],
  "G-Counter": [
@@ -500,6 +585,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:03 UTC",
    "why": "Grid spatial index is a recognized spatial data structure."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/5",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Bare 'Grid' is a disambiguation page; the spatial index is 'grid (spatial index)' and the bare name is too generic/ambiguous."
   }
  ],
  "HNSW": [
@@ -644,6 +736,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:03 UTC",
    "why": "Wikipedia has a level set (data structures) article."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/5",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Level set is a mathematical concept/method for shape representation; the data-structure article is a namesake and it is not a recognized data structure kind."
   }
  ],
  "LinkedHashSet": [
@@ -742,6 +841,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:03 UTC",
    "why": "Min/max kd-tree is a Wikipedia-listed tree data structure variant."
+  },
+  {
+   "outcome": "left: clashes with a tiered name",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Named k-d tree variant with its own literature, used in ray tracing."
   }
  ],
  "Morton filter": [
@@ -822,6 +928,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:03 UTC",
    "why": "PQ tree is a named tree data structure."
+  },
+  {
+   "outcome": "left: clashes with a tiered name",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Booth and Lueker's tree representing permissible orderings."
   }
  ],
  "Packed storage matrix": [
@@ -951,6 +1064,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:03 UTC",
    "why": "SPQR tree is a named graph/tree data structure."
+  },
+  {
+   "outcome": "left: clashes with a tiered name",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Recognized tree decomposing biconnected graphs into triconnected components."
   }
  ],
  "SPSC queue": [
@@ -1085,6 +1205,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:03 UTC",
    "why": "Named OS/360 kernel structure representing a task, like process control block."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/5",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: A TCB is a per-thread kernel record (a subsystem's own struct for one object), not a general data structure kind; falls under 'a single subsystem's own struct type'."
   }
  ],
  "Task state segment": [
@@ -1094,6 +1221,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:03 UTC",
    "why": "Task state segment is an x86 system table structure like the IDT."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/5",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Wikipedia article exists, but the TSS is an x86 hardware structure/segment holding task state, not a recognized data structure design; a single architecture's own struct."
   }
  ],
  "Theta sketch": [
@@ -1173,6 +1307,13 @@
    "verdict": "alias",
    "when": "2026-12-22 23:03 UTC",
    "why": "Vamana is the graph used by DiskANN; unsure if DiskANN is in bank."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "DiskANN's named proximity graph index for nearest-neighbour search."
   }
  ],
  "Wavelet matrix": [
@@ -1191,6 +1332,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:03 UTC",
    "why": "WeakHashMap is a named standard-library hash map variant, like LinkedHashMap."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/5",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Java library class binding of a weak-reference hash map; plain binding of a generic kind rather than a distinct design, so an alias of hash table/weak map."
   }
  ],
  "XML tree": [
@@ -1223,6 +1371,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:03 UTC",
    "why": "Recognized tree structure of XML documents, described as a data structure."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/5",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Just a tree representation of an XML document (a DOM-like tree); a generic tree instance, not a distinct named kind. Tier off-by-one is wrong."
   }
  ],
  "bounded stack": [
@@ -1246,6 +1401,13 @@
    "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (46 more, 7 more flagged); flagged (stayed in the Inbox): sorted vector map (Alias of flat map; a plain binding in libraries (Boost flat_map, folly sorted_vector_map), not a distinct kind.); Flattened device tree (A hardware description format/blob (Devicetree), effectively a file format, not a data structure design; 'fdt' is the lib directory name.); stackdepot (A Linux kernel subsystem (lib/stackdepot) that stores unique stack traces. It names one subsystem's own facility, not a general kind of structure, so it is a facility and not a recognized design.); Constant pool (A per-class table of constants in class files and object files, not a recognized data structure design. It is closer to a file-format section, which the scope excludes. The only evidence is a Java class file article.); EnumMap (Java class binding; a plain binding of a generic map specialized for enum keys, not a recognized design name; source line is None.); Annoy (A library (Approximate Nearest Neighbors Oh Yeah), a tool, not a named kind; the underlying structure is random projection trees.); Activation record (Alias of call stack frame/stack frame; a single instance of a call's frame, not a distinct data structure kind; no source.); Task state segment (Wikipedia article exists, but the TSS is an x86 hardware structure/segment holding task state, not a recognized data structure design; a single architecture's own struct.); WeakHashMap (Java library class binding of a weak-reference hash map; plain binding of a generic kind rather than a distinct design, so an alias of hash table/weak map.); cpu_rmap (Linux kernel's CPU affinity reverse-map struct; names a single subsystem's struct rather than a recognized kind of structure.); rhashtable (Linux kernel's resizable hash table implementation; it is a system's own named implementation, but it is a plain binding of the generic hash table (relativistic/resizable hash table), so alias.)",
    "verdict": "not asked",
    "when": "2026-12-22 23:03 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: proposed as an alias of stack (a confirmed line: the owner applies); not asked again",
+   "run": "precision check 5/5",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:10 UTC",
    "why": ""
   }
  ],
@@ -1292,6 +1454,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:03 UTC",
    "why": "Kernel library reverse-map structure from CPUs to objects."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/5",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Linux kernel's CPU affinity reverse-map struct; names a single subsystem's struct rather than a recognized kind of structure."
   }
  ],
  "cpumask": [
@@ -1493,6 +1662,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:03 UTC",
    "why": "rhashtable is the Linux resizable relativistic hash table design."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/5",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Linux kernel's resizable hash table implementation; it is a system's own named implementation, but it is a plain binding of the generic hash table (relativistic/resizable hash table), so alias."
   }
  ],
  "seq_buf": [
@@ -1523,6 +1699,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:03 UTC",
    "why": "Sorted vector map (flat map) is a recognized named structure."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/5",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Alias of flat map; a plain binding in libraries (Boost flat_map, folly sorted_vector_map), not a distinct kind."
   }
  ],
  "stackdepot": [
@@ -1535,6 +1718,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:03 UTC",
    "why": "Kernel hash-based deduplicated store for stack traces."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/5",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: A Linux kernel subsystem (lib/stackdepot) that stores unique stack traces. It names one subsystem's own facility, not a general kind of structure, so it is a facility and not a recognized design."
   }
  ],
  "t-digest": [
@@ -1597,6 +1787,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:03 UTC",
    "why": "NIST DADS lists weighted digraph as a named structure."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/5",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: NIST DADS lists it, but it is a graph type/variant (directed graph with weights), a plain graph concept rather than a distinct structure; alias of directed graph/graph."
   }
  ],
  "win_minmax": [

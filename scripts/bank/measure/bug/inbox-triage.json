@@ -60,6 +60,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:01 UTC",
    "why": "Clipping is a widely named kind of game collision-detection bug."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Clipping is a game graphics/collision glitch or a signal-processing term, not a standard named software defect class. Wikipedia only has a disambiguation page, and the tier is far too high."
   }
  ],
  "Copy-paste bug": [
@@ -82,6 +89,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:01 UTC",
    "why": "Named defect class; copy-paste errors studied in papers (e.g., CP-Miner)."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Describes a cause of bugs, a generic description rather than an established named defect kind; no source."
   }
  ],
  "Dangling else": [
@@ -103,6 +117,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:01 UTC",
    "why": "Desync bugs are a named netcode defect class: nondeterministic state divergence."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Generic networking/game symptom; not a distinct named defect class, and the Lag article is a namesake."
   }
  ],
  "Dirty read": [
@@ -255,6 +276,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 19:01 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: proposed as an alias of deadlock (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:18 UTC",
+   "why": ""
   }
  ],
  "Lost update": [
@@ -297,6 +325,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:01 UTC",
    "why": "Named hardware and distributed-system failure mode (metastable failures)."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Metastable failure is a system-level failure state/mode in distributed systems (and a hardware phenomenon), not a code defect kind; more a state than a bug type."
   }
  ],
  "Misaligned access": [
@@ -316,6 +351,14 @@
    "verdict": "alias",
    "when": "2026-12-22 19:01 UTC",
    "why": "Same defect, pointer-specific phrasing."
+  },
+  {
+   "of": "Misaligned access",
+   "outcome": "aliased to Misaligned access",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Same defect, pointer-specific phrasing."
   }
  ],
  "Missing break statement": [
@@ -325,6 +368,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:01 UTC",
    "why": "Named classic C defect: accidental switch fallthrough."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: This is a description of one specific coding slip; the named kind is switch fallthrough. It is a generic description rather than a name, and the tier is wrong."
   }
  ],
  "Missing memory barrier": [
@@ -343,6 +393,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:01 UTC",
    "why": "Named lock-handling defect leading to deadlock."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: A descriptive phrase for forgetting to release a lock (lock leak), not an established named kind; fragment-like with no source."
   }
  ],
  "Operator precedence error": [
@@ -370,6 +427,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:01 UTC",
    "why": "Jargon File term: overrun screw, a buffer overrun bug."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Folklore term for a buffer overrun that corrupts adjacent data; not established, and the source line shows nothing. Alias of buffer overflow."
   }
  ],
  "Phantom read": [
@@ -382,6 +446,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:01 UTC",
    "why": "Named transaction concurrency anomaly, a concurrency defect kind."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Phantom read is a database isolation anomaly, a transaction concurrency phenomenon rather than a software bug type. The source lines recorded nothing, and the Wikipedia article is Isolation (database systems). Out of scope, and the tier is off."
   }
  ],
  "Precedence lossage": [
@@ -391,6 +462,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:01 UTC",
    "why": "Jargon File term for operator precedence bug."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Source line reads 'None'; 'precedence lossage' is a Jargon File style term for operator precedence mistakes, but it is obscure and an alias-like description of a precedence bug; unsure it is an established named kind. Tier 'Race condition' is far too common for it."
   }
  ],
  "Reference count leak": [
@@ -424,6 +502,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:01 UTC",
    "why": "Named DRAM disturbance defect; Wikipedia category Hardware bugs."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Hardware DRAM disturbance exploit/attack, a specific attack name rather than a software bug kind; also not a race."
   }
  ],
  "Runtime error": [
@@ -499,6 +584,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:01 UTC",
    "why": "Named distributed-systems failure pattern."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Split-brain is a distributed-systems cluster state or failure scenario, a neighbouring-domain concept rather than a code defect class. The tier is also off."
   }
  ],
  "Spurious wakeup": [
@@ -527,6 +619,13 @@
    "verdict": "alias",
    "when": "2026-12-22 19:01 UTC",
    "why": "Stack exhaustion is the same defect as stack overflow."
+  },
+  {
+   "outcome": "left: proposed as an alias of stack overflow (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:18 UTC",
+   "why": ""
   }
  ],
  "Stack underflow": [
@@ -685,6 +784,13 @@
    "verdict": "alias",
    "when": "2026-12-22 19:01 UTC",
    "why": "Core leak is the old term for memory leak."
+  },
+  {
+   "outcome": "left: proposed as an alias of memory leak (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:18 UTC",
+   "why": ""
   }
  ],
  "memory smash": [
@@ -694,6 +800,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:01 UTC",
    "why": "Jargon File term for memory corruption; real folklore bug name."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Alias of buffer overflow/memory stomp; the source line shows nothing and no article exists."
   }
  ],
  "obi-wan error": [
@@ -704,6 +817,13 @@
    "verdict": "alias",
    "when": "2026-12-22 19:01 UTC",
    "why": "Obi-Wan error is a pun name for off-by-one."
+  },
+  {
+   "outcome": "left: proposed as an alias of off-by-one (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:18 UTC",
+   "why": ""
   }
  ],
  "secondary damage": [
@@ -713,6 +833,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:01 UTC",
    "why": "Jargon File folklore term for bug-caused collateral damage."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Secondary damage is a vague phrase for a bug's consequence, not a named kind of defect. The source lines are empty and the memory-only suggestion is weak. Heisenbug tier is wrong."
   }
  ],
  "truncation error": [
@@ -725,6 +852,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:01 UTC",
    "why": "Truncation is a named data-representation defect in code."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: The Wikipedia article is about numerical analysis approximation error, a namesake and not a software bug kind; integer truncation is a different, more specific name. Tier 'Null pointer exception' is also off."
   }
  ],
  "use-after-return": [

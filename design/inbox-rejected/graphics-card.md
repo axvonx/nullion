@@ -62,3 +62,12 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - S.Sparse (suggested: heisenbug) — S.Sparse is not a graphics product; a table fragment.
 - Vivante (suggested: heisenbug) — Vivante is a company; product cores like GC2000 are the answers.
 - Xe (suggested: race) — Xe is a microarchitecture, excluded; Intel Xe naming covers architecture.
+
+## 2026-12-25
+
+- Adreno 726 (suggested: race) — the precision check: A specific model internally called Adreno 726 is the Adreno X1-45, which is a variant of the Adreno family; it has no article of its own and is a sub-model of an entry already covered by Adreno. Judged as a one-off internal label.
+- Adreno 741 (suggested: race) — the precision check: Internal name/alias of Adreno X1-85, a specific model of the Adreno line; covered by Adreno. Source line is a prose fragment.
+- ASPEED AST2500 (suggested: heisenbug) — the precision check: A BMC management chip with basic 2D VGA, not a graphics card product people name; no source evidence, so unsure it counts.
+- Latte (suggested: race) — the precision check: Latte is the Wii U's GPU die codename/internal label, not a sold graphics-card product or line; the bare name also collides with the drink.
+- Oberon (suggested: heisenbug) — the precision check: Oberon is the PS5 APU's chip codename (Oberon (PlayStation 5)), a one-off internal label with no product line of its own; out per scope's codename rule.
+- Viola (suggested: heisenbug) — the precision check: Viola is a PlayStation 5 Pro GPU codename/SoC label listed in the AMD GPU list, a one-off internal codename and not a graphics card product; the AMD Instinct page listing is a namesake.

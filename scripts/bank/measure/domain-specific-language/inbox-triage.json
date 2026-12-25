@@ -106,6 +106,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 03:42 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/1",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:19 UTC",
+   "why": ""
   }
  ],
  "Bicep": [
@@ -195,6 +202,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:42 UTC",
    "why": "Unknown name; no source identifies it or its domain"
+  },
+  {
+   "first_why": "BracketLang is obscure; documentation and domain unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:19 UTC",
+   "why": "Unknown name; no source identifies it or its domain"
   }
  ],
  "Bytefield": [
@@ -241,6 +258,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
    "verdict": "not asked",
    "when": "2026-12-23 03:42 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/1",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:19 UTC",
    "why": ""
   }
  ],
@@ -406,6 +430,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 03:42 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/1",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:19 UTC",
+   "why": ""
   }
  ],
  "Data Access Language": [
@@ -483,6 +514,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:42 UTC",
    "why": "Ambiguous: general embeddable EEL or Cockos audio EEL2"
+  },
+  {
+   "first_why": "EEL is ambiguous; could be Extensible Embeddable Language or audio effect language",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:19 UTC",
+   "why": "Ambiguous: general embeddable EEL or Cockos audio EEL2"
   }
  ],
  "EQL": [
@@ -492,6 +533,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
    "verdict": "alias",
    "when": "2026-12-23 03:42 UTC",
+   "why": "EQL is the abbreviation of Event Query Language"
+  },
+  {
+   "of": "Event Query Language",
+   "outcome": "aliased to Event Query Language",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:19 UTC",
    "why": "EQL is the abbreviation of Event Query Language"
   }
  ],
@@ -572,6 +621,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
    "verdict": "not asked",
    "when": "2026-12-23 03:42 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/1",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:19 UTC",
    "why": ""
   }
  ],
@@ -654,6 +710,13 @@
    "verdict": "alias",
    "when": "2026-12-23 03:42 UTC",
    "why": "Gradle is the build tool; its DSL is the listed language"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-25 05:19 UTC",
+   "why": "Gradle's build DSL is in scope; tool names count, like Make, Puppet."
   }
  ],
  "Gradle Groovy DSL": [
@@ -755,6 +818,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:42 UTC",
    "why": "Named command-runner notation like Makefile and Dockerfile"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:19 UTC",
+   "why": "the precision check: A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject."
   }
  ],
  "KCL": [
@@ -827,6 +897,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:42 UTC",
    "why": "Cannot confirm Lini as a documented diagram language"
+  },
+  {
+   "first_why": "Lini diagram language obscure; unclear it's a named, documented language.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:19 UTC",
+   "why": "Cannot confirm Lini as a documented diagram language"
   }
  ],
  "LogQL": [
@@ -885,6 +965,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
    "verdict": "unsure",
    "when": "2026-12-23 03:42 UTC",
+   "why": "M# identity unclear; evidence points elsewhere"
+  },
+  {
+   "first_why": "M# is a Microsoft-related DSL for modeling; uncertain identification",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:19 UTC",
    "why": "M# identity unclear; evidence points elsewhere"
   }
  ],
@@ -1198,6 +1288,14 @@
    "verdict": "alias",
    "when": "2026-12-23 03:42 UTC",
    "why": "SPL is the abbreviation of Splunk's language."
+  },
+  {
+   "of": "Splunk Search Processing Language",
+   "outcome": "aliased to Splunk Search Processing Language",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:19 UTC",
+   "why": "SPL is the abbreviation of Splunk's language."
   }
  ],
  "STELLA": [
@@ -1319,6 +1417,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
    "verdict": "unsure",
    "when": "2026-12-23 03:42 UTC",
+   "why": "Looks like a vendor name; specific language unclear"
+  },
+  {
+   "first_why": "Sterling/Informatics is obscure; domain unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:19 UTC",
    "why": "Looks like a vendor name; specific language unclear"
   }
  ],
@@ -1489,6 +1597,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Justfile (A Justfile is a particular file; the language is 'just' command runner syntax, a Makefile-like notation. Name refers to an instance/file, like Dockerfile-style, but Dockerfile was ruled in; still, 'just' is the tool name, so Justfile is a file name. Reject.)",
    "verdict": "unsure",
    "when": "2026-12-23 03:42 UTC",
+   "why": "Unknown component-integration language; cannot confirm it is a language"
+  },
+  {
+   "first_why": "Unclear whether this is a computing DSL or a constructed human language; the article is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:19 UTC",
    "why": "Unknown component-integration language; cannot confirm it is a language"
   }
  ],

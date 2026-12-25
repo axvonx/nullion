@@ -139,3 +139,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - WSO2 (suggested: race) — Company, excluded; not a person or design group.
 - Wolfram Research (suggested: race) — Company, excluded as a product or company.
 - Xerox PARC (suggested: race) — Research company, excluded; not a person or design group.
+
+## 2026-12-25
+
+- Bob Bemer (suggested: race) — the precision check: Bemer is known for ASCII escape, COBOL contributions and the backslash, not as the designer of a language. He is on the timeline list, but the scope excludes contributors who did not design the language, so I judge him out.
+- Marlyn Meltzer (suggested: heisenbug) — the precision check: Meltzer was an ENIAC programmer, not a language designer. Being on the timeline list does not make her a designer, so she is out of scope.
+- Yasmin Kafai (suggested: heisenbug) — the precision check: Kafai is an education researcher who worked on Scratch-related learning, not a language designer. She is on the timeline list, but the designer credit is not supported, so she is out of scope.

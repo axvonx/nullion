@@ -156,7 +156,7 @@ id: debugger · domain: languages-tools · status: approved
 - BGB (auto)
 - C-SPY | IAR C-SPY (auto)
 - Cortex-Debug (auto)
-- IBM Debug Tool (auto)
+- IBM Debug Tool | IBM Debug for z/OS | IBM z/OS Debugger (auto)
 - MULTI | Green Hills MULTI (auto)
 - OpenVMS Debugger | VMS Debugger (auto)
 - PIX | PIX for Windows (auto)
@@ -180,9 +180,4 @@ id: debugger · domain: languages-tools · status: approved
   note: Acid, Phil Winterbottom's debugger for Plan 9 from Bell Labs, is itself a programming language: users debug by writing programs in the Acid language, and the stack traces and breakpoints are library functions written in Acid.
 
 ## Inbox
-- Bochs (suggested: race)
-- Script Debugger (suggested: race)
 - AFD (suggested: heisenbug)
-- IBM Debug for z/OS (suggested: heisenbug)
-- IBM z/OS Debugger (suggested: race)
-- NVIDIA Nsight (suggested: heisenbug)

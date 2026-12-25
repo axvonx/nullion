@@ -47,6 +47,13 @@
    "verdict": "alias",
    "when": "2026-12-23 02:06 UTC",
    "why": "Applesoft is Microsoft BASIC; its 5-byte float is 40-bit MBF."
+  },
+  {
+   "outcome": "left: proposed as an alias of Microsoft Binary Format (a confirmed line: the owner applies); not asked again",
+   "run": "precision check 1/1",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:16 UTC",
+   "why": ""
   }
  ],
  "Atari BASIC BCD floating point": [
@@ -56,6 +63,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 02:06 UTC",
+   "why": "Same Atari 6-byte BCD format, different name."
+  },
+  {
+   "of": "Atari BCD floating point",
+   "outcome": "aliased to Atari BCD floating point",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:16 UTC",
    "why": "Same Atari 6-byte BCD format, different name."
   }
  ],
@@ -75,6 +90,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 02:06 UTC",
+   "why": "Same 5-byte BBC BASIC format."
+  },
+  {
+   "of": "BBC BASIC floating point",
+   "outcome": "aliased to BBC BASIC floating point",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:16 UTC",
    "why": "Same 5-byte BBC BASIC format."
   }
  ],
@@ -98,6 +121,13 @@
    "verdict": "alias",
    "when": "2026-12-23 02:06 UTC",
    "why": "Commodore BASIC is Microsoft-derived; its 40-bit float is MBF."
+  },
+  {
+   "outcome": "left: proposed as an alias of Microsoft Binary Format (a confirmed line: the owner applies); not asked again",
+   "run": "precision check 1/1",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:16 UTC",
+   "why": ""
   }
  ],
  "Commodore BASIC floating point": [
@@ -111,6 +141,13 @@
    "verdict": "alias",
    "when": "2026-12-23 02:06 UTC",
    "why": "Commodore 5-byte float is the 40-bit MBF variant."
+  },
+  {
+   "outcome": "left: proposed as an alias of Microsoft Binary Format (a confirmed line: the owner applies); not asked again",
+   "run": "precision check 1/1",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:16 UTC",
+   "why": ""
   }
  ],
  "DECFLOAT": [
@@ -167,6 +204,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:06 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/1",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:16 UTC",
+   "why": ""
   }
  ],
  "FP10": [
@@ -216,6 +260,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:06 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/1",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:16 UTC",
+   "why": ""
   }
  ],
  "FP32 single precision (HIP_R_32F)": [
@@ -239,6 +290,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:06 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/1",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:16 UTC",
+   "why": ""
   }
  ],
  "FP4 E2M1 (HIP_R_4F_E2M1)": [
@@ -261,6 +319,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-23 02:06 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/1",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:16 UTC",
    "why": ""
   }
  ],
@@ -294,6 +359,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:06 UTC",
    "why": ""
+  },
+  {
+   "of": "FP6 E2M3",
+   "outcome": "aliased to FP6 E2M3",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "Bracket is ROCm's identifier for the same FP6 E2M3 format."
   }
  ],
  "FP6 E3M2": [
@@ -326,6 +399,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:06 UTC",
    "why": ""
+  },
+  {
+   "of": "FP6 E3M2",
+   "outcome": "aliased to FP6 E3M2",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "Bracket is ROCm's identifier for the same FP6 E3M2 format."
   }
  ],
  "FP64 double precision (HIP_R_64F)": [
@@ -348,6 +429,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-23 02:06 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/1",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:16 UTC",
    "why": ""
   }
  ],
@@ -381,6 +469,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:06 UTC",
    "why": ""
+  },
+  {
+   "of": "FP8 E4M3",
+   "outcome": "aliased to FP8 E4M3",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "Bracket is ROCm's identifier for the same non-FNUZ E4M3 format."
   }
  ],
  "FP8 E4M3 FNUZ (HIP_R_8F_E4M3_FNUZ)": [
@@ -404,6 +500,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:06 UTC",
    "why": ""
+  },
+  {
+   "of": "FP8 E4M3FNUZ",
+   "outcome": "aliased to FP8 E4M3FNUZ",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "ROCm identifier for the same FNUZ variant of E4M3."
   }
  ],
  "FP8 E4M3FNUZ": [
@@ -436,6 +540,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:06 UTC",
    "why": ""
+  },
+  {
+   "of": "FP8 E5M2",
+   "outcome": "aliased to FP8 E5M2",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "Bracket is ROCm's identifier for the same non-FNUZ E5M2 format."
   }
  ],
  "FP8 E5M2 FNUZ (HIP_R_8F_E5M2_FNUZ)": [
@@ -459,6 +571,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:06 UTC",
    "why": ""
+  },
+  {
+   "of": "FP8 E5M2FNUZ",
+   "outcome": "aliased to FP8 E5M2FNUZ",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "ROCm identifier for the same FNUZ variant of E5M2."
   }
  ],
  "FP8 E5M2FNUZ": [
@@ -554,6 +674,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:06 UTC",
    "why": ""
+  },
+  {
+   "of": "binary32",
+   "outcome": "aliased to binary32",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "Single precision is the common name for IEEE 754 binary32."
   }
  ],
  "IEEE 754 double-precision (binary64)": [
@@ -577,6 +705,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:06 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/1",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:16 UTC",
+   "why": ""
   }
  ],
  "IEEE 754 single-precision (binary32)": [
@@ -599,6 +734,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-23 02:06 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/1",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:16 UTC",
    "why": ""
   }
  ],
@@ -682,6 +824,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:06 UTC",
    "why": "Microsoft MSFP is a real block floating-point format family."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "Microsoft's Project Brainwave ML format, distinct from Microsoft Binary Format."
   }
  ],
  "Minifloat": [
@@ -850,6 +999,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:06 UTC",
    "why": "40-bit extended precision of the same TI C3x/C4x format family."
+  },
+  {
+   "of": "TMS320C3x floating point",
+   "outcome": "aliased to TMS320C3x floating point",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "40-bit extended precision of the same TI C3x/C4x format family."
   }
  ],
  "Tapered floating point": [
@@ -936,6 +1093,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:06 UTC",
    "why": ""
+  },
+  {
+   "of": "bfloat16",
+   "outcome": "aliased to bfloat16",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "HIP_R_16BF is ROCm's identifier for bfloat16."
   }
  ],
  "binary80": [
@@ -953,6 +1118,14 @@
    "verdict": "accept",
    "when": "2026-12-23 02:06 UTC",
    "why": "binary80 is a named IEEE 754 extended format in the scope."
+  },
+  {
+   "of": "x87 extended",
+   "outcome": "left: proposed as an alias of x87 extended (a confirmed line: the owner applies)",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "Scope equates binary80 with the x87 80-bit extended format."
   }
  ],
  "decNumber": [

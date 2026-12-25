@@ -179,6 +179,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:18 UTC",
    "why": "cpuusage is a named CPU usage profiler listed in awesome-profiling"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Listed on awesome-profiling, but it is a generic-sounding small utility/variant spelling of CPU usage, not clearly a named profiler; unsure it exists as a distinct profiler."
   }
  ],
  "DCPI": [
@@ -369,6 +376,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:18 UTC",
+   "why": "May be a builtin-benchmark collection rather than a profiler"
+  },
+  {
+   "first_why": "JS-Profiler is a generic-sounding name; unclear which tool is meant.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
    "why": "May be a builtin-benchmark collection rather than a profiler"
   }
  ],
@@ -565,6 +582,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-22 19:18 UTC",
+   "why": "Prodfiler is the former name of Elastic Universal Profiling"
+  },
+  {
+   "of": "Elastic Universal Profiling",
+   "outcome": "aliased to Elastic Universal Profiling",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:22 UTC",
    "why": "Prodfiler is the former name of Elastic Universal Profiling"
   }
  ],

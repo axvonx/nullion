@@ -21,17 +21,13 @@
    "text": "aime2024",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "AIME 2025": [
+  },
   {
    "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
    "text": "aime2025",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "AIME 2026": [
+  },
   {
    "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
    "text": "aime2026",
@@ -505,14 +501,6 @@
    "when": "2026-12-06"
   }
  ],
- "DOE ProxyApps C++": [
-  {
-   "source": "https://github.com/llvm/llvm-test-suite/MultiSource/Benchmarks",
-   "text": "DOE-ProxyApps-C++",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "DROP": [
   {
    "source": "https://github.com/UKGovernmentBEIS/inspect_evals/src/inspect_evals",
@@ -925,14 +913,6 @@
    "text": "kernelbench",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "LAMMPS Benchmarks": [
-  {
-   "source": "https://github.com/cloudmercato/awesome-benchmark",
-   "text": "LAMMPS Benchmarks",
-   "via": "authority-finds.py (computing-benchmark.md; discover-authorities pages)",
-   "when": "2026-12-06"
   }
  ],
  "LDBC Social Network Benchmark": [
@@ -1429,9 +1409,7 @@
    "text": "Prolangs-C",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Prolangs-C++": [
+  },
   {
    "source": "https://github.com/llvm/llvm-test-suite/MultiSource/Benchmarks",
    "text": "Prolangs-C++",
@@ -1723,14 +1701,6 @@
    "text": "smallbank",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Speedof.me": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Speedof.me",
-   "text": "Internet speed test service",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Star Schema Benchmark": [
@@ -2513,14 +2483,6 @@
    "text": "weighttp",
    "via": "authority-finds.py (computing-benchmark.md; discover-authorities pages)",
    "when": "2026-12-06"
-  }
- ],
- "x264 benchmark": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "yjit-bench": [

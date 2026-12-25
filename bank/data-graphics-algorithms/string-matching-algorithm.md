@@ -109,10 +109,10 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 - Weak Factor Recognition (auto)
 - ABNDM | Automaton-based Nondeterministic DAWG Matching (auto)
 - DFC (auto)
-- EPSM (auto)
+- EPSM | Exact Packed String Matching (auto)
 - Generic SIMD (auto)
 - Tarhio-Ukkonen (auto)
-- Ukkonen cut-off (auto)
+- Ukkonen cut-off | Ukkonen's cut-off algorithm (auto)
 - Sellers algorithm (auto)
 - Galil–Giancarlo algorithm (auto)
 - KMP Skip Search | KMP Skip Search algorithm (auto)
@@ -125,10 +125,3 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 ## Bit Flip
 - Weiner's algorithm
   note: Peter Weiner's 1973 algorithm was the first linear-time suffix tree construction, and Donald Knuth called it the 'Algorithm of the Year 1973'.
-
-## Inbox
-- Cole-Gottlieb-Lewenstein (suggested: heisenbug)
-- Karp-Miller-Rosenberg (suggested: race)
-- Ukkonen's cutoff (suggested: heisenbug)
-- Exact Packed String Matching (suggested: race)
-- Ukkonen's cut-off algorithm (suggested: race)

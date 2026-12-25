@@ -75,6 +75,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:58 UTC",
    "why": "No known template engine named Calliope; it can't be confirmed or ruled out."
+  },
+  {
+   "first_why": "I can't confirm a template engine named Calliope.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "No known template engine named Calliope; it can't be confirmed or ruled out."
   }
  ],
  "Chunk Templates": [
@@ -127,6 +137,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:58 UTC",
    "why": "Crystal's embedded template engine (Embedded Crystal), in its standard library."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: No source; I know of no template engine named ECR. Crystal has ECR (Embedded Crystal), but the evidence is only an unrelated disambiguation page and a model guess. Crystal's ECR is real, though, so it is a real embedded-code engine."
   }
  ],
  "Edge": [
@@ -426,6 +443,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): ECR (No source; I know of no template engine named ECR. Crystal has ECR (Embedded Crystal), but the evidence is only an unrelated disambiguation page and a model guess. Crystal's ECR is real, though, so it is a real embedded-code engine.)",
    "verdict": "alias",
    "when": "2026-12-23 03:58 UTC",
+   "why": "Spark is the short name for the Spark View Engine."
+  },
+  {
+   "of": "Spark View Engine",
+   "outcome": "aliased to Spark View Engine",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:22 UTC",
    "why": "Spark is the short name for the Spark View Engine."
   }
  ],

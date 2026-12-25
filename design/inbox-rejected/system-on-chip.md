@@ -121,3 +121,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-23, taken out of play by accepted-audit.py
 
 - ELM327 — OBD interpreter product: firmware on a PIC, not its own SoC
+
+## 2026-12-25
+
+- Durango (suggested: heisenbug) — the precision check: Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.
+- Lockhart (suggested: heisenbug) — the precision check: No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.
+- ST33K | STMicroelectronics ST33K (suggested: heisenbug) — the precision check: STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.
+- TMS320F28xx | Texas Instruments F28 (suggested: race) — the precision check: TI C2000 F28x is a DSP-style MCU family; the evidence line is a mismatched Snapdragon list reconstruction, and the name is a wildcard pattern rather than a specific named chip. Not clearly an SoC; unsure.
+- SA9000P • AI Accelerator (suggested: heisenbug) — the precision check: Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.

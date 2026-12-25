@@ -84,14 +84,6 @@
    "when": "2026-12-22"
   }
  ],
- "Continuous Sequence": [
-  {
-   "source": "model memory",
-   "under": "probe.json",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Disable-wins flag": [
   {
    "source": "model memory",
@@ -184,6 +176,12 @@
    "under": "named by claude-opus-5-6-r1; also called GMap, Grow-only map",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called G-Map, map_go",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "G-Set": [
@@ -201,28 +199,12 @@
    "when": "2026-12-24"
   }
  ],
- "Grow-only map": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called G-Map, map_go",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Handoff counter": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Handoff counters",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "HyperLogLog CRDT": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-fresh; also called HLL, HyperLogLog, Riak HyperLogLog",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
   }
  ],
  "IVar": [

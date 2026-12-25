@@ -144,7 +144,7 @@ id: removable-storage · domain: everyday-computing · status: approved
 - VHD | Video High Density (auto)
 - High-Definition Versatile Multilayer Disc | HD VMD (auto)
 - 2-inch floppy disk | 2-inch floppy (auto)
-- Compact Floppy (auto)
+- Compact Floppy | 3-inch floppy disk | Amdisk (auto)
 - GameCube game disc (auto)
 - LD-ROM (auto)
 - Mini Blu-ray Disc (auto)
@@ -194,6 +194,4 @@ id: removable-storage · domain: everyday-computing · status: approved
 
 ## Inbox
 - MGT (SAM Coupé) (suggested: race)
-- 3-inch floppy disk (suggested: leak)
-- Amdisk (suggested: heisenbug)
 - DDS (Digital Data Storage) | Digital Data Storage (suggested: race)

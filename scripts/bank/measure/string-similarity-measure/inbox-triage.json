@@ -82,6 +82,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 00:50 UTC",
    "why": "Neural generation-likelihood metric; whether learned scores count is a policy call for the owner"
+  },
+  {
+   "first_why": "Neural text-generation metric; scope fit is for the owner.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Neural generation-likelihood metric; whether learned scores count is a policy call for the owner"
   }
  ],
  "BERTScore": [
@@ -93,6 +103,16 @@
    "run": "precision check 6/10, second sample 10/10; flagged (stayed in the Inbox): _shapira_storer_i (Raw module name; the measure is Shapira-Storer I (an edit-distance variant with block moves), but this form is a directory/file name, not the proper name.); _ozbay (Raw module name with underscore; Ozbay is a real Abydos measure but the entry is a file-name form, not a proper name. Alias of Ozbay metric, which isn't listed as such.); METEOR (Machine translation evaluation metric comparing candidate vs reference texts with stemming/synonyms; not a string similarity/distance measure in the edit/overlap sense.); Eudex (Eudex is a phonetic hash/reduction; Abydos has Eudex distance, but the name is chiefly a phonetic code compared by Hamming distance, excluded as a phonetic code.)",
    "verdict": "unsure",
    "when": "2026-12-23 00:50 UTC",
+   "why": "Embedding-based text similarity; whether neural measures count is a policy call"
+  },
+  {
+   "first_why": "Embedding-based text metric; scope fit is for the owner.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
    "why": "Embedding-based text similarity; whether neural measures count is a policy call"
   }
  ],
@@ -118,6 +138,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 00:50 UTC",
    "why": "Learned neural metric; whether neural measures count is a policy call"
+  },
+  {
+   "first_why": "Learned neural MT metric; scope fit unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Learned neural metric; whether neural measures count is a policy call"
   }
  ],
  "BWT-RLE NCD": [
@@ -131,6 +161,13 @@
    "verdict": "alias",
    "when": "2026-12-23 00:50 UTC",
    "why": "NCD computed with a BWT-RLE compressor"
+  },
+  {
+   "outcome": "left: proposed as an alias of normalized compression distance (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "Baroni-Urbani and Buser similarity": [
@@ -419,6 +456,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 00:50 UTC",
    "why": "Neural MT metric that also uses the source; policy call"
+  },
+  {
+   "first_why": "Neural MT metric; scope fit unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Neural MT metric that also uses the source; policy call"
   }
  ],
  "Canberra distance": [
@@ -506,6 +553,16 @@
    "run": "precision check 6/10, second sample 10/10; flagged (stayed in the Inbox): _shapira_storer_i (Raw module name; the measure is Shapira-Storer I (an edit-distance variant with block moves), but this form is a directory/file name, not the proper name.); _ozbay (Raw module name with underscore; Ozbay is a real Abydos measure but the entry is a file-name form, not a proper name. Alias of Ozbay metric, which isn't listed as such.); METEOR (Machine translation evaluation metric comparing candidate vs reference texts with stemming/synonyms; not a string similarity/distance measure in the edit/overlap sense.); Eudex (Eudex is a phonetic hash/reduction; Abydos has Eudex distance, but the name is chiefly a phonetic code compared by Hamming distance, excluded as a phonetic code.)",
    "verdict": "unsure",
    "when": "2026-12-23 00:50 UTC",
+   "why": "Neural embedding code metric; whether neural measures count is a policy call"
+  },
+  {
+   "first_why": "Neural code similarity metric; scope fit unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
    "why": "Neural embedding code metric; whether neural measures count is a policy call"
   }
  ],
@@ -697,6 +754,13 @@
    "verdict": "alias",
    "when": "2026-12-23 00:50 UTC",
    "why": "NCD computed with an entropy-based compressor estimate"
+  },
+  {
+   "outcome": "left: proposed as an alias of normalized compression distance (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "Euclidean": [
@@ -721,6 +785,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "Eudex compares graded hashes, not by equality"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: Eudex is a phonetic hash/reduction; Abydos has Eudex distance, but the name is chiefly a phonetic code compared by Hamming distance, excluded as a phonetic code."
   }
  ],
  "Eudex distance": [
@@ -1423,6 +1494,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "Named alignment and unigram matching score between strings"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: Machine translation evaluation metric comparing candidate vs reference texts with stemming/synonyms; not a string similarity/distance measure in the edit/overlap sense."
   }
  ],
  "MLIPNS": [
@@ -1549,6 +1627,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 00:50 UTC",
    "why": "Embedding mover's-distance metric; whether neural measures count is a policy call"
+  },
+  {
+   "first_why": "Embedding-based text metric; scope fit unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Embedding mover's-distance metric; whether neural measures count is a policy call"
   }
  ],
  "Mutual information": [
@@ -1580,6 +1668,13 @@
    "verdict": "alias",
    "when": "2026-12-23 00:50 UTC",
    "why": "NCD with BWT+RLE compressor"
+  },
+  {
+   "outcome": "left: proposed as an alias of normalized compression distance (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "Normalized compression distance (LZMA)": [
@@ -1590,6 +1685,13 @@
    "verdict": "alias",
    "when": "2026-12-23 00:50 UTC",
    "why": "NCD with LZMA compressor"
+  },
+  {
+   "outcome": "left: proposed as an alias of normalized compression distance (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "Normalized compression distance (LZSS)": [
@@ -1600,6 +1702,13 @@
    "verdict": "alias",
    "when": "2026-12-23 00:50 UTC",
    "why": "NCD with LZSS compressor"
+  },
+  {
+   "outcome": "left: proposed as an alias of normalized compression distance (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "Normalized compression distance (RLE)": [
@@ -1610,6 +1719,13 @@
    "verdict": "alias",
    "when": "2026-12-23 00:50 UTC",
    "why": "NCD with RLE compressor"
+  },
+  {
+   "outcome": "left: proposed as an alias of normalized compression distance (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "Normalized compression distance (arithmetic coding)": [
@@ -1619,6 +1735,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:50 UTC",
    "why": ""
+  },
+  {
+   "of": "normalized compression distance",
+   "outcome": "left: proposed as an alias of normalized compression distance (a confirmed line: the owner applies)",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Bracket names the compressor plugged into the same measure."
   }
  ],
  "Normalized compression distance (bzip2)": [
@@ -1628,6 +1752,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:50 UTC",
    "why": ""
+  },
+  {
+   "of": "normalized compression distance",
+   "outcome": "left: proposed as an alias of normalized compression distance (a confirmed line: the owner applies)",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Bracket names the compressor plugged into the same measure."
   }
  ],
  "Normalized compression distance (paq9a)": [
@@ -1637,6 +1769,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:50 UTC",
    "why": ""
+  },
+  {
+   "of": "normalized compression distance",
+   "outcome": "left: proposed as an alias of normalized compression distance (a confirmed line: the owner applies)",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Bracket names the compressor plugged into the same measure."
   }
  ],
  "Normalized compression distance (zlib)": [
@@ -1646,6 +1786,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:50 UTC",
    "why": ""
+  },
+  {
+   "of": "normalized compression distance",
+   "outcome": "left: proposed as an alias of normalized compression distance (a confirmed line: the owner applies)",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Bracket names the compressor plugged into the same measure."
   }
  ],
  "Pearson II": [
@@ -1818,6 +1966,14 @@
    "verdict": "alias",
    "when": "2026-12-23 00:50 UTC",
    "why": "Same measure, different name."
+  },
+  {
+   "of": "Rogers-Tanimoto coefficient",
+   "outcome": "aliased to Rogers-Tanimoto",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Same measure, different name."
   }
  ],
  "Rogot-Goldberg": [
@@ -1857,6 +2013,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:50 UTC",
    "why": ""
+  },
+  {
+   "of": "SAPS",
+   "outcome": "aliased to SAPS",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Bracket only expands the acronym."
   }
  ],
  "Sift3": [
@@ -1875,6 +2039,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:50 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Extended is a distinct Sift4 version with added behaviour."
   }
  ],
  "Sift4 (simplest)": [
@@ -1884,6 +2055,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:50 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Simplest is a distinct Sift4 version with a different algorithm."
   }
  ],
  "Simpson coefficient": [
@@ -2330,6 +2508,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "Ozbay metric, a named Abydos measure"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: Raw module name with underscore; Ozbay is a real Abydos measure but the entry is a file-name form, not a proper name. Alias of Ozbay metric, which isn't listed as such."
   }
  ],
  "_pearson_chi_squared": [
@@ -2429,6 +2614,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:50 UTC",
    "why": "Shapira-Storer I edit distance with block moves."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: Raw module name; the measure is Shapira-Storer I (an edit-distance variant with block moves), but this form is a directory/file name, not the proper name."
   }
  ],
  "_steffensen": [

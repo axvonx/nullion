@@ -76,3 +76,26 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - sg_pool (suggested: race) — sg_pool is a memory pool for scatterlists, not a structure itself.
 - trace_readwrite (suggested: heisenbug) — Tracing helper for MMIO read/write; not a data structure.
 - win_minmax (suggested: heisenbug) — Windowed min/max filter (Kathleen Nichols algorithm); an algorithm, not a structure.
+
+## 2026-12-25
+
+- Block addressing index (suggested: heisenbug) — the precision check: No source line and no article; not a recognized named data structure, unsure it exists.
+- Edge-weighted graph (suggested: leak) — the precision check: A graph variant (a property of a graph), listed on NIST DADS; not a distinct named data structure, just a weighted graph. Tier 'leak' would be too high anyway.
+- weighted digraph (suggested: leak) — the precision check: NIST DADS lists it, but it is a graph type/variant (directed graph with weights), a plain graph concept rather than a distinct structure; alias of directed graph/graph.
+- Data control block (suggested: heisenbug) — the precision check: IBM mainframe DCB is a control block describing a dataset (a struct for one file's access), more an API/system struct than a recognized data-structure kind.
+- Frame (suggested: heisenbug) — the precision check: Bare 'Frame' is a disambiguation page and too generic; the AI frame is a knowledge representation concept, ambiguous with stack frame, so not a clear named structure answer.
+- Grid (suggested: npe) — the precision check: Bare 'Grid' is a disambiguation page; the spatial index is 'grid (spatial index)' and the bare name is too generic/ambiguous.
+- Level set (suggested: heisenbug) — the precision check: Level set is a mathematical concept/method for shape representation; the data-structure article is a namesake and it is not a recognized data structure kind.
+- Task Control Block (suggested: race) — the precision check: A TCB is a per-thread kernel record (a subsystem's own struct for one object), not a general data structure kind; falls under 'a single subsystem's own struct type'.
+- XML tree (suggested: off-by-one) — the precision check: Just a tree representation of an XML document (a DOM-like tree); a generic tree instance, not a distinct named kind. Tier off-by-one is wrong.
+- Activation record (suggested: leak) — the precision check: Alias of call stack frame/stack frame; a single instance of a call's frame, not a distinct data structure kind; no source.
+- Annoy | Annoy tree (suggested: heisenbug) — the precision check: A library (Approximate Nearest Neighbors Oh Yeah), a tool, not a named kind; the underlying structure is random projection trees.
+- Constant pool (suggested: leak) — the precision check: A per-class table of constants in class files and object files, not a recognized data structure design. It is closer to a file-format section, which the scope excludes. The only evidence is a Java class file article.
+- EnumMap (suggested: leak) — the precision check: Java class binding; a plain binding of a generic map specialized for enum keys, not a recognized design name; source line is None.
+- Task state segment (suggested: race) — the precision check: Wikipedia article exists, but the TSS is an x86 hardware structure/segment holding task state, not a recognized data structure design; a single architecture's own struct.
+- WeakHashMap (suggested: leak) — the precision check: Java library class binding of a weak-reference hash map; plain binding of a generic kind rather than a distinct design, so an alias of hash table/weak map.
+- rhashtable (suggested: heisenbug) — the precision check: Linux kernel's resizable hash table implementation; it is a system's own named implementation, but it is a plain binding of the generic hash table (relativistic/resizable hash table), so alias.
+- sorted vector map (suggested: race) — the precision check: Alias of flat map; a plain binding in libraries (Boost flat_map, folly sorted_vector_map), not a distinct kind.
+- cpu_rmap (suggested: heisenbug) — the precision check: Linux kernel's CPU affinity reverse-map struct; names a single subsystem's struct rather than a recognized kind of structure.
+- Flattened device tree | fdt (suggested: race) — the precision check: A hardware description format/blob (Devicetree), effectively a file format, not a data structure design; 'fdt' is the lib directory name.
+- stackdepot (suggested: heisenbug) — the precision check: A Linux kernel subsystem (lib/stackdepot) that stores unique stack traces. It names one subsystem's own facility, not a general kind of structure, so it is a facility and not a recognized design.

@@ -23,14 +23,6 @@
    "when": "2026-12-07"
   }
  ],
- "3D Slash": [
-  {
-   "source": "https://en.wikipedia.org/wiki/3D_Slash",
-   "text": "3D modeling software",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "3DEXPERIENCE": [
   {
    "source": "https://en.wikipedia.org/wiki/History_of_computer-aided_design",
@@ -108,20 +100,6 @@
    "text": "3D CAD software by ITB Paul Schneider",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "ATMOS": [
-  {
-   "source": "https://en.wikipedia.org/wiki/History_of_computer-aided_design",
-   "text": "ATMOS",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Geometric_modeling_kernel",
-   "text": "ATMOS",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "AVEVA E3D": [
@@ -448,25 +426,6 @@
    "when": "2026-12-22"
   }
  ],
- "CLO3D": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/History_of_computer-aided_design",
-   "text": "Clo3D",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Geometric_modeling_kernel",
-   "text": "Clo3D",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "COMOS": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer-aided_design_software",
@@ -705,14 +664,6 @@
    "when": "2026-12-06"
   }
  ],
- "DriveWorks": [
-  {
-   "source": "https://en.wikipedia.org/wiki/DriveWorks",
-   "text": "Design automation software for SOLIDWORKS",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Dune 3D": [
   {
    "source": "model memory",
@@ -877,14 +828,6 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Gmsh": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Gmsh",
-   "text": "Finite-element mesh generator",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Granite": [
@@ -1160,35 +1103,6 @@
    "under": "named by claude-opus-5-5-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Materialise Mimics": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Computer-aided_design_software",
-   "text": "Materialise Mimics",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 276",
-   "text": "Materialise Mimics",
-   "under": "Wikipedia Category:Computer-aided design software (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 1043",
-   "text": "Materialise Mimics",
-   "under": "Wikipedia Category:Computer-aided engineering software (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-01.txt line 199",
-   "text": "Materialise Mimics",
-   "under": "Wikipedia Category:3D graphics software (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "MatrixGold": [
@@ -1626,14 +1540,6 @@
    "when": "2026-12-06"
   }
  ],
- "STAAD": [
-  {
-   "source": "https://en.wikipedia.org/wiki/STAAD",
-   "text": "Structural engineering software",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "STRIM": [
   {
    "source": "model memory",
@@ -1661,21 +1567,6 @@
    "source": "batch-00.txt line 623",
    "text": "Salome (software)",
    "under": "Wikipedia Category:Free computer-aided design software (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Scan2CAD": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Computer-aided_design_software",
-   "text": "Scan2CAD",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 407",
-   "text": "Scan2CAD",
-   "under": "Wikipedia Category:Computer-aided design software (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }

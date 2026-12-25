@@ -139,6 +139,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 00:48 UTC",
    "why": "Cannot verify what beava is"
+  },
+  {
+   "first_why": "Obscure project; cannot verify what it is.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Cannot verify what beava is"
   }
  ],
  "Blink": [
@@ -220,6 +230,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 00:48 UTC",
    "why": "Unclear which Bruin is meant; may be a batch pipeline tool"
+  },
+  {
+   "first_why": "Ambiguous name; unclear project.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Unclear which Bruin is meant; may be a batch pipeline tool"
   }
  ],
  "COMA": [
@@ -261,6 +281,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
    "verdict": "unsure",
    "when": "2026-12-23 00:48 UTC",
+   "why": "Cannot identify the COMA stream system"
+  },
+  {
+   "first_why": "Listed on Wikipedia stream processing page; COMA is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
    "why": "Cannot identify the COMA stream system"
   }
  ],
@@ -484,6 +514,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 00:48 UTC",
    "why": "Cannot identify which Flotilla project is meant"
+  },
+  {
+   "first_why": "Ambiguous; Flotilla may be a streaming project, unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Cannot identify which Flotilla project is meant"
   }
  ],
  "Gazette": [
@@ -592,6 +632,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:48 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "Microsoft StreamInsight": [
@@ -631,6 +678,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
    "verdict": "alias",
    "when": "2026-12-23 00:48 UTC",
+   "why": "Oracle CEP is the earlier name of Oracle Event Processing."
+  },
+  {
+   "of": "Oracle Event Processing",
+   "outcome": "aliased to Oracle Event Processing",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
    "why": "Oracle CEP is the earlier name of Oracle Event Processing."
   }
  ],
@@ -980,6 +1035,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 00:48 UTC",
    "why": "Cannot verify faucet-stream"
+  },
+  {
+   "first_why": "Obscure library; cannot verify as stream processing.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Cannot verify faucet-stream"
   }
  ],
  "hailstorm": [
@@ -1034,6 +1099,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 00:48 UTC",
    "why": "Kafka continuation library; stream processing role unclear"
+  },
+  {
+   "first_why": "Kafka continuation library, likely not a stream processor; unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Kafka continuation library; stream processing role unclear"
   }
  ],
  "mq-bridge": [
@@ -1076,6 +1151,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 00:48 UTC",
    "why": "Cannot verify whether it processes streams or only bridges brokers"
+  },
+  {
+   "first_why": "Message bridge, likely a broker connector rather than a processor.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Cannot verify whether it processes streams or only bridges brokers"
   }
  ],
  "openPDC": [
@@ -1097,6 +1182,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:48 UTC",
    "why": "Microsoft Platform for Situated Intelligence (psi), a multimodal stream processing framework."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it."
   }
  ],
  "yasdb": [
@@ -1138,6 +1230,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): psi (The Wikipedia list on Complex event processing includes psi, but I cannot confirm it names a stream processing system. It is shorter than 3 characters in plausible aliases and generic, and likely a namesake or fragment, so I reject it.)",
    "verdict": "unsure",
    "when": "2026-12-23 00:48 UTC",
+   "why": "Cannot verify yasdb"
+  },
+  {
+   "first_why": "Obscure; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
    "why": "Cannot verify yasdb"
   }
  ]

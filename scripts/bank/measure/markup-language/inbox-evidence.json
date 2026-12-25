@@ -776,34 +776,12 @@
    "when": "2026-12-06"
   }
  ],
- "Oddmuse markup": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-fresh, claude-opus-5-6-fresh; also called Oddmuse",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
  "Office Open XML PresentationML": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_document_markup_languages",
    "text": "Office Open XML PresentationML",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "OpenLaszlo": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_user_interface_markup_languages",
-   "text": "OpenLaszlo",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/User_interface_markup_language",
-   "text": "OpenLaszlo",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "PHPDoc": [
@@ -968,14 +946,6 @@
    "when": "2026-12-07"
   }
  ],
- "RFT": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_document_markup_languages",
-   "text": "RFT",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
  "RTML": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_document_markup_languages",
@@ -1020,32 +990,6 @@
    "text": "ReportML",
    "via": "unsure-recheck",
    "when": "2026-12-06"
-  }
- ],
- "Rich console markup": [
-  {
-   "source": "url:https://rich.readthedocs.io/en/stable/markup.html",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Rich markup, Textual markup",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://rich.readthedocs.io/en/stable/markup.html",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Rich markup, Textual markup",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
   }
  ],
  "S1000D": [
@@ -1173,20 +1117,6 @@
    "text": "Skriv",
    "via": "unsure-recheck",
    "when": "2026-12-06"
-  }
- ],
- "Spectre.Console markup": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Spectre markup",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Spectre markup",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
   }
  ],
  "SpreadsheetML": [
@@ -1327,20 +1257,6 @@
    "under": "Wikipedia Category:Document-centric XML-based standards (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Unity rich text": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called TMP rich text tags, TextMeshPro rich text",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called TMP rich text tags, TextMeshPro rich text",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
   }
  ],
  "Universal Document Output": [
@@ -1489,56 +1405,6 @@
    "when": "2026-12-24"
   }
  ],
- "WebVTT": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Subtitles",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "wiki:Category:Subtitle file formats",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called VTT, Web Video Text Tracks",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Subtitles",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  },
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Subtitles#Subtitle_formats",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  },
-  {
-   "source": "wiki:Category:Subtitle file formats",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  },
-  {
-   "source": "wiki:Category:World Wide Web Consortium standards",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-fresh, claude-opus-5-6-fresh, claude-opus-5-6-r1; also called VTT, Web Video Text Tracks",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
  "Wikidot markup": [
   {
    "source": "model memory",
@@ -1561,20 +1427,6 @@
    "text": "Extensible Access Control Markup Language",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "XAL": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
   }
  ],
  "XBEL": [
@@ -1649,20 +1501,6 @@
    "text": "XML Events",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "XML documentation comments": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called C# XML doc comments",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called C# XML doc comments",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
   }
  ],
  "XOXO": [

@@ -75,14 +75,6 @@
    "when": "2026-12-06"
   }
  ],
- "Copyparty": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Copyparty_%28software%29",
-   "text": "File sharing software",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "ESPAsyncWebServer": [
   {
    "source": "model memory",
@@ -97,26 +89,6 @@
    "text": "Eclipse Grizzly",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Falcon": [
-  {
-   "source": "github:rack/rack README.md",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://asgi.readthedocs.io/en/latest/implementations.html",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Falcon Ruby, falcon (Ruby)",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "Ferron": [
@@ -515,14 +487,6 @@
    "when": "2026-12-06"
   }
  ],
- "OpenLink Virtuoso": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_web_server_software",
-   "text": "OpenLink Virtuoso",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Oracle WebLogic Server": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_web_server_software",
@@ -716,14 +680,6 @@
    "when": "2026-12-07"
   }
  ],
- "Twisted": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_web_server_software",
-   "text": "Twisted",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Twisted Web": [
   {
    "source": "https://wsgi.readthedocs.io/en/latest/servers.html",
@@ -752,6 +708,12 @@
    "text": "Virtuoso Universal Server",
    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_web_server_software",
+   "text": "OpenLink Virtuoso",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "WASD": [

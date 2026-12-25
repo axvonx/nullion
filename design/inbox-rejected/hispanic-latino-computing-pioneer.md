@@ -169,3 +169,13 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-23
 
 - Waldemar Cordeiro (suggested: heisenbug) — Italian-born artist; non-Latino pioneer who worked in Brazil is out.
+
+## 2026-12-25
+
+- Arnaldo Carvalho de Melo (suggested: race) — the precision check: Brazilian Linux perf developer, but Brazilians are generally not classified by Wikipedia as Hispanic or Latino here; no article evidence.
+- Dilma Da Silva (suggested: race) — the precision check: Brazilian computer scientist; Brazilians are not clearly classified as Hispanic or Latino by Wikipedia, no supporting evidence.
+- Gustavo Niemeyer (suggested: race) — the precision check: Brazilian developer (Python dateutil, Go mgo); not classified Hispanic/Latino per evidence, memory only.
+- Juliana Freire (suggested: heisenbug) — the precision check: Brazilian computer scientist listed in Brazilian computer scientists category, not Hispanic/Latino per Wikipedia classification.
+- Luiz Henrique de Figueiredo (suggested: race) — the precision check: Brazilian Lua co-developer; Brazilian, not Hispanic or Latino per Wikipedia; source line was empty.
+- Pedro Felipe Felzenszwalb (suggested: heisenbug) — the precision check: Brazilian-born computer vision researcher; not classified Hispanic/Latino by evidence; memory only.
+- Sergio Beltrán (suggested: heisenbug) — the precision check: Not sure this person exists as a notable computing pioneer; memory only, no article.

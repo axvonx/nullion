@@ -62,7 +62,7 @@ id: static-site-generator · domain: languages-tools · status: approved
 - Hyde (auto)
 - Ikiwiki (auto)
 - Apache Doxia | Doxia (auto)
-- StaticMatic (auto)
+- StaticMatic | StaticMatic 2 (auto)
 - FMPP | FreeMarker Preprocessor (auto)
 
 ## Heisenbug
@@ -508,7 +508,7 @@ id: static-site-generator · domain: languages-tools · status: approved
 - Daux.io | Daux (auto)
 - Distill (auto)
 - Documenter.jl (auto)
-- Emacs Muse (auto)
+- Emacs Muse | Muse (auto)
 - Greymatter (auto)
 - Nextra (auto)
 - Quartz (auto)
@@ -517,7 +517,7 @@ id: static-site-generator · domain: languages-tools · status: approved
 - Writerside (auto)
 - Nanoblogger (auto)
 - Neuron (auto)
-- org-publish (auto)
+- org-publish | ox-publish (auto)
 - Sigal (auto)
 - workflowr (auto)
 - Automaton (auto)
@@ -554,11 +554,8 @@ id: static-site-generator · domain: languages-tools · status: approved
   note: Matthew Butterick wrote Pollen in Racket to publish his online book Practical Typography, then in 2022 co-filed the class action against GitHub Copilot.
 
 ## Inbox
-- Umi | umijs (suggested: leak)
-- Muse (suggested: race)
 - PhotoFloat (suggested: heisenbug)
 - blogit (suggested: heisenbug)
-- ox-publish (suggested: heisenbug)
 - Bryar (suggested: heisenbug)
 - Fairytale (suggested: heisenbug)
 - Floyd (suggested: heisenbug)
@@ -574,4 +571,3 @@ id: static-site-generator · domain: languages-tools · status: approved
 - Modjs (suggested: heisenbug)
 - Org Publishing (suggested: leak)
 - PyBlosxom (suggested: leak)
-- StaticMatic 2 (suggested: heisenbug)

@@ -235,3 +235,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/acpi-table.md: 27.
 - Left for you in the Inbox: 16 (11 unsure, 0 proposed aliases, 5 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-25 05:15 UTC (Sonnet; its 0 unsure to Opus, which answered 0; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (5): FACS (Firmware ACPI Control Structure) -> FACS, DSDT (Differentiated System Description Table) -> DSDT, SSDT (Secondary System Description Table) -> SSDT, PSDT (Persistent System Description Table) -> PSDT, MADT (Multiple APIC Description Table) -> MADT.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/acpi-table.md: 4.
+- Left for you in the Inbox: 7 (7 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

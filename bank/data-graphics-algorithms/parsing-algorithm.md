@@ -15,7 +15,7 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: approved
 - PEG parsing | PEG parser | Parsing expression grammar (auto)
 - CYK algorithm | cyk | Cocke-Younger-Kasami | CYK parser | CKY | CKY parser | CYK parsing | CKY parsing | Cocke-Kasami-Younger algorithm | Cocke-Kasami-Younger | Viterbi parsing (auto)
 - simple LR parser | SLR(1) | SLR parser | Simple LR | SLR | SLR parsing | SLR(1) parsing | SLR(k) | Simple LR (SLR) | LR Simple (auto)
-- LALR parser | LALR(1) | LALR(1) parser | LALR parsing | LALR | LookAhead LR | LALR(1) parsing | look-ahead, left-to-right, rightmost derivation parser | Lookahead LR parser | DeRemer–Pennello algorithm (auto)
+- LALR parser | LALR(1) | LALR(1) parser | LALR parsing | LALR | LookAhead LR | LALR(1) parsing | look-ahead, left-to-right, rightmost derivation parser | Lookahead LR parser | DeRemer–Pennello algorithm | LALR (look-ahead LR) | Look-ahead (auto)
 - operator-precedence parser | operator precedence parsing | Operator precedence (auto)
 - LL(*) parsing | LL(*) parser | LL star (auto)
 - LR(0) parsing | LR(0) parser | LR(0) (auto)
@@ -104,7 +104,3 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: approved
 
 ## Inbox
 - PEG (parsing expression grammar) | PEG (suggested: leak)
-- Data-oriented parsing (suggested: heisenbug)
-- Monadic parsing (suggested: leak)
-- Parser combinator | Combinator (suggested: race)
-- LALR (look-ahead LR) | Look-ahead (suggested: leak)

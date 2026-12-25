@@ -3,12 +3,12 @@ id: acpi-table · domain: hardware-security-history · status: approved
 > a table defined by the ACPI specification, identified by its four-character signature.
 
 ## Off-by-one
-- DSDT | Differentiated System Description Table (auto)
-- SSDT | Secondary System Description Table (auto)
+- DSDT | Differentiated System Description Table | DSDT (Differentiated System Description Table) | 5.2.11.1. Differentiated System Description Table (auto)
+- SSDT | Secondary System Description Table | SSDT (Secondary System Description Table) | 5.2.11.2. Secondary System Description Table (auto)
 
 ## Null pointer exception
 - RSDP | rsdp table | Root System Description Pointer (auto)
-- MADT | apic description table | Multiple APIC Description Table | APIC table (auto)
+- MADT | apic description table | Multiple APIC Description Table | APIC table | MADT (Multiple APIC Description Table) | 5.2.12. Multiple APIC Description Table (auto)
 - FADT | FACP | Fixed ACPI Description Table (auto)
 - RSDT | Root System Description Table (auto)
 
@@ -54,7 +54,7 @@ id: acpi-table · domain: hardware-security-history · status: approved
 - SLIT | locality information table | distance information table | System Locality Information Table (auto)
 - PPTT | properties topology table | Processor Properties Topology Table (auto)
 - IVRS | I/O Virtualization Reporting Structure (auto)
-- FACS | Firmware ACPI Control Structure (auto)
+- FACS | Firmware ACPI Control Structure | FACS (Firmware ACPI Control Structure) | 5.2.10. Firmware ACPI Control Structure (auto)
 - ECDT | Embedded Controller Boot Resources Table | 5.2.15. Embedded Controller Boot Resources Table (auto)
 - NFIT | NVDIMM Firmware Interface Table (auto)
 - HEST | error source table | Hardware Error Source Table (auto)
@@ -62,7 +62,7 @@ id: acpi-table · domain: hardware-security-history · status: approved
 - IORT | I/O Remapping Table (auto)
 - HMAT | Heterogeneous Memory Attribute Table | Heterogeneous Memory Attribute Table (HMAT) | 5.2.28. Heterogeneous Memory Attribute Table (auto)
 - LPIT | Low Power Idle Table (auto)
-- PSDT | Persistent System Description Table (auto)
+- PSDT | Persistent System Description Table | PSDT (Persistent System Description Table) | 5.2.11.3. Persistent System Description Table (auto)
 - SPCR | console redirection table | Serial Port Console Redirection Table (auto)
 - BGRT | Boot Graphics Resource Table (auto)
 - SLIC | software licensing table | Software Licensing Description Table (auto)
@@ -117,17 +117,8 @@ id: acpi-table · domain: hardware-security-history · status: approved
 ## Inbox
 - AAFT (suggested: heisenbug)
 - BATB (suggested: heisenbug)
-- FIDT (suggested: heisenbug)
 - GSCI (suggested: heisenbug)
 - LUFT (suggested: heisenbug)
 - MATR (suggested: heisenbug)
-- OSDT (suggested: heisenbug)
 - POAT (suggested: heisenbug)
 - PTDT (suggested: heisenbug)
-- FACS (Firmware ACPI Control Structure) | 5.2.10. Firmware ACPI Control Structure (suggested: npe)
-- DSDT (Differentiated System Description Table) | 5.2.11.1. Differentiated System Description Table (suggested: off-by-one)
-- SSDT (Secondary System Description Table) | 5.2.11.2. Secondary System Description Table (suggested: npe)
-- PSDT (Persistent System Description Table) | 5.2.11.3. Persistent System Description Table (suggested: race)
-- MADT (Multiple APIC Description Table) | 5.2.12. Multiple APIC Description Table (suggested: off-by-one)
-- ACPI RAS2 Feature Table | 5.2.21. ACPI RAS2 Feature Table (suggested: race)
-- Non-HDAudio Link Table (suggested: heisenbug)

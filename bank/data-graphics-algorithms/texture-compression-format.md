@@ -22,6 +22,7 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: ap
 ## Race condition
 - Basis Universal | BasisU (auto)
 - Color Cell Compression | CCC (auto)
+- PowerVR VQ (auto)
 
 ## Heisenbug
 - S2TC | Super Simple Texture Compression (auto)
@@ -39,7 +40,7 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: ap
 - BC5 | ATI2N | BC5 unsigned | 19.3. BC5 unsigned | BC5 signed | 19.4. BC5 signed | RGTC2 (auto)
 - BC6H | BPTC float | BC6H SF16 | BC6H UF16 (auto)
 - QTC (auto)
-- UASTC (auto)
+- UASTC | Universal ASTC (auto)
 - 3Dc | ATI2 | Block Compression 5 | 3Dc+ (auto)
 - RGTC | Red Green Texture Compression (auto)
 - LATC | Luminance Alpha Texture Compression (auto)
@@ -61,14 +62,14 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: ap
 - TREC (auto)
 - Tex4x4 (auto)
 - ETC1A4 | 3DS ETC1A4 (auto)
-- BCPack (auto)
+- BCPack | Xbox Series BCPack (auto)
 - PVRIC | PowerVR Image Compression (auto)
 - VTC (auto)
 - Arm Frame Buffer Compression (AFBC) | ARM Frame Buffer Compression | AFBC (auto)
-- Dreamcast VQ (auto)
+- Dreamcast VQ | Dreamcast VQ texture (auto)
 - DXT5 YCoCg | YCoCg DXT5 (auto)
-- Block Truncation Coding (auto)
-- PACKMAN (auto)
+- Block Truncation Coding | BTC (auto)
+- PACKMAN | PACKMAN texture compression (auto)
 - UASTC HDR (auto)
 - Xbox 360 CTX1 (auto)
 
@@ -77,11 +78,5 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: ap
   note: 3dfx open-sourced FXT1 in 1999 to beat the patented S3TC; S3TC became DXT and won, and Nvidia bought 3dfx's assets the next year.
 
 ## Inbox
-- VQ texture (suggested: race)
 - ETC2 RGB8A1 (punch-through alpha) | RGB + 1-bit Alpha Compressed ETC2 4 bits (suggested: race)
-- BTC (suggested: heisenbug)
-- PowerVR VQ (suggested: race)
-- RGBD (suggested: heisenbug)
-- RXGB (suggested: heisenbug)
 - Texture Set Neural Compression (suggested: heisenbug)
-- VQ (suggested: leak)

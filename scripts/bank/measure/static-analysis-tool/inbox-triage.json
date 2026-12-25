@@ -18,6 +18,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:46 UTC",
    "why": "Generic name; cannot identify the tool or what it does"
+  },
+  {
+   "first_why": "Generic name; unclear which tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Generic name; cannot identify the tool or what it does"
   }
  ],
  "ALE": [
@@ -113,6 +123,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:46 UTC",
    "why": "AppChecker is a commercial static code analyzer for security."
+  },
+  {
+   "outcome": "left: clashes with a tiered name",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Commercial static source analyzer from Echelon for C/C++, Java, PHP."
   }
  ],
  "AzSK": [
@@ -235,6 +252,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-22 21:46 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/1",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:22 UTC",
    "why": ""
   }
  ],
@@ -408,6 +432,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 21:46 UTC",
+   "why": "Cannot confirm what CodeFlow analyses or whether it finds bugs"
+  },
+  {
+   "first_why": "CodeFlow name ambiguous; may be a Microsoft review tool.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
    "why": "Cannot confirm what CodeFlow analyses or whether it finds bugs"
   }
  ],
@@ -615,6 +649,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:46 UTC",
    "why": "Unknown tool; unclear whether it analyses code"
+  },
+  {
+   "first_why": "Dependency tool; unclear if code analysis.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Unknown tool; unclear whether it analyses code"
   }
  ],
  "DesignPatternDetector": [
@@ -765,6 +809,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:46 UTC",
    "why": "Unknown AI security product; cannot confirm static analysis"
+  },
+  {
+   "first_why": "AI security product; unclear if static analysis",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Unknown AI security product; cannot confirm static analysis"
   }
  ],
  "Ethainter": [
@@ -905,6 +959,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:46 UTC",
    "why": "Unknown tool; unclear whether it finds bugs or only visualises"
+  },
+  {
+   "first_why": "Obscure; unclear what it analyses.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Unknown tool; unclear whether it finds bugs or only visualises"
   }
  ],
  "GitGuardian": [
@@ -937,6 +1001,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:46 UTC",
    "why": "Statically scans source code for hardcoded secrets, a security scanner"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: GitGuardian is a secrets detection service (scans repos for leaked credentials); listed by NIST, but it is mostly a secret scanner, borderline; accepted as security scanner only loosely. Marked false as not code bug/vulnerability analysis proper."
   }
  ],
  "Gixy": [
@@ -966,6 +1037,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 21:46 UTC",
+   "why": "Unknown tool; cannot confirm what it does"
+  },
+  {
+   "first_why": "GuardLink is obscure; unsure it is a static analysis tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
    "why": "Unknown tool; cannot confirm what it does"
   }
  ],
@@ -1183,6 +1264,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:46 UTC",
    "why": "Ambiguous name; cannot identify the tool"
+  },
+  {
+   "first_why": "Kin is an obscure name; unclear which tool and whether static analyser.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Ambiguous name; cannot identify the tool"
   }
  ],
  "Kubeval": [
@@ -1219,6 +1310,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:46 UTC",
    "why": "Unknown linter; cannot confirm it checks code"
+  },
+  {
+   "first_why": "LangLint is obscure; may be a linter for i18n or code.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Unknown linter; cannot confirm it checks code"
   }
  ],
  "LintLang": [
@@ -1250,6 +1351,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 21:46 UTC",
+   "why": "May lint AI agent prompts rather than code; unverified"
+  },
+  {
+   "first_why": "Obscure; possibly a linter for LLM prompts or languages.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
    "why": "May lint AI agent prompts rather than code; unverified"
   }
  ],
@@ -1455,6 +1566,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:46 UTC",
    "why": "Ambiguous: Google's code review tool, or another Mondrian"
+  },
+  {
+   "first_why": "Mondrian is a code review tool by Google; static analysis unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Ambiguous: Google's code review tool, or another Mondrian"
   }
  ],
  "Moose": [
@@ -1648,6 +1769,14 @@
    "verdict": "not asked",
    "when": "2026-12-22 21:46 UTC",
    "why": ""
+  },
+  {
+   "of": "PHP Inspections",
+   "outcome": "aliased to PHP Inspections",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "EA Extended is the subtitle of the same PhpStorm analysis plugin."
   }
  ],
  "PREfix and PREfast": [
@@ -1822,6 +1951,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 21:46 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/1",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:22 UTC",
+   "why": ""
   }
  ],
  "Pyra": [
@@ -1887,6 +2023,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 21:46 UTC",
+   "why": "Unknown tool; the name is ambiguous and there is no source."
+  },
+  {
+   "first_why": "REA is ambiguous; possibly Ruby/Rust analyser, unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
    "why": "Unknown tool; the name is ambiguous and there is no source."
   }
  ],
@@ -1984,6 +2130,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 21:46 UTC",
+   "why": "Unknown tool with no evidence of what it does."
+  },
+  {
+   "first_why": "Repowise is obscure; analysis nature unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
    "why": "Unknown tool with no evidence of what it does."
   }
  ],
@@ -2278,6 +2434,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:46 UTC",
    "why": "Unknown platform with no evidence of what it does."
+  },
+  {
+   "first_why": "Soto Platform is obscure; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Unknown platform with no evidence of what it does."
   }
  ],
  "SpyGlass": [
@@ -2456,6 +2622,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:46 UTC",
    "why": "Deprecated listing; cannot identify the tool"
+  },
+  {
+   "first_why": "Obscure, marked warning on list; unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Deprecated listing; cannot identify the tool"
   }
  ],
  "TypL": [
@@ -2567,6 +2743,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-22 21:46 UTC",
+   "why": "GitHub Action wrapper that runs Verible's SystemVerilog linter."
+  },
+  {
+   "of": "Verible",
+   "outcome": "aliased to Verible",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:22 UTC",
    "why": "GitHub Action wrapper that runs Verible's SystemVerilog linter."
   }
  ],
@@ -2704,6 +2888,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 21:46 UTC",
+   "why": "Identity unclear; the name has many namesakes."
+  },
+  {
+   "first_why": "Go linter-ish tool, uncertain identity.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
    "why": "Identity unclear; the name has many namesakes."
   }
  ],
@@ -2966,6 +3160,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:46 UTC",
    "why": "Code quality checker; the tool's identity is unconfirmed."
+  },
+  {
+   "first_why": "Code quality checker; identity unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Code quality checker; the tool's identity is unconfirmed."
   }
  ],
  "cqmetrics ⚠️": [
@@ -2998,6 +3202,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:46 UTC",
    "why": "Spinellis's static C code quality and style metrics tool"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Name has a warning emoji appended, a variant of the listing text; cqmetrics itself is a code-quality metrics tool, not a bug finder, so not a clear fit."
   }
  ],
  "cyclocomp": [
@@ -3231,6 +3442,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:46 UTC",
    "why": "Go AST tool; unclear whether it checks anything."
+  },
+  {
+   "first_why": "goast is a vague Go AST tool; unclear function.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Go AST tool; unclear whether it checks anything."
   }
  ],
  "gokart": [
@@ -3304,6 +3525,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 21:46 UTC",
+   "why": "Cannot identify which tool holistic is or what it checks"
+  },
+  {
+   "first_why": "holistic is a vague code analysis tool; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
    "why": "Cannot identify which tool holistic is or what it checks"
   }
  ],
@@ -3589,6 +3820,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:46 UTC",
    "why": "Unknown tool; Wikipedia hit is a namesake"
+  },
+  {
+   "first_why": "Obscure; unclear what prae is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Unknown tool; Wikipedia hit is a namesake"
   }
  ],
  "promformat": [
@@ -3621,6 +3862,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 21:46 UTC",
+   "why": "Ambiguous name; cannot confirm what tool this is"
+  },
+  {
+   "first_why": "Ambiguous name; possibly a Python purity checker.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
    "why": "Ambiguous name; cannot confirm what tool this is"
   }
  ],
@@ -3661,6 +3912,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-22 21:46 UTC",
+   "why": "Misspelling of pylyzer, the Python static type checker"
+  },
+  {
+   "first_why": "Obscure; likely Pyright-related or Python analyser, unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "pylyzer",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:22 UTC",
    "why": "Misspelling of pylyzer, the Python static type checker"
   }
  ],
@@ -3711,6 +3973,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 21:46 UTC",
+   "why": "Unknown name; cannot verify"
+  },
+  {
+   "first_why": "Obscure, flagged with warning; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
    "why": "Unknown name; cannot verify"
   }
  ],
@@ -3775,6 +4047,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:46 UTC",
    "why": "Cannot tell which scythe tool is listed; Wikipedia hit is a namesake"
+  },
+  {
+   "first_why": "Obscure; unclear which scythe tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Cannot tell which scythe tool is listed; Wikipedia hit is a namesake"
   }
  ],
  "shisho": [
@@ -3795,6 +4077,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 21:46 UTC",
+   "why": "Obscure; cannot confirm it analyses code"
+  },
+  {
+   "first_why": "Obscure; likely a linter for agent skills.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
    "why": "Obscure; cannot confirm it analyses code"
   }
  ],
@@ -3837,6 +4129,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:46 UTC",
    "why": "Speedy TypeScript type checker; type checkers count as analysers"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: The name includes a warning emoji, a list-formatting artifact from the analysis-tools-dev page. 'stc' is a short abbreviation (3 characters) and a not-clearly-identified tool, so it is not a verifiable named static analyser. Reject."
   }
  ],
  "steady": [
@@ -3974,6 +4273,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 21:46 UTC",
+   "why": "Generic word; cannot confirm which listed tool or what it analyses."
+  },
+  {
+   "first_why": "Weave on that list is unclear to me; could be a static analyser, not confident.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
    "why": "Generic word; cannot confirm which listed tool or what it analyses."
   }
  ],

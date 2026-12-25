@@ -347,7 +347,6 @@ id: language-designer · domain: languages-tools · status: approved
 ## Inbox
 - John Hughes (computer scientist) | John Hughes (suggested: race)
 - Robert L. Cook | Rob Cook (suggested: heisenbug)
-- Bob Bemer (suggested: race)
 - Abraham Karplus (suggested: heisenbug)
 - Ben Russell (suggested: heisenbug)
 - Eiiti Wada (suggested: heisenbug)
@@ -368,5 +367,3 @@ id: language-designer · domain: languages-tools · status: approved
 - Adam Lindsay (suggested: race)
 - James M. Lyon (suggested: heisenbug)
 - Lauri Hartikka (suggested: heisenbug)
-- Marlyn Meltzer (suggested: heisenbug)
-- Yasmin Kafai (suggested: heisenbug)

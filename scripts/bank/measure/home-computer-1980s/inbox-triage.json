@@ -412,6 +412,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:07 UTC",
    "why": "Later model in the Dismac D-8000 line."
+  },
+  {
+   "of": "Dismac D-8000",
+   "outcome": "aliased to D8000",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Later model in the Dismac D-8000 line."
   }
  ],
  "Dismac D-8002": [
@@ -457,6 +465,14 @@
    "run": "precision check 7/7",
    "verdict": "alias",
    "when": "2026-12-23 02:07 UTC",
+   "why": "Later model in the Dismac D-8000 line."
+  },
+  {
+   "of": "Dismac D-8000",
+   "outcome": "aliased to D8000",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Later model in the Dismac D-8000 line."
   }
  ],
@@ -544,6 +560,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:07 UTC",
    "why": "Real 1980s home computer on Wikipedia's home computer list; the pair are rebadges."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: Combined slash-string of two names; GEM 1000 is the Dutch/German-market name of a Tandy-style/other machine and not a single clean answer. Listed as a pair, so not a single named machine; also obscure/unsure."
   }
  ],
  "Gorenje Dialog": [
@@ -930,6 +953,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:07 UTC",
    "why": "Amstrad PCW, 1985 home and office machine, on the home computers list"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: Evidence is only a disambiguation page. Bare 'PCW' is an abbreviation for the Amstrad PCW (a kept-style family name), but it is not a distinct machine name, so it counts as an alias/abbreviation."
   }
  ],
  "Panasonic FS-A1": [
@@ -1082,6 +1112,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:07 UTC",
    "why": "Revision of the CP 400 Color."
+  },
+  {
+   "of": "Prológica CP 400 Color",
+   "outcome": "aliased to Prológica CP 400 Color",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Revision of the CP 400 Color."
   }
  ],
  "SAPI-1": [
@@ -1154,6 +1192,16 @@
    "run": "precision check 7/7",
    "verdict": "unsure",
    "when": "2026-12-23 02:07 UTC",
+   "why": "Source calls it an 8088 laptop; home marketing and release year unclear"
+  },
+  {
+   "first_why": "MZ-100 is a real 1986 Sharp 8-bit home micro, but listing text is garbled.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Source calls it an 8088 laptop; home marketing and release year unclear"
   }
  ],
@@ -1311,6 +1359,14 @@
    "run": "precision check 7/7",
    "verdict": "alias",
    "when": "2026-12-23 02:07 UTC",
+   "why": "HB-75 is a model in the HitBit line."
+  },
+  {
+   "of": "Sony HitBit",
+   "outcome": "aliased to Sony HitBit",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
    "why": "HB-75 is a model in the HitBit line."
   }
  ],

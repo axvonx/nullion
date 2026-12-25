@@ -36,6 +36,13 @@
    "verdict": "accept",
    "when": "2026-12-24 18:03 UTC",
    "why": "Real volumetric shadow method using Beer-Lambert transmittance; shadowing technique in scope."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: Not sure this exists as a named technique; the name seems to be from the model's memory with no source. Beer's law is used in deep shadow maps and volume shadows, but 'Beer shadow maps' is not an established name."
   }
  ],
  "Bidirectional texture function": [
@@ -64,6 +71,13 @@
    "run": "precision check 7/10, second sample 4/4; flagged (stayed in the Inbox): Beer shadow maps (Not sure this exists as a named technique; the name seems to be from the model's memory with no source. Beer's law is used in deep shadow maps and volume shadows, but 'Beer shadow maps' is not an established name.); Henyey-Greenstein phase function (A phase function (a scattering model component) rather than a shading technique; it is a function/model component used within volumetric rendering. Borderline, but closer to a function than a technique.); Hardware shadow mapping (Listed on the Shadow mapping article, but it is an implementation of shadow mapping on GPU hardware, not a separate technique; an alias of shadow mapping.)",
    "verdict": "not asked",
    "when": "2026-12-24 18:03 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: proposed as an alias of Blinn-Phong (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
    "why": ""
   }
  ],
@@ -108,6 +122,13 @@
    "run": "precision check 7/10, second sample 4/4; flagged (stayed in the Inbox): Beer shadow maps (Not sure this exists as a named technique; the name seems to be from the model's memory with no source. Beer's law is used in deep shadow maps and volume shadows, but 'Beer shadow maps' is not an established name.); Henyey-Greenstein phase function (A phase function (a scattering model component) rather than a shading technique; it is a function/model component used within volumetric rendering. Borderline, but closer to a function than a technique.); Hardware shadow mapping (Listed on the Shadow mapping article, but it is an implementation of shadow mapping on GPU hardware, not a separate technique; an alias of shadow mapping.)",
    "verdict": "not asked",
    "when": "2026-12-24 18:03 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: proposed as an alias of Cook-Torrance (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
    "why": ""
   }
  ],
@@ -193,6 +214,14 @@
    "verdict": "alias",
    "when": "2026-12-24 18:03 UTC",
    "why": "Same Jensen dipole method under a longer name."
+  },
+  {
+   "of": "Dipole diffusion",
+   "outcome": "aliased to Dipole approximation",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Same Jensen dipole method under a longer name."
   }
  ],
  "Distance field ambient occlusion": [
@@ -273,6 +302,13 @@
    "run": "precision check 7/10, second sample 4/4; flagged (stayed in the Inbox): Beer shadow maps (Not sure this exists as a named technique; the name seems to be from the model's memory with no source. Beer's law is used in deep shadow maps and volume shadows, but 'Beer shadow maps' is not an established name.); Henyey-Greenstein phase function (A phase function (a scattering model component) rather than a shading technique; it is a function/model component used within volumetric rendering. Borderline, but closer to a function than a technique.); Hardware shadow mapping (Listed on the Shadow mapping article, but it is an implementation of shadow mapping on GPU hardware, not a separate technique; an alias of shadow mapping.)",
    "verdict": "not asked",
    "when": "2026-12-24 18:03 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: proposed as an alias of Phong shading (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
    "why": ""
   }
  ],
@@ -385,6 +421,13 @@
    "verdict": "accept",
    "when": "2026-12-24 18:03 UTC",
    "why": "Named shadow mapping technique listed on Wikipedia."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: Listed on the Shadow mapping article, but it is an implementation of shadow mapping on GPU hardware, not a separate technique; an alias of shadow mapping."
   }
  ],
  "Henyey-Greenstein": [
@@ -398,6 +441,17 @@
    "verdict": "alias",
    "when": "2026-12-24 18:03 UTC",
    "why": "Short name of the Henyey-Greenstein phase function."
+  },
+  {
+   "first_why": "Phase function model, not clearly a shading technique itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Henyey-Greenstein phase function",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Short name of the Henyey-Greenstein phase function."
   }
  ],
  "Henyey-Greenstein phase function": [
@@ -410,6 +464,13 @@
    "verdict": "accept",
    "when": "2026-12-24 18:03 UTC",
    "why": "Standard analytic scattering model for shading participating media."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: A phase function (a scattering model component) rather than a shading technique; it is a function/model component used within volumetric rendering. Borderline, but closer to a function than a technique."
   }
  ],
  "High definition ambient occlusion": [
@@ -652,6 +713,13 @@
    "verdict": "not asked",
    "when": "2026-12-24 18:03 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: proposed as an alias of Oren-Nayar (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "Parallel-split shadow maps": [
@@ -697,6 +765,13 @@
    "verdict": "not asked",
    "when": "2026-12-24 18:03 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: proposed as an alias of Gouraud shading (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "Percentage-closer filtering": [
@@ -740,6 +815,13 @@
    "run": "precision check 7/10, second sample 4/4; flagged (stayed in the Inbox): Beer shadow maps (Not sure this exists as a named technique; the name seems to be from the model's memory with no source. Beer's law is used in deep shadow maps and volume shadows, but 'Beer shadow maps' is not an established name.); Henyey-Greenstein phase function (A phase function (a scattering model component) rather than a shading technique; it is a function/model component used within volumetric rendering. Borderline, but closer to a function than a technique.); Hardware shadow mapping (Listed on the Shadow mapping article, but it is an implementation of shadow mapping on GPU hardware, not a separate technique; an alias of shadow mapping.)",
    "verdict": "not asked",
    "when": "2026-12-24 18:03 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: proposed as an alias of Phong shading (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
    "why": ""
   }
  ],
@@ -1000,6 +1082,13 @@
    "run": "precision check 7/10, second sample 4/4; flagged (stayed in the Inbox): Beer shadow maps (Not sure this exists as a named technique; the name seems to be from the model's memory with no source. Beer's law is used in deep shadow maps and volume shadows, but 'Beer shadow maps' is not an established name.); Henyey-Greenstein phase function (A phase function (a scattering model component) rather than a shading technique; it is a function/model component used within volumetric rendering. Borderline, but closer to a function than a technique.); Hardware shadow mapping (Listed on the Shadow mapping article, but it is an implementation of shadow mapping on GPU hardware, not a separate technique; an alias of shadow mapping.)",
    "verdict": "not asked",
    "when": "2026-12-24 18:03 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: proposed as an alias of spherical harmonic lighting (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
    "why": ""
   }
  ],

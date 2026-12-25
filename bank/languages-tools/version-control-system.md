@@ -127,5 +127,4 @@ id: version-control-system · domain: languages-tools · status: approved
   note: DEC SRC's Vesta fused version control with fully repeatable, cached builds, and was used to develop Alpha microprocessors at Compaq and Intel.
 
 ## Inbox
-- Got (suggested: heisenbug)
 - Ark (suggested: heisenbug)

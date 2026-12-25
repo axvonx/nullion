@@ -116,9 +116,3 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 ## Bit Flip
 - Overnet
   note: Overnet was an early large-scale Kademlia network from eDonkey maker MetaMachine. MetaMachine shut it down after agreeing in 2006 to pay the RIAA $30 million, and in 2007 the Storm worm botnet used the Overnet protocol for peer-to-peer command and control.
-
-## Inbox
-- Chimera (suggested: race)
-- HyperDex (suggested: race)
-- Ulysses (suggested: heisenbug)
-- rrDHT (suggested: heisenbug)

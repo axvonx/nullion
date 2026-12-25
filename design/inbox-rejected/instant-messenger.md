@@ -112,3 +112,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-23, taken out of play by accepted-audit.py
 
 - Escribitionist — A term for an online diarist, not a messenger
+
+## 2026-12-25
+
+- Ferdium (suggested: heisenbug) — the precision check: Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.
+- Snapchat (suggested: npe) — the precision check: Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.
+- Microsoft Live Communications Server 2005 | LCS 2005 (suggested: race) — the precision check: Listed as LCS 2005 on Wikipedia's Instant messaging page, but it is IM server software, which the scope excludes.

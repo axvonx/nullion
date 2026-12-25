@@ -100,3 +100,13 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-23, taken out of play by accepted-audit.py
 
 - Windows PE | Preinstallation Environment — Preinstallation deployment environment: a component or tool, not a Windows release
+
+## 2026-12-25
+
+- Apollo (suggested: race) — the precision check: Windows Phone 8 codename; listed in codenames, but ambiguous generic name. Windows Phone 8 is the actual version name, so Apollo is an alias of it and not a separate answer under the owner's rule.
+- Microsoft Hyper-V Server 2008 (suggested: leak) — the precision check: Hyper-V Server is a standalone hypervisor product, not a Windows version; an edition-like SKU of Windows Server 2008 per the Out list.
+- Windows Core OS (suggested: race) — the precision check: Windows Core OS is a shared componentized base layer, not a released Windows version, and no source lists it as one. It is a component, which is out of scope.
+- Windows Small Business Server 2011 (suggested: leak) — the precision check: Small Business Server is a Server product variant/edition of Windows Server 2008 R2, not a separate named Server release.
+- Aurora (suggested: heisenbug) — the precision check: The only evidence is the codenames list. I believe Aurora was a Small Business Server or Home Server product codename, which is an edition or SKU, not a Windows version. Unsure it names a Windows release, so it is rejected.
+- Sparta (suggested: race) — the precision check: Sparta appears on the Wikipedia codenames list, but there is no evidence it is a Windows version; it was a Microsoft Research project (Sparta, a Windows-related Singularity-like OS name not shipped). Not a Windows version or a known cancelled Windows project.
+- Windows Small Business Server 2011 Standard (suggested: heisenbug) — the precision check: An edition/SKU of Small Business Server 2011, which is out under the editions rule.

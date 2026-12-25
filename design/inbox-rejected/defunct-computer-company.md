@@ -75,3 +75,13 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Telefunken (suggested: leak) — Telefunken brand is still sold under licence.
 - Videx (suggested: race) — Videx still trades under its own name, now in access control.
 - ZUK Mobile (suggested: race) — Smartphone brand, not a computer hardware company.
+
+## 2026-12-25
+
+- Roccat (suggested: race) — the precision check: Gaming peripherals maker, but it was acquired by Turtle Beach and the brand is still sold; the list source only shows it exists, not that it's defunct. Brand still sold by a living owner is out.
+- Chinon Industries (suggested: race) — the precision check: Wikipedia describes it as a Japanese camera manufacturer; it also made floppy and optical drives, but the evidence shows it as a camera maker, not a computer hardware company. Rejected as out of scope.
+- Facit (suggested: leak) — the precision check: Swedish industrial firm making office machines and computers (Facit EDB); it was absorbed by Electrolux and the name is gone, but its source line describes a general manufacturer, not a computer hardware company. Borderline; rejecting as not primarily computer hardware.
+- Intersil (suggested: leak) — the precision check: Intersil was acquired by Renesas in 2017 but the Intersil brand is still used by Renesas, and it is a semiconductor firm; evidence only says 'American company' with no defunct-category source. Unsure it fits, so reject.
+- Lear Siegler (suggested: leak) — the precision check: Described as a general American manufacturing conglomerate; its ADM-3A terminal is a product. Not primarily a computer hardware company.
+- Schneider Rundfunkwerke (suggested: race) — the precision check: Described as a German audio equipment maker; it did market Amstrad-based PCs, but the evidence shows it as consumer electronics rather than a computer hardware company, and it is not in a hardware category source.
+- Data Domain (suggested: leak) — the precision check: Data Domain was deduplication storage appliance maker, acquired by EMC 2009, brand now Dell EMC Data Domain still sold; listed in defunct hardware category, but the article is about the product line. Borderline; rejecting as a still-sold product brand.

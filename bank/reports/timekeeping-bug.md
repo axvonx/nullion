@@ -257,6 +257,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/timekeeping-bug.md: 3.
 - Left for you in the Inbox: 11 (10 unsure, 1 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-25 05:14 UTC (Sonnet; its 0 unsure to Opus, which answered 0; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Domain/OS 1997 clock rollover.
+- Folded into an existing answer as an alias (5): Unix billennium bug -> Unix billennium, DATE75 bug -> DATE75, Heisei problem -> Japanese calendar era bug, Reiwa era change problem -> Japanese calendar era bug, S1G bug -> Unix billennium.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/timekeeping-bug.md: 2.
+- Left for you in the Inbox: 3 (2 unsure, 1 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Precision sample
 
 11/12 sampled answers are members (92%); 9/12 also have an acceptable tier. Not members: NTP era rollover (Duplicate of the NTP era rollover 2036 entry. It names the same family with the year dropped, so it is a variant of an existing answer.).

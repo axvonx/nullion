@@ -439,6 +439,3 @@ id: dec-computer · domain: hardware-security-history · status: approved
 ## Bit Flip
 - Jensen
   note: The codename of the DEC 2000 AXP (DECpc AXP 150), the first Alpha-based PC, built by DEC to run Windows NT on Alpha.
-
-## Inbox
-- GAMMA-11 (suggested: heisenbug)

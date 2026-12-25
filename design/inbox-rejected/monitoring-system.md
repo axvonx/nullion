@@ -246,3 +246,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - cAdvisor — Container metrics agent/exporter feeding Prometheus, not a monitoring system itself
 - Levitate — Last9's time-series database: a storage engine on its own
+
+## 2026-12-25
+
+- Capsa Free (suggested: heisenbug) — the precision check: Capsa is a packet sniffer/network analyzer, not a monitoring system with alerting; listed on a network tools page but is protocol analysis, out of scope.

@@ -106,7 +106,7 @@ id: tcp-congestion-control-algorithm · domain: os-systems · status: approved
 - EWTCP | Equally Weighted Transmission Control Protocol (auto)
 - Indigo (auto)
 - LEDBAT++ (auto)
-- LIA | Linked Increases Algorithm (auto)
+- LIA | Linked Increases Algorithm | MPTCP LIA (auto)
 - MOCC (auto)
 - MPCC (auto)
 - New-CWV | New Congestion Window Validation (auto)
@@ -130,10 +130,5 @@ id: tcp-congestion-control-algorithm · domain: os-systems · status: approved
   note: LEDBAT (RFC 6817) grew out of BitTorrent's uTP, built so that torrent traffic deliberately yields to everything else; it was later used for Apple software updates, and a variant (LEDBAT++) is used for Windows background transfers.
 
 ## Inbox
-- Appropriate Byte Counting | RFC 3465 (suggested: heisenbug)
 - RFC 3782 (NewReno) | RFC3782 (suggested: npe)
-- Vegas-A [ 39 ] (suggested: heisenbug)
-- Vegas-V [ 40 ] (suggested: heisenbug)
 - tcp_roccet.c (suggested: heisenbug)
-- MPTCP LIA (suggested: race)
-- BBR Tsunami (suggested: heisenbug)

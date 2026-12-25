@@ -1097,6 +1097,13 @@
    "redirect": true,
    "to": "Bid"
   },
+  "BigDecimal": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Cray-1 floating point": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1163,6 +1170,13 @@
    ],
    "redirect": true,
    "to": "Hexadecimal floating point"
+  },
+  "Hybrid FP8": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "IA-64 82-bit": {
    "disambiguation": false,
@@ -1371,6 +1385,13 @@
    "redirect": true,
    "to": "Single-precision floating-point format"
   },
+  "System.Decimal": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "System/360 floating point": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1405,6 +1426,15 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "double-double arithmetic": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "Quadruple-precision floating-point format"
   },
   "f128": {
    "disambiguation": false,

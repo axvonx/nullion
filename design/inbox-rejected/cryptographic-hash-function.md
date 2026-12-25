@@ -32,3 +32,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - bitz (suggested: heisenbug) — Not a hash function; a Plonky3 repo fragment, likely bit utility.
 - scrypt (suggested: race) — Password hashing/key derivation, explicitly out of scope.
 - yescrypt (suggested: heisenbug) — Password hashing/key derivation scheme, out of scope like scrypt.
+
+## 2026-12-25
+
+- Poseidon2 (suggested: race) — the precision check: Algebraic hash for ZK proofs; it is not a standard-defined general hash and is a variant of Poseidon, so it is out of scope.
+- HASH 2X | HASH 2X [ citation needed ] (suggested: heisenbug) — the precision check: Only a 'citation needed' entry in the NIST competition list; no evidence of a published design, and the listed name includes a citation marker.
+- Twister [ 50 ] [ 51 ] (suggested: heisenbug) — the precision check: Twister is a real SHA-3 candidate, but this entry is the name with citation markers, a spelling variant of 'Twister'; should be cleaned to 'Twister'.

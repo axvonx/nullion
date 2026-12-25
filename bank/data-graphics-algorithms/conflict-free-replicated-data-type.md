@@ -73,7 +73,7 @@ id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · st
 - RGATreeSplit (auto)
 - Causal CRDT (auto)
 - Eg-walker | Event Graph Walker (auto)
-- G-Map (auto)
+- G-Map | Grow-only map (auto)
 - Merkle-CRDT (auto)
 - Recursive resets map (auto)
 - Remove-wins map (auto)
@@ -89,13 +89,10 @@ id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · st
   note: Martin Kleppmann and colleagues proved in Isabelle/HOL in 2021 that their move operation keeps concurrent moves on different replicas from turning a tree into a cycle.
 
 ## Inbox
-- Continuous Sequence (suggested: leak)
 - G-Graph (suggested: race)
-- Grow-only map (suggested: race)
 - MV-Map (suggested: heisenbug)
 - Replicated tree with move (suggested: heisenbug)
 - Grow-only boolean (suggested: leak)
-- HyperLogLog CRDT (suggested: heisenbug)
 - Lexicographic pair (suggested: race)
 - Min-Register (suggested: race)
 - Remove-resets map (suggested: heisenbug)

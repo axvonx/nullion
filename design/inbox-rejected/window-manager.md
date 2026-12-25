@@ -23,3 +23,17 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-23
 
 - Penrose (suggested: race) — Penrose is a Rust library for building WMs, not one.
+
+## 2026-12-25
+
+- GNOME Shell (suggested: leak) — the precision check: GNOME Shell is the desktop shell of GNOME; its window manager is Mutter, which counts by its own name. The shell itself is a desktop environment component, out of scope.
+- ZWM: (suggested: heisenbug) — the precision check: The trailing colon is a scraping artifact. I cannot confirm ZWM as a real window manager from the evidence, and the form is a prose fragment.
+- https://github.com/codic12/worm (suggested: heisenbug) — the precision check: This is a URL, not a name. The project is worm, a real X11 window manager, but the URL string is an alias and not a proper answer.
+- https://github.com/igalmarino/pila (suggested: heisenbug) — the precision check: This is a URL, not a name. The project is pila, a Wayland compositor, but the URL string is not an answer.
+- https://github.com/jcs/progman (suggested: heisenbug) — the precision check: This is a URL, not a name. The project is progman, a Program Manager-style X11 window manager, but the URL string is not an answer.
+- https://github.com/mangowm/mango (suggested: heisenbug) — the precision check: This is a URL, not a name. The project is mango (MangoWM), a Wayland compositor, but the URL string is not an answer.
+- UDE | https://udeproject.sourceforge.net/ (suggested: heisenbug) — the precision check: UDE (Unix Desktop Environment) is a desktop environment, which is out of scope. Its evidence is also only a URL alias.
+- HashTWM (suggested: heisenbug) — the precision check: No source, and I cannot recall a window manager by this name; unsure it exists.
+- Vivarium (suggested: heisenbug) — the precision check: Source lines read 'None'; the Wikipedia article is about the enclosure, not a window manager. Not a known WM.
+- Lipstick (suggested: heisenbug) — the precision check: The Wikipedia article is about cosmetics. Lipstick is a Sailfish/Nemo UI framework, not a window manager.
+- hpwm (suggested: heisenbug) — the precision check: No source, and I am unsure it exists as a named window manager. HP's window manager was called vuewm/hpwm-like Motif variants, so it is unverifiable.

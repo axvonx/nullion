@@ -34,3 +34,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-24
 
 - Radeon GPU Analyzer (suggested: leak) — Shader compiler and performance analyzer; disassembly is only of its own output.
+
+## 2026-12-25
+
+- Godot RE Tools (suggested: heisenbug) — the precision check: GDRE Tools mainly recovers Godot projects and unpacks PCKs; GDScript decompile is a feature, but it is chiefly an unpacker, not a named disassembler.

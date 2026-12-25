@@ -70,8 +70,8 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: approv
 - Partitioned Elias-Fano | PEF (auto)
 - BUFF (auto)
 - ByteSlice (auto)
-- COMMONDELTA_COMP (auto)
-- DELTARANGE_COMP (auto)
+- COMMONDELTA_COMP | Compressed common delta (auto)
+- DELTARANGE_COMP | Compressed delta range | delta range compression (auto)
 - DateTimeParts (auto)
 - Mainly constant encoding (auto)
 - OnPair (auto)
@@ -106,17 +106,4 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: approv
   note: Varint-G8IU was introduced in the CIKM 2011 paper 'SIMD-Based Decoding of Posting Lists' from Amazon's A9, co-authored by Alexander Stepanov, creator of the C++ Standard Template Library.
 
 ## Inbox
-- Block dictionary (suggested: race)
-- Compressed common delta (suggested: race)
-- Compressed delta range | delta range compression (suggested: race)
 - Delta value encoding (suggested: race)
-- ALM (suggested: race)
-- BLOCKDICT_COMP (suggested: heisenbug)
-- DELTA32K (suggested: heisenbug)
-- DELTAVAL (suggested: heisenbug)
-- Exponential-Golomb coding (suggested: race)
-- Fibonacci coding (suggested: race)
-- GCDDELTA (suggested: heisenbug)
-- Hu-Tucker coding (suggested: race)
-- RLBE (suggested: heisenbug)
-- ndzip (suggested: heisenbug)

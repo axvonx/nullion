@@ -30,6 +30,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:50 UTC",
    "why": "Bali: JavaScript engine written in Nim for the Ferus browser."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "the precision check: Bali is a Wikipedia namesake (island); the engine 'Bali' (Ladybird's/another JS engine) is not something I can confirm. Source lines show only 'None'. Unsure, so reject."
   }
  ],
  "Brimstone": [
@@ -62,6 +69,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:50 UTC",
    "why": "Continuum is a JavaScript VM written in JS, a real engine."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "the precision check: Continuum is a JS implementation I cannot confirm exists as an engine; the Wikipedia page is only a disambiguation. Unsure, so reject."
   }
  ],
  "DMDScript": [
@@ -129,6 +143,16 @@
    "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): NGS JavaScript Interpreter (NGS is a separate scripting language; I cannot confirm a JavaScript interpreter by this name. Unsure, so reject.); Continuum (Continuum is a JS implementation I cannot confirm exists as an engine; the Wikipedia page is only a disambiguation. Unsure, so reject.); Bali (Bali is a Wikipedia namesake (island); the engine 'Bali' (Ladybird's/another JS engine) is not something I can confirm. Source lines show only 'None'. Unsure, so reject.); Photon (No source line names it and the Wikipedia 'Photon' article is a namesake (physics). I can't confirm a JavaScript engine called Photon exists, so I reject it.)",
    "verdict": "unsure",
    "when": "2026-12-24 17:50 UTC",
+   "why": "Ambiguous name; Echo framework evidence suggests a web framework, not an engine."
+  },
+  {
+   "first_why": "Echo may be a real engine, but the name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
    "why": "Ambiguous name; Echo framework evidence suggests a web framework, not an engine."
   }
  ],
@@ -315,6 +339,13 @@
    "verdict": "alias",
    "when": "2026-12-24 17:50 UTC",
    "why": "Same project, shortened name."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "Markku Rossi's NGS JavaScript interpreter (njs), distinct from nginx's njs."
   }
  ],
  "NGS JavaScript Interpreter": [
@@ -324,6 +355,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:50 UTC",
    "why": "NGS JavaScript Interpreter is a real standalone engine."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "the precision check: NGS is a separate scripting language; I cannot confirm a JavaScript interpreter by this name. Unsure, so reject."
   }
  ],
  "Node.js": [
@@ -379,6 +417,17 @@
    "verdict": "alias",
    "when": "2026-12-24 17:50 UTC",
    "why": "Same project as Perry (PerryTS website)."
+  },
+  {
+   "first_why": "PerryTS site; likely same project as Perry, engine status unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "perry",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "Same project as Perry (PerryTS website)."
   }
  ],
  "Photon": [
@@ -401,6 +450,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:50 UTC",
    "why": "Photon: Erick Lavoie's metacircular JavaScript VM from Université de Montréal research."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "the precision check: No source line names it and the Wikipedia 'Photon' article is a namesake (physics). I can't confirm a JavaScript engine called Photon exists, so I reject it."
   }
  ],
  "PrimJS": [
@@ -458,6 +514,16 @@
    "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): NGS JavaScript Interpreter (NGS is a separate scripting language; I cannot confirm a JavaScript interpreter by this name. Unsure, so reject.); Continuum (Continuum is a JS implementation I cannot confirm exists as an engine; the Wikipedia page is only a disambiguation. Unsure, so reject.); Bali (Bali is a Wikipedia namesake (island); the engine 'Bali' (Ladybird's/another JS engine) is not something I can confirm. Source lines show only 'None'. Unsure, so reject.); Photon (No source line names it and the Wikipedia 'Photon' article is a namesake (physics). I can't confirm a JavaScript engine called Photon exists, so I reject it.)",
    "verdict": "unsure",
    "when": "2026-12-24 17:50 UTC",
+   "why": "No known distinct engine named Rhino-ng; it may be an unnamed Rhino fork."
+  },
+  {
+   "first_why": "Rhino-ng not verifiable as a real distinct engine.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
    "why": "No known distinct engine named Rhino-ng; it may be an unnamed Rhino fork."
   }
  ],
@@ -522,6 +588,16 @@
    "verdict": "unsure",
    "when": "2026-12-24 17:50 UTC",
    "why": "Cannot confirm a JS engine named Sable; Wikipedia hit is the animal."
+  },
+  {
+   "first_why": "Sable may be a JS engine, but unverified; Wikipedia hit likely a namesake.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "Cannot confirm a JS engine named Sable; Wikipedia hit is the animal."
   }
  ],
  "SableJS": [
@@ -543,6 +619,16 @@
    "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): NGS JavaScript Interpreter (NGS is a separate scripting language; I cannot confirm a JavaScript interpreter by this name. Unsure, so reject.); Continuum (Continuum is a JS implementation I cannot confirm exists as an engine; the Wikipedia page is only a disambiguation. Unsure, so reject.); Bali (Bali is a Wikipedia namesake (island); the engine 'Bali' (Ladybird's/another JS engine) is not something I can confirm. Source lines show only 'None'. Unsure, so reject.); Photon (No source line names it and the Wikipedia 'Photon' article is a namesake (physics). I can't confirm a JavaScript engine called Photon exists, so I reject it.)",
    "verdict": "unsure",
    "when": "2026-12-24 17:50 UTC",
+   "why": "No JavaScript engine named SableJS is known; Sable group projects were not JavaScript."
+  },
+  {
+   "first_why": "SableJS not verifiable; may be a Sable VM project.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
    "why": "No JavaScript engine named SableJS is known; Sable group projects were not JavaScript."
   }
  ],
@@ -585,6 +671,16 @@
    "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): NGS JavaScript Interpreter (NGS is a separate scripting language; I cannot confirm a JavaScript interpreter by this name. Unsure, so reject.); Continuum (Continuum is a JS implementation I cannot confirm exists as an engine; the Wikipedia page is only a disambiguation. Unsure, so reject.); Bali (Bali is a Wikipedia namesake (island); the engine 'Bali' (Ladybird's/another JS engine) is not something I can confirm. Source lines show only 'None'. Unsure, so reject.); Photon (No source line names it and the Wikipedia 'Photon' article is a namesake (physics). I can't confirm a JavaScript engine called Photon exists, so I reject it.)",
    "verdict": "unsure",
    "when": "2026-12-24 17:50 UTC",
+   "why": "Unknown project; may be a compiler rather than an engine."
+  },
+  {
+   "first_why": "ScriptC unknown; may be a compiler rather than an engine.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
    "why": "Unknown project; may be a compiler rather than an engine."
   }
  ],
@@ -730,6 +826,16 @@
    "verdict": "unsure",
    "when": "2026-12-24 17:50 UTC",
    "why": "Unknown GitHub project; cannot confirm it is a JS engine."
+  },
+  {
+   "first_why": "mtjs is a GitHub project; unclear if it is a JS engine.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "Unknown GitHub project; cannot confirm it is a JS engine."
   }
  ],
  "perry": [
@@ -771,6 +877,16 @@
    "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): NGS JavaScript Interpreter (NGS is a separate scripting language; I cannot confirm a JavaScript interpreter by this name. Unsure, so reject.); Continuum (Continuum is a JS implementation I cannot confirm exists as an engine; the Wikipedia page is only a disambiguation. Unsure, so reject.); Bali (Bali is a Wikipedia namesake (island); the engine 'Bali' (Ladybird's/another JS engine) is not something I can confirm. Source lines show only 'None'. Unsure, so reject.); Photon (No source line names it and the Wikipedia 'Photon' article is a namesake (physics). I can't confirm a JavaScript engine called Photon exists, so I reject it.)",
    "verdict": "unsure",
    "when": "2026-12-24 17:50 UTC",
+   "why": "Ahead-of-time TypeScript-to-native compiler; unclear if it counts as an engine."
+  },
+  {
+   "first_why": "Perry (PerryTS) appears to be a TypeScript compiler; engine status unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:20 UTC",
    "why": "Ahead-of-time TypeScript-to-native compiler; unclear if it counts as an engine."
   }
  ]

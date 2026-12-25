@@ -354,6 +354,25 @@
     "DENDRAL"
    ]
   },
+  "Disjunctive Datalog": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "lead": "<b>Disjunctive Datalog</b> is an extension of the logic programming language Datalog that allows disjunctions in the heads of rules. This extension enables disjunctive Datalog to express several NP-hard problems that are not known to be expressable in plain Datalog. Disjunctive Datalog has been applied in the context of reasoning about ontologies in the semantic web. DLV is an implementation of disjunctive Datalog.",
+   "missing": false,
+   "qid": "Q117190582",
+   "redirects": {
+    "DLV": [
+     "Redirects connected to a Wikidata item",
+     "Redirects from subtopics"
+    ],
+    "Dlv": [
+     "Redirects from other capitalisations",
+     "Redirects from subtopics"
+    ]
+   },
+   "title": "Disjunctive Datalog",
+   "wikidata": []
+  },
   "Dlib": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -1926,12 +1945,26 @@
    "redirect": true,
    "to": "CLIPS"
   },
+  "Carnegie Mellon Robot Navigation Toolkit": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Claude Chatterbot": {
    "disambiguation": false,
    "fetched": "2026-12-20",
    "rcats": [],
    "redirect": true,
    "to": "Racter"
+  },
+  "Colossus": {
+   "disambiguation": true,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "Colossus"
   },
   "Connectionist Learning with Adaptive Rule Induction On-line": {
    "disambiguation": false,
@@ -2103,6 +2136,13 @@
    "redirect": true,
    "to": "E (theorem prover)"
   },
+  "EMI": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "EMI"
+  },
   "Eliza AI": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -2210,9 +2250,23 @@
    "redirect": false,
    "to": null
   },
+  "GNU OCR": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "GNUbg": {
    "disambiguation": false,
    "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Generic Constraint Development Environment": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -2377,6 +2431,13 @@
    ],
    "redirect": true,
    "to": "Dragon NaturallySpeaking"
+  },
+  "Majestic Chess": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Hoyle Majestic Chess"
   },
   "Many Faces of Go": {
    "disambiguation": false,
@@ -2574,6 +2635,13 @@
    "redirect": false,
    "to": null
   },
+  "Player Project": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "Player Project"
+  },
   "Pocket algorithm": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -2666,6 +2734,13 @@
    "rcats": [],
    "redirect": true,
    "to": "SPASS"
+  },
+  "SWI": {
+   "disambiguation": true,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "SWI"
   },
   "SWIPL": {
    "disambiguation": false,
@@ -2849,6 +2924,13 @@
    "rcats": [],
    "redirect": true,
    "to": "IBM ViaVoice"
+  },
+  "Vision Lab Features Library": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Wilkie, Stonham and Aleksander's Recognition Device": {
    "disambiguation": false,

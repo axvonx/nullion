@@ -151,14 +151,6 @@
    "when": "2026-12-22"
   }
  ],
- "CFSFDP (Density Peak Clustering)": [
-  {
-   "source": "https://elki-project.github.io/algorithms/",
-   "text": "CFSFDP Density-Peak Clustering",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "CLICK": [
   {
    "source": "github:seandavi/awesome-single-cell README.md",
@@ -473,13 +465,6 @@
    "when": "2026-12-22"
   }
  ],
- "Dendrite method": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "DiSH": [
   {
    "source": "url:https://elki-project.github.io/algorithms/",
@@ -657,9 +642,7 @@
    "text": "FastPAM",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "FastPAM1": [
+  },
   {
    "source": "https://elki-project.github.io/algorithms/",
    "text": "FastPAM1",
@@ -1059,26 +1042,22 @@
    "when": "2026-12-22"
   }
  ],
- "MiniMax with Anderberg acceleration": [
+ "Minimax clustering": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "MiniMax Clustering",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
   {
    "source": "https://elki-project.github.io/algorithms/",
    "text": "MiniMax with Anderberg acceleration",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "MiniMax with NN-Chain": [
+  },
   {
    "source": "https://elki-project.github.io/algorithms/",
    "text": "MiniMax with NN-Chain",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Minimax clustering": [
-  {
-   "source": "https://elki-project.github.io/algorithms/",
-   "text": "MiniMax Clustering",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -1577,6 +1556,14 @@
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Yin-Yang k-means",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  }
+ ],
+ "density peaks clustering": [
+  {
+   "source": "https://elki-project.github.io/algorithms/",
+   "text": "CFSFDP Density-Peak Clustering",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],

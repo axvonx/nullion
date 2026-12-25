@@ -1397,18 +1397,16 @@
    "when": "2026-12-07"
   }
  ],
- "Qaop/JS": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
-   "text": "Qaop/JS",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Qaop/Java": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
    "text": "Qaop/Java",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "text": "Qaop/JS",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -1491,9 +1489,7 @@
    "text": "SPC/AT",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "SPC/AT Emulator": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
    "text": "SPC/AT Emulator",
@@ -1571,14 +1567,6 @@
    "text": "SimNow",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Simics": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Simics",
-   "text": "Full-system simulator software",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "SkyEmu": [

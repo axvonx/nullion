@@ -25,3 +25,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - https://github.com/pinusdb/pinusdb (suggested: heisenbug) — URL, not a typed name; add PinusDB as its own line
 - Chronosphere (suggested: heisenbug) — Observability platform, not a named store; its storage is M3DB
 - Hydrolix (suggested: heisenbug) — Streaming log data lake built on ClickHouse, not primarily a measurement store
+
+## 2026-12-25
+
+- https://github.com/richardartoul/tsdb-layer (suggested: heisenbug) — the precision check: A bare URL, not a name. The project is tsdb-layer, a prototype, and the URL form is not an answer.
+- ArcticDB (suggested: race) — the precision check: ArcticDB (Man Group) is a DataFrame store, often used for time series, but it is not primarily a time-series database; unsure it counts. Rejected.
+- Heracles (suggested: heisenbug) — the precision check: I can't confirm a time-series database called Heracles. The Wikipedia hit is the mythological hero. Unsure it exists as a TSDB.
+- Hosted Graphite (suggested: race) — the precision check: Hosted Graphite is a commercial hosting service for Graphite, not a distinct store. Graphite already covers it, so it is an alias or variant.
+- TimeUnion (suggested: heisenbug) — the precision check: TimeUnion is a research paper design (LSM-based time-series store for cloud), but I'm not sure it's cited as a named store; unsure it exists as a distinct named system.

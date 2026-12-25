@@ -46,6 +46,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:54 UTC",
    "why": "AjnaLens AjnaXR mixed reality headset line; edition names the line"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: Listed on vrarwiki HMD list, so real, but 'Enterprise Edition' is an edition/SKU of AjnaXR; the line would be AjnaXR."
   }
  ],
  "Android XR": [
@@ -76,6 +83,16 @@
    "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (39 more, 6 more flagged); flagged (stayed in the Inbox): JHMCS (JHMCS is a fighter-pilot helmet-mounted cueing system, a targeting and cueing HUD rather than a VR/AR headset product line. The only linked article is the generic helmet-mounted display page.); Gentex Scorpion (Scorpion HMCS is a helmet-mounted cueing system for aircraft, an aiming and cueing display rather than a VR/AR/MR headset. Evidence comes only from model memory.); Skully (Skully is a smart motorcycle helmet with an AR heads-up display. It is a helmet HUD, not a VR/AR headset line, and the evidence is only a wearable-devices category line. Not reliably in scope.); Recon Snow2 (Recon Snow2 is a goggle with a heads-up display for skiing. It shows data in a small display rather than providing VR/AR/MR spatial display. It is also a model, not a product line, and the evidence comes only from model memory.); Qualcomm VR820 (Qualcomm VR820 is a reference design/chip platform (Snapdragon 820 VR dev kit), not a named headset product line; hardware platform, not a product.); Nolo (Nolo is a 6DoF tracking/controller accessory (Nolo CV1) for phone and PC VR; OpenHMD driver is for trackers/controllers, not a headset. Nolo also makes the Nolo X1 standalone, but the name is chiefly a tracker brand.); AjnaXR Enterprise Edition (Listed on vrarwiki HMD list, so real, but 'Enterprise Edition' is an edition/SKU of AjnaXR; the line would be AjnaXR.); Sony HMZ-T1 (HMZ-T1 is a specific model of Sony's HMZ personal 3D viewer line (Wikipedia article exists); models are aliases of the line, so the line name HMZ would be the answer.); HP VR1000 (Listed on vrarwiki, but VR1000 is a model of HP's Windows Mixed Reality headset line (HP Reverb/WMR); a model SKU, not its own line.); Even Realities G1 (Real smart glasses with a display, but G1 is a model; the line is Even Realities, and the scope counts product lines only. Model-level answer is an alias.); ThirdEye X2 (Real ThirdEye MR glasses, but X2 is a model of the ThirdEye line; model-level entries are aliases, not separate answers.); Garmin Varia Vision (Real product, but it is a clip-on cycling heads-up display for sunglasses, a monocular data display, not a VR/AR headset or glasses. Not sure it counts as spatial AR.); ThirdEye Gen X2 (X2 MR Glasses is a specific model of the ThirdEye line; the product line is ThirdEye, so the model is an alias.)",
    "verdict": "unsure",
    "when": "2026-12-22 21:54 UTC",
+   "why": "Descriptive label for rumored Apple glasses; unclear if a named product"
+  },
+  {
+   "first_why": "Rumored unreleased Apple glasses; not a documented named product",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 2/2",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Descriptive label for rumored Apple glasses; unclear if a named product"
   }
  ],
@@ -131,6 +148,14 @@
    "verdict": "alias",
    "when": "2026-12-22 21:54 UTC",
    "why": "Model of the Cyberface line."
+  },
+  {
+   "of": "LEEP Cyberface",
+   "outcome": "aliased to Cyberface 1",
+   "run": "precision check 2/2",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Model of the Cyberface line."
   }
  ],
  "Cyberface 3": [
@@ -149,6 +174,14 @@
    "verdict": "alias",
    "when": "2026-12-22 21:54 UTC",
    "why": "Model of the Cyberface line."
+  },
+  {
+   "of": "LEEP Cyberface",
+   "outcome": "aliased to Cyberface 1",
+   "run": "precision check 2/2",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Model of the Cyberface line."
   }
  ],
  "Cyberface 4": [
@@ -166,6 +199,14 @@
    "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (39 more, 6 more flagged); flagged (stayed in the Inbox): JHMCS (JHMCS is a fighter-pilot helmet-mounted cueing system, a targeting and cueing HUD rather than a VR/AR headset product line. The only linked article is the generic helmet-mounted display page.); Gentex Scorpion (Scorpion HMCS is a helmet-mounted cueing system for aircraft, an aiming and cueing display rather than a VR/AR/MR headset. Evidence comes only from model memory.); Skully (Skully is a smart motorcycle helmet with an AR heads-up display. It is a helmet HUD, not a VR/AR headset line, and the evidence is only a wearable-devices category line. Not reliably in scope.); Recon Snow2 (Recon Snow2 is a goggle with a heads-up display for skiing. It shows data in a small display rather than providing VR/AR/MR spatial display. It is also a model, not a product line, and the evidence comes only from model memory.); Qualcomm VR820 (Qualcomm VR820 is a reference design/chip platform (Snapdragon 820 VR dev kit), not a named headset product line; hardware platform, not a product.); Nolo (Nolo is a 6DoF tracking/controller accessory (Nolo CV1) for phone and PC VR; OpenHMD driver is for trackers/controllers, not a headset. Nolo also makes the Nolo X1 standalone, but the name is chiefly a tracker brand.); AjnaXR Enterprise Edition (Listed on vrarwiki HMD list, so real, but 'Enterprise Edition' is an edition/SKU of AjnaXR; the line would be AjnaXR.); Sony HMZ-T1 (HMZ-T1 is a specific model of Sony's HMZ personal 3D viewer line (Wikipedia article exists); models are aliases of the line, so the line name HMZ would be the answer.); HP VR1000 (Listed on vrarwiki, but VR1000 is a model of HP's Windows Mixed Reality headset line (HP Reverb/WMR); a model SKU, not its own line.); Even Realities G1 (Real smart glasses with a display, but G1 is a model; the line is Even Realities, and the scope counts product lines only. Model-level answer is an alias.); ThirdEye X2 (Real ThirdEye MR glasses, but X2 is a model of the ThirdEye line; model-level entries are aliases, not separate answers.); Garmin Varia Vision (Real product, but it is a clip-on cycling heads-up display for sunglasses, a monocular data display, not a VR/AR headset or glasses. Not sure it counts as spatial AR.); ThirdEye Gen X2 (X2 MR Glasses is a specific model of the ThirdEye line; the product line is ThirdEye, so the model is an alias.)",
    "verdict": "alias",
    "when": "2026-12-22 21:54 UTC",
+   "why": "Model of the Cyberface line."
+  },
+  {
+   "of": "LEEP Cyberface",
+   "outcome": "aliased to Cyberface 1",
+   "run": "precision check 2/2",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Model of the Cyberface line."
   }
  ],
@@ -216,6 +257,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:54 UTC",
    "why": "Display smart glasses product line from Even Realities"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: Real smart glasses with a display, but G1 is a model; the line is Even Realities, and the scope counts product lines only. Model-level answer is an alias."
   }
  ],
  "Everysight Maverick": [
@@ -279,6 +327,17 @@
    "verdict": "alias",
    "when": "2026-12-22 21:54 UTC",
    "why": "GameFace Labs (GFL) dev kit; dev kits are aliases of their line"
+  },
+  {
+   "first_why": "GFL developer kit; obscure, citation marker in name",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "GameFace",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 2/2",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "GameFace Labs (GFL) dev kit; dev kits are aliases of their line"
   }
  ],
  "Garmin Varia Vision": [
@@ -291,6 +350,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:54 UTC",
    "why": "Head-worn eyewear-mounted heads-up display, like Google Glass"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: Real product, but it is a clip-on cycling heads-up display for sunglasses, a monocular data display, not a VR/AR headset or glasses. Not sure it counts as spatial AR."
   }
  ],
  "General Reality": [
@@ -312,6 +378,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:54 UTC",
    "why": "Gentex Scorpion helmet-mounted cueing system; a real military head-worn display."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: Scorpion HMCS is a helmet-mounted cueing system for aircraft, an aiming and cueing display rather than a VR/AR/MR headset. Evidence comes only from model memory."
   }
  ],
  "Gentle Monster Intelligent Eyewear": [
@@ -334,6 +407,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:54 UTC",
    "why": "Named smart eyewear line with Wikipedia article in wearable devices"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: Listed on the Wikipedia Smartglasses page, but it is a Gentle Monster x Huawei smart eyewear (audio/camera-style) with no spatial display; out of scope."
   }
  ],
  "HP VR1000": [
@@ -353,6 +433,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:54 UTC",
    "why": "HP's first Windows Mixed Reality headset, 2017"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: Listed on vrarwiki, but VR1000 is a model of HP's Windows Mixed Reality headset line (HP Reverb/WMR); a model SKU, not its own line."
   }
  ],
  "Halliday": [
@@ -383,6 +470,14 @@
    "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (39 more, 6 more flagged); flagged (stayed in the Inbox): JHMCS (JHMCS is a fighter-pilot helmet-mounted cueing system, a targeting and cueing HUD rather than a VR/AR headset product line. The only linked article is the generic helmet-mounted display page.); Gentex Scorpion (Scorpion HMCS is a helmet-mounted cueing system for aircraft, an aiming and cueing display rather than a VR/AR/MR headset. Evidence comes only from model memory.); Skully (Skully is a smart motorcycle helmet with an AR heads-up display. It is a helmet HUD, not a VR/AR headset line, and the evidence is only a wearable-devices category line. Not reliably in scope.); Recon Snow2 (Recon Snow2 is a goggle with a heads-up display for skiing. It shows data in a small display rather than providing VR/AR/MR spatial display. It is also a model, not a product line, and the evidence comes only from model memory.); Qualcomm VR820 (Qualcomm VR820 is a reference design/chip platform (Snapdragon 820 VR dev kit), not a named headset product line; hardware platform, not a product.); Nolo (Nolo is a 6DoF tracking/controller accessory (Nolo CV1) for phone and PC VR; OpenHMD driver is for trackers/controllers, not a headset. Nolo also makes the Nolo X1 standalone, but the name is chiefly a tracker brand.); AjnaXR Enterprise Edition (Listed on vrarwiki HMD list, so real, but 'Enterprise Edition' is an edition/SKU of AjnaXR; the line would be AjnaXR.); Sony HMZ-T1 (HMZ-T1 is a specific model of Sony's HMZ personal 3D viewer line (Wikipedia article exists); models are aliases of the line, so the line name HMZ would be the answer.); HP VR1000 (Listed on vrarwiki, but VR1000 is a model of HP's Windows Mixed Reality headset line (HP Reverb/WMR); a model SKU, not its own line.); Even Realities G1 (Real smart glasses with a display, but G1 is a model; the line is Even Realities, and the scope counts product lines only. Model-level answer is an alias.); ThirdEye X2 (Real ThirdEye MR glasses, but X2 is a model of the ThirdEye line; model-level entries are aliases, not separate answers.); Garmin Varia Vision (Real product, but it is a clip-on cycling heads-up display for sunglasses, a monocular data display, not a VR/AR headset or glasses. Not sure it counts as spatial AR.); ThirdEye Gen X2 (X2 MR Glasses is a specific model of the ThirdEye line; the product line is ThirdEye, so the model is an alias.)",
    "verdict": "alias",
    "when": "2026-12-22 21:54 UTC",
+   "why": "Second generation of the Holocake prototype."
+  },
+  {
+   "of": "Holocake",
+   "outcome": "aliased to Holocake",
+   "run": "precision check 2/2",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Second generation of the Holocake prototype."
   }
  ],
@@ -429,6 +524,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:54 UTC",
    "why": "JHMCS is a military helmet-mounted cueing display."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: JHMCS is a fighter-pilot helmet-mounted cueing system, a targeting and cueing HUD rather than a VR/AR headset product line. The only linked article is the generic helmet-mounted display page."
   }
  ],
  "Joint Helmet Mounted Cueing System": [
@@ -439,6 +541,16 @@
    "verdict": "alias",
    "when": "2026-12-22 21:54 UTC",
    "why": "Expanded name of JHMCS."
+  },
+  {
+   "first_why": "Real military helmet-mounted display, but arguably a cueing system, not a headset.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Real named military see-through helmet-mounted display (JHMCS); overlays head-tracked symbology, military AR in scope."
   }
  ],
  "Kaiser ProView": [
@@ -522,6 +634,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:54 UTC",
    "why": "Unknown name listed only on vrarwiki; cannot identify the device"
+  },
+  {
+   "first_why": "Obscure listed HMD; the line name isn't clear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 2/2",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Unknown name listed only on vrarwiki; cannot identify the device"
   }
  ],
  "MeganeX": [
@@ -572,6 +694,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:54 UTC",
    "why": "Could be Lenovo Mirage or an unrelated historical HMD"
+  },
+  {
+   "first_why": "Mirage HMD ambiguous; could be a namesake of Lenovo Mirage",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 2/2",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Could be Lenovo Mirage or an unrelated historical HMD"
   }
  ],
  "Mirror Lake": [
@@ -590,6 +722,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:54 UTC",
    "why": "Nolo is a real VR headset/tracking line; Nolo VR is a real product."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: Nolo is a 6DoF tracking/controller accessory (Nolo CV1) for phone and PC VR; OpenHMD driver is for trackers/controllers, not a headset. Nolo also makes the Nolo X1 standalone, but the name is chiefly a tracker brand."
   }
  ],
  "Nolo Sonic": [
@@ -600,6 +739,13 @@
    "verdict": "alias",
    "when": "2026-12-22 21:54 UTC",
    "why": "Nolo Sonic is a model of the Nolo line."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "NOLO's standalone 6DoF VR headset line."
   }
  ],
  "OPPO Air Glass": [
@@ -625,6 +771,14 @@
    "verdict": "not asked",
    "when": "2026-12-22 21:54 UTC",
    "why": ""
+  },
+  {
+   "of": "OSVR",
+   "outcome": "aliased to OSVR",
+   "run": "precision check 2/2",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Bracket is just the expansion of OSVR, the same headset line."
   }
  ],
  "Optinvent ORA": [
@@ -687,6 +841,14 @@
    "verdict": "alias",
    "when": "2026-12-22 21:54 UTC",
    "why": "Model of the ProView line."
+  },
+  {
+   "of": "Kaiser ProView",
+   "outcome": "aliased to ProView 30",
+   "run": "precision check 2/2",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Model of the ProView line."
   }
  ],
  "ProView XL35": [
@@ -704,6 +866,14 @@
    "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (39 more, 6 more flagged); flagged (stayed in the Inbox): JHMCS (JHMCS is a fighter-pilot helmet-mounted cueing system, a targeting and cueing HUD rather than a VR/AR headset product line. The only linked article is the generic helmet-mounted display page.); Gentex Scorpion (Scorpion HMCS is a helmet-mounted cueing system for aircraft, an aiming and cueing display rather than a VR/AR/MR headset. Evidence comes only from model memory.); Skully (Skully is a smart motorcycle helmet with an AR heads-up display. It is a helmet HUD, not a VR/AR headset line, and the evidence is only a wearable-devices category line. Not reliably in scope.); Recon Snow2 (Recon Snow2 is a goggle with a heads-up display for skiing. It shows data in a small display rather than providing VR/AR/MR spatial display. It is also a model, not a product line, and the evidence comes only from model memory.); Qualcomm VR820 (Qualcomm VR820 is a reference design/chip platform (Snapdragon 820 VR dev kit), not a named headset product line; hardware platform, not a product.); Nolo (Nolo is a 6DoF tracking/controller accessory (Nolo CV1) for phone and PC VR; OpenHMD driver is for trackers/controllers, not a headset. Nolo also makes the Nolo X1 standalone, but the name is chiefly a tracker brand.); AjnaXR Enterprise Edition (Listed on vrarwiki HMD list, so real, but 'Enterprise Edition' is an edition/SKU of AjnaXR; the line would be AjnaXR.); Sony HMZ-T1 (HMZ-T1 is a specific model of Sony's HMZ personal 3D viewer line (Wikipedia article exists); models are aliases of the line, so the line name HMZ would be the answer.); HP VR1000 (Listed on vrarwiki, but VR1000 is a model of HP's Windows Mixed Reality headset line (HP Reverb/WMR); a model SKU, not its own line.); Even Realities G1 (Real smart glasses with a display, but G1 is a model; the line is Even Realities, and the scope counts product lines only. Model-level answer is an alias.); ThirdEye X2 (Real ThirdEye MR glasses, but X2 is a model of the ThirdEye line; model-level entries are aliases, not separate answers.); Garmin Varia Vision (Real product, but it is a clip-on cycling heads-up display for sunglasses, a monocular data display, not a VR/AR headset or glasses. Not sure it counts as spatial AR.); ThirdEye Gen X2 (X2 MR Glasses is a specific model of the ThirdEye line; the product line is ThirdEye, so the model is an alias.)",
    "verdict": "alias",
    "when": "2026-12-22 21:54 UTC",
+   "why": "Model of the ProView line."
+  },
+  {
+   "of": "Kaiser ProView",
+   "outcome": "aliased to ProView 30",
+   "run": "precision check 2/2",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Model of the ProView line."
   }
  ],
@@ -724,6 +894,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:54 UTC",
    "why": "Real named Qualcomm VR reference headset, documented in press"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: Qualcomm VR820 is a reference design/chip platform (Snapdragon 820 VR dev kit), not a named headset product line; hardware platform, not a product."
   }
  ],
  "RayNeo": [
@@ -751,6 +928,14 @@
    "verdict": "alias",
    "when": "2026-12-22 21:54 UTC",
    "why": "Model of the RealWear line."
+  },
+  {
+   "of": "RealWear",
+   "outcome": "left: alias of 'RealWear', which is no tiered answer",
+   "run": "precision check 2/2",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "HMT-1 is a RealWear model; scope names RealWear as the line."
   }
  ],
  "RealWear Navigator": [
@@ -769,6 +954,14 @@
    "verdict": "alias",
    "when": "2026-12-22 21:54 UTC",
    "why": "Model of the RealWear line."
+  },
+  {
+   "of": "RealWear",
+   "outcome": "left: alias of 'RealWear', which is no tiered answer",
+   "run": "precision check 2/2",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Navigator is a RealWear model; scope names RealWear as the line."
   }
  ],
  "Recon Jet": [
@@ -790,6 +983,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:54 UTC",
    "why": "Recon Instruments HUD goggle display line; head-worn display"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: Recon Snow2 is a goggle with a heads-up display for skiing. It shows data in a small display rather than providing VR/AR/MR spatial display. It is also a model, not a product line, and the evidence comes only from model memory."
   }
  ],
  "Scorpion HMCS": [
@@ -827,6 +1027,14 @@
    "verdict": "alias",
    "when": "2026-12-22 21:54 UTC",
    "why": "Same product line as MeganeX; pick one spelling."
+  },
+  {
+   "of": "MeganeX",
+   "outcome": "aliased to MeganeX",
+   "run": "precision check 2/2",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Same product line as MeganeX; pick one spelling."
   }
  ],
  "Skully": [
@@ -843,6 +1051,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:54 UTC",
    "why": "Skully AR motorcycle helmet with a head-up display; a named head-worn AR product."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: Skully is a smart motorcycle helmet with an AR heads-up display. It is a helmet HUD, not a VR/AR headset line, and the evidence is only a wearable-devices category line. Not reliably in scope."
   }
  ],
  "Skully AR-1": [
@@ -871,6 +1086,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:54 UTC",
    "why": "Sony stereoscopic head-mounted display line; non-tracking HMDs like Virtual Boy count"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: HMZ-T1 is a specific model of Sony's HMZ personal 3D viewer line (Wikipedia article exists); models are aliases of the line, so the line name HMZ would be the answer."
   }
  ],
  "Sony SmartEyeglass": [
@@ -920,6 +1142,14 @@
    "verdict": "alias",
    "when": "2026-12-22 21:54 UTC",
    "why": "Thales Scorpion is the same system as Scorpion HMCS."
+  },
+  {
+   "of": "Scorpion HMCS",
+   "outcome": "aliased to Scorpion HMCS",
+   "run": "precision check 2/2",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Thales Scorpion is the same system as Scorpion HMCS."
   }
  ],
  "Thales TopOwl": [
@@ -938,6 +1168,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:54 UTC",
    "why": "ThirdEye Gen X2 is a real MR glasses; ThirdEye line is real."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: X2 MR Glasses is a specific model of the ThirdEye line; the product line is ThirdEye, so the model is an alias."
   }
  ],
  "ThirdEye X2": [
@@ -957,6 +1194,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:54 UTC",
    "why": "ThirdEye MR glasses; line not otherwise present, model name commonly used"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: Real ThirdEye MR glasses, but X2 is a model of the ThirdEye line; model-level entries are aliases, not separate answers."
   }
  ],
  "Toshiba dynaEdge": [
@@ -984,6 +1228,14 @@
    "verdict": "alias",
    "when": "2026-12-22 21:54 UTC",
    "why": "Model of the Trimble XR line."
+  },
+  {
+   "of": "Trimble XR",
+   "outcome": "left: alias of 'Trimble XR', which is no tiered answer",
+   "run": "precision check 2/2",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "XR10 is a model in the Trimble XR line."
   }
  ],
  "VCASS": [
@@ -993,6 +1245,14 @@
    "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (39 more, 6 more flagged); flagged (stayed in the Inbox): JHMCS (JHMCS is a fighter-pilot helmet-mounted cueing system, a targeting and cueing HUD rather than a VR/AR headset product line. The only linked article is the generic helmet-mounted display page.); Gentex Scorpion (Scorpion HMCS is a helmet-mounted cueing system for aircraft, an aiming and cueing display rather than a VR/AR/MR headset. Evidence comes only from model memory.); Skully (Skully is a smart motorcycle helmet with an AR heads-up display. It is a helmet HUD, not a VR/AR headset line, and the evidence is only a wearable-devices category line. Not reliably in scope.); Recon Snow2 (Recon Snow2 is a goggle with a heads-up display for skiing. It shows data in a small display rather than providing VR/AR/MR spatial display. It is also a model, not a product line, and the evidence comes only from model memory.); Qualcomm VR820 (Qualcomm VR820 is a reference design/chip platform (Snapdragon 820 VR dev kit), not a named headset product line; hardware platform, not a product.); Nolo (Nolo is a 6DoF tracking/controller accessory (Nolo CV1) for phone and PC VR; OpenHMD driver is for trackers/controllers, not a headset. Nolo also makes the Nolo X1 standalone, but the name is chiefly a tracker brand.); AjnaXR Enterprise Edition (Listed on vrarwiki HMD list, so real, but 'Enterprise Edition' is an edition/SKU of AjnaXR; the line would be AjnaXR.); Sony HMZ-T1 (HMZ-T1 is a specific model of Sony's HMZ personal 3D viewer line (Wikipedia article exists); models are aliases of the line, so the line name HMZ would be the answer.); HP VR1000 (Listed on vrarwiki, but VR1000 is a model of HP's Windows Mixed Reality headset line (HP Reverb/WMR); a model SKU, not its own line.); Even Realities G1 (Real smart glasses with a display, but G1 is a model; the line is Even Realities, and the scope counts product lines only. Model-level answer is an alias.); ThirdEye X2 (Real ThirdEye MR glasses, but X2 is a model of the ThirdEye line; model-level entries are aliases, not separate answers.); Garmin Varia Vision (Real product, but it is a clip-on cycling heads-up display for sunglasses, a monocular data display, not a VR/AR headset or glasses. Not sure it counts as spatial AR.); ThirdEye Gen X2 (X2 MR Glasses is a specific model of the ThirdEye line; the product line is ThirdEye, so the model is an alias.)",
    "verdict": "alias",
    "when": "2026-12-22 21:54 UTC",
+   "why": "VCASS is the Super Cockpit's system name."
+  },
+  {
+   "of": "Super Cockpit",
+   "outcome": "aliased to Super Cockpit",
+   "run": "precision check 2/2",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
    "why": "VCASS is the Super Cockpit's system name."
   }
  ],
@@ -1034,6 +1294,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:54 UTC",
    "why": "VR-Tek WVR headsets, known by maker name like Pimax; OpenHMD driver"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: Only evidence is an OpenHMD driver directory name (drv_vrtek); an abbreviation/directory name, not a product line I can confirm. Unsure it exists as a named headset."
   }
  ],
  "VTime XR": [

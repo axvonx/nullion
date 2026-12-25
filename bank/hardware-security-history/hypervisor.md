@@ -140,7 +140,7 @@ id: hypervisor · domain: hardware-security-history · status: approved
 - PHYP | Power Hypervisor (auto)
 - VxWorks Hypervisor (auto)
 - mythril (auto)
-- Amdahl Multiple Domain Facility (auto)
+- Amdahl Multiple Domain Facility | Multiple Domain Facility (auto)
 - Bao (auto)
 - CertiKOS (auto)
 - Huawei FusionCompute | FusionCompute (auto)
@@ -181,9 +181,6 @@ id: hypervisor · domain: hardware-security-history · status: approved
   note: Whitaker, Shaw and Gribble's OSDI 2002 paper is credited as the first use of 'paravirtualization' in the literature, a year before Xen made it famous.
 
 ## Inbox
-- Merge (suggested: race)
-- Win4Lin (suggested: race)
-- Multiple Domain Facility (suggested: race)
 - HOSS (suggested: heisenbug)
 - go-microvm (suggested: race)
 - vbh (suggested: heisenbug)

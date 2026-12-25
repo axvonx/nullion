@@ -232,3 +232,140 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Map | associative array — Library higher-order function, not a language construct
 - SQL/PSM | Persistent Stored Modules | PSM — SQL/PSM is a language extension standard, not a feature
 - Tagged pointer | Pointer tagging — Implementation technique, not a language feature
+
+## 2026-12-25
+
+- %DECLARE | %DECLARE identifier_attribute_list (suggested: heisenbug) — A single PL/I preprocessor keyword spelled as code, with syntax placeholder.
+- Float | Floats (suggested: npe) — Single primitive data type and manual section heading; scope excludes single types and headings.
+- Alias (suggested: npe) — the precision check: The evidence is an SQL alias (a feature of SQL, a query language) from a disambiguation page; 'Alias' alone is a generic name, not a clear named language construct, and it is ambiguous.
+- ALTER statement (suggested: npe) — the precision check: ALTER is a COBOL verb (real) but the 'ALTER statement' evidence is None/memory only. COBOL ALTER is a real language feature, but the tier given (Null pointer exception, near-universal) is far too common; deep tier needed.
+- Fork (suggested: npe) — the precision check: In the J/APL sense it is a function train construct (same as Function trains), while the evidence from PL/I and Wikipedia 'Fork' refers to the OS process call; ambiguous bare name, not a clear language feature, and tier is far too common.
+- Horn clause (suggested: leak) — the precision check: Horn clause is a logic formula concept, not a language feature itself; Prolog's rules/facts are the features. Tier 'Memory leak' is also too common.
+- Scalar extension (suggested: heisenbug) — the precision check: Not a recognized programming language feature; the Wikipedia hit (Change of rings) is a math namesake and no source lists it. Unsure it exists as a language feature.
+- Tactics (suggested: leak) — the precision check: Tactics belong to proof assistants (Coq, Lean) and are a generic term, not a general programming language feature. Too generic, and the Wikipedia hit is a disambiguation page.
+- outer product operator (suggested: leak) — the precision check: Generic operator/variant of APL outer product; evidence is only memory, not a distinct named construct with an article; tier Memory leak too common.
+- @abs (suggested: leak) — the precision check: A builtin function (absolute value), and functions never count. Too obscure for the leak tier.
+- @addWithOverflow (suggested: race) — the precision check: A builtin function, and functions never count. Race tier would fit a specialist item.
+- @addrSpaceCast (suggested: race) — the precision check: A builtin function, and functions never count. Race tier would fit a specialist item.
+- @alignCast (suggested: race) — the precision check: A builtin function, and functions never count. Race tier would fit a specialist item.
+- @alignOf (suggested: leak) — the precision check: A builtin function, and functions never count.
+- @as (suggested: npe) — the precision check: A builtin function for explicit type coercion, and functions never count. Tier is also too common for a Zig builtin.
+- @atomicLoad (suggested: race) — the precision check: A builtin function, and functions never count. The general concept is an atomic operation, not this name.
+- @atomicRmw (suggested: race) — the precision check: A builtin function, and functions never count.
+- @atomicStore (suggested: race) — the precision check: A builtin function, and functions never count.
+- @cVaStart (suggested: heisenbug) — the precision check: Zig builtin function (varargs start); functions and API calls never count.
+- @call (suggested: race) — the precision check: Zig builtin function; functions never count.
+- @ceil (suggested: leak) — the precision check: Zig builtin function; functions and API calls never count.
+- @clz (suggested: race) — the precision check: Zig builtin function; functions/API calls never count.
+- @cmpxchgStrong (suggested: race) — the precision check: Zig builtin function for atomic compare-exchange; functions never count.
+- @cmpxchgWeak (suggested: race) — the precision check: Zig builtin function; the strong/weak variant is a function, not a named kind.
+- @compileError (suggested: leak) — the precision check: Zig builtin function; functions never count.
+- @compileLog (suggested: race) — the precision check: Zig builtin function for debug output at compile time; functions never count.
+- @constCast (suggested: race) — the precision check: Zig builtin function (cast); functions never count.
+- @cos (suggested: leak) — the precision check: Zig builtin math function; functions never count, and the tier would be too low anyway.
+- @ctz (suggested: race) — the precision check: Zig builtin function (count trailing zeros); functions never count.
+- @exp (suggested: race) — the precision check: Zig builtin function (listed in the Zig docs); the rule says functions never count. Race condition tier is also too common for it.
+- @exp2 (suggested: race) — the precision check: Zig builtin math function; functions never count. Tier is implausible.
+- @export (suggested: race) — the precision check: Zig builtin function, not a named kind of language feature. Tier is implausible.
+- @extern (suggested: race) — the precision check: Zig builtin function; functions never count. Tier is implausible.
+- @field (suggested: leak) — the precision check: Zig builtin function for field access by name. The cpython source line is unrelated. Tier is implausible.
+- @fieldParentPtr (suggested: heisenbug) — the precision check: Zig builtin function; functions never count. The deep-internals tier would fit if it were accepted.
+- @floatCast (suggested: race) — the precision check: Zig builtin cast function; functions never count. Tier is implausible.
+- @floatFromInt (suggested: race) — the precision check: Zig builtin conversion function; functions never count. Tier is implausible.
+- @floor (suggested: leak) — the precision check: Zig builtin math function; functions never count. Tier is implausible.
+- @frameAddress (suggested: heisenbug) — the precision check: Zig builtin function; functions never count. The deep-internals tier would fit if it were accepted.
+- @freeze (suggested: heisenbug) — the precision check: Zig builtin function listed in the manual; the rule excludes functions and API calls.
+- @fromBackingInt (suggested: heisenbug) — the precision check: Zig builtin function listed in the manual; the rule excludes functions and API calls.
+- @hasDecl (suggested: race) — the precision check: Zig builtin function listed in the manual; the rule excludes functions and API calls.
+- @hasField (suggested: race) — the precision check: Zig builtin function listed in the manual; the rule excludes functions and API calls.
+- @import (suggested: npe) — the precision check: Zig builtin function listed in the manual; the rule excludes functions. The Python 'import typing' line is unrelated.
+- @inComptime (suggested: heisenbug) — the precision check: Zig builtin function listed in the manual; the rule excludes functions and API calls.
+- @intCast (suggested: leak) — the precision check: Zig builtin function listed in the manual; the rule excludes functions and API calls.
+- @intFromBool (suggested: race) — the precision check: Zig builtin function listed in the manual; the rule excludes functions and API calls.
+- @intFromEnum (suggested: race) — the precision check: Zig builtin function listed in the manual; the rule excludes functions and API calls.
+- @intFromError (suggested: race) — the precision check: Zig builtin function listed in the manual; the rule excludes functions and API calls.
+- @intFromFloat (suggested: race) — the precision check: Builtin function in Zig; functions and API calls never count.
+- @intFromPtr (suggested: race) — the precision check: Builtin function in Zig; functions never count.
+- @log (suggested: leak) — the precision check: Builtin math function in Zig; functions never count.
+- @log10 (suggested: leak) — the precision check: Builtin math function in Zig; functions never count.
+- @log2 (suggested: leak) — the precision check: Builtin math function in Zig; functions never count.
+- @max (suggested: npe) — the precision check: Builtin function in Zig; functions never count.
+- @memcpy (suggested: leak) — the precision check: Builtin function in Zig; functions never count.
+- @memmove (suggested: leak) — the precision check: Builtin function in Zig; functions never count.
+- @memset (suggested: leak) — the precision check: Builtin function in Zig; functions never count.
+- @min (suggested: npe) — the precision check: Builtin function in Zig; functions never count.
+- @mod (suggested: leak) — the precision check: Zig builtin function (a function/API call, which never counts); the rust 'mod macro' line is a different thing. Tier too shallow.
+- @mulAdd (suggested: heisenbug) — the precision check: Zig builtin function listed in the docs, but functions never count as named kinds.
+- @mulWithOverflow (suggested: race) — the precision check: Zig builtin function; functions never count.
+- @offsetOf (suggested: race) — the precision check: Zig builtin function; functions never count.
+- @panic (suggested: npe) — the precision check: Zig builtin function; functions never count. Tier too shallow for a Zig-specific builtin.
+- @popCount (suggested: race) — the precision check: Zig builtin function; functions never count.
+- @prefetch (suggested: heisenbug) — the precision check: Zig builtin function; functions never count.
+- @ptrCast (suggested: leak) — the precision check: Zig builtin function; functions never count. Tier too shallow.
+- @ptrFromInt (suggested: race) — the precision check: Zig builtin function; functions never count.
+- @rem (suggested: leak) — the precision check: Zig builtin function; functions never count. Tier too shallow.
+- @setRuntimeSafety (suggested: heisenbug) — the precision check: Zig builtin function; functions never count.
+- @shlExact (suggested: race) — the precision check: Zig builtin function; functions never count.
+- @src (suggested: heisenbug) — the precision check: Zig builtin function; the rule excludes functions and API calls. Listed in the Zig manual, so it exists, but it is not a named kind.
+- @subWithOverflow (suggested: heisenbug) — the precision check: Zig builtin function (arithmetic with overflow). Functions never count, though it is real and in the manual.
+- @tagName (suggested: heisenbug) — the precision check: Zig builtin function that returns an enum tag's name. A function call, not a named feature kind.
+- @tan (suggested: heisenbug) — the precision check: Zig builtin math function. Functions never count.
+- @trap (suggested: heisenbug) — the precision check: Zig builtin function that emits a trap. A function, not a feature kind.
+- @trunc (suggested: heisenbug) — the precision check: Zig builtin math function for truncation. Functions never count.
+- @truncate (suggested: heisenbug) — the precision check: Zig builtin cast function. A function, not a named feature kind.
+- @typeInfo (suggested: heisenbug) — the precision check: Zig builtin function. Reflection is a feature, but this entry names a specific function, which is excluded.
+- @unionInit (suggested: heisenbug) — the precision check: Zig builtin function that initializes a union. A function call, not a kind.
+- @volatileCast (suggested: heisenbug) — the precision check: Zig builtin cast function. Functions never count.
+- @wasmMemoryGrow (suggested: heisenbug) — the precision check: Zig builtin function; the rule says functions and API calls never count.
+- @wasmMemorySize (suggested: heisenbug) — the precision check: Zig builtin function; functions never count.
+- @workGroupId (suggested: heisenbug) — the precision check: Zig builtin function for GPU work group id; functions never count.
+- @workGroupSize (suggested: heisenbug) — the precision check: Zig builtin function; functions never count.
+- @workItemId (suggested: heisenbug) — the precision check: Zig builtin function; functions never count.
+- Addition (suggested: off-by-one) — the precision check: Generic arithmetic operation heading in the Zig docs, not a named language feature; too generic and not a distinct construct.
+- Bit (suggested: npe) — the precision check: PL/I BIT is a data type, but the bare name 'Bit' is generic and conflates with the unit of information; too generic, not a clear feature name.
+- Bitwise AND (suggested: npe) — the precision check: An operator instance, a variant of the 'Bitwise operators' entry; keep the generic kind only.
+- Bitwise NOT (suggested: npe) — the precision check: A single operator, a variant of 'Bitwise operators'; not a separate entry.
+- Bitwise OR (suggested: npe) — the precision check: A single operator, a variant of 'Bitwise operators'; not a separate entry.
+- Bitwise XOR (suggested: npe) — the precision check: A single operator, a variant of 'Bitwise operators'; not a separate entry.
+- Boolean NOT (suggested: npe) — the precision check: A single operator (logical not), not a distinct kind; a variant of logical operators and covered by operators generally.
+- Built-in functions (suggested: npe) — the precision check: Functions and API calls never count; a generic grouping, not a named kind of feature (Zig's 'Builtin Functions' is a section name).
+- CPO (suggested: heisenbug) — the precision check: CPO is an abbreviation of 'customization point object' on cppreference; abbreviation of another entry, and the disambiguation page does not show a language feature; alias, not a new entry.
+- Compile-time variables (suggested: leak) — the precision check: Zig docs section on comptime variables is a facet of comptime, not a distinct named kind; overlaps with Compile-time parameters/expressions.
+- Explicit casts (suggested: npe) — the precision check: This is an inflection (plural) of explicit cast/explicit conversion, so it is an alias of Explicit conversion rather than a new entry.
+- FILE (suggested: npe) — the precision check: In PL/I, FILE is a keyword and attribute. The listing gives no named kind of feature, and the Wikipedia link is only a disambiguation page. It is also too generic, and the NPE tier would be too common.
+- FIXEDOVERFLOW (suggested: heisenbug) — the precision check: This is a PL/I condition name, which is a state or condition symbol, not a feature kind. Heisenbug is also too deep a tier for a listing on a source page.
+- FORMAT (suggested: npe) — the precision check: This is a PL/I statement keyword. The Wikipedia match is a namesake (Format (command)), and the answer is too generic for the NPE tier.
+- FloatMode.optimized Mode (suggested: heisenbug) — the precision check: Zig config symbol/enum state (FloatMode.optimized), not a named kind; the underlying feature is optimized float mode.
+- Freestanding and hosted environments | Freestanding and hosted (suggested: race) — the precision check: Duplicate of Freestanding implementation, which covers the same concept; this is a pair heading combining two kinds.
+- export fn | Functions export fn (suggested: race) — the precision check: A Zig keyword/declaration form heading under Functions, a syntax fragment rather than a named kind; the feature is exported functions.
+- Interrupt handling (suggested: npe) — the precision check: Generic OS/hardware concept; PL/I ON-conditions are the feature, and this is a generic description rather than a named construct.
+- Memory allocation (suggested: npe) — the precision check: Generic memory management concept, not a specific language feature; the cppreference heading covers allocation functions/operators.
+- Volatile pointers | Pointers volatile (suggested: race) — the precision check: Zig doc heading for a specific pointer qualifier use; it is a variant of the volatile qualifier, not its own kind.
+- Primitive values (suggested: leak) — the precision check: A Zig doc section heading for a group of built-in values, a generic description rather than a named kind; primitive types would be the real feature.
+- Result type | Result Types (suggested: npe) — the precision check: Zig 'Result Types' is a documented concept, but 'Result type' is a generic name that is also a Rust/functional type; as listed it is an alias-style plural variant and ambiguous, so not accepted as its own entry.
+- STRINGSIZE (suggested: heisenbug) — the precision check: PL/I built-in function; functions never count.
+- Specifiers (suggested: npe) — the precision check: Too generic. It is a heading on cppreference for a category of declaration keywords (constexpr, static, etc.), not a single named construct. Not a distinct feature name.
+- Storage duration and linkage (suggested: race) — the precision check: Cppreference page heading combining two concepts (storage duration, linkage); a compound heading, not one named kind. Storage duration specifiers and linkage are covered separately.
+- Pointer subtraction | Supports pointer subtraction (suggested: leak) — the precision check: Zig docs line is a capability bullet; pointer subtraction is a facet of pointer arithmetic, so it is an alias/sub-operation, not a separate kind.
+- Switching on Errors (suggested: leak) — the precision check: Zig doc section heading; it is a usage of switch, not a distinct named kind. Inflection/heading variant of switch.
+- Switching with Enum Literals (suggested: leak) — the precision check: Zig doc section heading describing a usage of switch with enum literals, not a distinct named feature.
+- Template parameters and arguments (suggested: npe) — the precision check: cppreference page title covering two concepts; a prose-style heading, not a single named kind. Covered by templates.
+- Two's complement wrapping | Twos-complement wrapping behavior (suggested: race) — the precision check: A description of integer overflow behavior in Zig, not a named language construct; it's a semantic behavior, not a feature kind.
+- Wrapping Operations (suggested: leak) — the precision check: This is a section heading that groups the wrapping operators, not a single named construct. The individual operators are listed separately.
+- XPF (suggested: heisenbug) — the precision check: XPF is a PL/I preprocessor-related or compiler term from a list on the PL/I page, not a clearly named language feature. It is probably an extended-precision float attribute or builtin name, which makes it a function or builtin, and the evidence is unclear.
+- based pointers | based (suggested: heisenbug) — the precision check: Evidence is BQN 'based' (unrelated) and unrelated source fragments; the alias 'based' is a common English word and not a verified language feature here.
+- const and volatile type qualifiers | const / volatile (suggested: npe) — the precision check: It is a combined entry for two separate features (const, volatile); the source line is 'const / volatile', so it should be split into individual entries.
+- const val (suggested: leak) — the precision check: 'const val' is Kotlin syntax, not a Zig construct, so the Zig doc source line does not support it; it is a declaration form of const, not a distinct named kind.
+- implicit (suggested: leak) — the precision check: A bare adjective, not a named construct; it is a fragment of terms like implicit conversion, and the Wikipedia page is a disambiguation. Not a kind.
+- new expression (suggested: race) — the precision check: Same construct as 'new' (alias/variant); duplicate of the 'new' entry.
+- shift (suggested: npe) — the precision check: BQN 'shift' is a primitive function (shift before/after), a function not a kind of feature; generic.
+- take (suggested: leak) — the precision check: BQN 'take' is a primitive function, i.e. a function not a language feature kind.
+- u128 (suggested: leak) — the precision check: A specific fixed-width integer type instance in Zig; the kind is fixed-width integer, so this is a specific instance, not a new entry.
+- u16 (suggested: npe) — the precision check: A specific fixed-width integer type instance in Zig; alias/instance of unsigned integer type, and too short/generic.
+- u32 (suggested: npe) — the precision check: Zig's fixed-width integer type u32 is a specific sized instance of the integer type family, and the evidence lists it only as a Zig doc entry; it is not a distinct language feature. The answer 'integer types' would cover it, so it is an alias/variant.
+- u64 (suggested: npe) — the precision check: A sized variant of Zig's unsigned integer types, not a separate named feature; it is the same kind as u32 and u8 and would be covered by 'integer types'.
+- u8 (suggested: npe) — the precision check: A sized variant of Zig's unsigned integer types, not a separate named feature; same reasoning as u32 and u64.
+- unreachable! (suggested: leak) — the precision check: The Zig docs list 'unreachable' (no '!'), so this is a spelling variant of that entry; 'unreachable!' is not the name used in the Zig docs. Rust's unreachable! is a macro, which never counts.
+- usize (suggested: leak) — the precision check: A pointer-sized integer type name in Zig and Rust; a specific sized type instance rather than a distinct feature, covered by 'integer types'.
+- while-else (suggested: leak) — the precision check: Zig's docs list 'while else' as a section of the while construct, so this is a spelling variant that folds into 'while'; it is a sub-form of the while loop, not a separate kind.
+- while with optionals (suggested: leak) — the precision check: A Zig manual section title describing a use of while with optional values; a descriptive phrase, not a distinct named kind (it's while loop plus optionals).

@@ -160,8 +160,4 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
   note: Denelcor's HEP of around 1982 is widely cited as the first commercial computer with fine-grained hardware multithreading, and Burton Smith carried its design into the Tera MTA.
 
 ## Inbox
-- Origin 2000 (suggested: leak)
-- SGI Origin 2000 (suggested: leak)
-- STARAN (suggested: race)
-- CDC 6400 (suggested: race)
 - Fujitsu VPP5000 (suggested: race)

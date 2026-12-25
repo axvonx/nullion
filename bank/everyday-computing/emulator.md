@@ -42,7 +42,7 @@ id: emulator · domain: everyday-computing · status: approved
 - DuckStation (auto)
 - Azahar (auto)
 - Tand-Em (auto)
-- Daphne (auto)
+- Daphne | Daphne Arcade Laserdisc Emulator (auto)
 - Vita3K (auto)
 - Lime3DS (auto)
 
@@ -209,10 +209,10 @@ id: emulator · domain: everyday-computing · status: approved
 - Power20 (auto)
 - Q-emuLator (auto)
 - QLay2 (auto)
-- Qaop/Java (auto)
+- Qaop/Java | Qaop/JS (auto)
 - Red Squirrel (auto)
 - RuMSX (auto)
-- SPC/AT (auto)
+- SPC/AT | SPC/AT Emulator (auto)
 - SainT (auto)
 - Sara (auto)
 - Shoebill (auto)
@@ -255,7 +255,7 @@ id: emulator · domain: everyday-computing · status: approved
 - CCS64 (auto)
 - Charon-AXP (auto)
 - Charon-VAX (auto)
-- Executor (auto)
+- Executor | ARDI Executor (auto)
 - KEGS (auto)
 - NeoCD (auto)
 - Oricutron (auto)
@@ -298,13 +298,13 @@ id: emulator · domain: everyday-computing · status: approved
 - Genesis Plus GX | GPGX (auto)
 - Nintendulator (auto)
 - Supermodel (auto)
+- Neko Project 21/W | NP21W (auto)
 
 ## Bit Flip
 - PearPC
   note: Released in 2004, it booted PowerPC Mac OS X on ordinary x86 PCs, slowly, a year before Apple announced its own move to Intel.
 
 ## Inbox
-- Simics (suggested: race)
 - Nebula (suggested: heisenbug)
 - Ootake (suggested: heisenbug)
 - Anex86 (suggested: heisenbug)
@@ -318,7 +318,6 @@ id: emulator · domain: everyday-computing · status: approved
 - Genecyst (suggested: heisenbug)
 - M88 (suggested: heisenbug)
 - Neko Project 21 (suggested: heisenbug)
-- Neko Project 21/W (suggested: heisenbug)
 - PX68k (suggested: heisenbug)
 - Panda3DS (suggested: race)
 - ShapeShifter (suggested: heisenbug)
@@ -342,8 +341,6 @@ id: emulator · domain: everyday-computing · status: approved
 - Pfau Zeh (suggested: heisenbug)
 - Phoebe (suggested: heisenbug)
 - Profi (suggested: heisenbug)
-- Qaop/JS (suggested: heisenbug)
-- SPC/AT Emulator (suggested: heisenbug)
 - VirtualC64 (suggested: leak)
 - VirtualXT (suggested: race)
 - XGS (suggested: heisenbug)

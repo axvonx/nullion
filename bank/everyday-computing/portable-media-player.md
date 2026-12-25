@@ -136,8 +136,6 @@ id: portable-media-player · domain: everyday-computing · status: approved
   note: Compaq's research lab built the first hard-disk MP3 player, sold from 1999 as the PJB-100, about two years before the iPod.
 
 ## Inbox
-- AGPTEK (suggested: race)
 - Daisy MP3 Player (suggested: race)
-- HitClips (suggested: heisenbug)
 - KLH Solo (suggested: heisenbug)
 - Mura Hi-Stepper (suggested: heisenbug)

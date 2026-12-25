@@ -27,6 +27,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:18 UTC",
    "why": "RFC 9700 OAuth security BCP names access token injection as an attack."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only."
   }
  ],
  "Account pre-hijacking": [
@@ -139,6 +146,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:18 UTC",
    "why": "Same attack as CL.0 request smuggling, testing heading."
+  },
+  {
+   "of": "CL.0 request smuggling",
+   "outcome": "aliased to CL.0 request smuggling",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Same attack as CL.0 request smuggling, testing heading."
   }
  ],
  "CL.0 request smuggling": [
@@ -233,6 +248,14 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
    "verdict": "alias",
    "when": "2026-12-23 02:18 UTC",
+   "why": "Variant of client-side cache poisoning using a redirect."
+  },
+  {
+   "of": "Client-side cache poisoning",
+   "outcome": "aliased to Client-side cache poisoning",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Variant of client-side cache poisoning using a redirect."
   }
  ],
@@ -429,6 +452,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:18 UTC",
    "why": "Filejacking is a named clickjacking-style browser file theft attack."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts."
   }
  ],
  "Form grabbing": [
@@ -447,6 +477,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:18 UTC",
    "why": "Frame counting is a named XS-Leaks technique."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source."
   }
  ],
  "H2.CL request smuggling": [
@@ -622,6 +659,14 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
    "verdict": "alias",
    "when": "2026-12-23 02:18 UTC",
+   "why": "Technique for non-blind request tunnelling, a tunnelling variant."
+  },
+  {
+   "of": "HTTP/2 request tunnelling",
+   "outcome": "aliased to HTTP request tunnelling",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Technique for non-blind request tunnelling, a tunnelling variant."
   }
  ],
@@ -834,6 +879,14 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Frame counting (Not an established web attack name; a generic/obscure term (TLS/video frame counting side channel) with no real source.); Access token injection (Generic/unclear term, not an established named web attack; OAuth-related token injection is a loose description. Source line is empty, memory only.); Filejacking (Real but it is a browser-based file-access trick via social engineering, not a clearly established web attack class; from memory with no article, so not confident it counts.)",
    "verdict": "alias",
    "when": "2026-12-23 02:18 UTC",
+   "why": "Server-side variant of pause-based desync."
+  },
+  {
+   "of": "Pause-based desync attacks",
+   "outcome": "aliased to Pause-based desync",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Server-side variant of pause-based desync."
   }
  ],

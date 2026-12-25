@@ -136,7 +136,4 @@ id: hardware-description-language · domain: hardware-security-history · status
   note: Lola is a hardware description language designed by Niklaus Wirth, creator of Pascal, and used with his Project Oberon hardware work.
 
 ## Inbox
-- Julia-Verilog (suggested: heisenbug)
-- Lucid (suggested: race)
-- PDL (suggested: heisenbug)
 - TI-HDL (suggested: heisenbug)

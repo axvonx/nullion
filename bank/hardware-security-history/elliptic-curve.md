@@ -118,7 +118,7 @@ id: elliptic-curve · domain: hardware-security-history · status: approved
 - BLS12-461 (auto)
 - BLS24-479 (auto)
 - BN-P638 (auto)
-- FP256BN (auto)
+- FP256BN | BN-P256 (auto)
 - FP512BN (auto)
 - Fp254BNb (auto)
 - GLS254 (auto)
@@ -139,8 +139,3 @@ id: elliptic-curve · domain: hardware-security-history · status: approved
 ## Bit Flip
 - FourQ
   note: FourQ (Costello and Longa, Microsoft Research, 2015) uses a four-dimensional scalar decomposition over a Mersenne-prime field and was the fastest known curve at the 128-bit security level when it was published.
-
-## Inbox
-- BLS12-383 (suggested: race)
-- BN-P256 (suggested: race)
-- wapip192v1 (suggested: heisenbug)

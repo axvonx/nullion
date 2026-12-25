@@ -47,9 +47,7 @@
    "under": "named by claude-opus-5-6-r1; also called 3D CIF, ATI3DCIF",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "ATI CIF": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called ATI C Interface, C Interface",
@@ -199,14 +197,6 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Diligent, Diligent Core, DiligentEngine",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Direct Graphics Access": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Direct_Graphics_Access",
-   "text": "Direct Graphics Access",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Direct Rendering Infrastructure": [
@@ -693,14 +683,6 @@
    "text": "Parallel computing platform: GPGPU libraries and application programming interface",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Radeon Rays": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called AMD FireRays, FireRays, RadeonRays",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "Redline": [

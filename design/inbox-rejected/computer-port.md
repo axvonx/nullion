@@ -59,3 +59,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Universal Power Adapter for Mobile Devices (suggested: heisenbug) — Standard title, not a typeable connector name.
 - XTX (suggested: heisenbug) — Module form factor, not a connector.
 - link (suggested: leak) — Fragment, not a connector name.
+
+## 2026-12-25
+
+- IDC (suggested: leak) — the precision check: Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.
+- Twinax (suggested: race) — the precision check: Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.
+- Digital Control Bus (suggested: heisenbug) — the precision check: Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.
+- Small Form-factor Pluggable (SFP) | Small Form-factor Pluggable (suggested: leak) — the precision check: A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.
+- X2 transceiver (suggested: heisenbug) — the precision check: A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.

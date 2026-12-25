@@ -227,14 +227,6 @@
    "when": "2026-12-21"
   }
  ],
- "DROWN of TLB": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-fresh",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
  "Data Bounce": [
   {
    "source": "model memory",
@@ -481,14 +473,6 @@
    "when": "2026-12-22"
   }
  ],
- "Leaky.page": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-fresh",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
  "Load+Reload": [
   {
    "source": "model memory",
@@ -642,14 +626,6 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "Percival's hyper-threading cache attack": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-fresh; also called Cache Missing for Fun and Profit",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
   }
  ],
  "PortSmash": [
@@ -825,6 +801,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Spectre v2": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Spectre BTB",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Spectre v3a": [
   {
    "source": "https://github.com/codexlynx/hardware-attacks-state-of-the-art/README.md",
@@ -837,14 +821,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-fresh; also called Spectre STL",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
- "Spectre-BTB": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-fresh; also called Spectre BTB",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
   }

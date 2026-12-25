@@ -193,3 +193,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Divide-and-conquer convex hull (suggested: npe) — Generic description; the named method is Preparata–Hong
 - Incremental convex hull (suggested: npe) — Generic description of a technique, not a named algorithm
+
+## 2026-12-25
+
+- RANSAC (suggested: race) — the precision check: Random sample consensus is a general robust model-fitting method from statistics and vision, not a geometric algorithm on points, segments, polygons or meshes, though it is listed under Computational geometry in the Wikipedia list of algorithms. Borderline, but it is a general estimation method.
+- Local convex hull (suggested: heisenbug) — the precision check: Wikipedia article is about a hull object (a local convex hull of a point set), not clearly a named method; the object named alone is out per the scope.
+- Megiddo's algorithm (suggested: race) — the precision check: Ambiguous: Megiddo's prune-and-search covers linear programming in fixed dimension and parametric search, not a single geometric algorithm name; unsure it is a distinct geometric entry.
+- Mulmuley's segment intersection (suggested: race) — the precision check: Mulmuley's randomized incremental intersection algorithm exists but this is a descriptive phrase, not a name experts use as such; unsure.
+- Sloan's algorithm (suggested: race) — the precision check: Sloan's algorithm is a graph/matrix bandwidth and profile reordering algorithm, not computational geometry. Sloan also has a Delaunay-related paper, but the name refers to the reordering.

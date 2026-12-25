@@ -87,27 +87,6 @@
    "when": "2026-12-22"
   }
  ],
- "Blue Whale Clustered file system": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
-   "text": "Blue Whale Clustered file system",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://handwiki.org/wiki/List_of_file_systems",
-   "text": "Blue Whale Clustered file system",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 662",
-   "text": "Blue Whale Clustered file system",
-   "under": "refs/wikipedia-lists/List_of_file_systems.links.txt (registry lines)",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
  "Coffee": [
   {
    "source": "model memory",
@@ -264,13 +243,6 @@
    "source": "batch-00.txt line 345",
    "text": "GEMDOS",
    "under": "refs/wikipedia-lists/Comparison_of_file_systems.links.txt (registry lines)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "GFS": [
-  {
-   "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -576,14 +548,6 @@
    "when": "2026-12-22"
   }
  ],
- "PolyServe File System": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_file_systems",
-   "text": "PolyServe File System",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "ProDOS": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
@@ -623,34 +587,6 @@
    "source": "batch-00.txt line 493",
    "text": "QDOS (SCP)",
    "under": "refs/wikipedia-lists/Comparison_of_file_systems.links.txt (registry lines)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "QNX": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
-   "text": "QNX",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://handwiki.org/wiki/List_of_file_systems",
-   "text": "QNX",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 963",
-   "text": "QNX",
-   "under": "refs/wikipedia-lists/List_of_file_systems.links.txt (registry lines)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "RFS": [
-  {
-   "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -849,27 +785,6 @@
    "when": "2026-12-22"
   }
  ],
- "StorNext File System": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
-   "text": "StorNext File System",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://handwiki.org/wiki/List_of_file_systems",
-   "text": "StorNext File System",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 1023",
-   "text": "StorNext File System",
-   "under": "refs/wikipedia-lists/List_of_file_systems.links.txt (registry lines)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Strata": [
   {
    "source": "github:utsaslab/WineFS README.md",
@@ -916,20 +831,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Beta Disk, TRDOS",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "TRSDOS": [
-  {
-   "source": "wiki:TRSDOS",
-   "under": "its own article",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }

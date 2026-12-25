@@ -43,3 +43,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-22
 
 - PTSO (suggested: heisenbug) — Persistency model for NVM ordering; its consistency part is plain x86-TSO.
+
+## 2026-12-25
+
+- Delta consistency (suggested: race) — the precision check: Wikipedia lists it under consistency models, but it is a replicated-service/distributed-systems time-bounded consistency level (eventual consistency variant), out of scope per spec's replicated-database consistency levels.
+- Flat model (suggested: race) — the precision check: Generic phrase, not a recognized memory consistency model name; no evidence it exists as one.
+- Properly labeled models (suggested: heisenbug) — the precision check: Properly-labeled (PL) programs are a class of programs in Gharachorloo's work on release consistency, not a distinct named model; generic plural description.

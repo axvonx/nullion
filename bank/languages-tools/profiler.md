@@ -185,7 +185,7 @@ id: profiler · domain: languages-tools · status: approved
 - ofxTimeMeasurements (auto)
 - Radeon Compute Profiler | RCP (auto)
 - Amazon CodeGuru Profiler | CodeGuru Profiler (auto)
-- Elastic Universal Profiling | Universal Profiling (auto)
+- Elastic Universal Profiling | Universal Profiling | Prodfiler (auto)
 - Unreal Insights (auto)
 - Kokkos Tools (auto)
 - memtrail (auto)
@@ -245,6 +245,4 @@ id: profiler · domain: languages-tools · status: approved
   note: Quantify was a performance profiler from Pure Software, the company Reed Hastings founded in 1991 before he co-founded Netflix.
 
 ## Inbox
-- Cpuusage (suggested: heisenbug)
 - JS-Profiler (suggested: race)
-- Prodfiler (suggested: heisenbug)

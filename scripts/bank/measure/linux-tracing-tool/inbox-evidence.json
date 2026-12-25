@@ -14,7 +14,7 @@
    "when": "2026-12-21"
   }
  ],
- "BCC (BPF Compiler Collection)": [
+ "BCC": [
   {
    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
    "text": "The bcc frontend for eBPF",
@@ -51,27 +51,12 @@
    "when": "2026-12-22"
   }
  ],
- "CoreSight Embedded Cross Trigger": [
-  {
-   "source": "https://docs.kernel.org/6.15/trace/index.html",
-   "text": "CoreSight Embedded Cross Trigger",
-   "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "CoreSight System Configuration Manager": [
   {
    "source": "https://docs.kernel.org/6.15/trace/index.html",
    "text": "CoreSight System Configuration Manager",
    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "CoreSight TPDA": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "DProbes": [
@@ -121,14 +106,6 @@
    "when": "2026-12-22"
   }
  ],
- "GFXReconstruct": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called gfxrecon, gfxreconstruct",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "GPUVis": [
   {
    "source": "github:mikesart/gpuvis README.md",
@@ -149,13 +126,6 @@
    "text": "HUATUO",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Hardware Trace Macro": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "HiSilicon PCIe Tune and Trace (PTT)": [
@@ -245,14 +215,6 @@
    "when": "2026-12-22"
   }
  ],
- "Last Branch Record": [
-  {
-   "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
-  }
- ],
  "LatencyTOP": [
   {
    "source": "unknown",
@@ -288,6 +250,12 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called ROCm Systems Profiler, rocprof-sys",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Omnitrace, omnitrace",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -345,14 +313,6 @@
    "when": "2026-12-22"
   }
  ],
- "RV wip monitor": [
-  {
-   "source": "https://docs.kernel.org/6.15/trace/index.html",
-   "text": "Monitor wip",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "RV wwnr monitor": [
   {
    "source": "https://docs.kernel.org/6.15/trace/index.html",
@@ -375,9 +335,7 @@
    "text": "Runtime Verification",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "S390 Debug Feature": [
+  },
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
@@ -403,14 +361,6 @@
   {
    "source": "https://docs.kernel.org/6.15/trace/index.html",
    "text": "System Trace Module stm_source",
-   "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "SystemTap lwtools": [
-  {
-   "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
-   "text": "systemtap-lwtools",
    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -454,9 +404,7 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Trace performance monitoring and diagnostics monitor": [
+  },
   {
    "source": "https://docs.kernel.org/6.15/trace/index.html",
    "text": "Trace performance monitoring and diagnostics monitor",
@@ -502,20 +450,6 @@
    "when": "2026-12-21"
   }
  ],
- "VOGL": [
-  {
-   "source": "wiki:VOGL",
-   "under": "its own article",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Valve VOGL, vogl",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "VampirTrace": [
   {
    "source": "model memory",
@@ -546,14 +480,6 @@
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "fentry": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called BPF trampoline, fexit",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "fprobe": [
@@ -741,22 +667,7 @@
    "when": "2026-12-07"
   }
  ],
- "rocprofiler-systems": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Omnitrace, omnitrace",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "rtla hwnoise": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "rv-mon": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",

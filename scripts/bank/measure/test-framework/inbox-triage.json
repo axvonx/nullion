@@ -224,6 +224,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 03:59 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:22 UTC",
+   "why": ""
   }
  ],
  "FReT": [
@@ -553,6 +560,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 03:59 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:22 UTC",
+   "why": ""
   }
  ],
  "Sahi": [
@@ -623,6 +637,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:59 UTC",
    "why": "STF: OpenSolaris test harness that ran the Solaris Test Collection suites."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Not sure it exists under that name; illumos/Solaris used STF historically but evidence is only model memory, so unreliable."
   }
  ],
  "Spec Explorer": [

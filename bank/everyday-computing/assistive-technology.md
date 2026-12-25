@@ -215,7 +215,7 @@ id: assistive-technology · domain: everyday-computing · status: approved
 - Microsurf (auto)
 - Model T Reader (auto)
 - Soft Vert (auto)
-- TeleTender (auto)
+- TeleTender | TeleTender.org (auto)
 - Virgo (auto)
 - Window Bridge (auto)
 - Aira (auto)
@@ -309,8 +309,3 @@ id: assistive-technology · domain: everyday-computing · status: approved
 ## Bit Flip
 - Optophone
   note: Invented by Edmund Fournier d'Albe in 1913, the optophone scanned printed text and turned the letters into musical tones that a blind reader learned to recognise, making it one of the first reading machines for the blind.
-
-## Inbox
-- Spoken (suggested: heisenbug)
-- Dragonfly (suggested: race)
-- TeleTender.org (suggested: heisenbug)

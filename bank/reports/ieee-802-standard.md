@@ -267,3 +267,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/ieee-802-standard.md: 42.
 - Left for you in the Inbox: 34 (18 unsure, 0 proposed aliases, 16 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-25 05:23 UTC (Sonnet; its 0 unsure to Opus, which answered 0; precision check 4/4)
+
+- Accepted into their suggested tiers as (auto), no source names them (4): IEEE 802.1B-1992, IEEE 802.1E-1990, IEEE 802.1F-1993, IEEE 802.1G-1996.
+- Folded into an existing answer as an alias (7): Ethernet (IEEE 802.3) -> 802.3, IEEE 802.11be (Extremely High Throughput) -> 802.11be, 802.1DP [ edit ] -> 802.1DP, Ethernet in the First Mile (IEEE 802.3ah) -> Ethernet in the first mile, IEEE 802.21 (Media Independent Handover) -> 802.21, 100BASE-T1L -> IEEE 802.3dg, 10BASE-T1M -> IEEE 802.3da.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/ieee-802-standard.md: 2.
+- Left for you in the Inbox: 21 (9 unsure, 0 proposed aliases, 12 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

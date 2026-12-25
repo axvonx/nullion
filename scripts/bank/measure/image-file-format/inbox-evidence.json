@@ -209,14 +209,6 @@
    "when": "2026-12-22"
   }
  ],
- "ANSI Art": [
-  {
-   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
-   "text": "ANSI Art",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "ARF": [
   {
    "source": "http://fileformats.archiveteam.org/wiki/Graphics",
@@ -311,14 +303,6 @@
   {
    "source": "http://fileformats.archiveteam.org/wiki/Graphics",
    "text": "Acorn Sprite",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Adobe DNG (Digital Negative)": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
-   "text": ".raw .rwl .dng",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -749,9 +733,7 @@
    "text": "BSB",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "BSB (Maptech/NOAA BSB)": [
+  },
   {
    "source": "https://gdal.org/en/stable/drivers/raster/index.html",
    "text": "BSB -- Maptech/NOAA BSB Nautical Chart Format",
@@ -765,9 +747,7 @@
    "text": "BT",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "BT (VTP .bt)": [
+  },
   {
    "source": "https://gdal.org/en/stable/drivers/raster/index.html",
    "text": "BT -- VTP .bt Binary Terrain Format",
@@ -1178,9 +1158,7 @@
    "text": "CUR",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "CUR (Windows cursor)": [
+  },
   {
    "source": "http://fileformats.archiveteam.org/wiki/Graphics",
    "text": "Windows 1.0 Cursor",
@@ -1188,7 +1166,7 @@
    "when": "2026-12-22"
   }
  ],
- "CUT (Dr. Halo)": [
+ "CUT": [
   {
    "source": "http://fileformats.archiveteam.org/wiki/Graphics",
    "text": "Dr. Halo CUT",
@@ -1495,18 +1473,16 @@
    "when": "2026-12-06"
   }
  ],
- "DICONDE": [
-  {
-   "source": "https://graphicsmagick.sourceforge.io/formats.html",
-   "text": "DICONDE",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "DIMAP": [
   {
    "source": "https://gdal.org/en/stable/drivers/raster/index.html",
    "text": "DIMAP",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "DIMAP -- Spot DIMAP",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -1539,6 +1515,14 @@
   {
    "source": "http://fileformats.archiveteam.org/wiki/Graphics",
    "text": "DM4",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "DNG": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Raw_image_format",
+   "text": ".raw .rwl .dng",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -1617,14 +1601,6 @@
   {
    "source": "http://fileformats.archiveteam.org/wiki/Graphics",
    "text": "DataShow Sprite",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Daylon Leveller Heightfield": [
-  {
-   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
-   "text": "Leveller -- Daylon Leveller Heightfield",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -2007,6 +1983,12 @@
    "text": "ER Mapper Raster",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "ERS -- ERMapper .ERS",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "ER Mapper Vector": [
@@ -2063,14 +2045,6 @@
   {
    "source": "http://fileformats.archiveteam.org/wiki/Graphics",
    "text": "ERI",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "ERMapper ERS": [
-  {
-   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
-   "text": "ERS -- ERMapper .ERS",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -2770,9 +2744,7 @@
    "text": "HF2",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "HF2/HFZ": [
+  },
   {
    "source": "https://gdal.org/en/stable/drivers/raster/index.html",
    "text": "HF2 -- HF2/HFZ heightfield raster",
@@ -3012,9 +2984,7 @@
    "text": "ICO/CUR",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "ICO (Windows icon)": [
+  },
   {
    "source": "http://fileformats.archiveteam.org/wiki/Graphics",
    "text": "Windows 1.0 Icon",
@@ -3232,14 +3202,6 @@
    "text": "ImgStar",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "ImmerVision IVP": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/vnd.immervision-ivp",
-   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "ImmerVision IVU": [
@@ -3649,14 +3611,6 @@
    "when": "2026-12-06"
   }
  ],
- "KDE Karbon": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/vnd.kde.karbon",
-   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "KDE Kontour": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -3887,9 +3841,7 @@
    "text": "Laughing Dog Screen Maker",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Laughing Dog Screen Maker COM file": [
+  },
   {
    "source": "http://fileformats.archiveteam.org/wiki/Graphics",
    "text": "Laughing Dog Screen Maker COM file",
@@ -3917,6 +3869,12 @@
   {
    "source": "https://gdal.org/en/stable/drivers/raster/index.html",
    "text": "Leveller",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "Leveller -- Daylon Leveller Heightfield",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -4611,9 +4569,7 @@
    "text": "NWT_GRD",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "NWT_GRD/NWT_GRC": [
+  },
   {
    "source": "https://gdal.org/en/stable/drivers/raster/index.html",
    "text": "NWT_GRD/NWT_GRC -- Northwood/Vertical Mapper File Format",
@@ -4701,18 +4657,16 @@
    "when": "2026-12-22"
   }
  ],
- "Nokia Logo Manager bitmap (NOL)": [
-  {
-   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
-   "text": "Nokia Logo Manager bitmap",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Nokia Operator Logo (NOL)": [
   {
    "source": "http://fileformats.archiveteam.org/wiki/Graphics",
    "text": "Nokia Operator Logo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "Nokia Logo Manager bitmap",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -4837,14 +4791,6 @@
    "text": "OpenDocument Graphics",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "OpenDocument Image": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "vnd.oasis.opendocument.image",
-   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "OpenDocument Image (ODI)": [
@@ -4993,17 +4939,13 @@
    "text": "PDS",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "PDS3": [
+  },
   {
    "source": "https://gdal.org/en/stable/drivers/raster/index.html",
    "text": "PDS -- Planetary Data System v3",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "PDS4": [
+  },
   {
    "source": "http://fileformats.archiveteam.org/wiki/Graphics",
    "text": "PDS4",
@@ -5103,6 +5045,18 @@
   {
    "source": "https://gdal.org/en/stable/drivers/raster/index.html",
    "text": "PHOTOMOD Raster File",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
+   "text": "PRF",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
+   "text": "PRF",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -5254,20 +5208,6 @@
   {
    "source": "http://fileformats.archiveteam.org/wiki/Graphics",
    "text": "PNG Plus",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "PRF": [
-  {
-   "source": "http://fileformats.archiveteam.org/wiki/Graphics",
-   "text": "PRF",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
-   "text": "PRF",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -6329,14 +6269,6 @@
    "when": "2026-12-22"
   }
  ],
- "Spot DIMAP": [
-  {
-   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
-   "text": "DIMAP -- Spot DIMAP",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Sprite Master": [
   {
    "source": "http://fileformats.archiveteam.org/wiki/Graphics",
@@ -6505,7 +6437,7 @@
    "when": "2026-12-22"
   }
  ],
- "TGA (Truevision TARGA)": [
+ "TGA": [
   {
    "source": "https://gdal.org/en/stable/drivers/raster/index.html",
    "text": "TGA -- TARGA Image File Format",
@@ -6875,14 +6807,6 @@
   {
    "source": "http://fileformats.archiveteam.org/wiki/Graphics",
    "text": "UNIX Plot Format",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "USGS ASCII DEM": [
-  {
-   "source": "https://gdal.org/en/stable/drivers/raster/index.html",
-   "text": "USGSDEM -- USGS ASCII DEM",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -7470,14 +7394,6 @@
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "vnd.3lightssoftware.imagescal",
-   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "vnd.drawoble.drawing+zip": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "vnd.drawoble.drawing+zip",
    "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
    "when": "2026-12-07"
   }

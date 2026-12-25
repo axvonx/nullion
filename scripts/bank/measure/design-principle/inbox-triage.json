@@ -53,6 +53,16 @@
    "verdict": "alias",
    "when": "2026-12-23 03:40 UTC",
    "why": "Variant title of broken windows; but out of scope anyway."
+  },
+  {
+   "first_why": "Pragmatic Programmer software-entropy idea; arguably a maintenance maxim, not design principle.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Named software maintenance principle from The Pragmatic Programmer; listed in hacker-laws as Broken Windows Theory."
   }
  ],
  "Broken Windows Theory": [
@@ -136,6 +146,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 03:40 UTC",
    "why": ""
+  },
+  {
+   "of": "DRY",
+   "outcome": "aliased to DRY",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Bracket only expands the acronym DRY."
   }
  ],
  "Decoupling": [
@@ -174,6 +192,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-23 03:40 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/1",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:18 UTC",
    "why": ""
   }
  ],
@@ -437,6 +462,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:40 UTC",
    "why": "Codd's rule 8 and an ANSI/SPARC design principle for databases"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: A database concept (a property of data models), not a named software design principle. Wikipedia 'Data independence' covers the concept, not a principle in this sense."
   }
  ],
  "Premature Optimization": [

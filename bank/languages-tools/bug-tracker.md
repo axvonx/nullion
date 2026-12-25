@@ -44,7 +44,7 @@ id: bug-tracker · domain: languages-tools · status: approved
 - Axosoft OnTime | OnTime (auto)
 - Linear (auto)
 - StarTeam | Borland StarTeam | OpenText StarTeam (auto)
-- HP Quality Center | Quality Center | HP ALM | Micro Focus ALM (auto)
+- HP Quality Center | Quality Center | HP ALM | Micro Focus ALM | OpenText Quality Center | HP Application Lifecycle Management (auto)
 - OTRS | Open Ticket Request System (auto)
 - PTC Integrity | MKS Integrity | Integrity Lifecycle Manager (auto)
 
@@ -151,7 +151,4 @@ id: bug-tracker · domain: languages-tools · status: approved
   note: Written in 2008 by GitHub co-founder Scott Chacon, it kept its tickets on a dedicated branch inside the Git repository itself.
 
 ## Inbox
-- Targetprocess (suggested: heisenbug)
-- OpenText Quality Center (suggested: race)
-- HP Application Lifecycle Management (suggested: race)
 - TicGit-ng (suggested: heisenbug)

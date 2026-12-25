@@ -125,14 +125,6 @@
    "when": "2026-12-07"
   }
  ],
- "CakePHP": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_object%E2%80%93relational_mapping_software",
-   "text": "CakePHP",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "CakePHP ORM": [
   {
    "source": "github:ziadoz/awesome-php README.md",
@@ -233,6 +225,12 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called XPO, eXpress Persistent Objects",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called DevExpress XPO, eXpress Persistent Objects",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -667,14 +665,6 @@
    "when": "2026-12-21"
   }
  ],
- "Spot": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Spot ORM, Spot2",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Spot2": [
   {
    "source": "github:ziadoz/awesome-php README.md",
@@ -685,6 +675,12 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Spot, Spot ORM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Spot ORM, Spot2",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -805,14 +801,6 @@
    "text": "WebObjects",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "XPO": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called DevExpress XPO, eXpress Persistent Objects",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "beego": [

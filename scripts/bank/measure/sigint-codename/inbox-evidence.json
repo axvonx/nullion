@@ -22,14 +22,6 @@
    "when": "2026-12-06"
   }
  ],
- "ASTRAL PROJECTION": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-fresh; also called ASTRALPROJECTION",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
  "AURORAGOLD": [
   {
    "source": "model memory",
@@ -81,20 +73,6 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Banana Glee, BananaGlee",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "BANYAN": [
-  {
-   "source": "url:https://www.electrospaces.net/p/nicknames-and-codewords.html",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-fresh",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
   }
  ],
  "BENIGNCERTAIN": [
@@ -1202,22 +1180,6 @@
    "when": "2026-12-22"
   }
  ],
- "Olympic Games": [
-  {
-   "source": "batch-00.txt line 155",
-   "text": "Operation Olympic Games",
-   "under": "Wikipedia Category:National Security Agency (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 286",
-   "text": "Operation Olympic Games",
-   "under": "Wikipedia Category:National Security Agency operations (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "PATHFINDER": [
   {
    "source": "https://www.electrospaces.net/p/nicknames-and-codewords.html",
@@ -1513,20 +1475,6 @@
    "when": "2026-12-06"
   }
  ],
- "SKIDROWE": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Skidrowe",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Skidrowe",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
  "SLIPSTREAM": [
   {
    "source": "url:https://theintercept.com/2014/07/14/manipulating-online-polls-ways-british-spies-seek-control-internet/",
@@ -1656,20 +1604,6 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Shifting Shadow": [
-  {
-   "source": "url:https://www.electrospaces.net/p/nicknames-and-codewords.html",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-fresh; also called SHIFTING SHADOW",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
   }
  ],
  "Silverlord": [
@@ -1820,14 +1754,6 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Unified Targeting Tool": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Unified_Targeting_Tool",
-   "text": "Database query tool used by NSA",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "VALIDATOR": [

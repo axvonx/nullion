@@ -49,7 +49,7 @@ id: template-engine · domain: languages-tools · status: approved
 - PHP Text Template (auto)
 - Enlive (auto)
 - NVelocity (auto)
-- Spark View Engine (auto)
+- Spark View Engine | Spark (auto)
 - Heist (auto)
 - DotLiquid (auto)
 - Scalate (auto)
@@ -183,6 +183,4 @@ id: template-engine · domain: languages-tools · status: approved
   note: An early Java servlet template engine whose design inspired Apache Velocity, which Jakarta built as an Apache-licensed alternative to it.
 
 ## Inbox
-- ECR (suggested: race)
 - Calliope (suggested: heisenbug)
-- Spark (suggested: npe)

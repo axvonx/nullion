@@ -155,6 +155,14 @@
    "verdict": "alias",
    "when": "2026-12-22 22:58 UTC",
    "why": "Compact variant of bacterial foraging optimization"
+  },
+  {
+   "of": "bacterial foraging optimization",
+   "outcome": "aliased to Bacterial foraging optimization",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:09 UTC",
+   "why": "Compact variant of bacterial foraging optimization"
   }
  ],
  "Compact Particle Swarm Optimization": [
@@ -204,6 +212,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:58 UTC",
    "why": "Critical ratio is a named scheduling dispatch rule."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:09 UTC",
+   "why": "the precision check: Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule."
   }
  ],
  "Cross-exchange": [
@@ -288,6 +303,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:58 UTC",
    "why": "Espresso is a named heuristic for NP-hard two-level logic minimization; the method is in scope."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:09 UTC",
+   "why": "the precision check: Espresso is a heuristic logic minimizer for two-level Boolean functions (a real heuristic), but it is also a program for digital logic minimization, which is a neighbouring domain, not a general combinatorial optimization metaheuristic. The Out rule excludes the software that implements a method, and the evidence line describes it as a computer program."
   }
  ],
  "Extended compact genetic algorithm": [
@@ -315,6 +337,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:58 UTC",
    "why": "Feasibility pump is a well-known MIP primal heuristic."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:09 UTC",
+   "why": "the precision check: Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem."
   }
  ],
  "First Fit Decreasing": [
@@ -342,6 +371,14 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): Relaxation enforced neighborhood search (RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope.); Critical ratio rule (Critical ratio is a job-scheduling dispatching priority rule, not a search heuristic for a combinatorial optimization problem in the sense of the scope; borderline, but it is a simple dispatch rule.); Feasibility pump (Feasibility pump is a primal heuristic for finding feasible solutions to MIP problems; it is a solver-internal heuristic for mixed-integer programming, not a combinatorial optimization metaheuristic or local search per the scope. Borderline, but it targets MIP feasibility rather than a combinatorial problem.); Louvain method (Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity.)",
    "verdict": "alias",
    "when": "2026-12-22 22:58 UTC",
+   "why": "Same method, different wording."
+  },
+  {
+   "of": "Fisher-Jaikumar algorithm",
+   "outcome": "aliased to Fisher-Jaikumar algorithm",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:09 UTC",
    "why": "Same method, different wording."
   }
  ],
@@ -420,6 +457,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:58 UTC",
    "why": "Named greedy local search for discrete MRF labeling, an NP-hard combinatorial problem."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:09 UTC",
+   "why": "the precision check: Iterated conditional modes is a greedy local optimization for MAP estimation in Markov random fields (image processing/statistics), not a named combinatorial optimization heuristic in the OR sense. It is a neighbouring-domain method, so reject."
   }
  ],
  "Label propagation algorithm": [
@@ -483,6 +527,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:58 UTC",
    "why": "Greedy heuristic for NP-hard modularity maximization"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:09 UTC",
+   "why": "the precision check: Community detection modularity-greedy algorithm on networks, not a heuristic for a combinatorial optimization problem in the OR sense; out of scope, though it greedily optimizes modularity."
   }
  ],
  "MIMIC": [
@@ -631,6 +682,17 @@
    "verdict": "alias",
    "when": "2026-12-22 22:58 UTC",
    "why": "OR-Tools name for the nearest-neighbour construction rule"
+  },
+  {
+   "first_why": "OR-Tools first-solution strategy name; construction rule but solver setting.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "nearest neighbour",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:09 UTC",
+   "why": "OR-Tools name for the nearest-neighbour construction rule"
   }
  ],
  "Petal algorithm": [
@@ -682,6 +744,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:58 UTC",
    "why": "RENS is a named MIP neighbourhood search heuristic."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:09 UTC",
+   "why": "the precision check: RENS is a MIP solver primal heuristic (Berthold) built into solvers like SCIP; it relies on LP relaxation, which is a solver-internal method rather than a combinatorial metaheuristic in scope."
   }
  ],
  "Relaxation induced neighborhood search": [

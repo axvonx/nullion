@@ -77,9 +77,7 @@
    "text": "Once And Only Once",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "DRY (Don't Repeat Yourself)": [
+  },
   {
    "source": "https://java-design-patterns.com/principles",
    "text": "Keep things DRY",
@@ -433,14 +431,6 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Parse dont validate, parse don't validate",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Physical data independence": [
-  {
-   "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
   }
  ],
  "Privacy by default": [

@@ -43,3 +43,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Simplified Hierarchy Extraction (suggested: heisenbug) — Extracts clusters from an existing hierarchy; a post-processing step, not a clustering algorithm
 - TrimmedMeanApproach (suggested: heisenbug) — ELKI spatial outlier detection method, not clustering
 - TrivialAllInOne (suggested: heisenbug) — Trivial baseline putting all points in one cluster, not a real algorithm
+
+## 2026-12-25
+
+- Dendrite method | A Dendrite Method for Cluster Analysis (suggested: heisenbug) — the precision check: No source line and no article; I can't confirm it exists as a named clustering algorithm, so it is rejected as unverified.

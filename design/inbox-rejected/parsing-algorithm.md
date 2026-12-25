@@ -90,3 +90,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Chu-Liu/Edmonds algorithm — Graph spanning-arborescence algorithm, not a parsing algorithm itself
 - Floyd-Evans productions — Production language notation for writing parsers, not an algorithm
 - Parser combinators — Programming technique or library style, not one named algorithm
+
+## 2026-12-25
+
+- Monadic parsing (suggested: leak) — Functional style of structuring parser combinators, not a specific algorithm; underlying algorithm is usually recursive descent.
+- Parser combinator | Combinator (suggested: race) — Higher-order function for building parsers; a construction technique spanning several algorithms, not one algorithm.
+- Data-oriented parsing (suggested: heisenbug) — the precision check: Data-oriented parsing (DOP) is a statistical natural-language parsing framework (Rens Bod) that learns tree fragments from a treebank, not a named algorithm for parsing token streams under the programming-language parsing scope. It is a model/framework for NLP, so it is out of scope for this category. Tier Heisenbug would be fine if it counted.

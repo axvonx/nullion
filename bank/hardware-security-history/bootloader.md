@@ -156,11 +156,3 @@ id: bootloader · domain: hardware-security-history · status: approved
 ## Bit Flip
 - iBoot
   note: In February 2018 source code for iBoot, the iPhone's second-stage boot loader, was posted to GitHub, and Apple filed a DMCA takedown to remove it.
-
-## Inbox
-- LinuxBoot (suggested: heisenbug)
-- Ventoy (suggested: leak)
-- NetBSD boot (suggested: leak)
-- SYSBOOT (suggested: heisenbug)
-- arm9loaderhax (suggested: heisenbug)
-- boot9strap (suggested: heisenbug)

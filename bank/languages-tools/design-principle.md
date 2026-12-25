@@ -4,7 +4,7 @@ id: design-principle · domain: languages-tools · status: approved
 
 ## Off-by-one
 - KISS | KISS principle | Keep it simple | Keep it simple stupid | Keep it stupid simple | Keep it simple, silly | keep it short and simple | keep it small and simple | Keep It Simple Sailor | KISS concept | Keep it simple, soldier | KISS: Keep It Simple, Stupid (auto)
-- DRY | Don't repeat yourself | DRY principle | Once and Only Once | Do not repeat yourself (auto)
+- DRY | Don't repeat yourself | DRY principle | Once and Only Once | Do not repeat yourself | DRY (Don't Repeat Yourself) | Keep things DRY (auto)
 - Separation of concerns | SoC | Separation of concern | Separation of concerns principle (auto)
 - SOLID | Single-responsibility principle | Open–closed principle | Interface segregation principle | Interface segregation | SOLID principles | SOLID design principles | OCP (auto)
 - Form follows function | Functional formism | Form ever follows function (auto)
@@ -43,7 +43,7 @@ id: design-principle · domain: languages-tools · status: approved
 - Twelve-Factor App methodology | Twelve-Factor App | 12-Factor App (auto)
 - Fail-safe defaults (auto)
 - End-to-end principle | End-to-end argument | E2E | End-to-end arguments in system design | End-end principle (auto)
-- Separation of policy and mechanism (auto)
+- Separation of policy and mechanism | Policy mechanism separation (auto)
 - Make the common case fast (auto)
 - Law of leaky abstractions | Spolsky's law (auto)
 - Conceptual integrity (auto)
@@ -55,11 +55,11 @@ id: design-principle · domain: languages-tools · status: approved
 - Unix philosophy (auto)
 - Inversion of control | IoC (auto)
 - Do One Thing and Do It Well | Each program should do one thing and do it well (auto)
-- Favor composition over inheritance (auto)
+- Favor composition over inheritance | Prefer composition over inheritance (auto)
 - Privacy by default (auto)
 - Simplicity principle (auto)
 - Fitts's Law | Fitts' Law (auto)
-- Secure by default (auto)
+- Secure by default | Secure defaults (auto)
 - Zero trust (auto)
 - Visibility of system status (auto)
 - Separation of Privilege (auto)
@@ -73,7 +73,7 @@ id: design-principle · domain: languages-tools · status: approved
 - Rule of simplicity (auto)
 - Secure by design | SbD (auto)
 - Abstraction principle (auto)
-- Boy Scout Rule (auto)
+- Boy Scout Rule | Leave the campground cleaner than you found it (auto)
 - Separation of mechanism and policy | Separation of mechanism from policy | Mechanism-policy separation (auto)
 - Design by contract | DbC | Programming by contract (auto)
 - Let it crash (auto)
@@ -88,6 +88,7 @@ id: design-principle · domain: languages-tools · status: approved
 - Rule of Three | Apply the Rule of three (auto)
 - Parse, don't validate (auto)
 - Local-first software (auto)
+- Broken Windows | OpenSource: Joy of Programming - The Broken Window Theory (auto)
 
 ## Race condition
 - Gall's law (auto)
@@ -139,7 +140,7 @@ id: design-principle · domain: languages-tools · status: approved
 - Mooers's law (auto)
 - Doherty Threshold (auto)
 - AHA programming | AHA (auto)
-- Recognition rather than recall (auto)
+- Recognition rather than recall | Recognition over recall (auto)
 - Rule of Extensibility (auto)
 - Rule of Transparency (auto)
 - Single choice principle (auto)
@@ -160,7 +161,4 @@ id: design-principle · domain: languages-tools · status: approved
   note: The term comes from Formula One champion Jackie Stewart, who said drivers need 'mechanical sympathy' with their car; Martin Thompson borrowed it for writing software that works with the hardware.
 
 ## Inbox
-- DRY (Don't Repeat Yourself) | Keep things DRY (suggested: npe)
-- Physical data independence (suggested: race)
 - Eliminate Waste (Lean Software Development) | Lean Software Development: Eliminate Waste (suggested: leak)
-- Broken Windows | OpenSource: Joy of Programming - The Broken Window Theory (suggested: leak)

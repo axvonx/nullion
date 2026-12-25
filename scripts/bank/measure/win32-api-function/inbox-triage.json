@@ -279,6 +279,13 @@
    "verdict": "alias",
    "when": "2026-12-22 21:49 UTC",
    "why": "A form of documented AddConsoleAlias; scope counts A/W as one answer"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "accept",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Documented kernel32 console function; same answer as AddConsoleAlias."
   }
  ],
  "AddConsoleAliasW": [
@@ -313,6 +320,13 @@
    "verdict": "alias",
    "when": "2026-12-22 21:49 UTC",
    "why": "W form of documented AddConsoleAlias; scope counts A/W as one answer"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA."
   }
  ],
  "AddFontMemResourceEx": [
@@ -413,6 +427,14 @@
    "verdict": "alias",
    "when": "2026-12-22 21:49 UTC",
    "why": "W form of the same documented function."
+  },
+  {
+   "of": "AddLocalAlternateComputerNameA",
+   "outcome": "aliased to AddLocalAlternateComputerNameA",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "W form of the same documented function."
   }
  ],
  "AddMandatoryAce": [
@@ -473,6 +495,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:49 UTC",
    "why": "Documented, though deprecated, NLS calendar function in Microsoft docs"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Listed by Geoff Chappell's kernel32 index, but it is an undocumented/internal export with no Microsoft documentation; scope excludes undocumented exports."
   }
  ],
  "AdjustTokenGroups": [
@@ -4993,6 +5022,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:49 UTC",
    "why": "Documented WDK kernel-mode routine in wdm.h"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Native ntdll export (DbgPrompt) listed only on Geoff Chappell's ntdll index; scope excludes ntdll exports Microsoft does not document as Windows API."
   }
  ],
  "DdQueryDisplaySettingsUniqueness": [
@@ -16081,6 +16117,14 @@
    "verdict": "alias",
    "when": "2026-12-22 21:49 UTC",
    "why": "Nt variant of the documented WDK routine ZwCreateEvent"
+  },
+  {
+   "of": "ZwCreateEvent",
+   "outcome": "aliased to ZwCreateEvent",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Nt variant of the documented WDK routine ZwCreateEvent"
   }
  ],
  "NtCreateFile": [
@@ -16215,6 +16259,14 @@
    "verdict": "alias",
    "when": "2026-12-22 21:49 UTC",
    "why": "Nt entry point of the documented WDK routine ZwDuplicateObject"
+  },
+  {
+   "of": "ZwDuplicateObject",
+   "outcome": "aliased to ZwDuplicateObject",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Nt entry point of the documented WDK routine ZwDuplicateObject"
   }
  ],
  "NtEnumerateKey": [
@@ -16339,6 +16391,17 @@
    "verdict": "alias",
    "when": "2026-12-22 21:49 UTC",
    "why": "Listed on WDK NtXxx page; Nt form of ZwLockFile"
+  },
+  {
+   "first_why": "Nt form of documented ZwLockFile; scope excludes Nt exports",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "ZwLockFile",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Listed on WDK NtXxx page; Nt form of ZwLockFile"
   }
  ],
  "NtNotifyChangeKey": [
@@ -16397,6 +16460,17 @@
    "run": "precision check 1/1",
    "verdict": "alias",
    "when": "2026-12-22 21:49 UTC",
+   "why": "Listed on WDK NtXxx page; Nt form of ZwOpenEvent"
+  },
+  {
+   "first_why": "Nt form of documented ZwOpenEvent; scope excludes Nt exports",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "ZwOpenEvent",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Listed on WDK NtXxx page; Nt form of ZwOpenEvent"
   }
  ],
@@ -16806,6 +16880,17 @@
    "run": "precision check 1/1",
    "verdict": "alias",
    "when": "2026-12-22 21:49 UTC",
+   "why": "Listed on Microsoft's NtXxx routines page as the Nt form"
+  },
+  {
+   "first_why": "Nt form of documented ZwUnlockFile; scope excludes Nt exports",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "ZwUnlockFile",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Listed on Microsoft's NtXxx routines page as the Nt form"
   }
  ],
@@ -20305,6 +20390,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
    "why": "Can't confirm a WDK doc page for the Rtl audit ACE routine"
+  },
+  {
+   "first_why": "Rtl ACE routine; unclear if WDK documents it",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Can't confirm a WDK doc page for the Rtl audit ACE routine"
   }
  ],
  "RtlAddAuditAccessObjectAce": [
@@ -20346,6 +20441,16 @@
    "run": "precision check 1/1",
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
+   "why": "Can't confirm a WDK doc page for this Rtl audit ACE routine"
+  },
+  {
+   "first_why": "Rtl ACE routine; unclear if WDK documents it",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Can't confirm a WDK doc page for this Rtl audit ACE routine"
   }
  ],
@@ -20421,6 +20526,16 @@
    "run": "precision check 1/1",
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
+   "why": "Can't confirm Microsoft documents the Rtl form"
+  },
+  {
+   "first_why": "Unclear whether Microsoft documents the Rtl version",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Can't confirm Microsoft documents the Rtl form"
   }
  ],
@@ -20561,6 +20676,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:49 UTC",
    "why": "Documented WDK routine behind the ASSERT macro"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Only an ntdll export in the index; no Microsoft function documentation, only the ASSERT macro. Too obscure for npe."
   }
  ],
  "RtlCharToInteger": [
@@ -20681,6 +20803,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:49 UTC",
    "why": "Documented WDK string routine in ntifs.h"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Native ntdll export; Microsoft documents RtlCompareUnicodeString (singular) but this plural form is undocumented, so out of scope."
   }
  ],
  "RtlCompressBuffer": [
@@ -20831,6 +20960,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
    "why": "Can't confirm Microsoft documents the ntdll atom-table routines"
+  },
+  {
+   "first_why": "ntdll atom table; possibly WDK-documented, unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Can't confirm Microsoft documents the ntdll atom-table routines"
   }
  ],
  "RtlCreateUnicodeString": [
@@ -20912,6 +21051,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:49 UTC",
    "why": "Documented WDK ACL routine in ntifs.h"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Not sure Microsoft documents it as a WDK routine; the geoffchappell ntdll index only shows it exists as an export."
   }
  ],
  "RtlDeleteAtomFromAtomTable": [
@@ -20950,6 +21096,16 @@
    "run": "precision check 1/1",
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
+   "why": "Can't confirm Microsoft documents the ntdll atom-table routines"
+  },
+  {
+   "first_why": "ntdll atom table; possibly WDK-documented, unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Can't confirm Microsoft documents the ntdll atom-table routines"
   }
  ],
@@ -21002,6 +21158,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:49 UTC",
    "why": "Documented WDK splay-tree routine"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Only listed on Geoff Chappell's ntdll page; I know of no Microsoft documentation, so it is an undocumented native export, which is out of scope."
   }
  ],
  "RtlDeleteSecurityObject": [
@@ -21043,6 +21206,16 @@
    "run": "precision check 1/1",
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
+   "why": "Can't confirm Microsoft documents this Rtl security routine"
+  },
+  {
+   "first_why": "Security object routine; documentation status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Can't confirm Microsoft documents this Rtl security routine"
   }
  ],
@@ -21119,6 +21292,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:49 UTC",
    "why": "Documented WDK routine in ntifs.h"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Only the ntdll list shows it; I believe only RtlUpcaseUnicodeChar is documented, and I'm not sure this one is, so it is probably an undocumented export."
   }
  ],
  "RtlEncryptMemory": [
@@ -21203,6 +21383,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:49 UTC",
    "why": "Documented WDK routine"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Only listed on Chappell's ntdll index; it is mostly a macro or undocumented in the user-mode docs. Out of scope as an ntdll export."
   }
  ],
  "RtlEthernetAddressToStringW": [
@@ -21263,6 +21450,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
    "why": "Cannot confirm Microsoft documentation"
+  },
+  {
+   "first_why": "May be documented in WDK; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Cannot confirm Microsoft documentation"
   }
  ],
  "RtlExpandHashTable": [
@@ -21304,6 +21501,16 @@
    "run": "precision check 1/1",
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
+   "why": "Hash table routines possibly documented in WDK; cannot confirm"
+  },
+  {
+   "first_why": "Hash table routine; documentation unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Hash table routines possibly documented in WDK; cannot confirm"
   }
  ],
@@ -21356,6 +21563,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
    "why": "Cannot confirm documentation, unlike RtlFillMemoryUlong"
+  },
+  {
+   "first_why": "Sibling of RtlFillMemoryUlong; documentation unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Cannot confirm documentation, unlike RtlFillMemoryUlong"
   }
  ],
  "RtlFindAceByType": [
@@ -21398,6 +21615,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
    "why": "Cannot confirm WDK documentation"
+  },
+  {
+   "first_why": "ACE lookup routine; documentation unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Cannot confirm WDK documentation"
   }
  ],
  "RtlFindCharInUnicodeString": [
@@ -21439,6 +21666,16 @@
    "run": "precision check 1/1",
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
+   "why": "Cannot confirm Microsoft documentation"
+  },
+  {
+   "first_why": "Unicode string routine; documentation unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Cannot confirm Microsoft documentation"
   }
  ],
@@ -21494,6 +21731,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
    "why": "Cannot confirm WDK documentation"
+  },
+  {
+   "first_why": "Possibly documented in WDK; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Cannot confirm WDK documentation"
   }
  ],
  "RtlFindLongestRunSet": [
@@ -21535,6 +21782,16 @@
    "run": "precision check 1/1",
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
+   "why": "Clear variant documented; Set variant unconfirmed"
+  },
+  {
+   "first_why": "Bitmap routine; Clear variant documented, Set unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Clear variant documented; Set variant unconfirmed"
   }
  ],
@@ -21578,6 +21835,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:49 UTC",
    "why": "RtlFindRange is a documented WDK range-list routine."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Undocumented ntdll/internal export per Chappell's list; no Microsoft docs, so out of scope."
   }
  ],
  "RtlFirstEntrySList": [
@@ -21628,6 +21892,16 @@
    "run": "precision check 1/1",
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
+   "why": "Cannot confirm documentation"
+  },
+  {
+   "first_why": "Possibly documented in winnt.h docs; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Cannot confirm documentation"
   }
  ],
@@ -21740,6 +22014,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
    "why": "Cannot confirm Microsoft documentation"
+  },
+  {
+   "first_why": "Processor number routine; documentation unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Cannot confirm Microsoft documentation"
   }
  ],
  "RtlGetCurrentProcessorNumberEx": [
@@ -21791,6 +22075,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:49 UTC",
    "why": "Documented WDK routine in wdm.h"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Native ntdll export only on Chappell's list; not documented by Microsoft as Windows API, so out."
   }
  ],
  "RtlGetExtendedContextLength": [
@@ -21833,6 +22124,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
    "why": "Cannot confirm Microsoft documentation"
+  },
+  {
+   "first_why": "Extended context routine; documentation unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Cannot confirm Microsoft documentation"
   }
  ],
  "RtlGetExtendedFeaturesMask": [
@@ -21874,6 +22175,16 @@
    "run": "precision check 1/1",
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
+   "why": "Cannot confirm Microsoft documentation"
+  },
+  {
+   "first_why": "Extended features mask; documentation unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Cannot confirm Microsoft documentation"
   }
  ],
@@ -21929,6 +22240,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
    "why": "Cannot confirm documentation"
+  },
+  {
+   "first_why": "Interrupt time routine; documentation unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Cannot confirm documentation"
   }
  ],
  "RtlGetSystemTimePrecise": [
@@ -21970,6 +22291,16 @@
    "run": "precision check 1/1",
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
+   "why": "Cannot confirm documentation"
+  },
+  {
+   "first_why": "Precise system time export; documentation unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Cannot confirm documentation"
   }
  ],
@@ -22089,6 +22420,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
    "why": "Possibly declared in WDK ntifs.h; documentation not confirmed"
+  },
+  {
+   "first_why": "Likely undocumented ntdll export.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Possibly declared in WDK ntifs.h; documentation not confirmed"
   }
  ],
  "RtlIsNormalizedString": [
@@ -22130,6 +22471,16 @@
    "run": "precision check 1/1",
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
+   "why": "Rtl form's WDK documentation not confirmed"
+  },
+  {
+   "first_why": "Documented API is IsNormalizedString; Rtl form unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Rtl form's WDK documentation not confirmed"
   }
  ],
@@ -22185,6 +22536,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
    "why": "Obsolete DDK large-integer routine; current doc page not confirmed"
+  },
+  {
+   "first_why": "Legacy large-integer routine; WDK documentation status unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Obsolete DDK large-integer routine; current doc page not confirmed"
   }
  ],
  "RtlLargeIntegerArithmeticShift": [
@@ -22226,6 +22587,16 @@
    "run": "precision check 1/1",
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
+   "why": "Obsolete DDK large-integer routine; current doc page not confirmed"
+  },
+  {
+   "first_why": "Legacy large-integer routine; WDK documentation status unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Obsolete DDK large-integer routine; current doc page not confirmed"
   }
  ],
@@ -22269,6 +22640,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
    "why": "Obsolete DDK large-integer routine; current doc page not confirmed"
+  },
+  {
+   "first_why": "Legacy large-integer routine; WDK documentation status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Obsolete DDK large-integer routine; current doc page not confirmed"
   }
  ],
  "RtlLargeIntegerNegate": [
@@ -22310,6 +22691,16 @@
    "run": "precision check 1/1",
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
+   "why": "Obsolete DDK large-integer routine; current doc page not confirmed"
+  },
+  {
+   "first_why": "Legacy large-integer routine; WDK documentation status unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Obsolete DDK large-integer routine; current doc page not confirmed"
   }
  ],
@@ -22353,6 +22744,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
    "why": "Obsolete DDK large-integer routine; current doc page not confirmed"
+  },
+  {
+   "first_why": "Legacy large-integer routine; WDK documentation status unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Obsolete DDK large-integer routine; current doc page not confirmed"
   }
  ],
  "RtlLargeIntegerShiftRight": [
@@ -22394,6 +22795,16 @@
    "run": "precision check 1/1",
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
+   "why": "Obsolete DDK large-integer routine; current doc page not confirmed"
+  },
+  {
+   "first_why": "Legacy large-integer routine; WDK documentation status unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Obsolete DDK large-integer routine; current doc page not confirmed"
   }
  ],
@@ -22437,6 +22848,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
    "why": "Obsolete DDK large-integer routine; current doc page not confirmed"
+  },
+  {
+   "first_why": "Legacy large-integer routine; WDK documentation status unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Obsolete DDK large-integer routine; current doc page not confirmed"
   }
  ],
  "RtlLargeIntegerToChar": [
@@ -22479,6 +22900,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
    "why": "Possibly in old ntifs.h; documentation not confirmed"
+  },
+  {
+   "first_why": "Probably undocumented ntdll export.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Possibly in old ntifs.h; documentation not confirmed"
   }
  ],
  "RtlLocateExtendedFeature": [
@@ -22520,6 +22951,16 @@
    "run": "precision check 1/1",
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
+   "why": "May be a documented WDK XState routine; not confirmed"
+  },
+  {
+   "first_why": "Documented counterpart is LocateXStateFeature; Rtl form unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "May be a documented WDK XState routine; not confirmed"
   }
  ],
@@ -22587,6 +23028,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
    "why": "WDK documents RtlAbsoluteToSelfRelativeSD; this form not confirmed"
+  },
+  {
+   "first_why": "Documented counterpart is MakeSelfRelativeSD; Rtl form unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "WDK documents RtlAbsoluteToSelfRelativeSD; this form not confirmed"
   }
  ],
  "RtlNewSecurityObject": [
@@ -22628,6 +23079,16 @@
    "run": "precision check 1/1",
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
+   "why": "Native security routine; WDK documentation not confirmed"
+  },
+  {
+   "first_why": "Native security routine; documentation status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Native security routine; WDK documentation not confirmed"
   }
  ],
@@ -22671,6 +23132,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:49 UTC",
    "why": "Documented WDK bitmap routine (wdm.h)"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: I can't confirm Microsoft documents it. It looks like an undocumented ntdll export, and only RtlNumberOfSetBits is documented."
   }
  ],
  "RtlOemStringToUnicodeSize": [
@@ -22734,6 +23202,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
    "why": "RtlPrefixUnicodeString is documented; unsure about the ANSI RtlPrefixString"
+  },
+  {
+   "first_why": "ntdll string routine; documentation status unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "RtlPrefixUnicodeString is documented; unsure about the ANSI RtlPrefixString"
   }
  ],
  "RtlQueryDynamicTimeZoneInformation": [
@@ -22776,6 +23254,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
    "why": "Not known to be documented; GetDynamicTimeZoneInformation is the documented API"
+  },
+  {
+   "first_why": "ntdll export; documentation status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Not known to be documented; GetDynamicTimeZoneInformation is the documented API"
   }
  ],
  "RtlQueryEnvironmentVariable": [
@@ -22817,6 +23305,16 @@
    "run": "precision check 1/1",
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
+   "why": "Documentation status of this ntdll export not confirmed"
+  },
+  {
+   "first_why": "ntdll export; documentation status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Documentation status of this ntdll export not confirmed"
   }
  ],
@@ -22872,6 +23370,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
    "why": "WDK heap routine documentation not confirmed"
+  },
+  {
+   "first_why": "Documented counterpart is HeapQueryInformation; Rtl form unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "WDK heap routine documentation not confirmed"
   }
  ],
  "RtlQueryInformationAcl": [
@@ -22913,6 +23421,16 @@
    "run": "precision check 1/1",
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
+   "why": "Declared in ntifs.h; no Microsoft doc page I can confirm"
+  },
+  {
+   "first_why": "Native ACL routine; documentation status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Declared in ntifs.h; no Microsoft doc page I can confirm"
   }
  ],
@@ -22992,6 +23510,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:49 UTC",
    "why": "Documented WDK run-once routine"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Chappell ntdll export only; Microsoft documents the user-mode InitOnceBeginInitialize, not this Rtl name. Out of scope."
   }
  ],
  "RtlRunOnceComplete": [
@@ -23034,6 +23559,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:49 UTC",
    "why": "Documented WDK run-once routine"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Native ntdll export seen only in Chappell's list. The documented Win32 equivalent is InitOnceComplete."
   }
  ],
  "RtlRunOnceExecuteOnce": [
@@ -23076,6 +23608,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:49 UTC",
    "why": "Documented WDK run-once routine"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Native ntdll export; the documented API is InitOnceExecuteOnce, so this is not a Microsoft-documented function."
   }
  ],
  "RtlRunOnceInitialize": [
@@ -23118,6 +23657,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:49 UTC",
    "why": "Documented WDK run-once routine"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Native ntdll export. The Wine kernel32 listing is a forwarder, not Microsoft documentation. The documented name is InitOnceInitialize."
   }
  ],
  "RtlSecondsSince1980ToTime": [
@@ -23160,6 +23706,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:49 UTC",
    "why": "Documented WDK time conversion routine (ntifs.h)"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: I don't recall Microsoft documenting it (the 1970 variant is documented); it appears only in the ntdll list."
   }
  ],
  "RtlSelfRelativeToAbsoluteSD2": [
@@ -23202,6 +23755,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:49 UTC",
    "why": "Documented WDK security descriptor routine (ntifs.h)"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Undocumented variant. Only RtlSelfRelativeToAbsoluteSD is documented."
   }
  ],
  "RtlSetAttributesSecurityDescriptor": [
@@ -23252,6 +23812,16 @@
    "run": "precision check 1/1",
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
+   "why": "Win32 counterpart documented; Rtl form's WDK documentation unconfirmed"
+  },
+  {
+   "first_why": "RMControl getter may be WDK-documented; setter unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Win32 counterpart documented; Rtl form's WDK documentation unconfirmed"
   }
  ],
@@ -23304,6 +23874,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
    "why": "Other Rtl heap routines are WDK-documented; RtlSizeHeap unconfirmed"
+  },
+  {
+   "first_why": "RtlSizeHeap documentation status unclear",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Other Rtl heap routines are WDK-documented; RtlSizeHeap unconfirmed"
   }
  ],
  "RtlSplay": [
@@ -23346,6 +23926,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:49 UTC",
    "why": "Documented WDK splay-link routine"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Native ntdll splay-tree export. I'm not sure it is documented, and the only evidence is an ntdll list."
   }
  ],
  "RtlStringFromGUIDEx": [
@@ -23396,6 +23983,16 @@
    "run": "precision check 1/1",
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
+   "why": "ExSystemTimeToLocalTime is documented; Rtl form unconfirmed"
+  },
+  {
+   "first_why": "RtlSystemTimeToLocalTime documentation status unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "ExSystemTimeToLocalTime is documented; Rtl form unconfirmed"
   }
  ],
@@ -23484,6 +24081,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
    "why": "Sibling routines are documented; this one unconfirmed"
+  },
+  {
+   "first_why": "Documentation status unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Sibling routines are documented; this one unconfirmed"
   }
  ],
  "RtlUpcaseUnicodeStringToOemString": [
@@ -23538,6 +24145,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:49 UTC",
    "why": "Documented WDK string routine (ntifs.h)"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: I don't recall Microsoft documenting it; it is an ntdll-only export."
   }
  ],
  "RtlUpcaseUnicodeToOemN": [
@@ -23599,6 +24213,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:49 UTC",
    "why": "Documented WDK character routine (wdm.h)"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Native ntdll Rtl export, undocumented by Microsoft; out of scope."
   }
  ],
  "RtlWakeAllConditionVariable": [
@@ -23658,6 +24279,16 @@
    "run": "precision check 1/1",
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
+   "why": "Backs the RtlAnsiStringToUnicodeSize macro; own doc page unconfirmed"
+  },
+  {
+   "first_why": "RtlxAnsiStringToUnicodeSize documentation status unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Backs the RtlAnsiStringToUnicodeSize macro; own doc page unconfirmed"
   }
  ],
@@ -30079,6 +30710,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
    "why": "Possibly WDK-documented; cannot confirm"
+  },
+  {
+   "first_why": "Documentation status unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Possibly WDK-documented; cannot confirm"
   }
  ],
  "ZwAllocateUserPhysicalPages": [
@@ -30145,6 +30786,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
    "why": "NtCancelIoFileEx is documented; ZwCancelIoFile unconfirmed"
+  },
+  {
+   "first_why": "Documentation status unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "NtCancelIoFileEx is documented; ZwCancelIoFile unconfirmed"
   }
  ],
  "ZwCancelTimer": [
@@ -30187,6 +30838,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
    "why": "Timer Zw routine; WDK documentation status not certain"
+  },
+  {
+   "first_why": "Likely WDK-documented, not certain",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Timer Zw routine; WDK documentation status not certain"
   }
  ],
  "ZwCompareObjects": [
@@ -30228,6 +30889,16 @@
    "run": "precision check 1/1",
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
+   "why": "Newer native call; unclear whether Microsoft documents the Zw form"
+  },
+  {
+   "first_why": "Documentation status unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Newer native call; unclear whether Microsoft documents the Zw form"
   }
  ],
@@ -30287,6 +30958,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:49 UTC",
    "why": "Documented WDK kernel-mode routine for symbolic link objects"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Not documented by Microsoft; ntdll native export only."
   }
  ],
  "ZwDelayExecution": [
@@ -30359,6 +31037,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:49 UTC",
    "why": "Documented in WDK ntifs.h"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Not documented in the WDK as a Zw routine (ZwDuplicateToken has no official page); ntdll native export only."
   }
  ],
  "ZwFindAtom": [
@@ -30413,6 +31098,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:49 UTC",
    "why": "Documented WDK ntifs.h routine"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Native ntdll export without Microsoft documentation as Windows API; out of scope."
   }
  ],
  "ZwNotifyChangeDirectoryFile": [
@@ -30454,6 +31146,16 @@
    "run": "precision check 1/1",
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
+   "why": "Possibly documented in ntifs.h; not certain"
+  },
+  {
+   "first_why": "Documentation status unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Possibly documented in ntifs.h; not certain"
   }
  ],
@@ -30497,6 +31199,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
    "why": "Nt form is in winternl docs; Zw form uncertain"
+  },
+  {
+   "first_why": "Documentation status unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Nt form is in winternl docs; Zw form uncertain"
   }
  ],
  "ZwOpenEvent": [
@@ -30539,6 +31251,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:49 UTC",
    "why": "Documented WDK kernel-mode routine"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Not documented by Microsoft in the WDK as a Zw routine; only an ntdll export listed by Chappell, so out of scope."
   }
  ],
  "ZwOpenJobObject": [
@@ -30580,6 +31299,16 @@
    "run": "precision check 1/1",
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
+   "why": "Job object Zw routine; documentation status unknown"
+  },
+  {
+   "first_why": "Zw routine; WDK documentation unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Job object Zw routine; documentation status unknown"
   }
  ],
@@ -30623,6 +31352,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
    "why": "Private namespace Zw routine; documentation status unknown"
+  },
+  {
+   "first_why": "Zw routine; WDK documentation unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Private namespace Zw routine; documentation status unknown"
   }
  ],
  "ZwOpenSemaphore": [
@@ -30664,6 +31403,16 @@
    "run": "precision check 1/1",
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
+   "why": "Semaphore Zw routine; documentation status unknown"
+  },
+  {
+   "first_why": "Zw routine; WDK documentation unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Semaphore Zw routine; documentation status unknown"
   }
  ],
@@ -30707,6 +31456,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:49 UTC",
    "why": "Documented WDK ntddk.h routine"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Microsoft documents ZwOpenProcess and others, but ZwOpenThread is not in the docs; it is only listed on Chappell's ntdll index. Not sure it is documented, so reject."
   }
  ],
  "ZwOpenTimer": [
@@ -30748,6 +31504,16 @@
    "run": "precision check 1/1",
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
+   "why": "Timer Zw routine; WDK documentation status not certain"
+  },
+  {
+   "first_why": "Zw routine; WDK documentation unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Timer Zw routine; WDK documentation status not certain"
   }
  ],
@@ -30810,6 +31576,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
    "why": "SePrivilegeCheck documented; Zw form uncertain"
+  },
+  {
+   "first_why": "Zw routine; WDK documentation unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "SePrivilegeCheck documented; Zw form uncertain"
   }
  ],
  "ZwPullTransaction": [
@@ -30852,6 +31628,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
    "why": "KTM routine; not among KTM Zw routines I know are documented"
+  },
+  {
+   "first_why": "Zw routine; WDK documentation unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "KTM routine; not among KTM Zw routines I know are documented"
   }
  ],
  "ZwQueryAttributesFile": [
@@ -30893,6 +31679,16 @@
    "run": "precision check 1/1",
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
+   "why": "ZwQueryFullAttributesFile documented; this one uncertain"
+  },
+  {
+   "first_why": "Zw routine; WDK documentation unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "ZwQueryFullAttributesFile documented; this one uncertain"
   }
  ],
@@ -30960,6 +31756,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
    "why": "Object directory query; documentation status unclear"
+  },
+  {
+   "first_why": "Zw routine; WDK documentation unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Object directory query; documentation status unclear"
   }
  ],
  "ZwQueryDriverEntryOrder": [
@@ -31013,6 +31819,16 @@
    "run": "precision check 1/1",
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
+   "why": "Event query Zw routine; documentation status unknown"
+  },
+  {
+   "first_why": "Zw routine; WDK documentation unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Event query Zw routine; documentation status unknown"
   }
  ],
@@ -31083,6 +31899,16 @@
    "run": "precision check 1/1",
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
+   "why": "Job object query; WDK documentation status unknown"
+  },
+  {
+   "first_why": "Zw routine; WDK documentation unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Job object query; WDK documentation status unknown"
   }
  ],
@@ -31162,6 +31988,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
    "why": "NtRenameKey is documented in winternl.h; Zw form likely has no WDK page."
+  },
+  {
+   "first_why": "Zw routine; WDK documentation unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "NtRenameKey is documented in winternl.h; Zw form likely has no WDK page."
   }
  ],
  "ZwReplaceKey": [
@@ -31215,6 +32051,16 @@
    "run": "precision check 1/1",
    "verdict": "unsure",
    "when": "2026-12-22 21:49 UTC",
+   "why": "KeResetEvent is documented; a ZwResetEvent WDK page is doubtful."
+  },
+  {
+   "first_why": "Zw routine; WDK documentation unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/2; flagged (rejected): AddConsoleAliasW (Listed in the same kernel32 index and real, but the scope counts A and W forms as one answer, so it duplicates AddConsoleAliasA.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "KeResetEvent is documented; a ZwResetEvent WDK page is doubtful."
   }
  ],

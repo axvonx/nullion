@@ -118,6 +118,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:01 UTC",
    "why": "FaRM's distributed OCC protocol is commonly cited by the system name."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: FaRM is a system, and its OCC protocol is a variant of generic OCC; the system name is not itself a named protocol, so treat as an alias."
   }
  ],
  "Forward-oriented optimistic concurrency control": [
@@ -214,6 +221,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:01 UTC",
    "why": "Lanin–Shasha is a B-tree concurrent deletion algorithm."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Lanin–Shasha is a B-link tree deletion/ restructuring algorithm, a variant of the Lehman–Yao family; it is a real named index concurrency design, but evidence is weak and it's primarily a deletion scheme, so not clearly a protocol."
   }
  ],
  "MDCC": [
@@ -274,6 +288,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:01 UTC",
    "why": "OPT-SACRIFICE is a named real-time optimistic protocol from Haritsa."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Real-time database optimistic protocol (Haritsa et al.) is named OPT-SACRIFICE in the literature, but unsure it is a distinct protocol; unverified and dubious."
   }
  ],
  "OPT-WAIT": [

@@ -35,3 +35,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Memory usage (suggested: npe) — Generic runtime word, not a specifically named metric.
 - Misra and Bhavsar (suggested: heisenbug) — Author names cited on the MOOD page, not a metric.
 - includeProcessedEventEntries (suggested: heisenbug) — A web-vitals config option, not a metric.
+
+## 2026-12-25
+
+- Error budget (suggested: leak) — the precision check: An SRE policy/allowance concept derived from an SLO, not a measure with a published metric definition; borderline, not a metric itself.
+- Putnam model (suggested: race) — the precision check: An estimation model (SLIM), a method rather than a measure; the scope excludes methods that are not metrics.
+- Remediation cost (suggested: race) — the precision check: A generic term for the cost to fix debt, not a clearly named metric; it is a component of the technical debt ratio rather than a metric of its own.
+- PF (suggested: heisenbug) — the precision check: PF is a two-letter abbreviation, so it is too short and generic. The aivosto page lists it as Polymorphism Factor from the MOOD metrics, which should be entered under that full name, not as an abbreviation.

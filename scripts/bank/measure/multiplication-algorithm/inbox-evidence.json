@@ -31,20 +31,6 @@
    "when": "2026-12-22"
   }
  ],
- "Bernstein's algorithm": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Bernstein constant multiplication, Bernstein's multiplication by constants",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-fresh, claude-opus-5-6-r1; also called Bernstein constant multiplication, Bernstein's multiplication by constants",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
  "Bipartite modular multiplication": [
   {
    "source": "model memory",
@@ -223,6 +209,12 @@
    "under": "named by claude-opus-5-5-fresh; also called hybrid scanning",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Gura hybrid multiplication, hybrid method",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Irish logarithm": [
@@ -287,9 +279,7 @@
    "under": "named by claude-opus-5-6-r1; also called exp-log tables, log table multiplication, logarithm table method",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
-  }
- ],
- "Logarithm table multiplication": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-fresh; also called log/antilog multiplication, logarithm table multiplication",
@@ -509,28 +499,12 @@
    "when": "2026-12-22"
   }
  ],
- "consecutive operand caching": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-fresh; also called consecutive operand-caching multiplication",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
  "grid method": [
   {
    "source": "https://en.wikipedia.org/wiki/Multiplication_algorithm",
    "text": "grid method",
    "via": "authority-finds.py (multiplication-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "hybrid multiplication": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-fresh; also called Gura hybrid multiplication, hybrid method",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
   }
  ],
  "long multiplication": [
@@ -545,6 +519,12 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-fresh; also called Hutter-Wenger multiplication, operand-caching multiplication",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called consecutive operand-caching multiplication",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
   }

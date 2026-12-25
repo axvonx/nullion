@@ -263,7 +263,7 @@ id: fuzzer · domain: hardware-security-history · status: approved
 - Kelinci | AFL-based Fuzzing for Java with Kelinci (auto)
 - autofz (auto)
 - Shellphish Fuzzer (auto)
-- BFF | Basic Fuzzing Framework | CERT BFF (auto)
+- BFF | Basic Fuzzing Framework | CERT BFF | BFF (Basic Fuzzing Framework) | BFF from CERT (auto)
 - HALucinator (auto)
 - Moonshine (auto)
 
@@ -272,7 +272,6 @@ id: fuzzer · domain: hardware-security-history · status: approved
   note: Csmith's random C programs found over 325 previously unknown bugs in GCC, LLVM and other compilers, yet it found no wrong-code bugs in the formally verified middle-end of CompCert (PLDI 2011, 'Finding and Understanding Bugs in C Compilers').
 
 ## Inbox
-- BFF (Basic Fuzzing Framework) | BFF from CERT (suggested: heisenbug)
 - Eclipser (with AFL++) | eclipser_aflplusplus (suggested: heisenbug)
 - Fuzzolic (AFL++, fuzzy) (suggested: heisenbug)
 - Fuzzolic (AFL++, Z3) (suggested: heisenbug)

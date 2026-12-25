@@ -189,88 +189,12 @@
    "when": "2026-12-24"
   }
  ],
- "Falcor": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Netflix Falcor",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Netflix Falcor",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
- "Finity": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
  "Fish Redux": [
   {
    "source": "https://github.com/tnfe/awesome-state",
    "text": "fish-redux",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Fluxette": [
-  {
-   "source": "github:voronianski/flux-comparison README.md",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-fresh",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
- "Fluxor": [
-  {
-   "source": "github:AdrienTorris/awesome-blazor README.md",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Blazor Fluxor, Fluxor.Blazor.Web",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "github:AdrienTorris/awesome-blazor README.md",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-fresh, claude-opus-5-6-r1; also called Blazor Fluxor, Fluxor.Blazor.Web",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
- "Fluxy": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-fresh",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
   }
  ],
  "Flyd": [
@@ -405,20 +329,6 @@
    "when": "2026-12-07"
   }
  ],
- "Katana": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called katana-swift",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called katana-swift",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
  "Keechma": [
   {
    "source": "model memory",
@@ -457,46 +367,6 @@
    "when": "2026-12-22"
   }
  ],
- "MVIKotlin": [
-  {
-   "source": "url:https://api.github.com/search/repositories?q=topic:mvi+language:kotlin&per_page=100",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MVI Kotlin",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://api.github.com/search/repositories?q=topic:mvi+language:kotlin&per_page=100",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  },
-  {
-   "source": "url:https://github.com/topics/mvi",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1, claude-opus-5-6-fresh, claude-opus-5-6-r1; also called MVI Kotlin, mvikotlin",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
- "Machina.js": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1; also called machina",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
  "Maverick Signals": [
   {
    "source": "github:transitive-bullshit/js-reactivity-benchmark README.md",
@@ -509,20 +379,6 @@
    "under": "named by claude-opus-5-6-r1; also called @maverick-js/signals",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Mavericks": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Airbnb Mavericks, MvRx",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1, claude-opus-5-6-fresh, claude-opus-5-6-r1; also called Airbnb Mavericks, MvRx",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
   }
  ],
  "McFly": [
@@ -647,46 +503,6 @@
    "when": "2026-12-24"
   }
  ],
- "Orbit MVI": [
-  {
-   "source": "url:https://api.github.com/search/repositories?q=topic:mvi+language:kotlin&per_page=100",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Orbit, orbit-mvi",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://api.github.com/search/repositories?q=topic:mvi+language:kotlin&per_page=100",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  },
-  {
-   "source": "url:https://github.com/topics/mvi",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1, claude-opus-5-6-fresh, claude-opus-5-6-r1; also called Orbit, orbit-mvi",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
- "Orbit.js": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-fresh, claude-opus-5-6-r1; also called Orbit, orbitjs",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
  "Pinia Colada": [
   {
    "source": "model memory",
@@ -701,62 +517,6 @@
    "text": "https://github.com/prodo-dev/prodo",
    "via": "authority-finds.py (state-management-library.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Provider": [
-  {
-   "source": "github:Solido/awesome-flutter README.md",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://api.github.com/search/repositories?q=topic:state-management+language:dart&per_page=100",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://docs.flutter.dev/data-and-backend/state-mgmt/options",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Flutter Provider, provider (Flutter), provider package",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "github:Solido/awesome-flutter README.md",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  },
-  {
-   "source": "github:matteocrippa/awesome-swift README.md",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  },
-  {
-   "source": "url:https://api.github.com/search/repositories?q=topic:state-management+language:dart&per_page=100",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  },
-  {
-   "source": "url:https://docs.flutter.dev/data-and-backend/state-mgmt/options",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1, claude-opus-5-6-fresh, claude-opus-5-6-r1; also called Flutter Provider, provider, provider (Flutter), provider package",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
   }
  ],
  "ReSwift": [
@@ -837,32 +597,6 @@
    "under": "named by claude-opus-5-6-r1; also called @reactively/core",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "ReactorKit": [
-  {
-   "source": "github:matteocrippa/awesome-swift README.md",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Reactor Kit",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "github:matteocrippa/awesome-swift README.md",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-fresh, claude-opus-5-6-r1; also called Reactor Kit",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
   }
  ],
  "Redux": [
@@ -1593,14 +1327,6 @@
    "when": "2026-12-07"
   }
  ],
- "react-singleton-hook": [
-  {
-   "source": "https://www.libhunt.com/l/javascript/topic/state-management",
-   "text": "react-singleton-hook",
-   "via": "authority-finds.py (state-management-library.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "react-storage-context": [
   {
    "source": "https://github.com/mariusandra/awesome-react-state-management",
@@ -1689,14 +1415,6 @@
    "when": "2026-12-07"
   }
  ],
- "redux-query": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-fresh",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
  "refnux": [
   {
    "source": "https://github.com/prodo-dev/state-management",
@@ -1727,14 +1445,6 @@
    "text": "rex-state The simplest state management tool for React",
    "via": "authority-finds.py (state-management-library.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "signal-polyfill": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-fresh; also called TC39 Signals polyfill",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
   }
  ],
  "signals.dart": [

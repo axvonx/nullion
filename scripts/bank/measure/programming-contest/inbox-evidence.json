@@ -23,14 +23,6 @@
    "when": "2026-12-07"
   }
  ],
- "AC 2333": [
-  {
-   "source": "https://ar5iv.arxiv.org/html/1710.05913",
-   "text": "AC 2333",
-   "via": "authority-finds.py (programming-contest.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "ACES Coders": [
   {
    "source": "batch-00.txt line 4",
@@ -117,14 +109,6 @@
    "when": "2026-12-06"
   }
  ],
- "Advent of TypeScript": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Aizu Online Judge": [
   {
    "source": "model memory",
@@ -139,20 +123,6 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "AlgoExpert": [
-  {
-   "source": "github:jwasham/coding-interview-university README.md",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called algoexpert.io",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "Anarchy Golf": [
@@ -234,14 +204,6 @@
    "when": "2026-12-06"
   }
  ],
- "Battlesnake": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Botzone": [
   {
    "source": "model memory",
@@ -296,14 +258,6 @@
    "when": "2026-12-06"
   }
  ],
- "CSG": [
-  {
-   "source": "https://vjudge.net/",
-   "text": "CSG",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "CSSBattle": [
   {
    "source": "url:https://github.com/topics/code-golf",
@@ -356,14 +310,6 @@
    "when": "2026-12-06"
   }
  ],
- "Cobalt": [
-  {
-   "source": "https://ar5iv.arxiv.org/html/1710.05913",
-   "text": "https://sourceforge.net/projects/cobalt/",
-   "via": "authority-finds.py (programming-contest.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "CodaLab": [
   {
    "source": "github:iphysresearch/DataSciComp README.md",
@@ -380,20 +326,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called CodaLab Competitions",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Codabench": [
-  {
-   "source": "url:https://mlcontests.com/",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -538,14 +470,6 @@
    "when": "2026-12-06"
   }
  ],
- "DataLemur": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Data Lemur",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Deadline24": [
   {
    "source": "unknown",
@@ -592,28 +516,6 @@
    "when": "2026-12-22"
   }
  ],
- "Edufyme": [
-  {
-   "source": "https://wiki.haskell.org/Online_judge",
-   "text": "edufyme",
-   "via": "authority-finds.py (programming-contest.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "EvalAI": [
-  {
-   "source": "url:https://mlcontests.com/",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Everybody Codes": [
   {
    "source": "unknown",
@@ -635,21 +537,6 @@
    "text": "http://acm.fzu.edu.cn/",
    "via": "authority-finds.py (programming-contest.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Game Off": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Programming_contests",
-   "text": "Game Off",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 43",
-   "text": "Game Off",
-   "under": "Wikipedia Category:Programming contests (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "GeeksforGeeks": [
@@ -772,20 +659,6 @@
    "when": "2026-12-06"
   }
  ],
- "Hanukkah of Data": [
-  {
-   "source": "github:Bogdanp/awesome-advent-of-code README.md",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "HihoCoder": [
   {
    "source": "https://vjudge.net/",
@@ -841,34 +714,12 @@
    "when": "2026-12-07"
   }
  ],
- "Intel Threading Challenge": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Internet Problem Solving Contest": [
   {
    "source": "https://ar5iv.arxiv.org/html/1710.05913",
    "text": "Internet Problem Solving Contest",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "InterviewBit": [
-  {
-   "source": "url:https://github.com/topics/coding-interviews",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "Java 4K Game Programming Contest": [
@@ -1067,14 +918,6 @@
    "when": "2026-12-07"
   }
  ],
- "NeetCode": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called neetcode.io",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "NowCoder": [
   {
    "source": "url:https://clist.by/resources/",
@@ -1259,14 +1102,6 @@
    "when": "2026-12-06"
   }
  ],
- "SAT Competition": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called International SAT Competition",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "SGU": [
   {
    "source": "https://vjudge.net/",
@@ -1289,28 +1124,12 @@
    "when": "2026-12-06"
   }
  ],
- "SMT-COMP": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called SMT Competition",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "SPOJ (Polish)": [
+ "SPOJ": [
   {
    "source": "https://ar5iv.arxiv.org/html/1710.05913",
    "text": "http://pl.spoj.com/",
    "via": "authority-finds.py (programming-contest.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "SV-COMP": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Competition on Software Verification",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "Sphere Engine": [
@@ -1324,14 +1143,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Strata Scratch",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "SyGuS-Comp": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Syntax-Guided Synthesis Competition",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -1459,14 +1270,6 @@
   {
    "source": "https://ar5iv.arxiv.org/html/1710.05913",
    "text": "http://dsa.cs.tsinghua.edu.cn/oj/",
-   "via": "authority-finds.py (programming-contest.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "TunedIT": [
-  {
-   "source": "https://ar5iv.arxiv.org/html/1710.05913",
-   "text": "http://tunedit.org/",
    "via": "authority-finds.py (programming-contest.md; discover-authorities pages)",
    "when": "2026-12-07"
   }

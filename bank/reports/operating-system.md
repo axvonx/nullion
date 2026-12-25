@@ -123,6 +123,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/operating-system.md: 0.
 - Left for you in the Inbox: 32 (16 unsure, 3 proposed aliases, 13 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-25 05:23 UTC (Sonnet; its 0 unsure to Opus, which answered 0; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (8): EDX (Event Driven Executive) -> Event Driven Executive, ASV -> Atari Unix, AVM/EX -> AVM/EF, EP/LX -> TC/IX, Fiasco.OC/L4Re -> Fiasco, NSS-DOS -> XDOS, OS/12 -> PS/8, AOS (RT PC) -> Academic Operating System.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/operating-system.md: 3.
+- Left for you in the Inbox: 21 (7 unsure, 3 proposed aliases, 11 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Pipeline report
 
 Generated 2026-12-22 19:25 UTC by scripts/bank/pipeline.py (stages built by pipeline none). Status stays `approved`: approval is the owner's call.

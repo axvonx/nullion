@@ -47,6 +47,9 @@ id: elf-section · domain: os-systems · status: approved
 - .line (auto)
 - __versions (auto)
 
+## Race condition
+- .reginfo (auto)
+
 ## Heisenbug
 - .gnu.hash (auto)
 - .note.stapsdt (auto)
@@ -180,7 +183,7 @@ id: elf-section · domain: os-systems · status: approved
 - .gnu.build.attributes (auto)
 - .gnu_debugdata (auto)
 - .go.buildinfo (auto)
-- .gopclntab (auto)
+- .gopclntab | pclntab (auto)
 - .note.android.ident (auto)
 - .note.gnu.gold-version (auto)
 - .note.go.buildid (auto)
@@ -236,7 +239,6 @@ id: elf-section · domain: os-systems · status: approved
   note: GCC's crtstuff startup code adds deregister_tm_clones and register_tm_clones, which manage the .tm_clone_table for GCC's rarely used -fgnu-tm transactional-memory support, so these functions appear in the disassembly of almost every GCC-built Linux executable.
 
 ## Inbox
-- .reginfo (suggested: race)
 - .sha256_sig (suggested: heisenbug)
 - .sig_key (suggested: heisenbug)
 - .upd_info (suggested: heisenbug)

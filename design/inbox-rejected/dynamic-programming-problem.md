@@ -39,3 +39,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Max Height of Tree when any Node can be Root (suggested: heisenbug) — Rerooting tree technique, not a standard named DP problem.
 - Maximum Segments (suggested: leak) — Too generic a name to identify the cut-segments problem.
 - Nation Skill Up (suggested: race) — Obscure contest-style title, not a standard named problem.
+
+## 2026-12-25
+
+- Best time to buy and sell stock (suggested: npe) — the precision check: A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.

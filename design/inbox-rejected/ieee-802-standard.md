@@ -76,3 +76,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - cx (suggested: heisenbug) — Bare suffix fragment, not a standard name.
 - cy (suggested: race) — Bare suffix fragment, not a standard name.
 - cz (suggested: race) — Bare suffix fragment, not a standard name.
+
+## 2026-12-25
+
+- IEEE 802.19.3 | 802.19.3 (suggested: heisenbug) — the precision check: Memory only. I'm not sure 802.19.3 exists as a published standard or project; 802.19.1 is the known one, so I can't confirm it.
+- IEEE 802.1Qcy-2019 (suggested: heisenbug) — the precision check: The Wikipedia TSN page lists it, but 802.1Qcy is the amendment, and the '-2019' year suffix makes this a version variant of 802.1Qcy. Ambiguous as a distinct entry.

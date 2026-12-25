@@ -2369,6 +2369,18 @@
    "title": "Electronic Commerce Modeling Language",
    "wikidata": []
   },
+  "Embedded SQL": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "lead": "<b>Embedded SQL</b> is a method of combining the computing power of a programming language and the database manipulation capabilities of SQL. Embedded SQL statements are SQL statements written inline with the program source code, of the host language. The embedded SQL statements are parsed by an embedded SQL preprocessor and replaced by host-language calls to a code library. The output from the preprocessor is then compiled by the host compiler. This allows programmers to embed SQL statements in programs written in any number of languages such as C/C++, COBOL and Fortran. This differs from SQL-derived programming languages that don't go through discrete preprocessors, such as PL/SQL and T-SQL.",
+   "missing": false,
+   "qid": "Q1335009",
+   "redirects": {
+    "ESQL": []
+   },
+   "title": "Embedded SQL",
+   "wikidata": []
+  },
   "Emios": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -5094,6 +5106,20 @@
     "metamath.org"
    ]
   },
+  "Microsoft Power Fx": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "lead": "<b>Microsoft Power Fx</b> is a free and open source low-code, general-purpose programming language for expressing logic across the Microsoft Power Platform.",
+   "missing": false,
+   "qid": "Q105743047",
+   "redirects": {
+    "Power Fx": []
+   },
+   "title": "Microsoft Power Fx",
+   "wikidata": [
+    "Microsoft Power Fx"
+   ]
+  },
   "MiniZinc": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -5315,6 +5341,16 @@
    "wikidata": [
     "NDL"
    ]
+  },
+  "Nextflow": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "lead": "<b>Nextflow</b> is a scientific workflow system predominantly used for bioinformatic data analysis. It establishes standards for programmatically creating a series of dependent computational steps and facilitates their execution on various local and cloud resources. It is among the most widely cited workflow systems in bioinformatics.",
+   "missing": false,
+   "qid": "Q51293717",
+   "redirects": {},
+   "title": "Nextflow",
+   "wikidata": []
   },
   "Nickel": {
    "disambiguation": false,
@@ -5759,6 +5795,35 @@
    },
    "title": "PGF/TikZ",
    "wikidata": []
+  },
+  "PIC (markup language)": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "lead": "In computing, <b>Pic</b> is a domain-specific programming language by Brian Kernighan for specifying line diagrams.\nThe language contains predefined basic linear objects: line, move, arrow, and spline, the planar\nobjects box, circle, ellipse, arc, and definable composite elements.\nObjects are placed with respect to other objects or absolute coordinates.\nA liberal interpretation of the input invokes\ndefault parameters when objects are incompletely specified.\nAn interpreter translates this description into\nconcrete drawing commands in a variety of possible output formats.\nPic is a procedural programming language, with variable assignment, macros, conditionals, and looping. The language is an example of a <i>little language</i> originally intended for the comfort of non-programmers in the Unix environment (Bentley 1988).",
+   "missing": false,
+   "qid": "Q7190476",
+   "redirects": {
+    "PIC (programming language)": [
+     "Redirects from moves"
+    ],
+    "Pic (groff)": [],
+    "Pic (programming language)": [
+     "Redirects from other disambiguation"
+    ],
+    "Pic (software)": [],
+    "Pic (troff)": [],
+    "Pic language": [
+     "Redirects from moves"
+    ],
+    "Pic programming language": [],
+    "Pikchr": [],
+    "Tpic": []
+   },
+   "title": "PIC (markup language)",
+   "wikidata": [
+    "Pic language",
+    "Pic"
+   ]
   },
   "PILOT": {
    "disambiguation": false,
@@ -6676,6 +6741,26 @@
     "rational expressions"
    ]
   },
+  "Ren'Py": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "lead": "<b>Ren'Py</b>, known in full as the <b>Ren'Py Visual Novel Engine</b>, is a free and open-source game engine which facilitates the creation of visual novels. It was developed for and targeted at multiple platforms, including Microsoft Windows and Linux.",
+   "missing": false,
+   "qid": "Q1196014",
+   "redirects": {
+    "Ren'py": [
+     "Redirects from other capitalisations"
+    ],
+    "Renpy": [],
+    "Ren’Py": [
+     "Redirects from alternative punctuations"
+    ]
+   },
+   "title": "Ren'Py",
+   "wikidata": [
+    "rpy"
+   ]
+  },
   "RenderMan Interface Specification": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -6910,6 +6995,21 @@
     ]
    },
    "title": "SIMSCRIPT",
+   "wikidata": []
+  },
+  "SIMÁN": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "lead": "<b>Almacenes Simán</b> (styled <b>SIMAN</b>) is a Central American department store chain from El Salvador. It was founded in San Salvador in 1921 and now has department stores in El Salvador, Guatemala, Nicaragua and Costa Rica. Its parent company, Grupo Alsicorp, also runs the Inditex franchises (Zara, Pull&amp;Bear, Bershka and others) in five Central American countries.",
+   "missing": false,
+   "qid": "Q5669624",
+   "redirects": {
+    "José J. Simán": [],
+    "SIMAN": [
+     "Redirects from moves"
+    ]
+   },
+   "title": "SIMÁN",
    "wikidata": []
   },
   "SNOBOL": {
@@ -7179,6 +7279,43 @@
    "wikidata": [
     "ISO Schematron",
     "ISO 19757-3"
+   ]
+  },
+  "Scilla": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "lead": "<i><b>Scilla</b></i> (<span></span>) is a genus of about 30 to 80 species of bulb-forming perennial herbaceous plants in the family Asparagaceae, subfamily Scilloideae. Sometimes called the <b>squills</b> in English, they are native to woodlands, subalpine meadows, and seashores throughout Europe, Africa and the Middle East. A few species are also naturalized in Australasia and North America. Their flowers are usually blue, but white, pink, and purple types are known; most flower in early spring, but a few are autumn-flowering. Several <i>Scilla</i> species are valued as ornamental garden plants.",
+   "missing": false,
+   "qid": "Q157238",
+   "redirects": {
+    "Adenoscilla": [],
+    "Basaltogeton": [],
+    "Caloscilla": [],
+    "Chouardia": [],
+    "Epimenidion": [],
+    "Genlisa": [],
+    "Ioncomelos": [],
+    "Lilio-Hyacinthus": [],
+    "Monocallis": [],
+    "Nectaroscilla": [],
+    "Oncostema": [],
+    "Othocallis": [],
+    "Petranthe": [],
+    "Pfosseria": [],
+    "Rinopodium": [],
+    "Schnarfia": [],
+    "Scilla (plant)": [
+     "Redirects from unnecessary disambiguation"
+    ],
+    "Squills": [
+     "Redirects to scientific names of plants"
+    ],
+    "Tractema": []
+   },
+   "title": "Scilla",
+   "wikidata": [
+    "squills",
+    "squill"
    ]
   },
   "SecPAL": {
@@ -9276,6 +9413,13 @@
    "redirect": true,
    "to": "Advanced Continuous Simulation Language"
   },
+  "Adenoscilla": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Scilla"
+  },
   "Adobe Authorware": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -9337,6 +9481,13 @@
    ],
    "redirect": true,
    "to": "Alloy (specification language)"
+  },
+  "Almacenes Simán": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Alternatives to SQL": {
    "disambiguation": false,
@@ -9622,6 +9773,13 @@
    ],
    "redirect": true,
    "to": "Backus–Naur form"
+  },
+  "Basaltogeton": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Scilla"
   },
   "Basic HTML": {
    "disambiguation": false,
@@ -9934,6 +10092,13 @@
    "redirect": true,
    "to": "Turtle"
   },
+  "Caloscilla": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Scilla"
+  },
   "Capture group": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -9982,6 +10147,13 @@
    "rcats": [],
    "redirect": true,
    "to": "ChucK"
+  },
+  "Chouardia": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Scilla"
   },
   "Chris Walshaw": {
    "disambiguation": false,
@@ -10553,6 +10725,13 @@
    "redirect": false,
    "to": null
   },
+  "Epimenidion": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Scilla"
+  },
   "Epson ESC/P": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -10637,6 +10816,13 @@
    "rcats": [],
    "redirect": true,
    "to": "CSS"
+  },
+  "FOCUS 4GL": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "FTL6": {
    "disambiguation": false,
@@ -10843,6 +11029,13 @@
    "redirect": true,
    "to": "Game Description Language"
   },
+  "Genlisa": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Scilla"
+  },
   "Glade": {
    "disambiguation": true,
    "fetched": "2026-12-21",
@@ -10886,6 +11079,13 @@
    "rcats": [],
    "redirect": true,
    "to": "GPSS"
+  },
+  "Gradle DSL": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Grant": {
    "disambiguation": true,
@@ -11225,6 +11425,13 @@
    "redirect": true,
    "to": "IDEF1X"
   },
+  "IEC 61131": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "IEC 61131"
+  },
   "IEC 61691-1-1": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -11513,6 +11720,13 @@
    "redirect": true,
    "to": "Praat"
   },
+  "Ioncomelos": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Scilla"
+  },
   "Irregular expression": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -11644,6 +11858,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Job Control Language"
+  },
+  "José J. Simán": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "SIMÁN"
   },
   "Jupiter family": {
    "disambiguation": false,
@@ -11867,6 +12088,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Lex (software)"
+  },
+  "Lilio-Hyacinthus": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Scilla"
   },
   "List of Business Process Model and Notation modeling tools": {
    "disambiguation": false,
@@ -12234,6 +12462,13 @@
    "redirect": false,
    "to": null
   },
+  "Monocallis": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Scilla"
+  },
   "MuPAD computer algebra system": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -12336,6 +12571,13 @@
    "redirect": true,
    "to": "Nastran"
   },
+  "Nectaroscilla": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Scilla"
+  },
   "New Relic Query Language": {
    "disambiguation": false,
    "fetched": "2026-12-22",
@@ -12363,6 +12605,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Pickled cucumber"
+  },
+  "Nextflow DSL": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Ni2+": {
    "disambiguation": false,
@@ -12519,6 +12768,13 @@
    "redirect": true,
    "to": "Pickled cucumber"
   },
+  "Oncostema": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Scilla"
+  },
   "Ontology Web Language": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -12569,6 +12825,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Turtle"
+  },
+  "Othocallis": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Scilla"
   },
   "PARI-GP computer algebra system": {
    "disambiguation": false,
@@ -12713,6 +12976,20 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "Petranthe": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Scilla"
+  },
+  "Pfosseria": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Scilla"
   },
   "Pickle brine": {
    "disambiguation": false,
@@ -13148,6 +13425,13 @@
    "redirect": true,
    "to": "Ladder logic"
   },
+  "Ren'Py Visual Novel Engine": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Revoke": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -13170,6 +13454,13 @@
    ],
    "redirect": true,
    "to": "IBM RPG"
+  },
+  "Rinopodium": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Scilla"
   },
   "SAP ABAP": {
    "disambiguation": false,
@@ -13375,6 +13666,13 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "Schnarfia": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Scilla"
   },
   "Script Creation Utility for Maniac Mansion": {
    "disambiguation": false,
@@ -14049,6 +14347,13 @@
    "redirect": true,
    "to": "Turtle"
   },
+  "Tractema": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Scilla"
+  },
   "TradeStation EasyLanguage": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -14640,6 +14945,15 @@
    "redirect": false,
    "to": null
   },
+  "Zork Implementation Language": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Z-machine"
+  },
   "\\hline": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -14876,6 +15190,13 @@
    "redirect": true,
    "to": "Regular expression"
   },
+  "rpy": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "satellite control language": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -14896,6 +15217,15 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "squills": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [
+    "Redirects to scientific names of plants"
+   ],
+   "redirect": true,
+   "to": "Scilla"
   },
   "tortoises": {
    "disambiguation": false,

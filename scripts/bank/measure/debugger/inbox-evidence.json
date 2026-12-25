@@ -37,14 +37,6 @@
    "when": "2026-12-21"
   }
  ],
- "Bochs": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Bochs",
-   "text": "Portable emulator and PC debugger",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "C-SPY": [
   {
    "source": "model memory",
@@ -254,17 +246,13 @@
    "under": "named by claude-opus-5-6-r1; also called Debug Tool for z/OS",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "IBM Debug for z/OS": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "IBM z/OS Debugger": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called z/OS Debugger",
@@ -362,14 +350,6 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "NVIDIA Nsight": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Nsight, Nsight Graphics, Parallel Nsight",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "No$GBA": [
@@ -545,14 +525,6 @@
    "under": "named by claude-opus-5-5-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Script Debugger": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Script_Debugger",
-   "text": "Macintosh source-code editor",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Simics": [

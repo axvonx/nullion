@@ -39,3 +39,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-23, taken out of play by accepted-audit.py
 
 - Prophet — Prophet is SD's replicated database framework, not a tracker itself
+
+## 2026-12-25
+
+- Targetprocess (suggested: heisenbug) — the precision check: Agile project management tool (Targetprocess); mostly boards/planning, not a named bug tracker, and no source evidence; unsure it fits the category.

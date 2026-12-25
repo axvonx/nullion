@@ -216,8 +216,3 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 ## Bit Flip
 - Bar mitzvah attack
   note: Itsik Mantin named it in 2015 because the RC4 invariance weakness it exploits, found in 2001, had just turned 13.
-
-## Inbox
-- Lucky Microseconds (suggested: heisenbug)
-- Wang's attack (suggested: leak)
-- compression oracle attack (suggested: leak)

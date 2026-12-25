@@ -178,6 +178,3 @@ id: git-subcommand · domain: languages-tools · status: approved
 ## Bit Flip
 - whatchanged | git-whatchanged
   note: git whatchanged is an early command that predates the modern git log; it was deprecated for Git 3.0, and since Git 2.51 it refuses to run unless you pass the flag --i-still-use-this.
-
-## Inbox
-- gitk (suggested: npe)

@@ -319,6 +319,13 @@
    "verdict": "accept",
    "when": "2026-12-23 01:13 UTC",
    "why": "Armv8.1-M core listed on Wikipedia's Cortex-M article; post-cutoff announcement"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: Source line claims announcement in November 2026, which is not corroborated; I cannot confirm that a Cortex-M42 core exists, so I reject it as unverified."
   }
  ],
  "Cortex-R4F": [

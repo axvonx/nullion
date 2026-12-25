@@ -49,3 +49,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - J-Link GDB Server (suggested: race) — Probe gdb server, not a debugger itself.
 - Topaz for Program Analysis (suggested: race) — Program analysis tool; the debugger is Xpediter.
+
+## 2026-12-25
+
+- Bochs (suggested: race) — the precision check: An x86 emulator. Its built-in debugger is a feature, and the source line calls it 'Portable emulator and PC debugger', but the product is primarily an emulator, not a debugger by name.
+- Script Debugger (suggested: race) — the precision check: The Wikipedia article 'Script Debugger' is a Macintosh AppleScript source-code editor, a namesake. The debugger in the category is Microsoft Script Debugger, a different name, so this entry does not match.
+- NVIDIA Nsight (suggested: heisenbug) — the precision check: Nsight is a family/suite of tools (Visual Studio Edition, Eclipse Edition, Graphics, Compute) including profilers; umbrella brand rather than a specific debugger, with aliases that are different products.

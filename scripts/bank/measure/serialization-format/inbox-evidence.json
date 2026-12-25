@@ -317,9 +317,7 @@
    "text": "bhttp",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Binary HTTP (bhttp)": [
+  },
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "message/bhttp",
@@ -998,14 +996,6 @@
    "when": "2026-12-06"
   }
  ],
- "GeoParquet": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Geobuf": [
   {
    "source": "model memory",
@@ -1020,9 +1010,7 @@
    "text": "vnd.godot.resource.binary",
    "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Godot binary resource (.res)": [
+  },
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "application/vnd.godot.resource.binary",
@@ -1294,14 +1282,6 @@
    "when": "2026-12-06"
   }
  ],
- "JSON Web Key Set (JWK Set)": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "jwk-set+json",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "JSON Web Token": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -1332,6 +1312,12 @@
    "text": "application/jwk-set+json",
    "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "jwk-set+json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "KDE KChart (.chart)": [
@@ -1570,14 +1556,6 @@
    "text": "application/metalink4+xml",
    "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Microdata": [
-  {
-   "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
   }
  ],
  "Microsoft Bond": [
@@ -1894,9 +1872,7 @@
    "text": "vnd.chess-pgn",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "PGN (Portable Game Notation)": [
+  },
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "application/vnd.chess-pgn",
@@ -2148,14 +2124,6 @@
    "when": "2026-12-07"
   }
  ],
- "RLP": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Recursive Length Prefix",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "RNDF": [
   {
    "source": "https://en.wikipedia.org/wiki/RNDF",
@@ -2176,6 +2144,12 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called RLP, RLP encoding",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Recursive Length Prefix",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -2338,14 +2312,6 @@
    "when": "2026-12-06"
   }
  ],
- "SSZ": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Simple Serialize, SimpleSerialize",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "STEP Part 21": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -2432,22 +2398,12 @@
    "text": "senml-exi",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "SenML (Sensor Measurement Lists)": [
+  },
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "RFC 8428",
    "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "SensML (EXI)": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "sensml-exi",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "SensML (JSON)": [
@@ -2456,9 +2412,13 @@
    "text": "sensml+json",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "SensML (XML)": [
+  },
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "sensml-exi",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "sensml+xml",
@@ -2502,6 +2462,12 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called SSZ, SimpleSerialize",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Simple Serialize, SimpleSerialize",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -2740,7 +2706,13 @@
    "when": "2026-12-06"
   }
  ],
- "VDF": [
+ "Valve KeyValues": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called KeyValues, VDF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
   {
    "source": "github:WerWolv/ImHex-Patterns README.md",
    "under": "a list naming it",
@@ -2750,14 +2722,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called KeyValues, Valve Data Format",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Valve KeyValues": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called KeyValues, VDF",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -2856,9 +2820,7 @@
    "text": "vnd.xmi+xml",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "XMI (XML Metadata Interchange)": [
+  },
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "application/vnd.xmi+xml",

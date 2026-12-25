@@ -102,7 +102,7 @@ id: physics-engine · domain: data-graphics-algorithms · status: approved
 - ARCSim (auto)
 - Bounce (auto)
 - Box2DFlash (auto)
-- Fisix (auto)
+- Fisix | Fisix Engine (auto)
 - Goblin Physics (auto)
 - NVIDIA APEX (auto)
 - NVIDIA Blast (auto)
@@ -126,7 +126,3 @@ id: physics-engine · domain: data-graphics-algorithms · status: approved
 ## Bit Flip
 - Digital Molecular Matter
   note: Pixelux's finite-element engine made wood splinter, glass shatter and metal bend in real time for Star Wars: The Force Unleashed in 2008.
-
-## Inbox
-- Box2DWeb (suggested: leak)
-- Fisix Engine (suggested: race)

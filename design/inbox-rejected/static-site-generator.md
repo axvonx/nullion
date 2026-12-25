@@ -73,3 +73,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - vimwiki (suggested: leak) — A Vim personal wiki plugin, not a site generator.
 - volo (suggested: heisenbug) — Volo is a project and dependency tool, not a generator.
 - werc (suggested: race) — Werc is a CGI web framework that renders per request.
+
+## 2026-12-25
+
+- Umi | umijs (suggested: leak) — the precision check: UmiJS is a React application framework (SSR/CSR), not primarily a static site generator; jamstack list includes it but it is an app framework/bundler-type tool, which scope excludes.

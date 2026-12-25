@@ -16,6 +16,14 @@
    "verdict": "alias",
    "when": "2026-12-23 01:01 UTC",
    "why": "3-inch floppy is the Compact Floppy (CF2) format."
+  },
+  {
+   "of": "Compact Floppy",
+   "outcome": "aliased to Compact Floppy",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:13 UTC",
+   "why": "3-inch floppy is the Compact Floppy (CF2) format."
   }
  ],
  "3D optical data storage": [
@@ -86,6 +94,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 01:01 UTC",
+   "why": "Amdisk is the 3-inch Compact Floppy variant by Amstrad."
+  },
+  {
+   "of": "Compact Floppy",
+   "outcome": "aliased to Compact Floppy",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:13 UTC",
    "why": "Amdisk is the 3-inch Compact Floppy variant by Amstrad."
   }
  ],
@@ -266,6 +282,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-23 01:01 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:13 UTC",
    "why": ""
   }
  ],
@@ -665,6 +688,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-23 01:01 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:13 UTC",
    "why": ""
   }
  ],

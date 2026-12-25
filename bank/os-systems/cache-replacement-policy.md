@@ -130,6 +130,3 @@ id: cache-replacement-policy · domain: os-systems · status: approved
 ## Bit Flip
 - 2Q | Two-Queue | 2-queue
   note: PostgreSQL 8.0.2 replaced its ARC buffer replacement with 2Q because IBM held a patent on ARC, and 8.1 then moved to clock sweep.
-
-## Inbox
-- TOVA (suggested: heisenbug)

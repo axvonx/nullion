@@ -27,6 +27,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:13 UTC",
    "why": "Possible AMI/ASUS vendor table; no source or doc confirms it."
+  },
+  {
+   "first_why": "AAFT is a vendor table seen in firmware dumps, but no source names it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Possible AMI/ASUS vendor table; no source or doc confirms it."
   }
  ],
  "ACPI RAS2 Feature Table": [
@@ -39,6 +49,13 @@
    "verdict": "accept",
    "when": "2026-12-23 01:13 UTC",
    "why": "The RAS2 table's spec name, ACPI 6.5/6.6 section 5.2.21."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2."
   }
  ],
  "ASF!": [
@@ -77,6 +94,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
    "verdict": "unsure",
    "when": "2026-12-23 01:13 UTC",
+   "why": "Possible Lenovo vendor table; unverified, the article is a namesake."
+  },
+  {
+   "first_why": "BATB is unverified, with no source.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Possible Lenovo vendor table; unverified, the article is a namesake."
   }
  ],
@@ -145,6 +172,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 01:13 UTC",
    "why": ""
+  },
+  {
+   "of": "DSDT",
+   "outcome": "aliased to DSDT",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Bracket is the spec's expansion of DSDT."
   }
  ],
  "DTPR": [
@@ -175,6 +210,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 01:13 UTC",
    "why": ""
+  },
+  {
+   "of": "FACS",
+   "outcome": "aliased to FACS",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Bracket is the spec's expansion of FACS."
   }
  ],
  "FIDT": [
@@ -187,6 +230,13 @@
    "verdict": "accept",
    "when": "2026-12-23 01:13 UTC",
    "why": "AMI Aptio Firmware ID Table, commonly seen in acpidump output."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists."
   }
  ],
  "GSCI": [
@@ -198,6 +248,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
    "verdict": "unsure",
    "when": "2026-12-23 01:13 UTC",
+   "why": "Claimed Intel GMCH SCI table; cannot confirm, the article is a namesake."
+  },
+  {
+   "first_why": "GSCI is unverified, unsourced.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Claimed Intel GMCH SCI table; cannot confirm, the article is a namesake."
   }
  ],
@@ -272,6 +332,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:13 UTC",
    "why": "Claimed Lenovo table; no evidence found."
+  },
+  {
+   "first_why": "LUFT is unverified, unsourced.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Claimed Lenovo table; no evidence found."
   }
  ],
  "MADT (Multiple APIC Description Table)": [
@@ -281,6 +351,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 01:13 UTC",
    "why": ""
+  },
+  {
+   "of": "MADT",
+   "outcome": "aliased to MADT",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Bracket is the spec's expansion of MADT."
   }
  ],
  "MATR": [
@@ -292,6 +370,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
    "verdict": "unsure",
    "when": "2026-12-23 01:13 UTC",
+   "why": "Cannot confirm a MATR ACPI signature; the article is a namesake."
+  },
+  {
+   "first_why": "MATR is unverified, unsourced.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Cannot confirm a MATR ACPI signature; the article is a namesake."
   }
  ],
@@ -366,6 +454,13 @@
    "verdict": "accept",
    "when": "2026-12-23 01:13 UTC",
    "why": "Spec name of the NHLT table, listed in ACPI 6.6."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature."
   }
  ],
  "OSDT": [
@@ -378,6 +473,13 @@
    "verdict": "accept",
    "when": "2026-12-23 01:13 UTC",
    "why": "ACPICA defines OSDT, the Override System Description Table."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table."
   }
  ],
  "POAT": [
@@ -390,6 +492,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:13 UTC",
    "why": "Claimed Lenovo table; unverified, the article is a namesake."
+  },
+  {
+   "first_why": "POAT is unverified, unsourced.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Claimed Lenovo table; unverified, the article is a namesake."
   }
  ],
  "PSDT (Persistent System Description Table)": [
@@ -399,6 +511,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 01:13 UTC",
    "why": ""
+  },
+  {
+   "of": "PSDT",
+   "outcome": "aliased to PSDT",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Bracket is the spec's expansion of PSDT."
   }
  ],
  "PTDT": [
@@ -410,6 +530,16 @@
    "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): ACPI RAS2 Feature Table (Spec section title for the RAS2 table (signature RAS2); a descriptive name/alias, not the four-character signature entry; would duplicate RAS2.); Non-HDAudio Link Table (Descriptive name of the NHLT table (signature NHLT), a spec-title alias of NHLT; the category is identified by four-character signature.); OSDT (No source line; OSDT is a legacy/override SSDT-like name (a variant of SSDT/ACPICA 'OSDT' reserved signature), not clearly a spec table; unsure it exists as a spec-defined table.); FIDT (FIDT is not a signature I can confirm in the ACPI spec. It comes only from model memory with no source line, so I'm unsure it exists.)",
    "verdict": "unsure",
    "when": "2026-12-23 01:13 UTC",
+   "why": "Unknown signature; may be a confusion with PDTT."
+  },
+  {
+   "first_why": "PTDT is unverified, unsourced.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Unknown signature; may be a confusion with PDTT."
   }
  ],
@@ -488,6 +618,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 01:13 UTC",
    "why": ""
+  },
+  {
+   "of": "SSDT",
+   "outcome": "aliased to SSDT",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Bracket is the spec's expansion of SSDT."
   }
  ],
  "SWFT": [

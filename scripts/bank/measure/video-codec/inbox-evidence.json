@@ -173,7 +173,7 @@
    "when": "2026-12-07"
   }
  ],
- "AV1 (libaom)": [
+ "AV1": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_codecs",
    "text": "AV1 libaom",
@@ -279,104 +279,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_codecs",
    "text": "AVS3 P2",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "AV_CODEC_ID_ARBC": [
-  {
-   "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
-   "text": "AV_CODEC_ID_ARBC",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://ffmpeg.org/doxygen/8.0/codec__id_8h_source.html",
-   "text": "AV_CODEC_ID_ARBC",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "AV_CODEC_ID_ARGO": [
-  {
-   "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
-   "text": "AV_CODEC_ID_ARGO",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://ffmpeg.org/doxygen/8.0/codec__id_8h_source.html",
-   "text": "AV_CODEC_ID_ARGO",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "AV_CODEC_ID_FMVC": [
-  {
-   "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
-   "text": "AV_CODEC_ID_FMVC",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://ffmpeg.org/doxygen/8.0/codec__id_8h_source.html",
-   "text": "AV_CODEC_ID_FMVC",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "AV_CODEC_ID_MTS2": [
-  {
-   "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
-   "text": "AV_CODEC_ID_MTS2",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://ffmpeg.org/doxygen/8.0/codec__id_8h_source.html",
-   "text": "AV_CODEC_ID_MTS2",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "AV_CODEC_ID_MV30": [
-  {
-   "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
-   "text": "AV_CODEC_ID_MV30",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://ffmpeg.org/doxygen/8.0/codec__id_8h_source.html",
-   "text": "AV_CODEC_ID_MV30",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "AV_CODEC_ID_MVDV": [
-  {
-   "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
-   "text": "AV_CODEC_ID_MVDV",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://ffmpeg.org/doxygen/8.0/codec__id_8h_source.html",
-   "text": "AV_CODEC_ID_MVDV",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "AV_CODEC_ID_MVHA": [
-  {
-   "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
-   "text": "AV_CODEC_ID_MVHA",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://ffmpeg.org/doxygen/8.0/codec__id_8h_source.html",
-   "text": "AV_CODEC_ID_MVHA",
    "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -587,12 +489,16 @@
    "text": "Blackbird",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Blackbird FORscene": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_codecs",
    "text": "Blackbird FORscene video codec",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "text": "Firebird [ 65 ] Original FORscene video codec",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -695,9 +601,7 @@
    "text": "CU-SeeMe",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "CU-SeeMe video codec": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_codecs",
    "text": "CU-SeeMe video codec",
@@ -755,14 +659,6 @@
    "text": "Cineform RAW",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Cinema Craft Encoder SP2": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_video_codecs",
-   "text": "Cinema Craft Encoder SP2",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "CoreAVC": [
@@ -977,14 +873,6 @@
    "when": "2026-12-22"
   }
  ],
- "Firebird": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_codecs",
-   "text": "Firebird [ 65 ] Original FORscene video codec",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Flash Screen Video 2": [
   {
    "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
@@ -1115,9 +1003,7 @@
    "under": "named by claude-opus-5-6-r1; also called HDCAM SR, Sony HDCAM",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "HDCAM SR": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called SStP",
@@ -1321,20 +1207,6 @@
    "when": "2026-12-22"
   }
  ],
- "JPEG XL Animated": [
-  {
-   "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
-   "text": "AV_CODEC_ID_JPEGXL_ANIM",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://ffmpeg.org/doxygen/8.0/codec__id_8h_source.html",
-   "text": "AV_CODEC_ID_JPEGXL_ANIM",
-   "via": "authority-finds.py (video-codec.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "JPEG XS": [
   {
    "source": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
@@ -1447,6 +1319,12 @@
    "text": "H.262/MPEG-2 Part 2",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_video_codecs",
+   "text": "Cinema Craft Encoder SP2",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "MPEG-4": [
@@ -1481,9 +1359,7 @@
    "text": "MPEG-4 Part 2 / ASP",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "MPEG-4 Part 2 (MPEG-4 Visual)": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_codecs",
    "text": "Part 2",
@@ -2179,17 +2055,9 @@
    "under": "named by claude-opus-5-6-r1; also called R3D, REDCODE RAW, Redcode",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "REDCODE RAW": [
-  {
-   "source": "local:refs/DROID_SignatureFile_V125.xml",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   },
   {
-   "source": "url:https://en.wikipedia.org/wiki/List_of_codecs",
+   "source": "local:refs/DROID_SignatureFile_V125.xml",
    "under": "a list naming it",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
@@ -3379,9 +3247,7 @@
    "under": "named by claude-opus-5-5-r1; also called MPEG HD422, XDCAM HD422",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "XDCAM HD422": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called XDCAM, XDCAM EX, XDCAM HD",

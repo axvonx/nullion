@@ -84,3 +84,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-23, taken out of play by accepted-audit.py
 
 - iSNS — Protocol name, not a daemon program name
+
+## 2026-12-25
+
+- DeviceKit (suggested: heisenbug) — the precision check: DeviceKit was a Linux device-management framework (predecessor of udisks/upower) that provided daemons such as devkit-disks-daemon, but the project name itself is a framework/library, not a named daemon program. The Wikipedia article covers the framework, so it is not a daemon by its program name. Heisenbug tier would fit if it were accepted.
+- Consul (suggested: leak) — the precision check: HashiCorp Consul is a service-discovery tool whose agent runs as a daemon, but the name is a product, not a Unix daemon program name like consul-agent; borderline. Judged not a standard Unix daemon, and the tier is wrong either way (Memory leak is too common).
+- healthd (suggested: race) — the precision check: The harvested source line reads 'None', so there is no real evidence. I can't confirm a standard Unix healthd daemon, and it only came from model memory.
+- npfd (suggested: heisenbug) — the precision check: Not sure it exists as a daemon; NPF is NetBSD's packet filter, configured via npfctl and the kernel, and no npfd program is known; no source line names it.

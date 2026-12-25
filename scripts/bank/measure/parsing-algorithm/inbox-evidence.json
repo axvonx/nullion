@@ -87,14 +87,6 @@
    "when": "2026-12-22"
   }
  ],
- "Data-oriented parsing": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Data-oriented_parsing",
-   "text": "Data-oriented parsing",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Eisner's algorithm": [
   {
    "source": "model memory",
@@ -159,20 +151,18 @@
    "when": "2026-12-21"
   }
  ],
- "LALR (look-ahead LR)": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Parser_combinator",
-   "text": "Look-ahead",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "LALR parser": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Parser_combinator",
+   "text": "Look-ahead",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "LALR(k)": [
@@ -283,20 +273,6 @@
    "when": "2026-12-21"
   }
  ],
- "Monadic parsing": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Parser_combinator",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called monadic parser combinators",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "NQLALR": [
   {
    "source": "model memory",
@@ -327,14 +303,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Parser_combinator",
    "text": "PEG",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Parser combinator": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Parser_combinator",
-   "text": "Combinator",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }

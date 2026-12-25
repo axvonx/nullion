@@ -74,6 +74,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:03 UTC",
    "why": "Widely named problem family; the k-transaction variants are standard DP."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution."
   }
  ],
  "Binomial coefficient": [
@@ -146,6 +153,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
    "verdict": "alias",
    "when": "2026-12-22 23:03 UTC",
+   "why": "Variant of climbing stairs with 3 step sizes."
+  },
+  {
+   "of": "Climbing Stairs",
+   "outcome": "aliased to Climbing Stairs",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Variant of climbing stairs with 3 step sizes."
   }
  ],
@@ -733,6 +748,14 @@
    "verdict": "alias",
    "when": "2026-12-22 23:03 UTC",
    "why": "Computing Pascal's row is the same triangle DP."
+  },
+  {
+   "of": "Pascal's Triangle",
+   "outcome": "aliased to Pascal's Triangle",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Computing Pascal's row is the same triangle DP."
   }
  ],
  "One-dimensional k-means": [
@@ -809,6 +832,14 @@
    "verdict": "alias",
    "when": "2026-12-22 23:03 UTC",
    "why": "CLRS name for tree independent set DP problem."
+  },
+  {
+   "of": "Maximum independent set on a tree",
+   "outcome": "aliased to Maximum independent set on a tree",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "CLRS name for tree independent set DP problem."
   }
  ],
  "Policy iteration": [
@@ -854,6 +885,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
    "verdict": "alias",
    "when": "2026-12-22 23:03 UTC",
+   "why": "Same System R DP join ordering algorithm."
+  },
+  {
+   "of": "Selinger algorithm",
+   "outcome": "aliased to Selinger algorithm",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Same System R DP join ordering algorithm."
   }
  ],
@@ -951,6 +990,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Best time to buy and sell stock (A LeetCode problem family with several variants; the simple version is greedy or a single pass. It is a contest instance, not a named kind with a standard DP solution.)",
    "verdict": "alias",
    "when": "2026-12-22 23:03 UTC",
+   "why": "Obstacle variant of unique paths grid problem."
+  },
+  {
+   "of": "Unique paths",
+   "outcome": "aliased to Unique paths",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Obstacle variant of unique paths grid problem."
   }
  ],

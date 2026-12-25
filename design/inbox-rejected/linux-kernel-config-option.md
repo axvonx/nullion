@@ -1254,3 +1254,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - CONFIG_VIRTIO_NET | virtio-net (suggested: leak) — Single virtio network device driver; scope excludes individual drivers.
 - CONFIG_OF | of (suggested: npe) — OF is the Open Firmware symbol; 'of' is not a typable feature name.
 - RESET (suggested: heisenbug) — Directory-name fragment; the option is the reset controller framework (RESET_CONTROLLER).
+
+## 2026-12-25
+
+- CONFIG_DIO | dio (suggested: heisenbug) — the precision check: A CONFIG_ symbol spelled out as an answer is out of scope; DIO is also a niche bus (HP DIO) driver, not a clear feature name. Alias form of the symbol.
+- TC (suggested: heisenbug) — the precision check: drivers/tc is TURBOchannel bus support; the name 'TC' is too short and ambiguous (traffic control, etc.) and is only a directory abbreviation, so it is an alias, not a distinct named feature.

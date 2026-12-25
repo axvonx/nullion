@@ -46,6 +46,16 @@
    "verdict": "unsure",
    "when": "2026-12-24 17:40 UTC",
    "why": "Runtime and bindings pack around GNAT-LLVM; unclear whether it counts as a compiler."
+  },
+  {
+   "first_why": "Ada to wasm toolchain; naming and kind unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Runtime and bindings pack around GNAT-LLVM; unclear whether it counts as a compiler."
   }
  ],
  "Aiken": [
@@ -146,6 +156,16 @@
    "verdict": "unsure",
    "when": "2026-12-24 17:40 UTC",
    "why": "Possibly a Brainfuck interpreter written in Wa; kind unknown."
+  },
+  {
+   "first_why": "Unclear whether a compiler or an interpreter.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Possibly a Brainfuck interpreter written in Wa; kind unknown."
   }
  ],
  "Brainfuck2Wasm": [
@@ -180,6 +200,16 @@
    "verdict": "unsure",
    "when": "2026-12-24 17:40 UTC",
    "why": "Unknown whether it is a compiler or a wasm-built interpreter."
+  },
+  {
+   "first_why": "Obscure Brainfuck Wasm project, kind unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Unknown whether it is a compiler or a wasm-built interpreter."
   }
  ],
  "BrainfuckWebassembly": [
@@ -201,6 +231,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-24 17:40 UTC",
+   "why": "Unknown whether it is a compiler or an interpreter."
+  },
+  {
+   "first_why": "Obscure Brainfuck Wasm project, kind unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Unknown whether it is a compiler or an interpreter."
   }
  ],
@@ -407,6 +447,16 @@
    "verdict": "unsure",
    "when": "2026-12-24 17:40 UTC",
    "why": "Unknown project; cannot confirm that it is a compiler."
+  },
+  {
+   "first_why": "Language project; compiler status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Unknown project; cannot confirm that it is a compiler."
   }
  ],
  "Cosmic C": [
@@ -446,6 +496,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-24 17:40 UTC",
+   "why": "Mainly a scripting language VM; AOT compiler status uncertain."
+  },
+  {
+   "first_why": "Scripting language/VM; compiler status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Mainly a scripting language VM; AOT compiler status uncertain."
   }
  ],
@@ -534,6 +594,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-24 17:40 UTC",
+   "why": "Cannot identify this Eel project; the Wikipedia article is about the fish."
+  },
+  {
+   "first_why": "Language name; compiler status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Cannot identify this Eel project; the Wikipedia article is about the fish."
   }
  ],
@@ -655,6 +725,14 @@
    "verdict": "alias",
    "when": "2026-12-24 17:40 UTC",
    "why": "Alternate project name for the Forest compiler."
+  },
+  {
+   "of": "Forest",
+   "outcome": "aliased to Forest",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Alternate project name for the Forest compiler."
   }
  ],
  "FunC": [
@@ -704,6 +782,14 @@
    "verdict": "not asked",
    "when": "2026-12-24 17:40 UTC",
    "why": ""
+  },
+  {
+   "of": "GHC",
+   "outcome": "aliased to GHC",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "WebAssembly backend is built into GHC itself, not a separate compiler."
   }
  ],
  "GHCJS": [
@@ -852,6 +938,16 @@
    "verdict": "unsure",
    "when": "2026-12-24 17:40 UTC",
    "why": "Likely a browser runtime or playground for Grain; kind unconfirmed."
+  },
+  {
+   "first_why": "Obscure; kind unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Likely a browser runtime or playground for Grain; kind unconfirmed."
   }
  ],
  "Guile Hoot": [
@@ -965,6 +1061,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:40 UTC",
    "why": "IAR C/C++ Compiler, a real embedded compiler commonly called just IAR."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Bare 'IAR' is the company name (IAR Systems, a disambiguation page), not the compiler's program name; the compiler is 'IAR C/C++ Compiler' / Embedded Workbench. Company name is not a compiler, and as an abbreviation it is ambiguous. Tier 'race' would otherwise be plausible."
   }
  ],
  "IREE": [
@@ -1087,6 +1190,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-24 17:40 UTC",
+   "why": "KCLVM was the former name of the KCL compiler implementation."
+  },
+  {
+   "of": "KCL",
+   "outcome": "aliased to KCL",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
    "why": "KCLVM was the former name of the KCL compiler implementation."
   }
  ],
@@ -1624,6 +1735,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:40 UTC",
    "why": "Retro Forth compiles words to Nga VM bytecode; it is a real Forth compiler system."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Retro is a Forth system, mostly an interpreter/VM. No source line names it, and I am unsure it counts as a compiler."
   }
  ],
  "Rise JVM": [
@@ -2003,6 +2121,16 @@
    "verdict": "unsure",
    "when": "2026-12-24 17:40 UTC",
    "why": "Cannot confirm whether this Forth implementation compiles to Wasm."
+  },
+  {
+   "first_why": "Forth implementation on wasm; unclear whether it is a compiler.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Cannot confirm whether this Forth implementation compiles to Wasm."
   }
  ],
  "WATFOR": [
@@ -2040,6 +2168,14 @@
    "verdict": "not asked",
    "when": "2026-12-24 17:40 UTC",
    "why": ""
+  },
+  {
+   "of": "Wa",
+   "outcome": "aliased to Wa",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "凹语言 is the Chinese name of the Wa language."
   }
  ],
  "Wacl": [
@@ -2590,6 +2726,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-24 17:40 UTC",
+   "why": "Unknown Nim/wasm project; cannot confirm it is a compiler."
+  },
+  {
+   "first_why": "Unknown wasm-related project; can't confirm it's a compiler.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Unknown Nim/wasm project; cannot confirm it is a compiler."
   }
  ],

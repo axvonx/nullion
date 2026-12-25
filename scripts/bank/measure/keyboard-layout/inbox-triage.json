@@ -136,6 +136,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:57 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Mac names another maker's version of the Arabic layout."
   }
  ],
  "Arabic 101": [
@@ -280,6 +287,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 00:57 UTC",
+   "why": "Variant of BEAKL family; unsure if BEAKL is its own answer."
+  },
+  {
+   "of": "BEAKL",
+   "outcome": "aliased to BEAKL",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "Variant of BEAKL family; unsure if BEAKL is its own answer."
   }
  ],
@@ -440,6 +455,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:57 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Traditional marks a specific version of Bulgarian Phonetic."
   }
  ],
  "Burmese (Myanmar)": [
@@ -448,6 +470,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-23 00:57 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:12 UTC",
    "why": ""
   }
  ],
@@ -621,6 +650,14 @@
    "verdict": "alias",
    "when": "2026-12-23 00:57 UTC",
    "why": "ISO shape version of Colemak-DHk"
+  },
+  {
+   "of": "Colemak-DHk",
+   "outcome": "aliased to Colemak-DHk",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "ISO shape version of Colemak-DHk"
   }
  ],
  "Commodity": [
@@ -702,6 +739,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 00:57 UTC",
+   "why": "A modded variant of Diktor."
+  },
+  {
+   "of": "Diktor",
+   "outcome": "aliased to Diktor",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "A modded variant of Diktor."
   }
  ],
@@ -968,6 +1013,17 @@
    "verdict": "alias",
    "when": "2026-12-23 00:57 UTC",
    "why": "Angle-mod ANSI variant of the Gallaya layout"
+  },
+  {
+   "first_why": "Angle-mod variant of Gallaya with ANSI shape",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Gallaya",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Angle-mod ANSI variant of the Gallaya layout"
   }
  ],
  "Gallaya Angle ISO": [
@@ -981,6 +1037,17 @@
    "verdict": "alias",
    "when": "2026-12-23 00:57 UTC",
    "why": "Angle-mod ISO variant of the Gallaya layout"
+  },
+  {
+   "first_why": "Angle-mod variant of Gallaya with ISO shape",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Gallaya",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Angle-mod ISO variant of the Gallaya layout"
   }
  ],
  "Gallaya Matrix": [
@@ -993,6 +1060,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 00:57 UTC",
+   "why": "Matrix-board variant of the Gallaya layout"
+  },
+  {
+   "first_why": "Matrix variant of Gallaya",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Gallaya",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "Matrix-board variant of the Gallaya layout"
   }
  ],
@@ -1023,6 +1101,14 @@
    "verdict": "alias",
    "when": "2026-12-23 00:57 UTC",
    "why": "Angle-mod variant of the Gallium layout"
+  },
+  {
+   "of": "Gallium",
+   "outcome": "aliased to Gallium",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Angle-mod variant of the Gallium layout"
   }
  ],
  "Gallium v2": [
@@ -1032,6 +1118,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 00:57 UTC",
+   "why": "Version of Gallium layout"
+  },
+  {
+   "of": "Gallium",
+   "outcome": "aliased to Gallium",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "Version of Gallium layout"
   }
  ],
@@ -1045,6 +1139,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 00:57 UTC",
+   "why": "Dutch variant of Gallium"
+  },
+  {
+   "of": "Gallium",
+   "outcome": "aliased to Gallium",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "Dutch variant of Gallium"
   }
  ],
@@ -1076,6 +1178,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 00:57 UTC",
    "why": "Cannot confirm a layout named Gold; source lists it bare"
+  },
+  {
+   "first_why": "Gold is a real alt layout but the name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Cannot confirm a layout named Gold; source lists it bare"
   }
  ],
  "Gralmak": [
@@ -1097,6 +1209,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 00:57 UTC",
+   "why": "Variant of Gralmak"
+  },
+  {
+   "of": "Gralmak",
+   "outcome": "aliased to Gralmak",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "Variant of Gralmak"
   }
  ],
@@ -1128,6 +1248,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 00:57 UTC",
+   "why": "Angle mod of Graphite"
+  },
+  {
+   "of": "Graphite",
+   "outcome": "aliased to Graphite",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "Angle mod of Graphite"
   }
  ],
@@ -1327,6 +1455,14 @@
    "verdict": "alias",
    "when": "2026-12-23 00:57 UTC",
    "why": "Angle-mod variant of ISRT."
+  },
+  {
+   "of": "ISRT",
+   "outcome": "aliased to ISRT",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Angle-mod variant of ISRT."
   }
  ],
  "Igbo": [
@@ -1450,6 +1586,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:57 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:12 UTC",
+   "why": ""
   }
  ],
  "Kuntem": [
@@ -1547,6 +1690,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 00:57 UTC",
+   "why": "IBM variant of the Lithuanian national layout"
+  },
+  {
+   "of": "Lithuanian",
+   "outcome": "aliased to Lithuanian",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "IBM variant of the Lithuanian national layout"
   }
  ],
@@ -1681,6 +1832,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:57 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:12 UTC",
+   "why": ""
   }
  ],
  "Marathi": [
@@ -1723,6 +1881,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 00:57 UTC",
+   "why": "Middlemak-NH is a variant of Middlemak."
+  },
+  {
+   "of": "Middlemak",
+   "outcome": "aliased to middlemak",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "Middlemak-NH is a variant of Middlemak."
   }
  ],
@@ -1975,6 +2141,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:57 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:12 UTC",
+   "why": ""
   }
  ],
  "OPTI": [
@@ -2044,6 +2217,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:57 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:12 UTC",
+   "why": ""
   }
  ],
  "PC 106 (Japanese)": [
@@ -2066,6 +2246,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-23 00:57 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:12 UTC",
    "why": ""
   }
  ],
@@ -2104,6 +2291,14 @@
    "verdict": "alias",
    "when": "2026-12-23 00:57 UTC",
    "why": "Panini Wide is a wide variant of Panini."
+  },
+  {
+   "of": "Panini",
+   "outcome": "aliased to Panini",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Panini Wide is a wide variant of Panini."
   }
  ],
  "Pashto": [
@@ -2121,6 +2316,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-23 00:57 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:12 UTC",
    "why": ""
   }
  ],
@@ -2209,6 +2411,14 @@
    "verdict": "alias",
    "when": "2026-12-23 00:57 UTC",
    "why": "Pine v1 is a version of Pine."
+  },
+  {
+   "of": "Pine",
+   "outcome": "aliased to Pine",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Pine v1 is a version of Pine."
   }
  ],
  "Pine v4": [
@@ -2218,6 +2428,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 00:57 UTC",
+   "why": "Pine v4 is a version of Pine."
+  },
+  {
+   "of": "Pine",
+   "outcome": "aliased to Pine",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "Pine v4 is a version of Pine."
   }
  ],
@@ -2247,6 +2465,17 @@
    "verdict": "alias",
    "when": "2026-12-23 00:57 UTC",
    "why": "ANSI variant of Portuguese QWERTY; key shape not counted separately."
+  },
+  {
+   "first_why": "Portuguese layout is real; ANSI suffix is out. Consider \"Portuguese QWERTY\".",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Portuguese QWERTY",
+   "outcome": "left: alias of 'Portuguese QWERTY', which is no tiered answer",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Portugal's national layout; ANSI suffix is only the physical key shape variant"
   }
  ],
  "Portuguese (PT) QWERTY ISO": [
@@ -2257,6 +2486,17 @@
    "verdict": "alias",
    "when": "2026-12-23 00:57 UTC",
    "why": "ISO variant of Portuguese QWERTY; key shape not counted separately."
+  },
+  {
+   "first_why": "Portuguese layout is real; ISO suffix is out. Consider \"Portuguese QWERTY\".",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Portuguese QWERTY",
+   "outcome": "left: alias of 'Portuguese QWERTY', which is no tiered answer",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Portugal's national layout; ISO suffix is only the physical key shape variant"
   }
  ],
  "Printing Telegraph": [
@@ -2290,6 +2530,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 00:57 UTC",
    "why": "Unclear which layout Q-keyboard names"
+  },
+  {
+   "first_why": "Q-keyboard is unclear; possibly a QWERTY-like variant.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Unclear which layout Q-keyboard names"
   }
  ],
  "QGMLWB": [
@@ -2317,6 +2567,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:57 UTC",
    "why": ""
+  },
+  {
+   "of": "QWERTZ",
+   "outcome": "aliased to QWERTZ",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Bracket only describes QWERTZ as German, matching the scope's own wording."
   }
  ],
  "QWPR": [
@@ -2389,6 +2647,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 00:57 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:12 UTC",
+   "why": ""
   }
  ],
  "SS 1452 (Swedish)": [
@@ -2411,6 +2676,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-23 00:57 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:12 UTC",
    "why": ""
   }
  ],
@@ -3210,6 +3482,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 00:57 UTC",
    "why": "Unknown as a kana layout; Wikipedia hit is a French commune"
+  },
+  {
+   "first_why": "Vou is a Japanese editor with its own kana layout; unclear as layout.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Unknown as a kana layout; Wikipedia hit is a French commune"
   }
  ],
  "Vylet": [
@@ -3228,6 +3510,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 00:57 UTC",
+   "why": "Version of Vylet layout."
+  },
+  {
+   "of": "Vylet",
+   "outcome": "aliased to Vylet",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "Version of Vylet layout."
   }
  ],
@@ -3271,6 +3561,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 00:57 UTC",
+   "why": "Revision of the Whorf alternative layout."
+  },
+  {
+   "of": "Whorf",
+   "outcome": "aliased to Whorf",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "Revision of the Whorf alternative layout."
   }
  ],
@@ -3405,6 +3703,14 @@
    "verdict": "alias",
    "when": "2026-12-23 00:57 UTC",
    "why": "Matrix version of Gallium v2"
+  },
+  {
+   "of": "Gallium",
+   "outcome": "aliased to Gallium",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Matrix version of Gallium v2"
   }
  ],
  "german_dvorak_imp": [
@@ -3428,6 +3734,14 @@
    "verdict": "alias",
    "when": "2026-12-23 00:57 UTC",
    "why": "Angle mod variant of Graphite"
+  },
+  {
+   "of": "Graphite",
+   "outcome": "aliased to Graphite",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Angle mod variant of Graphite"
   }
  ],
  "graphite_angle_vc": [
@@ -3437,6 +3751,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 00:57 UTC",
+   "why": "Angle mod variant of Graphite"
+  },
+  {
+   "of": "Graphite",
+   "outcome": "aliased to Graphite",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "Angle mod variant of Graphite"
   }
  ],
@@ -3448,6 +3770,14 @@
    "verdict": "alias",
    "when": "2026-12-23 00:57 UTC",
    "why": "Matrix version of Graphite"
+  },
+  {
+   "of": "Graphite",
+   "outcome": "aliased to Graphite",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Matrix version of Graphite"
   }
  ],
  "handsdown_neu_inverted": [
@@ -3457,6 +3787,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 00:57 UTC",
+   "why": "Inverted variant of Hands Down Neu"
+  },
+  {
+   "of": "Handsdown Neu",
+   "outcome": "aliased to Handsdown Neu",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "Inverted variant of Hands Down Neu"
   }
  ],
@@ -3559,6 +3897,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 00:57 UTC",
+   "why": "kuntem-jq looks like a variant of Kuntum."
+  },
+  {
+   "of": "Kuntum",
+   "outcome": "aliased to kuntum",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "kuntem-jq looks like a variant of Kuntum."
   }
  ],
@@ -3698,6 +4044,14 @@
    "verdict": "alias",
    "when": "2026-12-23 00:57 UTC",
    "why": "Variant of the Saiga Russian alternative layout."
+  },
+  {
+   "of": "Saiga",
+   "outcome": "aliased to saiga",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Variant of the Saiga Russian alternative layout."
   }
  ],
  "statica_3x5": [
@@ -3710,6 +4064,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 00:57 UTC",
+   "why": "3x5 key-matrix version of the Statica alternative layout."
+  },
+  {
+   "first_why": "Statica 3x5 is an identifier-style name; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Statica",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "3x5 key-matrix version of the Statica alternative layout."
   }
  ],
@@ -3724,6 +4089,14 @@
    "verdict": "alias",
    "when": "2026-12-23 00:57 UTC",
    "why": "Whorfmax is a variant in the Whorf layout family."
+  },
+  {
+   "of": "Whorf",
+   "outcome": "aliased to Whorf",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Whorfmax is a variant in the Whorf layout family."
   }
  ],
  "whorfmax_ortho": [
@@ -3736,6 +4109,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 00:57 UTC",
+   "why": "Ortholinear Whorfmax, a variant in the Whorf family."
+  },
+  {
+   "of": "Whorf",
+   "outcome": "aliased to Whorf",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "Ortholinear Whorfmax, a variant in the Whorf family."
   }
  ],
@@ -3761,6 +4142,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 00:57 UTC",
+   "why": "Alternate version of the Xenia layout."
+  },
+  {
+   "of": "Xenia",
+   "outcome": "aliased to xenia",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "Alternate version of the Xenia layout."
   }
  ]

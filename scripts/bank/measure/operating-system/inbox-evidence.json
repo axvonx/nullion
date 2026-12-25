@@ -289,15 +289,6 @@
    "when": "2026-12-21"
   }
  ],
- "AOS (RT PC)": [
-  {
-   "source": "https://eylenburg.github.io/os_familytree.htm",
-   "text": "RT PC AOS [IBM]",
-   "under": "vendor IBM; started 1986",
-   "via": "os-tree.py",
-   "when": "2026-12-21"
-  }
- ],
  "AOS Lite": [
   {
    "source": "https://eylenburg.github.io/os_familytree.htm",
@@ -350,15 +341,6 @@
    "when": "2026-12-21"
   }
  ],
- "ASV": [
-  {
-   "source": "https://eylenburg.github.io/os_familytree.htm",
-   "text": "ASV",
-   "under": "a later name of Atari Unix",
-   "via": "os-tree.py",
-   "when": "2026-12-21"
-  }
- ],
  "ATOS": [
   {
    "source": "https://eylenburg.github.io/os_familytree.htm",
@@ -383,13 +365,20 @@
    "under": "vendor Fujitsu; started 1982.12",
    "via": "os-tree.py",
    "when": "2026-12-21"
-  }
- ],
- "AVM/EX": [
+  },
   {
    "source": "https://eylenburg.github.io/os_familytree.htm",
    "text": "AVM/EX",
    "under": "a later name of AVM/EF",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  }
+ ],
+ "Academic Operating System": [
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "RT PC AOS [IBM]",
+   "under": "vendor IBM; started 1986",
    "via": "os-tree.py",
    "when": "2026-12-21"
   }
@@ -718,6 +707,13 @@
    "source": "https://eylenburg.github.io/os_familytree.htm",
    "text": "Atari Unix [Atari]",
    "under": "vendor Atari; started 1989",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "ASV",
+   "under": "a later name of Atari Unix",
    "via": "os-tree.py",
    "when": "2026-12-21"
   }
@@ -1829,14 +1825,6 @@
    "when": "2026-12-21"
   }
  ],
- "DIPS": [
-  {
-   "source": "https://eylenburg.github.io/os_familytree.htm",
-   "text": "DIPS",
-   "via": "os-tree.py",
-   "when": "2026-12-22"
-  }
- ],
  "DISPAK": [
   {
    "source": "model memory",
@@ -2285,14 +2273,6 @@
    "when": "2026-12-21"
   }
  ],
- "EDX (Event Driven Executive)": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_operating_systems",
-   "text": "IBM Series/1 EDX",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "EIEX": [
   {
    "source": "https://eylenburg.github.io/os_familytree.htm",
@@ -2316,15 +2296,6 @@
    "source": "https://eylenburg.github.io/os_familytree.htm",
    "text": "EP/IX [Control Data]",
    "under": "vendor Control Data; started 1990",
-   "via": "os-tree.py",
-   "when": "2026-12-21"
-  }
- ],
- "EP/LX": [
-  {
-   "source": "https://eylenburg.github.io/os_familytree.htm",
-   "text": "EP/LX",
-   "under": "a later name of TC/IX",
    "via": "os-tree.py",
    "when": "2026-12-21"
   }
@@ -2438,6 +2409,14 @@
    "under": "vendor Generics; started 1989",
    "via": "os-tree.py",
    "when": "2026-12-21"
+  }
+ ],
+ "Event Driven Executive": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_operating_systems",
+   "text": "IBM Series/1 EDX",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "EwokOS": [
@@ -2574,6 +2553,13 @@
    "under": "started 1998.9",
    "via": "os-tree.py",
    "when": "2026-12-21"
+  },
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "Fiasco.OC/L4Re",
+   "under": "started 2007",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
   }
  ],
  "Fiasco.OC": [
@@ -2581,15 +2567,6 @@
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
-  }
- ],
- "Fiasco.OC/L4Re": [
-  {
-   "source": "https://eylenburg.github.io/os_familytree.htm",
-   "text": "Fiasco.OC/L4Re",
-   "under": "started 2007",
-   "via": "os-tree.py",
    "when": "2026-12-21"
   }
  ],
@@ -3196,14 +3173,6 @@
    "when": "2026-12-06"
   }
  ],
- "IBM Remote Access Computing": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IBM_Remote_Access_Computing",
-   "text": "Operating system",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "IBM System/3 DMS": [
   {
    "source": "unknown",
@@ -3600,14 +3569,6 @@
    "under": "started 2021.2",
    "via": "os-tree.py",
    "when": "2026-12-21"
-  }
- ],
- "Kerrighed": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Kerrighed",
-   "text": "Clustering system for Linux",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "KiddieOS": [
@@ -5002,15 +4963,6 @@
    "when": "2026-12-22"
   }
  ],
- "NSS-DOS": [
-  {
-   "source": "https://eylenburg.github.io/os_familytree.htm",
-   "text": "NSS-DOS",
-   "under": "a later name of XDOS",
-   "via": "os-tree.py",
-   "when": "2026-12-21"
-  }
- ],
  "NanOS": [
   {
    "source": "https://eylenburg.github.io/os_familytree.htm",
@@ -5231,15 +5183,6 @@
    "source": "https://eylenburg.github.io/os_familytree.htm",
    "text": "OS-9/68K [Microware]",
    "under": "vendor Microware; started 1992",
-   "via": "os-tree.py",
-   "when": "2026-12-21"
-  }
- ],
- "OS/12": [
-  {
-   "source": "https://eylenburg.github.io/os_familytree.htm",
-   "text": "OS/12",
-   "under": "a later name of PS/8",
    "via": "os-tree.py",
    "when": "2026-12-21"
   }
@@ -5805,6 +5748,13 @@
    "source": "https://eylenburg.github.io/os_familytree.htm",
    "text": "PS/8 [DEC]",
    "under": "vendor DEC; started 1971",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "OS/12",
+   "under": "a later name of PS/8",
    "via": "os-tree.py",
    "when": "2026-12-21"
   }
@@ -7440,6 +7390,13 @@
    "under": "vendor Control Data; started 1989",
    "via": "os-tree.py",
    "when": "2026-12-21"
+  },
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "EP/LX",
+   "under": "a later name of TC/IX",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
   }
  ],
  "TCL RTOS": [
@@ -8587,6 +8544,13 @@
    "source": "https://eylenburg.github.io/os_familytree.htm",
    "text": "XDOS",
    "under": "started 1988",
+   "via": "os-tree.py",
+   "when": "2026-12-21"
+  },
+  {
+   "source": "https://eylenburg.github.io/os_familytree.htm",
+   "text": "NSS-DOS",
+   "under": "a later name of XDOS",
    "via": "os-tree.py",
    "when": "2026-12-21"
   }

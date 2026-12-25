@@ -28,6 +28,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:44 UTC",
    "why": "git(1) and git help -a list gitk among ancillary interrogator commands"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:20 UTC",
+   "why": "the precision check: gitk is a Tcl/Tk history browser listed in git's Documentation (gitk(1)) but it is not a git subcommand; it is a separate program, not shown in git help -a command lists as a subcommand. Out of scope as a helper/third-party-style program. Tier would be plausible (npe) if accepted."
   }
  ],
  "merge-octopus": [

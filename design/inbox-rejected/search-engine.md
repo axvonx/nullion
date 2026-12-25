@@ -39,3 +39,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-23, taken out of play by accepted-audit.py
 
 - Thunderstone — Thunderstone sells enterprise site-search software (Texis, Webinator), not a public engine
+
+## 2026-12-25
+
+- GreyNoise (suggested: race) — the precision check: GreyNoise is an internet-scan threat intelligence platform, not a free-text web search engine; unlike Shodan it indexes scanner noise, not a searchable index of devices/web. Out of scope.

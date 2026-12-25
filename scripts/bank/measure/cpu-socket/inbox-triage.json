@@ -82,6 +82,14 @@
    "verdict": "not asked",
    "when": "2026-12-24 17:44 UTC",
    "why": ""
+  },
+  {
+   "of": "LGA 1567",
+   "outcome": "aliased to LGA 1567",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "Socket LS is Intel's other name for LGA 1567."
   }
  ],
  "LGA 2011 (Socket R)": [
@@ -98,6 +106,14 @@
    "verdict": "not asked",
    "when": "2026-12-24 17:44 UTC",
    "why": ""
+  },
+  {
+   "of": "LGA 2011",
+   "outcome": "aliased to LGA 2011",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "Socket R is the codename for LGA 2011."
   }
  ],
  "LGA 2011-1": [
@@ -124,6 +140,14 @@
    "verdict": "not asked",
    "when": "2026-12-24 17:44 UTC",
    "why": ""
+  },
+  {
+   "of": "LGA 2066",
+   "outcome": "aliased to LGA 2066",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "Socket R4 is another name for LGA 2066."
   }
  ],
  "LGA 4129": [
@@ -167,6 +191,14 @@
    "verdict": "not asked",
    "when": "2026-12-24 17:44 UTC",
    "why": ""
+  },
+  {
+   "of": "LGA 771",
+   "outcome": "aliased to LGA 771",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "Socket J is the other name for LGA 771."
   }
  ],
  "LGA 775 (Socket T)": [
@@ -183,6 +215,14 @@
    "verdict": "not asked",
    "when": "2026-12-24 17:44 UTC",
    "why": ""
+  },
+  {
+   "of": "LGA 775",
+   "outcome": "aliased to LGA 775",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "Socket T is the other name for LGA 775."
   }
  ],
  "LGA 9324": [
@@ -241,6 +281,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:44 UTC",
    "why": "Wikipedia lists PGA168 as the original 80486 socket, before Socket 1."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "the precision check: A package-type name with a pin count, not a named socket; out of scope under the scope spec."
   }
  ],
  "PGA68": [
@@ -263,6 +310,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:44 UTC",
    "why": "Wikipedia lists PGA68 as the 80186/80286 socket."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "the precision check: A package-type name with a pin count, not a named socket; out of scope under the scope spec."
   }
  ],
  "Slot": [
@@ -379,6 +433,14 @@
    "verdict": "not asked",
    "when": "2026-12-24 17:44 UTC",
    "why": ""
+  },
+  {
+   "of": "G1",
+   "outcome": "aliased to G1",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "rPGA988A describes Socket G1's package."
   }
  ],
  "Socket G2 (rPGA988B)": [
@@ -395,6 +457,14 @@
    "verdict": "not asked",
    "when": "2026-12-24 17:44 UTC",
    "why": ""
+  },
+  {
+   "of": "G2",
+   "outcome": "aliased to G2",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "rPGA988B describes Socket G2's package."
   }
  ],
  "Socket G3 (rPGA946B/947)": [
@@ -411,6 +481,14 @@
    "verdict": "not asked",
    "when": "2026-12-24 17:44 UTC",
    "why": ""
+  },
+  {
+   "of": "Intel Socket G3",
+   "outcome": "aliased to Intel Socket G3",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "rPGA946B/947 describes the package of Intel's Socket G3."
   }
  ],
  "Socket L": [

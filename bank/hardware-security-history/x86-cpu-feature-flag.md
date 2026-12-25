@@ -81,7 +81,7 @@ id: x86-cpu-feature-flag · domain: hardware-security-history · status: approve
 - PCLMULQDQ | CLMUL instruction set | CLMUL | Carry-Less Multiplication (auto)
 - SMEP | Supervisor Mode Execution Prevention (auto)
 - PAT | Page attribute table (auto)
-- SHA extensions | SHA instruction set | SHA-NI | Intel SHA Extensions (auto)
+- SHA extensions | SHA instruction set | SHA-NI | Intel SHA Extensions | SHA extensions (sha_ni) | SHA-1 and SHA-256 extensions (auto)
 - SMAP | Supervisor Mode Access Prevention (auto)
 - CLFLUSHOPT (auto)
 - TSC-deadline timer | TSC deadline (auto)
@@ -292,7 +292,4 @@ id: x86-cpu-feature-flag · domain: hardware-security-history · status: approve
   note: Intel's Memory Protection Extensions shipped in Skylake for hardware bounds checking, then GCC dropped support in GCC 9, Linux removed it in kernel 5.6, and Intel left it out of later CPUs.
 
 ## Inbox
-- CQM MBM total (suggested: heisenbug)
-- Intel Turbo Boost (suggested: npe)
 - MONOCUB (suggested: heisenbug)
-- SHA extensions (sha_ni) | SHA-1 and SHA-256 extensions (suggested: leak)

@@ -282,7 +282,7 @@ id: monitoring-system · domain: os-systems · status: approved
 - OpenLIT (auto)
 - Opik (auto)
 - Opstrace (auto)
-- coffeesaint (auto)
+- coffeesaint | coffeesaint github (auto)
 - exit1.dev (auto)
 - Nagdash | nagdash github (auto)
 - qryn (auto)
@@ -305,7 +305,7 @@ id: monitoring-system · domain: os-systems · status: approved
 - BetterDB Monitor (auto)
 - BlueWave Uptime (auto)
 - Cloudprober (auto)
-- ConSol OMD | OMD | Open Monitoring Distribution (auto)
+- ConSol OMD | OMD | Open Monitoring Distribution | OMD (Open Monitoring Distribution) | ConSol OMD git (auto)
 - ExplorViz (auto)
 - Grafterm (auto)
 - Guance (auto)
@@ -456,7 +456,6 @@ id: monitoring-system · domain: os-systems · status: approved
   note: Xymon was originally called Hobbit, a Big Brother replacement by Henrik Størner, and was renamed around 2009 because of trademark concerns over Tolkien's 'Hobbit' name.
 
 ## Inbox
-- Capsa Free (suggested: heisenbug)
 - Flowtriq (suggested: race)
 - Monitoring Genie (suggested: heisenbug)
 - Sematext Logs (suggested: heisenbug)
@@ -491,7 +490,6 @@ id: monitoring-system · domain: os-systems · status: approved
 - BrowserTrace (suggested: race)
 - Caprock (suggested: race)
 - Cognipeer Observability (suggested: race)
-- OMD (Open Monitoring Distribution) | ConSol OMD git (suggested: race)
 - CrashPilot (suggested: heisenbug)
 - DeadBro (suggested: heisenbug)
 - Drumbeats (suggested: heisenbug)
@@ -557,7 +555,6 @@ id: monitoring-system · domain: os-systems · status: approved
 - agenttrace (suggested: heisenbug)
 - burn0 (suggested: heisenbug)
 - certfan (suggested: heisenbug)
-- coffeesaint github (suggested: heisenbug)
 - ctxflow.sh (suggested: heisenbug)
 - devalerts (suggested: heisenbug)
 - drainwatch (suggested: heisenbug)

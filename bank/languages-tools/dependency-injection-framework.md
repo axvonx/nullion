@@ -215,7 +215,7 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 - Dip (auto)
 - Dynamo.IoC (auto)
 - Eclipse Gemini Blueprint | Spring Dynamic Modules (auto)
-- Eclipse Sisu (auto)
+- Eclipse Sisu | Sisu (auto)
 - Integrant (auto)
 - JBoss Microcontainer (auto)
 - Parsley (auto)
@@ -240,9 +240,5 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
   note: Apache Avalon (1999-2004) was one of the earliest Java inversion-of-control containers, and Martin Fowler's 2004 essay that popularised the term 'dependency injection' cites it as an example of interface injection.
 
 ## Inbox
-- Deepkit (suggested: heisenbug)
 - FoalTS | foal (suggested: heisenbug)
 - Deepkit Framework | https://github.com/deepkit/deepkit-framework (suggested: race)
-- Frint | https://github.com/frintjs/frint (suggested: heisenbug)
-- CDI (suggested: leak)
-- Sisu (suggested: heisenbug)

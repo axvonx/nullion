@@ -81,9 +81,7 @@
    "under": "named by claude-opus-5-6-r1; also called Blackman filter, Blackman window",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Blackman window": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called Blackman",
@@ -213,14 +211,6 @@
    "when": "2026-12-06"
   }
  ],
- "Farid horizontal": [
-  {
-   "source": "https://scikit-image.org/docs/stable/api/skimage.filters.html",
-   "text": "farid_h",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Farid vertical": [
   {
    "source": "https://scikit-image.org/docs/stable/api/skimage.filters.html",
@@ -343,28 +333,12 @@
    "when": "2026-12-07"
   }
  ],
- "Hysteresis thresholding": [
-  {
-   "source": "https://scikit-image.org/docs/stable/api/skimage.filters.html",
-   "text": "Hysteresis thresholding",
-   "via": "authority-finds.py (image-filter.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Ideal low-pass filter": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "Interleaved gradient noise": [
-  {
-   "source": "model memory",
-   "under": "calibration probe (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "Jinc": [
@@ -670,22 +644,6 @@
    "when": "2026-12-07"
   }
  ],
- "Radial blur": [
-  {
-   "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
-  }
- ],
- "Ridge filter": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Kernel_(image_processing)",
-   "text": "Ridge",
-   "via": "authority-finds.py (image-filter.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Roberts cross": [
   {
    "source": "https://scikit-image.org/docs/stable/api/skimage.filters.html",
@@ -870,7 +828,19 @@
    "when": "2026-12-21"
   }
  ],
- "Sierra Lite": [
+ "Sierra dithering": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Dither",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Frankie Sierra dithering, Sierra, Sierra Lite, Sierra-3, Two-row Sierra",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
   {
    "source": "github:makew0rld/dither error_diffusers.go",
    "under": "a list naming it",
@@ -884,20 +854,6 @@
    "when": "2026-12-22"
   }
  ],
- "Sierra dithering": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Dither",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Frankie Sierra dithering, Sierra, Sierra Lite, Sierra-3, Two-row Sierra",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Sinc interpolation": [
   {
    "source": "https://en.wikipedia.org/wiki/Pixel-art_scaling_algorithms",
@@ -906,15 +862,13 @@
    "when": "2026-12-22"
   }
  ],
- "Sobel (horizontal)": [
+ "Sobel operator": [
   {
    "source": "https://scikit-image.org/docs/stable/api/skimage.filters.html",
    "text": "sobel_h",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Sobel (vertical)": [
+  },
   {
    "source": "https://scikit-image.org/docs/stable/api/skimage.filters.html",
    "text": "sobel_v",

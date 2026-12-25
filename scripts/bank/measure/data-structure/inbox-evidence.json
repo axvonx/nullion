@@ -39,27 +39,11 @@
    "when": "2026-12-07"
   }
  ],
- "Activation record": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called call frame, stack frame",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Always-go-left hashing": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Annoy": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Annoy",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "Associative container": [
@@ -155,13 +139,6 @@
   }
  ],
  "Blind trie": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Block addressing index": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
@@ -304,14 +281,6 @@
    "when": "2026-12-07"
   }
  ],
- "Constant pool": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called literal pool",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "DAWG": [
   {
    "source": "unknown",
@@ -325,14 +294,6 @@
    "under": "named by claude-opus-5-6-r1; also called DD sketch",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Data control block": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Data_Control_Block",
-   "text": "Data Control Block",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Data cube": [
@@ -405,54 +366,10 @@
    "when": "2026-12-06"
   }
  ],
- "Edge-weighted graph": [
-  {
-   "source": "https://xlinux.nist.gov/dads/termsType.html",
-   "text": "edge-weighted graph",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://www.nist.gov/dads/ui.html",
-   "text": "edge-weighted graph",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Elias-Fano": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Elias-Fano encoded sequence, Elias-Fano list",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Enfilade (Xanadu)": [
-  {
-   "source": "batch-00.txt line 138",
-   "text": "Enfilade (Xanadu)",
-   "under": "Wikipedia Category:Trees (data structures) (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 435",
-   "text": "Enfilade (Xanadu)",
-   "under": "refs/wikipedia-lists/List_of_data_structures.links.txt (registry lines)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "EnumMap": [
-  {
-   "source": "local:src/openjdk/src/java.base/share/classes/java/util",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called enum map",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -511,14 +428,6 @@
    "when": "2026-12-21"
   }
  ],
- "Flattened device tree": [
-  {
-   "source": "https://github.com/torvalds/linux/lib",
-   "text": "fdt",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Forest": [
   {
    "source": "https://xlinux.nist.gov/dads/termsType.html",
@@ -543,14 +452,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Forwarding_information_base",
    "text": "Dynamic table that maps network addresses to ports",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Frame": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Frame_%28artificial_intelligence%29",
-   "text": "Artificial intelligence data structure",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -617,14 +518,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Graph-encoded_map",
    "text": "Graph describing a topological embedding",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Grid": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Grid_%28spatial_index%29",
-   "text": "Partition of a surface into contiguous cells",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -895,14 +788,6 @@
    "source": "https://www.nist.gov/dads/ui.html",
    "text": "Last-Come First-Served Hashing",
    "via": "authority-finds.py (data-structure.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Level set": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Level_set_%28data_structures%29",
-   "text": "Data structure used in image rendering",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1620,34 +1505,6 @@
    "when": "2026-12-07"
   }
  ],
- "Task Control Block": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Task_Control_Block",
-   "text": "Instance of a thread control block within IBM OS/360 and successor systems",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Task state segment": [
-  {
-   "source": "wiki:Category:X86 architecture",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "wiki:Task state segment",
-   "under": "its own article",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called TSS",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Theta sketch": [
   {
    "source": "model memory",
@@ -1817,33 +1674,11 @@
    "when": "2026-12-22"
   }
  ],
- "WeakHashMap": [
-  {
-   "source": "local:src/openjdk/src/java.base/share/classes/java/util",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called weak hash map",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Weighted graph": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "XML tree": [
-  {
-   "source": "https://en.wikipedia.org/wiki/XML_tree",
-   "text": "Data structure seen in XML documents",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "binary decision diagram": [
@@ -1911,14 +1746,6 @@
    "when": "2026-12-06"
   }
  ],
- "cpu_rmap": [
-  {
-   "source": "https://github.com/torvalds/linux/lib",
-   "text": "cpu_rmap",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "cpumask": [
   {
    "source": "https://github.com/torvalds/linux/lib",
@@ -1951,6 +1778,22 @@
  "discrete interval encoding tree": [
   {
    "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "enfilade": [
+  {
+   "source": "batch-00.txt line 138",
+   "text": "Enfilade (Xanadu)",
+   "under": "Wikipedia Category:Trees (data structures) (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 435",
+   "text": "Enfilade (Xanadu)",
+   "under": "refs/wikipedia-lists/List_of_data_structures.links.txt (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -2373,26 +2216,6 @@
    "when": "2026-12-07"
   }
  ],
- "rhashtable": [
-  {
-   "source": "github:torvalds/linux lib",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called relativistic hash table, resizable hash table",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://github.com/torvalds/linux/lib",
-   "text": "rhashtable",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "self-balancing binary search tree": [
   {
    "source": "unknown",
@@ -2408,28 +2231,12 @@
    "when": "2026-12-22"
   }
  ],
- "sorted vector map": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called flat map, flat_map, sorted_vector_map",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "stack": [
   {
    "source": "https://www.nist.gov/dads/ui.html",
    "text": "push-down store",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "stackdepot": [
-  {
-   "source": "https://github.com/torvalds/linux/lib",
-   "text": "stackdepot",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "t-digest": [
@@ -2478,14 +2285,6 @@
   {
    "source": "model memory",
    "under": "memory.json (?)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "weighted digraph": [
-  {
-   "source": "https://www.nist.gov/dads/ui.html",
-   "text": "weighted digraph",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }

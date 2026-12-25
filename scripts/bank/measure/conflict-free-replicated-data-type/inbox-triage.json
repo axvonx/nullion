@@ -173,6 +173,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:43 UTC",
    "why": "Named sequence spec in Shapiro et al.'s comprehensive CRDT study."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: No source; I don't recognize 'Continuous Sequence' as a published CRDT name (could be confused with Logoot/LSEQ-style continuous-space identifiers). Not sure it exists."
   }
  ],
  "Delta-state CRDT": [
@@ -267,6 +274,16 @@
    "verdict": "unsure",
    "when": "2026-12-24 17:43 UTC",
    "why": "Shapiro study names 2P2P-Graph and add-only DAG; G-Graph name unconfirmed."
+  },
+  {
+   "first_why": "Grow-only graph exists as 2P2P-Graph family; G-Graph name unclear, no source.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Shapiro study names 2P2P-Graph and add-only DAG; G-Graph name unconfirmed."
   }
  ],
  "G-Map": [
@@ -290,6 +307,16 @@
    "run": "precision check 5/6; flagged (stayed in the Inbox): HyperLogLog CRDT (HyperLogLog is a cardinality sketch that happens to merge by max; not a distinctly named CRDT design, and the entry is a descriptive pairing, with no source evidence.)",
    "verdict": "unsure",
    "when": "2026-12-24 17:43 UTC",
+   "why": "Lattice boolean exists in Lasp-style work; this name unconfirmed."
+  },
+  {
+   "first_why": "Boolean flags (enable-wins, disable-wins) exist; grow-only boolean is a generic lattice.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Lattice boolean exists in Lasp-style work; this name unconfirmed."
   }
  ],
@@ -315,6 +342,14 @@
    "verdict": "alias",
    "when": "2026-12-24 17:43 UTC",
    "why": "Expanded name of G-Map."
+  },
+  {
+   "of": "G-Map",
+   "outcome": "aliased to G-Map",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Expanded name of G-Map."
   }
  ],
  "Handoff counter": [
@@ -336,6 +371,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:43 UTC",
    "why": "Riak ships a HyperLogLog CRDT data type (riak_dt hll)."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: HyperLogLog is a cardinality sketch that happens to merge by max; not a distinctly named CRDT design, and the entry is a descriptive pairing, with no source evidence."
   }
  ],
  "IVar": [
@@ -381,6 +423,16 @@
    "verdict": "unsure",
    "when": "2026-12-24 17:43 UTC",
    "why": "Composition construction in delta-CRDT papers; type status unclear."
+  },
+  {
+   "first_why": "Lexicographic pair is a known composition from the literature, not clearly a named type.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Composition construction in delta-CRDT papers; type status unclear."
   }
  ],
  "MV-Map": [
@@ -402,6 +454,16 @@
    "run": "precision check 5/6; flagged (stayed in the Inbox): HyperLogLog CRDT (HyperLogLog is a cardinality sketch that happens to merge by max; not a distinctly named CRDT design, and the entry is a descriptive pairing, with no source evidence.)",
    "verdict": "unsure",
    "when": "2026-12-24 17:43 UTC",
+   "why": "Multi-value map semantics exist; no published type under this name recalled."
+  },
+  {
+   "first_why": "Multi-value map appears in some CRDT libraries; not clearly a published named type.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Multi-value map semantics exist; no published type under this name recalled."
   }
  ],
@@ -441,6 +503,16 @@
    "run": "precision check 5/6; flagged (stayed in the Inbox): HyperLogLog CRDT (HyperLogLog is a cardinality sketch that happens to merge by max; not a distinctly named CRDT design, and the entry is a descriptive pairing, with no source evidence.)",
    "verdict": "unsure",
    "when": "2026-12-24 17:43 UTC",
+   "why": "Simple lattice register; not clearly a named published design."
+  },
+  {
+   "first_why": "Min register is a simple lattice register, but not clearly a named design.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Simple lattice register; not clearly a named published design."
   }
  ],
@@ -598,6 +670,16 @@
    "verdict": "unsure",
    "when": "2026-12-24 17:43 UTC",
    "why": "Reset-remove map semantics are published; type name unclear."
+  },
+  {
+   "first_why": "Remove-resets semantics from Riak DT map and Baquero papers; naming uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Reset-remove map semantics are published; type name unclear."
   }
  ],
  "Remove-wins map": [
@@ -666,6 +748,13 @@
    "run": "precision check 5/6; flagged (stayed in the Inbox): HyperLogLog CRDT (HyperLogLog is a cardinality sketch that happens to merge by max; not a distinctly named CRDT design, and the entry is a descriptive pairing, with no source evidence.)",
    "verdict": "not asked",
    "when": "2026-12-24 17:43 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: proposed as an alias of Kleppmann's replicated tree (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:10 UTC",
    "why": ""
   }
  ],

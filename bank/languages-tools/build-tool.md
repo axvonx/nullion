@@ -131,7 +131,7 @@ id: build-tool · domain: languages-tools · status: approved
 - Bloop (auto)
 - BuildXL (auto)
 - Cook (auto)
-- ElectricAccelerator (auto)
+- ElectricAccelerator | Electric Make (auto)
 - FlubuCore (auto)
 - Genie (auto)
 - Invoke-Build (auto)
@@ -142,7 +142,7 @@ id: build-tool · domain: languages-tools · status: approved
 - Sharpmake (auto)
 - Siso (auto)
 - Tundra (auto)
-- Visual Build (auto)
+- Visual Build | Visual Build Professional (auto)
 - catkin (auto)
 - clearmake (auto)
 - erlang.mk (auto)
@@ -170,7 +170,4 @@ id: build-tool · domain: languages-tools · status: approved
   note: Daniel J. Bernstein designed redo and published only its design notes on cr.yp.to, without ever releasing code; Avery Pennarun (apenwarr) and others later built working versions from those notes.
 
 ## Inbox
-- Yocto Project (suggested: leak)
-- Electric Make (suggested: heisenbug)
 - Fortran Package Manager (fpm) | Fortran Package Manager (suggested: race)
-- Visual Build Professional (suggested: heisenbug)

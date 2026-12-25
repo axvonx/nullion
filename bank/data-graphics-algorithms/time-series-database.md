@@ -94,7 +94,7 @@ id: time-series-database · domain: data-graphics-algorithms · status: approved
 - Seriesly | https://github.com/dustin/seriesly (auto)
 - TempoIQ | https://www.tempoiq.com/ | TempoDB (auto)
 - Lindorm | Alibaba Lindorm (auto)
-- μts | mu ts (auto)
+- μts | mu ts | https://github.com/mixer/uts (auto)
 - ByteSeries (auto)
 - Exaquantum (auto)
 - FlashDB (auto)
@@ -121,11 +121,3 @@ id: time-series-database · domain: data-graphics-algorithms · status: approved
 ## Bit Flip
 - FAME | FAME (database)
   note: One of the first commercial time-series databases, from the early 1980s, long the workhorse for economic series at central banks and statistics agencies.
-
-## Inbox
-- https://github.com/mixer/uts (suggested: heisenbug)
-- https://github.com/richardartoul/tsdb-layer (suggested: heisenbug)
-- ArcticDB (suggested: race)
-- Heracles (suggested: heisenbug)
-- Hosted Graphite (suggested: race)
-- TimeUnion (suggested: heisenbug)

@@ -362,13 +362,4 @@ id: markup-language · domain: languages-tools · status: approved
   note: GML, created at IBM in 1969 by Charles Goldfarb, Edward Mosher and Raymond Lorie, was the direct ancestor of SGML (and so of HTML and XML), and its name was chosen to match its inventors' initials G, M and L.
 
 ## Inbox
-- RFT (suggested: heisenbug)
-- Rich console markup (suggested: race)
-- Spectre.Console markup (suggested: race)
-- Unity rich text (suggested: npe)
-- WebVTT (suggested: npe)
-- XAL (suggested: heisenbug)
-- XML documentation comments (suggested: race)
 - GtkBuilder (Glade XML) | GladeXML (suggested: race)
-- OpenLaszlo (suggested: race)
-- Oddmuse markup (suggested: heisenbug)

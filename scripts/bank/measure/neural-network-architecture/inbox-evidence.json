@@ -560,9 +560,7 @@
    "under": "named by claude-opus-5-5-r1; also called DeepLabV3",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "DeepLabv3": [
+  },
   {
    "source": "github:open-mmlab/mmsegmentation configs",
    "under": "a list naming it",
@@ -757,9 +755,7 @@
    "text": "efficientformer",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "EfficientFormerV2": [
+  },
   {
    "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
    "text": "efficientformer_v2",
@@ -908,14 +904,6 @@
   {
    "source": "https://github.com/huggingface/pytorch-image-models/timm/models",
    "text": "fasternet",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "FiLM": [
-  {
-   "source": "https://github.com/thuml/Time-Series-Library/models",
-   "text": "FiLM",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }

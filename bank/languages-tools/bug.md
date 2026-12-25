@@ -111,7 +111,7 @@ id: bug · domain: languages-tools · status: approved
 - Type confusion | object type confusion (auto)
 - silent data corruption | SDC (auto)
 - Spurious wakeup (auto)
-- Misaligned access | unaligned access (auto)
+- Misaligned access | unaligned access | Misaligned pointer (auto)
 
 ## Heisenbug
 - Mandelbug
@@ -202,22 +202,7 @@ id: bug · domain: languages-tools · status: approved
   note: 1947: the Harvard Mark II logbook, "first actual case of bug being found".
 
 ## Inbox
-- Copy-paste bug (suggested: npe)
 - Lock order inversion (suggested: race)
-- Clipping (suggested: npe)
 - core leak (suggested: leak)
-- Desync (suggested: race)
-- memory smash (suggested: leak)
-- Metastability (suggested: heisenbug)
-- Misaligned pointer (suggested: leak)
-- Missing break statement (suggested: off-by-one)
-- Missing unlock (suggested: leak)
 - obi-wan error (suggested: leak)
-- Overrun screw (suggested: race)
-- Phantom read (suggested: race)
-- Precedence lossage (suggested: race)
-- Rowhammer (suggested: race)
-- secondary damage (suggested: heisenbug)
-- Split brain (suggested: leak)
 - Stack exhaustion (suggested: leak)
-- truncation error (suggested: npe)

@@ -51,3 +51,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - XclefMT500 (suggested: heisenbug) — Individual model, port label
 - ferenczy.coex.cz/mt-500 (suggested: heisenbug) — URL, not an answer
 - http://neuros-firmware.sourceforge.net/ (suggested: heisenbug) — URL, not an answer
+
+## 2026-12-25
+
+- AGPTEK (suggested: race) — the precision check: AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.
+- HitClips (suggested: heisenbug) — the precision check: HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.

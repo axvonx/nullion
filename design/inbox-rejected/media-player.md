@@ -41,3 +41,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - TraxWeekly (suggested: race) — TraxWeekly is a module diskmag, not a player.
 - GStreamer (suggested: npe) — GStreamer is a multimedia framework, out of scope.
 - uFMOD (suggested: heisenbug) — uFMOD is a library for playing XM, not a player app.
+
+## 2026-12-25
+
+- Squeezelite (suggested: heisenbug) — the precision check: A headless software client emulating a Squeezebox player for Logitech Media Server; a client for a server with no player UI, out per scope (server client front-ends).
+- Colibri (suggested: heisenbug) — the precision check: Not sure a media player named Colibri exists; the Wikipedia hit (Violetear) is a hummingbird namesake. Unverified, so reject.
+- Pulsar Music Player (suggested: race) — the precision check: Not sure it exists as a named app; from memory only and no source. Pulsar is also a text editor, so it could be a conflation.
+- XMMS / XMMS2 | XMMS and XMMS2 (suggested: race) — the precision check: Combines two separate projects into one entry. XMMS is a player and XMMS2 is a client-server music daemon, so it should be split. As written, it is not a single name.

@@ -17,7 +17,7 @@ id: image-filter · domain: data-graphics-algorithms · status: approved
 - mosaic (auto)
 - posterise | Posterize (auto)
 - gamma correction | Gamma compression | Gamma correct (auto)
-- Sobel operator | Sobel | Sobel filter | Sobel edge detection | Sobel edge detector | Sobel-Feldman operator | Sobel transform (auto)
+- Sobel operator | Sobel | Sobel filter | Sobel edge detection | Sobel edge detector | Sobel-Feldman operator | Sobel transform | Sobel (horizontal) | sobel_h | Sobel (vertical) | sobel_v (auto)
 - bilinear | Bilinear interpolation | Bilinear filtering | Bilinear sampling | Bilerp (auto)
 - bicubic | Bicubic interpolation | Bicubic resampling | Bicubic filtering (auto)
 - nearest-neighbour | Nearest neighbor | Nearest neighbor interpolation | proximal interpolation | Nearest neighbour interpolation (auto)
@@ -139,7 +139,7 @@ id: image-filter · domain: data-graphics-algorithms · status: approved
 - vectorscale (auto)
 - xSAL (auto)
 - xSoft (auto)
-- Blackman (auto)
+- Blackman | Blackman window (auto)
 - Contrast Adaptive Sharpening | CAS (auto)
 - Hann | Hanning (auto)
 - Kawase blur (auto)
@@ -147,7 +147,7 @@ id: image-filter · domain: data-graphics-algorithms · status: approved
 - MLAA | morphological anti-aliasing (auto)
 - RotSprite (auto)
 - SMAA | subpixel morphological anti-aliasing (auto)
-- Sierra dithering (auto)
+- Sierra dithering | Sierra Lite (auto)
 - Spline36 (auto)
 - Deblocking filter | Deblocking (auto)
 - cleanEdge (auto)
@@ -198,14 +198,3 @@ id: image-filter · domain: data-graphics-algorithms · status: approved
 ## Bit Flip
 - StackBlur
   note: Mario Klingemann wrote this fast Gaussian approximation in 2004, then became an AI artist whose Memories of Passersby I sold at Sotheby's in 2019.
-
-## Inbox
-- Interleaved gradient noise (suggested: heisenbug)
-- Farid horizontal | farid_h (suggested: heisenbug)
-- Sobel (horizontal) | sobel_h (suggested: leak)
-- Sobel (vertical) | sobel_v (suggested: leak)
-- Hysteresis thresholding (suggested: race)
-- Ridge filter | Ridge (suggested: leak)
-- Radial blur (suggested: npe)
-- Blackman window (suggested: leak)
-- Sierra Lite (suggested: race)

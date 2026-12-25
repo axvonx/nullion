@@ -56,7 +56,7 @@ id: video-game-console-1990s · domain: hardware-security-history · status: app
 - Game Axe (auto)
 - Game Master | Hartung Game Master (auto)
 - Koei PasoGo (auto)
-- CPS Changer (auto)
+- CPS Changer | Capcom Power System Changer (auto)
 - R-Zone (auto)
 - Tandy Video Information System | Video Information System | Tandy VIS | VIS (auto)
 - Barcode Battler (auto)
@@ -67,6 +67,4 @@ id: video-game-console-1990s · domain: hardware-security-history · status: app
   note: Casio's 1995 Japan-only console was marketed to girls and had a built-in thermal printer that printed screenshots as stickers.
 
 ## Inbox
-- PocketStation (suggested: race)
-- Capcom Power System Changer (suggested: race)
 - PolyStation (suggested: race)

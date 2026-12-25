@@ -9,6 +9,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:59 UTC",
    "why": "Possibly a SIG Binary Sensor Service, not a profile; no source confirms either"
+  },
+  {
+   "first_why": "Bluetooth Mesh has a Binary Sensor model; no known SIG profile by this name.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Possibly a SIG Binary Sensor Service, not a profile; no source confirms either"
   }
  ],
  "Common ISDN Access Profile": [

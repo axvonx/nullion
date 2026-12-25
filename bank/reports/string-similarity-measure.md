@@ -231,3 +231,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (6): BWT-RLE NCD -> normalized compression distance, Entropy NCD -> normalized compression distance, Normalized compression distance (BWT+RLE) -> normalized compression distance, Normalized compression distance (LZMA) -> normalized compression distance, Normalized compression distance (LZSS) -> normalized compression distance, Normalized compression distance (RLE) -> normalized compression distance.
 - Rejected to design/inbox-rejected/string-similarity-measure.md: 12.
 - Left for you in the Inbox: 24 (11 unsure, 6 proposed aliases, 7 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-25 05:11 UTC (Sonnet; its 0 unsure to Opus, which answered 0; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (2): Rogers-Tanimoto similarity -> Rogers-Tanimoto, SAPS (Syllable Alignment Pattern Searching) -> SAPS.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (4): Normalized compression distance (arithmetic coding) -> normalized compression distance, Normalized compression distance (bzip2) -> normalized compression distance, Normalized compression distance (paq9a) -> normalized compression distance, Normalized compression distance (zlib) -> normalized compression distance.
+- Rejected to design/inbox-rejected/string-similarity-measure.md: 4.
+- Left for you in the Inbox: 18 (6 unsure, 10 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

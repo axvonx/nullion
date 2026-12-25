@@ -438,6 +438,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:49 UTC",
    "why": "Dragonfly: Python voice-command framework over Dragon/WSR, used for hands-free computer control."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: No source line names it; Wikipedia 'Dragonfly' is the insect or a namesake. I know of no assistive technology called Dragonfly (Dragon NaturallySpeaking is a different product), so existence is unconfirmed."
   }
  ],
  "Duxbury Braille Translator": [
@@ -1072,6 +1079,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:49 UTC",
    "why": "Spoken is a named AAC app for people with speech impairments."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: The evidence shows only the disambiguation page and 'Spoken (app)'; the bare name is a common word and not a clear named product, so it is too generic."
   }
  ],
  "Switch Scanning": [
@@ -1175,6 +1189,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 00:49 UTC",
+   "why": "Website-name form of TeleTender"
+  },
+  {
+   "of": "TeleTender",
+   "outcome": "aliased to TeleTender",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "Website-name form of TeleTender"
   }
  ],

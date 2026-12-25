@@ -45,6 +45,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:47 UTC",
    "why": "Kitaev's quantum algorithm for the abelian stabilizer problem; real and named"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: Kitaev's abelian stabilizer problem is the framing of his phase estimation; this is a descriptive phrase for it, not a distinct commonly named algorithm. Alias/variant of Kitaev's phase estimation."
   }
  ],
  "Adiabatic Algorithms": [
@@ -331,6 +338,14 @@
    "verdict": "alias",
    "when": "2026-12-23 00:47 UTC",
    "why": "Same algorithm under a different name."
+  },
+  {
+   "of": "Farhi–Goldstone–Gutmann NAND tree algorithm",
+   "outcome": "aliased to Farhi–Goldstone–Gutmann NAND tree algorithm",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Same algorithm under a different name."
   }
  ],
  "Offline Simon's algorithm": [
@@ -505,6 +520,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 00:47 UTC",
    "why": "Bernstein–Biasse–Mosca algorithm is real; this name for it is not attested"
+  },
+  {
+   "first_why": "Name ambiguous; BBM algorithm is not clearly called this.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Bernstein–Biasse–Mosca algorithm is real; this name for it is not attested"
   }
  ],
  "Quantum phase estimation for chemistry": [
@@ -603,6 +628,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:47 UTC",
    "why": "Qubitization and quantum signal processing are both named Low–Chuang simulation methods."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: Combined entry of two distinct named techniques (qubitization, QSP) from the zoo; a slash-joined pair is not a single name. Each belongs as a separate entry."
   }
  ],
  "Ragavan-Vaikuntanathan algorithm": [

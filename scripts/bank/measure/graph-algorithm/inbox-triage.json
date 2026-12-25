@@ -122,6 +122,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 23:05 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:10 UTC",
+   "why": ""
   }
  ],
  "Articulation points (cut vertices)": [
@@ -131,6 +138,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 23:05 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:10 UTC",
+   "why": ""
   }
  ],
  "Assignment problem (min-cost flow)": [
@@ -139,6 +153,13 @@
    "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): Babai's algorithm (Babai's quasipolynomial algorithm solves graph isomorphism, a decision problem, not a path, tree, flow, matching or other computed graph property. 'Babai's algorithm' is also ambiguous, since it commonly refers to the nearest-plane lattice algorithm. Unsure it fits.); Conflict-based search (CBS is a multi-agent pathfinding algorithm. It is real, but it produces collision-free paths for several agents on a graph and is usually classed as AI planning. Borderline; it is a path algorithm on a graph, so I lean false only because it is a planner and not a graph property algorithm.); QuickSI (QuickSI is a subgraph isomorphism algorithm. It is real, but it is a pattern matching or search algorithm, not a path, tree, flow or matching algorithm. Unsure it fits the accepted outputs.); Ullmann's algorithm (Ullmann's algorithm is a real subgraph isomorphism algorithm, but the output is a pattern match, not a graph property, path, tree, flow or matching. Excluded for the same reason as QuickSI.); Cole-Vishkin algorithm (Real distributed symmetry-breaking/coloring algorithm, but it is a coloring/distributed technique, not computing a path, tree, flow, matching or standard graph property; coloring problems are out of scope.)",
    "verdict": "not asked",
    "when": "2026-12-22 23:05 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:10 UTC",
    "why": ""
   }
  ],
@@ -158,6 +179,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:05 UTC",
    "why": "Babai's quasipolynomial graph isomorphism algorithm computes a graph property."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Babai's quasipolynomial algorithm solves graph isomorphism, a decision problem, not a path, tree, flow, matching or other computed graph property. 'Babai's algorithm' is also ambiguous, since it commonly refers to the nearest-plane lattice algorithm. Unsure it fits."
   }
  ],
  "Bernstein-Nanongkai-Wulff-Nilsen algorithm": [
@@ -191,6 +219,14 @@
    "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): Babai's algorithm (Babai's quasipolynomial algorithm solves graph isomorphism, a decision problem, not a path, tree, flow, matching or other computed graph property. 'Babai's algorithm' is also ambiguous, since it commonly refers to the nearest-plane lattice algorithm. Unsure it fits.); Conflict-based search (CBS is a multi-agent pathfinding algorithm. It is real, but it produces collision-free paths for several agents on a graph and is usually classed as AI planning. Borderline; it is a path algorithm on a graph, so I lean false only because it is a planner and not a graph property algorithm.); QuickSI (QuickSI is a subgraph isomorphism algorithm. It is real, but it is a pattern matching or search algorithm, not a path, tree, flow or matching algorithm. Unsure it fits the accepted outputs.); Ullmann's algorithm (Ullmann's algorithm is a real subgraph isomorphism algorithm, but the output is a pattern match, not a graph property, path, tree, flow or matching. Excluded for the same reason as QuickSI.); Cole-Vishkin algorithm (Real distributed symmetry-breaking/coloring algorithm, but it is a coloring/distributed technique, not computing a path, tree, flow, matching or standard graph property; coloring problems are out of scope.)",
    "verdict": "alias",
    "when": "2026-12-22 23:05 UTC",
+   "why": "Same technique as line 0."
+  },
+  {
+   "of": "Binary lifting",
+   "outcome": "aliased to Binary lifting",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Same technique as line 0."
   }
  ],
@@ -245,6 +281,13 @@
    "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): Babai's algorithm (Babai's quasipolynomial algorithm solves graph isomorphism, a decision problem, not a path, tree, flow, matching or other computed graph property. 'Babai's algorithm' is also ambiguous, since it commonly refers to the nearest-plane lattice algorithm. Unsure it fits.); Conflict-based search (CBS is a multi-agent pathfinding algorithm. It is real, but it produces collision-free paths for several agents on a graph and is usually classed as AI planning. Borderline; it is a path algorithm on a graph, so I lean false only because it is a planner and not a graph property algorithm.); QuickSI (QuickSI is a subgraph isomorphism algorithm. It is real, but it is a pattern matching or search algorithm, not a path, tree, flow or matching algorithm. Unsure it fits the accepted outputs.); Ullmann's algorithm (Ullmann's algorithm is a real subgraph isomorphism algorithm, but the output is a pattern match, not a graph property, path, tree, flow or matching. Excluded for the same reason as QuickSI.); Cole-Vishkin algorithm (Real distributed symmetry-breaking/coloring algorithm, but it is a coloring/distributed technique, not computing a path, tree, flow, matching or standard graph property; coloring problems are out of scope.)",
    "verdict": "not asked",
    "when": "2026-12-22 23:05 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:10 UTC",
    "why": ""
   }
  ],
@@ -315,6 +358,14 @@
    "verdict": "alias",
    "when": "2026-12-22 23:05 UTC",
    "why": "Same MST algorithm, spelled out in full."
+  },
+  {
+   "of": "Chazelle's algorithm",
+   "outcome": "aliased to Chazelle's algorithm",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Same MST algorithm, spelled out in full."
   }
  ],
  "Chen-Kyng-Liu-Peng-Probst Gutenberg-Sachdeva algorithm": [
@@ -381,6 +432,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:05 UTC",
    "why": "Named distributed graph colouring algorithm; colouring is a graph property output."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Real distributed symmetry-breaking/coloring algorithm, but it is a coloring/distributed technique, not computing a path, tree, flow, matching or standard graph property; coloring problems are out of scope."
   }
  ],
  "Collaborative diffusion": [
@@ -411,6 +469,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:05 UTC",
    "why": "Conflict-based search is a named multi-agent pathfinding algorithm on graphs."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: CBS is a multi-agent pathfinding algorithm. It is real, but it produces collision-free paths for several agents on a graph and is usually classed as AI planning. Borderline; it is a path algorithm on a graph, so I lean false only because it is a planner and not a graph property algorithm."
   }
  ],
  "Connection Scan Algorithm": [
@@ -463,6 +528,13 @@
    "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): Babai's algorithm (Babai's quasipolynomial algorithm solves graph isomorphism, a decision problem, not a path, tree, flow, matching or other computed graph property. 'Babai's algorithm' is also ambiguous, since it commonly refers to the nearest-plane lattice algorithm. Unsure it fits.); Conflict-based search (CBS is a multi-agent pathfinding algorithm. It is real, but it produces collision-free paths for several agents on a graph and is usually classed as AI planning. Borderline; it is a path algorithm on a graph, so I lean false only because it is a planner and not a graph property algorithm.); QuickSI (QuickSI is a subgraph isomorphism algorithm. It is real, but it is a pattern matching or search algorithm, not a path, tree, flow or matching algorithm. Unsure it fits the accepted outputs.); Ullmann's algorithm (Ullmann's algorithm is a real subgraph isomorphism algorithm, but the output is a pattern match, not a graph property, path, tree, flow or matching. Excluded for the same reason as QuickSI.); Cole-Vishkin algorithm (Real distributed symmetry-breaking/coloring algorithm, but it is a coloring/distributed technique, not computing a path, tree, flow, matching or standard graph property; coloring problems are out of scope.)",
    "verdict": "not asked",
    "when": "2026-12-22 23:05 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:10 UTC",
    "why": ""
   }
  ],
@@ -572,6 +644,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 23:05 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Bracket singles out a sparse-graph implementation variant of Dijkstra."
   }
  ],
  "Direction-optimizing BFS": [
@@ -730,6 +809,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 23:05 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:10 UTC",
+   "why": ""
   }
  ],
  "Graph isomorphism (is_isomorphic)": [
@@ -753,6 +839,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 23:05 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:10 UTC",
+   "why": ""
   }
  ],
  "Hamiltonian path in tournaments (NetworkX hamiltonian_path)": [
@@ -775,6 +868,13 @@
    "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): Babai's algorithm (Babai's quasipolynomial algorithm solves graph isomorphism, a decision problem, not a path, tree, flow, matching or other computed graph property. 'Babai's algorithm' is also ambiguous, since it commonly refers to the nearest-plane lattice algorithm. Unsure it fits.); Conflict-based search (CBS is a multi-agent pathfinding algorithm. It is real, but it produces collision-free paths for several agents on a graph and is usually classed as AI planning. Borderline; it is a path algorithm on a graph, so I lean false only because it is a planner and not a graph property algorithm.); QuickSI (QuickSI is a subgraph isomorphism algorithm. It is real, but it is a pattern matching or search algorithm, not a path, tree, flow or matching algorithm. Unsure it fits the accepted outputs.); Ullmann's algorithm (Ullmann's algorithm is a real subgraph isomorphism algorithm, but the output is a pattern match, not a graph property, path, tree, flow or matching. Excluded for the same reason as QuickSI.); Cole-Vishkin algorithm (Real distributed symmetry-breaking/coloring algorithm, but it is a coloring/distributed technique, not computing a path, tree, flow, matching or standard graph property; coloring problems are out of scope.)",
    "verdict": "not asked",
    "when": "2026-12-22 23:05 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:10 UTC",
    "why": ""
   }
  ],
@@ -815,6 +915,14 @@
    "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): Babai's algorithm (Babai's quasipolynomial algorithm solves graph isomorphism, a decision problem, not a path, tree, flow, matching or other computed graph property. 'Babai's algorithm' is also ambiguous, since it commonly refers to the nearest-plane lattice algorithm. Unsure it fits.); Conflict-based search (CBS is a multi-agent pathfinding algorithm. It is real, but it produces collision-free paths for several agents on a graph and is usually classed as AI planning. Borderline; it is a path algorithm on a graph, so I lean false only because it is a planner and not a graph property algorithm.); QuickSI (QuickSI is a subgraph isomorphism algorithm. It is real, but it is a pattern matching or search algorithm, not a path, tree, flow or matching algorithm. Unsure it fits the accepted outputs.); Ullmann's algorithm (Ullmann's algorithm is a real subgraph isomorphism algorithm, but the output is a pattern match, not a graph property, path, tree, flow or matching. Excluded for the same reason as QuickSI.); Cole-Vishkin algorithm (Real distributed symmetry-breaking/coloring algorithm, but it is a coloring/distributed technique, not computing a path, tree, flow, matching or standard graph property; coloring problems are out of scope.)",
    "verdict": "alias",
    "when": "2026-12-22 23:05 UTC",
+   "why": "Same algorithm under fuller name."
+  },
+  {
+   "of": "Havlak's algorithm",
+   "outcome": "aliased to Havlak's algorithm",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Same algorithm under fuller name."
   }
  ],
@@ -977,6 +1085,14 @@
    "verdict": "not asked",
    "when": "2026-12-22 23:05 UTC",
    "why": ""
+  },
+  {
+   "of": "Kruskal's algorithm",
+   "outcome": "aliased to Kruskal's algorithm",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "DSU only describes the standard data structure Kruskal's uses."
   }
  ],
  "LAD": [
@@ -1080,6 +1196,14 @@
    "verdict": "not asked",
    "when": "2026-12-22 23:05 UTC",
    "why": ""
+  },
+  {
+   "of": "Malhotra-Kumar-Maheshwari blocking flow algorithm",
+   "outcome": "aliased to Malhotra-Kumar-Maheshwari blocking flow algorithm",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "MPM abbreviates the same three authors' blocking flow algorithm."
   }
  ],
  "MaMF": [
@@ -1133,6 +1257,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:05 UTC",
    "why": "Unknown DADS entry; cannot confirm what it is"
+  },
+  {
+   "first_why": "Marlena is a DADS entry for a graph/string algorithm; unclear scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Unknown DADS entry; cannot confirm what it is"
   }
  ],
  "Matula–Beck smallest-last coloring": [
@@ -1165,6 +1299,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:05 UTC",
    "why": "Named smallest-last ordering algorithm for colouring and degeneracy."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching."
   }
  ],
  "Maximal clique enumeration": [
@@ -1299,6 +1440,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:05 UTC",
    "why": "Named TSP heuristic; graph input, outputs a tour; heuristics are algorithms."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Wikipedia article is about the TSP heuristic (a TSP approximation, not a graph property/path algorithm per scope: TSP is out); the Category:Graph algorithms listing is a loose fit. Scope excludes TSP without a named graph algorithm."
   }
  ],
  "NumberOfSpanningTrees": [
@@ -1406,6 +1554,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:05 UTC",
    "why": "Named subgraph isomorphism algorithm (Shang et al., 2008)."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: QuickSI is a subgraph isomorphism algorithm. It is real, but it is a pattern matching or search algorithm, not a path, tree, flow or matching algorithm. Unsure it fits the accepted outputs."
   }
  ],
  "RAPTOR": [
@@ -1650,6 +1805,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:05 UTC",
    "why": "Ullmann's subgraph isomorphism algorithm is a named graph algorithm."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Ullmann's algorithm is a real subgraph isomorphism algorithm, but the output is a pattern match, not a graph property, path, tree, flow or matching. Excluded for the same reason as QuickSI."
   }
  ],
  "VF3": [
@@ -1727,6 +1889,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:05 UTC",
    "why": "Named heuristic finding Hamiltonian knight's tour paths on knight graph."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope."
   }
  ],
  "Weisfeiler-Lehman subgraph hashes": [
@@ -1761,6 +1930,17 @@
    "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): Babai's algorithm (Babai's quasipolynomial algorithm solves graph isomorphism, a decision problem, not a path, tree, flow, matching or other computed graph property. 'Babai's algorithm' is also ambiguous, since it commonly refers to the nearest-plane lattice algorithm. Unsure it fits.); Conflict-based search (CBS is a multi-agent pathfinding algorithm. It is real, but it produces collision-free paths for several agents on a graph and is usually classed as AI planning. Borderline; it is a path algorithm on a graph, so I lean false only because it is a planner and not a graph property algorithm.); QuickSI (QuickSI is a subgraph isomorphism algorithm. It is real, but it is a pattern matching or search algorithm, not a path, tree, flow or matching algorithm. Unsure it fits the accepted outputs.); Ullmann's algorithm (Ullmann's algorithm is a real subgraph isomorphism algorithm, but the output is a pattern match, not a graph property, path, tree, flow or matching. Excluded for the same reason as QuickSI.); Cole-Vishkin algorithm (Real distributed symmetry-breaking/coloring algorithm, but it is a coloring/distributed technique, not computing a path, tree, flow, matching or standard graph property; coloring problems are out of scope.)",
    "verdict": "alias",
    "when": "2026-12-22 23:05 UTC",
+   "why": "Hashing application of the Weisfeiler-Leman colour refinement algorithm."
+  },
+  {
+   "first_why": "A Weisfeiler-Lehman hashing function; graph hashing is borderline versus a graph property.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Weisfeiler-Leman algorithm",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Hashing application of the Weisfeiler-Leman colour refinement algorithm."
   }
  ],
@@ -1808,6 +1988,13 @@
    "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): Babai's algorithm (Babai's quasipolynomial algorithm solves graph isomorphism, a decision problem, not a path, tree, flow, matching or other computed graph property. 'Babai's algorithm' is also ambiguous, since it commonly refers to the nearest-plane lattice algorithm. Unsure it fits.); Conflict-based search (CBS is a multi-agent pathfinding algorithm. It is real, but it produces collision-free paths for several agents on a graph and is usually classed as AI planning. Borderline; it is a path algorithm on a graph, so I lean false only because it is a planner and not a graph property algorithm.); QuickSI (QuickSI is a subgraph isomorphism algorithm. It is real, but it is a pattern matching or search algorithm, not a path, tree, flow or matching algorithm. Unsure it fits the accepted outputs.); Ullmann's algorithm (Ullmann's algorithm is a real subgraph isomorphism algorithm, but the output is a pattern match, not a graph property, path, tree, flow or matching. Excluded for the same reason as QuickSI.); Cole-Vishkin algorithm (Real distributed symmetry-breaking/coloring algorithm, but it is a coloring/distributed technique, not computing a path, tree, flow, matching or standard graph property; coloring problems are out of scope.)",
    "verdict": "not asked",
    "when": "2026-12-22 23:05 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:10 UTC",
    "why": ""
   }
  ],
@@ -1951,6 +2138,17 @@
    "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): Babai's algorithm (Babai's quasipolynomial algorithm solves graph isomorphism, a decision problem, not a path, tree, flow, matching or other computed graph property. 'Babai's algorithm' is also ambiguous, since it commonly refers to the nearest-plane lattice algorithm. Unsure it fits.); Conflict-based search (CBS is a multi-agent pathfinding algorithm. It is real, but it produces collision-free paths for several agents on a graph and is usually classed as AI planning. Borderline; it is a path algorithm on a graph, so I lean false only because it is a planner and not a graph property algorithm.); QuickSI (QuickSI is a subgraph isomorphism algorithm. It is real, but it is a pattern matching or search algorithm, not a path, tree, flow or matching algorithm. Unsure it fits the accepted outputs.); Ullmann's algorithm (Ullmann's algorithm is a real subgraph isomorphism algorithm, but the output is a pattern match, not a graph property, path, tree, flow or matching. Excluded for the same reason as QuickSI.); Cole-Vishkin algorithm (Real distributed symmetry-breaking/coloring algorithm, but it is a coloring/distributed technique, not computing a path, tree, flow, matching or standard graph property; coloring problems are out of scope.)",
    "verdict": "alias",
    "when": "2026-12-22 23:05 UTC",
+   "why": "Priority-queue Kahn variant giving the lexicographically smallest order."
+  },
+  {
+   "first_why": "A variant of topological sort, but this is a function name rather than a standard name.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "topological sort (Kahn's algorithm)",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Priority-queue Kahn variant giving the lexicographically smallest order."
   }
  ],

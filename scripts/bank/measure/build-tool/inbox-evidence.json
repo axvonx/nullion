@@ -195,18 +195,16 @@
    "when": "2026-12-22"
   }
  ],
- "Electric Make": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called ElectricAccelerator, emake",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "ElectricAccelerator": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called electric make, emake",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ElectricAccelerator, emake",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -633,22 +631,12 @@
    "under": "named by claude-opus-5-5-r1; also called Visual Build Pro",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Visual Build Professional": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called visual build, visual build pro",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Yocto Project": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Build_automation",
-   "text": "Yocto Project",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "build2": [

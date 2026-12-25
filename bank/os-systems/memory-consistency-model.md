@@ -96,7 +96,7 @@ id: memory-consistency-model · domain: os-systems · status: approved
 - Local DRF (auto)
 - view-based consistency (auto)
 - Chapel memory consistency model (auto)
-- IBM 370 memory model (auto)
+- IBM 370 memory model | IBM System/370 memory model (auto)
 - Kotlin memory model (auto)
 - MIPS memory model (auto)
 - Metal memory model (auto)
@@ -110,9 +110,3 @@ id: memory-consistency-model · domain: os-systems · status: approved
 ## Bit Flip
 - entry consistency
   note: Bershad and Zekauskas's 1991 model for CMU's Midway DSM: shared data is guaranteed consistent only when you acquire the specific lock bound to it.
-
-## Inbox
-- Delta consistency (suggested: race)
-- Flat model (suggested: race)
-- Properly labeled models (suggested: heisenbug)
-- IBM System/370 memory model (suggested: race)

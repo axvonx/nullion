@@ -41,3 +41,12 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Ken Coleman (suggested: race) — Article is a baseball broadcaster; the SGI namesake was an executive.
 - Ory Okolloh (suggested: race) — Notable as a lawyer and activist, not for technical work.
 - Tom Ilube (suggested: race) — Categorised as a chief executive and philanthropist; business notability only.
+
+## 2026-12-25
+
+- Felecia Davis (suggested: heisenbug) — the precision check: Felecia Davis is an architect known for computational textiles and design. She is borderline, but her notability is mainly architecture, not computing, so she is out of scope.
+- Ulrica Wilson (suggested: heisenbug) — the precision check: Ulrica Wilson is a mathematician (algebra, ICERM), listed on the STEM list. Her notability is pure mathematics, not computing, so she is out of scope.
+- Otis Boykin (suggested: leak) — the precision check: Real Black inventor, but known for resistors and pacemaker control units, which is electronics rather than computing. The scope requires notability in computing, though his resistors were used in computers. Borderline; I lean out. The tier would be too deep for something widely listed.
+- John Stanley Ford (suggested: heisenbug) — the precision check: Memory-only, no article or source line; unsure he exists as a notable Black computing figure.
+- Shakir Mohamed (suggested: race) — the precision check: DeepMind researcher, but no article or source line evidence; not sure he is Black or notable per Wikipedia; unsure, so false.
+- Xalavier Nelson Jr. (suggested: heisenbug) — the precision check: Game designer/writer (Hypnospace Outlaw producer, Strangeland) known for narrative and design, not technical computing work; weak fit for computing pioneer.

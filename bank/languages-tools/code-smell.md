@@ -277,7 +277,6 @@ id: code-smell · domain: languages-tools · status: approved
 - Hydra Code (suggested: heisenbug)
 - Incomplete Conditional (suggested: race)
 - Misplaced Attribute (suggested: race)
-- Scattered Functionality (suggested: race)
 - Agent Obsession (suggested: race)
 - Complex Extractions in Clauses (suggested: race)
 - Duplicate Entity (suggested: race)

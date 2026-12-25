@@ -471,6 +471,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:41 UTC",
    "why": "HOC pattern, catalogued on patterns.dev"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: A React idiom for composing components, not an object-oriented design pattern from GoF or a published pattern language; no source evidence."
   }
  ],
  "Hooks Pattern": [

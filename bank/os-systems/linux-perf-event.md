@@ -186,6 +186,3 @@ id: linux-perf-event · domain: os-systems · status: approved
 ## Bit Flip
 - dummy
   note: perf_event_open(2) documents PERF_COUNT_SW_DUMMY as 'a placeholder event that counts nothing'; it exists so perf can collect side-band records such as mmap and comm without counting anything.
-
-## Inbox
-- FW_SET_TIMER (suggested: heisenbug)

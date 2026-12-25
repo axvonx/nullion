@@ -13,7 +13,7 @@ id: javascript-engine · domain: languages-tools · status: approved
 - QuickJS | QuickJS engine | QuickJS-WASI (auto)
 - JScript | JScript .NET | Windows Script Host | Microsoft JScript (auto)
 - JerryScript (auto)
-- QtScript (auto)
+- QtScript | Qt Script for Applications (auto)
 - ChakraCore (auto)
 - GraalJS | GraalVM JavaScript | Truffle/JS (auto)
 - Jint (auto)
@@ -94,6 +94,7 @@ id: javascript-engine · domain: languages-tools · status: approved
 - Escargot | Samsung Escargot (auto)
 - DynJS (auto)
 - Ejscript (auto)
+- NGS JavaScript (auto)
 
 ## Bit Flip
 - Nashorn | Nashorn JavaScript engine
@@ -105,11 +106,6 @@ id: javascript-engine · domain: languages-tools · status: approved
 - mtjs | https://github.com/akakist/mtjs (suggested: heisenbug)
 - PerryTS | https://perryts.com/ (suggested: heisenbug)
 - ScriptC | https://scriptc.dev (suggested: heisenbug)
-- Continuum (suggested: heisenbug)
-- Photon (suggested: heisenbug)
 - SableJS (suggested: race)
 - Echo (suggested: heisenbug)
-- Bali (suggested: heisenbug)
-- NGS JavaScript (suggested: heisenbug)
-- NGS JavaScript Interpreter (suggested: heisenbug)
 - Rhino-ng (suggested: race)

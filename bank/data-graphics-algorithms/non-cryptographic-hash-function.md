@@ -182,6 +182,3 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - T1HA2 (atonce 128-bit) | t1ha2_atonce128 (suggested: heisenbug)
 - T1HA2 (stream) (suggested: heisenbug)
 - T1HA2 (stream 128-bit) | t1ha2_stream128 (suggested: heisenbug)
-- TLSH (suggested: heisenbug)
-- ssdeep (suggested: race)
-- xfs_da_hashname (suggested: heisenbug)

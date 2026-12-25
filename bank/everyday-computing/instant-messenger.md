@@ -303,11 +303,7 @@ id: instant-messenger · domain: everyday-computing · status: approved
   note: An IRC server that dresses MSN, AIM and Jabber up as IRC, so your contacts sit as users in the &bitlbee channel.
 
 ## Inbox
-- Ferdium (suggested: heisenbug)
-- Snapchat (suggested: npe)
 - Fluux | Fluux XMPP (suggested: race)
-- Yo (suggested: race)
 - DDP (suggested: heisenbug)
 - Flip (suggested: race)
-- Microsoft Live Communications Server 2005 | LCS 2005 (suggested: race)
 - Mobilecast (suggested: heisenbug)

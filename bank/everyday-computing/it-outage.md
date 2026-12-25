@@ -29,7 +29,7 @@ id: it-outage · domain: everyday-computing · status: approved
 - British Airways outage 2017 | BA outage 2017 | British Airways IT failure (2017) | BA IT failure (2017) (auto)
 - BlackBerry outage 2011 | RIM outage 2011 (auto)
 - AWS EBS outage 2011 | Amazon EBS outage 2011 | AWS EBS outage (auto)
-- Ticketmaster presale crash 2022 | Ticketmaster Taylor Swift crash | Ticketmaster Eras Tour presale crash (2022) | Taylor Swift Ticketmaster crash (2022) (auto)
+- Ticketmaster presale crash 2022 | Ticketmaster Taylor Swift crash | Ticketmaster Eras Tour presale crash (2022) | Taylor Swift Ticketmaster crash (2022) | Ticketmaster Eras Tour presale (2022) (auto)
 - MobileMe launch 2008 | MobileMe outage (auto)
 - OVHcloud fire 2021 | OVHcloud fire | OVH fire (auto)
 - AWS DynamoDB DNS outage | AWS us-east-1 outage 2025 | 2025 AWS outage (auto)
@@ -136,7 +136,7 @@ id: it-outage · domain: everyday-computing · status: approved
 - FCC comment system outage (2017) | ECFS outage (2017) (auto)
 - Final Fantasy XIV DDoS (2023) | FFXIV DDoS (2023) (auto)
 - Final Fantasy XIV Error 2002 (2021) | FFXIV Error 2002 (2021) (auto)
-- Galaxy IV pager outage (1998) | Galaxy 4 pager outage (1998) (auto)
+- Galaxy IV pager outage (1998) | Galaxy 4 pager outage (1998) | Galaxy IV satellite failure (1998) (auto)
 - Heathrow Terminal 5 baggage failure (2008) (auto)
 - KDDI outage (2022) (auto)
 - Kakao outage (2022) (auto)
@@ -166,14 +166,4 @@ id: it-outage · domain: everyday-computing · status: approved
   note: On 27 October 1980, hardware bit errors spawned three self-superseding routing messages that looped forever and downed the whole ARPANET for about four hours (RFC 789).
 
 ## Inbox
-- Wikipedia (suggested: heisenbug)
-- Bank of Queensland (suggested: heisenbug)
-- Collins Aerospace (suggested: race)
-- United Airlines (suggested: leak)
 - Wix (suggested: race)
-- YouTube | YouTube youtube (suggested: npe)
-- Atlanta ransomware attack (2018) | Atlanta government ransomware attack (suggested: heisenbug)
-- Colonial Pipeline ransomware attack (2021) | Colonial Pipeline ransomware attack (suggested: race)
-- Jaguar Land Rover cyberattack (2025) | Jaguar Land Rover cyberattack (suggested: race)
-- Galaxy IV satellite failure (1998) (suggested: race)
-- Ticketmaster Eras Tour presale (2022) (suggested: npe)

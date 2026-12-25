@@ -129,3 +129,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-23, taken out of play by accepted-audit.py
 
 - Datalog — A language by name; its paradigm is logic programming
+
+## 2026-12-25
+
+- Markov algorithm (suggested: heisenbug) — the precision check: A model of computation (string rewriting) in Wikipedia's Models of computation category, but not a programming paradigm; it is a formalism, not a style used to classify languages. Term rewriting covers the paradigm.
+- Distributed computing (suggested: npe) — the precision check: A field/system architecture, not a programming paradigm; listed on the parallel programming model page but is not a style of organising a program.
+- Nets within nets (suggested: heisenbug) — the precision check: A Petri net formalism variant, a modelling concept in Models of computation, not a recognised programming paradigm; a sub-variant of Petri net.
+- Quantum circuit model | Quantum circuit (suggested: heisenbug) — the precision check: A computation model for quantum hardware, not a programming paradigm; the paradigm is quantum programming. Alias-like variant of a hardware model.
+- μ-recursive functions (suggested: race) — the precision check: A mathematical computability formalism, not a programming paradigm; the scope's functional entry lists lambda calculus but μ-recursion is not a style of programming.

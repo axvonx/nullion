@@ -104,7 +104,7 @@ id: graphics-api · domain: data-graphics-algorithms · status: approved
 - Sokol (auto)
 - VTK | Visualization Toolkit (auto)
 - ANARI | Analytic Rendering Interface (auto)
-- ATI 3D CIF (auto)
+- ATI 3D CIF | ATI CIF (auto)
 - HIP RT (auto)
 - IGL (auto)
 - Intel 3DR (auto)
@@ -156,8 +156,3 @@ id: graphics-api · domain: data-graphics-algorithms · status: approved
 ## Bit Flip
 - deko3d
   note: devkitPro's open-source low-level API for the Nintendo Switch GPU, written by homebrew developers.
-
-## Inbox
-- Direct Graphics Access (suggested: heisenbug)
-- ATI CIF (suggested: heisenbug)
-- Radeon Rays (suggested: race)

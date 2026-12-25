@@ -130,9 +130,5 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 ## Inbox
 - Chai OS | Chai (suggested: heisenbug)
 - penguinphone (suggested: heisenbug)
-- GerdaOS (suggested: heisenbug)
-- Kupfer (suggested: heisenbug)
 - Kylin Mobile (suggested: race)
-- PureOS (suggested: race)
 - OS2000 (suggested: heisenbug)
-- PalmDOS (suggested: race)

@@ -121,6 +121,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:04 UTC",
    "why": "Unknown name, no source or article found to confirm it."
+  },
+  {
+   "first_why": "CIFSTCon unclear; possibly a forensic science/tech conference, no source identified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:14 UTC",
+   "why": "Unknown name, no source or article found to confirm it."
   }
  ],
  "CNBloggerCon": [
@@ -232,6 +242,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-23 01:04 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:14 UTC",
    "why": ""
   }
  ],
@@ -663,6 +680,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 01:04 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:14 UTC",
+   "why": ""
   }
  ],
  "SAP Sapphire": [
@@ -687,6 +711,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-23 01:04 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:14 UTC",
    "why": ""
   }
  ],
@@ -881,6 +912,13 @@
    "verdict": "accept",
    "when": "2026-12-23 01:04 UTC",
    "why": "Microsoft's recurring Xbox trade show, named X."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:14 UTC",
+   "why": "the precision check: Bare 'X' is the short form of the Xbox show 'X (Xbox show)'; too short (under 3 characters) and generic as an answer. The entry would need the descriptive name such as 'XO' or 'Xbox Showcase' form."
   }
  ]
 }

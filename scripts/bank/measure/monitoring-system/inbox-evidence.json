@@ -537,14 +537,6 @@
    "when": "2026-12-06"
   }
  ],
- "Capsa Free": [
-  {
-   "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
-   "text": "Capsa Free",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Catchpoint": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -678,6 +670,12 @@
   {
    "source": "https://github.com/crazy-canux/awesome-monitoring/README.md",
    "text": "ConSol OMD",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/crazy-canux/awesome-monitoring/README.md",
+   "text": "ConSol OMD git",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -2485,14 +2483,6 @@
    "when": "2026-12-22"
   }
  ],
- "OMD (Open Monitoring Distribution)": [
-  {
-   "source": "https://github.com/crazy-canux/awesome-monitoring/README.md",
-   "text": "ConSol OMD git",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "OPNET AppResponse Xpert": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_network_monitoring_systems",
@@ -4017,9 +4007,7 @@
    "text": "coffeesaint",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "coffeesaint github": [
+  },
   {
    "source": "https://github.com/crazy-canux/awesome-monitoring/README.md",
    "text": "coffeesaint github",

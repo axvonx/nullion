@@ -106,3 +106,13 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - FUSE (suggested: npe) — FUSE is a userspace filesystem interface layer, explicitly Out of scope.
 - RPMsgFS (suggested: heisenbug) — Remote filesystem served across cores over RPMsg; network-like, out
 - userfs (suggested: race) — FUSE-like userspace delegation interface, out as a stacking or interface layer
+
+## 2026-12-25
+
+- RFS (suggested: race) — the precision check: No source line; ambiguous name (Remote File Sharing is a network FS, out of scope; also Resident File System/others). Unsure it names an in-scope local filesystem.
+- GFS | Clustered Global (suggested: leak) — the precision check: GFS (Global File System, Red Hat) is a clustered/shared-disk filesystem, out of scope as network/distributed. Evidence only shows BeeGFS lines, which is a distributed filesystem and a different name; disambiguation page only. Tier 'Memory leak' also doesn't fit.
+- PolyServe File System (suggested: heisenbug) — the precision check: Listed in comparison, but PSFS is a clustered shared-disk file system; borderline distributed/cluster. Still, it is a local-disk shared-storage implementation... treated as cluster FS, out of scope.
+- QNX (suggested: leak) — the precision check: QNX is an operating system; the list entry refers to its filesystems (QNX4 fs, Power-Safe), not a filesystem name itself. It is a namesake/OS rather than a filesystem implementation, so it is not a valid answer.
+- StorNext File System | SNFS (suggested: race) — the precision check: Listed in List of file systems, but StorNext (SNFS) is a SAN shared-disk clustered/distributed file system; out of scope as network/distributed.
+- Blue Whale Clustered file system (suggested: heisenbug) — the precision check: Listed in List of file systems and has an article, but it is a clustered (distributed) file system for IBM mainframes/Blue Whale; out of scope as clustered.
+- TRSDOS (suggested: leak) — the precision check: TRSDOS is an operating system (Wikipedia article), not a file system implementation. The name belongs to the OS, so it is out of scope.

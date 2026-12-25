@@ -273,3 +273,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/static-analysis-tool.md: 54.
 - Left for you in the Inbox: 33 (29 unsure, 0 proposed aliases, 3 titles to name, 1 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-25 05:22 UTC (Sonnet; its 0 unsure to Opus, which answered 0; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (2): PHP Inspections (EA Extended) -> PHP Inspections, Verible linter action -> Verible.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/static-analysis-tool.md: 3.
+- Left for you in the Inbox: 28 (25 unsure, 0 proposed aliases, 2 titles to name, 1 clash with a tiered name, 0 the matcher can't key: none).

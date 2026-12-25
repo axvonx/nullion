@@ -36,6 +36,13 @@
    "verdict": "not asked",
    "when": "2026-12-24 17:57 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:22 UTC",
+   "why": ""
   }
  ],
  "AMTRAN": [
@@ -75,6 +82,13 @@
    "verdict": "not asked",
    "when": "2026-12-24 17:57 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Pentest platform is a different thing from a programming language named Artemis."
   }
  ],
  "ASSIST": [
@@ -297,6 +311,13 @@
    "verdict": "not asked",
    "when": "2026-12-24 17:57 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: proposed as an alias of Fortran (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:22 UTC",
+   "why": ""
   }
  ],
  "Gen": [
@@ -381,6 +402,13 @@
    "verdict": "not asked",
    "when": "2026-12-24 17:57 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:22 UTC",
+   "why": ""
   }
  ],
  "Inko": [
@@ -420,6 +448,13 @@
    "verdict": "not asked",
    "when": "2026-12-24 17:57 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "AI control threshold differs from the Janus programming language."
   }
  ],
  "Jakt": [
@@ -506,6 +541,13 @@
    "run": "precision check 9/9",
    "verdict": "not asked",
    "when": "2026-12-24 17:57 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:22 UTC",
    "why": ""
   }
  ],
@@ -664,6 +706,13 @@
    "verdict": "not asked",
    "when": "2026-12-24 17:57 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:22 UTC",
+   "why": ""
   }
  ],
  "OMNITAB": [
@@ -739,6 +788,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:57 UTC",
    "why": "Psychology Experiment Building Language, an interpreted programming language"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: The found line refers to PEBL the open source software program (psychology experiment battery); the Wikipedia article is software, though it has a PEBL scripting language; the listed item is software, not a language."
   }
  ],
  "Papyrus": [
@@ -880,6 +936,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:57 UTC",
    "why": "Names real languages: HP SPL, Shakespeare Programming Language"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: No source line; ambiguous disambiguation page. SPL (Stack Programming Language / Spiral/Shakespeare variants) cannot be confirmed as one specific language, so unsure."
   }
  ],
  "Scilla": [

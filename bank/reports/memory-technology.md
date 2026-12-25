@@ -166,3 +166,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/memory-technology.md: 22.
 - Left for you in the Inbox: 24 (22 unsure, 0 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-25 05:17 UTC (Sonnet; its 0 unsure to Opus, which answered 0; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (10): Spin-transfer torque magnetic RAM -> STT-RAM, MicroDIMM -> SO-DIMM, V-NAND -> 3D NAND, DDR4 SO-DIMM -> SO-DIMM, DDR5 SO-DIMM -> SO-DIMM, DDR2 SO-DIMM -> SO-DIMM, DDR3 SO-DIMM -> SO-DIMM, RIMM (184-pin) -> RIMM, RIMM (Rambus Inline Memory Module) -> RIMM, 72-pin SO-DIMM -> SO-DIMM.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/memory-technology.md: 5.
+- Left for you in the Inbox: 9 (9 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

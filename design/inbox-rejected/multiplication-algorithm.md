@@ -54,3 +54,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-24
 
 - Distributed arithmetic (suggested: heisenbug) — Distributed arithmetic is a general DSP technique, not a named multiplication algorithm.
+
+## 2026-12-25
+
+- Bernstein's algorithm (suggested: race) — the precision check: Bernstein's constant-multiplication work is a vague name; 'Bernstein's algorithm' is ambiguous and not an established named multiplication method. No source.

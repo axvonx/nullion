@@ -39,8 +39,8 @@ id: dynamic-programming-problem · domain: data-graphics-algorithms · status: a
 - longest palindromic substring | longest symmetric factor (auto)
 - House robber problem (auto)
 - Longest path problem in a DAG | Longest path in a DAG (auto)
-- Unique paths (auto)
-- Climbing Stairs (auto)
+- Unique paths | Unique Paths II | Paths in a Grid with Obstacles (auto)
+- Climbing Stairs | Climbing Stairs with 3 Moves (auto)
 - Unique Binary Search Trees | Count Unique BSTs (auto)
 - Count Valid Parentheses | Count Valid Parenthesis (auto)
 - Minimum Path Sum in a Triangle | Min Sum in a Triangle (auto)
@@ -48,7 +48,7 @@ id: dynamic-programming-problem · domain: data-graphics-algorithms · status: a
 - Palindromic Substrings | Palindrome Substrings Count (auto)
 - Stock Buy and Sell (auto)
 - Weighted Climbing Stairs (auto)
-- Pascal's Triangle (auto)
+- Pascal's Triangle | Nth Row of Pascal's Triangle | Nth Row of Pascal Triangle (auto)
 - Distinct subsequences (auto)
 - Catalan Numbers | nth Catalan Number (auto)
 - Decode ways (auto)
@@ -133,7 +133,7 @@ id: dynamic-programming-problem · domain: data-graphics-algorithms · status: a
 - Water Overflow (auto)
 - Optimal Strategy for a Game (auto)
 - Join order optimization | join ordering problem (auto)
-- Maximum independent set on a tree (auto)
+- Maximum independent set on a tree | Planning a company party (auto)
 - Minimum vertex cover on a tree (auto)
 - Min cost to sort strings using Reversals (auto)
 - Painting Fence Problem | Painting Fence Algorithm (auto)
@@ -146,7 +146,7 @@ id: dynamic-programming-problem · domain: data-graphics-algorithms · status: a
 - Jenks natural breaks optimization | Jenks optimization (auto)
 - Karp's minimum mean cycle algorithm (auto)
 - Kleene's algorithm (auto)
-- Selinger algorithm (auto)
+- Selinger algorithm | Selinger join ordering (auto)
 - Burst balloons (auto)
 - Cherry pickup (auto)
 - Cutting stock problem (auto)
@@ -169,11 +169,3 @@ id: dynamic-programming-problem · domain: data-graphics-algorithms · status: a
 ## Bit Flip
 - Knuth–Plass line breaking algorithm | Knuth–Plass algorithm
   note: Donald Knuth and Michael Plass's 1981 paper 'Breaking Paragraphs into Lines' describes TeX's total-fit algorithm, which uses dynamic programming to choose line breaks for a whole paragraph at once and still sets TeX's paragraphs today.
-
-## Inbox
-- Selinger join ordering (suggested: race)
-- Best time to buy and sell stock (suggested: npe)
-- Planning a company party (suggested: heisenbug)
-- Climbing Stairs with 3 Moves (suggested: leak)
-- Nth Row of Pascal's Triangle | Nth Row of Pascal Triangle (suggested: npe)
-- Unique Paths II | Paths in a Grid with Obstacles (suggested: npe)

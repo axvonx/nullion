@@ -423,6 +423,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:56 UTC",
    "why": "NVIDIA RAFT GPU ANN library (CAGRA, IVF-PQ), named in ann-benchmarks"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:09 UTC",
+   "why": "the precision check: No source line; the only Wikipedia match is a chemistry namesake. RAFT is a consensus protocol (Raft), and I don't know of an ANN index by that name."
   }
  ],
  "Residual Quantization with Implicit Neural Codebooks": [

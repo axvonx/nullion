@@ -28,14 +28,6 @@
    "when": "2026-12-06"
   }
  ],
- "AjnaXR Enterprise Edition": [
-  {
-   "source": "https://vrarwiki.com/wiki/VR_HMDs",
-   "text": "AjnaXR Enterprise Edition",
-   "via": "authority-finds.py (xr-headset.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Alcatel Vision": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_virtual_reality_headsets",
@@ -166,25 +158,19 @@
    "under": "named by claude-opus-5-6-r1; also called Cyberface, Cyberface 2",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Cyberface 2": [
+  },
   {
    "source": "https://xvrwiki.org/wiki/List_of_VR_headsets",
    "text": "Cyberface 2",
    "via": "authority-finds.py (xr-headset.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Cyberface 3": [
+  },
   {
    "source": "https://xvrwiki.org/wiki/List_of_VR_headsets",
    "text": "Cyberface 3",
    "via": "authority-finds.py (xr-headset.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Cyberface 4": [
+  },
   {
    "source": "https://xvrwiki.org/wiki/List_of_VR_headsets",
    "text": "Cyberface 4",
@@ -244,20 +230,6 @@
    "text": "Engo Eyewear from Microoled [ 60 ]",
    "via": "authority-finds.py (xr-headset.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Even Realities G1": [
-  {
-   "source": "model memory",
-   "under": "memory.json (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-r1; also called Even G1, Even G2, Even Realities",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "Everysight Maverick": [
@@ -342,30 +314,6 @@
    "when": "2026-12-07"
   }
  ],
- "Garmin Varia Vision": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Varia Vision",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Gentex Scorpion": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r2; also called Scorpion HMCS",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Gentle Monster Intelligent Eyewear": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Smartglasses",
-   "text": "Gentle Monster Intelligent Eyewear",
-   "via": "authority-finds.py (xr-headset.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Google Daydream View": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_virtual_reality_headsets",
@@ -376,14 +324,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_virtual_reality_headsets",
    "text": "Google Daydream View [ 142 ]",
-   "via": "authority-finds.py (xr-headset.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "HP VR1000": [
-  {
-   "source": "https://vrarwiki.com/wiki/VR_HMDs",
-   "text": "HP VR1000",
    "via": "authority-finds.py (xr-headset.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -430,9 +370,7 @@
    "under": "named by claude-opus-5-5-r1; also called Meta Holocake",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Holocake 2": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r2; also called Holocake",
@@ -510,20 +448,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r2, claude-opus-5-6-r1; also called Iristick G2, Iristick H1, Iristick.Z1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "JHMCS": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Helmet-mounted_display",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Joint Helmet Mounted Cueing System, Joint Helmet-Mounted Cueing System",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -628,6 +552,12 @@
    "under": "named by claude-opus-5-6-r1; also called MeganeX superlight, Shiftall MeganeX",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2; also called MeganeX",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Meizu MYVU": [
@@ -714,20 +644,6 @@
    "when": "2026-12-06"
   }
  ],
- "Nolo": [
-  {
-   "source": "github:OpenHMD/OpenHMD src",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r2; also called Nolo Sonic, Nolo VR",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Nolo Sonic": [
   {
    "source": "model memory",
@@ -758,9 +674,7 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "OSVR (Open Source Virtual Reality)": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/Category:Virtual_reality_headsets",
    "text": "Open Source Virtual Reality",
@@ -879,17 +793,13 @@
    "under": "named by claude-opus-5-6-r1; also called Kaiser Electro-Optics ProView, ProView, ProView XL50",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "ProView 50 XL": [
+  },
   {
    "source": "https://xvrwiki.org/wiki/List_of_VR_headsets",
    "text": "ProView 50 XL",
    "via": "authority-finds.py (xr-headset.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "ProView XL35": [
+  },
   {
    "source": "https://xvrwiki.org/wiki/List_of_VR_headsets",
    "text": "ProView XL35",
@@ -910,15 +820,6 @@
    "source": "https://vrarwiki.com/wiki/VR_HMDs",
    "text": "QWR VRone",
    "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "Qualcomm VR820": [
-  {
-   "source": "batch-00.txt line 971",
-   "text": "Qualcomm VR 820",
-   "under": "Wikipedia Category:Virtual reality (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
  ],
@@ -994,14 +895,6 @@
    "when": "2026-12-22"
   }
  ],
- "Recon Snow2": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Recon MOD Live, Snow2",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Relativty": [
   {
    "source": "https://vrarwiki.com/wiki/VR_HMDs",
@@ -1022,6 +915,12 @@
    "under": "named by claude-opus-5-6-r1; also called Scorpion Helmet Mounted Cueing System, Thales Scorpion",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Scorpion HMCS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Sensics piSight": [
@@ -1040,23 +939,6 @@
    "when": "2026-12-22"
   }
  ],
- "Shiftall MeganeX": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2; also called MeganeX",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Skully": [
-  {
-   "source": "batch-00.txt line 326",
-   "text": "Skully (helmet)",
-   "under": "Wikipedia Category:Wearable devices (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Skully AR-1": [
   {
    "source": "model memory",
@@ -1069,13 +951,6 @@
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Sony HMZ-T1": [
-  {
-   "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -1118,6 +993,12 @@
    "under": "named by claude-opus-5-5-r1; also called VCASS",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Visually Coupled Airborne Systems Simulator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Takara Dynovisor": [
@@ -1133,20 +1014,6 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Thales Scorpion": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Helmet-mounted_display",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Scorpion HMCS",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "Thales TopOwl": [
@@ -1177,27 +1044,6 @@
    "when": "2026-12-06"
   }
  ],
- "ThirdEye Gen X2": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called ThirdEye",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "ThirdEye X2": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r2, claude-opus-5-6-r1; also called ThirdEye, ThirdEye Gen X2, X2 MR Glasses",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Toshiba dynaEdge": [
   {
    "source": "model memory",
@@ -1214,14 +1060,6 @@
    "when": "2026-12-06"
   }
  ],
- "VCASS": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Visually Coupled Airborne Systems Simulator",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "VR Box": [
   {
    "source": "model memory",
@@ -1236,15 +1074,6 @@
    "text": "VR-1",
    "via": "authority-finds.py (xr-headset.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "VR-Tek": [
-  {
-   "source": "batch-00.txt line 12",
-   "text": "drv_vrtek",
-   "under": "OpenHMD/OpenHMD/src (dir names)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "VRgineers VRHero": [

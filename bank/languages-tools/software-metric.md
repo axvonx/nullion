@@ -61,7 +61,7 @@ id: software-metric · domain: languages-tools · status: approved
 - Person-months | man-month (auto)
 - Queries per second | QPS (auto)
 - Work in progress | WIP (auto)
-- CPU utilization (auto)
+- CPU utilization | CPU usage (auto)
 - Bus factor | truck factor (auto)
 - Code ownership (auto)
 - First Contentful Paint (FCP) | First Contentful Paint (auto)
@@ -142,7 +142,7 @@ id: software-metric · domain: languages-tools · status: approved
 - Instruction path length | IPL (auto)
 - Chidamber and Kemerer metrics | CK metrics (auto)
 - WEAVE score (auto)
-- SQALE | Software Quality Assessment based on Lifecycle Expectations | SQALE index (auto)
+- SQALE | Software Quality Assessment based on Lifecycle Expectations | SQALE index | SQALE rating (auto)
 - Distance from the main sequence (auto)
 - Loose Class Cohesion (LCC) | loose class cohesion | LCC (auto)
 - Method Inheritance Factor (MIF) | method inheritance factor | MIF (auto)
@@ -203,11 +203,3 @@ id: software-metric · domain: languages-tools · status: approved
 ## Bit Flip
 - Halstead effort
   note: Halstead turned effort into predicted programming time by dividing it by 18, the 'Stroud number', which he took from psychologist John Stroud's estimate of how many elementary mental discriminations a person makes per second.
-
-## Inbox
-- Error budget (suggested: leak)
-- Putnam model (suggested: race)
-- Remediation cost (suggested: race)
-- SQALE rating (suggested: race)
-- CPU usage (suggested: npe)
-- PF (suggested: heisenbug)

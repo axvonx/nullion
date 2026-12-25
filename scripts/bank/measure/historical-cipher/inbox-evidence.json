@@ -1,38 +1,10 @@
 {
- "5-UCO": [
-  {
-   "source": "wiki:Category:Encryption devices",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "wiki:5-UCO",
-   "under": "its own article",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called 5UCO, BID/30",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "A-21": [
   {
    "source": "https://ciphermachinesandcryptology.com/en/timeline.htm",
    "text": "A-21",
    "via": "unsure-recheck",
    "when": "2026-12-06"
-  }
- ],
- "ACA SWAG": [
-  {
-   "source": "https://www.cryptogram.org/resource-area/cipher-types/",
-   "text": "ACA SWAG",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "AFSAM-7": [
@@ -941,14 +913,6 @@
    "when": "2026-12-22"
   }
  ],
- "KG-40": [
-  {
-   "source": "https://www.cryptomuseum.com/crypto/usa/index.htm",
-   "text": "KG-40",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "KL-43": [
   {
    "source": "https://cryptomuseum.com/crypto/list.htm",
@@ -997,40 +961,12 @@
    "when": "2026-12-21"
   }
  ],
- "KW-26 Romulus": [
-  {
-   "source": "https://www.cryptomuseum.com/crypto/usa/index.htm",
-   "text": "KW-26 Romulus",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "KW-37": [
   {
    "source": "https://en.wikipedia.org/wiki/KW-37",
    "text": "KW-37",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "KW-7": [
-  {
-   "source": "url:https://www.cryptomuseum.com/crypto/usa/index.htm",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-r1; also called KW7, ORESTES, TSEC/KW-7",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://www.cryptomuseum.com/crypto/usa/index.htm",
-   "text": "KW-7",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "KW-7 Orestes": [
@@ -1063,9 +999,7 @@
    "text": "KY 3",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "KY-3 Troilus": [
+  },
   {
    "source": "https://www.cryptomuseum.com/crypto/usa/index.htm",
    "text": "KY-3 TROILUS",
@@ -1195,14 +1129,6 @@
    "when": "2026-12-06"
   }
  ],
- "Lorenz SZ40 (Tunny)": [
-  {
-   "source": "https://ciphermachinesandcryptology.com/en/timeline.htm",
-   "text": "SZ-40 TUNNY",
-   "via": "authority-finds.py (historical-cipher.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Lorenz SZ40/42": [
   {
    "source": "https://cryptomuseum.com/crypto/list.htm",
@@ -1215,6 +1141,12 @@
   {
    "source": "https://www.wikipedia.com/wiki/List_of_ciphertexts",
    "text": "Lorenz SZ42 machine cipher",
+   "via": "authority-finds.py (historical-cipher.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://ciphermachinesandcryptology.com/en/timeline.htm",
+   "text": "SZ-40 TUNNY",
    "via": "authority-finds.py (historical-cipher.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -1293,9 +1225,7 @@
    "text": "MONOME-DINOME",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Monome-dinome cipher": [
+  },
   {
    "source": "https://www.dcode.fr/tools-list",
    "text": "Monome-Dinome Cipher",
@@ -1731,9 +1661,7 @@
    "text": "CSP-888/889",
    "via": "authority-finds.py (historical-cipher.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "SIGABA (ECM Mark II)": [
+  },
   {
    "source": "https://www.cryptomuseum.com/crypto/usa/index.htm",
    "text": "SIGABA ECM Mark II",
@@ -1753,6 +1681,12 @@
   {
    "source": "https://cryptomuseum.com/crypto/list.htm",
    "text": "SIGSALY",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://cryptomuseum.com/crypto/list.htm",
+   "text": "X System",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -1957,9 +1891,13 @@
    "text": "SWAGMAN",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Swagman cipher": [
+  },
+  {
+   "source": "https://www.cryptogram.org/resource-area/cipher-types/",
+   "text": "ACA SWAG",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
   {
    "source": "url:https://www.dcode.fr/tools-list",
    "under": "a list naming it",
@@ -2128,14 +2066,6 @@
    "source": "https://cryptomuseum.com/crypto/list.htm",
    "text": "TX-1020C",
    "via": "authority-finds.py (historical-cipher.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Tableau de Concordance": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Tableau_de_Concordance",
-   "text": "Tableau de Concordance",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -2341,14 +2271,6 @@
    "text": "Wolseley Cipher",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "X System": [
-  {
-   "source": "https://cryptomuseum.com/crypto/list.htm",
-   "text": "X System",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "Yachta": [

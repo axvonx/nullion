@@ -69,7 +69,7 @@ lead: windows, windows nt
 - Windows Embedded Standard | WES (auto)
 - Windows Embedded 8 | WES8 | Windows Embedded Standard 8 (auto)
 - Windows Storage Server | Storage Server (auto)
-- Windows 10 IoT (auto)
+- Windows 10 IoT | Windows 10 IoT Core (auto)
 
 ## Heisenbug
 - Windows Mobile 6.0 | WM6 | WM6.0 (auto)
@@ -165,23 +165,17 @@ lead: windows, windows nt
   note: It ran Ford SYNC and MyFord Touch, whose glitches helped drag Ford down J.D. Power's 2011 quality rankings and pushed SYNC 3 onto QNX.
 
 ## Inbox
-- Windows 10 IoT Core (suggested: heisenbug)
 - Champagne (suggested: heisenbug)
 - Detroit (suggested: heisenbug)
 - Firefly (suggested: heisenbug)
 - Helsinki (suggested: heisenbug)
 - Kratos (suggested: heisenbug)
 - Verve (suggested: heisenbug)
-- Apollo (suggested: race)
-- Microsoft Hyper-V Server 2008 (suggested: leak)
-- Windows Core OS (suggested: race)
-- Windows Small Business Server 2011 (suggested: leak)
 - Aris (suggested: heisenbug)
 - Aspen (suggested: heisenbug)
 - Asteroid (suggested: heisenbug)
 - Athena (suggested: heisenbug)
 - Auckland (suggested: heisenbug)
-- Aurora (suggested: heisenbug)
 - Boston (suggested: heisenbug)
 - Brazil (suggested: heisenbug)
 - Brooklin (suggested: heisenbug)
@@ -205,9 +199,7 @@ lead: windows, windows nt
 - Jastro (suggested: heisenbug)
 - Outer Banks (suggested: heisenbug)
 - Picasso (suggested: heisenbug)
-- Sparta (suggested: race)
 - Springfield (suggested: heisenbug)
 - Tahiti (suggested: heisenbug)
 - Tokyo (suggested: race)
 - Tuscany (suggested: race)
-- Windows Small Business Server 2011 Standard (suggested: heisenbug)

@@ -1171,6 +1171,14 @@
    "verdict": "alias",
    "when": "2026-12-23 01:00 UTC",
    "why": "API of OSMCha changeset analyser"
+  },
+  {
+   "of": "OSMCha",
+   "outcome": "aliased to OSMCha",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "API of OSMCha changeset analyser"
   }
  ],
  "OSMNames": [
@@ -1231,6 +1239,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
    "verdict": "alias",
    "when": "2026-12-23 01:00 UTC",
+   "why": "Same Harvard Odyssey GIS under another name."
+  },
+  {
+   "of": "ODYSSEY",
+   "outcome": "aliased to ODYSSEY",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "Same Harvard Odyssey GIS under another name."
   }
  ],
@@ -1740,6 +1756,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:00 UTC",
    "why": "OSM-list entry of unknown nature; cannot confirm it is mapping software."
+  },
+  {
+   "first_why": "OSM-based safe street project; unclear what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "OSM-list entry of unknown nature; cannot confirm it is mapping software."
   }
  ],
  "SensorUp": [
@@ -1831,6 +1857,13 @@
    "verdict": "accept",
    "when": "2026-12-23 01:00 UTC",
    "why": "Mobile navigation and augmented reality app"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program."
   }
  ],
  "Street Finder": [
@@ -1900,6 +1933,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
    "verdict": "alias",
    "when": "2026-12-23 01:00 UTC",
+   "why": "A TeachOSM-hosted instance of the Tasking Manager."
+  },
+  {
+   "of": "Tasking Manager",
+   "outcome": "aliased to Tasking Manager",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "A TeachOSM-hosted instance of the Tasking Manager."
   }
  ],
@@ -1979,6 +2020,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:00 UTC",
    "why": "Cannot confirm a spatial R package by this name."
+  },
+  {
+   "first_why": "Vague name; likely R package for GDAL virtual file systems.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Cannot confirm a spatial R package by this name."
   }
  ],
  "Vespucci": [
@@ -2008,6 +2059,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): ads (The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.)",
    "verdict": "unsure",
    "when": "2026-12-23 01:00 UTC",
+   "why": "Sightseeing app using OSM; unclear whether mapping is its main job."
+  },
+  {
+   "first_why": "Sightseeing app using OSM; possibly a general app.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:12 UTC",
    "why": "Sightseeing app using OSM; unclear whether mapping is its main job."
   }
  ],
@@ -2069,6 +2130,13 @@
    "verdict": "accept",
    "when": "2026-12-23 01:00 UTC",
    "why": "R spatial point pattern analysis package."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank."
   }
  ],
  "better-osm-org": [

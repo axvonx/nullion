@@ -77,20 +77,6 @@
    "when": "2026-12-21"
   }
  ],
- "ASAM": [
-  {
-   "source": "github:davda54/sam README.md",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Adaptive Sharpness-Aware Minimization",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "AccSGD": [
   {
    "source": "https://github.com/jettify/pytorch-optimizer/torch_optimizer",
@@ -335,40 +321,12 @@
    "when": "2026-12-22"
   }
  ],
- "DP-FTRL": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "DP-SGD": [
   {
    "source": "https://optax.readthedocs.io/en/latest/api/optimizers.html",
    "text": "optax.contrib.dpsgd",
    "via": "authority-finds.py (gradient-based-optimizer.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Dai–Yuan conjugate gradient": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Nonlinear_conjugate_gradient_method",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Dai-Yuan",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Nonlinear_conjugate_gradient_method",
-   "text": "Dai–Yuan",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "Dash": [
@@ -383,14 +341,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Delta-bar-delta rule",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "DiLoCo": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Distributed Low-Communication",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -527,46 +477,6 @@
    "when": "2026-12-22"
   }
  ],
- "FedAvg": [
-  {
-   "source": "github:adap/flower framework/py/flwr/server/strategy",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Federated_learning",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Federated averaging",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "FedProx": [
-  {
-   "source": "github:adap/flower framework/py/flwr/server/strategy",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Federated_learning",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Finito": [
   {
    "source": "model memory",
@@ -664,14 +574,6 @@
    "source": "https://en.wikipedia.org/wiki/Nonlinear_conjugate_gradient_method",
    "text": "Hestenes–Stiefel",
    "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Hogwild!": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Hogwild",
-   "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
  ],
@@ -811,14 +713,6 @@
    "when": "2026-12-22"
   }
  ],
- "MISO": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "MSVAG": [
   {
    "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
@@ -865,21 +759,6 @@
    "under": "named by claude-opus-5-6-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Noisy K-FAC": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Noisy KFAC",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Noisy SGD": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "Optimistic Adam": [
@@ -947,26 +826,6 @@
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called PagedAdamW",
    "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Polak–Ribière": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Nonlinear_conjugate_gradient_method",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Polak-Ribiere, Polak–Ribière–Polyak",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Nonlinear_conjugate_gradient_method",
-   "text": "Polak–Ribière",
-   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -1066,14 +925,6 @@
    "when": "2026-12-22"
   }
  ],
- "Random coordinate descent": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Random_coordinate_descent",
-   "text": "Optimization algorithm",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Ranger21": [
   {
    "source": "github:kozistr/pytorch_optimizer pytorch_optimizer/optimizer",
@@ -1090,14 +941,6 @@
   {
    "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
    "text": "ranger21",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Reduced gradient": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Nonlinear_conjugate_gradient_method",
-   "text": "Reduced gradient",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -1152,14 +995,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called StochAstic Recursive grAdient algoritHm",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "SCAFFOLD": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -1258,14 +1093,6 @@
    "when": "2026-12-22"
   }
  ],
- "SSO": [
-  {
-   "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
-   "text": "sso",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "STORM": [
   {
    "source": "model memory",
@@ -1311,14 +1138,6 @@
    "source": "https://github.com/jettify/pytorch-optimizer/torch_optimizer",
    "text": "swats",
    "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Scaled conjugate gradient": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called SCG",
-   "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
  ],
@@ -1379,14 +1198,6 @@
    "source": "https://github.com/kozistr/pytorch_optimizer/pytorch_optimizer/optimizer",
    "text": "tam",
    "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "TernGrad": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1",
-   "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
  ],

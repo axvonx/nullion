@@ -45,7 +45,7 @@ id: web-server · domain: languages-tools · status: approved
 - WebSphere Application Server | WebSphere (auto)
 - Twisted Web (auto)
 - SAP NetWeaver | NetWeaver (auto)
-- RoadRunner (auto)
+- RoadRunner | Spiral RoadRunner (auto)
 - Apache TomEE | TomEE (auto)
 - Open Liberty (auto)
 - Granian (auto)
@@ -66,7 +66,7 @@ id: web-server · domain: languages-tools · status: approved
 - Static Web Server (auto)
 - Algernon (auto)
 - Oracle WebLogic Server | WLS (auto)
-- JOnAS (auto)
+- JOnAS | Java Open Application Server (auto)
 
 ## Heisenbug
 - micro_httpd (auto)
@@ -113,7 +113,7 @@ id: web-server · domain: languages-tools · status: approved
 - Mongrel | Mongrel Server (auto)
 - AOLserver (auto)
 - Microsoft Personal Web Server | PWS | Personal Web Server | Windows Personal Web Server (auto)
-- CL-HTTP (auto)
+- CL-HTTP | Common Lisp HTTP (auto)
 - Google Web Server | GWS (auto)
 - NaviServer (auto)
 - Resin | Caucho Resin | Resin Application Server (auto)
@@ -150,17 +150,17 @@ id: web-server · domain: languages-tools · status: approved
 - RWS (auto)
 - WASD (auto)
 - TclHttpd (auto)
-- Adobe JRun (auto)
+- Adobe JRun | JRun (auto)
 - Barracuda Web Server (auto)
 - uhttpd (auto)
 - Bandit (auto)
 - Bjoern (auto)
 - ESPAsyncWebServer (auto)
 - Inets httpd (auto)
-- Lotus Domino Go Webserver (auto)
+- Lotus Domino Go Webserver | Domino Go Webserver (auto)
 - RomPager | Allegro RomPager (auto)
 - lwIP httpd (auto)
-- IBM WebSphere Application Server (auto)
+- IBM WebSphere Application Server | WAS (auto)
 - Windows httpd | Windows httpd 1.4 (auto)
 - BusyBox httpd (auto)
 - GlassFish | Eclipse GlassFish | Oracle GlassFish Server | Sun GlassFish Enterprise Server | Glassfish Application Server | Sun Java Application Server | Sun ONE Application Server | SJSAS | Java System Application Server | Sun Java System Application Server | IPlanet Application Server (auto)
@@ -172,17 +172,11 @@ id: web-server · domain: languages-tools · status: approved
 - Orion Application Server | Orion (auto)
 - SAP NetWeaver Application Server | SAP NetWeaver AS | SAP Web Application Server | SAP Web AS (auto)
 - IBM WebSphere Application Server Community Edition | WASCE | WebSphere Application Server Community Edition | Gluecode (auto)
-- Virtuoso Universal Server | Virtuoso (auto)
+- Virtuoso Universal Server | Virtuoso | OpenLink Virtuoso (auto)
 - Grizzly (auto)
 - Payara Server (auto)
+- Virata-EmWeb (auto)
 
 ## Bit Flip
 - khttpd
   note: khttpd was a web server that ran inside the Linux kernel itself; it shipped in the 2.4 kernel and was removed during the 2.5 development series.
-
-## Inbox
-- OpenLink Virtuoso (suggested: race)
-- Twisted (suggested: race)
-- Copyparty (suggested: race)
-- Falcon (suggested: race)
-- Virata-EmWeb (suggested: heisenbug)

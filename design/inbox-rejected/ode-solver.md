@@ -38,3 +38,12 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - PureGebal (suggested: heisenbug) — Pure-Julia LAPACK gebal matrix balancing routine, not an ODE solver
 - adaptive_krylov (suggested: heisenbug) — An option/keyword for exponential integrators, not a solver.
+
+## 2026-12-25
+
+- Kutta method | GIKutta (suggested: leak) — the precision check: Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).
+- Runge-Kutta 3/8 method | GIRK438 (suggested: leak) — the precision check: The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.
+- Runge's method | GIRunge (suggested: race) — the precision check: GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.
+- Strong stability preserving Runge-Kutta 3 (SSP-RK3) | GISSPRK3 (suggested: race) — the precision check: The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.
+- Chebyshev pseudospectral method (suggested: heisenbug) — the precision check: It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.
+- impAdams_d | deSolveDiffEq.impAdams_d (suggested: heisenbug) — the precision check: This is a SciML wrapper name for the deSolve R package's implicit Adams option. It is a binding of a generic Adams-Moulton method, so it is an alias and not a separate kind.

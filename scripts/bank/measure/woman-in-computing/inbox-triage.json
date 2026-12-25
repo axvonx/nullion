@@ -492,6 +492,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 02:18 UTC",
    "why": "Indie developer; unclear whether her article classifies her as a programmer"
+  },
+  {
+   "first_why": "Game designer; computing role unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Indie developer; unclear whether her article classifies her as a programmer"
   }
  ],
  "Joan Clarke": [
@@ -703,6 +713,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Suki Lee (Listed only as a women video game designer category entry; unsure she is classified in computing/programming, and may be a namesake. Not confident.)",
    "verdict": "unsure",
    "when": "2026-12-23 02:18 UTC",
+   "why": "Hacker fits computing; non-binary identity makes 'woman' membership a policy call"
+  },
+  {
+   "first_why": "Hacker, Wikipedia says Swiss hacker; computing role plausible but gender/classification borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Hacker fits computing; non-binary identity makes 'woman' membership a policy call"
   }
  ],
@@ -1214,6 +1234,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:18 UTC",
    "why": "Atari video game programmer; programming is a computing role"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Listed only as a women video game designer category entry; unsure she is classified in computing/programming, and may be a namesake. Not confident."
   }
  ],
  "Susan Estrada": [

@@ -70,3 +70,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (1): RWMutex -> read-write lock.
 - Rejected to design/inbox-rejected/lock.md: 1.
 - Left for you in the Inbox: 11 (10 unsure, 1 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-25 05:23 UTC (Sonnet; its 0 unsure to Opus, which answered 0; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (3): Chubby -> Chubby lock, Lamport's fast mutual exclusion -> Lamport's fast mutex, std::timed_mutex -> timed mutex.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (1): Byte-range lock -> record lock.
+- Rejected to design/inbox-rejected/lock.md: 7.
+- Left for you in the Inbox: 2 (0 unsure, 2 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

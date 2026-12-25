@@ -198,4 +198,3 @@ id: error-code · domain: hardware-security-history · status: approved
 
 ## Inbox
 - SFV (Simple File Verification) | SFV (suggested: race)
-- Snake-in-the-box code | Snake-in-the-box (suggested: heisenbug)

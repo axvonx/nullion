@@ -16,6 +16,14 @@
    "verdict": "alias",
    "when": "2026-12-22 22:59 UTC",
    "why": "4PCS is the abbreviation of 4-Points Congruent Sets."
+  },
+  {
+   "of": "4-Points Congruent Sets",
+   "outcome": "aliased to 4-Points Congruent Sets",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "4PCS is the abbreviation of 4-Points Congruent Sets."
   }
  ],
  "Advancing front method": [
@@ -106,6 +114,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:59 UTC",
    "why": "Chazelle's 1991 linear-time polygon triangulation is a famous algorithm."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Chazelle's 1991 linear-time simple polygon triangulation is a real, named algorithm."
   }
  ],
  "Chazelle–Edelsbrunner algorithm": [
@@ -667,6 +682,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:59 UTC",
    "why": "LoCoH, a named method building unions of local hulls"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Wikipedia article is about a hull object (a local convex hull of a point set), not clearly a named method; the object named alone is out per the scope."
   }
  ],
  "Lo–Matoušek–Steiger ham sandwich algorithm": [
@@ -707,6 +729,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 22:59 UTC",
+   "why": "Unknown name; cannot verify what it refers to"
+  },
+  {
+   "first_why": "MAE1 is obscure; Wikipedia list entry, can't verify as geometric algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Unknown name; cannot verify what it refers to"
   }
  ],
@@ -778,6 +810,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:59 UTC",
    "why": "Megiddo's linear-time LP and enclosing-circle prune-and-search algorithm"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Ambiguous: Megiddo's prune-and-search covers linear programming in fixed dimension and parametric search, not a single geometric algorithm name; unsure it is a distinct geometric entry."
   }
  ],
  "Mulmuley's segment intersection": [
@@ -800,6 +839,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:59 UTC",
    "why": "Mulmuley's randomized segment intersection algorithm, real named method"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Mulmuley's randomized incremental intersection algorithm exists but this is a descriptive phrase, not a name experts use as such; unsure."
   }
  ],
  "Möller triangle–triangle test": [
@@ -997,6 +1043,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:59 UTC",
    "why": "Named method fitting geometric primitives to point sets"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Random sample consensus is a general robust model-fitting method from statistics and vision, not a geometric algorithm on points, segments, polygons or meshes, though it is listed under Computational geometry in the Wikipedia list of algorithms. Borderline, but it is a general estimation method."
   }
  ],
  "Ray casting": [
@@ -1094,6 +1147,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:59 UTC",
    "why": "Sloan's 1987 fast Delaunay triangulation algorithm; this category resolves the ambiguity"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Sloan's algorithm is a graph/matrix bandwidth and profile reordering algorithm, not computational geometry. Sloan also has a Delaunay-related paper, but the name refers to the reordering."
   }
  ],
  "Super4PCS": [
@@ -1209,6 +1269,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-22 22:59 UTC",
+   "why": "Same method, generic name for Woop–Benthin–Wald."
+  },
+  {
+   "of": "Woop's watertight ray-triangle intersection",
+   "outcome": "aliased to Woop's watertight ray-triangle intersection",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Same method, generic name for Woop–Benthin–Wald."
   }
  ],

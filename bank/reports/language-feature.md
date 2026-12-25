@@ -170,3 +170,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/language-feature.md: 97.
 - Left for you in the Inbox: 178 (166 unsure, 0 proposed aliases, 12 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-25 05:20 UTC (Sonnet; its 1 unsure to Opus, which answered 1; precision check 2/2)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Multidimensional arrays, Error set type.
+- Folded into an existing answer as an alias (25): SFINAE (Substitution Failure Is Not An Error) -> SFINAE, ON condition -> ON-units, Class and struct types -> Class type, Enumerated type (enum) -> enum, Enumeration types -> enum, Error unions -> Error union, Escape sequences -> Escape sequence, Float type -> Floating-point, Interacting with C -> Foreign function interface, Debug optimization mode -> Optimization mode, Optionals -> Option type, bitpack structs -> bitpack struct, delete expression -> delete, do -> do-while loop, explicit -> Explicit specifier, For expressions -> for loop, i128 -> Integer, i16 -> Integer, i32 -> Integer, i64 -> Integer, i8 -> Integer, isize -> Integer, noexcept specification -> noexcept specifier, override specifier -> override, While expressions -> while.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/language-feature.md: 134.
+- Left for you in the Inbox: 17 (7 unsure, 0 proposed aliases, 10 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

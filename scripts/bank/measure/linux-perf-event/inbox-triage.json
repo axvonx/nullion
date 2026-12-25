@@ -114,6 +114,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:37 UTC",
    "why": "RISC-V SBI firmware event"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: Not a perf event I know of; no source. Unsure it exists."
   }
  ],
  "IDQ_UOPS_NOT_DELIVERED.CORE": [

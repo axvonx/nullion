@@ -31,3 +31,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - normalize.css | normalize (suggested: npe) — Normalizer, explicitly out of scope
 - Pandoc Scholar (suggested: race) — Pandoc document-conversion toolkit, not a CSS framework
 - Sanitize.css | sanitize (suggested: npe) — Normalizer/reset, out of scope
+
+## 2026-12-25
+
+- Material Components for the Web (suggested: race) — the precision check: MDC Web is Google's JavaScript/Sass component library for Material Design, closer to a JS component set than a stylesheet framework; no source evidence. Tier race is also doubtful.
+- Atomic CSS (suggested: npe) — the precision check: Atomic CSS is a methodology/approach (utility-first style), not a single named framework; Acss/Atomizer is the actual tool. Generic description, no source.

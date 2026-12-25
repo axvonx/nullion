@@ -845,4 +845,3 @@ id: tech-conference · domain: everyday-computing · status: approved
 - ER (International Conference on Conceptual Modeling) | International Conference on Conceptual Modeling (suggested: race)
 - S4 (SCADA Security Scientific Symposium) (suggested: heisenbug)
 - SIN (ACM Symposium on Information, Computer and Communications Security) | SIN ACM (suggested: heisenbug)
-- X (suggested: heisenbug)

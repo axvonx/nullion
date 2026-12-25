@@ -49,3 +49,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Kahaner's rules (suggested: heisenbug) — No established quadrature rule by this name; Kahaner is known for QUADPACK codes
 - quadrature by expansion (suggested: heisenbug) — QBX is for layer potential evaluation, not a quadrature rule.
 - Numerical integration (suggested: off-by-one) — General topic name, not a specific rule.
+
+## 2026-12-25
+
+- unscented transform (suggested: heisenbug) — the precision check: A method for propagating mean and covariance through nonlinear maps (Kalman filtering). Related to Gaussian quadrature but not named as an integral rule for definite integrals; the scope is quadrature rules, so it's a neighbouring concept.

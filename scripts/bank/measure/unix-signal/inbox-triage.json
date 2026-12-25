@@ -9,6 +9,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:44 UTC",
    "why": "z/OS UNIX System Services signal for abnormal end (abend)."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: No source line, and I can't place it in any Unix signal.h or signal(7); likely invented."
   }
  ],
  "SIGAPOLLO": [
@@ -21,6 +28,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 04:44 UTC",
    "why": "Possibly Apollo Domain/OS; cannot confirm a header defines it."
+  },
+  {
+   "first_why": "Unverified; possibly Apollo Domain/OS, no source.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Possibly Apollo Domain/OS; cannot confirm a header defines it."
   }
  ],
  "SIGBUFIO": [
@@ -32,6 +49,16 @@
    "run": "precision check 6/10, second sample 3/10; below 90%: every accepted line reviewed (4 more, 4 more flagged); flagged (stayed in the Inbox): SIGABND (No source line, and I can't place it in any Unix signal.h or signal(7); likely invented.); SIGKMESS (The source line was recorded as None, and I can't confirm any such signal; AIX has SIGMSG, not this.); SIGERR (No source, and I know of no Unix signal by this name; likely invented.); SIGORE (No source, and I know of no Unix signal by this name; likely invented.); SIGWIND (No source; I can't confirm it as a defined signal.); SIGKSIG (The only source line is 'None'; I can't confirm it exists.); SIGDCE (No source; I can't confirm it as a defined signal.); SIGKSIGSM (The only source line is 'None'; I can't confirm it exists.); SIGIOERR (No source; I don't recognise it as a defined signal.); SIGCPULIM (No source and I can't confirm it exists as a signal; not sure enough to accept.); SIGGFAULT (No source; I can't reliably confirm it exists.); SIGRECOVERY (No source line and I know of no Unix signal by this name. It is unverified model memory.); SIGPHONE (No source line and I can't confirm it in any header or man page. It is unverified model memory.); SIGDUMP (No source names it and I don't recognise it as a signal in any signal.h or signal(7). It looks like a model invention.); SIGKMEM (The only source line reads 'None', so there is no evidence it exists. I don't recognise it as a Unix signal.)",
    "verdict": "unsure",
    "when": "2026-12-23 04:44 UTC",
+   "why": "No system I recall defines this signal name."
+  },
+  {
+   "first_why": "Unverified, no source.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "No system I recall defines this signal name."
   }
  ],
@@ -63,6 +90,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:44 UTC",
    "why": "Cray UNICOS signal for CPU time limit exceeded."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: No source and I can't confirm it exists as a signal; not sure enough to accept."
   }
  ],
  "SIGDCE": [
@@ -75,6 +109,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:44 UTC",
    "why": "z/OS UNIX signal reserved for DCE."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: No source; I can't confirm it as a defined signal."
   }
  ],
  "SIGDEADLK": [
@@ -86,6 +127,16 @@
    "run": "precision check 6/10, second sample 3/10; below 90%: every accepted line reviewed (4 more, 4 more flagged); flagged (stayed in the Inbox): SIGABND (No source line, and I can't place it in any Unix signal.h or signal(7); likely invented.); SIGKMESS (The source line was recorded as None, and I can't confirm any such signal; AIX has SIGMSG, not this.); SIGERR (No source, and I know of no Unix signal by this name; likely invented.); SIGORE (No source, and I know of no Unix signal by this name; likely invented.); SIGWIND (No source; I can't confirm it as a defined signal.); SIGKSIG (The only source line is 'None'; I can't confirm it exists.); SIGDCE (No source; I can't confirm it as a defined signal.); SIGKSIGSM (The only source line is 'None'; I can't confirm it exists.); SIGIOERR (No source; I don't recognise it as a defined signal.); SIGCPULIM (No source and I can't confirm it exists as a signal; not sure enough to accept.); SIGGFAULT (No source; I can't reliably confirm it exists.); SIGRECOVERY (No source line and I know of no Unix signal by this name. It is unverified model memory.); SIGPHONE (No source line and I can't confirm it in any header or man page. It is unverified model memory.); SIGDUMP (No source names it and I don't recognise it as a signal in any signal.h or signal(7). It looks like a model invention.); SIGKMEM (The only source line reads 'None', so there is no evidence it exists. I don't recognise it as a Unix signal.)",
    "verdict": "unsure",
    "when": "2026-12-23 04:44 UTC",
+   "why": "Cray uses SIGDLK; cannot confirm SIGDEADLK spelling anywhere."
+  },
+  {
+   "first_why": "Unverified, no source.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Cray uses SIGDLK; cannot confirm SIGDEADLK spelling anywhere."
   }
  ],
@@ -108,6 +159,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:44 UTC",
    "why": "z/OS UNIX signal requesting a dump."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: No source names it and I don't recognise it as a signal in any signal.h or signal(7). It looks like a model invention."
   }
  ],
  "SIGERR": [
@@ -120,6 +178,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:44 UTC",
    "why": "Cray UNICOS error signal."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: No source, and I know of no Unix signal by this name; likely invented."
   }
  ],
  "SIGGFAULT": [
@@ -129,6 +194,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:44 UTC",
    "why": "HP-UX SIGGFAULT, graphics framebuffer fault signal."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: No source; I can't reliably confirm it exists."
   }
  ],
  "SIGIOERR": [
@@ -141,6 +213,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:44 UTC",
    "why": "z/OS UNIX signal for I/O error."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: No source; I don't recognise it as a defined signal."
   }
  ],
  "SIGK32": [
@@ -152,6 +231,16 @@
    "run": "precision check 6/10, second sample 3/10; below 90%: every accepted line reviewed (4 more, 4 more flagged); flagged (stayed in the Inbox): SIGABND (No source line, and I can't place it in any Unix signal.h or signal(7); likely invented.); SIGKMESS (The source line was recorded as None, and I can't confirm any such signal; AIX has SIGMSG, not this.); SIGERR (No source, and I know of no Unix signal by this name; likely invented.); SIGORE (No source, and I know of no Unix signal by this name; likely invented.); SIGWIND (No source; I can't confirm it as a defined signal.); SIGKSIG (The only source line is 'None'; I can't confirm it exists.); SIGDCE (No source; I can't confirm it as a defined signal.); SIGKSIGSM (The only source line is 'None'; I can't confirm it exists.); SIGIOERR (No source; I don't recognise it as a defined signal.); SIGCPULIM (No source and I can't confirm it exists as a signal; not sure enough to accept.); SIGGFAULT (No source; I can't reliably confirm it exists.); SIGRECOVERY (No source line and I know of no Unix signal by this name. It is unverified model memory.); SIGPHONE (No source line and I can't confirm it in any header or man page. It is unverified model memory.); SIGDUMP (No source names it and I don't recognise it as a signal in any signal.h or signal(7). It looks like a model invention.); SIGKMEM (The only source line reads 'None', so there is no evidence it exists. I don't recognise it as a Unix signal.)",
    "verdict": "unsure",
    "when": "2026-12-23 04:44 UTC",
+   "why": "Possibly AIX kernel-reserved; cannot confirm."
+  },
+  {
+   "first_why": "Possibly AIX kernel-reserved signal; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Possibly AIX kernel-reserved; cannot confirm."
   }
  ],
@@ -177,6 +266,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:44 UTC",
    "why": "MINIX 3 kernel signal for memory map change."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: The only source line reads 'None', so there is no evidence it exists. I don't recognise it as a Unix signal."
   }
  ],
  "SIGKMESS": [
@@ -189,6 +285,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:44 UTC",
    "why": "MINIX 3 kernel signal for new kernel message."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: The source line was recorded as None, and I can't confirm any such signal; AIX has SIGMSG, not this."
   }
  ],
  "SIGKSIG": [
@@ -201,6 +304,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:44 UTC",
    "why": "MINIX 3 kernel signal for pending kernel signals."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: The only source line is 'None'; I can't confirm it exists."
   }
  ],
  "SIGKSIGSM": [
@@ -213,6 +323,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:44 UTC",
    "why": "MINIX 3 kernel signal pending for signal manager."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: The only source line is 'None'; I can't confirm it exists."
   }
  ],
  "SIGMTKILL": [
@@ -224,6 +341,16 @@
    "run": "precision check 6/10, second sample 3/10; below 90%: every accepted line reviewed (4 more, 4 more flagged); flagged (stayed in the Inbox): SIGABND (No source line, and I can't place it in any Unix signal.h or signal(7); likely invented.); SIGKMESS (The source line was recorded as None, and I can't confirm any such signal; AIX has SIGMSG, not this.); SIGERR (No source, and I know of no Unix signal by this name; likely invented.); SIGORE (No source, and I know of no Unix signal by this name; likely invented.); SIGWIND (No source; I can't confirm it as a defined signal.); SIGKSIG (The only source line is 'None'; I can't confirm it exists.); SIGDCE (No source; I can't confirm it as a defined signal.); SIGKSIGSM (The only source line is 'None'; I can't confirm it exists.); SIGIOERR (No source; I don't recognise it as a defined signal.); SIGCPULIM (No source and I can't confirm it exists as a signal; not sure enough to accept.); SIGGFAULT (No source; I can't reliably confirm it exists.); SIGRECOVERY (No source line and I know of no Unix signal by this name. It is unverified model memory.); SIGPHONE (No source line and I can't confirm it in any header or man page. It is unverified model memory.); SIGDUMP (No source names it and I don't recognise it as a signal in any signal.h or signal(7). It looks like a model invention.); SIGKMEM (The only source line reads 'None', so there is no evidence it exists. I don't recognise it as a Unix signal.)",
    "verdict": "unsure",
    "when": "2026-12-23 04:44 UTC",
+   "why": "Cannot place this signal on any known system."
+  },
+  {
+   "first_why": "Unverified, no source.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Cannot place this signal on any known system."
   }
  ],
@@ -237,6 +364,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:44 UTC",
    "why": "Cray UNICOS operand range error signal."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: No source, and I know of no Unix signal by this name; likely invented."
   }
  ],
  "SIGPHONE": [
@@ -249,6 +383,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:44 UTC",
    "why": "AT&T Unix PC signal for phone status change."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: No source line and I can't confirm it in any header or man page. It is unverified model memory."
   }
  ],
  "SIGPHOTON": [
@@ -309,6 +450,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:44 UTC",
    "why": "Cray UNICOS recovery signal."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: No source line and I know of no Unix signal by this name. It is unverified model memory."
   }
  ],
  "SIGSELECT": [
@@ -345,6 +493,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 04:44 UTC",
    "why": "Unknown name; no source, cannot confirm any system defines it."
+  },
+  {
+   "first_why": "Unverified, no source.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Unknown name; no source, cannot confirm any system defines it."
   }
  ],
  "SIGTHCONT": [
@@ -356,6 +514,16 @@
    "run": "precision check 6/10, second sample 3/10; below 90%: every accepted line reviewed (4 more, 4 more flagged); flagged (stayed in the Inbox): SIGABND (No source line, and I can't place it in any Unix signal.h or signal(7); likely invented.); SIGKMESS (The source line was recorded as None, and I can't confirm any such signal; AIX has SIGMSG, not this.); SIGERR (No source, and I know of no Unix signal by this name; likely invented.); SIGORE (No source, and I know of no Unix signal by this name; likely invented.); SIGWIND (No source; I can't confirm it as a defined signal.); SIGKSIG (The only source line is 'None'; I can't confirm it exists.); SIGDCE (No source; I can't confirm it as a defined signal.); SIGKSIGSM (The only source line is 'None'; I can't confirm it exists.); SIGIOERR (No source; I don't recognise it as a defined signal.); SIGCPULIM (No source and I can't confirm it exists as a signal; not sure enough to accept.); SIGGFAULT (No source; I can't reliably confirm it exists.); SIGRECOVERY (No source line and I know of no Unix signal by this name. It is unverified model memory.); SIGPHONE (No source line and I can't confirm it in any header or man page. It is unverified model memory.); SIGDUMP (No source names it and I don't recognise it as a signal in any signal.h or signal(7). It looks like a model invention.); SIGKMEM (The only source line reads 'None', so there is no evidence it exists. I don't recognise it as a Unix signal.)",
    "verdict": "unsure",
    "when": "2026-12-23 04:44 UTC",
+   "why": "Cannot confirm any system defines SIGTHCONT; no source."
+  },
+  {
+   "first_why": "Unverified, no source.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Cannot confirm any system defines SIGTHCONT; no source."
   }
  ],
@@ -369,6 +537,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 04:44 UTC",
    "why": "Cannot confirm any system defines SIGTHSTOP; no source."
+  },
+  {
+   "first_why": "Unverified, no source.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Cannot confirm any system defines SIGTHSTOP; no source."
   }
  ],
  "SIGTRACE": [
@@ -380,6 +558,16 @@
    "run": "precision check 6/10, second sample 3/10; below 90%: every accepted line reviewed (4 more, 4 more flagged); flagged (stayed in the Inbox): SIGABND (No source line, and I can't place it in any Unix signal.h or signal(7); likely invented.); SIGKMESS (The source line was recorded as None, and I can't confirm any such signal; AIX has SIGMSG, not this.); SIGERR (No source, and I know of no Unix signal by this name; likely invented.); SIGORE (No source, and I know of no Unix signal by this name; likely invented.); SIGWIND (No source; I can't confirm it as a defined signal.); SIGKSIG (The only source line is 'None'; I can't confirm it exists.); SIGDCE (No source; I can't confirm it as a defined signal.); SIGKSIGSM (The only source line is 'None'; I can't confirm it exists.); SIGIOERR (No source; I don't recognise it as a defined signal.); SIGCPULIM (No source and I can't confirm it exists as a signal; not sure enough to accept.); SIGGFAULT (No source; I can't reliably confirm it exists.); SIGRECOVERY (No source line and I know of no Unix signal by this name. It is unverified model memory.); SIGPHONE (No source line and I can't confirm it in any header or man page. It is unverified model memory.); SIGDUMP (No source names it and I don't recognise it as a signal in any signal.h or signal(7). It looks like a model invention.); SIGKMEM (The only source line reads 'None', so there is no evidence it exists. I don't recognise it as a Unix signal.)",
    "verdict": "unsure",
    "when": "2026-12-23 04:44 UTC",
+   "why": "Possibly historical, but no source; cannot verify."
+  },
+  {
+   "first_why": "Unverified, no source.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
    "why": "Possibly historical, but no source; cannot verify."
   }
  ],
@@ -393,6 +581,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 04:44 UTC",
    "why": "Plausible platform signal, but no source; cannot verify."
+  },
+  {
+   "first_why": "Unverified, no source.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "Plausible platform signal, but no source; cannot verify."
   }
  ],
  "SIGWIND": [
@@ -405,6 +603,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:44 UTC",
    "why": "AT&T UNIX PC (3B1) window-change signal."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:23 UTC",
+   "why": "the precision check: No source; I can't confirm it as a defined signal."
   }
  ],
  "SIGWINDOW": [

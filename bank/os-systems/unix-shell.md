@@ -9,7 +9,7 @@ id: unix-shell · domain: os-systems · status: approved
 ## Null pointer exception
 - dash | Debian Almquist shell | Debian shell (auto)
 - ash | Almquist shell | Almquist | busybox ash | busybox sh | A Shell (auto)
-- ksh | Korn shell | Korn (auto)
+- ksh | Korn shell | Korn | KornShell (ksh) | kornshell .com (auto)
 - zsh | Z shell (auto)
 - fish | fish shell | Friendly Interactive Shell (auto)
 - csh | 44bsd-csh | C shell (auto)
@@ -38,7 +38,7 @@ id: unix-shell · domain: os-systems · status: approved
 - Oh | https://github.com/michaelmacinnis/oh (auto)
 
 ## Heisenbug
-- ksh93 | ast-ksh | Korn shell 93 | ksh93u+m (auto)
+- ksh93 | ast-ksh | Korn shell 93 | ksh93u+m | KornShell 93 (ksh93) | github .com /ksh93 /ksh (auto)
 - heirloom-sh | Heirloom Bourne shell (auto)
 - sash | Stand-alone shell (auto)
 - ion | Ion shell (auto)
@@ -51,7 +51,7 @@ id: unix-shell · domain: os-systems · status: approved
 - mpibash (auto)
 - mrsh (auto)
 - fizsh (auto)
-- ysh | Oil shell YSH | Yorick shell (auto)
+- ysh | Oil shell YSH | Yorick shell | YSH (Oil shell) | Gradually Upgrading Shell to YSH (auto)
 - hush | BusyBox hush | hush shell (auto)
 - es | es shell | extensible shell (auto)
 - pdksh | Public domain Korn shell | public domain ksh (auto)
@@ -92,7 +92,7 @@ id: unix-shell · domain: os-systems · status: approved
 - ksh2020 (auto)
 - lash (auto)
 - Nash (auto)
-- dgsh | Directed graph shell (auto)
+- dgsh | Directed graph shell | dgsh (Directed Graph Shell) | https://www.spinellis.gr/sw/dgsh/ (auto)
 - toysh (auto)
 - NGS | Next Generation Shell (auto)
 - Crush | liljencrantz/crush (auto)
@@ -106,12 +106,8 @@ id: unix-shell · domain: os-systems · status: approved
 
 ## Inbox
 - Gerbil Shell (gsh) | GSH (suggested: heisenbug)
-- YSH (Oil shell) | Gradually Upgrading Shell to YSH (suggested: race)
 - mash (Inferno shell) | Inferno mash shell (suggested: heisenbug)
-- dgsh (Directed Graph Shell) | https://www.spinellis.gr/sw/dgsh/ (suggested: heisenbug)
 - Adventure Shell (suggested: heisenbug)
 - Akanga (suggested: heisenbug)
 - Android shell (mksh) | Android's shell and utilities (suggested: leak)
-- KornShell 93 (ksh93) | github .com /ksh93 /ksh (suggested: leak)
-- KornShell (ksh) | kornshell .com (suggested: npe)
 - KornShell 88 (ksh88) | ksh88 man page (suggested: leak)

@@ -6,6 +6,14 @@
    "verdict": "not asked",
    "when": "2026-12-22 23:01 UTC",
    "why": ""
+  },
+  {
+   "of": "3DS",
+   "outcome": "aliased to 3DS",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "3D Studio describes the 3DS format, its native legacy mesh format."
   }
  ],
  "3D Studio Max": [
@@ -98,6 +106,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:01 UTC",
    "why": "ACIS SAT/SAB solid geometry files; Wikipedia lists it under CAD file formats."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: ACIS is a geometric modeling kernel (library), though it uses .sat files; the name refers to the kernel, not a file format."
   }
  ],
  "ACIS SAT": [
@@ -127,6 +142,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Ambiguous extension; can't tell whether this listed ALS is a 3D format"
+  },
+  {
+   "first_why": "ALS ambiguous; possibly Alias or Ableton, unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Ambiguous extension; can't tell whether this listed ALS is a 3D format"
   }
  ],
@@ -178,6 +203,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:01 UTC",
    "why": "Maya .anim stores 3D animation curve data."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: No source line; the name is too generic and I can't confirm a 3D format with this name. Likely animation-related but unverified."
   }
  ],
  "ANIMSET_INGAME": [
@@ -210,6 +242,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:01 UTC",
    "why": "Game animation set file storing animation data"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Source engine animation set file extension from fileinfo listing; an obscure extension of a game tool, not a commonly named format; not clearly a model format."
   }
  ],
  "ANSYS": [
@@ -266,6 +305,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:01 UTC",
    "why": "Reality Composer project package storing 3D AR scenes"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Apple AR project package (Reality Composer project bundle), a project container rather than a named geometry format; doubtful as an answer."
   }
  ],
  "ASC": [
@@ -391,6 +437,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
    "why": "Alias could be the PIX image format or an Alias 3D format"
+  },
+  {
+   "first_why": "Alias format possibly 3D; ambiguous name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Alias could be the PIX image format or an Alias 3D format"
   }
  ],
  "Arnold ASS": [
@@ -412,6 +468,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
    "why": "Possibly a Bryce file; contents unknown"
+  },
+  {
+   "first_why": "Bryce-related file; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Possibly a Bryce file; contents unknown"
   }
  ],
  "B6T": [
@@ -423,6 +489,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Possibly a Bryce file; unclear whether it stores geometry"
+  },
+  {
+   "first_why": "Bryce terrain file; unclear scope",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Possibly a Bryce file; unclear whether it stores geometry"
   }
  ],
@@ -523,6 +599,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
    "why": "Unidentified format; no source on its contents"
+  },
+  {
+   "first_why": "Unclear format",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Unidentified format; no source on its contents"
   }
  ],
  "BMF": [
@@ -534,6 +620,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "BMF could be a bitmap font or a mesh format; cannot tell"
+  },
+  {
+   "first_why": "Unclear; bitmap font or other",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "BMF could be a bitmap font or a mesh format; cannot tell"
   }
  ],
@@ -632,6 +728,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
    "why": "Cannot confirm what BasicSkel is in Panda3D"
+  },
+  {
+   "first_why": "Panda3D skeleton format; obscure, unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Cannot confirm what BasicSkel is in Panda3D"
   }
  ],
  "C2D": [
@@ -643,6 +749,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Unidentified format; no source on its contents"
+  },
+  {
+   "first_why": "Unclear format",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Unidentified format; no source on its contents"
   }
  ],
@@ -656,6 +772,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
    "why": "Unidentified format; no source on its contents"
+  },
+  {
+   "first_why": "Unclear format",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Unidentified format; no source on its contents"
   }
  ],
  "C3L": [
@@ -667,6 +793,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Unidentified format; no source on its contents"
+  },
+  {
+   "first_why": "Unclear format",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Unidentified format; no source on its contents"
   }
  ],
@@ -680,6 +816,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
    "why": "C4 may be the JEDMICS image format, not Cinema 4D; unclear"
+  },
+  {
+   "first_why": "Possibly Cinema 4D related; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "C4 may be the JEDMICS image format, not Cinema 4D; unclear"
   }
  ],
  "CAG": [
@@ -691,6 +837,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Unidentified format; no source on its contents"
+  },
+  {
+   "first_why": "Possibly CAD geometry format; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Unidentified format; no source on its contents"
   }
  ],
@@ -716,6 +872,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
    "why": "Unidentified format; no source on its contents"
+  },
+  {
+   "first_why": "Unidentified format; can't confirm it holds 3D data.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Unidentified format; no source on its contents"
   }
  ],
  "CBFX": [
@@ -727,6 +893,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Unidentified format; lookup is a radio station"
+  },
+  {
+   "first_why": "Unidentified format; no evidence of 3D data.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Unidentified format; lookup is a radio station"
   }
  ],
@@ -740,6 +916,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
    "why": "Unidentified format; no source on its contents"
+  },
+  {
+   "first_why": "Unidentified; evidence is only a disambiguation page.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Unidentified format; no source on its contents"
   }
  ],
  "CCF": [
@@ -752,6 +938,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
    "why": "Unidentified format; no source on its contents"
+  },
+  {
+   "first_why": "Unidentified; evidence is only a disambiguation page.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Unidentified format; no source on its contents"
   }
  ],
  "CCM": [
@@ -763,6 +959,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Unidentified format; no source on its contents"
+  },
+  {
+   "first_why": "Unidentified format; can't confirm 3D.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Unidentified format; no source on its contents"
   }
  ],
@@ -784,6 +990,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Unidentified format; no source on its contents"
+  },
+  {
+   "first_why": "Unidentified format; can't confirm 3D.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Unidentified format; no source on its contents"
   }
  ],
@@ -824,6 +1040,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
    "why": "Unidentified list entry; cannot confirm it stores 3D data."
+  },
+  {
+   "first_why": "Unidentified format; can't confirm 3D.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Unidentified list entry; cannot confirm it stores 3D data."
   }
  ],
  "CFL": [
@@ -863,6 +1089,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
    "why": "Possibly an Intergraph raster format; not confirmed either way."
+  },
+  {
+   "first_why": "Unidentified format; can't confirm 3D.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Possibly an Intergraph raster format; not confirmed either way."
   }
  ],
  "CJS": [
@@ -874,6 +1110,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Unidentified list entry; no source shows what it stores."
+  },
+  {
+   "first_why": "Unidentified; evidence is only a disambiguation page.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Unidentified list entry; no source shows what it stores."
   }
  ],
@@ -907,6 +1153,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Could be a game collision mesh file; the list entry is unclear."
+  },
+  {
+   "first_why": "COL may be a GTA/RenderWare collision geometry file; uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Could be a game collision mesh file; the list entry is unclear."
   }
  ],
@@ -1028,6 +1284,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
    "why": "Unidentified list entry; no source shows what it stores."
+  },
+  {
+   "first_why": "Unidentified; can't confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Unidentified list entry; no source shows what it stores."
   }
  ],
  "DMT": [
@@ -1109,6 +1375,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
    "why": "Unidentified list entry; no source shows what it stores."
+  },
+  {
+   "first_why": "Unidentified; can't confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Unidentified list entry; no source shows what it stores."
   }
  ],
  "DTA": [
@@ -1150,6 +1426,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Unidentified list entry; the article found is a namesake."
+  },
+  {
+   "first_why": "Possibly a design file; can't confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Unidentified list entry; the article found is a namesake."
   }
  ],
@@ -1193,6 +1479,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
    "why": "Unidentified list entry; no source shows what it stores."
+  },
+  {
+   "first_why": "Unknown format; can't confirm it stores 3D data.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Unidentified list entry; no source shows what it stores."
   }
  ],
  "EDF": [
@@ -1226,6 +1522,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
    "why": "Unidentified list entry; the article found is a namesake."
+  },
+  {
+   "first_why": "Unclear what it is; not known as a 3D format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Unidentified list entry; the article found is a namesake."
   }
  ],
  "EGF": [
@@ -1238,6 +1544,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
    "why": "Unidentified list entry; no source shows what it stores."
+  },
+  {
+   "first_why": "Unclear; not a known 3D format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Unidentified list entry; no source shows what it stores."
   }
  ],
  "EGT": [
@@ -1249,6 +1565,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Unidentified list entry; no source shows what it stores."
+  },
+  {
+   "first_why": "Unclear; not a known 3D format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Unidentified list entry; no source shows what it stores."
   }
  ],
@@ -1271,6 +1597,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
    "why": "Unidentified list entry; no source shows what it stores."
+  },
+  {
+   "first_why": "Unclear; not a known 3D format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Unidentified list entry; no source shows what it stores."
   }
  ],
  "ESW": [
@@ -1282,6 +1618,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Possibly AGTEK earthwork data; unclear whether it stores 3D geometry."
+  },
+  {
+   "first_why": "Unclear; not a known 3D format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Possibly AGTEK earthwork data; unclear whether it stores 3D geometry."
   }
  ],
@@ -1295,6 +1641,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
    "why": "Ambiguous extension: Drawing Express 2D or CATIA export."
+  },
+  {
+   "first_why": "Ambiguous extension; not clearly a 3D format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Ambiguous extension: Drawing Express 2D or CATIA export."
   }
  ],
  "Enigma Transportation Format": [
@@ -1306,6 +1662,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Unidentified format; unclear whether it holds 3D data."
+  },
+  {
+   "first_why": "Unclear whether it holds 3D data.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Unidentified format; unclear whether it holds 3D data."
   }
  ],
@@ -1352,6 +1718,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
    "why": "Possibly a steel detailing neutral format; not confirmed."
+  },
+  {
+   "first_why": "Unclear; not a known 3D format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Possibly a steel detailing neutral format; not confirmed."
   }
  ],
  "FFPPKG": [
@@ -1385,6 +1761,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
    "why": "Unidentified list entry; the article found is a namesake."
+  },
+  {
+   "first_why": "Unclear what it stores.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Unidentified list entry; the article found is a namesake."
   }
  ],
  "FLB": [
@@ -1396,6 +1782,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Unknown extension; no source ties it to 3D data."
+  },
+  {
+   "first_why": "Unclear; not a known 3D format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Unknown extension; no source ties it to 3D data."
   }
  ],
@@ -1426,6 +1822,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Unknown extension; no source ties it to 3D data."
+  },
+  {
+   "first_why": "Unclear; not a known 3D format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Unknown extension; no source ties it to 3D data."
   }
  ],
@@ -1465,6 +1871,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Possible Poser pose file, but this is unconfirmed."
+  },
+  {
+   "first_why": "Possibly Poser face pose file; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Possible Poser pose file, but this is unconfirmed."
   }
  ],
@@ -1541,6 +1957,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
    "why": "Indie game data file; unclear whether it stores geometry."
+  },
+  {
+   "first_why": "Game-related file; unclear if it stores 3D data.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Indie game data file; unclear whether it stores geometry."
   }
  ],
  "FotoInsight": [
@@ -1561,6 +1987,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Unknown extension; no source ties it to 3D data."
+  },
+  {
+   "first_why": "Unclear; not a known 3D format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Unknown extension; no source ties it to 3D data."
   }
  ],
@@ -1630,6 +2066,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:01 UTC",
    "why": "Houdini .geo geometry file format."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: No evidence in sources; GEO is ambiguous (Houdini .geo exists but unconfirmed here); unsure, so reject. Memory leak tier too low-implausible."
   }
  ],
  "GLM": [
@@ -1688,6 +2131,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "not asked",
    "when": "2026-12-22 23:01 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:10 UTC",
    "why": ""
   }
  ],
@@ -1767,6 +2217,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
    "why": "Unknown format; no evidence of what it stores."
+  },
+  {
+   "first_why": "Unclear what IROCK stores; cannot confirm it is a 3D format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Unknown format; no evidence of what it stores."
   }
  ],
  "ISO 10303-21": [
@@ -1837,6 +2297,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
    "why": "Ambiguous extension; no 3D use is known."
+  },
+  {
+   "first_why": "Ambiguous extension; cannot confirm a 3D use.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Ambiguous extension; no 3D use is known."
   }
  ],
  "JAIC": [
@@ -1848,6 +2318,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Ambiguous extension; no 3D use is known."
+  },
+  {
+   "first_why": "Obscure extension; cannot confirm a 3D use.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Ambiguous extension; no 3D use is known."
   }
  ],
@@ -1894,6 +2374,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
    "why": "Ambiguous extension; no 3D use is known."
+  },
+  {
+   "first_why": "Ambiguous extension; cannot confirm a 3D use.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Ambiguous extension; no 3D use is known."
   }
  ],
  "JRF": [
@@ -1906,6 +2396,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
    "why": "Ambiguous extension; no 3D use is known."
+  },
+  {
+   "first_why": "Ambiguous extension; cannot confirm a 3D use.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Ambiguous extension; no 3D use is known."
   }
  ],
  "JSY": [
@@ -1917,6 +2417,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Ambiguous extension; no 3D use is known."
+  },
+  {
+   "first_why": "Ambiguous extension; cannot confirm a 3D use.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Ambiguous extension; no 3D use is known."
   }
  ],
@@ -1939,6 +2449,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
    "why": "Unknown extension; no 3D use is known."
+  },
+  {
+   "first_why": "Obscure extension; cannot confirm a 3D use.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Unknown extension; no 3D use is known."
   }
  ],
  "KPUB": [
@@ -1950,6 +2470,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Unknown extension; no 3D use is known."
+  },
+  {
+   "first_why": "Obscure extension; likely not 3D.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Unknown extension; no 3D use is known."
   }
  ],
@@ -2026,6 +2556,14 @@
    "verdict": "alias",
    "when": "2026-12-22 23:01 UTC",
    "why": "LASzip-compressed variant of LAS"
+  },
+  {
+   "of": "LAS",
+   "outcome": "aliased to LAS",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "LASzip-compressed variant of LAS"
   }
  ],
  "LCW": [
@@ -2038,6 +2576,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
    "why": "Ambiguous extension; no 3D use is known."
+  },
+  {
+   "first_why": "Ambiguous extension; likely not 3D.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Ambiguous extension; no 3D use is known."
   }
  ],
  "LGT": [
@@ -2049,6 +2597,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Possibly a lighting file; no evidence it stores geometry."
+  },
+  {
+   "first_why": "Possibly a lighting file; cannot confirm it stores geometry.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Possibly a lighting file; no evidence it stores geometry."
   }
  ],
@@ -2093,6 +2651,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Generic level-file extension used by unrelated games; unclear which format"
+  },
+  {
+   "first_why": "LVL is a game level file; listed under 3D graphics but ambiguous.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Generic level-file extension used by unrelated games; unclear which format"
   }
  ],
@@ -2151,6 +2719,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Ambiguous extension; no 3D use is known."
+  },
+  {
+   "first_why": "Ambiguous extension; cannot confirm a 3D use.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Ambiguous extension; no 3D use is known."
   }
  ],
@@ -2328,6 +2906,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 23:01 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:10 UTC",
+   "why": ""
   }
  ],
  "MOT": [
@@ -2339,6 +2924,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Could be a LightWave motion file or a Motorola S-record."
+  },
+  {
+   "first_why": "May be motion data, but ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Could be a LightWave motion file or a Motorola S-record."
   }
  ],
@@ -2384,6 +2979,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:01 UTC",
    "why": "Medical Reality Markup Language, 3D Slicer's XML scene format."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: MRML is the Multimedia Retrieval Markup Language (image retrieval), and no source lists it as a 3D format. Wikipedia hit is a namesake."
   }
  ],
  "MSH": [
@@ -2416,6 +3018,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:01 UTC",
    "why": "Gmsh .msh mesh file format."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: No source line; generic mesh extension used by many programs (Gmsh, Ogre), not a single named format; unsure."
   }
  ],
  "MSWMM": [
@@ -2545,6 +3154,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
    "why": "Cannot identify which NCF format the list means"
+  },
+  {
+   "first_why": "Ambiguous extension; cannot confirm a 3D use.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Cannot identify which NCF format the list means"
   }
  ],
  "NII": [
@@ -2586,6 +3205,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Likely an accounting file; cannot confirm what it stores"
+  },
+  {
+   "first_why": "Obscure extension; cannot confirm a 3D use.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Likely an accounting file; cannot confirm what it stores"
   }
  ],
@@ -2706,6 +3335,14 @@
    "verdict": "not asked",
    "when": "2026-12-22 23:01 UTC",
    "why": ""
+  },
+  {
+   "of": "OFF",
+   "outcome": "aliased to OFF",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Object File Format is the expansion of the OFF geometry format."
   }
  ],
  "OMM": [
@@ -2717,6 +3354,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Cannot identify which OMM format the list means"
+  },
+  {
+   "first_why": "Unclear which format OMM is; not clearly 3D.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Cannot identify which OMM format the list means"
   }
  ],
@@ -2917,6 +3564,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:01 UTC",
    "why": "Source engine collision model geometry file."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Source Engine .phy is a collision model file, but the answer is a generic abbreviation with no evidence; unsure it counts as a named format."
   }
  ],
  "PIXIL": [
@@ -2956,6 +3610,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:01 UTC",
    "why": "ArchiCAD native project file storing a 3D building model"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope."
   }
  ],
  "PLOT3D": [
@@ -2979,6 +3640,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Unverified; possibly unrelated to MikuMikuDance PMD/PMX"
+  },
+  {
+   "first_why": "Possibly MikuMikuDance-related model format; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Unverified; possibly unrelated to MikuMikuDance PMD/PMX"
   }
  ],
@@ -3113,6 +3784,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "alias",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Processed variant of the BigWorld .primitives geometry file"
+  },
+  {
+   "of": "PRIMITIVES",
+   "outcome": "aliased to PRIMITIVES",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Processed variant of the BigWorld .primitives geometry file"
   }
  ],
@@ -3509,6 +4188,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
    "why": "Unknown format; cannot tell what it stores"
+  },
+  {
+   "first_why": "Unclear what RaX stores.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Unknown format; cannot tell what it stores"
   }
  ],
  "Radiance scene (.rad)": [
@@ -3531,6 +4220,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "not asked",
    "when": "2026-12-22 23:01 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:10 UTC",
    "why": ""
   }
  ],
@@ -3561,6 +4257,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Unknown format; cannot tell what it stores"
+  },
+  {
+   "first_why": "Unclear what S1ES stores.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Unknown format; cannot tell what it stores"
   }
  ],
@@ -3939,6 +4645,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:01 UTC",
    "why": "Skeleton/rig file format used by game engines (e.g., League of Legends)"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: No source line; generic skeleton extension used by various tools, not a clear named 3D format."
   }
  ],
  "SKM": [
@@ -3969,6 +4682,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
    "why": "Cannot confirm a 3D use"
+  },
+  {
+   "first_why": "Possibly a SketchUp-related file; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Cannot confirm a 3D use"
   }
  ],
  "SLOP": [
@@ -3981,6 +4704,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
    "why": "Unknown format; no 3D evidence"
+  },
+  {
+   "first_why": "Unclear what SLOP is; no evidence it stores 3D data",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Unknown format; no 3D evidence"
   }
  ],
  "SLP": [
@@ -3992,6 +4725,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Could be Pro/E render mesh or Age of Empires sprite"
+  },
+  {
+   "first_why": "SLP is ambiguous (Age of Empires sprites, STL-related); not confirmed 3D",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Could be Pro/E render mesh or Age of Empires sprite"
   }
  ],
@@ -4016,6 +4759,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Ambiguous extension; no 3D evidence"
+  },
+  {
+   "first_why": "SMP is ambiguous; not confirmed as a 3D format",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Ambiguous extension; no 3D evidence"
   }
  ],
@@ -4067,6 +4820,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Unknown format; cannot tell what it stores"
+  },
+  {
+   "first_why": "SPWN is obscure; unverified as 3D",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Unknown format; cannot tell what it stores"
   }
  ],
@@ -4170,6 +4933,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
    "why": "Unknown format; cannot tell what it stores"
+  },
+  {
+   "first_why": "SYJS is obscure; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Unknown format; cannot tell what it stores"
   }
  ],
  "SYPY": [
@@ -4181,6 +4954,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Unknown format; cannot tell what it stores"
+  },
+  {
+   "first_why": "SYPY is obscure; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Unknown format; cannot tell what it stores"
   }
  ],
@@ -4241,6 +5024,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Unknown name; listed section on Wikipedia unverified"
+  },
+  {
+   "first_why": "StudioFactory is obscure; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Unknown name; listed section on Wikipedia unverified"
   }
  ],
@@ -4341,6 +5134,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
    "why": "Unknown format; cannot confirm it stores 3D data"
+  },
+  {
+   "first_why": "TMDX is obscure; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Unknown format; cannot confirm it stores 3D data"
   }
  ],
  "TNS": [
@@ -4382,6 +5185,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Unknown format; cannot confirm it stores 3D data"
+  },
+  {
+   "first_why": "TXM is obscure; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Unknown format; cannot confirm it stores 3D data"
   }
  ],
@@ -4481,6 +5294,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Unknown format; cannot confirm it stores 3D data"
+  },
+  {
+   "first_why": "USLD is obscure; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Unknown format; cannot confirm it stores 3D data"
   }
  ],
@@ -4604,6 +5427,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
    "why": "Unknown format; cannot confirm it stores 3D data"
+  },
+  {
+   "first_why": "VUD is obscure; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Unknown format; cannot confirm it stores 3D data"
   }
  ],
  "VUE": [
@@ -4693,6 +5526,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
    "why": "Possibly Geomagic Wrap; unverified"
+  },
+  {
+   "first_why": "WRAP is ambiguous; unverified as 3D",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Possibly Geomagic Wrap; unverified"
   }
  ],
  "WRIX": [
@@ -4704,6 +5547,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Only a radio-station namesake; format unknown"
+  },
+  {
+   "first_why": "WRIX is obscure; unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Only a radio-station namesake; format unknown"
   }
  ],
@@ -4750,6 +5603,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Listed CAD extension; what it stores is unclear"
+  },
+  {
+   "first_why": "Unclear what XE stores; not confirmed as a 3D format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Listed CAD extension; what it stores is unclear"
   }
  ],
@@ -4801,6 +5664,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Only a game namesake; format unknown"
+  },
+  {
+   "first_why": "YNI is not recognisable as a 3D format; evidence is only a namesake.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Only a game namesake; format unknown"
   }
  ],
@@ -4892,6 +5765,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
    "why": "Unknown format; possibly digital signage, unverified"
+  },
+  {
+   "first_why": "nSignE is obscure and unverified as a 3D format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Unknown format; possibly digital signage, unverified"
   }
  ],
  "pbrt": [
@@ -4925,6 +5808,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
    "why": "Unknown format; no evidence it stores 3D data"
+  },
+  {
+   "first_why": "waData is obscure and unverified as 3D.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Unknown format; no evidence it stores 3D data"
   }
  ],
  "waIndx": [
@@ -4936,6 +5829,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Unknown format; name suggests an index, not geometry"
+  },
+  {
+   "first_why": "waIndx is obscure and unverified as 3D.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Unknown format; name suggests an index, not geometry"
   }
  ],
@@ -4949,6 +5852,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
    "why": "Unknown format; name suggests a journal or log, not geometry"
+  },
+  {
+   "first_why": "waJournal is obscure and unverified as 3D.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Unknown format; name suggests a journal or log, not geometry"
   }
  ],
  "waModel": [
@@ -4960,6 +5873,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): PLN (Listed on Wikipedia, but PLN is ArchiCAD's plan/project file (building information model project). That is a CAD project file rather than a dedicated 3D model format, and the evidence is a bare list entry with a namesake disambiguation page. Unsure it fits the scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:01 UTC",
+   "why": "Unknown format; 'model' may not mean a 3D model"
+  },
+  {
+   "first_why": "waModel might be a model file; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Unknown format; 'model' may not mean a 3D model"
   }
  ]

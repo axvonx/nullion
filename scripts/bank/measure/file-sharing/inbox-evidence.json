@@ -57,20 +57,6 @@
    "when": "2026-12-21"
   }
  ],
- "AirDrop": [
-  {
-   "source": "https://en.wikipedia.org/wiki/AirDrop",
-   "text": "Proprietary file sharing between Apple devices",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "wiki:Category:Distributed data storage",
-   "text": "Airdrop",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Alliance": [
   {
    "source": "model memory",
@@ -199,14 +185,6 @@
    "when": "2026-12-07"
   }
  ],
- "Bump": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Bump_%28application%29",
-   "text": "Discontinued file sharing app",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Butter Project": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_BitTorrent_clients",
@@ -244,14 +222,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Carracho": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -552,14 +522,6 @@
    "when": "2026-12-22"
   }
  ],
- "Halite": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "HeXHub": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
@@ -650,14 +612,6 @@
    "when": "2026-12-22"
   }
  ],
- "KDX": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Kademlia": [
   {
    "source": "wiki:Category:Distributed data storage",
@@ -715,14 +669,6 @@
    "source": "https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
    "text": "LamaHub",
    "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "LibreTorrent": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Libre Torrent",
-   "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
  ],
@@ -1068,14 +1014,6 @@
    "when": "2026-12-07"
   }
  ],
- "Poisoned": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Gnutella",
-   "text": "#F4E3FF</span>\"}]]}'> Poisoned",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "PtokaX": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
@@ -1106,22 +1044,6 @@
    "text": "Qtella",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Qtrax": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Qtrax",
-   "text": "Qtrax",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Quick Share": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Quick_Share",
-   "text": "Data transfer program by Samsung and Google",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "RusHub": [
@@ -1173,42 +1095,6 @@
    "source": "https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
    "text": "ShakesPeer",
    "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Share": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Gnutella",
-   "text": "Share",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_Direct_Connect_software",
-   "text": "Share",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "ShareDrop": [
-  {
-   "source": "url:https://github.com/topics/file-sharing",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Share Drop",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Snapdrop": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Snap Drop",
-   "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
  ],
@@ -1264,14 +1150,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Gnutella",
    "text": "#F4E3FF</span>\"}]]}'>Symella",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Tahoe-LAFS": [
-  {
-   "source": "wiki:Category:Distributed data storage",
-   "text": "Tahoe LAFS",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -1334,14 +1212,6 @@
    "text": "\"Transmission-Qt\"",
    "via": "authority-finds.py (file-sharing.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Tuotu": [
-  {
-   "source": "wiki:Category:Distributed data storage",
-   "text": "Tuotu",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "UFOHub": [

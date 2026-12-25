@@ -261,9 +261,7 @@
    "text": "CorePNG",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "CorePNG [ de ]": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_codecs",
    "text": "CorePNG [ de ]",
@@ -411,14 +409,6 @@
    "under": "named by claude-opus-5-5-r1; also called Elias-Fano coding",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Elias-Fano encoding": [
-  {
-   "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
   }
  ],
  "Enhanced G-PCC": [
@@ -707,14 +697,6 @@
    "when": "2026-12-22"
   }
  ],
- "LHA": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_archive_formats",
-   "text": "LHA",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "LLAC": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_codecs",
@@ -791,6 +773,12 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_codecs",
    "text": "LHA/LZH",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_archive_formats",
+   "text": "LHA",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -965,9 +953,7 @@
    "text": "lzsse4 2019-04-18 -1",
    "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "LZSSE4-Fast": [
+  },
   {
    "source": "https://github.com/inikep/lzbench",
    "text": "lzsse4fast 2019-04-18",
@@ -1627,9 +1613,7 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Tom's lossless Audio Kompressor",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "TAK (Tom's lossless Audio Kompressor)": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_codecs",
    "text": "Tom's verlustfreier Audiokompressor",
@@ -1967,9 +1951,7 @@
    "text": "misa77 0.6.0 --1",
    "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "misa77 0.9.0": [
+  },
   {
    "source": "https://github.com/inikep/lzbench",
    "text": "misa77 0.9.0",
@@ -2007,14 +1989,6 @@
    "text": "Data compression computer program",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "sfArk": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_archive_formats",
-   "text": ".sfark",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "unary coding": [

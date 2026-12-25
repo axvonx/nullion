@@ -186,3 +186,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Skeen's algorithm (suggested: race) — Failure-free atomic multicast ordering; no agreement despite crashes.
 - Narwhal (suggested: race) — DAG mempool for data dissemination; the consensus is Tusk or Bullshark.
 - Physical DAG (suggested: heisenbug) — Generic design category, not a named protocol.
+
+## 2026-12-25
+
+- Atlas (suggested: leak) — the precision check: No source line; Atlas is not a known consensus protocol (Atlas is a leaderless EPaxos-like SMR protocol, but evidence here only shows a namesake and a 'None' line). Unsure it is the named protocol; reject.

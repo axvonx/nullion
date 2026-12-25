@@ -6,6 +6,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:58 UTC",
    "why": "ALM order-preserving string dictionary scheme (Antoshenkov-Lomet-Murray)."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:09 UTC",
+   "why": "the precision check: Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown."
   }
  ],
  "Arrow dictionary array": [
@@ -28,6 +35,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:58 UTC",
    "why": "Vertica encoding type, named like Parquet's BYTE_STREAM_SPLIT."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:09 UTC",
+   "why": "the precision check: No source; unsure it exists as a named scheme, looks like a config/enum-style symbol."
   }
  ],
  "BUFF": [
@@ -72,6 +86,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:58 UTC",
    "why": "Vertica BLOCK_DICT, a per-block dictionary encoding."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:09 UTC",
+   "why": "the precision check: No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding."
   }
  ],
  "BlockBitPackingEncoding": [
@@ -151,6 +172,14 @@
    "verdict": "alias",
    "when": "2026-12-22 22:58 UTC",
    "why": "Prose form of Vertica's COMMONDELTA_COMP."
+  },
+  {
+   "of": "COMMONDELTA_COMP",
+   "outcome": "aliased to COMMONDELTA_COMP",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:09 UTC",
+   "why": "Prose form of Vertica's COMMONDELTA_COMP."
   }
  ],
  "Compressed delta range": [
@@ -178,6 +207,14 @@
    "verdict": "alias",
    "when": "2026-12-22 22:58 UTC",
    "why": "Prose form of Vertica's DELTARANGE_COMP."
+  },
+  {
+   "of": "DELTARANGE_COMP",
+   "outcome": "aliased to DELTARANGE_COMP",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:09 UTC",
+   "why": "Prose form of Vertica's DELTARANGE_COMP."
   }
  ],
  "Constant encoding": [
@@ -199,6 +236,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:58 UTC",
    "why": "Amazon Redshift column compression encoding (16-bit deltas)."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:09 UTC",
+   "why": "the precision check: No source; looks like a codec/config symbol, not a known named scheme."
   }
  ],
  "DELTARANGE_COMP": [
@@ -223,6 +267,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:58 UTC",
    "why": "Vertica column encoding type: delta from block minimum."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:09 UTC",
+   "why": "the precision check: Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding."
   }
  ],
  "DICT_FSST": [
@@ -267,6 +318,17 @@
    "run": "precision check 5/10, second sample 8/10; below 90%: every accepted line reviewed (15 more, 4 more flagged); flagged (stayed in the Inbox): Block dictionary (No source; a generic description of a dictionary variant, not a distinct named scheme. Covered by dictionary encoding.); Hu-Tucker coding (An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line.); DELTAVAL (Not a recognized scheme name from memory; looks like a generic description (delta value encoding) or an alias of delta encoding.); ndzip (ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme.); Exponential-Golomb coding (Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope.); ALM (Antoshenkov-Lomet-Murray is a bitmap/Boolean compression scheme (from Oracle/Microsoft work), not clearly a column encoding; the only evidence is a model's memory and a Wikipedia disambiguation page, so existence is not shown.); Fibonacci coding (Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope.); GCDDELTA (No source; unsure it exists as a named scheme, likely an enum symbol.); BLOCKDICT_COMP (No source; unsure it exists as a named scheme, looks like a config/enum-style symbol.); DELTA32K (No source; looks like a codec/config symbol, not a known named scheme.); RLBE (No verifiable source; unsure it exists as a named scheme, likely a variant of RLE.)",
    "verdict": "alias",
    "when": "2026-12-22 22:58 UTC",
+   "why": "Prose form of Vertica's DELTAVAL."
+  },
+  {
+   "first_why": "Vertica DELTAVAL in prose; unclear if counted separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "DELTAVAL",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:09 UTC",
    "why": "Prose form of Vertica's DELTAVAL."
   }
  ],
@@ -317,6 +379,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:58 UTC",
    "why": "Exp-Golomb is a named integer code used in encodings."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:09 UTC",
+   "why": "the precision check: Wikipedia article exists, but it is a general entropy/universal integer code for video codecs, not a column encoding scheme named in columnar stores. It is not in the scope's examples (Rice coding is, as a heisenbug), so it is out of scope."
   }
  ],
  "Fibonacci coding": [
@@ -326,6 +395,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:58 UTC",
    "why": "Fibonacci coding is a named integer code, same kind as Rice coding."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:09 UTC",
+   "why": "the precision check: Fibonacci coding is a general universal integer code, listed under lossless compression in Wikipedia; there is no evidence a column store uses it as a column encoding, and it is not among the integer byte codes in scope."
   }
  ],
  "FixedBitWidthEncoding": [
@@ -363,6 +439,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:58 UTC",
    "why": "Vertica column encoding type: GCD-scaled delta."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:09 UTC",
+   "why": "the precision check: No source; unsure it exists as a named scheme, likely an enum symbol."
   }
  ],
  "Global dictionary": [
@@ -409,6 +492,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:58 UTC",
    "why": "Order-preserving code used in database dictionary and string compression literature."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:09 UTC",
+   "why": "the precision check: An optimal alphabetic binary tree coding algorithm, not a column encoding scheme in column stores; no source line."
   }
  ],
  "Huffman coding": [
@@ -536,6 +626,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:58 UTC",
    "why": "RLBE is a run-length binary encoding in Apache IoTDB."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:09 UTC",
+   "why": "the precision check: No verifiable source; unsure it exists as a named scheme, likely a variant of RLE."
   }
  ],
  "RLE_DICTIONARY": [
@@ -768,6 +865,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:58 UTC",
    "why": "ndzip is a named floating-point compression scheme."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:09 UTC",
+   "why": "the precision check: ndzip is a compressor for floating-point grid data (HPC), closer to a codec than a column encoding; not a column-store scheme."
   }
  ]
 }

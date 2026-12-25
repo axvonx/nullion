@@ -146,14 +146,6 @@
    "when": "2026-12-06"
   }
  ],
- "ASC 15": [
-  {
-   "source": "wiki:Category:Transistorized computers",
-   "text": "ASC 15",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Apollo PRISM": [
   {
    "source": "https://handwiki.org/wiki/List_of_instruction_sets",
@@ -164,35 +156,6 @@
   {
    "source": "https://en.everybodywiki.com/List_of_instruction_sets",
    "text": "Apollo PRISM",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "BCL Molecular": [
-  {
-   "source": "wiki:Category:Minicomputers",
-   "text": "BCL Molecular",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "BESM": [
-  {
-   "source": "wiki:Category:Mainframe computers",
-   "text": "BESM",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "wiki:Category:Transistorized computers",
-   "text": "BESM",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "BESM-1": [
-  {
-   "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -211,22 +174,6 @@
    "when": "2026-12-06"
   }
  ],
- "Bendix G-15": [
-  {
-   "source": "wiki:Category:Minicomputers",
-   "text": "Bendix G 15",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Bendix G-20": [
-  {
-   "source": "wiki:Category:Transistorized computers",
-   "text": "Bendix G 20",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Berkeley RISC": [
   {
    "source": "https://handwiki.org/wiki/List_of_instruction_sets",
@@ -239,22 +186,6 @@
    "text": "Berkeley RISC",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Bull Gamma 60": [
-  {
-   "source": "wiki:Category:Mainframe computers",
-   "text": "Bull Gamma 60",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Burroughs B1000 series": [
-  {
-   "source": "wiki:Category:Mainframe computers",
-   "text": "Burroughs B1000 series",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "Burroughs B2000/B3000/B4000 series": [
@@ -349,14 +280,6 @@
    "when": "2026-12-06"
   }
  ],
- "CARDIAC": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called CARDboard Illustrative Aid to Computation",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "CCPU": [
   {
    "source": "https://github.com/mamedev/mame/src/devices/cpu",
@@ -427,14 +350,6 @@
    "when": "2026-12-06"
   }
  ],
- "CDC 8600": [
-  {
-   "source": "wiki:Category:Mainframe computers",
-   "text": "CDC 8600",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "CDC Cyber 180": [
   {
    "source": "unknown",
@@ -463,20 +378,6 @@
    "when": "2026-12-06"
   }
  ],
- "CDNA": [
-  {
-   "source": "wiki:Category:Graphics microarchitectures",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called AMD CDNA",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "CDP1802": [
   {
    "source": "model memory",
@@ -485,23 +386,13 @@
    "when": "2026-12-06"
   }
  ],
- "CER 22": [
-  {
-   "source": "wiki:Category:Transistorized computers",
-   "text": "CER 22",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "CEVA-TeakLite": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called TeakLite",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "CEVA-TeakLite-4": [
+  },
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
@@ -591,21 +482,6 @@
    "when": "2026-12-06"
   }
  ],
- "CSIRAC": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Capricorn": [
-  {
-   "source": "https://github.com/mamedev/mame/src/devices/cpu",
-   "text": "capricorn",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Cell Broadband Engine Architecture": [
   {
    "source": "https://handwiki.org/wiki/List_of_instruction_sets",
@@ -644,14 +520,6 @@
   {
    "source": "https://github.com/mamedev/mame/src/devices/cpu",
    "text": "cr16c",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "DDP-516": [
-  {
-   "source": "https://github.com/mamedev/mame/src/devices/cpu",
-   "text": "ddp516",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -737,14 +605,6 @@
    "when": "2026-12-07"
   }
  ],
- "ELXSI": [
-  {
-   "source": "wiki:Category:Minicomputers",
-   "text": "Elxsi",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "ES5510": [
   {
    "source": "https://github.com/mamedev/mame/src/devices/cpu",
@@ -772,14 +632,6 @@
    "under": "claude-haiku-5-5",
    "via": "probe-tail.py (claude-haiku-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "Elbrus-1": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Elbrus-2",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "Elliott 803": [
@@ -971,14 +823,6 @@
    "when": "2026-12-22"
   }
  ],
- "Gigatron": [
-  {
-   "source": "https://github.com/mamedev/mame/src/devices/cpu",
-   "text": "gigatron",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "H8": [
   {
    "source": "https://en.everybodywiki.com/List_of_instruction_sets",
@@ -1153,20 +997,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Hack computer, Nand2Tetris Hack",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Harris RTX2000": [
-  {
-   "source": "wiki:Category:Stack machines",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called RTX2000",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -1415,29 +1245,13 @@
    "when": "2026-12-07"
   }
  ],
- "ICL 1900": [
-  {
-   "source": "local:refs/foldoc-Dictionary.txt",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called ICT 1900",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "ICL 2900 Series": [
   {
    "source": "wiki:Category:Mainframe computers",
    "text": "ICL 2900 Series",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "ICL Series 39": [
+  },
   {
    "source": "wiki:Category:Mainframe computers",
    "text": "ICL Series 39",
@@ -1468,6 +1282,18 @@
    "source": "wiki:Category:Mainframe computers",
    "text": "ICT 1900 series",
    "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ICT 1900",
+   "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
  ],
@@ -1597,20 +1423,6 @@
    "when": "2026-12-22"
   }
  ],
- "J1": [
-  {
-   "source": "local:refs/foldoc-Dictionary.txt",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called J1 Forth CPU",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "JALFPU": [
   {
    "source": "https://github.com/mamedev/mame/src/devices/cpu",
@@ -1623,14 +1435,6 @@
   {
    "source": "https://github.com/mamedev/mame/src/devices/cpu",
    "text": "k056734",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "KS0164": [
-  {
-   "source": "https://github.com/mamedev/mame/src/devices/cpu",
-   "text": "ks0164",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -1856,26 +1660,6 @@
    "when": "2026-12-22"
   }
  ],
- "MESM": [
-  {
-   "source": "wiki:Category:Soviet computer systems",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "wiki:MESM",
-   "under": "its own article",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "MIL-STD-1750A": [
   {
    "source": "https://handwiki.org/wiki/List_of_instruction_sets",
@@ -1950,22 +1734,6 @@
    "text": "Mill architecture",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Minsk-22": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Minsk-2, Минск-22",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Minsk-32": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Minsk, Minsk 32, Минск-32",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "Mitsubishi 740": [
@@ -2202,29 +1970,6 @@
    "when": "2026-12-22"
   }
  ],
- "Novix NC4016": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called NC4016",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Oak DSP Core": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Odra 1204": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called ODRA 1204, Odra",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "PACE": [
   {
    "source": "https://github.com/mamedev/mame/src/devices/cpu",
@@ -2379,9 +2124,7 @@
    "text": "pps4",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "PPS-4/1": [
+  },
   {
    "source": "https://github.com/mamedev/mame/src/devices/cpu",
    "text": "pps41",
@@ -2520,26 +2263,6 @@
    "when": "2026-12-06"
   }
  ],
- "RDNA": [
-  {
-   "source": "url:https://llvm.org/docs/AMDGPUUsage.html",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "wiki:Category:Graphics microarchitectures",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called AMD RDNA",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "RH850": [
   {
    "source": "https://en.everybodywiki.com/List_of_instruction_sets",
@@ -2624,6 +2347,24 @@
   {
    "source": "wiki:Category:Mainframe computers",
    "text": "SDS Sigma series",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Mainframe computers",
+   "text": "Xerox 500 series",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Minicomputers",
+   "text": "Xerox 500 series",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Category:Mainframe computers",
+   "text": "Xerox Sigma 9",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -2920,26 +2661,10 @@
    "when": "2026-12-22"
   }
  ],
- "TMS320C2000": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called C2000, C28x, TI C2000, TMS320C28x",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "TMS320C2x": [
   {
    "source": "https://github.com/mamedev/mame/src/devices/cpu",
    "text": "tms320c2x",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "TMS320C33": [
-  {
-   "source": "https://github.com/mamedev/mame/src/devices/cpu",
-   "text": "c33",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -2960,6 +2685,12 @@
   {
    "source": "https://github.com/mamedev/mame/src/devices/cpu",
    "text": "tms320c3x",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/mamedev/mame/src/devices/cpu",
+   "text": "c33",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -3104,15 +2835,13 @@
    "when": "2026-12-22"
   }
  ],
- "UNIVAC 418": [
+ "Ural-1": [
   {
-   "source": "wiki:Category:Transistorized computers",
-   "text": "UNIVAC 418",
-   "via": "gap-finds.py lists",
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Ural, Урал-1",
+   "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Ural": [
+  },
   {
    "source": "wiki:Category:Soviet computer systems",
    "under": "a list naming it",
@@ -3122,14 +2851,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called Ural-1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Ural-1": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Ural, Урал-1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -3201,14 +2922,6 @@
    "when": "2026-12-22"
   }
  ],
- "VideoCore IV QPU": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called QPU, VideoCore, VideoCore IV",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "XA": [
   {
    "source": "https://github.com/mamedev/mame/src/devices/cpu",
@@ -3221,28 +2934,6 @@
   {
    "source": "https://github.com/mamedev/mame/src/devices/cpu",
    "text": "xavix2",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Xerox 500 series": [
-  {
-   "source": "wiki:Category:Mainframe computers",
-   "text": "Xerox 500 series",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "wiki:Category:Minicomputers",
-   "text": "Xerox 500 series",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Xerox Sigma 9": [
-  {
-   "source": "wiki:Category:Mainframe computers",
-   "text": "Xerox Sigma 9",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -3406,26 +3097,10 @@
    "when": "2026-12-22"
   }
  ],
- "hphybrid": [
-  {
-   "source": "https://github.com/mamedev/mame/src/devices/cpu",
-   "text": "hphybrid",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "ht1130": [
   {
    "source": "https://github.com/mamedev/mame/src/devices/cpu",
    "text": "ht1130",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "i750": [
-  {
-   "source": "https://github.com/mamedev/mame/src/devices/cpu",
-   "text": "i750",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -3478,14 +3153,6 @@
    "when": "2026-12-22"
   }
  ],
- "nuon": [
-  {
-   "source": "https://github.com/mamedev/mame/src/devices/cpu",
-   "text": "nuon",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "olms66k": [
   {
    "source": "https://github.com/mamedev/mame/src/devices/cpu",
@@ -3524,14 +3191,6 @@
    "when": "2026-12-22"
   }
  ],
- "rw5000": [
-  {
-   "source": "https://github.com/mamedev/mame/src/devices/cpu",
-   "text": "rw5000",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "se3208": [
   {
    "source": "https://github.com/mamedev/mame/src/devices/cpu",
@@ -3540,26 +3199,10 @@
    "when": "2026-12-22"
   }
  ],
- "sigma2": [
-  {
-   "source": "https://github.com/mamedev/mame/src/devices/cpu",
-   "text": "sigma2",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "sm8500": [
   {
    "source": "https://github.com/mamedev/mame/src/devices/cpu",
    "text": "sm8500",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "sonix16": [
-  {
-   "source": "https://github.com/mamedev/mame/src/devices/cpu",
-   "text": "sonix16",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -3610,14 +3253,6 @@
    "when": "2026-12-22"
   }
  ],
- "v620": [
-  {
-   "source": "https://github.com/mamedev/mame/src/devices/cpu",
-   "text": "v620",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "x86": [
   {
    "source": "https://en.everybodywiki.com/List_of_instruction_sets",
@@ -3652,14 +3287,6 @@
   {
    "source": "https://github.com/mamedev/mame/src/devices/cpu",
    "text": "i86",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "µPD177x": [
-  {
-   "source": "https://github.com/mamedev/mame/src/devices/cpu",
-   "text": "upd177x",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -3700,14 +3327,6 @@
    "text": "μCOM-87 Family μCOM-87 Series",
    "via": "authority-finds.py (instruction-set-architecture.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "μPD7720": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called NEC 7720, NEC uPD7720, uPD7720",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ]
 }

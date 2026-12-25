@@ -13,6 +13,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:37 UTC",
    "why": "Prettier plugin for PHP; real, formats PHP code."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: A plugin for Prettier (PHP support), not a standalone formatter; an alias/binding of Prettier. Evidence is only a model's memory."
   }
  ],
  "@prettier/plugin-ruby": [
@@ -419,6 +426,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:37 UTC",
    "why": "Gudu Software's SQL Pretty Printer, a real SQL formatter product."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Generic descriptive phrase for many tools; it is not a single named formatter. The 'sqlpp' alias is not confirmed. The source line is empty ('None')."
   }
  ],
  "SQL Prompt": [
@@ -572,6 +586,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:37 UTC",
    "why": "xmlindent, a real XML stream reformatter written in C."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: 'XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it."
   }
  ],
  "bicep format": [
@@ -718,6 +739,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:37 UTC",
    "why": "dotnet/format began as a standalone formatter project, now bundled in the SDK"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: A subcommand of the dotnet CLI, which the scope spec excludes (like cargo fmt, go fmt)."
   }
  ],
  "dune fmt": [
@@ -982,6 +1010,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:37 UTC",
    "why": "Real Prettier plugin formatting Solidity code."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: A Prettier plugin adding Solidity support; it runs inside Prettier, so it is a binding of Prettier rather than its own kind. No source evidence."
   }
  ],
  "prettier-plugin-svelte": [
@@ -1105,6 +1140,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:37 UTC",
    "why": "Markdown linter and formatter; its project calls itself a formatter."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter."
   }
  ],
  "rune fmt": [

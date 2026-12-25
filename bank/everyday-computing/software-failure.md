@@ -41,7 +41,7 @@ id: software-failure · domain: everyday-computing · status: approved
 - Patriot missile Dhahran failure | Dhahran Patriot missile failure | software error of a MIM-104 Patriot | Patriot missile | Patriot missile failure (auto)
 - Apollo 1202 alarm | 1202 alarm | 1202 program alarm | Apollo 11 1202 alarm (auto)
 - Windows Metafile vulnerability | WMF vulnerability (auto)
-- Zune 30GB leap year bug | Zune leap day bug | Zune leap year | Zune 30 leap year bug (auto)
+- Zune 30GB leap year bug | Zune leap day bug | Zune leap year | Zune 30 leap year bug | Zune leap year bug (auto)
 - Therac-25 | Therac (auto)
 - Knight Capital (auto)
 - GPS week number rollover | GPS rollover | GPS week rollover | WNRO (auto)
@@ -55,7 +55,7 @@ id: software-failure · domain: everyday-computing · status: approved
 - 2018 TSB IT migration failure | TSB outage 2018 (auto)
 - 2010 McAfee faulty update incident | McAfee update outage 2010 (auto)
 - 2012 leap second bug | Leap second outage 2012 (auto)
-- Pac-Man kill screen (auto)
+- Pac-Man kill screen | Pac-Man level 256 glitch (auto)
 - Donkey Kong kill screen (auto)
 - iPhone 1 January 1970 bug (auto)
 - Cloudflare leap second bug (auto)
@@ -73,7 +73,7 @@ id: software-failure · domain: everyday-computing · status: approved
 - Windows Genuine Advantage | WGA (auto)
 - Excel COVID-19 case loss (auto)
 - Windows 95 49.7 day bug | 49.7 day bug (auto)
-- Y2K22 Exchange bug | Microsoft Exchange Y2K22 bug (auto)
+- Y2K22 Exchange bug | Microsoft Exchange Y2K22 bug | Y2K22 bug (auto)
 
 ## Memory leak
 - Qantas Flight 72 | QF72 | Qantas 72 | Qantas Airlines Flight 72 | Qantas Airways Flight 72 | QFA72 (auto)
@@ -172,8 +172,3 @@ id: software-failure · domain: everyday-computing · status: approved
 ## Bit Flip
 - Excel gene name bug
   note: Excel's automatic conversion of gene symbols such as SEPT2 and MARCH1 into dates corrupted gene lists in roughly a fifth of sampled genomics papers (2016 study), so in 2020 the HGNC renamed 27 human genes, for example SEPT1 to SEPTIN1 and MARCH1 to MARCHF1.
-
-## Inbox
-- Pac-Man level 256 glitch (suggested: npe)
-- Y2K22 bug (suggested: npe)
-- Zune leap year bug (suggested: leak)

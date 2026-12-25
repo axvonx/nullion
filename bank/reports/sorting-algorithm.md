@@ -179,3 +179,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (17): 2-way merge sort -> merge sort, BlockQuicksort -> quicksort, CRadix sort -> radix sort, Cole's parallel merge sort -> merge sort, LCP merge sort -> merge sort, Onesweep -> radix sort, balanced k-way merge sort -> merge sort, balanced merge sort -> merge sort, dual-pivot quicksort -> quicksort, External merge sort -> merge sort, forward radix sort -> radix sort, Hyperquicksort -> quicksort, K-way merge sort -> merge sort, list insertion sort -> insertion sort, poplar sort -> smoothsort, Randomized Shellsort -> shell sort, rotate merge sort -> merge sort.
 - Rejected to design/inbox-rejected/sorting-algorithm.md: 17.
 - Left for you in the Inbox: 18 (1 unsure, 17 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-25 05:11 UTC (Sonnet; its 0 unsure to Opus, which answered 0; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (1): adaptive ShiversSort -> ShiversSort.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/sorting-algorithm.md: 0.
+- Left for you in the Inbox: 17 (0 unsure, 17 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

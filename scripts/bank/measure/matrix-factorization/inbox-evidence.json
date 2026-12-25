@@ -1,20 +1,4 @@
 {
- "Adaptive cross approximation": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called ACA, cross approximation",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Archetypal analysis": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Archetypal_analysis",
-   "text": "Archetypal analysis",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Bloch–Messiah decomposition": [
   {
    "source": "github:XanaduAI/thewalrus thewalrus/decompositions.py",
@@ -45,20 +29,6 @@
    "when": "2026-12-22"
   }
  ],
- "Cartan decomposition": [
-  {
-   "source": "wiki:Category:Lie groups",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called KAK decomposition",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Cholesky decomposition": [
   {
    "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
@@ -77,14 +47,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called CMF",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Factorized sparse approximate inverse": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called FSAI",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -129,14 +91,6 @@
    "when": "2026-12-22"
   }
  ],
- "HODLR factorization": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called HODLR, hierarchically off-diagonal low-rank",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Hermite decomposition": [
   {
    "source": "https://reference.wolfram.com/language/guide/MatrixDecompositions",
@@ -145,15 +99,7 @@
    "when": "2026-12-06"
   }
  ],
- "Hermite normal form": [
-  {
-   "source": "wiki:Category:Matrix normal forms",
-   "text": "Hermite normal form",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Hessenberg reduction (gehrd)": [
+ "Hessenberg reduction": [
   {
    "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
    "text": "LinearAlgebra.LAPACK.gehrd!",
@@ -165,26 +111,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called HSS, HSS factorization, hierarchically semiseparable matrix",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Iwasawa decomposition": [
-  {
-   "source": "github:XanaduAI/thewalrus thewalrus/decompositions.py",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "wiki:Category:Lie groups",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called KAN decomposition",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -237,7 +163,7 @@
    "when": "2026-12-06"
   }
  ],
- "LQ decomposition (gelqf)": [
+ "LQ decomposition": [
   {
    "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
    "text": "LinearAlgebra.LAPACK.gelqf!",
@@ -297,26 +223,10 @@
    "when": "2026-12-22"
   }
  ],
- "Monarch factorization": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Monarch matrices",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Nonsmooth nonnegative matrix factorization": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called nonsmooth NMF, nsNMF",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Nyström approximation": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Nystrom, Nystrom approximation, Nyström method",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -353,7 +263,7 @@
    "when": "2026-12-22"
   }
  ],
- "QL decomposition (geqlf)": [
+ "QL decomposition": [
   {
    "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
    "text": "LinearAlgebra.LAPACK.geqlf!",
@@ -367,9 +277,7 @@
    "text": "givens",
    "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
    "when": "2026-12-06"
-  }
- ],
- "QR decomposition (geqrf)": [
+  },
   {
    "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
    "text": "LinearAlgebra.LAPACK.geqrf!",
@@ -377,15 +285,7 @@
    "when": "2026-12-07"
   }
  ],
- "QR with column pivoting (geqp3)": [
-  {
-   "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
-   "text": "LinearAlgebra.LAPACK.geqp3!",
-   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "RQ decomposition (gerqf)": [
+ "RQ decomposition": [
   {
    "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
    "text": "LinearAlgebra.LAPACK.gerqf!",
@@ -439,9 +339,7 @@
    "text": "Generalized Schur decomposition",
    "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
    "when": "2026-12-06"
-  }
- ],
- "Schur decomposition (gees)": [
+  },
   {
    "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
    "text": "LinearAlgebra.LAPACK.gees!",
@@ -595,7 +493,7 @@
    "when": "2026-12-07"
   }
  ],
- "bidiagonal reduction (gebrd)": [
+ "bidiagonal reduction": [
   {
    "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
    "text": "LinearAlgebra.LAPACK.gebrd!",
@@ -617,9 +515,7 @@
    "text": "GeneralizedEigen",
    "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "eigendecomposition (geev)": [
+  },
   {
    "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
    "text": "LinearAlgebra.LAPACK.geev!",
@@ -715,6 +611,12 @@
    "under": "named by claude-opus-5-6-r1; also called HQRRP, RQRCP, randomized QRCP",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
+   "text": "LinearAlgebra.LAPACK.geqp3!",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  "recursive QR (geqrt3)": [
@@ -731,9 +633,7 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "singular value decomposition (gesdd)": [
+  },
   {
    "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
    "text": "LinearAlgebra.LAPACK.gesdd!",

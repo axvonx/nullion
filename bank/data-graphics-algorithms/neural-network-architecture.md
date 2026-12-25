@@ -52,7 +52,7 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: a
 
 ## Memory leak
 - RetinaNet (auto)
-- DeepLab (auto)
+- DeepLab | DeepLabv3 (auto)
 - CCNet | Criss-Cross Network (auto)
 - Hiera (auto)
 - QuartzNet (auto)
@@ -75,6 +75,7 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: a
 - SSD | Single Shot MultiBox Detector | Single Shot Detector (auto)
 - Jasper (auto)
 - Mamba | Mamba SSM | mamba model | Mamba-2 (auto)
+- MViTv2 | Multiscale Vision Transformer v2 (auto)
 
 ## Heisenbug
 - differentiable neural computer | DNC (auto)
@@ -321,7 +322,7 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: a
 - DLA | Deep Layer Aggregation (auto)
 - DPT | Dense Prediction Transformer (auto)
 - EdgeNeXt (auto)
-- EfficientFormer (auto)
+- EfficientFormer | EfficientFormerV2 (auto)
 - efficientvim (auto)
 - EfficientViT | efficientvit_mit (auto)
 - EMANet | Expectation-Maximization Attention Network (auto)
@@ -347,13 +348,13 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: a
 - PIDNet | Proportional-Integral-Derivative Network (auto)
 - PNASNet (auto)
 - PoolFormer (auto)
-- PVTv2 (auto)
+- PVTv2 | Pyramid Vision Transformer v2 (auto)
 - ResNeSt (auto)
 - Semantic FPN | sem_fpn (auto)
 - Sequencer (auto)
 - SKNet | Selective Kernel Network (auto)
 - Twins (auto)
-- UPerNet (auto)
+- UPerNet | Unified Perceptual Parsing Network (auto)
 - Growing self-organizing map | GSOM (auto)
 - McCulloch–Pitts neural network | McCulloch–Pitts neurons (auto)
 - Neuro-fuzzy | Fuzzy neural network (auto)
@@ -385,8 +386,4 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: a
 
 ## Inbox
 - Neural radiance field (NeRF) | Neural radiance field (suggested: leak)
-- DeepLabv3 (suggested: leak)
-- FiLM (suggested: race)
-- EfficientFormerV2 (suggested: race)
 - Hieradet (SAM 2) (suggested: heisenbug)
-- MViTv2 (suggested: race)

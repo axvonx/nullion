@@ -43,3 +43,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Cross DJ | Cross/CrossDJ (suggested: npe) — DJ mixing software; performance mixing of existing tracks, not music creation, and not in scope list
 - The Vocaloid Collection (suggested: npe) — The Vocaloid Collection is a video game/album compilation, not music software.
+
+## 2026-12-25
+
+- Early notation typesetter (suggested: heisenbug) — the precision check: Generic description of a category of early scorewriters, not a named program.
+- JamKazam (suggested: leak) — the precision check: Online platform for real-time jamming with others; it's a networked jam/recording app, borderline. Real software for playing and recording music, but tier is too high.

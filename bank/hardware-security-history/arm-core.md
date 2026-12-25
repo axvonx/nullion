@@ -194,6 +194,3 @@ id: arm-core · domain: hardware-security-history · status: approved
 ## Bit Flip
 - ARM1
   note: ARM1 was the first ARM processor (Acorn, 1985); it worked first time, and it drew so little power that it kept running with its supply disconnected, powered only by leakage through its I/O pins.
-
-## Inbox
-- Cortex-M42 (suggested: heisenbug)

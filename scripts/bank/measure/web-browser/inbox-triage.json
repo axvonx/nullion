@@ -25,6 +25,14 @@
    "verdict": "alias",
    "when": "2026-12-23 01:10 UTC",
    "why": "2345 Browser is the same product as 2345 Explorer."
+  },
+  {
+   "of": "2345 Explorer",
+   "outcome": "aliased to 2345 Explorer",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "2345 Browser is the same product as 2345 Explorer."
   }
  ],
  "2345 Explorer": [
@@ -115,6 +123,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:10 UTC",
    "why": "Unknown browser; only a user-agent list entry"
+  },
+  {
+   "first_why": "ALVA is listed as a browser in device-detector; I can't confirm it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Unknown browser; only a user-agent list entry"
   }
  ],
  "AMP Browser": [
@@ -183,6 +201,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 01:10 UTC",
+   "why": "Unknown; listed only, cannot verify"
+  },
+  {
+   "first_why": "AXplorer is listed; I don't know it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Unknown; listed only, cannot verify"
   }
  ],
@@ -256,6 +284,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:10 UTC",
    "why": "Airy is known as a YouTube downloader; browser unclear"
+  },
+  {
+   "first_why": "Airy is a possible browser; I can't verify it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Airy is known as a YouTube downloader; browser unclear"
   }
  ],
  "Alloy Browser": [
@@ -267,6 +305,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 01:10 UTC",
+   "why": "Unknown; listed only, cannot verify"
+  },
+  {
+   "first_why": "Alloy Browser is listed; I can't verify it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Unknown; listed only, cannot verify"
   }
  ],
@@ -286,6 +334,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 01:10 UTC",
+   "why": "Lite edition of Aloha Browser."
+  },
+  {
+   "of": "Aloha Browser",
+   "outcome": "aliased to Aloha Browser",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Lite edition of Aloha Browser."
   }
  ],
@@ -325,6 +381,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 01:10 UTC",
+   "why": "Aplix is a vendor; product name unclear"
+  },
+  {
+   "first_why": "Aplix is a Japanese browser vendor; I'm unsure of the product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Aplix is a vendor; product name unclear"
   }
  ],
@@ -380,6 +446,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:10 UTC",
    "why": "Unknown; ambiguous name, listed only"
+  },
+  {
+   "first_why": "Argus is listed as a browser; I can't verify it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Unknown; ambiguous name, listed only"
   }
  ],
  "ArtisBrowser": [
@@ -409,6 +485,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 01:10 UTC",
+   "why": "Unknown; listed only, cannot verify"
+  },
+  {
+   "first_why": "Asobi is listed; I can't verify it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Unknown; listed only, cannot verify"
   }
  ],
@@ -461,6 +547,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:10 UTC",
    "why": "AwoX device browser unverified; company name"
+  },
+  {
+   "first_why": "AwoX is a media firm; browser product unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "AwoX device browser unverified; company name"
   }
  ],
  "Axonium": [
@@ -473,6 +569,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:10 UTC",
    "why": "Unknown; listed only, cannot verify"
+  },
+  {
+   "first_why": "Axonium is listed; I can't verify it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Unknown; listed only, cannot verify"
   }
  ],
  "B-Line": [
@@ -484,6 +590,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 01:10 UTC",
+   "why": "Unknown; user-agent list only"
+  },
+  {
+   "first_why": "B-Line is listed; I can't verify it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Unknown; user-agent list only"
   }
  ],
@@ -514,6 +630,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 01:10 UTC",
+   "why": "Unknown; listed only, cannot verify"
+  },
+  {
+   "first_why": "Beacon Browser is listed; I can't verify it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Unknown; listed only, cannot verify"
   }
  ],
@@ -547,6 +673,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 01:10 UTC",
+   "why": "Unknown; listed only, cannot verify"
+  },
+  {
+   "first_why": "Beaver Browser is listed; I can't verify it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Unknown; listed only, cannot verify"
   }
  ],
@@ -759,6 +895,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:10 UTC",
    "why": "Remote browser isolation service; membership unclear"
+  },
+  {
+   "first_why": "Remote browser isolation product; may not be a browser itself",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Remote browser isolation service; membership unclear"
   }
  ],
  "BrowserJet": [
@@ -846,6 +992,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:10 UTC",
    "why": "Ambiguous; which Carbon browser is meant is unclear"
+  },
+  {
+   "first_why": "Ambiguous name; unclear which browser product",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Ambiguous; which Carbon browser is meant is unclear"
   }
  ],
  "Carbonyl": [
@@ -915,6 +1071,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 01:10 UTC",
+   "why": "No source; cannot confirm a browser named Charm"
+  },
+  {
+   "first_why": "Charm is a Mac text-based browser? uncertain; ambiguous name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "No source; cannot confirm a browser named Charm"
   }
  ],
@@ -1050,6 +1216,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 01:10 UTC",
+   "why": "Same browser as Colibri, with 'Browser' appended."
+  },
+  {
+   "of": "Colibri",
+   "outcome": "aliased to Colibri",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Same browser as Colibri, with 'Browser' appended."
   }
  ],
@@ -1264,6 +1438,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 01:10 UTC",
+   "why": "Same product as Decentr, with 'Browser' appended."
+  },
+  {
+   "of": "Decentr",
+   "outcome": "aliased to Decentr",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Same product as Decentr, with 'Browser' appended."
   }
  ],
@@ -1602,6 +1784,14 @@
    "verdict": "alias",
    "when": "2026-12-23 01:10 UTC",
    "why": "Fireweb Navigator is the same Fireweb browser."
+  },
+  {
+   "of": "Fireweb",
+   "outcome": "aliased to Fireweb",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Fireweb Navigator is the same Fireweb browser."
   }
  ],
  "FixBrowser": [
@@ -1731,6 +1921,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 01:10 UTC",
+   "why": "Ghostery's privacy browser under another name."
+  },
+  {
+   "of": "Ghostery Browser",
+   "outcome": "aliased to Ghostery Browser",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Ghostery's privacy browser under another name."
   }
  ],
@@ -2369,6 +2567,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 01:10 UTC",
+   "why": "Reconstructed F-Droid name; cannot confirm a browser product by this name."
+  },
+  {
+   "first_why": "Reconstructed F-Droid package name; unclear whether a real browser product exists.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Reconstructed F-Droid name; cannot confirm a browser product by this name."
   }
  ],
@@ -3203,6 +3411,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:10 UTC",
    "why": "Unsourced model recall; cannot confirm Orca Browser"
+  },
+  {
+   "first_why": "Orca Browser exists (Android) but obscure; verify",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Unsourced model recall; cannot confirm Orca Browser"
   }
  ],
  "Ordissimo": [
@@ -3436,6 +3654,14 @@
    "verdict": "alias",
    "when": "2026-12-23 01:10 UTC",
    "why": "Short name of Polarity Browser"
+  },
+  {
+   "of": "Polarity Browser",
+   "outcome": "aliased to Polarity Browser",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Short name of Polarity Browser"
   }
  ],
  "Polarity Browser": [
@@ -3637,6 +3863,14 @@
    "verdict": "alias",
    "when": "2026-12-23 01:10 UTC",
    "why": "PC edition of Quark browser."
+  },
+  {
+   "of": "Quark",
+   "outcome": "aliased to Quark",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "PC edition of Quark browser."
   }
  ],
  "Quarterdeck Mosaic": [
@@ -3718,6 +3952,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:10 UTC",
    "why": "Rakuten search app; unclear if a browser or a search engine app"
+  },
+  {
+   "first_why": "Rakuten Web Search is a browser app? unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Rakuten search app; unclear if a browser or a search engine app"
   }
  ],
  "Raspbian Chromium": [
@@ -3793,6 +4037,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 01:10 UTC",
+   "why": "Roku lacks an official browser; product name unverified"
+  },
+  {
+   "first_why": "Roku Browser exists on devices; unverified as product name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Roku lacks an official browser; product name unverified"
   }
  ],
@@ -4160,6 +4414,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 01:10 UTC",
+   "why": "Sogou Browser is the same product as Sogou Explorer."
+  },
+  {
+   "of": "Sogou Explorer",
+   "outcome": "aliased to Sogou Explorer",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Sogou Browser is the same product as Sogou Explorer."
   }
  ],
@@ -4648,6 +4910,14 @@
    "verdict": "alias",
    "when": "2026-12-23 01:10 UTC",
    "why": "Same Tusk privacy browser, written with a suffix."
+  },
+  {
+   "of": "TUSK",
+   "outcome": "aliased to TUSK",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Same Tusk privacy browser, written with a suffix."
   }
  ],
  "Twinkstar Browser": [
@@ -4995,6 +5265,14 @@
    "verdict": "alias",
    "when": "2026-12-23 01:10 UTC",
    "why": "WebTV was renamed MSN TV in 2001"
+  },
+  {
+   "of": "MSN TV",
+   "outcome": "aliased to MSN TV",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "WebTV was renamed MSN TV in 2001"
   }
  ],
  "Webian Shell": [
@@ -5285,6 +5563,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 01:10 UTC",
+   "why": "Mini edition of iBrowser; variant of same product."
+  },
+  {
+   "of": "iBrowser",
+   "outcome": "aliased to iBrowser",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Mini edition of iBrowser; variant of same product."
   }
  ],

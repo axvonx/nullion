@@ -160,6 +160,12 @@
    "under": "named by claude-opus-5-6-r1; also called CGL, CGL hash",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Charles-Goren-Lauter hash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Chaum–van Heijst–Pfitzmann hash": [
@@ -304,14 +310,6 @@
    "when": "2026-12-22"
   }
  ],
- "HASH 2X": [
-  {
-   "source": "https://en.wikipedia.org/wiki/NIST_hash_function_competition",
-   "text": "HASH 2X [ citation needed ]",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "Haraka": [
   {
    "source": "wiki:Haraka (software)",
@@ -362,14 +360,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called LASH-160, LASH-256",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "LPS hash": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Charles-Goren-Lauter hash",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -508,18 +498,16 @@
    "when": "2026-12-22"
   }
  ],
- "ParallelHash": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called ParallelHash128",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "ParallelHash128": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called ParallelHash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ParallelHash128",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -543,32 +531,6 @@
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Poseidon hash",
    "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Poseidon2": [
-  {
-   "source": "github:HorizenLabs/poseidon2 plain_implementations/src",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "github:Plonky3/Plonky3",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Poseidon 2",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "https://github.com/Plonky3/Plonky3/",
-   "text": "poseidon2",
-   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -708,9 +670,7 @@
    "under": "named by claude-opus-5-5-r1; also called TupleHash128",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "TupleHash128": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called TupleHash",
@@ -736,9 +696,7 @@
    "under": "named by claude-opus-5-5-r1; also called TurboSHAKE128, TurboSHAKE256",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "TurboSHAKE128": [
+  },
   {
    "source": "url:https://www.rfc-editor.org/rfc/rfc9861.html",
    "under": "a list naming it",
@@ -748,14 +706,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called TurboSHAKE",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "TurboSHAKE256": [
-  {
-   "source": "url:https://www.rfc-editor.org/rfc/rfc9861.html",
-   "under": "a list naming it",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   },
@@ -783,14 +733,6 @@
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Twister hash",
    "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Twister [ 50 ] [ 51 ]": [
-  {
-   "source": "https://en.wikipedia.org/wiki/NIST_hash_function_competition",
-   "text": "Twister [ 50 ] [ 51 ]",
-   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -840,25 +782,19 @@
    "under": "named by claude-opus-5-5-r1; also called STB 34.101.77",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "bash256": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called STB 34.101.77, bash-hash",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "bash384": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called bash-384",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "bash512": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called bash-512",
@@ -872,9 +808,7 @@
    "under": "named by claude-opus-5-5-r1; also called cSHAKE128, cSHAKE256",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "cSHAKE128": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called cSHAKE",

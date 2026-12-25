@@ -71,3 +71,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - _tichy — Code module identifier, not the measure's own name
 - _unigram_subtuple — Code module identifier, not the measure's own name
 - _upholt — Code module identifier, not the measure's own name
+
+## 2026-12-25
+
+- METEOR (suggested: leak) — the precision check: Machine translation evaluation metric comparing candidate vs reference texts with stemming/synonyms; not a string similarity/distance measure in the edit/overlap sense.
+- Eudex (suggested: heisenbug) — the precision check: Eudex is a phonetic hash/reduction; Abydos has Eudex distance, but the name is chiefly a phonetic code compared by Hamming distance, excluded as a phonetic code.
+- _ozbay (suggested: heisenbug) — the precision check: Raw module name with underscore; Ozbay is a real Abydos measure but the entry is a file-name form, not a proper name. Alias of Ozbay metric, which isn't listed as such.
+- _shapira_storer_i (suggested: heisenbug) — the precision check: Raw module name; the measure is Shapira-Storer I (an edit-distance variant with block moves), but this form is a directory/file name, not the proper name.

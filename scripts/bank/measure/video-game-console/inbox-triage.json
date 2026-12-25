@@ -28,6 +28,13 @@
    "verdict": "accept",
    "when": "2026-12-23 01:13 UTC",
    "why": "Listed as a console on several Wikipedia console list pages."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: Listed on Arcadia 2001 and 1292 APVS pages as a clone/variant; not a distinct console on its own, likely a 3D-glasses accessory/variant. Unsure it is a real console."
   }
  ],
  "406-6 Color TV Sports Video Game": [
@@ -124,6 +131,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:13 UTC",
    "why": "Code from the Evercade page; could be a chip or a model number."
+  },
+  {
+   "first_why": "Unclear what this Evercade-page item is; possibly a chip.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Code from the Evercade page; could be a chip or a model number."
   }
  ],
  "A1600": [
@@ -136,6 +153,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:13 UTC",
    "why": "Code from the Evercade page; could be a chip or a model number."
+  },
+  {
+   "first_why": "Unclear what this Evercade-page item is; possibly a chip.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Code from the Evercade page; could be a chip or a model number."
   }
  ],
  "A760": [
@@ -147,6 +174,16 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Rowtron (Listed on the 1292 Advanced Programmable Video System page as a rebrand of that console, so an alias/variant of another console.); 3D Gamate (Listed on Arcadia 2001 and 1292 APVS pages as a clone/variant; not a distinct console on its own, likely a 3D-glasses accessory/variant. Unsure it is a real console.); Allied Leisure Name of the Game (No source; I'm unsure it exists as a console. Allied Leisure made arcade games and Pong-style units, and 'Name of the Game' sounds like a game title, not a console.)",
    "verdict": "unsure",
    "when": "2026-12-23 01:13 UTC",
+   "why": "Code from the Evercade page; could be a chip or a model number."
+  },
+  {
+   "first_why": "Unclear what this Evercade-page item is; possibly a chip.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Code from the Evercade page; could be a chip or a model number."
   }
  ],
@@ -319,6 +356,13 @@
    "verdict": "accept",
    "when": "2026-12-23 01:13 UTC",
    "why": "First-generation home dedicated console from Allied Leisure."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: No source; I'm unsure it exists as a console. Allied Leisure made arcade games and Pong-style units, and 'Name of the Game' sounds like a game title, not a console."
   }
  ],
  "Analogue CMVS": [
@@ -861,6 +905,14 @@
    "verdict": "alias",
    "when": "2026-12-23 01:13 UTC",
    "why": "Revised version of the Flashback 2."
+  },
+  {
+   "of": "Atari Flashback 2",
+   "outcome": "aliased to Atari Flashback 2",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Revised version of the Flashback 2."
   }
  ],
  "Atari Flashback 3": [
@@ -970,6 +1022,14 @@
    "verdict": "alias",
    "when": "2026-12-23 01:13 UTC",
    "why": "Versioned revision of the Flashback Portable handheld."
+  },
+  {
+   "of": "Atari Flashback Portable",
+   "outcome": "aliased to Atari Flashback Portable",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Versioned revision of the Flashback Portable handheld."
   }
  ],
  "Atari Flashback Portable 3.0": [
@@ -983,6 +1043,14 @@
    "verdict": "alias",
    "when": "2026-12-23 01:13 UTC",
    "why": "Versioned revision of the Flashback Portable handheld."
+  },
+  {
+   "of": "Atari Flashback Portable",
+   "outcome": "aliased to Atari Flashback Portable",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Versioned revision of the Flashback Portable handheld."
   }
  ],
  "Atari Flashback Portable 4.0": [
@@ -995,6 +1063,14 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Rowtron (Listed on the 1292 Advanced Programmable Video System page as a rebrand of that console, so an alias/variant of another console.); 3D Gamate (Listed on Arcadia 2001 and 1292 APVS pages as a clone/variant; not a distinct console on its own, likely a 3D-glasses accessory/variant. Unsure it is a real console.); Allied Leisure Name of the Game (No source; I'm unsure it exists as a console. Allied Leisure made arcade games and Pong-style units, and 'Name of the Game' sounds like a game title, not a console.)",
    "verdict": "alias",
    "when": "2026-12-23 01:13 UTC",
+   "why": "Versioned revision of the Flashback Portable handheld."
+  },
+  {
+   "of": "Atari Flashback Portable",
+   "outcome": "aliased to Atari Flashback Portable",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Versioned revision of the Flashback Portable handheld."
   }
  ],
@@ -1398,6 +1474,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:13 UTC",
    "why": "May be the same unit as Colour Cartridge or a distinct model"
+  },
+  {
+   "first_why": "Model variant; may alias another entry.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "May be the same unit as Colour Cartridge or a distinct model"
   }
  ],
  "Colour Programmable SD070": [
@@ -1445,6 +1531,14 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Rowtron (Listed on the 1292 Advanced Programmable Video System page as a rebrand of that console, so an alias/variant of another console.); 3D Gamate (Listed on Arcadia 2001 and 1292 APVS pages as a clone/variant; not a distinct console on its own, likely a 3D-glasses accessory/variant. Unsure it is a real console.); Allied Leisure Name of the Game (No source; I'm unsure it exists as a console. Allied Leisure made arcade games and Pong-style units, and 'Name of the Game' sounds like a game title, not a console.)",
    "verdict": "alias",
    "when": "2026-12-23 01:13 UTC",
+   "why": "Model-number variant of Colour Video Sport."
+  },
+  {
+   "of": "Colour Video Sport",
+   "outcome": "aliased to Colour Video Sport",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Model-number variant of Colour Video Sport."
   }
  ],
@@ -1693,6 +1787,16 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Rowtron (Listed on the 1292 Advanced Programmable Video System page as a rebrand of that console, so an alias/variant of another console.); 3D Gamate (Listed on Arcadia 2001 and 1292 APVS pages as a clone/variant; not a distinct console on its own, likely a 3D-glasses accessory/variant. Unsure it is a real console.); Allied Leisure Name of the Game (No source; I'm unsure it exists as a console. Allied Leisure made arcade games and Pong-style units, and 'Name of the Game' sounds like a game title, not a console.)",
    "verdict": "unsure",
    "when": "2026-12-23 01:13 UTC",
+   "why": "Could be a Famiclone maker or brand rather than a console"
+  },
+  {
+   "first_why": "Famiclone maker or brand; unclear",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Could be a Famiclone maker or brand rather than a console"
   }
  ],
@@ -2132,6 +2236,14 @@
    "verdict": "alias",
    "when": "2026-12-23 01:13 UTC",
    "why": "Gradiente is the maker's full name for the Phantom System."
+  },
+  {
+   "of": "Phantom System",
+   "outcome": "aliased to Phantom System",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Gradiente is the maker's full name for the Phantom System."
   }
  ],
  "Grundig": [
@@ -2232,6 +2344,14 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Rowtron (Listed on the 1292 Advanced Programmable Video System page as a rebrand of that console, so an alias/variant of another console.); 3D Gamate (Listed on Arcadia 2001 and 1292 APVS pages as a clone/variant; not a distinct console on its own, likely a 3D-glasses accessory/variant. Unsure it is a real console.); Allied Leisure Name of the Game (No source; I'm unsure it exists as a console. Allied Leisure made arcade games and Pong-style units, and 'Name of the Game' sounds like a game title, not a console.)",
    "verdict": "alias",
    "when": "2026-12-23 01:13 UTC",
+   "why": "Colour variant of Hide-Away TV Game."
+  },
+  {
+   "of": "Hide-Away TV Game",
+   "outcome": "aliased to Hide-Away TV Game",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Colour variant of Hide-Away TV Game."
   }
  ],
@@ -2351,6 +2471,14 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Rowtron (Listed on the 1292 Advanced Programmable Video System page as a rebrand of that console, so an alias/variant of another console.); 3D Gamate (Listed on Arcadia 2001 and 1292 APVS pages as a clone/variant; not a distinct console on its own, likely a 3D-glasses accessory/variant. Unsure it is a real console.); Allied Leisure Name of the Game (No source; I'm unsure it exists as a console. Allied Leisure made arcade games and Pong-style units, and 'Name of the Game' sounds like a game title, not a console.)",
    "verdict": "alias",
    "when": "2026-12-23 01:13 UTC",
+   "why": "Second edition of the same plug-and-play unit."
+  },
+  {
+   "of": "Intellivision 10 TV Play Power",
+   "outcome": "aliased to Intellivision 10 TV Play Power",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Second edition of the same plug-and-play unit."
   }
  ],
@@ -2547,6 +2675,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:13 UTC",
    "why": "Possibly Bandai's LCD game line, not a console; unclear."
+  },
+  {
+   "first_why": "Unclear whether a console or an Arcadia variant.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Possibly Bandai's LCD game line, not a console; unclear."
   }
  ],
  "LDK Game": [
@@ -2704,6 +2842,14 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Rowtron (Listed on the 1292 Advanced Programmable Video System page as a rebrand of that console, so an alias/variant of another console.); 3D Gamate (Listed on Arcadia 2001 and 1292 APVS pages as a clone/variant; not a distinct console on its own, likely a 3D-glasses accessory/variant. Unsure it is a real console.); Allied Leisure Name of the Game (No source; I'm unsure it exists as a console. Allied Leisure made arcade games and Pong-style units, and 'Name of the Game' sounds like a game title, not a console.)",
    "verdict": "alias",
    "when": "2026-12-23 01:13 UTC",
+   "why": "Model number of the Magic Computer Famiclone"
+  },
+  {
+   "of": "Magic Computer",
+   "outcome": "aliased to Magic Computer",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Model number of the Magic Computer Famiclone"
   }
  ],
@@ -2903,6 +3049,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:13 UTC",
    "why": "Bare model code on the Arcadia page; cannot tell which unit"
+  },
+  {
+   "first_why": "Ambiguous code; may be an arcade board",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Bare model code on the Arcadia page; cannot tell which unit"
   }
  ],
  "NASA Entertainment Computer System": [
@@ -2927,6 +3083,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:13 UTC",
    "why": "Bare model code on the Arcadia page; cannot tell which unit"
+  },
+  {
+   "first_why": "Ambiguous code; may be an arcade board",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Bare model code on the Arcadia page; cannot tell which unit"
   }
  ],
  "ND-1": [
@@ -2938,6 +3104,16 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Rowtron (Listed on the 1292 Advanced Programmable Video System page as a rebrand of that console, so an alias/variant of another console.); 3D Gamate (Listed on Arcadia 2001 and 1292 APVS pages as a clone/variant; not a distinct console on its own, likely a 3D-glasses accessory/variant. Unsure it is a real console.); Allied Leisure Name of the Game (No source; I'm unsure it exists as a console. Allied Leisure made arcade games and Pong-style units, and 'Name of the Game' sounds like a game title, not a console.)",
    "verdict": "unsure",
    "when": "2026-12-23 01:13 UTC",
+   "why": "Bare model code on the Arcadia page; cannot tell which unit"
+  },
+  {
+   "first_why": "Ambiguous code; may be an arcade board",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Bare model code on the Arcadia page; cannot tell which unit"
   }
  ],
@@ -3064,6 +3240,16 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Rowtron (Listed on the 1292 Advanced Programmable Video System page as a rebrand of that console, so an alias/variant of another console.); 3D Gamate (Listed on Arcadia 2001 and 1292 APVS pages as a clone/variant; not a distinct console on its own, likely a 3D-glasses accessory/variant. Unsure it is a real console.); Allied Leisure Name of the Game (No source; I'm unsure it exists as a console. Allied Leisure made arcade games and Pong-style units, and 'Name of the Game' sounds like a game title, not a console.)",
    "verdict": "unsure",
    "when": "2026-12-23 01:13 UTC",
+   "why": "May be a regional name for Color TV-Game; cannot confirm."
+  },
+  {
+   "first_why": "Unclear whether this is a distinct console or a Color TV-Game naming.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "May be a regional name for Color TV-Game; cannot confirm."
   }
  ],
@@ -3401,6 +3587,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:13 UTC",
    "why": "Possibly a generic famiclone handheld descriptor; may equal PocketFami"
+  },
+  {
+   "first_why": "Generic Famiclone handheld name; unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Possibly a generic famiclone handheld descriptor; may equal PocketFami"
   }
  ],
  "PocketFami": [
@@ -3709,6 +3905,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:13 UTC",
    "why": "Mini arcade replica: dedicated console or arcade-cabinet product unclear"
+  },
+  {
+   "first_why": "Retro-style dedicated unit; unclear if counted.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Mini arcade replica: dedicated console or arcade-cabinet product unclear"
   }
  ],
  "Retro Arcade featuring Space Invaders": [
@@ -3720,6 +3926,16 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Rowtron (Listed on the 1292 Advanced Programmable Video System page as a rebrand of that console, so an alias/variant of another console.); 3D Gamate (Listed on Arcadia 2001 and 1292 APVS pages as a clone/variant; not a distinct console on its own, likely a 3D-glasses accessory/variant. Unsure it is a real console.); Allied Leisure Name of the Game (No source; I'm unsure it exists as a console. Allied Leisure made arcade games and Pong-style units, and 'Name of the Game' sounds like a game title, not a console.)",
    "verdict": "unsure",
    "when": "2026-12-23 01:13 UTC",
+   "why": "Mini arcade replica: dedicated console or arcade-cabinet product unclear"
+  },
+  {
+   "first_why": "Retro-style dedicated unit; unclear if counted.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Mini arcade replica: dedicated console or arcade-cabinet product unclear"
   }
  ],
@@ -3744,6 +3960,16 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Rowtron (Listed on the 1292 Advanced Programmable Video System page as a rebrand of that console, so an alias/variant of another console.); 3D Gamate (Listed on Arcadia 2001 and 1292 APVS pages as a clone/variant; not a distinct console on its own, likely a 3D-glasses accessory/variant. Unsure it is a real console.); Allied Leisure Name of the Game (No source; I'm unsure it exists as a console. Allied Leisure made arcade games and Pong-style units, and 'Name of the Game' sounds like a game title, not a console.)",
    "verdict": "unsure",
    "when": "2026-12-23 01:13 UTC",
+   "why": "Unidentified retro unit; cannot tell whether it is hardware clone or emulation box."
+  },
+  {
+   "first_why": "Retro clone console; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Unidentified retro unit; cannot tell whether it is hardware clone or emulation box."
   }
  ],
@@ -3911,6 +4137,13 @@
    "verdict": "accept",
    "when": "2026-12-23 01:13 UTC",
    "why": "Rowtron Television Computer System, UK 1292 APVS-family home console."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: Listed on the 1292 Advanced Programmable Video System page as a rebrand of that console, so an alias/variant of another console."
   }
  ],
  "Rowtron 2000": [
@@ -4351,6 +4584,14 @@
    "verdict": "alias",
    "when": "2026-12-23 01:13 UTC",
    "why": "Game-set edition of Super Pocket."
+  },
+  {
+   "of": "Super Pocket",
+   "outcome": "aliased to Super Pocket",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Game-set edition of Super Pocket."
   }
  ],
  "Super Pocket Atari Edition": [
@@ -4360,6 +4601,14 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Rowtron (Listed on the 1292 Advanced Programmable Video System page as a rebrand of that console, so an alias/variant of another console.); 3D Gamate (Listed on Arcadia 2001 and 1292 APVS pages as a clone/variant; not a distinct console on its own, likely a 3D-glasses accessory/variant. Unsure it is a real console.); Allied Leisure Name of the Game (No source; I'm unsure it exists as a console. Allied Leisure made arcade games and Pong-style units, and 'Name of the Game' sounds like a game title, not a console.)",
    "verdict": "alias",
    "when": "2026-12-23 01:13 UTC",
+   "why": "Game-set edition of Super Pocket."
+  },
+  {
+   "of": "Super Pocket",
+   "outcome": "aliased to Super Pocket",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Game-set edition of Super Pocket."
   }
  ],
@@ -4371,6 +4620,14 @@
    "verdict": "alias",
    "when": "2026-12-23 01:13 UTC",
    "why": "Game-set edition of Super Pocket."
+  },
+  {
+   "of": "Super Pocket",
+   "outcome": "aliased to Super Pocket",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Game-set edition of Super Pocket."
   }
  ],
  "Super Pocket Data East Edition": [
@@ -4380,6 +4637,14 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Rowtron (Listed on the 1292 Advanced Programmable Video System page as a rebrand of that console, so an alias/variant of another console.); 3D Gamate (Listed on Arcadia 2001 and 1292 APVS pages as a clone/variant; not a distinct console on its own, likely a 3D-glasses accessory/variant. Unsure it is a real console.); Allied Leisure Name of the Game (No source; I'm unsure it exists as a console. Allied Leisure made arcade games and Pong-style units, and 'Name of the Game' sounds like a game title, not a console.)",
    "verdict": "alias",
    "when": "2026-12-23 01:13 UTC",
+   "why": "Game-set edition of Super Pocket."
+  },
+  {
+   "of": "Super Pocket",
+   "outcome": "aliased to Super Pocket",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Game-set edition of Super Pocket."
   }
  ],
@@ -4391,6 +4656,14 @@
    "verdict": "alias",
    "when": "2026-12-23 01:13 UTC",
    "why": "Game-set edition of Super Pocket."
+  },
+  {
+   "of": "Super Pocket",
+   "outcome": "aliased to Super Pocket",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Game-set edition of Super Pocket."
   }
  ],
  "Super Pocket Rare Edition": [
@@ -4400,6 +4673,14 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Rowtron (Listed on the 1292 Advanced Programmable Video System page as a rebrand of that console, so an alias/variant of another console.); 3D Gamate (Listed on Arcadia 2001 and 1292 APVS pages as a clone/variant; not a distinct console on its own, likely a 3D-glasses accessory/variant. Unsure it is a real console.); Allied Leisure Name of the Game (No source; I'm unsure it exists as a console. Allied Leisure made arcade games and Pong-style units, and 'Name of the Game' sounds like a game title, not a console.)",
    "verdict": "alias",
    "when": "2026-12-23 01:13 UTC",
+   "why": "Game-set edition of Super Pocket."
+  },
+  {
+   "of": "Super Pocket",
+   "outcome": "aliased to Super Pocket",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Game-set edition of Super Pocket."
   }
  ],
@@ -4411,6 +4692,14 @@
    "verdict": "alias",
    "when": "2026-12-23 01:13 UTC",
    "why": "Game-set edition of Super Pocket."
+  },
+  {
+   "of": "Super Pocket",
+   "outcome": "aliased to Super Pocket",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Game-set edition of Super Pocket."
   }
  ],
  "Super Pocket Technōs Edition": [
@@ -4420,6 +4709,14 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Rowtron (Listed on the 1292 Advanced Programmable Video System page as a rebrand of that console, so an alias/variant of another console.); 3D Gamate (Listed on Arcadia 2001 and 1292 APVS pages as a clone/variant; not a distinct console on its own, likely a 3D-glasses accessory/variant. Unsure it is a real console.); Allied Leisure Name of the Game (No source; I'm unsure it exists as a console. Allied Leisure made arcade games and Pong-style units, and 'Name of the Game' sounds like a game title, not a console.)",
    "verdict": "alias",
    "when": "2026-12-23 01:13 UTC",
+   "why": "Game-set edition of Super Pocket."
+  },
+  {
+   "of": "Super Pocket",
+   "outcome": "aliased to Super Pocket",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Game-set edition of Super Pocket."
   }
  ],
@@ -4466,6 +4763,16 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Rowtron (Listed on the 1292 Advanced Programmable Video System page as a rebrand of that console, so an alias/variant of another console.); 3D Gamate (Listed on Arcadia 2001 and 1292 APVS pages as a clone/variant; not a distinct console on its own, likely a 3D-glasses accessory/variant. Unsure it is a real console.); Allied Leisure Name of the Game (No source; I'm unsure it exists as a console. Allied Leisure made arcade games and Pong-style units, and 'Name of the Game' sounds like a game title, not a console.)",
    "verdict": "unsure",
    "when": "2026-12-23 01:13 UTC",
+   "why": "Possibly a Namco arcade board; Arcadia clone link unverified."
+  },
+  {
+   "first_why": "Also a Namco arcade board name; Arcadia link unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Possibly a Namco arcade board; Arcadia clone link unverified."
   }
  ],
@@ -4590,6 +4897,16 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Rowtron (Listed on the 1292 Advanced Programmable Video System page as a rebrand of that console, so an alias/variant of another console.); 3D Gamate (Listed on Arcadia 2001 and 1292 APVS pages as a clone/variant; not a distinct console on its own, likely a 3D-glasses accessory/variant. Unsure it is a real console.); Allied Leisure Name of the Game (No source; I'm unsure it exists as a console. Allied Leisure made arcade games and Pong-style units, and 'Name of the Game' sounds like a game title, not a console.)",
    "verdict": "accept",
    "when": "2026-12-23 01:13 UTC",
+   "why": "Listed first-generation console under its model name."
+  },
+  {
+   "first_why": "Model code; listed as EP 460, unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "accept",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Listed first-generation console under its model name."
   }
  ],
@@ -4758,6 +5075,16 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Rowtron (Listed on the 1292 Advanced Programmable Video System page as a rebrand of that console, so an alias/variant of another console.); 3D Gamate (Listed on Arcadia 2001 and 1292 APVS pages as a clone/variant; not a distinct console on its own, likely a 3D-glasses accessory/variant. Unsure it is a real console.); Allied Leisure Name of the Game (No source; I'm unsure it exists as a console. Allied Leisure made arcade games and Pong-style units, and 'Name of the Game' sounds like a game title, not a console.)",
    "verdict": "unsure",
    "when": "2026-12-23 01:13 UTC",
+   "why": "Unclear whether this is a console or a game compilation."
+  },
+  {
+   "first_why": "Retro-style product; unclear if a console.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Unclear whether this is a console or a game compilation."
   }
  ],
@@ -5179,6 +5506,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:13 UTC",
    "why": "Scaled Vectrex replica; unclear whether it shipped as a standalone console."
+  },
+  {
+   "first_why": "Miniature re-release of the Vectrex; separate answer or not is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Scaled Vectrex replica; unclear whether it shipped as a standalone console."
   }
  ],
  "Veer": [
@@ -5190,6 +5527,16 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Rowtron (Listed on the 1292 Advanced Programmable Video System page as a rebrand of that console, so an alias/variant of another console.); 3D Gamate (Listed on Arcadia 2001 and 1292 APVS pages as a clone/variant; not a distinct console on its own, likely a 3D-glasses accessory/variant. Unsure it is a real console.); Allied Leisure Name of the Game (No source; I'm unsure it exists as a console. Allied Leisure made arcade games and Pong-style units, and 'Name of the Game' sounds like a game title, not a console.)",
    "verdict": "unsure",
    "when": "2026-12-23 01:13 UTC",
+   "why": "Unknown Evercade-page item; the Wikipedia lookup is a football namesake."
+  },
+  {
+   "first_why": "Name of an Evercade-related item, not clearly a console.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Unknown Evercade-page item; the Wikipedia lookup is a football namesake."
   }
  ],
@@ -5544,6 +5891,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:13 UTC",
    "why": "Bare model code; unclear what Evercade item it names."
+  },
+  {
+   "first_why": "Bare model code from the Evercade page; unclear what it names.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Bare model code; unclear what Evercade item it names."
   }
  ],
  "Z3": [
@@ -5556,6 +5913,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:13 UTC",
    "why": "Bare model code; unclear what Evercade item it names."
+  },
+  {
+   "first_why": "Bare model code from the Evercade page; unclear what it names.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Bare model code; unclear what Evercade item it names."
   }
  ],
  "Z4": [
@@ -5567,6 +5934,16 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Rowtron (Listed on the 1292 Advanced Programmable Video System page as a rebrand of that console, so an alias/variant of another console.); 3D Gamate (Listed on Arcadia 2001 and 1292 APVS pages as a clone/variant; not a distinct console on its own, likely a 3D-glasses accessory/variant. Unsure it is a real console.); Allied Leisure Name of the Game (No source; I'm unsure it exists as a console. Allied Leisure made arcade games and Pong-style units, and 'Name of the Game' sounds like a game title, not a console.)",
    "verdict": "unsure",
    "when": "2026-12-23 01:13 UTC",
+   "why": "Bare model code; unclear what Evercade item it names."
+  },
+  {
+   "first_why": "Bare model code from the Evercade page; unclear what it names.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Bare model code; unclear what Evercade item it names."
   }
  ],

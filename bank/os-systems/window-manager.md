@@ -176,16 +176,3 @@ id: window-manager · domain: os-systems · status: approved
 ## Bit Flip
 - Scwm | Scheme Configurable Window Manager
   note: Scwm (Scheme Constraints Window Manager) used Greg Badros and Alan Borning's Cassowary linear-constraint solver to lay out windows, and Cassowary later became the basis of Apple's Auto Layout.
-
-## Inbox
-- GNOME Shell (suggested: leak)
-- ZWM: (suggested: heisenbug)
-- https://github.com/codic12/worm (suggested: heisenbug)
-- https://github.com/igalmarino/pila (suggested: heisenbug)
-- https://github.com/jcs/progman (suggested: heisenbug)
-- https://github.com/mangowm/mango (suggested: heisenbug)
-- UDE | https://udeproject.sourceforge.net/ (suggested: heisenbug)
-- HashTWM (suggested: heisenbug)
-- Vivarium (suggested: heisenbug)
-- Lipstick (suggested: heisenbug)
-- hpwm (suggested: heisenbug)

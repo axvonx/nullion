@@ -271,13 +271,6 @@ id: filesystem · domain: os-systems · status: approved
   note: The Cell Broadband Engine's virtual filesystem for driving PlayStation 3 SPU cores.
 
 ## Inbox
-- RFS (suggested: race)
-- GFS | Clustered Global (suggested: leak)
-- PolyServe File System (suggested: heisenbug)
-- QNX (suggested: leak)
-- StorNext File System | SNFS (suggested: race)
 - SFS (Self-certifying File System) | Self-certifying File System (suggested: race)
-- Blue Whale Clustered file system (suggested: heisenbug)
 - Swiss Vault (suggested: heisenbug)
 - UniFS (suggested: heisenbug)
-- TRSDOS (suggested: leak)

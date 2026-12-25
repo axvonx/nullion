@@ -417,6 +417,14 @@
    "verdict": "alias",
    "when": "2026-12-22 22:56 UTC",
    "why": "Same method with CCD appended."
+  },
+  {
+   "of": "Interval root finder",
+   "outcome": "aliased to Interval root finder",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:09 UTC",
+   "why": "Same method with CCD appended."
   }
  ],
  "Muller–Preparata algorithm": [
@@ -487,6 +495,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-22 22:56 UTC",
+   "why": "Montaut et al. accelerated variant of GJK (GJK++)"
+  },
+  {
+   "first_why": "Nesterov-accelerated GJK is a real 2023 paper (Montaut et al.), but no source here.",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "Gilbert–Johnson–Keerthi (GJK)",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:09 UTC",
    "why": "Montaut et al. accelerated variant of GJK (GJK++)"
   }
  ],

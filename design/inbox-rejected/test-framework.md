@@ -103,3 +103,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Watir | http://watir.com/ (suggested: race) — Browser automation driver; tests run under RSpec and similar runners.
 - Crawljax (suggested: heisenbug) — Web crawler for Ajax apps, not a test framework.
 - Probo (suggested: heisenbug) — A continuous integration service, which the scope excludes.
+
+## 2026-12-25
+
+- Solaris Test Framework (suggested: heisenbug) — the precision check: Not sure it exists under that name; illumos/Solaris used STF historically but evidence is only model memory, so unreliable.

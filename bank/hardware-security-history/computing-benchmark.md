@@ -152,7 +152,7 @@ id: computing-benchmark · domain: hardware-security-history · status: approved
 - OSWorld (auto)
 - Procgen (auto)
 - WebArena (auto)
-- AIME 2024 (auto)
+- AIME 2024 | AIME 2025 | AIME 2026 (auto)
 - BrowseComp (auto)
 - SimpleQA (auto)
 - ARC | AI2 Reasoning Challenge (auto)
@@ -361,7 +361,7 @@ id: computing-benchmark · domain: hardware-security-history · status: approved
 - tau-bench | τ-bench (auto)
 - yjit-bench (auto)
 - BitBench (auto)
-- Prolangs-C (auto)
+- Prolangs-C | Prolangs-C++ (auto)
 - agent_threat_bench (auto)
 - AIR-Bench (auto)
 - ape (auto)
@@ -528,15 +528,8 @@ id: computing-benchmark · domain: hardware-security-history · status: approved
   note: John Gustafson and Quinn Snell's Ames Laboratory benchmark scores machines in QUIPS, quality improvements per second, fixing neither problem size nor run time.
 
 ## Inbox
-- LAMMPS Benchmarks (suggested: heisenbug)
-- Speedof.me (suggested: heisenbug)
 - TPTP (Test & Performance Tools Platform) | Test & Performance Tools Platform (suggested: heisenbug)
-- x264 benchmark (suggested: leak)
-- DOE ProxyApps C++ (suggested: heisenbug)
 - OptimizerEval (suggested: heisenbug)
-- Prolangs-C++ (suggested: heisenbug)
-- AIME 2025 (suggested: race)
-- AIME 2026 (suggested: race)
 - anima (suggested: heisenbug)
 - cti_realm (suggested: heisenbug)
 - CyberSecEval 2 (suggested: heisenbug)

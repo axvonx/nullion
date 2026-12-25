@@ -124,6 +124,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:45 UTC",
    "why": "Block Truncation Coding is the ancestor of block texture compression."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: Block Truncation Coding is a general image compression algorithm and a precursor to S3TC, not a named GPU texture format. The Wikipedia hit is only a disambiguation page."
   }
  ],
  "Block Truncation Coding": [
@@ -318,6 +325,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 21:45 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/1",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:11 UTC",
+   "why": ""
   }
  ],
  "ETC2 punchthrough alpha": [
@@ -473,6 +487,13 @@
    "verdict": "alias",
    "when": "2026-12-22 21:45 UTC",
    "why": "Dreamcast PowerVR VQ is vector quantization texture compression."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "Dreamcast PowerVR2 vector-quantized texture format, distinct from PVRTC."
   }
  ],
  "RGBD": [
@@ -485,6 +506,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:45 UTC",
    "why": "Named HDR texture encoding (Babylon.js, engines), analogous to in-scope RGBE"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: RGBD is a color encoding (RGB plus a divisor/range in alpha) used to store HDR in LDR textures. It is not a GPU block compression format, and it is an encoding scheme rather than a named compression format. Out of scope."
   }
  ],
  "RXGB": [
@@ -494,6 +522,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:45 UTC",
    "why": "RXGB is a DXT5-based normal map swizzle format named in tools."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: A Doom 3 channel-swizzle layout of DXT5 (red stored in alpha), not a distinct compression format. It is a variant of DXT5."
   }
  ],
  "Real-Time DXT Compression": [
@@ -542,6 +577,16 @@
    "run": "precision check 7/10, second sample 5/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RXGB (A Doom 3 channel-swizzle layout of DXT5 (red stored in alpha), not a distinct compression format. It is a variant of DXT5.); VQ (Vector quantization is a generic technique, not a named texture format. The name is too short and generic.); BTC (Block Truncation Coding is a general image compression algorithm and a precursor to S3TC, not a named GPU texture format. The Wikipedia hit is only a disambiguation page.); RGBD (RGBD is a color encoding (RGB plus a divisor/range in alpha) used to store HDR in LDR textures. It is not a GPU block compression format, and it is an encoding scheme rather than a named compression format. Out of scope.)",
    "verdict": "unsure",
    "when": "2026-12-22 21:45 UTC",
+   "why": "Intel TSNC naming unverified; cannot confirm from knowledge"
+  },
+  {
+   "first_why": "Intel TSNC neural compression; recent, unverified naming.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:11 UTC",
    "why": "Intel TSNC naming unverified; cannot confirm from knowledge"
   }
  ],
@@ -594,6 +639,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:45 UTC",
    "why": "Vector quantization texture compression, named format in papers and Dreamcast."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: Vector quantization is a generic technique, not a named texture format. The name is too short and generic."
   }
  ],
  "VQ texture": [
@@ -626,6 +678,13 @@
    "verdict": "accept",
    "when": "2026-12-22 21:45 UTC",
    "why": "PowerVR2/Dreamcast vector-quantized texture format, named in vendor docs"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:11 UTC",
+   "why": "the precision check: No source line or article; 'VQ texture' is a generic technique description (vector quantization, used in Dreamcast VQ textures and S3TC predecessors) rather than a clearly named format, and I am unsure it counts as a distinct named format. Evidence is only model memory."
   }
  ],
  "VTC": [

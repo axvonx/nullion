@@ -31,14 +31,6 @@
    "when": "2026-12-22"
   }
  ],
- "Speak": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Speak_%28Unix%29",
-   "text": "Unix utility",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Uutry": [
   {
    "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
@@ -993,9 +985,7 @@
    "text": "dfmounts",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "dfmounts_nfs": [
+  },
   {
    "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
    "text": "dfmounts_nfs",
@@ -1009,9 +999,7 @@
    "text": "dfshares",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "dfshares_nfs": [
+  },
   {
    "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
    "text": "dfshares_nfs",
@@ -1455,9 +1443,7 @@
    "text": "ff",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "ff_ufs": [
+  },
   {
    "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
    "text": "ff_ufs",
@@ -1629,17 +1615,13 @@
    "text": "fsdb",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "fsdb_udfs": [
+  },
   {
    "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
    "text": "fsdb_udfs",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "fsdb_ufs": [
+  },
   {
    "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
    "text": "fsdb_ufs",
@@ -1675,9 +1657,7 @@
    "text": "fssnap",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "fssnap_ufs": [
+  },
   {
    "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
    "text": "fssnap_ufs",
@@ -2007,18 +1987,16 @@
    "when": "2026-12-22"
   }
  ],
- "hdid": [
-  {
-   "source": "https://github.com/tldr-pages/tldr/pages/osx",
-   "text": "hdid",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "hdiutil": [
   {
    "source": "https://github.com/tldr-pages/tldr/pages/osx",
    "text": "hdiutil",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "hdid",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -2645,25 +2623,19 @@
    "text": "labelit",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "labelit_hsfs": [
+  },
   {
    "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
    "text": "labelit_hsfs",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "labelit_udfs": [
+  },
   {
    "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
    "text": "labelit_udfs",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "labelit_ufs": [
+  },
   {
    "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
    "text": "labelit_ufs",
@@ -2785,20 +2757,18 @@
    "text": "lipo",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/tldr-pages/tldr/pages/osx",
+   "text": "llvm-lipo",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
   }
  ],
  "listdgrp": [
   {
    "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
    "text": "listdgrp",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "llvm-lipo": [
-  {
-   "source": "https://github.com/tldr-pages/tldr/pages/osx",
-   "text": "llvm-lipo",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -3051,14 +3021,6 @@
    "when": "2026-12-22"
   }
  ],
- "mail.local": [
-  {
-   "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
-   "text": "mail.local",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "mailwrapper": [
   {
    "source": "https://github.com/illumos/illumos-gate/usr/src/man/man8",
@@ -3181,9 +3143,7 @@
    "text": "mke2fs",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "mke2fs-hurd": [
+  },
   {
    "source": "https://github.com/tytso/e2fsprogs/misc",
    "text": "mke2fs-hurd",

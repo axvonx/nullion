@@ -36,3 +36,14 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Steam Christmas caching incident (2015) (suggested: race) — Remembered for exposing other users' account pages, not for downtime.
 - Zune 30 leap year freeze (2008) (suggested: leak) — Device freeze from a software bug, not a service outage.
+
+## 2026-12-25
+
+- Wikipedia (suggested: heisenbug) — the precision check: Not an outage; the site name appears only as a stray fragment in source lists. Not a named incident.
+- Bank of Queensland (suggested: heisenbug) — the precision check: Bare company name with no incident identified; the evidence is just a bank name on a bugs list, and the scope needs a named incident (who plus year).
+- Collins Aerospace (suggested: race) — the precision check: Bare vendor name. The 2025 MUSE check-in ransomware outage is real, but this answer names no incident, and it is a cyberattack remembered for airport disruption; it needs the year and incident name.
+- United Airlines (suggested: leak) — the precision check: Bare company name; United had several incidents (2015 and 2019 groundings, 2023). Does not identify one incident, and the scope requires the year when a company had several.
+- YouTube | YouTube youtube (suggested: npe) — the precision check: Bare platform name with no incident. The 2018 YouTube outage and the 2008 Pakistan BGP hijack are the real ones, so a year is needed; the CCP Games line is unrelated.
+- Atlanta ransomware attack (2018) | Atlanta government ransomware attack (suggested: heisenbug) — the precision check: Ransomware attack remembered for the intrusion and extortion. The scope excludes malware outbreaks remembered for the attack rather than an outage, although services did go down; it is borderline and leans out.
+- Colonial Pipeline ransomware attack (2021) | Colonial Pipeline ransomware attack (suggested: race) — the precision check: Ransomware attack remembered for the fuel disruption and ransom, not a computer service going down; out as malware, an attack on an operational system.
+- Jaguar Land Rover cyberattack (2025) | Jaguar Land Rover cyberattack (suggested: race) — the precision check: Cyberattack remembered for the production shutdown and the breach, a malware or ransomware incident rather than an IT service outage; leans out of scope.

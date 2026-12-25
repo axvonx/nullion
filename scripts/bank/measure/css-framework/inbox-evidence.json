@@ -45,14 +45,6 @@
    "when": "2026-12-22"
   }
  ],
- "Atomic CSS": [
-  {
-   "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
-  }
- ],
  "Atomizer": [
   {
    "source": "url:https://github.com/topics/atomic-css",
@@ -225,89 +217,67 @@
    "text": "bootswatch",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Bootswatch Cerulean": [
+  },
   {
    "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
    "text": "boot-cerulean",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Bootswatch Cosmo": [
+  },
   {
    "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
    "text": "boot-cosmo",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Bootswatch Cyborg": [
+  },
   {
    "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
    "text": "boot-cyborg",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Bootswatch Darkly": [
+  },
   {
    "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
    "text": "boot-darkly",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Bootswatch Flatly": [
+  },
   {
    "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
    "text": "boot-flatly",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Bootswatch Journal": [
+  },
   {
    "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
    "text": "boot-journal",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Bootswatch Lumen": [
+  },
   {
    "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
    "text": "boot-lumen",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Bootswatch Paper": [
+  },
   {
    "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
    "text": "boot-paper",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Bootswatch Readable": [
+  },
   {
    "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
    "text": "boot-readable",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Bootswatch Sandstone": [
+  },
   {
    "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
    "text": "boot-sandstone",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "Bootswatch Slate": [
+  },
   {
    "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
    "text": "boot-slate",
@@ -353,20 +323,6 @@
    "when": "2026-12-22"
   }
  ],
- "Clarity": [
-  {
-   "source": "github:alexpate/awesome-design-systems README.md",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Clarity Design System, VMware Clarity",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Clarity Design System": [
   {
    "source": "github:alexpate/awesome-design-systems README.md",
@@ -383,6 +339,12 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Clarity, Clarity UI, VMware Clarity",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Clarity Design System, VMware Clarity",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -451,14 +413,6 @@
    "text": "FONG",
    "via": "authority-finds.py (css-framework.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Fabric Core": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Office UI Fabric, Office UI Fabric Core",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "Flat UI": [
@@ -653,14 +607,6 @@
    "when": "2026-12-06"
   }
  ],
- "Material Components for the Web": [
-  {
-   "source": "model memory",
-   "under": "probe.json",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Material Design for Bootstrap": [
   {
    "source": "https://github.com/gabrielizalo/Awesome-CSS-Frameworks-and-UI-Libraries",
@@ -739,6 +685,12 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called Fabric Core, Fluent UI Core",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Office UI Fabric, Office UI Fabric Core",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -1029,14 +981,6 @@
    "when": "2026-12-06"
   }
  ],
- "WET-BOEW": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called WET, Web Experience Toolkit",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "WeUI": [
   {
    "source": "model memory",
@@ -1049,6 +993,12 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called WET, WET-BOEW",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called WET, Web Experience Toolkit",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -1162,46 +1112,6 @@
    "when": "2026-12-22"
   }
  ],
- "attri-bright-light-green": [
-  {
-   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
-   "text": "attri-bright-light-green",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "attri-dark-fairy-pink": [
-  {
-   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
-   "text": "attri-dark-fairy-pink",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "attri-dark-forest-green": [
-  {
-   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
-   "text": "attri-dark-forest-green",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "attri-light-fairy-pink": [
-  {
-   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
-   "text": "attri-light-fairy-pink",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "attri-midnight-green": [
-  {
-   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
-   "text": "attri-midnight-green",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "attriCSS": [
   {
    "source": "https://github.com/dbohdan/classless-css",
@@ -1212,6 +1122,36 @@
   {
    "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
    "text": "attri",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "attri-bright-light-green",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "attri-dark-fairy-pink",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "attri-dark-forest-green",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "attri-light-fairy-pink",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
+   "text": "attri-midnight-green",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -1264,17 +1204,13 @@
    "text": "awsm-white",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "awsm.css (Bigstone)": [
+  },
   {
    "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
    "text": "awsm-bigstone",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "awsm.css (Black)": [
+  },
   {
    "source": "https://github.com/dohliam/dropin-minimal-css/README.md",
    "text": "awsm-black",

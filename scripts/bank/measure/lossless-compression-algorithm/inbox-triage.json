@@ -558,6 +558,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:10 UTC",
    "why": "Music software stub; unclear whether it is a compression method"
+  },
+  {
+   "first_why": "Obscure image format; lossless status unknown.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Music software stub; unclear whether it is a compression method"
   }
  ],
  "CALIC": [
@@ -587,6 +597,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): sfArk (Source is a list of archive formats; sfArk is a program and format for SoundFont compression, not a distinctly named algorithm. Scope judges the algorithm, not the format.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:10 UTC",
+   "why": "CRI game video codec; lossless status unknown"
+  },
+  {
+   "first_why": "Game video codec; likely lossy, unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "CRI game video codec; lossless status unknown"
   }
  ],
@@ -711,6 +731,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): sfArk (Source is a list of archive formats; sfArk is a program and format for SoundFont compression, not a distinctly named algorithm. Scope judges the algorithm, not the format.)",
    "verdict": "alias",
    "when": "2026-12-22 23:10 UTC",
+   "why": "Same codec; trailing text is a wiki interlanguage marker"
+  },
+  {
+   "of": "CorePNG",
+   "outcome": "aliased to CorePNG",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Same codec; trailing text is a wiki interlanguage marker"
   }
  ],
@@ -972,6 +1000,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:10 UTC",
    "why": "Named lossless encoding of monotone integer sequences; compresses, exactly invertible."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Elias-Fano is a quasi-succinct representation of monotone integer sequences, used for compressed inverted indexes. It does compress losslessly, but it's more a data structure/encoding than a named compression algorithm in the sources; borderline, rejected as not clearly a lossless compression algorithm."
   }
  ],
  "Enhanced G-PCC": [
@@ -983,6 +1018,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): sfArk (Source is a list of archive formats; sfArk is a program and format for SoundFont compression, not a distinctly named algorithm. Scope judges the algorithm, not the format.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:10 UTC",
+   "why": "Point cloud codec with lossless modes, but mainly lossy."
+  },
+  {
+   "first_why": "Point cloud codec; lossless mode unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Point cloud codec with lossless modes, but mainly lossy."
   }
  ],
@@ -1052,6 +1097,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): sfArk (Source is a list of archive formats; sfArk is a program and format for SoundFont compression, not a distinctly named algorithm. Scope judges the algorithm, not the format.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:10 UTC",
+   "why": "Cannot confirm what FastCodec is or whether it is lossless."
+  },
+  {
+   "first_why": "Obscure codec; unclear if lossless.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Cannot confirm what FastCodec is or whether it is lossless."
   }
  ],
@@ -1290,6 +1345,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:10 UTC",
    "why": "Unknown codec; cannot verify that it is lossless."
+  },
+  {
+   "first_why": "Obscure codec; unclear if lossless.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Unknown codec; cannot verify that it is lossless."
   }
  ],
  "Implode": [
@@ -1487,6 +1552,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:10 UTC",
    "why": "Ambiguous; LAR image codec has a lossless mode."
+  },
+  {
+   "first_why": "LAR image codec has lossless mode; ambiguous name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Ambiguous; LAR image codec has a lossless mode."
   }
  ],
  "LBR": [
@@ -1506,6 +1581,14 @@
    "verdict": "alias",
    "when": "2026-12-22 23:10 UTC",
    "why": "LHA is the program/format for LZH."
+  },
+  {
+   "of": "LZH (LHA)",
+   "outcome": "aliased to LZH (LHA)",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "LHA is the program/format for LZH."
   }
  ],
  "LLAC": [
@@ -1517,6 +1600,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): sfArk (Source is a list of archive formats; sfArk is a program and format for SoundFont compression, not a distinctly named algorithm. Scope judges the algorithm, not the format.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:10 UTC",
+   "why": "Bluetooth codec branded lossless; actual losslessness unclear."
+  },
+  {
+   "first_why": "Lossless audio codec but obscure; verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Bluetooth codec branded lossless; actual losslessness unclear."
   }
  ],
@@ -1538,6 +1631,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): sfArk (Source is a list of archive formats; sfArk is a program and format for SoundFont compression, not a distinctly named algorithm. Scope judges the algorithm, not the format.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:10 UTC",
+   "why": "Cannot identify LPEC."
+  },
+  {
+   "first_why": "Obscure; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Cannot identify LPEC."
   }
  ],
@@ -1669,6 +1772,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): sfArk (Source is a list of archive formats; sfArk is a program and format for SoundFont compression, not a distinctly named algorithm. Scope judges the algorithm, not the format.)",
    "verdict": "alias",
    "when": "2026-12-22 23:10 UTC",
+   "why": "Fast-parser mode of LZSSE4"
+  },
+  {
+   "of": "LZSSE4",
+   "outcome": "aliased to LZSSE4",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Fast-parser mode of LZSSE4"
   }
  ],
@@ -1814,6 +1925,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:10 UTC",
    "why": "MT9 multitrack audio format; cannot confirm it is a lossless codec."
+  },
+  {
+   "first_why": "MT9 is obscure; unclear whether it is lossless.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "MT9 multitrack audio format; cannot confirm it is a lossless codec."
   }
  ],
  "MagicYUV": [
@@ -1889,6 +2010,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 23:10 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:10 UTC",
+   "why": ""
   }
  ],
  "Motion JPEG XR": [
@@ -1931,6 +2059,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:10 UTC",
    "why": "BBN NRV conferencing codec; lossless status unknown"
+  },
+  {
+   "first_why": "BBN NRV video codec; lossless status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "BBN NRV conferencing codec; lossless status unknown"
   }
  ],
  "Nemesis": [
@@ -1963,6 +2101,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): sfArk (Source is a list of archive formats; sfArk is a program and format for SoundFont compression, not a distinctly named algorithm. Scope judges the algorithm, not the format.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:10 UTC",
+   "why": "NewTek video codec; cannot confirm that it is lossless."
+  },
+  {
+   "first_why": "Unclear whether NT25 is lossless.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "NewTek video codec; cannot confirm that it is lossless."
   }
  ],
@@ -2016,6 +2164,13 @@
    "verdict": "alias",
    "when": "2026-12-22 23:10 UTC",
    "why": "PAQ1 is the first version of PAQ."
+  },
+  {
+   "outcome": "left: proposed as an alias of PAQ (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:10 UTC",
+   "why": ""
   }
  ],
  "PAQ6": [
@@ -2026,6 +2181,13 @@
    "verdict": "alias",
    "when": "2026-12-22 23:10 UTC",
    "why": "Early version in the PAQ family"
+  },
+  {
+   "outcome": "left: proposed as an alias of PAQ (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:10 UTC",
+   "why": ""
   }
  ],
  "PAQ7": [
@@ -2036,6 +2198,13 @@
    "verdict": "alias",
    "when": "2026-12-22 23:10 UTC",
    "why": "Version of the PAQ family."
+  },
+  {
+   "outcome": "left: proposed as an alias of PAQ (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:10 UTC",
+   "why": ""
   }
  ],
  "PAQ8HP": [
@@ -2046,6 +2215,13 @@
    "verdict": "alias",
    "when": "2026-12-22 23:10 UTC",
    "why": "PAQ8 variant."
+  },
+  {
+   "outcome": "left: proposed as an alias of PAQ (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:10 UTC",
+   "why": ""
   }
  ],
  "PAQ8L": [
@@ -2056,6 +2232,13 @@
    "verdict": "alias",
    "when": "2026-12-22 23:10 UTC",
    "why": "Version of PAQ8 family."
+  },
+  {
+   "outcome": "left: proposed as an alias of PAQ (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:10 UTC",
+   "why": ""
   }
  ],
  "PAQ8PX": [
@@ -2066,6 +2249,13 @@
    "verdict": "alias",
    "when": "2026-12-22 23:10 UTC",
    "why": "PAQ8 variant (paq8px) descendant."
+  },
+  {
+   "outcome": "left: proposed as an alias of PAQ (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:10 UTC",
+   "why": ""
   }
  ],
  "PAQ9A": [
@@ -2076,6 +2266,13 @@
    "verdict": "alias",
    "when": "2026-12-22 23:10 UTC",
    "why": "Version of the PAQ family."
+  },
+  {
+   "outcome": "left: proposed as an alias of PAQ (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:10 UTC",
+   "why": ""
   }
  ],
  "PEA": [
@@ -2617,6 +2814,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:10 UTC",
    "why": "Sony audio codec; its losslessness is unverified."
+  },
+  {
+   "first_why": "Sony audio codec; losslessness unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Sony audio codec; its losslessness is unverified."
   }
  ],
  "Sony X-OCN": [
@@ -2740,6 +2947,14 @@
    "verdict": "not asked",
    "when": "2026-12-22 23:10 UTC",
    "why": ""
+  },
+  {
+   "of": "TAK",
+   "outcome": "aliased to TAK",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Bracket expands the TAK acronym: Tom's lossless Audio Kompressor."
   }
  ],
  "TTA True Audio": [
@@ -2860,6 +3075,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:10 UTC",
    "why": "Video codec; whether it is lossless is unknown."
+  },
+  {
+   "first_why": "UHDcode is a video codec; lossless status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Video codec; whether it is lossless is unknown."
   }
  ],
  "UPX": [
@@ -2965,6 +3190,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:10 UTC",
    "why": "Possibly a lossless audio codec; cannot confirm."
+  },
+  {
+   "first_why": "WLPC unclear; may be a wavelet LPC codec.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Possibly a lossless audio codec; cannot confirm."
   }
  ],
  "WebP": [
@@ -3003,6 +3238,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): sfArk (Source is a list of archive formats; sfArk is a program and format for SoundFont compression, not a distinctly named algorithm. Scope judges the algorithm, not the format.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:10 UTC",
+   "why": "Unknown codec; no source confirms what it is."
+  },
+  {
+   "first_why": "XEB unclear codec; can't confirm lossless.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Unknown codec; no source confirms what it is."
   }
  ],
@@ -3268,6 +3513,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 23:10 UTC",
    "why": "Unknown GPU compressor; cannot confirm what it is"
+  },
+  {
+   "first_why": "obscure GPU compressor; unclear algorithm",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Unknown GPU compressor; cannot confirm what it is"
   }
  ],
  "gzip": [
@@ -3288,6 +3543,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): sfArk (Source is a list of archive formats; sfArk is a program and format for SoundFont compression, not a distinctly named algorithm. Scope judges the algorithm, not the format.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:10 UTC",
+   "why": "Unclear on Mahoney's page; the Wikipedia match is stereo audio coding, likely a namesake."
+  },
+  {
+   "first_why": "Joint frequency encoding obscure; may be real method.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Unclear on Mahoney's page; the Wikipedia match is stereo audio coding, likely a namesake."
   }
  ],
@@ -3397,6 +3662,14 @@
    "verdict": "alias",
    "when": "2026-12-22 23:10 UTC",
    "why": "Version string of misa77"
+  },
+  {
+   "of": "misa77",
+   "outcome": "aliased to misa77",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Version string of misa77"
   }
  ],
  "mzstd 0.2.15": [
@@ -3428,6 +3701,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): sfArk (Source is a list of archive formats; sfArk is a program and format for SoundFont compression, not a distinctly named algorithm. Scope judges the algorithm, not the format.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:10 UTC",
+   "why": "Possibly a Zstandard variant or fork; cannot confirm"
+  },
+  {
+   "first_why": "mzstd appears to be a Zstandard variant or implementation; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Possibly a Zstandard variant or fork; cannot confirm"
   }
  ],
@@ -3480,6 +3763,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:10 UTC",
    "why": "Specialized lossless SoundFont audio compressor with its own method"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Source is a list of archive formats; sfArk is a program and format for SoundFont compression, not a distinctly named algorithm. Scope judges the algorithm, not the format."
   }
  ],
  "unary": [
@@ -3556,6 +3846,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): sfArk (Source is a list of archive formats; sfArk is a program and format for SoundFont compression, not a distinctly named algorithm. Scope judges the algorithm, not the format.)",
    "verdict": "unsure",
    "when": "2026-12-22 23:10 UTC",
+   "why": "Unknown recent compressor; Wikipedia hit is a namesake"
+  },
+  {
+   "first_why": "zxc is a recent compressor; unclear algorithm",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Unknown recent compressor; Wikipedia hit is a namesake"
   }
  ]

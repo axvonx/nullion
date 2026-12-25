@@ -105,3 +105,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/cryptographic-hash-function.md: 8.
 - Left for you in the Inbox: 12 (12 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-25 05:16 UTC (Sonnet; its 0 unsure to Opus, which answered 0; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (9): LPS hash -> Charles–Goren–Lauter hash, ParallelHash -> ParallelHash128, TupleHash128 -> TupleHash, TurboSHAKE128 -> TurboSHAKE, TurboSHAKE256 -> TurboSHAKE, bash256 -> bash-hash, bash384 -> bash-hash, bash512 -> bash-hash, cSHAKE128 -> cSHAKE.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/cryptographic-hash-function.md: 3.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

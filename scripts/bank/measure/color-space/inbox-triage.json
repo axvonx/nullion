@@ -25,6 +25,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:58 UTC",
    "why": "Linear-light Adobe RGB, a named color space in CSS and libraries."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/4; flagged (rejected): CRPC6 (A CGATS 21 reference printing condition (characterization dataset), not a color space or encoding; akin to the excluded profile names. Evidence is a model suggestion and source lines reading 'None'.); GRACoL 2006 (Kept from memory; a print specification and characterization dataset used through ICC profiles, not a color space.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one."
   }
  ],
  "BT.1886": [
@@ -96,6 +103,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:58 UTC",
    "why": "CAM16-based JMh color space."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/4; flagged (rejected): CRPC6 (A CGATS 21 reference printing condition (characterization dataset), not a color space or encoding; akin to the excluded profile names. Evidence is a model suggestion and source lines reading 'None'.); GRACoL 2006 (Kept from memory; a print specification and characterization dataset used through ICC profiles, not a color space.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry."
   }
  ],
  "CIE LCh(uv)": [
@@ -137,6 +151,16 @@
    "verdict": "alias",
    "when": "2026-12-22 22:58 UTC",
    "why": "CGATS21 CRPC6 is the characterization data behind GRACoL 2006."
+  },
+  {
+   "first_why": "Real CGATS21 printing condition; unclear whether it counts as a color space.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/4; flagged (rejected): CRPC6 (A CGATS 21 reference printing condition (characterization dataset), not a color space or encoding; akin to the excluded profile names. Evidence is a model suggestion and source lines reading 'None'.); GRACoL 2006 (Kept from memory; a print specification and characterization dataset used through ICC profiles, not a color space.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: A CGATS 21 reference printing condition (characterization dataset), not a color space or encoding; akin to the excluded profile names. Evidence is a model suggestion and source lines reading 'None'."
   }
  ],
  "CSS color": [
@@ -191,6 +215,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:58 UTC",
    "why": "DJI D-Log is a real log encoding."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/4; flagged (rejected): CRPC6 (A CGATS 21 reference printing condition (characterization dataset), not a color space or encoding; akin to the excluded profile names. Evidence is a model suggestion and source lines reading 'None'.); GRACoL 2006 (Kept from memory; a print specification and characterization dataset used through ICC profiles, not a color space.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory."
   }
  ],
  "DICOM GSDF": [
@@ -245,6 +276,13 @@
    "verdict": "alias",
    "when": "2026-12-22 22:58 UTC",
    "why": "The OETF is part of the DaVinci Intermediate encoding."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/4; flagged (rejected): CRPC6 (A CGATS 21 reference printing condition (characterization dataset), not a color space or encoding; akin to the excluded profile names. Evidence is a model suggestion and source lines reading 'None'.); GRACoL 2006 (Kept from memory; a print specification and characterization dataset used through ICC profiles, not a color space.)",
+   "verdict": "accept",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Blackmagic's named transfer encoding; transfer schemes are in scope."
   }
  ],
  "Display P3 Linear": [
@@ -254,6 +292,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:58 UTC",
    "why": "Linear-light Display P3, a CSS predefined space."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/4; flagged (rejected): CRPC6 (A CGATS 21 reference printing condition (characterization dataset), not a color space or encoding; akin to the excluded profile names. Evidence is a model suggestion and source lines reading 'None'.); GRACoL 2006 (Kept from memory; a print specification and characterization dataset used through ICC profiles, not a color space.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry."
   }
  ],
  "Extended Linear sRGB": [
@@ -264,6 +309,16 @@
    "verdict": "alias",
    "when": "2026-12-22 22:58 UTC",
    "why": "Extended-range variant of linear sRGB."
+  },
+  {
+   "first_why": "Real named space, but may be a variant of sRGB or scRGB.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 2/4; flagged (rejected): CRPC6 (A CGATS 21 reference printing condition (characterization dataset), not a color space or encoding; akin to the excluded profile names. Evidence is a model suggestion and source lines reading 'None'.); GRACoL 2006 (Kept from memory; a print specification and characterization dataset used through ICC profiles, not a color space.)",
+   "verdict": "accept",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Named space in Apple and Vulkan APIs; linear, unbounded range, distinct encoding from sRGB."
   }
  ],
  "Extended sRGB": [
@@ -312,6 +367,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:58 UTC",
    "why": "FOGRA52 is a real CMYK characterization."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/4; flagged (rejected): CRPC6 (A CGATS 21 reference printing condition (characterization dataset), not a color space or encoding; akin to the excluded profile names. Evidence is a model suggestion and source lines reading 'None'.); GRACoL 2006 (Kept from memory; a print specification and characterization dataset used through ICC profiles, not a color space.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself."
   }
  ],
  "G18 Rec.709 Scene": [
@@ -373,6 +435,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:58 UTC",
    "why": "GRACoL is a real CMYK print standard."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/4; flagged (rejected): CRPC6 (A CGATS 21 reference printing condition (characterization dataset), not a color space or encoding; akin to the excluded profile names. Evidence is a model suggestion and source lines reading 'None'.); GRACoL 2006 (Kept from memory; a print specification and characterization dataset used through ICC profiles, not a color space.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty."
   }
  ],
  "GRACoL 2006": [
@@ -383,6 +452,16 @@
    "verdict": "alias",
    "when": "2026-12-22 22:58 UTC",
    "why": "GRACoL 2006 is the specific version of GRACoL."
+  },
+  {
+   "first_why": "Printing specification and characterization data, borderline with profiles; not identical to CRPC6.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/4; flagged (rejected): CRPC6 (A CGATS 21 reference printing condition (characterization dataset), not a color space or encoding; akin to the excluded profile names. Evidence is a model suggestion and source lines reading 'None'.); GRACoL 2006 (Kept from memory; a print specification and characterization dataset used through ICC profiles, not a color space.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Kept from memory; a print specification and characterization dataset used through ICC profiles, not a color space."
   }
  ],
  "Generic RGB": [
@@ -546,6 +625,14 @@
    "verdict": "alias",
    "when": "2026-12-22 22:58 UTC",
    "why": "Metric variant of Helmlab."
+  },
+  {
+   "of": "Helmlab",
+   "outcome": "aliased to Helmlab",
+   "run": "precision check 2/4; flagged (rejected): CRPC6 (A CGATS 21 reference printing condition (characterization dataset), not a color space or encoding; akin to the excluded profile names. Evidence is a model suggestion and source lines reading 'None'.); GRACoL 2006 (Kept from memory; a print specification and characterization dataset used through ICC profiles, not a color space.)",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Metric variant of Helmlab."
   }
  ],
  "Hunt": [
@@ -568,6 +655,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:58 UTC",
    "why": "Hunt color appearance model maps values to perceived color"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/4; flagged (rejected): CRPC6 (A CGATS 21 reference printing condition (characterization dataset), not a color space or encoding; akin to the excluded profile names. Evidence is a model suggestion and source lines reading 'None'.); GRACoL 2006 (Kept from memory; a print specification and characterization dataset used through ICC profiles, not a color space.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake."
   }
  ],
  "Hunt model": [
@@ -580,6 +674,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:58 UTC",
    "why": "Hunt color appearance model; Wikipedia files these under Color space."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/4; flagged (rejected): CRPC6 (A CGATS 21 reference printing condition (characterization dataset), not a color space or encoding; akin to the excluded profile names. Evidence is a model suggestion and source lines reading 'None'.); GRACoL 2006 (Kept from memory; a print specification and characterization dataset used through ICC profiles, not a color space.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding."
   }
  ],
  "Hunter Lab 1966 (K_ab)": [
@@ -595,6 +696,13 @@
    "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
    "verdict": "not asked",
    "when": "2026-12-22 22:58 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/4; flagged (rejected): CRPC6 (A CGATS 21 reference printing condition (characterization dataset), not a color space or encoding; akin to the excluded profile names. Evidence is a model suggestion and source lines reading 'None'.); GRACoL 2006 (Kept from memory; a print specification and characterization dataset used through ICC profiles, not a color space.)",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:10 UTC",
    "why": ""
   }
  ],
@@ -638,6 +746,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:58 UTC",
    "why": "Color designation system partitioning Munsell space into named regions."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/4; flagged (rejected): CRPC6 (A CGATS 21 reference printing condition (characterization dataset), not a color space or encoding; akin to the excluded profile names. Evidence is a model suggestion and source lines reading 'None'.); GRACoL 2006 (Kept from memory; a print specification and characterization dataset used through ICC profiles, not a color space.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color."
   }
  ],
  "ITU-R BT.2100 HLG": [
@@ -702,6 +817,14 @@
    "verdict": "alias",
    "when": "2026-12-22 22:58 UTC",
    "why": "The Coated profile is a variant of Japan Color 2001."
+  },
+  {
+   "of": "Japan Color 2001",
+   "outcome": "aliased to Japan Color 2001",
+   "run": "precision check 2/4; flagged (rejected): CRPC6 (A CGATS 21 reference printing condition (characterization dataset), not a color space or encoding; akin to the excluded profile names. Evidence is a model suggestion and source lines reading 'None'.); GRACoL 2006 (Kept from memory; a print specification and characterization dataset used through ICC profiles, not a color space.)",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "The Coated profile is a variant of Japan Color 2001."
   }
  ],
  "JzCzhz": [
@@ -733,6 +856,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:58 UTC",
    "why": "Kim et al. 2009 color appearance model, perceptual mapping"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/4; flagged (rejected): CRPC6 (A CGATS 21 reference printing condition (characterization dataset), not a color space or encoding; akin to the excluded profile names. Evidence is a model suggestion and source lines reading 'None'.); GRACoL 2006 (Kept from memory; a print specification and characterization dataset used through ICC profiles, not a color space.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count."
   }
  ],
  "LCh (D65)": [
@@ -868,6 +998,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:58 UTC",
    "why": "Linear-light ProPhoto RGB, a named space."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/4; flagged (rejected): CRPC6 (A CGATS 21 reference printing condition (characterization dataset), not a color space or encoding; akin to the excluded profile names. Evidence is a model suggestion and source lines reading 'None'.); GRACoL 2006 (Kept from memory; a print specification and characterization dataset used through ICC profiles, not a color space.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Linear-light variant of ProPhoto RGB; an alias or variant of another answer."
   }
  ],
  "Linear Rec. 2020": [
@@ -877,6 +1014,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:58 UTC",
    "why": "Linear-light Rec. 2020, a named space."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/4; flagged (rejected): CRPC6 (A CGATS 21 reference printing condition (characterization dataset), not a color space or encoding; akin to the excluded profile names. Evidence is a model suggestion and source lines reading 'None'.); GRACoL 2006 (Kept from memory; a print specification and characterization dataset used through ICC profiles, not a color space.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Linear-light variant of Rec. 2020; an alias or variant of another answer."
   }
  ],
  "Linear Rec.2020 Scene": [
@@ -912,6 +1056,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:58 UTC",
    "why": "Linear sRGB is a commonly named color space."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/4; flagged (rejected): CRPC6 (A CGATS 21 reference printing condition (characterization dataset), not a color space or encoding; akin to the excluded profile names. Evidence is a model suggestion and source lines reading 'None'.); GRACoL 2006 (Kept from memory; a print specification and characterization dataset used through ICC profiles, not a color space.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common."
   }
  ],
  "LogC4": [
@@ -972,6 +1123,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 22:58 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "precision check 2/4; flagged (rejected): CRPC6 (A CGATS 21 reference printing condition (characterization dataset), not a color space or encoding; akin to the excluded profile names. Evidence is a model suggestion and source lines reading 'None'.); GRACoL 2006 (Kept from memory; a print specification and characterization dataset used through ICC profiles, not a color space.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "OKLCH is Oklab's cylindrical form, listed separately; P3 adds a gamut."
   }
  ],
  "OKLCH (Rec. 2020)": [
@@ -994,6 +1152,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 22:58 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "precision check 2/4; flagged (rejected): CRPC6 (A CGATS 21 reference printing condition (characterization dataset), not a color space or encoding; akin to the excluded profile names. Evidence is a model suggestion and source lines reading 'None'.); GRACoL 2006 (Kept from memory; a print specification and characterization dataset used through ICC profiles, not a color space.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "OKLCH is Oklab's cylindrical form, listed separately; sRGB adds a gamut."
   }
  ],
  "OKLrCh": [
@@ -1003,6 +1168,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:58 UTC",
    "why": "Polar form of OKLrab."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/4; flagged (rejected): CRPC6 (A CGATS 21 reference printing condition (characterization dataset), not a color space or encoding; akin to the excluded profile names. Evidence is a model suggestion and source lines reading 'None'.); GRACoL 2006 (Kept from memory; a print specification and characterization dataset used through ICC profiles, not a color space.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind."
   }
  ],
  "OKLrab": [
@@ -1073,6 +1245,13 @@
    "run": "precision check 8/10, second sample 6/10; below 90%: every accepted line reviewed (30 more, 7 more flagged); flagged (stayed in the Inbox): FOGRA52 (FOGRA52 is a printing characterization data set/ICC profile (PSO Uncoated v3), not a color space itself.); iCAM06 (iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space.); Hunt model (A color appearance model, not a color space; sources are empty, and it is a model rather than a space or encoding.); GRACoL (A print characterization/specification (a press standard with reference data), not a color space itself. Source lines are empty.); CAM16-JMh (A coordinate form of the CAM16 color appearance model's JMh representation; a variant of CAM16 rather than a distinct entry.); OKLrCh (Polar (cylindrical) form of OKLab with corrected lightness (Lr); a variant of Oklab/OKLCh rather than a distinct kind.); D-Log (DJI's log transfer curve/encoding, not a color space proper; it is a gamma/log curve, and the evidence is only from memory.); ISCC–NBS (A color-naming system (ISCC–NBS System of Color Designation), not a color space or encoding mapping values to color.); Adobe RGB (1998) linear (Linear-light variant of Adobe RGB (1998) (a98_rgb_linear); alias/variant of an existing entry, not a new one.); Linear sRGB (Variant of sRGB (same primaries, linear transfer), so an alias of sRGB rather than a new entry; Off-by-one tier is also too common.); Linear ProPhoto RGB (Linear-light variant of ProPhoto RGB; an alias or variant of another answer.); Linear Rec. 2020 (Linear-light variant of Rec. 2020; an alias or variant of another answer.); Display P3 Linear (Linear variant of Display P3 (same primaries, linear transfer); a variant of another answer, not a distinct entry.)",
    "verdict": "not asked",
    "when": "2026-12-22 22:58 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/4; flagged (rejected): CRPC6 (A CGATS 21 reference printing condition (characterization dataset), not a color space or encoding; akin to the excluded profile names. Evidence is a model suggestion and source lines reading 'None'.); GRACoL 2006 (Kept from memory; a print specification and characterization dataset used through ICC profiles, not a color space.)",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:10 UTC",
    "why": ""
   }
  ],
@@ -1294,6 +1473,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 22:58 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name",
+   "run": "precision check 2/4; flagged (rejected): CRPC6 (A CGATS 21 reference printing condition (characterization dataset), not a color space or encoding; akin to the excluded profile names. Evidence is a model suggestion and source lines reading 'None'.); GRACoL 2006 (Kept from memory; a print specification and characterization dataset used through ICC profiles, not a color space.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Rec. 601 specifies a particular YCbCr variant, distinct from others like Rec. 709."
   }
  ],
  "YCoCg-R": [
@@ -1377,6 +1563,14 @@
    "verdict": "alias",
    "when": "2026-12-22 22:58 UTC",
    "why": "Polar LCh form of helmgen."
+  },
+  {
+   "of": "helmgen",
+   "outcome": "aliased to helmgen",
+   "run": "precision check 2/4; flagged (rejected): CRPC6 (A CGATS 21 reference printing condition (characterization dataset), not a color space or encoding; akin to the excluded profile names. Evidence is a model suggestion and source lines reading 'None'.); GRACoL 2006 (Kept from memory; a print specification and characterization dataset used through ICC profiles, not a color space.)",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Polar LCh form of helmgen."
   }
  ],
  "iCAM06": [
@@ -1389,6 +1583,13 @@
    "verdict": "accept",
    "when": "2026-12-22 22:58 UTC",
    "why": "Named image color appearance model, same family as CIECAM."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/4; flagged (rejected): CRPC6 (A CGATS 21 reference printing condition (characterization dataset), not a color space or encoding; akin to the excluded profile names. Evidence is a model suggestion and source lines reading 'None'.); GRACoL 2006 (Kept from memory; a print specification and characterization dataset used through ICC profiles, not a color space.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: iCAM06 is an image color appearance model, not a color space per se, though listed on the color appearance model page; it's a model rather than a space."
   }
  ],
  "lαβ": [

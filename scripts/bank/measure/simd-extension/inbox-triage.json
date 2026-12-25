@@ -7,6 +7,13 @@
    "verdict": "alias",
    "when": "2026-12-23 02:17 UTC",
    "why": "Athlon XP's 3DNow! plus SSE; a variant of 3DNow!."
+  },
+  {
+   "outcome": "left: proposed as an alias of 3DNow! (a confirmed line: the owner applies); not asked again",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:17 UTC",
+   "why": ""
   }
  ],
  "ARMv6 SIMD": [
@@ -63,6 +70,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:17 UTC",
    "why": "Intel's vendor brand for its VNNI/BF16 SIMD instruction extensions; brand names count."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: DL Boost is Intel's marketing name for a bundle of AVX-512 features (VNNI, BF16), not its own named SIMD extension; the specific extensions are AVX-512 VNNI / AVX-VNNI, so it is an umbrella brand rather than a distinct instruction set entry."
   }
  ],
  "DSP": [
@@ -105,6 +119,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:17 UTC",
    "why": "Arm dot product extension, a named Advanced SIMD subset like AVX-VNNI."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing."
   }
  ],
  "FEAT_FCMA": [
@@ -117,6 +138,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:17 UTC",
    "why": "Arm complex-number SIMD extension, named separately by architects."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'."
   }
  ],
  "FEAT_FHM": [
@@ -129,6 +157,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:17 UTC",
    "why": "Arm FP16 multiply-long SIMD extension, a named optional feature."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol."
   }
  ],
  "FEAT_RDM": [
@@ -141,6 +176,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:17 UTC",
    "why": "Armv8.1 rounding doubling multiply SIMD extension, a named feature."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'."
   }
  ],
  "FEAT_SVE_AES": [
@@ -153,6 +195,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:17 UTC",
    "why": "Optional SVE2 vector AES extension, a named vector subset."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'."
   }
  ],
  "FEAT_SVE_BitPerm": [
@@ -280,6 +329,14 @@
    "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (11 more, 2 more flagged); flagged (stayed in the Inbox): Zvfbfwma (A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension.); FEAT_SVE_AES (Arm feature flag for SVE2 AES instructions, an optional crypto sub-feature (scalar-style crypto, like AES-NI), not a SIMD extension; source line 'None'.); FEAT_DotProd (Arm feature flag for the dot-product instructions (SDOT/UDOT), a small extension of NEON rather than a named SIMD extension; the source line is 'None' so it shows nothing.); FEAT_RDM (Arm feature flag for rounding double multiply accumulate instructions (SQRDMLAH); a one-off instruction group, not a named SIMD extension; source line 'None'.); FEAT_FCMA (Arm architecture feature flag for complex number instructions (FCADD/FCMLA); a feature flag/subset of Advanced SIMD, not a standalone named SIMD extension; source line is 'None'.); FEAT_FHM (Arm feature flag for FP16 fused multiply-long instructions (FMLAL); a few instructions, not a named SIMD extension, and the FEAT_ name is a feature symbol.); Zvfhmin (Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory.)",
    "verdict": "alias",
    "when": "2026-12-23 02:17 UTC",
+   "why": "Same IBM vector facility under another name."
+  },
+  {
+   "of": "System/370 Vector Facility",
+   "outcome": "aliased to System/370 Vector Facility",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
    "why": "Same IBM vector facility under another name."
   }
  ],
@@ -588,6 +645,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:17 UTC",
    "why": "Ratified RISC-V vector BF16 widening multiply-add extension; named vector extension."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: A single RISC-V vector BF16 widening multiply-add sub-extension; a narrow part of RVV, essentially one-off instruction support, not a standalone SIMD extension."
   }
  ],
  "Zvfhmin": [
@@ -600,6 +664,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:17 UTC",
    "why": "Ratified RISC-V minimal vector half-precision extension; named vector extension."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: Zvfhmin is a RISC-V sub-extension of V adding only half-precision vector conversion (FP16 to FP32). It is not a standalone SIMD extension but a data-type subset of RVV, so it is a variant of RVV rather than its own entry. The harvested source line reads 'None' and shows nothing, and the other evidence is only model memory."
   }
  ],
  "iWMMXt2": [

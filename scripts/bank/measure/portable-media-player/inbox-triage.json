@@ -9,6 +9,13 @@
    "verdict": "accept",
    "when": "2026-12-23 01:01 UTC",
    "why": "Brand whose products are mainly budget MP3 players"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:13 UTC",
+   "why": "the precision check: AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit."
   }
  ],
  "Aigo": [
@@ -122,6 +129,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:01 UTC",
    "why": "Cannot verify this open-source player project"
+  },
+  {
+   "first_why": "Obscure open-source player project; hard to verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:13 UTC",
+   "why": "Cannot verify this open-source player project"
   }
  ],
  "Dell DJ Port": [
@@ -177,6 +194,13 @@
    "verdict": "accept",
    "when": "2026-12-23 01:01 UTC",
    "why": "Tiger/Hasbro pocket music player line using micro-cartridges"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:13 UTC",
+   "why": "the precision check: HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line."
   }
  ],
  "I-Jam": [
@@ -277,6 +301,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:01 UTC",
    "why": "Cannot verify KLH Solo as a portable player"
+  },
+  {
+   "first_why": "Cannot verify KLH Solo as a portable player line.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:13 UTC",
+   "why": "Cannot verify KLH Solo as a portable player"
   }
  ],
  "Kenwood Media Keg": [
@@ -370,6 +404,16 @@
    "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): AGPTEK (AGPTEK is a budget electronics brand that sells MP3 players, not a distinct player line; the brand alone is too generic. No source line names it, and the 'None' source text shows nothing. Tier is also a bad fit.); HitClips (HitClips are Tiger Electronics toy micro-players that play short music clips. The Wikipedia article shows they exist, but they are listed as toys and are not a portable media player line.)",
    "verdict": "unsure",
    "when": "2026-12-23 01:01 UTC",
+   "why": "Cannot verify Mura Hi-Stepper"
+  },
+  {
+   "first_why": "Obscure; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:13 UTC",
    "why": "Cannot verify Mura Hi-Stepper"
   }
  ],

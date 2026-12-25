@@ -176,7 +176,6 @@ id: documentation-generator · domain: languages-tools · status: approved
   note: TestDox began as Chris Stevenson's agiledox, which turned JUnit test method names into readable sentences, and Dan North credits it in 'Introducing BDD' as a seed of Behaviour-Driven Development.
 
 ## Inbox
-- JDiff (suggested: heisenbug)
 - Flexible REST API Visualizer (suggested: heisenbug)
 - OST (suggested: race)
 - Notabene (suggested: race)

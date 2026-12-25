@@ -178,4 +178,3 @@ id: disassembler · domain: hardware-security-history · status: approved
 
 ## Inbox
 - EDB (Evan's Debugger) | https://github.com/eteran/edb-debugger (suggested: heisenbug)
-- Godot RE Tools (suggested: heisenbug)

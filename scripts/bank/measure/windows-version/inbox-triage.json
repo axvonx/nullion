@@ -66,6 +66,13 @@
    "verdict": "accept",
    "when": "2026-12-23 01:12 UTC",
    "why": "Apollo was the internal codename for Windows Phone 8."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: Windows Phone 8 codename; listed in codenames, but ambiguous generic name. Windows Phone 8 is the actual version name, so Apollo is an alias of it and not a separate answer under the owner's rule."
   }
  ],
  "April Test Release": [
@@ -102,6 +109,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:12 UTC",
    "why": "Cannot tell which Microsoft product this codename names."
+  },
+  {
+   "first_why": "Generic Microsoft codename, unclear whether it is a Windows version.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Cannot tell which Microsoft product this codename names."
   }
  ],
  "Aspen": [
@@ -113,6 +130,16 @@
    "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (4 more, 1 more flagged); flagged (stayed in the Inbox): Apollo (Windows Phone 8 codename; listed in codenames, but ambiguous generic name. Windows Phone 8 is the actual version name, so Apollo is an alias of it and not a separate answer under the owner's rule.); Microsoft Hyper-V Server 2008 (Hyper-V Server is a standalone hypervisor product, not a Windows version; an edition-like SKU of Windows Server 2008 per the Out list.); Windows Small Business Server 2011 (Small Business Server is a Server product variant/edition of Windows Server 2008 R2, not a separate named Server release.); Windows Small Business Server 2011 Standard (An edition/SKU of Small Business Server 2011, which is out under the editions rule.); Windows Core OS (Windows Core OS is a shared componentized base layer, not a released Windows version, and no source lists it as one. It is a component, which is out of scope.); Sparta (Sparta appears on the Wikipedia codenames list, but there is no evidence it is a Windows version; it was a Microsoft Research project (Sparta, a Windows-related Singularity-like OS name not shipped). Not a Windows version or a known cancelled Windows project.); Aurora (The only evidence is the codenames list. I believe Aurora was a Small Business Server or Home Server product codename, which is an edition or SKU, not a Windows version. Unsure it names a Windows release, so it is rejected.)",
    "verdict": "unsure",
    "when": "2026-12-23 01:12 UTC",
+   "why": "Cannot tell which Microsoft product this codename names."
+  },
+  {
+   "first_why": "Generic Microsoft codename, unclear whether it is a Windows version.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Cannot tell which Microsoft product this codename names."
   }
  ],
@@ -126,6 +153,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:12 UTC",
    "why": "Cannot tell which Microsoft product this codename names."
+  },
+  {
+   "first_why": "Generic Microsoft codename, unclear whether it is a Windows version.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Cannot tell which Microsoft product this codename names."
   }
  ],
  "Athena": [
@@ -137,6 +174,16 @@
    "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (4 more, 1 more flagged); flagged (stayed in the Inbox): Apollo (Windows Phone 8 codename; listed in codenames, but ambiguous generic name. Windows Phone 8 is the actual version name, so Apollo is an alias of it and not a separate answer under the owner's rule.); Microsoft Hyper-V Server 2008 (Hyper-V Server is a standalone hypervisor product, not a Windows version; an edition-like SKU of Windows Server 2008 per the Out list.); Windows Small Business Server 2011 (Small Business Server is a Server product variant/edition of Windows Server 2008 R2, not a separate named Server release.); Windows Small Business Server 2011 Standard (An edition/SKU of Small Business Server 2011, which is out under the editions rule.); Windows Core OS (Windows Core OS is a shared componentized base layer, not a released Windows version, and no source lists it as one. It is a component, which is out of scope.); Sparta (Sparta appears on the Wikipedia codenames list, but there is no evidence it is a Windows version; it was a Microsoft Research project (Sparta, a Windows-related Singularity-like OS name not shipped). Not a Windows version or a known cancelled Windows project.); Aurora (The only evidence is the codenames list. I believe Aurora was a Small Business Server or Home Server product codename, which is an edition or SKU, not a Windows version. Unsure it names a Windows release, so it is rejected.)",
    "verdict": "unsure",
    "when": "2026-12-23 01:12 UTC",
+   "why": "Possibly an HTC device codename; cannot confirm a Windows release."
+  },
+  {
+   "first_why": "Windows Mobile page lists it, but I can't confirm which release.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Possibly an HTC device codename; cannot confirm a Windows release."
   }
  ],
@@ -174,6 +221,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:12 UTC",
    "why": "Cannot tell if this is a Windows Mobile release or device codename."
+  },
+  {
+   "first_why": "Windows Mobile page lists it, but I can't confirm which release.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Cannot tell if this is a Windows Mobile release or device codename."
   }
  ],
  "Aurora": [
@@ -186,6 +243,13 @@
    "verdict": "accept",
    "when": "2026-12-23 01:12 UTC",
    "why": "Aurora was the codename for Windows Small Business Server 2011 Essentials."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: The only evidence is the codenames list. I believe Aurora was a Small Business Server or Home Server product codename, which is an edition or SKU, not a Windows version. Unsure it names a Windows release, so it is rejected."
   }
  ],
  "Blackbird": [
@@ -210,6 +274,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:12 UTC",
    "why": "Microsoft codename; cannot confirm it denotes a Windows release"
+  },
+  {
+   "first_why": "Generic Microsoft codename, unclear whether it is a Windows version.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Microsoft codename; cannot confirm it denotes a Windows release"
   }
  ],
  "Brazil": [
@@ -221,6 +295,16 @@
    "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (4 more, 1 more flagged); flagged (stayed in the Inbox): Apollo (Windows Phone 8 codename; listed in codenames, but ambiguous generic name. Windows Phone 8 is the actual version name, so Apollo is an alias of it and not a separate answer under the owner's rule.); Microsoft Hyper-V Server 2008 (Hyper-V Server is a standalone hypervisor product, not a Windows version; an edition-like SKU of Windows Server 2008 per the Out list.); Windows Small Business Server 2011 (Small Business Server is a Server product variant/edition of Windows Server 2008 R2, not a separate named Server release.); Windows Small Business Server 2011 Standard (An edition/SKU of Small Business Server 2011, which is out under the editions rule.); Windows Core OS (Windows Core OS is a shared componentized base layer, not a released Windows version, and no source lists it as one. It is a component, which is out of scope.); Sparta (Sparta appears on the Wikipedia codenames list, but there is no evidence it is a Windows version; it was a Microsoft Research project (Sparta, a Windows-related Singularity-like OS name not shipped). Not a Windows version or a known cancelled Windows project.); Aurora (The only evidence is the codenames list. I believe Aurora was a Small Business Server or Home Server product codename, which is an edition or SKU, not a Windows version. Unsure it names a Windows release, so it is rejected.)",
    "verdict": "unsure",
    "when": "2026-12-23 01:12 UTC",
+   "why": "Microsoft codename; cannot confirm it denotes a Windows release"
+  },
+  {
+   "first_why": "Generic Microsoft codename, unclear whether it is a Windows version.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Microsoft codename; cannot confirm it denotes a Windows release"
   }
  ],
@@ -234,6 +318,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:12 UTC",
    "why": "Microsoft codename; cannot confirm what product it names"
+  },
+  {
+   "first_why": "Generic Microsoft codename, unclear whether it is a Windows version.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Microsoft codename; cannot confirm what product it names"
   }
  ],
  "Budapest": [
@@ -246,6 +340,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:12 UTC",
    "why": "Microsoft codename; cannot confirm it denotes a Windows release"
+  },
+  {
+   "first_why": "Generic Microsoft codename, unclear whether it is a Windows version.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Microsoft codename; cannot confirm it denotes a Windows release"
   }
  ],
  "Camano": [
@@ -257,6 +361,16 @@
    "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (4 more, 1 more flagged); flagged (stayed in the Inbox): Apollo (Windows Phone 8 codename; listed in codenames, but ambiguous generic name. Windows Phone 8 is the actual version name, so Apollo is an alias of it and not a separate answer under the owner's rule.); Microsoft Hyper-V Server 2008 (Hyper-V Server is a standalone hypervisor product, not a Windows version; an edition-like SKU of Windows Server 2008 per the Out list.); Windows Small Business Server 2011 (Small Business Server is a Server product variant/edition of Windows Server 2008 R2, not a separate named Server release.); Windows Small Business Server 2011 Standard (An edition/SKU of Small Business Server 2011, which is out under the editions rule.); Windows Core OS (Windows Core OS is a shared componentized base layer, not a released Windows version, and no source lists it as one. It is a component, which is out of scope.); Sparta (Sparta appears on the Wikipedia codenames list, but there is no evidence it is a Windows version; it was a Microsoft Research project (Sparta, a Windows-related Singularity-like OS name not shipped). Not a Windows version or a known cancelled Windows project.); Aurora (The only evidence is the codenames list. I believe Aurora was a Small Business Server or Home Server product codename, which is an edition or SKU, not a Windows version. Unsure it names a Windows release, so it is rejected.)",
    "verdict": "unsure",
    "when": "2026-12-23 01:12 UTC",
+   "why": "Microsoft codename; cannot confirm it denotes a Windows release"
+  },
+  {
+   "first_why": "Codename; unclear whether it is a Windows release.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Microsoft codename; cannot confirm it denotes a Windows release"
   }
  ],
@@ -366,6 +480,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:12 UTC",
    "why": "Cannot tell if this is a Windows Mobile release or device codename."
+  },
+  {
+   "first_why": "Listed on the Windows Mobile page, but I can't confirm it as a release name.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Cannot tell if this is a Windows Mobile release or device codename."
   }
  ],
  "Chelan": [
@@ -377,6 +501,16 @@
    "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (4 more, 1 more flagged); flagged (stayed in the Inbox): Apollo (Windows Phone 8 codename; listed in codenames, but ambiguous generic name. Windows Phone 8 is the actual version name, so Apollo is an alias of it and not a separate answer under the owner's rule.); Microsoft Hyper-V Server 2008 (Hyper-V Server is a standalone hypervisor product, not a Windows version; an edition-like SKU of Windows Server 2008 per the Out list.); Windows Small Business Server 2011 (Small Business Server is a Server product variant/edition of Windows Server 2008 R2, not a separate named Server release.); Windows Small Business Server 2011 Standard (An edition/SKU of Small Business Server 2011, which is out under the editions rule.); Windows Core OS (Windows Core OS is a shared componentized base layer, not a released Windows version, and no source lists it as one. It is a component, which is out of scope.); Sparta (Sparta appears on the Wikipedia codenames list, but there is no evidence it is a Windows version; it was a Microsoft Research project (Sparta, a Windows-related Singularity-like OS name not shipped). Not a Windows version or a known cancelled Windows project.); Aurora (The only evidence is the codenames list. I believe Aurora was a Small Business Server or Home Server product codename, which is an edition or SKU, not a Windows version. Unsure it names a Windows release, so it is rejected.)",
    "verdict": "unsure",
    "when": "2026-12-23 01:12 UTC",
+   "why": "Microsoft codename; cannot confirm it denotes a Windows release"
+  },
+  {
+   "first_why": "Codename; unclear whether it is a Windows release.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Microsoft codename; cannot confirm it denotes a Windows release"
   }
  ],
@@ -402,6 +536,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:12 UTC",
    "why": "Microsoft codename; cannot confirm it denotes a Windows release"
+  },
+  {
+   "first_why": "Codename; unclear whether it is a Windows release.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Microsoft codename; cannot confirm it denotes a Windows release"
   }
  ],
  "Cornerstone": [
@@ -413,6 +557,16 @@
    "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (4 more, 1 more flagged); flagged (stayed in the Inbox): Apollo (Windows Phone 8 codename; listed in codenames, but ambiguous generic name. Windows Phone 8 is the actual version name, so Apollo is an alias of it and not a separate answer under the owner's rule.); Microsoft Hyper-V Server 2008 (Hyper-V Server is a standalone hypervisor product, not a Windows version; an edition-like SKU of Windows Server 2008 per the Out list.); Windows Small Business Server 2011 (Small Business Server is a Server product variant/edition of Windows Server 2008 R2, not a separate named Server release.); Windows Small Business Server 2011 Standard (An edition/SKU of Small Business Server 2011, which is out under the editions rule.); Windows Core OS (Windows Core OS is a shared componentized base layer, not a released Windows version, and no source lists it as one. It is a component, which is out of scope.); Sparta (Sparta appears on the Wikipedia codenames list, but there is no evidence it is a Windows version; it was a Microsoft Research project (Sparta, a Windows-related Singularity-like OS name not shipped). Not a Windows version or a known cancelled Windows project.); Aurora (The only evidence is the codenames list. I believe Aurora was a Small Business Server or Home Server product codename, which is an edition or SKU, not a Windows version. Unsure it names a Windows release, so it is rejected.)",
    "verdict": "unsure",
    "when": "2026-12-23 01:12 UTC",
+   "why": "Microsoft codename; cannot confirm it denotes a Windows release"
+  },
+  {
+   "first_why": "Codename; unclear whether it is a Windows release.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Microsoft codename; cannot confirm it denotes a Windows release"
   }
  ],
@@ -426,6 +580,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:12 UTC",
    "why": "Likely Small Business Server 2008; unclear if edition or release"
+  },
+  {
+   "first_why": "Codename; unclear whether it is a Windows release.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Likely Small Business Server 2008; unclear if edition or release"
   }
  ],
  "Crescent": [
@@ -437,6 +601,16 @@
    "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (4 more, 1 more flagged); flagged (stayed in the Inbox): Apollo (Windows Phone 8 codename; listed in codenames, but ambiguous generic name. Windows Phone 8 is the actual version name, so Apollo is an alias of it and not a separate answer under the owner's rule.); Microsoft Hyper-V Server 2008 (Hyper-V Server is a standalone hypervisor product, not a Windows version; an edition-like SKU of Windows Server 2008 per the Out list.); Windows Small Business Server 2011 (Small Business Server is a Server product variant/edition of Windows Server 2008 R2, not a separate named Server release.); Windows Small Business Server 2011 Standard (An edition/SKU of Small Business Server 2011, which is out under the editions rule.); Windows Core OS (Windows Core OS is a shared componentized base layer, not a released Windows version, and no source lists it as one. It is a component, which is out of scope.); Sparta (Sparta appears on the Wikipedia codenames list, but there is no evidence it is a Windows version; it was a Microsoft Research project (Sparta, a Windows-related Singularity-like OS name not shipped). Not a Windows version or a known cancelled Windows project.); Aurora (The only evidence is the codenames list. I believe Aurora was a Small Business Server or Home Server product codename, which is an edition or SKU, not a Windows version. Unsure it names a Windows release, so it is rejected.)",
    "verdict": "unsure",
    "when": "2026-12-23 01:12 UTC",
+   "why": "Microsoft codename; cannot confirm it denotes a Windows release"
+  },
+  {
+   "first_why": "Codename; unclear whether it is a Windows release.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Microsoft codename; cannot confirm it denotes a Windows release"
   }
  ],
@@ -459,6 +633,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:12 UTC",
    "why": "Windows Mobile-related codename; release or device platform unclear"
+  },
+  {
+   "first_why": "Windows Mobile page codename; may be a release or a device.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Windows Mobile-related codename; release or device platform unclear"
   }
  ],
  "Dallas": [
@@ -480,6 +664,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:12 UTC",
    "why": "Development phase codename; unclear whether a named release"
+  },
+  {
+   "first_why": "Unclear whether this is a Windows release or only a phase.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Development phase codename; unclear whether a named release"
   }
  ],
  "Danube Phase II": [
@@ -491,6 +685,16 @@
    "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (4 more, 1 more flagged); flagged (stayed in the Inbox): Apollo (Windows Phone 8 codename; listed in codenames, but ambiguous generic name. Windows Phone 8 is the actual version name, so Apollo is an alias of it and not a separate answer under the owner's rule.); Microsoft Hyper-V Server 2008 (Hyper-V Server is a standalone hypervisor product, not a Windows version; an edition-like SKU of Windows Server 2008 per the Out list.); Windows Small Business Server 2011 (Small Business Server is a Server product variant/edition of Windows Server 2008 R2, not a separate named Server release.); Windows Small Business Server 2011 Standard (An edition/SKU of Small Business Server 2011, which is out under the editions rule.); Windows Core OS (Windows Core OS is a shared componentized base layer, not a released Windows version, and no source lists it as one. It is a component, which is out of scope.); Sparta (Sparta appears on the Wikipedia codenames list, but there is no evidence it is a Windows version; it was a Microsoft Research project (Sparta, a Windows-related Singularity-like OS name not shipped). Not a Windows version or a known cancelled Windows project.); Aurora (The only evidence is the codenames list. I believe Aurora was a Small Business Server or Home Server product codename, which is an edition or SKU, not a Windows version. Unsure it names a Windows release, so it is rejected.)",
    "verdict": "unsure",
    "when": "2026-12-23 01:12 UTC",
+   "why": "Development phase codename; unclear whether a named release"
+  },
+  {
+   "first_why": "Unclear whether this is a Windows release or only a phase.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Development phase codename; unclear whether a named release"
   }
  ],
@@ -545,6 +749,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:12 UTC",
    "why": "Cannot tell which Microsoft product this codename names."
+  },
+  {
+   "first_why": "Microsoft codename, unclear whether it is a Windows version.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Cannot tell which Microsoft product this codename names."
   }
  ],
  "Development": [
@@ -593,6 +807,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:12 UTC",
    "why": "Microsoft codename; cannot confirm it denotes a Windows release"
+  },
+  {
+   "first_why": "Codename; unclear whether it is a Windows release.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Microsoft codename; cannot confirm it denotes a Windows release"
   }
  ],
  "Dolphin": [
@@ -605,6 +829,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:12 UTC",
    "why": "Microsoft codename; cannot confirm it denotes a Windows release"
+  },
+  {
+   "first_why": "Codename; unclear whether it is a Windows release.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Microsoft codename; cannot confirm it denotes a Windows release"
   }
  ],
  "Dorado": [
@@ -616,6 +850,16 @@
    "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (4 more, 1 more flagged); flagged (stayed in the Inbox): Apollo (Windows Phone 8 codename; listed in codenames, but ambiguous generic name. Windows Phone 8 is the actual version name, so Apollo is an alias of it and not a separate answer under the owner's rule.); Microsoft Hyper-V Server 2008 (Hyper-V Server is a standalone hypervisor product, not a Windows version; an edition-like SKU of Windows Server 2008 per the Out list.); Windows Small Business Server 2011 (Small Business Server is a Server product variant/edition of Windows Server 2008 R2, not a separate named Server release.); Windows Small Business Server 2011 Standard (An edition/SKU of Small Business Server 2011, which is out under the editions rule.); Windows Core OS (Windows Core OS is a shared componentized base layer, not a released Windows version, and no source lists it as one. It is a component, which is out of scope.); Sparta (Sparta appears on the Wikipedia codenames list, but there is no evidence it is a Windows version; it was a Microsoft Research project (Sparta, a Windows-related Singularity-like OS name not shipped). Not a Windows version or a known cancelled Windows project.); Aurora (The only evidence is the codenames list. I believe Aurora was a Small Business Server or Home Server product codename, which is an edition or SKU, not a Windows version. Unsure it names a Windows release, so it is rejected.)",
    "verdict": "unsure",
    "when": "2026-12-23 01:12 UTC",
+   "why": "Microsoft codename; cannot confirm it denotes a Windows release"
+  },
+  {
+   "first_why": "Codename; unclear whether it is a Windows release.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Microsoft codename; cannot confirm it denotes a Windows release"
   }
  ],
@@ -638,6 +882,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:12 UTC",
    "why": "Microsoft codename; cannot confirm it denotes a Windows release"
+  },
+  {
+   "first_why": "Codename; unclear whether it is a Windows release.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Microsoft codename; cannot confirm it denotes a Windows release"
   }
  ],
  "Ellewood": [
@@ -649,6 +903,16 @@
    "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (4 more, 1 more flagged); flagged (stayed in the Inbox): Apollo (Windows Phone 8 codename; listed in codenames, but ambiguous generic name. Windows Phone 8 is the actual version name, so Apollo is an alias of it and not a separate answer under the owner's rule.); Microsoft Hyper-V Server 2008 (Hyper-V Server is a standalone hypervisor product, not a Windows version; an edition-like SKU of Windows Server 2008 per the Out list.); Windows Small Business Server 2011 (Small Business Server is a Server product variant/edition of Windows Server 2008 R2, not a separate named Server release.); Windows Small Business Server 2011 Standard (An edition/SKU of Small Business Server 2011, which is out under the editions rule.); Windows Core OS (Windows Core OS is a shared componentized base layer, not a released Windows version, and no source lists it as one. It is a component, which is out of scope.); Sparta (Sparta appears on the Wikipedia codenames list, but there is no evidence it is a Windows version; it was a Microsoft Research project (Sparta, a Windows-related Singularity-like OS name not shipped). Not a Windows version or a known cancelled Windows project.); Aurora (The only evidence is the codenames list. I believe Aurora was a Small Business Server or Home Server product codename, which is an edition or SKU, not a Windows version. Unsure it names a Windows release, so it is rejected.)",
    "verdict": "unsure",
    "when": "2026-12-23 01:12 UTC",
+   "why": "Microsoft codename; cannot confirm it denotes a Windows release"
+  },
+  {
+   "first_why": "Codename; unclear whether it is a Windows release.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Microsoft codename; cannot confirm it denotes a Windows release"
   }
  ],
@@ -751,6 +1015,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:12 UTC",
    "why": "Cannot tell if this is a Windows Mobile release or device codename."
+  },
+  {
+   "first_why": "Windows Mobile codename; I can't confirm which release it names.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Cannot tell if this is a Windows Mobile release or device codename."
   }
  ],
  "Freestyle": [
@@ -786,6 +1060,16 @@
    "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (4 more, 1 more flagged); flagged (stayed in the Inbox): Apollo (Windows Phone 8 codename; listed in codenames, but ambiguous generic name. Windows Phone 8 is the actual version name, so Apollo is an alias of it and not a separate answer under the owner's rule.); Microsoft Hyper-V Server 2008 (Hyper-V Server is a standalone hypervisor product, not a Windows version; an edition-like SKU of Windows Server 2008 per the Out list.); Windows Small Business Server 2011 (Small Business Server is a Server product variant/edition of Windows Server 2008 R2, not a separate named Server release.); Windows Small Business Server 2011 Standard (An edition/SKU of Small Business Server 2011, which is out under the editions rule.); Windows Core OS (Windows Core OS is a shared componentized base layer, not a released Windows version, and no source lists it as one. It is a component, which is out of scope.); Sparta (Sparta appears on the Wikipedia codenames list, but there is no evidence it is a Windows version; it was a Microsoft Research project (Sparta, a Windows-related Singularity-like OS name not shipped). Not a Windows version or a known cancelled Windows project.); Aurora (The only evidence is the codenames list. I believe Aurora was a Small Business Server or Home Server product codename, which is an edition or SKU, not a Windows version. Unsure it names a Windows release, so it is rejected.)",
    "verdict": "unsure",
    "when": "2026-12-23 01:12 UTC",
+   "why": "Microsoft codename; cannot confirm it denotes a Windows release"
+  },
+  {
+   "first_why": "Codename; unclear whether it is a Windows release.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Microsoft codename; cannot confirm it denotes a Windows release"
   }
  ],
@@ -841,6 +1125,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:12 UTC",
    "why": "Microsoft codename; cannot confirm it denotes a Windows release"
+  },
+  {
+   "first_why": "Codename; unclear whether it is a Windows release.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Microsoft codename; cannot confirm it denotes a Windows release"
   }
  ],
  "Helsinki": [
@@ -872,6 +1166,16 @@
    "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (4 more, 1 more flagged); flagged (stayed in the Inbox): Apollo (Windows Phone 8 codename; listed in codenames, but ambiguous generic name. Windows Phone 8 is the actual version name, so Apollo is an alias of it and not a separate answer under the owner's rule.); Microsoft Hyper-V Server 2008 (Hyper-V Server is a standalone hypervisor product, not a Windows version; an edition-like SKU of Windows Server 2008 per the Out list.); Windows Small Business Server 2011 (Small Business Server is a Server product variant/edition of Windows Server 2008 R2, not a separate named Server release.); Windows Small Business Server 2011 Standard (An edition/SKU of Small Business Server 2011, which is out under the editions rule.); Windows Core OS (Windows Core OS is a shared componentized base layer, not a released Windows version, and no source lists it as one. It is a component, which is out of scope.); Sparta (Sparta appears on the Wikipedia codenames list, but there is no evidence it is a Windows version; it was a Microsoft Research project (Sparta, a Windows-related Singularity-like OS name not shipped). Not a Windows version or a known cancelled Windows project.); Aurora (The only evidence is the codenames list. I believe Aurora was a Small Business Server or Home Server product codename, which is an edition or SKU, not a Windows version. Unsure it names a Windows release, so it is rejected.)",
    "verdict": "unsure",
    "when": "2026-12-23 01:12 UTC",
+   "why": "Cannot tell which Microsoft product this codename names."
+  },
+  {
+   "first_why": "Microsoft codename, unclear whether it is a Windows version.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Cannot tell which Microsoft product this codename names."
   }
  ],
@@ -921,6 +1225,16 @@
    "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (4 more, 1 more flagged); flagged (stayed in the Inbox): Apollo (Windows Phone 8 codename; listed in codenames, but ambiguous generic name. Windows Phone 8 is the actual version name, so Apollo is an alias of it and not a separate answer under the owner's rule.); Microsoft Hyper-V Server 2008 (Hyper-V Server is a standalone hypervisor product, not a Windows version; an edition-like SKU of Windows Server 2008 per the Out list.); Windows Small Business Server 2011 (Small Business Server is a Server product variant/edition of Windows Server 2008 R2, not a separate named Server release.); Windows Small Business Server 2011 Standard (An edition/SKU of Small Business Server 2011, which is out under the editions rule.); Windows Core OS (Windows Core OS is a shared componentized base layer, not a released Windows version, and no source lists it as one. It is a component, which is out of scope.); Sparta (Sparta appears on the Wikipedia codenames list, but there is no evidence it is a Windows version; it was a Microsoft Research project (Sparta, a Windows-related Singularity-like OS name not shipped). Not a Windows version or a known cancelled Windows project.); Aurora (The only evidence is the codenames list. I believe Aurora was a Small Business Server or Home Server product codename, which is an edition or SKU, not a Windows version. Unsure it names a Windows release, so it is rejected.)",
    "verdict": "unsure",
    "when": "2026-12-23 01:12 UTC",
+   "why": "Microsoft codename; cannot confirm whether it names a Windows release."
+  },
+  {
+   "first_why": "Codename; unclear whether it is a Windows release.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Microsoft codename; cannot confirm whether it names a Windows release."
   }
  ],
@@ -1014,6 +1328,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:12 UTC",
    "why": "Cannot tell which Microsoft product this codename names."
+  },
+  {
+   "first_why": "Microsoft codename, unclear whether it is a Windows version.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Cannot tell which Microsoft product this codename names."
   }
  ],
  "Kumo": [
@@ -1095,6 +1419,13 @@
    "verdict": "accept",
    "when": "2026-12-23 01:12 UTC",
    "why": "Standalone Windows Server-based release from the Server line."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: Hyper-V Server is a standalone hypervisor product, not a Windows version; an edition-like SKU of Windows Server 2008 per the Out list."
   }
  ],
  "Milan": [
@@ -1170,6 +1501,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:12 UTC",
    "why": "Microsoft codename; cannot confirm a Windows release mapping."
+  },
+  {
+   "first_why": "Codename; unclear whether it names a Windows release.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Microsoft codename; cannot confirm a Windows release mapping."
   }
  ],
  "Palm-size PC": [
@@ -1221,6 +1562,16 @@
    "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (4 more, 1 more flagged); flagged (stayed in the Inbox): Apollo (Windows Phone 8 codename; listed in codenames, but ambiguous generic name. Windows Phone 8 is the actual version name, so Apollo is an alias of it and not a separate answer under the owner's rule.); Microsoft Hyper-V Server 2008 (Hyper-V Server is a standalone hypervisor product, not a Windows version; an edition-like SKU of Windows Server 2008 per the Out list.); Windows Small Business Server 2011 (Small Business Server is a Server product variant/edition of Windows Server 2008 R2, not a separate named Server release.); Windows Small Business Server 2011 Standard (An edition/SKU of Small Business Server 2011, which is out under the editions rule.); Windows Core OS (Windows Core OS is a shared componentized base layer, not a released Windows version, and no source lists it as one. It is a component, which is out of scope.); Sparta (Sparta appears on the Wikipedia codenames list, but there is no evidence it is a Windows version; it was a Microsoft Research project (Sparta, a Windows-related Singularity-like OS name not shipped). Not a Windows version or a known cancelled Windows project.); Aurora (The only evidence is the codenames list. I believe Aurora was a Small Business Server or Home Server product codename, which is an edition or SKU, not a Windows version. Unsure it names a Windows release, so it is rejected.)",
    "verdict": "unsure",
    "when": "2026-12-23 01:12 UTC",
+   "why": "Microsoft codename; unclear whether it names a Windows release."
+  },
+  {
+   "first_why": "Microsoft codename; unclear if a Windows release.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Microsoft codename; unclear whether it names a Windows release."
   }
  ],
@@ -1353,6 +1704,13 @@
    "verdict": "accept",
    "when": "2026-12-23 01:12 UTC",
    "why": "Codename of Windows for Workgroups 3.1."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: Sparta appears on the Wikipedia codenames list, but there is no evidence it is a Windows version; it was a Microsoft Research project (Sparta, a Windows-related Singularity-like OS name not shipped). Not a Windows version or a known cancelled Windows project."
   }
  ],
  "Springboard": [
@@ -1377,6 +1735,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:12 UTC",
    "why": "Microsoft codename; cannot confirm a Windows release mapping."
+  },
+  {
+   "first_why": "Codename; unclear whether it is a Windows release.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Microsoft codename; cannot confirm a Windows release mapping."
   }
  ],
  "Sunrise Atelier": [
@@ -1400,6 +1768,16 @@
    "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (4 more, 1 more flagged); flagged (stayed in the Inbox): Apollo (Windows Phone 8 codename; listed in codenames, but ambiguous generic name. Windows Phone 8 is the actual version name, so Apollo is an alias of it and not a separate answer under the owner's rule.); Microsoft Hyper-V Server 2008 (Hyper-V Server is a standalone hypervisor product, not a Windows version; an edition-like SKU of Windows Server 2008 per the Out list.); Windows Small Business Server 2011 (Small Business Server is a Server product variant/edition of Windows Server 2008 R2, not a separate named Server release.); Windows Small Business Server 2011 Standard (An edition/SKU of Small Business Server 2011, which is out under the editions rule.); Windows Core OS (Windows Core OS is a shared componentized base layer, not a released Windows version, and no source lists it as one. It is a component, which is out of scope.); Sparta (Sparta appears on the Wikipedia codenames list, but there is no evidence it is a Windows version; it was a Microsoft Research project (Sparta, a Windows-related Singularity-like OS name not shipped). Not a Windows version or a known cancelled Windows project.); Aurora (The only evidence is the codenames list. I believe Aurora was a Small Business Server or Home Server product codename, which is an edition or SKU, not a Windows version. Unsure it names a Windows release, so it is rejected.)",
    "verdict": "unsure",
    "when": "2026-12-23 01:12 UTC",
+   "why": "Microsoft codename; cannot confirm a Windows release mapping."
+  },
+  {
+   "first_why": "Codename; unclear whether it is a Windows release.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Microsoft codename; cannot confirm a Windows release mapping."
   }
  ],
@@ -1431,6 +1809,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:12 UTC",
    "why": "Microsoft codename; cannot confirm a Windows release mapping."
+  },
+  {
+   "first_why": "Codename; unclear whether it is a Windows release.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Microsoft codename; cannot confirm a Windows release mapping."
   }
  ],
  "Triton": [
@@ -1454,6 +1842,16 @@
    "run": "precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (4 more, 1 more flagged); flagged (stayed in the Inbox): Apollo (Windows Phone 8 codename; listed in codenames, but ambiguous generic name. Windows Phone 8 is the actual version name, so Apollo is an alias of it and not a separate answer under the owner's rule.); Microsoft Hyper-V Server 2008 (Hyper-V Server is a standalone hypervisor product, not a Windows version; an edition-like SKU of Windows Server 2008 per the Out list.); Windows Small Business Server 2011 (Small Business Server is a Server product variant/edition of Windows Server 2008 R2, not a separate named Server release.); Windows Small Business Server 2011 Standard (An edition/SKU of Small Business Server 2011, which is out under the editions rule.); Windows Core OS (Windows Core OS is a shared componentized base layer, not a released Windows version, and no source lists it as one. It is a component, which is out of scope.); Sparta (Sparta appears on the Wikipedia codenames list, but there is no evidence it is a Windows version; it was a Microsoft Research project (Sparta, a Windows-related Singularity-like OS name not shipped). Not a Windows version or a known cancelled Windows project.); Aurora (The only evidence is the codenames list. I believe Aurora was a Small Business Server or Home Server product codename, which is an edition or SKU, not a Windows version. Unsure it names a Windows release, so it is rejected.)",
    "verdict": "unsure",
    "when": "2026-12-23 01:12 UTC",
+   "why": "Microsoft codename; cannot confirm a Windows release mapping."
+  },
+  {
+   "first_why": "Codename; unclear whether it is a Windows release.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Microsoft codename; cannot confirm a Windows release mapping."
   }
  ],
@@ -1537,6 +1935,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:12 UTC",
    "why": "Cannot tell which CE/Mobile release, if any, this names."
+  },
+  {
+   "first_why": "Windows Mobile/CE codename; I can't confirm which release it names.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Cannot tell which CE/Mobile release, if any, this names."
   }
  ],
  "Viper": [
@@ -1616,6 +2024,14 @@
    "verdict": "alias",
    "when": "2026-12-23 01:12 UTC",
    "why": "Core is one variant of Windows 10 IoT"
+  },
+  {
+   "of": "Windows 10 IoT",
+   "outcome": "aliased to Windows 10 IoT",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Core is one variant of Windows 10 IoT"
   }
  ],
  "Windows 2.01": [
@@ -1647,6 +2063,13 @@
    "verdict": "accept",
    "when": "2026-12-23 01:12 UTC",
    "why": "Publicly named Windows platform project, used by cancelled Windows 10X."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: Windows Core OS is a shared componentized base layer, not a released Windows version, and no source lists it as one. It is a component, which is out of scope."
   }
  ],
  "Windows Embedded NavReady": [
@@ -1792,6 +2215,13 @@
    "verdict": "accept",
    "when": "2026-12-23 01:12 UTC",
    "why": "Windows Small Business Server 2011 was a named Server release."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: Small Business Server is a Server product variant/edition of Windows Server 2008 R2, not a separate named Server release."
   }
  ],
  "Windows Small Business Server 2011 Essentials": [
@@ -1816,6 +2246,13 @@
    "verdict": "accept",
    "when": "2026-12-23 01:12 UTC",
    "why": "Named Small Business Server 2011 release, listed among Windows versions."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: An edition/SKU of Small Business Server 2011, which is out under the editions rule."
   }
  ],
  "Windows Storage Server": [

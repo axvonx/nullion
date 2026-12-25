@@ -58,3 +58,14 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-23, taken out of play by accepted-audit.py
 
 - STEPEngine — STEP file-format toolkit, interchange rather than a CAD program
+
+## 2026-12-25
+
+- CLO3D (suggested: race) — the precision check: Clo3D is 3D garment/fashion design software, not CAD for precise models of physical engineered things in the scope; listed on Wikipedia CAD history page but it is apparel simulation/art-leaning. Reject.
+- Materialise Mimics (suggested: race) — the precision check: Listed in the Wikipedia CAD category, but Mimics is medical image segmentation/3D reconstruction software, not a tool for designing precise models of physical things; borderline, leaning out of scope.
+- Scan2CAD (suggested: race) — the precision check: In Wikipedia CAD category, but it is a raster-to-vector conversion tool, not a program for designing models; borderline. Treated as a converter, not CAD. Tier would be race at best.
+- 3D Slash (suggested: heisenbug) — the precision check: Block-based 3D modeling tool for beginners, closer to a toy/art tool than precise engineering CAD, though listed in the Wikipedia CAD category; similar to Tinkercad it could count, but it is weak. Leaning out.
+- DriveWorks (suggested: race) — the precision check: Design automation add-on for SOLIDWORKS (configurator/rules engine), not itself a CAD program; borderline, treated as an add-on tool. Tier would be heisenbug-ish.
+- Gmsh (suggested: race) — the precision check: Finite-element mesh generator; although it has a built-in CAD-ish geometry module, it is primarily a CAE meshing tool, i.e. analysis pre-processing rather than a CAD program.
+- STAAD (suggested: leak) — the precision check: Structural analysis and design software (CAE), primarily analysis rather than precise drawing/modeling; out as pure analysis tool. Tier would be race.
+- ATMOS (suggested: heisenbug) — the precision check: Listed on Wikipedia CAD history/kernel pages, but ATMOS there is a historical system with no verifiable identity as a CAD program; the article is a disambiguation. Unsure, reject.

@@ -10,6 +10,14 @@
    "verdict": "alias",
    "when": "2026-12-23 00:51 UTC",
    "why": "Generic name for the ATX12V 4/8-pin power connector."
+  },
+  {
+   "of": "ATX12V",
+   "outcome": "aliased to ATX12V",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Generic name for the ATX12V 4/8-pin power connector."
   }
  ],
  "1 MHz bus": [
@@ -64,6 +72,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 00:51 UTC",
+   "why": "Family of PCIe 6/8-pin power connectors."
+  },
+  {
+   "of": "PCIe 8-pin power connector",
+   "outcome": "aliased to PCIe 8-pin power connector",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "Family of PCIe 6/8-pin power connectors."
   }
  ],
@@ -162,6 +178,14 @@
    "verdict": "alias",
    "when": "2026-12-23 00:51 UTC",
    "why": "Amiga video port is the DB-23 connector."
+  },
+  {
+   "of": "DB-23",
+   "outcome": "aliased to DB-23",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Amiga video port is the DB-23 connector."
   }
  ],
  "Amphenol 50-pin": [
@@ -183,6 +207,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 00:51 UTC",
+   "why": "Generic description of the standard audio jack."
+  },
+  {
+   "first_why": "Generic jack; may duplicate 3.5 mm TRS jack.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "3.5 mm TRS jack",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "Generic description of the standard audio jack."
   }
  ],
@@ -360,6 +395,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:51 UTC",
    "why": "Proprietary Yamaha MIDI-like port, a real named physical port."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug."
   }
  ],
  "Digital Interface for Video and Audio": [
@@ -678,6 +720,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:51 UTC",
    "why": "Insulation-displacement connector, a named connector family used on ribbon cables."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique."
   }
  ],
  "IDC connector": [
@@ -833,6 +882,14 @@
    "verdict": "alias",
    "when": "2026-12-23 00:51 UTC",
    "why": "Minijack is another name for the 3.5 mm jack."
+  },
+  {
+   "of": "3.5 mm TRS jack",
+   "outcome": "left: alias of '3.5 mm TRS jack', which is no tiered answer",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Mini-jack is the common name for the 3.5 mm phone connector."
   }
  ],
  "Molex Mini-Fit Jr": [
@@ -918,6 +975,14 @@
    "verdict": "alias",
    "when": "2026-12-23 00:51 UTC",
    "why": "P4 connector is another name for the ATX12V 4-pin."
+  },
+  {
+   "of": "ATX12V / EPS12V power connector",
+   "outcome": "aliased to ATX12V / EPS12V power connector",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "P4 connector is another name for the ATX12V 4-pin."
   }
  ],
  "P8/P9": [
@@ -927,6 +992,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 00:51 UTC",
+   "why": "P8/P9 are the two AT power plugs."
+  },
+  {
+   "of": "AT power connector",
+   "outcome": "aliased to AT power connector",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
    "why": "P8/P9 are the two AT power plugs."
   }
  ],
@@ -1257,6 +1330,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:51 UTC",
    "why": "SFP cage ports on switches are a named physical pluggable interface."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module."
   }
  ],
  "Smart Connector": [
@@ -1406,6 +1486,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:51 UTC",
    "why": "Twinax connectors and ports on IBM midrange terminals are a real named connector."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type."
   }
  ],
  "Unified Display Interface": [
@@ -1462,6 +1549,14 @@
    "verdict": "alias",
    "when": "2026-12-23 00:51 UTC",
    "why": "Abbreviation of Video-in video-out."
+  },
+  {
+   "of": "Video-in video-out",
+   "outcome": "aliased to Video-in video-out",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Abbreviation of Video-in video-out."
   }
  ],
  "Video-in video-out": [
@@ -1515,6 +1610,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:51 UTC",
    "why": "10G pluggable transceiver port form factor on routers and switches."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC."
   }
  ],
  "XTX": [

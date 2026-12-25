@@ -83,6 +83,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:12 UTC",
    "why": "Pin-count variant of SO-DIMM"
+  },
+  {
+   "of": "SO-DIMM",
+   "outcome": "aliased to SO-DIMM",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Pin-count variant of SO-DIMM"
   }
  ],
  "A-RAM": [
@@ -126,6 +134,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 02:12 UTC",
    "why": "Unknown term; no article or description to identify it"
+  },
+  {
+   "first_why": "BTDi is unclear; likely a module or interface term, needs owner check.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Unknown term; no article or description to identify it"
   }
  ],
  "Battery-backed RAM": [
@@ -163,6 +181,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:12 UTC",
    "why": "Real historical memory (Computational RAM); the 'CRAM' name is ambiguous but plausible"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept."
   }
  ],
  "CXL memory": [
@@ -234,6 +259,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:12 UTC",
    "why": "DDR2 module form of DDR2"
+  },
+  {
+   "of": "DDR2",
+   "outcome": "left: alias of 'DDR2', which is no tiered answer",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "DDR2 memory in DIMM form, not a separate technology."
   }
  ],
  "DDR2 SDRAM": [
@@ -252,6 +285,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:12 UTC",
    "why": "DDR2 SDRAM is the full name of DDR2"
+  },
+  {
+   "of": "DDR2",
+   "outcome": "left: alias of 'DDR2', which is no tiered answer",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Full name of the DDR2 generation."
   }
  ],
  "DDR2 SO-DIMM": [
@@ -261,6 +302,14 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
    "verdict": "alias",
    "when": "2026-12-23 02:12 UTC",
+   "why": "A specific DDR2 SO-DIMM product description"
+  },
+  {
+   "of": "SO-DIMM",
+   "outcome": "aliased to SO-DIMM",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
    "why": "A specific DDR2 SO-DIMM product description"
   }
  ],
@@ -272,6 +321,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:12 UTC",
    "why": "Speed grade of DDR2"
+  },
+  {
+   "of": "DDR2",
+   "outcome": "left: alias of 'DDR2', which is no tiered answer",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Speed grade of DDR2."
   }
  ],
  "DDR2-400": [
@@ -282,6 +339,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:12 UTC",
    "why": "Speed grade of DDR2"
+  },
+  {
+   "of": "DDR2",
+   "outcome": "left: alias of 'DDR2', which is no tiered answer",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Speed grade of DDR2."
   }
  ],
  "DDR2-533": [
@@ -292,6 +357,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:12 UTC",
    "why": "Speed grade of DDR2"
+  },
+  {
+   "of": "DDR2",
+   "outcome": "left: alias of 'DDR2', which is no tiered answer",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Speed grade of DDR2."
   }
  ],
  "DDR3 SDRAM": [
@@ -310,6 +383,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:12 UTC",
    "why": "DDR3 SDRAM is the full name of DDR3"
+  },
+  {
+   "of": "DDR3",
+   "outcome": "left: alias of 'DDR3', which is no tiered answer",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Full name of the DDR3 generation."
   }
  ],
  "DDR3 SO-DIMM": [
@@ -319,6 +400,14 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
    "verdict": "alias",
    "when": "2026-12-23 02:12 UTC",
+   "why": "DDR3 variant of SO-DIMM module"
+  },
+  {
+   "of": "SO-DIMM",
+   "outcome": "aliased to SO-DIMM",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
    "why": "DDR3 variant of SO-DIMM module"
   }
  ],
@@ -344,6 +433,17 @@
    "verdict": "alias",
    "when": "2026-12-23 02:12 UTC",
    "why": "Low-voltage reduced-standby variant of DDR3"
+  },
+  {
+   "first_why": "DDR3L-RS is a DDR3 low-voltage variant; may be an alias of DDR3.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "DDR3",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Low-voltage reduced-standby variant of DDR3"
   }
  ],
  "DDR4 SO-DIMM": [
@@ -354,6 +454,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:12 UTC",
    "why": "DDR4 SO-DIMM is a variant of SO-DIMM"
+  },
+  {
+   "of": "SO-DIMM",
+   "outcome": "aliased to SO-DIMM",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "DDR4 SO-DIMM is a variant of SO-DIMM"
   }
  ],
  "DDR5 SO-DIMM": [
@@ -363,6 +471,14 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
    "verdict": "alias",
    "when": "2026-12-23 02:12 UTC",
+   "why": "DDR5 SO-DIMM is a variant of SO-DIMM"
+  },
+  {
+   "of": "SO-DIMM",
+   "outcome": "aliased to SO-DIMM",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
    "why": "DDR5 SO-DIMM is a variant of SO-DIMM"
   }
  ],
@@ -436,6 +552,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:12 UTC",
    "why": "Named DRAM type/generation (FPM DRAM), a real memory technology."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry."
   }
  ],
  "Ferroelectric tunnel junction": [
@@ -473,6 +596,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:12 UTC",
    "why": "Floating-gate MOSFET memory cell is a named cell technology underlying EPROM and flash"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries."
   }
  ],
  "Floating-gate MOSFET": [
@@ -495,6 +625,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:12 UTC",
    "why": "Floating-gate cell technology underlying EPROM, EEPROM and flash"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: A transistor device type, not a named memory technology itself; it is the cell underlying flash/EEPROM, which are the proper entries."
   }
  ],
  "GDDR2": [
@@ -726,6 +863,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:12 UTC",
    "why": "MicroDIMM is a smaller module form; module variant of SO-DIMM class"
+  },
+  {
+   "of": "SO-DIMM",
+   "outcome": "aliased to SO-DIMM",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "MicroDIMM is a smaller module form; module variant of SO-DIMM class"
   }
  ],
  "Mitsubishi MH8S64APHC-6 DIMM": [
@@ -827,6 +972,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:12 UTC",
    "why": "Module rating for DDR2-667"
+  },
+  {
+   "of": "DDR2",
+   "outcome": "left: alias of 'DDR2', which is no tiered answer",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "DDR2 module speed designation."
   }
  ],
  "PSRAM": [
@@ -876,6 +1029,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:12 UTC",
    "why": "Named on-chip memory, like CPU cache"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "the precision check: Registers are CPU architectural storage, not a named memory technology; also plural inflection of an architecture concept outside the listed sub-kinds."
   }
  ],
  "Programmable fuse ROM": [
@@ -916,6 +1076,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:12 UTC",
    "why": ""
+  },
+  {
+   "of": "RIMM",
+   "outcome": "aliased to RIMM",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "184-pin only describes the RIMM module's pin count."
   }
  ],
  "RIMM (Rambus Inline Memory Module)": [
@@ -925,6 +1093,14 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:12 UTC",
    "why": ""
+  },
+  {
+   "of": "RIMM",
+   "outcome": "aliased to RIMM",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Bracket is the expansion of RIMM."
   }
  ],
  "Rambus DRAM (RDRAM)": [
@@ -1065,6 +1241,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:12 UTC",
    "why": "Same STT-MRAM technology, variant name"
+  },
+  {
+   "of": "Spin-transfer torque RAM",
+   "outcome": "aliased to STT-RAM",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
+   "why": "Same STT-MRAM technology, variant name"
   }
  ],
  "TTRAM": [
@@ -1138,6 +1322,14 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): CRAM (Listed on Template:Data_storage, but the only article is a disambiguation page. Likely Core Rope/Card RAM or a namesake; unclear it names a distinct memory technology, so it is not safe to accept.); Fast Page Mode DRAM (Spelled-out variant of FPM DRAM, a duplicate of the kept entry, so it is an alias and not a new entry.); Floating-gate MOS memory (Source line 'MOS memory floating-gate' is a navbox category label, not a named kind; it describes floating-gate cell tech generically, and floating-gate flash/EEPROM are covered by other entries.)",
    "verdict": "alias",
    "when": "2026-12-23 02:12 UTC",
+   "why": "V-NAND is Samsung's name for 3D NAND"
+  },
+  {
+   "of": "3D NAND",
+   "outcome": "aliased to 3D NAND",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:17 UTC",
    "why": "V-NAND is Samsung's name for 3D NAND"
   }
  ],

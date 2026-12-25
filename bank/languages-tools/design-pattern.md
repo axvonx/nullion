@@ -307,6 +307,3 @@ id: design-pattern · domain: languages-tools · status: approved
 ## Bit Flip
 - strangler fig | Strangler | Strangler Fig pattern | Strangler Application
   note: Martin Fowler named it in 2004 after the strangler fig vines he saw in Queensland's rainforest, which grow around a host tree until they replace it, as a metaphor for gradually replacing a legacy system.
-
-## Inbox
-- Higher-Order Component (suggested: npe)

@@ -139,3 +139,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - ALE | Asynchronous Lint Engine — Vim plugin that runs other linters; an editor integration, not an analyser
 - Herbie — Floating-point expression rewriter using input sampling, not a static bug finder
 - WhiteHat Sentinel | WhiteHat Application Security Platform — WhiteHat Sentinel is mainly dynamic web scanning; the static product is Sentinel Source
+
+## 2026-12-25
+
+- GitGuardian (suggested: leak) — the precision check: GitGuardian is a secrets detection service (scans repos for leaked credentials); listed by NIST, but it is mostly a secret scanner, borderline; accepted as security scanner only loosely. Marked false as not code bug/vulnerability analysis proper.
+- cqmetrics ⚠️ (suggested: race) — the precision check: Name has a warning emoji appended, a variant of the listing text; cqmetrics itself is a code-quality metrics tool, not a bug finder, so not a clear fit.
+- stc ⚠️ (suggested: heisenbug) — the precision check: The name includes a warning emoji, a list-formatting artifact from the analysis-tools-dev page. 'stc' is a short abbreviation (3 characters) and a not-clearly-identified tool, so it is not a verifiable named static analyser. Reject.

@@ -1153,3 +1153,66 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - CloudGoat (suggested: race) — Intentionally vulnerable AWS environment for training.
 - KICS (suggested: heisenbug) — IaC static analysis, defensive.
 - tfsec (suggested: heisenbug) — Terraform static analysis, defensive.
+
+## 2026-12-25
+
+- $ hURL (suggested: heisenbug) — the precision check: Kali lists hURL (hex/URL encoder/decoder), a data encoding utility, not a pentest tool in the scope sense; the listed name '$ hURL' is also a formatting artifact.
+- Docker Bench for Security (suggested: race) — the precision check: Real Docker CIS-benchmark audit script, a configuration auditor rather than a pen-testing tool; listed in Awesome-Pentest though. Borderline; tier Race too shallow.
+- JCS (suggested: heisenbug) — the precision check: Only a bare acronym from a list; Wikipedia page is a disambiguation. Cannot confirm it is a distinct named tool (Java Class Sniffer?). Unsure it exists as a pentest tool.
+- bluez-hcidump (suggested: leak) — the precision check: A Linux Bluetooth HCI packet dump utility from the BlueZ package. It is a generic packet sniffer, not a pentest tool in its own right. Listing on removed-tools alone does not make it one.
+- de4dot (suggested: heisenbug) — the precision check: de4dot is a .NET deobfuscator/unpacker for reverse engineering, not a penetration testing tool; listed only in Kali removed tools.
+- HTTrack | httrack httrack $ httrack (suggested: leak) — the precision check: HTTrack is a website copier/mirroring utility, not a penetration testing tool in itself, despite being on Kali's list.
+- ExifTool | libimage-exiftool-perl $ exiftool (suggested: leak) — the precision check: ExifTool is a metadata reader/editor, a general utility rather than a pen-testing tool, though used in OSINT.
+- mcp-kali-server | mcp-kali-server $ kali-server-mcp (suggested: heisenbug) — the precision check: An MCP bridge server exposing Kali to AI clients, not itself a pen-testing tool; too new and a connector.
+- radare2 | radare2 libradare2-6.0.0t64 (suggested: race) — the precision check: A reverse engineering framework and disassembler, not a penetration testing tool by the scope; it is closer to a debugger/RE tool. Rejected as out of scope.
+- Cutter | rizin-cutter librizin-cutter-dev (suggested: race) — the precision check: A reverse engineering GUI for Rizin, not a penetration testing tool; out of scope.
+- tcpflow tcpflow $ tcpflow (suggested: race) — the precision check: Scraped listing line with junk text; the real tool is tcpflow, a TCP stream sniffer. The answer as written is a malformed variant, not the clean name.
+- $ arp-fingerprint (suggested: leak) — the precision check: Name has a literal '$ ' shell-prompt prefix from scraping; the real tool arp-fingerprint is a variant spelling of the bare name, so this exact string is not a valid answer.
+- $ astraceroute (suggested: heisenbug) — the precision check: Name carries a literal '$ ' prompt prefix from scraping; astraceroute is real (netsniff-ng suite), but this string is a malformed variant of the bare name.
+- besside-ng-crawler (suggested: heisenbug) — the precision check: Kali lists it, but it is a helper script bundled with Aircrack-ng (besside-ng), not a standalone named tool; effectively part of another tool.
+- $ buddy-ng (suggested: off-by-one) — the precision check: Aircrack-ng suite helper (easside-ng companion server), a component of Aircrack-ng rather than a standalone tool; the name also has a stray '$' prefix. Tier Off-by-one is clearly wrong.
+- $ cge.pl (suggested: heisenbug) — the precision check: A Perl script (Common Gateway Exploit? a script within a package), a single script rather than a named tool; stray '$' prefix.
+- dnsspoof (suggested: leak) — the precision check: A command within the dsniff suite, not a standalone project name; dsniff is the tool. Tier Memory leak is plausible but it is a component.
+- GDB (suggested: npe) — the precision check: GNU Debugger is a general-purpose debugger; the scope only counts debuggers when used in exploit work (Immunity Debugger), and generic debugger is out. Tier NPE would be too common for pentest tools.
+- $ prettypacket (suggested: heisenbug) — the precision check: The leading '$ ' is a shell prompt artifact, not part of the name. prettypacket is a packet-capture pretty-printer in Kali's list, but this entry is a malformed variant of the bare name.
+- smbclient (suggested: npe) — the precision check: A Samba client utility for SMB shares, a plain generic client rather than a dedicated pentest tool. The Impacket example script of the same name is a module inside a tool. It is also an alias of Samba's client.
+- snmpwalk (suggested: npe) — the precision check: A command from Net-SNMP, a single command inside a tool suite; scope excludes command names.
+- socat (suggested: leak) — the precision check: General-purpose relay utility (netcat-like), not a pen-testing tool per se; tier 'Memory leak' is not plausible.
+- Censys (suggested: leak) — the precision check: Censys is an internet-wide scanning search engine and online service, not a program testers run; it is in awesome-pentest as a service. Borderline OSINT, but treated as a service rather than a tool.
+- Bandit (suggested: leak) — the precision check: Python static code security linter, not a penetration testing tool; the awesome-pentest listing is for code analysis, and the Wikipedia hit is a namesake.
+- Binary Ninja (suggested: leak) — the precision check: Reverse-engineering disassembler/decompiler, a debugger-adjacent analysis tool rather than a pentest tool under the scope; not in the sub-kinds.
+- BinDiff (suggested: race) — the precision check: Binary diffing tool for reverse engineering, not a pentest tool per the scope.
+- bitdump (suggested: heisenbug) — the precision check: Bit-level dump utility for analysis; unclear it is a pentest tool, generic-sounding.
+- cvechecker (suggested: race) — the precision check: Real tool, but it matches installed software versions against CVEs, which makes it a vulnerability-management scanner; borderline. Listed on BlackArch, though, and it does scan for vulnerabilities, so keep out only if strict; judged as a vulnerability scanner kind is weak.
+- der-ascii (suggested: heisenbug) — the precision check: A language/tools for editing DER/BER ASCII encodings; a general debugging utility, not a pen-testing tool in scope, though listed on BlackArch.
+- detect-secrets (suggested: leak) — the precision check: Yelp's secret-detection tool for preventing credentials in code; a defensive code-scanning utility, not pentesting, despite BlackArch listing.
+- dexpatcher (suggested: heisenbug) — the precision check: An Android DEX patching/modding tool; reverse engineering utility, only marginally security testing; BlackArch listing alone is weak.
+- ghost (suggested: leak) — the precision check: BlackArch 'ghost' is too ambiguous/generic a name; unclear it is a distinct named pentest tool (likely Ghost Phisher or a minor script); evidence is only a namesake article.
+- gps-sdr-sim (suggested: heisenbug) — the precision check: A real GPS signal simulator, but it is a spoofing/RF test tool rather than a penetration testing tool in the scope's sub-kinds; BlackArch listing alone is weak. Not clearly in scope.
+- gtfo (suggested: heisenbug) — the precision check: BlackArch lists gtfo, but GTFOBins-style lookup is a reference of techniques rather than a named pentest program; the Wikipedia page is only a disambiguation. Unsure it counts.
+- hashcat-utils (suggested: race) — the precision check: A utility collection bundled with hashcat, not a standalone pen-testing tool. It counts as an extension of hashcat, which the scope excludes.
+- hashcheck (suggested: heisenbug) — the precision check: Listed on BlackArch, but I cannot confirm what it is or that it is a pen-testing tool. It may be a generic hash verifier.
+- hashID (suggested: leak) — the precision check: Hash identifier utility; it is a helper for identifying hash types, not really an attack/testing tool, though listed on BlackArch. Leaning out as a narrow utility.
+- horst $ (suggested: heisenbug) — the precision check: Kali listing with a stray '$' artifact; horst (Highly Optimized Radio Scanning Tool) is a variant spelling of 'horst', not a clean name.
+- hotpatch $ hotpatcher (suggested: heisenbug) — the precision check: Kali list entry is a garbled name fragment (hotpatch plus hotpatcher with a '$'); not a clean tool name, and hotpatch is a runtime patching utility, not clearly a pentest tool.
+- laf (suggested: heisenbug) — the precision check: BlackArch lists 'laf' (a Linux-based API fuzzer/ load-and-fuzz helper), but the name is a 3-letter abbreviation with no article about the tool and I am not sure of what it is; too uncertain to count as a real named tool.
+- lans (suggested: race) — the precision check: Listed on BlackArch as 'lans' (a LAN scanner/ attack script) but only a 4-letter name with a namesake disambiguation page; I cannot confirm what it is. Not sure it is a distinct, real named tool.
+- list-urls (suggested: heisenbug) — the precision check: BlackArch lists 'list-urls' as a small script that extracts URLs from web pages. It is a one-off script rather than a named tool or project, and the name is generic.
+- masscan-automation (suggested: heisenbug) — the precision check: It is a wrapper script around masscan, a one-off automation script rather than a named tool kind; it looks like a script of another tool.
+- MetasploitMCP (suggested: race) — the precision check: It is an MCP server bridge for Metasploit, an add-on or integration of Metasploit rather than a standalone pen-testing tool; it is closer to a plugin or extension, which the scope excludes.
+- rp (suggested: heisenbug) — the precision check: Name 'rp' (rp++, ROP gadget finder) is under 3 chars, too generic as an alias.
+- rpak (suggested: heisenbug) — the precision check: I am unsure what rpak is. It is listed in BlackArch, but I cannot confirm it is a pentest tool; it may be a file-packing or archive utility.
+- sc-make (suggested: heisenbug) — the precision check: Listed on BlackArch but I am not sure it is a distinct pentest tool; unsure it exists as a named program, so reject.
+- Semgrep (suggested: leak) — the precision check: Static code analysis tool, not a penetration testing tool, despite the BlackArch listing; it is a code scanner, not for testing live systems.
+- shard (suggested: heisenbug) — the precision check: Listed on BlackArch, but I am not sure what this tool is, and the generic word 'shard' risks confusion with database sharding; unsure it is a distinct pentest tool.
+- shed (suggested: heisenbug) — the precision check: Listed on BlackArch (a Java-based RMI/JMX tool is not certain), but the bare name is a common English word and I cannot confirm what it is, so it is too generic.
+- Slither (suggested: leak) — the precision check: BlackArch lists slither, but it is a Solidity static analyzer, not a pentest tool in the scope's sense; borderline. Rejected as code analysis, not testing of systems.
+- snscrape (suggested: race) — the precision check: Social media scraper for OSINT, listed on BlackArch, but it is a general scraping tool rather than a penetration testing tool in the scope's sense; weak fit.
+- stacs (suggested: heisenbug) — the precision check: Static Token And Credential Scanner is a secrets scanner for code, not a pentest tool; listed on BlackArch but out of scope.
+- stegolego (suggested: heisenbug) — the precision check: Steganography tool listed on BlackArch; not really a pentest tool for finding or exploiting weaknesses.
+- stegosip (suggested: heisenbug) — the precision check: Steganography tool for hiding data in SIP/VoIP traffic; BlackArch-listed but not a vulnerability testing tool.
+- StegoSuite (suggested: race) — the precision check: Steganography tool in Kali, not a pentest tool per scope.
+- Trinity (suggested: race) — the precision check: Blackarch 'trinity' is a Linux kernel syscall fuzzer by Dave Jones; a fuzzer, but the Wikipedia article is a namesake. Uncertain it is a penetration testing tool under the scope, so rejected.
+- wordlistraider $ (suggested: heisenbug) — the precision check: Listed on Kali as 'wordlistraider' with a trailing '$' marker artifact; the '$' is a scrape artifact, variant spelling of wordlistraider, not the exact tool name.
+- Assured Compliance Assessment Solution (suggested: heisenbug) — the precision check: ACAS is a DoD vulnerability scanning/compliance suite built on Nessus; it is a compliance program, not a pentest tool by practitioner usage.
+- Microsoft Baseline Security Analyzer (suggested: heisenbug) — the precision check: Real Wikipedia-documented security configuration scanner, but a defensive compliance/patch checker, not a pen-testing tool.

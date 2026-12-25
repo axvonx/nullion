@@ -63,3 +63,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-22
 
 - PARS (suggested: heisenbug) — PARS is IBM's airline reservation application; its OS was ACP/TPF.
+
+## 2026-12-25
+
+- IBM Remote Access Computing (suggested: heisenbug) — the precision check: Wikipedia describes it as an IBM time-sharing service/system; the source line says only 'Operating system', and the name denotes a service offering rather than a named OS as people say it. Unclear that it is a distinct OS, so rejected.
+- Kerrighed (suggested: heisenbug) — the precision check: Kerrighed is a clustering system/single-system-image layer for Linux (a patch/extension), not a complete OS or kernel in its own right.
+- DIPS (suggested: heisenbug) — the precision check: Listed in the Eylenburg tree, but the only Wikipedia match is a disambiguation page. I can't confirm which system DIPS is, and I'm unsure it is a distinct, real OS, so I'm rejecting it.

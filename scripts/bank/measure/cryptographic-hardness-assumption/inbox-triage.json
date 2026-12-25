@@ -57,6 +57,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:45 UTC",
    "why": "Basis-augmented SIS assumption (Wee–Wu 2023), used for lattice commitments"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory."
   }
  ],
  "Bilinear Diffie-Hellman Exponent": [
@@ -170,6 +177,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:45 UTC",
    "why": "Named LPN variant relied on in pseudorandom correlation generator proofs"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise."
   }
  ],
  "Evasive LWE": [
@@ -242,6 +256,17 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): BASIS assumption (Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory.); Dual LPN (Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise.); Order assumption (This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it.)",
    "verdict": "alias",
    "when": "2026-12-24 17:45 UTC",
+   "why": "Equivalent formulation of decoding random linear codes; same underlying problem"
+  },
+  {
+   "first_why": "General decoding problem overlaps syndrome decoding; may be an alias.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "syndrome decoding",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Equivalent formulation of decoding random linear codes; same underlying problem"
   }
  ],
@@ -420,6 +445,17 @@
    "verdict": "alias",
    "when": "2026-12-24 17:45 UTC",
    "why": "In cryptography, knapsack problem means the subset-sum problem behind knapsack cryptosystems."
+  },
+  {
+   "first_why": "Generic knapsack problem; scope names subset sum and Merkle–Hellman knapsack, not this exact name.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "subset sum",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "In cryptography, knapsack problem means the subset-sum problem behind knapsack cryptosystems."
   }
  ],
  "LRSW Assumption": [
@@ -589,6 +625,17 @@
    "verdict": "alias",
    "when": "2026-12-24 17:45 UTC",
    "why": "Cryptographic subset sum is normally the modular form"
+  },
+  {
+   "first_why": "Modular subset sum is a subset-sum variant; may be an alias.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "subset sum",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Cryptographic subset sum is normally the modular form"
   }
  ],
  "Module-LWR": [
@@ -670,6 +717,13 @@
    "verdict": "accept",
    "when": "2026-12-24 17:45 UTC",
    "why": "Order assumption is a named assumption in hidden-order groups (e.g., Wesolowski/Boneh)."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it."
   }
  ],
  "PRF-ODH": [
@@ -817,6 +871,17 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): BASIS assumption (Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory.); Dual LPN (Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise.); Order assumption (This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it.)",
    "verdict": "alias",
    "when": "2026-12-24 17:45 UTC",
+   "why": "Names the isogeny problem SIDH relies on"
+  },
+  {
+   "first_why": "SIDH problem is not a standard name; scope lists supersingular isogeny problems.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "supersingular isogeny problem (SIDH)",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Names the isogeny problem SIDH relies on"
   }
  ],
@@ -972,6 +1037,17 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): BASIS assumption (Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory.); Dual LPN (Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise.); Order assumption (This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it.)",
    "verdict": "alias",
    "when": "2026-12-24 17:45 UTC",
+   "why": "Same SIDH hardness problem under another name"
+  },
+  {
+   "first_why": "SIDH problem is listed in scope; possible alias of supersingular isogeny problem.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "supersingular isogeny problem (SIDH)",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Same SIDH hardness problem under another name"
   }
  ],

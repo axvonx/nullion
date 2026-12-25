@@ -93,6 +93,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:03 UTC",
    "why": "Chimera: UCSB lightweight C structured overlay (Tapestry/Pastry-style) DHT implementation."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Listed in Wikipedia's Distributed data storage category, but the evidence is only a disambiguation page, and I know of no DHT named Chimera. Likely a namesake."
   }
  ],
  "Chord#": [
@@ -353,6 +360,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:03 UTC",
    "why": "Distributed key-value store placing keys by named hyperspace hashing scheme."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: HyperDex is a real distributed key-value store, but it uses hyperspace hashing with a coordinator, not a DHT ring. It is not usually called a DHT, so it is out of scope. If kept, leak would fit better than race."
   }
  ],
  "I2P": [
@@ -700,6 +714,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:03 UTC",
    "why": "Ulysses: butterfly-topology low-diameter DHT design by Kumar, Liu, Ross (2005)."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: Ulysses is a butterfly-based overlay proposed for P2P (Kumar et al.) with logarithmic diameter, but I am unsure it is a DHT as such, and nothing confirms it exists as one. The Wikipedia hit is a namesake."
   }
  ],
  "Whānau": [
@@ -767,6 +788,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:03 UTC",
    "why": "rrDHT is Holochain's named DHT design."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: No source line names it. Holochain's DHT is called rrDHT (relay-routed DHT) in its docs, but I'm not sure the name is established, so I'm rejecting it as unverified."
   }
  ]
 }

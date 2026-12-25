@@ -11,12 +11,12 @@ id: cpu-socket · domain: hardware-security-history · status: approved
 ## Null pointer exception
 - LGA 1150 | Socket 1150 | Socket H3 | FCLGA1150 | LGA 1150 / Socket H3 (auto)
 - LGA 1155 | Socket 1155 | Socket H2 | Intel Socket 1155pin | FCLGA1155 | LGA 1155 / Socket H2 (auto)
-- LGA 2011 | Socket 2011 | Socket R | FCLGA2011 | LGA 2011-1 (auto)
+- LGA 2011 | Socket 2011 | Socket R | FCLGA2011 | LGA 2011-1 | LGA 2011 (Socket R) (auto)
 - Socket 7 (auto)
 - Socket 478 | mPGA478 | Socket PGA478 (auto)
 - AM5 | Socket AM5 | AM5 socket | LGA-1718 (auto)
 - LGA 1700 | Socket 1700 | Intel LGA1700 | Socket V (auto)
-- LGA 775 | Socket 775 | Socket T | Socket LGA775 (auto)
+- LGA 775 | Socket 775 | Socket T | Socket LGA775 | LGA 775 (Socket T) (auto)
 - LGA 1200 | Socket 1200 | FCLGA1200 (auto)
 - AM2 | Socket AM2 | AMD AM2 (auto)
 - AM3 | Socket AM3 (auto)
@@ -30,7 +30,7 @@ id: cpu-socket · domain: hardware-security-history · status: approved
 - LGA 1851 | Socket 1851 | Socket V1 (auto)
 
 ## Race condition
-- LGA 2066 | Socket 2066 | Socket R4 (auto)
+- LGA 2066 | Socket 2066 | Socket R4 | LGA 2066 (Socket R4) (auto)
 - LGA 1954 (auto)
 
 ## Heisenbug
@@ -38,7 +38,7 @@ id: cpu-socket · domain: hardware-security-history · status: approved
 - LGA 4189 | Socket P+ (auto)
 - LGA 4710 (auto)
 - LGA 7529 (auto)
-- Intel Socket G3 | Socket G3 | rPGA 946B/947 | FCPGA 946 | RPGA 947 | RPGA 946B (auto)
+- Intel Socket G3 | Socket G3 | rPGA 946B/947 | FCPGA 946 | RPGA 947 | RPGA 946B | Socket G3 (rPGA946B/947) | rPGA 946B/947 / Socket G3 (auto)
 - AMD Socket G3 (auto)
 - PAC611 | Socket PAC611 | Socket 611 (auto)
 - Socket 1 (auto)
@@ -74,9 +74,9 @@ id: cpu-socket · domain: hardware-security-history · status: approved
 - SP5 | Socket SP5 (auto)
 - sTRX4 | Socket sTRX4 | sTRX4 socket | TRX4 | SP3r3 | Socket sTRX4 / Socket SP3r3 (auto)
 - sTR5 | Socket sTR5 | TR5 | Socket TR5 (auto)
-- LGA 771 | Socket J | Socket 771 (auto)
+- LGA 771 | Socket J | Socket 771 | LGA 771 (Socket J) (auto)
 - LGA 1356 | Socket B2 | Socket 1356 | LGA 1356 / Socket B2 (auto)
-- LGA 1567 | Socket LS (auto)
+- LGA 1567 | Socket LS | LGA 1567 (Socket LS) (auto)
 - Socket 479 | Socket M | MPGA479M | PBGA479 | H-PBGA479 | BGA479 (auto)
 - Socket 495 | μPGA2 | Intel Socket 495 | Micro PGA2 (auto)
 - Socket 603 (auto)
@@ -84,8 +84,8 @@ id: cpu-socket · domain: hardware-security-history · status: approved
 - Socket 563 (auto)
 - FT1 | Socket FT1 | BGA413 (auto)
 - F | Socket F | Socket 1207FX | Socket L1 | LGA 1207 | Socket 1207 | Socket F (LGA 1207) | Socket F / Socket L | Socket L (auto)
-- G1 | Socket G1 | rPGA988A (auto)
-- G2 | Socket G2 | PGA 989 (auto)
+- G1 | Socket G1 | rPGA988A | Socket G1 (rPGA988A) | rPGA 988A / Socket G1 (auto)
+- G2 | Socket G2 | PGA 989 | Socket G2 (rPGA988B) | rPGA 988B / Socket G2 (auto)
 - sWRX8 | Socket sWRX8 | Socket WRX8 | WRX8 (auto)
 - P | Socket P | mPGA478MN (auto)
 - Super Socket 7 | Socket Super 7 | Super 7 (auto)
@@ -113,15 +113,3 @@ id: cpu-socket · domain: hardware-security-history · status: approved
 ## Bit Flip
 - PAC418
   note: It held the original Itanium, Merced, Intel's long-delayed 2001 IA-64 debut that sold so poorly the press nicknamed it the Itanic.
-
-## Inbox
-- LGA 1567 (Socket LS) (suggested: race)
-- LGA 2011 (Socket R) (suggested: leak)
-- LGA 2066 (Socket R4) (suggested: leak)
-- LGA 771 (Socket J) (suggested: leak)
-- LGA 775 (Socket T) (suggested: npe)
-- PGA168 (suggested: heisenbug)
-- PGA68 (suggested: heisenbug)
-- Socket G3 (rPGA946B/947) | rPGA 946B/947 / Socket G3 (suggested: heisenbug)
-- Socket G1 (rPGA988A) | rPGA 988A / Socket G1 (suggested: heisenbug)
-- Socket G2 (rPGA988B) | rPGA 988B / Socket G2 (suggested: heisenbug)

@@ -200,6 +200,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:00 UTC",
    "why": "African-American architect and engineer researching computational textiles and design."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: Felecia Davis is an architect known for computational textiles and design. She is borderline, but her notability is mainly architecture, not computing, so she is out of scope."
   }
  ],
  "Frank Greene": [
@@ -248,6 +255,14 @@
    "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Xalavier Nelson Jr. (Game designer/writer (Hypnospace Outlaw producer, Strangeland) known for narrative and design, not technical computing work; weak fit for computing pioneer.); Shakir Mohamed (DeepMind researcher, but no article or source line evidence; not sure he is Black or notable per Wikipedia; unsure, so false.); John Stanley Ford (Memory-only, no article or source line; unsure he exists as a notable Black computing figure.)",
    "verdict": "alias",
    "when": "2026-12-23 02:00 UTC",
+   "why": "Full name of Deborah Raji."
+  },
+  {
+   "of": "Deborah Raji",
+   "outcome": "aliased to Deborah Raji",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:15 UTC",
    "why": "Full name of Deborah Raji."
   }
  ],
@@ -312,6 +327,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:00 UTC",
    "why": "First African-American software engineer at IBM."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: Memory-only, no article or source line; unsure he exists as a notable Black computing figure."
   }
  ],
  "John W. Thompson": [
@@ -470,6 +492,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 02:00 UTC",
    "why": "Physicist and geophysicist; whether her computing contributions are documented is unclear."
+  },
+  {
+   "first_why": "Little known; computing notability unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "Physicist and geophysicist; whether her computing contributions are documented is unclear."
   }
  ],
  "Omar Wasow": [
@@ -528,6 +560,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:00 UTC",
    "why": "Black electronics engineer; resistors used in computers, IBM; Wikipedia lists Embedded systems."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: Real Black inventor, but known for resistors and pacemaker control units, which is electronics rather than computing. The scope requires notability in computing, though his resistors were used in computers. Borderline; I lean out. The tier would be too deep for something widely listed."
   }
  ],
  "Prosper Otemuyiwa": [
@@ -582,6 +621,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:00 UTC",
    "why": "South African DeepMind machine learning researcher."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: DeepMind researcher, but no article or source line evidence; not sure he is Black or notable per Wikipedia; unsure, so false."
   }
  ],
  "Shawn Alexander Allen": [
@@ -674,6 +720,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:00 UTC",
    "why": "African-American mathematician in matrix theory; scope In includes mathematicians."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: Ulrica Wilson is a mathematician (algebra, ICERM), listed on the STEM list. Her notability is pure mathematics, not computing, so she is out of scope."
   }
  ],
  "Virginia Newell": [
@@ -719,6 +772,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:00 UTC",
    "why": "Black game designer in video game designers category."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:15 UTC",
+   "why": "the precision check: Game designer/writer (Hypnospace Outlaw producer, Strangeland) known for narrative and design, not technical computing work; weak fit for computing pioneer."
   }
  ]
 }

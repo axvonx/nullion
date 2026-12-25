@@ -49,6 +49,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:00 UTC",
    "why": "HP Chai was an embedded Java VM; the Debian listing may mean something else"
+  },
+  {
+   "first_why": "Chai is a Java/embedded runtime (HP ChaiVM), not clearly a mobile OS.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:13 UTC",
+   "why": "HP Chai was an embedded Java VM; the Debian listing may mean something else"
   }
  ],
  "China Operating System": [
@@ -164,6 +174,13 @@
    "verdict": "accept",
    "when": "2026-12-23 01:00 UTC",
    "why": "KaiOS-based custom firmware for Nokia 8110 4G, its own OS name"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:13 UTC",
+   "why": "the precision check: Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it."
   }
  ],
  "H5OS": [
@@ -242,6 +259,13 @@
    "verdict": "accept",
    "when": "2026-12-23 01:00 UTC",
    "why": "Arch-based Linux distribution made for phones"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:13 UTC",
+   "why": "the precision check: Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source."
   }
  ],
  "Kylin Mobile": [
@@ -253,6 +277,16 @@
    "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
    "verdict": "unsure",
    "when": "2026-12-23 01:00 UTC",
+   "why": "No source confirms a distinct Ubuntu Kylin mobile OS"
+  },
+  {
+   "first_why": "Obscure Ubuntu Kylin mobile; existence and scope unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:13 UTC",
    "why": "No source confirms a distinct Ubuntu Kylin mobile OS"
   }
  ],
@@ -401,6 +435,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 01:00 UTC",
    "why": "Embedded RTOS; mobile phone use unconfirmed"
+  },
+  {
+   "first_why": "Unclear what OS2000 is; cannot confirm mobile",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:13 UTC",
+   "why": "Embedded RTOS; mobile phone use unconfirmed"
   }
  ],
  "Oniro OS": [
@@ -455,6 +499,13 @@
    "verdict": "accept",
    "when": "2026-12-23 01:00 UTC",
    "why": "DR-DOS variant made for palmtop handheld PCs"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:13 UTC",
+   "why": "the precision check: PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry."
   }
  ],
  "Pen Windows": [
@@ -497,6 +548,13 @@
    "verdict": "accept",
    "when": "2026-12-23 01:00 UTC",
    "why": "Librem 5 phone OS, in Mobile operating systems category"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:13 UTC",
+   "why": "the precision check: PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS."
   }
  ],
  "QNX": [
@@ -766,6 +824,16 @@
    "run": "precision check 7/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): GerdaOS (Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.); PalmDOS (PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.); Kupfer (Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.); PureOS (PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.)",
    "verdict": "unsure",
    "when": "2026-12-23 01:00 UTC",
+   "why": "Unknown Debian-wiki project; cannot tell if it is an OS or a device"
+  },
+  {
+   "first_why": "penguinphone is unclear; it may be a device or project rather than an OS.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:13 UTC",
    "why": "Unknown Debian-wiki project; cannot tell if it is an OS or a device"
   }
  ],

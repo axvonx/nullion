@@ -18,3 +18,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - OpenML (suggested: heisenbug) — Khronos digital media capture/playback API, not GPU rendering
 - OpenVX (suggested: leak) — Computer vision acceleration API, not a graphics API
 - OpenXR (suggested: npe) — XR device/runtime API; rendering goes through other graphics APIs
+
+## 2026-12-25
+
+- Direct Graphics Access (suggested: heisenbug) — the precision check: Direct Graphics Access is a Wikipedia article about a Windows-era/Atari-style direct framebuffer access technique, not a named API for issuing GPU commands; the evidence is only a page title match. Not a clear graphics API, so it's out of scope.
+- Radeon Rays (suggested: race) — the precision check: Ray-intersection library for GPU compute, not a general rendering/compute command API; borderline, leaning out of scope.

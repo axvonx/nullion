@@ -120,3 +120,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - libGDX | libgdx.com (suggested: race) — libGDX is a framework, which the scope excludes; the line is also a URL.
 - OGRE | www.ogre3d.org (suggested: race) — OGRE is a rendering library, which the scope excludes; the line is also a URL.
 - www.scummvm.org (suggested: race) — URL for ScummVM, an interpreter, which the scope excludes.
+
+## 2026-12-25
+
+- Rebel Fork Framework (suggested: heisenbug) — the precision check: Listed on two lists but named a framework; scope excludes libraries and frameworks.
+- jle (suggested: heisenbug) — the precision check: Listed on two lists, but at 3 letters it is an abbreviation of 'Jet Light Engine'-style name; bare lowercase abbreviation is too generic and not a recognised public name.
+- Naughty Dog Engine (suggested: leak) — the precision check: Generic studio-plus-engine description, not a public name; no official engine name.
+- Quest (suggested: race) — the precision check: Bare 'Quest' is too generic and ambiguous; source lines are Chex Quest and Depression Quest (individual games). The text adventure tool is 'Quest' but the name is a common English word, so it should be left out.

@@ -109,14 +109,6 @@
    "when": "2026-12-22"
   }
  ],
- "Cole-Gottlieb-Lewenstein": [
-  {
-   "source": "model memory",
-   "under": "probe.json",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Colussi algorithm": [
   {
    "source": "https://ligm.univ-eiffel.fr/~lecroq/string/",
@@ -145,9 +137,7 @@
    "under": "named by claude-opus-5-5-r1; also called Exact Packed String Matching",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Exact Packed String Matching": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called EPSM",
@@ -253,20 +243,6 @@
    "text": "KMP Skip Search algorithm",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Karp-Miller-Rosenberg": [
-  {
-   "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called KMR, Karp-Miller-Rosenberg algorithm",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
   }
  ],
  "Knuth-Morris-Pratt": [
@@ -499,22 +475,12 @@
    "under": "named by claude-opus-5-5-r1; also called Ukkonen's cutoff algorithm",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Ukkonen's cut-off algorithm": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Ukkonen cutoff, cut-off heuristic",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Ukkonen's cutoff": [
-  {
-   "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
   }
  ],
  "Vishkin's algorithm": [

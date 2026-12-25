@@ -58,3 +58,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Premature Optimization | Premature Optimization Effect (suggested: npe) — Unnamed maxim variant, out of scope.
 - The Fallacies of Distributed Computing (suggested: race) — A list of false assumptions, not a design principle
 - Saltzer and Schroeder's design principles | The Protection of Information in Computer Systems (suggested: heisenbug) — Paper title, not a principle name; the principles set is a collection.
+
+## 2026-12-25
+
+- Physical data independence (suggested: race) — the precision check: A database concept (a property of data models), not a named software design principle. Wikipedia 'Data independence' covers the concept, not a principle in this sense.

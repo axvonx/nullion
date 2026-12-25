@@ -253,6 +253,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/data-structure.md: 17.
 - Left for you in the Inbox: 28 (21 unsure, 2 proposed aliases, 1 titles to name, 4 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-25 05:10 UTC (Sonnet; its 0 unsure to Opus, which answered 0; precision check 5/5)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Vamana graph.
+- Folded into an existing answer as an alias (1): Enfilade (Xanadu) -> enfilade.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/data-structure.md: 20.
+- Left for you in the Inbox: 6 (0 unsure, 2 proposed aliases, 0 titles to name, 4 clash with a tiered name, 0 the matcher can't key: none).
+
 ## data-structure
 _Name a data structure_
 

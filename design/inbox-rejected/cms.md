@@ -31,3 +31,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Zola (suggested: race) — Zola is a static site generator, out of scope.
 - Front Matter (suggested: race) — VS Code extension; extensions are out of scope.
 - sheetson (suggested: heisenbug) — Google Sheets REST API backend, not a content manager.
+
+## 2026-12-25
+
+- ReadMe (suggested: heisenbug) — the precision check: No evidence it exists as a CMS; ReadMe (readme.com) is an API documentation platform, and the Wikipedia hit is README the file. Out as a documentation publisher/generic term.
+- Mintlify (suggested: heisenbug) — the precision check: Mintlify is a documentation platform (docs hosting/generator), listed by w3techs, but scope puts documentation generators out; though knowledge-base publishers like GitBook are listed as sub-kind, so borderline. Real product, hosted docs builder with web editor; accept as knowledge-base publisher.
+- Helpjuice (suggested: heisenbug) — the precision check: Knowledge-base SaaS, not a CMS or site builder; no source line supports it.
+- Pika (suggested: heisenbug) — the precision check: Unsure pika.page exists as a site builder; the Wikipedia Pika is an animal, and the name is ambiguous with Pika AI video. Not confident it is real.

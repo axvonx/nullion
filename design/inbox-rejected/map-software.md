@@ -68,3 +68,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - OpenGeofiction — Fictional-world mapping project; scope excludes fictional maps
 - opening_hours.js | opening_hours evaluation tool — Opening-hours string parser; not geographic in purpose
 - raster — Generic data-format word; ambiguous as a typed answer
+
+## 2026-12-25
+
+- Spyglass (suggested: heisenbug) — the precision check: Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.
+- ads (suggested: heisenbug) — the precision check: The CRAN Spatial view lists ads, an R package for point pattern analysis. It is a generic statistics package, and the answer is a short, ambiguous 3-letter word that matches a Wikipedia disambiguation page. Too generic for the bank.

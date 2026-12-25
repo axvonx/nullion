@@ -240,3 +240,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/cpu-socket.md: 2.
 - Left for you in the Inbox: 10 (2 unsure, 0 proposed aliases, 8 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-25 05:16 UTC (Sonnet; its 0 unsure to Opus, which answered 0; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (8): LGA 1567 (Socket LS) -> LGA 1567, LGA 2011 (Socket R) -> LGA 2011, LGA 2066 (Socket R4) -> LGA 2066, LGA 771 (Socket J) -> LGA 771, LGA 775 (Socket T) -> LGA 775, Socket G3 (rPGA946B/947) -> Intel Socket G3, Socket G1 (rPGA988A) -> G1, Socket G2 (rPGA988B) -> G2.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/cpu-socket.md: 2.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

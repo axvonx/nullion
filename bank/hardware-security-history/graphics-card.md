@@ -3,7 +3,7 @@ id: graphics-card · domain: hardware-security-history · status: approved
 > Any named graphics hardware product or product line from any vendor or era, from IBM's VGA to an RTX 4090 or a virtual GPU, but not microarchitectures (Pascal, RDNA), companies, APIs, drivers, partner-brand boards or individual cards.
 
 ## Off-by-one
-- GeForce RTX 30 | GeForce RTX 30 series | RTX 30 series | GeForce RTX 3060 | GeForce RTX 3060 Ti | GeForce RTX 3050 | GeForce RTX 3090 | GeForce RTX 3080 | GeForce RTX 3070 | GeForce RTX 3090 Ti | GeForce RTX 3070 Ti | GeForce RTX 3080 Ti | RTX 3080 | 3080 | RTX 3060 | RTX 3090 | Geforce 30 series | Nvidia GeForce RTX 30 series | Nvidia RTX 30 series | GeForce 3000 series | 30 series | Nvidia GeForce 30 Series | RTX 3000 | RTX 3060 Ti | GeForce 30 | NVIDIA RTX 3090 | RTX 30 | 3090 Ti | BFGPU | The BFGPU | Nvidia 30 series | 3060Ti | GeForce RTX 3000 series | GeForce RTX 3070 Ti Mobile | GeForce RTX 3080 12GB | GeForce RTX 3080 Mobile | GeForce RTX 3080 Ti Mobile | NVIDIA GeForce RTX 3090 (auto)
+- GeForce RTX 30 | GeForce RTX 30 series | RTX 30 series | GeForce RTX 3060 | GeForce RTX 3060 Ti | GeForce RTX 3050 | GeForce RTX 3090 | GeForce RTX 3080 | GeForce RTX 3070 | GeForce RTX 3090 Ti | GeForce RTX 3070 Ti | GeForce RTX 3080 Ti | RTX 3080 | 3080 | RTX 3060 | RTX 3090 | Geforce 30 series | Nvidia GeForce RTX 30 series | Nvidia RTX 30 series | GeForce 3000 series | 30 series | Nvidia GeForce 30 Series | RTX 3000 | RTX 3060 Ti | GeForce 30 | NVIDIA RTX 3090 | RTX 30 | 3090 Ti | BFGPU | The BFGPU | Nvidia 30 series | 3060Ti | GeForce RTX 3000 series | GeForce RTX 3070 Ti Mobile | GeForce RTX 3080 12GB | GeForce RTX 3080 Mobile | GeForce RTX 3080 Ti Mobile | NVIDIA GeForce RTX 3090 | GeForce RTX 3080 16GB (auto)
 - GeForce | Nvidia GeForce | GeForce GPU | geometry force | GeForce series (auto)
 - Radeon | ATI Radeon | AMD Radeon | ATI Radeon (R100) (auto)
 
@@ -521,7 +521,7 @@ id: graphics-card · domain: hardware-security-history · status: approved
 - GeForce 9100M G (auto)
 - GeForce 910M (auto)
 - GeForce 9200 (auto)
-- GeForce 9200M GS (auto)
+- GeForce 9200M GS | GeForce 9200M (auto)
 - GeForce 920M (auto)
 - GeForce 920MX (auto)
 - GeForce 9300 GE (auto)
@@ -1059,7 +1059,7 @@ id: graphics-card · domain: hardware-security-history · status: approved
 - Radeon 610 (auto)
 - Radeon 620 (auto)
 - Radeon 630 (auto)
-- Radeon 7200 | ATI Radeon 7200 (auto)
+- Radeon 7200 | ATI Radeon 7200 | Radeon DDR (auto)
 - Radeon 740M (auto)
 - Radeon 9100 | ATI Radeon 9100 (auto)
 - Radeon 9250 | ATI Radeon 9250 (auto)
@@ -1163,7 +1163,7 @@ id: graphics-card · domain: hardware-security-history · status: approved
 - Adreno X2-90 (auto)
 - All-in-Wonder X800 | ATI All-in-Wonder X800 (auto)
 - Amiga A2410 | Amiga 2410 | A2410 (auto)
-- Chrome 430 | S3 Chrome 430 (auto)
+- Chrome 430 | S3 Chrome 430 | S3 Graphics 4300E (auto)
 - Chrome 440 | S3 Chrome 440 (auto)
 - Chrome 440 GTX | S3 Chrome 440 GTX (auto)
 - Chrome 9 HD | S3 Chrome 9 HD (auto)
@@ -1564,8 +1564,6 @@ id: graphics-card · domain: hardware-security-history · status: approved
 
 ## Inbox
 - Radeon RX Vega 64 Liquid (suggested: race)
-- Adreno 726 (suggested: race)
-- Adreno 741 (suggested: race)
 - Adreno A11 (suggested: heisenbug)
 - Adreno A12 (suggested: heisenbug)
 - Adreno A21 (suggested: heisenbug)
@@ -1575,17 +1573,9 @@ id: graphics-card · domain: hardware-security-history · status: approved
 - GeForce 7800 GS AGP (suggested: race)
 - GeForce 7800 GS+ AGP (suggested: heisenbug)
 - GeForce 8100 + nForce 720a (suggested: heisenbug)
-- GeForce 9200M (suggested: heisenbug)
 - GeForce GT 705 OEM (suggested: heisenbug)
 - GeForce GT 730 OEM (suggested: race)
-- GeForce RTX 3080 16GB (suggested: race)
 - PowerVR GTA7850 (suggested: heisenbug)
-- Radeon DDR (suggested: leak)
 - S3 Graphics 2300E (suggested: heisenbug)
-- S3 Graphics 4300E (suggested: heisenbug)
-- ASPEED AST2500 (suggested: heisenbug)
-- Latte (suggested: race)
 - Merlin (suggested: heisenbug)
-- Oberon (suggested: heisenbug)
 - Oberon Plus (suggested: heisenbug)
-- Viola (suggested: heisenbug)

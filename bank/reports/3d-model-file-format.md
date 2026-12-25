@@ -157,3 +157,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/3d-model-file-format.md: 176.
 - Left for you in the Inbox: 97 (92 unsure, 0 proposed aliases, 5 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-25 05:10 UTC (Sonnet; its 0 unsure to Opus, which answered 0; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (4): OFF (Object File Format) -> OFF, PRIMITIVES_PROCESSED -> PRIMITIVES, LAZ -> LAS, 3D Studio (3DS) -> 3DS.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/3d-model-file-format.md: 10.
+- Left for you in the Inbox: 83 (80 unsure, 0 proposed aliases, 3 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

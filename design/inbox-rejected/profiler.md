@@ -39,3 +39,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - uber-archive (suggested: heisenbug) — GitHub organization archive, not a profiler.
 - Visual Studio (suggested: npe) — An IDE; its profiler has a different name
 - yse (suggested: heisenbug) — GitHub username or fragment, not a profiler name.
+
+## 2026-12-25
+
+- Cpuusage (suggested: heisenbug) — the precision check: Listed on awesome-profiling, but it is a generic-sounding small utility/variant spelling of CPU usage, not clearly a named profiler; unsure it exists as a distinct profiler.

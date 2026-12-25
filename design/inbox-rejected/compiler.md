@@ -90,3 +90,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - julia-wasm (suggested: heisenbug) — Experimental port of the Julia runtime to wasm, not a named compiler.
 - loxcraft (suggested: heisenbug) — Lox interpreter.
 - wasm-cross (suggested: heisenbug) — Nix setup for cross-compiling GHC to wasm; a toolchain wrapper, not a compiler.
+
+## 2026-12-25
+
+- Retro Forth (suggested: heisenbug) — the precision check: Retro is a Forth system, mostly an interpreter/VM. No source line names it, and I am unsure it counts as a compiler.
+- IAR (suggested: race) — the precision check: Bare 'IAR' is the company name (IAR Systems, a disambiguation page), not the compiler's program name; the compiler is 'IAR C/C++ Compiler' / Embedded Workbench. Company name is not a compiler, and as an abbreviation it is ambiguous. Tier 'race' would otherwise be plausible.

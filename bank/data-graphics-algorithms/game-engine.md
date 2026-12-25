@@ -99,7 +99,7 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 - Urho3D | Urho (auto)
 - melonJS (auto)
 - GZDoom (auto)
-- DragonRuby Game Toolkit (auto)
+- DragonRuby Game Toolkit | DragonRuby | dragonruby.org (auto)
 - PuzzleScript (auto)
 - V-Play | V-Play Game Engine (auto)
 - Ebitengine | Ebiten (auto)
@@ -300,7 +300,7 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 - Slipspace Engine (auto)
 - Swarm Engine (auto)
 - Tiger Engine (auto)
-- Flickgame (auto)
+- Flickgame | www.flickgame.org (auto)
 - Pixel Vision 8 (auto)
 - TyranoBuilder (auto)
 - X-Ray Engine (auto)
@@ -391,13 +391,7 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
   note: Ultimate Play the Game's Filmation engine powered Knight Lore (1984) on the ZX Spectrum, which popularised the isometric 3D flip-screen adventure that many games then copied.
 
 ## Inbox
-- Rebel Fork Framework (suggested: heisenbug)
-- jle (suggested: heisenbug)
 - Trinity (suggested: heisenbug)
-- Naughty Dog Engine (suggested: leak)
 - Bezel Engine (suggested: heisenbug)
 - Orochi (suggested: heisenbug)
-- Quest (suggested: race)
 - ADLENGINE (suggested: heisenbug)
-- DragonRuby | dragonruby.org (suggested: race)
-- www.flickgame.org (suggested: heisenbug)

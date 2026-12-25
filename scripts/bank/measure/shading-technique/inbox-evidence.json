@@ -7,14 +7,6 @@
    "when": "2026-12-22"
   }
  ],
- "Beer shadow maps": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-fresh; also called BSM",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
  "Bidirectional texture function": [
   {
    "source": "https://en.wikipedia.org/wiki/Bidirectional_texture_function",
@@ -141,9 +133,7 @@
    "under": "named by claude-opus-5-6-r1; also called Jensen dipole, dipole approximation",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Dipole diffusion approximation": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-fresh; also called Jensen dipole",
@@ -279,37 +269,10 @@
    "when": "2026-12-22"
   }
  ],
- "Hardware shadow mapping": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Shadow_mapping",
-   "text": "Hardware Shadow Mapping [ link removed ]",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "unknown",
-   "via": "accepted-audit.py (the same as a confirmed line)",
-   "when": "2026-12-22"
-  }
- ],
  "Henyey-Greenstein": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-fresh; also called Henyey-Greenstein phase function",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
- "Henyey-Greenstein phase function": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Subsurface_scattering",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-fresh; also called Henyey-Greenstein",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
   }

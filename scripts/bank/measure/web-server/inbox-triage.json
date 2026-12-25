@@ -98,6 +98,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:32 UTC",
    "why": "HTTP file server; serving HTTP requests is its core job"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Copyparty is a file-sharing server, and the evidence only says 'File sharing software'. It is not recorded in any web server category, so web server membership is not shown."
   }
  ],
  "ESPAsyncWebServer": [
@@ -134,6 +141,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:32 UTC",
    "why": "Falcon is a real Ruby Rack web server by socketry."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Falcon (Ruby) is an async HTTP server for Ruby, but the bare name 'Falcon' is ambiguous with Falcon Python framework (not a server). Source lines show nothing. Unsure it is recognised as a named web server, so reject."
   }
  ],
  "Ferron": [
@@ -358,6 +372,14 @@
    "verdict": "alias",
    "when": "2026-12-23 04:32 UTC",
    "why": "Same product as Virtuoso Universal Server"
+  },
+  {
+   "of": "Virtuoso Universal Server",
+   "outcome": "aliased to Virtuoso Universal Server",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "Same product as Virtuoso Universal Server"
   }
  ],
  "Payara Server": [
@@ -486,6 +508,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:32 UTC",
    "why": "Twisted Web is a named HTTP server; in web server comparison"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "the precision check: Twisted is a Python networking framework, not a named web server. The only evidence is a disambiguation page, and the comparison-page listing does not make it a server by name."
   }
  ],
  "Virata-EmWeb": [
@@ -496,6 +525,13 @@
    "verdict": "alias",
    "when": "2026-12-23 04:32 UTC",
    "why": "Virata-EmWeb is the Agranat EmWeb embedded server, a variant name."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-25 05:22 UTC",
+   "why": "EmWeb, Agranat's embedded web server, later Virata's; appears in Server headers."
   }
  ],
  "Virtuoso Universal Server": [

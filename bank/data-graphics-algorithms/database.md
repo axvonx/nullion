@@ -369,7 +369,7 @@ id: database · domain: data-graphics-algorithms · status: approved
 - eXtremeDB | McObject eXtremeDB | EXtremeDB DBMS (auto)
 - FrontBase (auto)
 - IBM Lotus Approach (auto)
-- Linter SQL RDBMS | Linter (auto)
+- Linter SQL RDBMS | Linter | Linter SQL RDBMS 10 (auto)
 - Apache Trafodion | Trafodion (auto)
 - Transbase (auto)
 - Panorama (auto)
@@ -988,13 +988,3 @@ id: database · domain: data-graphics-algorithms · status: approved
 
 ## Inbox
 - Algebraix (suggested: heisenbug)
-- Apache Hive (suggested: leak)
-- BagelDB (suggested: heisenbug)
-- Hawkular Metrics (suggested: heisenbug)
-- Heroic (suggested: heisenbug)
-- VictoriaLogs (suggested: race)
-- Sesame (suggested: race)
-- Tera (suggested: heisenbug)
-- Linter SQL RDBMS 10 (suggested: heisenbug)
-- GNU recutils | Recutils (suggested: heisenbug)
-- TAO (suggested: race)

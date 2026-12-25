@@ -80,3 +80,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Wombat (suggested: heisenbug) — L4 microkernel system, not a phone OS
 - Nucleus (suggested: race) — Generic RTOS name
 - pSOS (suggested: race) — Embedded RTOS
+
+## 2026-12-25
+
+- GerdaOS (suggested: heisenbug) — the precision check: Unsure it exists as a distinct OS; Gerda is a KaiOS-related name at best, an alias/variant, and no source line names it.
+- Kupfer (suggested: heisenbug) — the precision check: Kupfer is a Linux-based project for Android-style/ARM devices, but it is a distro/build tool, not clearly a mobile OS; unsure, no source.
+- PureOS (suggested: race) — the precision check: PureOS is Purism's Debian-based general-purpose Linux distribution. It runs on the Librem 5 phone but is also a desktop/laptop distro, so it falls under the Out rule for Linux distributions. The Wikipedia Mobile Linux category listing doesn't make it a mobile-only OS.
+- PalmDOS (suggested: race) — the precision check: PalmDOS is Digital Research's DOS variant for Palmtop PCs (DR-DOS), a DOS system rather than a phone/PDA OS in the listed sense; it appears on the Symbian page only as a navbox entry.

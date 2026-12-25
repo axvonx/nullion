@@ -39,3 +39,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - HP Integral PC | HP Integral PC Review of Integral PC (suggested: race) — Costly 1985 Unix technical workstation, not marketed for home use.
 - Sega SF-7000 (suggested: race) — Disk expansion unit for the SC-3000, not a computer itself.
+
+## 2026-12-25
+
+- PCW (suggested: leak) — the precision check: Evidence is only a disambiguation page. Bare 'PCW' is an abbreviation for the Amstrad PCW (a kept-style family name), but it is not a distinct machine name, so it counts as an alias/abbreviation.
+- GEM 1000 / Charlemagne 999 (suggested: heisenbug) — the precision check: Combined slash-string of two names; GEM 1000 is the Dutch/German-market name of a Tandy-style/other machine and not a single clean answer. Listed as a pair, so not a single named machine; also obscure/unsure.

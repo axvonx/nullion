@@ -28,6 +28,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:02 UTC",
    "why": "Another year of the same AIME eval."
+  },
+  {
+   "of": "AIME 2024",
+   "outcome": "aliased to AIME 2024",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "Another year of the same AIME eval."
   }
  ],
  "AIME 2026": [
@@ -37,6 +45,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
    "verdict": "alias",
    "when": "2026-12-23 02:02 UTC",
+   "why": "Another year of the same AIME eval."
+  },
+  {
+   "of": "AIME 2024",
+   "outcome": "aliased to AIME 2024",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:16 UTC",
    "why": "Another year of the same AIME eval."
   }
  ],
@@ -423,6 +439,17 @@
    "verdict": "alias",
    "when": "2026-12-23 02:02 UTC",
    "why": "Version of CyberSecEval."
+  },
+  {
+   "first_why": "Version of CyberSecEval; not clear whether versions count separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CyberSecEval",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "Version of CyberSecEval."
   }
  ],
  "CyberSecEval 3": [
@@ -436,6 +463,17 @@
    "verdict": "alias",
    "when": "2026-12-23 02:02 UTC",
    "why": "Version of CyberSecEval."
+  },
+  {
+   "first_why": "Version of CyberSecEval; not clear whether versions count separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CyberSecEval",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "Version of CyberSecEval."
   }
  ],
  "CyberSecEval 4": [
@@ -448,6 +486,17 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
    "verdict": "alias",
    "when": "2026-12-23 02:02 UTC",
+   "why": "Version of CyberSecEval."
+  },
+  {
+   "first_why": "Version of CyberSecEval; not clear whether versions count separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CyberSecEval",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:16 UTC",
    "why": "Version of CyberSecEval."
   }
  ],
@@ -471,6 +520,16 @@
    "verdict": "alias",
    "when": "2026-12-23 02:02 UTC",
    "why": "C++ variant of the same DOE ProxyApps directory entry."
+  },
+  {
+   "first_why": "LLVM test-suite folder grouping DOE proxy apps; unclear if a named suite.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "LLVM test-suite folder grouping DOE proxy apps by language, not a named benchmark"
   }
  ],
  "DROP": [
@@ -839,6 +898,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:02 UTC",
    "why": "Standard LAMMPS benchmark problem set, widely used in HPC performance comparisons."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "the precision check: Workloads bundled with the LAMMPS molecular dynamics code, not a standalone named suite; a single-application benchmark set, listed generically."
   }
  ],
  "LDBC Social Network Benchmark": [
@@ -1091,6 +1157,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 02:02 UTC",
    "why": "Obscure LLVM test-suite collection; unclear whether it is a named benchmark."
+  },
+  {
+   "first_why": "OptimizerEval is obscure LLVM test-suite item; unclear as named benchmark.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "Obscure LLVM test-suite collection; unclear whether it is a named benchmark."
   }
  ],
  "PAWS": [
@@ -1176,6 +1252,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:02 UTC",
    "why": "C++ variant of the Prolangs suite."
+  },
+  {
+   "of": "Prolangs-C",
+   "outcome": "aliased to Prolangs-C",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "C++ variant of the Prolangs suite."
   }
  ],
  "Ptrdist": [
@@ -1216,6 +1300,17 @@
    "verdict": "alias",
    "when": "2026-12-23 02:02 UTC",
    "why": "RACE-H is the high-school subset of the RACE reading benchmark."
+  },
+  {
+   "first_why": "High-school subset of RACE; unconfirmed whether RACE is already an answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "RACE",
+   "outcome": "left: alias of 'RACE', which is no tiered answer",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "High-school subset of the RACE reading comprehension benchmark"
   }
  ],
  "Rhealstone": [
@@ -1418,6 +1513,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:02 UTC",
    "why": "Named internet speed test measuring network bandwidth performance."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "the precision check: Internet speed test service, a bandwidth measurement website rather than a benchmark program or suite; out of scope for benchmark tools."
   }
  ],
  "Star Schema Benchmark": [
@@ -1485,6 +1587,13 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
    "verdict": "not asked",
    "when": "2026-12-23 02:02 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:16 UTC",
    "why": ""
   }
  ],
@@ -1735,6 +1844,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 02:02 UTC",
    "why": "Unknown eval; no source shows what it is."
+  },
+  {
+   "first_why": "anima is an obscure eval name; unclear what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "Unknown eval; no source shows what it is."
   }
  ],
  "ape": [
@@ -1780,6 +1899,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 02:02 UTC",
    "why": "Obscure cyber threat-intel eval; no evidence of what it is."
+  },
+  {
+   "first_why": "CTI-REALM is obscure and listed in lowercase.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "Obscure cyber threat-intel eval; no evidence of what it is."
   }
  ],
  "db_bench": [
@@ -1812,6 +1941,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
    "verdict": "unsure",
    "when": "2026-12-23 02:02 UTC",
+   "why": "Identifier only; benchmark's proper name unknown."
+  },
+  {
+   "first_why": "Identifier-style name; unclear whether it is a named benchmark.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:16 UTC",
    "why": "Identifier only; benchmark's proper name unknown."
   }
  ],
@@ -1846,6 +1985,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 02:02 UTC",
    "why": "Unfamiliar eval; Wikipedia page likely a namesake."
+  },
+  {
+   "first_why": "Moru eval in inspect_evals; unfamiliar, unclear whether it is a named benchmark.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "Unfamiliar eval; Wikipedia page likely a namesake."
   }
  ],
  "otmetrics": [
@@ -1878,6 +2027,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): x264 benchmark (Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name.)",
    "verdict": "unsure",
    "when": "2026-12-23 02:02 UTC",
+   "why": "Unfamiliar eval name; cannot confirm it is a named benchmark."
+  },
+  {
+   "first_why": "pre_flight is an obscure eval name; may not be a named benchmark.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:16 UTC",
    "why": "Unfamiliar eval name; cannot confirm it is a named benchmark."
   }
  ],
@@ -1969,6 +2128,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 02:02 UTC",
    "why": "Possibly a cultural-context LLM benchmark; cannot confirm."
+  },
+  {
+   "first_why": "UCCB is obscure; unclear whether it is a real named benchmark.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "Possibly a cultural-context LLM benchmark; cannot confirm."
   }
  ],
  "wPrime": [
@@ -1990,6 +2159,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:02 UTC",
    "why": "Tech ARP x264 HD Benchmark is a standalone named benchmark program."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:16 UTC",
+   "why": "the precision check: Not a distinct named benchmark; it is a workload (x264 encoding) used inside suites like Phoronix Test Suite or the HandBrake/x264 HD Benchmark, a generic description rather than a name."
   }
  ],
  "yjit-bench": [

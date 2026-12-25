@@ -43,6 +43,14 @@
    "verdict": "alias",
    "when": "2026-12-22 19:08 UTC",
    "why": "Same algorithm, different wording."
+  },
+  {
+   "of": "Binary-exchange FFT",
+   "outcome": "aliased to Binary-exchange FFT",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Same algorithm, different wording."
   }
  ],
  "Burrus-Eschenbacher algorithm": [
@@ -74,6 +82,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
    "verdict": "alias",
    "when": "2026-12-22 19:08 UTC",
+   "why": "Cantor's additive FFT is the additive FFT."
+  },
+  {
+   "of": "Additive FFT",
+   "outcome": "aliased to Additive FFT",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Cantor's additive FFT is the additive FFT."
   }
  ],
@@ -196,6 +212,14 @@
    "verdict": "alias",
    "when": "2026-12-22 19:08 UTC",
    "why": "Gao-Mateer is an additive FFT."
+  },
+  {
+   "of": "Additive FFT",
+   "outcome": "aliased to Additive FFT",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "Gao-Mateer is an additive FFT."
   }
  ],
  "Gauss's FFT": [
@@ -236,6 +260,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:08 UTC",
    "why": "Greengard-Lee accelerated Gaussian-gridding NUFFT is a named algorithm."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:10 UTC",
+   "why": "the precision check: This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind."
   }
  ],
  "Group FFT": [
@@ -324,6 +355,13 @@
    "verdict": "not asked",
    "when": "2026-12-22 19:08 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:10 UTC",
+   "why": ""
   }
  ],
  "Non-uniform FFT (NUFFT)": [
@@ -336,6 +374,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
    "verdict": "alias",
    "when": "2026-12-22 19:08 UTC",
+   "why": "Same transform under a different spelling."
+  },
+  {
+   "of": "Nonuniform FFT",
+   "outcome": "aliased to Nonuniform FFT",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Same transform under a different spelling."
   }
  ],
@@ -407,6 +453,14 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Greengard-Lee NUFFT (This is the accelerated Gaussian-gridding NUFFT, a specific instance of the already-listed nonuniform FFT family, so it is a variant of that entry rather than a new kind.)",
    "verdict": "alias",
    "when": "2026-12-22 19:08 UTC",
+   "why": "Robust variant of FFAST."
+  },
+  {
+   "of": "FFAST",
+   "outcome": "aliased to FFAST",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:10 UTC",
    "why": "Robust variant of FFAST."
   }
  ],

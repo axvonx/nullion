@@ -99,6 +99,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 00:54 UTC",
    "why": "Cannot identify which messenger or protocol DDP refers to."
+  },
+  {
+   "first_why": "DDP likely Datagram Delivery Protocol or unclear; not clearly a messenger.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 0/1; flagged (rejected): Microsoft Live Communications Server 2005 (Listed as LCS 2005 on Wikipedia's Instant messaging page, but it is IM server software, which the scope excludes.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "Cannot identify which messenger or protocol DDP refers to."
   }
  ],
  "Dtella": [
@@ -194,6 +204,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:54 UTC",
    "why": "Multi-service messaging client (Franz fork); multi-network clients are in scope"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 0/1; flagged (rejected): Microsoft Live Communications Server 2005 (Listed as LCS 2005 on Wikipedia's Instant messaging page, but it is IM server software, which the scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence."
   }
  ],
  "Fire": [
@@ -226,6 +243,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
    "verdict": "unsure",
    "when": "2026-12-23 00:54 UTC",
+   "why": "Ambiguous name; no source identifies a messenger called Flip."
+  },
+  {
+   "first_why": "Flip is ambiguous; possibly a messenger, unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 0/1; flagged (rejected): Microsoft Live Communications Server 2005 (Listed as LCS 2005 on Wikipedia's Instant messaging page, but it is IM server software, which the scope excludes.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:12 UTC",
    "why": "Ambiguous name; no source identifies a messenger called Flip."
   }
  ],
@@ -267,6 +294,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
    "verdict": "unsure",
    "when": "2026-12-23 00:54 UTC",
+   "why": "Fluux may be ProcessOne's ejabberd hosting (server) or its newer client"
+  },
+  {
+   "first_why": "Fluux is XMPP server/platform tooling; likely out of scope",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 0/1; flagged (rejected): Microsoft Live Communications Server 2005 (Listed as LCS 2005 on Wikipedia's Instant messaging page, but it is IM server software, which the scope excludes.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:12 UTC",
    "why": "Fluux may be ProcessOne's ejabberd hosting (server) or its newer client"
   }
  ],
@@ -493,6 +530,13 @@
    "verdict": "alias",
    "when": "2026-12-23 00:54 UTC",
    "why": "LCS 2005 is a version of Live Communications Server."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 0/1; flagged (rejected): Microsoft Live Communications Server 2005 (Listed as LCS 2005 on Wikipedia's Instant messaging page, but it is IM server software, which the scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Listed as LCS 2005 on Wikipedia's Instant messaging page, but it is IM server software, which the scope excludes."
   }
  ],
  "Microsoft Office Communications Server": [
@@ -540,6 +584,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Snapchat (Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe.)",
    "verdict": "unsure",
    "when": "2026-12-23 00:54 UTC",
+   "why": "Obscure name; the lookup points to Podcast, a namesake."
+  },
+  {
+   "first_why": "Mobilecast obscure; unclear if messenger.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 0/1; flagged (rejected): Microsoft Live Communications Server 2005 (Listed as LCS 2005 on Wikipedia's Instant messaging page, but it is IM server software, which the scope excludes.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:12 UTC",
    "why": "Obscure name; the lookup points to Podcast, a namesake."
   }
  ],
@@ -809,6 +863,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:54 UTC",
    "why": "Messaging-first mobile app; Wikipedia categorizes it under Instant messaging."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 0/1; flagged (rejected): Microsoft Live Communications Server 2005 (Listed as LCS 2005 on Wikipedia's Instant messaging page, but it is IM server software, which the scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Social/multimedia app whose main purpose is not messaging per scope; listed on messaging comparison pages but treated like social networks. Tier also off-by-one-ish, not npe."
   }
  ],
  "Snow": [
@@ -991,6 +1052,13 @@
    "verdict": "accept",
    "when": "2026-12-23 00:54 UTC",
    "why": "Yo app: a messaging app people used to message each other"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 0/1; flagged (rejected): Microsoft Live Communications Server 2005 (Listed as LCS 2005 on Wikipedia's Instant messaging page, but it is IM server software, which the scope excludes.)",
+   "verdict": "reject",
+   "when": "2026-12-25 05:12 UTC",
+   "why": "the precision check: Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars)."
   }
  ],
  "Zephyr Notification Service": [

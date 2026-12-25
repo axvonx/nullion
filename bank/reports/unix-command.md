@@ -518,3 +518,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (1): gyes -> yes.
 - Rejected to design/inbox-rejected/unix-command.md: 157.
 - Left for you in the Inbox: 22 (21 unsure, 1 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-25 05:23 UTC (Sonnet; its 0 unsure to Opus, which answered 0; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (12): dfmounts_nfs -> dfmounts, dfshares_nfs -> dfshares, ff_ufs -> ff, fsdb_udfs -> fsdb, fsdb_ufs -> fsdb, fssnap_ufs -> fssnap, hdid -> hdiutil, labelit_hsfs -> labelit, labelit_udfs -> labelit, labelit_ufs -> labelit, llvm-lipo -> lipo, mke2fs-hurd -> mke2fs.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/unix-command.md: 2.
+- Left for you in the Inbox: 8 (7 unsure, 1 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

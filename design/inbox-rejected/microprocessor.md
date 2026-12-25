@@ -1270,3 +1270,21 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Mobile Athlon XP 1800+ (suggested: leak) — SKU/model rating of Athlon brand; part number, out of scope
 - Mobile Athlon XP 1900+ (suggested: race) — SKU/model rating of Athlon brand; part number, out of scope
 - Ryzen Threadripper | Threadripper (suggested: npe) — Ryzen sub-brand spanning many generations, like Pentium; a product line
+
+## 2026-12-25
+
+- AMD Élan (suggested: heisenbug) — the precision check: Élan (Am386SC/Élan SC400 etc.) is an embedded microcontroller/SoC family, and the evidence lists it on Athlon XP page; a product line, not a clear single CPU chip. Reject.
+- XLS 200 series (suggested: heisenbug) — the precision check: Series label, not a single named chip; listed in the source but unclear what it is. Unsure it is a distinct named processor, so reject.
+- μPD707/μPD708 (suggested: race) — the precision check: Listed as a pair of part numbers on the microprocessors list; two chips joined by a slash, a part-number string rather than one name, and obscure. Not a single answer.
+- Rigel (suggested: heisenbug) — the precision check: Wikipedia article is the star. The list entry is likely a Rigel-named processor, but the evidence doesn't show which chip, and I can't confirm a commercial single-chip CPU named Rigel. Unsure, so false.
+- Vermilion Range (suggested: heisenbug) — the precision check: Vermilion Range is an Intel Xeon platform/product-line codename (Xeon E7 platform, Eagle Lake family), not a chip design; the evidence is only a disambiguation page, so reject.
+- μPD780C/μPD780C-1 (suggested: race) — the precision check: This is a slash-joined pair of part numbers (NEC's Z80 clone), not a single name; the part-number rule excludes it. The chip is better named as NEC μPD780 or by the Z80 family.
+- 9440 (suggested: heisenbug) — the precision check: A bare part number (Fairchild 9440, a Data General Nova-on-chip), with no article and no other name. Part numbers alone are out under the scope spec, and a bare number is too generic to accept.
+- Motorola DragonBall | DragonBall (suggested: race) — the precision check: Wikipedia article is titled DragonBall (microcontroller); it is a microcontroller-style SoC family, which the scope excludes.
+- ETRAX CRIS (suggested: race) — the precision check: ETRAX is a series of Axis embedded SoCs built around the CRIS architecture; an architecture/embedded family, not a single CPU chip, and closer to microcontroller-class.
+- PowerQUICC (suggested: leak) — the precision check: Wikipedia describes it as a name for several communications microcontrollers/SoCs (Freescale/Motorola PowerPC-based integrated processors), a product line rather than a single chip; scope excludes microcontrollers and product lines.
+- QUICC (suggested: race) — the precision check: QUICC (Quad Integrated Communications Controller) is the communications-processor block in Freescale's PowerQUICC, a communications controller/SoC rather than a general CPU chip. It is not a microprocessor in the scope's sense.
+- Loongson 3A5000 (suggested: race) — the precision check: Part-number style SKU of the Loongson 3 family (a LoongArch quad-core CPU); it is a specific chip, but the scope excludes part numbers and SKUs, so it is not an entry on its own.
+- MediaTek Helio X20 (suggested: race) — the precision check: A smartphone SoC product/SKU name, a part number rather than a named processor design; the scope excludes part numbers and SKUs.
+- Nvidia Tegra X1 (suggested: leak) — the precision check: Tegra X1 is a SoC (Cortex-A57/A53 plus Maxwell GPU) product name; the scope's SoC rule allows application-class CPU SoCs, but the evidence lines are 'None' and the Wikipedia article is the generic Tegra, so existence as a CPU chip answer is unclear; it is an SoC brand-line part, so reject.
+- Snapdragon 8 Gen 2 (suggested: npe) — the precision check: A mobile SoC marketing name/SKU line (SM8550), not a CPU design; SoC marketing name, out per scope.

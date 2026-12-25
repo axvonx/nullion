@@ -200,23 +200,6 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
   note: Second-order preconditioned optimizer using Kronecker-factored matrix roots of gradient statistics.
 
 ## Inbox
-- Noisy SGD | optax.noisy_sgd (suggested: heisenbug)
-- Random coordinate descent (suggested: race)
-- ASAM (suggested: heisenbug)
-- DP-FTRL (suggested: heisenbug)
-- Dai–Yuan conjugate gradient | Dai–Yuan (suggested: heisenbug)
-- DiLoCo (suggested: heisenbug)
-- FedAvg (suggested: leak)
-- FedProx (suggested: race)
-- Hogwild! (suggested: race)
-- MISO (suggested: heisenbug)
-- Noisy K-FAC (suggested: heisenbug)
-- Polak–Ribière (suggested: heisenbug)
-- SCAFFOLD (suggested: race)
-- Scaled conjugate gradient (suggested: heisenbug)
-- TernGrad (suggested: heisenbug)
-- Reduced gradient (suggested: race)
 - dual_adam (suggested: heisenbug)
 - grokfast (suggested: heisenbug)
 - OrthoGrad (suggested: heisenbug)
-- SSO (suggested: heisenbug)

@@ -141,3 +141,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/historical-cipher.md: 83.
 - Left for you in the Inbox: 99 (95 unsure, 0 proposed aliases, 4 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-25 05:17 UTC (Sonnet; its 0 unsure to Opus, which answered 0; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (7): X System -> SIGSALY, Lorenz SZ40 (Tunny) -> Lorenz cipher, Swagman cipher -> Swagman, ACA SWAG -> Swagman, KY-3 Troilus -> KY-3, Monome-dinome cipher -> Monome-Dinome, SIGABA (ECM Mark II) -> SIGABA.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/historical-cipher.md: 5.
+- Left for you in the Inbox: 87 (85 unsure, 0 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

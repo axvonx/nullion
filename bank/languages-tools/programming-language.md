@@ -2030,7 +2030,6 @@ id: programming-language · domain: languages-tools · status: approved
   note: Konrad Zuse, 1942–45: the first high-level language, implemented decades later.
 
 ## Inbox
-- SPL (suggested: leak)
 - LETA (AI assistant) | Leta CAI Technology | LETA legal AI (suggested: heisenbug)
 - ARTEMIS (pentest platform) | ARTEMIS CAI | ARTEMIS Hunt Reveal Strike | Scanope (suggested: heisenbug)
 - AEGIS (SIEM platform) | AEGIS CAI | AEGIS SOC (suggested: heisenbug)
@@ -2038,4 +2037,3 @@ id: programming-language · domain: languages-tools · status: approved
 - IRIS (AI orchestrator) | IRIS CAI (suggested: heisenbug)
 - JANUS (AI control threshold) | CAI JANUS | JANUS CAI | JANUS prompt firewall (suggested: heisenbug)
 - FOR TRANSIT (suggested: heisenbug)
-- PEBL (suggested: heisenbug)

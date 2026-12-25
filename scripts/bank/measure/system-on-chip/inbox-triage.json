@@ -9,6 +9,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 02:22 UTC",
    "why": "Cannot confirm the Panasonic AM2 family identity or its typeable name."
+  },
+  {
+   "first_why": "AM2 is a Panasonic/Matsushita 16-bit MCU family; label unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Cannot confirm the Panasonic AM2 family identity or its typeable name."
   }
  ],
  "32-bit V60": [
@@ -88,6 +98,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 02:22 UTC",
    "why": "Unclear which MCU family 87XL names."
+  },
+  {
+   "first_why": "87XL is an Intel 8-bit MCU variant; family naming unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Unclear which MCU family 87XL names."
   }
  ],
  "8-bit LPC700": [
@@ -138,6 +158,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 02:22 UTC",
+   "why": "Bare part number; cannot identify the MCU."
+  },
+  {
+   "first_why": "Bare part number; unclear which MCU it names",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Bare part number; cannot identify the MCU."
   }
  ],
@@ -1420,6 +1450,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:22 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:18 UTC",
+   "why": ""
   }
  ],
  "Bestechnic BES2300": [
@@ -1705,6 +1742,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:22 UTC",
    "why": "CR16C is a variant of the CR16 family."
+  },
+  {
+   "of": "CR16",
+   "outcome": "aliased to CR16",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "CR16C is a variant of the CR16 family."
   }
  ],
  "CRX": [
@@ -1806,6 +1851,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 02:22 UTC",
+   "why": "Unknown; likely a microcomputer, but cannot confirm."
+  },
+  {
+   "first_why": "Obscure; unclear whether a chip or a computer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Unknown; likely a microcomputer, but cannot confirm."
   }
  ],
@@ -2470,6 +2525,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:22 UTC",
    "why": "Xbox One SoC codename, same kind as accepted Scarlett"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts."
   }
  ],
  "Durango F 85": [
@@ -2996,6 +3058,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:22 UTC",
    "why": "Short name for the Fujitsu FR MCU family."
+  },
+  {
+   "of": "Fujitsu FR",
+   "outcome": "aliased to Fujitsu FR",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Short name for the Fujitsu FR MCU family."
   }
  ],
  "FR Family": [
@@ -3005,6 +3075,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 02:22 UTC",
+   "why": "Same as the Fujitsu FR family."
+  },
+  {
+   "of": "Fujitsu FR",
+   "outcome": "aliased to Fujitsu FR",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Same as the Fujitsu FR family."
   }
  ],
@@ -3171,6 +3249,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 02:22 UTC",
    "why": "Disambiguation title; cannot tell which chip it names"
+  },
+  {
+   "first_why": "Disambiguation page; unclear what chip it refers to",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Disambiguation title; cannot tell which chip it names"
   }
  ],
  "Genio 1200": [
@@ -3305,6 +3393,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:22 UTC",
    "why": "Descriptive name for the same series"
+  },
+  {
+   "of": "HT48FXX",
+   "outcome": "aliased to HT48FXX",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Descriptive name for the same series"
   }
  ],
  "HT48RXX": [
@@ -3323,6 +3419,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 02:22 UTC",
+   "why": "Descriptive name for the same series"
+  },
+  {
+   "of": "HT48RXX",
+   "outcome": "aliased to HT48RXX",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Descriptive name for the same series"
   }
  ],
@@ -3427,6 +3531,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 02:22 UTC",
+   "why": "Table fragment; cannot confirm a distinct G99+ chip."
+  },
+  {
+   "first_why": "Source line is a table fragment; G99+ as a distinct chip is unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Table fragment; cannot confirm a distinct G99+ chip."
   }
  ],
@@ -3862,6 +3976,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 02:22 UTC",
    "why": "Unknown MCU line; cannot verify vendor or chip"
+  },
+  {
+   "first_why": "Obscure MCU line, unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Unknown MCU line; cannot verify vendor or chip"
   }
  ],
  "KM103 MCUs": [
@@ -3873,6 +3997,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 02:22 UTC",
+   "why": "Unknown MCU line; cannot verify vendor or chip"
+  },
+  {
+   "first_why": "Obscure MCU line, unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Unknown MCU line; cannot verify vendor or chip"
   }
  ],
@@ -3936,6 +4070,17 @@
    "verdict": "alias",
    "when": "2026-12-23 02:22 UTC",
    "why": "Same Hi36A0V120 die; variant of 9000S."
+  },
+  {
+   "first_why": "Variant of Kirin 9000S; rule on variants needed.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Kirin 9000S",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Same Hi36A0V120 die; variant of 9000S."
   }
  ],
  "Kirin 9000W": [
@@ -3970,6 +4115,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 02:22 UTC",
+   "why": "Same Hi36A0V120 die; tablet variant of 9000S."
+  },
+  {
+   "first_why": "Variant of Kirin 9000S; rule on variants needed.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Kirin 9000S",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Same Hi36A0V120 die; tablet variant of 9000S."
   }
  ],
@@ -4006,6 +4162,17 @@
    "verdict": "alias",
    "when": "2026-12-23 02:22 UTC",
    "why": "Same Hi36A0V120 die; variant of 9000S."
+  },
+  {
+   "first_why": "Variant of Kirin 9000W; rule on variants needed.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Kirin 9000S",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Same Hi36A0V120 die; variant of 9000S."
   }
  ],
  "Kirin 9000WL": [
@@ -4040,6 +4207,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 02:22 UTC",
+   "why": "Binned variant sharing the Hi36A0V120 die with Kirin 9000W"
+  },
+  {
+   "first_why": "Variant of Kirin 9000W; rule on variants needed.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Kirin 9000W",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Binned variant sharing the Hi36A0V120 die with Kirin 9000W"
   }
  ],
@@ -4076,6 +4254,17 @@
    "verdict": "alias",
    "when": "2026-12-23 02:22 UTC",
    "why": "Binned variant sharing the Hi36A0V120 die with Kirin 9000W"
+  },
+  {
+   "first_why": "Variant of Kirin 9000W; rule on variants needed.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Kirin 9000W",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Binned variant sharing the Hi36A0V120 die with Kirin 9000W"
   }
  ],
  "Kirin 9006C": [
@@ -4110,6 +4299,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 02:22 UTC",
+   "why": "Rebranded Kirin 9000E, another name for the same chip"
+  },
+  {
+   "of": "Kirin 9000E",
+   "outcome": "aliased to HiSilicon Kirin 9000E",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Rebranded Kirin 9000E, another name for the same chip"
   }
  ],
@@ -4146,6 +4343,17 @@
    "verdict": "alias",
    "when": "2026-12-23 02:22 UTC",
    "why": "Variant of Kirin 9010 on the same Hi36A0V121 die"
+  },
+  {
+   "first_why": "Kirin 9010 variant; rule on variants needed.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Kirin 9010",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Variant of Kirin 9010 on the same Hi36A0V121 die"
   }
  ],
  "Kirin 9010E": [
@@ -4181,6 +4389,17 @@
    "verdict": "alias",
    "when": "2026-12-23 02:22 UTC",
    "why": "Variant of Kirin 9010 on the same Hi36A0V121 die"
+  },
+  {
+   "first_why": "Kirin 9010 variant; rule on variants needed.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Kirin 9010",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Variant of Kirin 9010 on the same Hi36A0V121 die"
   }
  ],
  "Kirin 9010L": [
@@ -4215,6 +4434,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 02:22 UTC",
+   "why": "Variant of Kirin 9010 on the same Hi36A0V121 die"
+  },
+  {
+   "first_why": "Kirin 9010 variant; rule on variants needed.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Kirin 9010",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Variant of Kirin 9010 on the same Hi36A0V121 die"
   }
  ],
@@ -4259,6 +4489,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 02:22 UTC",
+   "why": "Variant of Kirin 9010 on the same Hi36A0V121 die"
+  },
+  {
+   "first_why": "Kirin 9010 variant; rule on variants needed.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Kirin 9010",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Variant of Kirin 9010 on the same Hi36A0V121 die"
   }
  ],
@@ -4321,6 +4562,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 02:22 UTC",
+   "why": "Variant of Kirin 9030"
+  },
+  {
+   "of": "Kirin 9030",
+   "outcome": "aliased to Kirin 9030",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Variant of Kirin 9030"
   }
  ],
@@ -4652,6 +4901,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 02:22 UTC",
    "why": "Cannot tell whether a chip or a computer"
+  },
+  {
+   "first_why": "Obscure; unclear what it is",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Cannot tell whether a chip or a computer"
   }
  ],
  "Lahaina": [
@@ -4704,6 +4963,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:22 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 05:18 UTC",
+   "why": ""
   }
  ],
  "Lockhart": [
@@ -4746,6 +5012,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:22 UTC",
    "why": "Xbox Series S SoC codename, same kind as accepted Scarlett"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip."
   }
  ],
  "Loki": [
@@ -4877,6 +5150,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:22 UTC",
    "why": "MELPS 740 is the Mitsubishi 740 family."
+  },
+  {
+   "of": "Mitsubishi 740",
+   "outcome": "aliased to Mitsubishi 740",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "MELPS 740 is the Mitsubishi 740 family."
   }
  ],
  "MLF": [
@@ -4904,6 +5185,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 02:22 UTC",
+   "why": "MN1030 is a member of the MN103 family."
+  },
+  {
+   "of": "MN103",
+   "outcome": "aliased to MN103",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
    "why": "MN1030 is a member of the MN103 family."
   }
  ],
@@ -4959,6 +5248,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 02:22 UTC",
+   "why": "MPC500 is the same MPC5xx family."
+  },
+  {
+   "of": "MPC5xx",
+   "outcome": "aliased to MPC5xx",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
    "why": "MPC500 is the same MPC5xx family."
   }
  ],
@@ -5092,6 +5389,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 02:22 UTC",
+   "why": "MT6763T is the Helio P23T, a variant of the MT6763 Helio P23."
+  },
+  {
+   "of": "Helio P23",
+   "outcome": "aliased to MediaTek Helio P23",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
    "why": "MT6763T is the Helio P23T, a variant of the MT6763 Helio P23."
   }
  ],
@@ -6270,6 +6575,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 02:22 UTC",
    "why": "V810 is a core; unclear how integrated the V830 chip is."
+  },
+  {
+   "first_why": "V810 is a core; V830 MCU status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "V810 is a core; unclear how integrated the V830 chip is."
   }
  ],
  "National Semiconductor COP400": [
@@ -6777,6 +7092,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:22 UTC",
    "why": "PIC16x84 is the PIC16F84 line."
+  },
+  {
+   "of": "PIC16F84",
+   "outcome": "aliased to PIC16F84",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "PIC16x84 is the PIC16F84 line."
   }
  ],
  "PIC24": [
@@ -6795,6 +7118,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 02:22 UTC",
+   "why": "Combined PIC24/dsPIC entry; PIC24 is the answer."
+  },
+  {
+   "of": "PIC24",
+   "outcome": "aliased to PIC24",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Combined PIC24/dsPIC entry; PIC24 is the answer."
   }
  ],
@@ -6999,6 +7330,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 02:22 UTC",
+   "why": "Disambiguation page; no identifiable chip behind the name."
+  },
+  {
+   "first_why": "Unclear what QIP refers to as a chip.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Disambiguation page; no identifiable chip behind the name."
   }
  ],
@@ -7243,6 +7584,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 02:22 UTC",
+   "why": "Unknown entry; cannot tell if chip or device model"
+  },
+  {
+   "first_why": "Samsung RZ1717 listed in SoC list; obscure, unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Unknown entry; cannot tell if chip or device model"
   }
  ],
@@ -7584,6 +7935,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:22 UTC",
    "why": "SA9000P is a real Qualcomm automotive AI accelerator SoC"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment."
   }
  ],
  "SHAKTI": [
@@ -7746,6 +8104,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 02:22 UTC",
    "why": "Cannot confirm which Snapdragon uses SM4850"
+  },
+  {
+   "first_why": "Qualcomm model number with citation junk; real model uncertain",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Cannot confirm which Snapdragon uses SM4850"
   }
  ],
  "SM6650 [ 134 ]": [
@@ -7801,6 +8169,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 02:22 UTC",
    "why": "Cannot confirm which Snapdragon uses SM6850"
+  },
+  {
+   "first_why": "Qualcomm model number with citation junk",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Cannot confirm which Snapdragon uses SM6850"
   }
  ],
  "SM7635 [ 179 ]": [
@@ -7846,6 +8224,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 02:22 UTC",
+   "why": "Part number for the Snapdragon 7s Gen 3"
+  },
+  {
+   "of": "Snapdragon 7s Gen 3",
+   "outcome": "aliased to Snapdragon 7s Gen 3",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Part number for the Snapdragon 7s Gen 3"
   }
  ],
@@ -7989,6 +8375,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:22 UTC",
    "why": "Secure MCU with on-chip memory, crypto and peripherals"
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC."
   }
  ],
  "ST6": [
@@ -8265,6 +8658,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 02:22 UTC",
+   "why": "Part number for the Snapdragon Wear 4100 and 4100+"
+  },
+  {
+   "first_why": "Two parts in one line; SW6100 is Qualcomm Snapdragon-related wearable chip",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "Snapdragon Wear 4100",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Part number for the Snapdragon Wear 4100 and 4100+"
   }
  ],
@@ -8901,6 +9305,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:22 UTC",
    "why": "Combined name for Stellaris and its successor Tiva line."
+  },
+  {
+   "of": "Stellaris",
+   "outcome": "aliased to Stellaris",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Combined name for Stellaris and its successor Tiva line."
   }
  ],
  "Sunplus SPG243": [
@@ -9090,6 +9502,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:22 UTC",
    "why": "TI C2000 TMS320F28x MCU family with on-chip memory and peripherals."
+  },
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "the precision check: TI C2000 F28x is a DSP-style MCU family; the evidence line is a mismatched Snapdragon list reconstruction, and the name is a wildcard pattern rather than a specific named chip. Not clearly an SoC; unsure."
   }
  ],
  "TMS370": [
@@ -9310,6 +9729,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 02:22 UTC",
    "why": "ISRO processor; unclear whether it integrates system blocks."
+  },
+  {
+   "first_why": "ISRO processor; unclear whether it integrates system blocks.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "ISRO processor; unclear whether it integrates system blocks."
   }
  ],
  "Vortex86EX": [
@@ -9400,6 +9829,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 02:22 UTC",
+   "why": "XC2000 is Infineon's successor MCU family in the C166 line; unsure it's separate, treat as family variant"
+  },
+  {
+   "of": "XE166",
+   "outcome": "aliased to XE166",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
    "why": "XC2000 is Infineon's successor MCU family in the C166 line; unsure it's separate, treat as family variant"
   }
  ],
@@ -9833,6 +10270,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:22 UTC",
    "why": "Reduced variant of i.MX21."
+  },
+  {
+   "of": "i.MX21",
+   "outcome": "aliased to i.MX21",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Reduced variant of i.MX21."
   }
  ],
  "i.MX233": [
@@ -9931,6 +10376,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:22 UTC",
    "why": "Reduced variant of i.MX27."
+  },
+  {
+   "of": "i.MX27",
+   "outcome": "aliased to i.MX27",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
+   "why": "Reduced variant of i.MX27."
   }
  ],
  "i.MX280": [
@@ -10028,6 +10481,14 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 02:22 UTC",
+   "why": "Reduced variant of i.MX31."
+  },
+  {
+   "of": "i.MX31",
+   "outcome": "aliased to i.MX31",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 05:18 UTC",
    "why": "Reduced variant of i.MX31."
   }
  ],

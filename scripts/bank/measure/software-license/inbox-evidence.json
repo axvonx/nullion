@@ -83,14 +83,6 @@
    "when": "2026-12-06"
   }
  ],
- "Anyone But Richard M Stallman License": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called ABRMS, Anyone But Stallman license",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Apache License": [
   {
    "source": "https://opensource.org/licenses",
@@ -299,20 +291,10 @@
    "under": "named by claude-opus-5-6-r1; also called BigCode Open RAIL-M, StarCoder license",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "BigCode OpenRAIL-M v1": [
+  },
   {
    "source": "https://huggingface.co/docs/hub/repositories-licenses",
    "text": "BigCode Open RAIL-M v1",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "BigScience BLOOM RAIL 1.0": [
-  {
-   "source": "https://huggingface.co/docs/hub/repositories-licenses",
-   "text": "BigScience BLOOM RAIL 1.0",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -330,6 +312,12 @@
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called BLOOM RAIL, BigScience BLOOM RAIL, BigScience BLOOM RAIL 1.0, bigscience-bloom-rail-1.0",
    "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://huggingface.co/docs/hub/repositories-licenses",
+   "text": "BigScience BLOOM RAIL 1.0",
+   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -353,13 +341,6 @@
   {
    "source": "https://www.gnu.org/licenses/license-list.html",
    "text": "CC0 1.0 Universal",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "CERN Open Hardware Licence Version 2": [
-  {
-   "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -546,13 +527,6 @@
    "when": "2026-12-22"
   }
  ],
- "Creative Commons Attribution 2.5 Australia": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Creative Commons Attribution 3.0": [
   {
    "source": "https://huggingface.co/docs/hub/repositories-licenses",
@@ -561,68 +535,10 @@
    "when": "2026-12-22"
   }
  ],
- "Creative Commons Attribution 3.0 Australia": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Creative Commons Attribution 3.0 Austria": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Creative Commons Attribution 3.0 Germany": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Creative Commons Attribution 3.0 IGO": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Creative Commons Attribution 3.0 Netherlands": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Creative Commons Attribution 3.0 United States": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Creative Commons Attribution No Derivatives 4.0": [
   {
    "source": "https://huggingface.co/docs/hub/repositories-licenses",
    "text": "Creative Commons Attribution No Derivatives 4.0",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Creative Commons Attribution Non Commercial 2.0": [
-  {
-   "source": "https://huggingface.co/docs/hub/repositories-licenses",
-   "text": "Creative Commons Attribution Non Commercial 2.0",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Creative Commons Attribution Non Commercial 3.0": [
-  {
-   "source": "https://huggingface.co/docs/hub/repositories-licenses",
-   "text": "Creative Commons Attribution Non Commercial 3.0",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -647,29 +563,6 @@
   {
    "source": "https://huggingface.co/docs/hub/repositories-licenses",
    "text": "Creative Commons Attribution Non Commercial Share Alike 3.0",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Creative Commons Attribution Non Commercial Share Alike 4.0": [
-  {
-   "source": "https://huggingface.co/docs/hub/repositories-licenses",
-   "text": "Creative Commons Attribution Non Commercial Share Alike 4.0",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Creative Commons Attribution Share Alike 2.1 Japan": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Creative Commons Attribution Share Alike 3.0": [
-  {
-   "source": "https://huggingface.co/docs/hub/repositories-licenses",
-   "text": "Creative Commons Attribution Share Alike 3.0",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -802,13 +695,6 @@
    "when": "2026-12-06"
   }
  ],
- "Creative Commons Attribution-ShareAlike 3.0 IGO": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Creative Commons Attribution-ShareAlike 3.0 Unported": [
   {
    "source": "https://spdx.org/licenses/",
@@ -821,13 +707,6 @@
   {
    "source": "https://spdx.org/licenses/",
    "text": "Creative Commons Attribution Share Alike 4.0 International",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Creative Commons Share Alike 1.0 Generic": [
-  {
-   "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -1405,14 +1284,6 @@
    "text": "GNU General Public License v2",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "GNU Verbatim": [
-  {
-   "source": "https://www.gnu.org/licenses/license-list.html",
-   "text": "#GNUVerbatim",
-   "via": "authority-finds.py (software-license.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "GNU Verbatim Copying License": [
@@ -2169,14 +2040,6 @@
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Llama 3 license, Meta Llama 3 Community License, Meta Llama 3 License, llama3",
    "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Llama 3.3 Community License Agreement": [
-  {
-   "source": "https://huggingface.co/docs/hub/repositories-licenses",
-   "text": "Llama 3.3 Community License Agreement",
-   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],
@@ -3885,14 +3748,6 @@
    "when": "2026-12-06"
   }
  ],
- "Squeak License": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Apple Squeak License",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Standard ML of New Jersey License": [
   {
    "source": "https://spdx.org/licenses/",
@@ -4147,14 +4002,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called TSL, Timescale License Agreement",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Tongyi Qianwen License Agreement": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Qwen License, Tongyi Qianwen License",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }

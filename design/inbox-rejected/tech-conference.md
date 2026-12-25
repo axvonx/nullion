@@ -18,3 +18,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - IEEE International Frequency Control Symposium (suggested: heisenbug) — Frequency control and oscillators are electronics, not computing.
 - ITHC (suggested: heisenbug) — IT Health Check is a security accreditation, not an event.
+
+## 2026-12-25
+
+- X (suggested: heisenbug) — the precision check: Bare 'X' is the short form of the Xbox show 'X (Xbox show)'; too short (under 3 characters) and generic as an answer. The entry would need the descriptive name such as 'XO' or 'Xbox Showcase' form.

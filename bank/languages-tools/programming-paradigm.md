@@ -49,8 +49,8 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - combinatory logic | Combinator calculus (auto)
 - answer set programming | ASP | AnsProlog (auto)
 - tacit programming | Point-free programming | point-free style programming | Pointless programming (auto)
-- Relational model (auto)
-- Petri net (auto)
+- Relational model | Relational data model | Relational model of database management | Relational database model (auto)
+- Petri net | Petri nets (auto)
 - Fork-join model | Fork-join (auto)
 - SPMD | single program multiple data (auto)
 - Bayesian programming | Bayesian (auto)
@@ -78,10 +78,11 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - Natural language programming (auto)
 - Data-oriented programming (auto)
 - Data parallelism (auto)
-- Interactive programming (auto)
-- SKI combinator calculus (auto)
+- Interactive programming | Interactive (auto)
+- SKI combinator calculus | SKI calculus (auto)
 - Interaction nets (auto)
 - stack-oriented programming | Stack-based | stack-based programming | Stack language | Stack-oriented language | Stacked based programming (auto)
+- Tuple spaces | Linda | Linda tuple spaces (auto)
 
 ## Heisenbug
 - concurrent constraint logic programming | CCLP (auto)
@@ -148,14 +149,14 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - Relativistic programming (auto)
 - Scientific community metaphor (auto)
 - fusion calculus (auto)
-- Algebra of communicating processes (auto)
+- Algebra of communicating processes | ACP (auto)
 - Bidirectional programming (auto)
 - Task parallelism (auto)
 - Bulk synchronous parallel | BSP (auto)
 - Spreadsheet programming (auto)
 - Applicative computing systems (auto)
 - Associative processing (auto)
-- Calculus of broadcasting systems (auto)
+- Calculus of broadcasting systems | CBS (auto)
 - Coordination programming | Coordination (auto)
 - Transaction logic (auto)
 - Expression-oriented programming | Expression-oriented programming language (auto)
@@ -172,15 +173,3 @@ id: programming-paradigm · domain: languages-tools · status: approved
 ## Bit Flip
 - choreographic programming
   note: Write one global script of who sends what to whom, and the compiler projects each participant's code; Fabrizio Montesi named it in his 2013 PhD thesis.
-
-## Inbox
-- Linda | Linda tuple spaces (suggested: race)
-- Markov algorithm (suggested: heisenbug)
-- Petri nets (suggested: race)
-- Tuple spaces (suggested: race)
-- ACP (suggested: heisenbug)
-- Distributed computing (suggested: npe)
-- Interactive (suggested: race)
-- Nets within nets (suggested: heisenbug)
-- Quantum circuit model | Quantum circuit (suggested: heisenbug)
-- μ-recursive functions (suggested: race)

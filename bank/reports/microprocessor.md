@@ -252,3 +252,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/microprocessor.md: 75.
 - Left for you in the Inbox: 64 (48 unsure, 0 proposed aliases, 16 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-25 05:17 UTC (Sonnet; its 0 unsure to Opus, which answered 0; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (26): A100/A110 -> Stealey, Itanium 2 (McKinley) -> Itanium 2, Alpha 21066A -> Alpha 21066, Alpha 21068A -> Alpha 21068, IBM 486SLC2 -> IBM 486SLC, IBM 486SLC3 -> IBM 486SLC, IDT RV4700 -> MIPS R4700, Intel PXA255 -> Intel PXA250, Intel PXA261 -> Intel PXA260, Intel PXA262 -> Intel PXA260, Intel PXA263 -> Intel PXA260, MPC8640D -> MPC8640, MPC8641D -> MPC8641, Motorola 6808 -> Motorola MC6802, Novix NC4016 -> Novix NC4000, PWRficient PA6T-1682M -> PWRficient, PowerPC 740L -> PowerPC 740, PowerPC 7447A -> PowerPC 7447, PowerPC 7447B -> PowerPC 7447, PowerPC 7457A -> PowerPC 7457, PowerPC 750CXr -> PowerPC 750CX, PowerPC 750FL -> PowerPC 750FX, PowerPC 750GL -> PowerPC 750GX, QED RM5231 -> QED RM5230, QED RM5261 -> QED RM5260, QED RM5271 -> QED RM5270.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/microprocessor.md: 15.
+- Left for you in the Inbox: 23 (8 unsure, 0 proposed aliases, 15 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -101,6 +101,12 @@
    "under": "named by claude-opus-5-5-r1; also called SEV, Secure Encrypted Virtualization",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://cateee.net/lkddb/web-lkddb/index_K.html",
+   "text": "CONFIG_KVM_AMD_SEV",
+   "via": "authority-finds.py (linux-kernel-config-option.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  "AMD Secure Memory Encryption": [
@@ -489,14 +495,6 @@
    "when": "2026-12-24"
   }
  ],
- "CONFIG_DIO": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "dio",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "CONFIG_DPLL": [
   {
    "source": "https://github.com/torvalds/linux/drivers",
@@ -549,14 +547,6 @@
   {
    "source": "https://cateee.net/lkddb/web-lkddb/index_E.html",
    "text": "CONFIG_EARLY_PRINTK_USB_XDBC",
-   "via": "authority-finds.py (linux-kernel-config-option.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "CONFIG_ECONET": [
-  {
-   "source": "https://cateee.net/lkddb/web-lkddb/index_E.html",
-   "text": "CONFIG_ECONET",
    "via": "authority-finds.py (linux-kernel-config-option.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -649,14 +639,6 @@
    "when": "2026-12-07"
   }
  ],
- "CONFIG_EFI_GENERIC_STUB": [
-  {
-   "source": "https://cateee.net/lkddb/web-lkddb/index_E.html",
-   "text": "CONFIG_EFI_GENERIC_STUB",
-   "via": "authority-finds.py (linux-kernel-config-option.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "CONFIG_EFI_MIXED": [
   {
    "source": "https://cateee.net/lkddb/web-lkddb/index_E.html",
@@ -685,14 +667,6 @@
   {
    "source": "https://cateee.net/lkddb/web-lkddb/index_E.html",
    "text": "CONFIG_EFI_SOFT_RESERVE",
-   "via": "authority-finds.py (linux-kernel-config-option.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "CONFIG_EFI_STUB": [
-  {
-   "source": "https://cateee.net/lkddb/web-lkddb/index_E.html",
-   "text": "CONFIG_EFI_STUB",
    "via": "authority-finds.py (linux-kernel-config-option.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -781,14 +755,6 @@
   {
    "source": "https://cateee.net/lkddb/web-lkddb/index_E.html",
    "text": "CONFIG_ENCRYPTED_KEYS",
-   "via": "authority-finds.py (linux-kernel-config-option.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "CONFIG_ENERGY_MODEL": [
-  {
-   "source": "https://cateee.net/lkddb/web-lkddb/index_E.html",
-   "text": "CONFIG_ENERGY_MODEL",
    "via": "authority-finds.py (linux-kernel-config-option.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -1007,9 +973,7 @@
    "under": "named by claude-opus-5-5-fresh",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
-  }
- ],
- "CONFIG_KALLSYMS_ALL": [
+  },
   {
    "source": "https://cateee.net/lkddb/web-lkddb/index_K.html",
    "text": "CONFIG_KALLSYMS_ALL",
@@ -1145,14 +1109,6 @@
    "when": "2026-12-07"
   }
  ],
- "CONFIG_KMSAN": [
-  {
-   "source": "https://cateee.net/lkddb/web-lkddb/index_K.html",
-   "text": "CONFIG_KMSAN",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "CONFIG_KOBJECT_UEVENT": [
   {
    "source": "https://cateee.net/lkddb/web-lkddb/index_K.html",
@@ -1185,26 +1141,10 @@
    "when": "2026-12-07"
   }
  ],
- "CONFIG_KUNIT": [
-  {
-   "source": "https://cateee.net/lkddb/web-lkddb/index_K.html",
-   "text": "CONFIG_KUNIT",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "CONFIG_KUSER_HELPERS": [
   {
    "source": "https://cateee.net/lkddb/web-lkddb/index_K.html",
    "text": "CONFIG_KUSER_HELPERS",
-   "via": "authority-finds.py (linux-kernel-config-option.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "CONFIG_KVM_AMD_SEV": [
-  {
-   "source": "https://cateee.net/lkddb/web-lkddb/index_K.html",
-   "text": "CONFIG_KVM_AMD_SEV",
    "via": "authority-finds.py (linux-kernel-config-option.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -1891,6 +1831,18 @@
    "under": "named by claude-opus-5-6-r1; also called EFI stub support, EFISTUB",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://cateee.net/lkddb/web-lkddb/index_E.html",
+   "text": "CONFIG_EFI_GENERIC_STUB",
+   "via": "authority-finds.py (linux-kernel-config-option.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://cateee.net/lkddb/web-lkddb/index_E.html",
+   "text": "CONFIG_EFI_STUB",
+   "via": "authority-finds.py (linux-kernel-config-option.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  "EROFS": [
@@ -1919,6 +1871,12 @@
    "under": "named by claude-opus-5-6-r1; also called Acorn Econet, Acorn Econet/AUN protocols",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://cateee.net/lkddb/web-lkddb/index_E.html",
+   "text": "CONFIG_ECONET",
+   "via": "authority-finds.py (linux-kernel-config-option.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  "Energy model": [
@@ -1933,6 +1891,12 @@
    "under": "named by claude-opus-5-5-r1; also called EM",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://cateee.net/lkddb/web-lkddb/index_E.html",
+   "text": "CONFIG_ENERGY_MODEL",
+   "via": "authority-finds.py (linux-kernel-config-option.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  "FPGA configuration framework": [
@@ -2385,6 +2349,12 @@
    "under": "named by claude-opus-5-5-r1; also called kernel memory sanitizer",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://cateee.net/lkddb/web-lkddb/index_K.html",
+   "text": "CONFIG_KMSAN",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "KSM": [
@@ -2413,6 +2383,12 @@
    "under": "named by claude-opus-5-6-r1; also called kernel unit testing",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "https://cateee.net/lkddb/web-lkddb/index_K.html",
+   "text": "CONFIG_KUNIT",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "KVM": [
@@ -2876,14 +2852,6 @@
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called SYSVIPC, SysV IPC",
    "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "TC": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "tc",
-   "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
  ],

@@ -92,3 +92,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Thermally activated delayed fluorescence (TADF) | thermally activated delayed fluorescence (suggested: race) — OLED emission mechanism, not a display technology.
 - Transparent displays (suggested: npe) — Display feature or category, not a specific technology
 - Vacuum tube (suggested: npe) — General electronic component, not a display technology.
+
+## 2026-12-25
+
+- LTPO (suggested: race) — the precision check: LTPO is a TFT backplane technology that drives OLED panels rather than a display technology that makes the image itself. It is listed on the OLED page only as a component, so it is a neighbouring concept.

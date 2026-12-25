@@ -166,6 +166,3 @@ id: approximate-nearest-neighbor-index · domain: data-graphics-algorithms · st
 ## Bit Flip
 - balanced box-decomposition tree | BBD tree
   note: The BBD-tree comes from Arya, Mount, Netanyahu, Silverman and Wu's 'An optimal algorithm for approximate nearest neighbor searching in fixed dimensions' (SODA 1994, JACM 1998), a founding paper of (1+ε)-approximate NN; Mount and Arya's accompanying library is literally named 'ANN'.
-
-## Inbox
-- RAFT (suggested: race)

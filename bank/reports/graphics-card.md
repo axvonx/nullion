@@ -425,6 +425,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/graphics-card.md: 5.
 - Left for you in the Inbox: 26 (26 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-25 05:17 UTC (Sonnet; its 0 unsure to Opus, which answered 0; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (4): GeForce 9200M -> GeForce 9200M GS, GeForce RTX 3080 16GB -> GeForce RTX 30, Radeon DDR -> Radeon 7200, S3 Graphics 4300E -> Chrome 430.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/graphics-card.md: 6.
+- Left for you in the Inbox: 16 (16 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## graphics-card
 _Name a graphics card_
 

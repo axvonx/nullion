@@ -16,6 +16,14 @@
    "verdict": "alias",
    "when": "2026-12-23 03:48 UTC",
    "why": "AGI is the abbreviation of Sierra's Adventure Game Interpreter"
+  },
+  {
+   "of": "Adventure Game Interpreter",
+   "outcome": "aliased to Adventure Game Interpreter",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:21 UTC",
+   "why": "AGI is the abbreviation of Sierra's Adventure Game Interpreter"
   }
  ],
  "Adobe Flash Player": [
@@ -106,6 +114,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:48 UTC",
    "why": "Unclear whether this list entry is Microsoft's Bosque language or an engine"
+  },
+  {
+   "first_why": "Bosque is a language; its VM status is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:21 UTC",
+   "why": "Unclear whether this list entry is Microsoft's Bosque language or an engine"
   }
  ],
  "CMM of Wasm": [
@@ -117,6 +135,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 03:48 UTC",
+   "why": "Unknown Wasm runtime entry; cannot verify what it is"
+  },
+  {
+   "first_why": "Obscure Wasm runtime entry; unclear what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:21 UTC",
    "why": "Unknown Wasm runtime entry; cannot verify what it is"
   }
  ],
@@ -224,6 +252,14 @@
    "verdict": "alias",
    "when": "2026-12-23 03:48 UTC",
    "why": "Same thing as EFI Byte Code; variant naming"
+  },
+  {
+   "of": "EFI Byte Code",
+   "outcome": "aliased to EFI Byte Code",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:21 UTC",
+   "why": "Same thing as EFI Byte Code; variant naming"
   }
  ],
  "EOSVM": [
@@ -244,6 +280,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 03:48 UTC",
+   "why": "Obscure ECMAScript engine; cannot verify a bytecode stage"
+  },
+  {
+   "first_why": "Echo is an obscure ECMAScript engine; bytecode unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:21 UTC",
    "why": "Obscure ECMAScript engine; cannot verify a bytecode stage"
   }
  ],
@@ -312,6 +358,13 @@
    "verdict": "alias",
    "when": "2026-12-23 03:48 UTC",
    "why": "Godot's GDScript VM is the VM of GDScript; no separate name"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-25 05:21 UTC",
+   "why": "Godot compiles GDScript to bytecode run by its own embedded VM (gdscript_vm.cpp)."
   }
  ],
  "GameMonkey Script": [
@@ -353,6 +406,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:48 UTC",
    "why": "Hodson's minimal VM running programs in its own compact instruction set."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:21 UTC",
+   "why": "the precision check: Genetix is a Wikipedia article in Category:Virtual machines, but the evidence shows only a generic 'Virtual machine' line and no sign it runs bytecode. It is not shown to be a bytecode VM."
   }
  ],
  "GraalWasm": [
@@ -670,6 +730,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:48 UTC",
    "why": "SQLite runs compiled SQL as bytecode in its VDBE virtual machine, per its docs."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:21 UTC",
+   "why": "the precision check: SQLite is a database engine. It does have an internal bytecode VM (VDBE), but the answer names the database rather than the VM, so it is out of scope as listed."
   }
  ],
  "SQLite VDBE": [
@@ -711,6 +778,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 03:48 UTC",
+   "why": "Unknown entry; may be a platform rather than a VM"
+  },
+  {
+   "first_why": "Shareup is obscure; unclear what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:21 UTC",
    "why": "Unknown entry; may be a platform rather than a VM"
   }
  ],
@@ -772,6 +849,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:48 UTC",
    "why": "StoffelVM, an MPC bytecode VM; the footnote marker is not part of the name."
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-25 05:21 UTC",
+   "why": "the precision check: The name carries a footnote marker '[ 3 ]', a spelling variant of 'StoffelVM'. The listed form is not a clean answer name. I cannot confirm the project's details beyond the source line."
   }
  ],
  "StoffelVM [ 8 ]": [
@@ -806,6 +890,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 03:48 UTC",
+   "why": "Same StoffelVM with a different footnote marker."
+  },
+  {
+   "first_why": "Same as 5, with a footnote marker; the name is StoffelVM.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "StoffelVM",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-25 05:21 UTC",
    "why": "Same StoffelVM with a different footnote marker."
   }
  ],
@@ -930,6 +1025,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:48 UTC",
    "why": "Unknown Wasm runtime; cannot verify"
+  },
+  {
+   "first_why": "WasmRT obscure; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:21 UTC",
+   "why": "Unknown Wasm runtime; cannot verify"
   }
  ],
  "Wasmo": [
@@ -941,6 +1046,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 03:48 UTC",
+   "why": "Unknown; may be a platform rather than a VM"
+  },
+  {
+   "first_why": "Wasmo is obscure; may be a Wasm platform rather than a VM.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 05:21 UTC",
    "why": "Unknown; may be a platform rather than a VM"
   }
  ],

@@ -494,14 +494,6 @@
    "when": "2026-12-07"
   }
  ],
- "Dragonfly": [
-  {
-   "source": "model memory",
-   "under": "claude-sonnet-5-5",
-   "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
-   "when": "2026-12-21"
-  }
- ],
  "Duxbury Braille Translator": [
   {
    "source": "model memory",
@@ -1340,14 +1332,6 @@
    "when": "2026-12-07"
   }
  ],
- "Spoken": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Assistive_technology",
-   "text": "Spoken",
-   "via": "authority-finds.py (assistive-technology.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Switch Access": [
   {
    "source": "model memory",
@@ -1456,9 +1440,7 @@
    "text": "TeleTender",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "TeleTender.org": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_screen_readers",
    "text": "TeleTender.org",

@@ -236,6 +236,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/display-technology.md: 61.
 - Left for you in the Inbox: 9 (6 unsure, 0 proposed aliases, 3 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-25 05:12 UTC (Sonnet; its 0 unsure to Opus, which answered 0; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (8): Electronic paper (e-paper) -> E Ink, OLEDoS -> Micro-OLED, Talaria -> Talaria projector, CRT (cathode ray tube) -> cathode ray tube, Additron -> Additron tube, IMOD (interferometric modulator display) -> interferometric modulator display, Nine-segment display -> Eight-segment display, Rear-projection -> Rear-projection display.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/display-technology.md: 1.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 16/20 also have an acceptable tier. Not members: none.

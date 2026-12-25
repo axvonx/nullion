@@ -211,22 +211,3 @@ id: architectural-pattern · domain: languages-tools · status: approved
 ## Bit Flip
 - tuple space
   note: Tuple spaces were introduced in David Gelernter's Linda coordination language at Yale, and Gelernter was badly injured by a Unabomber mail bomb in 1993.
-
-## Inbox
-- MapReduce (suggested: npe)
-- Application Controller (suggested: race)
-- BLoC (suggested: leak)
-- Clean Swift (suggested: race)
-- Content-Based Router (suggested: race)
-- Data Mapper (suggested: leak)
-- Evaluator-optimizer (suggested: race)
-- Page Controller (suggested: race)
-- Prompt chaining (suggested: race)
-- Routing Slip (suggested: heisenbug)
-- Two Step View (suggested: heisenbug)
-- Canonical data model (suggested: race)
-- Consistent core (suggested: race)
-- Domain Model (suggested: npe)
-- Hub and spoke data warehouse (suggested: leak)
-- Point-to-point integration (suggested: leak)
-- Transaction Script (suggested: race)

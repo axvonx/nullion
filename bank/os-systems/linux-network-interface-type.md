@@ -80,7 +80,7 @@ id: linux-network-interface-type · domain: os-systems · status: approved
 - plip | Parallel Line Internet Protocol (auto)
 - xfrm | xfrm interface (auto)
 - L2TP Ethernet | l2tpeth (auto)
-- bpqether (auto)
+- bpqether | BPQ Ethernet (auto)
 - HIPPI | High-Performance Parallel Interface (auto)
 - 6pack (auto)
 - AP/VLAN (auto)
@@ -91,22 +91,3 @@ id: linux-network-interface-type · domain: os-systems · status: approved
 ## Bit Flip
 - eql
   note: Linux's 1995 serial IP EQualizer bonded several dial-up SLIP/PPP modem lines into one load-balanced link, if the ISP's terminal server, such as a Livingston PortMaster, played along.
-
-## Inbox
-- AP (suggested: npe)
-- AmneziaWG (suggested: race)
-- BPQ Ethernet (suggested: heisenbug)
-- CIPE (suggested: heisenbug)
-- Classical IP over ATM (suggested: heisenbug)
-- DLCI (suggested: race)
-- Fibre Channel (suggested: race)
-- IBSS (suggested: race)
-- IMQ (suggested: heisenbug)
-- KISS (suggested: race)
-- KLIPS (suggested: heisenbug)
-- KNI (suggested: heisenbug)
-- LANE (suggested: heisenbug)
-- LocalTalk (suggested: race)
-- NAN (suggested: race)
-- OCB (suggested: heisenbug)
-- WDS (suggested: race)

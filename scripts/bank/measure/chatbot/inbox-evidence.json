@@ -1,12 +1,4 @@
 {
- "AI Mode": [
-  {
-   "source": "https://en.wikipedia.org/wiki/AI_Mode",
-   "text": "AI feature of Google Search",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Agent Ruby": [
   {
    "source": "https://en.wikipedia.org/wiki/Agent_Ruby",
@@ -113,6 +105,12 @@
    "under": "named by claude-opus-5-6-r1; also called Ask Anna, IKEA Anna",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called IKEA Anna",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "Apertus": [
@@ -133,28 +131,6 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Opera Aria",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Ask Anna": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called IKEA Anna",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Ask Jenn": [
-  {
-   "source": "url:https://en.wikipedia.org/wiki/Chatbot",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Alaska Airlines Jenn, Jenn",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -393,26 +369,6 @@
    "when": "2026-12-07"
   }
  ],
- "Claude Code": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
-   "text": "Claude Code",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "github:sourcegraph/awesome-code-ai README.md",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Claude Cowork": [
   {
    "source": "https://github.com/axvonx/nullion/issues/13#issuecomment-7879421549",
@@ -427,14 +383,6 @@
    "under": "named by claude-opus-5-5-r1; also called Claude Dev",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Cluely": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Cluely",
-   "text": "American AI assistant company",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Converse": [
@@ -647,14 +595,6 @@
    "when": "2026-12-06"
   }
  ],
- "GLM 5.2": [
-  {
-   "source": "https://de.wikipedia.org/wiki/Liste_von_Chatbots",
-   "text": "GLM 5.2",
-   "via": "authority-finds.py (chatbot.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Gemini Code Assist": [
   {
    "source": "model memory",
@@ -696,9 +636,7 @@
    "under": "named by claude-opus-5-5-r1; also called Copilot Chat",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "GitHub Copilot Chat": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Copilot Chat, GitHub Copilot",
@@ -784,14 +722,6 @@
    "when": "2026-12-06"
   }
  ],
- "Internxt AI": [
-  {
-   "source": "https://de.wikipedia.org/wiki/Liste_von_Chatbots",
-   "text": "Internxt AI",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
  "JARVIS": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
@@ -855,6 +785,18 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called Alaska Airlines Jenn, Ask Jenn",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Chatbot",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Alaska Airlines Jenn, Jenn",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -1116,9 +1058,7 @@
    "text": "AI agent developed by Meta Platforms",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Muse Glimmer": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
    "text": "Muse Glimmer",
@@ -1261,14 +1201,6 @@
    "text": "OpenCode",
    "via": "HN title burst check (owner yes, 2026-12-20)",
    "when": "2026-12-20"
-  }
- ],
- "OpenEvidence": [
-  {
-   "source": "https://en.wikipedia.org/wiki/OpenEvidence",
-   "text": "Medical information platform",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "OpenVoiceOS": [
@@ -1479,14 +1411,6 @@
    "under": "named by claude-opus-5-6-r1; also called TRAINS-95",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Talkie": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Talkie_%28language_model%29",
-   "text": "Language model of pre-1931 English",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Tencent Yuanbao": [

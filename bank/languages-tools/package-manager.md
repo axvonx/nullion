@@ -172,7 +172,7 @@ id: package-manager · domain: languages-tools · status: approved
 - Entware (auto)
 - FDNPKG (auto)
 - HaikuDepot (auto)
-- IRIX inst (auto)
+- IRIX inst | inst (auto)
 - KISS (auto)
 - PCSI | POLYCENTER Software Installation (auto)
 - RiscPkg (auto)
@@ -243,5 +243,3 @@ id: package-manager · domain: languages-tools · status: approved
 
 ## Inbox
 - progsbase (suggested: heisenbug)
-- Zebra (suggested: race)
-- inst (suggested: race)

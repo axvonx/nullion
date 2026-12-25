@@ -48,3 +48,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - RFC 9660 (suggested: heisenbug) — An RFC citation, not a record type.
 - UNECE (suggested: heisenbug) — UNECE is an organisation, not a DNS RR type.
 - WALLET/wallet-completed-template (suggested: heisenbug) — Template reference string, not a typeable name; add WALLET (TYPE 262) separately.
+
+## 2026-12-25
+
+- AIDISCA (suggested: heisenbug) — the precision check: IANA lists AIDISCA, but it's not a registered RR type; it's likely a registry entry in a different table (e.g. DNS-SD/service or EDNS-related). Unsure it is an RR type, so reject.
+- AIINDEX (suggested: heisenbug) — the precision check: Appears on the IANA DNS parameters page, but I can't confirm it has a registered TYPE number; likely a newer registry entry other than an RR type. Reject when unsure.
+- NXNAME | NXNAME/nxname-completed-template (suggested: heisenbug) — the precision check: NXNAME is a pseudo-type (RFC 9824 compact denial of existence) used in NSEC type bitmaps, with no zone data; it is out of scope as a query/meta type. The listed form 'NXNAME/nxname-completed-template' is also a registry line, not a clean name.

@@ -175,7 +175,7 @@ id: testing-technique · domain: languages-tools · status: approved
 - Query Partitioning | TLP (auto)
 - Skeletal program enumeration | SPE (auto)
 - Soap opera testing (auto)
-- Stateless model checking | SMC (auto)
+- Stateless model checking | SMC | Systematic concurrency testing (auto)
 - Tap compare (auto)
 - LCSAJ | Linear Code Sequence and Jump | LCSAJ coverage (auto)
 - A/A testing (auto)
@@ -220,18 +220,4 @@ id: testing-technique · domain: languages-tools · status: approved
   note: Holcombe and Ipate proved that under its design-for-test conditions Stream X-machine testing finds every fault, so testing can show correctness, not just bugs.
 
 ## Inbox
-- Static code analysis (suggested: npe)
-- Delta debugging (suggested: race)
-- Fagan inspection (suggested: race)
-- Software inspection (suggested: race)
-- Trace table (suggested: leak)
-- Breakpoint testing (suggested: race)
 - Mutation coverage (suggested: leak)
-- Runtime verification (suggested: race)
-- Multivariate testing (suggested: npe)
-- Parameter value coverage (suggested: race)
-- Red teaming (suggested: npe)
-- Systematic concurrency testing (suggested: race)
-- Taint analysis (suggested: leak)
-- Ternary Logic Partitioning (suggested: heisenbug)
-- Boolean expression testing | Boolean expression (suggested: leak)
