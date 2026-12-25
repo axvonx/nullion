@@ -40,7 +40,8 @@ virtual devices (`shadow`) are picked as built; `vmm.js` hides the room's beams 
 ropes let go and go up again, as the owner asked) are settled. Microcode (`blocks`) and uarch (`chute`) are
 picked as built. So are me-minix-user (`house`), me-minix-kern (`plane`)
 and rtl (`pen`). cmos (`hair`) is being revised: the globe is to keep falling and "tunnel" through the ground, like quantum tunnelling, "deliberately with a glitch
-effect on the globe so it doesn't look like a no clipping bug". Being built: litho, bandgap,
+effect on the globe so it doesn't look like a no clipping bug". litho (`thread`) and bandgap
+(`through`) are picked as built. Being built:
 landauer, application (in `ways-endless/`, so it is not packed). **The `daily-polish` branch (another session) changes the kit, the page and the dive's timing: don't pack
 before it is merged, and copy its sources into the workshop first.** After the merge, copy from `design/fidelity` into the workshop: `page.js`, `build.py`,
 `props3t-{kit,critters,react}.js`, `three/kit.js`, `dive/{finishcheck,begincost,reactshot,safecheck}.mjs`; rebuild, repack (both sides packed `public/world`), then check
