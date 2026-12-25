@@ -68,6 +68,8 @@ export interface RoomWindow extends Window {
   SP_WAKE?: HoleWake | undefined;
   SP_FINE?: unknown;
   SP_ERRORS?: string[];
+  /** Long sums its files leave to be worked off before it is built (landauer/z5-3t.js, ways/ept.js); a room without any has none. */
+  SP_AHEAD?: Iterator<unknown>[];
   /** Resolves when its next building step may run (page.js, warm). */
   SP_REST?: () => Promise<void>;
   SP_BUILD_ALL(): number;
@@ -116,7 +118,16 @@ export function pictureRate(took: readonly number[], moving: boolean): number {
   return Math.max(LEAST_FPS, Math.min(FPS, can));
 }
 
+/** How long a room works on its sums before the page has its turn again. */
+const STEP_MS = 6;
 const wait = (ms: number) => new Promise<void>((r) => setTimeout(r, ms));
+
+/** Work sums off for `STEP_MS` at a time, each time when nobody would feel it. */
+export async function workOff(sums: Iterator<unknown>[], quiet: () => Promise<void>, stopped: () => boolean): Promise<void> {
+  for (await quiet(); sums.length && !stopped(); await wait(0), await quiet()) {
+    for (const until = performance.now() + STEP_MS; sums.length && performance.now() < until; ) if (sums[0]!.next().done) sums.shift();
+  }
+}
 
 /** One finished layer's room: its page in a hidden frame, asked for a picture at the scene's own pixel size. */
 export class Room {
@@ -204,7 +215,7 @@ export class Room {
     if (this.failed) throw this.failed;
     await quiet();
     await source.ways(this.id, win);
-    await quiet();
+    await workOff(win.SP_AHEAD ?? [], quiet, () => this.closed);
     if (this.closed) return;
     win.SP_SHADOW_EVERY = SHADOW_EVERY;
     win.SP_FULL_ON = true; // its own page stops drawing: the game asks for what it needs

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { pictureRate } from './room';
+import { pictureRate, workOff } from './room';
 
 describe('how often a room is drawn while the camera falls', () => {
   it('does not slow down for the long first picture of the room below', () => {
@@ -18,5 +18,36 @@ describe('how often a room is drawn while the camera falls', () => {
   it('draws a room at rest as it was approved, less often where that is too much', () => {
     expect(pictureRate([5, 5, 5], false)).toBe(24);
     expect(pictureRate([40, 40, 40], false)).toBe(10);
+  });
+});
+
+describe('the long sums a room leaves for later', () => {
+  function* sum(ms: number, rows: number, done: () => void) {
+    for (let i = 0; i < rows; i++) {
+      for (const until = performance.now() + ms; performance.now() < until; );
+      yield;
+    }
+    done();
+  }
+
+  it('are done in full, in order, and never hold the page for long', async () => {
+    const order: string[] = [];
+    let held = performance.now();
+    let longest = 0;
+    const quiet = async () => {
+      longest = Math.max(longest, performance.now() - held);
+      await new Promise((r) => setTimeout(r, 0));
+      held = performance.now();
+    };
+    await workOff([sum(1, 40, () => order.push('a')), sum(1, 40, () => order.push('b'))], quiet, () => false);
+    expect(order).toEqual(['a', 'b']);
+    expect(longest).toBeLessThan(40); // 80 ms in one go
+  });
+
+  it('stop when the room is let go', async () => {
+    let done = false;
+    let turns = 0;
+    await workOff([sum(1, 100, () => (done = true))], async () => {}, () => ++turns > 2);
+    expect(done).toBe(false);
   });
 });

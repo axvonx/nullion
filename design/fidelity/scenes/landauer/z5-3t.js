@@ -14,11 +14,11 @@ const glslRamp = (name, k) => `vec3 ${name}(float p) { p = clamp(p, 0.0, 1.0) * 
 const LIN = 'vec3 lin(vec3 c) { return mix(c / 12.92, pow((c + 0.055) / 1.055, vec3(2.4)), step(0.04045, c)); }';
 // ---- the bent rays: for every pixel of the rows y0 to y0 + h, up to three crossings of the disk (radius, negative for its underside; angle), the photon ring, whether the hole keeps the ray, and the faint light behind
 const COLS = 300;
-function cast(G, cols = COLS) {
+function* casting(G, cols = COLS) { // a row at a time: the whole is a quarter of a second
   if (G.sr || G.cx !== cols / 2) throw new Error('landauer/z5-3t: the hole must stand level in the middle of the picture (its rays are mirrored)');
   const y0 = Math.floor(G.cy - 2.6 * G.R), h = Math.ceil(5 * G.R), N = cols * h, A = new Float32Array(N * 4), B = new Float32Array(N * 4), cap = new Uint8Array(N), hit = new Uint8Array(N), near = new Float32Array(N), n1 = G.N[1], n2 = G.N[2], up = -L.D * n2 > 0;
   const put = (i, k, r, a) => { if (k < 2) { A[i * 4 + k * 2] = r; A[i * 4 + k * 2 + 1] = a; } else { B[i * 4] = r; B[i * 4 + 1] = a; } };
-  for (let j = 0; j < h; j++) for (let i = 0; i < cols / 2; i++) {
+  for (let j = 0; j < h; j++, yield) for (let i = 0; i < cols / 2; i++) {
     const o = j * cols + i, m = j * cols + cols - 1 - i, dx = (i + 0.5 - G.cx) / G.f, dy = -(j + y0 + 0.5 - G.cy) / G.f, dl = Math.hypot(dx, dy, 1);
     let x = 0, y = 0, z = -L.D, a = dx / dl, b = dy / dl, c = 1 / dl, r = L.D, low = r, n = 0, end = 0, s0 = z * n2; const h2 = (y * c - z * b) ** 2 + (z * a - x * c) ** 2 + (x * b - y * a) ** 2;
     for (let step = 0; step < 2400 && !end; step++) {
@@ -33,6 +33,14 @@ function cast(G, cols = COLS) {
   }
   return { y0, h, cols, A, B, cap, hit, near };
 }
+function cast(G, cols) { const rows = casting(G, cols); for (;;) { const r = rows.next(); if (r.done) return r.value; } }
+const isLast = (G) => LAST?.R === G.R && LAST.cy === G.cy && LAST.e === G.e;
+/** In the game a hole not cast yet is only asked for (SP_AHEAD, which room.ts works off a little at a time before it draws the room), and until then there is none: the same sheet with nothing on it, so its shader is the right one. */
+let asked = null;
+function later(G) {
+  const key = [G.R, G.cy, G.e].join(' '); if (asked && asked !== key) throw new Error('landauer/z5-3t: two holes of different sizes in one room: only the last one cast is kept'); if (!asked) { asked = key; (window.SP_AHEAD ??= []).push((function* () { LAST = { R: G.R, cy: G.cy, e: G.e, c: yield* casting(G) }; })()); }
+  const h = Math.ceil(5 * G.R), N = COLS * h; return { y0: Math.floor(G.cy - 2.6 * G.R), h, cols: COLS, A: new Float32Array(N * 4), B: new Float32Array(N * 4), cap: new Uint8Array(N), hit: new Uint8Array(N), near: new Float32Array(N).fill(L.D) };
+}
 /** The same hole at another size, read off a large one already cast (a hole's picture only scales with its size): quick enough for a drag. */
 function resized(c0, G0, G) {
   const y0 = Math.floor(G.cy - 2.6 * G.R), h = Math.ceil(5 * G.R), N = COLS * h, k = G0.R / G.R, c = { y0, h, cols: COLS, A: new Float32Array(N * 4), B: new Float32Array(N * 4), cap: new Uint8Array(N), hit: new Uint8Array(N), near: new Float32Array(N).fill(L.D) };
@@ -46,7 +54,7 @@ function ringed({ y0, h, A, B, cap, hit, near }) {
 }
 // ---- the hole: z4-3t's shader on one strip per run of pixels it touches; the rest of the picture is the water behind
 function holeSheet(G, F, rays) {
-  const c = ringed(rays ?? (LAST?.R === G.R && LAST.cy === G.cy && LAST.e === G.e ? LAST.c : (LAST = { R: G.R, cy: G.cy, e: G.e, c: cast(G) }).c)), Z = L.D + 8, pos = [], pix = [], idx = [];
+  const c = ringed(rays ?? (isLast(G) ? LAST.c : (LAST = { R: G.R, cy: G.cy, e: G.e, c: cast(G) }).c)), Z = L.D + 8, pos = [], pix = [], idx = [];
   const tex = (d, w, h, wrap) => { const t = new THREE.DataTexture(d, w, h, THREE.RGBAFormat, THREE.FloatType); t.magFilter = t.minFilter = THREE.NearestFilter; if (wrap) t.wrapS = THREE.RepeatWrapping; t.needsUpdate = true; return t; };
   const pat = new Float32Array(L.NR * L.NA * 4); for (let i = 0; i < L.NR * L.NA; i++) { pat[i * 4] = L.PAT[i]; pat[i * 4 + 1] = L.PATF[i]; }
   for (let j = 0; j < c.h; j++) for (let i = 0; i < COLS; i++) { if (!c.on(j * COLS + i)) continue; const i0 = i; while (i < COLS && c.on(j * COLS + i)) i++;
@@ -114,7 +122,7 @@ function world(P, room, now) {
   const key = JSON.stringify(P); if (worlds.has(key)) return worlds.get(key);
   const G = L.frameOf(P), scene = new THREE.Scene(), anim = [], M = (band, colour, o) => mat(PAL.band(band), colour, o), holes = {}; scene.add(waterDome());
   // the hole has a size of its own (`now`), apart from the lens: so it can come nearer while what stands on the rock stays as large as it is. One for each picture, wide and phone; `mid` is how far it stands higher on the phone
-  const hole = () => { const n = now(), h = (holes[n.at] ??= { key: null }); if (h.key !== n.R + ' ' + !!n.rays) { const was = h.sheet; h.key = n.R + ' ' + !!n.rays; h.G = L.frameOf({ ...P, R: n.R }); h.sheet = holeSheet(h.G, G.f, n.rays?.(h.G));
+  const hole = () => { const n = now(), h = (holes[n.at] ??= { key: null, none: false }); if (h.key !== n.R + ' ' + !!n.rays || (h.none && isLast(h.G))) { const was = h.sheet; h.key = n.R + ' ' + !!n.rays; h.G = L.frameOf({ ...P, R: n.R }); h.none = !!window.SP_GAME && !n.rays && !isLast(h.G); h.sheet = holeSheet(h.G, G.f, h.none ? later(h.G) : n.rays?.(h.G));
       if (was) { scene.remove(was.mesh); was.mesh.geometry.dispose(); for (const u of ['tA', 'tB', 'tP']) was.m.uniforms[u].value.dispose(); was.m.dispose(); } // after the new one is there, so that its shader is kept
       scene.add(h.sheet.mesh); }
     for (const q of Object.values(holes)) if (q.sheet) q.sheet.mesh.visible = q === h; h.sheet.mesh.position.y = (n.up * (L.D + 8)) / G.f; h.up = n.up; return h; };

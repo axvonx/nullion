@@ -45,14 +45,19 @@ function open(s) {
 const LX = 26, LZ = 46, river = (z) => -3.4 + 3.1 * Math.sin(z * 0.21 + 0.7) + Math.sin(z * 0.47) * 0.8, ridge = (x, z) => { const a = tnoise(x * 0.16 + 9, z * 0.16 + 9, 64), b = tnoise(x * 0.42 + 40, z * 0.42 + 3, 64), g = 1 - Math.abs(tnoise(x * 0.24 + 5, z * 0.24 + 31, 64) * 2 - 1); return a * 0.5 + g * 0.55 + b * 0.25; };
 const high = (x, z) => { const r = Math.abs(x - river(z)), away = cl((r - 1.6) / 7), town = cl((Math.hypot((x - BX - 0.8) / 1.5, z - BZ - 0.6) - 2.3) / 3.4), front = cl((z - NEAR) / 5) * 0.8 + 0.2, back = cl((z - 15) / 18); return (r < 0.75 ? -0.12 : 0.1 * cl((r - 0.75) / 0.4)) + away * town * front * (0.35 + ridge(x, z) * (1.9 + back * 5.4)) * (0.7 + cl(Math.abs(x) / 12) * 0.6); };
 const HOUSES = [[0.3, 8.7, 0.5], [2.9, 8.9, -0.4], [3.3, 10.4, 0.2], [-0.2, 10.6, 1.2], [0.4, 12.1, 0.6], [2.6, 12.3, -0.3], [4.5, 11.6, 0.9], [4.3, 9.4, 0.3], [1.5, 13.3, 0.1], [-0.7, 7.3, 0.9], [3.7, 7.3, 1.3], [5.6, 10.3, -0.5], [5.4, 13, 0.4], [-7.4, 11, 0.3], [-8.6, 14, 1.1], [-7.2, 17, 0.2], [4.4, 17.5, 0.8], [6, 19, 0.2]];
-function landTex() { const W = 760, Hh = 624, n = W / (2 * LX);
-  return K.canvasTex(W, (px, py) => { const x = px / n - LX, z = LZ - py / n, y = high(x, z), r = Math.abs(x - river(z)); let v;
+// A picture worked out a row at a time: in the game before the way is built (SP_AHEAD, worked off a little at a time by room.ts), whatever is left when it is asked for at once.
+function slow(w, h, at) {
+  const rgb = new Uint8ClampedArray(w * h * 3), v = [0, 0, 0], rows = (function* () { for (let y = 0; y < h; y++, yield) for (let x = 0; x < w; x++) rgb.set(at(x, y), (y * w + x) * 3); })(); if (window.SP_GAME) (window.SP_AHEAD ??= []).push(rows);
+  return () => { while (!rows.next().done); return K.canvasTex(w, (x, y) => { const i = (y * w + x) * 3; v[0] = rgb[i]; v[1] = rgb[i + 1]; v[2] = rgb[i + 2]; return v; }, { h, colour: true }); };
+}
+const landTex = (() => { const W = 760, Hh = 624, n = W / (2 * LX);
+  return slow(W, Hh, (px, py) => { const x = px / n - LX, z = LZ - py / n, y = high(x, z), r = Math.abs(x - river(z)); let v;
     if (r < 0.75) { const w = (x - river(z)) * 5, q = tnoise(w + 40, z * 1.1, 256) * 0.7 + tnoise(w * 2.2 + 90, z * 2.6, 256) * 0.3; v = q > 0.7 ? 1.9 : q > 0.56 ? 0.85 : 0.35; if (r > 0.62) v = 2.3; }
     else { const e = 0.12, dx = (high(x + e, z) - high(x - e, z)) / (2 * e), dz = (high(x, z + e) - high(x, z - e)) / (2 * e), lit = (0.6 + dx * 0.85 + dz * 0.25) / Math.sqrt(1 + dx * dx + dz * dz), steep = Math.hypot(dx, dz), wood = tnoise(x * 0.8 + 70, z * 0.8 + 7, 64) + (hash2(px >> 1, py >> 1) - 0.5) * 0.24;
       v = 0.15 + lit * 2.35; if (steep > 1.05 && tnoise(px / 5, py / 11, 128) > 0.42) v *= 0.55; else if (wood > 0.63 && y < 3.2 && y > 0.12) v = v * 0.5 + (hash2(px >> 1, py >> 1) > 0.6 ? 0.25 : 0); v += (hash2(px, py) - 0.5) * 0.12;
       const road = Math.abs(x - (BX + 0.2 + Math.sin(z * 0.5) * 0.9)); if (z < 22 && road < 0.17 && r > 0.8) v = 0.75; const lane = Math.abs(z - BZ - 0.1 - Math.sin(x * 0.6) * 0.5); if (Math.abs(x) < 9 && lane < 0.14 && r > 0.8) v = 0.75; }
     for (const [a, b] of HOUSES) { const d = Math.hypot(x - a, z - b); if (d < 1.5) v += 0.75 * (1 - d / 1.5) ** 1.5; }
-    v *= 1 - 0.2 * cl(Math.abs(x) / LX); return tone(v); }, { h: Hh, colour: true }); }
+    v *= 1 - 0.2 * cl(Math.abs(x) / LX); return tone(v); }); })();
 function country(s, g) {
   const nx = 104, nz = 86, G = new THREE.PlaneGeometry(2 * LX, LZ - NEAR, nx, nz), p = G.attributes.position; G.rotateX(-Math.PI / 2); G.translate(0, 0, -(NEAR + LZ) / 2); for (let i = 0; i < p.count; i++) p.setY(i, T1 + high(p.getX(i), -p.getZ(i))); G.computeVertexNormals();
   const uv = G.attributes.uv; for (let i = 0; i < p.count; i++) uv.setXY(i, (p.getX(i) + LX) / (2 * LX), 1 - (LZ + p.getZ(i)) / (LZ - NEAR)); s.add(G, s.pic('conc', landTex(), '#1c9c8e'), 0, 0, 0, g);
@@ -83,11 +88,11 @@ function edge(s, g, y, foot) {
   for (const q of [-1, 1]) { const L = 17.5, G = new THREE.BoxGeometry(0.5, 0.6, L); K.worldUV(G, 2, 2); const m = s.add(G, wood, q * (X + 2.2), foot + 0.75, z + 8.5, g); m.rotation.y = -q * Math.atan2(4.4, 17); }
 }
 // ---- the floor under it: pale stone with black lozenges, a round rug with a ring in the middle, small things that are not small -------------------
-function floorTex() { const W = 640, n = W / 40, Hh = Math.round(36 * n); return K.canvasTex(W, (px, py) => { const x = px / n - 20, z = NEAR + 36 - py / n, a = 2.6, u = ((x / a) % 1 + 1) % 1, w = ((z / a) % 1 + 1) % 1, cu = Math.min(u, 1 - u), cw = Math.min(w, 1 - w), i = Math.floor(x / a), j = Math.floor(z / a), d = Math.hypot(x - BX, z - BZ); let v;
+const floorTex = (() => { const W = 640, n = W / 40, Hh = Math.round(36 * n); return slow(W, Hh, (px, py) => { const x = px / n - 20, z = NEAR + 36 - py / n, a = 2.6, u = ((x / a) % 1 + 1) % 1, w = ((z / a) % 1 + 1) % 1, cu = Math.min(u, 1 - u), cw = Math.min(w, 1 - w), i = Math.floor(x / a), j = Math.floor(z / a), d = Math.hypot(x - BX, z - BZ); let v;
     const pool = 1 / (1 + (d / 9) ** 2.6);
     if (d < 5.3) { const an = Math.atan2(z - BZ, x - BX), pet = Math.cos(an * 12), wv = ((px + py) & 1) * 0.12; v = d > 5.1 ? (Math.floor(an * 60) & 1 ? 2.6 : 0.6) : d > 4.7 ? 1.1 : d > 4.45 ? 2.7 : d > 3.3 ? (Math.abs(d - 3.87) < 0.32 * (0.4 + 0.6 * Math.abs(pet)) ? 2.4 : 0.8) : d > 3.1 ? 2.7 : d > 1.7 ? (d < 1.7 + 1.1 * (0.5 + 0.5 * Math.cos(an * 8)) ? 2.2 : 1) : d > 1.55 ? 2.7 : 0.7; v = v * 0.92 + wv; }
     else { v = 1.75 + (hash2(i, j) - 0.5) * 0.4 + (tnoise(px / 14, py / 14, 64) - 0.5) * 0.6; if (cu + cw < 0.13) v = 0.25; else if (cu < 0.012 || cw < 0.012) v = 0.7; if (d < 5.9) v *= 0.55; }
-    v *= 0.34 + 0.82 * pool; v *= 0.62 + 0.38 * cl((z - NEAR) / 2.6); for (const q of [-1, 1]) { const e = Math.hypot(x - q * 6, z - 9.4); if (e < 2.4) v *= 0.45 + 0.23 * e; } return tone(v + (hash2(px, py) - 0.5) * 0.08); }, { h: Hh, colour: true }); }
+    v *= 0.34 + 0.82 * pool; v *= 0.62 + 0.38 * cl((z - NEAR) / 2.6); for (const q of [-1, 1]) { const e = Math.hypot(x - q * 6, z - 9.4); if (e < 2.4) v *= 0.45 + 0.23 * e; } return tone(v + (hash2(px, py) - 0.5) * 0.08); }); })();
 function study(s, g) {
   const y = T2; s.plan(-20, 20, NEAR, NEAR + 36, y, s.pic('conc', floorTex(), '#1c9c8e'), g); const wood = s.self('conc', '#2c9284', 'wood', '#125048'), brass = s.self('brass', '#7ae0d0', 'brass', '#2c8074'), dark = s.self('stone', '#14584e', 'wood', '#052822'), pale = s.mat('paint', '#a0fcec', null, { emissive: '#3c8c80' });
   s.box(-LX, LX, y - 0.45, y - 0.002, NEAR, NEAR + 36, s.self('conc', '#3a9a8c', 'wood', '#16584f'), 2, g);
