@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Enumerate numbered families and paired terms the harvest only sampled (GitHub #11; pins/sibling-pass.md).
+"""Enumerate numbered families and paired terms the harvest only sampled (GitHub #11; the rule for siblings: docs/answer-bank.md, "What counts as an answer").
 
     python3 -I scripts/bank/sibling-pass.py <id>... [--date YYYY-MM-DD] [--jobs 4]
     python3 -I scripts/bank/misses.py design/misses/<date>-siblings.md      (then: judge, Inbox, inbox-triage)

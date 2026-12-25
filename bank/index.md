@@ -223,7 +223,7 @@
 | historical-cipher | Name a historical cipher | hardware-security-history | approved | 220 | 218 | 87 |
 | home-computer-1980s | Name a home computer from the 1980s | hardware-security-history | approved | 321 | 320 | 1 |
 | hypervisor | Name a hypervisor | hardware-security-history | approved | 162 | 161 | 3 |
-| ibm-computer | Name an IBM computer | hardware-security-history | approved | 282 | 280 | 0 |
+| ibm-computer | Name an IBM computer | hardware-security-history | approved | 325 | 323 | 1 |
 | instruction-set-architecture | Name an instruction set architecture | hardware-security-history | approved | 372 | 370 | 19 |
 | intel-microarchitecture | Name an Intel microarchitecture | hardware-security-history | approved | 133 | 131 | 127 |
 | interconnect-topology | Name an interconnect topology | hardware-security-history | retired | 28 | 24 | 42 |

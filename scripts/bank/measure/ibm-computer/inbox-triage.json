@@ -1,4 +1,44 @@
 {
+ "AS/400 9401-150": [
+  {
+   "of": "AS/400",
+   "outcome": "aliased to IBM AS/400",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Type-model number of an AS/400."
+  }
+ ],
+ "AS/400 9401-P03": [
+  {
+   "of": "AS/400",
+   "outcome": "aliased to IBM AS/400",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Type-model number of an AS/400."
+  }
+ ],
+ "AS/400 9402-400": [
+  {
+   "of": "AS/400",
+   "outcome": "aliased to IBM AS/400",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Type-model number of an AS/400."
+  }
+ ],
+ "AS/400 9406-170": [
+  {
+   "of": "AS/400",
+   "outcome": "aliased to IBM AS/400",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Type-model number of an AS/400."
+  }
+ ],
  "ASCI Purple": [
   {
    "outcome": "accepted",
@@ -6,6 +46,222 @@
    "verdict": "accept",
    "when": "2026-12-25 11:46 UTC",
    "why": "IBM-built ASC supercomputer at Lawrence Livermore."
+  }
+ ],
+ "IBM 1130 Model 1A": [
+  {
+   "of": "IBM 1130",
+   "outcome": "aliased to IBM 1130",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Configuration submodel of the 1130."
+  }
+ ],
+ "IBM 1130 Model 1B": [
+  {
+   "of": "IBM 1130",
+   "outcome": "aliased to IBM 1130",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Configuration submodel of the 1130."
+  }
+ ],
+ "IBM 1130 Model 2A": [
+  {
+   "of": "IBM 1130",
+   "outcome": "aliased to IBM 1130",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Configuration submodel of the 1130."
+  }
+ ],
+ "IBM 1130 Model 2B": [
+  {
+   "of": "IBM 1130",
+   "outcome": "aliased to IBM 1130",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Configuration submodel of the 1130."
+  }
+ ],
+ "IBM 1130 Model 2C": [
+  {
+   "of": "IBM 1130",
+   "outcome": "aliased to IBM 1130",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Configuration submodel of the 1130."
+  }
+ ],
+ "IBM 1130 Model 2D": [
+  {
+   "of": "IBM 1130",
+   "outcome": "aliased to IBM 1130",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Configuration submodel of the 1130."
+  }
+ ],
+ "IBM 1130 Model 3B": [
+  {
+   "of": "IBM 1130",
+   "outcome": "aliased to IBM 1130",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Configuration submodel of the 1130."
+  }
+ ],
+ "IBM 1130 Model 3C": [
+  {
+   "of": "IBM 1130",
+   "outcome": "aliased to IBM 1130",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Configuration submodel of the 1130."
+  }
+ ],
+ "IBM 1130 Model 3D": [
+  {
+   "of": "IBM 1130",
+   "outcome": "aliased to IBM 1130",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Configuration submodel of the 1130."
+  }
+ ],
+ "IBM 1130 Model 4": [
+  {
+   "of": "IBM 1130",
+   "outcome": "aliased to IBM 1130",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Submodel of the 1130."
+  }
+ ],
+ "IBM 1130 Model 4A": [
+  {
+   "of": "IBM 1130",
+   "outcome": "aliased to IBM 1130",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Configuration submodel of the 1130."
+  }
+ ],
+ "IBM 1130 Model 4B": [
+  {
+   "of": "IBM 1130",
+   "outcome": "aliased to IBM 1130",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Configuration submodel of the 1130."
+  }
+ ],
+ "IBM 1400": [
+  {
+   "of": "IBM 1400 series",
+   "outcome": "aliased to IBM 1400 series",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Short name for the 1400 series."
+  }
+ ],
+ "IBM 1400 series": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real named IBM computer line."
+  }
+ ],
+ "IBM 1401G": [
+  {
+   "of": "IBM 1401",
+   "outcome": "aliased to IBM 1401",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Variant of the 1401."
+  }
+ ],
+ "IBM 1620 Model I": [
+  {
+   "of": "IBM 1620",
+   "outcome": "aliased to IBM 1620",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "The original 1620, retroactively called Model I."
+  }
+ ],
+ "IBM 1620 Model II": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Redesigned 1620 with its own model name."
+  }
+ ],
+ "IBM 3031": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Named IBM System/370-compatible mainframe."
+  }
+ ],
+ "IBM 3032": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Named IBM mainframe processor."
+  }
+ ],
+ "IBM 3033 AP": [
+  {
+   "of": "IBM 3033",
+   "outcome": "aliased to IBM 303X",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Attached-processor configuration of the 3033."
+  }
+ ],
+ "IBM 3033 MP": [
+  {
+   "of": "IBM 3033",
+   "outcome": "aliased to IBM 303X",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Multiprocessor configuration of the 3033."
+  }
+ ],
+ "IBM 3033-N": [
+  {
+   "of": "IBM 3033",
+   "outcome": "aliased to IBM 303X",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Slower variant of the 3033."
   }
  ],
  "IBM 3084": [
@@ -17,6 +273,285 @@
    "why": "Named mainframe model in the IBM 308X series."
   }
  ],
+ "IBM 3090 Model 600J": [
+  {
+   "of": "IBM 3090",
+   "outcome": "aliased to IBM 3090",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Submodel of the 3090."
+  }
+ ],
+ "IBM 3090 Model 600S": [
+  {
+   "of": "IBM 3090",
+   "outcome": "aliased to IBM 3090",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Submodel of the 3090."
+  }
+ ],
+ "IBM 3270 AT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "AT-based personal computer with its own model name."
+  }
+ ],
+ "IBM 3270 AT/G": [
+  {
+   "of": "IBM 3270 AT",
+   "outcome": "aliased to IBM 3270 AT",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Graphics version of the 3270 AT."
+  }
+ ],
+ "IBM 3270 AT/GX": [
+  {
+   "of": "IBM 3270 AT",
+   "outcome": "aliased to IBM 3270 AT",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Graphics version of the 3270 AT."
+  }
+ ],
+ "IBM 3270 PC/G": [
+  {
+   "of": "IBM 3270 PC",
+   "outcome": "aliased to IBM 3270 PC",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Graphics version of the 3270 PC."
+  }
+ ],
+ "IBM 3270 PC/GX": [
+  {
+   "of": "IBM 3270 PC",
+   "outcome": "aliased to IBM 3270 PC",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Graphics version of the 3270 PC."
+  }
+ ],
+ "IBM 3730": [
+  {
+   "first_why": "Word-processing 3790 variant; unclear whether counted as computer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Named 1978 IBM distributed office system, 3790 minicomputer family with own model name."
+  }
+ ],
+ "IBM 4614 SureOne": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM PC-based point-of-sale computer."
+  }
+ ],
+ "IBM 4680 Store System": [
+  {
+   "first_why": "Retail system spanning hardware and software.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real IBM point-of-sale computer system with AT-based store controllers, sold under IBM name."
+  }
+ ],
+ "IBM 4683": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM PC-based point-of-sale computer."
+  }
+ ],
+ "IBM 4693": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM PC-based retail computer system."
+  }
+ ],
+ "IBM 4694": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM PC-based point-of-sale computer, listed among IBM computers."
+  }
+ ],
+ "IBM 4695": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Successor IBM point-of-sale computer."
+  }
+ ],
+ "IBM 4952": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Series/1 processor model with its own type number."
+  }
+ ],
+ "IBM 5110 Model 1": [
+  {
+   "of": "IBM 5110",
+   "outcome": "aliased to IBM 5110",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Configuration variant of the 5110."
+  }
+ ],
+ "IBM 5110 Model 2": [
+  {
+   "of": "IBM 5110",
+   "outcome": "aliased to IBM 5110",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Configuration variant of the 5110."
+  }
+ ],
+ "IBM 5110 Model 3": [
+  {
+   "of": "IBM 5120",
+   "outcome": "aliased to IBM 5120",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Model 3 is the designation for the IBM 5120."
+  }
+ ],
+ "IBM 5150 PC": [
+  {
+   "of": "IBM PC",
+   "outcome": "aliased to IBM PC",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "5150 is the IBM PC's model number."
+  }
+ ],
+ "IBM 5281": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Programmable data station; number also used for a 3270 PC."
+  }
+ ],
+ "IBM 5285": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Programmable data station in the 5280 system."
+  }
+ ],
+ "IBM 5288": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Standalone programmable processor in the 5280 system."
+  }
+ ],
+ "IBM 5360-A": [
+  {
+   "of": "System/36",
+   "outcome": "aliased to IBM System/36",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Submodel suffix of the System/36 5360."
+  }
+ ],
+ "IBM 5360-D": [
+  {
+   "of": "System/36",
+   "outcome": "aliased to IBM System/36",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Submodel suffix of the System/36 5360."
+  }
+ ],
+ "IBM 5362": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Compact System/36 with its own model number."
+  }
+ ],
+ "IBM 5363": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "System/36 model with its own number."
+  }
+ ],
+ "IBM 5364": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "The System/36 PC, a distinct model."
+  }
+ ],
+ "IBM 5530": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Model in the Japanese 5550 computer family."
+  }
+ ],
+ "IBM 5535": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Laptop model in the 5550 family."
+  }
+ ],
  "IBM 5540": [
   {
    "outcome": "accepted",
@@ -24,6 +559,326 @@
    "verdict": "accept",
    "when": "2026-12-25 11:46 UTC",
    "why": "IBM Japan's Multistation 5540 personal computer."
+  }
+ ],
+ "IBM 5541": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Model in the 5550 family."
+  }
+ ],
+ "IBM 5551": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Basic model in the 5550 family."
+  }
+ ],
+ "IBM 5560": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "5550-family model named in IBM Japan advertising."
+  }
+ ],
+ "IBM 5561": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Larger model in the 5550 family."
+  }
+ ],
+ "IBM 6151": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Desktop model of the RT PC."
+  }
+ ],
+ "IBM 6152 Academic System": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real PS/2-based RT coprocessor system with its own number."
+  }
+ ],
+ "IBM 650 RAMAC": [
+  {
+   "of": "IBM 650",
+   "outcome": "aliased to IBM 650",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "650 enhanced with RAMAC disk storage."
+  }
+ ],
+ "IBM 6580 Displaywriter System": [
+  {
+   "of": "Displaywriter",
+   "outcome": "aliased to IBM Displaywriter System",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Full model name of the Displaywriter."
+  }
+ ],
+ "IBM 700 series": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Named line of IBM vacuum-tube computers."
+  }
+ ],
+ "IBM 701A": [
+  {
+   "of": "IBM 701",
+   "outcome": "aliased to IBM 701",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Variant designation of the 701."
+  }
+ ],
+ "IBM 705 I": [
+  {
+   "of": "IBM 705",
+   "outcome": "aliased to IBM 705",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Model of the 705."
+  }
+ ],
+ "IBM 705 II": [
+  {
+   "of": "IBM 705",
+   "outcome": "aliased to IBM 705",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Model of the 705."
+  }
+ ],
+ "IBM 705 III": [
+  {
+   "of": "IBM 705",
+   "outcome": "aliased to IBM 705",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Model of the 705."
+  }
+ ],
+ "IBM 7437": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM 7437 System/370 technical workstation."
+  }
+ ],
+ "IBM 7740": [
+  {
+   "first_why": "Programmable communication control unit; computer status debatable.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Stored-program communication control computer of 1963, a named IBM machine."
+  }
+ ],
+ "IBM 8103": [
+  {
+   "first_why": "Proposed 8000-series machine, never built.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Only a proposed 8000-series processor; cancelled, never built or sold."
+  }
+ ],
+ "IBM 8104": [
+  {
+   "first_why": "Proposed 8000-series machine, never built.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Only a proposed 8000-series processor; cancelled, never built or sold."
+  }
+ ],
+ "IBM 8106": [
+  {
+   "first_why": "Proposed 8000-series machine, never built.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Planned 8000-series processor; project cancelled before it was built as a product."
+  }
+ ],
+ "IBM 9020A": [
+  {
+   "of": "IBM 9020",
+   "outcome": "aliased to IBM 9020",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Variant of the 9020."
+  }
+ ],
+ "IBM 9373": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "9370-family processor with its own type number."
+  }
+ ],
+ "IBM 9375": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "9370-family processor with its own type number."
+  }
+ ],
+ "IBM 9377": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "9370-family processor with its own type number."
+  }
+ ],
+ "IBM 9401": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Entry AS/400 system type number."
+  }
+ ],
+ "IBM AP-1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM avionics computer used in the F-15."
+  }
+ ],
+ "IBM AP-101": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM avionics computer, famously flown on the Space Shuttle."
+  }
+ ],
+ "IBM AP-101B": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real System/4 Pi flight computer, used on Space Shuttle."
+  }
+ ],
+ "IBM AP-101C": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real System/4 Pi computer used on the B-52."
+  }
+ ],
+ "IBM AP-101F": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real System/4 Pi AP-101 model with its own designation."
+  }
+ ],
+ "IBM AP-101S": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Upgraded Space Shuttle general purpose computer."
+  }
+ ],
+ "IBM AP-101S/G": [
+  {
+   "first_why": "Interim processor; may be only a variant of AP-101S.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "IBM AP-101S",
+   "outcome": "aliased to IBM AP-101S",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Interim variant of the AP-101S Shuttle computer."
+  }
+ ],
+ "IBM AP-102": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real System/4 Pi variant with its own model name."
+  }
+ ],
+ "IBM AP-102A": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Upgraded AP-102 with its own model designation."
+  }
+ ],
+ "IBM AT/370": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM PC AT/370, sold as its own model 5170-599."
   }
  ],
  "IBM BladeCenter HS20": [
@@ -53,6 +908,125 @@
    "why": "Named IBM BladeCenter AMD blade server model."
   }
  ],
+ "IBM Displaywriter System 6580": [
+  {
+   "of": "Displaywriter",
+   "outcome": "aliased to IBM Displaywriter System",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Full product name of the Displaywriter."
+  }
+ ],
+ "IBM ES/3090": [
+  {
+   "of": "IBM 3090",
+   "outcome": "aliased to IBM 3090",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "ES/3090 is the later name for 3090 models."
+  }
+ ],
+ "IBM ES/4300": [
+  {
+   "of": "IBM 4300",
+   "outcome": "aliased to IBM 4300",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Enterprise Systems naming of the 4300 line."
+  }
+ ],
+ "IBM ES/4381": [
+  {
+   "of": "IBM 4300",
+   "outcome": "aliased to IBM 4300",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "ES/4381 is a 4381 model within the 4300 family."
+  }
+ ],
+ "IBM ES/9370": [
+  {
+   "of": "IBM 9370",
+   "outcome": "aliased to IBM 9370",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Enterprise Systems naming of the 9370 line."
+  }
+ ],
+ "IBM ES/9371": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Named ES/9000-era model, the 9371 rack system."
+  }
+ ],
+ "IBM ES/9371 Model 010": [
+  {
+   "of": "IBM ES/9371",
+   "outcome": "aliased to IBM ES/9371",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Numbered model of the ES/9371."
+  }
+ ],
+ "IBM ES/9371 Model 012": [
+  {
+   "of": "IBM ES/9371",
+   "outcome": "aliased to IBM ES/9371",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Numbered model of the ES/9371."
+  }
+ ],
+ "IBM ES/9371 Model 014": [
+  {
+   "of": "IBM ES/9371",
+   "outcome": "aliased to IBM ES/9371",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Numbered model of the ES/9371."
+  }
+ ],
+ "IBM ES/9371 Model 110": [
+  {
+   "of": "IBM ES/9371",
+   "outcome": "aliased to IBM ES/9371",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Numbered model of the ES/9371."
+  }
+ ],
+ "IBM ES/9371 Model 112": [
+  {
+   "of": "IBM ES/9371",
+   "outcome": "aliased to IBM ES/9371",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Numbered model of the ES/9371."
+  }
+ ],
+ "IBM ES/9371 Model 114": [
+  {
+   "of": "IBM ES/9371",
+   "outcome": "aliased to IBM ES/9371",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Numbered model of the ES/9371."
+  }
+ ],
  "IBM Network Station": [
   {
    "outcome": "accepted",
@@ -60,6 +1034,91 @@
    "verdict": "accept",
    "when": "2026-12-25 11:46 UTC",
    "why": "IBM-branded thin client computer."
+  }
+ ],
+ "IBM PC Convertible Model 2": [
+  {
+   "of": "IBM PC Convertible",
+   "outcome": "aliased to IBM PC Convertible",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Model revision of the PC Convertible."
+  }
+ ],
+ "IBM PC Convertible Model 3": [
+  {
+   "of": "IBM PC Convertible",
+   "outcome": "aliased to IBM PC Convertible",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Model revision of the PC Convertible."
+  }
+ ],
+ "IBM PC XT Model 286": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Distinct 286-based XT with its own model name."
+  }
+ ],
+ "IBM PS/2 CL57SX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real PS/2 laptop model sold by IBM."
+  }
+ ],
+ "IBM PS/2 L40 SX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real PS/2 laptop model sold by IBM."
+  }
+ ],
+ "IBM PS/2 Model 30 286": [
+  {
+   "of": "IBM PS/2 Model 30",
+   "outcome": "aliased to IBM PS/2 Model 30",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "286 version of the PS/2 Model 30."
+  }
+ ],
+ "IBM PS/Note 425": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real IBM PS/Note notebook sold before 2005."
+  }
+ ],
+ "IBM PS/Note 425C": [
+  {
+   "of": "IBM PS/Note 425",
+   "outcome": "aliased to IBM PS/Note 425",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Colour-screen version of the PS/Note 425."
+  }
+ ],
+ "IBM Personal Computer XT/370": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM's named XT-based System/370 desktop."
   }
  ],
  "IBM Power 750": [
@@ -180,6 +1239,116 @@
    "why": "Named IBM quantum computer system."
   }
  ],
+ "IBM RT PC Model 010": [
+  {
+   "of": "IBM RT PC",
+   "outcome": "aliased to IBM RT PC",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Numbered model of the RT PC."
+  }
+ ],
+ "IBM RT PC Model 020": [
+  {
+   "of": "IBM RT PC",
+   "outcome": "aliased to IBM RT PC",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Numbered model of the RT PC."
+  }
+ ],
+ "IBM RT PC Model 025": [
+  {
+   "of": "IBM RT PC",
+   "outcome": "aliased to IBM RT PC",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Numbered model of the RT PC."
+  }
+ ],
+ "IBM RT PC Model 115": [
+  {
+   "of": "IBM RT PC",
+   "outcome": "aliased to IBM RT PC",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Numbered model of the RT PC."
+  }
+ ],
+ "IBM RT PC Model 125": [
+  {
+   "of": "IBM RT PC",
+   "outcome": "aliased to IBM RT PC",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Numbered model of the RT PC."
+  }
+ ],
+ "IBM RT PC Model 130": [
+  {
+   "of": "IBM RT PC",
+   "outcome": "aliased to IBM RT PC",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Numbered model of the RT PC."
+  }
+ ],
+ "IBM RT PC Model 135": [
+  {
+   "of": "IBM RT PC",
+   "outcome": "aliased to IBM RT PC",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Numbered model of the RT PC."
+  }
+ ],
+ "IBM RT PC Model A25": [
+  {
+   "of": "IBM RT PC",
+   "outcome": "aliased to IBM RT PC",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Numbered model of the RT PC."
+  }
+ ],
+ "IBM RT PC Model B25": [
+  {
+   "of": "IBM RT PC",
+   "outcome": "aliased to IBM RT PC",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Numbered model of the RT PC."
+  }
+ ],
+ "IBM RT PC Model B35": [
+  {
+   "of": "IBM RT PC",
+   "outcome": "aliased to IBM RT PC",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Numbered model of the RT PC."
+  }
+ ],
+ "IBM Selective Sequence Electronic Calculator": [
+  {
+   "of": "SSEC",
+   "outcome": "aliased to IBM SSEC",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Full name of the SSEC."
+  }
+ ],
  "IBM SurePOS": [
   {
    "outcome": "accepted",
@@ -187,6 +1356,33 @@
    "verdict": "accept",
    "when": "2026-12-25 11:46 UTC",
    "why": "IBM's PC-based point-of-sale computer system line."
+  }
+ ],
+ "IBM System 9001": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real IBM laboratory computer, first of the System 9000 family."
+  }
+ ],
+ "IBM System 9002": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real System 9000 business computer model."
+  }
+ ],
+ "IBM System 9003": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real System 9000 industrial computer model."
   }
  ],
  "IBM System x iDataPlex": [
@@ -225,6 +1421,188 @@
    "why": "Named IBM System x server model."
   }
  ],
+ "IBM System/3 Model 10": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Named System/3 model, IBM 5410."
+  }
+ ],
+ "IBM System/3 Model 12": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Named System/3 model, IBM 5412."
+  }
+ ],
+ "IBM System/3 Model 15": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Named System/3 model, IBM 5415."
+  }
+ ],
+ "IBM System/3 Model 15D": [
+  {
+   "of": "IBM System/3 Model 15",
+   "outcome": "aliased to IBM System/3 Model 15",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Sub-variant of the Model 15."
+  }
+ ],
+ "IBM System/3 Model 4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Named System/3 model, IBM 5404."
+  }
+ ],
+ "IBM System/3 Model 6": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Named System/3 model, IBM 5406."
+  }
+ ],
+ "IBM System/3 Model 8": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Named System/3 model, IBM 5408."
+  }
+ ],
+ "IBM System/360 Model 65M": [
+  {
+   "first_why": "Apparently a proposal designation that became the Model 67.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "IBM System/360 Model 67",
+   "outcome": "aliased to IBM System/360 Model 67",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Early proposal designation for the machine that became the Model 67."
+  }
+ ],
+ "IBM System/360 Model 67-1": [
+  {
+   "of": "IBM System/360 Model 67",
+   "outcome": "aliased to IBM System/360 Model 67",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Configuration of the Model 67."
+  }
+ ],
+ "IBM System/360 Model 67-2": [
+  {
+   "of": "IBM System/360 Model 67",
+   "outcome": "aliased to IBM System/360 Model 67",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Configuration of the Model 67."
+  }
+ ],
+ "IBM System/360 Model 95": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real System/360 model."
+  }
+ ],
+ "IBM System/370 Model 125": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real System/370 model."
+  }
+ ],
+ "IBM System/370 Model 135-3": [
+  {
+   "of": "IBM System/370 Model 135",
+   "outcome": "aliased to IBM System/370 Model 135",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Upgraded version of the Model 135."
+  }
+ ],
+ "IBM System/370 Model 138": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real System/370 model."
+  }
+ ],
+ "IBM System/370 Model 155-II": [
+  {
+   "of": "IBM System/370 Model 155",
+   "outcome": "aliased to IBM System/370 Model 155",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Upgraded version of the Model 155."
+  }
+ ],
+ "IBM System/370 Model 165-II": [
+  {
+   "of": "IBM System/370 Model 165",
+   "outcome": "aliased to IBM System/370 Model 165",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Upgraded version of the Model 165."
+  }
+ ],
+ "IBM System/370 Model 195": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Announced System/370 model, distinct from the 360/195."
+  }
+ ],
+ "IBM System/MIL-370": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Named military System/370-compatible computer from IBM."
+  }
+ ],
+ "IBM ThinkPad 350C": [
+  {
+   "of": "ThinkPad 350",
+   "outcome": "aliased to ThinkPad 350",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Colour-screen variant of the 350."
+  }
+ ],
  "IBM ThinkPad 755C": [
   {
    "outcome": "accepted",
@@ -261,6 +1639,24 @@
    "why": "IBM-built Blue Gene/Q supercomputer at Lawrence Livermore."
   }
  ],
+ "IBM WorkPad z50": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM-branded handheld computer sold before 2005."
+  }
+ ],
+ "IBM XT/370": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM PC XT/370 was a named IBM model."
+  }
+ ],
  "IBM pSeries 690": [
   {
    "outcome": "accepted",
@@ -286,6 +1682,1557 @@
    "verdict": "accept",
    "when": "2026-12-25 11:46 UTC",
    "why": "IBM-built POWER9 supercomputer at Lawrence Livermore."
+  }
+ ],
+ "PS/55 T22SX": [
+  {
+   "first_why": "Japanese PS/55 model; may duplicate a ThinkPad under another name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real IBM Japan PS/55 notebook model from the early 1990s."
+  }
+ ],
+ "RS/6000 Model 860": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real IBM RS/6000 notebook model."
+  }
+ ],
+ "RS/6000 Model N40": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real IBM RS/6000 notebook model."
+  }
+ ],
+ "System/390 G5": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM S/390 G5 mainframe generation."
+  }
+ ],
+ "ThinkPad 130": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM ThinkPad model sold before 2005."
+  }
+ ],
+ "ThinkPad 200": [
+  {
+   "first_why": "Unclear whether a single model or the 200 series.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Loose reference to the 220/230 subnotebook line, not a distinct model."
+  }
+ ],
+ "ThinkPad 200 series": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Named ThinkPad line from the IBM era."
+  }
+ ],
+ "ThinkPad 230Cs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real IBM-era ThinkPad model."
+  }
+ ],
+ "ThinkPad 235": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Japan-only IBM ThinkPad model."
+  }
+ ],
+ "ThinkPad 240X": [
+  {
+   "of": "ThinkPad 240",
+   "outcome": "aliased to ThinkPad 240",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Variant of the ThinkPad 240."
+  }
+ ],
+ "ThinkPad 240Z": [
+  {
+   "of": "ThinkPad 240",
+   "outcome": "aliased to ThinkPad 240",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Variant of the ThinkPad 240."
+  }
+ ],
+ "ThinkPad 2521": [
+  {
+   "first_why": "Looks like a machine type number; underlying model unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "ThinkPad 700T",
+   "outcome": "aliased to ThinkPad 700T",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Machine type 2521 is the original 1992 ThinkPad tablet, later called 700T."
+  }
+ ],
+ "ThinkPad 300C": [
+  {
+   "of": "ThinkPad 300",
+   "outcome": "aliased to ThinkPad 300",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Colour variant of the 300."
+  }
+ ],
+ "ThinkPad 310D": [
+  {
+   "of": "ThinkPad 310",
+   "outcome": "aliased to ThinkPad 310",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Variant of the ThinkPad 310."
+  }
+ ],
+ "ThinkPad 310E": [
+  {
+   "of": "ThinkPad 310",
+   "outcome": "aliased to ThinkPad 310",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Variant of the ThinkPad 310."
+  }
+ ],
+ "ThinkPad 310ED": [
+  {
+   "of": "ThinkPad 310",
+   "outcome": "aliased to ThinkPad 310",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Variant of the ThinkPad 310."
+  }
+ ],
+ "ThinkPad 320": [
+  {
+   "first_why": "Listed, but I can't confirm a ThinkPad 320 model existed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Listed among 1990s ThinkPads, but I cannot confirm a 320 model."
+  }
+ ],
+ "ThinkPad 340": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM ThinkPad 300-series model, pre-2005."
+  }
+ ],
+ "ThinkPad 345": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM ThinkPad 300-series model."
+  }
+ ],
+ "ThinkPad 360C": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Named ThinkPad 360 variant with its own model name."
+  }
+ ],
+ "ThinkPad 360CE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Named ThinkPad 360 variant."
+  }
+ ],
+ "ThinkPad 360CS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Named ThinkPad 360 variant."
+  }
+ ],
+ "ThinkPad 360CSE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Named ThinkPad 360 variant."
+  }
+ ],
+ "ThinkPad 360P": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Distinct IBM convertible ThinkPad model."
+  }
+ ],
+ "ThinkPad 360PE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Named ThinkPad 360 variant."
+  }
+ ],
+ "ThinkPad 365C": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Named ThinkPad 365 model."
+  }
+ ],
+ "ThinkPad 365CD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Named ThinkPad 365 model."
+  }
+ ],
+ "ThinkPad 365CS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Named ThinkPad 365 model."
+  }
+ ],
+ "ThinkPad 365CSD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Named ThinkPad 365 model."
+  }
+ ],
+ "ThinkPad 365E": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Named ThinkPad 365 model."
+  }
+ ],
+ "ThinkPad 365X": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Named ThinkPad 365 model."
+  }
+ ],
+ "ThinkPad 365XD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Named ThinkPad 365 model."
+  }
+ ],
+ "ThinkPad 370": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM ThinkPad 370 line, pre-2005."
+  }
+ ],
+ "ThinkPad 370C": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real IBM ThinkPad model."
+  }
+ ],
+ "ThinkPad 380D": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Named ThinkPad 380 model."
+  }
+ ],
+ "ThinkPad 380E": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Named ThinkPad 380 model."
+  }
+ ],
+ "ThinkPad 380ED": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Named ThinkPad 380 model."
+  }
+ ],
+ "ThinkPad 380XD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Named ThinkPad 380 model."
+  }
+ ],
+ "ThinkPad 380Z": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Named ThinkPad 380 model."
+  }
+ ],
+ "ThinkPad 385": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real IBM ThinkPad model."
+  }
+ ],
+ "ThinkPad 385XD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real ThinkPad 385 variant."
+  }
+ ],
+ "ThinkPad 390": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real IBM ThinkPad model."
+  }
+ ],
+ "ThinkPad 390E": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real IBM ThinkPad model."
+  }
+ ],
+ "ThinkPad 390X": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real IBM ThinkPad model."
+  }
+ ],
+ "ThinkPad 500 series": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Named IBM ThinkPad line."
+  }
+ ],
+ "ThinkPad 510": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real IBM ThinkPad 500-series model."
+  }
+ ],
+ "ThinkPad 530CS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real IBM ThinkPad model."
+  }
+ ],
+ "ThinkPad 550BJ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM ThinkPad with built-in inkjet printer."
+  }
+ ],
+ "ThinkPad 555BJ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM ThinkPad with built-in inkjet printer."
+  }
+ ],
+ "ThinkPad 560E": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Named ThinkPad 560 model."
+  }
+ ],
+ "ThinkPad 560X": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Named ThinkPad 560 model."
+  }
+ ],
+ "ThinkPad 560Z": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Named ThinkPad 560 model."
+  }
+ ],
+ "ThinkPad 570E": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Named ThinkPad 570 model."
+  }
+ ],
+ "ThinkPad 600E": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Named ThinkPad 600 model."
+  }
+ ],
+ "ThinkPad 600X": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Named ThinkPad 600 model."
+  }
+ ],
+ "ThinkPad 700 series": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Named IBM ThinkPad line."
+  }
+ ],
+ "ThinkPad 700T": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real IBM pen tablet ThinkPad, 1992-93."
+  }
+ ],
+ "ThinkPad 710T": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real IBM ThinkPad tablet model."
+  }
+ ],
+ "ThinkPad 720": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real IBM ThinkPad model, successor to the 700."
+  }
+ ],
+ "ThinkPad 720C": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real colour-screen ThinkPad 720 variant with own model name."
+  }
+ ],
+ "ThinkPad 730": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real IBM ThinkPad model."
+  }
+ ],
+ "ThinkPad 730T": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real IBM ThinkPad tablet model."
+  }
+ ],
+ "ThinkPad 750C": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real ThinkPad 750 series model."
+  }
+ ],
+ "ThinkPad 750Ce": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real ThinkPad 750 variant with own model name."
+  }
+ ],
+ "ThinkPad 750Cs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real ThinkPad 750 variant with own model name."
+  }
+ ],
+ "ThinkPad 750P": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real ThinkPad 750 pen-capable model."
+  }
+ ],
+ "ThinkPad 755CD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real ThinkPad 755 model with CD-ROM."
+  }
+ ],
+ "ThinkPad 755CDV": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real ThinkPad 755 model."
+  }
+ ],
+ "ThinkPad 755CE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real ThinkPad 755 model."
+  }
+ ],
+ "ThinkPad 755CSE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real ThinkPad 755 model."
+  }
+ ],
+ "ThinkPad 755CV": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real ThinkPad 755 model."
+  }
+ ],
+ "ThinkPad 755CX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real ThinkPad 755 model."
+  }
+ ],
+ "ThinkPad 760C": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real ThinkPad 760 model."
+  }
+ ],
+ "ThinkPad 760CD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real ThinkPad 760 model."
+  }
+ ],
+ "ThinkPad 760E": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real ThinkPad 760 model."
+  }
+ ],
+ "ThinkPad 760ED": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real ThinkPad 760 model."
+  }
+ ],
+ "ThinkPad 760EL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real ThinkPad 760 model."
+  }
+ ],
+ "ThinkPad 760ELD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real ThinkPad 760 model."
+  }
+ ],
+ "ThinkPad 760L": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real ThinkPad 760 model."
+  }
+ ],
+ "ThinkPad 760LD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real ThinkPad 760 model."
+  }
+ ],
+ "ThinkPad 760XD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real ThinkPad 760 model."
+  }
+ ],
+ "ThinkPad 760XL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real ThinkPad 760 model."
+  }
+ ],
+ "ThinkPad 765": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real IBM ThinkPad 765 models."
+  }
+ ],
+ "ThinkPad 765D": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real ThinkPad 765 model."
+  }
+ ],
+ "ThinkPad 770E": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real ThinkPad 770 model."
+  }
+ ],
+ "ThinkPad 770ED": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real ThinkPad 770 model."
+  }
+ ],
+ "ThinkPad 770X": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real ThinkPad 770 model."
+  }
+ ],
+ "ThinkPad 770Z": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real ThinkPad 770 model."
+  }
+ ],
+ "ThinkPad 800": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real PowerPC ThinkPad Power Series model."
+  }
+ ],
+ "ThinkPad 820": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real PowerPC ThinkPad Power Series model."
+  }
+ ],
+ "ThinkPad 821": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real Power Series model, an upgraded 820."
+  }
+ ],
+ "ThinkPad 822": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real Power Series model, an upgraded 820."
+  }
+ ],
+ "ThinkPad 823": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real Power Series model, an upgraded 820."
+  }
+ ],
+ "ThinkPad 851": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real Power Series model, an upgraded 850."
+  }
+ ],
+ "ThinkPad 860": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real PowerPC ThinkPad Power Series model."
+  }
+ ],
+ "ThinkPad 861": [
+  {
+   "first_why": "Single source mention; cannot confirm an 861 model shipped.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "PowerPC ThinkPad Power Series model listed alongside the 860; IBM era."
+  }
+ ],
+ "ThinkPad A20m": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real IBM ThinkPad model from 2000."
+  }
+ ],
+ "ThinkPad A20p": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real IBM ThinkPad A-series model, pre-sale."
+  }
+ ],
+ "ThinkPad A21e": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real pre-sale IBM ThinkPad model."
+  }
+ ],
+ "ThinkPad A21m": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real pre-sale IBM ThinkPad model."
+  }
+ ],
+ "ThinkPad A22e": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real pre-sale IBM ThinkPad model."
+  }
+ ],
+ "ThinkPad A22p": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real pre-sale IBM ThinkPad model."
+  }
+ ],
+ "ThinkPad A30p": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real pre-sale IBM ThinkPad model."
+  }
+ ],
+ "ThinkPad A31p": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real pre-sale IBM ThinkPad model."
+  }
+ ],
+ "ThinkPad G40": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real IBM ThinkPad G-series model."
+  }
+ ],
+ "ThinkPad G41": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real IBM ThinkPad G-series model, pre-sale."
+  }
+ ],
+ "ThinkPad G50": [
+  {
+   "first_why": "Japan-only G50; existence and pre-sale date not confirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Japan-only G-series ThinkPad following G40 and G41, IBM-branded era."
+  }
+ ],
+ "ThinkPad Power Series 600": [
+  {
+   "first_why": "Prototype desktop with unusual ThinkPad naming.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Desktop prototype was the Power Series 600, not a ThinkPad; name is conflated."
+  }
+ ],
+ "ThinkPad R30": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real pre-sale IBM ThinkPad model."
+  }
+ ],
+ "ThinkPad R31": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real pre-sale IBM ThinkPad model."
+  }
+ ],
+ "ThinkPad R32": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real pre-sale IBM ThinkPad model."
+  }
+ ],
+ "ThinkPad R40": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real pre-sale IBM ThinkPad model."
+  }
+ ],
+ "ThinkPad R40e": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real pre-sale IBM ThinkPad model."
+  }
+ ],
+ "ThinkPad R50e": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real pre-sale IBM ThinkPad model."
+  }
+ ],
+ "ThinkPad R50p": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real pre-sale IBM ThinkPad model."
+  }
+ ],
+ "ThinkPad R51": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real pre-sale IBM ThinkPad model."
+  }
+ ],
+ "ThinkPad R51e": [
+  {
+   "first_why": "Release may postdate the 2005 Lenovo sale.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Released after the May 2005 Lenovo sale closed."
+  }
+ ],
+ "ThinkPad R52": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM-branded R52, launched around early 2005."
+  }
+ ],
+ "ThinkPad R52e": [
+  {
+   "first_why": "Existence and release date relative to sale unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Would postdate the 2005 Lenovo sale; R52 generation \"e\" model, Lenovo era."
+  }
+ ],
+ "ThinkPad S30": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real IBM ThinkPad model, sold in Asia."
+  }
+ ],
+ "ThinkPad S31": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real IBM ThinkPad S-series model."
+  }
+ ],
+ "ThinkPad T21": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real pre-sale IBM ThinkPad model."
+  }
+ ],
+ "ThinkPad T22": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real pre-sale IBM ThinkPad model."
+  }
+ ],
+ "ThinkPad T43p": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM-branded T43p, launched before the sale."
+  }
+ ],
+ "ThinkPad X21": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real pre-sale IBM ThinkPad model."
+  }
+ ],
+ "ThinkPad X30": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real pre-sale IBM ThinkPad model."
+  }
+ ],
+ "ThinkPad X41 Tablet": [
+  {
+   "first_why": "X41 Tablet launched just after the Lenovo sale closed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Launched June 2005, after the Lenovo sale closed in May 2005."
+  }
+ ],
+ "ThinkPad i Series 1124": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real IBM ThinkPad i Series model."
+  }
+ ],
+ "ThinkPad i Series 1157": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real IBM i Series model sold in Japan."
+  }
+ ],
+ "ThinkPad i1124": [
+  {
+   "of": "ThinkPad i Series 1124",
+   "outcome": "aliased to ThinkPad i Series 1124",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Short form of the same model."
+  }
+ ],
+ "ThinkPad i1157": [
+  {
+   "of": "ThinkPad i Series 1157",
+   "outcome": "aliased to ThinkPad i Series 1157",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Short form of the same model."
+  }
+ ],
+ "ThinkPad i1200": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real IBM ThinkPad i Series model."
+  }
+ ],
+ "ThinkPad i1210": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real IBM ThinkPad i Series model."
+  }
+ ],
+ "ThinkPad i1230": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real IBM ThinkPad i Series model."
+  }
+ ],
+ "ThinkPad i1250": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real IBM ThinkPad i Series model."
+  }
+ ],
+ "ThinkPad i1260": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "Real IBM ThinkPad i Series model."
+  }
+ ],
+ "ThinkPad i1300": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM-era ThinkPad i Series model."
+  }
+ ],
+ "ThinkPad i1330": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM-era ThinkPad i Series model."
+  }
+ ],
+ "ThinkPad i1370": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM-era ThinkPad i Series model."
+  }
+ ],
+ "ThinkPad i1400": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM-era ThinkPad i Series model."
+  }
+ ],
+ "ThinkPad i1410": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM-era ThinkPad i Series model."
+  }
+ ],
+ "ThinkPad i1411": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM-era ThinkPad i Series model."
+  }
+ ],
+ "ThinkPad i1412": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM-era ThinkPad i Series model."
+  }
+ ],
+ "ThinkPad i1420": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM-era ThinkPad i Series model."
+  }
+ ],
+ "ThinkPad i1421": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM-era ThinkPad i Series model."
+  }
+ ],
+ "ThinkPad i1422": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM-era ThinkPad i Series model."
+  }
+ ],
+ "ThinkPad i1441": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM-era ThinkPad i Series model."
+  }
+ ],
+ "ThinkPad i1442": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM-era ThinkPad i Series model."
+  }
+ ],
+ "ThinkPad i1450": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM-era ThinkPad i Series model."
+  }
+ ],
+ "ThinkPad i1451": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM-era ThinkPad i Series model."
+  }
+ ],
+ "ThinkPad i1452": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM-era ThinkPad i Series model."
+  }
+ ],
+ "ThinkPad i1460": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM-era ThinkPad i Series model."
+  }
+ ],
+ "ThinkPad i1472": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM-era ThinkPad i Series model."
+  }
+ ],
+ "ThinkPad i1480": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM-era ThinkPad i Series model."
+  }
+ ],
+ "ThinkPad i1482": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM-era ThinkPad i Series model."
+  }
+ ],
+ "ThinkPad i1483": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM-era ThinkPad i Series model."
+  }
+ ],
+ "ThinkPad i1492": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM-era ThinkPad i Series model."
+  }
+ ],
+ "ThinkPad i1512": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM-era ThinkPad i Series model."
+  }
+ ],
+ "ThinkPad i1540": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM-era ThinkPad i Series model."
+  }
+ ],
+ "ThinkPad i1541": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM-era ThinkPad i Series model."
+  }
+ ],
+ "ThinkPad i1542": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM-era ThinkPad i Series model."
+  }
+ ],
+ "ThinkPad i1552": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM-era ThinkPad i Series model."
+  }
+ ],
+ "ThinkPad i1560": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM-era ThinkPad i Series model."
+  }
+ ],
+ "ThinkPad i1562": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM-era ThinkPad i Series model."
+  }
+ ],
+ "ThinkPad i1592": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM-era ThinkPad i Series model."
+  }
+ ],
+ "ThinkPad i1720": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM-era ThinkPad i Series model."
+  }
+ ],
+ "ThinkPad i1721": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM-era ThinkPad i Series model."
+  }
+ ],
+ "WorkPad Z50": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:07 UTC",
+   "why": "IBM-branded Windows CE handheld computer, sold 1999."
   }
  ]
 }
