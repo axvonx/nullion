@@ -1,0 +1,9 @@
+# Way down from Ring −2 into SMRAM: card
+Above: the wall of clocks. Below: a strongroom in the rock, half of it the hull of a buried ship; a chained door, a bell, chests.
+What happens between the two: the machine is called away for a moment and works in memory that is locked. The operating system may look through all of memory and never finds this piece; it does not even know that anything was put there.
+The verb is "slip past". A smugglers' cliff at night. Out at sea lies the revenue cutter, and its searchlight hunts over the rock, always there, never here. An iron-bound chest goes down on a rope beside you with one small lamp on it; when the light comes close, the lamp shuts. Past the cliff and a wreck, in under the lip of the rock, and the chest is put down among the others: it is one of the room's own.
+Key: sepia night; a hunting circle of hard light, and the small lamp that goes with you. Middle column: rock and sea.
+Differs from its neighbours: open air with a horizon (the wall of clocks before it, the ice after it); light hunts sideways while a load goes down; you come in from the front, under an overhang: no hatch, no hole in a roof.
+Changed before building: first it was a lighthouse that sees everything but its own foot (thumbnail A1). Microcode's room is a lighthouse's lantern room, so the light is now the cutter's.
+Sketches: inside the walls of a house, between two rooms that have stopped and notice nothing (tight, side light); under the sea, down an anchor chain to a wreck with a lamp lit in it, while the ship above searches only the top. The second was first a pit in the sand; it was changed after the way was built, because grains give nothing to follow.
+Revision (the owner: the ropes just vanish; make them detach and go up again): the chest stands a little earlier, the legs go slack and slip off, and hook, legs, lamp and rope are hauled up out of the picture. 4.7 s (was 4.1). The first version is in first/.
