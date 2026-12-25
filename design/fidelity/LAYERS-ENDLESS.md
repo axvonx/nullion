@@ -35,6 +35,8 @@ To compare phone cameras, give `try.mjs` a file instead of `-`: `[{cam: {...}}, 
 4. **Faces by accident.** Dolls with pale ovals and a cookie with four chips both read as faces. Look at props alone at game size, not only on the sheet.
 5. **The phone.** Move the eye little, keep it over the scene's own floor, and set the lens so that the whole name fits. A camera far from the approved one shows backs and edges that were never finished (Browser: the end of the paving, the tower's snow cap). Then set props at y 172, critters at 222 and 274, the walkers' lane between.
 
+6. **From linker, kernel-entry and kernel-vfs.** `grade.js` says which version of a scene is the settled one: read that, not another. Raised planks, ledges and puddle rims need a spot with its own `floor`. The game's own critters often need their route moved (and `takes`), leaving four other spots. Parts of the scene that swing (a barrier) can cut through a prop without the check seeing it. Never two broad props side by side. A critter on a far ledge gets too small to read: prefer the near floor. On the phone keep the yaw and shift `vx`/`vy`; raise the eye if a track fills the foreground. Pipe `phone/check.mjs` through `tail`.
+
 ## What to skip
 
 - `readers.py`: only after the owner has approved the layer.
