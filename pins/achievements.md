@@ -20,5 +20,16 @@ cursor. Round two framed the cursor four ways (D hung in a frame, E the layers a
 D and G, "the frame around the cursor ... a bottom to top filled up stack of colors, starting off empty for the first two ... a background thinner
 layer/glow behind the main outline ... lighting up in segments from bottom to top until the bit flip rarity is painted in a rainbow of light". Built as H1 to H3 on D's frames.
 Their answer: "tilt more towards the direction of G ... on a chip, in the background with the PCB ... the rainbow circling around it. no more framing or
-anything, the cursor stays the same ... just make it G but with the colors lighting up along the edges and glowing". Being built as one more sample.
+anything, the cursor stays the same ... just make it G but with the colors lighting up along the edges and glowing". Built as G2, first on the page; after their next note ("slim it down a
+bit ... a literal glow that reflects and bounces off surfaces and actually provides lighting") its strip is thin and three.js lamps light the pins, board and
+chip. **G2 is the look** (owner, 2026-12-25: "works great, the light is
+just a little bright"); the brightness they set per rarity, against
+the first version's 100: Null pointer 40, Memory leak 50, Race condition 65, Heisenbug 75, Bit Flip 105 (`design/achievements/3d/src/light.js`). Settled.
 Nothing is in the game.
+
+**What is on the list is separate from how it looks** (owner, 2026-12-25): "seven off by ones and a perfect day are both equally ridiculously improbable.
+They're interesting as concepts, but to work in game would require some kind of "error" rarity above bit flip". Their idea for it, "only half sure we'd do
+that": a black glitching box when locked; unlocked, a glitching mess "almost 'eating' into the background", which now and then jumps to the player's cursor
+and back. Sketched on `.lavish/achievements/error.html`. **Decided the same day:
+yes**, with a guard: glitches may cover another achievement's text for at most two seconds, then a short cooldown of varying length. Which achievements are
+Errors is still open (Claude's advice: only the perfect day, since seven Off-by-ones can be aimed for).

@@ -1,0 +1,7 @@
+// err.mjs: looks at the Error page (its side file): the top at several moments, and a jump
+import { open } from './cdp.mjs'; import fs from 'node:fs';
+const R='/Users/axvon/nullion/.lavish/achievements/',b=await open(R+(process.argv[2]??'error-next.html'),true),w=(m)=>new Promise(r=>setTimeout(r,m)),shot=async(n)=>{const r=await b.send('Page.captureScreenshot',{format:'png'});fs.writeFileSync(R+'3d/out/'+n,Buffer.from(r.result.data,'base64'))};
+try{ await b.send('Emulation.setDeviceMetricsOverride',{width:1340,height:940,deviceScaleFactor:1,mobile:false}); await w(2500); await shot('er-1.png'); await w(3500); await shot('er-2.png');
+ const p=await b.ev(`(()=>{const r=menus.querySelector('.hit:nth-of-type(4)').getBoundingClientRect();return [r.left+r.width/2,r.top+r.height/2]})()`); for(const type of ['mouseMoved','mousePressed','mouseReleased'])await b.send('Input.dispatchMouseEvent',{type,x:p[0],y:p[1],button:type==='mouseMoved'?'none':'left',clickCount:1}); await w(350); await shot('er-3.png'); await w(4500); await shot('er-4.png');
+ await b.send('Input.dispatchMouseEvent',{type:'mouseMoved',x:1150,y:600,button:'none'}); await b.ev('leave(wide,2)'); await w(250); await shot('er-5.png'); await w(900); await shot('er-6.png');
+ await b.ev(`near.scrollIntoView()`); await w(5000); await shot('er-7.png'); await b.ev(`scrollTo(0,9e9)`); await w(800); await shot('er-8.png'); console.log('errors',b.errs.slice(0,4)); } finally{ await b.close(); }

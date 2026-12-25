@@ -83,15 +83,39 @@ export function critter(p, drawing, o = {}) {
   };
   return { root, G: m.G, m, pose, wear, secs: drawing.secs };
 }
+// ---- light of its own: the kit matches every pixel to its thing's own few colours, so a red lamp on a green board would come out green. What the lamps
+// (userData.lamp) light is therefore drawn once more by three.js alone, with real metal and lacquer, and added to the kit's picture in a few dithered steps.
+const LAMP = 1, REST = 2, STEPS = 9, stuff = new WeakMap(), METAL = { steel: 1, bitflip: 1, drv: 1 }, BAY = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5].map((v) => (v + 0.5) / 16), NAME = Object.keys(BANDS), WHITE = new THREE.Color('#ffffff');
+const real = (m, cur) => { const k = cur ? 'cur' : 'any', had = stuff.get(m) ?? stuff.set(m, {}).get(m); if (had[k]) return had[k]; const name = NAME.find((n) => PAL.band(n) === m.userData.band), glow = m.emissive.getHex() !== 0, metal = METAL[name], board = name === 'board';
+  const map = m.map ?? null; return (had[k] = new THREE.ShaderMaterial({ side: m.side, vertexShader: LAMP_VS, fragmentShader: LAMP_FS, uniforms: { ...LAMPS, map: { value: map ?? PLAIN }, uvT: { value: map ? (map.updateMatrix(), map.matrix) : new THREE.Matrix3() }, tint: { value: glow ? new THREE.Color(0, 0, 0) : m.color.clone().lerp(WHITE, board ? 0.2 : metal ? 0.4 : 0.12).multiplyScalar(cur ? 0.28 : 1) }, metal: { value: glow ? 1 : metal ? 0.65 : 0 }, rough: { value: glow ? 1 : metal ? 0.38 : board ? 0.34 : 0.7 } } })); };
+// one shader for everything the lamps light, with three.js's own sums for a standard material under point lights (its MeshStandardMaterial builds every lamp into the shader: a second to compile, and slow); it goes through the lit lamps only
+const MOST = 160, PLAIN = new THREE.DataTexture(new Uint8Array([255, 255, 255, 255]), 1, 1); PLAIN.needsUpdate = true;
+const LAMPS = { n: { value: 0 }, at: { value: Array.from({ length: MOST }, () => new THREE.Vector4()) }, lit: { value: Array.from({ length: MOST }, () => new THREE.Vector3()) } };
+const LAMP_VS = `uniform mat3 uvT; varying vec3 vP, vN; varying vec2 vU; void main() { vU = (uvT * vec3(uv, 1.0)).xy; vec4 p = modelMatrix * vec4(position, 1.0); vP = p.xyz; vN = mat3(modelMatrix) * normal; gl_Position = projectionMatrix * viewMatrix * p; }`;
+const LAMP_FS = `uniform sampler2D map; uniform vec3 tint; uniform float metal, rough; uniform int n; uniform vec4 at[${MOST}]; uniform vec3 lit[${MOST}]; varying vec3 vP, vN; varying vec2 vU;
+void main() { vec3 c = tint * texture2D(map, vU).rgb, N = normalize(vN), V = normalize(cameraPosition - vP), sum = vec3(0.0); if (!gl_FrontFacing) N = -N; vec3 dif = c * (1.0 - metal) / 3.14159, F0 = mix(vec3(0.04), c, metal); float a = rough * rough, a2 = a * a, NV = clamp(dot(N, V), 0.0, 1.0);
+  for (int i = 0; i < n; i++) { vec3 L = at[i].xyz - vP; float d2 = dot(L, L), far = at[i].w; if (d2 > far * far) continue; float d = sqrt(d2); L /= d; float NL = dot(N, L); if (NL <= 0.0) continue;
+    float w = d2 / (far * far); w = clamp(1.0 - w * w, 0.0, 1.0); vec3 H = normalize(L + V); float NH = clamp(dot(N, H), 0.0, 1.0), VH = clamp(dot(V, H), 0.0, 1.0), q = NH * NH * (a2 - 1.0) + 1.0;
+    float D = a2 / (3.14159 * q * q), G = 0.5 / max(NL * sqrt(a2 + (1.0 - a2) * NV * NV) + NV * sqrt(a2 + (1.0 - a2) * NL * NL), 1e-6), f = exp2((-5.55473 * VH - 6.98316) * VH); vec3 F = F0 * (1.0 - f) + f;
+    sum += lit[i] * (w * w * NL / max(d2, 0.01)) * (dif + F * D * G); }
+  gl_FragColor = vec4(sum, 1.0); }`;
+const toLin = Float32Array.from({ length: 256 }, (_, i) => new THREE.Color().setRGB(i / 255, 0, 0, THREE.SRGBColorSpace).r), toS = (v) => (v <= 0.0031308 ? v * 12.92 : 1.055 * v ** (1 / 2.4) - 0.055);
+function lampLight(scene, cam, w, h, d, keep) { const r = Kit.renderer(); if (!keep.rt) { keep.rt = new THREE.WebGLRenderTarget(w, h, { type: THREE.HalfFloatType, magFilter: THREE.NearestFilter, minFilter: THREE.NearestFilter }); keep.buf = new Uint16Array(w * h * 4); keep.scene = new THREE.Scene(); keep.scene.children = scene.children; keep.scene.matrixWorldAutoUpdate = false; }
+  if (!keep.lamps) { keep.lamps = []; scene.traverse((q) => { if (q.userData.lamp) keep.lamps.push(q); }); } const list = []; scene.traverseVisible((m) => { if (m.isMesh) list.push([m, m.material]); }); for (const [m, a] of list) { const cur = !!m.userData.cursor; m.material = Array.isArray(a) ? a.map((x) => real(x, cur)) : real(a, cur); }
+  let on = 0; for (const l of keep.lamps) if (l.intensity > 0) { if (on === MOST) throw new Error(`more than ${MOST} lamps lit`); const m = l.matrixWorld.elements; LAMPS.at.value[on].set(m[12], m[13], m[14], l.distance); LAMPS.lit.value[on++].set(l.color.r, l.color.g, l.color.b).multiplyScalar(l.intensity); } LAMPS.n.value = on; if (!on) return; cam.layers.set(0); r.setRenderTarget(keep.rt); r.setClearColor(0x000000, 1); try { r.render(keep.scene, cam); r.readRenderTargetPixels(keep.rt, 0, 0, w, h, keep.buf); } finally { r.setRenderTarget(null); cam.layers.set(0); cam.layers.enable(REST); for (const [m, a] of list) m.material = a; }
+  const b = keep.buf; for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const s = ((h - 1 - y) * w + x) * 4, o = (y * w + x) * 4, r0 = HALF[b[s]], g0 = HALF[b[s + 1]], b0 = HALF[b[s + 2]], top = Math.max(r0, g0, b0); if (top < 0.002) continue;
+    const e = Math.min(1, Math.sqrt(top / (1 + top * 1.7))), n = Math.floor(e * STEPS + BAY[(y & 3) * 4 + (x & 3)]) / STEPS; if (!n) continue; const k = 1 - 0.45 * n, a = (n * n) / 12, z = 12 / top;
+    d[o] = SRGB[Math.min(4095, ((toLin[d[o]] * k + a * Math.round(r0 * z)) * 4095 + 0.5) | 0)]; d[o + 1] = SRGB[Math.min(4095, ((toLin[d[o + 1]] * k + a * Math.round(g0 * z)) * 4095 + 0.5) | 0)]; d[o + 2] = SRGB[Math.min(4095, ((toLin[d[o + 2]] * k + a * Math.round(b0 * z)) * 4095 + 0.5) | 0)]; } }
+const HALF = Float32Array.from({ length: 65536 }, (_, i) => { const v = THREE.DataUtils.fromHalfFloat(i); return v > 0 && v < 1e5 ? v : 0; }), SRGB = Uint8Array.from({ length: 4096 }, (_, i) => Math.round(255 * toS(i / 4095)));
 // ---- the picture
 export function mountStage(canvas, make) {
-  const scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(), g = canvas.getContext('2d'), blank = new ImageData(1, 1), vd = Kit.hx(VOID); let w, h, px, made;
+  const scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(), g = canvas.getContext('2d'), blank = new ImageData(1, 1), vd = Kit.hx(VOID); let w, h, px, made, keep = {};
   return { cam, scene, get made() { return made; },
-    resize(cw, ch, p) { px = p; w = Math.floor(cw / px); h = Math.floor(ch / px); canvas.width = w; canvas.height = h; canvas.style.width = w * px + 'px'; canvas.style.height = h * px + 'px'; scene.clear(); made = make(scene);
+    resize(cw, ch, p) { px = p; w = Math.floor(cw / px); h = Math.floor(ch / px); canvas.width = w; canvas.height = h; canvas.style.width = w * px + 'px'; canvas.style.height = h * px + 'px'; scene.clear(); made = make(scene); keep.rt?.dispose(); keep = {}; if (made.lamps) { scene.traverse((q) => { if (q.isLight) q.layers.set(q.userData.lamp ? LAMP : REST); }); cam.layers.set(0); cam.layers.enable(REST); }
       const s = made.shot(w / h); cam.fov = s.fov; cam.aspect = w / h; cam.near = 4; cam.far = 900; cam.position.set(...s.eye); cam.lookAt(...s.look); cam.updateProjectionMatrix(); cam.updateMatrixWorld(); },
     frame(t, es) { made.tick(t, es); globalThis.SP_PHONE = { camera: cam, w, h };
       try { Kit.frame(scene, cam, blank, { pal: PAL, fl: {}, s2: false, spread: 0.05, grain: 0.02, edge: 0.6, crease: 0.22, ao: 0.4 }); } finally { globalThis.SP_PHONE = undefined; }
-      const im = g.createImageData(w, h), d = im.data; d.set(Kit.lastHi().data); for (let i = 0; i < d.length; i += 4) if (d[i] === vd[0] && d[i + 1] === vd[1] && d[i + 2] === vd[2]) d[i + 3] = 0; g.putImageData(im, 0, 0); },
+      const im = (this.im = g.createImageData(w, h)), d = im.data; d.set(Kit.lastHi().data); if (made.lamps) lampLight(scene, cam, w, h, d, keep); for (let i = 0; i < d.length; i += 4) if (d[i] === vd[0] && d[i + 1] === vd[1] && d[i + 2] === vd[2]) d[i + 3] = 0; g.putImageData(im, 0, 0); },
     where(p) { const v = new THREE.Vector3(...p).project(cam); return [((v.x + 1) / 2) * w * px, ((1 - v.y) / 2) * h * px]; } };
 }
 

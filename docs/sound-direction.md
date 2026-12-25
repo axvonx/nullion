@@ -29,6 +29,23 @@ Drafted by Claude from the owner's decisions; each names the one it comes from.
 some of its turning points. New scenes, and accepted ones reopened for another reason, get one clear start-and-stop
 moment where it suits the place; accepted layers are not reopened just for this (owner, 2026-12-21).
 
+## How loud: three classes (owner, 2026-12-25, rounds 1 and 2 of `.lavish/sound3d/`)
+
+Round 1 levelled every sound alone, "like they're main front-and-center setpieces when they're tiny details, which would
+accumulate to make the whole room massively loud". Levels are now set against the game's own sounds, rendered through its
+engine at the default volume and measured on one meter (loudest 400 ms, LUFS): a wrong answer -34, a layer's arrival -26,
+an answer's tier reaction -20.
+
+| Class | What | Level | State |
+|---|---|---|---|
+| Detail | critters, props, minor things in a room | critter -43, prop or place -46 | approved ("works well for critters, props, and minor elements") |
+| Set piece | the room's one big thing (vault door, rings, furnace) | trying -32 | owner: "louder, more profound and sweeping" |
+| Transition | the ways down | trying -20 | owner: "that sound becomes the only thing on the screen ... lurching, industrial, almost 'mechanically alive'" |
+
+- **Details:** one or two clean recordings per event, rounded attacks, little above 3 kHz, most small movements silent, and
+  the event the eye follows loudest. All of a room's details at once must stay under a wrong answer.
+- **Timing:** read event times off the film by decoding it straight through; `ffmpeg -ss` can land a frame late.
+
 ## How a layer gets its sound
 
 1. **Card:** complete it from the scene as it runs in the game, not from its description.

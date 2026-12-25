@@ -3,7 +3,7 @@ kind: work
 pinned: 2026-12-21
 reviewed: 2026-12-24
 size: sweeping
-wake: when: the first new 3D layer is in the game
+wake: woke: 2026-12-25 the 3D daily is live; sound rounds in .lavish/sound3d
 ---
 # Sound for each layer, once its new visuals land
 
