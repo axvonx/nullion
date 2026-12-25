@@ -60,3 +60,8 @@ To compare phone cameras, give `try.mjs` a file instead of `-`: `[{cam: {...}}, 
 ## Your files
 
 `props3t/L.js`, `L.play.js`, `L.phone.js`, `layer-L.html`, your own part of `tools/props/accepted.json` (read it again just before you write), `tools/props/work/L/`. `layers.html` is rebuilt by every build: two agents building at once can drop a tab, so the coordinator builds one layer again at the end.
+
+## Critters added 2026-12-25
+
+The owner said yes to all sixteen from `ideas/night/`; they stand in SMRAM, silicon lattice, MINIX 3 userspace, microcode, logic gates, Bytecode, JIT
+compiler and Dynamic linker. Cafe babe's steam letters were too thin to read in the room, so they are larger and in two rows, CAFE over BABE (owner: yes).
