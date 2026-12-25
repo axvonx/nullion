@@ -42,8 +42,8 @@ picked as built. So are me-minix-user (`house`), me-minix-kern (`plane`)
 and rtl (`pen`). cmos (`hair`) is being revised: the globe is to keep falling and "tunnel" through the ground, like quantum tunnelling, "deliberately with a glitch
 effect on the globe so it doesn't look like a no clipping bug". litho (`thread`) and bandgap
 (`through`) are picked as built. Being built:
-landauer, application (in `ways-endless/`, so it is not packed). **The `daily-polish` branch (another session) changes the kit, the page and the dive's timing: don't pack
-before it is merged, and copy its sources into the workshop first.** After the merge, copy from `design/fidelity` into the workshop: `page.js`, `build.py`,
+landauer, application (in `ways-endless/`, so it is not packed). **`daily-polish` (another session) is merged into master, with the nine
+approved ways unchanged, but that session is still changing the kit (the pauses while rooms are built) and then pushes: don't pack or copy before it says that is in.** Then copy from `design/fidelity` into the workshop: `page.js`, `build.py`,
 `props3t-{kit,critters,react}.js`, `three/kit.js`, `dive/{finishcheck,begincost,reactshot,safecheck}.mjs`; rebuild, repack (both sides packed `public/world`), then check
 every Endless way again: rooms are now built in steps and shadows are kept between pictures, so look at anything that moves a shadow caster, and at `vmm.js`. Before pushing the polished
 daily: time every way on a quiet Mac (`live.mjs`), target 18 ms a picture.
