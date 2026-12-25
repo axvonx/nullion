@@ -25,7 +25,7 @@ for (const id of ids) {
     const urls = await B.ev(`(async () => { SP_FULL_ON = true; SP_BUILD_ALL(); for (let i = 0; i < 400 && !window.SP_FINE; i++) await new Promise((r) => setTimeout(r, 50));
       SP_PLAYER.showDay(1, false); SP_PLAYER.S.out = []; const out = {}, o = { ...SP_FULL.get(), px: 4, outline: 1 }, L = SP_LAYERS['${id}'];
       for (const [k, { w, h }] of Object.entries(${JSON.stringify(SIZES)})) { const px = h / ${PIC_H}, c = document.createElement('canvas'); c.width = w; c.height = Math.round(${TOP + BOTTOM} * px); const g = c.getContext('2d');
-        for (let y = 0; y < c.height; y += h) { SP_DOWN = ((y - Math.round(${TOP} * px)) * ${PIC_H}) / h; const r = k === 'phone' ? L.paintPhone(4, w, h, o) : L.paintHi(4, w, o); g.drawImage(r.canvas, 0, y); if (r.fx) g.drawImage(r.fx, 0, y); }
+        for (let y = 0, q = h >> 2; y < c.height; y += h >> 1) { /* the edges of a picture are a little different: only its middle half is kept, but for the first */ SP_DOWN = ((y - Math.round(${TOP} * px)) * ${PIC_H}) / h; const r = k === 'phone' ? L.paintPhone(4, w, h, o) : L.paintHi(4, w, o); for (const m of [r.canvas, r.fx]) if (m) g.drawImage(m, 0, y ? q : 0, w, h - (y ? q : 0), 0, y + (y ? q : 0), w, h - (y ? q : 0)); }
         SP_DOWN = 0; out[k] = c.toDataURL('image/png'); } return out; })()`);
     if (B.errs.length) throw new Error(B.errs[0]);
     const names = {};
