@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { pictureRate, workOff } from './room';
+import { heldIn, pictureRate, workOff } from './room';
 
 describe('how often a room is drawn while the camera falls', () => {
   it('does not slow down for the long first picture of the room below', () => {
@@ -49,5 +49,20 @@ describe('the long sums a room leaves for later', () => {
     let turns = 0;
     await workOff([sum(1, 100, () => (done = true))], async () => {}, () => ++turns > 2);
     expect(done).toBe(false);
+  });
+});
+
+describe('what stands still while the camera falls', () => {
+  const often = heldIn('wide', false, false, false);
+  it('is the flat critters and the shadows, on phones alone', () => {
+    expect(often.flat).toBe(false);
+    expect(often.shadowEvery).toBeLessThan(1);
+    expect(heldIn('phone', true, false, false)).toEqual({ flat: true, shadowEvery: Infinity });
+    expect(heldIn('wide', true, false, false)).toEqual(often);
+    expect(heldIn('phone', false, false, false)).toEqual(often);
+  });
+  it('is not the shadows of a one-off way down, nor anything in the finale', () => {
+    expect(heldIn('phone', true, true, false)).toEqual({ ...often, flat: true });
+    expect(heldIn('phone', true, false, true)).toEqual(often);
   });
 });

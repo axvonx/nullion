@@ -57,6 +57,8 @@ export interface RoomWindow extends Window {
   SP_DOWN?: number;
   /** Seconds between two drawings of the shadows, when something that casts one has moved (three/kit.js). */
   SP_SHADOW_EVERY?: number;
+  /** Critters drawn as flat pictures keep the one they have (props3t-critters.js). */
+  SP_HOLD?: boolean;
   /** Upright shots: the share of the picture's height, from its top, the approved shot is framed in (phone.js). */
   SP_FRAMED?: number;
   /** A way down (dive/descents.js), while a dive takes it, and how many of the picture's 170 rows the old room has risen. */
@@ -120,6 +122,16 @@ export function pictureRate(took: readonly number[], moving: boolean): number {
 
 /** How long a room works on its sums before the page has its turn again. */
 const STEP_MS = 6;
+/**
+ * What stands still in a picture of a fall on a phone (owner, 2026-12-25): the critters drawn as flat pictures, and the
+ * shadows, up to a third of its time each. Never in the finale; and on a one-off way down the shadows go on, as some of
+ * its own moving parts cast them. What comes or goes gets its shadow and its picture at once all the same.
+ */
+export function heldIn(framing: Framing, moving: boolean, way: boolean, finale: boolean): { flat: boolean; shadowEvery: number } {
+  const held = framing === 'phone' && moving && !finale;
+  return { flat: held, shadowEvery: held && !way ? Infinity : SHADOW_EVERY };
+}
+
 const wait = (ms: number) => new Promise<void>((r) => setTimeout(r, ms));
 
 /** Work sums off for `STEP_MS` at a time, each time when nobody would feel it. */
@@ -390,6 +402,9 @@ export class Room {
     this.drawnAt = now;
     this.mark();
     this.win!.P3R.want = this.want;
+    const held = heldIn(this.framing, moving, this.way !== undefined, this.wake !== undefined);
+    this.win!.SP_HOLD = held.flat;
+    this.win!.SP_SHADOW_EVERY = held.shadowEvery;
     const layer = this.layer;
     if (!still) this.stoodAt = this.win!.performance.now() / 1000;
     const t0 = clock();

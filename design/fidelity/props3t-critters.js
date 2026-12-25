@@ -140,7 +140,9 @@ function buildForm(layer, k, o, THREE, band, alt = false) {
     const lamps = []; G.traverse((q) => { if (q.isLight) lamps.push(q); else if (q.isMesh) q.onBeforeRender = () => { tone.card.cardOut.value.copy(G.matrixWorld); tone.card.cardIn.value.copy(G.matrixWorld).invert(); tone.card.cardUnit.value = outer.scale.x; }; }); lamps.forEach((q) => q.removeFromParent()); }
   const glow = M.glow ? lights(THREE, o, G, M.glow, band, tone) : null;
   const run = (u) => { tickAlone(M, u); glow?.(u, outer.scale.x); walk?.after?.(M, u); for (const q of words) q.userData.word.material.color.copy(q.material.color); if (!plane) claim(G, band, tone); };
-  const snap = (u) => { if (!plane) return; M.G.updateMatrixWorld(true); const g = tex.image.getContext('2d'); g.clearRect(0, 0, 150, 120); g.drawImage(M.post(picture(THREE, G, o.half, o.cy), u), 0, 0); tex.needsUpdate = true; };
+  let taken = null; // what it was doing when its flat picture was last drawn
+  // SP_HOLD (the game, while a phone's camera falls): the picture stands still, a fifth to a third of the room's whole time, unless it has fallen asleep, woken, come or gone since
+  const snap = (u, e) => { if (!plane) return; const doing = `${e?.ev ?? ''} ${!!e?.asleep}`; if (window.SP_HOLD && taken === doing) return; taken = doing; M.G.updateMatrixWorld(true); const g = tex.image.getContext('2d'); g.clearRect(0, 0, 150, 120); g.drawImage(M.post(picture(THREE, G, o.half, o.cy), u), 0, 0); tex.needsUpdate = true; };
   live.pose = (e, t) => { // e: this critter's place in the state, or null (the inspector): it just plays
     const h = (box[3] - box[2]); inner.position.set(0, 0, 0); inner.scale.setScalar(1); bits.forEach((b) => { b.visible = false; });
     const T = Math.max(0, t - (e?.at ?? 0)), dt = e?.ev ? t - e.ev0 : 0, d = DUR[e?.ev] ?? 1, k1 = Math.min(1, Math.max(0, dt / d));
@@ -152,7 +154,7 @@ function buildForm(layer, k, o, THREE, band, alt = false) {
     // a pair's creature that comes to its prop: it takes shape in a puff of cubes a little way off, and goes the same way (never just blinks out, wherever it stands)
     if (pair) pair.pose(M, awake, t, { ...live, puff: (o) => { const p = outer.worldToLocal(o.getWorldPosition(new THREE.Vector3())); puff(e?.ev === 'sleep' ? 1 - awake / 0.24 : awake / 0.24, e?.ev === 'sleep', p.x, p.y); } });
     if (pair && L.rim) still(outer, awake <= 0.02);
-    snap(now); // the flat picture is taken last, so it shows this moment's pose and not the one before
+    snap(now, e); // the flat picture is taken last, so it shows this moment's pose and not the one before
     if (e?.ev === 'arrive') { const f = st(0, 0.42, k1), sq = k1 > 0.42 ? Math.sin(Math.min(1, (k1 - 0.42) / 0.4) * 3.14) * 0.14 : 0; inner.position.y = h * 1.1 * (1 - f * f); inner.scale.set(1 + sq, 1 - sq, 1 + sq); puff((k1 - 0.4) / 0.6, false); outer.visible = dt >= 0; } // drops in, a puff of cubes
     else if (e?.ev === 'leave') { const q = Math.max(0.001, 1 - st(0, 0.45, k1)); inner.scale.setScalar(q); inner.position.y = h * 0.25 * (1 - q); puff((k1 - 0.12) / 0.88, true); outer.visible = true; } // breaks into cubes
     else outer.visible = true;

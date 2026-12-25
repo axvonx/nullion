@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- World, on phones: while the camera falls, shadows and the critters drawn as flat pictures stand still, so the fall is smoother. (patch)
+
 ## 0.34.2-alpha — 2026-12-25
 
 - World: the next rooms are built only once the reveal has opened, and in shorter steps, so the landing no longer stutters. (patch)
