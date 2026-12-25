@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.34.2-alpha — 2026-12-25
+
 - World: the next rooms are built only once the reveal has opened, and in shorter steps, so the landing no longer stutters. (patch)
 - World: the glow round some critters is worked out in far fewer steps, to the same picture; falls past Runtime no longer drop to 8 pictures a second on slower phones. (patch)
 
