@@ -437,6 +437,7 @@ export class Dive implements Backdrop {
     this.shift = f.shift ?? 0;
     this.paint(ctx, f, pic);
     this.moving = this.falling || f.busy === true || this.shift !== 0 || this.woken !== undefined;
+    for (const room of this.rooms.values()) room.sounds(room === this.facing && !this.moving && !f.frozen, f.reduced);
     this.prepare(f.W, f.H);
     this.tend();
     return true;

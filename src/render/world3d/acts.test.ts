@@ -1,0 +1,88 @@
+import { existsSync } from 'node:fs';
+import { describe, expect, it } from 'vitest';
+import { ACT_SOUNDS } from '../../audio/acts';
+import { Acts, coming, director, HEARD } from './acts';
+import cast from './cast.json';
+
+const rooms = cast as unknown as Record<string, { critters: string[]; props: string[] }>;
+
+describe('what critters and props do, as recordings', () => {
+  it('belongs to somebody who stands in a room that is heard, and its file is there', () => {
+    const there = [...HEARD].flatMap((id) => [...rooms[id]!.critters, ...rooms[id]!.props]);
+    for (const key of Object.keys(ACT_SOUNDS)) {
+      expect(there, key).toContain(key);
+      expect(existsSync(`src/audio/acts/${key}.flac`), key).toBe(true);
+    }
+  });
+
+  it('shows a mark in every stretch that can be heard', () => {
+    for (const [key, a] of Object.entries(ACT_SOUNDS)) for (const [from, to] of a.parts) expect(a.cues.some((t) => t >= from - 0.05 && t <= to + 0.1), key).toBe(true);
+  });
+});
+
+describe('who is heard', () => {
+  const two = { a: { parts: [[0, 1]] as [number, number][] }, b: { parts: [[0, 1]] as [number, number][] } };
+
+  it('one at a time, with a gap after it', () => {
+    const d = director(two, 3, () => 0.5);
+    d.reset(0);
+    expect(d.offer({ key: 'a', wait: 0, now: 1, secs: 4 })).toMatchObject({ key: 'a' });
+    expect(d.offer({ key: 'b', wait: 0, now: 2, secs: 4 })).toBeUndefined();
+    expect(d.offer({ key: 'b', wait: 0, now: 6, secs: 4 })).toMatchObject({ key: 'b' });
+  });
+
+  it('nobody is left out for somebody who comes round more often', () => {
+    const d = director(two, 1, () => 0.5);
+    d.reset(0);
+    const heard: Record<string, number> = { a: 0, b: 0 };
+    for (let t = 1; t < 200; t += 0.5) for (const [key, secs] of [['a', 2], ['b', 7]] as const) if (t % secs === 0 && d.offer({ key, wait: 0, now: t, secs })) heard[key]!++;
+    expect(heard.b).toBeGreaterThan(10);
+    expect(heard.a).toBeGreaterThan(10);
+  });
+});
+
+describe('when somebody acts next', () => {
+  const mouse = { k: 'cookie-mouse-browser', at: 10 };
+
+  it('is the next round of its own act', () => {
+    expect(coming(15, [mouse], [], () => 4)).toEqual([{ key: mouse.k, round: '2@10.00', start: 18, secs: 4 }]);
+  });
+
+  it('is never while it sleeps, leaves or is about to rest', () => {
+    for (const how of [{ asleep: true }, { ev: 'leave' }, { ev: 'sleep' }, { restAt: 18 }]) expect(coming(15, [{ ...mouse, ...how }], [], () => 4)).toEqual([]);
+  });
+
+  it("is on the room's clock for a prop", () => {
+    expect(coming(5, [], ['app-intercom'], () => undefined)).toEqual([{ key: 'app-intercom', round: '2', start: 8, secs: 4 }]);
+  });
+});
+
+describe('a room at rest', () => {
+  const run = (from: number, to: number, live: (t: number) => boolean, silent = false) => {
+    const played: { key: string; at: number }[] = [];
+    const marks: { key: string; at: number }[] = [];
+    let hushed = 0;
+    let now = 0;
+    const acts = new Acts(silent ? undefined : { want() {}, play: (key, o) => played.push({ key, at: now + o.wait - o.from }), hush: () => hushed++ }, (key) => marks.push({ key, at: now }));
+    for (now = from; now < to; now += 1 / 60) acts.tick(now, live(now), () => coming(now, [], ['app-intercom'], () => undefined), () => 0);
+    return { played, marks, hushed };
+  };
+
+  it('plays an act on its picture and lets its marks out with it', () => {
+    const { played, marks } = run(1, 12, () => true);
+    expect(played.length).toBeGreaterThan(0);
+    for (const p of played) expect(p.at % 4).toBeCloseTo(0.05, 1);
+    const first = ACT_SOUNDS['app-intercom']!.cues[0]!;
+    expect(marks[0]!.at - (played[0]!.at - 0.05)).toBeCloseTo(first, 1);
+  });
+
+  it('shows the marks with nothing to play them', () => {
+    expect(run(1, 12, () => true, true).marks.length).toBeGreaterThan(0);
+  });
+
+  it('stops when the player falls on', () => {
+    const { marks, hushed } = run(1, 12, (t) => t < 3.7); // the act was told at 3.5
+    expect(marks).toEqual([]);
+    expect(hushed).toBe(1);
+  });
+});
