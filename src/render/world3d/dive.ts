@@ -332,7 +332,19 @@ export class Dive implements Backdrop {
       }
       return end;
     };
-    const route: Route = { ms: T * 1000, end, own: way && { crossing: way, out: last }, at, depth: (p) => (p >= 1 ? to : Math.min(to, this.depthAt(at(p)))) };
+    /** When the camera gets to a place, in ms. */
+    const when = (place: number): number => {
+      let a = 0;
+      let b = 1;
+      for (let k = 0; k < 24; k++) {
+        const m = (a + b) / 2;
+        if (at(m) < place) a = m;
+        else b = m;
+      }
+      return a * T * 1000;
+    };
+    const crossing = way && { id: way.id, begins: when(last + 0.5), mid: when(last + 0.75) };
+    const route: Route = { ms: T * 1000, end, crossing, own: way && { crossing: way, out: last }, at, depth: (p) => (p >= 1 ? to : Math.min(to, this.depthAt(at(p)))) };
     this.route = route;
     return route;
   }

@@ -5,6 +5,7 @@ import type { LayerId } from '../core/layers';
 import { C_MAJOR, C_PENTATONIC, hzOf, nearestInKey, sfxHz, type NoteName } from './tonal';
 import { LAYER_ART } from '../layers';
 import type { TierId } from '../core/tiers';
+import { WAY_SOUNDS } from './ways';
 import { CASCADE, TEASE_AT, WOMM } from '../render/reaction-fx';
 import type { TitleGlitchKind } from '../ui/title-logo';
 
@@ -356,6 +357,12 @@ export class SoundEngine {
   /** The tab is hidden or the window unfocused: everything is silent (not configurable, owner 2026-11-28). */
   private backgrounded = false;
   private volume: VolumeLevel = 3;
+  /** The ways down as recordings, by id, once they are here (`wantWays`). */
+  private readonly ways = new Map<string, AudioBuffer>();
+  private waysWanted = false;
+  private waysAsked = false;
+  /** What the recordings play through: they are finished sounds, so no compressor. */
+  private recorded: GainNode | null = null;
   mode: SoundMode = 'full';
   enabled = true;
 
@@ -394,6 +401,7 @@ export class SoundEngine {
     if (!this.enabled) this.stopReactions();
     if (!this.ambienceEnabled) this.stopHum();
     this.applyMasterGain();
+    this.fetchWays();
   }
 
   setEnabled(on: boolean) {
@@ -530,6 +538,7 @@ export class SoundEngine {
     if (this.master && this.ctx) {
       this.master.gain.setValueAtTime(this.enabled ? VOLUME_GAIN[this.volume] : 0, this.ctx.currentTime);
     }
+    if (this.recorded && this.ctx) this.recorded.gain.setValueAtTime(this.recordedGain(), this.ctx.currentTime);
   }
 
   /** Cancel any in-flight scheduled tier reaction tones (e.g. on early unwind or restart). */
@@ -700,6 +709,7 @@ export class SoundEngine {
     this.master = master;
     this.reverbSend = reverbSend;
     this.worldBus = null;
+    this.recorded = null;
     this.noiseBuf = null;
     this.pulse25 = makePulseWave(ctx, 0.25);
     this.pulse12 = makePulseWave(ctx, 0.125);
@@ -1637,6 +1647,66 @@ export class SoundEngine {
       noiseBurst: (o) => this.noiseBurst(ctx, { ...o, filterHz: o.filterHz * ratio, toFilterHz: o.toFilterHz && o.toFilterHz * ratio, gain: (o.gain ?? 0.28) * gain, track: true }),
       thud: (at, fromHz = 150, toHz = 44, dur, g = 0.48) => this.thud(ctx, at, fromHz * ratio, toHz * ratio, dur, g * gain, true),
     };
+  }
+
+  /** The daily's rooms are on: fetch the recordings of their ways down, one after another, once sound is on. */
+  wantWays() {
+    this.waysWanted = true;
+    this.fetchWays();
+  }
+
+  private fetchWays() {
+    if (!this.waysWanted || this.waysAsked || !this.enabled || typeof OfflineAudioContext === 'undefined') return;
+    this.waysAsked = true;
+    void (async () => {
+      const reader = new OfflineAudioContext(2, 1, 44100); // reads them without waiting for the first tap
+      for (const [id, w] of Object.entries(WAY_SOUNDS)) {
+        try {
+          const got = await fetch(w.url);
+          if (!got.ok) throw new Error(`${got.status}`);
+          this.ways.set(id, await reader.decodeAudioData(await got.arrayBuffer()));
+        } catch (e) {
+          // offline, or a browser that can't read it: that way down keeps the usual dive, crossing and landing sounds
+          console.warn(`sound: no recording for the way '${id}': ${String(e)}`);
+        }
+      }
+    })();
+  }
+
+  /** The recordings are finished at the game's level for the default volume. */
+  private recordedGain(): number {
+    return this.enabled ? VOLUME_GAIN[this.volume] / VOLUME_GAIN[3] : 0;
+  }
+
+  /**
+   * A way down's recording, lined up so that its middle falls `mid` seconds from now (every dive passes the middle at
+   * full speed, whatever comes before and after). False when it isn't here or sound is off: the usual sounds play.
+   */
+  playWay(id: string, mid: number): boolean {
+    const buffer = this.ways.get(id);
+    const ctx = buffer && this.ensureCtx();
+    if (!buffer || !ctx) return false;
+    if (!this.recorded) {
+      this.recorded = ctx.createGain();
+      this.recorded.gain.setValueAtTime(this.recordedGain(), ctx.currentTime);
+      this.recorded.connect(ctx.destination);
+    }
+    const src = ctx.createBufferSource();
+    const fade = ctx.createGain();
+    src.buffer = buffer;
+    src.connect(fade);
+    fade.connect(this.recorded);
+    const lead = mid - WAY_SOUNDS[id]!.mid;
+    src.start(ctx.currentTime + Math.max(0, lead), Math.max(0, -lead));
+    this.duckAmbience(lead + buffer.duration);
+    this.reactionNodes.push({
+      stop: () => {
+        const t = ctx.currentTime;
+        fade.gain.setTargetAtTime(0, t, 0.03);
+        src.stop(t + 0.2);
+      },
+    });
+    return true;
   }
 
   playLayerCross(layer: LayerId) {
