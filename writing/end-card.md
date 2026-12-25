@@ -185,7 +185,7 @@ when: Enter endless or Resume endless run is pressed
 max: 60
 status: draft
 
-Endless needs more stairs.
+Endless is not finished.
 
 ## end-card.endless.return
 where: the only button on that screen

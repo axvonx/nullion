@@ -16,18 +16,13 @@ used by the trial. Working now (owner, 2026-12-24: "a few more layers of transit
 building, and their mobile reframes"): Drivers → Firmware, Firmware → Ring −1, Ring −2 → Ring −3, and the upright shots of
 Firmware and the three rings.
 
-## Waiting for the owner's pick (built in the night of 2026-12-25)
+## Settled (owner, 2026-12-25)
 
-One card a room in `cards/`: the takes, their sources and what each way shows. Pages: `.lavish/fidelity/going-down-2.html`.
+Into Runtime: off the edge of the square (`ledge`). Libraries: the winding stair (`stair`). Firmware: the pins of a lock (`pins`). Ring −1: the great
+rings (`rings`). Ring −2: the wall of clocks (`clocks`). Ring −3: the stopped ice (`ice`). The upright phone shots of the four deep rooms: yes. The other
+twelve ways are in `unpicked/2026-12-25/`, cards in `cards/`. The sign in front of Endless: "Not finished".
 
-| Into | Ours first | The other two |
-|---|---|---|
-| Runtime | off the edge of the square (`ledge`) | slides, organ |
-| Libraries | the winding stair (`stair`) | cars, oak |
-| Firmware | the pins of a lock (`pins`) | tube, rope |
-| Ring −1 | the great rings (`rings`) | plain, cabinet |
-| Ring −2 | the wall of clocks (`clocks`) | deep, bells |
-| Ring −3 | the stopped ice (`ice`) | well, bowls |
+Endless next (owner, the same morning: "kick off some subagents to work on layer transitions in endless now").
 
 **Later:** extend the taller rooms and the usual fall to the other daily rooms, filling floors that run thin below the
 frame (Application's brick, Libraries' carpet, Userspace's road, Kernel's floor); measure live speed with `live.mjs`

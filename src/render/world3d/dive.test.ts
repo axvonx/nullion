@@ -2,7 +2,7 @@
 import { existsSync } from 'node:fs';
 import { beforeAll, describe, expect, it, vi } from 'vitest';
 import { layerIndexAt, layersFor } from '../../core/modes';
-import { CROSSINGS, usualWay } from './crossings';
+import { CROSSINGS } from './crossings';
 import { Dive } from './dive';
 import { PACKED } from './files';
 import rooms from './rooms.json';
@@ -31,11 +31,8 @@ describe('the packed rooms', () => {
 });
 
 describe('the ways down', () => {
-  it('plays none that still waits for the owner\'s pick', () => {
-    const usual = DAILY.slice(1).map((l, i) => usualWay(DAILY[i]!.id, l.id));
-    expect(usual.filter((c) => c?.proposed)).toEqual([]);
-    expect(usualWay('libraries', 'userspace')?.id).toBe('floors');
-    expect(usualWay('runtime', 'libraries')).toBeUndefined();
+  it('has one for every change of room in the daily', () => {
+    expect(DAILY.slice(1).filter((l, i) => !CROSSINGS.some((c) => c.pair[0] === DAILY[i]!.id && c.pair[1] === l.id)).map((l) => l.id)).toEqual([]);
   });
 });
 

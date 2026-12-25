@@ -6,12 +6,12 @@ import './endless-wip.css';
 
 /**
  * What stands in Endless's place until its layers are 3D rooms too (owner, 2026-12-24): some of the cast in hard hats round
- * a hole with unfinished stairs, on black, with one button. The scene is a script of its own, fetched when first opened.
+ * a sign, NOT FINISHED (the owner's pick, 2026-12-25), on black, with one button. The scene is a script of its own, fetched when first opened.
  */
 interface Wip {
-  mount(canvas: HTMLCanvasElement, o: { which: 'letters' | 'shaft' | 'stairs'; reduced: boolean }): { resize(w: number, h: number): void; frame(seconds: number): void; dispose(): void };
+  mount(canvas: HTMLCanvasElement, o: { which: 'letters'; reduced: boolean }): { resize(w: number, h: number): void; frame(seconds: number): void; dispose(): void };
 }
-const WHICH = 'stairs';
+const WHICH = 'letters';
 /** The scene was made for this many pictures a second. */
 const FRAME_MS = 32;
 
