@@ -61,5 +61,5 @@ P3.def(ID, { layer: L, name: 'Bus-beetles on the floor traces', game: 'Bus-Beetl
 
 const LABEL = ['the near floor in front of the gears, right of the stone', 'the trace behind the stone, along the gear frame\u2019s foot', 'the floor to the right, in front of the gear frame', 'a slant trace left of the stone'];
 P3.seat(VID, [0, 1, 2, 3].map((k) => ({ id: 'crit' + k, mount: 'roam', label: LABEL[k], only: [ID],
-  path: (t) => { const p = beetle(k, t); return { at: [p.x, 0, p.z], yaw: p.yaw }; } })));
+  path: (t) => { const p = beetle(k, t); return { at: [p.x, 0, p.z], yaw: p.yaw }; } })).concat(P3.PROP_SEATS?.[VID] ?? [])); // and the props' (props3t/drivers.js)
 }

@@ -132,9 +132,9 @@ const bkernel = (sigma) => { const q = Math.round(sigma * 10); if (!BKS.has(q)) 
 /** After the grade: the bloom (owner: "give them more bloom when rendered. i quite liked that effect"), every prop pixel
  * giving off its own colour blurred (a gaussian), added over the palette like the grade's bloom, stronger around a prop
  * than on it; critters a share of it (the game's critters do not glow); then the outline. */
-/** A layer's brighter outline round its critters (owner, 2026-12-24: tried on Userspace first, "to make them easier to recognise at a glance"): { col: one of VIS_OC, k: how strong } in its play.js, or null. A prop, and a pair that is
- * still its prop, keeps the settled dark line (their pixels are flagged in the fx mask, props3t-critters.js). */
-const rimFor = (l) => (window.P3C?.rim === false ? null : window.P3C?.L[l]?.rim ?? null);
+/** How bright the outline round a layer's critters is, for a layer with `rim` in its play.js (owner, 2026-12-24: the bright one was "slightly too outlined ... drop it in favor of a slider to configure"):
+ * null = the settled dark line, else 0 to 1, from that line to one in the critter's own colour, lit up. A prop, and a pair that is still its prop, keeps the dark line (their pixels are flagged in the fx mask, props3t-critters.js). */
+const rimFor = (l) => { if (!window.P3C?.L[l]?.rim) return null; const k = window.P3C.rim ?? 0; if (!(k >= 0 && k <= 1)) throw new Error(`the outline's strength ${k}`); return k || null; };
 function visPost(canvas, mask, v, rim = null, fx = null) {
   if (!mask) return; // this frame showed no prop
   if (canvas.width !== W || canvas.height !== H) throw new Error(`props visibility wants a ${W}x${H} frame, got ${canvas.width}x${canvas.height}`);
@@ -151,7 +151,7 @@ function visPost(canvas, mask, v, rim = null, fx = null) {
       const i = y * W + x; if (mask[i]) continue;
       let n = -1; for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) { const xx = x + dx, yy = y + dy; if (xx >= 0 && yy >= 0 && xx < W && yy < H && mask[yy * W + xx]) { n = yy * W + xx; break; } }
       if (n < 0) continue;
-      const lit = rim && mask[n] === 2 && !fx?.[n], oc = lit ? rim.col : v.oc, k = lit ? rim.k : v.outline, col = oc === 'dark' ? [10, 12, 18] : oc === 'light' ? [242, 244, 248] : (() => { const r = src[n * 4], gg = src[n * 4 + 1], b = src[n * 4 + 2], m = Math.max(r, gg, b, 1); return [r / m * 255, gg / m * 255, b / m * 255]; })();
+      const lit = rim && mask[n] === 2 && !fx?.[n], k = lit ? v.outline + (0.85 - v.outline) * rim : v.outline, oc = lit ? 'own' : v.oc, col = oc === 'dark' ? [10, 12, 18] : oc === 'light' ? [242, 244, 248] : (() => { const r = src[n * 4], gg = src[n * 4 + 1], b = src[n * 4 + 2], m = Math.max(r, gg, b, 1); return [r / m * 255, gg / m * 255, b / m * 255]; })(); if (lit) for (let c = 0; c < 3; c++) col[c] = [10, 12, 18][c] * (1 - rim) + col[c] * rim;
       for (let c = 0; c < 3; c++) d[i * 4 + c] = d[i * 4 + c] + (col[c] - d[i * 4 + c]) * k;
     }
   }
@@ -169,12 +169,12 @@ function visPostHi(canvas, mask, v, width, rim = null, fx = null) {
     addSmooth(d, w, h, a, v.bloom * 255, mask, 0.37 * v.bloom * 255);
   }
   if (v.outline > 0 && width > 0) {
-    const src = v.oc === 'own' || rim?.col === 'own' ? d.slice() : null, rows = new Uint8Array(h); for (let y = 0; y < h; y++) if (mask.subarray(y * w, (y + 1) * w).some((q) => q)) rows.fill(1, Math.max(0, y - width), Math.min(h, y + width + 1));
+    const src = v.oc === 'own' || rim ? d.slice() : null, rows = new Uint8Array(h); for (let y = 0; y < h; y++) if (mask.subarray(y * w, (y + 1) * w).some((q) => q)) rows.fill(1, Math.max(0, y - width), Math.min(h, y + width + 1));
     for (let y = 0; y < h; y++) if (rows[y]) for (let x = 0; x < w; x++) {
       const i = y * w + x; if (mask[i]) continue;
       let n = -1; for (let r = 1; r <= width && n < 0; r++) { if (x + r < w && mask[i + r]) n = i + r; else if (x >= r && mask[i - r]) n = i - r; else if (y + r < h && mask[i + r * w]) n = i + r * w; else if (y >= r && mask[i - r * w]) n = i - r * w; }
       if (n < 0) continue;
-      const lit = rim && mask[n] === 2 && !fx?.[n], oc = lit ? rim.col : v.oc, k = lit ? rim.k : v.outline, col = oc === 'dark' ? [10, 12, 18] : oc === 'light' ? [242, 244, 248] : (() => { const r = src[n * 4], gg = src[n * 4 + 1], b = src[n * 4 + 2], m = Math.max(r, gg, b, 1); return [r / m * 255, gg / m * 255, b / m * 255]; })();
+      const lit = rim && mask[n] === 2 && !fx?.[n], k = lit ? v.outline + (0.85 - v.outline) * rim : v.outline, oc = lit ? 'own' : v.oc, col = oc === 'dark' ? [10, 12, 18] : oc === 'light' ? [242, 244, 248] : (() => { const r = src[n * 4], gg = src[n * 4 + 1], b = src[n * 4 + 2], m = Math.max(r, gg, b, 1); return [r / m * 255, gg / m * 255, b / m * 255]; })(); if (lit) for (let c = 0; c < 3; c++) col[c] = [10, 12, 18][c] * (1 - rim) + col[c] * rim;
       for (let c = 0; c < 3; c++) d[i * 4 + c] += (col[c] - d[i * 4 + c]) * k;
     }
   }

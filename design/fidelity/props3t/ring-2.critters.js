@@ -53,5 +53,5 @@ P3.def('crit-ghost', { layer: L, name: 'Frozen Ghost', game: 'Frozen Ghost', mou
     Q.rotation.set(rx, ry, rz);
     return { obj: G };
   } });
-P3.seat(VID, POSE.map((p, k) => ({ id: 'crit' + k, mount: 'roam', only: ['crit-ghost'], label: ['left of the dial', 'above the right chest', 'high against the dial'][k], path: () => ({ at: p.at, yaw: 0 }) })));
+P3.seat(VID, POSE.map((p, k) => ({ id: 'crit' + k, mount: 'roam', only: ['crit-ghost'], label: ['left of the dial', 'above the right chest', 'high against the dial'][k], path: () => ({ at: p.at, yaw: 0 }) })).concat(P3.PROP_SEATS?.[VID] ?? [])); // and the props' (props3t/ring-2.js)
 }

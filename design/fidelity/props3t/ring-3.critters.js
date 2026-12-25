@@ -61,5 +61,5 @@ P3.def('crit-mote', { layer: L, name: 'Bit-Mote', game: 'Bit-Mote', mount: 'roam
     }
     return { obj: G, tick: (t) => { const bit = ((Math.floor(t * 3 + k * 1.3) % 2) + 2) % 2 === 0; ones.visible = bit; zeros.visible = !bit; } };
   } });
-P3.seat(VID, RUN.map((r, k) => ({ id: 'crit' + k, mount: 'roam', only: ['crit-mote'], label: ['high over the sea, far left', 'higher, left of the tower', 'right of the tower', 'low at the left'][k], path: (t) => { const s = state(k, t); return { at: [s.x, s.y, s.z], yaw: 0 }; } })));
+P3.seat(VID, RUN.map((r, k) => ({ id: 'crit' + k, mount: 'roam', only: ['crit-mote'], label: ['high over the sea, far left', 'higher, left of the tower', 'right of the tower', 'low at the left'][k], path: (t) => { const s = state(k, t); return { at: [s.x, s.y, s.z], yaw: 0 }; } })).concat(P3.PROP_SEATS?.[VID] ?? [])); // and the props' (props3t/ring-3.js)
 }

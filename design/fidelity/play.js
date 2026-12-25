@@ -45,7 +45,7 @@ setInterval(clock, 60);
 
 // ---- the page
 const ui = document.createElement('div'); ui.className = 'play'; sec.querySelector('.viewer-wrap').after(ui);
-ui.innerHTML = `<div class="pl-bar"><button type="button" class="big" data-a="day">Another day</button><button type="button" data-a="back" hidden>Back to the day</button><span class="pl-acts"></span>${L.rim ? '<button type="button" data-a="rim" aria-pressed="true">Brighter outline: on</button>' : ''}</div>
+ui.innerHTML = `<div class="pl-bar"><button type="button" class="big" data-a="day">Another day</button><button type="button" data-a="back" hidden>Back to the day</button><span class="pl-acts"></span>${L.rim ? '<label class="pl-rim">Critters\u2019 outline: dark <input type="range" min="0" max="1" step="0.05" value="0" aria-label="How bright the outline round the critters is"> bright</label>' : ''}</div>
   <div class="pl-now" aria-live="polite"></div><div class="pl-note" hidden><div class="pl-m"><button type="button" data-m="good">Good as it is</button><button type="button" data-m="change">Change it</button></div><textarea rows="2" aria-label="A note on this one" placeholder="What should change?"></textarea></div>
   <h2>Props</h2><p class="pl-hint">Still, no face. Pick one to see it alone.</p><div class="pl-g pl-p"></div>
   <h2>Critters</h2><p class="pl-hint">Everyone who can turn up in ${T0}, commonest first. Pick one to see it alone in its place.</p><div class="pl-g pl-c"></div>
@@ -74,12 +74,14 @@ function solo(k) { cur.solo = k; S.solo = true; const p = pairOf(k), t = now(); 
   render(); if (sec.getBoundingClientRect().top < -200) sec.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }
 function showDay(n, move = true) { const was = cur.solo; cur = { day: n, solo: null }; S.solo = false; shell({ day: n }); S.hold = false; S.back = null; const { o, pr } = out(n); set(o, pr, move && !was); render(); }
 ui.addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; const a = b.dataset.a, k = cur.solo && (pairOf(cur.solo)?.[0] ?? cur.solo);
-  if (a === 'day') showDay(cur.solo ? cur.day : cur.day + 1); if (a === 'back') showDay(cur.day); if (a === 'rim') { P3C.rim = P3C.rim === false; b.textContent = `Brighter outline: ${P3C.rim ? 'on' : 'off'}`; b.setAttribute('aria-pressed', String(P3C.rim)); for (const x of ui.querySelectorAll('.pl-t')) stale.add(x); } if (['wake', 'sleep', 'arrive', 'leave'].includes(a)) act(k, a);
+  if (a === 'day') showDay(cur.solo ? cur.day : cur.day + 1); if (a === 'back') showDay(cur.day); if (['wake', 'sleep', 'arrive', 'leave'].includes(a)) act(k, a);
   if (b.classList.contains('pl-who')) solo(b.dataset.k);
   if (b.dataset.m) { const m = (MARK[cur.solo] ??= {}); m.mark = m.mark === b.dataset.m ? '' : b.dataset.m; keep(); render(); }
-  if (a === 'queue') { const nm = (q) => (isProp(q) ? P3.defs[q].name : by.get(q)?.name ?? q), L_ = Object.entries(MARK).filter(([q, m]) => q !== '*' && (m.mark || m.text)), text = [`${T0} on the layers page`, MARK['*']?.text ? `On the whole layer: ${MARK['*'].text}` : '', ...L_.map(([q, m]) => `${nm(q)} (${q}): ${m.mark || 'note'}${m.text ? `, "${m.text}"` : ''}`)].filter(Boolean).join('\n');
-    const say = $('.pl-foot span'); if (!L_.length && !MARK['*']?.text) { say.textContent = 'Nothing written yet.'; return; } if (!ALONE) { shell({ queue: text }); return; } if (!window.lavish?.queuePrompt) { say.textContent = 'Open this page in Lavish to send notes.'; return; }
+  if (a === 'queue') { const nm = (q) => (isProp(q) ? P3.defs[q].name : by.get(q)?.name ?? q), L_ = Object.entries(MARK).filter(([q, m]) => q !== '*' && (m.mark || m.text)), text = [`${T0} on the layers page`, MARK['*']?.text ? `On the whole layer: ${MARK['*'].text}` : '', MARK['*']?.rim !== undefined ? `Critters' outline at ${MARK['*'].rim} (0 dark, 1 bright)` : '', ...L_.map(([q, m]) => `${nm(q)} (${q}): ${m.mark || 'note'}${m.text ? `, "${m.text}"` : ''}`)].filter(Boolean).join('\n');
+    const say = $('.pl-foot span'); if (!L_.length && !MARK['*']?.text && MARK['*']?.rim === undefined) { say.textContent = 'Nothing written yet.'; return; } if (!ALONE) { shell({ queue: text }); return; } if (!window.lavish?.queuePrompt) { say.textContent = 'Open this page in Lavish to send notes.'; return; }
     window.lavish.queuePrompt(text, { tag: 'layers', text, queueKey: 'layers', element: $('.pl-foot'), data: { layer, marks: MARK } }); say.textContent = 'Queued. Press Send in Lavish.'; } });
+// the outline's slider: goes with the notes, and is kept like them
+const rimIn = $('.pl-rim input'), rimShow = () => { if (!rimIn) return; P3C.rim = MARK['*']?.rim ?? 0; rimIn.value = P3C.rim; for (const b of ui.querySelectorAll('.pl-t')) stale.add(b); }; if (rimIn) rimIn.oninput = () => { (MARK['*'] ??= {}).rim = Number(rimIn.value); keep(); rimShow(); };
 $('.pl-note textarea').oninput = (e) => { (MARK[cur.solo] ??= {}).text = e.target.value; keep(); };
 $('.pl-foot textarea').value = MARK['*']?.text ?? ''; $('.pl-foot textarea').oninput = (e) => { (MARK['*'] ??= {}).text = e.target.value; keep(); };
 const fd = document.querySelector('#full .f-day'); if (fd) fd.onclick = () => { showDay(cur.solo ? cur.day : cur.day + 1); document.querySelector('#full .f-msg').textContent = `Day ${cur.day}`; };
@@ -111,6 +113,6 @@ function loopFine(ms) { requestAnimationFrame(loopFine); if (window.SP_FULL_ON |
   catch (e) { window.SP_ERRORS.push('fine: ' + e.message); throw e; } }
 window.SP_PLAYER = { out, showDay, solo, act, S, L, props, all, deal, cur: () => cur, clock, still: (o, pr) => { S.solo = false; S.next = S.back = null; S.hold = true; S.out = o; S.props = pr; } };
 addEventListener('message', (e) => { if (e.source !== window.parent || ALONE) return; const m = e.data; if (m?.nullion !== 'hello' && m?.nullion !== 'say') return; if (m.nullion === 'say') { $('.pl-foot span').textContent = m.text; return; } // the tabs keep the day and the notes
-  Object.assign(MARK, m.marks ?? {}); $('.pl-foot textarea').value = MARK['*']?.text ?? ''; if (m.day && m.day !== cur.day) showDay(m.day, false); render(); });
-S.props = {}; showDay(1, false); render(); shell({ ready: true }); window.SP_FINE = { mask: () => T3.lastPropMask(), drawFine, drawCard, fineSize, stale }; requestAnimationFrame(loopFine);
+  Object.assign(MARK, m.marks ?? {}); rimShow(); $('.pl-foot textarea').value = MARK['*']?.text ?? ''; if (m.day && m.day !== cur.day) showDay(m.day, false); render(); });
+S.props = {}; showDay(1, false); render(); rimShow(); shell({ ready: true }); window.SP_FINE = { mask: () => T3.lastPropMask(), drawFine, drawCard, fineSize, stale }; requestAnimationFrame(loopFine);
 }

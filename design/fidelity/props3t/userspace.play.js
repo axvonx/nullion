@@ -24,7 +24,7 @@ const PAIRS = {
     } },
 };
 P3C.layer('userspace', { vid: VID, title: 'Userspace', solo: 'r3', glow: 0.8, floor: 0, critters: window.SP_ROSTER['userspace'], pairs: PAIRS, still: { 'domovoi-userspace': 0.45, 'cricket-me-minix-user': 4, 'fate-kernel-sched': 4 },
-  rim: { col: 'own', k: 0.85 }, // the brighter outline round critters (owner, 2026-12-24), tried here first: each in its own colour, lit up
+  rim: true, // its page has a slider for how bright the outline round the critters is; it starts at the settled dark line
   mine: { 'crit-daemon': { day: ['crit1'], takes: ['r2'] } }, // it patrols the middle of the avenue, and nobody stands there that day
   // natural sizes: small animals and hand-held things smaller than the big ones
   size: { 'dormouse-me-minix-user': 0.85, 'cricket-me-minix-user': 0.72, 'grep-magnet-userspace': 0.95, 'dipping-bird-userspace': 0.8, 'cage-gerbil-userspace': 0.85, 'heisenbug-runtime': 0.75, 'pipe-inchworm-userspace': 0.8, 'lost-film-userspace': 0.9 },
