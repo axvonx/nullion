@@ -232,7 +232,7 @@
 | logic-gate | Name a logic gate | hardware-security-history | retired | 0 | 0 | 7 |
 | malware-family | Name a famous piece of malware (like WannaCry or Stuxnet) | hardware-security-history | approved | 1266 | 1264 | 3 |
 | memory-technology | Name a computer memory technology | hardware-security-history | approved | 165 | 162 | 9 |
-| microprocessor | Name a microprocessor | hardware-security-history | approved | 873 | 871 | 23 |
+| microprocessor | Name a microprocessor | hardware-security-history | approved | 873 | 871 | 24 |
 | penetration-testing-tool | Name a penetration testing tool | hardware-security-history | approved | 2397 | 2396 | 100 |
 | personal-computer-1970s | Name a personal computer from the 1970s | hardware-security-history | approved | 88 | 87 | 0 |
 | post-quantum-signature-scheme | Name a post-quantum signature scheme | hardware-security-history | approved | 113 | 112 | 3 |
