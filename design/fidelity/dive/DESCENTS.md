@@ -2,7 +2,7 @@
 
 Owner, 2026-12-24: "not so much zooming in, but maybe ideas like going underground and whatnot … unwinding 'further' does
 have an implication of going down … prototype 3 total layer transitions with a few variants each". The code is
-the kit and stage in `descents.js` and one file per arriving room in `ways/`; the player is `src/debug/world3d-crossings.ts`.
+the kit and stage in `descents.js` and one file per arriving room in `ways/`; the list of ways is `src/render/world3d/crossings.ts` and `dive.ts` beside it plays them.
 
 ## Settled (owner, 2026-12-24, on the page: "settled")
 
@@ -15,6 +15,19 @@ Done since: the unpicked ways are in `unpicked/`, each room's ways have a file i
 used by the trial. Working now (owner, 2026-12-24: "a few more layers of transitions, three picks each, parallelized in
 building, and their mobile reframes"): Drivers → Firmware, Firmware → Ring −1, Ring −2 → Ring −3, and the upright shots of
 Firmware and the three rings.
+
+## Waiting for the owner's pick (built in the night of 2026-12-25)
+
+One card a room in `cards/`: the takes, their sources and what each way shows. Pages: `.lavish/fidelity/going-down-2.html`.
+
+| Into | Ours first | The other two |
+|---|---|---|
+| Runtime | off the edge of the square (`ledge`) | slides, organ |
+| Libraries | see the card | |
+| Firmware | the pins of a lock (`pins`) | tube, rope |
+| Ring −1 | the great rings (`rings`) | plain, cabinet |
+| Ring −2 | the wall of clocks (`clocks`) | deep, bells |
+| Ring −3 | the stopped ice (`ice`) | well, bowls |
 
 **Later:** extend the taller rooms and the usual fall to the other daily rooms, filling floors that run thin below the
 frame (Application's brick, Libraries' carpet, Userspace's road, Kernel's floor); measure live speed with `live.mjs`
@@ -57,3 +70,6 @@ Not landed: roots and strongly coloured soil bands (the rooms' palettes have too
 - Sheets of 20 moments skip single pictures: a flat slab flashed for 1/30 s as the eye passed Firmware's ceiling and showed
   only by luck. Look at every picture around the moment the eye passes a room's own roof (`way.mjs <room> <way> <out> 0.7 0.8`).
 - Check phone shots with the game's own panels over them: the tier list hid the "1" of RING −1.
+- A scene that paints on its finished frame (Ring −2's light shafts) paints in the wrong place while its room is still sinking: it asks `SP_LEFT`, the
+  rows still to go, and moves its light by them.
+- Saving anything under `src/` reloads the game page and ruins a film being taken: pack and edit when nobody is filming.

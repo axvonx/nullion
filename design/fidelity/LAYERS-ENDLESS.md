@@ -47,6 +47,8 @@ To compare phone cameras, give `try.mjs` a file instead of `-`: `[{cam: {...}}, 
 
 11. **From rtl, cmos and litho.** Where the shot looks straight down, lean everybody toward the eye (`rtl.play.js`). Work a ledge's depth out from the camera; the scene's own z may be offset. Ledges are good seats for low props. A critter floating before a post or a screen reads as its face. Beside a strong light seat only dark or open props. Give a long prop one seat, or it runs into its neighbours.
 
+12. **From me-minix-kern, microcode, uarch, bandgap and landauer.** Write all six spots first, as plain numbers. A spot given with `at` also needs `room`, and both are in the world's axes. The kit's `M` draws nothing see-through. A prop faces the eye with yaw = -atan2(x - eyeX, z - eyeZ). Where there is no floor, hang the props. Keep the approved phone zoom, or the name loses strokes. Add your text to `accepted.json` by inserting it, never by writing the whole file out again.
+
 ## What to skip
 
 - `readers.py`: only after the owner has approved the layer.
