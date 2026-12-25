@@ -8,7 +8,7 @@ queue current").
 
 ## Waiting since 2026-12-25
 
-1. **Landauer limit:** Whole, nearness 50, both picked; set how high the black hole sits (`.lavish/fidelity/landauer-near.html`).
+1. **Polished ways down:** nothing to do yet; before and after films of all thirteen come on one page when the last is done.
 2. **Achievements:** the look (G2, your brightness) and an Error rarity above Bit Flip are settled. Still yours: the names and ticks on `REVIEW-achievements.md`, and which achievements are Errors (advice: only the perfect day).
 3. **The words** of the new Field Manual pages and the Endless sign are an agent's, for you to rewrite: `npm run writing:report -- --pages`.
 4. **Sounds for the 3D daily, round 2** (`.lavish/sound3d/index.html`): ten sounds rebuilt as quiet background details at the game's own level; judge each, the level itself, and whether the other ten follow.
