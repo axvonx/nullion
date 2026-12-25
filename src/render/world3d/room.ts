@@ -38,7 +38,7 @@ const POINTED = { new: ['unseen', 'sheenline'], logged: ['hover', 'brackets'] } 
 export interface Nudge { x: number; y: number; z: number }
 export const STILL: Nudge = { x: 0, y: 0, z: 0 };
 /** What a room's props should be acting out (props3t-react.js); `done`: it happened before anyone looked. */
-export type RoomWant = { [K in Exclude<RoomReaction, 'right'>]?: boolean } & { done?: boolean };
+export type RoomWant = { [K in RoomReaction]?: boolean } & { done?: boolean };
 export interface Way { name: string; t: number }
 interface Painted { canvas: HTMLCanvasElement; fx: HTMLCanvasElement | null }
 /** A picture in the making (page.js): begun, then taken once the graphics chip has it. */

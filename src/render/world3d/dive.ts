@@ -70,12 +70,10 @@ const TOO_SLOW_MS = 100;
 /** Rooms that failed before the stills take over for good. */
 const MOST_FAILED = 2;
 
-/** Rooms that act tier reactions out with their own props. Kernel alone until the owner has judged it (2026-12-25). */
-const ACTS: ReadonlySet<LayerId> = new Set(['kernel']);
 /** Reactions that belong to the room they began in; the others are found done in the room the camera falls to. */
-const STAYS: ReadonlySet<RoomReaction> = new Set(['leak', 'tip', 'watch']);
+const STAYS: ReadonlySet<RoomReaction> = new Set(['leak', 'watch']);
 /** Those that go on while the world stands frozen (Works on my machine). */
-const THROUGH_FREEZE: ReadonlySet<RoomReaction> = new Set(['tip', 'right']);
+const THROUGH_FREEZE: ReadonlySet<RoomReaction> = new Set(['tip']);
 
 const clamp01 = (v: number) => Math.max(0, Math.min(1, v));
 const smooth = (v: number) => { const k = clamp01(v); return k * k * (3 - 2 * k); };
@@ -398,11 +396,10 @@ export class Dive implements Backdrop {
     const here = Math.max(0, Math.floor(this.at));
     for (const [id, room] of this.rooms) {
       const i = this.stack.findIndex((l) => l.id === id);
-      const on = ACTS.has(id) ? react : undefined;
+      const on = react;
       const was = room.want;
       room.through = on !== undefined && THROUGH_FREEZE.has(on);
-      const asked = on === 'right' ? undefined : on;
-      const now = asked === undefined ? undefined : STAYS.has(asked) ? (i === here && (!this.falling || was[asked]) ? asked : undefined) : i === here || (this.falling && i > here) ? asked : undefined;
+      const now = on === undefined ? undefined : STAYS.has(on) ? (i === here && (!this.falling || was[on]) ? on : undefined) : i === here || (this.falling && i > here) ? on : undefined;
       const before = (Object.keys(was) as (keyof RoomWant)[]).find((k) => k !== 'done');
       if (before !== now) room.want = now ? { [now]: true, done: !STAYS.has(now) && (this.falling || i !== here) } : {};
     }
@@ -410,7 +407,7 @@ export class Dive implements Backdrop {
 
   acts(what: RoomReaction | undefined): boolean {
     const id = this.at < 0 ? undefined : this.stack[Math.floor(this.at)]!.id;
-    return what !== undefined && id !== undefined && ACTS.has(id) && this.places.get(id)?.room !== undefined;
+    return what !== undefined && id !== undefined && this.places.get(id)?.room !== undefined;
   }
 
   /** The room in view, while nothing is falling. */

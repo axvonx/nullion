@@ -44,15 +44,18 @@ Endless and True Endless still use the drawn 2D world (`docs/world.md`), which o
   card; a known thing new to the layer blinks; one logged already shakes its head; now and then a glint hints at something new. The one
   flat thing is a known thing's name. Reduced motion keeps the flat versions. Its sound rings and sound icons are not in use: nothing
   in these rooms makes a sound yet.
-- **Reactions acted out by the room** (`props3t-react.js`, `ACTS` in `dive.ts`): a Memory leak stacks copies of everything on itself
-  and frees them from the top down when the reveal closes; Bit Flip turns everything over, and back. The other five (2026-12-25, waiting for
-  the owner): Off-by-one hops each prop into its neighbour's place and the last one past the end (`hop`); Works on my machine
-  starts the flip, sticks halfway through the freeze (the room draws on at one held moment, `Room.through`) and drops back at
-  `WOMM.right` (`tip`, `right`); Null pointer opens a lit-edged black square under each prop, which falls in (`drop`); Race
+- **Reactions acted out by the room** (`props3t-react.js`; `Dive.act` says which, `roomReaction` in `reaction-fx.ts` when), in all ten
+  daily rooms, with the room's own props. Off-by-one hops each prop into its neighbour's place and the last one past the end
+  (`hop`, each kept as large in the picture as it was); Works on my machine starts Bit Flip's flip and sticks halfway (`tip`; the
+  room draws on at one held moment while the world is frozen, `Room.through`); Null pointer opens a lit-edged black square under
+  each prop that stands on something, and it falls in (`drop`); Memory leak stacks copies of everything on itself (`leak`); Race
   condition makes two of each, which dash for one place (`race`); Heisenbug dims the lamps and sweeps one across, and what it
-  has just left has moved (`watch`; it borrows a lamp the room has, since a new one would rebuild every material). While a room
-  acts, the flat voids and jiggle of that tier are left out. Pictures: `dive/reactshot.mjs`. Kernel only, until the owner has
-  judged them; elsewhere the flat versions act on the real props. `dive/reactshot.mjs` takes pictures of both.
+  has just left has moved (`watch`; the lamp is one the room has, or a dark one put in when it is built, since a later one would
+  rebuild every material); Bit Flip turns everything over (`flip`).
+  **What was done stays 2.5 s after the reveal closes, then is undone** (`REST`; owner, 2026-12-25: players do not look closely before
+  the reveal, "however, they do after UNWIND FURTHER is hit"). Put what is worth seeing in that latter half. While a room acts,
+  the flat voids, copies and jiggle of that tier are left out, and pointing at a prop finds it where it is now (`P3.rebox`).
+  Pictures: `dive/reactshot.mjs <out> <room> [day] [acts]`.
 - **Clear of the edges:** a window narrower than the picture (16:10) cuts its sides, so rooms with their name near one lean that way
   (`LEAN`); places that stood behind the answer box are moved aside in the game's wide picture only (`ASIDE` in the workshop's
   `props3t-kit.js`). `dive/safecheck.mjs` lists what is still hidden.

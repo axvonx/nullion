@@ -205,6 +205,15 @@ P3.furnish = (vid, scene, camera, t, kit) => {
   }
   for (const f of P3.after) f({ vid, layer, items: B.items, scene, camera, t, kit, shown: show });
 };
+/** The boxes again, after something moved the props from their seats (props3t-react.js); what is not to be seen has none. */
+P3.rebox = ({ layer, items, camera, kit }) => {
+  const { THREE } = kit.K, view = P3.view(), boxes = P3.boxes[layer], v = new THREE.Vector3();
+  for (const [pid, was] of Object.entries(boxes)) { const out = [Infinity, Infinity, -Infinity, -Infinity]; let behind = false;
+    for (const n of items[pid].inst) { if (!n.pivot.visible) continue; const b = boxOf(THREE, n.pivot.children[0]); if (b.isEmpty()) continue;
+      for (let c = 0; c < 8; c++) { v.set(c & 1 ? b.max.x : b.min.x, c & 2 ? b.max.y : b.min.y, c & 4 ? b.max.z : b.min.z).applyMatrix4(camera.matrixWorldInverse); if (v.z > -camera.near) behind = true; v.applyMatrix4(camera.projectionMatrix);
+        const x = ((v.x + 1) / 2) * view.w, y = ((1 - v.y) / 2) * view.h; out[0] = Math.min(out[0], x); out[1] = Math.min(out[1], y); out[2] = Math.max(out[2], x); out[3] = Math.max(out[3], y); } }
+    if (out[0] === Infinity) delete boxes[pid]; else boxes[pid] = { ...was, box: out, behind }; }
+};
 
 // ---- the inspector (owner, 2026-12-22: "render a spinning 3D model of the prop so i can see it alone in a nicely lit
 // environment and inspect the model by making that region rotatable/interactive"). One renderer for the page, drawn

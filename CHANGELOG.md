@@ -8,7 +8,7 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
-- In Kernel, the other five rarities are acted out by the room's own props too: Off-by-one, Works on my machine, Null pointer exception, Race condition and Heisenbug. (minor)
+- Every room of the daily acts out all seven rarities with its own props (it was Memory leak and Bit Flip, in Kernel only), and what they did to the room stays 2.5 s after the reveal closes, when there is time to look at it. (minor)
 
 ## 0.30.1-alpha — 2026-12-25
 
