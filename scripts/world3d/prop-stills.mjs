@@ -1,17 +1,22 @@
 // Stills of the 3D rooms' props, and of the 2D game's own critters that walk the rooms, for the Field Manual's plates:
-// .lavish/manual-cast/props/<key>.png, 150 x 120 with a clear background, which scripts/world3d/plates.py packs.
-//   zsh .lavish/fidelity/tools/props/slot.sh node scripts/world3d/prop-stills.mjs [room,room]     (in the repo's root)
+// <stills>/<key>.png, 150 x 120 with a clear background, which scripts/world3d/plates.py packs, and <stills>/<key>.json: the
+// room it was drawn in, which one of its kind (k), the moment (t, seconds) and the camera, which plates.py and scripts/world3d/models.mjs read.
+//   zsh .lavish/fidelity/tools/props/slot.sh node scripts/world3d/prop-stills.mjs [--workshop <dir>] [--stills <dir>] [room,room]
+// --workshop: .lavish/fidelity, which only the main checkout has; --stills: .lavish/manual-cast/props beside it by default.
+// A prop that stands in two rooms is drawn in both, and the later room's picture stays.
 //
 // The new critters have such pictures already (their sketches). This draws the rest the same way: each is built from its
 // room's own definition and colours (as the rooms' inspector does), stands alone, and gets the sketches' camera, lights
 // and one-pixel dark outline (.lavish/fidelity/ideas/lib/kit.js). Nothing in a room is changed.
 import fs from 'node:fs';
 import path from 'node:path';
+import { parseArgs } from 'node:util';
 
 const ROOT = path.resolve(import.meta.dirname, '../..');
-const W = path.join(ROOT, '.lavish/fidelity'), OUT = path.join(ROOT, '.lavish/manual-cast/props');
+const { values: opt, positionals } = parseArgs({ allowPositionals: true, options: { workshop: { type: 'string' }, stills: { type: 'string' } } });
+const W = path.resolve(opt.workshop ?? path.join(ROOT, '.lavish/fidelity')), OUT = path.resolve(opt.stills ?? path.join(W, '../manual-cast/props'));
 const cast = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/render/world3d/cast.json'), 'utf8'));
-const only = process.argv[2]?.split(',') ?? Object.keys(cast);
+const only = positionals[0]?.split(',') ?? Object.keys(cast);
 /**
  * Where the usual view is not the clear one. key -> t: the moment of its motion (s); yaw, pitch: the camera (radians);
  * k: which one of a kind that comes in several; keep: for a thing on a long cable, the share of its height to keep, from
@@ -109,7 +114,8 @@ function draw(room, keys, VIEW) {
         else im.data.set(solid(x + 1, y) || solid(x - 1, y) || solid(x, y + 1) || solid(x, y - 1) ? [7, 8, 14, 255] : [0, 0, 0, 0], i);
       }
     g.putImageData(im, 0, 0);
-    out[id] = c.toDataURL('image/png');
+    const view = { yaw: v.yaw, pitch: v.pitch, half: (unit * h) / 2, cx, cy, light: v.light, ...(v.keep && { keep: v.keep }) };
+    out[id] = { url: c.toDataURL('image/png'), said: { room, k: v.k ?? 0, t: v.t, view } };
   }
   gl.dispose();
   return out;
@@ -128,7 +134,10 @@ for (const room of only) {
     }
     const got = await page.ev(`(${draw})(${JSON.stringify(room)}, ${JSON.stringify(keys)}, ${JSON.stringify(VIEW)})`);
     if (page.errs.length) throw new Error(`stills: ${room}: ${page.errs[0]}`);
-    for (const [k, url] of Object.entries(got)) fs.writeFileSync(path.join(OUT, `${k}.png`), Buffer.from(url.split(',')[1], 'base64'));
+    for (const [k, { url, said }] of Object.entries(got)) {
+      fs.writeFileSync(path.join(OUT, `${k}.png`), Buffer.from(url.split(',')[1], 'base64'));
+      fs.writeFileSync(path.join(OUT, `${k}.json`), JSON.stringify(said) + '\n');
+    }
     console.log(`${room}: ${keys.length}`);
   } finally {
     await page.close();

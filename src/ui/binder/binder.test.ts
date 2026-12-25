@@ -50,11 +50,11 @@ describe('Field Manual binder', () => {
 
   it('has a plate for everything a 3D room holds', () => {
     const files = new Set(readdirSync('public/cast'));
-    const plates = castPlates as unknown as Record<string, [number, number]>;
+    const plates = castPlates as unknown as Record<string, number[]>;
     for (const [room, keys] of ROOM_CAST)
       for (const k of keys) {
         expect(files.has(`${k}.webp`), `${room}: public/cast/${k}.webp`).toBe(true);
-        expect(Math.min(...(plates[k] ?? [0])), `${room}: the size of ${k}`).toBeGreaterThan(20);
+        expect(Math.min(...(plates[k]?.slice(0, 2) ?? [0])), `${room}: the size of ${k}`).toBeGreaterThan(20);
       }
   });
 

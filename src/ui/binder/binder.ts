@@ -207,8 +207,8 @@ interface Sprite {
   image?: HTMLImageElement;
 }
 
-/** Stills of the 3D rooms' cast, by key: their sizes (scripts/world3d/plates.py). The pictures are in public/cast/. */
-const CAST_PLATES = castPlates as unknown as Readonly<Record<string, readonly [number, number]>>;
+/** Stills of the 3D rooms' cast, by key: their sizes, then where each was cut from (scripts/world3d/plates.py). The pictures are in public/cast/. */
+const CAST_PLATES = castPlates as unknown as Readonly<Record<string, readonly [w: number, h: number, x: number, y: number, at: number]>>;
 const castImages = new Map<string, HTMLImageElement>();
 /** A cast member's still, fetched when a page first shows it. One that failed to arrive is asked for again next time. */
 function castImage(key: string): HTMLImageElement {
