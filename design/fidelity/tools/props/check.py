@@ -25,6 +25,14 @@ slot = [f'{T}/slot.sh', 'node']; walks = re.search(r'^\s*walk:', (F / 'props3t' 
 code, text, _ = run(['node', f'{T}/changed.mjs', layer])
 if code: print(text); raise SystemExit(f'{layer}: what changed could not be told')
 P = json.loads(text); mine = lambda f: hashlib.sha256((F / T / f).read_bytes()).hexdigest()[:16]; H = lambda *a: hashlib.sha256('|'.join(a).encode()).hexdigest()[:16]
+# who may not stand beside whom (clash.mjs): the page deals its days round that list, so it is measured again when anything it rests on has changed
+pf = F / 'props3t' / f'{layer}.js'; ck, cf_, cl = H(P['all'], json.dumps([P['k'], P['spot'], P['only']], sort_keys=True), pf.read_text() if pf.exists() else '', mine('clash.mjs')), out / 'clash.key', F / 'props3t/critters/clash' / f'{layer}.json'
+if fresh or not cl.exists() or not cf_.exists() or cf_.read_text() != ck:
+    cf_.unlink(missing_ok=True); code, text, dt = run(slot + [f'{T}/clash.mjs', layer]); print(f'who clashes {dt:3.1f} s  {text.strip()[-300:]}')
+    if code: raise SystemExit(f'{layer}: who clashes with whom could not be measured')
+    code, text, dt = run(['python3', '-I', 'build.py', '--props3t', '--only', layer, '--play', '--out', page])
+    if code: print(text); raise SystemExit(f'{layer}: the build broke')
+    cf_.write_text(ck)
 kf = out / 'known.json'; KNOWN = json.loads(kf.read_text()) if kf.exists() and not fresh else {}; crit = [c['k'] for c in json.loads((F / 'props3t/critters/manifest.json').read_text())[layer] if not c.get('prop')]
 folk = crit + [k for k in P['mine'] if k not in crit]; who = {k: H(P['all'], P['k'].get(k, '')) for k in folk}; # the game's own critters have no drawing of the critter page: only `vanish` looks at them
 every = json.dumps(P['spot'], sort_keys=True)

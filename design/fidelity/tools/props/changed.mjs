@@ -7,6 +7,7 @@ const F = path.resolve(import.meta.dirname, '../..'), layer = process.argv[2], D
 const { parseAst } = await import(D + '/parse-ast-index.mjs'), { minifySync } = await import(D + '/utils-index.mjs'), print = (...a) => createHash('sha256').update(a.join('\0')).digest('hex').slice(0, 16);
 const own = fs.readFileSync(`${F}/props3t/${layer}.play.js`, 'utf8'), pf = `${F}/props3t/${layer}.js`, props = fs.existsSync(pf) ? fs.readFileSync(pf, 'utf8') : ''; let page = fs.readFileSync(`${F}/layer-${layer}.html`, 'utf8');
 const cut = (s, what) => { const i = page.indexOf(s); if (i < 0 || page.indexOf(s, i + 1) >= 0) throw new Error(`${layer}: ${what} is not in the built page exactly once: build it again`); page = page.slice(0, i) + page.slice(i + s.length); };
+{ const c = /window\.SP_CLASH = \[[^\]]*\];/, was = page; page = page.replace(c, ''); if (page === was || c.test(page)) throw new Error(`${layer}: the page has not exactly one list of who may not stand beside whom: build it again`); } // it follows from the rest, and only deals the days
 cut(own, 'play.js'); if (props && !/P3\.after|P3C\./.test(props)) cut(props, 'the props file');
 const m = minifySync(`${layer}.js`, own, { compress: false, mangle: false, codegen: { removeWhitespace: true } }); if (m.errors?.length) throw new Error(JSON.stringify(m.errors)); const src = m.code, text = (n) => src.slice(n.start, n.end);
 const top = parseAst(src, { lang: 'js' }).body.flatMap((n) => (n.type === 'BlockStatement' ? n.body : [n])), decl = new Map(), rest = []; let L = null;

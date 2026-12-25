@@ -123,6 +123,7 @@ if a.props3t:
             with tempfile.TemporaryDirectory() as td:
                 subprocess.run(['node', str(d / 'props3t/critters/build.mjs'), layer, td + '/s.js'], check=True, stdout=subprocess.DEVNULL); _s = pathlib.Path(td + '/s.js').read_text(); js.append(_s.replace('</script', '<\\/script'))
             _m = json.loads((d / 'props3t/critters/manifest.json').read_text()); js.append('window.SP_ROSTER = ' + json.dumps({layer: [c for c in _m[layer] if not c.get('prop')]}, ensure_ascii=False) + '; window.SP_POOL = ' + json.dumps(_m['pool']) + ';')
+            _cl = d / 'props3t/critters/clash' / f'{layer}.json'; js.append('window.SP_CLASH = ' + (_cl.read_text().strip() if _cl.exists() else '[]') + ';')  # who may not stand beside whom (tools/props/clash.mjs)
             # what each critter takes up over its loop, measured once (tools/props/measure.mjs) and kept until a drawing, a pair or the measuring changes; without it the page measures on opening, which took seconds
             import hashlib
             _play = (d / 'props3t' / f'{layer}.play.js').read_text()  # only what stands before its places (how its pairs move): changing a place measures nothing again

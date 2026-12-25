@@ -42,6 +42,8 @@ export const quietOf = (r, to = '#4d4844', k = 0.4, sc = 0.84) => r.map((h) => t
 let S2STYLE = 'grey', RICHDIM = 0.74;
 // setRichDim(v): the rich dim's light, 0.3..1 (1 = no dim); the props page's visibility panel sets it per layer
 export function setRichDim(v) { if (!(v >= 0.3 && v <= 1)) throw new Error(`three kit: rich dim ${v}, want 0.3..1`); RICHDIM = v; }
+// what the page asks for now, for a scene whose own shader finds its colours (Libraries' room; frame()'s `exact`)
+export const asked = () => ({ style: S2STYLE, dim: RICHDIM, depth: KDEPTH, scale: SCALE });
 export function setS2Style(s) { if (s !== 'grey' && s !== 'rich') throw new Error(`three kit: S2 style ${s}, want grey or rich`); S2STYLE = s; }
 
 // ---- palette: bands of colours the post pass may use -------------------------------------------------------------------
@@ -337,7 +339,7 @@ void main() { vec3 n = normalize(vN); if (!gl_FrontFacing) n = -n; gl_FragColor 
 const POST_FS = `
 uniform sampler2D tColor, tId, tDepth, tPal;
 uniform mat4 invProj; uniform vec2 res;
-uniform float spread, grain, edge, crease, ao, s2, lit, s2map, richDim;
+uniform float spread, grain, edge, crease, ao, s2, lit, s2map, richDim, exact; // exact: band 0 is a room whose shader has matched its own colours already
 varying vec2 vUv;
 vec3 vpos(vec2 p) { vec2 uv = (p + 0.5) / res; float d = texture2D(tDepth, uv).x; vec4 v = invProj * vec4(uv * 2.0 - 1.0, d * 2.0 - 1.0, 1.0); return v.xyz / v.w; }
 float iz(vec2 p) { return 1.0 / max(1e-4, -vpos(p).z); }
@@ -387,6 +389,7 @@ void main() {
     if (dist < best) { best = dist; outc = e.rgb; }
   }
   if (rawBand(p) > 191.5) outc = floor(clamp(c, 0.0, 1.0) * 24.0 + 0.5) / 24.0; // a critter in its own colours (userData.own): the drawing's, lit by the scene, not matched to the palette
+  if (exact > 0.5 && b < 0.5 && prop < 0.5) outc = c;
   gl_FragColor = vec4(outc, 1.0);
 }`;
 function stage(scale = 1) {
@@ -407,7 +410,7 @@ function stage(scale = 1) {
   const post = new THREE.ShaderMaterial({
     uniforms: { tColor: { value: rtColor.texture }, tId: { value: rtId.texture }, tDepth: { value: rtColor.depthTexture }, tPal: { value: null },
       invProj: { value: new THREE.Matrix4() }, res: { value: new THREE.Vector2(W, H) },
-      spread: { value: 0.07 }, grain: { value: 0.03 }, edge: { value: 0.45 }, crease: { value: 0.18 }, ao: { value: 0.35 }, s2: { value: 0 }, lit: { value: 1 }, s2map: { value: 0 }, richDim: { value: 0.74 } },
+      spread: { value: 0.07 }, grain: { value: 0.03 }, edge: { value: 0.45 }, crease: { value: 0.18 }, ao: { value: 0.35 }, s2: { value: 0 }, lit: { value: 1 }, s2map: { value: 0 }, richDim: { value: 0.74 }, exact: { value: 0 } },
     vertexShader: 'varying vec2 vUv; void main() { vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }',
     fragmentShader: POST_FS, depthTest: false, depthWrite: false,
   });
@@ -519,7 +522,7 @@ export function frame(scene, camera, img, o) {
   U.tPal.value = o.pal.tex; U.invProj.value.copy(camera.projectionMatrixInverse);
   for (const k of ['spread', 'grain', 'edge', 'crease', 'ao']) if (o[k] !== undefined) U[k].value = o[k];
   const dim = typeof DIM === 'function' ? DIM() : 'game';
-  U.s2.value = (o.s2 ?? !!fl.s2) && dim !== 'off' ? 1 : 0; U.s2map.value = S2STYLE === 'rich' ? 1 : 0; U.richDim.value = RICHDIM;
+  U.s2.value = (o.s2 ?? !!fl.s2) && dim !== 'off' ? 1 : 0; U.s2map.value = S2STYLE === 'rich' ? 1 : 0; U.richDim.value = RICHDIM; U.exact.value = o.exact ? 1 : 0;
   if (!only) { r.setRenderTarget(S.rtOut); r.render(S.postScene, S.postCam); }
   // every picture is drawn before the first is read back: reading waits for the graphics chip, so it waits once
   let ids = null; const readId = () => { if (!ids) { ids = S.ibuf ??= new Uint8Array(sw * sh * 4); r.readRenderTargetPixels(S.rtId, 0, 0, sw, sh, ids); } return ids; };

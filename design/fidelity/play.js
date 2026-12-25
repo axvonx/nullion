@@ -15,14 +15,19 @@ if (L.spots.length < 6) throw new Error(`${layer}: a day can have six critters, 
 let cur = { day: 1, solo: null };
 const deals = [], shown = new Set(); // the days in order, so a grand critter waits its turn
 const deal = (n) => { while (deals.length < n) deals.push(day(POOL, 'few', deals.length + 1, DAILY.length, shown)[layer]); return deals[n - 1]; };
-const spotsFor = (n) => { const r = rng(n * 7919), a = [...L.spots]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } const l = a.filter((s) => s.id[0] === 'l'), q = a.filter((s) => s.id[0] === 'r'), o = []; while (l.length || q.length) o.push(...(l.length >= q.length ? [l.shift(), q.shift()] : [q.shift(), l.shift()]).filter(Boolean)); return o; }; // left and right by turns
+const spotsFor = (n, turn = 0) => { const r = rng(n * 7919 + turn * 1000003), a = [...L.spots]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } const l = a.filter((s) => s.id[0] === 'l'), q = a.filter((s) => s.id[0] === 'r'), o = []; while (l.length || q.length) o.push(...(l.length >= q.length ? [l.shift(), q.shift()] : [q.shift(), l.shift()]).filter(Boolean)); return o; }; // left and right by turns
+const CLASH = new Set(window.SP_CLASH ?? []), clashes = (o) => { let n = 0; for (const e of o) for (const f of o) if (CLASH.has(`${e.k}@${e.spot}|${f.k}@${f.spot}`)) n++; return n; };
 function out(n) {
   const awake = new Set(), list = deal(n).map((x) => x.c.k).filter((k) => { const p = L.pairs[k]?.prop; if (p && awake.has(p)) return false; awake.add(p); return true; }); // two critters of one prop (the sweeper cart, the phantom wall): only the first comes that day,
-  if (list.length < 3) { const more = all.filter((c) => c.r === 'common' && !own[c.k] && !L.pairs[c.k] && !L.walk?.who[c.k] && !L.own?.[c.k] && !list.includes(c.k)); list.push(more[Math.floor(rng(n * 104729)() * more.length)].k); } // and a common one in the other's stead when fewer than three would be left
-  const taken_ = new Set(list.flatMap((k) => L.mine?.[k]?.takes ?? [])), sp = spotsFor(n).filter((s) => !taken_.has(s.id)); let i = 0; // where one of the game's own walks, nobody stands
-  const o = list.map((k) => ({ k, spot: own[k] ? null : L.own?.[k]?.id ?? sp[i++].id })), clear = new Set(o.flatMap((e) => (L.own?.[e.k] ?? L.spots.find((s) => s.id === e.spot))?.clears ?? []));
+  const common = (turn) => { const more = all.filter((c) => c.r === 'common' && !own[c.k] && !L.pairs[c.k] && !L.walk?.who[c.k] && !L.own?.[c.k] && !list.includes(c.k)); return more[Math.floor(rng(n * 104729 + turn * 7)() * more.length)].k; };
+  if (list.length < 3) list.push(common(0)); // and a common one in the other's stead when fewer than three would be left
+  const at = (q) => { const taken_ = new Set(list.flatMap((k) => L.mine?.[k]?.takes ?? [])), sp = spotsFor(n, q).filter((s) => !taken_.has(s.id)); let i = 0; return list.map((k) => ({ k, spot: own[k] ? null : L.own?.[k]?.id ?? sp[i++].id })); }; // where one of the game's own walks, nobody stands
+  let o, least; for (let swap = 0; swap < 9; swap++) { o = at(0); least = clashes(o); for (let q = 1; least && q < 60; q++) { const p = at(q), c = clashes(p); if (c < least) { o = p; least = c; } } // places are dealt again while two would stand in each other's picture
+    if (!least) break; const bad = o.findLast((e) => o.some((f) => clashes([e, f]))), k = list.indexOf(bad.k); if (list.length > 3) list.splice(k, 1); else list[k] = common(swap + 1); } // no way to stand them: the later one stays home, a common one comes when three would not be left
+  if (least) throw new Error(`day ${n}: no places without an overlap`);
+  const clear = new Set(o.flatMap((e) => (L.own?.[e.k] ?? L.spots.find((s) => s.id === e.spot))?.clears ?? []));
   const mix = P3.mix(L.vid, layer, n), taken = new Set(list.map((k) => L.pairs[k]?.prop)), pr = {};
-  for (const [s, id] of Object.entries(mix)) if (P3.defs[id].mount !== 'roam' && !taken.has(id) && !clear.has(s)) pr[s] = id; // a prop that is awake today does not also stand there asleep
+  for (const [s, id] of Object.entries(mix)) if (P3.defs[id].mount !== 'roam' && !taken.has(id) && !clear.has(s) && !o.some((e) => CLASH.has(`${e.k}@${e.spot}|${id}:${s}`))) pr[s] = id; // a prop that is awake today does not also stand there asleep
   return { o, pr };
 }
 function set(o, pr, move) {
