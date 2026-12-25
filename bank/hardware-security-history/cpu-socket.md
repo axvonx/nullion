@@ -112,4 +112,4 @@ id: cpu-socket · domain: hardware-security-history · status: approved
 
 ## Bit Flip
 - PAC418
-  note: It held the original Itanium, Merced, Intel's long-delayed 2001 IA-64 debut that sold so poorly the press nicknamed it the Itanic.
+  note: It held the original Itanium, Merced, Intel's long-delayed 2001 IA-64 debut, which had been nicknamed the Itanic since the name was announced in 1999.

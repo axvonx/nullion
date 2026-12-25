@@ -344,4 +344,4 @@ id: apache-project · domain: languages-tools · status: approved
 
 ## Bit Flip
 - OODT | Apache OODT
-  note: Built at NASA's Jet Propulsion Laboratory to manage science data, it became the first NASA-developed top-level Apache project in 2011.
+  note: Built at NASA's Jet Propulsion Laboratory to manage science data, it was the first NASA project at the Apache Software Foundation, and a top-level one by November 2010.

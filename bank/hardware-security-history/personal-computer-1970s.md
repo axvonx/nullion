@@ -97,4 +97,4 @@ id: personal-computer-1970s · domain: hardware-security-history · status: appr
 
 ## Bit Flip
 - Micral N | Micral
-  note: France got there in 1973, two years before the Altair: the Computer History Museum calls it the earliest commercial non-kit personal computer based on a microprocessor.
+  note: France got there in 1973, two years before the Altair: the Computer History Museum calls it one of the earliest commercial, non-kit personal computers.

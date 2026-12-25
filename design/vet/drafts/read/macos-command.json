@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a Mac-only Terminal command (one that ships with macOS and isn't standard on Linux)",
+ "model": "claude-sonnet-5-6",
+ "input": "6e7b1d4cd1802ce6",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a command I use in Terminal on my Mac that wouldn't work on a Linux box, mostly the handy built-ins (I might let Homebrew slip to mind but drop it since it doesn't ship with macOS).",
+   "answers": [
+    "pbcopy",
+    "open",
+    "pbpaste",
+    "xcrun",
+    "defaults",
+    "caffeinate"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a Darwin-specific system utility in the base install, leaning toward admin, disk, service and tracing tools rather than GUI conveniences, and excluding BSD tools that Linux also has.",
+   "answers": [
+    "launchctl",
+    "diskutil",
+    "otool",
+    "ioreg",
+    "hdiutil",
+    "dtrace"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a shell command that exists on macOS but not on Linux, though I'm unsure which of the Unix commands differ and may guess from general Mac familiarity.",
+   "answers": [
+    "open",
+    "pbcopy",
+    "say",
+    "brew",
+    "pbpaste",
+    "diskutil"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name one of those Mac Terminal tricks from how-to articles, like the ones that change hidden settings or stop the Mac sleeping.",
+   "answers": [
+    "say",
+    "caffeinate",
+    "defaults write",
+    "diskutil",
+    "purge",
+    "softwareupdate"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Any command typical of Mac users, including third-party ones such as brew or mas, ignoring the 'ships with macOS' clause.",
+  "Commands that need Xcode or Command Line Tools (xcodebuild, xcrun, lipo), which a player may or may not count as shipping with macOS.",
+  "Familiar commands that behave differently on macOS (BSD sed, ls, date flags), misread as Mac-only.",
+  "Commands with Linux namesakes or optional ports (open, say, dtrace), where a player may be strict or lenient about 'isn't standard on Linux'.",
+  "Mac-specific subcommands or flags such as 'defaults write' or 'open -a' offered as distinct commands."
+ ]
+}

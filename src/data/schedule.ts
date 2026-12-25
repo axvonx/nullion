@@ -15,7 +15,7 @@ export type Schedule = ReadonlyMap<number, readonly string[]>;
 
 /** Keep at least this many days scheduled ahead; the tests fail below it, so running out shows up in CI. */
 export const MIN_DAYS_AHEAD = 14;
-/** How far ahead a regeneration schedules. */
+/** How far ahead a regeneration schedules, at least (scheduleDaysAhead goes further when a lane's cycle is longer). */
 export const SCHEDULE_DAYS_AHEAD = 60;
 /** At most this many prompts from one domain on one day. */
 export const MAX_PER_DOMAIN = 3;
@@ -226,6 +226,18 @@ export function liveCuration(
 export function rotation(size: number, perDay: number): { cycle: number; cooldown: number; due: number } {
   const cycle = Math.ceil(size / perDay);
   return { cycle, cooldown: Math.floor(cycle * COOLDOWN_SHARE), due: Math.ceil(cycle * DUE_SHARE) };
+}
+
+/** How far ahead a regeneration schedules this pool: at least SCHEDULE_DAYS_AHEAD, and past every lane's `due` age, so
+ * a category approved today has its day in the file (at 82 everyday-computing categories, one a day, a fixed 60 days
+ * left game-company out: 2026-12-25). */
+export function scheduleDaysAhead(pool: readonly { id: string; domain: string }[], reserved: ReadonlySet<string> = new Set()): number {
+  const drawn = pool.filter((c) => !reserved.has(c.id));
+  const quotas = Object.entries(FIRST_CLASS);
+  const lanes = quotas.map(([domain, q]) => rotation(drawn.filter((c) => c.domain === domain).length, q));
+  const rest = PROMPTS_PER_DAY - quotas.reduce((sum, [, q]) => sum + q, 0);
+  lanes.push(rotation(drawn.filter((c) => FIRST_CLASS[c.domain] === undefined).length, rest));
+  return Math.max(SCHEDULE_DAYS_AHEAD, ...lanes.map((l) => l.due));
 }
 
 export function parseSchedule(text: string): Schedule {

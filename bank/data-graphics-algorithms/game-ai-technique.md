@@ -219,7 +219,7 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 
 ## Bit Flip
 - proof-number search | PNS
-  note: Victor Allis introduced it in 1994 and used it to prove the first player wins Gomoku; Jonathan Schaeffer's 2007 proof that checkers is a draw leaned on it too.
+  note: Victor Allis published it in 1994 and used it on Gomoku, which he proved the first player wins; Jonathan Schaeffer's 2007 proof that checkers is a draw leaned on it too.
 
 ## Inbox
 - POMDP (partially observable Markov decision process) | POMDP (suggested: heisenbug)

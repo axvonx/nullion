@@ -1,5 +1,5 @@
 # Name a file extension for programs, installers or system files (like .exe)
-id: file-extension · domain: everyday-computing · status: draft
+id: file-extension · domain: everyday-computing · status: approved
 > A filename extension for programs, scripts, libraries, installers, disk images, system or configuration files (.exe, .dll, .bat, .ini, .lnk, .iso), with or without the dot, but not image, audio, video, 3D-model, document or archive formats.
 
 ## Off-by-one
@@ -1438,6 +1438,7 @@ id: file-extension · domain: everyday-computing · status: draft
 
 ## Bit Flip
 - .agc
+  note: Apollo 11's guidance code, posted to GitHub in 2016, sits in .agc files, including one named BURN_BABY_BURN--MASTER_IGNITION_ROUTINE.agc.
 
 ## Inbox
 - .sick (suggested: heisenbug)

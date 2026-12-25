@@ -1,5 +1,5 @@
 # Name an enterprise identity, directory or single sign-on software product or service (not a protocol)
-id: identity-provider · domain: os-systems · status: draft
+id: identity-provider · domain: os-systems · status: approved
 > An identity, directory or single sign-on product or service (Active Directory, Okta, Auth0, Keycloak, OpenLDAP, Shibboleth), but not authentication protocols or standards like LDAP, SAML, Kerberos or OAuth, or password managers.
 
 ## Off-by-one
@@ -224,3 +224,4 @@ id: identity-provider · domain: os-systems · status: draft
 
 ## Bit Flip
 - StreetTalk | Banyan StreetTalk | Banyan VINES
+  note: Banyan VINES shipped this distributed directory in the 1980s, naming everything item@group@organization years before Novell's NDS or Active Directory.

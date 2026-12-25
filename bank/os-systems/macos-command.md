@@ -1,5 +1,5 @@
 # Name a Mac-only Terminal command (one that ships with macOS and isn't standard on Linux)
-id: macos-command · domain: os-systems · status: draft
+id: macos-command · domain: os-systems · status: approved
 > A command-line tool that ships with macOS and is Apple-specific (pbcopy, say, defaults, caffeinate, diskutil, launchctl), removed ones included, but not standard Unix or BSD commands like ls or grep, or Homebrew packages.
 
 ## Off-by-one
@@ -184,6 +184,7 @@ id: macos-command · domain: os-systems · status: draft
 
 ## Bit Flip
 - bless
+  note: On classic Mac OS, a bootable System Folder was said to be blessed, its ID recorded in the volume header; the Mac OS X command line kept the liturgy.
 
 ## Inbox
 - asystem (suggested: heisenbug)

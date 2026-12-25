@@ -175,7 +175,7 @@ id: hypervisor · domain: hardware-security-history · status: approved
 
 ## Bit Flip
 - Denali
-  note: Whitaker, Shaw and Gribble's OSDI 2002 paper is credited as the first use of 'paravirtualization' in the literature, a year before Xen made it famous.
+  note: Whitaker, Shaw and Gribble's 2002 report on it is credited as the first use of 'paravirtualization' in the literature, a year before Xen made it famous.
 
 ## Inbox
 - HOSS (suggested: heisenbug)

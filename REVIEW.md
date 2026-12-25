@@ -15,13 +15,11 @@ queue current").
 
 ## Review sheets, most important first
 
-1. **`REVIEW-picks.md`: 33 built drafts (2026-12-25), 23 ticked to approve, 10 need you.** Each item is one draft with its
-   pinned Bit Flip and Works on my machine. Ticked = approve as it stands; a swap goes in the item's owner line (`owner: Bit Flip
-   <contender>`). Two of the 10 were reworded after simulated players misread them (`product-codename`, `collaboration-tool`): confirm
-   their picks. The other 8 are left from the last sheet: a plan redraft cleared the pick record of 7, and computer-pre-1960's bank pick
-   differs from the pipeline's. The 82 you approved from that sheet are swept, audited and rescored.
-   **Also `REVIEW-quips.md`: 17 quips with a wrong fact (2026-12-25), all ticked.** Each shows the line now, the problem and a rewrite. They are
-   live: the Sony Handheld Engine one describes the wrong chip.
+1. **`REVIEW-picks.md`: 10 built drafts that need you (2026-12-25).** Two were reworded after simulated players misread them
+   (`product-codename`, `collaboration-tool`): confirm their picks. The other 8 are left from the last sheet: a plan redraft cleared the
+   pick record of 7, and computer-pre-1960's bank pick differs from the pipeline's. Tick to approve; a swap goes in the item's owner
+   line (`owner: Bit Flip <contender>`). The 23 ticked ones are approved (`design/womm/picks-approved-2026-12-25.md`), and the 17
+   quips with a wrong fact are reworded (`design/quips/fact-check-2026-12-25.md`).
 2. **`REVIEW-categories.md`: round 4, 166 new category proposals (2026-12-05), 99 ticked, 1 held.** Aimed at the repeat
    target (a 100-day gap, about 700 approved), the everyday-computing lane (52 of the 100) and the platform peers the
    Linux/x86 trenches lack. Tick, then tell Claude: it builds the ticked ones. Round 2's 45 and the 77 unheld

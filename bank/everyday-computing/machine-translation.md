@@ -144,7 +144,7 @@ id: machine-translation · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - AN/GSQ-16 Automatic Language Translator | AN/GSQ-16
-  note: Its Russian-English dictionary lived on a spinning glass disc read by light, and the US Air Force used it to translate Soviet technical literature in the early 1960s.
+  note: Its Russian-English dictionary lived on a spinning optical disc, and the US Air Force used it to translate Soviet technical literature in the 1960s.
 
 ## Inbox
 - Rosetta (Philips) (suggested: race)

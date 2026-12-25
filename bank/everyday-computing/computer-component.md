@@ -1,5 +1,5 @@
 # Name a physical component or part found inside a desktop computer case
-id: computer-component · domain: everyday-computing · status: draft
+id: computer-component · domain: everyday-computing · status: approved
 > A physical part found inside a computer case (CPU, RAM, motherboard, power supply, heatsink, CMOS battery, sound card), chips, cards, headers and cooling included, but not external peripherals, cables outside the case, or software and firmware.
 
 ## Off-by-one
@@ -235,6 +235,7 @@ id: computer-component · domain: everyday-computing · status: draft
 
 ## Bit Flip
 - Slotket | slocket
+  note: When Intel went from slots back to sockets, this adapter card let Socket 370 Celerons and Pentium IIIs run in Slot 1 motherboards.
 
 ## Inbox
 - magnetic-core memory | core memory (suggested: leak)

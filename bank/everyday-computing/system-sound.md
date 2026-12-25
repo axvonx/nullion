@@ -1,5 +1,5 @@
 # Name a built-in Mac or Windows alert sound
-id: system-sound · domain: everyday-computing · status: draft
+id: system-sound · domain: everyday-computing · status: approved
 > A named alert, startup or event sound shipped with macOS, classic Mac OS or Windows (The Microsoft Sound, tada, Mac startup chime, Basso, Sosumi), by its file or menu name, but not generic beeps, phone sounds, or sounds from apps or games.
 
 ## Off-by-one
@@ -9,6 +9,7 @@ id: system-sound · domain: everyday-computing · status: draft
 
 ## Works on my machine
 - Sosumi | Sonumi
+  note: say it out loud, slowly. Apple's lawyers were told it was Japanese.
 
 ## Null pointer exception
 - The Microsoft Sound | Microsoft Sound | windows 95 startup sound | windows 95 startup (auto)
@@ -60,6 +61,7 @@ id: system-sound · domain: everyday-computing · status: draft
 
 ## Bit Flip
 - Chimes of Death | death chime | Mac death chime
+  note: When a classic Mac failed its power-on hardware test, it could swap the startup chime for an eerie arpeggio, often with a Sad Mac icon to match.
 
 ## Inbox
 - Boing (suggested: heisenbug)

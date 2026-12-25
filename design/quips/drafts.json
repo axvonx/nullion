@@ -6,10 +6,24 @@
    "tier": "Bit Flip"
   }
  },
+ "amd-microarchitecture": {
+  "Agena": {
+   "from": "opus (judge story)",
+   "note": "The first Phenoms shipped in 2007 with a TLB bug, erratum 298, whose BIOS workaround cost noticeable performance until the B3 stepping fixed it in silicon.",
+   "tier": "Bit Flip"
+  }
+ },
  "analog-computer": {
   "FERMIAC": {
    "from": "opus (judge story)",
    "note": "With ENIAC down for its move in 1947, Enrico Fermi had this brass trolley built to roll out neutron paths by hand, Monte Carlo style, across scale drawings.",
+   "tier": "Bit Flip"
+  }
+ },
+ "android-permission": {
+  "BRICK": {
+   "from": "opus (judge story)",
+   "note": "Early Android really defined this permission, documented as: Required to be able to disable the device (very dangerous!).",
    "tier": "Bit Flip"
   }
  },
@@ -29,8 +43,8 @@
  },
  "apache-project": {
   "OODT": {
-   "from": "opus (judge story)",
-   "note": "Built at NASA's Jet Propulsion Laboratory to manage science data, it became the first NASA-developed top-level Apache project in 2011.",
+   "from": "opus (judge story) (fact fix 2026-12-25)",
+   "note": "Built at NASA's Jet Propulsion Laboratory to manage science data, it was the first NASA project at the Apache Software Foundation, and a top-level one by November 2010.",
    "tier": "Bit Flip"
   }
  },
@@ -116,8 +130,8 @@
  },
  "browser-extension": {
   "Web of Trust": {
-   "from": "opus (judge story)",
-   "note": "It rated which sites you could trust until German broadcaster NDR reported in 2016 that its users' browsing histories were being sold.",
+   "from": "opus (judge story) (fact fix 2026-12-25)",
+   "note": "It rated which sites you could trust; in 2016 German broadcaster NDR reported that its users' browsing histories were being sold.",
    "tier": "Bit Flip"
   }
  },
@@ -158,6 +172,13 @@
   "ST018": {
    "from": "opus (judge story)",
    "note": "A 32-bit ARM processor inside a Super Famicom cartridge, used by exactly one game, Hayazashi Nidan Morita Shogi 2, to think about shogi.",
+   "tier": "Bit Flip"
+  }
+ },
+ "cdn": {
+  "CoralCDN": {
+   "from": "opus (judge story)",
+   "note": "From 2004, adding .nyud.net to a URL's hostname sent it through Michael Freedman's peer-to-peer CDN, a popular way to reach sites flattened by Slashdot.",
    "tier": "Bit Flip"
   }
  },
@@ -232,6 +253,13 @@
    "tier": "Bit Flip"
   }
  },
+ "computer-component": {
+  "Slotket": {
+   "from": "opus (judge story)",
+   "note": "When Intel went from slots back to sockets, this adapter card let Socket 370 Celerons and Pentium IIIs run in Slot 1 motherboards.",
+   "tier": "Bit Flip"
+  }
+ },
  "computer-port": {
   "DE-9": {
    "from": "REVIEW-womm.md",
@@ -265,8 +293,8 @@
    "tier": "Works on my machine"
   },
   "Video Encoded Invisible Light": {
-   "from": "opus (judge story)",
-   "note": "The light signal hidden in the 1987 TV show Captain Power so toy guns could shoot back was later pitched as a copy-protection mark for analog video.",
+   "from": "opus (judge story) (fact fix 2026-12-25)",
+   "note": "The hidden TV signal that made toy Batmobiles react to The Batman cartoon was later pitched as a copy-protection mark for analog video.",
    "tier": "Bit Flip"
   }
  },
@@ -277,10 +305,17 @@
    "tier": "Bit Flip"
   }
  },
+ "cpu-register": {
+  "memory refresh register": {
+   "from": "opus (judge story)",
+   "note": "The Z80's R register ticks along with instruction fetches to refresh DRAM, so games borrowed it for random numbers and tape loaders used it as a decryption key.",
+   "tier": "Bit Flip"
+  }
+ },
  "cpu-socket": {
   "PAC418": {
-   "from": "opus (judge story)",
-   "note": "It held the original Itanium, Merced, Intel's long-delayed 2001 IA-64 debut that sold so poorly the press nicknamed it the Itanic.",
+   "from": "opus (judge story) (fact fix 2026-12-25)",
+   "note": "It held the original Itanium, Merced, Intel's long-delayed 2001 IA-64 debut, which had been nicknamed the Itanic since the name was announced in 1999.",
    "tier": "Bit Flip"
   }
  },
@@ -303,10 +338,22 @@
    "tier": "Works on my machine"
   }
  },
+ "cs-book": {
+  "A Commentary on the UNIX Operating System": {
+   "from": "opus",
+   "note": "you are not expected to understand this. for years you were barely allowed to photocopy it.",
+   "tier": "Works on my machine"
+  },
+  "The Preparation of Programs for an Electronic Digital Computer": {
+   "from": "opus (judge story)",
+   "note": "Wilkes, Wheeler and Gill published it in 1951, generally regarded as the first book on programming, and it already came with a subroutine library, the one built for Cambridge's EDSAC.",
+   "tier": "Bit Flip"
+  }
+ },
  "css-framework": {
   "Yet Another Multicolumn Layout": {
-   "from": "opus (judge story)",
-   "note": "Dirk Jesse's 2005 framework predates Blueprint CSS (2007) as one of the first reusable CSS layout frameworks, yet lost its acronym to a data format.",
+   "from": "opus (judge story) (fact fix 2026-12-25)",
+   "note": "Dirk Jesse's 2005 framework predates Blueprint CSS (2007) as one of the first reusable CSS layout frameworks. The acronym was already taken.",
    "tier": "Bit Flip"
   },
   "nes.css": {
@@ -345,8 +392,8 @@
  },
  "defunct-computer-company": {
   "Foonly": {
-   "from": "opus (judge story)",
-   "note": "Its F-1, a one-off PDP-10-compatible machine built for Triple-I, rendered much of the CGI in Disney's 1982 film Tron.",
+   "from": "opus (judge story) (fact fix 2026-12-25)",
+   "note": "Its F-1, a one-off PDP-10-compatible machine built for Triple-I, rendered some of the CGI in Disney's 1982 film Tron.",
    "tier": "Bit Flip"
   },
   "Symbolics": {
@@ -395,6 +442,13 @@
    "tier": "Bit Flip"
   }
  },
+ "dot-com-company": {
+  "Pixelon": {
+   "from": "opus (judge story)",
+   "note": "Blew about $16 million on its 1999 iBash launch party in Las Vegas, then learned that its founder, \"Michael Fenne\", was really the fugitive con man David Kim Stanley.",
+   "tier": "Bit Flip"
+  }
+ },
  "dotnet-class": {
   "TypedReference": {
    "from": "opus (judge story)",
@@ -420,6 +474,18 @@
   "Maze War": {
    "from": "opus (judge story)",
    "note": "Begun on Imlac minicomputers at NASA Ames around 1973, it had players hunting each other in first person two decades before Doom.",
+   "tier": "Bit Flip"
+  }
+ },
+ "educational-software": {
+  "I.M. Meen": {
+   "from": "opus",
+   "note": "grammar homework from the studio behind two of the CD-i Zelda games. you came for the memes, not the commas.",
+   "tier": "Works on my machine"
+  },
+  "Rocky's Boots": {
+   "from": "opus (judge story)",
+   "note": "Warren Robinett, who hid his name in Atari's Adventure, co-designed this 1982 Apple II game, reusing Adventure's room-to-room style to teach logic gates.",
    "tier": "Bit Flip"
   }
  },
@@ -453,8 +519,8 @@
  },
  "emoji": {
   "ophiuchus": {
-   "from": "opus (judge story)",
-   "note": "The Sun passes through this constellation every December, but astrology stops at twelve signs. Unicode encoded it right after Pisces anyway.",
+   "from": "opus (judge story) (fact fix 2026-12-25)",
+   "note": "The Sun passes through this constellation every December, but astrology stops at twelve signs. Unicode has thirteen.",
    "tier": "Bit Flip"
   }
  },
@@ -477,6 +543,20 @@
    "from": "opus",
    "note": "the fix for speculative execution was to hand the CPU an infinite loop to speculate into. it worked.",
    "tier": "Works on my machine"
+  }
+ },
+ "fictional-hacker": {
+  "Barbara Gordon": {
+   "from": "opus (judge story)",
+   "note": "After the Joker paralysed her in The Killing Joke (1988), Kim Yale and John Ostrander brought Batgirl back as the hacker Oracle in Suicide Squad #23 (1989).",
+   "tier": "Bit Flip"
+  }
+ },
+ "file-extension": {
+  ".agc": {
+   "from": "opus (judge story)",
+   "note": "Apollo 11's guidance code, posted to GitHub in 2016, sits in .agc files, including one named BURN_BABY_BURN--MASTER_IGNITION_ROUTINE.agc.",
+   "tier": "Bit Flip"
   }
  },
  "file-manager": {
@@ -524,8 +604,8 @@
    "tier": "Works on my machine"
   },
   "proof-number search": {
-   "from": "opus (judge story)",
-   "note": "Victor Allis introduced it in 1994 and used it to prove the first player wins Gomoku; Jonathan Schaeffer's 2007 proof that checkers is a draw leaned on it too.",
+   "from": "opus (judge story) (fact fix 2026-12-25)",
+   "note": "Victor Allis published it in 1994 and used it on Gomoku, which he proved the first player wins; Jonathan Schaeffer's 2007 proof that checkers is a draw leaned on it too.",
    "tier": "Bit Flip"
   }
  },
@@ -538,6 +618,13 @@
   "Ultimate Play the Game": {
    "from": "opus (judge story)",
    "note": "Tim and Chris Stamper made Jetpac and Knight Lore under this name, then went on to found Rare, the studio behind Donkey Kong Country and GoldenEye 007.",
+   "tier": "Bit Flip"
+  }
+ },
+ "game-graphics-setting": {
+  "TressFX": {
+   "from": "opus (judge story)",
+   "note": "AMD's hair simulation debuted in 2013's Tomb Raider, spending GPU time on thousands of individually simulated strands on Lara Croft's head.",
    "tier": "Bit Flip"
   }
  },
@@ -583,8 +670,8 @@
  },
  "graphics-card": {
   "PC Weasel 2000": {
-   "from": "opus (judge story)",
-   "note": "An ISA card that poses as the PC's video adapter but never drives a monitor, turning the text screen into a serial console instead.",
+   "from": "opus (judge story) (fact fix 2026-12-25)",
+   "note": "A card that poses as the PC's video adapter but never drives a monitor, turning the text screen into a serial console instead.",
    "tier": "Bit Flip"
   }
  },
@@ -649,8 +736,8 @@
  },
  "hypervisor": {
   "Denali": {
-   "from": "opus (judge story)",
-   "note": "Whitaker, Shaw and Gribble's OSDI 2002 paper is credited as the first use of 'paravirtualization' in the literature, a year before Xen made it famous.",
+   "from": "opus (judge story) (fact fix 2026-12-25)",
+   "note": "Whitaker, Shaw and Gribble's 2002 report on it is credited as the first use of 'paravirtualization' in the literature, a year before Xen made it famous.",
    "tier": "Bit Flip"
   },
   "bhyve": {
@@ -668,6 +755,13 @@
   "IBM M44/44X": {
    "from": "opus (judge story)",
    "note": "In the 1960s IBM researchers modified a 7044 to give each user a simulated 44X, and the project is often credited with coining the term \"virtual machine\".",
+   "tier": "Bit Flip"
+  }
+ },
+ "identity-provider": {
+  "StreetTalk": {
+   "from": "opus (judge story)",
+   "note": "Banyan VINES shipped this distributed directory in the 1980s, naming everything item@group@organization years before Novell's NDS or Active Directory.",
    "tier": "Bit Flip"
   }
  },
@@ -822,6 +916,18 @@
    "tier": "Bit Flip"
   }
  },
+ "killed-by-microsoft": {
+  "Microsoft Bob": {
+   "from": "opus",
+   "note": "dead in about a year, survived by Comic Sans, which was drawn for it and missed the deadline.",
+   "tier": "Works on my machine"
+  },
+  "Z-80 SoftCard": {
+   "from": "opus (judge story)",
+   "note": "Microsoft's first hardware product, in 1980, was a card that put a Z80 in the Apple II so it could run CP/M software.",
+   "tier": "Bit Flip"
+  }
+ },
  "language-designer": {
   "Kateryna Yushchenko": {
    "from": "opus (judge story)",
@@ -883,8 +989,15 @@
  },
  "machine-translation": {
   "AN/GSQ-16 Automatic Language Translator": {
+   "from": "opus (judge story) (fact fix 2026-12-25)",
+   "note": "Its Russian-English dictionary lived on a spinning optical disc, and the US Air Force used it to translate Soviet technical literature in the 1960s.",
+   "tier": "Bit Flip"
+  }
+ },
+ "macos-command": {
+  "bless": {
    "from": "opus (judge story)",
-   "note": "Its Russian-English dictionary lived on a spinning glass disc read by light, and the US Air Force used it to translate Soviet technical literature in the early 1960s.",
+   "note": "On classic Mac OS, a bootable System Folder was said to be blessed, its ID recorded in the volume header; the Mac OS X command line kept the liturgy.",
    "tier": "Bit Flip"
   }
  },
@@ -950,6 +1063,18 @@
    "from": "opus (judge story)",
    "note": "Microsoft and SGI announced it in 1997 to unify Direct3D and OpenGL; the project collapsed, and both of the APIs it was meant to unify outlived it.",
    "tier": "Bit Flip"
+  }
+ },
+ "mobile-game": {
+  "Boyfriend Maker": {
+   "from": "opus (judge story)",
+   "note": "Apple pulled this dating sim, rated for ages 4 and up, from the App Store in 2012 after its chatbot boyfriend sent players sexual and disturbing replies.",
+   "tier": "Bit Flip"
+  },
+  "Raid: Shadow Legends": {
+   "from": "opus",
+   "note": "and nobody even paid you to mention it.",
+   "tier": "Works on my machine"
   }
  },
  "mobile-network-standard": {
@@ -1063,6 +1188,13 @@
    "tier": "Bit Flip"
   }
  },
+ "open-source-developer": {
+  "Mike Muuss": {
+   "from": "opus (judge story)",
+   "note": "He wrote ping in December 1983 to chase a misbehaving network at the US Army's Ballistic Research Laboratory, and named it after the sound of sonar.",
+   "tier": "Bit Flip"
+  }
+ },
  "operating-system": {
   "Plan 9": {
    "from": "opus",
@@ -1112,8 +1244,8 @@
  },
  "personal-computer-1970s": {
   "Micral N": {
-   "from": "opus (judge story)",
-   "note": "France got there in 1973, two years before the Altair: the Computer History Museum calls it the earliest commercial non-kit personal computer based on a microprocessor.",
+   "from": "opus (judge story) (fact fix 2026-12-25)",
+   "note": "France got there in 1973, two years before the Altair: the Computer History Museum calls it one of the earliest commercial, non-kit personal computers.",
    "tier": "Bit Flip"
   }
  },
@@ -1159,8 +1291,8 @@
  },
  "process-vm": {
   "Parrot virtual machine": {
-   "from": "REVIEW-womm.md",
-   "note": "it began as an April Fools' joke.",
+   "from": "REVIEW-womm.md (fact fix 2026-12-25)",
+   "note": "it was named after an April Fools' joke.",
    "tier": "Works on my machine"
   }
  },
@@ -1202,6 +1334,13 @@
    "from": "opus",
    "note": "the DVD that went unreadable 48 hours after you opened the bag. removable storage that removed itself.",
    "tier": "Works on my machine"
+  }
+ },
+ "robot": {
+  "PrOP-M": {
+   "from": "opus (judge story) (fact fix 2026-12-25)",
+   "note": "The first rover to survive a landing on Mars, in 1971, was a tethered Soviet box that walked on skis; its lander, Mars 3, went silent within two minutes of touchdown and it never took a step.",
+   "tier": "Bit Flip"
   }
  },
  "routing-protocol": {
@@ -1291,11 +1430,30 @@
    "tier": "Bit Flip"
   }
  },
+ "smartphone-line": {
+  "N-Gage": {
+   "from": "opus",
+   "note": "to change games, you took out the battery. to take a call, you held a taco to your ear.",
+   "tier": "Works on my machine"
+  },
+  "PadFone": {
+   "from": "opus (judge story)",
+   "note": "The 2012 Asus original slid into a tablet shell with no processor of its own, so the phone ran the tablet, and a keyboard dock could then turn the pair into a laptop.",
+   "tier": "Bit Flip"
+  }
+ },
  "social-network": {
   "The WELL": {
    "from": "opus",
    "note": "dial-up from Sausalito, 1985, still running and still paid. you own your own words, and this pick.",
    "tier": "Works on my machine"
+  }
+ },
+ "software-company": {
+  "Wisdom Tree": {
+   "from": "opus (judge story)",
+   "note": "Its unlicensed SNES game Super 3D Noah's Ark ran on the Wolfenstein 3D engine and only booted with an official cartridge plugged into its top.",
+   "tier": "Bit Flip"
   }
  },
  "software-failure": {
@@ -1411,9 +1569,21 @@
  },
  "system-on-chip": {
   "Sony Handheld Engine": {
-   "from": "opus",
-   "note": "Inside the 2004 PlayStation Portable: one chip with two MIPS R4000-based cores, Allegrex for games and the Media Engine for video, plus the GPU and its embedded DRAM.",
+   "from": "opus (fact fix 2026-12-25)",
+   "note": "Sony's own ARM chip, announced in July 2003 for a single family of machines: its CLIÉ handhelds.",
    "tier": "Bit Flip"
+  }
+ },
+ "system-sound": {
+  "Chimes of Death": {
+   "from": "opus (judge story)",
+   "note": "When a classic Mac failed its power-on hardware test, it could swap the startup chime for an eerie arpeggio, often with a Sad Mac icon to match.",
+   "tier": "Bit Flip"
+  },
+  "Sosumi": {
+   "from": "opus",
+   "note": "say it out loud, slowly. Apple's lawyers were told it was Japanese.",
+   "tier": "Works on my machine"
   }
  },
  "tech-business-person": {
@@ -1427,6 +1597,13 @@
   "Gulaschprogrammiernacht": {
    "from": "opus (judge story)",
    "note": "Entropia, the Karlsruhe CCC chapter, runs it every year and serves goulash to the people programming through the night.",
+   "tier": "Bit Flip"
+  }
+ },
+ "tech-law": {
+  "Hessian Data Protection Act": {
+   "from": "opus (judge story)",
+   "note": "Passed by the German state of Hesse in 1970, it is widely regarded as the world's first data protection law, 48 years before GDPR took effect.",
    "tier": "Bit Flip"
   }
  },
@@ -1544,6 +1721,13 @@
    "tier": "Bit Flip"
   }
  },
+ "video-calling": {
+  "PGPfone": {
+   "from": "opus (judge story)",
+   "note": "Phil Zimmermann released this encrypted voice-call program in 1995, while still under US criminal investigation over the export of PGP.",
+   "tier": "Bit Flip"
+  }
+ },
  "video-game-console": {
   "Barcode Battler": {
    "from": "opus (judge story)",
@@ -1586,8 +1770,8 @@
  },
  "web-browser": {
   "Erwise": {
-   "from": "opus (judge story)",
-   "note": "Written by four Helsinki University of Technology students and released in April 1992, it was the first widely available graphical web browser, a year before Mosaic.",
+   "from": "opus (judge story) (fact fix 2026-12-25)",
+   "note": "Written by four Helsinki University of Technology students and released in April 1992, it was the first web browser for the X Window System, a year before Mosaic.",
    "tier": "Bit Flip"
   },
   "Lynx": {
@@ -1624,8 +1808,8 @@
  },
  "wiki": {
   "Susning.nu": {
-   "from": "opus (judge story)",
-   "note": "Sweden's largest early wiki, started by Lars Aronsson in 2001, shut off public editing in April 2004 because vandalism and spam had become unmanageable.",
+   "from": "opus (judge story) (fact fix 2026-12-25)",
+   "note": "Sweden's largest early wiki, started by Lars Aronsson in 2001, shut off public editing in April 2004 because of vandalism.",
    "tier": "Bit Flip"
   },
   "WikiWikiWeb": {
@@ -1684,6 +1868,18 @@
    "tier": "Bit Flip"
   }
  },
+ "windows-system-file": {
+  "comic.ttf": {
+   "from": "opus",
+   "note": "drawn with a cartoon dog's speech bubbles in mind, sentenced to life on the office fridge.",
+   "tier": "Works on my machine"
+  },
+  "pentnt.exe": {
+   "from": "opus (judge story)",
+   "note": "Windows NT shipped it to test for the Pentium's infamous FDIV division bug; if your chip failed, it could switch to emulating floating point in software.",
+   "tier": "Bit Flip"
+  }
+ },
  "windows-version": {
   "Longhorn": {
    "from": "opus",
@@ -1698,8 +1894,8 @@
  },
  "wireless-technology": {
   "ALOHAnet": {
-   "from": "opus (judge story)",
-   "note": "It linked the Hawaiian islands by radio packets in 1971, and its habit of transmitting, colliding and retrying at random helped inspire Ethernet.",
+   "from": "opus (judge story) (fact fix 2026-12-25)",
+   "note": "It put University of Hawaii terminals on the air by radio packets in 1971, and its habit of transmitting, colliding and retrying at random helped inspire Ethernet.",
    "tier": "Bit Flip"
   }
  },
