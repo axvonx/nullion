@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.34.1-alpha — 2026-12-25
+
 - Endless: the world no longer stops for half a second while the room of Extended page tables is built, nor for a third of a second for the Landauer limit's: their long sums are done a little at a time. (patch)
 
 ## 0.34.0-alpha — 2026-12-25
