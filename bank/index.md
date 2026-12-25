@@ -144,14 +144,14 @@
 | pda | Name a PDA or handheld computer | everyday-computing | approved | 126 | 125 | 6 |
 | portable-media-player | Name a portable media player | everyday-computing | approved | 117 | 115 | 3 |
 | pre-web-online-service | Name a pre-web online service or network | everyday-computing | draft | 112 | 111 | 7 |
-| product-codename | Name the internal codename of an operating system or game console (e.g. Longhorn, Revolution), not a chip architecture or public release name | everyday-computing | draft | 1287 | 1286 | 95 |
+| product-codename | Name the internal codename of an operating system or game console (e.g. Longhorn, Revolution), not a chip architecture or public release name | everyday-computing | draft | 1290 | 1289 | 92 |
 | removable-storage | Name an optical disc or removable storage format | everyday-computing | approved | 175 | 173 | 2 |
 | screensaver | Name a screensaver | everyday-computing | approved | 114 | 113 | 32 |
 | search-engine | Name a search engine | everyday-computing | approved | 436 | 434 | 4 |
 | smart-home | Name a smart home device or platform | everyday-computing | approved | 211 | 210 | 4 |
 | smartphone-line | Name a smartphone product line or series (e.g. iPhone, Galaxy), current or discontinued | everyday-computing | draft | 153 | 151 | 8 |
 | social-network | Name a social network, current or dead | everyday-computing | approved | 631 | 629 | 4 |
-| software-company | Name a company known mainly for its software | everyday-computing | draft | 1906 | 1905 | 71 |
+| software-company | Name a company known mainly for its software | everyday-computing | draft | 1971 | 1970 | 1 |
 | software-easter-egg | Name a software Easter egg | everyday-computing | draft | 52 | 50 | 84 |
 | software-failure | Name a software failure | everyday-computing | approved | 156 | 154 | 0 |
 | spreadsheet-function | Name a spreadsheet function | everyday-computing | approved | 519 | 518 | 0 |

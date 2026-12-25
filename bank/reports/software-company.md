@@ -2028,11 +2028,82 @@ Bit Flip:
 | search | pending |  |
 | report | pending |  |
 
+## software-company
+_Name a company known mainly for its software_
+
+Works on my machine:
+- [ ] Psygnosis
+- [ ] MicroProse
+- [ ] Devolver Digital
+- [ ] id Software
+- [ ] Siebel Systems
+- [ ] PeopleSoft
+- [ ] Sierra Entertainment
+- [ ] Infocom
+- [ ] Borland
+- [ ] Lotus Development
+- [ ] Lotus
+- [ ] other: 
+
+Bit Flip:
+- [ ] Wisdom Tree
+- [ ] Ultimate Play the Game
+- [ ] Thinking Rabbit
+- [ ] Animation Magic
+- [ ] Luxoflux
+- [ ] Vantive
+- [ ] Beagle Bros
+- [ ] VisiCorp
+- [ ] Walnut Creek CDROM
+- [ ] Llamasoft
+- [ ] Quarterdeck
+- [ ] Wendin
+- [ ] TEGL Systems Corporation
+- [ ] TEGL Systems
+- [ ] BudgeCo
+- [ ] Silmarils
+- [ ] Beagle Bros.
+- [ ] The Software Link
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 17 |
+| harvest | done | 1 |
+| filter | done | 439 |
+| compare | done | 0 |
+| escalate | done | 81 |
+| merge | done | 56 |
+| aliases | done | 325 |
+| recall | failed | 15 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-25 12:35 UTC (Sonnet; its 2 unsure to Opus, which answered 1; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (65): Argus Press Software, Avast, Kaspersky, Nuance Communications, Ashton-Tate, MicroPro International, Software Publishing Corporation, XTree Company, Roxio, Macromedia, Quark, Aldus, Snowflake, Splunk, Informatica, Sybase, Informix, Veritas Software, Citrix, Palantir, Tableau Software, MongoDB, BMC Software, Cognos, Business Objects, TIBCO Software, MicroStrategy, Teradata, Great Plains Software, GitLab, Docker, Inc., HashiCorp, Postman, Sublime HQ, Metrowerks, Rational Software, Embarcadero Technologies, Digitalk, Lattice, Inc., Absoft, Green Hills Software, Parasoft, Zortech, Perforce, Sonatype, Telerik, ActiveState, Wind River, Be Inc., Mandriva, MontaVista, Lynx Software Technologies, Mentor Graphics, Enea, Express Logic, Accelerated Technology, Integrated Systems Inc., Cygnus Solutions, Turbolinux, Slackware Linux, Inc., MySQL AB, Sleepycat Software, Trolltech, Magnetic Scrolls, Papyrus Design Group.
+- Folded into an existing answer as an alias (1): Digital Research Europe -> Digital Research.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/software-company.md: 4.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+## Precision sample
+
+19/20 sampled answers are members (95%); 17/20 also have an acceptable tier. Not members: UserVoice (A feedback/customer-support SaaS online service, known as a hosted service rather than shipped software; a CRM-category entry.).
+
 ## Pipeline report
 
-Generated 2026-12-25 12:33 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage recall failed: GATE FAILED: head recall: head 43/74 well-known probe answers playable (58%, bar 80% for claude-sonnet-5-5); all depths 93/161 (58%); 68 Inbox-only, 0 added to the Inbox; misses: Avast, Kaspersky, Nuance, Ashton-Tate, MicroPro, Software Publishing Corporation, Xtree Company, Roxio, Macromedia, Quark**
+Generated 2026-12-25 12:39 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/software-company.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -2045,9 +2116,11 @@ Needs a human look:
 |---|---|---|
 | filter kept | PASS | pass A kept 2834, pass B kept 2810 of 4586 harvested lines |
 | obvious coverage | PASS | 39/39 obvious answers accepted; skipped: Square Enix (its names match 2 different answers); Bandai Namco (its names match 2 different answers) |
-| head recall | FAIL | head 43/74 well-known probe answers playable (58%, bar 80% for claude-sonnet-5-5); all depths 93/161 (58%); 68 Inbox-only, 0 added to the Inbox; misses: Avast, Kaspersky, Nuance, Ashton-Tate, MicroPro, Software Publishing Corporation, Xtree Company, Roxio, Macromedia, Quark, Aldus, Snowflake ... (design/recall/software-company-probe.md): below 80%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall |
-| answer count | PASS | 1906 tiered answers (roadmap admission test: at least 40) |
-| overlap with existing categories | WARN | game-company: 1273/1906 (67%) already score there, e.g. activision, blizzard entertainment, capcom, electronic arts, epic games (a near-duplicate day: keep it only as a deliberate narrower or sibling category) |
+| head recall | PASS | head 71/74 well-known probe answers playable (96%, bar 80% for claude-sonnet-5-5); all depths 158/158 (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/software-company-probe.md) |
+| link coverage | PASS | 866/1971 answers have an article (866 found now) (44%); score.py looks up the rest itself |
+| precision | PASS | 19/20 sampled answers are members (95%), 17/20 with acceptable tier |
+| answer count | PASS | 1971 tiered answers (roadmap admission test: at least 40) |
+| overlap with existing categories | WARN | game-company: 1274/1971 (65%) already score there, e.g. activision, blizzard entertainment, capcom, electronic arts, epic games (a near-duplicate day: keep it only as a deliberate narrower or sibling category) |
 | picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
 | source kinds the card promises | PASS | every promised kind has a source, or the card promises none |
 
@@ -2057,15 +2130,15 @@ Needs a human look:
 |---|---|---|
 | Off-by-one | 12 | 12 |
 | Works on my machine | 0 | 0 |
-| Null pointer exception | 38 | 38 |
-| Memory leak | 106 | 106 |
-| Race condition | 312 | 312 |
-| Heisenbug | 1437 | 1437 |
+| Null pointer exception | 41 | 41 |
+| Memory leak | 119 | 119 |
+| Race condition | 334 | 334 |
+| Heisenbug | 1464 | 1464 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 71.
+Inbox (never accepted in play): 1.
 
-Source gaps (report only, adopting a source is the owner's call): 75 listed answers the bank lacks; 8 proposed sources exist (design/source-audit/software-company.md).
+Source gaps (report only, adopting a source is the owner's call): 10 listed answers the bank lacks; 8 proposed sources exist (design/source-audit/software-company.md).
 
 ### Preliminary picks (confirm or swap)
 
@@ -2134,9 +2207,9 @@ Bit Flip:
 | compare | done | 0 |
 | escalate | done | 81 |
 | merge | done | 56 |
-| aliases | done | 325 |
-| recall | failed | 15 |
-| links | pending |  |
-| precision | pending |  |
-| search | pending |  |
-| report | pending |  |
+| aliases | done | 193 |
+| recall | done | 16 |
+| links | done | 1 |
+| precision | done | 7 |
+| search | done | 4 |
+| report | running |  |

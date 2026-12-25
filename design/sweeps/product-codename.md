@@ -4,6 +4,9 @@
 
 ## Moved to the Inbox
 
+Put back 2026-12-25: Cyclone, Spartacus and Spike. The harvested lines name all three (batch-01.txt: "Cyclone – Macintosh Quadra 840av",
+"Spartacus – 20th Anniversary Macintosh", "Spike – Macintosh Quadra 700"); the reviewer was shown only their aliases' lines.
+
 - Neo (Memory leak): 'Neo' is the marketed part of the public name MacBook Neo, which is a release name, not an internal codename. The internal codename in the source is J700.
 - Project Q (Memory leak): No source line and no reliable recall of a Project Q codename for a product. Unsure it exists, so false.
 - Kalamata (Race condition): Apple silicon chip-family codename. Chip codenames are out of scope, as with Hummingbird.

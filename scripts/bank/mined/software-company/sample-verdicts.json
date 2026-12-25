@@ -1,0 +1,102 @@
+{
+ "Crea-Tech": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Wikipedia's video game developers list; game developer, so in scope. Obscure suits heisenbug."
+ },
+ "Proein": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spanish software publisher (MAME ibm5170 software list); a software maker, obscure."
+ },
+ "Yeti": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed as a video game publisher; game publisher in scope, very obscure."
+ },
+ "The Fourth Dimension": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in video game publishers; a game publisher, obscure. Alias 4th Dimension is a variant."
+ },
+ "Serenity Forge": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Game developer/publisher with a Wikipedia article; in scope, obscure."
+ },
+ "Level Up! Games": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Video game publisher with a Wikipedia article; in scope, obscure."
+ },
+ "OneBigGame": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Game publisher with a Wikipedia article; in scope, obscure."
+ },
+ "Tru Blu Entertainment": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Australian game publisher with an article; in scope, obscure."
+ },
+ "Saga Planets": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Game publisher with an article; in scope, obscure."
+ },
+ "Disney Interactive Studios": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real game publisher in scope, but Disney is better known for media and many know this name; memory leak is too deep, race condition is more plausible."
+ },
+ "Treco": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Japanese game publisher with an article; in scope, obscure."
+ },
+ "Epicenter Studios": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Game developer with an article; in scope, obscure."
+ },
+ "SUSE": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Scope lists SUSE as a software vendor example; the npe tier given is plausible for Canonical-level fame but SUSE is less known, so leak fits better."
+ },
+ "Time Warner Interactive": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Defunct arcade game publisher with an article; in scope, obscure."
+ },
+ "Interceptor Software": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Early home-computer software publisher (MAME ibm5150 list); a software company, obscure."
+ },
+ "UserVoice": {
+  "member": false,
+  "why": "A feedback/customer-support SaaS online service, known as a hosted service rather than shipped software; a CRM-category entry.",
+  "tier_ok": true
+ },
+ "Tokyo RPG Factory": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Square Enix game studio with an article; in scope, obscure."
+ },
+ "Grinding Gear Games": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Path of Exile developer, a game studio in scope; race tier plausible."
+ },
+ "ITE Media": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Game publisher in the list; in scope, obscure."
+ },
+ "Award Software": {
+  "member": true,
+  "tier_ok": true,
+  "why": "BIOS software maker with an article; a pure software firm, specialist knowledge."
+ }
+}

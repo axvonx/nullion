@@ -1,92 +1,25 @@
 # Head-recall probe: software-company (Name a company known mainly for its software)
 
-Head (74 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 58% playable, bar 80%. All depths: 93 of 161 real probe answers are playable (58%); 68 only in the Inbox; 0 new ones added to the Inbox (1 more the judge was unsure of, not counted); 6 probe answers judged not members (out of scope or not real).
+Head (74 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 96% playable, bar 80%. All depths: 158 of 158 real probe answers are playable (100%); 0 only in the Inbox; 0 new ones added to the Inbox (0 more the judge was unsure of, not counted); 10 probe answers judged not members (out of scope or not real).
 
 ## Misses by sub-kind
-- consumer and desktop software makers: Avast, Kaspersky, Nuance, Ashton-Tate, MicroPro, Software Publishing Corporation, Xtree Company, Roxio, Macromedia, Quark, Aldus, Dropbox
-- developer tool vendors: GitLab, Docker, HashiCorp, Postman, Sublime HQ, Metrowerks, Rational Software, Embarcadero, Delphi Developers, Digitalk, Symantec Think, Lattice Inc, Microway, Absoft, Green Hills Software, Parasoft, Zortech, Macromedia Dev, Perforce, Sonatype, Telerik, ActiveState, Turbo Pascal, Kodak
-- enterprise and business software vendors: Snowflake, Splunk, Informatica, Sybase, Informix, Veritas Software, Citrix, Palantir, Tableau, MongoDB, BMC Software, Cognos, Business Objects, Tibco, MicroStrategy, Teradata, Great Plains Software
-- game studios and publishers: Magnetic Scrolls, Papyrus Design Group
-- operating system, open-source and embedded software vendors: Wind River, Be Inc, Mandriva, MontaVista, Lynx Software Technologies, Mentor Graphics, Enea, Express Logic, Accelerated Technology, Integrated Systems Inc, Cygnus Solutions, Turbolinux, Slackware Linux Inc, MySQL AB, Sleepycat Software, Trolltech, VA Linux, Corel Linux, Linuxcare, Digital Research Europe
+- consumer and desktop software makers: Dropbox
+- developer tool vendors: Delphi Developers, Symantec Think, Microway, Turbo Pascal, Macromedia Dev, Kodak
+- operating system, open-source and embedded software vendors: VA Linux, Corel Linux, Linuxcare
 
 ## Inbox only (rejected in play until promoted)
-- Avast
-- Kaspersky
-- Nuance
-- Ashton-Tate
-- MicroPro
-- Software Publishing Corporation
-- Xtree Company
-- Roxio
-- Macromedia
-- Quark
-- Aldus
-- Snowflake
-- Splunk
-- Informatica
-- Sybase
-- Informix
-- Veritas Software
-- Citrix
-- Palantir
-- Tableau
-- MongoDB
-- BMC Software
-- Cognos
-- Business Objects
-- Tibco
-- MicroStrategy
-- Teradata
-- Great Plains Software
-- GitLab
-- Docker
-- HashiCorp
-- Postman
-- Sublime HQ
-- Metrowerks
-- Rational Software
-- Embarcadero
-- Delphi Developers
-- Digitalk
-- Symantec Think
-- Lattice Inc
-- Microway
-- Absoft
-- Green Hills Software
-- Parasoft
-- Zortech
-- Macromedia Dev
-- Perforce
-- Sonatype
-- Telerik
-- ActiveState
-- Wind River
-- Be Inc
-- Mandriva
-- MontaVista
-- Lynx Software Technologies
-- Mentor Graphics
-- Enea
-- Express Logic
-- Accelerated Technology
-- Integrated Systems Inc
-- Cygnus Solutions
-- Turbolinux
-- Slackware Linux Inc
-- MySQL AB
-- Sleepycat Software
-- Trolltech
-- Magnetic Scrolls
-- Papyrus Design Group
 
 ## Judged
-- Dropbox (×1): not an answer: It is known mainly for its online file storage and sync service, which the scope rules out.
+- Dropbox (×1): not an answer: It is known mainly as an online file storage and sync service, which the scope excludes.
+- Delphi Developers (×1): not an answer: It is a generic phrase for programmers who use Delphi, not a company.
+- Symantec Think (×1): not an answer: THINK was Symantec's product line of development tools, not a company of this name.
+- Microway (×1): not an answer: Despite early compilers, it is known mainly for accelerator boards and high-performance computing hardware.
 - Turbo Pascal (×1): not an answer: It is a Borland product, not a company.
-- Kodak (×1): not an answer: It is known mainly for film, cameras and imaging hardware.
-- VA Linux (×1): not an answer: VA Linux Systems was known mainly for selling Linux servers and workstations, so it is a hardware-first firm.
-- Corel Linux (×1): not an answer: It is Corel's Linux distribution, a product rather than a company.
-- Linuxcare (×1): not an answer: It was known mainly as a Linux support and consulting firm, and service firms are out.
-- Digital Research Europe (×1): **to the Inbox** (judge unsure) as Digital Research Europe (heisenbug): It appears to be Digital Research's European arm, but I cannot confirm it counts as a distinct named software maker.
+- Macromedia Dev (×1): not an answer: It reads as a developer section or page label, not a company name.
+- Kodak (×1): not an answer: It is known mainly for photographic film, cameras and imaging products.
+- VA Linux (×1): not an answer: VA Linux Systems was known mainly for selling Linux servers and workstations.
+- Corel Linux (×1): not an answer: It is a Linux distribution made by Corel, not a company.
+- Linuxcare (×1): not an answer: It was known mainly as a Linux support and consulting services firm.
 
 ## Covered
 - Microsoft
@@ -99,12 +32,23 @@ Head (74 probe answers with >= 1000 monthly Wikipedia views; probe written by cl
 - McAfee
 - Norton
 - Autodesk
+- Avast
+- Kaspersky
+- Nuance
+- Ashton-Tate
 - VisiCorp
 - Quarterdeck
+- MicroPro
+- Software Publishing Corporation
 - Broderbund Software
 - Spinnaker Software
 - Central Point Software
 - Fifth Generation Systems
+- Xtree Company
+- Roxio
+- Macromedia
+- Quark
+- Aldus
 - Oracle
 - SAP
 - Salesforce
@@ -112,30 +56,82 @@ Head (74 probe answers with >= 1000 monthly Wikipedia views; probe written by cl
 - VMware
 - Workday
 - ServiceNow
+- Snowflake
+- Splunk
 - PeopleSoft
 - Siebel Systems
+- Informatica
+- Sybase
+- Informix
+- Veritas Software
+- Citrix
+- Palantir
+- Tableau
+- MongoDB
 - HubSpot
 - Zoom
+- BMC Software
 - Computer Associates
 - JD Edwards
 - Baan
+- Cognos
+- Business Objects
+- Tibco
 - Software AG
 - Progress Software
+- MicroStrategy
+- Teradata
+- Great Plains Software
 - Borland
 - JetBrains
+- GitLab
+- Docker
+- HashiCorp
+- Postman
+- Sublime HQ
 - Watcom
+- Metrowerks
+- Rational Software
+- Embarcadero
+- Digitalk
+- Lattice Inc
+- Absoft
+- Green Hills Software
+- Parasoft
+- Zortech
+- Perforce
+- Sonatype
+- Telerik
 - Zend
+- ActiveState
 - Canonical
 - Red Hat
 - SUSE
 - Novell
 - Mozilla
 - Digital Research
+- Wind River
 - QNX Software Systems
+- Be Inc
 - Caldera
 - Santa Cruz Operation
+- Mandriva
 - Xamarin
+- MontaVista
+- Lynx Software Technologies
+- Mentor Graphics
+- Enea
+- Express Logic
 - Microware Systems
+- Accelerated Technology
+- Integrated Systems Inc
+- Cygnus Solutions
+- Turbolinux
+- Slackware Linux Inc
+- MySQL AB
+- Sleepycat Software
+- Trolltech
+- Digital Research Europe
 - Electronic Arts
 - Activision
 - Ubisoft
@@ -171,6 +167,7 @@ Head (74 probe answers with >= 1000 monthly Wikipedia views; probe written by cl
 - Ion Storm
 - 3D Realms
 - Cinemaware
+- Magnetic Scrolls
 - Level 9
 - Bullfrog Productions
 - Psygnosis
@@ -181,4 +178,5 @@ Head (74 probe answers with >= 1000 monthly Wikipedia views; probe written by cl
 - Spectrum HoloByte
 - Dynamix
 - Sir-Tech
+- Papyrus Design Group
 - Cyan Worlds
