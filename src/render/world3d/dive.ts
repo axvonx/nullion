@@ -9,7 +9,7 @@ import type { RoomReaction } from '../reaction-fx';
 import type { Backdrop, BackdropHit, Cheer, Passage } from '../scene';
 import { crossingInto, type Crossing } from './crossings';
 import type { Framing } from './files';
-import { PIC_H, PIC_W, Room, STILL, StillRoom, type Nudge, type RoomHooks } from './room';
+import { PIC_H, PIC_W, Room, STILL, StillRoom, type Nudge, type RoomHooks, type RoomWant } from './room';
 
 /**
  * A stack's world in 3D: one room per layer, and the camera going down through them (owner, 2026-12-24; Endless too, 2026-12-25).
@@ -78,8 +78,10 @@ export const STILL_HOLE: Partial<Record<LayerId, Record<Framing, { x: number; y:
   landauer: { wide: { x: 0.5, y: 93 / 170, r: 50 / 170 }, phone: { x: 0.497, y: 0.493, r: 0.16 } },
 };
 
-/** Rooms that act tier reactions out with their own props. Kernel alone until the owner has judged it (2026-12-25). */
-const ACTS: ReadonlySet<LayerId> = new Set(['kernel']);
+/** Reactions that belong to the room they began in; the others are found done in the room the camera falls to. */
+const STAYS: ReadonlySet<RoomReaction> = new Set(['leak', 'watch']);
+/** Those that go on while the world stands frozen (Works on my machine). */
+const THROUGH_FREEZE: ReadonlySet<RoomReaction> = new Set(['tip']);
 
 const clamp01 = (v: number) => Math.max(0, Math.min(1, v));
 const smooth = (v: number) => { const k = clamp01(v); return k * k * (3 - 2 * k); };
@@ -433,17 +435,18 @@ export class Dive implements Backdrop {
     const here = Math.max(0, Math.floor(this.at));
     for (const [id, room] of this.rooms) {
       const i = this.stack.findIndex((l) => l.id === id);
-      const on = ACTS.has(id) ? react : undefined;
+      const on = react;
       const was = room.want;
-      const leak = on === 'leak' && i === here && (!this.falling || was.leak);
-      const flip = on === 'flip' && (i === here || (this.falling && i > here));
-      if (was.leak !== leak || was.flip !== flip) room.want = { leak, flip, done: flip && (this.falling || i !== here) };
+      room.through = on !== undefined && THROUGH_FREEZE.has(on);
+      const now = on === undefined ? undefined : STAYS.has(on) ? (i === here && (!this.falling || was[on]) ? on : undefined) : i === here || (this.falling && i > here) ? on : undefined;
+      const before = (Object.keys(was) as (keyof RoomWant)[]).find((k) => k !== 'done');
+      if (before !== now) room.want = now ? { [now]: true, done: !STAYS.has(now) && (this.falling || i !== here) } : {};
     }
   }
 
   acts(what: RoomReaction | undefined): boolean {
     const id = this.at < 0 ? undefined : this.stack[Math.floor(this.at)]!.id;
-    return what !== undefined && id !== undefined && ACTS.has(id) && this.places.get(id)?.room !== undefined;
+    return what !== undefined && id !== undefined && this.places.get(id)?.room !== undefined;
   }
 
   hole(): HoleSpot | undefined {

@@ -29,7 +29,7 @@ export interface ReactionPaintFrame {
   pages: number[];
   /** The picture shows where the world came to rest: a leak copies its props from it. */
   settled: boolean;
-  /** A 3D room is acting the leak out with its own props: no flat copies. */
+  /** A 3D room is acting this tier's reaction out with its own props: no flat copies, voids or jiggle for it. */
   real: boolean;
 }
 
@@ -96,9 +96,9 @@ export class ReactionPaint {
     const { ctx, W, H } = s;
     const { now, act, reduced } = f;
     // Null pointer: dereferencing an unmapped page. Page-aligned voids open near the cursor, then fault back in.
-    if (f.pages.length) this.drawPageFaults(s, f.pages);
+    if (f.pages.length && !(f.real && act === 'npe')) this.drawPageFaults(s, f.pages);
     // Race condition, Heisenbug: props jiggle out of sync, each on its own phase.
-    if (f.jiggle > 0) {
+    if (f.jiggle > 0 && !(f.real && (act === 'race' || act === 'heisenbug'))) {
       enforce(f.reactionStart !== undefined, 'jiggle without a reaction');
       s.scratchCtx.drawImage(s.canvas, 0, 0);
       // Held (the reveal is up), it calms: fewer props, slower and smaller, so the background drifts, not flickers.

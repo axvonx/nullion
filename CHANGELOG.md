@@ -10,6 +10,7 @@ player-facing release notes, when they exist, live in `writing/`.
 
 - Endless is open again, in 3D: 33 rooms, a way down of its own into each, and its end plays at the last room's black hole. (minor)
 - The Field Manual's second volume takes in the Endless rooms: pages and plates for every critter and prop in them (their words are an agent's, for now); it lists what the rooms hold and whatever you have already logged. (minor)
+- Every room of the daily acts out all seven rarities with its own props (it was Memory leak and Bit Flip, in Kernel only), and what they did to the room stays 1.75 s after the reveal closes, when there is time to look at it. (minor)
 - The nine ways down between the daily's rooms have sounds of their own, made from real recordings to fit what is on screen: a cable car, a book the size of a stair, hidden gears, lock springs, splitting ice and the rest. They replace the plunge and landing sounds there, and Settings links to the recordings' makers. (minor)
 
 ## 0.31.0-alpha — 2026-12-25
