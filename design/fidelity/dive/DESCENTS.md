@@ -48,6 +48,9 @@ approved ways unchanged, but that session is still changing the kit (the pauses 
 every Endless way again: rooms are now built in steps and shadows are kept between pictures, so look at anything that moves a shadow caster, and at `vmm.js`. Before pushing the polished
 daily: time every way on a quiet Mac (`live.mjs`), target 18 ms a picture.
 
+**To look at in the re-check:** the silicon lattice room (`litho`) draws day 1 a little differently on some page loads, with no way loaded (`steady.mjs`: steady within a
+load, one load of three differed), so `arrive.mjs` can say "2 of 4 differ" there. `bandgap` had slow pictures of 230-280 ms near 3.8 s on the first run after an edit.
+
 **Later:** extend the taller rooms and the usual fall to the other daily rooms, filling floors that run thin below the
 frame (Application's brick, Libraries' carpet, Userspace's road, Kernel's floor); measure live speed with `live.mjs`
 (on 2026-12-24 one dive ran at 53 and 20 pictures a second with 12 GB locked by the system); the overnight batch.
