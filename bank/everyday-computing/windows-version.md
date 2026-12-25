@@ -6,7 +6,7 @@ lead: windows, windows nt
 ## Off-by-one
 - Windows 95 | Win95 (auto)
 - Windows 98 | Win98 | Windows 98 Second Edition (auto)
-- Windows 10 | Win10 | Anniversary Update | April 2018 Update | Creators Update | Fall Creators Update | Interface Manager | Redstone | Threshold | Windows 1.01 | Windows 1.02 | Windows 1.03 | Windows 1.04 | Windows 10 April 2018 Update | Windows 10 Creators Update | Windows 10 Fall Creators Update | Windows 10 version 1507 | Windows 10 version 1511 | Windows 10 version 1607 | Windows 10 version 1703 | Windows 10 version 1709 | Windows 10 version 1803 | Windows 10 version 20H2 | 20H2 | Windows 10 version 21H1 | 21H1 | Windows 10 version 21H2 | 21H2 | Vanadium | Windows 10 Anniversary Update | Windows 10 November Update | Windows 10 Redstone 1 | 19H1 | 19H2 | Windows 10 Threshold 1 | Windows 10 19H1 | Windows 10 19H2 | Windows 10 20H1 | Windows 10 May 2020 Update | Windows 10 November 2019 Update | Windows 10 May 2019 Update | Windows 10 October 2018 Update | 20H1 | Windows 10 20H2 | Windows 10 May 2021 Update | Windows 10 October 2020 Update | Version 1809 | Version 1903 | Windows 10 version 20H1 | Windows 10 21H2 | Windows 10 version 22H2 | Version 1607 | Version 1511 | Version 1909 | Version 20H2 | Version 1709 | Version 1507 | Version 2004 | Version 1703 | Version 1803 | Windows 10 22H2 | Windows 10, version 2009 (auto)
+- Windows 10 | Win10 | Anniversary Update | April 2018 Update | Creators Update | Fall Creators Update | Redstone | Threshold | Windows 10 April 2018 Update | Windows 10 Creators Update | Windows 10 Fall Creators Update | Windows 10 version 1507 | Windows 10 version 1511 | Windows 10 version 1607 | Windows 10 version 1703 | Windows 10 version 1709 | Windows 10 version 1803 | Windows 10 version 20H2 | 20H2 | Windows 10 version 21H1 | 21H1 | Windows 10 version 21H2 | 21H2 | Vanadium | Windows 10 Anniversary Update | Windows 10 November Update | Windows 10 Redstone 1 | 19H1 | 19H2 | Windows 10 Threshold 1 | Windows 10 19H1 | Windows 10 19H2 | Windows 10 20H1 | Windows 10 May 2020 Update | Windows 10 November 2019 Update | Windows 10 May 2019 Update | Windows 10 October 2018 Update | 20H1 | Windows 10 20H2 | Windows 10 May 2021 Update | Windows 10 October 2020 Update | Version 1809 | Version 1903 | Windows 10 version 20H1 | Windows 10 21H2 | Windows 10 version 22H2 | Version 1607 | Version 1511 | Version 1909 | Version 20H2 | Version 1709 | Version 1507 | Version 2004 | Version 1703 | Version 1803 | Windows 10 22H2 | Windows 10, version 2009 (auto)
 - Windows 11 | Win11 | Sun Valley | Windows 11 version 22H2 | 22H2 | Windows 11 version 23H2 | 23H2 | Windows 11 version 24H2 | 24H2 | Windows 11 version 25H2 | 25H2 | Windows version 26H1 | 26H1 | Windows version 26H2 | 26H2 | Windows 11 version 21H2 | Windows 11 21H2 | Windows 11 22H2 | Windows 11 2022 Update | Windows 11 23H2 | Windows 11 24H2 | Windows 11 25H2 (auto)
 - Windows XP | WinXP | Windows Experience | Whistler | XP (auto)
 - Windows 8 | Win8 (auto)
@@ -159,7 +159,8 @@ lead: windows, windows nt
 - Windows Thin PC (auto)
 - Windows Embedded NavReady | NavReady (auto)
 - Windows Server, version 1709 | Windows Server 1709 (auto)
-- Longhorn (auto)
+- Longhorn | Windows Longhorn (auto)
+- Windows 1 | Windows 1.01 | Windows 1.02 | Windows 1.03 | Windows 1.04 | Interface Manager (auto)
 
 ## Bit Flip
 - Windows Embedded Automotive
