@@ -8,6 +8,10 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- The nine ways down between the daily's rooms have sounds of their own, made from real recordings to fit what is on screen: a cable car, a book the size of a stair, hidden gears, lock springs, splitting ice and the rest. They replace the plunge and landing sounds there, and Settings links to the recordings' makers. (minor)
+
+## 0.30.0-alpha — 2026-12-25
+
 - The nine ways down between the daily's rooms have more texture and detail: furnished floors, a real clockwork, clear ice, a shaft with level numbers. (patch)
 - The reveal waits for the room: a dive's cursor, camera, landing sound and reveal share one clock, and the long ways down are about a third to a half shorter. (patch)
 - Closing the reveal no longer flashes a square of the shaft you just left. (patch)
@@ -18,7 +22,7 @@ player-facing release notes, when they exist, live in `writing/`.
 - In Kernel, Memory leak stacks real copies of every prop and critter until the reveal closes, and Bit Flip turns the whole room upside down. (minor)
 - Pointing at things, logging them and hints happen inside the 3D rooms: a rainbow sheen on what is new, brackets, shutter, a beam in the rarity's colour, a photo card, a shake of the head. (minor)
 - Fewer props and critters stand behind the answer box, and the Userspace and Drivers signs are whole on 16:10 screens. (patch)
-- The nine ways down between the daily's rooms have sounds of their own, made from real recordings to fit what is on screen: a cable car, a book the size of a stair, hidden gears, lock springs, splitting ice and the rest. They replace the plunge and landing sounds there, and Settings links to the recordings' makers. (minor)
+- Falls and reactions no longer stop and start: the next rooms are built only while nothing is moving, and what a way down needs is drawn once beforehand. (patch)
 
 ## 0.29.0-alpha — 2026-12-25
 
