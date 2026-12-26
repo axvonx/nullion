@@ -44,7 +44,7 @@ html.kb-open .mn-desk > .mn-wheel { display: none; } /* a phone's keyboard leave
 .mn-drawer-body::after { content: ''; position: absolute; z-index: 1; inset: 0 0 auto; height: 12px; background: linear-gradient(rgba(15, 5, 0, 0.5), transparent); pointer-events: none; }
 .mn-grid { position: relative; height: 100%; box-sizing: border-box; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: #b1853c transparent; display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); grid-auto-rows: 118px;
   gap: 9px; align-content: start; padding: 13px 10px calc(14px + var(--under, 0px)); }
-.has-strip .mn-grid { padding-right: 55px; }
+.has-strip .mn-grid { padding-right: 55px; scrollbar-width: none; } /* the letters say how far down it is */
 .mn-it { position: relative; display: flex; flex-direction: column; align-items: center; min-width: 0; padding: 4px 2px 0; border: 0; border-bottom: 4px solid var(--mark, transparent); background: linear-gradient(150deg, #fffdf7, #f7eedb) border-box; color: var(--toner);
   font: 14px/1.08 var(--serif); text-align: center; cursor: pointer; box-shadow: 0 1px 0 #cdb98f, 1px 3px 5px rgba(15, 5, 0, 0.65); touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
 .mn .mn-it.is-common { --mark: transparent; }
