@@ -1,1 +1,0 @@
-P3PHONE.views[`kernel-block`]={cam:{ex:-5.7,eye:5.35,ez:.95,f:132,vx:97,vy:92},spots:[{id:`l1`,px:[46,222],w:52,h:34},{id:`r1`,px:[148,222],w:52,h:34},{id:`l2`,px:[46,272],w:58,h:38},{id:`r2`,px:[148,272],w:58,h:38}],seats:{tank:{px:[54,168],yaw:14,scale:1.24},sign:{px:[142,168],yaw:-14,scale:1.24}}};

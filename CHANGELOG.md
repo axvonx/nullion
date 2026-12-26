@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- World, on phones: sixteen of Endless's own rooms get the daily's longer lens, a flatter picture; their ways down draw back into it as they land. (patch)
+
 ## 0.34.4-alpha — 2026-12-25
 
 - World, on phones: the daily's ten rooms are seen through a longer lens from further back, a flatter picture; a way down draws back into it as it lands. (patch)

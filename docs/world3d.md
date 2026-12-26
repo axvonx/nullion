@@ -62,7 +62,9 @@ rooms are designed and approved: `design/fidelity/LAYERS.md`. True Endless, debu
 - **The phone's lens** (owner, 2026-12-25: "less super duper wide angle so it's a flatter frame and look"; strength B of three): each daily room's `cam` in
   `phone.js` is about 1.6 times as long as the first shots, the eye further back, so the middle of the room keeps its size. `behind` mirrors the floor,
   walls and roof past where the room ends and hides what would now stand before the lens. A way down is still seen from the view it was built for (`cam.fall`)
-  and draws back into the shot over its last stretch (`landing`; `fall.from` where a ceiling is in the way). Endless's own rooms keep the wide lens so far.
+  and draws back into the shot over its last stretch (`landing`; `fall.from` where a ceiling is in the way). Endless's own rooms have the same lens
+  (`props3t/<id>.phone.js`), Internet, JIT, MINIX userspace and Band gap about 1.3 times; MINIX's kernel keeps its first lens (from further back its gallery hides the hall), and so do the rooms that were long already.
+  A way that looks for parts of the room must skip `userData.copy`, the mirrored ones.
   To look: `phone/lens.mjs`, `phone/check.mjs`, `dive/wayphone.mjs`; then pack, and bake the stills.
 - **Upright phones and tablets** (higher than 1.1 times their width) have their own shot of each room. The picture covers the whole screen; the approved shot is framed in its top 74 % (`SP_FRAMED`, `phone.js`) and the same lens sees more floor below, behind the answer box (`pictureFor` in `dive.ts`; it once ended there, a dark band in every fall). When the page gets lower at the same width (a keyboard, the browser's bars) the picture stays as it is and only its bottom is cut.
 - **Reduced motion** cuts straight to the new depth.
