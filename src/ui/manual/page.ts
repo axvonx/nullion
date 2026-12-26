@@ -369,24 +369,26 @@ function hash01(seed: string): number {
   return ((h >>> 0) % 1000) / 1000;
 }
 
-/** A layer's code in the 5 x 7 pixel letters of the layer stack. */
+const codes = new Map<LayerId, SVGSVGElement>();
+/** A layer's code in the 5 x 7 pixel letters of the layer stack: one path, drawn once and copied, for a page has up to 34. */
 function bitmapCode(layer: LayerId): SVGSVGElement {
+  let svg = codes.get(layer);
+  if (!svg) codes.set(layer, (svg = drawCode(layer)));
+  return svg.cloneNode(true) as SVGSVGElement;
+}
+function drawCode(layer: LayerId): SVGSVGElement {
   const ns = 'http://www.w3.org/2000/svg', code = LAYER_CODE[layer];
   enforce(code, `Field Manual: ${layer} has no code for the habitat strip`);
-  const svg = document.createElementNS(ns, 'svg'), w = lineWidth(code);
+  const svg = document.createElementNS(ns, 'svg'), w = lineWidth(code), dots = document.createElementNS(ns, 'path');
   for (const [k, v] of Object.entries({ viewBox: `0 0 ${w} ${GLYPH_H}`, width: w, height: GLYPH_H, 'shape-rendering': 'crispEdges' })) svg.setAttribute(k, String(v));
-  let x = 0;
-  for (const ch of code) {
+  let d = '';
+  [...code].forEach((ch, i) => {
     const rows = WATERMARK_GLYPHS[ch];
     enforce(rows, `Field Manual: no pixel letter for ${ch}`);
-    for (let r = 0; r < GLYPH_H; r++)
-      for (let k = 0; k < GLYPH_W; k++) {
-        if (rows[r]![k] !== '1') continue;
-        const dot = document.createElementNS(ns, 'rect');
-        for (const [name, v] of Object.entries({ x: x + k, y: r, width: 1, height: 1, fill: 'currentColor' })) dot.setAttribute(name, String(v));
-        svg.append(dot);
-      }
-    x += GLYPH_W + 1;
-  }
+    for (let r = 0; r < GLYPH_H; r++) for (let k = 0; k < GLYPH_W; k++) if (rows[r]![k] === '1') d += `M${i * (GLYPH_W + 1) + k} ${r}h1v1h-1z`;
+  });
+  dots.setAttribute('d', d);
+  dots.setAttribute('fill', 'currentColor');
+  svg.append(dots);
   return svg;
 }
