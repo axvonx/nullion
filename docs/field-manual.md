@@ -37,7 +37,8 @@ It replaced the ring binder. Design and the owner's decisions: `docs/superpowers
     `src/ui/manual/shell.css`, which holds the shared colours.
 - **Type.** Body TeX Gyre Termes (GUST Font License), stamps and card keys Courier Prime, pencil Caveat; smooth text, pixel pictures at whole-number scale.
 - **Drawers** (`src/game/manual-file.ts`, `src/ui/manual/drawer.ts`). The plates at the head file everything by Layer, A to Z or Rarity; it always opens
-  by Layer. In a drawer: found things first, by name or rarest first, then a "?" for each unfound one. Letters down the side run along it. A thing of
+  by Layer. In a drawer: found things first, by name or rarest first, then a "?" for each unfound one. Letters down the side run along it; where
+  the drawer is too low for all, every other one is a dot, and the finger still reaches it. A thing of
   several layers has a card in each of their drawers, and all open its one page.
 - **The wheel** (`src/game/drum.ts`, `src/ui/manual/wheel.ts`) chooses the drawer: beside it on a computer, under it on a phone.
 - **A lifted card** shows the creature alive, its rarity and a line of its page. Drag the creature to turn it; swipe the rest of the card, or a

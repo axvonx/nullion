@@ -191,6 +191,33 @@ describe('the letters down its side', () => {
     expect(strip.getAttribute('aria-valuetext')).toBe(letters[1]);
   });
 
+  // Bug (checked at 844x390, 2026-12-26): 23 letters of 14 px lay over each other in under 10 px each.
+  it('show as many as fit when the drawer is low, the one it is at always, and the finger still reaches them all', () => {
+    let grown: (() => void)[] = [];
+    vi.stubGlobal('ResizeObserver', class { constructor(private readonly f: () => void) {} observe(on: Element) { if (on.classList.contains('mn-strip')) grown.push(this.f); } disconnect() { grown = grown.filter((f) => f !== this.f); } unobserve() {} });
+    const t = full(), { strip, letters, q } = t, high = vi.spyOn(strip, 'clientHeight', 'get').mockReturnValue(letters.length * 14 + 8);
+    const shown = () => [...strip.children].flatMap((c, i) => (c.classList.contains('is-between') ? [] : [i]));
+    const run = () => grown.forEach((f) => f());
+    run();
+    expect(shown()).toHaveLength(letters.length);
+    high.mockReturnValue(100);
+    run();
+    const few = shown();
+    expect(few.length).toBeGreaterThan(3);
+    expect(few.length * 13).toBeLessThanOrEqual(100);
+    const touch = (type: string, i: number) => strip.dispatchEvent(new PointerEvent(type, { clientX: 350, clientY: ((i + 0.5) / letters.length) * 260, pointerId: 9, pointerType: 'touch', bubbles: true }));
+    touch('pointerdown', 0);
+    for (let i = 1; i < letters.length; i++) {
+      touch('pointermove', i);
+      expect(q('.mn-letter').textContent).toBe(letters[i]);
+      expect(shown()).toContain(i);
+      const gaps = shown().slice(1).map((n, k) => n - shown()[k]!);
+      expect(Math.min(...gaps) * (100 / letters.length)).toBeGreaterThanOrEqual(12); // none lies over the next
+    }
+    t.v.dispose();
+    expect(grown).toHaveLength(0);
+  });
+
   it('let go of a finger that is lifted elsewhere, and of a stale one for a new one', () => {
     const { strip, letters, q } = full(), mid = (i: number) => ((i + 0.5) / letters.length) * 260;
     const at = (on: Element, type: string, y: number, pointerId = 1) => on.dispatchEvent(new PointerEvent(type, { clientX: 350, clientY: y, pointerId, pointerType: 'mouse', isPrimary: true, bubbles: true }));

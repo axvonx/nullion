@@ -2,9 +2,12 @@ import { text } from '../../text';
 import { isSecondFinger, make, whenLetGo } from './dom';
 import { buzz } from './wheel';
 
+/** The least height a letter takes, and what the strip keeps free at its two ends together, in CSS px: as in manual.css. */
+const LETTER = 13, ENDS = 8;
+
 /**
  * The letters down the side of a drawer. There are too many to press one by one on a phone, so together they are one slider: a finger runs
- * along it, and the letter under the finger is shown large beside it.
+ * along it, and the letter under the finger is shown large beside it. Where there is no room for all of them, some are a dot, and as easily reached.
  */
 export class LetterStrip {
   readonly el = make('div', 'mn-strip');
@@ -14,6 +17,7 @@ export class LetterStrip {
   private at = 0;
   private finger: number | null = null;
   private readonly life = new AbortController();
+  private readonly size = new ResizeObserver(() => this.thin());
 
   /** `pick`: the finger or a key came to the letter with this number. */
   constructor(private readonly pick: (i: number) => void) {
@@ -25,6 +29,7 @@ export class LetterStrip {
     el.setAttribute('aria-valuemin', '0');
     large.setAttribute('aria-hidden', 'true');
     large.hidden = true;
+    this.size.observe(el);
     el.addEventListener('pointerdown', (e) => {
       if (isSecondFinger(e, this.finger)) return;
       this.letGo(this.finger);
@@ -55,6 +60,7 @@ export class LetterStrip {
 
   dispose(): void {
     this.life.abort();
+    this.size.disconnect();
   }
 
   /** The letters there are; one or none is no strip. */
@@ -94,6 +100,13 @@ export class LetterStrip {
     this.el.setAttribute('aria-valuetext', l);
     this.large.textContent = l;
     this.large.style.top = `${((i + 0.5) / this.letters.length) * 100}%`;
+    this.thin();
+  }
+
+  /** Every so many letters one is written, and the one it is at; not its neighbours, on which it would lie. */
+  private thin(): void {
+    const { children, clientHeight: high } = this.el, step = high ? Math.ceil((children.length * LETTER) / (high - ENDS)) : 1; // no height: not on the page yet
+    for (let i = 0; i < children.length; i++) children[i]!.classList.toggle('is-between', i !== this.at && (i % step !== 0 || Math.abs(i - this.at) < step));
   }
 
   private under(e: PointerEvent): number {
