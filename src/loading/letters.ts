@@ -9,9 +9,6 @@ const FALL_MS = 420;
 /** The least time between two letters, and once everything is loaded. */
 const APART_MS = 200;
 const HURRY_MS = 85;
-/** PROTOTYPE: `letter`, each letter whole; `bricks`, each laid out of its falling pixels. */
-export type Drop = 'letter' | 'bricks';
-const BRICK_MS = 260;
 
 const hash = (n: number) => {
   const s = Math.sin(n * 127.1 + 311.7) * 43758.5453;
@@ -26,7 +23,7 @@ export class Letters {
   private dust: { x: number; y: number; vx: number; vy: number; t: number }[] = [];
   private last = 0;
 
-  constructor(private readonly drop: Drop) {
+  constructor() {
     this.canvas.setAttribute('aria-hidden', 'true');
   }
 
@@ -36,13 +33,9 @@ export class Letters {
     this.canvas.height = h;
   }
 
-  private get takes() {
-    return this.drop === 'bricks' ? BRICK_MS + 300 : FALL_MS;
-  }
-
   /** Everything is down. */
   get landed(): boolean {
-    return this.off.length === WORD.length && this.last - this.off.at(-1)! > this.takes + 160;
+    return this.off.length === WORD.length && this.last - this.off.at(-1)! > FALL_MS + 160;
   }
 
   /** `share` of the load that is done, 1 only when all of it is. `padX`: free font pixels at each side; `y`: the row of the letters' top. */
@@ -55,8 +48,7 @@ export class Letters {
     g.clearRect(0, 0, this.canvas.width, this.canvas.height);
     for (const [i, at] of this.off.entries()) {
       const x = padX + i * (CELL_W + GAP);
-      if (this.drop === 'letter') this.letter(i, now - at, x, y);
-      else this.bricks(i, now - at, x, y);
+      this.letter(i, now - at, x, y);
     }
     for (const d of this.dust) {
       d.t -= dt / 380;
@@ -87,24 +79,5 @@ export class Letters {
     }
     const hot = since < 90;
     drawGlyph(this.g, GLYPHS[WORD[i]!]!, x, row, hot ? '#ffb000' : since < 200 ? '#ffe25a' : WORDMARK_FILL, WORDMARK_OUTLINE, since < 0 ? undefined : WORDMARK_SHADOW, hot ? '#ffe9a8' : WORDMARK_HIGHLIGHT);
-  }
-
-  private bricks(i: number, t: number, x: number, y: number) {
-    const rows = GLYPHS[WORD[i]!]!;
-    // the lowest first; each lands on the ones below it
-    const here = rows.map((r, ry) => [...r].map((c, cx) => (c === '#' && t >= (CELL_H - 1 - ry) * 32 + hash(cx * 5 + ry + i * 17) * 40 + BRICK_MS ? '#' : ' ')).join(''));
-    const all = t >= this.takes;
-    if (all && t < this.takes + 800) this.lands(i, x, y);
-    drawGlyph(this.g, here, x, y, all && t < this.takes + 110 ? '#ffe25a' : WORDMARK_FILL, WORDMARK_OUTLINE, WORDMARK_SHADOW, WORDMARK_HIGHLIGHT);
-    for (const [ry, r] of rows.entries()) {
-      for (const [cx, c] of [...r].entries()) {
-        if (c !== '#') continue;
-        const s = t - (CELL_H - 1 - ry) * 32 - hash(cx * 5 + ry + i * 17) * 40;
-        if (s < 0 || s >= BRICK_MS + 90) continue;
-        const k = Math.min(1, s / BRICK_MS);
-        this.g.fillStyle = k < 1 ? '#ffb000' : '#ffe25a';
-        this.g.fillRect(x + cx, Math.round(-2 + (y + ry + 2) * k * k), 1, 1);
-      }
-    }
   }
 }

@@ -1,9 +1,11 @@
 import { loading } from './loading/screen';
 import { progress } from './loading/progress';
+import { ChunkLoadError } from './data/chunk-load';
+import { renderFatal } from './fatal';
 import { store } from './storage';
 
 /**
- * PROTOTYPE: the page's first code, small enough to be there at once. It puts the loading screen up, fetches the game
+ * The page's first code, small enough to be there at once. It puts the loading screen up, fetches the game
  * telling how far it is, and then runs it. The build fills in the game's own files (vite.config.ts, `gameFiles`).
  */
 const FILES = '%GAME_FILES%';
@@ -16,7 +18,7 @@ async function run() {
   if (at) {
     for (const c of at.css) void fetch(import.meta.env.BASE_URL + c);
     const r = await fetch(import.meta.env.BASE_URL + at.js);
-    if (!r.ok || !r.body) throw new Error(`the game's code: ${r.status}`);
+    if (!r.ok || !r.body) throw new ChunkLoadError("the game's code", 1, r.status);
     const reader = r.body.getReader();
     for (let n = 0; ; ) {
       const { done, value } = await reader.read();
@@ -33,5 +35,6 @@ async function run() {
 
 run().catch((e: unknown) => {
   loading.drop();
+  renderFatal(e);
   throw e;
 });

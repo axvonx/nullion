@@ -34,13 +34,19 @@ export class Drawing {
   readonly begun: Promise<void>;
   /** Everything in it is lit. */
   finished = false;
+  /** One of its pictures did not come: it can't be finished, and nothing waits for it. */
+  broken = false;
 
   constructor(room: string, framing: Framing) {
     const name = (k: string) => `${room}-${framing}-${k}.webp`;
+    const failed = (e: unknown) => {
+      this.broken = true;
+      console.error(e);
+    };
     this.begun = pixels(name('map')).then((m) => this.lay(m));
     for (const [k, n] of ['clay', 'flat', 'light'].entries()) {
       // the lines first: they are what the player waits for
-      this.begun.then(() => pixels(name(n))).then((p) => (this.looks[k + 1] = p.data)).catch((e: unknown) => console.error(e));
+      this.begun.then(() => pixels(name(n))).then((p) => (this.looks[k + 1] = p.data)).catch(failed);
     }
   }
 

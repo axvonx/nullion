@@ -166,12 +166,3 @@ export class Progress {
 }
 
 export const progress = new Progress();
-
-/** The time left, in the characters the wordmark's face has. Nothing while the load has shown too little. */
-export function timeLeft(ms: number | undefined): string {
-  if (ms === undefined) return '';
-  const s = ms / 1000;
-  if (s > 75) return 'Over a minute';
-  const n = s > 20 ? Math.round(s / 5) * 5 : Math.max(1, Math.round(s));
-  return `About ${n} second${n === 1 ? '' : 's'}`;
-}

@@ -31,7 +31,7 @@ import { READ_MS } from './game/game';
 import themesText from '../bank/themes.md?raw';
 import { eventsOn, parseThemes } from './data/schedule';
 import { setActiveEvents } from './render/v4/events';
-import { loading, NOTICE } from './loading/screen';
+import { loading } from './loading/screen';
 import { progress } from './loading/progress';
 
 // Event days (docs/events.md): today's day observances from bank/themes.md put their props and banner in the world.
@@ -129,7 +129,7 @@ async function boot() {
   const playIntro = introLink || (!debugQuery && store.usage() === 'empty');
 
   const hud = new Hud(mount);
-  // The loading screen covers the title until the first room stands (pins/loading-screen.md); the intro has a beginning of its own.
+  // The loading screen covers the title until the first room stands (docs/loading.md); the intro has a beginning of its own.
   if (playIntro) loading.drop();
   hud.expectIntro();
   /** Let the player through once room `id` stands, or as soon as they skip. */
@@ -139,14 +139,14 @@ async function boot() {
       loading.drop();
       return then(false);
     }
-    loading.stands = () => dive.left || dive.rooms.has(id);
+    loading.stands = () => dive.left || dive.stills || dive.rooms.has(id);
     loading.ready({
       stands: loading.stands,
       leave: (drawing, shown) => {
         dive.sketched(id, drawing);
         then(shown);
         if (drawing) {
-          hud.notify(NOTICE, 'info');
+          hud.notify(text('notices.loading.skipped'), 'info');
           hud.root.querySelector('.notice')!.classList.toggle('under-title', id === 'application');
         }
       },
@@ -381,7 +381,7 @@ async function boot() {
     loading.drop();
     hud.uncover(true);
   }
-  Object.assign((window as unknown as { nullion: object }).nullion, { loading, progress, game: () => game, world: () => world?.dive }); // for the recorder
+  if (DEBUG) Object.assign((window as unknown as { nullion: object }).nullion, { loading, progress, game: () => game, world: () => world?.dive }); // for the recorder
 
   const drawn = new WeakMap<Dive, number>();
   const tick = (now: number) => {

@@ -2,32 +2,30 @@ import '@fontsource/silkscreen/400.css';
 import '@fontsource/vt323/400.css';
 import './loading.css';
 import { cursorRow, markExtentY, pixelScale } from '../render/cursor-geom';
+import { reducedMotion } from '../looks';
 import { pictureFor } from '../render/world3d/picture';
 import { uiZoomFor } from '../ui/ui-scale';
 import { titlePlace } from '../ui/title-place';
 import { WORDMARK_FILL, drawWord, wordWidth } from '../ui/wordmark';
 import { Drawing } from './drawing';
 import { Letters } from './letters';
-import { progress, timeLeft } from './progress';
+import { progress } from './progress';
+import { skipText, timeLeft } from './words';
 
-/** PROTOTYPE (pins/loading-screen.md): the first room draws itself while the game loads, its name comes down letter by letter, with the time left and a way past it. */
+/** The first room draws itself while the game loads and the game's name comes down letter by letter, with the time left and a way past it (docs/loading.md). */
 
 /** Shown only when more than this is left, and not before the load has had this long to show its pace. */
 const WORTH_MS = 1000;
 const JUDGE_MS = 300;
 const LEAVE_MS = 320;
 
-export const NOTICE = 'Skipping loading. Expect brief instability.';
-
 /** What the running game tells the screen. */
 export interface Behind {
-  /** The first room stands. */
+  /** The first room stands, or none will: a machine that gets still pictures. */
   stands(): boolean;
   /** The screen goes: `drawing` is there when the player skipped, to be shown unfinished. */
   leave(drawing: Drawing | undefined, shown: boolean): void;
 }
-
-const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 export class LoadingScreen {
   private el: HTMLElement | undefined;
@@ -51,7 +49,6 @@ export class LoadingScreen {
     this.log.length = 0;
     const { framing } = this.picture();
     this.drawing = new Drawing(room, framing);
-    this.drawing.begun.catch((e: unknown) => console.error(e));
     void Promise.all(['24px VT323', '12px Silkscreen'].map((f) => document.fonts.load(f))).then(() => (this.lettered = true));
     this.raf = requestAnimationFrame(this.frame);
   }
@@ -92,12 +89,14 @@ export class LoadingScreen {
     const el = document.createElement('div');
     el.className = 'loading';
     el.style.setProperty('zoom', String(uiZoomFor(innerWidth, innerHeight)));
-    el.innerHTML = `<canvas class="ld-room" aria-hidden="true"></canvas><div class="ld-time" role="status"></div><button type="button" class="ld-skip">Skip loading</button>`;
-    this.letters = new Letters(new URLSearchParams(location.search).get('drop') === 'bricks' ? 'bricks' : 'letter');
+    el.innerHTML = `<canvas class="ld-room" aria-hidden="true"></canvas><div class="ld-time" role="status"></div><button type="button" class="ld-skip"></button>`;
+    this.letters = new Letters();
     this.letters.canvas.className = 'ld-word';
     el.append(this.letters.canvas);
     this.said = undefined;
-    el.querySelector('button')!.addEventListener('click', () => this.skip());
+    const skip = el.querySelector('button')!;
+    skip.textContent = skipText();
+    skip.addEventListener('click', () => this.skip());
     el.classList.toggle('can-skip', this.behind !== undefined);
     if (document.querySelector('.endless-whiteout')) el.classList.add('from-white');
     document.documentElement.append(el);
@@ -151,7 +150,7 @@ export class LoadingScreen {
     const cols = at.padX === 1 ? 64 : 61 + 2 * at.padX;
     letters.size(cols, rows);
     Object.assign(letters.canvas.style, { width: `${cols * at.c}px`, height: `${rows * at.c}px`, bottom: `${at.bottom}px`, left: `${(wide - cols * at.c) / 2}px` });
-    letters.draw(now, share, at.padX, rows - under - 9, still());
+    letters.draw(now, share, at.padX, rows - under - 9, reducedMotion());
     return { ...at, foot: high - at.bottom - under * at.c };
   }
 
@@ -207,7 +206,7 @@ export class LoadingScreen {
     this.el = undefined;
     if (el) {
       el.classList.add('out');
-      setTimeout(() => el.remove(), drawing || still() ? 0 : LEAVE_MS);
+      setTimeout(() => el.remove(), drawing || reducedMotion() ? 0 : LEAVE_MS);
     }
     behind!.leave(drawing, el !== undefined);
     if (drawing && el) this.lateLetters();
@@ -220,8 +219,9 @@ export class LoadingScreen {
     let last = performance.now();
     const step = (now: number) => {
       if (this.stands()) this.hurry = true;
-      drawing.advance(this.hurry ? [1, 1, 1, 1] : this.steps(), Math.min(100, now - last) * (this.hurry ? 2 : 1), still());
+      drawing.advance(this.hurry ? [1, 1, 1, 1] : this.steps(), Math.min(100, now - last) * (this.hurry ? 2 : 1), reducedMotion());
       last = now;
+      if (drawing.broken) return;
       if (!drawing.finished) requestAnimationFrame(step);
       else this.marks['finished'] = now;
     };
@@ -252,13 +252,14 @@ export class LoadingScreen {
     this.log.push([now, left]);
     const d = this.drawing!;
     if (!this.el) {
-      if (now - this.began < JUDGE_MS || !d.canvas.width || d.canvas.width === 300 || !this.lettered) return;
+      if (this.behind && (this.behind.stands() || d.broken || !this.worth())) return this.go(undefined);
+      if (d.broken || now - this.began < JUDGE_MS || !d.canvas.width || d.canvas.width === 300 || !this.lettered) return;
       if (progress.left() !== undefined && !this.worth()) return;
       this.show();
     }
     const over = this.behind?.stands() ?? false;
     const steps = over ? ([1, 1, 1, 1] as const) : this.steps();
-    let anew = d.advance(steps, over ? dt * 2.5 : dt, still());
+    let anew = d.advance(steps, over ? dt * 2.5 : dt, reducedMotion());
     const p = this.picture();
     const c = this.g!.canvas;
     if (c.width !== p.W || c.height !== p.H) {
@@ -271,7 +272,7 @@ export class LoadingScreen {
     }
     if (anew) d.paint(this.g!, Math.round((p.W - p.w) / 2), p.framing === 'phone' ? 0 : Math.round((p.H - p.h) / 2), p.w, p.h);
     this.write(now, left, over);
-    if (over && d.finished && this.letters!.landed) this.go(undefined);
+    if (over && (d.finished || d.broken) && this.letters!.landed) this.go(undefined);
   };
 }
 

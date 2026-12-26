@@ -1,4 +1,4 @@
-/* PROTOTYPE: the loading screen (src/loading/screen.ts). It lies on the page itself, outside #app. */
+/* The loading screen (src/loading/screen.ts). It lies on the page itself, outside #app. */
 html { background: #131118; }
 .loading { position: fixed; inset: 0; z-index: 60; overflow: hidden; background: #102a5c; user-select: none; }
 .loading canvas { position: absolute; left: 0; top: 0; image-rendering: pixelated; }

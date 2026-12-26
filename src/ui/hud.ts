@@ -965,7 +965,7 @@ ${REVEAL_HTML}`;
     this.root.inert = true;
   }
 
-  /** PROTOTYPE: the loading screen has gone. Into Endless there is no title: `teleportIn` follows. */
+  /** The loading screen has gone. Into Endless there is no title: `teleportIn` follows. */
   uncover(toTitle: boolean) {
     this.introHoldsTitle = false;
     this.root.classList.remove('in-intro');

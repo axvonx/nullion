@@ -114,6 +114,7 @@ class Place {
       if (r.below && r.below.pic.width === w && r.below.pic.height === h) g.drawImage(r.below.pic, x, y + r.below.top - top);
       g.drawImage(r.pic, x, y + r.picTop - top);
     }
+    if (this.sketch?.finished || this.sketch?.broken) this.sketch = undefined; // the living room from here on
     this.sketch?.paint(g, x, y - top, w, h);
   }
 }
@@ -195,6 +196,11 @@ export class Dive implements Backdrop {
   /** Show a room as far as the loading screen has drawn it, until that drawing is finished. */
   sketched(id: LayerId, drawing: Drawing | undefined) {
     this.place(this.stack.findIndex((l) => l.id === id)).sketch = drawing;
+  }
+
+  /** Still pictures are all this machine gets: no room will ever stand. */
+  get stills(): boolean {
+    return this.off;
   }
 
   /** The camera has left the place it started in. */
