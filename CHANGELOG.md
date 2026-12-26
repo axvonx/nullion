@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- World: Runtime loses the big wooden hopper at its top left; the windows and the whole pile of ladders are in view. (patch)
+- World: the sound mark of something that hangs high in the picture stays in it. (patch)
 - Sound: a critter or prop that is heard late in its act no longer keeps the rest of its room silent until then. (patch)
 
 ## 0.39.0-alpha — 2026-12-26

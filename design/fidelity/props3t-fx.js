@@ -410,12 +410,13 @@ P3.after.push((ctx) => {
       const pivot = Object.entries(ctx.items).filter(([id]) => id === m.pid || id.split('@')[0] === m.pid).flatMap(([, it]) => it.inst).find((n) => n.pivot.visible)?.pivot; if (!pivot) { l.splice(l.indexOf(m), 1); continue; } // it has left since
       const b = new THREE.Box3().setFromObject(pivot.children[0]), sz = b.getSize(new THREE.Vector3()); m.at = b.getCenter(new THREE.Vector3());
       to.copy(eye).sub(m.at).setY(0).normalize(); m.at.addScaledVector(to, 0.5 * Math.min(sz.x, sz.z)); m.at.y = b.min.y + 0.55 * sz.y; // out of its middle, on our side
-      const a = m.at.clone().project(cam), e = m.at.clone().add(up).project(cam); m.unit = 1 / ((Math.abs(e.y - a.y) / 2) * (globalThis.SP_PHONE ? globalThis.SP_PHONE.h / globalThis.SP_PHONE.grain : 170)); // metres a game pixel
+      const rows = globalThis.SP_PHONE ? globalThis.SP_PHONE.h / globalThis.SP_PHONE.grain : 170, a = m.at.clone().project(cam), e = m.at.clone().add(up).project(cam); m.unit = 1 / ((Math.abs(e.y - a.y) / 2) * rows); // metres a game pixel
+      const over = ((1 - a.y) / 2) * rows - (window.SP_DOWN || 0) - 8; m.climb = over > 0 ? Math.min(1, over / (6 + RISE)) : 1; // what hangs high in the picture keeps its mark in it
       if (!(m.unit > 0 && m.unit < 1e3)) throw new Error(`props fx: a mark at ${m.pid} with no size on screen`);
       m.g = new THREE.Mesh(geoOf(THREE, m.kind), (markMat[ctx.layer] ??= fxMat(ctx))); m.g.userData.fx = true; m.g.castShadow = m.g.receiveShadow = false; ctx.scene.add(m.g);
     }
     const q = m.still ? 0.35 : p, grow = m.still ? 1 : p < 0.16 ? 1.25 * ease(p / 0.16) : p < 0.26 ? 1.25 - 2.5 * (p - 0.16) : p > 0.72 ? ((1 - p) / 0.28) ** 0.8 : 1;
-    m.g.visible = true; m.g.position.copy(m.at).addScaledVector(up, m.unit * (6 + RISE * ease(q * 0.9))); m.g.position.addScaledVector(to.setFromMatrixColumn(cam.matrixWorld, 0), m.unit * (m.dx * (m.still ? 6 : 11 * ease(q)) + (m.still ? 0 : 1.6 * Math.sin(q * 7))));
+    m.g.visible = true; m.g.position.copy(m.at).addScaledVector(up, m.unit * m.climb * (6 + RISE * ease(q * 0.9))); m.g.position.addScaledVector(to.setFromMatrixColumn(cam.matrixWorld, 0), m.unit * (m.dx * (m.still ? 6 : 11 * ease(q)) + (m.still ? 0 : 1.6 * Math.sin(q * 7))));
     m.g.lookAt(eye); m.g.rotateY(m.still ? 0.4 : M.sway * Math.sin(p * 7 + 0.6)); if (M.spin && !m.still) m.g.rotateZ(M.spin * ease(p));
     m.g.scale.setScalar(Math.max(0.01, grow) * CELL * (globalThis.SP_PHONE ? 0.8 : 1) * m.unit); m.g.updateMatrixWorld(true); m.seen = m.g.position.clone().project(cam);
   }
