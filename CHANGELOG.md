@@ -8,7 +8,7 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
-- Sound: critters and props of Runtime, Libraries and Userspace are heard, 60 new recordings, each with its mark. (minor)
+- Sound: critters and props are heard in every room of the daily but Ring −2: 173 new recordings, each with its mark. (minor)
 - Sound: several critters and props can be heard at once, up to three, under a shared volume cap. (minor)
 - Sound: a critter or prop that was just heard rests before it is heard again, longer each time. (minor)
 - Sound: the last 14 ways down of Endless have recordings of their own, so every way down has one. (minor)

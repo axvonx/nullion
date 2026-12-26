@@ -2,7 +2,7 @@ import type { LayerId } from '../../core/layers';
 import { ACT_SOUNDS, type ActSound } from '../../audio/acts';
 
 /** Rooms whose critters and props are heard: a room joins once its sounds are made and the owner has heard them. */
-export const HEARD: ReadonlySet<LayerId> = new Set<LayerId>(['application', 'runtime', 'libraries', 'userspace']);
+export const HEARD: ReadonlySet<LayerId> = new Set<LayerId>(['application', 'runtime', 'libraries', 'userspace', 'kernel', 'drivers', 'firmware', 'ring-1', 'ring-3']);
 /** How often a room sounds (owner, 2026-12-26: "give backoff settings so they don't always play"). Seconds, but for the first and the two shares. */
 export interface Often {
   /** So many are heard at once, */
@@ -18,7 +18,7 @@ export interface Often {
   /** After so much silence the rests are cut short. */
   quiet: number;
 }
-const OFTEN: Often = { most: 3, gap: 3, rest: 15, grow: 1.25, chance: 0.85, quiet: 8 };
+const OFTEN: Often = { most: 3, gap: 2, rest: 10, grow: 1.2, chance: 0.85, quiet: 4 }; // the owner's own settings for every room, 2026-12-26
 /** The longest rest, and how long until one that was heard counts as new again. */
 const LONGEST = 120;
 const FORGOTTEN = 180;
