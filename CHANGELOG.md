@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- Field Manual: a lifted creature that is dear to draw (the golem, the leshy) no longer takes the game down to 20 frames a second, and turns smoothly; its still picture is there at once, before the model is built; and one that never moves asks for no work. (patch)
+
 ## 0.39.0-alpha — 2026-12-26
 
 - World: a dive through several layers plays the way down into every one of them, each at its own length and with its own sound, instead of only the last; the landing, the reveal and the intro's fall wait for it. Rarer answers fall for longer: up to 10 s in the daily and 25 s in Endless. (minor)

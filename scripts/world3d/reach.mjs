@@ -8,6 +8,8 @@
 //     included, and the height when it is tilted too. The width is the same tilted or not. LivePlate's box is w x h.
 //   fit: [side, tilt], only for a model that would leave the canvas (look.json), or the still's 150 x 120 if it has effects of its own (`post`),
 //     which know no other size: how small it is drawn from its sides, and tilted, so that it stays inside. ModelLook eases into both.
+//   still: only for a model that has a tick and yet can never move: the tick doesn't look at the time it is given, nor at any clock or chance,
+//     and leaves everything as it was. LivePlate asks for no frames for it. One that moves now and then looks at the time, and is not one of these.
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
@@ -29,6 +31,35 @@ for (const k of WORDS) if (!manifest.models[k]) fail(`${k}: named in WORDS, and 
 const YAWS = 16, MOMENTS = 8, TILTS = 4; // the still's own height, and so many over look.json's tilt
 /** What is drawn while it measures: larger than anything reaches, at half the pixels, which is a pixel or two too much at worst and four times as fast. */
 const ZOOM = 0.5, WIDE = { w: 300, h: 260 };
+/** Runs in the page, on a new model: whether its tick can never move it (`still`, above). */
+function neverMoves({ object, tick, post }) {
+  if (!tick || post) return false;
+  let asked = false;
+  const time = { [Symbol.toPrimitive]: () => ((asked = true), 3.7) }, now = Date.now, chance = Math.random; // whoever counts with it has to ask for its number
+  const all = () => {
+    const seen = [];
+    object.updateMatrixWorld(true);
+    object.traverse((o) => {
+      seen.push(o.visible, ...o.matrixWorld.elements);
+      for (const g of Object.values(o.geometry?.attributes ?? {})) for (const v of g.array) seen.push(v);
+      for (const m of o.material ? [o.material].flat() : []) seen.push(m.visible, m.opacity, m.color?.getHex(), m.emissive?.getHex(), m.map?.version, m.map?.offset.toArray().join());
+    });
+    return seen.join();
+  };
+  Date.now = () => ((asked = true), now());
+  performance.now = () => ((asked = true), 0); // covers the page's own until it is deleted
+  Math.random = () => ((asked = true), chance());
+  try {
+    tick(time);
+    const before = all();
+    for (let n = 0; n < 61; n++) tick(time); // nor by how often it was asked
+    return !asked && all() === before;
+  } finally {
+    Date.now = now;
+    delete performance.now;
+    Math.random = chance;
+  }
+}
 /** Runs in an empty page. -> for each key, at each tilt, from each side round from its front: [half the width, half the height] it takes, over all of its moments */
 async function measure(texts, want, { YAWS, MOMENTS, TILTS, ZOOM, WIDE, tilt }) {
   const load = async (t) => import(URL.createObjectURL(new Blob([t], { type: 'text/javascript' })));
@@ -51,7 +82,7 @@ async function measure(texts, want, { YAWS, MOMENTS, TILTS, ZOOM, WIDE, tilt }) 
         } });
       });
     }
-    out[key] = { tilts, post: !!post, turning: tilts[0].sides.map((_, side) => 1 - sizeAt((side / YAWS) * 2 * Math.PI, 0, [0, 1])), tilting: tilts.slice(1).map((t) => 1 - sizeAt(0, t.tilted, [1, 0])) };
+    out[key] = { still: neverMoves(pack[key]()), tilts, post: !!post, turning: tilts[0].sides.map((_, side) => 1 - sizeAt((side / YAWS) * 2 * Math.PI, 0, [0, 1])), tilting: tilts.slice(1).map((t) => 1 - sizeAt(0, t.tilted, [1, 0])) };
   }
   look.dispose();
   return JSON.stringify(out);
@@ -68,7 +99,7 @@ for (const layer of layers) {
   const page = await open(html, true);
   let got;
   try {
-    got = JSON.parse(await page.ev(`(${measure})(...CALL)`));
+    got = JSON.parse(await page.ev(`${neverMoves}; (${measure})(...CALL)`));
     if (page.errs.length) fail(`${layer}: ${page.errs[0]}`);
   } finally {
     await page.close();
@@ -80,8 +111,8 @@ for (const layer of layers) {
 fs.writeFileSync(MANIFEST, JSON.stringify(manifest, null, 1) + '\n');
 process.exit(0);
 
-/** Writes a model's room and fit. turning, tilting: how far ModelLook has eased a model at each side and each tilt but the still's, 0 to 1. */
-function settle(key, { tilts, post, turning, tilting }) {
+/** Writes a model's room, fit and still. turning, tilting: how far ModelLook has eased a model at each side and each tilt but the still's, 0 to 1. */
+function settle(key, { still: never, tilts, post, turning, tilting }) {
   const m = manifest.models[key], { picture, canvas } = LOOK, inside = post ? picture : canvas, [w, h, x, y] = plates[key];
   const least = (a, b) => Math.min(1, inside.w / 2 / a, inside.h / 2 / b), loose = WORDS.includes(key), [still, ...others] = tilts;
   let side = 1, tilt = 1;
@@ -92,6 +123,8 @@ function settle(key, { tilts, post, turning, tilting }) {
   if (Math.min(side, tilt) < 0.4) fail(`${key} would be drawn at ${(Math.min(side, tilt) * 100).toFixed(0)}% of its size: make the canvas larger`);
   const round = (v) => Math.floor(v * 1000) / 1000, most = (limit, ...all) => Math.min(limit, 2 * Math.ceil(Math.max(...all)));
   delete m.fit;
+  delete m.still;
+  if (never) m.still = true;
   if (side < 1 || tilt < 1) m.fit = [round(side), round(tilt)];
   const wide = Math.max(picture.w / 2 - x, x + w - picture.w / 2), high = Math.max(picture.h / 2 - y, y + h - picture.h / 2);
   const tall = most(canvas.h, high, ...still.sides.map((q, n) => q[1] * size(n)));

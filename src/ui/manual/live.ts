@@ -7,12 +7,22 @@ import { reducedMotion } from '../../looks';
 import { isSecondFinger, whenLetGo } from './dom';
 import { castPlate, castUrl, scaleToFit } from './plate';
 
-/** Where a plate gets its models and what draws them; each rejects with Missing where there is none to be had. Tests pass fakes. */
+/**
+ * Where a plate gets its models and what draws them; each rejects with Missing where there is none to be had. Both take a moment to make, in
+ * which nothing is painted: not before the still is, which is when `shown` settles. Tests pass fakes.
+ */
 export interface LiveDeps {
-  load(key: string): Promise<Model>;
-  look(): Promise<ModelLook>;
+  load(key: string, shown: Promise<void>): Promise<Model>;
+  look(shown: Promise<void>): Promise<ModelLook>;
 }
-const PACKED: LiveDeps = { load: loadModel, look: async () => new (await brings(import('../../render/models/look'), 'what draws them')).ModelLook() };
+const PACKED: LiveDeps = {
+  load: loadModel,
+  look: async (shown) => {
+    const [{ ModelLook }] = await Promise.all([brings(import('../../render/models/look'), 'what draws them'), shown]);
+    return new ModelLook();
+  },
+};
+
 
 /** Radians for a pixel of dragging, and for a press of an arrow key. */
 const DRAG = 1 / 100, KEY = Math.PI / 12;
@@ -20,6 +30,8 @@ const DRAG = 1 / 100, KEY = Math.PI / 12;
 const FLICK = 90, COAST = 0.5;
 /** Seconds to face the front again. */
 const FACE = 0.3;
+/** A step of its motion may take this long, in ms, and it is drawn every frame. For each ms over, it stands still for so many, while the game goes on. */
+const CHEAP = 12, REST = 8;
 /** Two taps this close, in ms, are one double tap; a tap moves less than this, in px. */
 const TWICE = 350, TAP = 6;
 
@@ -36,7 +48,7 @@ interface Point {
 /**
  * A found critter or prop on its plate: its still at once, then its model in the same place, doing its own act and turned by dragging;
  * a mouse tilts it too, while a finger that goes up or down scrolls the page. Where a model cannot be had the still stays. It asks for
- * frames only while something moves.
+ * frames only while something moves, and draws a model that takes long less often, so that it doesn't hold up the game.
  *
  * Make one for the whole manual and move `el` to where it is wanted: each has a WebGL context of its own, from its first model
  * until dispose(). `show(null, '')` when nothing shows it, or it goes on moving unseen.
@@ -69,6 +81,12 @@ export class LivePlate {
   /** When the last frame was, if frames follow on each other. */
   private last: number | null = null;
   private seconds = 0;
+  /** The moment of its motion it was drawn at last, when it may go on from there, and what the step before took, in ms. */
+  private posed = 0;
+  private due = 0;
+  private took = 0;
+  /** It was turned since it was drawn. */
+  private swung = false;
   /** How far it is turned from its front, in radians: to the right is more. */
   private turned = 0;
   /** From how high it is seen, in radians. */
@@ -128,6 +146,8 @@ export class LivePlate {
     this.model = null;
     this.live = false;
     this.turned = 0;
+    this.took = 0; // its first picture takes longer than any other, and does not count
+    this.due = -Infinity;
     this.drag = null;
     this.tapped = -Infinity;
     this.still?.remove();
@@ -144,7 +164,7 @@ export class LivePlate {
     still.src = castUrl(key);
     this.stage.prepend(still);
     this.layOut();
-    if (hasModel(key)) void this.enliven(key, this.asked);
+    if (hasModel(key)) void this.enliven(key, this.asked, painted(still));
   }
 
   /** Shows things as large as fit in a box this wide and high, in CSS px, each of their pixels a whole number of the screen's. A tilt may go beyond (`room`). */
@@ -159,6 +179,7 @@ export class LivePlate {
     this.glide = null;
     this.turned += dYaw;
     this.pitch = tilt(this.pitch + dPitch);
+    this.swung = true;
     this.ask();
   }
 
@@ -191,8 +212,8 @@ export class LivePlate {
     Object.assign(canvas.style, { left: px((room.w - canvas.width) / 2), top: px((room.tilted - canvas.height) / 2) });
   }
 
-  private async enliven(key: string, asked: number): Promise<void> {
-    const came = await Promise.allSettled([this.theLook(), this.deps.load(key)] as const);
+  private async enliven(key: string, asked: number, shown: Promise<void>): Promise<void> {
+    const came = await Promise.allSettled([this.theLook(shown), this.deps.load(key, shown)] as const);
     for (const c of came)
       if (c.status === 'rejected') {
         if (c.reason instanceof Missing) this.say(c.reason.message);
@@ -209,9 +230,10 @@ export class LivePlate {
     this.ask();
   }
 
-  private theLook(): Promise<ModelLook> {
+  private theLook(shown: Promise<void>): Promise<ModelLook> {
+    if (this.look?.lost) this.dropLook(); // nothing was drawn since, so nobody noticed
     if (!this.looking) {
-      const p = this.deps.look();
+      const p = this.deps.look(shown);
       this.looking = p;
       p.catch(() => this.looking === p && (this.looking = null)); // asked for again next time
     }
@@ -243,6 +265,7 @@ export class LivePlate {
     this.raf = 0;
     this.last = null;
     this.glide = null;
+    this.swung = false;
   }
 
   private frame(now: number): void {
@@ -250,20 +273,32 @@ export class LivePlate {
     const { look, model, ctx } = this;
     enforce(look && model && ctx, 'Field Manual: a frame with nothing to draw');
     if (look.lost) return this.lose();
-    const dt = this.last === null ? 0 : Math.min(0.1, (now - this.last) / 1000), quiet = reducedMotion(); // a page left and come back to goes on where it was
+    const dt = this.last === null ? 0 : Math.min(0.1, (now - this.last) / 1000), quiet = reducedMotion(), moves = model.tick !== undefined && !model.still && !quiet; // a page left and come back to goes on where it was
     this.seconds = quiet ? model.at : this.seconds + dt;
+    const turns = this.swung || this.glide !== null;
+    this.swung = false;
     if (this.glide) {
       const t = (this.glide.t = Math.min(this.glide.secs, this.glide.t + dt));
       [this.turned, this.pitch] = this.glide.at(t);
       if (t === this.glide.secs) this.glide = null;
     }
-    look.draw(model, model.view.yaw - this.turned, this.pitch, this.seconds, ctx); // the eye goes the other way round
+    const steps = !this.live || (this.seconds !== this.posed && (quiet || (moves && now >= this.due)));
+    if (steps) this.posed = this.seconds;
+    if (steps || turns) {
+      const began = performance.now();
+      look.draw(model, model.view.yaw - this.turned, this.pitch, this.posed, ctx); // the eye goes the other way round
+      if (steps) {
+        const took = performance.now() - began, dear = Math.min(took, this.took); // the less of two, or something else that had the machine would count
+        this.due = dear > CHEAP ? now + dear + (dear - CHEAP) * REST : now;
+        this.took = took;
+      }
+    }
     if (!this.live) {
       this.live = true;
       this.canvas.hidden = false;
       if (this.still) this.still.hidden = true;
     }
-    const more = this.glide !== null || (model.tick !== undefined && !quiet);
+    const more = this.glide !== null || moves;
     this.last = more ? now : null;
     if (more) this.ask();
   }
@@ -323,6 +358,13 @@ export class LivePlate {
     this.glide = { t: 0, secs: COAST, at: (t) => [turned + round * come(t), tilt(pitch + over * come(t))] };
     this.ask();
   }
+}
+
+/** When a picture that was just put on the page has been painted there, or will never come. */
+async function painted(img: HTMLImageElement): Promise<void> {
+  if (!img.complete) await new Promise((done) => { for (const end of ['load', 'error'] as const) img.addEventListener(end, done, { once: true }); });
+  await new Promise(requestAnimationFrame);
+  await new Promise((done) => setTimeout(done)); // a frame is painted after what was asked for in it
 }
 
 /** Sizes the plate to an element that holds it. A mouse tilts what it shows too, which takes more height; where there is none it need not be smaller for that. */

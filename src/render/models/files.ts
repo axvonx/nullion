@@ -34,6 +34,8 @@ export interface Model {
   view: View;
   /** How small it is drawn from its sides, and tilted, where it would not fit otherwise (scripts/world3d/reach.mjs). */
   fit?: readonly [side: number, tilt: number];
+  /** Its tick can never move it: it doesn't look at the time (scripts/world3d/reach.mjs). */
+  still?: boolean;
 }
 
 interface Packed {
@@ -43,6 +45,7 @@ interface Packed {
   /** The room it takes, in pixels about the middle of its picture (scripts/world3d/reach.mjs). */
   room: readonly [w: number, h: number, tilted: number];
   fit?: Model['fit'];
+  still?: true;
 }
 const MODELS = manifest.models as unknown as Readonly<Record<string, Packed>>;
 const PACKS = manifest.packs as Readonly<Partial<Record<LayerId, string>>>;
@@ -103,15 +106,18 @@ function shared(): Promise<unknown> {
   return env;
 }
 
-/** A new model of a cast member. Rejects with Missing when a file did not arrive; it is asked for again next time. */
-export async function loadModel(key: string): Promise<Model> {
+/**
+ * A new model of a cast member, built no sooner than `after`: that can take a tenth of a second, in which nothing is painted. Its files are asked
+ * for at once. Rejects with Missing when one did not arrive; it is asked for again next time.
+ */
+export async function loadModel(key: string, after: Promise<void> = Promise.resolve()): Promise<Model> {
   const m = MODELS[key], at = MOMENTS[key]?.[4];
   enforce(m, `models: no model of ${key}`);
   enforce(at !== undefined, `models: ${key} has no still`);
   const file = PACKS[m.layer];
   enforce(file, `models: no pack for ${m.layer}`);
-  const [all, pack] = await Promise.all([shared(), run<(env: unknown) => Pack>(file)]);
+  const [all, pack] = await Promise.all([shared(), run<(env: unknown) => Pack>(file), after]);
   const make = pack(all)[key];
   enforce(make, `models: ${key} is not in the pack of ${m.layer}`);
-  return { ...make(), secs: m.secs, at, view: m.view, fit: m.fit };
+  return { ...make(), secs: m.secs, at, view: m.view, fit: m.fit, still: m.still };
 }

@@ -76,6 +76,8 @@ export class ModelLook {
   private readonly small = canvas2d(look.picture.w, look.picture.h);
   private model: Model | null = null;
   private middle = new Vector3();
+  /** The moment the model stands at. */
+  private moment: number | null = null;
 
   /** `whole`: how large the picture is; `zoom`: its pixels to one of a still's. Only reach.mjs, which measures how much room the models take, asks for others. */
   constructor(private readonly whole: { w: number; h: number } = look.canvas, private readonly zoom = 1) {
@@ -96,7 +98,8 @@ export class ModelLook {
   /** Draws `m`, seen from yaw and pitch, at a moment of its motion. `into` is as large as look.json's canvas. */
   draw(m: Model, yaw: number, pitch: number, seconds: number, into: CanvasRenderingContext2D): void {
     if (m !== this.model) this.take(m);
-    m.tick?.(seconds);
+    if (seconds !== this.moment) m.tick?.(seconds); // what most of a dear one's time goes on: turned by hand, it stands at one moment
+    this.moment = seconds;
     const { w, h } = this.size(m), { view } = m, turned = yaw - view.yaw;
     const units = (view.half * 2) / look.picture.h / sizeAt(turned, pitch - view.pitch, m.fit ?? [1, 1]) / this.zoom, dir = towards(yaw, pitch);
     Object.assign(this.camera, { left: (-units * w) / 2, right: (units * w) / 2, top: (units * h) / 2, bottom: (-units * h) / 2, near: look.camera.near, far: look.camera.far });
@@ -128,6 +131,7 @@ export class ModelLook {
     this.gl.setSize(w, h, false);
     this.scene.add(m.object);
     m.tick?.(m.at);
+    this.moment = m.at;
     m.object.updateMatrixWorld(true);
     this.middle = middleOf(m.object, m.view);
     const { keep, light } = m.view;

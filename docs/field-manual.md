@@ -193,6 +193,11 @@ It replaced the ring binder. Design and the owner's decisions: `docs/superpowers
   of the layer its still was drawn in. `files.ts` fetches them, `look.ts` draws them with the game's own three.js.
 - **The still shows first,** and the live model takes its place at the same size, side and moment. No WebGL, or a file that doesn't arrive: the still
   stays and the page works. One plate (`src/ui/manual/live.ts`) serves the whole manual and asks for frames only while something moves.
+  The model is built once the still has been painted, also when its pack is there already.
+- **A model that is dear to draw** (more than 12 ms a step, by its own time) moves less often, so that the game keeps its frames; turned by hand it is still
+  drawn every frame, at the moment it stands at (`LivePlate.frame`). Dear: the golem and the leshy, whose skin is meshed anew at every step.
+- **One that can never move** has `still` in `models.json` and asks for no frames. `reach.mjs` puts it there for a tick that looks at no time, clock or
+  chance and changes nothing; one that moves now and then looks at the time, and doesn't get it.
 - **After a room's cast changes,** once `cast.mjs`, `prop-stills.mjs` and `plates.py` have run (above):
 
   ```
@@ -201,7 +206,7 @@ It replaced the ring binder. Design and the owner's decisions: `docs/superpowers
   ```
 
   `<workshop>` is `.lavish/fidelity`, in the main checkout only. Look at the sheet: the still, the model just so, and its four sides. `reach.mjs`
-  measures the room each needs to turn, and a test fails until it has run. Name no layer to pack them all.
+  measures the room each needs to turn, and finds those that never move; a test fails until it has run. Name no layer to pack them all.
 
 ## Save v2
 

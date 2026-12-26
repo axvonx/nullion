@@ -59,6 +59,7 @@ beforeEach(() => {
   vi.stubGlobal('requestAnimationFrame', (f: FrameRequestCallback) => (frames.set(++n, f), n));
   vi.stubGlobal('cancelAnimationFrame', (id: number) => void frames.delete(id));
   HTMLCanvasElement.prototype.getContext = (() => ({})) as never; // happy-dom has no canvas
+  vi.spyOn(HTMLImageElement.prototype, 'complete', 'get').mockReturnValue(false); // a still comes when a test says so
   prefs.set({ ...DEFAULT_PREFS, motion: 'full' });
 });
 afterEach(() => {
@@ -200,6 +201,36 @@ describe('a plate that comes alive', () => {
     expect([canvas(plate).width, canvas(plate).height, canvas(plate).style.width]).toEqual([size.canvas.w, size.canvas.h, '']);
   });
 
+  // Checked on a graphics chip (2026-12-26): the model was built before the still had been painted, up to 260 ms after the lift.
+  it('has the still painted before the model is built and what draws it is made', async () => {
+    const l = fakeLook(), did: string[] = [];
+    const plate = new LivePlate({
+      load: async (_, shown) => (await shown, did.push('built'), model(A)),
+      look: async (shown) => (await shown, did.push('made'), l.as),
+    });
+    plate.show(A, 'an ant');
+    still(plate).dispatchEvent(new Event('load'));
+    await heard();
+    expect(did).toEqual([]); // here, and not yet painted
+    frame();
+    expect(did).toEqual([]);
+    await heard();
+    await heard(); // after the frame
+    expect(did.sort()).toEqual(['built', 'made']);
+  });
+
+  it('builds the model of a still that did not come, too', async () => {
+    vi.spyOn(console, 'warn').mockImplementation(() => undefined);
+    const built = vi.fn(), plate = new LivePlate({ load: async (_, shown) => (await shown, built(), model(A)), look: () => Promise.resolve(fakeLook().as) });
+    plate.show(A, 'an ant');
+    still(plate).dispatchEvent(new Event('error'));
+    await heard();
+    frame();
+    await heard();
+    await heard();
+    expect(built).toHaveBeenCalledOnce();
+  });
+
   it('goes back to the still when the context is lost', async () => {
     const warn = vi.spyOn(console, 'warn').mockImplementation(() => undefined);
     const { plate, look, drawn } = await live(model(A));
@@ -210,6 +241,32 @@ describe('a plate that comes alive', () => {
     expect(drawn).toHaveLength(1);
     expect(frames.size).toBe(0);
     expect(warn).toHaveBeenCalledOnce();
+  });
+
+  // Bug (final review, 2026-12-26): a loss behind something motionless was noticed only by the next card, which stayed a still.
+  it('comes alive again on the next card after a context was lost while nothing moved', async () => {
+    const looks = [fakeLook(), fakeLook()], made = vi.fn(() => Promise.resolve(looks[made.mock.calls.length - 1]!.as));
+    const plate = new LivePlate({ load: (k) => Promise.resolve(model(k as typeof A, false)), look: made });
+    plate.show(A, 'an ant');
+    await heard();
+    frame();
+    looks[0]!.look.lost = true;
+    plate.show(B, 'an angler');
+    await heard();
+    frame();
+    expect(plate.state).toBe('live');
+    expect(looks[1]!.drawn).toHaveLength(1);
+    expect(looks[0]!.look.dispose).toHaveBeenCalledOnce();
+  });
+
+  it('asks for no frames for a model whose tick can never move it', async () => {
+    const { plate, drawn } = await live({ ...model(A), still: true });
+    expect(plate.state).toBe('live');
+    expect(frames.size).toBe(0);
+    plate.turn(0.2);
+    frame();
+    expect(drawn).toHaveLength(2);
+    expect(frames.size).toBe(0);
   });
 
   it('asks for no frames when nothing moves', async () => {
@@ -249,6 +306,74 @@ describe('a plate that comes alive', () => {
     expect(frames.size).toBe(0);
     expect(drawn.map((d) => d.seconds)).toEqual([moment(A), moment(A)]);
     expect(drawn[1]!.yaw).toBeCloseTo(view.yaw - 0.5); // the eye goes left round it: it turns to the right
+  });
+});
+
+// Checked on a graphics chip (2026-12-26): two creatures took 45 ms a picture and brought the game down to 20 frames a second.
+describe('a model that is dear to draw', () => {
+  /** Live, each step of its motion taking `ms`, `first` the first time; `dear` counts the steps. */
+  async function costing(ms: number, first = ms) {
+    let now = 0, posed: number | null = null;
+    vi.spyOn(performance, 'now').mockImplementation(() => now);
+    const l = fakeLook(), draw = l.look.draw;
+    l.look.draw = (m, yaw, pitch, seconds) => {
+      if (seconds !== posed) now += posed === null ? first : ms;
+      posed = seconds;
+      draw(m, yaw, pitch, seconds);
+    };
+    const m = model(A), plate = new LivePlate({ load: () => Promise.resolve(m), look: () => Promise.resolve(l.as) });
+    plate.show(A, 'an ant');
+    await heard();
+    frame();
+    return { plate, ...l, moments: () => new Set(l.drawn.map((d) => d.seconds)).size };
+  }
+  const run = (n: number) => { for (let i = 0; i < n; i++) frame(); };
+
+  it('moves less often the dearer it is, and as fast as ever', async () => {
+    const seen: number[] = [];
+    for (const ms of [20, 45, 150]) {
+      const { drawn, moments, plate } = await costing(ms);
+      run(250); // 4 s
+      seen.push(moments());
+      expect(moments() * ms, `${ms} ms`).toBeLessThan(4000 / 4); // a quarter of the time at most
+      expect(moments(), `${ms} ms`).toBeGreaterThan(2); // and it does move
+      expect(drawn).toHaveLength(moments()); // nothing is drawn twice over
+      expect(drawn.at(-1)!.seconds).toBeGreaterThan(moment(A) + 2.5); // it is where its time is, not where its pictures are
+      plate.dispose();
+    }
+    expect([...seen].sort((a, b) => b - a)).toEqual(seen);
+  });
+
+  it('is drawn every frame when it is an ordinary one, whatever its first picture took', async () => {
+    const { moments } = await costing(11, 140);
+    run(60);
+    expect(moments()).toBe(61);
+  });
+
+  it('is not held back by one picture that took long', async () => {
+    const { drawn, look, moments } = await costing(4), draw = look.draw;
+    run(10);
+    look.draw = (m, yaw, pitch, seconds) => {
+      draw(m, yaw, pitch, seconds); // as dear as before, and then something else had the machine
+      vi.mocked(performance.now).mockReturnValueOnce(1e6);
+      look.draw = draw;
+    };
+    const before = moments();
+    run(20);
+    expect(moments()).toBe(before + 20);
+    expect(drawn.length).toBe(moments());
+  });
+
+  it('still turns every frame, at the moment it stands at', async () => {
+    const { plate, drawn, moments } = await costing(45);
+    run(3);
+    const pictures = drawn.length, steps = moments();
+    for (let n = 0; n < 12; n++) {
+      plate.turn(0.05);
+      frame();
+    }
+    expect(drawn.length - pictures).toBe(12);
+    expect(moments() - steps).toBeLessThanOrEqual(1);
   });
 });
 
