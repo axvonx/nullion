@@ -1,16 +1,22 @@
 // Bakes the loading screen's drawings (public/loading/): for each room, in both shapes, its things, lines, clay and finished
 // picture, taken from the room's own 3D shapes in a debug build, then packed by pack.py. Run it again when a room that has a
 // drawing gets new stills (src/loading/drawing.test.ts fails until then).
-//   npm run build:debug && node scripts/loading/bake.mjs          (macOS, Google Chrome; one browser, about a minute)
-import { execFileSync, spawn } from 'node:child_process';
+//   npm run build:debug && node scripts/loading/bake.mjs [room…]          (macOS, Google Chrome; one browser, a few minutes for all of them)
+import { execFile, spawn } from 'node:child_process';
 import fs from 'node:fs';
 import http from 'node:http';
 import os from 'node:os';
 import path from 'node:path';
+import { promisify } from 'node:util';
+import { build } from 'vite';
 
 const ROOT = path.resolve(import.meta.dirname, '../..'), DIST = path.join(ROOT, 'dist-debug'), PORT = 9741, CDP = 9742;
-/** Each room and the page it is the first room of. */
-const ROOMS = { application: '', internet: '&endless=1' };
+/** Every room of Endless, where a saved run may stand (Application, the day's first, is one of them), and the page that stands in it. */
+const [layers] = await build({ configFile: false, publicDir: false, logLevel: 'warn', build: { write: false, lib: { entry: path.join(ROOT, 'src/core/layers.ts'), formats: ['es'] } } });
+const { ENDLESS_LAYERS } = await import(`data:text/javascript;base64,${Buffer.from(layers.output[0].code).toString('base64')}`);
+const only = process.argv.slice(2);
+const ROOMS = Object.fromEntries(ENDLESS_LAYERS.filter((l) => !only.length || only.includes(l.id)).map((l) => [l.id, `&endless=1&depth=${l.from}`]));
+for (const id of only) if (!ROOMS[id]) throw new Error(`no room ${id} in Endless`);
 // where the kit draws a scene: the bake looks at the same scene there, with other materials
 const HOOK = [/(r\.setRenderTarget\(S\.rtColor\);r\.setClearColor\(0,1\);paint\(scene,camera\)\})/, '$1globalThis.__BAKE&&globalThis.__BAKE({scene,camera,r,meshes,sw,sh});'];
 const TYPES = { html: 'text/html', js: 'text/javascript', css: 'text/css', webp: 'image/webp', png: 'image/png', woff2: 'font/woff2', json: 'application/json', svg: 'image/svg+xml' };
@@ -80,9 +86,15 @@ try {
   if (!hooked) throw new Error("the rooms' start script draws its scene in other words now: mend HOOK");
   ws.close();
   const out = path.join(ROOT, 'public/loading');
-  execFileSync('python3', [path.join(import.meta.dirname, 'pack.py'), passes, out], { stdio: 'inherit' });
+  const ids = Object.keys(ROOMS);
+  const packer = async () => {
+    for (let id; (id = ids.shift()); ) console.log((await promisify(execFile)('python3', [path.join(import.meta.dirname, 'pack.py'), passes, out, id])).stdout.trim());
+  };
+  await Promise.all([packer(), packer(), packer(), packer()]);
   const { stills } = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/render/world3d/rooms.json'), 'utf8'));
-  fs.writeFileSync(path.join(ROOT, 'src/loading/drawn-from.json'), JSON.stringify(Object.fromEntries(Object.keys(ROOMS).map((id) => [id, stills[id]])), null, 2) + '\n');
+  const FROM = path.join(ROOT, 'src/loading/drawn-from.json');
+  const from = { ...JSON.parse(fs.readFileSync(FROM, 'utf8')), ...Object.fromEntries(Object.keys(ROOMS).map((id) => [id, stills[id]])) };
+  fs.writeFileSync(FROM, JSON.stringify(Object.fromEntries(ENDLESS_LAYERS.filter((l) => from[l.id]).map((l) => [l.id, from[l.id]])), null, 2) + '\n');
 } finally {
   chrome.kill();
   server.close();

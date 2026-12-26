@@ -57,7 +57,8 @@ export function makeDemos(h: DebugHooks) {
   /** The live game's prompt for round `i` (a game that has not started borrows its set's prompts). */
   function promptAt(i: number): Question {
     const g = h.game();
-    const q = g.rounds[i]?.question ?? g.set.questions[i % g.set.questions.length];
+    const here = g.set.questions.filter((x) => g.set.has(x.id)); // Endless has only what it is about to ask
+    const q = g.rounds[i]?.question ?? here[i % here.length];
     enforce(q, `demos: no prompt for round ${i}`);
     return q;
   }
@@ -80,7 +81,7 @@ export function makeDemos(h: DebugHooks) {
     const g = h.game();
     const p = g.phase;
     const first = 'round' in p ? g.rounds[p.round]!.question : promptAt(0);
-    for (const q of [first, ...g.set.questions]) {
+    for (const q of [first, ...g.set.questions].filter((x) => g.set.has(x.id))) {
       const e = g.set.entries(q.id).find((x) => x.tier === tier);
       if (e) return e.name;
     }

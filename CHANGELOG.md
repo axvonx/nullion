@@ -8,6 +8,9 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- Endless starts in a fraction of the time, a saved run too: it loads the questions it needs and fetches the next while you play. (minor)
+- The loading screen shows on every way into Endless: a saved run (drawing the room it stands in) and Restart run got a white page or nothing. (patch)
+
 ## 0.36.0-alpha — 2026-12-25
 
 - Loading: a load of more than about a second shows the first room drawing itself, from blueprint to clay to colour to light, while the name comes down letter by letter with the time left under it; Skip loading brings the title at once and the room finishes behind it. Entering Endless gets it too. (minor)

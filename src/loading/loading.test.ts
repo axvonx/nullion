@@ -2,6 +2,7 @@
 import { existsSync } from 'node:fs';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import rooms from '../render/world3d/rooms.json';
+import { layersFor } from '../core/modes';
 import { layoutWord } from '../ui/wordmark';
 import from from './drawn-from.json';
 import { Drawing } from './drawing';
@@ -25,6 +26,10 @@ describe('the drawings', () => {
       for (const shape of ['wide', 'phone']) for (const k of ['map', 'clay', 'flat', 'light']) expect(existsSync(`public/loading/${id}-${shape}-${k}.webp`), `${id}-${shape}-${k}`).toBe(true);
     }
   });
+});
+
+it('there is a drawing of every room a saved run of Endless can stand in', () => {
+  expect(layersFor('endless').map((l) => l.id).filter((id) => !(id in from))).toEqual([]);
 });
 
 describe('the time left', () => {
@@ -94,7 +99,7 @@ describe('the screen', () => {
   /** A screen with `left` ms to go whose drawing is as `pictures` says. */
   const open = (left: number) => {
     const s = new LoadingScreen();
-    s.start('application', 1);
+    s.start('application', 1, 'title');
     Object.assign((s as unknown as { drawing: Drawing }).drawing, pictures);
     (s as unknown as { drawing: Drawing }).drawing.canvas.width = 480;
     (s as unknown as { lettered: boolean }).lettered = true;
@@ -123,6 +128,7 @@ describe('the screen', () => {
     const leave = vi.fn();
     s.ready({ stands: () => false, leave });
     expect(leave).toHaveBeenCalledWith(undefined, false);
+    expect(s.room).toBe('');
   });
 
   it('comes up for a long one, can be skipped once the game runs, and hands over the unfinished drawing', () => {
@@ -154,6 +160,14 @@ describe('the screen', () => {
     expect(leave).toHaveBeenCalledTimes(1);
     expect(behind).not.toHaveBeenCalled();
     document.body.removeEventListener('keydown', behind);
+  });
+
+  it("lets a player whose round is running straight in, the drawing going on in the room", () => {
+    const s = open(5000);
+    step(500);
+    const leave = vi.fn();
+    s.ready({ stands: () => false, leave }, true);
+    expect(leave.mock.calls).toEqual([[expect.any(Drawing), true]]);
   });
 
   it('leaves by itself when the room stands and the drawing and the name are done', () => {

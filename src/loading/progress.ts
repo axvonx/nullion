@@ -9,9 +9,9 @@ declare const __WORLD_SIZES__: Record<string, [sent: number, whole: number]>;
 const SIZES = __WORLD_SIZES__;
 
 /** What building and lighting a first room take on the machine these were measured on, in ms (M4 laptop), and running the game's code. */
-const USUAL = { build: 215, light: 205, run: 55, order: 1500 };
-/** Bytes as sent of the day's words, and of all of Endless's. */
-const WORDS = { daily: 285e3, endless: 1500e3 };
+const USUAL = { build: 215, light: 205, run: 55 };
+/** Bytes as sent of the day's words, and of the few an Endless run starts with. */
+const WORDS = { daily: 285e3, endless: 40e3 };
 
 const clamp = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
 
@@ -19,8 +19,8 @@ export class Progress {
   private room = '';
   private t0 = 0;
   private wordBytes = 0;
-  /** When Endless's words had all arrived. */
-  private half: number | undefined;
+  /** Bytes a millisecond, as the last room's files came: what a new load goes by until it has shown its own. */
+  private line: number | undefined;
   private gameBytes = 0;
   private want: string[] = [];
   private readonly arrived = new Map<string, number>(); // share of each file that is here
@@ -46,7 +46,7 @@ export class Progress {
     this.gone = 0;
     this.over.clear();
     this.share = {};
-    this.shown = this.half = undefined;
+    this.shown = undefined;
     for (const k of Object.keys(this.at) as Step[]) delete this.at[k];
     if (!game) this.over.add('game');
   }
@@ -54,7 +54,6 @@ export class Progress {
   part(step: 'game' | 'words', share: number) {
     this.at[step] ??= this.clock();
     this.share[step] = share;
-    if (step === 'words' && share >= 0.5) this.half ??= this.clock();
     if (share >= 1) this.over.add(step);
   }
 
@@ -79,6 +78,7 @@ export class Progress {
 
   got(file: string) {
     this.arrived.set(file, 1);
+    if (this.want.includes(file) && this.of('files') >= 1) this.line = this.bytes().here / Math.max(50, this.clock() - this.t0);
   }
 
   /** A response's text, told as it arrives. */
@@ -130,16 +130,7 @@ export class Progress {
     const { all, here } = this.bytes();
     const took = this.clock() - this.t0;
     const building = (1 - this.of('build')) * USUAL.build * this.pace + (1 - this.of('light')) * USUAL.light * this.pace;
-    const words = this.of('words');
-    if (!this.gameBytes && words < 1) {
-      // Endless: hundreds of small files, which cost their number more than their size; the room's own come after them
-      if (words < 0.04 || took < 300) return undefined;
-      // first half: they arrive, at the pace of the line; second half: they are put in order, at the pace of the machine
-      const order = this.half === undefined ? USUAL.order * this.pace : ((this.clock() - this.half) * (1 - words)) / Math.max(0.02, words - 0.5);
-      const arrive = this.half === undefined ? (took * (0.5 - words)) / words : 0;
-      const all4 = (this.half ?? this.clock()) - this.t0;
-      return arrive + (words < 0.52 ? USUAL.order * this.pace : order) + (this.half === undefined ? (all4 * 0.08) / words : all4 * 0.16) + building;
-    }
+    if (!this.gameBytes && this.line !== undefined && here < 200e3) return (all - here) / this.line + building;
     if (took < 200 || here < 40e3) return undefined;
     const fetching = here < all * 0.999 ? ((all - here) * took) / here : 0;
     return fetching + building;

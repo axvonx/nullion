@@ -5,7 +5,7 @@ import { PROMPTS_PER_DAY, type StackMode } from '../core/layers';
 import { rulesFor, type ModeRules } from '../core/modes';
 import { drawPooled, poolFields } from '../core/pool-draw';
 import { isNonCanonical, normalize, type CategoryEntry } from '../core/match';
-import { isTierId, type TierId } from '../core/tiers';
+import { TIER_IDS, isTierId, type TierId } from '../core/tiers';
 import { text } from '../text';
 import type { Question } from '../core/answers';
 
@@ -135,7 +135,7 @@ export class Game {
       enforce(set.questions.length > 0, 'endless mode requires at least one question');
       for (const q of set.questions) poolFields(q);
       this.rounds = [];
-      this.rounds.push(this.makeRound(this.drawPooledQuestion()));
+      this.pushPooledRound();
     } else {
       // The day's prompts come pre-ordered from bank/schedule.md (an easy opener, then broad to deep): play them as given.
       enforce(
@@ -161,14 +161,36 @@ export class Game {
 
   /** The next round's prompt: each round draws from its own stream (the seed and the round number), at the depth
    *  the run has reached, so a restored run only needs its cooldown list rebuilt to draw on as it would have. */
-  private drawPooledQuestion(): Question {
+  private drawPooledQuestion(depth = this.depth): Question {
     const pool = this.rules.pool;
     enforce(pool, `${this.mode} has no pool rules`);
     const rand = rng((this.seed ^ Math.imul(this.rounds.length + 1, 0x9e3779b1)) >>> 0);
-    const q = drawPooled(this.set.questions, pool, this.depth, this.recentQuestionIds, rand);
-    this.remember(q.id);
-    return q;
+    return drawPooled(this.set.questions, pool, depth, this.recentQuestionIds, rand);
   }
+
+  private pushPooledRound() {
+    const q = this.drawPooledQuestion();
+    this.remember(q.id);
+    this.rounds.push(this.makeRound(q));
+  }
+
+  /**
+   * Pooled runs: every prompt the next round could ask, whatever becomes of this one. The draw is settled by the seed,
+   * the round and the depth, and an answer of each tier leads to one depth, so they are few (usually one to three): the host has
+   * their answers fetched while this round is played.
+   */
+  upNext(): Question[] {
+    const p = this.phase;
+    if (this.rules.promptSource !== 'pool' || p.kind === 'done') return [];
+    if (p.kind === 'between') return this.endsAfterThisRound ? [] : [this.drawPooledQuestion()];
+    const { depth } = this;
+    const open = !this.rounds[this.rounds.length - 1]!.locked;
+    const depths = new Set([depth, ...(open ? TIER_IDS.map((t) => depth + this.rules.framesFor(t, depth)) : [])]);
+    return [...new Set([...depths].map((d) => this.drawPooledQuestion(d)))];
+  }
+
+  /** The player has moved on, and the next prompt's answers are not here yet: `tick` goes on once they are. */
+  awaiting = false;
 
   get depth(): number {
     return this.rounds.reduce((d, r) => d + (r.locked ? r.locked.pushed : 0), 0);
@@ -231,6 +253,7 @@ export class Game {
       if (!r.locked && !r.miss) this.rounds.pop();
     }
     this.phase = { kind: 'done' };
+    this.awaiting = false;
     this.aborted = true;
     this.rev++;
   }
@@ -294,6 +317,9 @@ export class Game {
         if (!r.locked) this.buzzer(r);
         if (!r.locked) r.miss = 'timeout';
         this.toBetween(p.round, now);
+      } else if (p.kind === 'between' && this.awaiting) {
+        this.next(p.round, now);
+        if (this.awaiting) break;
       } else break;
       changed = true;
       this.rev++;
@@ -387,7 +413,9 @@ export class Game {
         this.phase = { kind: 'done' };
         return;
       }
-      this.rounds.push(this.makeRound(this.drawPooledQuestion()));
+      this.awaiting = !this.set.has(this.drawPooledQuestion().id);
+      if (this.awaiting) return;
+      this.pushPooledRound();
       this.phase = { kind: 'reading', round: round + 1, until: now + READ_MS };
       return;
     }
