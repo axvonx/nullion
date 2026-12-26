@@ -35,8 +35,8 @@ function audit(where) {
   say(`  ${bad.length ? '✗' : '✓'} ${where}${bad.length ? '\n      ' + [...new Set(bad)].slice(0, 8).join('\n      ') : ''}`);
 }
 async function frame(size, gl, found) {
-  const [W, H] = size.split('x').map(Number); hold.replaceChildren(); await seed(found);
-  const f = document.createElement('iframe'), scale = Number(Q.get('scale') ?? 1); f.width = W; f.height = H; f.style.transform = `scale(${scale})`; hold.style.width = `${W * scale}px`; hold.style.height = `${H * scale}px`; f.src = `play/test-${gl ? 'gl' : 'nogl'}.html`; hold.append(f);
+  const [W, H] = size.split('x').map(Number); if (!Q.get('views')) hold.replaceChildren(); await seed(found);
+  const f = document.createElement('iframe'), scale = Number(Q.get('scale') ?? 1); f.width = W; f.height = H; f.style.transform = `scale(${scale})`; f.setAttribute('aria-hidden', 'true'); const b = document.createElement('div'); b.style.cssText = `flex:none;overflow:hidden;width:${W * scale}px;height:${H * scale}px`; b.append(f); f.src = `play/test-${gl ? 'gl' : 'nogl'}.html`; hold.append(b);
   await new Promise((r) => (f.onload = r)); w = f.contentWindow; d = w.document; return f;
 }
 const book = () => $('.hud-book');
@@ -76,4 +76,4 @@ async function perf(size) {
   book().click(); await until(() => $('.mn-it'), 15000); await wait(1500); const b = { ...w.__raf }; await fps('a prompt, manual open and still'); say(`    frames the manual asked for meanwhile: ${JSON.stringify(Object.fromEntries(Object.entries(w.__raf).filter(([k]) => k !== 'game').map(([k, v]) => [k, v - (b[k] ?? 0)])))}`);
   $$('.mn-it:not(.is-unfound)')[3].click(); await until(() => shown($('.mn-card .mn-live canvas')), 15000); await wait(500); await fps('a prompt, a card up with its creature alive');
 }
-(async () => { try { for (const s of (Q.get('size') ?? '390x660,390x800,844x390,1280x800,2560x1440').split(',')) if (Q.get('perf')) await perf(s); else await run(s, Q.get('gl') !== '0', Q.get('stop')); say('DONE'); } catch (e) { say(`✗ the check broke: ${e.stack}`); } })();
+(async () => { try { for (const s of (Q.get('size') ?? '390x660,390x800,844x390,1280x800,2560x1440').split(',')) if (Q.get('perf')) await perf(s); else if (Q.get('views')) for (const v of Q.get('views').split(',')) await run(s, Q.get('gl') !== '0', v); else await run(s, Q.get('gl') !== '0', Q.get('stop')); say('DONE'); } catch (e) { say(`✗ the check broke: ${e.stack}`); } })();
