@@ -13,7 +13,21 @@ size: session
 stylesheet and its script (1.6 MB, 450 KB compressed) have arrived and run. A loading screen has to be part of
 `index.html` itself (its markup and style inline), since whatever comes with the game's files arrives too late.
 
-To settle: what it shows (its words go in `writing/`, `docs/writing.md`), and whether it leaves once the title can be
-drawn or stays until the first 3D room stands (`src/render/world3d/`; until then the room's still picture is there).
+Settled by the owner, 2026-12-25, from four live proposals (`.lavish/loading-screen/`, local; its record is `takes.md`):
+
+1. **The room draws itself.** The first room goes from blueprint lines to clay to colour to light, thing by thing, from the
+   room's own 3D shapes; a title block in the corner says the stage and the time left. (Not taken: the name laid brick by
+   brick, a light going down the rooms, a tape.)
+2. **It leaves when the first room stands**, not when the title could show and not when the room below stands too.
+3. **Short loads don't show it:** only when more than about a second is left.
+4. **"Skip loading"** is offered as soon as the game can run. The title comes up over the unfinished room, which goes on
+   finishing in sight, and a notice says "Skipping loading. Expect brief instability."
+5. **Entering Endless gets it too**, with Endless's first room, Internet.
+
+Next, the owner's words: "come back with prototypes, built from the real game, using screen recordings of the real game with
+this screen in it (both loading the daily and endless)". Building it into the game for good waits for their yes on those.
+
+Measured 2026-12-25 (0.34.5-alpha, headless Chrome on an M4; not on a real phone), seconds until the title / the first room:
+50 Mbit/s 0.2 / 1.1; 9 Mbit/s and the processor slowed 4x 0.8 / 4.8; 1.6 Mbit/s and slowed 4x 3.2 / 19.1.
 
 Related: the lag investigation of 2026-12-25 (rooms being built are what makes play stutter).
