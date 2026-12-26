@@ -36,4 +36,9 @@ the repo, and a changelog line. It shows only over a stack that starts at the to
 clock runs. Found on the way: Endless loads and indexes every category before it starts, about 5 s on a computer over 4G and
 15 s on a phone four times slower, and Skip can only come after that.
 
+Owner, 2026-12-25, on the films: it goes in, with changes. No border, stage names or "Drawing X", only an approximate time;
+the name comes down letter by letter until everything is loaded, the time under it in nullion's font, Skip where the prompt
+sits. Endless loads its first questions and the rest during play (its own piece of work, after this). First-time players get
+no drawing: the dark page, then the intro. Filmed again that day; the go-ahead on those films is still open.
+
 Related: the lag investigation of 2026-12-25 (rooms being built are what makes play stutter).
