@@ -63,8 +63,19 @@ export interface AnswerSetSource {
 }
 
 export function buildAnswerSet(id: string, label: string, terms: readonly Term[], questions: readonly Question[]): AnswerSet {
+  const steps = answerSetSteps(id, label, terms, questions);
+  for (;;) {
+    const s = steps.next();
+    if (s.done) return s.value;
+  }
+}
+
+/** `buildAnswerSet` in short steps, each giving the share done: Endless's whole pool takes over a second, and a page that shows it loading has to go on drawing. */
+export function* answerSetSteps(id: string, label: string, terms: readonly Term[], questions: readonly Question[]): Generator<number, AnswerSet> {
   const byTag = new Map<string, CategoryEntry[]>();
+  let n = 0;
   for (const t of terms) {
+    if (++n % 200 === 0) yield (0.4 * n) / terms.length;
     for (const [tag, tier] of Object.entries(t.tags)) {
       enforce(tier, `term ${t.name} has empty tier for ${tag}`);
       const keys = [...new Set([t.name, ...(t.aliases ?? [])].map(normalize))];
@@ -81,6 +92,7 @@ export function buildAnswerSet(id: string, label: string, terms: readonly Term[]
     const bitflips = entries.filter((e) => e.tier === 'bitflip');
     enforce(bitflips.length === 1, `question ${q.id} must have exactly one Bit Flip answer, has ${bitflips.length}`);
     indexes.set(q.id, new CategoryIndex(entries, q.prompt, q.strip, q.refuse, q.lead));
+    yield 0.4 + (0.6 * indexes.size) / questions.length;
   }
 
   const idx = (qid: string) => {

@@ -4,7 +4,7 @@ import { BANK, VERSION } from './version';
 import '@fontsource/silkscreen/400.css';
 import '@fontsource/vt323/400.css';
 import './style.css';
-import { buildAnswerSet, type AnswerSetSource } from './core/answers';
+import { answerSetSteps, type AnswerSetSource } from './core/answers';
 import { manualStore } from './game/manual';
 import { enforce } from './core/enforce';
 import { formatLocalDate, parseLocalDate, puzzleNumber } from './core/day';
@@ -31,6 +31,8 @@ import { READ_MS } from './game/game';
 import themesText from '../bank/themes.md?raw';
 import { eventsOn, parseThemes } from './data/schedule';
 import { setActiveEvents } from './render/v4/events';
+import { loading } from './loading/screen';
+import { progress } from './loading/progress';
 
 // Event days (docs/events.md): today's day observances from bank/themes.md put their props and banner in the world.
 // `?event=cyber-monday` previews one (comma-separated for several; `?event=` for none) in every build: it changes no
@@ -50,6 +52,9 @@ import { setActiveEvents } from './render/v4/events';
  */
 const DEBUG = import.meta.env.DEV || import.meta.env.VITE_DEBUG === '1';
 
+/** How long the words are put in order before the page may draw again. */
+const STEP_MS = 10;
+
 const SETS: Record<string, AnswerSetSource> = {
   bank: {
     id: 'bank',
@@ -58,8 +63,23 @@ const SETS: Record<string, AnswerSetSource> = {
     // A frozen per-day schedule, so approving categories never reshuffles a day already in play.
     daily: scheduledQuestions,
     load: async (qs) => {
-      const terms = await loadBankTerms(qs.map((q) => q.id));
-      return buildAnswerSet('bank', 'Answer bank', terms, withBankStrip(qs));
+      const terms = await loadBankTerms(qs.map((q) => q.id), (share) => progress.part('words', share * 0.5));
+      const steps = answerSetSteps('bank', 'Answer bank', terms, withBankStrip(qs));
+      for (;;) {
+        for (const until = performance.now() + STEP_MS; performance.now() < until; ) {
+          const s = steps.next();
+          if (s.done) {
+            progress.part('words', 1);
+            return s.value;
+          }
+          progress.part('words', 0.5 + s.value * 0.49);
+        }
+        await new Promise<void>((ok) => {
+          const c = new MessageChannel();
+          c.port1.onmessage = () => ok();
+          c.port2.postMessage(0);
+        });
+      }
     },
   },
 };
@@ -85,6 +105,7 @@ const clock = () => Date.now();
 const STILL_DAYS = 7;
 
 async function boot() {
+  progress.part('words', 0);
   const mount = document.getElementById('app');
   enforce(mount, '#app missing');
   // Canvas text needs the pixel font loaded before the first frame, or it falls back silently.
@@ -108,7 +129,29 @@ async function boot() {
   const playIntro = introLink || (!debugQuery && store.usage() === 'empty');
 
   const hud = new Hud(mount);
-  if (playIntro) hud.expectIntro();
+  // The loading screen covers the title until the first room stands (docs/loading.md); the intro has a beginning of its own.
+  if (playIntro) loading.drop();
+  hud.expectIntro();
+  /** Let the player through once room `id` stands, or as soon as they skip. */
+  const untilRoom = (id: 'application' | 'internet', then: (shown: boolean) => void) => {
+    const dive = world?.dive;
+    if (!dive) {
+      loading.drop();
+      return then(false);
+    }
+    loading.stands = () => dive.left || dive.stills || dive.rooms.has(id);
+    loading.ready({
+      stands: loading.stands,
+      leave: (drawing, shown) => {
+        dive.sketched(id, drawing);
+        then(shown);
+        if (drawing) {
+          hud.notify(text('notices.loading.skipped'), 'info');
+          hud.root.querySelector('.notice')!.classList.toggle('under-title', id === 'application');
+        }
+      },
+    });
+  };
   const scene = new Scene(hud.canvasEl);
   scene.collect = (entryId, layer) => manualStore.log(entryId, layer);
   // The game in play and its saves (src/game/session.ts): one per (re)start, set by startDay().
@@ -195,6 +238,7 @@ async function boot() {
       enter: () => {
         endlessDebugMode = 'endless';
         teleport = true;
+        if (!shown.endless().resume) loading.start('internet', 0);
         restart();
       },
       back: () => {
@@ -234,6 +278,7 @@ async function boot() {
     // An Endless run builds its own world from its run seed (a resumed run gets the same one back).
     const worldSeed = seedOverride ?? (rules.promptSource === 'pool' ? game.seed : daySeed);
     scene.setWorldSeed(worldSeed, seedOverride ?? worldSeed * 997);
+    if (teleport) hud.expectIntro();
     // Only a real daily game counts toward stats: the same rule as the save (Endless and every debug mode never do).
     hud.setGame(game, formatLocalDate(date), shown.persisting
       ? () => {
@@ -255,7 +300,16 @@ async function boot() {
     scene.setTarget(game.depth, true);
     if (teleport) {
       teleport = false;
-      hud.teleportIn();
+      if (game.phase.kind === 'ready') {
+        untilRoom('internet', (shown) => {
+          hud.uncover(false);
+          hud.teleportIn(shown);
+        });
+      } else {
+        loading.drop();
+        hud.uncover(false);
+        hud.teleportIn();
+      }
     }
     sound.setLayer(rules.soundLayerId ?? layerAt(game.depth, mode).id);
   };
@@ -322,16 +376,28 @@ async function boot() {
     // Marked as seen before it plays; where that can't be kept it doesn't play, rather than play on every visit.
     if (introLink || store.record('intro.seen', sameShape({ on: true })).write({ on: true }) === 'ok') hud.playIntro();
     else hud.dropIntro();
+  } else if (game.phase.kind === 'ready' && game.mode === 'daily' && game.depth === 0 && (!DEBUG || location.search === '')) untilRoom('application', () => hud.uncover(true));
+  else {
+    loading.drop();
+    hud.uncover(true);
   }
+  if (DEBUG) Object.assign((window as unknown as { nullion: object }).nullion, { loading, progress, game: () => game, world: () => world?.dive }); // for the recorder
 
+  const drawn = new WeakMap<Dive, number>();
   const tick = (now: number) => {
     const wall = clock();
     if (game.tick(wall)) hud.onPhaseChange();
     flushSave();
     // Behind the intro's black nothing of the world shows, so it neither draws nor hums.
     if (scene.backdrop) scene.backdrop.held = !hud.worldMayBuild;
-    if (hud.worldShows) scene.tick(now);
-    else {
+    // behind the loading screen the old world stands still, and the new one is drawn twice (it takes its size from that), then only built
+    if (loading.covers && world && (teleport || (drawn.get(world.dive) ?? 0) >= 2)) {
+      sound.setHum(null);
+      if (!teleport) world.dive.unseen();
+    } else if (hud.worldShows) {
+      scene.tick(now);
+      if (world) drawn.set(world.dive, (drawn.get(world.dive) ?? 0) + 1);
+    } else {
       sound.setHum(null);
       scene.backdrop?.unseen();
     }

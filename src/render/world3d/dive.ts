@@ -9,7 +9,10 @@ import type { RoomReaction } from '../reaction-fx';
 import type { Backdrop, BackdropHit, Cheer, Passage } from '../scene';
 import { crossingInto, type Crossing } from './crossings';
 import type { Framing } from './files';
-import { PIC_H, PIC_W, Room, STILL, StillRoom, type Nudge, type RoomHooks, type RoomWant } from './room';
+import type { Drawing } from '../../loading/drawing';
+export { pictureFor, type Picture } from './picture';
+import { PIC_H, pictureFor, type Picture } from './picture';
+import { Room, STILL, StillRoom, type Nudge, type RoomHooks, type RoomWant } from './room';
 
 /**
  * A stack's world in 3D: one room per layer, and the camera going down through them (owner, 2026-12-24; Endless too, 2026-12-25).
@@ -54,7 +57,6 @@ const SETTLE = 0.3;
 /** The largest share of the picture a thing may cover and still be shaken or copied by a reaction. */
 const MOST_OF = 0.12;
 /** Upright phones: the share of the screen the approved shot is framed in; the answer box stands before the rest, where the room's floor goes on. */
-const PHONE_AREA = 0.74;
 const PHONE_DARK = '#07070b';
 /** The shape of the upright stills' approved view, height to width (scripts/world3d/stills.mjs). */
 const STILL_TALL = 312 / 195;
@@ -84,40 +86,16 @@ const THROUGH_FREEZE: ReadonlySet<RoomReaction> = new Set(['tip']);
 
 const clamp01 = (v: number) => Math.max(0, Math.min(1, v));
 const smooth = (v: number) => { const k = clamp01(v); return k * k * (3 - 2 * k); };
-const UPRIGHT = 1.1;
-
-/** A screen's picture: which shot, its size, and how many of its rows, from the top, hold the approved view. */
-export interface Picture {
-  framing: Framing;
-  w: number;
-  h: number;
-  view: number;
-}
 
 /** How long after a landing no room is built: the reveal opens then, and half its frames were lost to it on a phone (2026-12-25). */
 const LANDED_MS = 1500;
-
-/** The upright shot is never framed in fewer rows: below about 170 its picture has less than a pixel to each of the approved one's, and comes out white. */
-const LEAST_VIEW = 190;
-
-/**
- * The picture that covers a canvas `W` x `H`. `held`: how high the upright shot already stands at this very width, 0 if it
- * doesn't. It stays as it is when the page gets lower (some browsers shorten it for the keyboard): only its bottom is cut.
- */
-export function pictureFor(W: number, H: number, held: number): Picture {
-  if (H > W * UPRIGHT || held) {
-    const h = Math.max(H, held, Math.ceil(LEAST_VIEW / PHONE_AREA));
-    return { framing: 'phone', w: W, h, view: Math.round(h * PHONE_AREA) };
-  }
-  const w = Math.max(PIC_W, W, Math.ceil((H * PIC_W) / PIC_H));
-  const h = Math.round((PIC_H * w) / PIC_W);
-  return { framing: 'wide', w, h, view: h };
-}
 
 /** One layer's place in the stack: its still picture, and its living room when it stands. */
 class Place {
   readonly still: StillRoom;
   live: Room | undefined;
+  /** The loading screen's drawing of it, while the player who skipped watches it get finished. */
+  sketch: Drawing | undefined;
 
   constructor(readonly id: LayerId, framing: Framing) {
     this.still = new StillRoom(id, framing);
@@ -132,9 +110,12 @@ class Place {
   paint(g: CanvasRenderingContext2D, x: number, y: number, top: number, { w, h, view }: Picture) {
     this.still.paint(g, x, y - top, w, view);
     const r = this.room;
-    if (!r || r.pic.width !== w || r.pic.height !== h) return;
-    if (r.below && r.below.pic.width === w && r.below.pic.height === h) g.drawImage(r.below.pic, x, y + r.below.top - top);
-    g.drawImage(r.pic, x, y + r.picTop - top);
+    if (r && r.pic.width === w && r.pic.height === h) {
+      if (r.below && r.below.pic.width === w && r.below.pic.height === h) g.drawImage(r.below.pic, x, y + r.below.top - top);
+      g.drawImage(r.pic, x, y + r.picTop - top);
+    }
+    if (this.sketch?.finished || this.sketch?.broken) this.sketch = undefined; // the living room from here on
+    this.sketch?.paint(g, x, y - top, w, h);
   }
 }
 
@@ -210,6 +191,21 @@ export class Dive implements Backdrop {
   /** Rooms that stand now. */
   get rooms(): Map<LayerId, Room> {
     return new Map([...this.places.values()].flatMap((p) => (p.room ? [[p.id, p.room] as const] : [])));
+  }
+
+  /** Show a room as far as the loading screen has drawn it, until that drawing is finished. */
+  sketched(id: LayerId, drawing: Drawing | undefined) {
+    this.place(this.stack.findIndex((l) => l.id === id)).sketch = drawing;
+  }
+
+  /** Still pictures are all this machine gets: no room will ever stand. */
+  get stills(): boolean {
+    return this.off;
+  }
+
+  /** The camera has left the place it started in. */
+  get left(): boolean {
+    return this.falling || this.at > 0.0001;
   }
 
   /** Stand where the cursor is, at once. */

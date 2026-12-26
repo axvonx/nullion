@@ -268,14 +268,19 @@ export function registerSearchQueries(id: string, queries: Record<string, string
   SEARCH_BY_ID.set(id, { ...SEARCH_BY_ID.get(id), ...queries });
 }
 
-export async function loadBankTerms(ids: readonly string[]): Promise<Term[]> {
+export async function loadBankTerms(ids: readonly string[], onPart?: (share: number) => void): Promise<Term[]> {
   const unique = [...new Set(ids)];
   if (!NEAR) {
     const load = NEAR_FILE['../../bank/near.json'];
     enforce(load, 'bank/near.json missing (run npm run bank:near)');
     NEAR = await load();
   }
-  const cats = await Promise.all(unique.map(loadBankCategory));
+  let parts = 0;
+  const part = <T>(v: T): T => {
+    onPart?.(++parts / (2 * unique.length));
+    return v;
+  };
+  const cats = await Promise.all(unique.map((id) => loadBankCategory(id).then(part)));
   for (const c of cats) {
     enforce(c.status === 'approved', `bank: ${c.id} is ${c.status}, not approved`);
     if (c.accepts) {
@@ -291,6 +296,7 @@ export async function loadBankTerms(ids: readonly string[]): Promise<Term[]> {
       enforce(load, `bank/search/${id}.json missing (run python3 -I scripts/bank/search-names.py ${id})`);
       SEARCH_BY_ID.set(id, await loadChunk(`bank/search/${id}.json`, load));
       await loadSources(id);
+      part(id);
     }),
   );
   return cats.flatMap(categoryTerms);
