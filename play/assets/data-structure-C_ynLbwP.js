@@ -1,0 +1,587 @@
+var e=`# Name a data structure
+id: data-structure · domain: data-graphics-algorithms · status: approved
+> Any data structure for storing or organizing data.
+
+## Off-by-one
+- array | dynamic array | vector | FBVector | ArrayList | std::vector | Vec | growable array | resizable array | arrays | Array (data structure) | Array (data type) | Array data structure
+- list | lists | List (abstract data type)
+- hash table | hash map | hashmap | map | dictionary | dict | associative array | StringMap | unordered_map | concurrent_hash_map | HashSet | Concurrent hash table | Scatter storage
+- set | Set (abstract data type)
+- tree | trees | Tree (abstract data type) | Tree (data structure) | Tree structure | red-black tree | rb tree | rbtree | TreeMap | TreeSet | RBT | radix tree | patricia tree | patricia trie | compact prefix tree | rax | rax tree | Compact trie | symmetric binary B-tree
+- stack | call stack | LifoQueue | LIFO | Stack (abstract data type) | pushdown store
+- queue | fifo queue | ConcurrentLinkedQueue | LinkedBlockingQueue | ArrayBlockingQueue | SimpleQueue | FIFO | Queue (abstract data type)
+- graph | DirectedGraph | graphs | Graph (abstract data type) | Graph (data structure) | digraph
+- tuple
+- String (auto)
+
+## Null pointer exception
+- linked list | singly linked list | single-linked list | Non-blocking linked list
+- binary tree | BT | Left-child right-sibling binary tree | proper binary tree
+- heap | binary heap | heap queue | Heap (data structure)
+- priority queue | PriorityBlockingQueue | PQ
+- trie | prefix tree | digital tree
+- B-tree | btree | b-tree index | btree_map | btree_set
+- B+ tree | b+tree | bplus tree
+- bit array | bitmap | bitset | bit vector | write-intent bitmap
+- Merkle tree | hash tree | Hash tree (persistent data structure)
+- page table | translation table
+- symbol table
+- min-heap | min heap | min_heap
+- max-heap | max heap | max_heap (auto)
+- inverted index
+- call graph
+- control flow graph | flow graph
+- abstract syntax tree | syntax tree
+- directed acyclic graph | DAG | Propositional directed acyclic graph
+- matrix | 2D array (auto)
+- sorted array (auto)
+- parse tree | parsing tree | derivation tree | Derivation trees (auto)
+- self-balancing binary search tree | Balanced binary search tree | Balanced binary tree | Balanced tree | height-balanced tree | Height-balanced binary search tree | Self-balancing binary tree | Height-balanced binary tree | Binary self-balancing search tree (auto)
+- linked data structure (auto)
+- search tree (auto)
+- edge list | Edge list representation (auto)
+- approximate membership query filter | AMQ filter (auto)
+- lookup table | LUT (auto)
+- decision tree (auto)
+- record | Passive data structure | compound data type | compound data (auto)
+- bloom filter (auto)
+  note: The probabilistic set everyone reaches for to sound clever — which is why everyone says it.
+- bit field | Flag word (auto)
+- circular linked list | circular list (auto)
+- Complete binary tree (auto)
+- ordered array (auto)
+- Struct (auto)
+- Weighted graph (auto)
+- Rooted tree (auto)
+- Database index | DB index (auto)
+- Blockchain (auto)
+- LRU cache (auto)
+- Collection (auto)
+- Sorted list (auto)
+- Dynamic hash table (auto)
+- Labeled graph (auto)
+- bounded queue | bounded buffer (auto)
+- Run queue (auto)
+
+## Memory leak
+- doubly linked list | double linked list | list_head | IntrusiveList | DLL
+- deque | double-ended queue | ArrayDeque | VecDeque | LinkedBlockingDeque | ConcurrentLinkedDeque
+- binary search tree | bst | Optimal binary search tree
+- adjacency list
+- adjacency matrix
+- AVL tree | ImutAVLTree | AVL
+- skip list | skiplist
+- segment tree | segtree
+- suffix tree
+- suffix array
+- splay tree
+- k-d tree | kd tree | kd-tree
+- quadtree | quadtrie
+- octree
+- R-tree | rtree | r-tree index
+- interval tree
+- disjoint-set | union-find | union find | disjoint set union | dsu | Disjoint-set data structure
+- ring buffer | circular buffer | circular queue | descriptor ring | FixedCapacityRingQueue | DynamicRingQueue
+- LSM tree | log-structured merge-tree | log structured merge tree
+- cuckoo hash table | cuckoo hashing | cuckoo table
+- cuckoo filter
+- count-min sketch
+- HyperLogLog
+- DAWG | directed acyclic word graph | Compact DAWG
+- scatter-gather list | scatter list | scatter-gather table | sg list | gather list
+- partition table
+- free list
+- process table
+- socket buffer
+- interrupt descriptor table
+- dominator tree | post-dominator tree
+- virtual table | VTable | virtual function table
+- jump table
+- global offset table
+- roaring bitmap
+- LinkedHashMap
+- multimap | multidict | multidictionary (auto)
+- multiset (auto)
+- variable-length array | VLA (auto)
+- ternary search tree | TST | Ternary search trie | Ternary search tries (auto)
+- ternary tree | 3-ary tree (auto)
+- binary space partitioning tree | BSP tree | BSP | Binary Space Partition | Binary space partition tree (auto)
+- scene graph (auto)
+- binary decision diagram | ROBDD | BDD (auto)
+- sparse matrix (auto)
+- bitboard (auto)
+- MinHash | min-wise independent permutations (auto)
+- routing table | routing information base | RIB | Route table (auto)
+- file allocation table | FAT | FAT file system (auto)
+- multiway tree (auto)
+- Sparse array (auto)
+- Cons cell | Cons (auto)
+- LinkedHashSet (auto)
+- HNSW | Hierarchical Navigable Small World (auto)
+- Undirected graph (auto)
+- Conflict-free replicated data type | CRDT | CfRDT | Commutative replicated data type | Convergent replicated data type (auto)
+- Data cube (auto)
+- Inode | index node (auto)
+- Navigation mesh | navmesh (auto)
+- OLAP cube (auto)
+- Virtual method table (auto)
+- Cell list | Cell lists (auto)
+
+## Race condition
+- Fenwick tree | binary indexed tree | BIT
+- rope | Rope (data structure)
+- treap | randomized search tree
+- Fibonacci heap
+- binomial heap | Binomial queue
+- pairing heap
+- leftist heap
+- d-ary heap | k-ary heap
+- hash array mapped trie | hamt
+- XArray
+  note: The Linux kernel's resizable-array replacement for the radix tree.
+- quotient filter
+- zipper | Zipper (data structure)
+- finger tree
+- gap buffer
+- piece table
+- 2-3 tree
+- 2-3-4 tree
+- B-epsilon tree | bε-tree | fractal tree | Fractal tree index
+- Cartesian tree
+- XOR linked list
+- unrolled linked list
+- top tree
+- order-statistic tree
+- file descriptor table
+- shadow page table
+- extended page table
+- LPM trie
+- posting list
+- generalized search tree | GiST
+- GIN | generalized inverted index
+- lookaside list
+- memory descriptor list
+- SmallVector | InlinedVector
+- DenseMap | SmallDenseMap
+- SparseSet
+- string table
+- Swiss table | raw_hash_set | flat_hash_map | flat_hash_set
+- concurrent skip list | ConcurrentSkipListMap | ConcurrentSkipListSet
+- bounded MPMC queue | MPMCQueue
+- intrusive heap
+- listpack
+- quicklist
+- Treiber stack
+- ChainMap
+- IdentityHashMap
+- CopyOnWriteArrayList | copy-on-write array
+- ziplist
+- intset
+- hypergraph | set system (auto)
+- range tree (auto)
+- bounding volume hierarchy | BVH (auto)
+- SimHash (auto)
+- leftist tree (auto)
+- distributed hash table | DHT | Network hash table | Networked hash table (auto)
+- expression tree (auto)
+- perfect hash table (auto)
+- perfect hashing (auto)
+- Bitmap index (auto)
+- t-digest (auto)
+- LMAX Disruptor | Disruptor (auto)
+- SPSC queue | single-producer single-consumer queue (auto)
+- klist (auto)
+- Sea of nodes (auto)
+- Succinct data structure | Succint data structure (auto)
+- persistent data structure | persistant data structure (auto)
+- Memtable | memory table (auto)
+
+## Heisenbug
+- skew heap
+- soft heap
+- min-max heap
+- Brodal queue
+- CHAMP | compressed hash-array mapped prefix-tree
+- RRB vector | relaxed radix balanced tree | rrb tree
+- van Emde Boas tree | veb tree
+- maple tree
+  note: Linux 6.1's RCU-safe B-tree for VMAs.
+- IDR
+- kfifo
+- hlist | hash list
+- plist | priority sorted list
+- xor filter
+- scapegoat tree
+- Judy array
+- adaptive radix tree | art
+- Bw-tree
+- wavelet tree
+- BK-tree
+- link-cut tree
+- Euler tour tree
+- sparse table
+- radix heap
+- ACPI table | system description table
+- auxiliary vector | aux vector
+- combining tree
+- sbitmap | scalability bitmap
+- assoc_array
+- folio_queue
+- generic radix tree
+- fib_trie
+- e820 table | e820 map | e820 memory map
+- PRD table
+- block translation table
+- visibility map
+- free space map
+- BRIN
+- SLRU
+- buf_ring
+- SLIST | interlocked singly linked list
+- device queue
+- cancel-safe IRP queue | cancel-safe queue
+- DenseSet
+- SmallPtrSet
+- SetVector
+- MapVector
+- SparseMultiSet
+- SparseBitVector
+- CoalescingBitVector
+- SmallBitVector
+- FoldingSet
+- ImmutableMap
+- ImmutableSet
+- IntervalMap
+- F14 hash table | F14 | F14Table | F14Map | F14Set | F14FastMap | F14FastSet | F14VectorMap | F14VectorSet | F14NodeMap | F14NodeSet | F14ValueMap | F14ValueSet | F14BasicMap | F14BasicSet
+- AtomicHashMap
+- concurrent B-skip list
+- ProducerConsumerQueue
+- EvictingCacheMap
+- kvstore
+- ebuckets
+- CLH queue
+- SpinedBuffer
+- dope vector (auto)
+- hashed array tree (auto)
+- Iliffe vector (auto)
+- self-organizing list | Self-organising list (auto)
+- Conc-tree list | conc-tree (auto)
+- T-tree (auto)
+- Tango tree (auto)
+- WAVL tree | weak AVL tree (auto)
+- zip tree (auto)
+- dancing tree (auto)
+- Queap (auto)
+- 2-3 heap (auto)
+- FM-index | Ferragina-Manzini index | Feragina-Manzini index (auto)
+- SPQR-tree | Spqr decomposition (auto)
+- exponential search tree | Exponential tree (auto)
+- implicit k-d tree (auto)
+- relaxed k-d tree | relaxed K-dimensional tree (auto)
+- adaptive k-d tree (auto)
+- linear octree (auto)
+- UB-tree | Universal B-tree (auto)
+- cover tree (auto)
+- M-tree (auto)
+- VP-tree (auto)
+- PQ-tree (auto)
+- hash trie (auto)
+- prefix hash tree | PHT (auto)
+- Ctrie | concurrent hash trie (auto)
+- graph-structured stack | GSS (auto)
+- zero-suppressed decision diagram | ZDD | ZSDD (auto)
+- and-inverter graph | AIG (auto)
+- winged edge (auto)
+- quad-edge (auto)
+- e-graph | equality graph (auto)
+- B-heap (auto)
+- dancing links | DLX (auto)
+- count sketch (auto)
+- counting Bloom filter | CBF (auto)
+- beap | bi-parental heap (auto)
+- cardinal tree (auto)
+- compressed cover tree (auto)
+- Iacono's working set structure | working set structure (auto)
+- K-D heap (auto)
+- kinetic heap (auto)
+- min/max kd-tree (auto)
+- ordinal tree (auto)
+- PH-tree (auto)
+- palindrome tree | eertree | Palindromic tree (auto)
+- parent pointer tree (auto)
+- priority R-tree | PR-tree (auto)
+- simplex tree (auto)
+- skew binomial heap | skew binomial queue (auto)
+- strict Fibonacci heap (auto)
+- binary moment diagram | BMD (auto)
+- sentential decision diagram | SDD (auto)
+- deterministic acyclic finite state automaton | DAFSA | Acyclic deterministic finite automata (auto)
+- GADDAG (auto)
+- skip graph (auto)
+- term graph (auto)
+- Bx-tree moving object index (auto)
+- coalesced hashing | coalesced chaining (auto)
+- dynamic perfect hashing (auto)
+- AF-heap (auto)
+- HAT-trie (auto)
+- K-D-B-tree | k-dimensional B-tree (auto)
+- kinetic hanger (auto)
+- kinetic heater (auto)
+- hash calendar (auto)
+- spiral hashing (auto)
+- Anatree (auto)
+- doubly logarithmic tree (auto)
+- program structure tree (auto)
+- shadow heap (auto)
+- combinatorial map | combinatorial embedding (auto)
+- (a,b)-tree (auto)
+- k-ary tree (auto)
+- AA tree | Arne Andersson tree (auto)
+- left-leaning red–black tree | LLRB | left-leaning red–black | LLRB tree (auto)
+- parallel array (auto)
+- association list (auto)
+- difference list (auto)
+- B*-tree (auto)
+- generalized suffix tree | Generalised suffix tree (auto)
+- R*-tree (auto)
+- game tree (auto)
+- hopscotch hashing (auto)
+- linear hashing | Linear hash (auto)
+- double-ended priority queue | DEPQ | double-ended heap | priority deque | Double ended heaps (auto)
+- finger search tree (auto)
+- incidence matrix (auto)
+- extendible hashing | Extensible hashing (auto)
+- addressable heap (auto)
+- mergeable heap (auto)
+- doubly connected edge list | Doubly connected edge list also known as half-edge | DCEL | half-edge | half-edge data structure (auto)
+- randomized binary search tree | RBST (auto)
+- threaded binary tree (auto)
+- weight-balanced tree | BB[α] tree (auto)
+- weak heap (auto)
+- ternary heap (auto)
+- compressed suffix array | CSA (auto)
+- X-fast trie (auto)
+- Y-fast trie (auto)
+- spaghetti stack (auto)
+- rose tree (auto)
+- R+ tree (auto)
+- Hilbert R-tree (auto)
+- X-tree (auto)
+- metric tree (auto)
+- bounding interval hierarchy | BIH (auto)
+- multigraph (auto)
+- ball tree (auto)
+- priority search tree | PST (auto)
+- Stern–Brocot tree | Farey tree (auto)
+- algebraic decision diagram | ADD | multi-terminal binary decision diagram (auto)
+- pagoda | Pagoda (data structure) (auto)
+- Retrieval Data Structure (auto)
+- VList (auto)
+- Bx-tree (auto)
+- Leonardo heap (auto)
+- enfilade | Enfilade (Xanadu) (auto)
+- dynamic perfect hash table (auto)
+- AND-OR tree (auto)
+- alternating decision tree | ADTree (auto)
+- inverted page table | IPT (auto)
+- inode table (auto)
+- BANG file (auto)
+- BV-tree (auto)
+- EXCELL (auto)
+- IBLT (auto)
+- PLOP-hashing (auto)
+- SBB tree (auto)
+- Always-go-left hashing (auto)
+- Blind trie (auto)
+- buddy tree (auto)
+- cactus stack (auto)
+- confluently persistent data structure (auto)
+- discrete interval encoding tree | DIET (auto)
+- multilayer grid file (auto)
+- Saguaro stack (auto)
+- Spiral storage (auto)
+- Twin grid file (auto)
+- Two-level grid file (auto)
+- 2-way chaining | two-way chaining (auto)
+- Bottom-up skew heap | Bottom-up skew (auto)
+- Kinetic data structures (auto)
+- LCFS hashing (auto)
+- Partition refinement (auto)
+- Random-access list (auto)
+- Rank-pairing heap | Rank-pairing [ 16 ] (auto)
+- Suffix automaton | SAM (auto)
+- Order-preserving minimal perfect hashing | OPMPH (auto)
+- partially persistent data structure (auto)
+- perfect k-ary tree (auto)
+- Reduced Ordered Binary Decision Diagram | reduced ordered BDD (auto)
+- Topology tree (auto)
+- oblivious binary decision diagram (auto)
+- point access method | PAM (auto)
+- fixed-grid method (auto)
+- MODIFIND (auto)
+- 0x88 board | 0x88 (auto)
+- Abstract semantic graph | ASG (auto)
+- Bitwise trie with bitmap (auto)
+- Block allocation map (auto)
+- Bucket queue (auto)
+- Difference bound matrix | DBM (auto)
+- Directory information tree | DIT (auto)
+- Distance oracle (auto)
+- Doubly linked face list | DLFL (auto)
+- Factor oracle (auto)
+- Fieldtree (auto)
+- Generalized map | G-map (auto)
+- Generalized suffix array (auto)
+- Graph-encoded map (auto)
+- HTree (auto)
+- Hierarchical triangular mesh | HTM (auto)
+- Implicit data structure (auto)
+- Kinetic closest pair (auto)
+- Kinetic convex hull (auto)
+- Kinetic minimum box (auto)
+- Kinetic minimum spanning tree (auto)
+- Kinetic priority queue (auto)
+- Kinetic sorted list (auto)
+- Kinetic tournament (auto)
+- LCP array | longest common prefix array (auto)
+- Randomized meldable heap (auto)
+- Retroactive data structure (auto)
+- Shardmap (auto)
+- Skyline matrix (auto)
+- Trace tree (auto)
+- Use-define chain | UD chain (auto)
+- Vantage-point tree (auto)
+- Verlet list (auto)
+- Block availability map | BAM (auto)
+- Code property graph | CPG (auto)
+- Luleå algorithm (auto)
+- Packed storage matrix (auto)
+- Pile (auto)
+- Program Segment Prefix | PSP (auto)
+- Quaject (auto)
+- Schreier vector (auto)
+- Shadow table (auto)
+- Shared snapshot objects (auto)
+- Triangulated irregular network | TIN | triangular irregular network (auto)
+- Flajolet-Martin sketch | FM sketch (auto)
+- q-digest | quantile digest (auto)
+- Tiered vector (auto)
+- Blocked Bloom filter (auto)
+- Chase-Lev deque (auto)
+- DDSketch (auto)
+- Elias-Fano (auto)
+- G-Counter | grow-only counter (auto)
+- Harris linked list (auto)
+- KLL sketch | Karnin Lang Liberty sketch (auto)
+- LWW-Element-Set | LWW set | last writer wins element set (auto)
+- Local descriptor table | LDT (auto)
+- Masstree (auto)
+- Morton filter (auto)
+- OR-Set | observed remove set (auto)
+- SP-GiST | space partitioned generalized search tree (auto)
+- SuRF | succinct range filter (auto)
+- Wavelet matrix (auto)
+- Banker's queue (auto)
+- Binary fuse filter (auto)
+- llist (auto)
+- Loop nesting forest (auto)
+- Navigating spreading-out graph | NSG (auto)
+- r-index (auto)
+- Real-time queue (auto)
+- Ribbon filter (auto)
+- Split-ordered list (auto)
+- Theta sketch (auto)
+- Vacuum filter (auto)
+- cpumask (auto)
+- Exception table | extable (auto)
+- lwq (auto)
+- parman (auto)
+- seq_buf (auto)
+- Augmented red-black tree | augmented rbtree (auto)
+- IVF index | inverted file index (auto)
+- MPSC queue | multi-producer single-consumer queue (auto)
+- Michael-Scott queue | MS queue (auto)
+- PN-Counter | positive-negative counter (auto)
+- RCU list | RCU linked list (auto)
+- Interference graph (auto)
+- k-nearest neighbor graph | KNN graph (auto)
+- Persistent vector (auto)
+- Slotted page (auto)
+- objpool (auto)
+- timerqueue (auto)
+- full binary tree | strictly binary tree (auto)
+- ordered linked list (auto)
+- ordered tree (auto)
+- perfect binary tree (auto)
+- Unbalanced binary search tree (auto)
+- Binary expression tree (auto)
+- Bag (auto)
+- Binomial tree (auto)
+- Extended binary tree (auto)
+- Separate chaining | external chaining | chained hashing (auto)
+- forward index (auto)
+- multiway search tree | M-way search tree (auto)
+- jagged array | ragged matrix (auto)
+- Right-threaded binary tree | right-threaded tree (auto)
+- Robin Hood hashing (auto)
+- Bidirectional map (auto)
+- Process control block | PCB (auto)
+- Compressed sparse row | CSR (auto)
+- Timing wheel (auto)
+- d-left hashing | 2-left hashing (auto)
+- Fibonacci tree (auto)
+- SSTable | sorted string table (auto)
+- calendar queue (auto)
+- digital search tree (auto)
+- grid file (auto)
+- hB-tree | holey brick tree (auto)
+- inverse suffix array (auto)
+- inversion list (auto)
+- k²-tree (auto)
+- linear quadtree (auto)
+- monotone priority queue (auto)
+- orthogonal list | orthogonal lists (auto)
+- Ordered Binary Decision Diagram | OBDD (auto)
+- Forest (auto)
+- Fully inverted index | full inverted index (auto)
+- k-way tree (auto)
+- Oriented tree (auto)
+- Complete k-ary tree (auto)
+- Interval union-split-find (auto)
+- LCRS binary tree | LCRS tree (auto)
+- Last-Come First-Served Hashing (auto)
+- invertible Bloom lookup table (auto)
+- Two-choice hashing | 2-choice hashing (auto)
+- Associative container | Associative containers (auto)
+- Block range index (auto)
+- Forwarding information base (auto)
+- Global Descriptor Table | GDT (auto)
+- Interrupt vector table | IVT (auto)
+- Irregular matrix (auto)
+- Kinetic data structure | KDS (auto)
+- M-ary tree (auto)
+- Persistent array (auto)
+- Postings list (auto)
+- Program dependence graph | PDG (auto)
+- Purely functional data structure | Functional data structure (auto)
+- Range query tree (auto)
+- Summed-area table | integral image (auto)
+- Thread control block | TCB (auto)
+- Transposition table (auto)
+- Oblivious data structure (auto)
+- Compressed data structure (auto)
+- File Control Block | FCB (auto)
+- Vamana graph (auto)
+
+## Bit Flip
+- fusion tree
+  note: Fredman & Willard, 1990: beats comparison-sort bounds with word-level parallelism.
+
+## Inbox
+- Min/max k-d tree (suggested: heisenbug)
+- 2–3 heap (suggested: npe)
+- PQ tree (suggested: heisenbug)
+- SPQR tree (suggested: heisenbug)
+- bounded stack (suggested: leak)
+- Dyadic tree (suggested: heisenbug)
+`;export{e as default};

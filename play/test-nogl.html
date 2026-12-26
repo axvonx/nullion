@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head><script>const g=HTMLCanvasElement.prototype.getContext;HTMLCanvasElement.prototype.getContext=function(k,...a){return /webgl/.test(k)?null:g.call(this,k,...a)};
+window.__log=[];for(const k of ["error","warn"]){const w=console[k];console[k]=(...a)=>{__log.push(k+": "+a.map(String).join(" ").slice(0,300));w.apply(console,a)}}
+addEventListener("error",e=>__log.push("thrown: "+(e.message||(e.target&&(e.target.src||e.target.href)))),true);addEventListener("unhandledrejection",e=>__log.push("rejected: "+e.reason));
+window.__raf={};const r=requestAnimationFrame;window.requestAnimationFrame=(f)=>{const m=/(live|cabinet|manual|page|wheel)-[\w-]+\.js/.exec(new Error().stack.split("\n").slice(2,4).join())||["game"];__raf[m[1]||"game"]=(__raf[m[1]||"game"]||0)+1;return r.call(window,f)}</script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A daily computing trivia game: the rarer your answer, the further you unwind" />
+    <meta property="og:title" content="nullion" />
+    <meta property="og:description" content="A daily computing trivia game: the rarer your answer, the further you unwind" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="nullion" />
+    <meta name="twitter:description" content="A daily computing trivia game: the rarer your answer, the further you unwind" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Cpath fill='%23131118' fill-rule='evenodd' d='M4 1h8v1h1v1h1v10h-1v1h-1v1H4v-1H3v-1H2V3h1V2h1zM6 5v6h4V5z'/%3E%3Cpath fill='%23ebe6d6' fill-rule='evenodd' d='M5 2h6v1h1v1h1v8h-1v1h-1v1H5v-1H4v-1H3V4h1V3h1zM5 4v8h6V4z'/%3E%3C/svg%3E"
+    />
+    <title>nullion</title>
+    <script type="module" crossorigin src="./assets/index-DxIbMvbK.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CWNkc11t.css">
+  </head>
+  <body>
+    <div id="app"></div>
+  </body>
+</html>

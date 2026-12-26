@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Nullion test build</title>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#131118;color:#ebe6d6;font:18px/1.45 Georgia,serif}main{max-width:430px;padding:24px}h1{font-size:28px;margin:0 0 8px}button{display:block;width:100%;min-height:56px;margin:12px 0;border:0;background:#dcb669;color:#2b1905;font:700 18px Georgia,serif}button+button{background:#33405c;color:#fff}p{margin:0 0 12px}</style></head><body><main>
+<h1>Nullion test build</h1><p>The new Field Manual, in the real game. It keeps its own save here, apart from nullion.io.</p>
+<button id="many">Play with most creatures found</button><button id="none">Play from nothing found</button>
+<p>Open the manual with the book at the top left.</p>
+<script>
+const go=()=>location.href='play/index.html';
+many.onclick=async()=>{const s=await(await fetch('save.json')).text();localStorage.setItem('nullion.manual.v2',s);localStorage.removeItem('nullion.manual.spread');localStorage.setItem('nullion.intro.seen','{"on":true}');go()};
+none.onclick=()=>{for(const k of Object.keys(localStorage))if(k.startsWith('nullion.'))localStorage.removeItem(k);localStorage.setItem('nullion.intro.seen','{"on":true}');go()};
+</script></main></body></html>
