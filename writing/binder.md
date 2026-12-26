@@ -347,3 +347,11 @@ vars: {numeral}, {title}
 status: draft
 
 Not in Volume {numeral}, {title}
+
+## binder.drawer.unfound
+where: the last drawer when the manual is filed A to Z or by rarity
+when: something visible has not been found
+max: 20
+status: draft
+
+Not found

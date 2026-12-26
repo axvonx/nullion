@@ -186,6 +186,17 @@ export function listedChapters(vol: VolumeId, isFound: (entryId: string) => bool
   return bookChapters(vol, MANUAL_ENTRIES.filter((e) => isListed(e, isFound)));
 }
 
+/** The layer the entry is at home in: its shallowest appearance in its home volume's own layers. */
+export function homeLayer(e: ManualEntry): LayerId {
+  const v = homeVolume(e);
+  return e.sightings.find((s) => v.owns.has(s.layer))!.layer;
+}
+
+/** Whether the entry's rarity figures count days (it is seen in a Daily layer) or runs. */
+export function ratePer(e: ManualEntry): Volume['per'] {
+  return homeVolume(e).per;
+}
+
 /** The number of the entry's home chapter: its shallowest appearance in its home volume's own layers. */
 export function homeChapterNo(e: ManualEntry): string {
   const v = homeVolume(e);
