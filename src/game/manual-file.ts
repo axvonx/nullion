@@ -1,8 +1,8 @@
-import { enforce } from '../core/enforce';
-import { ENDLESS_LAYERS, LAYERS, STACK_ORDER, type LayerId } from '../core/layers';
+import { STACK_ORDER, type LayerId } from '../core/layers';
 import { text } from '../text';
 import { MANUAL_ENTRIES, MANUAL_RARITIES, type ManualEntry, type ManualRarity } from './manual';
-import { chapterNo, isListed } from './manual-book';
+import { chapterNo, isListed, layerName } from './manual-book';
+import { fnv } from './rarity';
 
 /** The Field Manual filed into drawers: by layer, A to Z or rarity. No DOM. */
 
@@ -28,21 +28,30 @@ export interface Drawer {
   entries: ManualEntry[];
 }
 
-// As the binder's chapters have it: a Daily layer goes by its Daily name.
-const LAYER_NAMES = new Map<LayerId, string>([...ENDLESS_LAYERS, ...LAYERS].map((l) => [l.id, l.name]));
-
-export function layerName(layer: LayerId): string {
-  const name = LAYER_NAMES.get(layer);
-  enforce(name, `manual-file: no layer ${layer}`);
-  return name;
-}
-
 const RARITY_IDS = Object.keys(MANUAL_RARITIES) as ManualRarity[];
 
 const bare = (name: string) => name.replace(/^(The|A|An) /, '');
 
-export function byName(a: ManualEntry, b: ManualEntry): number {
+function byName(a: ManualEntry, b: ManualEntry): number {
   return bare(a.name).localeCompare(bare(b.name), 'en');
+}
+
+/** How far down the stack the player first meets it; past the end when no drawer of theirs holds it. */
+function depth(e: ManualEntry, s: Seen): number {
+  const i = STACK_ORDER.findIndex((l) => s.hasReached(l) && e.sightings.some((x) => x.layer === l));
+  return i < 0 ? STACK_ORDER.length : i;
+}
+
+/**
+ * The order of filing and search: found things by name, then the rest. A thing not found is placed by its shallowest
+ * reached layer and a hash of its id, so that where its card lies says nothing of its name.
+ */
+export function inOrder(s: Seen): (a: ManualEntry, b: ManualEntry) => number {
+  return (a, b) => {
+    const found = s.isFound(a.id);
+    if (found !== s.isFound(b.id)) return found ? -1 : 1;
+    return found ? byName(a, b) : depth(a, s) - depth(b, s) || fnv(a.id) - fnv(b.id);
+  };
 }
 
 /** Listed, and found or living in a layer the player has reached. */
@@ -50,10 +59,11 @@ export function visible(e: ManualEntry, s: Seen): boolean {
   return isListed(e, (id) => s.isFound(id)) && (s.isFound(e.id) || e.sightings.some((x) => s.hasReached(x.layer)));
 }
 
-/** A drawer's cards: found things first, by name or rarest first; the rest by name. */
+/** A drawer's cards: found things first, by name or rarest first; then the rest (inOrder). */
 export function order(d: Drawer, by: 'name' | 'rarity', s: Seen): ManualEntry[] {
   const rank = (e: ManualEntry) => (by === 'rarity' && s.isFound(e.id) ? RARITY_IDS.indexOf(e.rarity) : 0);
-  return [...d.entries].sort((a, b) => Number(s.isFound(b.id)) - Number(s.isFound(a.id)) || rank(b) - rank(a) || byName(a, b));
+  const usual = inOrder(s);
+  return [...d.entries].sort((a, b) => Number(s.isFound(b.id)) - Number(s.isFound(a.id)) || rank(b) - rank(a) || usual(a, b));
 }
 
 function drawer(s: Seen, id: string, name: string, entries: ManualEntry[], no = '', sealed = false): Drawer {
@@ -86,7 +96,7 @@ export function drawers(how: Filing, s: Seen, entries: readonly ManualEntry[] = 
 
 /** The pages with a wet stamp, by name. */
 export function unread(s: Seen): ManualEntry[] {
-  return MANUAL_ENTRIES.filter((e) => visible(e, s) && s.isUnread(e.id)).sort(byName);
+  return MANUAL_ENTRIES.filter((e) => visible(e, s) && s.isUnread(e.id)).sort(inOrder(s));
 }
 
 export function sealedCount(s: Seen): number {

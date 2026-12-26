@@ -143,6 +143,18 @@ export interface Spread {
 
 const LAYER_NAMES = new Map<LayerId, string>([...ENDLESS_LAYERS, ...TRUE_ENDLESS_LAYERS, ...LAYERS].map((l) => [l.id, l.name]));
 
+/** The name a layer's chapter goes by: a Daily layer's Daily one. */
+export function layerName(layer: LayerId): string {
+  const name = LAYER_NAMES.get(layer);
+  enforce(name, `manual-book: no layer ${layer}`);
+  return name;
+}
+
+/** Every name players see the layer under: Daily and Endless call some differently (Firmware, UEFI). */
+export function layerAliases(layer: LayerId): string[] {
+  return [...new Set([...ENDLESS_LAYERS, ...TRUE_ENDLESS_LAYERS, ...LAYERS].filter((l) => l.id === layer).map((l) => l.name))];
+}
+
 function chapterNumber(layer: LayerId): string {
   const i = DAILY_IDS.indexOf(layer);
   const no = i >= 0 ? String(i + 1) : ENDLESS_CHAPTER_NO[layer];
@@ -154,11 +166,7 @@ function chapterNumber(layer: LayerId): string {
 export function bookChapters(vol: VolumeId, entries: readonly ManualEntry[] = MANUAL_ENTRIES): Chapter[] {
   const v = volume(vol);
   enforce(isVolumeOpen(vol), `manual-book: Volume ${v.numeral} has no book yet`);
-  const chapters: Chapter[] = v.layers.map((layer) => {
-    const name = LAYER_NAMES.get(layer);
-    enforce(name, `manual-book: no layer ${layer}`);
-    return { no: chapterNumber(layer), layer, name, entries: [], stubs: [] };
-  });
+  const chapters: Chapter[] = v.layers.map((layer) => ({ no: chapterNumber(layer), layer, name: layerName(layer), entries: [], stubs: [] }));
   const byLayer = new Map(chapters.map((c) => [c.layer, c]));
   for (const e of entries) {
     const shown = e.sightings.filter((s) => byLayer.has(s.layer));
@@ -199,8 +207,7 @@ export function ratePer(e: ManualEntry): Volume['per'] {
 
 /** The number of the entry's home chapter: its shallowest appearance in its home volume's own layers. */
 export function homeChapterNo(e: ManualEntry): string {
-  const v = homeVolume(e);
-  return chapterNumber(e.sightings.find((s) => v.owns.has(s.layer))!.layer);
+  return chapterNumber(homeLayer(e));
 }
 
 /** The entry's man tag: its name and its home chapter number, e.g. LOCK-NESS(4) or TURNSTILE(0b). */

@@ -22,8 +22,8 @@ function periodOf(rarity: ManualRarity): number {
   return p;
 }
 
-/** FNV-1a, for hashing ids into the gate. */
-function fnv(s: string): number {
+/** FNV-1a, for hashing ids (into the gate here, and into the manual's order of things not found). */
+export function fnv(s: string): number {
   let h = 0x811c9dc5;
   for (let i = 0; i < s.length; i++) {
     h ^= s.charCodeAt(i);

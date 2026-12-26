@@ -1,7 +1,7 @@
 import { STACK_ORDER, type LayerId } from '../core/layers';
 import { MANUAL_ENTRIES, type ManualEntry } from './manual';
-import { chapterNo, homeLayer } from './manual-book';
-import { byName, layerName, visible, type Seen } from './manual-file';
+import { chapterNo, homeLayer, layerAliases } from './manual-book';
+import { inOrder, visible, type Seen } from './manual-file';
 
 /**
  * The one search of the Field Manual (docs/superpowers/specs/2026-12-25-field-guide-cabinet-design.md, "Finding").
@@ -22,8 +22,12 @@ interface Indexed {
   tag: string[];
   text: string[];
   rumour: string[];
+  /** Rarity and kind, one and many. */
+  sort: string[];
   layers: { layer: LayerId; name: string[]; no: string; home: boolean }[];
 }
+
+const plural = (w: string) => (w.endsWith('y') ? `${w.slice(0, -1)}ies` : `${w}s`);
 
 const INDEX = new WeakMap<ManualEntry, Indexed>();
 
@@ -36,10 +40,11 @@ function indexed(e: ManualEntry): Indexed {
       tag: words(e.manTag.replace(/\(.*\)$/, '') || e.id),
       text: words(`${e.blurb} ${e.note} ${e.bugs ?? ''}`),
       rumour: words(e.rumour ?? ''),
+      sort: [e.rarity, e.kind].flatMap((w) => [w, plural(w)]),
       // Only the stack's layers have drawers: a True Endless sighting has no name or number to search.
       layers: e.sightings
         .filter(({ layer }) => STACK_ORDER.includes(layer))
-        .map(({ layer }) => ({ layer, name: words(layerName(layer)), no: chapterNo(layer), home: layer === home })),
+        .map(({ layer }) => ({ layer, name: layerAliases(layer).flatMap(words), no: chapterNo(layer), home: layer === home })),
     };
     INDEX.set(e, x);
   }
@@ -60,7 +65,7 @@ function near(a: string, b: string): boolean {
   );
 }
 
-/** How well one query word matches `e`; 0 is not at all. */
+/** How well one query word matches `e`; 0 is not at all. With `typos`, a word over three letters may be one edit out. */
 function score(e: ManualEntry, term: string, s: Seen, typos: boolean): number {
   const x = indexed(e);
   const found = s.isFound(e.id);
@@ -69,22 +74,23 @@ function score(e: ManualEntry, term: string, s: Seen, typos: boolean): number {
   const up = (v: number) => {
     best = Math.max(best, v);
   };
-  for (const l of x.layers) {
-    if (!s.hasReached(l.layer) && !(found && s.hasLayer(e.id, l.layer))) continue;
+  const layers = x.layers.filter((l) => s.hasReached(l.layer) || (found && s.hasLayer(e.id, l.layer)));
+  for (const l of layers) {
     if (l.no === term) up(70);
     if (starts(l.name)) up(l.home ? 34 : 24);
   }
-  if (!found) {
-    if (starts(x.rumour)) up(12);
-    return best;
+  if (found) {
+    if (x.name.includes(term)) up(80);
+    else if (starts(x.name)) up(60);
+    if (starts(x.tag)) up(50);
+    if (term.length > 2 && starts(x.sort)) up(45);
+    if (term.length > 2 && x.name.some((w) => w.includes(term))) up(25);
+    if (term.length > 2 && starts(x.text)) up(10);
+  } else if (starts(x.rumour)) up(12);
+  if (!best && typos && term.length > 3) {
+    const forgiving = [...(found ? [...x.name, ...x.tag, ...x.sort] : x.rumour), ...layers.flatMap((l) => l.name)];
+    if (forgiving.some((w) => near(w, term))) up(18);
   }
-  if (x.name.includes(term)) up(80);
-  else if (starts(x.name)) up(60);
-  if (starts(x.tag)) up(50);
-  if (term === e.rarity || term === e.kind || term === `${e.kind}s`) up(45);
-  if (term.length > 2 && x.name.some((w) => w.includes(term))) up(25);
-  if (term.length > 2 && starts(x.text)) up(10);
-  if (!best && typos && term.length > 3 && x.name.some((w) => near(w, term))) up(18);
   return best;
 }
 
@@ -95,7 +101,8 @@ export function search(q: string, s: Seen, entries: readonly ManualEntry[] = MAN
   const from = entries.filter(
     (e) => visible(e, s) && !(asked.includes('missing') && s.isFound(e.id)) && !(asked.includes('found') && !s.isFound(e.id)),
   );
-  if (!terms.length) return from.sort(byName);
+  const usual = inOrder(s);
+  if (!terms.length) return from.sort(usual);
   const whole = terms.join(' ');
   const rank = (typos: boolean) =>
     from.flatMap((e) => {
@@ -111,5 +118,5 @@ export function search(q: string, s: Seen, entries: readonly ManualEntry[] = MAN
     });
   let hits = rank(false);
   if (!hits.length) hits = rank(true);
-  return hits.sort((a, b) => b.sum - a.sum || byName(a.e, b.e)).map((h) => h.e);
+  return hits.sort((a, b) => b.sum - a.sum || usual(a.e, b.e)).map((h) => h.e);
 }

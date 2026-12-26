@@ -112,6 +112,49 @@ describe('order in a drawer', () => {
   });
 });
 
+describe('the order of things not found', () => {
+  const drawer = (entries: ManualEntry[]) => ({ id: 'x', no: '', name: '', sealed: false, unread: false, entries });
+  const pair = (first: string, second: string) => [
+    { ...entry('golem-firmware'), id: 'one', name: first },
+    { ...entry('golem-firmware'), id: 'two', name: second },
+  ];
+  it('goes by neither name nor rarity', () => {
+    const got = ids(order(drawer(pair('Aardvark', 'Zebra')), 'name', none));
+    expect(ids(order(drawer(pair('Zebra', 'Aardvark')), 'name', none))).toEqual(got);
+    expect(ids(order(drawer(pair('Aardvark', 'Zebra').reverse()), 'rarity', none))).toEqual(got);
+    // One of the two namings has the names running against the order.
+    const names = [pair('Aardvark', 'Zebra'), pair('Zebra', 'Aardvark')].map((p) => order(drawer(p), 'name', none).map((e) => e.name));
+    expect(names).toContainEqual(['Zebra', 'Aardvark']);
+  });
+  it('goes by the shallowest reached layer first', () => {
+    const two = drawer([entry('crit-sentinel'), entry('golem-firmware')]);
+    expect(ids(order(two, 'name', none))).toEqual(['golem-firmware', 'crit-sentinel']); // kernel is above firmware
+    const s = seen([], ['firmware']);
+    expect(ids(order(two, 'name', s)).sort()).toEqual(['crit-sentinel', 'golem-firmware']);
+  });
+  it('does not follow the names over the whole registry', () => {
+    const lying = drawers('name', none).at(-1)!.entries;
+    const depth = (e: ManualEntry) => STACK_ORDER.findIndex((l) => e.sightings.some((x) => x.layer === l));
+    let pairs = 0;
+    let rising = 0;
+    for (let i = 1; i < lying.length; i++) {
+      const [a, b] = [lying[i - 1]!, lying[i]!];
+      expect(depth(a)).toBeLessThanOrEqual(depth(b));
+      if (depth(a) !== depth(b)) continue;
+      pairs++;
+      if (a.name.replace(/^(The|A|An) /, '').localeCompare(b.name.replace(/^(The|A|An) /, ''), 'en') < 0) rising++;
+    }
+    expect(pairs).toBeGreaterThan(500);
+    expect(rising / pairs).toBeGreaterThan(0.4);
+    expect(rising / pairs).toBeLessThan(0.6);
+  });
+  it('is the same on every call, however the entries come in', () => {
+    const lying = () => ids(drawers('name', none).at(-1)!.entries);
+    expect(lying()).toEqual(lying());
+    expect(ids(drawers('name', none, [...MANUAL_ENTRIES].reverse()).at(-1)!.entries)).toEqual(lying());
+  });
+});
+
 it('is satisfied by the manual store', () => {
   const store: Seen = new ManualStore(openStore(null, false));
   expect(sealedCount(store)).toBe(STACK_ORDER.length - 2);
