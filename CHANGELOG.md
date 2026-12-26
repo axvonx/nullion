@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.38.0-alpha — 2026-12-25
+
 - The Field Manual is drawers now: one for each layer of Daily and Endless together, a wheel to choose, and creatures you can turn. (minor)
 - A finder for the Field Manual: / or Ctrl/⌘ + K. (minor)
 - Title, on short phones: the whole Field Manual button can be pressed; the wordmark's empty margin lay over the middle of it. (patch)
