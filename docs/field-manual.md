@@ -181,7 +181,7 @@ current approved `writing/manual/**/*.md` entries (names, blurbs, notes) are sca
   appearance in a layer with a room shows what stands there (`castKeyOf` in `src/game/manual.ts`); any other keeps its 2D
   drawing. After a room's cast changes, run `scripts/world3d/cast.mjs`, then `scripts/world3d/prop-stills.mjs` (draws the
   props and the 2D game's own critters from the rooms), then `scripts/world3d/plates.py --sheet out.png`, and look at the
-  sheet.
+  sheet. Their models, which can be turned, come after the stills: `scripts/world3d/models.mjs`, then `scripts/world3d/reach.mjs`.
 - **What the volumes list** (`isListed` in `src/game/manual-book.ts`): pages of what the rooms hold, and any page already
   logged. An old page that is neither is left out until it is logged. The save is never touched.
 

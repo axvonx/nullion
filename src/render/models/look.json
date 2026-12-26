@@ -1,6 +1,9 @@
 {
  "outline": [7, 8, 14],
  "solid": 127,
+ "picture": { "w": 150, "h": 120 },
+ "canvas": { "w": 246, "h": 200 },
+ "camera": { "away": 12, "near": 0.1, "far": 50 },
  "lamps": {
   "key": { "colour": "#fff2dc", "strength": 2.6, "at": [2, 4, 3.5] },
   "rim": { "colour": "#7fa8ff", "strength": 0.7, "at": [-3, 2, -2] },

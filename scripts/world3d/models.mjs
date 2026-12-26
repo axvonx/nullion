@@ -7,6 +7,7 @@
 //   a model starts from the camera and the moment of its picture.
 // --sheet: a picture of all that was drawn, one file a layer (<png>-<layer>.png): the still, the model just so, and its four sides.
 // With some layers named, the others keep what they have. If they have nothing to keep, or the shared file has changed, it stops: pack all.
+// Then run reach.mjs for the same layers: it measures how much room their models take to turn (`room`, `fit`), which this leaves out.
 //
 // Each key of cast.json goes in one pack, that of the layer its still was drawn in:
 //   a new critter is its drawing (props3t/critters/manifest.json), in its home layer; its still was made from the drawing alone;
@@ -19,7 +20,8 @@
 // the share of its height that shows, from the bottom (its cable is cut there). `secs`: how long its motion's loop is, 0 where
 // it has none to speak of (props, the 2D game's own); every tick takes any number of seconds.
 // To draw one, turn the camera and the lamps round it, not the thing itself: some drawings work out ropes and light where they stand.
-// drawAll does, and its middle() says about which point. From another side some are wider than `half` allows for, and are cut.
+// drawAll does, and its middle() says about which point; the game's own is src/render/models/look.ts, on a wider picture. From another
+// side some are wider than `half` allows for, and here they are cut.
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import os from 'node:os';
@@ -289,8 +291,8 @@ async function drawAll(look, texts, want) {
   }
   function shot(m, view, mid, yaw, at) {
     const dir = from(yaw, view.pitch);
-    const cam = new T.OrthographicCamera((-view.half * w) / h, (view.half * w) / h, view.half, -view.half, 0.1, 50); // the sketches' own: which of two faces in one place wins depends on it
-    cam.position.copy(dir).multiplyScalar(12).add(mid);
+    const cam = new T.OrthographicCamera((-view.half * w) / h, (view.half * w) / h, view.half, -view.half, look.camera.near, look.camera.far); // the sketches' own: which of two faces in one place wins depends on it
+    cam.position.copy(dir).multiplyScalar(look.camera.away).add(mid);
     cam.lookAt(mid);
     const box = view.keep && new T.Box3().setFromObject(m.object);
     gl.clippingPlanes = view.keep ? [new T.Plane(new T.Vector3(0, -1, 0), box.min.y + view.keep * (box.max.y - box.min.y))] : [];

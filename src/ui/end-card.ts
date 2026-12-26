@@ -9,7 +9,7 @@ import { layerAt, layerIndexAt, layersFor, rulesFor } from '../core/modes';
 import { TIER_IDS, TIERS, type TierId } from '../core/tiers';
 import type { Game, Round } from '../game/game';
 import { manualStore } from '../game/manual';
-import { specimenPhoto } from './binder/binder';
+import { specimenPhoto } from './manual/plate';
 import { hudBookSvg } from './manual-icon';
 import { buildShareText, deliverShare, glyphLine, siteUrl } from '../game/share';
 import type { StatsOutcome } from '../game/stats';

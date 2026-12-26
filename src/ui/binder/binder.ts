@@ -29,17 +29,13 @@ import {
 import { castKeyOf, MANUAL_RARITIES, manualEntryById, manualStore, type ManualEntry, type ManualSighting } from '../../game/manual';
 import { formatRate, shownRate } from '../../game/rarity';
 import { reducedMotion } from '../../looks';
-import { CritterSystem } from '../../render/critters';
 import { LAYER_ART } from '../../layers';
-import { drawEntity, setPaint } from '../../render/v4/kit';
-import { V4_LIBRARIES } from '../../render/v4/libraries';
-import { drawTopicProp, TOPIC_PROPS } from '../../render/v4/topics';
 import { GLYPH_H, GLYPH_W, SPACE_W, WATERMARK_GLYPHS, lineWidth } from '../../render/v4/watermark';
 import { CELL_H, CELL_W, GLYPHS, WORDMARK_OUTLINE, drawGlyph, layoutWord } from '../wordmark';
 import { text } from '../../text';
 import { sqSep } from '../dom';
+import { plateCanvas } from '../manual/plate';
 import { toCss } from '../ui-scale';
-import castPlates from './cast-plates.json';
 
 /**
  * The Field Manual as an archive ring binder of manual pages (docs/field-manual.md). Layout comes from the pure
@@ -195,127 +191,6 @@ const el = <K extends keyof HTMLElementTagNameMap>(tag: K, cls?: string, text?: 
   if (text !== undefined) e.textContent = text;
   return e;
 };
-
-const portraits = new CritterSystem();
-
-/** A sprite to draw on a plate: its native size and a draw call at time t. */
-interface Sprite {
-  w: number;
-  h: number;
-  draw(ctx: CanvasRenderingContext2D, t: number): void;
-  /** A still that is still loading: `draw` does nothing before it is there. */
-  image?: HTMLImageElement;
-}
-
-/** Stills of the 3D rooms' cast, by key: their sizes, then where each was cut from (scripts/world3d/plates.py). The pictures are in public/cast/. */
-const CAST_PLATES = castPlates as unknown as Readonly<Record<string, readonly [w: number, h: number, x: number, y: number, at: number]>>;
-const castImages = new Map<string, HTMLImageElement>();
-/** A cast member's still, fetched when a page first shows it. One that failed to arrive is asked for again next time. */
-function castImage(key: string): HTMLImageElement {
-  let img = castImages.get(key);
-  if (!img) {
-    img = new Image();
-    castImages.set(key, img);
-    img.addEventListener('error', () => {
-      castImages.delete(key);
-      console.warn(`binder: the plate ${key} did not load`);
-    });
-    img.src = `${import.meta.env.BASE_URL}cast/${key}.webp`;
-  }
-  return img;
-}
-
-/** All of it: an image knows its width as soon as its first bytes are in, and draws nothing yet. */
-const isLoaded = (img: HTMLImageElement) => img.complete && img.naturalWidth > 0;
-
-/** What a page shows of a 3D room's critter or prop: its still. */
-function castSprite(key: string): Sprite {
-  const size = CAST_PLATES[key];
-  enforce(size, `binder: cast ${key} has no plate (scripts/world3d/plates.py)`);
-  const image = castImage(key);
-  return { w: size[0], h: size[1], image, draw: (ctx) => void (isLoaded(image) && ctx.drawImage(image, 0, 0)) };
-}
-
-/** What a 3D room holds shows as it stands there; the rest is the 2D world's own drawing. */
-function spriteFor(s: ManualSighting): Sprite | undefined {
-  const cast = castKeyOf(s);
-  if (cast) return castSprite(cast);
-  if (s.entityId) {
-    const lib = V4_LIBRARIES[s.layer];
-    const def = lib.near.find((d) => d.id === s.entityId) ?? lib.anchors.find((d) => d.id === s.entityId);
-    enforce(def, `binder: ${s.layer}:${s.entityId} is not in V4_LIBRARIES`);
-    const [w, h] = def.sizes[0]!;
-    return {
-      w,
-      h,
-      draw: (ctx, t) => {
-        setPaint(LAYER_ART[s.layer].palette, undefined);
-        drawEntity(ctx, def, 0, 1, 0, 0, false, t);
-      },
-    };
-  }
-  if (s.critterLayer) {
-    const layer = s.critterLayer;
-    return { w: 26, h: 22, draw: (ctx, t) => portraits.portrait(ctx, layer, false, 8, 10, t) };
-  }
-  if (s.topicId) {
-    const tp = TOPIC_PROPS.find((p) => p.id === s.topicId);
-    enforce(tp, `binder: unknown topic prop ${s.topicId}`);
-    return {
-      w: 36,
-      h: 26,
-      draw: (ctx, t) => {
-        setPaint(LAYER_ART[s.layer].palette, undefined);
-        drawTopicProp(ctx, tp, 36, 26, 0, 0, t, 0);
-      },
-    };
-  }
-  return undefined;
-}
-
-/** A still "photo" of a logged appearance (its frame at t = 0), fitting maxW × maxH CSS px: the end card's strip. */
-export function specimenPhoto(entryId: string, layer: LayerId, maxW: number, maxH: number): HTMLCanvasElement {
-  const entry = manualEntryById(entryId);
-  enforce(entry, `specimenPhoto: unknown entry ${entryId}`);
-  const s = entry.sightings.find((x) => x.layer === layer);
-  enforce(s, `specimenPhoto: ${entryId} has no appearance in ${layer}`);
-  enforce(spriteFor(s), `specimenPhoto: ${entryId} in ${layer} has nothing to draw`);
-  return plateCanvas(s, maxW, maxH, 'sprite', new Set());
-}
-
-/** A canvas showing `s` at an integer scale that fits maxW × maxH CSS px; silhouettes are flat ink. */
-function plateCanvas(s: ManualSighting, maxW: number, maxH: number, mode: 'sprite' | 'silhouette', live: Set<() => void>): HTMLCanvasElement {
-  const sp = spriteFor(s);
-  const c = el('canvas', sp?.image ? 'bd-px bd-still' : 'bd-px');
-  if (!sp) return c;
-  c.width = sp.w;
-  c.height = sp.h;
-  const fit = Math.min(maxW / sp.w, maxH / sp.h);
-  // Integer upscale keeps pixels crisp; a sprite bigger than its box (an anchor in a figure thumbnail) shrinks to fit.
-  // A still is ten times a sprite's size, so it snaps to the screen's own pixels instead.
-  const dpr = sp.image ? window.devicePixelRatio || 1 : 1;
-  const k = fit * dpr >= 1 ? Math.floor(fit * dpr) / dpr : fit;
-  c.style.width = `${Math.floor(sp.w * k)}px`;
-  c.style.height = `${Math.floor(sp.h * k)}px`;
-  const ctx = c.getContext('2d');
-  if (!ctx) return c;
-  ctx.imageSmoothingEnabled = false;
-  const paint = (t: number) => {
-    ctx.clearRect(0, 0, sp.w, sp.h);
-    sp.draw(ctx, t);
-    if (mode === 'silhouette') {
-      ctx.globalCompositeOperation = 'source-in';
-      ctx.fillStyle = '#3a3a42';
-      ctx.fillRect(0, 0, sp.w, sp.h);
-      ctx.globalCompositeOperation = 'source-over';
-    }
-  };
-  paint(0);
-  if (sp.image) {
-    if (!isLoaded(sp.image)) sp.image.addEventListener('load', () => paint(0), { once: true });
-  } else if (mode === 'sprite' && !reducedMotion()) live.add(() => paint(performance.now() / 1000));
-  return c;
-}
 
 export class FieldManualBinder {
   readonly el: HTMLElement;

@@ -5,8 +5,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-/** outline: its colour; solid: a pixel with more alpha than this is part of the thing; lamps: each one's colour, strength and place. */
-const LOOK = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, '../../src/render/models/look.json'), 'utf8'));
+/** outline: its colour; solid: a pixel with more alpha than this is part of the thing; camera: how far off it stands, and the depths it sees; lamps: each one's colour, strength and place. */
+export const LOOK = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, '../../src/render/models/look.json'), 'utf8'));
 
 /** A room's M(name, options): one material for each colour name and options. A prop glows a little in its own colour, as much as in its room (the props kit's M). */
 export function rampMaterials({ THREE, K, room, ramps, glow, band }) {
@@ -55,4 +55,4 @@ function outlined(drawn, w, h, look) {
 }
 
 /** All of it as an expression to put in a page's script. */
-export const lookInPage = `((look) => ({ rampMaterials: ${rampMaterials}, lampsOf: (THREE, light) => (${lampsOf})(THREE, look, light), outlined: (drawn, w, h) => (${outlined})(drawn, w, h, look) }))(${JSON.stringify(LOOK)})`;
+export const lookInPage = `((look) => ({ camera: look.camera, rampMaterials: ${rampMaterials}, lampsOf: (THREE, light) => (${lampsOf})(THREE, look, light), outlined: (drawn, w, h) => (${outlined})(drawn, w, h, look) }))(${JSON.stringify(LOOK)})`;

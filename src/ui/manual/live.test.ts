@@ -1,0 +1,242 @@
+// @vitest-environment happy-dom
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import type { Model } from '../../render/models/files';
+import type { ModelLook } from '../../render/models/look';
+import { DEFAULT_PREFS, prefs } from '../../prefs';
+import castPlates from '../binder/cast-plates.json';
+import { LivePlate } from './live';
+
+const A = 'ant-libraries', B = 'angler-browser';
+const moment = (key: keyof typeof castPlates) => castPlates[key][4]!;
+const view = { yaw: 0.55, pitch: 0.32, half: 1, cx: 0, cy: 0.5, light: 1 };
+const model = (key: keyof typeof castPlates, moves = true) => ({ object: {}, secs: moves ? 4 : 0, at: moment(key), view, ...(moves && { tick: () => undefined }) }) as unknown as Model;
+
+/** A promise settled by hand. */
+function later<T>() {
+  let ok!: (v: T) => void, no!: (e: Error) => void;
+  const promise = new Promise<T>((a, b) => ((ok = a), (no = b)));
+  return { promise, ok, no };
+}
+/** Whatever was promised has been heard. */
+const heard = () => new Promise((r) => setTimeout(r, 0));
+
+let frames: Map<number, FrameRequestCallback>, clock: number;
+/** Lets every frame asked for so far happen, `ms` after the last. */
+function frame(ms = 16) {
+  clock += ms;
+  const now = [...frames.values()];
+  frames.clear();
+  for (const f of now) f(clock);
+}
+/** A look that notes what it is asked to draw. */
+function fakeLook() {
+  const drawn: { model: Model; yaw: number; pitch: number; seconds: number }[] = [];
+  const look = { lost: false, dispose: vi.fn(), draw: (m: Model, yaw: number, pitch: number, seconds: number) => void drawn.push({ model: m, yaw, pitch, seconds }) };
+  return { drawn, look, as: look as unknown as ModelLook };
+}
+/** A plate that shows `m` live, one frame in. */
+async function live(m: Model, key = A) {
+  const l = fakeLook(), plate = new LivePlate({ load: () => Promise.resolve(m), look: () => Promise.resolve(l.as) });
+  plate.show(key, 'an ant');
+  await heard();
+  frame();
+  return { plate, ...l };
+}
+const still = (p: LivePlate) => p.el.querySelector('img')!, canvas = (p: LivePlate) => p.el.querySelector('canvas')!;
+const point = (p: LivePlate, type: string, x: number, at: number) => {
+  const e = new PointerEvent(type, { clientX: x, clientY: 0, pointerId: 1, button: 0, bubbles: true });
+  Object.defineProperty(e, 'timeStamp', { value: at });
+  p.el.dispatchEvent(e);
+};
+
+beforeEach(() => {
+  frames = new Map();
+  clock = 1000;
+  let n = 0;
+  vi.stubGlobal('requestAnimationFrame', (f: FrameRequestCallback) => (frames.set(++n, f), n));
+  vi.stubGlobal('cancelAnimationFrame', (id: number) => void frames.delete(id));
+  HTMLCanvasElement.prototype.getContext = (() => ({})) as never; // happy-dom has no canvas
+  prefs.set({ ...DEFAULT_PREFS, motion: 'full' });
+});
+afterEach(() => {
+  vi.unstubAllGlobals();
+  vi.restoreAllMocks();
+});
+
+describe('a plate that comes alive', () => {
+  it('shows the still first, then the model in its place', async () => {
+    const m = model(A), got = later<Model>(), l = fakeLook();
+    const plate = new LivePlate({ load: () => got.promise, look: () => Promise.resolve(l.as) });
+    plate.show(A, 'an ant');
+    await heard();
+    expect(plate.state).toBe('still');
+    expect(plate.el.getAttribute('aria-label')).toBe('an ant');
+    expect(still(plate).src).toContain(`cast/${A}.webp`);
+    expect([still(plate).hidden, canvas(plate).hidden]).toEqual([false, true]);
+    expect(frames.size).toBe(0);
+
+    got.ok(m);
+    await heard();
+    expect(plate.state).toBe('still'); // until it is drawn
+    frame();
+    expect(plate.state).toBe('live');
+    expect([still(plate).hidden, canvas(plate).hidden]).toEqual([true, false]);
+    expect(l.drawn).toEqual([{ model: m, yaw: view.yaw, pitch: view.pitch, seconds: moment(A) }]);
+    frame(16);
+    expect(l.drawn[1]!.seconds).toBeCloseTo(moment(A) + 0.016);
+  });
+
+  it('does not draw a model that arrives after another was asked for', async () => {
+    const a = later<Model>(), got = later<Model>(), l = fakeLook(), b = model(B);
+    const plate = new LivePlate({ load: (k) => (k === A ? a : got).promise, look: () => Promise.resolve(l.as) });
+    plate.show(A, 'an ant');
+    plate.show(B, 'an angler');
+    a.ok(model(A));
+    await heard();
+    frame();
+    expect(l.drawn).toEqual([]);
+    expect(plate.state).toBe('still');
+    got.ok(b);
+    await heard();
+    frame();
+    expect(l.drawn.map((d) => d.model)).toEqual([b]);
+  });
+
+  it('does not draw after dispose', async () => {
+    const got = later<Model>(), l = fakeLook();
+    const plate = new LivePlate({ load: () => got.promise, look: () => Promise.resolve(l.as) });
+    plate.show(A, 'an ant');
+    await heard();
+    plate.dispose();
+    got.ok(model(A));
+    await heard();
+    expect(frames.size).toBe(0);
+    expect(l.drawn).toEqual([]);
+    expect(l.look.dispose).toHaveBeenCalledOnce();
+
+    const playing = await live(model(A)); // and one that was moving stops
+    expect(frames.size).toBe(1);
+    playing.plate.dispose();
+    expect(frames.size).toBe(0);
+  });
+
+  it.each(['the file', 'WebGL'])('keeps the still when %s fails, and says so once', async (what) => {
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => undefined), l = fakeLook(), no = () => Promise.reject(new Error(`no ${what}`));
+    const plate = new LivePlate(what === 'WebGL' ? { load: () => Promise.resolve(model(A)), look: no } : { load: no, look: () => Promise.resolve(l.as) });
+    for (let n = 0; n < 2; n++) {
+      plate.show(A, 'an ant');
+      await heard();
+      expect(frames.size).toBe(0);
+      expect(plate.state).toBe('still');
+      expect(still(plate).hidden).toBe(false);
+    }
+    expect(warn).toHaveBeenCalledOnce();
+    expect(String(warn.mock.calls[0])).toContain(`no ${what}`);
+  });
+
+  it('goes back to the still when the context is lost', async () => {
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => undefined);
+    const { plate, look, drawn } = await live(model(A));
+    look.lost = true;
+    frame();
+    expect(plate.state).toBe('still');
+    expect([still(plate).hidden, canvas(plate).hidden]).toEqual([false, true]);
+    expect(drawn).toHaveLength(1);
+    expect(frames.size).toBe(0);
+    expect(warn).toHaveBeenCalledOnce();
+  });
+
+  it('asks for no frames when nothing moves', async () => {
+    const { plate, drawn } = await live(model(A, false));
+    expect(plate.state).toBe('live');
+    expect(frames.size).toBe(0);
+    plate.turn(0.2);
+    expect(frames.size).toBe(1);
+    frame();
+    expect(frames.size).toBe(0);
+    expect(drawn).toHaveLength(2);
+  });
+
+  it('says how much room it needs before the model is here, and its box is that large', () => {
+    vi.stubGlobal('devicePixelRatio', 2);
+    const plate = new LivePlate({ load: () => new Promise(() => undefined), look: () => new Promise(() => undefined) });
+    plate.fit(300, 240);
+    plate.show(A, 'an ant');
+    const { w, h } = plate.room, [sw, sh] = castPlates[A] as [number, number];
+    expect(w).toBeGreaterThanOrEqual(sw);
+    expect(h).toBeGreaterThanOrEqual(sh);
+    const k = parseFloat(plate.el.style.width) / w;
+    expect(k * 2).toBe(Math.floor(Math.min(300 / w, 240 / h) * 2)); // each pixel a whole number of the screen's
+    expect(parseFloat(plate.el.style.height)).toBeCloseTo(h * k);
+  });
+
+  it("holds the still's moment under reduced motion, and still turns", async () => {
+    prefs.set({ ...DEFAULT_PREFS, motion: 'reduced' });
+    const { plate, drawn } = await live(model(A));
+    expect(frames.size).toBe(0);
+    plate.turn(0.5);
+    frame(500);
+    expect(frames.size).toBe(0);
+    expect(drawn.map((d) => d.seconds)).toEqual([moment(A), moment(A)]);
+    expect(drawn[1]!.yaw).toBeCloseTo(view.yaw - 0.5); // the eye goes left round it: it turns to the right
+  });
+});
+
+describe('turning it by hand', () => {
+  const turned = (drawn: { yaw: number }[]) => view.yaw - drawn.at(-1)!.yaw;
+
+  it('turns one radian for 100 pixels, then runs on for half a second', async () => {
+    const { plate, drawn } = await live(model(A, false));
+    point(plate, 'pointerdown', 0, 0);
+    for (let n = 1; n <= 10; n++) point(plate, 'pointermove', n * 10, n * 16);
+    frame();
+    expect(turned(drawn)).toBeCloseTo(1);
+    point(plate, 'pointerup', 100, 160);
+    for (let n = 0; n < 40; n++) frame();
+    expect(turned(drawn)).toBeCloseTo(1 + (6.25 * 0.5) / 2); // from 6.25 radians a second evenly down to none
+    expect(frames.size).toBe(0);
+  });
+
+  it('stays where it is let go of when the finger had stopped, and under reduced motion', async () => {
+    for (const [motion, wait] of [['full', 200], ['reduced', 0]] as const) {
+      prefs.set({ ...DEFAULT_PREFS, motion });
+      const { plate, drawn } = await live(model(A, false));
+      point(plate, 'pointerdown', 0, 0);
+      point(plate, 'pointermove', 50, 40);
+      point(plate, 'pointerup', 50, 40 + wait);
+      for (let n = 0; n < 5; n++) frame();
+      expect(turned(drawn), motion).toBeCloseTo(0.5);
+    }
+  });
+
+  it('faces the front again on a double tap, the short way round', async () => {
+    const { plate, drawn } = await live(model(A, false));
+    plate.turn(Math.PI * 2 - 0.4);
+    for (const at of [1000, 1200]) {
+      point(plate, 'pointerdown', 5, at);
+      point(plate, 'pointerup', 5, at + 40);
+    }
+    frame();
+    frame();
+    expect(turned(drawn)).toBeGreaterThan(-0.41);
+    expect(turned(drawn)).toBeLessThan(0);
+    for (let n = 0; n < 40; n++) frame();
+    expect(turned(drawn)).toBeCloseTo(0);
+    expect(frames.size).toBe(0);
+  });
+
+  it('turns 15 degrees on the left and right keys, and leaves them alone while it is a still', async () => {
+    const { plate, drawn } = await live(model(A, false));
+    const press = (key: string) => plate.el.dispatchEvent(new KeyboardEvent('keydown', { key, bubbles: true, cancelable: true }));
+    expect(press('ArrowRight')).toBe(false); // taken: the page does not turn too
+    frame();
+    expect(turned(drawn)).toBeCloseTo(Math.PI / 12);
+    press('ArrowLeft');
+    press('ArrowLeft');
+    frame();
+    expect(turned(drawn)).toBeCloseTo(-Math.PI / 12);
+    plate.show(null, '');
+    expect(press('ArrowRight')).toBe(true);
+    expect(plate.el.hidden).toBe(true);
+  });
+});
