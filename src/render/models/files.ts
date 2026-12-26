@@ -2,6 +2,7 @@ import type { Object3D } from 'three';
 import { enforce } from '../../core/enforce';
 import type { LayerId } from '../../core/layers';
 import castPlates from '../../ui/binder/cast-plates.json';
+import { arrives, Missing } from './missing';
 import manifest from './models.json';
 
 /**
@@ -31,17 +32,17 @@ export interface Model {
   /** The moment of its still. */
   at: number;
   view: View;
-  /** How small it is drawn from the side where it would not fit, if there is one (scripts/world3d/reach.mjs). */
-  fit?: number;
+  /** How small it is drawn from its sides, and tilted, where it would not fit otherwise (scripts/world3d/reach.mjs). */
+  fit?: readonly [side: number, tilt: number];
 }
 
 interface Packed {
   layer: LayerId;
   secs: number;
   view: View;
-  /** The room it takes over a full turn, in pixels: width and height, about the middle of its picture. */
-  room: readonly [w: number, h: number];
-  fit?: number;
+  /** The room it takes, in pixels about the middle of its picture (scripts/world3d/reach.mjs). */
+  room: readonly [w: number, h: number, tilted: number];
+  fit?: Model['fit'];
 }
 const MODELS = manifest.models as unknown as Readonly<Record<string, Packed>>;
 const PACKS = manifest.packs as Readonly<Partial<Record<LayerId, string>>>;
@@ -49,17 +50,29 @@ const MOMENTS = castPlates as unknown as Readonly<Record<string, readonly number
 
 export const hasModel = (key: string): boolean => Object.hasOwn(MODELS, key);
 
-/** The room a model takes over a full turn and all of its motion, in pixels of its picture, about the picture's middle. Known before it is loaded. */
-export function modelRoom(key: string): { w: number; h: number } {
+/** In pixels of a picture, about its middle: w x h is what a thing takes to turn all the way round, `tilted` its height when a mouse tilts it too. */
+export interface Room {
+  w: number;
+  h: number;
+  tilted: number;
+}
+/** The room a model takes over all of its motion. Known before it is loaded. */
+export function modelRoom(key: string): Room {
   const m = MODELS[key];
   enforce(m, `models: no model of ${key}`);
-  return { w: m.room[0], h: m.room[1] };
+  const [w, h, tilted] = m.room;
+  return { w, h, tilted };
 }
 
 type Made = Pick<Model, 'object' | 'tick' | 'post'>;
 type Pack = Readonly<Record<string, () => Made>>;
 
 const files = new Map<string, Promise<unknown>>();
+async function text(name: string): Promise<string> {
+  const r = await fetch(`${import.meta.env.BASE_URL}models/${name}`);
+  if (!r.ok) throw new Missing(`models: ${name}: ${r.status}`);
+  return r.text();
+}
 /**
  * What a file hands over. It is fetched and then run from memory, as the rooms are: a browser may remember a failed import(url) for good,
  * and this one has to be asked for again next time.
@@ -68,9 +81,7 @@ function run<T>(name: string): Promise<T> {
   const had = files.get(name);
   if (had) return had as Promise<T>;
   const p = (async () => {
-    const r = await fetch(`${import.meta.env.BASE_URL}models/${name}`);
-    if (!r.ok) throw new Error(`models: ${name}: ${r.status}`);
-    const url = URL.createObjectURL(new Blob([await r.text()], { type: 'text/javascript' }));
+    const url = URL.createObjectURL(new Blob([await arrives(text(name), name)], { type: 'text/javascript' }));
     try {
       return ((await import(/* @vite-ignore */ url)) as { default: T }).default;
     } finally {
@@ -86,13 +97,13 @@ let env: Promise<unknown> | null = null;
 /** What every pack is handed: the code they share, given three.js. */
 function shared(): Promise<unknown> {
   if (!env) {
-    env = Promise.all([import('three'), run<(three: unknown) => unknown>(manifest.shared)]).then(([three, make]) => make(three));
+    env = Promise.all([arrives(import('three'), 'three.js'), run<(three: unknown) => unknown>(manifest.shared)]).then(([three, make]) => make(three));
     env.catch(() => (env = null));
   }
   return env;
 }
 
-/** A new model of a cast member. A file that did not arrive rejects, and is asked for again next time. */
+/** A new model of a cast member. Rejects with Missing when a file did not arrive; it is asked for again next time. */
 export async function loadModel(key: string): Promise<Model> {
   const m = MODELS[key], at = MOMENTS[key]?.[4];
   enforce(m, `models: no model of ${key}`);

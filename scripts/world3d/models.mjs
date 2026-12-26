@@ -20,8 +20,7 @@
 // the share of its height that shows, from the bottom (its cable is cut there). `secs`: how long its motion's loop is, 0 where
 // it has none to speak of (props, the 2D game's own); every tick takes any number of seconds.
 // To draw one, turn the camera and the lamps round it, not the thing itself: some drawings work out ropes and light where they stand.
-// drawAll does, and its middle() says about which point; the game's own is src/render/models/look.ts, on a wider picture. From another
-// side some are wider than `half` allows for, and here they are cut.
+// the game's ModelLook does (src/render/models/look.ts), says about which point, and draws the sheets and the comparison here too.
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import os from 'node:os';
@@ -31,7 +30,7 @@ import { gzipSync } from 'node:zlib';
 import { rolldown } from 'rolldown'; // not in package.json: it comes with vite, and the owner wants no new dependency
 import { parseAst } from 'rolldown/parseAst';
 import { minify } from 'vite';
-import { lookInPage, rampMaterials } from './look.mjs';
+import { gameLook, LOOK, rampMaterials } from './look.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '../..');
 const OUT = path.join(ROOT, 'public/models'), MANIFEST = path.join(ROOT, 'src/render/models/models.json');
@@ -266,61 +265,29 @@ async function readRoom(layer) {
 }
 
 // ---- the check: every key drawn from the packs alone
-/** Runs in an empty page. look: look.mjs's; want: [{ key, at, view, card, still, plate }]; view null for a drawing, whose card says it. -> what each looks like */
-async function drawAll(look, texts, want) {
+/** Runs in an empty page, and draws with the game's own ModelLook. want: [{ key, at, view, card, still, plate }]; view null for a drawing, whose card says it. -> what each looks like */
+async function drawAll({ picture, canvas }, texts, want) {
   const load = async (t) => import(URL.createObjectURL(new Blob([t], { type: 'text/javascript' })));
-  const T = await load(texts.three), before = new Set(Object.getOwnPropertyNames(window)), env = (await load(texts.shared)).default(T);
+  const { THREE, ModelLook } = await load(texts.look), before = new Set(Object.getOwnPropertyNames(window)), env = (await load(texts.shared)).default(THREE);
   const pack = (await load(texts.pack)).default({ ...env, critter: (drawing) => Object.assign(env.critter(drawing), { drawing }) }); // says which card a critter has
-  const w = 150, h = 120, gl = new T.WebGLRenderer({ alpha: true, antialias: false, preserveDrawingBuffer: true });
-  gl.setSize(w, h, false);
-  gl.setClearColor(0, 0);
-  const from = (yaw, pitch) => new T.Vector3(Math.sin(yaw) * Math.cos(pitch), Math.sin(pitch), Math.cos(yaw) * Math.cos(pitch));
-  /** What it turns about: the middle of its still, as deep in as the middle of what shows. Some drawings park their hidden parts far away: those do not count. */
-  function middle(m, view) {
-    const box = new T.Box3(), part = new T.Box3(), dir = from(view.yaw, view.pitch), right = new T.Vector3(Math.cos(view.yaw), 0, -Math.sin(view.yaw)), up = dir.clone().cross(right), at = new T.Vector3();
-    m.object.traverseVisible((q) => {
-      if (!q.isMesh || q.material.visible === false) return;
-      if (q.isInstancedMesh) q.computeBoundingBox();
-      else q.geometry.computeBoundingBox();
-      part.copy(q.isInstancedMesh ? q.boundingBox : q.geometry.boundingBox).applyMatrix4(q.matrixWorld).getCenter(at);
-      if (Math.abs(at.dot(right) - view.cx) < (view.half * w) / h && Math.abs(at.dot(up) - view.cy) < view.half) box.union(part);
-    });
-    if (box.isEmpty()) throw new Error('has nothing in its picture');
-    const deep = box.getCenter(new T.Vector3()).dot(dir);
-    return up.multiplyScalar(view.cy).addScaledVector(right, view.cx).addScaledVector(dir, deep);
-  }
-  function shot(m, view, mid, yaw, at) {
-    const dir = from(yaw, view.pitch);
-    const cam = new T.OrthographicCamera((-view.half * w) / h, (view.half * w) / h, view.half, -view.half, look.camera.near, look.camera.far); // the sketches' own: which of two faces in one place wins depends on it
-    cam.position.copy(dir).multiplyScalar(look.camera.away).add(mid);
-    cam.lookAt(mid);
-    const box = view.keep && new T.Box3().setFromObject(m.object);
-    gl.clippingPlanes = view.keep ? [new T.Plane(new T.Vector3(0, -1, 0), box.min.y + view.keep * (box.max.y - box.min.y))] : [];
-    const scene = new T.Scene(), lamps = look.lampsOf(T, view.light);
-    lamps.rotation.y = yaw - view.yaw; // the lamps stay with the eye
-    scene.add(m.object, lamps);
-    gl.render(scene, cam);
-    const c = look.outlined(gl.domElement, w, h);
-    return m.post ? m.post(c, at) : c;
-  }
+  const { w, h } = canvas, x0 = (w - picture.w) / 2, y0 = (h - picture.h) / 2, look = new ModelLook();
+  const blank = () => Object.assign(document.createElement('canvas'), { width: w, height: h });
+  const shot = (m, yaw) => { const c = blank(); look.draw(m, yaw, m.view.pitch, m.at, c.getContext('2d')); return c; };
   const px = (c) => c.getContext('2d').getImageData(0, 0, w, h).data, bad = [], rows = [];
   for (const { key, at, still, plate, ...q } of want)
     try {
       const make = pack[key];
       if (!make) throw new Error('is not in its pack');
-      const m = make(), card = make.drawing && { ...make.drawing(), ...q.card };
+      const made = make(), card = make.drawing && { ...make.drawing(), ...q.card };
       const view = q.view ?? { yaw: card.flat ? -0.25 : 0.55, pitch: card.flat ? 0.12 : 0.32, half: card.half, cx: 0, cy: card.cy * Math.cos(card.flat ? 0.12 : 0.32), light: 1 };
-      for (const t of [0, at + 1.3, at + 60, at]) m.tick?.(t); // wherever it has been, it comes back to the still's moment
-      m.object.updateMatrixWorld(true);
-      const mid = middle(m, view), front = shot(m, view, mid, view.yaw, at), sides = [0, 1, 2, 3].map((n) => shot(m, view, mid, (n * Math.PI) / 2, at));
+      for (const t of [0, at + 1.3, at + 60, at]) made.tick?.(t); // wherever it has been, it comes back to the still's moment
+      const m = { ...made, secs: card?.secs ?? 0, at, view }, front = shot(m, view.yaw), sides = [0, 1, 2, 3].map((n) => shot(m, (n * Math.PI) / 2));
       const ink = sides.map((c) => { const d = px(c); let n = 0; for (let i = 3; i < d.length; i += 4) n += d[i] > 127; return n; });
       if (Math.max(...ink) < 60) throw new Error(`shows only ${ink.join(', ')} pixels from its four sides`);
-      const pic = document.createElement('canvas'), img = new Image();
-      pic.width = w;
-      pic.height = h;
+      const pic = blank(), img = new Image();
       img.src = still;
       await img.decode();
-      pic.getContext('2d').drawImage(img, plate[2], plate[3]);
+      pic.getContext('2d').drawImage(img, x0 + plate[2], y0 + plate[3]);
       const a = px(front), b = px(pic);
       let same = 0, solid = 0; // of the pixels solid in either picture: the empty ones would only flatter small things
       for (let i = 3; i < a.length; i += 4) {
@@ -328,7 +295,7 @@ async function drawAll(look, texts, want) {
         solid++;
         same += a[i] > 127 && b[i] > 127 && [3, 2, 1].every((n) => Math.abs(a[i - n] - b[i - n]) <= 24);
       }
-      rows.push({ key, secs: card?.secs ?? 0, view, ink, same: same / solid, shots: [pic, front, ...sides] });
+      rows.push({ key, secs: m.secs, view, ink, same: same / solid, shots: [pic, front, ...sides] });
     } catch (e) {
       bad.push(`${key}: ${e.stack}`);
     }
@@ -358,7 +325,7 @@ async function check(layer, texts) {
   fs.writeFileSync(file, '<!doctype html><meta charset="utf-8"><script>window.CALL = ' + JSON.stringify([texts, want]).replaceAll('<', '\\u003c') + '</script>');
   const page = await open(file, true);
   try {
-    const got = JSON.parse(await page.ev(`(${drawAll})(${lookInPage}, ...CALL)`));
+    const got = JSON.parse(await page.ev(`(${drawAll})(${JSON.stringify({ picture: LOOK.picture, canvas: LOOK.canvas })}, ...CALL)`));
     if (page.errs.length) got.bad.push(page.errs[0]);
     if (opt.sheet) fs.writeFileSync(`${path.resolve(opt.sheet).replace(/\.png$/, '')}-${layer}.png`, Buffer.from(got.sheet.split(',')[1], 'base64'));
     return got;
@@ -371,7 +338,7 @@ async function check(layer, texts) {
 // ---- all of it
 const named = (stem, text) => `${stem}.${createHash('sha256').update(text).digest('hex').slice(0, 10)}.js`;
 const names = Object.keys(await import(KIT));
-const three = await rolldown({ input: path.join(ROOT, 'node_modules/three/build/three.module.js') }).then(async (b) => { const r = await b.generate({ format: 'esm' }); await b.close(); return r.output[0].code; });
+const look = await gameLook();
 const shared = await packShared(), sharedName = named('shared', shared);
 const old = fs.existsSync(MANIFEST) ? json(MANIFEST) : null, keep = old?.shared === sharedName ? old : null;
 const lost = LAYERS.filter((l) => !only.includes(l) && !keep?.packs[l]);
@@ -386,7 +353,7 @@ await Promise.all(Array.from({ length: 3 }, async () => { for (let l; (l = queue
 const kb = (t) => `${(t.length / 1024).toFixed(0)} KB, ${(gzipSync(t).length / 1024).toFixed(0)} KB gzipped`;
 const num = (v) => Number(v.toPrecision(7));
 for (const l of only) {
-  const got = await check(l, { three, shared, pack: texts[l] });
+  const got = await check(l, { look, shared, pack: texts[l] });
   bad.push(...got.bad.map((b) => `${l}: ${b}`));
   packs[l] = named(l, texts[l]);
   for (const r of got.rows) models[r.key] = { layer: l, secs: r.secs, view: Object.fromEntries(Object.entries(r.view).map(([k, v]) => [k, num(v)])) };

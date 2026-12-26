@@ -2,6 +2,8 @@ import { AmbientLight, Box3, DirectionalLight, Group, InstancedMesh, type Materi
 import { enforce } from '../../core/enforce';
 import type { Model, View } from './files';
 import look from './look.json';
+import { Missing } from './missing';
+import { lampsOf, outline } from './studio';
 
 /**
  * Draws the packed models the way their stills were drawn (scripts/world3d/models.mjs, look.json): same lamps, same camera, one dark
@@ -10,12 +12,16 @@ import look from './look.json';
  * because see-through paint is a pattern of the picture's own pixels (4 x 4). Reached only by import(): it brings three.js.
  */
 
-/** How far a model has to be turned from its front before it is as small as it gets, in radians. */
+/** How far a model has to be turned from its front, or tilted from its still's height, before it is as small as it gets, in radians. */
 const EASE = 0.6;
-/** How large a model is drawn, turned this far from its front: smaller from the sides where it would not fit (Model.fit). */
-export function sizeAt(turned: number, fit: number): number {
-  const off = Math.min(1, Math.abs(Math.atan2(Math.sin(turned), Math.cos(turned))) / EASE);
-  return 1 - (1 - fit) * off * off * (3 - 2 * off);
+const eased = (angle: number): number => {
+  const off = Math.min(1, Math.abs(angle) / EASE);
+  return off * off * (3 - 2 * off);
+};
+/** How large a model is drawn, turned and tilted this far: smaller where it would not fit (Model.fit). */
+export function sizeAt(turned: number, tilted: number, [side, tilt]: readonly [side: number, tilt: number]): number {
+  const round = Math.atan2(Math.sin(turned), Math.cos(turned));
+  return (1 - (1 - side) * eased(round)) * (1 - (1 - tilt) * eased(tilted));
 }
 
 /** Where the eye is, seen from the thing. */
@@ -43,10 +49,10 @@ function middleOf(object: Object3D, view: View): Vector3 {
 /** Lets go of what the graphics card holds of a model. */
 function free(object: Object3D): void {
   object.traverse((q) => {
+    const { geometry, material } = q as Partial<Mesh>; // lines and sprites have them too
     if (q instanceof InstancedMesh) q.dispose();
-    if (!(q instanceof Mesh)) return;
-    q.geometry.dispose();
-    for (const m of [q.material].flat() as Material[]) {
+    geometry?.dispose();
+    for (const m of material ? [material].flat() : []) {
       for (const v of Object.values(m)) if (v instanceof Texture) v.dispose();
       m.dispose();
     }
@@ -55,7 +61,7 @@ function free(object: Object3D): void {
 
 function canvas2d(w: number, h: number): CanvasRenderingContext2D {
   const g = Object.assign(document.createElement('canvas'), { width: w, height: h }).getContext('2d', { willReadFrequently: true });
-  if (!g) throw new Error('models: no 2D canvas');
+  if (!g) throw new Missing('models: no 2D canvas');
   return g;
 }
 
@@ -63,22 +69,23 @@ export class ModelLook {
   private readonly gl: WebGLRenderer;
   private readonly scene = new Scene();
   private readonly camera = new OrthographicCamera();
-  private readonly lamps = new Group();
+  private lamps = new Group();
   /** Where the picture is read back from the graphics card and given its outline. */
   private readonly pixels: CanvasRenderingContext2D;
+  /** The same at the still's size, for a model's own effects. */
+  private readonly small = canvas2d(look.picture.w, look.picture.h);
   private model: Model | null = null;
   private middle = new Vector3();
 
-  /** `whole`: how large the picture is. Only reach.mjs, which measures how much room the models take, asks for another. */
-  constructor(private readonly whole: { w: number; h: number } = look.canvas) {
+  /** `whole`: how large the picture is; `zoom`: its pixels to one of a still's. Only reach.mjs, which measures how much room the models take, asks for others. */
+  constructor(private readonly whole: { w: number; h: number } = look.canvas, private readonly zoom = 1) {
     const { w, h } = whole, canvas = document.createElement('canvas');
     // asked for here, because three.js would shout about a missing WebGL, which is no fault
     const context = canvas.getContext('webgl2', { alpha: true, antialias: false });
-    if (!context) throw new Error('models: no WebGL');
+    if (!context) throw new Missing('models: no WebGL');
     this.gl = new WebGLRenderer({ canvas, context, alpha: true, antialias: false });
     this.gl.setClearColor(0, 0);
     this.pixels = canvas2d(w, h);
-    this.scene.add(this.lamps);
   }
 
   /** The graphics card took its context away: nothing more can be drawn with this one. */
@@ -91,19 +98,21 @@ export class ModelLook {
     if (m !== this.model) this.take(m);
     m.tick?.(seconds);
     const { w, h } = this.size(m), { view } = m, turned = yaw - view.yaw;
-    const units = (view.half * 2) / look.picture.h / sizeAt(turned, m.fit ?? 1), dir = towards(yaw, pitch);
+    const units = (view.half * 2) / look.picture.h / sizeAt(turned, pitch - view.pitch, m.fit ?? [1, 1]) / this.zoom, dir = towards(yaw, pitch);
     Object.assign(this.camera, { left: (-units * w) / 2, right: (units * w) / 2, top: (units * h) / 2, bottom: (-units * h) / 2, near: look.camera.near, far: look.camera.far });
     this.camera.updateProjectionMatrix();
     this.camera.position.copy(dir).multiplyScalar(look.camera.away).add(this.middle);
     this.camera.lookAt(this.middle);
     this.lamps.rotation.y = turned; // the lamps stay with the eye
     this.gl.render(this.scene, this.camera);
-    const picture = this.outlined(w, h);
+    this.pixels.clearRect(0, 0, w, h);
+    this.pixels.drawImage(this.gl.domElement, 0, 0);
+    const picture = this.pixels.getImageData(0, 0, w, h);
+    outline(picture, look);
     if (!m.post) return into.putImageData(picture, 0, 0);
-    const middle = canvas2d(w, h);
-    middle.putImageData(picture, 0, 0);
+    this.small.putImageData(picture, 0, 0);
     into.clearRect(0, 0, this.whole.w, this.whole.h);
-    into.drawImage(m.post(middle.canvas, seconds), (this.whole.w - w) / 2, (this.whole.h - h) / 2);
+    into.drawImage(m.post(this.small.canvas, seconds), (this.whole.w - w) / 2, (this.whole.h - h) / 2);
   }
 
   /** A model with effects of its own is drawn at the still's size, the only one they know, and keeps inside it (Model.fit). */
@@ -121,39 +130,11 @@ export class ModelLook {
     m.tick?.(m.at);
     m.object.updateMatrixWorld(true);
     this.middle = middleOf(m.object, m.view);
-    const { keep, light } = m.view, { key, rim, around } = look.lamps;
+    const { keep, light } = m.view;
     const box = keep === undefined ? null : new Box3().setFromObject(m.object);
     this.gl.clippingPlanes = box && keep ? [new Plane(new Vector3(0, -1, 0), box.min.y + keep * (box.max.y - box.min.y))] : [];
-    this.lamps.clear();
-    for (const l of [key, rim]) {
-      const lamp = new DirectionalLight(l.colour, l.strength * light);
-      lamp.position.fromArray(l.at);
-      this.lamps.add(lamp);
-    }
-    this.lamps.add(new AmbientLight(around.colour, around.strength * light));
-  }
-
-  /** What was just drawn, in whole pixels: solid, outline or nothing. */
-  private outlined(w: number, h: number): ImageData {
-    const { pixels } = this, solid = new Uint8Array(w * h), [r, g, b] = look.outline;
-    pixels.clearRect(0, 0, w, h);
-    pixels.drawImage(this.gl.domElement, 0, 0);
-    const im = pixels.getImageData(0, 0, w, h), d = im.data;
-    for (let i = 0; i < solid.length; i++) solid[i] = d[i * 4 + 3]! > look.solid ? 1 : 0;
-    for (let y = 0, i = 0; y < h; y++)
-      for (let x = 0; x < w; x++, i++) {
-        const n = i * 4;
-        if (solid[i]) {
-          d[n + 3] = 255;
-          continue;
-        }
-        const edge = (x > 0 && solid[i - 1]) || (x < w - 1 && solid[i + 1]) || (y > 0 && solid[i - w]) || (y < h - 1 && solid[i + w]);
-        d[n] = edge ? r! : 0;
-        d[n + 1] = edge ? g! : 0;
-        d[n + 2] = edge ? b! : 0;
-        d[n + 3] = edge ? 255 : 0;
-      }
-    return im;
+    this.scene.remove(this.lamps);
+    this.scene.add((this.lamps = lampsOf({ Group, DirectionalLight, AmbientLight }, look, light)));
   }
 
   private letGo(): void {

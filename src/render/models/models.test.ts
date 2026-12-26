@@ -10,7 +10,7 @@ import manifestJson from './models.json';
 interface ModelManifest {
   shared: string;
   packs: Record<LayerId, string>;
-  models: Record<string, { layer: LayerId; secs: number; view: { yaw: number; pitch: number; half: number; cx: number; cy: number; light: number; keep?: number }; room: [w: number, h: number]; fit?: number }>;
+  models: Record<string, { layer: LayerId; secs: number; view: { yaw: number; pitch: number; half: number; cx: number; cy: number; light: number; keep?: number }; room: [w: number, h: number, tilted: number]; fit?: [side: number, tilt: number] }>;
   stills: Record<string, string>;
 }
 const manifest = manifestJson as unknown as ModelManifest;
@@ -46,13 +46,13 @@ describe('the packed models', () => {
     const { picture, canvas } = look;
     expect([(canvas.w - picture.w) % 16, (canvas.h - picture.h) % 16], 'the patterns of see-through paint fall as on the still').toEqual([0, 0]);
     for (const [k, m] of Object.entries(manifest.models)) {
-      expect(m.room, k).toHaveLength(2);
-      const [w, h] = m.room, [pw, ph, x, y] = castPlates[k] as [number, number, number, number];
-      expect([w % 2, h % 2], `${k}: whole pixels either side of the middle`).toEqual([0, 0]);
-      expect(w <= canvas.w && h <= canvas.h, `${k}: ${w} x ${h}`).toBe(true);
+      expect(m.room, k).toHaveLength(3);
+      const [w, h, tilted] = m.room, [pw, ph, x, y] = castPlates[k] as [number, number, number, number];
+      expect([w % 2, h % 2, tilted % 2], `${k}: whole pixels either side of the middle`).toEqual([0, 0, 0]);
+      expect(w <= canvas.w && h <= tilted && tilted <= canvas.h, `${k}: ${m.room}`).toBe(true);
       expect(w / 2, k).toBeGreaterThanOrEqual(Math.max(picture.w / 2 - x, x + pw - picture.w / 2));
       expect(h / 2, k).toBeGreaterThanOrEqual(Math.max(picture.h / 2 - y, y + ph - picture.h / 2));
-      expect(m.fit === undefined || (m.fit >= 0.4 && m.fit < 1), `${k}: ${m.fit}`).toBe(true);
+      expect(!m.fit || (m.fit.length === 2 && Math.min(...m.fit) >= 0.4 && Math.min(...m.fit) < 1 && Math.max(...m.fit) <= 1), `${k}: ${m.fit}`).toBe(true);
     }
   });
 });

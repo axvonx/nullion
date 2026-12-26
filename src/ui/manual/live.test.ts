@@ -1,8 +1,10 @@
 // @vitest-environment happy-dom
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import type { Model } from '../../render/models/files';
+import size from '../../render/models/look.json';
 import type { ModelLook } from '../../render/models/look';
 import { DEFAULT_PREFS, prefs } from '../../prefs';
+import { Missing } from '../../render/models/missing';
 import castPlates from '../binder/cast-plates.json';
 import { LivePlate } from './live';
 
@@ -43,8 +45,8 @@ async function live(m: Model, key = A) {
   return { plate, ...l };
 }
 const still = (p: LivePlate) => p.el.querySelector('img')!, canvas = (p: LivePlate) => p.el.querySelector('canvas')!;
-const point = (p: LivePlate, type: string, x: number, at: number) => {
-  const e = new PointerEvent(type, { clientX: x, clientY: 0, pointerId: 1, button: 0, bubbles: true });
+const point = (p: LivePlate, type: string, x: number, at: number, y = 0, pointerType = 'mouse') => {
+  const e = new PointerEvent(type, { clientX: x, clientY: y, pointerId: 1, pointerType, button: 0, bubbles: true });
   Object.defineProperty(e, 'timeStamp', { value: at });
   p.el.dispatchEvent(e);
 };
@@ -121,7 +123,7 @@ describe('a plate that comes alive', () => {
   });
 
   it.each(['the file', 'WebGL'])('keeps the still when %s fails, and says so once', async (what) => {
-    const warn = vi.spyOn(console, 'warn').mockImplementation(() => undefined), l = fakeLook(), no = () => Promise.reject(new Error(`no ${what}`));
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => undefined), l = fakeLook(), no = () => Promise.reject(new Missing(`no ${what}`));
     const plate = new LivePlate(what === 'WebGL' ? { load: () => Promise.resolve(model(A)), look: no } : { load: no, look: () => Promise.resolve(l.as) });
     for (let n = 0; n < 2; n++) {
       plate.show(A, 'an ant');
@@ -132,6 +134,55 @@ describe('a plate that comes alive', () => {
     }
     expect(warn).toHaveBeenCalledOnce();
     expect(String(warn.mock.calls[0])).toContain(`no ${what}`);
+  });
+
+  it.each(['load', 'look'] as const)('does not take a fault in %s for a file that did not come', async (where) => {
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => undefined), thrown = vi.fn(), fault = new TypeError('a bug'), l = fakeLook();
+    vi.stubGlobal('reportError', thrown); // what makes an error an uncaught one
+    const plate = new LivePlate({ load: () => Promise.resolve(model(A)), look: () => Promise.resolve(l.as), [where]: () => Promise.reject(fault) });
+    plate.show(A, 'an ant');
+    await heard();
+    expect(thrown.mock.calls).toEqual([[fault]]);
+    expect(warn).not.toHaveBeenCalled();
+    expect(plate.state).toBe('still');
+  });
+
+  it('hears of a fault even when a file is missing too', async () => {
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => undefined), thrown = vi.fn(), fault = new TypeError('a bug');
+    vi.stubGlobal('reportError', thrown);
+    new LivePlate({ load: () => Promise.reject(new Missing('no file')), look: () => Promise.reject(fault) }).show(A, 'an ant');
+    await heard();
+    expect(thrown.mock.calls).toEqual([[fault]]);
+    expect(warn).toHaveBeenCalledOnce();
+  });
+
+  it('keeps the still, and says so, where there is no 2D canvas', async () => {
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => undefined);
+    HTMLCanvasElement.prototype.getContext = (() => null) as never;
+    const { plate, drawn } = await live(model(A));
+    expect(plate.state).toBe('still');
+    expect(drawn).toEqual([]);
+    expect(warn).toHaveBeenCalledOnce();
+  });
+
+  it('shows nothing more once it is disposed of', () => {
+    const plate = new LivePlate({ load: () => new Promise(() => undefined), look: () => new Promise(() => undefined) });
+    plate.dispose();
+    expect(() => plate.show(A, 'an ant')).toThrow('disposed');
+  });
+
+  it("lays the still's part of the canvas exactly over the still, for every key", () => {
+    const plate = new LivePlate({ load: () => new Promise(() => undefined), look: () => new Promise(() => undefined) }), at = (e: HTMLElement) => [parseFloat(e.style.left), parseFloat(e.style.top)] as const;
+    plate.fit(300, 240);
+    const off = Object.entries(castPlates).filter(([key, [w, h, x, y]]) => {
+      plate.show(key, key);
+      const [cx, cy] = at(canvas(plate)), [sx, sy] = at(still(plate));
+      // ModelLook draws the 150 x 120 picture in the middle of the canvas, and the still was cut from that picture at x, y
+      const px = cx + (size.canvas.w - size.picture.w) / 2 + x!, py = cy + (size.canvas.h - size.picture.h) / 2 + y!;
+      return sx !== px || sy !== py || parseFloat(still(plate).style.width) !== w || parseFloat(still(plate).style.height) !== h || canvas(plate).parentElement !== still(plate).parentElement;
+    });
+    expect(off.map(([k]) => k)).toEqual([]);
+    expect([canvas(plate).width, canvas(plate).height, canvas(plate).style.width]).toEqual([size.canvas.w, size.canvas.h, '']);
   });
 
   it('goes back to the still when the context is lost', async () => {
@@ -168,6 +219,10 @@ describe('a plate that comes alive', () => {
     const k = parseFloat(plate.el.style.width) / w;
     expect(k * 2).toBe(Math.floor(Math.min(300 / w, 240 / h) * 2)); // each pixel a whole number of the screen's
     expect(parseFloat(plate.el.style.height)).toBeCloseTo(h * k);
+    const stage = canvas(plate).parentElement!.style; // reaches beyond by as much above as below
+    expect(plate.room.tilted).toBeGreaterThan(h);
+    expect(parseFloat(stage.top)).toBeCloseTo((-(plate.room.tilted - h) / 2) * k);
+    expect([parseFloat(stage.width), parseFloat(stage.height)]).toEqual([w, plate.room.tilted]);
   });
 
   it("holds the still's moment under reduced motion, and still turns", async () => {
@@ -209,6 +264,51 @@ describe('turning it by hand', () => {
     }
   });
 
+  it('tilts under a mouse, up to where it may, and not under a finger', async () => {
+    const { plate, drawn } = await live(model(A, false));
+    const drag = (type: string, y: number) => {
+      point(plate, 'pointerdown', 0, 0, 0, type);
+      point(plate, 'pointermove', 10, 10, y, type);
+      point(plate, 'pointerup', 10, 500, y, type); // it had stopped: no running on
+      frame();
+      return drawn.at(-1)!.pitch;
+    };
+    expect(drag('mouse', 30)).toBeCloseTo(view.pitch + 0.3); // down: more from above
+    expect(drag('touch', 30)).toBeCloseTo(view.pitch + 0.3);
+    expect(drag('mouse', 900)).toBe(size.tilt.to);
+    expect(drag('mouse', -20)).toBeCloseTo(size.tilt.to - 0.2); // it had not gone further than it showed
+    expect(drag('mouse', -900)).toBe(size.tilt.from);
+    expect(turned(drawn)).toBeCloseTo(0.5);
+  });
+
+  it('runs on both ways, stops at the end of its tilt, and faces the front in both', async () => {
+    const { plate, drawn } = await live(model(A, false));
+    point(plate, 'pointerdown', 0, 0, 0);
+    for (let n = 1; n <= 10; n++) point(plate, 'pointermove', n * 5, n * 10, n * 5);
+    point(plate, 'pointerup', 50, 100, 50);
+    for (let n = 0; n < 40; n++) frame();
+    expect(turned(drawn)).toBeCloseTo(0.5 + (5 * 0.5) / 2);
+    expect(drawn.at(-1)!.pitch).toBe(size.tilt.to);
+    plate.face();
+    for (let n = 0; n < 40; n++) frame();
+    expect(turned(drawn)).toBeCloseTo(0);
+    expect(drawn.at(-1)!.pitch).toBeCloseTo(view.pitch);
+    expect(frames.size).toBe(0);
+  });
+
+  it('lets go when the pointer is taken from it', async () => {
+    const { plate, drawn } = await live(model(A, false));
+    point(plate, 'pointerdown', 0, 0);
+    point(plate, 'lostpointercapture', 0, 10);
+    point(plate, 'pointermove', 50, 20);
+    frame();
+    expect(drawn).toHaveLength(1);
+    point(plate, 'pointerdown', 0, 30); // and can be taken hold of again
+    point(plate, 'pointermove', 50, 40);
+    frame();
+    expect(turned(drawn)).toBeCloseTo(0.5);
+  });
+
   it('faces the front again on a double tap, the short way round', async () => {
     const { plate, drawn } = await live(model(A, false));
     plate.turn(Math.PI * 2 - 0.4);
@@ -225,7 +325,7 @@ describe('turning it by hand', () => {
     expect(frames.size).toBe(0);
   });
 
-  it('turns 15 degrees on the left and right keys, and leaves them alone while it is a still', async () => {
+  it('turns and tilts 15 degrees on the arrow keys, and leaves them alone while it is a still', async () => {
     const { plate, drawn } = await live(model(A, false));
     const press = (key: string) => plate.el.dispatchEvent(new KeyboardEvent('keydown', { key, bubbles: true, cancelable: true }));
     expect(press('ArrowRight')).toBe(false); // taken: the page does not turn too
@@ -235,6 +335,13 @@ describe('turning it by hand', () => {
     press('ArrowLeft');
     frame();
     expect(turned(drawn)).toBeCloseTo(-Math.PI / 12);
+    expect(press('ArrowDown')).toBe(false);
+    frame();
+    expect(drawn.at(-1)!.pitch).toBeCloseTo(view.pitch + Math.PI / 12);
+    press('ArrowUp');
+    press('ArrowUp');
+    frame();
+    expect(drawn.at(-1)!.pitch).toBeCloseTo(view.pitch - Math.PI / 12);
     plate.show(null, '');
     expect(press('ArrowRight')).toBe(true);
     expect(plate.el.hidden).toBe(true);
