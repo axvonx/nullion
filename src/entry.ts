@@ -1,5 +1,6 @@
 import { loading } from './loading/screen';
 import { progress } from './loading/progress';
+import { store } from './storage';
 
 /**
  * PROTOTYPE: the page's first code, small enough to be there at once. It puts the loading screen up, fetches the game
@@ -10,7 +11,8 @@ interface GameFiles { js: string; sent: number; whole: number; css: string[] }
 
 async function run() {
   const at = FILES.startsWith('%') ? undefined : (JSON.parse(FILES) as GameFiles); // the dev server has no such file
-  loading.start('application', 'Application', at?.sent ?? 1);
+  // a new player goes straight to the intro, which has a beginning of its own (owner, 2026-12-25)
+  if (store.usage() !== 'empty') loading.start('application', at?.sent ?? 1);
   if (at) {
     for (const c of at.css) void fetch(import.meta.env.BASE_URL + c);
     const r = await fetch(import.meta.env.BASE_URL + at.js);

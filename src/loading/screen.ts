@@ -1,13 +1,16 @@
 import '@fontsource/silkscreen/400.css';
 import '@fontsource/vt323/400.css';
 import './loading.css';
-import { pixelScale } from '../render/cursor-geom';
+import { cursorRow, markExtentY, pixelScale } from '../render/cursor-geom';
 import { pictureFor } from '../render/world3d/picture';
 import { uiZoomFor } from '../ui/ui-scale';
+import { titlePlace } from '../ui/title-place';
+import { WORDMARK_FILL, drawWord, wordWidth } from '../ui/wordmark';
 import { Drawing } from './drawing';
+import { Letters } from './letters';
 import { progress, timeLeft } from './progress';
 
-/** PROTOTYPE (pins/loading-screen.md): the first room draws itself while the game loads, with the time left and a way past it. */
+/** PROTOTYPE (pins/loading-screen.md): the first room draws itself while the game loads, its name comes down letter by letter, with the time left and a way past it. */
 
 /** Shown only when more than this is left, and not before the load has had this long to show its pace. */
 const WORTH_MS = 1000;
@@ -21,7 +24,7 @@ export interface Behind {
   /** The first room stands. */
   stands(): boolean;
   /** The screen goes: `drawing` is there when the player skipped, to be shown unfinished. */
-  leave(drawing: Drawing | undefined): void;
+  leave(drawing: Drawing | undefined, shown: boolean): void;
 }
 
 const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -39,7 +42,8 @@ export class LoadingScreen {
   readonly marks: Record<string, number> = {};
 
   /** `game`: bytes of the game itself still to come, 0 when it already runs. */
-  start(room: string, name: string, game: number) {
+  start(room: string, game: number) {
+    this.room = room;
     this.close();
     progress.begin(room, game);
     this.began = this.last = performance.now();
@@ -48,11 +52,10 @@ export class LoadingScreen {
     const { framing } = this.picture();
     this.drawing = new Drawing(room, framing);
     this.drawing.begun.catch((e: unknown) => console.error(e));
-    this.name = name;
     void Promise.all(['24px VT323', '12px Silkscreen'].map((f) => document.fonts.load(f))).then(() => (this.lettered = true));
     this.raf = requestAnimationFrame(this.frame);
   }
-  private name = '';
+  private room = '';
   private lettered = false;
 
   private picture() {
@@ -89,18 +92,17 @@ export class LoadingScreen {
     const el = document.createElement('div');
     el.className = 'loading';
     el.style.setProperty('zoom', String(uiZoomFor(innerWidth, innerHeight)));
-    el.innerHTML = `<canvas aria-hidden="true"></canvas><i class="ld-frame"></i>
-      <button type="button" class="ld-skip">Skip loading</button>
-      <div class="ld-plate"><div class="ld-a"><small>Drawing</small><span></span></div>
-        <div class="ld-b"><span>Lines</span><span>Clay</span><span>Colour</span><span>Light</span></div>
-        <div class="ld-c" role="status"><small>Finished in</small><span></span></div></div>`;
-    el.querySelector('.ld-a span')!.textContent = this.name;
+    el.innerHTML = `<canvas class="ld-room" aria-hidden="true"></canvas><div class="ld-time" role="status"></div><button type="button" class="ld-skip">Skip loading</button>`;
+    this.letters = new Letters(new URLSearchParams(location.search).get('drop') === 'bricks' ? 'bricks' : 'letter');
+    this.letters.canvas.className = 'ld-word';
+    el.append(this.letters.canvas);
+    this.said = undefined;
     el.querySelector('button')!.addEventListener('click', () => this.skip());
     el.classList.toggle('can-skip', this.behind !== undefined);
     if (document.querySelector('.endless-whiteout')) el.classList.add('from-white');
     document.documentElement.append(el);
     addEventListener('keydown', this.key, true);
-    this.g = el.querySelector('canvas')!.getContext('2d')!;
+    this.g = el.querySelector<HTMLCanvasElement>('.ld-room')!.getContext('2d')!;
     this.el = el;
     this.marks['shown'] = performance.now();
   }
@@ -112,6 +114,84 @@ export class LoadingScreen {
     e.preventDefault();
     if (this.behind && !e.repeat) this.skip();
   };
+
+  private letters: Letters | undefined;
+  private said: string | undefined;
+
+  /** The name's place: where the title has it, or in Endless the card that follows. CSS pixels of the page, `c` to a font pixel. */
+  private nameAt(): { c: number; padX: number; bottom: number; upright: boolean } {
+    const zoom = uiZoomFor(innerWidth, innerHeight);
+    const vw = innerWidth / zoom;
+    const vh = innerHeight / zoom;
+    if (this.room !== 'application') {
+      // Hud.teleportIn: nullion at 6 and ENDLESS at 3, 14 apart, in the middle
+      const c = Math.min(6, (vw - 32) / 64);
+      const high = 12 * c + 14 + 12 * Math.min(3, (vw - 32) / 64);
+      return { c, padX: 1, bottom: vh - ((vh - high) / 2 + 12 * c), upright: false };
+    }
+    const scale = pixelScale(innerWidth, innerHeight, devicePixelRatio) / zoom;
+    const m = markExtentY('arrow', cursorRow(innerWidth, innerHeight, devicePixelRatio));
+    const mark = { top: m.top * scale, bottom: m.bottom * scale };
+    let wide = Math.min(620, vw - 20);
+    let { logoBottom } = titlePlace(vw, vh, mark, wide * 0.4);
+    if (vh <= 480) {
+      wide = Math.min(wide, Math.max(180, (vh - logoBottom - 12) * 2.5));
+      ({ logoBottom } = titlePlace(vw, vh, mark, wide * 0.4));
+    }
+    return { c: wide / 75, padX: 7, bottom: logoBottom, upright: vh > vw * 1.1 };
+  }
+
+  /** The name so far: its canvas put in its place and drawn. */
+  private name(letters: Letters, now: number, share: number) {
+    const high = innerHeight / uiZoomFor(innerWidth, innerHeight);
+    const wide = innerWidth / uiZoomFor(innerWidth, innerHeight);
+    const at = this.nameAt();
+    const under = this.room === 'application' ? 13 : 2; // free rows under the letters, as in the picture that follows
+    const rows = Math.ceil((high - at.bottom) / at.c);
+    const cols = at.padX === 1 ? 64 : 61 + 2 * at.padX;
+    letters.size(cols, rows);
+    Object.assign(letters.canvas.style, { width: `${cols * at.c}px`, height: `${rows * at.c}px`, bottom: `${at.bottom}px`, left: `${(wide - cols * at.c) / 2}px` });
+    letters.draw(now, share, at.padX, rows - under - 9, still());
+    return { ...at, foot: high - at.bottom - under * at.c };
+  }
+
+  /** Skipped: the letters still missing come down at once, over the title, which has them all when they have. */
+  private lateLetters() {
+    const letters = this.letters!;
+    const over = document.createElement('div');
+    over.className = 'ld-late';
+    over.style.setProperty('zoom', String(uiZoomFor(innerWidth, innerHeight)));
+    over.append(letters.canvas);
+    document.documentElement.append(over);
+    document.documentElement.classList.add('ld-hurry');
+    const step = (now: number) => {
+      this.name(letters, now, 1);
+      if (!letters.landed) return void requestAnimationFrame(step);
+      over.remove();
+      document.documentElement.classList.remove('ld-hurry');
+    };
+    step(performance.now());
+  }
+
+  /** The name so far, and the time left under it. */
+  private write(now: number, left: number | undefined, over: boolean) {
+    const { c, foot, upright } = this.name(this.letters!, now, over ? 1 : progress.through());
+    const text = over ? '' : timeLeft(left);
+    const box = this.el!.querySelector<HTMLElement>('.ld-time')!;
+    const k = c * 0.46;
+    box.style.top = `${foot + (upright ? 11.6 : 3.2) * c}px`; // upright, the first room's own sign is right under the name
+    if (text === this.said) return;
+    this.said = text;
+    box.replaceChildren();
+    box.setAttribute('aria-label', text);
+    if (!text) return;
+    const t = document.createElement('canvas');
+    t.width = wordWidth(text) + 3;
+    t.height = 12;
+    t.style.width = `${t.width * k}px`;
+    drawWord(t.getContext('2d')!, text, 1, 1, { fill: WORDMARK_FILL });
+    box.append(t);
+  }
 
   private skip() {
     if (this.behind) this.go(this.drawing);
@@ -129,7 +209,8 @@ export class LoadingScreen {
       el.classList.add('out');
       setTimeout(() => el.remove(), drawing || still() ? 0 : LEAVE_MS);
     }
-    behind!.leave(drawing);
+    behind!.leave(drawing, el !== undefined);
+    if (drawing && el) this.lateLetters();
     if (drawing) this.finish(drawing);
   }
 
@@ -175,7 +256,6 @@ export class LoadingScreen {
       if (progress.left() !== undefined && !this.worth()) return;
       this.show();
     }
-    const el = this.el!;
     const over = this.behind?.stands() ?? false;
     const steps = over ? ([1, 1, 1, 1] as const) : this.steps();
     let anew = d.advance(steps, over ? dt * 2.5 : dt, still());
@@ -188,14 +268,10 @@ export class LoadingScreen {
       const zoom = uiZoomFor(innerWidth, innerHeight);
       c.style.width = `${(p.W * p.s) / zoom}px`;
       c.style.height = `${(p.H * p.s) / zoom}px`;
-      el.classList.toggle('upright', p.framing === 'phone');
     }
     if (anew) d.paint(this.g!, Math.round((p.W - p.w) / 2), p.framing === 'phone' ? 0 : Math.round((p.H - p.h) / 2), p.w, p.h);
-    const text = over ? 'Ready' : timeLeft(left);
-    const out = el.querySelector('.ld-c span')!;
-    if (out.textContent !== text) out.textContent = text;
-    el.querySelectorAll('.ld-b span').forEach((s, i) => (s.className = steps[i]! >= 1 ? 'ok' : steps[i]! > 0 ? 'on' : ''));
-    if (over && d.finished) this.go(undefined);
+    this.write(now, left, over);
+    if (over && d.finished && this.letters!.landed) this.go(undefined);
   };
 }
 

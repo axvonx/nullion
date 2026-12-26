@@ -133,18 +133,18 @@ async function boot() {
   if (playIntro) loading.drop();
   hud.expectIntro();
   /** Let the player through once room `id` stands, or as soon as they skip. */
-  const untilRoom = (id: 'application' | 'internet', then: () => void) => {
+  const untilRoom = (id: 'application' | 'internet', then: (shown: boolean) => void) => {
     const dive = world?.dive;
     if (!dive) {
       loading.drop();
-      return then();
+      return then(false);
     }
     loading.stands = () => dive.left || dive.rooms.has(id);
     loading.ready({
       stands: loading.stands,
-      leave: (drawing) => {
+      leave: (drawing, shown) => {
         dive.sketched(id, drawing);
-        then();
+        then(shown);
         if (drawing) {
           hud.notify(NOTICE, 'info');
           hud.root.querySelector('.notice')!.classList.toggle('under-title', id === 'application');
@@ -238,7 +238,7 @@ async function boot() {
       enter: () => {
         endlessDebugMode = 'endless';
         teleport = true;
-        if (!shown.endless().resume) loading.start('internet', 'Internet', 0);
+        if (!shown.endless().resume) loading.start('internet', 0);
         restart();
       },
       back: () => {
@@ -301,9 +301,9 @@ async function boot() {
     if (teleport) {
       teleport = false;
       if (game.phase.kind === 'ready') {
-        untilRoom('internet', () => {
+        untilRoom('internet', (shown) => {
           hud.uncover(false);
-          hud.teleportIn();
+          hud.teleportIn(shown);
         });
       } else {
         loading.drop();

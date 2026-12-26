@@ -43,6 +43,7 @@ export class Progress {
     this.gameBytes = game;
     this.wordBytes = game ? WORDS.daily : WORDS.endless;
     this.want = [];
+    this.gone = 0;
     this.over.clear();
     this.share = {};
     this.shown = this.half = undefined;
@@ -144,6 +145,14 @@ export class Progress {
     return fetching + building;
   }
 
+  /** The share of the whole time that has gone by, never less than before. */
+  private gone = 0;
+  through(): number {
+    const took = this.clock() - this.t0;
+    if (this.shown !== undefined) this.gone = Math.max(this.gone, took / (took + this.shown + 1));
+    return this.gone;
+  }
+
   /** Called every frame: the estimate to show. */
   tick(dt: number): number | undefined {
     const left = this.left();
@@ -158,11 +167,11 @@ export class Progress {
 
 export const progress = new Progress();
 
-/** The time left in words. */
+/** The time left, in the characters the wordmark's face has. Nothing while the load has shown too little. */
 export function timeLeft(ms: number | undefined): string {
-  if (ms === undefined) return 'Timing it…';
+  if (ms === undefined) return '';
   const s = ms / 1000;
   if (s > 75) return 'Over a minute';
-  if (s > 20) return `About ${Math.round(s / 5) * 5} seconds`;
-  return s > 1.6 ? `About ${Math.round(s)} seconds` : 'Any moment now';
+  const n = s > 20 ? Math.round(s / 5) * 5 : Math.max(1, Math.round(s));
+  return `About ${n} second${n === 1 ? '' : 's'}`;
 }
