@@ -18,10 +18,12 @@ export function button(className: string, onClick: () => void, ...body: Body): H
 
 /**
  * Hears once when a pointer is let go of or taken away, wherever on the page that is. What holds a press must know: its own element hears
- * nothing of a press that ends beside it, and would measure the next one from where this one began.
+ * nothing of a press that ends beside it, and would measure the next one from where this one began. `life`: its owner's, after which
+ * nothing listens any more, whether the end was heard or not.
  */
-export function whenLetGo(pointerId: number, done: (e: PointerEvent) => void): void {
+export function whenLetGo(pointerId: number, done: (e: PointerEvent) => void, life: AbortSignal): void {
   const heard = new AbortController(), { signal } = heard;
+  life.addEventListener('abort', () => heard.abort(), { signal }); // AbortSignal.any() is not in every phone yet
   for (const end of ['pointerup', 'pointercancel'] as const)
     window.addEventListener(end, (e) => {
       if (e.pointerId !== pointerId) return;

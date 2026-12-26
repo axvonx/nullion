@@ -114,7 +114,7 @@ export class Cabinet {
 
   dispose(): void {
     this.shut();
-    this.drawer.lower();
+    this.drawer.dispose();
     this.wheel?.dispose();
     this.life.abort();
     this.el.remove();

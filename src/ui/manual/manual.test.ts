@@ -9,6 +9,7 @@ import { ROOM_CAST } from '../../game/manual-registry';
 import { DEFAULT_PREFS, prefs } from '../../prefs';
 import castPlates from '../../render/models/cast-plates.json';
 import { store } from '../../storage';
+import { listeningOnWindow } from '../../test-support/window-listeners';
 import { LivePlate } from './live';
 import { FieldManual } from './manual';
 import { PLACE } from './place';
@@ -256,6 +257,19 @@ describe('closing', () => {
     m.open();
     q('.mn-close').click();
     expect(m.isOpen).toBe(false);
+  });
+
+  // Bug (review, 2026-12-25): a press whose end is never heard left its listeners behind for good.
+  it('leaves nothing listening for the end of a press on the card, the letters or the wheel', async () => {
+    reachAll();
+    for (const e of lying('firmware')) manualStore.log(e.id, 'firmware');
+    const still = listeningOnWindow('pointerup', 'pointercancel'), m = await opened(undefined, 'firmware');
+    cards()[0]!.click();
+    vi.spyOn(q('.mn-strip'), 'getBoundingClientRect').mockReturnValue(new DOMRect(344, 0, 46, 260));
+    for (const sel of ['.mn-card', '.mn-strip', '.mn-wheel']) q(sel).dispatchEvent(new PointerEvent('pointerdown', { pointerId: 1, button: 0, isPrimary: true, bubbles: true }));
+    expect(still.size).toBe(6);
+    m.close();
+    expect([...still]).toEqual([]);
   });
 
   it('gives the focus to what asked for it meanwhile, and never lets it go behind', async () => {

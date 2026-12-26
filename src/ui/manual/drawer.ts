@@ -108,6 +108,13 @@ export class DrawerView {
     if (focused) from?.focus({ preventScroll: true });
   }
 
+  /** Lets go of the plate too. */
+  dispose(): void {
+    this.lower();
+    this.card.dispose();
+    this.strip.dispose();
+  }
+
   /** From the lifted card to the next, or the one before; at either end it stays. */
   step(by: 1 | -1): void {
     if (this.up === null) return;

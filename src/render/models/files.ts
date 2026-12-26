@@ -2,7 +2,7 @@ import type { Object3D } from 'three';
 import { enforce } from '../../core/enforce';
 import type { LayerId } from '../../core/layers';
 import castPlates from './cast-plates.json';
-import { arrives, Missing } from './missing';
+import { arrives, brings, Missing } from './missing';
 import manifest from './models.json';
 
 /**
@@ -97,7 +97,7 @@ let env: Promise<unknown> | null = null;
 /** What every pack is handed: the code they share, given three.js. */
 function shared(): Promise<unknown> {
   if (!env) {
-    env = Promise.all([arrives(import('three'), 'three.js'), run<(three: unknown) => unknown>(manifest.shared)]).then(([three, make]) => make(three));
+    env = Promise.all([brings(import('three'), 'three.js'), run<(three: unknown) => unknown>(manifest.shared)]).then(([three, make]) => make(three));
     env.catch(() => (env = null));
   }
   return env;

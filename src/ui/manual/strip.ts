@@ -13,6 +13,7 @@ export class LetterStrip {
   private letters: readonly string[] = [];
   private at = 0;
   private finger: number | null = null;
+  private readonly life = new AbortController();
 
   /** `pick`: the finger or a key came to the letter with this number. */
   constructor(private readonly pick: (i: number) => void) {
@@ -30,7 +31,7 @@ export class LetterStrip {
       if (e.button !== 0) return;
       this.finger = e.pointerId;
       el.setPointerCapture(e.pointerId);
-      whenLetGo(e.pointerId, () => this.letGo(e.pointerId));
+      whenLetGo(e.pointerId, () => this.letGo(e.pointerId), this.life.signal);
       this.to(this.under(e));
       large.hidden = false;
     });
@@ -50,6 +51,10 @@ export class LetterStrip {
       e.stopPropagation();
       this.to(Math.min(last, Math.max(0, i)));
     });
+  }
+
+  dispose(): void {
+    this.life.abort();
   }
 
   /** The letters there are; one or none is no strip. */

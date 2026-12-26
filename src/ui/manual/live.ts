@@ -2,7 +2,7 @@ import { enforce } from '../../core/enforce';
 import { hasModel, loadModel, modelRoom, type Model, type Room } from '../../render/models/files';
 import size from '../../render/models/look.json';
 import type { ModelLook } from '../../render/models/look';
-import { arrives, Missing } from '../../render/models/missing';
+import { brings, Missing } from '../../render/models/missing';
 import { reducedMotion } from '../../looks';
 import { isSecondFinger, whenLetGo } from './dom';
 import { castPlate, castUrl, scaleToFit } from './plate';
@@ -12,7 +12,7 @@ export interface LiveDeps {
   load(key: string): Promise<Model>;
   look(): Promise<ModelLook>;
 }
-const PACKED: LiveDeps = { load: loadModel, look: async () => new (await arrives(import('../../render/models/look'), 'what draws them')).ModelLook() };
+const PACKED: LiveDeps = { load: loadModel, look: async () => new (await brings(import('../../render/models/look'), 'what draws them')).ModelLook() };
 
 /** Radians for a pixel of dragging, and for a press of an arrow key. */
 const DRAG = 1 / 100, KEY = Math.PI / 12;
@@ -75,6 +75,7 @@ export class LivePlate {
   private pitch = 0;
   /** A turn that goes on by itself: how far it has come, and from how high it is seen, after so many seconds. */
   private glide: { t: number; secs: number; at(t: number): [turned: number, pitch: number] } | null = null;
+  private readonly life = new AbortController();
   private drag: { id: number; from: Point; at: Point; tilts: boolean; moved: boolean; trail: (Point & { t: number })[] } | null = null;
   private tapped = -Infinity;
 
@@ -173,6 +174,7 @@ export class LivePlate {
   dispose(): void {
     this.show(null, '');
     this.gone = true;
+    this.life.abort();
     this.dropLook();
     this.el.remove();
   }
@@ -287,7 +289,7 @@ export class LivePlate {
     const at = { x: e.clientX, y: e.clientY };
     this.drag = { id: e.pointerId, from: at, at, tilts: e.pointerType === 'mouse', moved: false, trail: [{ ...at, t: e.timeStamp }] };
     this.el.setPointerCapture(e.pointerId);
-    whenLetGo(e.pointerId, () => this.drag?.id === e.pointerId && (this.drag = null));
+    whenLetGo(e.pointerId, () => this.drag?.id === e.pointerId && (this.drag = null), this.life.signal);
   }
 
   private pull(e: PointerEvent): void {

@@ -111,7 +111,7 @@ export class Wheel {
     if (e.button !== 0) return;
     this.finger = e.pointerId;
     this.el.setPointerCapture(e.pointerId);
-    whenLetGo(e.pointerId, (end) => this.letGo(end.pointerId, end.timeStamp, 0));
+    whenLetGo(e.pointerId, (end) => this.letGo(end.pointerId, end.timeStamp, 0), this.life.signal);
     this.el.classList.add('is-held');
     this.turn(() => this.drum.down(this.along(e), e.timeStamp));
   }

@@ -6,6 +6,7 @@ import type { ModelLook } from '../../render/models/look';
 import { DEFAULT_PREFS, prefs } from '../../prefs';
 import { Missing } from '../../render/models/missing';
 import castPlates from '../../render/models/cast-plates.json';
+import { listeningOnWindow } from '../../test-support/window-listeners';
 import { LivePlate } from './live';
 
 const A = 'ant-libraries', B = 'angler-browser';
@@ -145,6 +146,20 @@ describe('a plate that comes alive', () => {
     expect(thrown.mock.calls).toEqual([[fault]]);
     expect(warn).not.toHaveBeenCalled();
     expect(plate.state).toBe('still');
+  });
+
+  it('does not take a bug in what draws them, as it starts, for a file that did not come', async () => {
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => undefined), thrown = vi.fn();
+    vi.stubGlobal('reportError', thrown);
+    vi.stubGlobal('fetch', () => Promise.resolve(new Response('', { status: 503 })));
+    vi.doMock('../../render/models/look', () => {
+      throw new Error('a bug as it starts');
+    });
+    new LivePlate().show(A, 'an ant');
+    await vi.waitFor(() => expect(thrown).toHaveBeenCalledOnce());
+    vi.doUnmock('../../render/models/look');
+    expect(String((thrown.mock.calls[0]![0] as Error).cause)).toContain('a bug as it starts'); // vitest's own error is around it
+    expect(warn.mock.calls.join()).not.toContain('what draws them');
   });
 
   it('hears of a fault even when a file is missing too', async () => {
@@ -311,6 +326,14 @@ describe('turning it by hand', () => {
     frame();
     expect(turned(drawn)).toBeCloseTo(0.1);
     plate.el.remove();
+  });
+
+  it('leaves nothing listening for the end of a press once it is disposed of', async () => {
+    const still = listeningOnWindow('pointerup', 'pointercancel'), { plate } = await live(model(A, false));
+    point(plate, 'pointerdown', 0, 0);
+    expect(still.size).toBe(2);
+    plate.dispose();
+    expect([...still]).toEqual([]);
   });
 
   it('lets go when the pointer is taken from it', async () => {

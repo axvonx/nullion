@@ -49,6 +49,7 @@ export class LiftedCard {
   private pictured: string | null = null;
   private down: { id: number; x: number; y: number; turns: boolean } | null = null;
   private dragged = false;
+  private readonly life = new AbortController();
 
   constructor(private readonly o: CardOptions) {
     const { el, picture } = this;
@@ -103,6 +104,11 @@ export class LiftedCard {
     this.o.live.show(null, '');
   }
 
+  dispose(): void {
+    this.hide();
+    this.life.abort();
+  }
+
   private draw(e: ManualEntry | null, figure: ManualSighting | null): void {
     const { live } = this.o, key = figure ? castKeyOf(figure) : undefined, now = !e ? INTRO : !figure ? '?' : `${e.id}|${key ?? figure.layer}`;
     if (now === this.pictured) return;
@@ -125,7 +131,7 @@ export class LiftedCard {
     this.dragged = false;
     if (e.button !== 0) return;
     this.down = { id: e.pointerId, x: e.clientX, y: e.clientY, turns: e.target instanceof Node && this.o.live.el.contains(e.target) };
-    whenLetGo(e.pointerId, () => this.down?.id === e.pointerId && (this.down = null)); // after release(), if it ends on the card
+    whenLetGo(e.pointerId, () => this.down?.id === e.pointerId && (this.down = null), this.life.signal); // after release(), if it ends on the card
   }
 
   private pull(e: PointerEvent): void {
